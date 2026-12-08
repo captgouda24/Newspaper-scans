@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.15 0.68 0.30 0.78\tL\tWHITE CLOUD MARKET.\tMarch 16th\t\t\n\t\tFall Wheat\t-\t35@$1.50\tper hundred\tunspecified\t1\n\t\tCorn\t-\t20@22\tper hundred\tunspecified\t1\n\t\tOats\t-\t25@50\tper hundred\tunspecified\t1\n\t\tBarley\t-\t25@50\tper hundred\tunspecified\t1\n\t\tPotatoes\t-\t4.75@5.00\tper hundred\tunspecified\t1\n\t\tFlour\t-\t4.50@5.00\tper hundred\tunspecified\t1\n\t\tPork\t-\t12@16\tper hundred\tunspecified\t1\n\t\tHams\t-\t12@16\tper hundred\tunspecified\t1\n\t\tLard\t-\t10@10\tper hundred\tunspecified\t1\n\t\tButter\t-\t15@15\tper hundred\tunspecified\t1\n\t\tHides\t-\t40@50\tper hundred\tunspecified\t1\n\t\tWool\t-\t40@50\tper hundred\tunspecified\t1\n\t\tGroceries\t-\t12@16\tper hundred\tunspecified\t1\n\t\tCoffee\t-\t28@\tper bbl.\tunspecified\t1\n\t\tSalt\t-\tper bbl.\tunspecified\t1\nN\t",
+ "error": null,
+ "usage": {
+  "prompt_tokens": 2000,
+  "completion_tokens": 348
+ },
+ "finish": "stop",
+ "seconds": 72.6,
+ "ttft_s": 11.9,
+ "prefill_tok_s": 168.5,
+ "decode_tok_s": 5.71,
+ "cost": 0,
+ "model": "google/gemma-4-E2B-it",
+ "id": "ML_sn82015486_18720321e1",
+ "provider": "cpu-transformers",
+ "image_sizes": [
+  [
+   686,
+   1393
+  ],
+  [
+   900,
+   767
+  ]
+ ],
+ "rss_peak_gb": 6.87,
+ "settings": {
+  "dtype": "bf16",
+  "threads": 4,
+  "max_pixels": 1100000,
+  "max_new_tokens": 2000,
+  "gemma_budget": 560,
+  "cache": "dynamic",
+  "decoding": "greedy",
+  "torch": "2.15.0+cu132",
+  "load_s": 4.4
+ }
+}

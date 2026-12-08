@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t5\nR\t5\t0.72 0.88 0.81 0.96\tL\tMARKETS\t\t\t\tHeading \"MARKETS\" with no town name; dealer's list of farm produce, treated as local.\n\tWheat\tRed\t92\t\tu\t1\n\tWheat\twhite\t90\t\tu\t1\n\tCorn\told\t1.01\t\tu\t1\n\tOats\t\t37\t\tu\t1\n\tCracked corn\t\t1.55\t\tu\t1\n\tMeal\t\t1.45\t\tu\t1\n\tBarley\t\t.40\t\tu\t1\n\tMiddlings\t\t1.40\t\tu\t1\n\tBran\t\t1.25\t\tu\t1\n\tRye\t\t.53\t\tu\t1\n\tClover seed\t\t7 to 8.25\t\tu\t1\n\tHogs\t\t7.30\t\tu\t1\n\tChickens\t\t.12\t\tu\t1\n\tFowls\t\t.12\t\tu\t1\n\tButter\t\t.30\t\tu\t1\n\tLard\t\t12\t\tu\t1\n\tEggs\t\t.28\t\tu\t1",
+ "usage": {
+  "prompt_tokens": 1611,
+  "completion_tokens": 7790,
+  "total_tokens": 9401,
+  "cost": 0.00290106,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00290106,
+   "upstream_inference_prompt_cost": 9.666e-05,
+   "upstream_inference_completions_cost": 0.0028044
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 7512,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "AkashML",
+ "finish": "stop",
+ "seconds": 38.04,
+ "cost": 0.00290106,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn87076552_19131226e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.79 0.65 0.93 0.86\tL\tCELINA MARKETS\tCelina\tyesterday evening\tQuotations for grain, live stock, poultry and produce in the Celina market\t\n\t\tGrain\tWheat\t92c\tper bush.\tb\t1\n\t\tGrain\tCorn\t98c\tper 100 lbs.\tb\t1\n\t\tGrain\tOats\t44c\tper bush.\tb\t1\n\t\tGrain\tBarley\t1.00\tper bush.\tb\t1\n\t\tGrain\tRye\t89c\tper bush.\tb\t1\n\t\tSeed\tClover\t$11 25\tper bush.\tb\t1\n\t\tSeed\tAlsike\t9 75\tper bush.\tb\t1\n\t\tSeed\tTimothy\t6 25\tper bush.\tb\t1\n\t\tHay\tNo. 1 timothy\t$16 50\tper ton\tb\t1\n\t\tHay\tNo. 1 mixed\t15 50\tper ton\tb\t1\n\t\tHay\tNo. 1 clover\t15 00\tper ton\tb\t1\n\t\tLive Stock\tCattle\t$4 00@5 00\tper 100 lbs.\tb\t1\n\t\tLive Stock\tVeal calves\t5 50@7 00\tper 100 lbs.\tb\t1\n\t\tLive Stock\tHogs\t5 50@8 00\tper 100 lbs.\tb\t1\n\t\tPoultry\tFowls\t7c\tper lb.\tb\t1\n\t\tPoultry\tSpring Chicks\t7c\tper lb.\tb\t1\n\t\tPoultry\tCocks\t8c\tper lb.\tb\t1\n\t\tPoultry\tTurkey hens\t8c\tper lb.\tb\t1\n\t\tPoultry\tToms\t5c\tper lb.\tb\t1\n\t\tPoultry\tDucks\t8c\tper lb.\tb\t1\n\t\tPoultry\tGeese\t8c\tper lb.\tb\t1\n\t\tPoultry\tNo. 1 hides\t8c\tper lb.\tb\t1\n\t\tProduce\tButter\t22c\tper lb.\tb\t1\n\t\tProduce\tEggs\t24c\tper doz.\tb\t1\n\t\tProduce\tLard\t9c\tper lb.\tb\t1\n\t\tProduce\tTallow\t4c\tper lb.\tb\t1\n\t\tProduce\tPotatoes, new\t00c\tper bushel\tb\t1\nN\t\"00c\" for potatoes is printed as \"00c\" — transcribed exactly. Some prices have ranges (e.g., Cattle $4 00@5 00). All prices are buying prices as per context. Section headers (Grain, Seed, Hay, etc.) are included in section field.",
+ "usage": {
+  "prompt_tokens": 6911,
+  "completion_tokens": 671,
+  "total_tokens": 7582,
+  "cost": 0.00207853,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 5888,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00207853,
+   "upstream_inference_prompt_cost": 0.00080363,
+   "upstream_inference_completions_cost": 0.0012749
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 12.02,
+ "cost": 0.00207853,
+ "error": null,
+ "model": "qwen/qwen3-vl-235b-a22b-instruct",
+ "id": "ML_sn88077067_19111027e1",
+ "extra": {},
+ "prompt": "fs_v2",
+ "per_zoom": false
+}

@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t2 3\nR\t3\t0.73 0.26 0.86 0.60\tL\tPAINESVILLE MARKET.\tPainesville\tOct. 20—6 P. M.\tJOURNAL OFFICE\tDealers' buying/selling table; prices largely illegible at this resolution\n\t\tFlour\tXX Spring Wheat\t?\t\tu\t0\n\t\tFlour\tXX Red Winter\t?\t\tu\t0\n\t\tFlour\tXX Amber\t?\t\tu\t0\n\t\tFlour\tXX White\t?\t\tu\t0\n\t\tFlour\tRye\t?\t\tu\t0\n\t\tGraham Flour\t\t?\tper cwt\tu\t0\n\t\tBuckwheat Flour\t\t?\tper cwt\tu\t0\n\t\tCorn Meal\t\t?\t\tu\t0\n\t\tMackerel\tNo. 1\t?\tper bbl\tu\t0\n\t\tWhite Fish\tNo. 1\t?\tper 1/2 bbl\tu\t0\n\t\tPotatoes\t\t?\tper bu\tu\t0\n\t\tWhite Wheat\tnew\t?\t\tu\t0\n\t\tRye\t\t?\t\tu\t0\n\t\tCorn\tshelled\t?\t\tu\t0\n\t\tCorn\tear\t?\t\tu\t0\n\t\tOats\t\t?\t\tu\t0\n\t\tButter\t\t?\t\tu\t0\n\t\tLard\t\t?\t\tu\t0\n\t\tCheese\t\t?\t\tu\t0\n\t\tTallow\t\t?\t\tu\t0\n\t\tChickens\t1st th\t?\t\tu\t0\n\t\tHams\t\t?\t\tu\t0\n\t\tShoulders\t\t?\t\tu\t0\n\t\tDressed Hogs\t\t?\t\tu\t0\n\t\tBeef\t\t?\t\tu\t0\n\t\tBeans\t\t?\t\tu\t0\n\t\tDried Apples\t\t?\t\tu\t0\n\t\tGreen Apples\t\t?\t\tu\t0\n\t\tHay\t\t?\t\tu\t0\n\t\tQuinces\t\t?\t\tu\t0\nR\t3\t0.73 0.60 0.86 0.73\tD\tCleveland\tCleveland\tCLEVELAND, Oct. 20.\t\t\nR\t3\t0.73 0.73 0.86 0.80\tD\tCincinnati\tCincinnati\tCINCINNATI, Oct. 20.\t\t\nR\t3\t0.73 0.80 0.86 0.87\tD\tToledo\tToledo\tTOLEDO, Oct. 20.\t\t\nN\tCleveland treated as distant (big-city wholesale report); Cincinnati and Toledo are explicitly distant cities. Painesville table has Buying/Selling columns but figures are too faint to read reliably, so prices are given as ? and side as u. Page 2 contains only editorial notices (\"The Markets\" promise), no prices.",
+ "usage": {
+  "prompt_tokens": 7129,
+  "completion_tokens": 8699,
+  "total_tokens": 15828,
+  "cost": 0.00355938,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00355938,
+   "upstream_inference_prompt_cost": 0.00042774,
+   "upstream_inference_completions_cost": 0.00313164
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 8039,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Alibaba",
+ "finish": "stop",
+ "seconds": 68.55,
+ "cost": 0.00355938,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn84028193_18711021e1",
+ "extra": {},
+ "prompt": "fs_v2",
+ "per_zoom": false
+}

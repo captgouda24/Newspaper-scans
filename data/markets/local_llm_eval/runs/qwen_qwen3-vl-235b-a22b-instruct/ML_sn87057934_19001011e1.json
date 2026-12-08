@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\nR\t2\t0.47 0.0 0.651 0.28\tL\tMarkets:\tRoss\t\tCorrected weekly by...\t\n\t\tGrain\tCorn\t31½c\tper bu\tu\t1\n\t\tGrain\tOats\t18c\tper bu\tu\t1\n\t\tGrain\tWheat\t61½c\tper bu\tu\t1\n\t\tGrain\tBarley\tup to 42c\tper bu\tu\t1\nR\t1\t0.446 0.54 0.797 1.0\tD\tChicago Grain and Provisions.\tChicago\t\t\t\nR\t3\t0.349 0.133 0.526 0.391\tD\tSouth Omaha Live Stock.\tSouth Omaha\t\t\t\nN\tNo local market report found for page 1 or 3; only distant markets (Chicago, South Omaha) reported. Page 2 contains local market prices for Ross.",
+ "usage": {
+  "prompt_tokens": 4049,
+  "completion_tokens": 229,
+  "total_tokens": 4278,
+  "cost": 0.00120795,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 704,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00120795,
+   "upstream_inference_prompt_cost": 0.00077285,
+   "upstream_inference_completions_cost": 0.0004351
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 5.97,
+ "cost": 0.00120795,
+ "error": null,
+ "model": "qwen/qwen3-vl-235b-a22b-instruct",
+ "id": "ML_sn87057934_19001011e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t7\nR\t7\t0.67 0.44 0.82 0.81\tL\tLOCAL PRODUCE MARKET\tToledo\tCorrected Daily by Chas. Turner & Co.\t\n\t\tButter\t\t24c\tper lb.\tb\t1\n\t\tEggs\t\t25c\tper dozen\tb\t1\n\t\tLard\t\t8 1-2c\tper lb.\tb\t1\n\t\tPopcorn\t\t2c\t\tb\t1\n\t\tPotatoes\t\t65c\tper bu.\tb\t1\n\t\tButter\t\t28c\tper lb.\ts\t1\n\t\tEggs\t\t30c\tper dozen\ts\t1\n\t\tCheese\tN. Y. cream\t20c\tper lb.\ts\t1\n\t\tLard\t\t12 1-2c\tper gal.\ts\t1\n\t\tSyrup\t\t40c\tper gal.\ts\t1\n\t\tSugar\t\t5c to 6 1-2c\tper lb.\ts\t1\n\t\tTea\t\t10c to $1.00\tper lb.\ts\t1\n\t\tVinegar\t\t25c\tper gal.\ts\t1\n\t\tSalt\t\t$1.25\tper bbl.\ts\t1\n\t\tBeans\tHand picked Navy\t5c\tper lb.\ts\t1\n\t\tRice\tCarolina Head\t10c\tper lb. or 3lbs. for 25c\ts\t1\n\t\tBeans\tLima\t10c\tlb.\ts\t1\n\t\tBeans\tMarrowfat\t7c\tlb. or 4lbs. for 25c\ts\t1\n\t\tHominy\tCracked\t?c or 3 lbs. for 10c\t\ts\t1\n\t\tCorn Meal\t\t20c\tper sack\ts\t1\n\t\tFlour\tGraham\t20c\tper sack\ts\t1\n\t\tPrunes\t\t8 1-3 to 15c\tper lb.\ts\t1\n\t\tRaisins\tSeed\t13c\tper lb., 2 lbs, 25c\ts\t1\n\t\tCurrants\tGolden\t10c\tper lb.\ts\t1\n\t\tFlake\tGolden (1-4 bbl.)\t$1.40\t\ts\t1\n\t\tLeaf\tClover (1-4 bbl.)\t$1.60\t\ts\t1\nR\t7\t0.67 0.35 0.82 0.48\tD\tTOLEDO GRAIN\tToledo\tDec. 31\t\t\nR\t7\t0.67 0.44 0.82 0.81\tD\tNEW YORK PRODUCE\tNew York\tDec. 31\t\t\nN\tHominy price has an unclear digit (printed as “?c”). “LOCAL PRODUCE MARKET” is corrected daily by a local firm in Toledo; Toledo is also the location of the grain report. New York and Toledo are both big cities, so their reports are marked distant. The local produce market is transcribed because it is explicitly labeled “LOCAL” and lists buying and selling prices for local produce.",
+ "usage": {
+  "prompt_tokens": 7476,
+  "completion_tokens": 736,
+  "total_tokens": 8212,
+  "cost": 0.00232068,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 5888,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00232068,
+   "upstream_inference_prompt_cost": 0.00092228,
+   "upstream_inference_completions_cost": 0.0013984
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 15.8,
+ "cost": 0.00232068,
+ "error": null,
+ "model": "qwen/qwen3-vl-235b-a22b-instruct",
+ "id": "ML_sn88077573_19081231e1",
+ "extra": {},
+ "prompt": "fs_v2",
+ "per_zoom": false
+}

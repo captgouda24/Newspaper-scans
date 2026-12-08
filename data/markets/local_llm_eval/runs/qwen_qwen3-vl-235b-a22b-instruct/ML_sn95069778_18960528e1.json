@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t2\nR\t2\t0.34 0.71 0.52 1.0\tD\tMARKET QUOTATIONS.\tSioux City\t\t\t\nR\t2\t0.34 0.71 0.52 1.0\tD\tMARKET QUOTATIONS.\tChicago\t\t\t\nR\t2\t0.34 0.71 0.52 1.0\tD\tMARKET QUOTATIONS.\tKansas City\t\t\t\nR\t2\t0.34 0.71 0.52 1.0\tD\tMARKET QUOTATIONS.\tSouth Omaha\t\t\t\nR\t2\t0.34 0.71 0.52 1.0\tD\tMARKET QUOTATIONS.\tMinneapolis\t\t\t\nN\tAll market reports are for distant cities (Sioux City, Chicago, Kansas City, South Omaha, Minneapolis); no local market prices found.",
+ "usage": {
+  "prompt_tokens": 1793,
+  "completion_tokens": 205,
+  "total_tokens": 1998,
+  "cost": 0.00068859,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 704,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00068859,
+   "upstream_inference_prompt_cost": 0.00029909,
+   "upstream_inference_completions_cost": 0.0003895
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 3.8,
+ "cost": 0.00068859,
+ "error": null,
+ "model": "qwen/qwen3-vl-235b-a22b-instruct",
+ "id": "ML_sn95069778_18960528e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

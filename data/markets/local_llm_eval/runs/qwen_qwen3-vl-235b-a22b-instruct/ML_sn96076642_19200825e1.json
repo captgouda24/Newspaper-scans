@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t5\nR\t5\t0.541 0.527 0.708 0.903\tL\tBelding Market Quotations\tBelding\tCorrected weekly by...\t\t\n\t\tButter Fat\t\t.60\tper lb\tb\t1\n\t\tButter\t\t.50\tper lb\tb\t1\n\t\tEggs\t\t.40\tper doz\tb\t1\n\t\tHogs\talive\t13½-14½\tper cwt\tb\t1\n\t\tHogs\tdressed\t18-19\tper cwt\tb\t1\n\t\tBeef\talive\t6-11\tper cwt\tb\t1\n\t\tVeal Calves\talive\t10-12\tper cwt\tb\t1\n\t\tLambs\talive\t12-13\tper cwt\tb\t1\n\t\tLive Hens\t\t.22\tper lb\tb\t1\n\t\tWheat\tNo. 1, Red\t2.37\tper bu\tb\t1\n\t\tWheat\tNo. 2, White\t2.35\tper bu\tb\t1\n\t\tRye\t\t1.70\tper bu\tb\t1\n\t\tOats\t\t.75\tper bu\tb\t1\n\t\tBeans\t\t5.00\tper bu\tb\t1\n\t\tHay\t\t1.90\tper ton\tb\t1\n\t\tStraw\t\t.90\tper ton\tb\t1\n\t\tBran\tper cwt.\t3.75\tper cwt\tb\t1\n\t\tMiddlings\tper cwt.\t4.00\tper cwt\tb\t1\n\t\tCornmeal\tper cwt.\t4.50\tper cwt\tb\t1\n\t\tCorn and oats\tper cwt.\t4.50\tper cwt\tb\t1\n\t\tGround Oats\t\t4.50\tper cwt\tb\t1\nN\tNote: “Butter Fat” and “Butter” are listed with separate prices; “Eggs” is priced per dozen. All prices are buying prices as indicated by the context “Prices paid for produce” and the source attribution to local dealers.",
+ "usage": {
+  "prompt_tokens": 1649,
+  "completion_tokens": 502,
+  "total_tokens": 2151,
+  "cost": 0.00122265,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 704,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00122265,
+   "upstream_inference_prompt_cost": 0.00026885,
+   "upstream_inference_completions_cost": 0.0009538
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 7.87,
+ "cost": 0.00122265,
+ "error": null,
+ "model": "qwen/qwen3-vl-235b-a22b-instruct",
+ "id": "ML_sn96076642_19200825e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t1 7\nR\t7\t0.42 0.05 0.68 0.38\tL\tLOCAL MARKETS\tAlma\t\tcorrected every Thursday morning\tFrom \"THE ALMA RECORD\"; local market quotations\n\t\tWheat\tNo. 1 white\t88c\tper bu\tb\t1\n\t\tWheat\tNo. 2 red\t91c\tper bu\tb\t1\n\t\tOats\told or new\t46c\tper bu\tb\t1\n\t\tCorn\tShelled\t70c\tper bu\tb\t1\n\t\tBeans\tChoice\t$2.00\tper bu\tb\t1\n\t\tBeans\tRed Kidney\t$2.50\tper bu\tb\t1\n\t\tRye\t\t92c\tper bu\tb\t1\n\t\tBuckwheat\t\t$2.00\tper 100 lbs.\tb\t1\n\t\tBarley\t\t$1.85\tper 100 lbs.\tb\t1\n\t\tEar Corn\t\t32c\tper bu\tb\t1\n\t\tTimothy hay\tNo. 1\t$16.50\tper ton\tb\t1\n\t\tMixed hay\tLight\t$13.75\tper ton\tb\t1\n\t\tClover hay\tNo. 1\t$13.50\tper ton\tb\t1\n\t\tStraw\t\t$4.00\tper ton\tb\t1\n\t\tMillet\t\t$1.90\tper bu\tb\t1\n\t\tClover Seed\tJune\t$11.00\tper bushel\tb\t1\n\t\tClover Seed\tAlsyke\t$9.00\tper bushel\tb\t1\n\t\tClover Seed\tMammoth\t$11.00\tper bushel\tb\t1\n\t\tClover Seed\tNo. 1 Prime\t$9.00\tper bu\tb\t1\n\t\tClover Seed\tTimothy\tStrictly prime\t$6.75\tper bu\tb\t1\n\t\tHogs\t\t$6.50\tper cwt.\tb\t1\n\t\tBeef Cattle\t\t$8.00 @ $4.25\tper cwt.\tb\t1\n\t\tSheep\t\t$8.00\tper cwt.\tb\t1\n\t\tLambs\t\t$4.50 to $5.00\tper cwt.\tb\t1\n\t\tVeal Calves\t\t$7.00\tper cwt.\tb\t1\n\t\tBeef\t\t6c @ 8c\tper pound\tb\t1\n\t\tHogs\t\t$8.00\tper cwt.\tb\t1\n\t\tMutton\t\t5c\tper pound\tb\t1\n\t\tVeal Calves\t\t10c\tper pound\tb\t1\n\t\tHens\t\t8c\tper doz.\tb\t1\n\t\tBroilers\t\t9c\tper pound\tb\t1\n\t\tBeef Hides\t\t7½c\tper pound\tb\t1\n\t\tHorse Hides\t\t$2 @ 8.00\tper hide\tb\t1\n\t\tDeacon Skins\t\t25c\tper hide\tb\t1\n\t\tCalf Skins\t\t10c\tper pound\tb\t1\n\t\tTallow\t\t4c\tper pound\tb\t1\n\t\tButter\t\t27c\tper pound\tb\t1\n\t\tEggs\t\t24c\tper dozen\tb\t1\nN\tPage 1 contains crop value estimates (not market prices) and is skipped. Page 7's \"LOCAL MARKETS\" is clearly local to Alma. Prices for Beef Cattle show two values ($8.00 @ $4.25) — transcribed as printed. Horse Hides price is ambiguous ($2 @ 8.00) — transcribed as printed. No unit for \"Hens\" is printed, but \"per doz.\" is standard for eggs and implied for hens in context; however, per_text is left empty because not printed.",
+ "usage": {
+  "prompt_tokens": 8234,
+  "completion_tokens": 916,
+  "total_tokens": 9150,
+  "cost": 0.00282186,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 5888,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00282186,
+   "upstream_inference_prompt_cost": 0.00108146,
+   "upstream_inference_completions_cost": 0.0017404
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 19.25,
+ "cost": 0.00282186,
+ "error": null,
+ "model": "qwen/qwen3-vl-235b-a22b-instruct",
+ "id": "ML_sn85038709_19111019e1",
+ "extra": {},
+ "prompt": "fs_v2",
+ "per_zoom": false
+}

@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.705 0.779 0.827 1.0\tL\tMARKETS.\t\t\tCorrected weekly by...\t\n\tWheat\tRed\t92\tper bu\tu\t1\n\tWheat\twhite\t90\tper bu\tu\t1\n\tCorn\told\t1.01\tper bu\tu\t1\n\tOats\t\t37\tper bu\tu\t1\n\tCracked corn\t\t1.55\tper bu\tu\t1\n\tMeal\t\t1.45\tper bu\tu\t1\n\tBarley\t\t40\tper bu\tu\t1\n\tMiddlings\t\t1.40\tper bu\tu\t1\n\tBran\t\t1.25\tper bu\tu\t1\n\tRye\t\t53\tper bu\tu\t1\n\tClover seed\t\t7 to 8.25\tper bu\tu\t1\n\tHogs\t\t7.30\tper cwt\tu\t1\n\tChickens\t\t12\tper lb\tu\t1\n\tFowls\t\t12\tper lb\tu\t1\n\tButter\t\t30\tper lb\tu\t1\n\tLard\t\t12\tper lb\tu\t1\n\tEggs\t\t28\tper doz\tu\t1",
+ "usage": {
+  "prompt_tokens": 1586,
+  "completion_tokens": 294,
+  "total_tokens": 1880,
+  "cost": 0.00081422,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 704,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00081422,
+   "upstream_inference_prompt_cost": 0.00025562,
+   "upstream_inference_completions_cost": 0.0005586
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 5.13,
+ "cost": 0.00081422,
+ "error": null,
+ "model": "qwen/qwen3-vl-235b-a22b-instruct",
+ "id": "ML_sn87076552_19131226e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

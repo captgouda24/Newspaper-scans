@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t2 8\nR\t2\t0.46 0.24 0.82 0.79\tD\tTHE MARKETS.\tNew York, Chicago, Milwaukee, Kansas City, St. Louis, Omaha\t\t\t\nR\t8\t0.05 0.04 0.20 0.14\tL\tOur Local Markets.\t\tFollowing are the prices paid by our merchants and dealers for the products named:\tPrices paid by local merchants/dealers (buying list)\n\t\tFat cattle on foot\t\t3 to 4c\t\tb\t1\n\t\tHogs\talive\t4 1/2 c\t\tb\t1\n\t\tHogs\tdressed\t5 1/2 c\t\tb\t1\n\t\tSheep\t\t3 to 4c\t\tb\t1\n\t\tSpring Chickens\t\t7c\t\tb\t1\n\t\tButter\t\t16c\t\tb\t1\n\t\tEggs\t\t16c\t\tb\t1\n\t\tPotatoes\tnew\t30c\t\tb\t1\n\t\tWheat\twhite\t63c\t\tb\t1\n\t\tWheat\tRed\t63c\t\tb\t1\n\t\tOats\tnew\t25c\t\tb\t1\n\t\tCorn\t\t35c\t\tb\t1\n\t\tRye\t\t52c\t\tb\t1\n\t\tBuckwheat\t\t60c\t\tb\t1\nN\tPage 2 \"THE MARKETS.\" block lists only big-city markets (New York, Chicago, Milwaukee, Kansas City, St. Louis, Omaha), so recorded as one distant report with no rows. Page 8 \"Additional Local.\" section below the price table is news items (sales, visitors), not prices, and is excluded from the bbox.\n\n",
+ "usage": {
+  "prompt_tokens": 3554,
+  "completion_tokens": 3967,
+  "total_tokens": 7521,
+  "cost": 0.0082894,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0082894,
+   "upstream_inference_prompt_cost": 0.0003554,
+   "upstream_inference_completions_cost": 0.007934
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3574,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "River",
+ "finish": "stop",
+ "seconds": 10.97,
+ "cost": 0.0082894,
+ "error": null,
+ "model": "qwen/qwen3.8-27b",
+ "id": "ML_sn85033781_18991025e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

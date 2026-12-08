@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nR\t2\t0.82 0.29 0.94 0.43\tL\tCresco Market.\tCresco\t\t\tLocal town; distant hint checked.\n\tWheat\t\t.90@\t\tu\t1\n\tOats\t\t40@41\t\tu\t1\n\tShelled Corn\t\t.80\t\tu\t1\n\tTimothy seed\t\t2.20@2.30\tper cwt\tu\t1\n\tBarley\t\t.45@48\t\tu\t1\n\tFlax seed\t\t1.05@\t\tu\t1\n\tClover seed\t\t8.00@\tper cwt\tu\t1\n\tLive hogs\t\t4.00@4.75\t\tu\t1\n\tBeef on foot\t\t2½@3\t\tu\t1\n\tButter\tElgin Market\t27½\tper lb\tu\t1\n\tButter\t\t20@23\tper lb\tu\t1\n\tEggs\t\t20\tper doz\tu\t1\nN\tImage 1 is an auction-sale notice (Willis Jones farm), not a market report. Image 2's distant hint was checked: the heading is the local town's market (Cresco, Iowa), so recorded as local.",
+ "usage": {
+  "prompt_tokens": 2749,
+  "completion_tokens": 4206,
+  "total_tokens": 6955,
+  "cost": 0.0016791,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0016791,
+   "upstream_inference_prompt_cost": 0.00016494,
+   "upstream_inference_completions_cost": 0.00151416
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3912,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 21.61,
+ "cost": 0.0016791,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn88059319_19081020e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

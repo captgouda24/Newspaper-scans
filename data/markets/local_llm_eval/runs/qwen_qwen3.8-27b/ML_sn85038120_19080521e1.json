@@ -1,0 +1,37 @@
+{
+ "ok": false,
+ "text": "",
+ "usage": {
+  "prompt_tokens": 1703,
+  "completion_tokens": 5274,
+  "total_tokens": 6977,
+  "cost": 0.0082516,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0082516,
+   "upstream_inference_prompt_cost": 0.0003406,
+   "upstream_inference_completions_cost": 0.007911
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 5270,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Reka",
+ "finish": "stop",
+ "seconds": 16.12,
+ "cost": 0.0082516,
+ "error": "empty reply",
+ "model": "qwen/qwen3.8-27b",
+ "id": "ML_sn85038120_19080521e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

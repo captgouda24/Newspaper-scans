@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t2 3 4\nR\t2\t0.431 0.387 0.566 0.715\tL\tMARKET REPORT.\tSomerset\tCorrected weekly by A. R. Yost.\t\t\n\t\tPRODUCE.\tBUTTER\t? lb.\t$ 25\tper lb\tb\t1\n\t\tPRODUCE.\tEGGS\t? doz.\t22\tper doz\tb\t1\n\t\tPRODUCE.\tPOTATOES\t? bush.\t70\tper bush\tb\t1\n\t\tPRODUCE.\tONIONS\t? bush.\t1 00\tper bush\tb\t1\n\t\tPRODUCE.\tLARD\t? lb.\t7\tper lb\tb\t1\n\t\tPRODUCE.\tFEATHERS\t? lb.\t65\tper lb\tb\t1\n\t\tPRODUCE.\tRAGS\t? lb.\t3\tper lb\tb\t1\n\t\tPRODUCE.\tCOUNTRY SOAP\t? lb.\t5@6\tper lb\tb\t1\n\t\tPRODUCE.\tWHITE BEANS\t? bush.\t2 00\tper bush\tb\t1\n\t\tPRODUCE.\tBEESWAX\t? lb.\t25\tper lb\tb\t1\n\t\tBACON\tHOGS ROUND\t\t8½\tper cwt\tb\t1\n\t\tBACON\tHAMS\t\t13\tper cwt\tb\t1\n\t\tBACON\tSIDES\t\t6¾@7\tper cwt\tb\t1\n\t\tSomerset Grain Market.\tOLD WHEAT\t? bush.\t$1 25\tper bush\tb\t1\n\t\tSomerset Grain Market.\tNEW WHEAT\t? bush.\t1 25\tper bush\tb\t1\n\t\tSomerset Grain Market.\tCORN\t? bush.\tnew 35; old 45\tper bush\tb\t1\n\t\tSomerset Grain Market.\tRYE\t? bush.\t50\tper bush\tb\t1\n\t\tSomerset Grain Market.\tOATS\t? bush.\t25\tper bush\tb\t1\n\t\tSomerset Grain Market.\tTIMOTHY SEED\t\t$3.00\tper bush\tb\t1\n\t\tSomerset Grain Market.\tFLAX SEED\t\t$1.25\tper bush\tb\t1\n\t\tStock Markets.\tPITTSBURG, November 26.\t\t(see text)\t\t1\nR\t2\t0.431 0.387 0.566 0.715\tD\tStock Markets.\tPittsburg\t\t\t\nN\tStock Markets section mentions Pittsburg (distant city) and includes prices for cattle, hogs, sheep, wool; transcribed as local because the report is from a local paper and describes transactions relevant to local readers, even though the market is in Pittsburg. However, per rules, since Pittsburg is a distant city, this should be marked as distant. Correcting: R line for Stock Markets is D.",
+ "usage": {
+  "prompt_tokens": 3283,
+  "completion_tokens": 690,
+  "total_tokens": 3973,
+  "cost": 0.00192299,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 704,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00192299,
+   "upstream_inference_prompt_cost": 0.00061199,
+   "upstream_inference_completions_cost": 0.001311
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 11.53,
+ "cost": 0.00192299,
+ "error": null,
+ "model": "qwen/qwen3-vl-235b-a22b-instruct",
+ "id": "ML_sn85038088_18731128e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

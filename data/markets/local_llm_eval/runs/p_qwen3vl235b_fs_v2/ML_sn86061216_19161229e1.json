@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t5\nR\t5\t0.29 0.04 0.73 0.35\tL\tOTTUMWA HOGS SHOW ADVANCE\tOttumwa\tDec. 28\t\t\"Local hog market\" mentioned; prices for Ottumwa Hay Market and local poultry, wool, hides follow\n\t\tHogs\t\t120@150\t\tb\t1\n\t\tHogs\t\t$8.25\t\tb\t1\n\t\tHogs\t\t150@180\t\tb\t1\n\t\tHogs\t\t$9.30\t\tb\t1\n\t\tHogs\t\t180@200\t\tb\t1\n\t\tHogs\t\t$9.65\t\tb\t1\n\t\tHogs\t\t200 and over\t\tb\t1\n\t\tHogs\t\t$9.85\t\tb\t1\n\t\tHogs\tpackers\t$9.10@9.50\t\tb\t1\n\t\tSheep\tBest lambs\t$10@11\t\tb\t1\n\t\tSheep\tchoice ewes\t$6@7\t\tb\t1\n\t\tSheep\tfair to god ewes\t$4@5\t\tb\t1\n\t\tCorn\t\t75@80c\t\tb\t1\n\t\tWheat\t\t$1.35@1.40\t\tb\t1\n\t\tOats\t\t43@46c\t\tb\t1\n\t\tRye\t\t$1@1.15\t\tb\t1\n\t\tHay\tNo. 2 timothy\t$9@10\t\tb\t1\n\t\tHay\tNo. 1 light clover mixed\t$8@9\t\tb\t1\n\t\tHay\tNo. 3 timothy and No. 2 mixed\t$6@9\t\tb\t1\n\t\tHay\tclover hay\t$7@10\t\tb\t1\n\t\tButter\tCreamery\t45@48c\t\tb\t1\n\t\tButter\tbulk\t50c\t\tb\t1\n\t\tButter\tprints\t40@43c\t\tb\t1\n\t\tButter\tcountry\t40@43c\t\tb\t1\n\t\tButter\tButter fat—No. 1\t38¼c\t\tb\t1\n\t\tButter\tNo. 2\t35¼c\t\tb\t1\n\t\tPoultry\tThese prices paid to producers, straight run hens\t14c\t\tb\t1\n\t\tPoultry\told roosters\t8c\t\tb\t1\n\t\tPoultry\tducks\t11c\t\tb\t1\n\t\tPoultry\tgeese\t7c\t\tb\t1\n\t\tPoultry\tspring chickens\t16c\t\tb\t1\n\t\tPoultry\told toms\t18c\t\tb\t1\n\t\tEggs\tFresh country\t35c\t\tb\t1\n\t\tWool\tClear bright medium\t$1@32c\t\tb\t1\n\t\tWool\tchaffy and slightly burry\t24@26c\t\tb\t1\n\t\tWool\tsemi burry\t24@26c\t\tb\t1\n\t\tWool\thard burry\t17@18c\t\tb\t1\n\t\tWool\tfine staple\t19@18c\t\tb\t1\n\t\tWool\tangora goat, long light fine long staple\t24@26c\t\tb\t1\n\t\tWool\tlight fine short staple\t20@22c\t\tb\t1\n\t\tWool\theavy fine luster\t25@27c\t\tb\t1\n\t\tHides\tNo. 1 fully cured\t22c\t\tb\t1\n\t\tHides\tNo. 1 green\t20c\t\tb\t1\n\t\tHides\thorse hides, No. 1\t$8.50\t\tb\t1\n\t\tHides\tNo. 2\t$7.50\t\tb\t1\n\t\tHides\tpony\t$3\t\tb\t1\n\t\tHides\tcolts\t50c@2\t\tb\t1\n\t\tHides\tBeese Wax\t20c\t\tb\t1\n\t\tHides\tNo. 1 tallow\t8c\t\tb\t1\n\t\tHides\tNo. 2 tallow\t6c\t\tb\t1\nR\t5\t0.29 0.04 0.73 0.35\tD\tChicago Live Stock; Opening\tChicago\t\t\t\nR\t5\t0.29 0.04 0.73 0.35\tD\tChicago Live Stock; Closing\tChicago\t\t\t\nR\t5\t0.29 0.04 0.73 0.35\tD\tKansas City Live Stock.\tKansas City\t\t\t\nR\t5\t0.29 0.04 0.73 0.35\tD\tSt. Louis Live Stock.\tSt. Louis\t\t\t\nN\tAll Chicago, Kansas City, and St. Louis reports are distant per rules. Ottumwa is local because the text says “The local hog market” and lists local hay, poultry, wool, and hides prices. Prices for hogs are listed in multiple formats (ranges, fixed, per head, per cwt) as printed. Some prices have mixed units (e.g., $1@32c for wool). No per_text printed for any item.",
+ "usage": {
+  "prompt_tokens": 9469,
+  "completion_tokens": 1212,
+  "total_tokens": 10681,
+  "cost": 0.00364361,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 5888,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00364361,
+   "upstream_inference_prompt_cost": 0.00134081,
+   "upstream_inference_completions_cost": 0.0023028
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 24.94,
+ "cost": 0.00364361,
+ "error": null,
+ "model": "qwen/qwen3-vl-235b-a22b-instruct",
+ "id": "ML_sn86061216_19161229e1",
+ "extra": {},
+ "prompt": "fs_v2",
+ "per_zoom": false
+}

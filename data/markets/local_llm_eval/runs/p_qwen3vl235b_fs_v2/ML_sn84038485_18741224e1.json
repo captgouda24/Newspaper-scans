@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nR\t1\t0.06 0.60 0.28 0.80\tD\tNEW YORK\tNew York\t\t\t\nR\t1\t0.06 0.60 0.28 0.80\tD\tCHICAGO\tChicago\t\t\t\nR\t1\t0.06 0.60 0.28 0.80\tD\tCINCINNATI\tCincinnati\t\t\t\nR\t1\t0.06 0.60 0.28 0.80\tD\tST. LOUIS\tSt. Louis\t\t\t\nR\t1\t0.06 0.60 0.28 0.80\tD\tMILWAUKEE\tMilwaukee\t\t\t\nR\t1\t0.06 0.60 0.28 0.80\tD\tTOLEDO\tToledo\t\t\t\nR\t1\t0.06 0.60 0.28 0.80\tD\tCLEVELAND\tCleveland\t\t\t\nR\t1\t0.06 0.60 0.28 0.80\tD\tDETROIT\tDetroit\t\t\t\nR\t1\t0.06 0.60 0.28 0.80\tD\tBUFFALO\tBuffalo\t\t\t\nR\t2\t0.45 0.72 0.55 0.88\tL\tToledo Market.\tToledo\t\t\t\n\t\tFlour\t\t$2.30@\tper cwt.\tb\t1\n\t\tHogs\tLive\t5.80@6.00\tper cwt.\tb\t1\n\t\tWheat\tNo. 1\t68@\t\tb\t1\n\t\tWheat\tNo. 2\t65@\t\tb\t1\n\t\tWheat\tNo. 3\t60@\t\tb\t1\n\t\tWheat\tRejected\t57@\t\tb\t1\n\t\tBarley\tNo. 2\t1.05@\t\tb\t1\n\t\tBarley\tNo. 3\t95@\t\tb\t1\n\t\tBarley\tRejected\t85@\t\tb\t1\n\t\tOats\t\t35@40\t\tb\t1\n\t\tFlax Seed\t\t1.40@1.50\t\tb\t1\n\t\tCorn\tShelled\t45@\t\tb\t1\n\t\tCorn\tIn the ear\t42@\t\tb\t1\n\t\tOnions\t\t1.00@\t\tb\t1\n\t\tPotatoes\t\t40@ 50\t\tb\t1\n\t\tButter\tper lb\t18@ 23\t\tb\t1\n\t\tLard\t\t15@\t\tb\t1\n\t\tEggs\tper doz\t15@\t\tb\t1\n\t\tTurkey\tLive\t6@\t\tb\t1\n\t\tChickens\tLive\t3@\t\tb\t1\n\t\tApples\tIllinois, per bbl\t3.25\tRetail\tb\t1\n\t\tApples\tMichigan, per bbl\t4.25\tRetail\tb\t1\nN\tAll big-city markets (New York, Chicago, etc.) are marked as distant. Toledo Market is local because it is presented as a town-specific dealer list with “Toledo Market.” heading and local retail prices (e.g., apples per bbl retail). Prices use @ symbol for ranges or single values; no per-unit text printed except for Flour, Hogs, Butter, Lard, Eggs, Turkey, Chickens. “Rejected” grades are transcribed as grade_text.",
+ "usage": {
+  "prompt_tokens": 8376,
+  "completion_tokens": 807,
+  "total_tokens": 9183,
+  "cost": 0.00264458,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 5888,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00264458,
+   "upstream_inference_prompt_cost": 0.00111128,
+   "upstream_inference_completions_cost": 0.0015333
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 24.59,
+ "cost": 0.00264458,
+ "error": null,
+ "model": "qwen/qwen3-vl-235b-a22b-instruct",
+ "id": "ML_sn84038485_18741224e1",
+ "extra": {},
+ "prompt": "fs_v2",
+ "per_zoom": false
+}

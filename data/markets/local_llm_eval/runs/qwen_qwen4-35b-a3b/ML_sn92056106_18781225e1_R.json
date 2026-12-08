@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t2 3 4 5\nR\t5\t0.25 0.05 0.85 0.98\tD\tChicago Market\tChicago\tDec. 24\t\t\nR\t2\t0.55 0.15 0.99 0.33\tD\tChicago Live Stock Market\tChicago\tDec. 24\t\t\nR\t2\t0.60 0.34 0.99 0.55\tD\tSt. Louis Market\tSt. Louis\tDec. 24\t\t\nR\t2\t0.60 0.55 0.99 0.67\tD\tLive Stock Market\tSt. Louis\tDec. 24\t\t\nR\t2\t0.60 0.68 0.99 0.95\tD\tNew York Market\tNew York\tDec. 24\t\t\nR\t2\t0.60 0.96 0.99 1.00\tD\tMilwaukee Market\tMilwaukee\t\t\nR\t3\t0.10 0.12 0.88 0.98\tL\tOttumwa Markets.\tOttumwa\t\t\nR\t4\t0.10 0.18 0.88 0.88\tL\tOttumwa Produce Market.\tOttumwa\t\t\n\tGRAIN\tWheat\tspring\t85@95\t\tu\t0\n\tGRAIN\tWheat\tfall\t70@80\t\tu\t0\n\tGRAIN\tOats\tnew\t14@17½\t\tu\t0\n\tCorn\tnew\t17@18\t\tu\t0\n\tRye\t\t28@32\t\tu\t0\n\tBarley\t\t80@86\t\tu\t0\n\tTIMOTHY SEED\t\t75@90\t\tu\t0\n\tHAY\tTimothy\tnew\t4 00@5 00\t\tu\t0\n\tSTRAW\tRye\t\t33 00@35 00\tper ton\tu\t0\n\tCHICKENS\t\tspring\t$1 50@$1 75\tper dozen\tu\t0\n\tCHICKENS\tDressed\t\t5 to 6\t\tu\t0\n\tTURKEYS\t\t7 to 8\t\tu\t0\n\tBUTTER\tPrime yellow\t12½@18\tper lb\tu\t0\n\tEGGS\tFresh\t18@20\tper doz\tu\t0\n\tPOTATOS\t\t25@30\tper bushel\tu\t0\n\tTURNIPS\t\t25c\t\tu\t0\n\thides\tVeal\t8\tper lb\tu\t0\n\thides\tSheep pelts\t20@1 25\tper pelt\tu\t0\n\tFURS\tHouse Cat\t10 to 1 00\t\tu\t0\n\tFEATHERS\tPrime Live Geese\t85\tper lb\tu\t0\n\tBEESWAX\t\t20@22\t\tu\t0\n\tRAGS\t\t1\t\tu\t0\nR\t4\t0.10 0.88 0.88 1.00\tL\tOttumwa Live Stock.\tOttumwa\t\t\n\tSTEERS\t\t$8 00@$9 00\tper cwt\tu\t0\n\tCOWS\t\t2 25@2 50\tper cwt\tu\t0\n\tHOGS\t\t3 10@3 20\tper cwt\tu\t0\n\tSHEEP\t\t3 00@3 50\tper cwt\tu\t0\n\tCALVES\t\t3 00@4 00\tper cwt\tu\t0\nN\tImage 1 has no market report. Ottumwa Grocery Market (image 3) is a retail grocery price list (store retail) and is not transcribed. Distant city markets (Chicago, St. Louis, New York, Milwaukee) noted only. Many Ottumwa produce/live-stock figures are faint; legibility marked 0 where uncertain.",
+ "usage": {
+  "prompt_tokens": 6024,
+  "completion_tokens": 6400,
+  "total_tokens": 12424,
+  "cost": 0.00266544,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00266544,
+   "upstream_inference_prompt_cost": 0.00036144,
+   "upstream_inference_completions_cost": 0.002304
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 5488,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Featherless",
+ "finish": "stop",
+ "seconds": 27.69,
+ "cost": 0.00266544,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn92056106_18781225e1_R",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

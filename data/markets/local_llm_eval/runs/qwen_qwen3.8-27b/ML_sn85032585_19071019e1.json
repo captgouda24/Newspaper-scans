@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "\n\nP\t6\nN\tNo market report on this page. The \"Live Stock Prices Higher\" item is a news article (notes mares shipped from Norton at $195/head and mules \"selling around the $200 mark\"), not a price table or short price item, so it is skipped per the \"articles\" rule; the other items (tiling, primary, militia) contain no market prices.",
+ "usage": {
+  "prompt_tokens": 1845,
+  "completion_tokens": 2755,
+  "total_tokens": 4600,
+  "cost": 0.0045015,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0045015,
+   "upstream_inference_prompt_cost": 0.000369,
+   "upstream_inference_completions_cost": 0.0041325
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2665,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Reka",
+ "finish": "stop",
+ "seconds": 12.32,
+ "cost": 0.0045015,
+ "error": null,
+ "model": "qwen/qwen3.8-27b",
+ "id": "ML_sn85032585_19071019e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

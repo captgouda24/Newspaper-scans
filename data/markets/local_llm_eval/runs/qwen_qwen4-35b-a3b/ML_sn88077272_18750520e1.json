@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t3 3 4 4 4 4 4 4 4\nR\t3\t0.25 0.74 0.39 0.81\tL\tEATON MARKETS.\tEaton\t\t\n\tPRODUCE\tButter\t\t25\tper lb\tb\t1\n\tPRODUCE\tButter\t\t30\tper lb\ts\t1\n\tPRODUCE\tPotatoes\t\t1 00\tper bus\tb\t1\n\tPRODUCE\tPotatoes\t\t1 25\tper bus\ts\t1\n\tPRODUCE\tEggs\t\t10\tper doz\tb\t1\n\tPRODUCE\tEggs\t\t12\tper doz\ts\t1\n\tPRODUCE\tLard\t\t14\tper lb\tb\t1\n\tPRODUCE\tLard\t\t16\tper lb\ts\t1\n\tPRODUCE\tFlour\t\t5 50\tper bbl\ts\t1\n\tPRODUCE\tOnions\t\t1 50\tper bus\tb\t1\n\tPRODUCE\tOnions\t\t2 00\tper bus\ts\t1\n\tPRODUCE\tBacon\tClear Sides\t11\t\tb\t1\n\tPRODUCE\tBacon\tClear Sides\t12\t\ts\t1\n\tPRODUCE\tShoulders\t\t9 1-2\t\tb\t1\n\tPRODUCE\tShoulders\t\t11\t\ts\t1\n\tGRAIN\tWheat\t\t1 15\tper bus\tu\t1\n\tGRAIN\tCorn\t\t65\tper bus\tu\t1\n\tGRAIN\tBarley\t\t1 35\tper bus\tu\t1\n\tGRAIN\tOats\t\t55\tper bus\tu\t1\n\tGRAIN\tRye\t\t90\tper bus\tu\t1\n\tGRAIN\tTimothy-seed\t\t3 00\tper bus\tu\t1\n\tGRAIN\tFlax-seed\t\t1 50\tper bus\tu\t1\nR\t4\t0.48 0.03 0.64 0.68\tD\tFINANCE AND TRADE\t\t\tbig-city market letter; city not stated in crop\nR\t4\t0.48 0.66 0.64 0.71\tD\tTelegraphic Market Reports\tNew York\t\t\nR\t4\t0.48 0.71 0.64 0.75\tD\tTelegraphic Market Reports\tSt. Louis\t\t\nR\t4\t0.48 0.75 0.64 0.785\tD\tTelegraphic Market Reports\tMilwaukee\t\t\nR\t4\t0.48 0.785 0.64 0.80\tD\tTelegraphic Market Reports\tCincinnati\t\t\nR\t4\t0.48 0.80 0.64 0.82\tD\tTelegraphic Market Reports\tToledo\t\t\nR\t4\t0.48 0.82 0.64 0.84\tD\tTelegraphic Market Reports\tDetroit\t\t\nR\t4\t0.48 0.83 0.64 0.86\tD\tTelegraphic Market Reports\tCleveland\t\nN\tImage 2 is a grocery/provision dealer ad (Eaton Landlord), not a market report; skipped.",
+ "usage": {
+  "prompt_tokens": 6485,
+  "completion_tokens": 7175,
+  "total_tokens": 13660,
+  "cost": 0.0029721,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0029721,
+   "upstream_inference_prompt_cost": 0.0003891,
+   "upstream_inference_completions_cost": 0.002583
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 6442,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 30.54,
+ "cost": 0.0029721,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn88077272_18750520e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

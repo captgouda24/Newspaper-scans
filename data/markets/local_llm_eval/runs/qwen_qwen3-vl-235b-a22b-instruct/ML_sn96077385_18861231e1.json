@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t1 8\nR\t8\t0.646 0.0 0.829 0.247\tL\tTHE MARKETS.\tOwosso\tFriday Morning of This Week\t\t\n\t\tPrices paid in Owosso on Friday Morning of This Week.\t\t\t\n\t\tWheat\t\t70@75\tper bushel\tb\t1\n\t\tOats\t\t30@40\tper bushel\tb\t1\n\t\tCorn, shelled\t\t40@40\tper bushel\tb\t1\n\t\tCorn, in ear\t\t20@22\tper bushel\tb\t1\n\t\tBeans\t\t60@100\tper bushel\tb\t1\n\t\tButter\t\t12@14\tper lb\tb\t1\n\t\tEggs\t\t16@18\tper dozen\tb\t1\n\t\tPotatoes\t\t20@39\tper bushel\tb\t1\n\t\tApples\t\t25@35\tper bushel\tb\t1\n\t\tDressed Hogs\t\t480@495\tper lb\tb\t1\n\t\tHams\t\t8@9\tper lb\tb\t1\n\t\tLard\t\t7@8\tper lb\tb\t1\n\t\tChickens\t\t5@6\tper lb\tb\t1\n\t\tClover Seed\t\t400@420\tper bushel\tb\t1\nR\t1\t0.024 0.675 0.364 0.963\tD\tGENERAL MARKETS.\tChicago\t\t\t\nN\tChicago, New York, Milwaukee, St. Louis markets are distant; only Owosso (local) is transcribed as local.",
+ "usage": {
+  "prompt_tokens": 3872,
+  "completion_tokens": 390,
+  "total_tokens": 4262,
+  "cost": 0.00147668,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 704,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00147668,
+   "upstream_inference_prompt_cost": 0.00073568,
+   "upstream_inference_completions_cost": 0.000741
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 7.55,
+ "cost": 0.00147668,
+ "error": null,
+ "model": "qwen/qwen3-vl-235b-a22b-instruct",
+ "id": "ML_sn96077385_18861231e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

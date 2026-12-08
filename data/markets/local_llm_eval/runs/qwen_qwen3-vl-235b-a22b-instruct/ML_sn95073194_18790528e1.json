@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t2\nR\t2\t0.357 0.479 0.508 0.867\tL\tCOLUMBUS MARKETS.\tColumbus\tCorrected Tuesday afternoon\t\t\n\t\tGrain &c.\tWheat No. 1, test 59 lbs\t72\tper bu\tu\t1\n\t\tGrain &c.\tWheat No. 2, test 56 lbs\t70\tper bu\tu\t1\n\t\tGrain &c.\tWheat No. 3, test 54 lbs\t53\tper bu\tu\t1\n\t\tGrain &c.\tWheat Rejected\t45\tper bu\tu\t1\n\t\tGrain &c.\tCorn\t20\tper bu\tu\t1\n\t\tGrain &c.\tOats\t23\tper bu\tu\t1\n\t\tGrain &c.\tBarley\t24@25\tper bu\tu\t1\n\t\tGrain &c.\tRye\t20\tper bu\tu\t1\n\t\tGrain &c.\tFlour\t$2 25@3 00\tper bbl\tu\t1\n\t\tGrain &c.\tGraham\t250@3 00\tper bbl\tu\t1\n\t\tGrain &c.\tBuckwheat Flour, per lb\t80@1 00\tper lb\tu\t1\n\t\tGrain &c.\tMeal\t05\tper bu\tu\t1\n\t\tProduce\tButter\t5@8\tper lb\tu\t1\n\t\tProduce\tEggs\t8\tper doz\tu\t1\n\t\tProduce\tPotatoes\t15@25\tper bu\tu\t1\n\t\tProduce\tBeans per bu\t80@2 00\tper bu\tu\t1\n\t\tProduce\tPeas\t1 00@1 50\tper bu\tu\t1\n\t\tProduce\tOnions\t50@80\tper bu\tu\t1\n\t\tLive Stock\tFat Hogs\t2 00@2 10\tper cwt\tu\t1\n\t\tLive Stock\tFat Cattle\t2 50@3 00\tper cwt\tu\t1\n\t\tLive Stock\tYearlings\t10 00@12 00\tper head\tu\t1\n\t\tLive Stock\tCalves\t4 00@6 00\tper head\tu\t1\n\t\tLive Stock\tSheep\t3 00\tper cwt\tu\t1\n\t\tLive Stock\tGood veal, per hundred\t5 00\tper cwt\tu\t1\n\t\tLive Stock\tHides, green salted\t3 50\tper lb\tu\t1\n\t\tMeats\tHams\t6@10\tper lb\tu\t1\n\t\tMeats\tShoulders\t4@7\tper lb\tu\t1\n\t\tMeats\tSides\t5@8\tper lb\tu\t1\n\t\tMeats\tCorned Beef\t6@7\tper lb\tu\t1\n\t\tMeats\tSteak\t8@12½\tper lb\tu\t1\nN\tColumbus Financial Market Report is not a local farm/livestock market; it is a financial report and is skipped per rules.",
+ "usage": {
+  "prompt_tokens": 1508,
+  "completion_tokens": 745,
+  "total_tokens": 2253,
+  "cost": 0.00165474,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 704,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00165474,
+   "upstream_inference_prompt_cost": 0.00023924,
+   "upstream_inference_completions_cost": 0.0014155
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 10.62,
+ "cost": 0.00165474,
+ "error": null,
+ "model": "qwen/qwen3-vl-235b-a22b-instruct",
+ "id": "ML_sn95073194_18790528e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

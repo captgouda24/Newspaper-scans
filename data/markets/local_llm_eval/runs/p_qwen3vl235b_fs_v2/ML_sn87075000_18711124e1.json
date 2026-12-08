@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t3 4\nR\t3\t0.47 0.51 0.62 0.77\tL\tMcConnelsville Market.\tMcConnelsville\tNov. 23, 1871.\t\t\n\t\tWheat\tWhite\t$1.25\tper bushel\tb\t1\n\t\tWheat\tred\t1.20\tper bushel\tb\t1\n\t\tCorn\t\t40\tper bushel\tb\t1\n\t\tOats\t\t30\tper bushel\tb\t1\n\t\tPotatoes\tgreen\t40 c. to 45\tper bushel\tb\t1\n\t\tApples\tdried\t50\tper pound\tb\t1\n\t\tPeaches\tdried\t8\tper pound\tb\t1\n\t\tFlour\tShepard's\t7 50\tper barrel\tb\t1\n\t\tFlour\tMcConnel's\t7.00\tper barrel\tb\t1\n\t\tCorn Meal\t\t6.\tper bushel\tb\t1\n\t\tButter\t\t15\tper pound\tb\t1\n\t\tEggs\tper dozen\t20\t\tb\t1\n\t\tTea\tgreen, best\t1.50\tper pound\tb\t1\n\t\tTea\tblack\t1.00\tper pound\tb\t1\n\t\tTea\tJapan\t1.50\tper pound\tb\t1\n\t\tCoffee\t\t25 c. to 30\tper pound\tb\t1\n\t\tSugar\tbrown\t10 c. to 13\tper pound\tb\t1\n\t\tSugar\twhite\t14 c. t 17\tper pound\tb\t1\n\t\tMolasses\tN O.\t80\tper gallon\tb\t1\n\t\tSorghum\t\t50\tper gallon\tb\t1\n\t\tGolden Syrup\t\t1.00\tper gallon\tb\t1\n\t\tCarbon Oil\t\t35\tper gallon\tb\t1\n\t\tOysters\tby half can\t40 c. to 60\t\tb\t1\n\t\tChickens\tlive, each\t20\t\tb\t1\n\t\tBeef Cattle\tper 100 lbs.\t$2.50 to 3.50\t\tb\t1\n\t\tBeef\tbest roast and steak, per lb.\t10\t\tb\t1\n\t\tHogs\tfive, per 100 lbs.\t3.00\t\tb\t1\n\t\tHogs\tdressed\t4.00\tper 100 lbs.\tb\t1\n\t\tSausage\tper 2 lbs.\t25\t\tb\t1\n\t\tLard\tper lb.\t8 c. to 10\t\tb\t1\n\t\tTallow\t\t8 c. to 10\tper lb.\tb\t1\nR\t3\t0.47 0.75 0.62 0.89\tL\tCincinnati Live Stock Market.\tCincinnati\tMonday Evening, Nov. 20.\t\t\n\t\tBeef Cattle\tshipping\t$4 25@4 50\tper cwt.\tb\t1\n\t\tBeef Cattle\textra beeves\t$3 75@4 00\tper cwt.\tb\t1\n\t\tBeef Cattle\tmedium\t$3 25@3 50\tper cwt.\tb\t1\n\t\tBeef Cattle\tcommon\t$2 50@3 00\tper cwt.\tb\t1\n\t\tSheep\tcommon to primo\t$3 00@4 50\tper cwt.\tb\t1\n\t\tHogs\tmedium to heavy\t$4 10@4 25\tper gross\tb\t1\nR\t4\t0.60 0.28 0.75 0.56\tD\tThe Markets.\tNew York\t\t\t\nR\t4\t0.60 0.52 0.75 0.59\tD\tBUFFALO.\tBuffalo\t\t\t\nR\t4\t0.60 0.57 0.75 0.63\tD\tALBANY.\tAlbany\t\t\t\nR\t4\t0.60 0.57 0.75 0.63\tD\tPHILADELPHIA.\tPhiladelphia\t\t\t\nR\t4\t0.60 0.57 0.75 0.63\tD\tBALTIMORE.\tBaltimore\t\t\t\nN\tAll distant markets (New York, Buffalo, Albany, Philadelphia, Baltimore) are big cities and marked as distant. The Cincinnati Live Stock Market is local because Cincinnati is a nearby stock-yard town and the report is a local stock-yard report. Prices for Cincinnati are given as ranges or averages per cwt. or per gross. Some prices use “@” for ranges, others use “to”. No per-unit text is printed for some items (e.g., eggs, oysters, chickens).",
+ "usage": {
+  "prompt_tokens": 9717,
+  "completion_tokens": 1114,
+  "total_tokens": 10831,
+  "cost": 0.00350949,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 5888,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00350949,
+   "upstream_inference_prompt_cost": 0.00139289,
+   "upstream_inference_completions_cost": 0.0021166
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 21.11,
+ "cost": 0.00350949,
+ "error": null,
+ "model": "qwen/qwen3-vl-235b-a22b-instruct",
+ "id": "ML_sn87075000_18711124e1",
+ "extra": {},
+ "prompt": "fs_v2",
+ "per_zoom": false
+}

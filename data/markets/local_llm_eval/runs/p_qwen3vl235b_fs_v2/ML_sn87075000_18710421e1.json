@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.39 0.32 0.52 0.48\tL\tMcConnelsville Market.\tMcConnelsville\t\tunder \"THE MARKETS.\"\t\n\t\tButter\t\t20 cts\t\tb\t1\n\t\tEggs\t\t10 cts\t\tb\t1\n\t\tWheat\t\t$1¼\t\tb\t1\n\t\tOats\t\t40 cts\t\tb\t1\n\t\tFlour\tShepard & Dickey's\t$2 per sack\tb\t1\n\t\tFlour\tMcConnell's\t$1.85 per sack\tb\t1\n\t\tHay\t\t$10 a ton\tb\t1\n\t\tBeef Cattle\tbest\t$5 a hundred\tb\t1\n\t\tBeef Cattle\tbest roast and steak\t15 cts.\tb\t1\n\t\tBeef Cattle\tshoulders\t10 cts.\tb\t1\n\t\tBeef Cattle\tside meat\t12½ cts.\tb\t1\n\t\tBeef Cattle\tcommon hams\t15 cts.\tb\t1\n\t\tBeef Cattle\tsugar-cured hams\t17 cts.\tb\t1\n\t\tLeaf Lard\t\tbest\t16 cts. at retail\tb\t1\nR\t3\t0.39 0.48 0.52 0.68\tD\tCincinnati Live Stock Market.\tCincinnati\tEve. of Apr. 17.\t\t\nN\tNo local market report for Cincinnati; it is a distant market. The McConnelsville Market is local as it is the paper’s town. Prices are given as text, not a table; transcribed line by line. \"12½\" and \"16 cts.\" are legible. No per-unit text printed for most items except flour and hay.",
+ "usage": {
+  "prompt_tokens": 8451,
+  "completion_tokens": 414,
+  "total_tokens": 8865,
+  "cost": 0.00191363,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 5888,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00191363,
+   "upstream_inference_prompt_cost": 0.00112703,
+   "upstream_inference_completions_cost": 0.0007866
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 8.78,
+ "cost": 0.00191363,
+ "error": null,
+ "model": "qwen/qwen3-vl-235b-a22b-instruct",
+ "id": "ML_sn87075000_18710421e1",
+ "extra": {},
+ "prompt": "fs_v2",
+ "per_zoom": false
+}

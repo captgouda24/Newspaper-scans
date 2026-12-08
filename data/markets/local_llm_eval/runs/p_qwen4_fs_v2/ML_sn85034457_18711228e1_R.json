@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t3 3 4\nR\t3\t0.18 0.78 0.33 0.90\tD\tCINCINNATI MARKETS.\tCincinnati\tDEC. 12TH\tFROM DAILY ENQ'R\tDistant city market (Cincinnati); note only.\nR\t3\t0.30 0.40 0.45 0.53\tL\tEATON MARKET.\tEaton\tREVISED WEEKLY BY GEORGE LOCKWOOD\t\tDealer's buying/selling list; local.\n\t\tFlour\t\t$6 50\tper bbl\tb\t1\n\t\tFlour\t\t$6 75\tper bbl\ts\t1\n\t\tPotatoes\t\t1 23\tper bushel\tb\t1\n\t\tPotatoes\t\t80\tper bushel\ts\t1\n\t\tWheat\t\t\t1 23\tper bushel\tb\t1\n\t\tCorn\t\t\t85\tper bushel\tb\t1\n\t\tClover Seed\t\t\t6 20\tper bushel\tb\t1\n\t\tButter\t\t18\tper lb\tb\t1\n\t\tButter\t\t20\tper lb\ts\t1\n\t\tLard\t\t7\tper lb\tb\t1\n\t\tLard\t\t10\tper lb\ts\t1\n\t\tEggs\t\t25\tper doz\tb\t1\n\t\tEggs\t\t25\tper doz\ts\t1\n\t\tMolasses\t\t25\tper quart\ts\t1\n\t\tMolasses\tNew Orleans\t25\tper quart\ts\t1\n\t\tSyrup\t\t30@25\t\tu\t1\n\t\tSugar\t\t12½@16¼\tper lb\tu\t1\n\t\tCorn Meal\t\t1½\tper lb\ts\t1\n\t\tTea\t\t1 60 @ 2 00\tper lb\tu\t1\n\t\tSalt\t\t3 00\tper bbl\ts\t1\n\t\tMackerel\tsingle\t10 @ 16\t\tu\t1\n\t\tMackerel\tby the kit\t2 00\t\tu\t1\n\t\tWhite fish\tsingle\t12½\t\tu\t1\n\t\tHay\t\t14 00\tper ton\tu\t1\n\t\tChickens\t\t.75@$3.00\tpr doz\tu\t1\n\t\tTurkeys\t\t75@ $1.00\t\tu\t1\n\t\tDucks\t\t$3.00\tpr doz\tu\t1\nR\t4\t0.43 0.50 0.58 0.97\tD\tThe Markets\tChicago, New York, Cincinnati, St. Louis, Milwaukee, Toledo\t\t\tDistant city markets (Chicago, New York, Cincinnati, St. Louis, Milwaukee, Toledo); note only.\nN\tBuying/selling column alignment in Eaton Market is faint; side assigned by column position. Cincinnati (p3) and The Markets (p4) are distant city reports, recorded without rows.",
+ "usage": {
+  "prompt_tokens": 8877,
+  "completion_tokens": 7276,
+  "total_tokens": 16153,
+  "cost": 0.00315198,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00315198,
+   "upstream_inference_prompt_cost": 0.00053262,
+   "upstream_inference_completions_cost": 0.00261936
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 6592,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Alibaba",
+ "finish": "stop",
+ "seconds": 48.49,
+ "cost": 0.00315198,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn85034457_18711228e1_R",
+ "extra": {},
+ "prompt": "fs_v2",
+ "per_zoom": false
+}

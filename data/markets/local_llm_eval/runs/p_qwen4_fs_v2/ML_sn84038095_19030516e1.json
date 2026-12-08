@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t10 10\nR\t10\t0.51 0.07 0.67 0.14\tL\tDenison Local Markets.\tDenison\t\t\t\n\t\tWheat\t\t55c\t\tu\t1\n\t\tCorn\t\t34c\t\tu\t1\n\t\tOats\t\t27c\t\tu\t1\n\t\tHogs\t\t6.00\t\tu\t1\n\t\tEggs\t\t13\t\tu\t1\n\t\tButter\t\t11\t\tu\t1\nR\t10\t0.51 0.14 0.67 0.44\tD\tLatest Chicago Markets.\tChicago\tMay 15, 1903\tWEARE COMMISSION CO., R. E. GRASON, Mgr. Denison Office.\t\nN\tDenison is the paper's own town (Iowa), so its list is local; the Chicago report is a distant-city market (rows not transcribed). No units printed for the local prices.\n\n",
+ "usage": {
+  "prompt_tokens": 7642,
+  "completion_tokens": 4877,
+  "total_tokens": 12519,
+  "cost": 0.00221424,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00221424,
+   "upstream_inference_prompt_cost": 0.00045852,
+   "upstream_inference_completions_cost": 0.00175572
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 4645,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Alibaba",
+ "finish": "stop",
+ "seconds": 38.85,
+ "cost": 0.00221424,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn84038095_19030516e1",
+ "extra": {},
+ "prompt": "fs_v2",
+ "per_zoom": false
+}

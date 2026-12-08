@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t4\nN\tThis image contains only a \"Notice of Incorporation\" for The Farmers Produce Co. (Davis City, Decatur county, Iowa). No market prices are printed.",
+ "usage": {
+  "prompt_tokens": 7021,
+  "completion_tokens": 216,
+  "total_tokens": 7237,
+  "cost": 0.00049902,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00049902,
+   "upstream_inference_prompt_cost": 0.00042126,
+   "upstream_inference_completions_cost": 7.776e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 176,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Alibaba",
+ "finish": "stop",
+ "seconds": 4.46,
+ "cost": 0.00049902,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn87057096_19200617e1",
+ "extra": {},
+ "prompt": "fs_v2",
+ "per_zoom": false
+}

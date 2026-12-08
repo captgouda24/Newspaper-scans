@@ -58,3 +58,14 @@ Prompting gives Qwen4 about +3–4 F1 points (noisy). It does not rescue the wea
 
 Screen stage done (`screen_results.md`): Qwen4-35B-A3B 25/26 local pages with 2 false alarms; CLI Haiku 26/26
 with 4. OCR-text route done (`ocr_text_results.md`): it loses one half to two thirds of the rows; not viable.
+
+### Corrections after the hand-check (2026-12-08, late)
+- The price normalisation now treats "20 a 22" = "20@22" and drops "cents" and "c". With it, and Qwen4 on all 210
+  issues, the F1 against Opus is: production queue 77.3, Sonnet 62.5, Haiku 62.0, **Qwen4 58.3 [54.0–63.0]**,
+  Qwen4 with reasoning off 40.2, Qwen3.8-27B 45.6 (fails on 35 of 119 issues), Qwen3-VL-235B 24.1, Gemma 4 31B 23.0.
+- Prompt variants, rescored with Qwen4 v1 on the same 69 dev issues: v1 59.4, v2 58.0, v3 58.5, few-shot 42.5
+  (10 failures), one zoom per request 51.4. **No prompt beats the production prompt for Qwen4**; the earlier "+3–4"
+  came from comparing against only 47 v1 issues. Few-shot helps Gemma 4 31B a little (23 → 29) but it stays far
+  behind.
+- Blind hand-check, 40 Qwen4-vs-Opus disagreements (`blind_check.md`): Opus right 17, Qwen4 right 11, formatting
+  only 8, unreadable 3, both wrong 1.

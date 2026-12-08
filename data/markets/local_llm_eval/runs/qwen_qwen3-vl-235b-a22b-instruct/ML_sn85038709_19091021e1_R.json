@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t1\nN\tNo market report found; text describes farm inventory and financial report, not prices paid or received for produce.",
+ "usage": {
+  "prompt_tokens": 1979,
+  "completion_tokens": 28,
+  "total_tokens": 2007,
+  "cost": 0.00039135,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 704,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00039135,
+   "upstream_inference_prompt_cost": 0.00033815,
+   "upstream_inference_completions_cost": 5.32e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 1.29,
+ "cost": 0.00039135,
+ "error": null,
+ "model": "qwen/qwen3-vl-235b-a22b-instruct",
+ "id": "ML_sn85038709_19091021e1_R",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

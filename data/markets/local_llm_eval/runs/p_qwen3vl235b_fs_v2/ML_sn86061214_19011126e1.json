@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t8\nR\t8\t0.55 0.43 0.82 0.99\tD\tChicago Live Stock Market.\tChicago\t\t\t\nR\t8\t0.55 0.43 0.82 0.99\tD\tChicago Produce Market.\tChicago\t\t\t\nR\t8\t0.55 0.43 0.82 0.99\tD\tNew York Butter and Egg Market.\tNew York\t\t\t\nR\t8\t0.55 0.43 0.82 0.99\tD\tNew York Produce Market.\tNew York\t\t\t\nR\t8\t0.55 0.43 0.82 0.99\tD\tPeoria Produce Market.\tPeoria\t\t\t\nR\t8\t0.55 0.43 0.82 0.99\tD\tSt. Louis Produce Market.\tSt. Louis\t\t\t\nR\t8\t0.55 0.43 0.82 0.99\tL\tOTTUMWA MARKETS.\tOttumwa\t\t\t\n\t\tLive Stock and Poultry\t\t5.50\t\tb\t1\n\t\tLive Stock and Poultry\t\t5.35\t\tb\t1\nN\tAll markets except Ottumwa are distant (Chicago, New York, Peoria, St. Louis). Ottumwa Markets section lists only two price lines for “Live Stock and Poultry” with no grade or per-unit text. The “Visible Supply” and “Retail Prices” sections are not local market reports.",
+ "usage": {
+  "prompt_tokens": 6907,
+  "completion_tokens": 348,
+  "total_tokens": 7255,
+  "cost": 0.00146399,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 5888,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00146399,
+   "upstream_inference_prompt_cost": 0.00080279,
+   "upstream_inference_completions_cost": 0.0006612
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 8.02,
+ "cost": 0.00146399,
+ "error": null,
+ "model": "qwen/qwen3-vl-235b-a22b-instruct",
+ "id": "ML_sn86061214_19011126e1",
+ "extra": {},
+ "prompt": "fs_v2",
+ "per_zoom": false
+}

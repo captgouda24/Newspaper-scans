@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t10\nR\t10\t0.50 0.00 0.69 0.10\tL\tDenison Local Markets.\tDenison\t\t(No date; local prices listed)\t\n\t\tWheat\t\t55c\t\tb\t1\n\t\tCorn\t\t34c\t\tb\t1\n\t\tOats\t\t27c\t\tb\t1\n\t\tHogs\t\t6.00\t\tb\t1\n\t\tEggs\t\t13\t\tb\t1\n\t\tButter\t\t11\t\tb\t1\nR\t10\t0.51 0.09 0.67 0.44\tD\tLatest Chicago Markets.\tChicago\tMay 15, 1903\tFurnished by WEARE COMMISSION CO., Through R. E. GRASON, Mgr. Denison Office.\t\nN\tChicago market is distant (big city). Denison Local Markets is a short list of local buying prices with no date. Prices for Chicago are ranges or estimates, not local dealer buying prices.",
+ "usage": {
+  "prompt_tokens": 7573,
+  "completion_tokens": 238,
+  "total_tokens": 7811,
+  "cost": 0.00139485,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 5888,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00139485,
+   "upstream_inference_prompt_cost": 0.00094265,
+   "upstream_inference_completions_cost": 0.0004522
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 4.87,
+ "cost": 0.00139485,
+ "error": null,
+ "model": "qwen/qwen3-vl-235b-a22b-instruct",
+ "id": "ML_sn84038095_19030516e1",
+ "extra": {},
+ "prompt": "fs_v2",
+ "per_zoom": false
+}

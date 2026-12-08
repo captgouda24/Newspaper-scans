@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\nR\t3\t0.713 0.0 0.865 0.533\tL\tGallipolis Prices Current.\tGallipolis\tFor the week ending July 19, 1876.\tD. S. FORD\t\n\t\tBUYING PRICES FOR COUNTRY PRODUCE\t\t90@0\tper bu\tb\t1\n\t\tCorn\t\t1 30@0\tper bu\tb\t1\n\t\tBarley\t\t1 15@0\tper bu\tb\t1\n\t\tSugar Cane Seed\t\t25\tper bu\tb\t1\n\t\tOats\t\t40@0\tper bu\tb\t1\n\t\tFlaxseed\t\t1 25\tper bu\tb\t1\n\t\tFlour\t\t3 00@3 25\tper cwt\tb\t1\n\t\tBuckwheat flour\t\t50@0\tper cwt\tb\t1\n\t\tCorn Meal\t\t20@30\tper bush\tb\t1\n\t\tPotatoes\t\t20@30\tper bush\tb\t1\n\t\tWhite Beans\t\t90@1\tper bush\tb\t1\n\t\tDried Apples\t\t0 00@1\tper bush\tb\t1\n\t\tPeaches\t\t0 00@0\tper bush\tb\t1\n\t\tButter\t\t12½@15\tper lb\tb\t1\n\t\tEggs\t\t8@10\tper doz\tb\t1\n\t\tBacon Hams\t\t13@0\tper doz\tb\t1\n\t\tShoulders\t\t13@0\tper doz\tb\t1\n\t\tHay\t\t14 00@16 00\tper ton\tb\t1\n\t\tSorghum Molasses\t\t35@40\tper gal\tb\t1\n\t\tGreen Hides\t\t5 to 6\tper lb\tb\t1\nR\t3\t0.713 0.0 0.865 0.533\tD\tCincinnati Market.\tCincinnati\tJuly 17.\t\t\nN\tNo local market report found on pages 1 or 2; page 3 contains both a local Gallipolis report and a distant Cincinnati report. The Gallipolis report is transcribed as local because it is for the paper's own town (Gallipolis, Ohio) and includes buying prices for country produce. The Cincinnati report is marked distant as it is a big city market.",
+ "usage": {
+  "prompt_tokens": 3191,
+  "completion_tokens": 572,
+  "total_tokens": 3763,
+  "cost": 0.00167947,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 704,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00167947,
+   "upstream_inference_prompt_cost": 0.00059267,
+   "upstream_inference_completions_cost": 0.0010868
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 11.71,
+ "cost": 0.00167947,
+ "error": null,
+ "model": "qwen/qwen3-vl-235b-a22b-instruct",
+ "id": "ML_sn85038121_18760720e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

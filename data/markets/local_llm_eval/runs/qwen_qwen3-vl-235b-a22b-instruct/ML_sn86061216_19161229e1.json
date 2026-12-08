@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nR\t1\t0.026 0.012 0.728 0.878\tD\tChicago Grain and Provisions\tChicago\t\t\t\nR\t2\t0.291 0.038 0.729 0.351\tD\tChicago Live Stock; Opening\tChicago\t\t\t\nR\t2\t0.291 0.038 0.729 0.351\tD\tChicago Live Stock; Closing\tChicago\t\t\t\nR\t2\t0.291 0.038 0.729 0.351\tD\tKansas City Live Stock\tKansas City\t\t\t\nR\t2\t0.291 0.038 0.729 0.351\tD\tSt. Louis Live Stock\tSt. Louis\t\t\t\nR\t2\t0.291 0.038 0.729 0.351\tL\tOTTUMWA HOGS SHOW ADVANCE\tOttumwa\tDec. 28\t\t\n\t\tHogs\t120@150\t$8.25@9.30\tb\t1\n\t\tHogs\t150@180\t$9.30@9.85\tb\t1\n\t\tHogs\t200 and over\t$9.85@9.90\tb\t1\n\t\tHogs\tpackers\t$9.10@9.50\tb\t1\n\t\tSheep\tBest lambs\t$10@11\tb\t1\n\t\tSheep\tchoice ewes\t$6@7\tb\t1\n\t\tSheep\tfair to god ewes\t$4@5\tb\t1\n\t\tCorn\t75@80c\t$0.75@0.80\tb\t1\n\t\tWheat\t1.35@1.40\t$1.35@1.40\tb\t1\n\t\tOats\t43@46c\t$0.43@0.46\tb\t1\n\t\tRye\t1@1.15\t$1.00@1.15\tb\t1\n\t\tOttumwa Hay Market.\tNo. 2 timothy\t$9@10\tb\t1\n\t\tOttumwa Hay Market.\tNo. 1 light clover mixed\t$8@9\tb\t1\n\t\tOttumwa Hay Market.\tNo. 3 timothy and No. 2 mixed\t$6@9\tb\t1\n\t\tOttumwa Hay Market.\tclover hay\t$7@10\tb\t1\n\t\tCreamery butter\t45@48c\t$0.45@0.48\tb\t1\n\t\tCreamery butter\tbulk\t50c\tb\t1\n\t\tCountry butter\t40@43c\t$0.40@0.43\tb\t1\n\t\tButter fat\tNo. 1\t38½c\tb\t1\n\t\tButter fat\tNo. 2\t35½c\tb\t1\n\t\tPoultry\tstraight run hens\t14c\tb\t1\n\t\tPoultry\told roosters\t8c\tb\t1\n\t\tPoultry\tducks\t11c\tb\t1\n\t\tPoultry\tgeese\t7c\tb\t1\n\t\tPoultry\tspring chickens\t16c\tb\t1\n\t\tPoultry\told toms\t18c\tb\t1\n\t\tEggs\tNo. 1 turkeys\t20c\tb\t1\n\t\tEggs\tNo. 2\t15c\tb\t1\n\t\tEggs\tFresh country\t35c\tb\t1\n\t\tWool\tClear bright medium\t$1@32c\tb\t1\n\t\tWool\tchaffy and slightly burry\t24@26c\tb\t1\n\t\tWool\tsemi burry\t24@26c\tb\t1\n\t\tWool\thard burry\t17@18c\tb\t1\n\t\tWool\tfine staple\t19@18c\tb\t1\n\t\tWool\tangora goat\t\tb\t1\n\t\tWool\tlong light fine long staple\t24@26c\tb\t1\n\t\tWool\tlight fine short staple\t20@22c\tb\t1\n\t\tWool\theavy fine luster\t25@27c\tb\t1\n\t\tHides\tNo. 1 fully cured\t22c\tb\t1\n\t\tHides\tNo. 1 green\t20c\tb\t1\n\t\tHides\thorse hides No. 1\t$8.50\tb\t1\n\t\tHides\tNo. 2\t$7.50\tb\t1\n\t\tHides\tpony\t$3\tb\t1\n\t\tHides\tcolt\t50c@2\tb\t1\n\t\tBeese Wax\t20c\t$0.20\tb\t1\n\t\tBeese Wax\tNo. 1 tallow\t8c\tb\t1\n\t\tBeese Wax\tNo. 3 tallow\t6c\tb\t1\nN\tOCR hint \"distant\" on page 5 is misleading; the Ottumwa report is local. All other reports are distant (Chicago, Kansas City, St. Louis).",
+ "usage": {
+  "prompt_tokens": 4307,
+  "completion_tokens": 1197,
+  "total_tokens": 5504,
+  "cost": 0.00310133,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 704,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00310133,
+   "upstream_inference_prompt_cost": 0.00082703,
+   "upstream_inference_completions_cost": 0.0022743
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 22.22,
+ "cost": 0.00310133,
+ "error": null,
+ "model": "qwen/qwen3-vl-235b-a22b-instruct",
+ "id": "ML_sn86061216_19161229e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

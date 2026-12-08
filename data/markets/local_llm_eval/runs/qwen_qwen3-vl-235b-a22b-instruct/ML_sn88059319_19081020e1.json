@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t4\nR\t4\t0.798 0.226 0.962 0.477\tL\tCresco Market.\tCresco\tCorrected twice a week.\t\t\n\t\tWheat\t\t.90@\tper bu\tu\t1\n\t\tOats\t\t.40@41\tper bu\tu\t1\n\t\tShelled Corn\t\t.80\tper bu\tu\t1\n\t\tTimothy seed per cwt\t\t2.20@2.30\tper cwt\tu\t1\n\t\tBarley\t\t.45@48\tper bu\tu\t1\n\t\tFlax seed\t\t1.05@\tper bu\tu\t1\n\t\tClover seed per cwt\t\t8.00@\tper cwt\tu\t1\n\t\tLive hogs\t\t4.00@4.75\tper cwt\tu\t1\n\t\tBeef on foot\t\t2¼@3\tper lb\tu\t1\n\t\tButter per lb—Elgin Market\t\t27½\tper lb\tu\t1\n\t\tButter per lb\t\t20@23\tper lb\tu\t1\n\t\tEggs per doz\t\t.20\tper doz\tu\t1\nN\tNo distant market report found; “Cresco Market” is local per rules (town name in heading, corrected weekly, local commodities). Auction sale ad (Image 1) is not a market report.",
+ "usage": {
+  "prompt_tokens": 2724,
+  "completion_tokens": 333,
+  "total_tokens": 3057,
+  "cost": 0.0011273,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 704,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0011273,
+   "upstream_inference_prompt_cost": 0.0004946,
+   "upstream_inference_completions_cost": 0.0006327
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 6.83,
+ "cost": 0.0011273,
+ "error": null,
+ "model": "qwen/qwen3-vl-235b-a22b-instruct",
+ "id": "ML_sn88059319_19081020e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

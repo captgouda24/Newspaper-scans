@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t3 3 3\nR\t3\t0.42 0.68 0.50 0.75\tD\tTHE MARKETS.\tNew York\t\t\nR\t3\t0.42 0.75 0.50 0.80\tD\tTHE MARKETS.\tChicago\t\t\nR\t3\t0.42 0.80 0.50 0.835\tD\tTHE MARKETS.\tMilwaukee\t\t\nR\t3\t0.42 0.835 0.50 0.862\tD\tTHE MARKETS.\tSt. Louis\t\t\nR\t3\t0.42 0.862 0.50 0.888\tD\tTHE MARKETS.\tCincinnati\t\t\nR\t3\t0.42 0.888 0.50 0.912\tD\tTHE MARKETS.\tToledo\t\t\nR\t3\t0.42 0.912 0.50 0.94\tD\tTHE MARKETS.\tDetroit\t\t\nR\t3\t0.42 0.94 0.50 0.953\tD\tTHE MARKETS.\tEast Liberty, Pa.\t\tEast Liberty, Pa. is a small place but appears within the same distant-city market column; not the paper's town.\nN\tThe only market column, \"THE MARKETS.\", lists distant city markets (New York, Chicago, Milwaukee, St. Louis, Cincinnati, Toledo, Detroit, East Liberty Pa.); no local market report in this issue.",
+ "usage": {
+  "prompt_tokens": 3434,
+  "completion_tokens": 13123,
+  "total_tokens": 16557,
+  "cost": 0.00493032,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00493032,
+   "upstream_inference_prompt_cost": 0.00020604,
+   "upstream_inference_completions_cost": 0.00472428
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 12767,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "AkashML",
+ "finish": "stop",
+ "seconds": 121.39,
+ "cost": 0.00493032,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn96076998_18791119e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

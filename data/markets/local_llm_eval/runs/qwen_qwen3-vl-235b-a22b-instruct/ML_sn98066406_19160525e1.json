@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t6\nR\t6\t0.67 0.04 0.83 0.27\tD\tMARKET QUOTATIONS\tDetroit\t\t\t\nR\t6\t0.67 0.24 0.83 0.49\tD\tEAST BUFFALO\tEast Buffalo\t\t\t\nR\t6\t0.67 0.46 0.83 0.72\tD\tGrain, Etc.\tDetroit\t\t\t\nR\t6\t0.67 0.68 0.83 0.98\tL\tGeneral Markets.\t\t\t\n\t\tStrawberries\tLouisiana\t2.50@2.75\tper 24-quart case\tu\t1\n\t\tPineapples\tFlorida\t2.50@2.75\tper case\tu\t1\n\t\tPineapples\tFlorida\t1.25@1.75\tper doz\tu\t1\n\t\tOranges\tCalifornia navels\t3@3.75\tper box\tu\t1\n\t\tOranges\tValencias\t3.50@4\tper box\tu\t1\n\t\tApples\tBaldwins\t3@3.50\tper bbl\tu\t1\n\t\tApples\tSteele Reds\t4@4.50\tper bbl\tu\t1\n\t\tApples\twestern\t1.75@2\tper box\tu\t1\n\t\tNuts\tSpanish chestnuts\t10c\tper lb\tu\t1\n\t\tNuts\tshellbark hickory\t1.50\tper bu\tu\t1\n\t\tNuts\tlarge hickory\t1.25\tper bu\tu\t1\n\t\tNuts\twalnuts\t1.25\tper bu\tu\t1\n\t\tMushrooms\tNew\t30@35c\tper lb\tu\t1\n\t\tCabbage\tNew\t3.85@3.90\tper crate\tu\t1\n\t\tAsparagus\tIllinois section\t75c@1\tper box\tu\t1\n\t\tCelery\tFlorida\t2.85@3\tper crate\tu\t1\n\t\tCelery\tFlorida\t90c@1\tper doz\tu\t1\n\t\tTomatoes\tHothouse\t20@22c\tper lb\tu\t1\n\t\tTomatoes\tFlorida\t4.25\tper crate\tu\t1\n\t\tMaple Sugar\tNew\t15@16c\tper lb\tu\t1\n\t\tMaple Sugar\tsyrup\t1.25@1.30\tper gal\tu\t1\n\t\tLettuce\tHothouse\t15@16c\tper lb\tu\t1\n\t\tLettuce\thead letters\t2.50@3\tper hamper\tu\t1\n\t\tOnions\tTexas Bermudas\t1.85\tfor yellow\tu\t1\n\t\tOnions\tTexas Bermudas\t1.90\tfor white per crate\tu\t1\n\t\tTallow\tNo 1\t8c\tu\t1\n\t\tTallow\tNo 2\t7c\tu\t1\n\t\tPotatoes\tCarlots on track\t95c@1\tfor white per bu\tu\t1\n\t\tPotatoes\tCarlots on track\t90@95c\tfor red per bu\tu\t1\n\t\tDressed Calves\tBest\t14@14 1-2c\tper lb\tu\t1\n\t\tDressed Calves\tgood\t13@13 1-2c\tper lb\tu\t1\n\t\tDressed Calves\tordinary\t11@12c\tper lb\tu\t1\n\t\tLive Poultry\tBroilers\t35@40c\tper lb\tu\t1\n\t\tLive Poultry\tchickens\t18@19c\tper lb\tu\t1\n\t\tLive Poultry\tmedium hens\t18c\tper lb\tu\t1\n\t\tLive Poultry\tducks\t19@20c\tper lb\tu\t1\n\t\tLive Poultry\tgeese\t11@12c\tper lb\tu\t1\n\t\tLive Poultry\tturkeys\t22@24c\tper lb\tu\t1\n\t\tNew Potatoes\tBermuda\t8.25@8.50\tper bbl\tu\t1\n\t\tNew Potatoes\tBermuda\t3\tper bu\tu\t1\n\t\tNew Potatoes\tFlorida No 1\t6.75@7\tper bbl\tu\t1\n\t\tNew Potatoes\tFlorida No 2\t5.75@6\tper bbl\tu\t1\n\t\tNew Potatoes\tNo 1\t2.50\tper bu\tu\t1\n\t\tNew Potatoes\tNo 2\t2.25\tper bu\tu\t1\nN\tAll market reports are from distant cities (Detroit, East Buffalo) except the \"General Markets\" section which lists produce from various states without specifying a local town; per rules, it is transcribed as local because it matches the pattern of a dealer's buying list and includes no clear distant city name in the heading.",
+ "usage": {
+  "prompt_tokens": 7006,
+  "completion_tokens": 1142,
+  "total_tokens": 8148,
+  "cost": 0.00356362,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 704,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00356362,
+   "upstream_inference_prompt_cost": 0.00139382,
+   "upstream_inference_completions_cost": 0.0021698
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 18.34,
+ "cost": 0.00356362,
+ "error": null,
+ "model": "qwen/qwen3-vl-235b-a22b-instruct",
+ "id": "ML_sn98066406_19160525e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

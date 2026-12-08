@@ -1,0 +1,48 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t8\t0.678 0.629 0.839 0.874\tL\tKnoxville Market\tKnoxville\tCorrected Weekly by Rockafel-Low & Greenlee, Grocers\t\t\n\t\tApples, dried\tlb.\t114\tper bu\tu\t\n\t\tBeans, & bu.\t\t$2 00@3 00\tper bu\tu\t\n\t\tBeeswax,\tlb.\t15@20\tper lb\tu\t\n\t\tButter,\tlb.\t15@20\tper lb\tu\t\n\t\tCheese,\tlb.\t200\tper lb\tu\t\n\t\tChickens,\tdozen\t200\tper doz\tu\t\n\t\tCoffee,\tlb.\t25\tper lb\tu\t\n\t\tCoal oil,\tgal.\t25\tper gal\tu\t\n\t\tCorn,\tbu.\t35\tper bu\tu\t\n\t\tCoal,\tbu.\t10\tper bu\tu\t\n\t\tCement,\tlb.\t4\tper lb\tu\t\n\t\tEggs,\tdozen\t84\tper doz\tu\t\n\t\tFish-Cod,\tlb.\t10\tper lb\tu\t\n\t\tMackerel,\tlb.\t8@10\tper lb\tu\t\n\t\tWhite,\tlb.\t10\tper lb\tu\t\n\t\tFlour,\tcwt.\t3\tper cwt\tu\t\n\t\tFeathers,\tlb.\t55\tper lb\tu\t\n\t\tHides-Dry,\tlb.\t12\tper lb\tu\t\n\t\tGreen,\tlb.\t54\tper lb\tu\t\n\t\tHay,\tton\t6 00@14 00\tper ton\tu\t\n\t\tHogs, per ewt.\t5 50@6 00\tper ewt\tu\t\n\t\tLard, per lb.\t13@14\tper lb\tu\t\n\t\tMolasses-Sorghum,\tgal.\t50\tper gal\tu\t\n\t\tSyrup,\tgal.\t90@1 00\tper gal\tu\t\n\t\tOnions,\tbu.\t80\tper bu\tu\t\n\t\tOats,\tbu.\t40\tper bu\tu\t\n\t\tPotatoes-White,\tlb.\t25\tper lb\tu\t\n\t\tRaisins,\tlb.\t25\tper lb\tu\t\n\t\tRice,\tper lb.\t8@10\tper lb\tu\t\n\t\tSpring Wheat,\tper bu.\t90\tper bu\tu\t\n\t\tSugar,\tper lb.\t8@124\tper lb\tu\t\n\t\tSalt,\tper bbl.\t2\tper bbl\tu\t\n\t\tTea,\tper lb.\t60@1 40\tper lb\tu\t\n\t\tTallow,\tper lb.\t5\tper lb\tu\t\nN\tMarket reports for Knoxville and Chicago are local or distant based on the text. Knoxville Market is local. Chicago Markets is distant.",
+ "error": null,
+ "usage": {
+  "prompt_tokens": 3224,
+  "completion_tokens": 720
+ },
+ "finish": "stop",
+ "seconds": 142.6,
+ "ttft_s": 25.9,
+ "prefill_tok_s": 124.4,
+ "decode_tok_s": 6.16,
+ "cost": 0,
+ "model": "google/gemma-4-E2B-it",
+ "id": "ML_sn82015854_18750812e1",
+ "provider": "cpu-transformers",
+ "image_sizes": [
+  [
+   787,
+   1396
+  ],
+  [
+   980,
+   1122
+  ],
+  [
+   623,
+   1500
+  ],
+  [
+   900,
+   876
+  ]
+ ],
+ "rss_peak_gb": 7.38,
+ "settings": {
+  "dtype": "bf16",
+  "threads": 4,
+  "max_pixels": 1100000,
+  "max_new_tokens": 2000,
+  "gemma_budget": 560,
+  "cache": "dynamic",
+  "decoding": "greedy",
+  "torch": "2.15.0+cu132",
+  "load_s": 4.4
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t7\nR\t7\t0.445 0.877 0.615 0.97\tL\tLOCAL MARKET.\tWebster City\t\t\t\n\t\tShelled corn\t\t1.35\tper bu\tu\t1\n\t\tEar corn\t\t1.30\tper bu\tu\t1\n\t\tOats\t\t.60\tper bu\tu\t1\n\t\tWheat\t\t2.25\tper bu\tu\t1\n\t\tBarley\t\t.75\tper bu\tu\t1\n\t\tEggs\t\t.42\tper doz\tu\t1\n\t\tButter\t\t.45\tper lb\tu\t1\nR\t7\t0.435 0.555 0.615 0.917\tL\tDAILY MARKETS\tFort Dodge\t\t\t\n\t\tCorn\tSept.\t1.43@1.42\tper bu\tu\t1\n\t\tCorn\tDec.\t1.214@1.185\tper bu\tu\t1\n\t\tCorn\tMay\t1.194@1.174\tper bu\tu\t1\n\t\tOats\tSept.\t.663@.654\tper bu\tu\t1\n\t\tOats\tDec.\t.663@.653\tper bu\tu\t1\n\t\tOats\tMay\t.69@.68\tper bu\tu\t1\n\t\tWheat\tDec.\t2.324@2.284\tper bu\tu\t1\n\t\tWheat\tMarch\t2.334@2.28\tper bu\tu\t1\n\t\tHogs\t\t33,000. Over 2,400. Top $15.75.\tper head\tu\t1\n\t\tCattle\t\t27,000.\tper head\tu\t1\n\t\tSheep\t\t23,000.\tper head\tu\t1\nN\t\"LOCAL MARKET.\" is in Webster City; \"DAILY MARKETS\" is furnished by Fort Dodge company but likely reports local Webster City prices as well, given context and lack of city name in the price table. \"DAILY MARKETS\" heading includes stock receipts which are local livestock numbers.",
+ "usage": {
+  "prompt_tokens": 3322,
+  "completion_tokens": 515,
+  "total_tokens": 3837,
+  "cost": 0.00159868,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 704,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00159868,
+   "upstream_inference_prompt_cost": 0.00062018,
+   "upstream_inference_completions_cost": 0.0009785
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 10.11,
+ "cost": 0.00159868,
+ "error": null,
+ "model": "qwen/qwen3-vl-235b-a22b-instruct",
+ "id": "ML_sn85050913_19200823e1_R",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

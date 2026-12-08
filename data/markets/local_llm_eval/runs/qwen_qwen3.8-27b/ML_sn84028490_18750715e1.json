@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "\n\nP\t5 5 5 5 5 5 5\nR\t5\t0.77 0.58 0.94 0.63\tL\tCANTON GRAIN MARKET.\tCanton\t\t\n\tWheat\t\t$1.12 to $1.20\tper bush\tu\t1\n\tOats\t\t55c to 65c\t\tu\t1\n\tCorn\t\t85c to 90c\t\tb\t1\n\tRye\t\t90c\tper busd\t\tu\t1\nR\t5\t0.77 0.63 0.94 0.65\tL\tCANTON WOOL MARKET.\tCanton\t\t\n\tWool\t\t40c to 45c\tper lb\t\tu\t1\nR\t5\t0.77 0.65 0.94 0.75\tD\tPITTSBURGH LIVE STOCK MARKET.\tPittsburgh\tEAST LIBERTY, PA., JULY 14, 1875.\t\nR\t5\t0.77 0.75 0.94 0.79\tD\tCLEVELAND.\tCleveland\tCLEVELAND, July 14.\t\nR\t5\t0.77 0.79 0.94 0.83\tD\tPHILADELPHIA.\tPhiladelphia\tPHILADELPHIA, July 14.\t\nR\t5\t0.77 0.83 0.94 0.89\tD\tNEW YORK PRODUCE MARKET.\tNew York\tNEW YORK, July 14.\t\nR\t5\t0.77 0.89 0.94 0.94\tD\tPITTSBURGH WOOL MARKET.\tPittsburgh\tPITTSBURGH, July 14.\t\nN\tCANTON RETAIL MARKET (Democrat Office, Canton, Ohio, July 15th, 1875) is a store retail price list to consumers (dry groceries, syrups, vegetables, fish, meats, fowls, flour, seeds) and was skipped as not a market report. Canton grain and wool markets carry no printed date. Pittsburgh, Cleveland, Philadelphia and New York are distant big-city markets (note only).",
+ "usage": {
+  "prompt_tokens": 5985,
+  "completion_tokens": 10031,
+  "total_tokens": 16016,
+  "cost": 0.02001986,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.02001986,
+   "upstream_inference_prompt_cost": 0.0003591,
+   "upstream_inference_completions_cost": 0.01966076
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 9522,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Wafer",
+ "finish": "stop",
+ "seconds": 19.16,
+ "cost": 0.02001986,
+ "error": null,
+ "model": "qwen/qwen3.8-27b",
+ "id": "ML_sn84028490_18750715e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

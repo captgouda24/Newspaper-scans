@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.585 0.188 0.786 0.509\tL\tThe following is the market report :\t\t\n\t\tFlour\t\t8 25\tper bbl\tb\t1\n\t\tWheat\t\t1 40\tper bush\tb\t1\n\t\tCorn\t\t50@55\tper bush\tb\t1\n\t\tOats\t\t35\tper bush\tb\t1\n\t\tPotatoes\t\t1 00\tper bush\tb\t1\n\t\tBran\t\t10\tper bush\tb\t1\n\t\tShip Stuff\t\t25\tper bush\tb\t1\n\t\tButter\t\t15\tper lb\tb\t1\n\t\tEggs\t\t8\tper doz\tb\t1\n\t\tFlax Seed\t\t1 00\tper bush\tb\t1\n\t\tDried Apples\t\t1 00\tper bush\tb\t1\n\t\tTimothy Seed\t\t3 25\tper bush\tb\t1\n\t\tDried Peaches\t\t1 50\tper bush\tb\t1\n\t\tBeans\t\t75@1 00\tper bush\tb\t1",
+ "usage": {
+  "prompt_tokens": 1669,
+  "completion_tokens": 272,
+  "total_tokens": 1941,
+  "cost": 0.00078985,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 704,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00078985,
+   "upstream_inference_prompt_cost": 0.00027305,
+   "upstream_inference_completions_cost": 0.0005168
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 7.59,
+ "cost": 0.00078985,
+ "error": null,
+ "model": "qwen/qwen3-vl-235b-a22b-instruct",
+ "id": "ML_sn87075147_18740917e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

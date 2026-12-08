@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t6\nR\t6\t0.30 0.20 0.78 0.48\tD\tTHE MARKETS. Chicago\tChicago\tOct. 20.\t\tDistant big-city market report (grain, live stock, provisions).\nR\t6\t0.30 0.62 0.78 0.78\tD\tNew York\tNew York\tOct. 20.\t\tDistant big-city market report.\nR\t6\t0.30 0.80 0.78 0.93\tD\tDetroit\tDetroit\tOct. 20.\t\tDistant big-city market report.\nN\tOnly market reports in this issue are distant (Chicago, New York, Detroit); no local market report present.",
+ "usage": {
+  "prompt_tokens": 1395,
+  "completion_tokens": 1171,
+  "total_tokens": 2566,
+  "cost": 0.00050526,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00050526,
+   "upstream_inference_prompt_cost": 8.37e-05,
+   "upstream_inference_completions_cost": 0.00042156
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 995,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Morph",
+ "finish": "stop",
+ "seconds": 13.64,
+ "cost": 0.00050526,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn96077385_18911023e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

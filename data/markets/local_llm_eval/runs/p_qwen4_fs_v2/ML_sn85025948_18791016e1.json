@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "R\t3\t0.84 0.33 0.98 0.86\tD\tCincinnati Marktbericht\tCincinnati\t13. Oktober 1879\t\t\nR\t3\t0.84 0.845 0.98 0.91\tD\tPittsburger Viehmarkt.\tPittsburg\t13. Ott. 1879\t\t\nR\t3\t0.84 0.94 0.98 1.0\tD\tColumbus Marktbericht.\tColumbus\t14. Ott. 1879\t\t\nN\tGerman-language compiled market column. Cincinnati is an explicitly listed big city (distant). Pittsburg and Columbus are major city market reports (state capital / industrial hub), treated as distant; no local (paper's-own-town) produce report present. \"New Yorker Geldmarkt\" (13. Ott. 1879) lists government bond prices, not farm produce, so it is skipped.",
+ "usage": {
+  "prompt_tokens": 9584,
+  "completion_tokens": 6151,
+  "total_tokens": 15735,
+  "cost": 0.0027894,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0027894,
+   "upstream_inference_prompt_cost": 0.00057504,
+   "upstream_inference_completions_cost": 0.00221436
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 5932,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Alibaba",
+ "finish": "stop",
+ "seconds": 52.57,
+ "cost": 0.0027894,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn85025948_18791016e1",
+ "extra": {},
+ "prompt": "fs_v2",
+ "per_zoom": false
+}

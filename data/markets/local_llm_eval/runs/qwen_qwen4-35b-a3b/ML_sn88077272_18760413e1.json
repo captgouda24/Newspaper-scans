@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t3 3 4\nR\t4\t0.59 0.125 0.66 0.165\tD\tPHILADELPHIA WOOL MARKET.\tPhiladelphia\t\t\tUnder \"The Markets.\" heading; distant.\nR\t4\t0.59 0.165 0.66 0.21\tD\tNEW YORK.\tNew York\t\t\tUnder \"The Markets.\" heading; distant.\nR\t4\t0.59 0.21 0.66 0.25\tD\tST. LOUIS.\tSt. Louis\t\t\tUnder \"The Markets.\" heading; distant.\nR\t4\t0.59 0.25 0.66 0.28\tD\tTOLEDO.\tToledo\t\t\tUnder \"The Markets.\" heading; distant.\nR\t4\t0.59 0.28 0.66 0.32\tD\tINDIANAPOLIS.\tIndianapolis\t\t\tUnder \"The Markets.\" heading; distant.\nR\t4\t0.59 0.32 0.66 0.37\tD\tCHICAGO.\tChicago\t\t\tUnder \"The Markets.\" heading; distant.\nR\t4\t0.59 0.37 0.66 0.41\tD\tDETROIT.\tDetroit\t\t\tUnder \"The Markets.\" heading; distant.\nR\t4\t0.59 0.41 0.66 0.45\tD\tCLEVELAND.\tCleveland\t\t\tUnder \"The Markets.\" heading; distant.\nR\t4\t0.59 0.45 0.66 0.49\tD\tCINCINNATI.\tCincinnati\t\t\tUnder \"The Markets.\" heading; distant.\nR\t4\t0.59 0.49 0.66 0.53\tD\tPHILADELPHIA.\tPhiladelphia\t\t\tUnder \"The Markets.\" heading; distant.\nR\t4\t0.59 0.53 0.66 0.57\tD\tLOUISVILLE.\tLouisville\t\t\tUnder \"The Markets.\" heading; distant.\nR\t4\t0.59 0.57 0.66 0.60\tD\tMEMPHIS.\tMemphis\t\t\tUnder \"The Markets.\" heading; distant.\nR\t4\t0.59 0.60 0.66 0.635\tD\tBUFFALO.\tBuffalo\t\t\tUnder \"The Markets.\" heading; distant.\nR\t4\t0.59 0.635 0.66 0.67\tD\tBALTIMORE.\tBaltimore\t\t\tUnder \"The Markets.\" heading; distant.\nN\tPage 3 images are grocery/produce dealer ads (Eaton, Ohio) with no printed prices; page 4 \"The Markets.\" column is entirely distant city quotations, so no local market rows.",
+ "usage": {
+  "prompt_tokens": 2786,
+  "completion_tokens": 6271,
+  "total_tokens": 9057,
+  "cost": 0.00242472,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00242472,
+   "upstream_inference_prompt_cost": 0.00016716,
+   "upstream_inference_completions_cost": 0.00225756
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 5596,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "AkashML",
+ "finish": "stop",
+ "seconds": 58.45,
+ "cost": 0.00242472,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn88077272_18760413e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

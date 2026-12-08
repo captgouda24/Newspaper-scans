@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t2 4\nR\t2\t0.532 0.402 0.697 0.663\tL\tCINCINNATI MARKETS.\tCincinnati\tCorrected Wednesday\t\t\n\t\tButter\t\t20@22\tper lb\tb\t1\n\t\tCheese\t\t15@15\tper lb\tb\t1\n\t\tCoffee\t\t24@24\tper lb\tb\t1\n\t\tCoal\t\t18@22\tper ton\tb\t1\n\t\tEggs\t\t13@13\tper doz\tb\t1\n\t\tFlour\t\t$6.75\tper bbl\tb\t1\n\t\tEntire\t\t$6.80@7.80\tper bbl\tb\t1\n\t\tFamily\t\t$6.00@7.25\tper bbl\tb\t1\n\t\tWheat\t\t$1.50@1.57\tper bu\tb\t1\n\t\tCorn\t\t40@45\tper bu\tb\t1\n\t\tOats\t\t31@35\tper bu\tb\t1\n\t\tRye\t\t85@90\tper bu\tb\t1\n\t\tSugar\t\t6@10\tper lb\tb\t1\n\t\tRefined\t\t11@12 1-4\tper lb\tb\t1\n\t\tMolasses\t\t40@75\tper gal\tb\t1\n\t\tRefined\t\t10@80\tper gal\tb\t1\n\t\tPetroleum\t\t21@25\tper gal\tb\t1\n\t\tLard Oil\t\t72@75\tper gal\tb\t1\n\t\tMineral Oil\t\t1@1\tper gal\tb\t1\n\t\tPotatoes\t\t7@80\tper bush\tb\t1\n\t\tMess Porks\t\t12@13.50\tper bbl\tb\t1\n\t\tHams\t\t14@11.75\tper lb\tb\t1\n\t\tShoulders\t\t8@8 1-2\tper lb\tb\t1\n\t\tSides\t\t7@7 1-2\tper lb\tb\t1\n\t\tLard\t\t8 3-4@9\tper lb\tb\t1\n\t\tHogs, Gross\t\t$4.80@5.00\tper 100 lbs\tb\t1\n\t\t\"Net\"\t\t$3.50@5.00\tper 100 lbs\tb\t1\n\t\tChickens\t\t$3.00@4.00\tper doz\tb\t1\nR\t4\t0.422 0.583 0.587 0.999\tD\tThe Markets.\tNew York\t\t\t\nR\t4\t0.423 0.552 0.587 0.814\tD\tThe Markets.\tChicago\t\t\t\nN\tImages 2 and 3 show the same \"The Markets\" section with distant city reports (New York, Chicago, St. Louis, Cincinnati, Milwaukee, Cleveland, Toledo). These are marked as distant per rules. Image 2's box is larger and includes more of the page; Image 3's box is a subset. Only one R line per distinct market report is needed, but both images contain the same content. The local market report is only on page 2 (Cincinnati Markets).",
+ "usage": {
+  "prompt_tokens": 3676,
+  "completion_tokens": 778,
+  "total_tokens": 4454,
+  "cost": 0.00217272,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 704,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00217272,
+   "upstream_inference_prompt_cost": 0.00069452,
+   "upstream_inference_completions_cost": 0.0014782
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 14.71,
+ "cost": 0.00217272,
+ "error": null,
+ "model": "qwen/qwen3-vl-235b-a22b-instruct",
+ "id": "ML_sn85034457_18721226e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

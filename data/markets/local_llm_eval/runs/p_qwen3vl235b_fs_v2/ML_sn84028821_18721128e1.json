@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.53 0.00 0.68 0.20\tL\tMillersburg Market.\tMillersburg\tNov. 21, 1872\t\t\n\t\tFlour\tper bbl., Retail\t8 60 9 00\t\tb\t1\n\t\tWheat\tWhite, per bush.\t1.50a1.60\t\tb\t1\n\t\tWheat\tRed, per bush.\t1.40a1.50\t\tb\t1\n\t\tCorn\tper bush (new)\t35a40\t\tb\t1\n\t\tRye\t\t60\t\tb\t1\n\t\tBarley\t\t50\t\tb\t1\n\t\tOats\tnew, per bush.\t28\t\tb\t1\n\t\tClover Seed\tper bush.\t5 00\t\tb\t1\n\t\tTimothy Seed\t\t3.00a3.25\t\tb\t1\n\t\tFlax Seed\t\t1 50\t\tb\t1\n\t\tWhite Beans\t\t50\t\tb\t1\n\t\tPotatoes\t\t50\t\tb\t1\n\t\tHay\tper ton\t10 00\t\tb\t1\n\t\tEggs\tper doz.\t20\t\tb\t1\n\t\tButter\t(in roll) per lb.\t20\t\tb\t1\n\t\tCheese\t\t12\t\tb\t1\n\t\tLard\t\t6\t\tb\t1\n\t\tHams\t\t14\t\tb\t1\n\t\tShoulders\tper lb.\t8\t\tb\t1\n\t\tTallow\t\t7\t\tb\t1\n\t\tDried Apples\tper lb.\t4\t\tb\t1\n\t\tDried Peaches\tper lb.\t6\t\tb\t1\n\t\tPared Peaches\t\t15\t\tb\t1\n\t\tRags\tper lb.\t3\t\tb\t1\n\t\tFeathers\tper lb.\t85\t\tb\t1\n\t\tSalt\tper bbl. retail\t2 50\t\tb\t1\n\t\tWood\tper cord\t55@6\t\tb\t1\n\t\tDressed Hogs\t\t3 50@4 00\t\tb\t1\nR\t3\t0.54 0.19 0.66 0.35\tL\tCleveland Market.\tCleveland\tNov. 27, 1872\t\t\n\t\tFlour\tWhite XX, country brands\t9.00\t\tb\t1\n\t\tFlour\tRed XX & Amber\t7.75@8.00\t\tb\t1\n\t\tFlour\tRed X\t7.00@7.50\t\tb\t1\n\t\tFlour\tBuckwheat\t5.25a5.50\t\tb\t1\n\t\tWheat\tNo. 1 Red\t1.58\t\tb\t1\n\t\tWheat\tNo. 2\t1.65\t\tb\t1\n\t\tCorn\tShelled\t47c\t\tb\t1\n\t\tCorn\tEars, on track\t42c\t\tb\t1\n\t\tOats\tNo. 1 State\t35c\t\tb\t1\n\t\tOats\tNo. 2\t65c\t\tb\t1\n\t\tBarley\t\t80c@85c\t\tb\t1\n\t\tPork\tNo. 1 Mess\t16.00\t\tb\t1\n\t\tPork\tNo. 2 Mess\t15.00\t\tb\t1\n\t\tLard\tCity rendered, in kegs\t9½c\t\tb\t1\n\t\tLard\tCountry rendered\t9c\t\tb\t1\n\t\tSmoked Meats\tHams\t14c\t\tb\t1\n\t\tSmoked Meats\tShoulders\t7c\t\tb\t1\n\t\tSmoked Meats\tBreakfast Bacon\t9½c\t\tb\t1\n\t\tSmoked Meats\tDried Beef\t20c\t\tb\t1\n\t\tDressed Hogs\tExtra nice\t25c@28c\t\tb\t1\n\t\tButter\tChoice roll\t14½@15\t\tb\t1\n\t\tCheese\tPrime\t28c@30c\t\tb\t1\n\t\tEggs\tFresh\t28c@30c\t\tb\t1\n\t\tPotatoes\tFrom car\t60\t\tb\t1\n\t\tApples\tGreen, per bbl.\t2.00@2.25\t\tb\t1\n\t\tApples\tDried, per lb.\t5@6c\t\tb\t1\n\t\tSeeds\tClover Seed\t5.25\t\tb\t1\n\t\tSeeds\tTimothy Seed\t3.25\t\tb\t1\n\t\tSalt\tOnondago and Saginaw, fine, solar\t2.00\t\tb\t1\nR\t3\t0.53 0.24 0.68 0.58\tD\tPittsburg Market.\tPittsburg\tNov. 27, 1872\t\t\nR\t3\t0.53 0.24 0.68 0.58\tD\tNew York Market.\tNew York\tNov. 27, 1872\t\t\nN\tCleveland Market is local because it is in the same state (Ohio) and the paper is from Ohio; Pittsburg and New York are distant. The Cleveland Market section includes a “Cleveland Money Market” subsection which is not transcribed (not farm produce or livestock). Prices in Millersburg Market are mostly without units; Cleveland Market prices include units like “per bbl.”, “per bush.”, “per ton”, “per doz.”, “per lb.”, “per cord”, “c”, “@”, “a”. Some prices are ranges (e.g., “3.00a3.25”, “7.75@8.00”). The “Cleveland Market” section is split across two images but is one continuous table.",
+ "usage": {
+  "prompt_tokens": 7974,
+  "completion_tokens": 1358,
+  "total_tokens": 9332,
+  "cost": 0.00360706,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 5888,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00360706,
+   "upstream_inference_prompt_cost": 0.00102686,
+   "upstream_inference_completions_cost": 0.0025802
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 20.77,
+ "cost": 0.00360706,
+ "error": null,
+ "model": "qwen/qwen3-vl-235b-a22b-instruct",
+ "id": "ML_sn84028821_18721128e1",
+ "extra": {},
+ "prompt": "fs_v2",
+ "per_zoom": false
+}

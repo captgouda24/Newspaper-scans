@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.53 0.74 0.69 0.95\tL\tDOWAGIAC PRICES CURRENT.\tDowagiac\tWEDNESDAY MORNING, JUNE 28, '76\tCORRECTED WEEKLY BY COOPER & MOSHER.\tUnder section heading \"Commercial\"; \"Current price paid by dealers and shippers for the articles named when brought to market in good order.\"\n\tWheat\tWhite\t$1 15a$1 23\tper bushel\tb\t1\n\tWheat\tRed\t1 10a1 15\tper bushel\tb\t1\n\tOats\t\t28 a 31\tper bushel\tb\t1\n\tBeans\t\t50a75\tper bushel\tb\t1\n\tCorn\tShelled\t35\tper bushel\tb\t1\n\tPotatoes\tnew\t15\tper bushel\tb\t1\n\tClover Seed\t\t8 00a8 50\tper bushel\tb\t1\n\tTimothy Seed\t\t1 75a2 00\tper bushel\tb\t1\n\tHides\tGreen\t04\tper pound\tb\t1\n\tHides\tDry\t10a12½\tper pound\tb\t1\n\tSheep Pelts\t\t50a1 50\teach\tb\t1\n\tApples\tDried\t06\tper pound\tb\t1\n\tApples\tGreen\t50\tper bushel\tb\t1\n\tButter\t\t12a14\tper pound\tb\t1\n\tLard\t\t12½\tper pound\tb\t1\n\tTallow\t\t07\tper pound\tb\t1\n\tHams\t\t12\tper pound\tb\t1\n\tShoulders\t\t09\tper pound\tb\t1\n\tEggs\t\t10\tper dozen\tb\t1\n\tWood\t\t1 50\tper cord\tb\t1\n\tHay\tExtra\t$8a10 00\tper ton\tb\t1\n\tCattle\t\t2 50a3 50\tper hundred lbs\tb\t1\n\tLive Hogs\t\t5 00a5 50\tper hundred\tb\t1\n\t?\t\t7 50a9 00\tper hundred\tb\t0\nN\tLast line's commodity is cut off/illegible (possibly \"Sheep\"); price 7 50a9 00 per hundred is visible. The \"a\" in price ranges is printed as shown (abbreviation for \"to\"). Date on report (June 28) differs from issue date (July 6).",
+ "usage": {
+  "prompt_tokens": 7065,
+  "completion_tokens": 9690,
+  "total_tokens": 16755,
+  "cost": 0.0039123,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0039123,
+   "upstream_inference_prompt_cost": 0.0004239,
+   "upstream_inference_completions_cost": 0.0034884
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 9099,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Alibaba",
+ "finish": "stop",
+ "seconds": 63.86,
+ "cost": 0.0039123,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn85033611_18760706e1",
+ "extra": {},
+ "prompt": "fs_v2",
+ "per_zoom": false
+}

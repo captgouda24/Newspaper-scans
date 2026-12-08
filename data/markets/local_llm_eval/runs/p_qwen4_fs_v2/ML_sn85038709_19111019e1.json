@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t1 7\nR\t7\t0.43 0.05 0.67 0.33\tL\tLOCAL MARKETS\tAlma\t\tThe following market quotations are corrected every Thursday morning\tLocal: paper's own town (The Alma Record); quotations corrected every Thursday morning\n\t\tGRAIN\tWheat\tNo. 1 white\t88c\t\tu\t1\n\t\tGRAIN\tWheat\tNo. 2 red\t91c\t\tu\t1\n\t\tGRAIN\tOats\told or new\t46c\t\tu\t1\n\t\tGRAIN\tShelled corn\t\t70c\t\tu\t1\n\t\tGRAIN\tBeans\tChoice\t$2.00\tper bu\tu\t1\n\t\tGRAIN\tRed Kidney Beans\t\t$2.50\t\tu\t1\n\t\tGRAIN\tRye\t\t92c\t\tu\t1\n\t\tGRAIN\tBuckwheat\t\t$2.00\tper 100 lbs.\tu\t1\n\t\tGRAIN\tBarley\t\t$1.85\tper 100 lbs.\tu\t1\n\t\tGRAIN\tEar Corn\t\t32c\tper bu\tu\t1\n\t\tHAY\tTimothy\tNo. 1, Baled\t$16.50 and up\t\tu\t1\n\t\tHAY\tClover\tNo. 1\t$13.50\tper ton\tu\t1\n\t\tHAY\tStraw\tBaled\t$4.00\t\tu\t1\n\t\tHAY\tMillet\t\t$1.90\t\tu\t1\n\t\tCLOVER SEED\tJune\t\t$11.00\tper bushel\tu\t1\n\t\tCLOVER SEED\tAlsike\t\t$9.00\tper bushel\tu\t1\n\t\tCLOVER SEED\tMammoth\t\t$11.00\tper bushel\tu\t1\n\t\tCLOVER SEED\tClover\tNo. 1 Prime\t9.00\tper bu\tu\t1\n\t\tCLOVER SEED\tTimothy\tStrictly prime\t$6.75\t\tu\t1\n\t\tLIVE STOCK\tHogs\t\t$6.50\tper cwt\tu\t1\n\t\tLIVE STOCK\tBeef Cattle\t\t$8.00 $4.25\tper cwt\tu\t1\n\t\tLIVE STOCK\tSheep\t\t$3.00\tper cwt\tu\t1\n\t\tLIVE STOCK\tLambs\t\t$4 50 to $5.00\tper cwt\tu\t1\n\t\tLIVE STOCK\tVeal Calves\t\t$7.00\t\tu\t1\n\t\tDRESSED MEATS\tBeef\t\t6c @ 8c\tper pound\tu\t1\n\t\tDRESSED MEATS\tHogs\t\t$8.00\tper cwt\tu\t1\n\t\tDRESSED MEATS\tMutton\t\t5c\tper pound\tu\t1\n\t\tDRESSED MEATS\tVeal Calves\t\t10c\tper pound\tu\t1\n\t\tPOULTRY, HIDES, ETC.\tHens\t\t8c\t\tu\t1\n\t\tPOULTRY, HIDES, ETC.\tBroilers\t\t9c\tper pound\tu\t1\n\t\tPOULTRY, HIDES, ETC.\tBeef Hides\t\t7½c\tper pound\tu\t1\n\t\tPOULTRY, HIDES, ETC.\tHorse Hides\t\t$2 @ 3.00\t\tu\t1\n\t\tPOULTRY, HIDES, ETC.\tDeacon Skins\t\t25c\t\tu\t1\n\t\tPOULTRY, HIDES, ETC.\tCalf Skins\t\t10c\tper pound\tu\t1\n\t\tPOULTRY, HIDES, ETC.\tTallow\t\t4c\tper pound\tu\t1\n\t\tVEGETABLES, FRUITS, ETC. PRODUCE\tButter\t\t27c\tper pound\tu\t1\n\t\tVEGETABLES, FRUITS, ETC. PRODUCE\tEggs\t\t24c\tper dozen\tu\t1\nN\tPage 1 is a poor-farm board report with crop valuations (crop statistics, not a market report); skipped. Right column (Broilers...Tallow) continues the POULTRY, HIDES, ETC. section; \"June\" printed as a clover-seed line.",
+ "usage": {
+  "prompt_tokens": 8303,
+  "completion_tokens": 6356,
+  "total_tokens": 14659,
+  "cost": 0.00278634,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00278634,
+   "upstream_inference_prompt_cost": 0.00049818,
+   "upstream_inference_completions_cost": 0.00228816
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 5361,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Alibaba",
+ "finish": "stop",
+ "seconds": 38.71,
+ "cost": 0.00278634,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn85038709_19111019e1",
+ "extra": {},
+ "prompt": "fs_v2",
+ "per_zoom": false
+}

@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t2 2 2\nR\t2\t0.86 0.04 0.99 0.23\tL\tHOME MARKETS.\t\t\t\t\n\t\tHay\tchoice\t$7 00\tper ton\tu\t1\n\t\tBeans\t\t$2 10\tper bn\tu\t1\n\t\tRye\t\t35c\t\tu\t1\n\t\tApples\twholesale\t2 25@2 50\tper barrel\tu\t1\n\t\tApples\tretail\t$1\tper bushel\tu\t1\n\t\tEggs\twholesale\t16c\t\tu\t1\n\t\tEggs\tretail\t2?c\tfor fresh\tu\t1\n\t\tLard\twholesale\t7c\tper pound\tu\t1\n\t\tCheese\tKansas\t10c\t\tu\t1\n\t\tWheat\tNo. 2\t70c\t\tu\t1\n\t\tWheat\tNo. 3\t65c\t\tu\t1\n\t\tWheat\trejected\t60\t\tu\t1\n\t\tOats\t\t17c\t\tu\t1\n\t\tOats\tretail\t20c\t\tu\t1\n\t\tCorn\t\t24c\tper bushel\tu\t1\n\t\tPotatoes\tEarly Rose\t25c\tper bushel\tu\t1\n\t\tPotatoes\tPeachblow\t40c\tper bushel\tu\t1\n\t\tPotatoes\tretail\t45@50c\tper bushel\tu\t1\n\t\tFlour\tchoice Family XXXX\t$2 75\t\tu\t1\n\t\tFlour\tGolden Eagle\t$2 85\t\tu\t1\n\t\tFlour\tDexter\t$2 10\t\tu\t1\n\t\tFlour\tWestern Rose\t$1 50\t\tu\t1\n\t\tFlour\tWaidron W.\t$2 75\t\tu\t1\n\t\tFlour\tPremium, XXXX\t$2 50\t\tu\t1\n\t\tButter\twholesale\t12½@18\t\tu\t1\n\t\tButter\tretail\t13@15c\t\tu\t1\n\t\tBeans\t\t$8\tper ton\tu\t1\n\t\tShip stuff\t\t$10\tper ton\tu\t1\n\t\tOnions\t\t65@70c\tper bushel\tu\t1\n\t\tOnions\tretail\t$1\t\tu\t1\n\t\tPoultry\tChickens\t1 30@82 00\t\tu\t0\n\t\tPoultry\tChickens\tretail $3 00\tper dozen\tu\t1\n\t\tPoultry\tTurkeys\tdressed retail 10c\tper pound\tu\t1\n\t\tPoultry\tGeese\tdressed retail 10c\tper pound\tu\t1\n\t\tPoultry\tDucks\tdressed 25c\teach\tu\t1\n\t\tBacon\tsides\tretail 10c\t\tu\t1\n\t\tBacon\thams\t17c\t\tu\t1\n\t\tBacon\tcountry hams\t15c\t\tu\t1\n\t\tHoney\t\t9c\tper pound\tu\t1\n\t\tCranberries\t\t$6 00\tper bbl\tu\t1\n\t\tOranges\t\t$8 25\tper bbl\tu\t1\n\t\tBeef cows\t\t2½@3c\t\tu\t1\n\t\tBeef steers\t\t2¾@3½c\t\tu\t1\n\t\tVeal\t\t1@1½c\t\tu\t1\n\t\tMutton\t\t2½@3c\t\tu\t1\n\t\tHogs\t\t$8 00@8 25\tper cwt\tu\t1\nR\t2\t0.86 0.19 0.99 0.28\tD\tNEW YORK MONEY MARKET\tNew York\tDecember 24\t\t\nR\t2\t0.86 0.30 0.99 0.346\tD\tNEW YORK PRODUCE MARKET\tNew York\tDecember 21\t\t\nR\t2\t0.86 0.60 0.99 0.64\tD\tCHICAGO STOCK MARKET\tChicago\tDecember 24\t\t\nR\t2\t0.86 0.65 0.99 0.70\tD\tK.C. PRODUCE MARKET\tKansas City\tDecember 24\t\t\nR\t2\t0.86 0.70 0.99 0.78\tD\tK. C. STOCK MARKET\tKansas City\tDecember 24\t\t\nR\t2\t0.86 0.41 0.99 0.47\tD\tST. LOUIS PRODUCE MARKET\tSt. Louis\tDecember 24\t\t\nR\t2\t0.86 0.48 0.99 0.53\tD\tST. LOUIS STOCK MARKET\tSt. Louis\tDecember 24\t\t\nR\t2\t0.86 0.53 0.99 0.563\tD\tCHICAGO PRODUCE MARKET\tChicago\tDecember 24\t\t\nN\tOnly HOME MARKETS is local; all city markets (New York, Chicago, Kansas City, St. Louis) are distant. Several prices in HOME MARKETS (eggs retail, poultry chickens) are faint/unclear.",
+ "usage": {
+  "prompt_tokens": 8790,
+  "completion_tokens": 10420,
+  "total_tokens": 19210,
+  "cost": 0.0042786,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0042786,
+   "upstream_inference_prompt_cost": 0.0005274,
+   "upstream_inference_completions_cost": 0.0037512
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 9211,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Alibaba",
+ "finish": "stop",
+ "seconds": 77.63,
+ "cost": 0.0042786,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn84027691_18781226e1",
+ "extra": {},
+ "prompt": "fs_v2",
+ "per_zoom": false
+}

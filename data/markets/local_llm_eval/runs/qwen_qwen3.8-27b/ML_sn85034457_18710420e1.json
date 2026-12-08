@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "\n\nP\t3\nN\tOnly image (p.3) is a provision-store retail advertisement (Hiram Shank & Son, Eaton, Ohio) listing groceries and stating produce is \"bought at the highest market price,\" but no actual price figures are printed; no local or distant market report present.",
+ "usage": {
+  "prompt_tokens": 1625,
+  "completion_tokens": 417,
+  "total_tokens": 2042,
+  "cost": 0.00091482,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00091482,
+   "upstream_inference_prompt_cost": 9.75e-05,
+   "upstream_inference_completions_cost": 0.00081732
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 354,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Wafer",
+ "finish": "stop",
+ "seconds": 1.34,
+ "cost": 0.00091482,
+ "error": null,
+ "model": "qwen/qwen3.8-27b",
+ "id": "ML_sn85034457_18710420e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

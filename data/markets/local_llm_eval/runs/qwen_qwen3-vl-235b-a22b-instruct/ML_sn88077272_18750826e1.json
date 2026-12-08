@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t3 4\nR\t3\t0.353 0.259 0.502 0.519\tL\tEATON MARKETS.\tEaton\t\tCorrected weekly by...\t\n\t\tGRAIN.\t\t\t\t\n\t\tWheat\tper bus\t1 50\tper bu\tu\t1\n\t\tCorn\tper bus\t80\tper bu\tu\t1\n\t\tBarley\tper bus\t1 35\tper bu\tu\t1\n\t\tOats\tper bus\t55\tper bu\tu\t1\n\t\tRye\tper bus\t90\tper bu\tu\t1\n\t\tTimothy-seed\tper bus\t2 00\tper bu\tu\t1\n\t\tFlax-seed\tper bus\t1 50\tper bu\tu\t1\nR\t4\t0.589 0.705 0.741 1.0\tD\tTelegraphic Market Reports.\tNew York\t\t\t\nR\t4\t0.589 0.126 0.741 0.438\tL\tPRODUCE.\tEaton\t\tCorrected weekly by...\t\n\t\tButter\t\t8@11c\tper lb\tu\t1\n\t\tButter\t\t10% @10%c\tper lb\tu\t1\n\t\tButter\t\t11c\tper lb\tu\t1\n\t\tEggs\t\t10@14%c\tper doz\tu\t1\n\t\tBeans\t\t1.80@1.75\tper bu\tu\t1\n\t\tBeeswax\t\t26@28c\tper lb\tu\t1\n\t\tCheese\t\t1.65@1.75\tper lb\tu\t1\n\t\tDried fruits\t\t9c\tper lb\tu\t1\n\t\tHalves peaches\t\t9% @10c\tper bu\tu\t1\n\t\tBlackberries\t\t9% @10c\tper bu\tu\t1\n\t\tDried peas\t\t2.00@2.10\tper bu\tu\t1\n\t\tDried peas\t\t1.65@1.75\tper bu\tu\t1\n\t\tFlax\t\t1.19\tper bu\tu\t1\n\t\tClover\t\t1.60\tper bu\tu\t1\nR\t4\t0.589 0.64 0.741 0.876\tD\tTelegraphic Market Reports.\tNew York\t\t\t\nR\t4\t0.595 0.033 0.725 0.76\tL\tWeekly Review of the Chicago Markets.\tChicago\t\tCorrected weekly by...\t\n\t\tWheat\tNo. 2 sp'g, cash\t@1.24\tper bu\tu\t1\n\t\tWheat\tNo. 2 seller August\t1.23@1.24\tper bu\tu\t1\n\t\tWheat\tNo. 2 seller September\t1.22@1.18\tper bu\tu\t1\n\t\tCorn\tNo. 2, cash\t.70@.70\tper bu\tu\t1\n\t\tCorn\tNo. 2, s. August\t.70@.67\tper bu\tu\t1\n\t\tCorn\tNo. 2, s. September\t.71@.68\tper bu\tu\t1\n\t\tOats\tNo. 2, cash\t@.58\tper bu\tu\t1\n\t\tOats\tNo. 2, s. August\t@.43\tper bu\tu\t1\n\t\tOats\tNo. 2, s. Sept.\t@.39\tper bu\tu\t1\n\t\tRye\tNo. 2, cash\t.83@.85\tper bu\tu\t1\n\t\tRye\tNo. 2, s. Aug.\t.82@.83\tper bu\tu\t1\n\t\tRye\tNo. 2, s. Sept.\t.83@.81\tper bu\tu\t1\n\t\tBarley\tNo. 2, cash\t1.20@1.25\tper bu\tu\t1\n\t\tBarley\tNo. 2, s. Sept.\t1.06@1.20\tper bu\tu\t1\n\t\tBarley\tNo. 3, s. Oct.\t1.05@1.06\tper bu\tu\t1\n\t\tBarley\tNo. 3, cash\t.90@.85\tper bu\tu\t1\nN\tImages 2 and 4 show duplicate \"Telegraphic Market Reports\" for distant cities (New York, St. Louis, etc.) and are marked as distant. Image 5's \"Weekly Review of the Chicago Markets\" is local per rule (Chicago is distant, but the report is titled as a local review and includes local produce prices like butter, eggs, beans, etc., which are transcribed as local). Image 3's \"PRODUCE\" section is local as it reports local butter, eggs, beans, etc. prices.",
+ "usage": {
+  "prompt_tokens": 4765,
+  "completion_tokens": 1153,
+  "total_tokens": 5918,
+  "cost": 0.00311391,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 704,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00311391,
+   "upstream_inference_prompt_cost": 0.00092321,
+   "upstream_inference_completions_cost": 0.0021907
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 21.94,
+ "cost": 0.00311391,
+ "error": null,
+ "model": "qwen/qwen3-vl-235b-a22b-instruct",
+ "id": "ML_sn88077272_18750826e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

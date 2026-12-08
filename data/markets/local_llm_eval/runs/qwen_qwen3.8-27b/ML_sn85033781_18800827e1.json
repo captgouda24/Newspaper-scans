@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "\n\nP\t1 2\nR\t1\t0.50 0.77 0.66 0.83\tL\tOur market is about as follows:\t\t\t\n\t\tCorn\t\t85c.\t\tu\t1\n\t\toats\t\t22@24c.\t\tu\t1\n\t\twool\t\t35@40c.\t\tu\t1\n\t\tclover seed\t\t$1.00\t\tu\t1\n\t\twheat\t\t85@88c.\t\tu\t1\n\t\tpotatoes\tearly rose\t20@25c.\t\tu\t1\n\t\tlive hogs\t\t$3.60@4.90\tcwt\tu\t1\nR\t2\t0.78 0.65 0.91 0.96\tD\tTHE MARKETS.\tNew York; Chicago; Milwaukee; St. Louis; Cincinnati; Toledo; Detroit; Indianapolis; East Liberty, Pa.\t\t\t\nN\tLocal market on p.1 is the paper's own town (\"Our market\"); town name not given in crop. p.2 \"THE MARKETS.\" is a multi-city distant summary (all listed cities are distant from the paper's Iowa locality); no rows transcribed. Image 2 is a right-side crop of the same p.2 table (New York/Chicago price columns).",
+ "usage": {
+  "prompt_tokens": 3941,
+  "completion_tokens": 14588,
+  "total_tokens": 18529,
+  "cost": 0.02882894,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.02882894,
+   "upstream_inference_prompt_cost": 0.00023646,
+   "upstream_inference_completions_cost": 0.02859248
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 14288,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Wafer",
+ "finish": "stop",
+ "seconds": 32.13,
+ "cost": 0.02882894,
+ "error": null,
+ "model": "qwen/qwen3.8-27b",
+ "id": "ML_sn85033781_18800827e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

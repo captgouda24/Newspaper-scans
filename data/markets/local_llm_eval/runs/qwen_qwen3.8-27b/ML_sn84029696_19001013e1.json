@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "\n\nP\t2\nR\t2\t0.80 0.04 0.95 0.10\tD\tKansas City.\tKansas City\t\t\nR\t2\t0.80 0.10 0.95 0.12\tD\tChicago.\tChicago\t\t\nR\t2\t0.80 0.12 0.95 0.14\tD\tSt. Louis Live Stock.\tSt. Louis\t\t\nR\t2\t0.80 0.15 0.95 0.21\tL\tWichita Grain.\tWichita\t\tWichita not in the distant-city list; treated as local (likely the paper's home market). Table columns left-to-right: Open, High, Low, Close, Close Y'day; the two \"December\" lines use columns Cults, Futs. Each printed figure is one row in that column order.\n\t\tWheat\tNov\t77½\t\tu\t1\n\t\tWheat\tNov\t77¾\t\tu\t1\n\t\tWheat\tNov\t76¾\t\tu\t1\n\t\tWheat\tNov\t76¾\t\tu\t1\n\t\tWheat\tNov\t77¾½\t\tu\t1\n\t\tWheat\tDec\t77½\t\tu\t1\n\t\tWheat\tDec\t78¼\t\tu\t1\n\t\tWheat\tDec\t77¼\t\tu\t1\n\t\tWheat\tDec\t77¾½\t\tu\t1\n\t\tWheat\tDec\t78¾¼\t\tu\t1\n\t\tCorn\tNov\t87¼\t\tu\t1\n\t\tCorn\tNov\t87¾\t\tu\t1\n\t\tCorn\tNov\t87¾½\t\tu\t1\n\t\tCorn\tNov\t87¾\t\tu\t1\n\t\tCorn\tNov\t87¾½\t\tu\t1\n\t\tCorn\tDec\t84¾\t\tu\t1\n\t\tCorn\tDec\t85¾\t\tu\t1\n\t\tCorn\tDec\t84¾\t\tu\t1\n\t\tC",
+ "usage": {
+  "prompt_tokens": 1751,
+  "completion_tokens": 16000,
+  "total_tokens": 17751,
+  "cost": 0.03146506,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.03146506,
+   "upstream_inference_prompt_cost": 0.00010506,
+   "upstream_inference_completions_cost": 0.03136
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 15539,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Wafer",
+ "finish": "length",
+ "seconds": 37.38,
+ "cost": 0.03146506,
+ "error": null,
+ "model": "qwen/qwen3.8-27b",
+ "id": "ML_sn84029696_19001013e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

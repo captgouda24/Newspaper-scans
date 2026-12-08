@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t2 8\nR\t2\t0.56 0.26 0.70 0.53\tD\tTHE MARKETS.\tDetroit\t\t\t\nR\t8\t0.05 0.00 0.21 0.27\tL\tBELDING MARKETS\tBelding\tCorrected each week on Thursday morning at 10 o'clock.\t\n\t\tWheat\tred\t$ 99\t\tb\t1\n\t\tWheat\twhite\t99\t\tb\t1\n\t\tCorn\t\t76\t\tb\t1\n\t\tOats\t\t55\t\tb\t1\n\t\tFlour\tper cwt.\t2 50\t\tb\t1\n\t\tBeans\t\t2 50\t\tb\t1\n\t\tHay\tbaled per ton\t14 00\t\tb\t1\n\t\tPotatoes\t\t55\t\tb\t1\n\t\tButter\t\t14\t\tb\t1\n\t\tEggs\t\t14\t\tb\t1\n\t\tApples\tper bushel\t50\t\tb\t1\n\t\tChickens\tlive\t07 @ 08\t\tb\t1\n\t\tChickens\tDressed\t10\t\tb\t1\n\t\tCattle\tlive\t2 50 @ 4 00\t\tb\t1\n\t\tCattle\tdressed\t5 00 @ 6 00\t\tb\t1\n\t\tHogs\talive\t4 00\t\tb\t1\n\t\tHogs\tdressed\t5 00 @ 5 50\t\tb\t1\n\t\tHides\t\t4½\t\tb\t1\nN\tPage 2 contains two overlapping market reports: one for Detroit (distant) and one for East Buffalo (distant). The Belding Markets on page 8 is local. The Detroit report is repeated across multiple images (2, 4) but is distant. No local market report for Detroit is transcribed.",
+ "usage": {
+  "prompt_tokens": 10449,
+  "completion_tokens": 435,
+  "total_tokens": 10884,
+  "cost": 0.00237311,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 5888,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00237311,
+   "upstream_inference_prompt_cost": 0.00154661,
+   "upstream_inference_completions_cost": 0.0008265
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 10.01,
+ "cost": 0.00237311,
+ "error": null,
+ "model": "qwen/qwen3-vl-235b-a22b-instruct",
+ "id": "ML_sn96076641_19080528e1",
+ "extra": {},
+ "prompt": "fs_v2",
+ "per_zoom": false
+}

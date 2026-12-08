@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.30 0.69 0.45 0.76\tD\tTHE MARKET. NEW YORK.\tNew York\t\t\t\nR\t3\t0.293 0.735 0.456 1.0\tD\tCHICAGO.\tChicago\t\t\t\nR\t3\t0.293 0.735 0.456 1.0\tD\tMILWAUKEE.\tMilwaukee\t\t\t\nR\t3\t0.293 0.735 0.456 1.0\tD\tST. LOUIS.\tSt. Louis\t\t\t\nR\t3\t0.293 0.735 0.456 1.0\tD\tCINCINNATI.\tCincinnati\t\t\t\nR\t3\t0.293 0.735 0.456 1.0\tD\tTOLEDO.\tToledo\t\t\t\nR\t3\t0.293 0.735 0.456 1.0\tD\tDETROIT.\tDetroit\t\t\t\nR\t3\t0.293 0.735 0.456 1.0\tD\tINDIANAPOLIS.\tIndianapolis\t\t\t\nR\t3\t0.293 0.735 0.456 1.0\tL\tEAST LIBERTY, PA.\tEast Liberty, PA\t\t\t\n\t\tCATTLE—Best.\t\t6.80 @ 6.20\tper lb\tb\t1\n\t\tCATTLE—Fair\t\t4.75 @ 5.00\tper lb\tb\t1\n\t\tHOGS\t\t4.75 @ 5.00\tper lb\tb\t1\n\t\tSHEEP\t\t3.50 @ 4.50\tper lb\tb\t1\nN\tAll other markets listed (Chicago, Milwaukee, St. Louis, Cincinnati, Toledo, Detroit, Indianapolis, New York) are distant cities per rules; East Liberty, PA is treated as local per rule (nearby town).",
+ "usage": {
+  "prompt_tokens": 2397,
+  "completion_tokens": 472,
+  "total_tokens": 2869,
+  "cost": 0.00132273,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 704,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00132273,
+   "upstream_inference_prompt_cost": 0.00042593,
+   "upstream_inference_completions_cost": 0.0008968
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 8.61,
+ "cost": 0.00132273,
+ "error": null,
+ "model": "qwen/qwen3-vl-235b-a22b-instruct",
+ "id": "ML_sn96076998_18831025e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t5\nR\t5\t0.61 0.37 0.77 0.42\tL\tMARKETS TODAY:\t\tOct. 17, 1895\t\tShort item under \"MARKETS TODAY:\"; lists local grain prices\n\t\tOats\t\t13 cts.\t\tb\t1\n\t\tWheat\t\t30 cts. to 40 cts.\t\tb\t1\n\t\tBarley\t\t10 cts. to 18 cts.\t\tb\t1\nN\tNo market place specified; assumed local because it’s a short item in a local news column and lists grain prices without a city name. No units printed for wheat or barley beyond “cts.”; “cts.” is transcribed as part of price_text.",
+ "usage": {
+  "prompt_tokens": 6950,
+  "completion_tokens": 176,
+  "total_tokens": 7126,
+  "cost": 0.00114622,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 5888,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00114622,
+   "upstream_inference_prompt_cost": 0.00081182,
+   "upstream_inference_completions_cost": 0.0003344
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 3.9,
+ "cost": 0.00114622,
+ "error": null,
+ "model": "qwen/qwen3-vl-235b-a22b-instruct",
+ "id": "ML_sn87057928_18951017e1",
+ "extra": {},
+ "prompt": "fs_v2",
+ "per_zoom": false
+}

@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.403 0.547 0.686 0.869\tD\tTHE MARKETS.\tNew York\t\t\t\nR\t3\t0.41 0.843 0.55 0.907\tD\tCINCINNATI,\tCincinnati\t\t\t\nR\t3\t0.41 0.885 0.55 0.953\tD\tTOLEDO.\tToledo\t\t\t\nR\t3\t0.41 0.885 0.55 0.953\tD\tDETROIT.\tDetroit\t\t\t\nR\t3\t0.41 0.885 0.55 0.953\tL\tEAST LIBERTY, PA.\tEast Liberty, PA\t\t\t\n\t\tCATTLE—Best\t\t4 75 @ 5 00\tper lb\tb\t1\n\t\tCATTLE—Fair\t\t3 75 @ 4 25\tper lb\tb\t1\n\t\tCATTLE—Common\t\t3 00 @ 3 50\tper lb\tb\t1\n\t\tHOGS\t\t4 50 @ 5 00\tper lb\tb\t1\nN\tAll other markets listed (New York, Chicago, Milwaukee, St. Louis, Cincinnati, Toledo, Detroit) are distant cities per rules; East Liberty, PA is transcribed as local because it is a small town and the report is formatted as a local stock-yard report.",
+ "usage": {
+  "prompt_tokens": 3409,
+  "completion_tokens": 339,
+  "total_tokens": 3748,
+  "cost": 0.00128255,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 704,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00128255,
+   "upstream_inference_prompt_cost": 0.00063845,
+   "upstream_inference_completions_cost": 0.0006441
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 7.12,
+ "cost": 0.00128255,
+ "error": null,
+ "model": "qwen/qwen3-vl-235b-a22b-instruct",
+ "id": "ML_sn96076998_18791119e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t3 4\nR\t3\t0.30 0.35 0.45 0.53\tL\tEATON MARKET.\tEaton\t\tREVISED WEEKLY BY GEORGE LOCKWOOD\tTable of buying and selling prices for local dealer\n\t\tFlour\t\t$6 50\tper bbl.\tb\t1\n\t\tFlour\t\t$3 75\tper bbl.\ts\t1\n\t\tPotatoes\t\t1 23\tper bushel\tb\t1\n\t\tPotatoes\t\t80\tper bushel\ts\t1\n\t\tWheat\t\t25\t\tdo\tb\t1\n\t\tWheat\t\t25\t\tdo\ts\t1\n\t\tCorn\t\t6 20\t\tdo\tb\t1\n\t\tCorn\t\t20\t\tdo\ts\t1\n\t\tClover Seed\t\t18\t\tdo\tb\t1\n\t\tClover Seed\t\t20\t\tdo\ts\t1\n\t\tButter\t\t7\tper lb.\tb\t1\n\t\tButter\t\t10\tper lb.\ts\t1\n\t\tLard\t\t25\tper lb.\tb\t1\n\t\tLard\t\t25\tper lb.\ts\t1\n\t\tEggs\t\t25\tper doz.\tb\t1\n\t\tEggs\t\t20\tper doz.\ts\t1\n\t\tMolasses\t\t25\tper quart\tb\t1\n\t\tMolasses\t\t25\tper quart\ts\t1\n\t\tNew Orleans\t\t30@25\t\tdo\tb\t1\n\t\tNew Orleans\t\t30@25\t\tdo\ts\t1\n\t\tSyrup\t\t12½@16¼\t\tdo\tb\t1\n\t\tSyrup\t\t12½@16¼\t\tdo\ts\t1\n\t\tSugar\t\t1 3\tper lb.\tb\t1\n\t\tSugar\t\t1 3\tper lb.\ts\t1\n\t\tCorn Meal\t\t1 60@2 00\tper lb.\tb\t1\n\t\tCorn Meal\t\t1 60@2 00\tper lb.\ts\t1\n\t\tTea\t\t3 00\tper lb.\tb\t1\n\t\tTea\t\t3 00\tper lb.\ts\t1\n\t\tSalt\t\t10@15\tper bbl.\tb\t1\n\t\tSalt\t\t10@15\tper bbl.\ts\t1\n\t\tMackerel\t\t2 00\tby the kit.\tb\t1\n\t\tMackerel\t\t2 00\tby the kit.\ts\t1\n\t\tWhite fish\t\t12½\tsingle\tb\t1\n\t\tWhite fish\t\t12½\tsingle\ts\t1\n\t\tHay\t\t11 00\tper ton\tb\t1\n\t\tHay\t\t11 00\tper ton\ts\t1\n\t\tChickens\t\t$2.75 @ $3.00\tpr doz.\tb\t1\n\t\tChickens\t\t$2.75 @ $3.00\tpr doz.\ts\t1\n\t\tTurkeys\t\t75@1 00\t\tb\t1\n\t\tTurkeys\t\t75@1 00\t\ts\t1\n\t\tDucks\t\t$3.00\tpr doz.\tb\t1\n\t\tDucks\t\t$3.00\tpr doz.\ts\t1\nR\t3\t0.18 0.75 0.33 0.95\tD\tCINCINNATI MARKETS.\tCincinnati\tFROM DAILY ENQ'R OF WEDNESDAY, DEC. 12TH\t\nR\t4\t0.43 0.50 0.58 0.88\tD\tThe Markets.\tChicago\t\t\t\nR\t4\t0.43 0.50 0.58 0.88\tD\tThe Markets.\tNew York\t\t\t\nR\t4\t0.43 0.50 0.58 0.88\tD\tThe Markets.\tCincinnati\t\t\t\nR\t4\t0.43 0.50 0.58 0.88\tD\tThe Markets.\tSt. Louis\t\t\t\nR\t4\t0.43 0.50 0.58 0.88\tD\tThe Markets.\tMilwaukee\t\t\t\nR\t4\t0.43 0.50 0.58 0.88\tD\tThe Markets.\tToledo\t\t\t\nN\t\"do\" in Eaton Market means \"per bushel\" for potatoes, wheat, corn, clover seed; \"per lb.\" for New Orleans, syrup, sugar, corn meal, tea; \"by the kit.\" for salt and mackerel; \"single\" for white fish. Cincinnati and Chicago markets are distant per rules. The Eaton Market is local because it is revised weekly by a local dealer in Eaton, Ohio.",
+ "usage": {
+  "prompt_tokens": 8808,
+  "completion_tokens": 1121,
+  "total_tokens": 9929,
+  "cost": 0.0033319,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 5888,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0033319,
+   "upstream_inference_prompt_cost": 0.001202,
+   "upstream_inference_completions_cost": 0.0021299
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 18.64,
+ "cost": 0.0033319,
+ "error": null,
+ "model": "qwen/qwen3-vl-235b-a22b-instruct",
+ "id": "ML_sn85034457_18711228e1_R",
+ "extra": {},
+ "prompt": "fs_v2",
+ "per_zoom": false
+}

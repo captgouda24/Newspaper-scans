@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.60 0.29 0.73 0.52\tL\tJACKSON MARKETS.\tJackson, O.\tCorrected weekly by Rice & Colvin, Main Street, Jackson, O.\tDealers are paying the following prices for the articles named:\t\n\tWheat\t? bu\t$ 1 10a 15\tper bu\tb\t1\n\tCorn\t\t60a 65\tper bu\tb\t1\n\tOats\t\t50a\tper bu\tb\t1\n\tFlax Seed\t\t1 75a 1 80\tper bu\tb\t1\n\tPotatoes\t\t1 00a 1 20\tper bu\tb\t1\n\tWhite Beans\t\t1 75a 2 25\tper bu\tb\t1\n\tApples, green\tper bu\ta 75\tper bu\tb\t1\n\tCoal\t\t07a 08\tper bu\tb\t1\n\tFeathers\t? lb\t60a 65\tper lb\tb\t1\n\tButter\t\ta 25\tper lb\tb\t1\n\tBacon, Hams\t\t11a 12½\tper lb\tb\t1\n\tBacon, Hams\tSides\t11a 12½\tper lb\tb\t1\n\tBacon, Hams\tShoulders\t10a\tper lb\tb\t1\n\tLard\t\ta 15\tper lb\tb\t1\n\tTallow\t\t6a 8\tper lb\tb\t1\n\tWool\t\t28a 40\tper lb\tb\t1\n\tChickens\t? doz\t2 00a 2 40\tper doz\tb\t1\n\tEggs\t\t20\tper doz\tb\t1\n\tHay\t? ton\t17 50a\tper ton\tb\t1\n\tClover Seed\tper lb\t10\tper lb\tb\t1\nN\tOnly one local market report found on page 3; no distant markets or other market reports visible. Retail prices section is skipped per rules.",
+ "usage": {
+  "prompt_tokens": 4422,
+  "completion_tokens": 478,
+  "total_tokens": 4900,
+  "cost": 0.00175938,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 704,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00175938,
+   "upstream_inference_prompt_cost": 0.00085118,
+   "upstream_inference_completions_cost": 0.0009082
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 8.13,
+ "cost": 0.00175938,
+ "error": null,
+ "model": "qwen/qwen3-vl-235b-a22b-instruct",
+ "id": "ML_sn85038180_18750218e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "\n\nP\t5 8 5 8 8\nR\t5\t0.50 0.82 0.66 0.93\tL\tLocal Markets.\t\t\t\n\t\tutter\tgood\t14\t\tb\t1\n\t\tggs\t\t15\tpe. doz\tb\t1\n\t\tens\t\t3\t\tb\t1\n\t\tucks and geese\t\t8\t\tb\t1\n\t\tlour\t\t1 30 @ 1 40\tper 100 lbs\tb\t1\n\t\togs\t\t4 75 @ 5 10\tper 100 lbs\tb\t1\n\t\tows\t\t2 00 @ 2 50\tper 100 lbs\tb\t1\n\t\teers\t\t2 00 @ 3 50\tper 100 lbs\tb\t1\n\t\tteep on foot\t\t4 00 @ 5 00\t\tb\t1\n\t\totatoes\t\t60\t\tb\t1\n\t\theat\tNo. 2\t94\t\tb\t1\n\t\theat\tNo. 3\t90 @ 92\t\tb\t1\n\t\theat\tNo. 4\t80 @ 87\t\tb\t1\n\t\theat\trejected\t62 @ 75\t\tb\t1\n\t\torn\t\t38\t\tb\t1\n\t\tye\t\t55\t\tb\t1\n\t\tats\t\t30\t\tb\t1\nR\t5\t0.49 0.925 0.66 0.965\tD\tBUTTER MARKET.\tKansas City\t\t\t\nR\t5\t0.49 0.925 0.66 0.965\tD\tBUTTER MARKET.\tChicago\t\t\t\nR\t8\t0.49 0.60 0.67 0.99\tD\tMARKETS BY TELEGRAPH.\tKansas City\t\t\t\nR\t8\t0.49 0.60 0.67 0.99\tD\tMARKETS BY TELEGRAPH.\tSt. Louis\t\t\t\nR\t8\t0.49 0.60 0.67 0.99\tD\tMARKETS BY TELEGRAPH.\tChicago\t\t\t\nN\tLocal Markets table is for the paper's own town (Dickinson, per the Butter Market reference to \"Dickinson county price\"); the left column is cropped in the image, so commodity names are partial (e.g. \"utter\"=butter, \"heat\"=wheat, \"ogs\"=hogs). The Butter Market block gives only distant prices (Kansas City, Chicago); the local Dickinson county figure is described only as cents less than New York/Chicago, so no local row. The MARKETS BY TELEGRAPH. block (Live Stock, Grain, Produce) covers only big-city markets (Kansas City, St. Louis, Chicago), noted as distant with no rows.",
+ "usage": {
+  "prompt_tokens": 3888,
+  "completion_tokens": 13677,
+  "total_tokens": 17565,
+  "cost": 0.01861947,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.01861947,
+   "upstream_inference_prompt_cost": 0.00015552,
+   "upstream_inference_completions_cost": 0.01846395
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 13018,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Near AI",
+ "finish": "stop",
+ "seconds": 67.48,
+ "cost": 0.01861947,
+ "error": null,
+ "model": "qwen/qwen3.8-27b",
+ "id": "ML_sn84029386_19041020e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

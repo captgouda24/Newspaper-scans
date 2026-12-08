@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t3 4 4 4 4\nR\t3\t0.36 0.385 0.50 0.52\tL\tEATON MARKETS.\tEaton\t\t\n\t\tGRAIN\tWheat\t\t1 50\tper bus\tu\t1\n\t\tGRAIN\tCorn\t\t60\tper bus\tu\t1\n\t\tGRAIN\tBarley\t\t1 35\tper bus\tu\t1\n\t\tGRAIN\tOats\t\t55\tper bus\tu\t1\n\t\tGRAIN\tRye\t\t90\tper bus\tu\t1\n\t\tGRAIN\tTimothy-seed\t\t2 00\tper bus\tu\t1\n\t\tGRAIN\tFlax-seed\t\t1 50\tper bus\tu\t1\nR\t4\t0.60 0.72 0.72 0.97\tD\tTelegraphic Market Reports.\tNew York; St. Louis; Milwaukee; Cincinnati; Toledo; Detroit; Cleveland\t\t\nN\tImage 3 opening/closing grain table and PRODUCE article, and image 4 COOPERAGE, LUMBER AND WOOD article, are distant market matter (no local town) and were skipped. Eaton taken as local (Preble Co., O. town).",
+ "usage": {
+  "prompt_tokens": 4790,
+  "completion_tokens": 4107,
+  "total_tokens": 8897,
+  "cost": 0.00176592,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00176592,
+   "upstream_inference_prompt_cost": 0.0002874,
+   "upstream_inference_completions_cost": 0.00147852
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3827,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Morph",
+ "finish": "stop",
+ "seconds": 48.3,
+ "cost": 0.00176592,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn88077272_18750826e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t1 8\nR\t1\t0.63 0.74 0.81 0.93\tD\tDAILY MARKET REPORT.\tKansas City, Chicago, St. Louis\tApril 20\t\t\nR\t8\t0.50 0.81 0.63 0.97\tL\tLocal Markets\t\t\tPaper's own town local list\n\t\tEggs\tcash\t12c\t\tu\t1\n\t\tHens\t\t12c\tper lb\tu\t1\n\t\tRoosters\t\t6c\tper lb\tu\t1\n\t\tDucks\t\t10c\tper lb\tu\t1\n\t\tButter\t\t20c\tper lb\tu\t1\n\t\tLard\t\t11c\tper lb\tu\t1\n\t\tCorn\t\t40c\tper bushel\tu\t1\n\t\tOats\t\t27c\tper bushel\tu\t1\n\t\twheat\t\t75c\tper bushel\tu\t1\n\t\tPotatoes\t\t$1.10\tper bushel\tu\t1\n\t\tApples\t\t75c\tper bushel\tu\t1\nR\t8\t0.63 0.84 0.80 0.97\tL\tSt. Joseph Market\tSt. Joseph\tApril 19\t\tStock-yard town report, not in distant-city list\n\t\tCattle\tsteers\t$4.50@6.25\t\tu\t1\n\t\tCattle\tcows and heifers\t$3.50@6.00\t\tu\t1\n\t\tCattle\tcalves\t$3.50@7.00\t\tu\t1\n\t\tHogs\ttop\t$6.35\t\tu\t1\n\t\tHogs\tbulk of sales\t$6.05@6.25\t\tu\t1\n\t\tSheep and lamb\tlambs\t$4.50@6.00\t\tu\t1\nN\tImage 1 top baseball standings (National/American League tables) are not market reports; the DAILY MARKET REPORT below is distant (Kansas City, Chicago, St. Louis). Image 2 also contains a baseball score/lineup, not market.",
+ "usage": {
+  "prompt_tokens": 3345,
+  "completion_tokens": 4024,
+  "total_tokens": 7369,
+  "cost": 0.001341,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.001341,
+   "upstream_inference_prompt_cost": 0.0001338,
+   "upstream_inference_completions_cost": 0.0012072
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3529,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Venice",
+ "finish": "stop",
+ "seconds": 12.3,
+ "cost": 0.001341,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn94056446_19110421e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

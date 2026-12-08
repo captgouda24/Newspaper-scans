@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t2\nR\t2\t0.36 0.81 0.50 0.85\tL\tMARKET QUOTATIONS.\tSioux City\t\t\tRecorded local: Sioux City not on the distant-city list and the paper's own town is unknown; per rule, unsure -> local.\n\t\tCattle\tStockers and feeders\t$2.75 to $3.25\t\tu\t1\n\t\tHogs\t\t$2.95 to $3.05\t\tu\t1\n\t\tWheat\t\t48c to 50c\t\tu\t1\n\t\tcorn\t\t18c to 22c\t\tu\t1\n\t\toats\t\t14c to 15c\t\tu\t1\n\t\trye\t\t20c\t\tu\t1\n\t\tflax\t\t75c\t\tu\t1\n\t\thay\t\t$5.00 to $6.00\t\tu\t1\n\t\tbutter\t\t10c to 15c\t\tu\t1\n\t\teggs\t\t6?\t\tu\t1\nR\t2\t0.36 0.85 0.50 0.90\tD\tMARKET QUOTATIONS.\tChicago\t\t\t\nR\t2\t0.36 0.90 0.50 0.93\tD\tMARKET QUOTATIONS.\tKansas City\t\t\t\nR\t2\t0.36 0.93 0.50 0.95\tD\tMARKET QUOTATIONS.\tSouth Omaha\t\t\t\nR\t2\t0.36 0.95 0.50 0.97\tD\tMARKET QUOTATIONS.\tMinneapolis\t\t\t\nN\tDistant hint checked: Chicago, Kansas City, South Omaha, Minneapolis are big-city markets (distant, noted only). Sioux City kept as local per rule (uncertain). Eggs price partly illegible, printed \"6?\".",
+ "usage": {
+  "prompt_tokens": 1818,
+  "completion_tokens": 10679,
+  "total_tokens": 12497,
+  "cost": 0.00395352,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00395352,
+   "upstream_inference_prompt_cost": 0.00010908,
+   "upstream_inference_completions_cost": 0.00384444
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 10240,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 39.47,
+ "cost": 0.00395352,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn95069778_18960528e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

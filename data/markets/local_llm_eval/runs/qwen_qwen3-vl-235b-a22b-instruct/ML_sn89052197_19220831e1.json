@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t1\nN\tNo market reports visible in the provided image; content consists of agricultural commentary and an article titled \"HE NEVER STRIKES\".",
+ "usage": {
+  "prompt_tokens": 1378,
+  "completion_tokens": 32,
+  "total_tokens": 1410,
+  "cost": 0.00027274,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 704,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00027274,
+   "upstream_inference_prompt_cost": 0.00021194,
+   "upstream_inference_completions_cost": 6.08e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 2.27,
+ "cost": 0.00027274,
+ "error": null,
+ "model": "qwen/qwen3-vl-235b-a22b-instruct",
+ "id": "ML_sn89052197_19220831e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

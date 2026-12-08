@@ -27,6 +27,16 @@ def norm(x):
     return re.sub(r"[^a-z0-9/@?]+", "", x)
 
 
+def pnorm(x):
+    """Price normalisation: a range written "20 a 22", "20 to 22", "20-22" or "20@22" is the same; "cents", "cts",
+    a trailing "c" and "$" are dropped (the blind hand-check found 8 of 40 disagreements were only these)."""
+    x = (x or "").lower().replace("½", " 1/2").replace("¼", " 1/4").replace("¾", " 3/4").replace("⅓", " 1/3")
+    x = re.sub(r"\b(cents?|cts?\.?|per)\b", " ", x)
+    x = re.sub(r"(?<=[\d?])\s*c\b\.?", " ", x)
+    x = re.sub(r"(?<=[\d?])\s*(@|a\b|to\b|-|–|—)\s*(?=[\d$?])", "@", x)
+    return re.sub(r"[^0-9/@?]+", "", x)
+
+
 def _row_ok(g):
     return bool(g[2].strip()) and bool(re.search(r"\d|\?", g[4])) and g[6].strip().lower()[:1] in ("b", "s", "u") \
         and g[7].strip() in ("0", "1")
@@ -103,7 +113,7 @@ def rows(issue):
             g = re.sub(r"^no\.?\s*", "", (w.get("grade_text") or "").strip(), flags=re.I)
             out.append({"c": norm(w.get("commodity_text")) + "|" + norm(w.get("grade_text")),
                         "j": norm((w.get("commodity_text") or "") + g),
-                        "p": norm(w.get("price_text")), "u": norm(w.get("per_text")), "page": r.get("page_seq"),
+                        "p": pnorm(w.get("price_text")), "u": norm(w.get("per_text")), "page": r.get("page_seq"),
                         "raw": w})
     return out
 

@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t3 4\nR\t3\t0.156 0.361 0.324 0.609\tL\tEATON MARKET.\tEaton\tCorrected weekly by George Lockwood\t\t\n\t\tBuying\tFlour\tper bbl\t$ 5 50\tper bbl\tb\t1\n\t\tBuying\tPotatoes\tper bushel\t1 10\tper bushel\tb\t1\n\t\tBuying\tWheat\tdo\t1 10\tdo\tb\t1\n\t\tBuying\tCorn\tdo\t40\tdo\tb\t1\n\t\tBuying\tClover Seed\tdo\t6 20\tdo\tb\t1\n\t\tBuying\tButter\tper lb.\t16\tper lb.\tb\t1\n\t\tBuying\tLaed\tper lb.\t10\tper lb.\tb\t1\n\t\tBuying\tEggs\tper doz.\t12½\tper doz.\tb\t1\n\t\tBuying\tMolasses\tper quart\t20\tper quart\tb\t1\n\t\tBuying\tNew Orleans\tdo\t25\tdo\tb\t1\n\t\tBuying\tSyrup\tdo\t30@35\tdo\tb\t1\n\t\tBuying\tSugar\tper lb.\t12½@13¼\tper lb.\tb\t1\n\t\tBuying\tCorn Meal\tper lb.\t1½\tper lb.\tb\t1\n\t\tBuying\tTea\tper lb.\t1 60@2 00\tper lb.\tb\t1\n\t\tBuying\tSalt\tper bbl\t2 75\tper bbl\tb\t1\n\t\tBuying\tMackerel\tsingle\t10@16\tsingle\tb\t1\n\t\tBuying\tWhite fish\tsingle\t2 00\tsingle\tb\t1\n\t\tBuying\tHay\tper ton\t16 00\tper ton\tb\t1\n\t\tSelling\tFlour\tper bbl\t$ 5 75\tper bbl\ts\t1\n\t\tSelling\tPotatoes\tper bushel\t60\tper bushel\ts\t1\n\t\tSelling\tWheat\tdo\t60\tdo\ts\t1\n\t\tSelling\tCorn\tdo\t50\tdo\ts\t1\n\t\tSelling\tClover Seed\tdo\t7 00\tdo\ts\t1\n\t\tSelling\tButter\tper lb.\t20\tper lb.\ts\t1\n\t\tSelling\tLaed\tper lb.\t15\tper lb.\ts\t1\n\t\tSelling\tEggs\tper doz.\t15\tper doz.\ts\t1\n\t\tSelling\tMolasses\tper quart\t20\tper quart\ts\t1\n\t\tSelling\tNew Orleans\tdo\t25\tdo\ts\t1\n\t\tSelling\tSyrup\tdo\t35\tdo\ts\t1\n\t\tSelling\tSugar\tper lb.\t13¼\tper lb.\ts\t1\n\t\tSelling\tCorn Meal\tper lb.\t1½\tper lb.\ts\t1\n\t\tSelling\tTea\tper lb.\t2 00\tper lb.\ts\t1\n\t\tSelling\tSalt\tper bbl\t2 75\tper bbl\ts\t1\n\t\tSelling\tMackerel\tsingle\t16\tsingle\ts\t1\n\t\tSelling\tWhite fish\tsingle\t2 00\tsingle\ts\t1\n\t\tSelling\tHay\tper ton\t16 00\tper ton\ts\t1\nR\t4\t0.442 0.0 0.604 0.223\tD\tCINCINNATI MARKETS.\tCincinnati\t\t\t\nR\t4\t0.446 0.173 0.602 0.451\tD\tCINCINNATI MARKETS.\tCincinnati\t\t\t\nR\t4\t0.455 0.02 0.595 0.71\tD\tCINCINNATI MARKETS.\tCincinnati\t\t\t\nN\tNo local market reports beyond Eaton; Cincinnati is distant per rules. Image 2 is an ad, not a market report.",
+ "usage": {
+  "prompt_tokens": 5231,
+  "completion_tokens": 931,
+  "total_tokens": 6162,
+  "cost": 0.00278997,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 704,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00278997,
+   "upstream_inference_prompt_cost": 0.00102107,
+   "upstream_inference_completions_cost": 0.0017689
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 18.48,
+ "cost": 0.00278997,
+ "error": null,
+ "model": "qwen/qwen3-vl-235b-a22b-instruct",
+ "id": "ML_sn85034457_18710914e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "\n\nP\t3 3 3\nR\t3\t0.64 0.10 0.76 0.27\tL\tMARKETS.\tHillsdale\tFeb. 19, 1877.\tCorrected every Monday by E. A. Norris.\t\n\t\tFLOUR\twhite wheat\t6 70@7 50\t\tu\t0\n\t\tFLOUR\tred wheat\t5 00@5 7 60\t\tu\t0\n\t\tWHEAT\tExtra White\t1 40@1 45\t\tu\t1\n\t\tWHEAT\tNo. 1 White\t1 35@1 40\t\tu\t1\n\t\tWHEAT\tNo. 2 White\t1 35@\t\tu\t1\n\t\tWHEAT\tAmber\t1 30@\t\tu\t1\n\t\tWHEAT\tAmber No. 2\t1 30@\t\tu\t1\n\t\tWOOL\t\t1 30@2 40\t\tu\t0\n\t\tBUCKWHEAT\t\t5 00\t\tu\t1\n\t\tBUCKWHEAT\tFlour\t4 00 6 00\t\tu\t1\n\t\tOATS\t\t4 0@\t\tu\t1\n\t\tCORN\tShelled\t3 0@ 35\t\tu\t1\n\t\tCORN\tEars\t2 5@\t\tu\t1\n\t\tRYE\t\t5 0\t\tu\t1\n\t\tTIMOTHY SEED\t\t2\t\tu\t1\n\t\tCLOVER SEED\t\t8 00@8 8\t\tu\t0\n\t\tBEANS\t\t1 00@2 00\t\tu\t1\n\t\tPOTATOES\tHillsdale Co.\t1 00@1 15\t\tu\t1\n\t\tPOTATOES\tfrom abroad\t1 00@1\t\tu\t1\n\t\tPORK\tDressed\t8 50@8 6 00\t\tu\t0\n\t\tPORK\tLive\t4 00@4 5\t\tu\t1\n\t\tBUTTER\t\t13@15\t\tu\t1\n\t\tLARD\t\t10@\t\tu\t1\n\t\tTALLOW\t\t7@\t\tu\t1\n\t\tCHEESE\t\t10@12\t\tu\t1\n\t\tEGGS\t\t12@14\t\tu\t1\n\t\tGREEN APPLES\t\t25@\t\tu\t1\n\t\tDRIED APPLES\t\t4@ 4@\t\tu\t1\n\t\tDRIED PEACHES\t\t8@10\t\tu\t1\n\t\tTURKEYS\t\t5@\t\tu\t1\n\t\tCHICKENS\t\t15@8\t\tu\t1\n\t\tGREEN HIDES\t\t5@ 5@\t\tu\t1\n\t\tCALF HIDES\t\t5@10\t\tu\t1\nR\t3\t0.64 0.22 0.76 0.49\tD\tDETROIT, Feb. 17, 1877.\tDetroit\tFeb. 17, 1877.\t\nR\t3\t0.64 0.49 0.76 0.53\tD\tNew York, Feb. 17.\tNew York\tFeb. 17.\t\nR\t3\t0.64 0.53 0.76 0.55\tD\tLiverpool, Feb. 17.\tLiverpool\tFeb. 17.\t\nN\tHillsdale \"MARKETS.\" table is a single price column read left-to-right as printed (ranges like 13@15); the numeric column is partly blurred, so a few rows (flour, wool, clover seed, dressed pork) carry ?-level uncertainty and legible=0. The \"LIST OF LETTERS\" (post-office) and the trailing \"Special Notices\" are not market reports and were skipped. Detroit, New York and Liverpool are distant narrative reports (no price table), recorded as D with empty rows.",
+ "usage": {
+  "prompt_tokens": 3394,
+  "completion_tokens": 13891,
+  "total_tokens": 17285,
+  "cost": 0.0215153,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0215153,
+   "upstream_inference_prompt_cost": 0.0006788,
+   "upstream_inference_completions_cost": 0.0208365
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 12959,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Reka",
+ "finish": "stop",
+ "seconds": 59.08,
+ "cost": 0.0215153,
+ "error": null,
+ "model": "qwen/qwen3.8-27b",
+ "id": "ML_sn85033637_18770220e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

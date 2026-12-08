@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.14 0.42 0.87 0.83\tL\tTHE MARKETS\tAshtabula\tAug. 16, 1875\t\tDealers pay the following Prices.\n\t\tWheat\tNo. 1, White\t$1.45 @ $1.53\t\tb\t1\n\t\tWheat\tNo. 1, Red\t1.40 @ 1.50\t\tb\t1\n\t\tCorn\tshelled\t75 @ 80\t\tb\t1\n\t\tOats\told\t50\t\tb\t1\n\t\tCorn Meal\t\t35.00\t\tb\t1\n\t\tChopped Feed\tCorn & Oats\t36.00\t\tb\t1\n\t\tBran\t\t18.00\tper ton\tb\t1\n\t\tSalt\tat Harbor\t1.35\tper bri.\tb\t1\n\t\tSalt\tin store\t1.55\t\tb\t1\n\t\tApples\t\t75\t\tb\t1\n\t\tPotatoes\told, retail\t50\t\tb\t1\n\t\tPotatoes\tnew\t40\t\tb\t1\n\t\tBlackberries\t\t12½\t\tb\t1\n\t\tDried Apples\t\t7\t\tb\t1\n\t\tEggs\t\t17\t\tb\t1\n\t\tButter\t\t20 @ 29\t\tb\t1\n\t\tHay\t\t30\tper cwt\tb\t1\n\t\tVinegar\t\t28\tper gallon\tb\t1\n\t\tFresh White Fish\t\t6½\t\tb\t1\n\t\tBass\t\t7\t\tb\t1\n\t\tSoft Fish\t\t3\t\tb\t1\n\t\tBeef\tdressed\t7 @ 8\t\tb\t1\n\t\tTurkeys\t\t12\t\tb\t1\n\t\tDucks & Chickens\t\t10\t\tb\t1\nN\tAshtabula is the paper's own town (dealer's buying list), so local. Two commodity words are faint in the scan (read as \"Chopped Feed\" and \"Hay\").",
+ "usage": {
+  "prompt_tokens": 1860,
+  "completion_tokens": 8244,
+  "total_tokens": 10104,
+  "cost": 0.00307944,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00307944,
+   "upstream_inference_prompt_cost": 0.0001116,
+   "upstream_inference_completions_cost": 0.00296784
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 7765,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 30.68,
+ "cost": 0.00307944,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn88078580_18750820e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

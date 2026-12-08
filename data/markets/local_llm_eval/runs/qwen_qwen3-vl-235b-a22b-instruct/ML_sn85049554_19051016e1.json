@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t8\nR\t8\t0.13 0.703 0.281 0.986\tD\tPeoria Grain.\tPeoria\t\t\t\nR\t8\t0.132 0.416 0.28 0.65\tD\tChicago Produce.\tChicago\t\t\t\nR\t8\t0.361 0.271 0.63 0.704\tD\tKansas City Livestock.\tKansas City\t\t\t\nR\t8\t0.24 0.18 0.37 0.39\tL\tPOTATO PROFITS\tGrundy Center\tOct. 16.\tSpecial to Times-Republican.\t\"Potato Profits\" article mentions local potato sales; price range given per acre, not per unit; no grade or side specified; transcribed as one row for the net sum per acre.\n\t\tPotatoes\t\t$60 to $75\tper acre\tu\t1\nR\t8\t0.13 0.03 0.26 0.47\tD\tChicago Grain.\tChicago\t\t\t\nR\t8\t0.35 0.03 0.61 0.41\tD\tCattle Trade Good\tChicago\t\t\t\nR\t8\t0.35 0.4 0.49 0.81\tD\tChicago Livestock.\tChicago\t\t\t\nN\tAll market reports are for distant cities (Peoria, Chicago, Kansas City, St. Louis, Omaha, Liverpool, New York); no local market report for Marshalltown or nearby towns found. The \"Potato Profits\" item is transcribed as local because it reports on Grundy Center, Iowa, which is nearby and the article is labeled \"Special to Times-Republican\" (the paper's name).",
+ "usage": {
+  "prompt_tokens": 8136,
+  "completion_tokens": 398,
+  "total_tokens": 8534,
+  "cost": 0.00238732,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 704,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00238732,
+   "upstream_inference_prompt_cost": 0.00163112,
+   "upstream_inference_completions_cost": 0.0007562
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 9.23,
+ "cost": 0.00238732,
+ "error": null,
+ "model": "qwen/qwen3-vl-235b-a22b-instruct",
+ "id": "ML_sn85049554_19051016e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

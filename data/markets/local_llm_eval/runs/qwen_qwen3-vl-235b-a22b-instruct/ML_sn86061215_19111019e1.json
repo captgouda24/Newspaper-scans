@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t7\nR\t7\t0.002 0.768 0.251 1.0\tL\tLiverpool Grain Market.\tLiverpool\tOct. 18.\t\t\n\t\tWheat\tSpot nominal\t6¾d\tper bu\tu\t1\n\t\tWheat\tDec. 7s 6¾d\t\tper bu\tu\t1\n\t\tWheat\tMarch 7s 6¼d\t\tper bu\tu\t1\n\t\tCorn\tAmerican mixed\t6c 3d\tper bu\tu\t1\n\t\tCorn\tJan. 5s 9¼d\t\tper bu\tu\t1\n\t\tCorn\tFeb. 5s 9d\t\tper bu\tu\t1\nR\t7\t0.002 0.768 0.251 1.0\tL\tPeoria Grain.\tPeoria\tOct. 18.\t\t\n\t\tCorn\tNo. 2 yellow\t72½@73c\tper bu\tu\t1\n\t\tCorn\tNo. 3 yellow\t72c\tper bu\tu\t1\n\t\tCorn\tNo. 2 mixed\t72c\tper bu\tu\t1\n\t\tCorn\tNo. 3 mixed\t72c\tper bu\tu\t1\n\t\tCorn\tNo. 4 mixed\t71c\tper bu\tu\t1\n\t\tOats\tNo. 2 white\t47¼c\tper bu\tu\t1\n\t\tOats\tStandard\t47c\tper bu\tu\t1\n\t\tOats\tNo. 3 white\t47c\tper bu\tu\t1\nR\t7\t0.002 0.768 0.251 1.0\tL\tChicago Produce.\tChicago\tOct. 18.\t\t\n\t\tButter\tCreameries\t22@29c\tper lb\tb\t1\n\t\tButter\tDairies\t21@26c\tper lb\tb\t1\n\t\tEggs\tReceipts 4,032 cases at mark. cases included\t15@18c\tper doz\tb\t1\n\t\tEggs\tFirsts\t21c\tper doz\tb\t1\n\t\tEggs\tPrime firsts\t22c\tper doz\tb\t1\n\t\tCheese\tDairies\t14¼@14½c\tper lb\tb\t1\n\t\tCheese\tTwins\t13¾@14c\tper lb\tb\t1\n\t\tCheese\tYoung Americas\t14¼@14½c\tper lb\tb\t1\n\t\tCheese\tLong Horns\t14@14¼c\tper lb\tb\t1\n\t\tPotatoes\tWisconsin\t55@60c\tper bu\tb\t1\n\t\tPotatoes\tMichigan\t53@60c\tper bu\tb\t1\n\t\tPotatoes\tMinnesota\t58@60c\tper bu\tb\t1\n\t\tPoultry\tTurkeys, live\t15c\tper lb\tb\t1\n\t\tPoultry\tHens, live\t9c\tper lb\tb\t1\n\t\tPoultry\tSprings, live\t11c\tper lb\tb\t1\n\t\tVeal\t50 to 60 lb. wts.\t8@9c\tper lb\tb\t1\n\t\tVeal\t60 to 85 lb. wts.\t9½@10½c\tper lb\tb\t1\n\t\tVeal\t85 to 110 lb. wts.\t11c\tper lb\tb\t1\nR\t7\t0.002 0.768 0.251 1.0\tL\tGalveston Cotton.\tGalveston\tOct. 18.\t\t\n\t\tCotton\tHigher\t9¼c\tper lb\tu\t1\nR\t7\t0.251 0.062 0.605 1.0\tD\tCHICAGO GRAIN AND PRODUCE\tChicago\t\t\t\nR\t7\t0.029 0.0 0.409 0.19\tD\tMARKETS OF THE WORLD\t\tOct. 18.\t\t\t\nN\tImages 2 and 3 show distant market reports (Chicago, New York, St. Louis, Kansas City, Omaha) and are marked as distant. Image 1 contains local market reports for Liverpool, Peoria, Chicago (produce), and Galveston. Chicago produce is transcribed as local per rule: \"Chicago Produce\" section lists local buying prices for butter, eggs, cheese, potatoes, poultry, veal — typical local market items. Galveston cotton is included as local per rule: \"Prices paid for produce\" and dealer's buying list.",
+ "usage": {
+  "prompt_tokens": 5096,
+  "completion_tokens": 1072,
+  "total_tokens": 6168,
+  "cost": 0.00302952,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 704,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00302952,
+   "upstream_inference_prompt_cost": 0.00099272,
+   "upstream_inference_completions_cost": 0.0020368
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 19.18,
+ "cost": 0.00302952,
+ "error": null,
+ "model": "qwen/qwen3-vl-235b-a22b-instruct",
+ "id": "ML_sn86061215_19111019e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

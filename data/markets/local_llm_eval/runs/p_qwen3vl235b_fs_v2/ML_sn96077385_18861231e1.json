@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t1 8\nR\t1\t0.03 0.70 0.35 0.95\tD\tCHICAGO\tChicago\t\t\t\nR\t1\t0.03 0.70 0.35 0.95\tD\tNEW YORK\tNew York\t\t\t\nR\t1\t0.03 0.70 0.35 0.95\tD\tMILWAUKEE\tMilwaukee\t\t\t\nR\t1\t0.03 0.70 0.35 0.95\tD\tST. LOUIS\tSt. Louis\t\t\t\nR\t8\t0.65 0.05 0.82 0.24\tL\tTHE MARKETS.\tOwosso\tPrices paid in Owosso on Friday Morning of This Week.\t\n\t\tWheat\t\t70@75\tper bushel\tb\t1\n\t\tOats\t\t30@31\tper bushel\tb\t1\n\t\tCorn\tshelled\t40@40\tper bushel\tb\t1\n\t\tCorn\tin ear\t20@22\tper bushel\tb\t1\n\t\tBeans\t\t60@100\tper bushel\tb\t1\n\t\tButter\t\t12@14\tper lb\tb\t1\n\t\tEggs\t\t16@18\tper dozen\tb\t1\n\t\tPotatoes\t\t20@39\tper bushel\tb\t1\n\t\tApples\t\t25@35\tper bushel\tb\t1\n\t\tHogs\tDressed\t480@495\t\tb\t1\n\t\tHams\t\t8@9\tper lb\tb\t1\n\t\tLard\t\t7@8\tper lb\tb\t1\n\t\tChickens\t\t5@6\tper lb\tb\t1\n\t\tClover Seed\t\t400@420\tper bushel\tb\t1\nN\tChicago, New York, Milwaukee, and St. Louis are big cities; marked as distant. Owosso is local per heading. Prices for Hogs are printed as \"4 80@ 4 95\" — transcribed as \"480@495\" without spaces per rule. No per_text for Hogs.",
+ "usage": {
+  "prompt_tokens": 9034,
+  "completion_tokens": 509,
+  "total_tokens": 9543,
+  "cost": 0.00221656,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 5888,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00221656,
+   "upstream_inference_prompt_cost": 0.00124946,
+   "upstream_inference_completions_cost": 0.0009671
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 8.96,
+ "cost": 0.00221656,
+ "error": null,
+ "model": "qwen/qwen3-vl-235b-a22b-instruct",
+ "id": "ML_sn96077385_18861231e1",
+ "extra": {},
+ "prompt": "fs_v2",
+ "per_zoom": false
+}

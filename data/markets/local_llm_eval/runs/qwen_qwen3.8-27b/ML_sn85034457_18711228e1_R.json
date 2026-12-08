@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "\n\nP\t3 3 4\nR\t3\t0.17 0.81 0.30 0.85\tD\tCINCINNATI MARKETS.\tCincinnati\tWEDNESDAY, DEC. 12TH\tFROM DAILY ENQ'R\t\nR\t3\t0.30 0.40 0.43 0.49\tL\tEATON MARKET.\tEaton\t\tREVISED WEEKLY BY GEORGE LOCKWOOD WHOLESALE AND RETAIL DEALER IN FAMILY GROCERIES AND FINE TEAS\tPaper's home town (Eaton, Ohio); dealer's weekly buying/selling list, treated as local\n\t\tFlour\t\t$6 50\tper bbl\tb\t1\n\t\tFlour\t\t$6 75\tper bbl\ts\t1\n\t\tPotatoes\t\t80\tper bushel\ts\t1\n\t\tWheat\t\t1 23\tdo do\tb\t1\n\t\tCorn\t\t25\tdo do\tb\t1\n\t\tClover Seed\t\t6 20\tdo\tb\t1\n\t\tButter\t\t18\tper lb\tb\t1\n\t\tButter\t\t20\tper lb\ts\t1\n\t\tLard\t\t7\tper lb\tb\t1\n\t\tLard\t\t10\tper lb\ts\t1\n\t\tEggs\t\t25\tper doz\tb\t1\n\t\tEggs\t\t25\tper doz\ts\t1\n\t\tMolasses\t\t25\tper quart\ts\t1\n\t\tNew Orleans\t\t30@25\tdo\ts\t1\n\t\tSyrup\t\t12 1/2@16 1/4\tper lb\tb\t1\n\t\tSyrup\t\t1 1/2\tper lb\ts\t1\n\t\tSugar\t\t1 60\tper lb\ts\t1\n\t\tCorn Meal\t\t2 00\tper lb\ts\t1\n\t\tTea\t\t1 60\tper lb\tb\t1\n\t\tTea\t\t3 00\tper lb\ts\t1\n\t\tSalt\t\t10 @2 15\tper bbl\ts\t1\n\t\tMackerel\tsingle\t2 00\t\ts\t1\n\t\tMackerel\tdo by the kit\t12 1/2\t\ts\t1\n\t\tWhite fish\tsingle\t11 00\t\ts\t1\n\t\tHay\t\t11 00\tper ton\ts\t1\n\t\tChickens\t\t$.75 @ $3.00\tpr doz\tu\t1\n\t\tTurkeys\t\t75@2, $1.00\t\tu\t1\n\t\tDucks\t\t$3.00\tpr doz\tu\t1\nR\t4\t0.43 0.56 0.55 0.64\tD\tCHICAGO.\tChicago\t\t\t\nR\t4\t0.43 0.64 0.55 0.69\tD\tNEW YORK.\tNew York\t\t\t\nR\t4\t0.43 0.69 0.55 0.74\tD\tCINCINNATI\tCincinnati\t\t\t\nR\t4\t0.43 0.74 0.55 0.78\tD\tST. LOUIS.\tSt. Louis\t\t\t\nR\t4\t0.43 0.78 0.55 0.83\tD\tMILWAUKEE.\tMilwaukee\t\t\t\nR\t4\t0.43 0.83 0.55 0.88\tD\tTOLEDO.\tToledo\t\t\t\nN\tPage 4 \"The Markets.\" section is entirely big-city (distant) reports, recorded one per city sub-heading. Page 3 \"CINCINNATI MARKETS.\" is distant. Eaton Market (page 3) is the only local report; its final poultry lines (Chickens/Turkeys/Ducks) are printed in a non-columnar form and transcribed verbatim.",
+ "usage": {
+  "prompt_tokens": 3701,
+  "completion_tokens": 12601,
+  "total_tokens": 16302,
+  "cost": 0.0196417,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0196417,
+   "upstream_inference_prompt_cost": 0.0007402,
+   "upstream_inference_completions_cost": 0.0189015
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 11700,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Reka",
+ "finish": "stop",
+ "seconds": 50.71,
+ "cost": 0.0196417,
+ "error": null,
+ "model": "qwen/qwen3.8-27b",
+ "id": "ML_sn85034457_18711228e1_R",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

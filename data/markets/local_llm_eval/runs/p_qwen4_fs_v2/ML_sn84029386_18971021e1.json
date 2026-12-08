@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t7 9\nR\t7\t0.65 0.72 0.82 0.84\tL\tABILENE MARKETS.\tAbilene\tOct. 21, 1897.\t\n\t\tButter\tgood\t10 @ 15\t\tu\t1\n\t\tEggs\t\t11\tper doz.\tu\t1\n\t\tHens\t\t4½\t\tu\t1\n\t\tChickens\tSpring\t4½\t\tu\t1\n\t\tDucks and geese\t\t4\t\tu\t1\n\t\tTurkeys\t\t5\tper lb alive\tu\t1\n\t\tPotatoes\tNew\t60 @ 75\tper bu\tu\t1\n\t\tFlour\t\t2 20 @ 2 40\tper 100 lbs\tu\t1\n\t\tHogs\t\t3 10 @ 3 20\tper 100 lbs\tu\t1\n\t\tCows\t\t2 75 @ 3 00\tper 100 lbs\tu\t1\n\t\tSteers\t\t3 50 @ 4 00\tper 100 lbs\tu\t1\n\t\tSheep\ton foot\t2 00 @ 3 00\t\tu\t1\n\t\tWheat\tNew No. 2\t74\t\tu\t1\n\t\tWheat\tNew No 3\t70\t\tu\t1\n\t\tCorn\t\t20 @ 18\t\tu\t1\n\t\tRye\t\t20 @ 25\t\tu\t1\n\t\tOats\t\t15 @ 17\t\tu\t1\nR\t7\t0.65 0.84 0.82 0.90\tD\tBUTTER MARKET\tKansas City\t\t\t\nR\t7\t0.65 0.84 0.82 0.90\tD\tBUTTER MARKET\tChicago\t\t\t\nR\t7\t0.65 0.84 0.82 0.90\tD\tBUTTER MARKET\tNew York\t\t\t\nN\tThe \"BUTTER MARKET\" section lists only distant-city prices (Kansas City, Chicago, New York), so recorded as distant with no rows. Corn price printed as \"20 @ 18\". Page 1 (store ads) and page 9 (grain-market article / crop statistics) contain no market reports.\n",
+ "usage": {
+  "prompt_tokens": 7899,
+  "completion_tokens": 4967,
+  "total_tokens": 12866,
+  "cost": 0.00226206,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00226206,
+   "upstream_inference_prompt_cost": 0.00047394,
+   "upstream_inference_completions_cost": 0.00178812
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 4428,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Alibaba",
+ "finish": "stop",
+ "seconds": 31.3,
+ "cost": 0.00226206,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn84029386_18971021e1",
+ "extra": {},
+ "prompt": "fs_v2",
+ "per_zoom": false
+}

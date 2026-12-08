@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t2 8\nR\t8\t0.048 0.0 0.212 0.275\tL\tBELDING MARKETS\tBelding\tCorrected each week on Thursday morning at 10 o'clock.\t\t\n\t\tWheat\tred\t99\tper bu\tu\t1\n\t\tWheat\twhite\t99\tper bu\tu\t1\n\t\tCorn\t\t76\tper bu\tu\t1\n\t\tOats\t\t55\tper bu\tu\t1\n\t\tFlour\tper cwt\t2 50\tper cwt\tu\t1\n\t\tBeans\t\t2 50\tper bu\tu\t1\n\t\tHay\tbaled per ton\t14 00\tper ton\tu\t1\n\t\tPotatoes\t\t55\tper bu\tu\t1\n\t\tButter\t\t14\tper lb\tu\t1\n\t\tEggs\t\t14\tper doz\tu\t1\n\t\tApples\tper bushel\t50\tper bushel\tu\t1\n\t\tChickens\tlive\t07@08\tper lb\tu\t1\n\t\tChickens\tdressed\t10\tper lb\tu\t1\n\t\tCattle\tlive\t2 50@4 00\tper lb\tu\t1\n\t\tCattle\tdressed\t5 00@6 00\tper lb\tu\t1\n\t\tHogs\talive\t4 00\tper lb\tu\t1\n\t\tHogs\tdressed\t5 00@5 50\tper lb\tu\t1\n\t\tHides\t\t4½\tper lb\tu\t1\nR\t2\t0.562 0.264 0.705 0.483\tD\tTHE MARKETS.\tDetroit\t\t\t\nR\t2\t0.55 0.32 0.7 0.53\tD\tTHE MARKETS.\tDetroit\t\t\t\nR\t2\t0.546 0.388 0.706 0.737\tD\tGrain, Etc.\tDetroit\t\t\t\nN\tImages 2 and 4 show the same Detroit market report; Image 1 shows a continuation of Detroit and East Buffalo markets. All Detroit and East Buffalo reports are distant per rules. Belding Markets (Image 3) is local.",
+ "usage": {
+  "prompt_tokens": 5287,
+  "completion_tokens": 527,
+  "total_tokens": 5814,
+  "cost": 0.00211157,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00211157,
+   "upstream_inference_prompt_cost": 0.00111027,
+   "upstream_inference_completions_cost": 0.0010013
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 8.3,
+ "cost": 0.00211157,
+ "error": null,
+ "model": "qwen/qwen3-vl-235b-a22b-instruct",
+ "id": "ML_sn96076641_19080528e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

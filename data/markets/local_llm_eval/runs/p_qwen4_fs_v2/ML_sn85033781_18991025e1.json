@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t2 8\nR\t2\t0.79 0.37 0.92 0.62\tD\tTHE MARKETS.\tNew York, Chicago, Milwaukee, Kansas City, St. Louis, Omaha\tOct. 23\t\tDistant big-city market report (New York, Chicago, Milwaukee, Kansas City, St. Louis, Omaha); rows not transcribed.\nR\t8\t0.09 0.04 0.21 0.15\tL\tOur Local Markets.\t\t\tPrices paid by our merchants and dealers\tTown not printed in the crop.\n\t\tFat cattle\ton foot\t3 to 4c\t\tb\t1\n\t\tHogs\talive\t4½c\t\tb\t1\n\t\tHogs\tdressed\t5½c\t\tb\t1\n\t\tSheep\t\t3 to 4c\t\tb\t1\n\t\tChickens\tSpring\t7c\t\tb\t1\n\t\tButter\t\t16c\t\tb\t1\n\t\tEggs\t\t16c\t\tb\t1\n\t\tPotatoes\tnew\t30c\t\tb\t1\n\t\tWheat\twhite\t63c\t\tb\t1\n\t\tWheat\tRed\t63c\t\tb\t1\n\t\tOats\tnew\t25c\t\tb\t1\n\t\tCorn\t\t35c\t\tb\t1\n\t\tRye\t\t52c\t\tb\t1\n\t\tBuckwheat\t\t60c\t\tb\t1\nN\tPage 2 \"THE MARKETS.\" is a big-city report (New York, Chicago, Milwaukee, Kansas City, St. Louis, Omaha), recorded as distant with no rows. Page 8 local report: town not printed; the Hogs and Wheat lines each print two prices on one line, transcribed as separate rows.",
+ "usage": {
+  "prompt_tokens": 8730,
+  "completion_tokens": 5991,
+  "total_tokens": 14721,
+  "cost": 0.00268056,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00268056,
+   "upstream_inference_prompt_cost": 0.0005238,
+   "upstream_inference_completions_cost": 0.00215676
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 5588,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Alibaba",
+ "finish": "stop",
+ "seconds": 41.41,
+ "cost": 0.00268056,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn85033781_18991025e1",
+ "extra": {},
+ "prompt": "fs_v2",
+ "per_zoom": false
+}

@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t5\nR\t5\t0.30 0.53 0.44 0.72\tL\tMARKET REPORT\tLogan\tMay 21, 1908\tPrices Paid by Logan Merchants\t\n\t\tButter\t\t16c\t\tb\t1\n\t\tPotatoes\t\t80c\t\tb\t1\n\t\tChickens\tDressed\t12c\t\tb\t1\n\t\tChickens\tLive\t9c\t\tb\t1\n\t\tEggs\t\t14c\t\tb\t1\n\t\tWheat\t\t95c\t\tb\t1\n\t\tCorn\t\t85c\t\tb\t1\n\t\tOats\t\t65c\t\tb\t1\n\t\tTimothy hay\tNo. 1\t8.00\t\tb\t1\n\t\tMixed hay\t\t7.00\t\tb\t1\n\t\tStraw\t\t5.00\t\tb\t1\n\t\tHogs\t\t4½ to 5c\t\tb\t1\n\t\tDressed hogs\t\t6½c\t\tb\t1\n\t\tSteers\t\t4½ to 5½\t\tb\t1\n\t\tHeifers\t\t4 to 5\t\tb\t1\n\t\tCows\t\t3c to 4c\t\tb\t1\n\t\tBulls\t\t3c to 4\t\tb\t1\n\t\tCalves\t\t4 to 5c\t\tb\t1\n\t\tLambs\t\t6½c\t\tb\t1\nN\tThe live chickens line is printed as \"Live\" followed by ditto marks under \"Dressed Chickens\". No units are printed for any price.\n",
+ "usage": {
+  "prompt_tokens": 6878,
+  "completion_tokens": 11688,
+  "total_tokens": 18566,
+  "cost": 0.00462036,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00462036,
+   "upstream_inference_prompt_cost": 0.00041268,
+   "upstream_inference_completions_cost": 0.00420768
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 11315,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Alibaba",
+ "finish": "stop",
+ "seconds": 68.86,
+ "cost": 0.00462036,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn85038229_18710519e1",
+ "extra": {},
+ "prompt": "fs_v2",
+ "per_zoom": false
+}

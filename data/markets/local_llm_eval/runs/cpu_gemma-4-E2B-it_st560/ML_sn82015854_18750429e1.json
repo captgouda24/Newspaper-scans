@@ -1,0 +1,44 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.494 0.17 0.683 0.453\tD\tKnoxville Market.\tKnoxville\tCorrected Weekly by J. G. Rockafellow, Grocer\t\t\n\t\tApples, Green,\tbu\t$2 50\tper bu\tu\t1\n\t\tDried,\tlb\t124\tper lb\tu\t1\n\t\tBeans,\tbu\t$1 50@3\t00\tper bu\tu\t1\n\t\tBeeswax,\tlb\t25\tper lb\tu\t1\n\t\tButter,\tlb\t15\tper lb\tu\t1\n\t\tCheese,\tlb\t25\tper lb\tu\t1\n\t\tChickens,\tdoz\t1 75\tper doz\tu\t1\n\t\tCoffee,\tlb\t25\tper lb\tu\t1\n\t\tCoal oil,\tgal\t25\tper gal\tu\t1\n\t\tCorn,\tbu\t35\tper bu\tu\t1\n\t\tCoal,\tbu\t10\tper bu\tu\t1\n\t\tCement,\tbbl\t4\tper bbl\tu\t1\n\t\tEggs,\tdoz\t10\tper doz\tu\t1\n\t\tFish-Cod,\tlb\t10\tper lb\tu\t1\n\t\tMackerel,\tlb\t10\tper lb\tu\t1\n\t\tWhite,\tlb\t10\tper lb\tu\t1\n\t\tFlour,\tcwt\t2 75\tper cwt\tu\t1\n\t\tBuckwheat flour,\tlb\t4 50@5\t00\tper lb\tu\t1\n\t\tFeathers,\tlb\t55\tper lb\tu\t1\n\t\tHides-Dry,\tlb\t12\tper lb\tu\t1\n\t\tGreen,\tlb\t51\tper lb\tu\t1\n\t\tHay,\tton\t6 00@10\t00\tper ton\tu\t1\n\t\tHogs,\tper cwt\t6 00@6\t25\tper cwt\tu\t1\n\t\tLard,\tper lb\t15\tper lb\tu\t1\n\t\tMolasses-Sorghum,\tgal\t50\tper gal\tu\t1\n\t\tSyrup,\tgal\t100\tper gal\tu\t1\n\t\tOnions,\tbu\t1\tper bu\tu\t1\n\t\tOats,\tbu\t40\tper bu\tu\t1\n\t\tPotatoes-White,\tbu\t50@60\tfor\tper bu\tu\t1\n\t\tSweet,\tbu\t1 05\tper bu\tu\t1\n\t\tRaisins,\tlb\t20\tper lb\tu\t1\n\t\tRice,\tper lb\t10@13\t13\tper lb\tu\t1\n\t\tSpring Wheat,\tper bu\t60\tper bu\tu\t1\n\t\tSugar,\tper lb\t10@15\t15\tper lb\tu\t1\n\t\tSalt,\tper bbl\t2\tper bbl\tu\t1\n\t\tTurkeys,\tper lb\t60@1\t42\tper lb\tu\t1\n\t\tTallow,\tper lb\t5\tper lb\tu\t1\n\t\tTimothy seed,\tper bu\t2 00@2\t50\tper bu\tu\t1\n\t\tClover seed,\tper bu\t$7 00@8\t8\tper bu\tu\t1\nN\tNo notes",
+ "error": null,
+ "usage": {
+  "prompt_tokens": 2620,
+  "completion_tokens": 818
+ },
+ "finish": "stop",
+ "seconds": 156.3,
+ "ttft_s": 19.6,
+ "prefill_tok_s": 133.7,
+ "decode_tok_s": 5.98,
+ "cost": 0,
+ "model": "google/gemma-4-E2B-it",
+ "id": "ML_sn82015854_18750429e1",
+ "provider": "cpu-transformers",
+ "image_sizes": [
+  [
+   676,
+   1500
+  ],
+  [
+   688,
+   1500
+  ],
+  [
+   626,
+   1500
+  ]
+ ],
+ "rss_peak_gb": 7.15,
+ "settings": {
+  "dtype": "bf16",
+  "threads": 4,
+  "max_pixels": 1100000,
+  "max_new_tokens": 2000,
+  "gemma_budget": 560,
+  "cache": "dynamic",
+  "decoding": "greedy",
+  "torch": "2.15.0+cu132",
+  "load_s": 4.4
+ }
+}

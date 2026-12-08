@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t5\nR\t5\t0.042 0.425 0.22 0.819\tL\tOwosso Markets.\tOwosso\tCorrected every Friday morning\t\t\n\t\tButter\tper lb\t15 to 17\tper lb\tb\t1\n\t\tEggs\tper doz\t17\tper doz\tb\t1\n\t\tPotatoes\t\t47 to 50\t\t?\t1\n\t\tApples\t\t70 to 80\t\t?\t1\n\t\tOats\tper bushel\t35 to 36\tper bushel\tb\t1\n\t\tWheat\tper bushel\t67 to 68\tper bushel\tb\t1\n\t\tRye\tper bushel\t45 to 47\tper bushel\tb\t1\n\t\tBeans\tper bushel\t1.40 to 1.50\tper bushel\tb\t1\n\t\tCorn, shelled\tper bushel\t45 to 46\tper bushel\tb\t1\n\t\tCorn, mixed\tper bushel\t45\tper bushel\tb\t1\n\t\tHay\tprime\t7.50\tper ton\tb\t1\n\t\tHay\t\"  \"  2\t5.50 to 6.00\tper ton\tb\t1\n\t\tHay\tNo. 1, mixed\t5.50\tper ton\tb\t1\n\t\tHogs\tlive, cwt\t5.25 to 5.50\tper cwt\tb\t1\n\t\tBeef\tlive\t3.50 to 3.50\tper cwt\tb\t1\n\t\tMutton\talive\t2.50 to 3.50\tper cwt\tb\t1\n\t\tLambs\t\t4.25\tper cwt\tb\t1\n\t\tDucks\t\t6 to 7\tper doz\tb\t1\n\t\tFowls\t\t5½ to 6½\tper doz\tb\t1\n\t\tChickens\t\t6 to 7\tper doz\tb\t1\n\t\tYoung Turkeys\t\t7 to 9\tper doz\tb\t1\n\t\tOld Turkeys\t\t6 to 7\tper doz\tb\t1\nR\t5\t0.042 0.425 0.22 0.819\tD\tMichigan Central Stock Yards, Detroit.\tDetroit\t\t\t\nN\t\"Owosso Markets\" is local (Owosso, Mich.); \"Michigan Central Stock Yards, Detroit\" is distant (Detroit is a big city).",
+ "usage": {
+  "prompt_tokens": 1554,
+  "completion_tokens": 594,
+  "total_tokens": 2148,
+  "cost": 0.0013775,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 704,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0013775,
+   "upstream_inference_prompt_cost": 0.0002489,
+   "upstream_inference_completions_cost": 0.0011286
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 7.64,
+ "cost": 0.0013775,
+ "error": null,
+ "model": "qwen/qwen3-vl-235b-a22b-instruct",
+ "id": "ML_sn97070614_19011025e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

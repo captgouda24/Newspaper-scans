@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.84 0.82 0.98 0.91\tL\tPittsburger Viehmarkt.\tPittsburg\tPittsburg, 13. Okt.. 1879.\t\t\n\t\tRindvieh\t\tAußerlesenes\t$6.00—\t\tb\t1\n\t\tRindvieh\t\tbesteß Butcher\t$5.00—5.75\t\tb\t1\n\t\tRindvieh\t\tgutes bis mittelgutes\t$4.00—5.00\t\tb\t1\n\t\tRindvieh\t\tordinäres bis fair\t$3.00.—4.00\t\tb\t1\n\t\tRindvieh\t\tBulls und Kühe\t$2.00—3.00\t\tb\t1\n\t\tSaugälber\t\t4—5 Cts. per Pfd.\t\tb\t1\n\t\tSchafe\t\t3—4½ Cts. per Pfd.\t\tb\t1\n\t\tSchafe\tFrühjahrslämmer\t3½—5 Cts. per Pfd.\t\tb\t1\n\t\tSchweine\t\t$3.75—4.25 per Centner.\t\tb\t1\nR\t3\t0.84 0.92 0.98 1.0\tL\tColumbus Marktbericht.\tColumbus\tColumbus, 14. Okt. 1879.\t\t\n\t\tMehl\t\t$6.00—6.50\t\tb\t1\n\t\tBeizen\t\t$1.00—$1.05\t\tb\t1\n\t\tKorn\t\t40—45 Cts.\t\tb\t1\n\t\tRoggen\t\t60—65\t\tb\t1\n\t\tHafer\t\t30—35\t\tb\t1\n\t\tWhisky\t\t$1.50—3.00\t\tb\t1\n\t\tSalz\t\tper Faß 1.45—1.35\t\tb\t1\n\t\tKartoffeln\t\t60—70 Cts.\t\tb\t1\n\t\tEier\t\t15—18\t\tb\t1\n\t\tButter\t\t18—20\t\tb\t1\n\t\tSchinken\t\t10—12\t\tb\t1\n\t\tSchultern\t\t6—8\t\tb\t1\n\t\tSchmalz\t\t6—8\t\tb\t1\n\t\tHeu\t\t$12.00—14.00\t\tb\t1\nR\t3\t0.84 0.87 0.98 0.95\tD\tNew Yorker Geldmarkt.\tNew York\tPREISE DER REGIERUNGS-BONDS 2C. IN NEW YORK AM 13. OKT. 1879.\t\t\nR\t3\t0.84 0.33 0.98 0.86\tD\tCincinnati Marktbericht.\tCincinnati\tCincinnati, 18. October 1879.\t\t\nN\tAll prices are in German; \"Cts.\" = cents, \"Pfd.\" = pound, \"Centner\" = 100 pounds. \"New Yorker Geldmarkt\" and \"Cincinnati Marktbericht\" are distant markets. \"Pittsburger Viehmarkt\" and \"Columbus Marktbericht\" are local as they report livestock and produce prices for nearby towns. No per_text printed for most items except where explicitly stated (e.g., \"per Pfd.\", \"per Centner\").",
+ "usage": {
+  "prompt_tokens": 9515,
+  "completion_tokens": 820,
+  "total_tokens": 10335,
+  "cost": 0.00290847,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 5888,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00290847,
+   "upstream_inference_prompt_cost": 0.00135047,
+   "upstream_inference_completions_cost": 0.001558
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 15.07,
+ "cost": 0.00290847,
+ "error": null,
+ "model": "qwen/qwen3-vl-235b-a22b-instruct",
+ "id": "ML_sn85025948_18791016e1",
+ "extra": {},
+ "prompt": "fs_v2",
+ "per_zoom": false
+}

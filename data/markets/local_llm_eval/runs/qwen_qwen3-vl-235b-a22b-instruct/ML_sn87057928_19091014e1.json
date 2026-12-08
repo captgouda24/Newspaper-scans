@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t5\nR\t5\t0.567 0.793 0.881 1.0\tL\tBring In Your Poultry--Highest Prices Paid\tBilharz & Son\t\t\n\t\tPoultry\t\t\t?\t\t0\nN\tAd for Bilharz & Son offering \"Highest Prices Paid\" for poultry; no specific prices listed, only a call to action. Not a market report per rules.",
+ "usage": {
+  "prompt_tokens": 2775,
+  "completion_tokens": 94,
+  "total_tokens": 2869,
+  "cost": 0.00068391,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 704,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00068391,
+   "upstream_inference_prompt_cost": 0.00050531,
+   "upstream_inference_completions_cost": 0.0001786
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 4.24,
+ "cost": 0.00068391,
+ "error": null,
+ "model": "qwen/qwen3-vl-235b-a22b-instruct",
+ "id": "ML_sn87057928_19091014e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

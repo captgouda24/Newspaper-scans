@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t3 4\nR\t3\t0.571 0.45 0.718 0.685\tL\tMarkets.\tOskaloosa\tCorrected Wednesday\t\t\n\t\tWheat\t\t1 30\tper bu\tb\t1\n\t\tCorn, old\t\t35\tper bu\tb\t1\n\t\tCorn, new\t\t30\tper bu\tb\t1\n\t\tClover seed\t\t4 75\tper bu\tb\t1\n\t\tOats\t\t25\tper bu\tb\t1\n\t\tButter\t\t17@16\tper lb\tb\t1\n\t\tEggs\t\t24\tper doz\tb\t1\n\t\tLard\t\t5\tper lb\tb\t1\n\t\tPotatoes\t\t40@45\tper bu\tb\t1\n\t\tFlour, retail\t\t8 00\tper bu\tb\t1\nR\t3\t0.571 0.45 0.718 0.685\tL\tEast Liberty Live Stock Market.\tEast Liberty, Pa.\tDec. 16\t\t\n\t\tCattle\t\tbest\t6.50@6.80\tper head\tb\t1\n\t\tCattle\t\tstockers\t3.50@4.00\tper head\tb\t1\n\t\tSheep\t\tbest\t5.50@6.00\tper head\tb\t1\n\t\tSheep\t\tmedium\t4.50@5.00\tper head\tb\t1\n\t\tSheep\t\tcommon\t3.50@4.00\tper head\tb\t1\n\t\tHogs\t\tPhiladelphia\t4.10@4.20\tper cwt\tb\t1\n\t\tHogs\t\tYorkers\t3.90@4.10\tper cwt\tb\t1\nR\t4\t0.601 0.117 0.749 0.488\tD\tTHE MARKETS.\tNew York\tDec. 13, 1872\t\t\nR\t4\t0.601 0.117 0.749 0.488\tD\tTHE MARKETS.\tChicago\t\t\t\nR\t4\t0.601 0.117 0.749 0.488\tD\tTHE MARKETS.\tCincinnati\t\t\t\nR\t4\t0.601 0.117 0.749 0.488\tD\tTHE MARKETS.\tSt. Louis\t\t\t\nR\t4\t0.601 0.117 0.749 0.488\tD\tTHE MARKETS.\tMilwaukee\t\t\t\nR\t4\t0.601 0.117 0.749 0.488\tD\tTHE MARKETS.\tCleveland\t\t\t\nR\t4\t0.601 0.117 0.749 0.488\tD\tTHE MARKETS.\tDetroit\t\t\t\nR\t4\t0.601 0.117 0.749 0.488\tD\tTHE MARKETS.\tToledo\t\t\t\nN\tAll distant market reports are from big cities; local reports are from Oskaloosa and East Liberty, Pa.",
+ "usage": {
+  "prompt_tokens": 2585,
+  "completion_tokens": 752,
+  "total_tokens": 3337,
+  "cost": 0.00189421,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 704,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00189421,
+   "upstream_inference_prompt_cost": 0.00046541,
+   "upstream_inference_completions_cost": 0.0014288
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 11.58,
+ "cost": 0.00189421,
+ "error": null,
+ "model": "qwen/qwen3-vl-235b-a22b-instruct",
+ "id": "ML_sn85038238_18721219e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t2 4 5 2\nR\t2\t0.66 0.56 0.82 0.88\tD\tDETROIT QUOTATIONS\tDetroit\t\t\t\tHeading covers Feed and Grain, Live Stock and Poultry, Butter and Eggs, Farm and Garden; Detroit is a distant city.\nN\tPage 2 column top shows a fragment of distant scores (New York, Chicago, Philadelphia, Boston) from a preceding article, heading not visible; page 5 \"POULTRY WANTED\" (H. E. Clark, Roseburg) is a buying notice with no prices printed; page 4 is store ads.",
+ "usage": {
+  "prompt_tokens": 5235,
+  "completion_tokens": 6091,
+  "total_tokens": 11326,
+  "cost": 0.00250686,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00250686,
+   "upstream_inference_prompt_cost": 0.0003141,
+   "upstream_inference_completions_cost": 0.00219276
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 5950,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 28.11,
+ "cost": 0.00250686,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn98066406_19201230e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

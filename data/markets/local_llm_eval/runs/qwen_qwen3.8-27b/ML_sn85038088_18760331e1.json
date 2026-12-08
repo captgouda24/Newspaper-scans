@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t3 3\nN\tNo local market price tables in this issue. Image 1's \"Produce taken in\" heading is followed by prose about business relocations (Hamilton & Co., Myers & Yarnell, etc.) and an Odd Fellows ball, with no prices. Image 2's \"Country Produce\" is a store ad stating produce is \"Taken in exchange for goods at the highest market value\" (dated Sept. 10, 1875) with no price list; the rest is a grocery ad and a \"Change of Firm\" meat-shop notice.",
+ "usage": {
+  "prompt_tokens": 2748,
+  "completion_tokens": 960,
+  "total_tokens": 3708,
+  "cost": 0.0021948,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0021948,
+   "upstream_inference_prompt_cost": 0.0002748,
+   "upstream_inference_completions_cost": 0.00192
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 834,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "River",
+ "finish": "stop",
+ "seconds": 3.93,
+ "cost": 0.0021948,
+ "error": null,
+ "model": "qwen/qwen3.8-27b",
+ "id": "ML_sn85038088_18760331e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

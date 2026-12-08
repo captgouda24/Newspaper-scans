@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.348 0.688 0.6 1.0\tL\tTOLEDO MARKET REPORT.\tToledo\tCorrected Wednesday\t\t\n\t\tWheat\t\t$1 01 to $1.07\tper bu\tu\t1\n\t\tOats\t\t20c\tper bu\tu\t1\n\t\tCorn\t\t16 to 18c\tper bu\tu\t1\n\t\tFlour\t\tper cwt, $3.30\tper cwt\tu\t1\n\t\tGraham Flour\t\tper cwt, $3.30\tper cwt\tu\t1\n\t\tCorn Meal\t\tper cwt, 1.00\tper cwt\tu\t1\n\t\tBran\t\tper cwt, 60c\tper cwt\tu\t1\n\t\tMiddlings\t\tper cwt, 1.00\tper cwt\tu\t1\n\t\tChopped Feed\t\tper cwt, 1.00\tper cwt\tu\t1\n\t\tMill Feed\t\tper cwt, 50c\tper cwt\tu\t1\nR\t3\t0.348 0.688 0.6 1.0\tD\tCHICAGO MARKETS.\tChicago\tFor March 18, 1872.\t\t\nR\t3\t0.348 0.688 0.6 1.0\tD\tST. LOUIS MARKETS.\tSt. Louis\tFor March 18, 1872.\t\t\nN\tToledo is listed as “Corrected weekly” and includes local commodities like wheat, oats, corn, flour, bran, etc., typical of a local market report. Chicago and St. Louis are distant markets as per rules.",
+ "usage": {
+  "prompt_tokens": 2261,
+  "completion_tokens": 405,
+  "total_tokens": 2666,
+  "cost": 0.00116687,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 704,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00116687,
+   "upstream_inference_prompt_cost": 0.00039737,
+   "upstream_inference_completions_cost": 0.0007695
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 7.36,
+ "cost": 0.00116687,
+ "error": null,
+ "model": "qwen/qwen3-vl-235b-a22b-instruct",
+ "id": "ML_sn87058333_18720321e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

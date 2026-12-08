@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t4\nR\t4\t0.50 0.68 0.64 0.74\tD\tMARKET QUOTATIONS\tChicago\t\t\nR\t4\t0.50 0.74 0.64 0.77\tD\tMARKET QUOTATIONS\tIndianapolis\t\t\nR\t4\t0.50 0.77 0.64 0.80\tD\tMARKET QUOTATIONS\tSt. Louis\t\t\nR\t4\t0.50 0.80 0.64 0.84\tD\tMARKET QUOTATIONS\tCincinnati\t\t\nR\t4\t0.50 0.84 0.64 0.87\tD\tMARKET QUOTATIONS\tDetroit\t\t\nR\t4\t0.50 0.87 0.64 0.90\tD\tMARKET QUOTATIONS\tToledo\t\t\nR\t4\t0.50 0.90 0.64 0.93\tD\tMARKET QUOTATIONS\tMilwaukee\t\t\nR\t4\t0.50 0.93 0.64 0.96\tD\tMARKET QUOTATIONS\tBuffalo\t\t\nR\t4\t0.50 0.96 0.64 0.99\tD\tMARKET QUOTATIONS\tNew York\t\t\nN\tThe only market section is MARKET QUOTATIONS; every report is from a distant city (Chicago, Indianapolis, St. Louis, Cincinnati, Detroit, Toledo, Milwaukee, Buffalo, New York), so no local prices are transcribed.",
+ "usage": {
+  "prompt_tokens": 1630,
+  "completion_tokens": 7738,
+  "total_tokens": 9368,
+  "cost": 0.00288348,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00288348,
+   "upstream_inference_prompt_cost": 9.78e-05,
+   "upstream_inference_completions_cost": 0.00278568
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 7380,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "AkashML",
+ "finish": "stop",
+ "seconds": 56.02,
+ "cost": 0.00288348,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn95069778_18971014e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

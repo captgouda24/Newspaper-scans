@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "\n\nP\t5\nR\t5\t0.333 0.92 0.464 0.98\tL\tABILENE MARKETS.\tAbilene\tAugust 31, 1893\t\t\n\t\tutter good\t\t15 @ 20\t\tu\t1\n\t\tings per doz\t\t10\t\tu\t1\n\t\toung chickens per\t\t8\t\tu\t1\n\t\turkeys per lb silve\t\t9\t\tu\t1\n\t\tees\t\t1 80 @ 2 50\t\tu\t1\n\t\togs per 100 lbs\t\t4 25 @ 4 50\t\tu\t1\n\t\tows per 100 lbs\t\t1 50 @ 2 30\t\tu\t1\n\t\tters per 100 lbs\t\t3 50 @ 3 85\t\tu\t1\n\t\tWheat\tNo. 2, soft\t46\t\tu\t1\n\t\theat\tNo. 2, soft\t42\t\tu\t1\n\t\tWheat\tNo. 2, hard\t45\t\tu\t1\n\t\tWheat\tNo. 3\t40\t\tu\t1\n\t\tCorn\t\t25\t\tu\t1\n\t\tOats\t\t33\t\tu\t1\nN\tThe image crop's left edge cuts off the first letter(s) of several commodity names, so they are transcribed exactly as visible (e.g. \"utter good\" for butter, \"ings per doz\" for eggs, \"oung chickens per\" for young chickens, \"urkeys per lb silve\" for turkeys, \"ees\" for geese, \"ogs per 100 lbs\" for hogs, \"ows per 100 lbs\" for cows, \"ters per 100 lbs\" for steers, \"heat\" for wheat). No buying/selling side is printed, so side is left unspecified. The unit (\"per doz\", \"per 100 lbs\", etc.) is printed in the left description column, not as a separate per-column, so per_text is left empty.",
+ "usage": {
+  "prompt_tokens": 1282,
+  "completion_tokens": 9124,
+  "total_tokens": 10406,
+  "cost": 0.012874212,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 768,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.012874212,
+   "upstream_inference_prompt_cost": 0.000100612,
+   "upstream_inference_completions_cost": 0.0127736
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 8644,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Tenstorrent",
+ "finish": "stop",
+ "seconds": 46.85,
+ "cost": 0.012874212,
+ "error": null,
+ "model": "qwen/qwen3.8-27b",
+ "id": "ML_sn84029386_18930831e1_R",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "\n\nP\t3 3 4 4 4\nR\t3\t0.15 0.44 0.33 0.57\tL\tEATON MARKET.\tEaton\t\tREVISED WEEKLY BY GEORGE LOCKWOOD, WHOLESALE AND RETAIL DEALER IN FAMILY GROCERIES AND FINE TEAS.\t\n\t\tFlour\t\t$ 5 50\tper bbl\tb\t1\n\t\tFlour\t\t$ 5 75\tper bbl\ts\t1\n\t\tPotatoes\t\t60\tper bushel\ts\t1\n\t\tWheat\t\t1 10\tdo do\tb\t1\n\t\tCorn\t\t40\tdo do\tb\t1\n\t\tClover Seed\t\t6 20\tdo do\tb\t1\n\t\tButter\t\t16\tper lb\tb\t1\n\t\tButter\t\t20\tper lb\ts\t1\n\t\tLard\t\t10\tper lb\tb\t1\n\t\tLard\t\t15\tper lb\ts\t1\n\t\tEggs\t\t12 1/2\tper doz\tb\t1\n\t\tEggs\t\t15\tper doz\ts\t1\n\t\tMolasses\t\t20\tper quart\ts\t1\n\t\tNew Orleans\t\t25\tdo\ts\t1\n\t\tSyrup\t\t30@35\tdo\ts\t1\n\t\tSugar\t\t12 1/2 @11 3/4\tper lb\ts\t1\n\t\tCorn Meal\t\t1 1/2\tper lb\ts\t1\n\t\tTea\t\t1 60 @2 00\tper lb\ts\t1\n\t\tSalt\t\t2 75\tper bbl\ts\t1\n\t\tMackerel\tsingle\t10 @16\t\ts\t1\n\t\tMackerel\tby the kit\t2 00\t\ts\t1\n\t\tWhite fish\tsingle\t12 1/2\t\tb\t1\n\t\tHay\t\t16 00\tper ton\tb\t1\nR\t4\t0.44 0.04 0.60 0.71\tD\tCINCINNATI MARKETS.\tCincinnati\t\t\t\nN\tEaton Market is a local dealer's buying/selling list (George Lockwood, Eaton); side taken from column position (BUYING left, SELLING right), so a line with one filled price gets that column's side. 'do do'/'do' in per_text are ditto as printed. Cincinnati Markets is a distant big-city report (rows omitted per rules). Remaining images (grocery ad, livery/insurance ads, real-estate 'For Sale', 'Sign of the Golden Tooth') are not market reports.",
+ "usage": {
+  "prompt_tokens": 5286,
+  "completion_tokens": 7368,
+  "total_tokens": 12654,
+  "cost": 0.01475844,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.01475844,
+   "upstream_inference_prompt_cost": 0.00031716,
+   "upstream_inference_completions_cost": 0.01444128
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 6756,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Wafer",
+ "finish": "stop",
+ "seconds": 15.49,
+ "cost": 0.01475844,
+ "error": null,
+ "model": "qwen/qwen3.8-27b",
+ "id": "ML_sn85034457_18710914e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

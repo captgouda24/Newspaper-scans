@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t2\nR\t2\t0.48 0.10 0.70 0.36\tL\tCLASS 2.\t?\t?\t?\tPrices for livestock and poultry; likely local as no distant city named and structured as a dealer's buying list\n\tCattle\tBull, 4 years and over\t$10\tper head\tb\t1\n\tCattle\tBull, 3 years and under 4\t?\tper head\tb\t0\n\tCattle\tBull, 2 years and under 3\t?\tper head\tb\t0\n\tCattle\tBull, 1 year and under 2\t?\tper head\tb\t0\n\tCattle\tBull calf, spring\t?\tper head\tb\t0\n\tCattle\tMilch cow\t?\tper head\tb\t0\n\tCattle Heifer, 3 years and under 4\t?\tper head\tb\t0\n\tCattle Heifer, 2 years and under 3\t?\tper head\tb\t0\n\tCattle Heifer, 1 year and under 2\t?\tper head\tb\t0\n\tCattle Heifer calf, spring\t?\tper head\tb\t0\n\tCattle Yoke oxen, 4 years and over\t?\tper pair\tb\t0\n\tCattle Yoke oxen, 3 years and under 4\t?\tper pair\tb\t0\n\tCattle Yoke oxen, 2 years and under 3\t?\tper pair\tb\t0\n\tCattle Yoke oxen, 1 year and under 2\t?\tper pair\tb\t0\n\tR\t2\t0.48 0.10 0.70 0.36\tL\tCLASS 3.\t?\t?\t?\tPrices for sheep; likely local as no distant city named and structured as a dealer's buying list\n\tSheep\tLong wool buck, 2 years and over\t?\tper head\tb\t0\n\tSheep\tLong wool buck, 1 year and under 2\t?\tper head\tb\t0\n\tSheep\tLong wool buck lamb, under 1 year\t?\tper head\tb\t0\n\tSheep\tFine wool buck, 2 years and over\t?\tper head\tb\t0\n\tSheep\tFine wool buck, 1 year and under 2\t?\tper head\tb\t0\n\tSheep\tFine wool buck lamb, under 1 year\t?\tper head\tb\t0\n\tSheep\t3 long wool ewes, 2 years and over\t?\tper head\tb\t0\n\tSheep\t3 long wool ewes, 1 year and under 2\t?\tper head\tb\t0\n\tSheep\t3 long wool ewe lamb under 1 year\t?\tper head\tb\t0\n\tSheep\t3 fine wool ewes, 2 years and over\t?\tper head\tb\t0\n\tSheep\t3 fine wool ewes, 1 year and under 2\t?\tper head\tb\t0\n\tSheep\tFine wool ewe lamb, under 1 year\t?\tper head\tb\t0\n\tR\t2\t0.48 0.10 0.70 0.36\tL\tCLASS 4.\t?\t?\t?\tPrices for swine; likely local as no distant city named and structured as a dealer's buying list\n\tSwine\tBoar, 2 years old and over\t?\tper head\tb\t0\n\tSwine\tBoar, 1 year and under 2\t?\tper head\tb\t0\n\tSwine\tBoar pig, under 1 year\t?\tper head\tb\t0\n\tSwine\tSow and pigs, over 2 years\t?\tper head\tb\t0\n\tSwine\tSow and pigs, 1 year and under 2\t?\tper head\tb\t0\n\tSwine\t$-w pig, under one year\t?\tper head\tb\t0\n\tSwine\t6 shoats, under 4 months\t?\tper head\tb\t0\n\tR\t2\t0.48 0.10 0.70 0.36\tL\tCLASS 5.\t?\t?\t?\tPrices for poultry; likely local as no distant city named and structured as a dealer's buying list\n\tPoultry\tPair turkeys\t?\tper pair\tb\t0\n\tPoultry\tPair Poland chickens\t?\tper pair\tb\t0\n\tPoultry\tPair Brahmah chickens\t?\tper pair\tb\t0\n\tPoultry\tPair Shanghai chickens\t?\tper pair\tb\t0\n\tPoultry\tPair Game chickens\t?\tper pair\tb\t0\n\tPoultry\tPair Black Spanish chickens\t?\tper pair\tb\t0\n\tPoultry\tPair of chickens\t?\tper pair\tb\t0\n\tPoultry\tPair ducks\t?\tper pair\tb\t0\n\tR\t2\t0.48 0.10 0.70 0.36\tL\tCLASS 6.\t?\t?\t?\tPrices for grains, roots, and vegetables; likely local as no distant city named and structured as a dealer's buying list\n\tGrains, Roots, and Vegetables\tAcre of wheat\t?\tper acre\tb\t0\n\tGrains, Roots, and Vegetables\tAcre of corn\t?\tper acre\tb\t0\n\tGrains, Roots, and Vegetables\tAcre of oats\t?\tper acre\tb\t0\n\tGrains, Roots, and Vegetables\tAcre of hay\t?\tper acre\tb\t0\n\tGrains, Roots, and Vegetables\tHalf acre potato\t?\tper half acre\tb\t0\n\tGrains, Roots, and Vegetables\tHalf acre beans\t?\tper half acre\tb\t0\n\tN\tMany prices are unreadable (marked ?) due to poor OCR quality; all listed as local because no distant city is named and the structure matches a local dealer’s buying list.",
+ "usage": {
+  "prompt_tokens": 2353,
+  "completion_tokens": 1296,
+  "total_tokens": 3649,
+  "cost": 0.00287909,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 704,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00287909,
+   "upstream_inference_prompt_cost": 0.00041669,
+   "upstream_inference_completions_cost": 0.0024624
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 24.37,
+ "cost": 0.00287909,
+ "error": null,
+ "model": "qwen/qwen3-vl-235b-a22b-instruct",
+ "id": "ML_sn85038180_18770419e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "\n\nP\t2 4 4\nR\t2\t0.54 0.47 0.69 0.63\tD\tCINCINNATI MARKETS.\tCincinnati\tFROM DAILY ENQ'T OF WEDNESDAY, DEC. 12TH\tEATON, OHIO.\tDistant big-city market (Cincinnati); no local prices.\nR\t4\t0.43 0.65 0.58 0.98\tD\tThe Markets.\tNew York; Chicago; St. Louis; Cincinnati; Milwaukee; Cleveland; Toledo\t\tComposite report of distant city markets only; no local prices.\nN\tNo local market report in this issue; all market tables are for distant cities (Cincinnati, New York, Chicago, St. Louis, Milwaukee, Cleveland, Toledo).",
+ "usage": {
+  "prompt_tokens": 3731,
+  "completion_tokens": 6969,
+  "total_tokens": 10700,
+  "cost": 0.0138831,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0138831,
+   "upstream_inference_prompt_cost": 0.00022386,
+   "upstream_inference_completions_cost": 0.01365924
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 6792,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Wafer",
+ "finish": "stop",
+ "seconds": 14.6,
+ "cost": 0.0138831,
+ "error": null,
+ "model": "qwen/qwen3.8-27b",
+ "id": "ML_sn85034457_18721226e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}
