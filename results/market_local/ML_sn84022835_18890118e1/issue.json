@@ -1,0 +1,16 @@
+{
+ "schema": "market_local/v1",
+ "issue": "ML_sn84022835_18890118e1",
+ "pages_checked": [5],
+ "reports": [
+  {"page_seq": 5, "bbox": [0.56, 0.50, 0.69, 0.59], "distant": true, "heading": "THE GENERAL MARKETS. KANSAS CITY, Jan. 15.", "market_place": "Kansas City", "rows": []},
+  {"page_seq": 5, "bbox": [0.56, 0.59, 0.69, 0.64], "distant": true, "heading": "ST. LOUIS.", "market_place": "St. Louis", "rows": []},
+  {"page_seq": 5, "bbox": [0.56, 0.64, 0.69, 0.685], "distant": true, "heading": "CHICAGO.", "market_place": "Chicago", "rows": []},
+  {"page_seq": 5, "bbox": [0.56, 0.68, 0.69, 0.70], "distant": true, "heading": "NEW YORK.", "market_place": "New York", "rows": []}
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": []
+ },
+ "notes": "Only flagged region is 'THE GENERAL MARKETS' (page 5): Kansas City, St. Louis, Chicago, New York, all distant. The New York section continues past the zoom's bottom edge; its bbox is estimated. No local Red Cloud market seen."
+}
