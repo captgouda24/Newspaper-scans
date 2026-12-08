@@ -121,7 +121,7 @@ def words(nA, th):
     out = []
     for q in range(1, n):
         x, y, w, h, a = st[q]
-        if h < 0.6 * th or h > 2.5 * th or w < 0.6 * th:
+        if h < 0.6 * th or h > 2.5 * th or w < 0.6 * th or w > 12 * h:     # specks, tall blots, rules
             continue
         dens = ink[y:y + h, x:x + w].mean()
         if dens < 0.12:                      # dot leaders, rules
@@ -178,16 +178,27 @@ def compare(pa, pb, pad_frac=0.06):
             "text_height": th, "words": res, "n_words": len(res)}
 
 
-LOW = 0.75        # a word whose best local match in the later print scores below this has changed (or is damaged)
-
-
-def verdict(r, low=LOW):
-    """'same' (every word of A found in B), 'changed' (some words not), or None (could not register / no words)."""
+def classify(r, low=0.6, digit_low=0.2, allow=2):
+    """Report verdict from the word comparison.
+    A word is FLAGGED if its best match in the later print is weak (score < low) or one figure-sized window inside it
+    does not match (digit_min < digit_low); thresholds set on prints verified by eye as identical (99.5% of their
+    words pass). Flagged words outside the report's own column (the x-range of the well-matched words: neighbouring
+    columns at the crop edge) do not count. 'reprinted' if at most `allow` flagged words remain (a changed date line),
+    else 'changed'; None if the blocks could not be registered."""
     if not r or not r.get("registered") or not r.get("n_words"):
-        return None
-    n_low = sum(x["score"] < low for x in r["words"])
-    r["n_low"] = n_low
-    return "same" if n_low == 0 else "changed"
+        return None, None
+    good = [w for w in r["words"] if w["score"] >= 0.8]
+    if len(good) < 5:
+        return "changed", len(r["words"])          # nothing lines up: a different print (type reset or moved away)
+    xs = np.array([w["x"] for w in good]); xe = np.array([w["x"] + w["w"] for w in good])
+    lo, hi = np.percentile(xs, 3) - r["text_height"], np.percentile(xe, 97) + r["text_height"]
+    flagged = [w for w in r["words"] if (w["score"] < low or w["digit_min"] < digit_low) and lo <= w["x"] + w["w"] / 2 <= hi]
+    r["flagged"] = flagged
+    return ("reprinted" if len(flagged) <= allow else "changed"), len(flagged)
+
+
+def verdict(r):
+    return classify(r)[0]
 
 
 def main():
