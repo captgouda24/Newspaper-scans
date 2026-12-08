@@ -1,0 +1,188 @@
+{
+ "issue": "ML_sn86061214_19000116e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5653,
+   "ocr_real_words": 0.943,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.939,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6663,
+   "ocr_real_words": 0.955,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.954,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4459,
+   "ocr_real_words": 0.919,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.916,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5175,
+   "ocr_real_words": 0.932,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.923,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5530,
+   "ocr_real_words": 0.932,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.935,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5003,
+   "ocr_real_words": 0.947,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.951,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6039,
+   "ocr_real_words": 0.955,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.959,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 6430,
+   "ocr_real_words": 0.922,
+   "ocr_clean": 0.972,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.916,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn86061214_19000116_e1_s08",
+   "page_seq": 8,
+   "box": [
+    0.44,
+    0.44,
+    1.0,
+    1.0
+   ],
+   "ocr_hint": "haiku screen: r2c2",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  8
+ ],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 8,
+    "box": [
+     0.696,
+     0.644,
+     0.971,
+     0.99
+    ],
+    "ocr_hint": "Chicago Produce tl irlcat.\nChicago, Jan. 15.\u2014Wheut, Jan. 63%\nMay 66%.\nCorn, Jan. 30% May 33V4.\nPork, Jan. 10.90 May 11.12%@11.15.\nLard, Jan. 5.97'/., May 6.15.\"",
+    "distant_cities": [
+     "chicago"
+    ]
+   },
+   {
+    "page_seq": 8,
+    "box": [
+     0.825,
+     0.461,
+     1,
+     0.618
+    ],
+    "ocr_hint": "Chicago, Jan. 15.\u2014Butter, weak I \u2022\u201e--a\ncx-eanieries 19@25 dairies 18@23.\nEggs, steady 17.\nNew York, Jan. 15.\u2014Wheat, May 73.\nCorn, May 29%.\nOats, nominal,\nButtex",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   5,
+   6,
+   8
+  ],
+  "failed": [],
+  "local_pages": [
+   8
+  ],
+  "ocr_regions_dropped": 0,
+  "regions_added": 1,
+  "cost_usd": 0.00537,
+  "audit": false
+ }
+}
