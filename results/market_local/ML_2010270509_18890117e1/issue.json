@@ -1,0 +1,13 @@
+{
+ "schema": "market_local/v1",
+ "issue": "ML_2010270509_18890117e1",
+ "pages_checked": [1, 2, 3],
+ "reports": [],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [
+   4
+  ]
+ },
+ "notes": "regions.json lists no flagged regions (page_filter dropped 1). Page 4 is in pages_without_ocr but loc.gov lists no image for it, so no overview could be fetched."
+}
