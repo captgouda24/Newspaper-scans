@@ -1,0 +1,84 @@
+{
+ "issue": "ML_sn84020107_19000516e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:0080"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:0081"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:0082"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:0083"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19000516_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.538,
+    0.656,
+    0.679,
+    0.954
+   ],
+   "ocr_hint": "Closing prices:\nWhkat\u2014May, 64%c: July, 66}*o.\nCORK\u2014May, 83*c; July, 86}*c.\nOars\u2014May, 81%c; July, 81% 988s.\nPohk\u2014May, *11 55; July, *11.07}*. u*\nBibs-May, *6.00;",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "box": [
+     0.47,
+     0.755,
+     0.613,
+     0.868
+    ],
+    "ocr_hint": "July.. 11.47 11.90 11.67 11.67\nSept..\nOars received at Chicago\u2014Today\u2014Wheat,\n16; corn, 119: oats, 85.\nEstimate tomorrow\u2014Wheat, \u2014; com, \u2014;\noats, \u2014-.\nHogs\u2014Kansas O",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}
