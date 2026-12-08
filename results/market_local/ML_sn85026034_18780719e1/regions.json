@@ -1,0 +1,91 @@
+{
+ "issue": "ML_sn85026034_18780719e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9894,
+   "ocr_real_words": 0.861,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.84,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10714,
+   "ocr_real_words": 0.87,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.848,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 8787,
+   "ocr_real_words": 0.824,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.797,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9829,
+   "ocr_real_words": 0.804,
+   "ocr_clean": 0.901,
+   "ocr_digits": 0.082,
+   "ocr_q": 0.74,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026034_18780719_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.616,
+    0.497,
+    0.729,
+    0.82
+   ],
+   "ocr_hint": "BOROUGH COUNCIL MEETING. Local Business Notices Local Produce Market.\nFINDLAY, O., July 18, 1878.\nBacon. 5QU cts. per\nShoulders, 45c per lb.\nHams, CSc.\nEggs, 8 ",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00371,
+  "audit": false
+ }
+}
