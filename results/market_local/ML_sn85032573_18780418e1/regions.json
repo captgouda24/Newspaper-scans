@@ -1,0 +1,104 @@
+{
+ "issue": "ML_sn85032573_18780418e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 14241,
+   "ocr_real_words": 0.867,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.867,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 11280,
+   "ocr_real_words": 0.874,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.095,
+   "ocr_q": 0.863,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11696,
+   "ocr_real_words": 0.873,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.086,
+   "ocr_q": 0.858,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5336,
+   "ocr_real_words": 0.848,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.829,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85032573_18780418_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.56,
+    0.278,
+    0.676,
+    0.412
+   ],
+   "ocr_hint": "Hog\", per car 843 CO\nCattle, per car 35 00\nWbeat, per cwt 25\nCorn, per cwt 15\nOats, per cwt 13\nKye, per cwt ; 15\nBarley, perewt 15\nnutter, fresh, p ft 20 25\nChi",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85032573_18780418_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.592,
+    0.061,
+    0.641,
+    0.145
+   ],
+   "ocr_hint": "City Markets.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00554,
+  "audit": false
+ }
+}
