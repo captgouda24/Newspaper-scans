@@ -1,0 +1,83 @@
+{
+ "issue": "ML_sn87076794_18751216e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076794_18751216_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.196,
+    0.848,
+    0.306,
+    0.98
+   ],
+   "ocr_hint": "TIFFIN MARKETS.\nTIFFIN MARKETS. CORRECTED WEEKLY BY BUSINESS MEN\nAi'Pl.iw. dried, per ti .\nApplies, Kreeu. s(vakv\nBkbswax\nttOTTBB\nOoaH Mkal, per lb.\nEees,peraoa",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076794_18751216_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.4,
+    0.554,
+    0.516,
+    0.705
+   ],
+   "ocr_hint": "MARKETS.\nWheat $l.00r)1.25 ; Corn, old 53c ;\nO Jtn lt x Wntter 25c. ; Efs 20. '\nDETROIT.\nFLAT ROCK NEWS.\nThe greater part of last week the\nroads were so muddy t",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 1
+ },
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "box": [
+     0.287,
+     0.331,
+     0.4,
+     0.577
+    ],
+    "ocr_hint": "TELEGRAPH MARKETS.\nTOLEDO, Dec. 15, '75.\nwhite MKtilgan, lis; No 2 do, 114 : extru\nwhite, ; Amber MieOls-n. i No i\nHS'ra Dull: High-mixed, 58: new, 60;\nNo 1 whi",
+    "distant_cities": [
+     "toledo"
+    ]
+   }
+  ]
+ }
+}
