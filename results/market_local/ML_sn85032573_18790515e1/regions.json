@@ -1,0 +1,87 @@
+{
+ "issue": "ML_sn85032573_18790515e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4322,
+   "ocr_real_words": 0.904,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.905,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data::mnt:ra.iarchives.com:data01:jobq:root:projects:production:newspaper:KHS:NDNP_2015:batch_khi_brooks:TGR_19070822-19100616:ocr:0538a"
+  },
+  {
+   "page_seq": 2,
+   "ocr": false,
+   "note": "OCR unreadable: 'NoneType' object has no attribute 'group'"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3258,
+   "ocr_real_words": 0.88,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.064,
+   "ocr_q": 0.884,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:SHSM:SHSM_NDNP_2012:batch_beetlebailey:KCC_18780607-18791206:ocr:0055"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3340,
+   "ocr_real_words": 0.869,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.868,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data::mnt:ra.iarchives.com:data01:jobq:root:projects:production:newspaper:KHS:NDNP_2015:batch_khi_brooks:TGR_19070822-19100616:ocr:0541a"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85032573_18790515_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.539,
+    0.388,
+    0.662,
+    0.52
+   ],
+   "ocr_hint": "PRODUCE\nTaken in exchange Tor all lines or mer merchandise. -\nchandise. merchandise. we will Save You Money.\nDTjnsrscoCB.\nAgricultural House.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [
+  2
+ ],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}

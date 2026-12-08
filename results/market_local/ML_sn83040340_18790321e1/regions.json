@@ -1,0 +1,107 @@
+{
+ "issue": "ML_sn83040340_18790321e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4810,
+   "ocr_real_words": 0.934,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.934,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_dole_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:University_of_North_Carolina:UNC_NDNP_2012:batch_haw:HeGL_18980106-19001227:ocr:0367"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7630,
+   "ocr_real_words": 0.952,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.958,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_dole_ver01:data::mnt:lustre01.iarchives.com:lustre01:jobq:root:projects:production:newspaper:OHS:NDNP_08:News_Herald:NEH_18921103-18941227:ocr:0219a"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3698,
+   "ocr_real_words": 0.925,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.061,
+   "ocr_q": 0.92,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_dole_ver01:data::mnt:lustre01.iarchives.com:lustre01:root:projects:production:newspaper:KHS:NDNP_2009:batch_earhart:WKW_18910502-18921231:ocr:0368"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 8018,
+   "ocr_real_words": 0.753,
+   "ocr_clean": 0.941,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.724,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_dole_ver01:data::mnt:lustre01.iarchives.com:lustre01:jobq:root:projects:production:newspaper:OHS:NDNP_08:News_Herald:NEH_18921103-18941227:ocr:0221a"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83040340_18790321_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.422,
+    0.638,
+    0.563,
+    0.816
+   ],
+   "ocr_hint": "Wheat No. 2, UOJiaalc; No. 3, KJXeSlc.\nCorn No. 2 mixed, Wi'O'.MJi'c; rejected\n21c.\nOats No.2,29K30c.\nRye No.2,JVj36c.\nSeeds The following quotations represent\n",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83040340_18790321_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.679,
+    0.207,
+    0.822,
+    0.486
+   ],
+   "ocr_hint": "BEEVES Native Steers $8.0 $10.50\nSHEEP Common to Choice. 4.8 K 6 30\nHOGS Live. SJSO a 4.0\nCOTTON Middling a 09X\nflouk uooa to Choice.... 3Jt a 1.30\nWHEAT-NO. 2 ",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}
