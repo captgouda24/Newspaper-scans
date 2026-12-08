@@ -16,8 +16,7 @@ import csv,json,glob
 s={(int(r['image']),r['side']) for r in csv.DictReader(open('$W/sides.csv'))}
 print(' '.join(c['file'] for f in sorted(glob.glob('$W/crops/*_crops.json')) for c in json.load(open(f)) if (int(c['file'].split('_')[-4]),c['side']) in s))")
 python3 scripts/dun/read_images.py --task-dir $W --loc-id $VOL --edition $ED --images $IMGS --par ${PAR:-2} --only-crops $ONLY || exit $?
-python3 scripts/dun/build_rows.py $W --edition $ED --loc-id $VOL --state $ST --towns-from-index
-first=$(echo $IMGS | awk '{print $1-1}'); last=$(echo $IMGS | awk '{print $NF}')
-python3 scripts/dun/town_index.py $VOL $first $last --crops $W/crops --cache $W/ocr --out $W/town_index.csv
-python3 scripts/dun/assign_towns.py $W/rows.csv $W/town_index.csv --crops $W/crops --cache $W/ocr --replace --out $W/rows.csv
+# towns: the reader's own headings, then band-aware relabelling (fix_city_towns.py); the page index misses city headings
+python3 scripts/dun/build_rows.py $W --edition $ED --loc-id $VOL --state $ST
+python3 scripts/dun_near/fix_city_towns.py $W
 echo "CITY TASK DONE $W"
