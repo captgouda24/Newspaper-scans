@@ -1,0 +1,96 @@
+{
+ "issue": "ML_sn85026421_18860729e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3653,
+   "ocr_real_words": 0.282,
+   "ocr_clean": 0.838,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.241,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:SHSM:SHSM_NDNP_2012:batch_linus:OCV_19100106-19170719:ocr:0229b"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3736,
+   "ocr_real_words": 0.924,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.935,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:SHSM:SHSM_NDNP_2012:batch_linus:TLB_19110106-19121227:ocr:0214b"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3623,
+   "ocr_real_words": 0.952,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.005,
+   "ocr_q": 0.966,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:SHSM:SHSM_NDNP_2012:batch_linus:TLB_19110106-19121227:ocr:0216a"
+  },
+  {
+   "page_seq": 4,
+   "ocr": false,
+   "note": "OCR unreadable: 'NoneType' object has no attribute 'group'"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026421_18860729_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.742,
+    0.3,
+    0.962,
+    0.42
+   ],
+   "ocr_hint": "ISTFarm Produce!-\nThe best qualities of TEAS I COFP'EESl\nStfGAttS! SPICES! CANNED GOODSf\nSALT SMOKED MEATS I POTATOES T\nCROCKERY I GLASSWARE ! Ac, Ae., U",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026421_18860729_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.836,
+    0.646,
+    0.967,
+    0.879
+   ],
+   "ocr_hint": "baled timothy buying at $11 0012 00, and\nstore lots in small bales selling at $13 00\n14 00 per ton ; straw in car lota. $4 505 60,\nand from store, $6 607 per to",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [
+  4
+ ],
+ "source": "bulk OCR",
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "dropped": 0,
+  "audit": true
+ }
+}
