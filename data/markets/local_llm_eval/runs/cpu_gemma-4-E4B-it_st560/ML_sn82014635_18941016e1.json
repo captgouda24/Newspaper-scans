@@ -1,0 +1,64 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.292 0.441 0.579 0.703\tL\t\t\t\t\n\tWheat\tNo. 2\t60@65\tper bu\tb\t1\nR\t3\t0.42 0.0 0.58 0.22\tD\tKANSAS CITY GRAIN\tKansas City\tOct. 15\t\nR\t3\t0.5 0.1 0.7 0.3\tD\tCHICAGO GRAIN\tChicago\t\t\t\nR\t3\t0.447 0.752 0.55 0.956\tL\tBUYERS AND SHIPPERS OF\t\tOct. 15\t\nR\t3\t0.43 0.6 0.57 0.76\tL\tWICHITA MARKETS\tWichita\tOct. 15\t\nR\t3\t0.43 0.72 0.57 0.87\tL\tCAMPBELL PRODUCE CO.\t\tOct. 15\t\nN\tImage 1 contains general market commentary and price fluctuations, not a structured local market report.\nN\tImage 2 contains structured price tables for Chicago Market, but the context suggests it is a general report, not explicitly local to a small town.\nN\tImage 3 contains distant market reports for Kansas City and New Orleans.\nN\tImage 4 contains a local poultry/egg dealer's buying list, not a general market report.\nN\tImage 5 contains general market commentary and price fluctuations, not a structured local market report.\nN\tImage 6 contains a detailed cattle market report, which is local to the reporting area (Chicago).\nN\tImage 7 contains structured market reports for Wichita.\nN\tImage 8 contains a local poultry/egg dealer's buying list, not a general market report.",
+ "error": null,
+ "usage": {
+  "prompt_tokens": 5582,
+  "completion_tokens": 432
+ },
+ "finish": "stop",
+ "seconds": 200.5,
+ "ttft_s": 73.1,
+ "prefill_tok_s": 76.4,
+ "decode_tok_s": 3.38,
+ "cost": 0,
+ "model": "google/gemma-4-E4B-it",
+ "id": "ML_sn82014635_18941016e1",
+ "provider": "cpu-transformers",
+ "image_sizes": [
+  [
+   953,
+   1153
+  ],
+  [
+   728,
+   1500
+  ],
+  [
+   776,
+   1416
+  ],
+  [
+   523,
+   1373
+  ],
+  [
+   320,
+   1500
+  ],
+  [
+   494,
+   1500
+  ],
+  [
+   710,
+   1077
+  ],
+  [
+   710,
+   1010
+  ]
+ ],
+ "rss_peak_gb": 12.42,
+ "settings": {
+  "dtype": "bf16",
+  "threads": 4,
+  "max_pixels": 1100000,
+  "max_new_tokens": 2000,
+  "gemma_budget": 560,
+  "cache": "dynamic",
+  "decoding": "greedy",
+  "torch": "2.15.0+cu132",
+  "load_s": 4.2
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.059 0.415 0.241 0.724\tL\tLOCAL MARKET QUOTATIONS\t\tSeptember 29th\t\n\t\tWheat\ttop\t$1.15\tper unit\tu\t1\n\t\tCorn, oats and barley\tfrom 35c to 50c\tper unit\tu\t1\n\t\tEggs\t\t28c\tper unit\tu\t1\n\t\tCream\t\t34c\tper unit\tu\t1\n\t\tHens\t\t12c to 17c\tper unit\tu\t1\n\t\tSprings\t\t16c\tper unit\tu\t1\n\t\tOld roosters\t\t6c\tper unit\tu\t1\n\t\tTurkeys\t\t32c\tper unit\tu\t1\n\t\tBran\t\t75c\tper unit\tu\t1\n\t\tShorts\t\t$1.00\tper unit\tu\t1\n\t\tCoal, delivered, ton\t\t$14.50\tper unit\tu\t1\nN\tThe market is local as it is titled \"LOCAL MARKET QUOTATIONS\" and lists local produce prices.",
+ "error": null,
+ "usage": {
+  "prompt_tokens": 1414,
+  "completion_tokens": 269
+ },
+ "finish": "stop",
+ "seconds": 80.6,
+ "ttft_s": 7.7,
+ "prefill_tok_s": 182.8,
+ "decode_tok_s": 3.68,
+ "cost": 0,
+ "model": "google/gemma-4-E4B-it",
+ "id": "ML_sn82015485_19210929e1",
+ "provider": "cpu-transformers",
+ "image_sizes": [
+  [
+   771,
+   1405
+  ]
+ ],
+ "rss_peak_gb": 12.42,
+ "settings": {
+  "dtype": "bf16",
+  "threads": 4,
+  "max_pixels": 1100000,
+  "max_new_tokens": 2000,
+  "gemma_budget": 560,
+  "cache": "dynamic",
+  "decoding": "greedy",
+  "torch": "2.15.0+cu132",
+  "load_s": 4.2
+ }
+}
