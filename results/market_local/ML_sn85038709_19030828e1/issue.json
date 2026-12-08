@@ -1,0 +1,12 @@
+{
+ "schema": "market_local/v1",
+ "issue": "ML_sn85038709_19030828e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Image fetch FAILED (HTTP 404): the iiif_base for page 7 in regions.json points to a different paper/date (sn86061215, 1914 batch), and other pages' iiif_base also look mismatched (SHSM, CMU batches). Nothing could be viewed. The only flagged region (page 7, box 0.37 0.107 0.634 0.305) per OCR hint is 'Live Stock Markets. DETROIT Cattle...', which is a distant market, so probably no local report, but unverified. Issue needs re-check once the page image URLs are fixed."
+}
