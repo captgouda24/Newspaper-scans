@@ -1,0 +1,113 @@
+{
+ "issue": "ML_sn88077272_18841218e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7722,
+   "ocr_real_words": 0.848,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.834,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:0029602725A:1884121801:0528"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9261,
+   "ocr_real_words": 0.755,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.345,
+   "ocr_q": 0.751,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:0029602725A:1884121801:0529"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6324,
+   "ocr_real_words": 0.92,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.923,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:0029602725A:1884121801:0530"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 5352,
+   "ocr_real_words": 0.726,
+   "ocr_clean": 0.934,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.693,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:0029602725A:1884121801:0531"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88077272_18841218_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.707,
+    0.83,
+    0.832,
+    0.997
+   ],
+   "ocr_hint": "COUNTRY PRODUCE.\nA- M. CRISLER,\nATTORNEY AT LAW and Notary\nPublic. Office In Eidson's build building, -\ning, building, second floor, opposite Court TTouse\nEaton",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88077272_18841218_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.814,
+    0.244,
+    0.94,
+    0.371
+   ],
+   "ocr_hint": "PRODUCE\ntaken in exchange for groceries. Give\na call, and try my prices and gordg.\nme\nEaton, Dec. 20, '83-ly\nDR. FAHRNEY'S",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 1
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   2,
+   3
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}
