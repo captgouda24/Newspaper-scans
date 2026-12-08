@@ -1,0 +1,102 @@
+{
+ "schema": "market_local/v1",
+ "issue": "ML_sn84029853_19050615e1",
+ "pages_checked": [
+  7
+ ],
+ "reports": [
+  {
+   "page_seq": 7,
+   "bbox": [
+    0.19,
+    0.06,
+    0.34,
+    0.26
+   ],
+   "distant": true,
+   "heading": "LATE MARKET REPORT.",
+   "market_place": "Kansas City; Chicago; St. Louis; Liverpool; New York; Galveston",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": []
+  },
+  {
+   "page_seq": 7,
+   "bbox": [
+    0.19,
+    0.26,
+    0.34,
+    0.29
+   ],
+   "distant": false,
+   "heading": "Wichita Live Stock.",
+   "market_place": "Wichita",
+   "date_text": null,
+   "source_text": null,
+   "note": "Last section of the LATE MARKET REPORT; Wichita is not a listed big city and is likely near the paper's (Kansas?) town, so recorded as local per the unsure rule",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Hogs",
+     "grade_text": null,
+     "price_text": "$4 9[0] @ $4 9[5]",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Cows",
+     "grade_text": null,
+     "price_text": "2 80 @ [$]3 25",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Stockers",
+     "grade_text": null,
+     "price_text": "— @ 3 4[0]",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Heifers",
+     "grade_text": null,
+     "price_text": "— @ 2 5[0]",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Steers",
+     "grade_text": null,
+     "price_text": "3 0[0] @ 3 8[5]",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Calves",
+     "grade_text": null,
+     "price_text": "3 75 @ 4 00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ]
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Late Market Report mostly distant (Kansas City, Chicago live stock/cash grain/futures, St. Louis, cotton). Only Wichita Live Stock recorded as local; paper's town not confirmed from the zoom."
+}

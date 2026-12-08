@@ -1,0 +1,102 @@
+{
+ "schema": "market_local/v1",
+ "issue": "ML_sn84029853_19050921e1",
+ "pages_checked": [
+  6
+ ],
+ "reports": [
+  {
+   "page_seq": 6,
+   "bbox": [
+    0.5,
+    0.035,
+    0.67,
+    0.25
+   ],
+   "distant": true,
+   "heading": "LATE MARKET REPORT.",
+   "market_place": "Kansas City; Chicago; St. Louis; Liverpool/New York/Galveston cotton",
+   "date_text": null,
+   "source_text": null,
+   "note": "Sections: Kansas City, Chicago Live Stock, Chicago Cash Grain, St. Louis Live Stock, Cotton, Chicago Futures",
+   "rows": []
+  },
+  {
+   "page_seq": 6,
+   "bbox": [
+    0.5,
+    0.25,
+    0.67,
+    0.28
+   ],
+   "distant": false,
+   "heading": "Wichita Live Stock.",
+   "market_place": "Wichita",
+   "date_text": null,
+   "source_text": null,
+   "note": "Sub-section of LATE MARKET REPORT; recorded as local because Wichita is a regional Kansas stock-yard town, not a big-city market, and probably near the paper",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "HOGS",
+     "grade_text": null,
+     "price_text": "$ 5 05 @ $ 5 20",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "COWS",
+     "grade_text": null,
+     "price_text": "2 80 @ 3 25",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "STOCKERS",
+     "grade_text": null,
+     "price_text": "— @ 3 40",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "HEIFERS",
+     "grade_text": null,
+     "price_text": "— @ 2 5[0]",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "STEERS",
+     "grade_text": null,
+     "price_text": "3 0[0] @ 3 85",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "CALVES",
+     "grade_text": null,
+     "price_text": "3 75 @ 4 0[0]",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ]
+  }
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Paper's own town is unknown from the images; I treated Wichita Live Stock as local (see note). The other sections of LATE MARKET REPORT are distant."
+}
