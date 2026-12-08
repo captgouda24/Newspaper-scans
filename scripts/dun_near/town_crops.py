@@ -37,6 +37,9 @@ def main():
     ap.add_argument("--lines", required=True); ap.add_argument("--out", required=True)
     ap.add_argument("--bands", nargs="+", default=["0", "15"]); ap.add_argument("--states", nargs="*", default=None)
     ap.add_argument("--dry-run", action="store_true", help="fetch no crops; report the strips' share of the text area")
+    ap.add_argument("--names-from", nargs="*", default=[], help="more town_pages files (other editions): a heading is also "
+                    "a target if its name, in its state, is a target town there (a city whose heading did not match GNIS "
+                    "in this edition, or whose heading OCR failed, is still read)")
     a = ap.parse_args()
     out = Path(a.out); out.mkdir(parents=True, exist_ok=True)
     op = gzip.open if a.town_pages.endswith(".gz") else open
@@ -44,8 +47,19 @@ def main():
     for r in csv.DictReader(op(a.town_pages, "rt")):
         if r["vol"] == a.vol and r["band"] in a.bands and (not a.states or r["state"] in a.states):
             target.add((int(r["image"]), r["side"], int(r["column"]), int(float(r["y"]))))
+    import re as _re
+    nm = lambda x: _re.sub(r"[^A-Z]", "", (x or "").upper())
+    names = set()
+    for f in [a.town_pages] + a.names_from:
+        o = gzip.open if f.endswith(".gz") else open
+        for r in csv.DictReader(o(f, "rt")):
+            if r["band"] in a.bands and (not a.states or r["state"] in a.states):
+                names.add((r["state"], nm(r["dun_town"])))
     heads = [r for r in csv.DictReader(gzip.open(Path(a.index) / f"{a.vol}_headings.csv.gz", "rt"))
              if r["kind"] in ("town", "wide", "missing_name")]
+    for r in heads:
+        if (r["state"], nm(r["town"])) in names and (not a.states or r["state"] in a.states) and r.get("section") != "banks":
+            target.add((int(r["image"]), r["side"], int(r["column"]), int(float(r["y"]))))
     lo, hi = min(a.images) - 1, max(a.images) + 1
     heads = [h for h in heads if lo <= int(h["image"]) <= hi]
     order = lambda h: (int(h["image"]), h["side"], int(h.get("band") or 0), int(h["column"]), int(float(h["y"])))
