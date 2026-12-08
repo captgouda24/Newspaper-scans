@@ -1,0 +1,200 @@
+{
+ "issue": "ML_sn87057934_19040421e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2706,
+   "ocr_real_words": 0.94,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.937,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3053,
+   "ocr_real_words": 0.943,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.948,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2418,
+   "ocr_real_words": 0.941,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.941,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 3884,
+   "ocr_real_words": 0.948,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.957,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4687,
+   "ocr_real_words": 0.938,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.948,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 3219,
+   "ocr_real_words": 0.936,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.056,
+   "ocr_q": 0.942,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4046,
+   "ocr_real_words": 0.945,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.954,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3463,
+   "ocr_real_words": 0.914,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.916,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87057934_19040421_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.051,
+    0.55,
+    0.328,
+    0.713
+   ],
+   "ocr_hint": "Hamlin markets tor Tuesday of\ntihis week:\nWheat 64c corn 40c oats 32 barley\nmalting 28c hard coal 9.50 Illinois\n5.25 Centerville 5.00 creamery but butter -\nter ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87057934_19040421_e1_s06",
+   "page_seq": 6,
+   "box": [
+    0.054,
+    0.056,
+    0.296,
+    0.222
+   ],
+   "ocr_hint": ".'. EXIRA MARKETS-THURSDAY\nCorn 40 Cat'l, b'tch l^ic@2*f$c\nWheat 64c. Top $4.50\nBarley 26c. Hog3 __4.60\nOata 32c. Hay, delivered..$7.00 GOING NORTH.\nButter 20c.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87057934_19040421_e1_s06",
+   "page_seq": 6,
+   "box": [
+    0.087,
+    0.454,
+    0.492,
+    0.725
+   ],
+   "ocr_hint": "Live Stock Commission Saleman\ndates so far made.\nOn horses, per head $3.00\nOn grade cattle, per head 1.00\nOn registered cattle, per head 5.00\nOn grade hogs, und",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87057934_19040421_e1_s07",
+   "page_seq": 7,
+   "box": [
+    0.341,
+    0.117,
+    0.501,
+    0.212
+   ],
+   "ocr_hint": "Markets up to Tuesday as paid by\nthe local dealers: Corn 40c, wheat 04c,\neggs 14c.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4,
+   6,
+   7,
+   8
+  ],
+  "dropped": 1
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4,
+   6,
+   7,
+   8
+  ],
+  "failed": [],
+  "local_pages": [
+   4,
+   6,
+   7
+  ],
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.01022,
+  "audit": false
+ }
+}
