@@ -1,0 +1,84 @@
+{
+ "issue": "ML_sn84020107_19020515e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 3,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:0610"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:0611"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:0612"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:0613"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19020515_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.416,
+    0.525,
+    0.563,
+    0.994
+   ],
+   "ocr_hint": "prices:\nWheat\u2014May, 75%c; July, 75%c; Sept., 74c.\nCorn\u2014May, 62%c; July, OS Vic; Sept., 61V4c.\nOats\u2014May, 43%c; July, 35c; Sept., 29%c.\nPork-May, $17.45; July, $17",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84020107_19020515_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.674,
+    0.539,
+    0.804,
+    0.637
+   ],
+   "ocr_hint": "Hay wheat .... 75 75K .\nluly o\" . .. 75'4a94 .534a34s.34 IJ34\nlept. \u201c .... 73!4a34,4a54 7134 '.234\nHoc \u201c 7434 75\nHay corn 6114 6234 .",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19020515_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.553,
+    0.654,
+    0.695,
+    0.783
+   ],
+   "ocr_hint": "The market quotation* (or this locality at\nS p. m. today are:\nWheat. M\nOorn.... 69 to lit\nOats. 4\u00ae\nUye. .. \u201e M\nHay, loose. 9 50\n\u2022' baled. 9.00\nSteers.5.00to6.50",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}
