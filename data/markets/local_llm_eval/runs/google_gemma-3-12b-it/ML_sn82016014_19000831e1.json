@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\nR\t1\t0.679 0.535 0.975 0.91\tL\tRanges of Prices on Stocks.\tNew York\t\nN\tDistant hint, but the heading is \"Ranges of Prices on Stocks.\"\nR\t2\t0.82 0.47 0.97 0.53\tD\tCotton Market\tNew York\tAug. 31\t\nR\t3\t0.69 0.63 0.83 0.96\tL\tMarket Gossip.\tTopeka\tAug. 31\t\n\tsection\tcommodity_text\tgrade_text\tprice_text\tper_text\tside b/s/u\tlegible 1/0\n\t \tWheat\t  \t  \t  \tb\t1\n\t \tCorn\t  \t  \t  \tb\t1\n\t \tOats\t  \t  \t  \tb\t1",
+ "usage": {
+  "prompt_tokens": 1786,
+  "completion_tokens": 225,
+  "total_tokens": 2011,
+  "cost": 0.00012305,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00012305,
+   "upstream_inference_prompt_cost": 8.93e-05,
+   "upstream_inference_completions_cost": 3.375e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 5.15,
+ "cost": 0.00012305,
+ "error": null,
+ "model": "google/gemma-3-12b-it",
+ "id": "ML_sn82016014_19000831e1",
+ "extra": {}
+}

@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.06 0.70 0.18 0.84\tL\tMcGregor Wholesale Market Report.\tMcGregor\tWheat, No. 1, No. 2\tWednesday, May 18, 1870\t\t\n\t\tWheat\tNo. 1\t85\tper bu\tb\t1\n\t\tWheat\tNo. 2\t65\tper bu\tb\t1\n\t\tCorn\t\t80\tper bu\tb\t1\n\t\tBarley\t\t45@60\tper bu\tb\t1\n\t\tOats\t\t4@5 00\tper bu\tb\t1\n\t\tPotatoes\t\t10\tper bu\tb\t1\n\t\tButter, firkin, roll,\t\t20@22\tper firkin\tb\t1\n\t\tEggs\t\t20\tper dozen\tb\t1\n\t\tDried Apples,\t\t9@12 1/2\tper lb\tb\t1\n\t\tGreen Apples, 450@6 00\t\t1\nN",
+ "usage": {
+  "prompt_tokens": 3132,
+  "completion_tokens": 218,
+  "total_tokens": 3350,
+  "cost": 0.0003786,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0003786,
+   "upstream_inference_prompt_cost": 0.0003132,
+   "upstream_inference_completions_cost": 6.54e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 6.58,
+ "cost": 0.0003786,
+ "error": null,
+ "model": "meta-llama/llama-4-scout",
+ "id": "ML_sn84027239_18700518e1",
+ "extra": {}
+}

@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3 4 5\nR\t1\t0.15 0.19 0.22 0.24\tL\t\t\t\tUntitled short list of grain and flour prices in a local column; recorded as local market quotation per rule.\n\t\tOats\t\t33.\t\tu\t1\n\t\tRye\t\t70c.\t\tu\t1\n\t\tCorn\t\t70c.\t\tu\t1\n\t\tWheat\t\t$1.00.\t\tu\t1\n\t\tFlour\t\t$6.00@$7.00\t\tu\t1\nR\t3\t0.55 0.33 0.67 0.50\tL\tDelaware Retail Market.\tDelaware\t\tCorrected weekly by DONAVIN & POTWIN, Wholesale and Retail Grocers and dealers in Country Produce.\t\n\tFLOUR\tFlour\tbest brands\t$7 00\tper bbl.\tu\t1\n\tFLOUR\tFlour\tExtra Family\t600\t\tu\t1\n\tFLOUR\tBuckwheat Flour\t\t0\tper cwt.\tu\t0\n\tFLOUR\tCorn Meal\t\t200\tper cwt.\tu\t1\n\tSUNDRIES\tHard-refined Sugar\t\t$ .18\t\tu\t1\n\tSUNDRIES\tCoffee\tA Sugar\t16½\t\tu\t1\n\tSUNDRIES\tCoffee\tExtra C Sugar\t15\t\tu\t1\n\tSUNDRIES\tCoffee\tBro C Sugar\t12½\t\tu\t1\n\tSUNDRIES\tCoffee\tFair\t11\t\tu\t1\n\tSUNDRIES\tCoffee\tChoice Rio\t25\t\tu\t1\n\tSUNDRIES\tCoffee\tFair\t22\t\tu\t1\n\tSUNDRIES\tCoffee\tJava\t35\t\tu\t1\n\tSUNDRIES\tRice\tCarolina\t25\t\tu\t1\n\tSUNDRIES\tRice\tRangoon\t10\t\tu\t1\n\tSUNDRIES\tSyrups\tDrips\t125\t\tu\t1\n\tSUNDRIES\tSyrups\tGolden\t100\t\tu\t1\n\tSUNDRIES\tSyrups\tBest Sugar House\t100\t\tu\t1\n\tSUNDRIES\tSyrups\tFair\t80\t\tu\t1\n\tSUNDRIES\tMackerel\tNo. 1\t315\t\tu\t1\n\tSUNDRIES\tMackerel\tNo. 2\t300\t\tu\t1\n\tSUNDRIES\tWhite Fish\t\t825\tper keg\tu\t1\n\tSUNDRIES\tBeans\tNavy\t200\tper bu\tu\t1\n\tSUNDRIES\tButter\t\t25\tper lb\tu\t1\n\tSUNDRIES\tCheese\told\t18\tper lb\tu\t1\n\tSUNDRIES\tCheese\tnew\t20\tper lb\tu\t1\n\tSUNDRIES\tEggs\t\t20\tper doz\tu\t1\n\tSUNDRIES\tLard\t\t25\tper lb\tu\t1\n\tSUNDRIES\tRaisins\t\t12½\tper lb\tu\t1\n\tSUNDRIES\tNew Potatoes\t\t100\tper bu\tu\t1\n\tSUNDRIES\tSalt\t\t250\tper bbl\tu\t1\n\tSUNDRIES\tHams\tsugar-cured home-cured\t30\t\tu\t1\nR\t3\t0.55 0.50 0.67 0.545\tD\tCincinnati Live Stock Market.\tCincinnati\tSept. 12, 1870.\t\tDistant city per rule; report continues into image 5.\nR\t5\t0.55 0.50 0.67 0.61\tD\tNew York Live Stock Market.\tNew York\tSept. 12, 1870.\t\tDistant city per rule; heading also appears at bottom of image 3.\nN\tImage 2 is a tax/valuation and production statistics table (farm values, bushels, pounds), not price quotations, so skipped. Image 4 consists of grocery/produce dealer advertisements, skipped. The \"Money.\" section (gold and bonds) under the MARKETS heading is financial quotes, not produce, so not transcribed. Buckwheat Flour line prints a unit (per cwt.) but no price; row kept with empty price.",
+ "usage": {
+  "prompt_tokens": 4751,
+  "completion_tokens": 7814,
+  "total_tokens": 12565,
+  "cost": 0.0030981,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0030981,
+   "upstream_inference_prompt_cost": 0.00028506,
+   "upstream_inference_completions_cost": 0.00281304
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 6852,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 58.05,
+ "cost": 0.0030981,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn83035595_18700916e1",
+ "extra": {}
+}

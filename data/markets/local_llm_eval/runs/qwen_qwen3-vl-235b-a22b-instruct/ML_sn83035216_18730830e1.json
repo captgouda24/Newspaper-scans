@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.666 0.569 0.835 0.834\tL\tAshtabula Market.\tAshtabula\tAug. 30,1873\tDealers pay the following Prices.\t\n\tWheat\tNo. 1 White\t$1 60\tper bu\tb\t1\n\tWheat\tNo. 1 Red\t1 45 to 1 50\tper bu\tb\t1\n\tCorn\tShelled\t52\tper bu\tb\t1\n\tCorn\tIn the ear\t25\tper bu\tb\t1\n\tOats\told\t40\tper bu\tb\t1\n\tButter\t\t18 to 20\tper lb\tb\t1\n\tCheese\t\t10½ to 11½\tper lb\tb\t1\n\tDried Apples\t\t6 to 7\tper lb\tb\t1\n\tHams\t\t15 to 18\tper lb\tb\t1\n\tLard\t\t10 to 12\tper lb\tb\t1\n\tEggs\t\t14 to 15\tper doz\tb\t1\n\tPotatoes\t\t50 to 60\tper bu\tb\t1\n\tCorn Meal\tper ton\t23 00\tper ton\tb\t1\n\tChopped Feed\tCorn and oats\t26 00\tper ton\tb\t1\n\tWool\t\t40 to 45\tper lb\tb\t1\nR\t3\t0.68 0.728 0.83 0.867\tD\tCHICAGO MARKET.\tChicago\t\t\t\nN\tChicago market report is distant; Ashtabula is local per rules.",
+ "usage": {
+  "prompt_tokens": 2567,
+  "completion_tokens": 391,
+  "total_tokens": 2958,
+  "cost": 0.00120453,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 704,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00120453,
+   "upstream_inference_prompt_cost": 0.00046163,
+   "upstream_inference_completions_cost": 0.0007429
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 8.24,
+ "cost": 0.00120453,
+ "error": null,
+ "model": "qwen/qwen3-vl-235b-a22b-instruct",
+ "id": "ML_sn83035216_18730830e1",
+ "extra": {}
+}

@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t6 6 6\nR\t6\t0.70 0.54 0.82 0.62\tL\tTOPEKA MARKETS TODAY.\tTopeka\tAug. 31\t\tHeading \"Topeka Markets Today\"; cattle, hogs, grain, hay and produce lines have no per-unit printed.\n\tCattle\tCows\t\t$3.00@3.15\t\tu\t1\n\tCattle\tHeifers\t\t$3.00@3.25\t\tu\t1\n\tHogs\tlight\t\t$4.70@4.90\t\tu\t1\n\tHogs\tmedium and heavy\t\t$4.70@4.85\t\tu\t1\n\tGrain\tWheat\tNo. 2\t63c\t\tu\t1\n\tGrain\tCorn\tNo. 2 mixed\t34½c\t\tu\t1\n\tGrain\tCorn\tNo. 2 white\t35½c\t\tu\t1\n\tGrain\tOats\tNo. 2\t24c\t\tu\t1\n\tGrain\tHay\t\t$5.00@5.50\t\tu\t1\n\tProduce\tEggs\t\t12 cents\t\tu\t1\n\tProduce\tChickens\t\t6½ cents\t\tu\t1\n\tProduce\tButter\t\t16 cents\t\tu\t1\nR\t6\t0.70 0.61 0.82 0.66\tL\tTopeka Hide Market.\tTopeka\tAug. 31\t\tPrices paid in Topeka, based on Chicago and Boston quotations; per-unit not printed.\n\tHide Market\tGreen salt cured\t\t6¼c\t\tb\t1\n\tHide Market\tNo. 1 tallow\t\t3½c\t\tb\t1\n\tHide Market\tGreen salt half cured\t\t5¾c\t\tb\t1\nR\t6\t0.82 0.48 0.97 0.50\tD\tCOTTON MARKET\tNew York\tAug. 31\t\nR\t6\t0.82 0.51 0.97 0.53\tD\tBUTTER MARKET\tNew York\tAug. 31\t\nR\t6\t0.82 0.72 0.94 0.75\tD\tRANGE OF PRICES (New York)\tNew York\tAug. 31\t\nR\t6\t0.82 0.76 0.94 0.79\tD\tRANGE OF PRICES (Kansas City)\tKansas City\tAug. 31\t\nR\t6\t0.82 0.80 0.94 0.87\tD\tRANGE OF PRICES (Chicago)\tChicago\tAug. 31\t\nN\tThe Topeka hide and produce quotations are the only local market prices on this page; the New York, Kansas City and Chicago tables and cotton and butter items are distant and not transcribed. Market Gossip and the stocks table are not market reports.",
+ "usage": {
+  "prompt_tokens": 4900,
+  "completion_tokens": 6258,
+  "total_tokens": 11158,
+  "cost": 0.003619,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.003619,
+   "upstream_inference_prompt_cost": 0.00049,
+   "upstream_inference_completions_cost": 0.003129
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 5421,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 29.34,
+ "cost": 0.003619,
+ "error": null,
+ "model": "anthropic/claude-haiku-5.5",
+ "id": "ML_sn82016014_19000831e1",
+ "extra": {}
+}

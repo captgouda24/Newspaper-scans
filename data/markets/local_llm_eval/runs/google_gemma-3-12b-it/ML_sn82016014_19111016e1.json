@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3 4 5\nR\t1\t0.687 0.799 0.852 1.0\tL\tCHICAGO LIVE STOCK MARKET\tChicago\tOct. 16.\t\t\nN\tDistant hint, but confirmed by heading.\nR\t2\t0.689 0.068 0.986 0.553\tD\tCLAY, ROBINSON & CO.\tKansas City\tSaturday night\t\nN\tDistant.\nR\t3\t0.83 0.47 0.99 0.8\tL\tCREAMERY BUTTER-Chicago\tChicago\tOct. 16.\t\t\n\t\tBUTTER\tper lb\t18@20\n\t\tEGGS\tper doz\t26@28\nR\t4\t0.83 0.76 0.99 0.93\tL\tAPPLES-Jonathan\tper bbl\t$1.50\n\t\tAPPLES-Winesap\tper box\t$1.00\n\t\tAPPLES-Shackleford\tper box\t$1.50\n\t\tGRAPES-Per lb\t$0.07@0.15\n\t\tCANTALOUPE-Per lb\t$0.07\n\t\tPEACHES-Per crate\t$1.00\n\t\tPRUNES-Per lb\t$1.10\n\t\tBEANS-Per bushel\t7c\n\t\tCARROT-Per bu\t$1.00\n\t\tCELERY-Jumbo\t80c\n\t\tPOTATOES-Per bbl\t$1.00\n\t\tSWEET POTATOES-Per bu\t75c\nR\t5\t0.83 0.89 0.99 0.97\tL\tWOOL QUOTATIONS\tKansas\tOct. 16.\t\t\n\t\tBright medium\t15@18c\n\t\tdark medium\t18@19c\n\t\tlight fine\t14@11c\n\t\theavy fine\t11@10c\nR\t5\t0.83 0.89 0.99 0.97\tL\tWOOL QUOTATIONS\tColorado\tOct. 16.\t\t\n\t\tlight medium\t15@13c\n\t\tlight fine\t14@11c\n\t\theavy fine\t12@10c\nR\t5\t0.83 0.89 0.99 0.97\tL\tWOOL QUOTATIONS\tTopeka\tOct. 16.\t\t\n\t\tshort haired\t10c\n\t\tflat No. 1\t10c\n\t\tBulls side brand\t1c\n\t\tStags flat\t1c\n\t\tGreen salted cured\t30c\nR\t5\t0.83 0.89 0.99 0.97\tL\tTOPEKA GRAIN MARKET\tTopeka\tOct. 16.\t\t\n\t\tKAFFIR CORN\tper cwt\t$1.25@1.30\n\t\tWHEAT\t85@90c\n\t\tOATS\t40@45c\n\t\tCORN\t65c",
+ "usage": {
+  "prompt_tokens": 2426,
+  "completion_tokens": 736,
+  "total_tokens": 3162,
+  "cost": 0.00034755,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00034755,
+   "upstream_inference_prompt_cost": 0.00018195,
+   "upstream_inference_completions_cost": 0.0001656
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 16.17,
+ "cost": 0.00034755,
+ "error": null,
+ "model": "google/gemma-3-12b-it",
+ "id": "ML_sn82016014_19111016e1",
+ "extra": {}
+}

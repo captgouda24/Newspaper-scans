@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nR\t2\t0.743 0.142 0.879 0.366\tL\tGROCERIES.\tEmporia, Kan.\tBuy his goods for cash and sells at the very lowest cash prices.\t\n\t\tCountry Produce\tBought and Sold.\t\tu\t1\nN\tThis is a dealer's buying/selling list, not a formal market report.",
+ "usage": {
+  "prompt_tokens": 1468,
+  "completion_tokens": 97,
+  "total_tokens": 1565,
+  "cost": 0.00013037,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 768,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00013037,
+   "upstream_inference_prompt_cost": 8.672e-05,
+   "upstream_inference_completions_cost": 4.365e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 2.77,
+ "cost": 0.00013037,
+ "error": null,
+ "model": "google/gemma-3-27b-it",
+ "id": "ML_sn82016419_18750611e1",
+ "extra": {}
+}

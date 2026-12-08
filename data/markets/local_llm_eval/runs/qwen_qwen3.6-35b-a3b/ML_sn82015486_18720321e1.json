@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "\n\nP\t3\nR\t3\t0.15 0.45 0.30 0.65\tL\tWHITE CLOUD MARKET.\tWhite Cloud\t\t\n\t\tFall Wheat\t\t1 35@1.50\t\t\t1\n\t\tCorn\t\t20@22 1/2\t\t\t1\n\t\tOats\t\t25c\t\t\t1\n\t\tBarley\t\t25@50c\t\t\t1\n\t\tPotatoes\t\t70@75c\t\t\t1\n\t\tFlour\t\t$4.75@5.00\thundred\t\t1\n\t\tPork\tClear sides\t10c\t\t\t1\n\t\tHams\t\t12 1/2c\t\t\t1\n\t\tLard\t\t10c\t\t\t1\n\t\tButter\t\t15c\t\t\t1\n\t\tEggs\t\t10c\t\t\t1\n\t\tHides\tDry flint\t16c\t\t\t1\n\t\tWool\tWashed\t40@80c\t\t\t1\n\t\tSugar\t\t12 1/2@16c\t\t\t1\n\t\tCoffee\t\t28c\t\t\t1\n\t\tSalt\t\t$3.50\tbbl\t\t1\n\t\tDried Apples\t\t12 1/2c\t\t\t1\n\t\tDried Peaches\t\t12 1/2c\t\t\t1\n\t\tChickens\t\t$2.50\tdozen\t\t1\n\t\tNails\t\t$6.50\tkeg\t\t1\n\t\tCottonwood Lumber\t\t$18.00@20.00\tM\t\t1\n\t\tHogs\tgross\t$3.25\t100 pounds\t\t1\nR\t3\t0.15 0.65 0.30 0.72\tD\tST. LOUIS MARKET.\tSt. Louis\tMarch 18\t\t\nR\t3\t0.15 0.72 0.30 0.78\tD\tCHICAGO MARKET.\tChicago\tMarch 18",
+ "usage": {
+  "prompt_tokens": 2517,
+  "completion_tokens": 8259,
+  "total_tokens": 10776,
+  "cost": 0.00773514,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00773514,
+   "upstream_inference_prompt_cost": 0.00030204,
+   "upstream_inference_completions_cost": 0.0074331
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 7776,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 16.18,
+ "cost": 0.00773514,
+ "error": null,
+ "model": "qwen/qwen3.6-35b-a3b",
+ "id": "ML_sn82015486_18720321e1",
+ "extra": {}
+}

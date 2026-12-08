@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.761 0.603 0.932 0.883\tL\tNORTH PLATTE MARKETS. SELLING PRICE. CORRECTED WEEKLY.\tNorth Platte\t1885-11-07\n\t\tFeed\tCorn\tper cwt\t.85@.90\tb\t1\n\t\tFeed\tOats\tper cwt\t.115@1.10\tb\t1\n\t\tFeed\tChopped Feed\tper cwt\t1.10\tb\t1\n\t\tFeed\tShorts\tper cwt\t1.10\tb\t1\n\t\tFeed\tBran\tper cwt\t.85@1.00\tb\t1\n\t\tFlour\tSunbeam\tper cwt\t3.50\tb\t1\n\t\tFlour\tOther Nebraska brands\tper cwt\t2.00@3.50\tb\t1\n\t\tFlour\tMinneapolis\tper cwt\t4.00\tb\t1\n\t\tProduce\tButter (Fair)\tper lb\t.20\tb\t1\n\t\tProduce\tCreamery Butter\tper box\t.25\tb\t1\n\t\tProduce\tEggs\tper dozen\t.25\tb\t1\n\t\tProduce\tPotatoes\tper bushel\t.50\tb\t1\n\t\tProduce\tBeans\tper bushel\t.25\tb\t1\n\t\tProduce\tCabbage\tper lb\t.08\tb\t1\n\t\tPoultry\tSpring Chickens\tper bird\t.25@.40\tb\t1",
+ "usage": {
+  "prompt_tokens": 2287,
+  "completion_tokens": 383,
+  "total_tokens": 2670,
+  "cost": 0.000534,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000534,
+   "upstream_inference_prompt_cost": 0.0004574,
+   "upstream_inference_completions_cost": 7.66e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Mistral",
+ "finish": "stop",
+ "seconds": 6.98,
+ "cost": 0.000534,
+ "error": null,
+ "model": "mistralai/ministral-14b-2512",
+ "id": "ML_2010270502_18851107e1",
+ "extra": {}
+}

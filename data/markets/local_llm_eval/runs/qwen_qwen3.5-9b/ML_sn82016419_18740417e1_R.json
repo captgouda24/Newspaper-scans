@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3\nN\tNo local market report found on this page. The text contains general news items, advertisements, and a column titled \"HOW TO\" regarding city elections, but no specific price lists for farm produce, livestock, or grain.",
+ "usage": {
+  "prompt_tokens": 1712,
+  "completion_tokens": 51,
+  "total_tokens": 1763,
+  "cost": 0.000151895,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000151895,
+   "upstream_inference_prompt_cost": 0.00014552,
+   "upstream_inference_completions_cost": 6.375e-06
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 1.21,
+ "cost": 0.000151895,
+ "error": null,
+ "model": "qwen/qwen3.5-9b",
+ "id": "ML_sn82016419_18740417e1_R",
+ "extra": {}
+}

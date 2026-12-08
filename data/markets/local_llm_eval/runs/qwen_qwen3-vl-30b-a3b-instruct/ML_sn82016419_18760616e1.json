@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\nR\t2\t0.034 0.498 0.172 0.711\tL\t\tEmporia, Kans.\t\tThey make first class cheese.\t\"Home Markets\" not explicitly stated, but prices are for local produce in Emporia, Kans.\n\t\tCorn\t\t20 to 28cts\tper bu\ts\t1\n\t\tWheat\t\t50 to 90\tper bu\ts\t1\n\t\tOats\t\t15cts. only\tper bu\ts\t1\n\t\tButter\t\t10 to 12½\tper lb\ts\t1\n\t\tEggs\t\tthe same\tper doz\ts\t1\n\t\tPotatoes\t\t40\tper peck\ts\t1\n\t\tGreen peas\t\t30cts\tper peck\ts\t1\n\t\tStrawberries\t\tnearly gone, not being sold below 25cts\tper quart\ts\t1\nN\tNo distant market reports. No other market reports.",
+ "usage": {
+  "prompt_tokens": 4237,
+  "completion_tokens": 235,
+  "total_tokens": 4472,
+  "cost": 0.00077655,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00077655,
+   "upstream_inference_prompt_cost": 0.00063555,
+   "upstream_inference_completions_cost": 0.000141
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 3.34,
+ "cost": 0.00077655,
+ "error": null,
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "id": "ML_sn82016419_18760616e1",
+ "extra": {}
+}

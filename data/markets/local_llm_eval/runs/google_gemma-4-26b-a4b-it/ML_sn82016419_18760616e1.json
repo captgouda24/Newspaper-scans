@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\nR\t2\t0.5 0.1 0.7 0.3\tL\tCorn 20 to 28cts; wheat 50 to 90; oats 15cts. only, to-day; butter 10 to 12 1/2, and eggs the same; new potatoes plenty at 40 cents per peck; green peas 30cts per peck; strawberries nearly gone, not being sold below 25cts. per quart.\tEmporia\t\t\t\n\t\tCorn\t\t\t20@28\tper 100lb\tu\t1\n\t\tWheat\t\t\t50@90\tper 100lb\tu\t1\n\t\tOats\t\t\t15\tper 100lb\tu\t1\n\t\tButter\t\t\t10@12.5\tper lb\tu\t1\n\t\tEggs\t\t\t10@12.5\tper doz\tu\t1\n\t\tPotatoes\t\t\t40\tper peck\tu\t1\n\t\tGreen peas\t\t\t30\tper peck\tu\t1\n\t\tStrawberries\t\t\t25\tper quart\tu\t1\nN\tThe report is a list of prices for various produce in Emporia, Kansas.",
+ "usage": {
+  "prompt_tokens": 1813,
+  "completion_tokens": 276,
+  "total_tokens": 2089,
+  "cost": 0.0002020365,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0002020365,
+   "upstream_inference_prompt_cost": 0.0001386945,
+   "upstream_inference_completions_cost": 6.3342e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "NextBit",
+ "finish": "stop",
+ "seconds": 5.99,
+ "cost": 0.0002020365,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_sn82016419_18760616e1",
+ "extra": {}
+}

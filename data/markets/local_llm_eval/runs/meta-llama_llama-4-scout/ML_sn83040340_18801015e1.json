@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3 \nR\t3\t0.22 0.71 0.42 0.85\tD\tNEW YORK, October 9, 1880.\tNew York\t\t\t\n\t\tCATTLE–Native Steers.....\t725@1025\tb\t1\n\t\tCOTTON–Middling.....\t\t\t@\t11.25\n\t\tFLOUR–Good to Choice.....\t475@650\tb\t1\n\t\tWHEAT–Red, No. 2.....\t113@114\tb\t1\n\t\tCORN–No. 2.....\t108@109\tb\t1\n\t\tDATS–Western Mixed.....\t53@54\tb\t1\n\t\tPORK–New Mess.....\t1550@1600\tb\t1\nR\t3\t0.22 0.71 0.42 0.85\tD\tST. LOUIS.\t\t\t\t\n\t\tCOTTON–Middling.....\t510@525\tb\t1\n\t\tBEEVES–Choice.....\t475@500\tb\t1\n\t\tGood to Prime.....\t\t@\t\t\n\t\tNative Cows.....\t225@300\tb\t1\n\t\tTexas Steers.....\t250@360\tb\t1\n\t\tHOGS–Common to Select.....\t450@500\tb\t1\n\t\tSHEEP–Fair to Choice.....\t300@400\tb\t1\n\t\tFLOUR–XXX to Choice.....\t425@490\tb\t1\n\t\tWHEAT–No. 2 Winter.....\t971@974\tb\t1\n\t\tNo. 3.....\t93@\t\tb\t1\n\t\tCORN–No. 2 Mixed.....\t38@\t\tb\t1\n\t\tDATS–No. 2.....\t29@\t\tb\t1\n\t\tRYE–No. 2.....\t83@\t\tb\t1\n\t\tTOBACCO–Dark Lugs.....\t400@425\tb\t1\n\t\tMedium Dark Leaf\t600@700\tb\t1\n\t\tHAY–Choice Timothy.....\t1400@1450\tb\t1\n\t\tBUTTER–Choice Dairy.....\t22@24\tb\t1\n\t\tEGGS–Choice.....\t15@16\tb\t1\n\t\tPORK–standard Mess.....\t1600@1700\tb\t1\n\t\tBACON–Clear Rib.....\t08.5@09\tb\t1\n\t\tLARD–Prime Steam.....\t08@08.5\tb\t1\n\t\tWOOL–Tub-washed, Med'm.....\t44@46.5\tb\t1\n\t\tUnwashed.....\t27@28\tb\t1\nR\t3\t0.22 0.81 0.42 0.9\tD\tCHICAGO.\t\t\t\t\n\t\tCATTLE–Native Steers.....\t475@550\tb\t1\n\t\tHOGS–Good to Choice.....\t450@520\tb\t1\n\t\tSHEEP–Good to Choice.....\t400@425\tb\t1\n\t\tFLOUR–Winters.....\t500@575\tb\t1\n\t\tSprings.....\t400@525\tb\t1\n\t\tWHEAT–Spring No. 2.....\t95@\t\tb\t1\n\t\tRed No. 2.....\t96@\t\tb\t1\n\t\tCORN–No. 2.....\t39@\t\tb\t1\n\t\tDATS–No. 2.....\t29@\t\tb\t1\n\t\tRYE.....\t81@\t\tb\t1\n\t\tPORK–Mess.....\t1775@1800\tb\t1\nR\t3\t0.22 0.86 0.42 0.94\tD\tKANSAS CITY.\t\t\t\t\n\t\tCATTLE–Native Steers.....\t275@375\tb\t1\n\t\tNative Cows.....\t240@280\tb\t1\n\t\tHOGS–No. 2.....\t79@\t\tb\t1\n\t\tPORK–Mess.....\t17.75@\t\tb\t1\nR\t3\t0.22 0.9, 0.42 0.98\tD\tNEW ORLEANS.\t\t\t\t\n\t\tFLOUR–High Grades.....\t475@575\tb\t1\n\t\tCORN–White.....\t56@\t\tb\t1\n\t\tATS–Choice.....\t42@\t\tb\t1\n\t\tHAY–Choice.....\t2000@\t\tb\t1\n\t\tPORK–Mess.....\t1550@1600\tb\t1\n\t\tBACON–Clear Rib.....\t09.5@\t\tb\t1\n\t\tCOTTON–Middling.....\t\t@\t11.5\nN\tDistant market reports not local.",
+ "usage": {
+  "prompt_tokens": 7368,
+  "completion_tokens": 1003,
+  "total_tokens": 8371,
+  "cost": 0.0010377,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0010377,
+   "upstream_inference_prompt_cost": 0.0007368,
+   "upstream_inference_completions_cost": 0.0003009
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 24.61,
+ "cost": 0.0010377,
+ "error": null,
+ "model": "meta-llama/llama-4-scout",
+ "id": "ML_sn83040340_18801015e1",
+ "extra": {}
+}

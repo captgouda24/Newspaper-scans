@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 3\nR\t3\t0.034 0.498 0.172 0.711\tL\tMARRIED.\tEmporia\t\t\nN\tNo market reports found. Only notices and advertisements.",
+ "usage": {
+  "prompt_tokens": 1791,
+  "completion_tokens": 59,
+  "total_tokens": 1850,
+  "cost": 9.84e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 9.84e-05,
+   "upstream_inference_prompt_cost": 8.955e-05,
+   "upstream_inference_completions_cost": 8.85e-06
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 1.58,
+ "cost": 9.84e-05,
+ "error": null,
+ "model": "google/gemma-3-12b-it",
+ "id": "ML_sn82016419_18760616e1",
+ "extra": {}
+}

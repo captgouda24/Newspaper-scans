@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.546 0.461 0.703 0.677\tL\tDealers pay the following Prices\tWilliamsburgh\tSept. 15th, 1871\t\n\tWheat-No 1, White\tper bu\ts\t1 30@1 40\n\tCorn-Shellled\tper bu\ts\t1 25@1 30\n\tDo-In the ear\tper bu\ts\t60\n\tOats\tper bu\ts\t37 1/2\n\tButter\tper lb\ts\t17 to 19\n\tCheese\tper lb\ts\t7 to 8 1/2\n\tDried Apples\tper lb\ts\t6\n\tCorn Meal-per ton-Selling Price\tper ton\ts\t28 00\n\tChopped Feed-Corn and oats\tper ton\ts\t28 00\nR\t3\t0.55 0.56 0.7 0.76\tL\tCleveland Wholesale Market\tCleveland\tWednesday, Sept. 13.\t\n\tFLOUR\tMarket steady\t\n\tWheat\t$7.50@8.00\n\tNo. 1 Red XX\t7.25@7.50\n\tNo. 2 Red XX\t6.75@7.00\n\tSpring XX\t6.75@7.50\n\tCountry brands\t$6.75@7.50\n\tAmber XX\t6.50@6.75\n\tRed XX\t6.50@6.75\n\tWHEAT\tsteady, at $1.36 for No. 1, red\n\tCORN\t-Old is steady at 69c for No. 1 mixed; new in winter; $1.33 for No. 2 do.\n\tBUTTER\tMarket is quiet and steady; the demand is moderate for choice. Prime at 21@22; common to good at 15@18c.\n\tEGGS\t-There is a moderate demand and the market is steady at 19@20c by the package.\n\tCHEESE\tThe market is steady and quiet; factory at 8 1/2@9c, for small lots selected.\n\tBEANS\t-In moderate demand at $2,00@2,25 for prime hand picked.\n\tSMOKED MEATS\t-City Sugar-cured Hams\n\tPOTATOES\tper ton\ts\t40\nR\t3\t0.55 0.72 0.7 0.82\tL\tNew York Cattle Market\tNew York\tSept. 12th, 1871\t\n\tFirst quality\tcts per lb\ts\t12@12 1/2\n\tMedium, or good, fair quality\tcts per lb\ts\t11 1/4@11 1/2\n\tThat of ordinary thin Steers, and Cows\tcts per lb\ts\t9@10\n\tInferior or lowest grade of Cattle\tcts per lb\ts\t7@8\nN\tThe \"Dealers pay the following Prices\" section is a local market report for Williamsburgh. The \"Cleveland Wholesale Market\" section is also local. The \"New York Cattle Market\" is distant.",
+ "usage": {
+  "prompt_tokens": 1781,
+  "completion_tokens": 761,
+  "total_tokens": 2542,
+  "cost": 0.0002032,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0002032,
+   "upstream_inference_prompt_cost": 8.905e-05,
+   "upstream_inference_completions_cost": 0.00011415
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 16.13,
+ "cost": 0.0002032,
+ "error": null,
+ "model": "google/gemma-3-12b-it",
+ "id": "ML_sn83035216_18710916e1",
+ "extra": {}
+}

@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.065 0.711 0.180 0.839\tL\tMARKETS.\tWhite Cloud\tWhite Cloud column of a three-column table (White Cloud, St. Joseph, St. Louis)\t\tLocal column only. St. Joseph and St. Louis columns in the same table are listed as distant.\n\t\tWheat\t\t50@80\t\tu\t1\n\t\tCorn\t\t35\t\tu\t1\n\t\tOats\t\t25@30\t\tu\t1\n\t\tBarley\t\t65@80\t\tu\t1\n\t\tPotatoes\t\t20\t\tu\t1\n\t\tFlour\t\t2.25@3.00\tper 100\tu\t1\n\t\tLard\t\t20\t\tu\t1\n\t\tButter\t\t25\t\tu\t1\n\t\tEggs\t\t25\tper doz.\tu\t1\n\t\tHides, flint\t\t15\tper lb\tu\t1\n\t\tSalt\t\t4.50\tper bbl.\tu\t1\n\t\tSugar\t\t14@20\tper lb\tu\t1\n\t\tCoffee\t\t25@28\t\tu\t1\n\t\tWool, washed\t\t35@50\t\tu\t1\n\t\tDried Apples\t\t12½\t\tu\t1\n\t\tDried Peaches\t\t15\t\tu\t1\n\t\tFence Wire\t\t9½\t\tu\t1\n\t\tFence Nails\t\t6.00\tper keg\tu\t1\n\t\tLumber\t\t1.75\tper 100 ft.\tu\t1\n\t\tHogs\tgross\t7.50\tper 100\tu\t1\nR\t3\t0.065 0.711 0.180 0.839\tD\tMARKETS. (St. Joseph column)\tSt. Joseph\t\t\t\tMiddle column of the table\nR\t3\t0.065 0.711 0.180 0.839\tD\tMARKETS. (St. Louis column)\tSt. Louis\t\t\t\tRight column of the table\nN\tWhite Cloud column has no entries for Bacon and Hams (blank). Unit symbols printed as ℘ were read as \"per\".",
+ "usage": {
+  "prompt_tokens": 2460,
+  "completion_tokens": 1402,
+  "total_tokens": 3862,
+  "cost": 0.01894,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.01894,
+   "upstream_inference_prompt_cost": 0.00492,
+   "upstream_inference_completions_cost": 0.01402
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 833,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 9.88,
+ "cost": 0.01894,
+ "error": null,
+ "model": "anthropic/claude-sonnet-5.5",
+ "id": "ML_sn82015486_18700113e1",
+ "extra": {}
+}

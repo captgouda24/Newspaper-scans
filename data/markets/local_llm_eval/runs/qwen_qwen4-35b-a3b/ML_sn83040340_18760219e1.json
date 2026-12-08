@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3 3\nR\t3\t0.40 0.33 0.55 0.55\tL\tIOLA MARKET.\tIola\t\t\n\t\tCATTLE AND HOGS\tLive hogs\t\t6 25\t\tu\t1\n\t\tCATTLE AND HOGS\tDressed hogs\t\t7.00\t\tu\t1\n\t\tCATTLE AND HOGS\tMilch cows\t\t20 00@30 00\t\tu\t1\n\t\tCATTLE AND HOGS\tFat cattle\t\t2 00@2 50\t\tu\t1\n\t\tGRAIN\tWheat\tbest\t$1 06\t\tu\t1\n\t\tGRAIN\tWheat\t2nd best\t75c\t\tu\t1\n\t\tGRAIN\tCorn\t\t20 c\t\tu\t1\n\t\tGRAIN\tOats\t\t20 c\t\tu\t1\n\t\tPRODUCE\tGreen Apples\t\t$1.00@150\t\tu\t1\n\t\tPRODUCE\tBeans (Dry)\t\t1.00@1.25\t\tu\t1\n\t\tPRODUCE\tBeets\t\t50 c\t\tu\t1\n\t\tPRODUCE\tTurnips\t\t15 c\t\tu\t1\n\t\tPRODUCE\tButter\t1st quality\t12½ c\t\tu\t1\n\t\tPRODUCE\tButter\t2d quality\t10 c\t\tu\t1\n\t\tPRODUCE\tIrish potatoes\t\t20 c\t\tu\t1\n\t\tPRODUCE\tEggs\t\t8 c\t\tu\t1\n\t\tPRODUCE\tChickens, live\t\t2 00\tper dozen\tu\t1\n\t\tHIDES\tGreen\t\t4 c\t\tu\t1\n\t\tHIDES\tDry flint\t\t10 c\t\tu\t1\n\t\tWOOD\tHickory\t\t3 00@3 50\t\tu\t1\n\t\tSALT\tOhio River\t\t2 50\t\tu\t1\n\t\tSALT\tSaginaw\t\t2 65\t\tu\t1\n\t\tPROVISIONS AT RETAIL—Iola Mills\tXXXX\t4 00\tper 100 lbs\tu\t1\n\t\tPROVISIONS AT RETAIL—Iola Mills\tXXX\t3 25\t\tu\t1\n\t\tPROVISIONS AT RETAIL\tGraham Flour\t\t4 00\t\tu\t1\n\t\tPROVISIONS AT RETAIL\tCorn meal\t\t1 00\tper 100 pounds\tu\t1\n\t\tPROVISIONS AT RETAIL\tSalt pork\t\t16 c\tper pound\tu\t1\n\t\tPROVISIONS AT RETAIL\tSugar cured hams\t\t17 c\t\tu\t1\n\t\tPROVISIONS AT RETAIL\tChoice steak\t\t10 c\t\tu\t1\n\t\tCOFFEE\tBest Rio\t\t28½ c\tper pound\tu\t1\n\t\tCOFFEE\tSecond Rio\t\t26½ c\tper pound\tu\t1\n\t\tTEA\tImperial\t\t50@1 40\t\tu\t1\n\t\tTEA\tGunpowder\t\t1 25@1 5\t\tu\t1\n\t\tTEA\tJapan\t\t1 00\t\tu\t1\n\t\tSUGAR\tA\t\t12½ c\t\tu\t1\n\t\tSUGAR\tEx C\t\t12½ c\t\tu\t1\n\t\tSUGAR\tXXX\t\t11½ c\t\tu\t1\n\t\tSUGAR\tNew Orleans\t\t11 c\t\tu\t1\n\t\tMOLASSES\tSugar house molasses\t\t65@80 c\t\tu\t1\n\t\tMOLASSES\tGolden Syrup\t\t1 00\t\tu\t1\n\t\tMOLASSES\tNew Orleans\t\t1 00\t\tu\t1\n\t\tMOLASSES\tSorghum\t\t50 c\t\tu\t1\n\t\tMISCELLANEOUS\tCoal oil\t\t25 c\tper gallon\tu\t1\n\t\tMISCELLANEOUS\tStone ware\t\t12½@15\tper gallon\tu\t1\n\t\tMISCELLANEOUS\tFruit jars, glass\t\t1 50@3 00\tper dozen\tu\t1\nN\tBoth images are overlapping crops of page 3. Iola is the Allen County seat, treated as local. The \"Choice Spring\" flour line is printed with no price and is omitted. The table also lists retail provisions (flour, coffee, tea, sugar, molasses, misc.) under the same IOLA MARKET heading.",
+ "usage": {
+  "prompt_tokens": 2569,
+  "completion_tokens": 5542,
+  "total_tokens": 8111,
+  "cost": 0.00176536,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00176536,
+   "upstream_inference_prompt_cost": 0.00010276,
+   "upstream_inference_completions_cost": 0.0016626
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 4510,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Venice",
+ "finish": "stop",
+ "seconds": 17.92,
+ "cost": 0.00176536,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn83040340_18760219e1",
+ "extra": {}
+}

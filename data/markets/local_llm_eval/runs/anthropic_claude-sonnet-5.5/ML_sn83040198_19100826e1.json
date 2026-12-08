@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.619 0.522 0.763 0.669\tL\tLocal Market Report.\t\t\tCorrected every Thursday morning.\t\n\t\tWheat\tNo. 2\t$ 90\tper bushel\tu\t1\n\t\tCorn\t\t60\tper bushel\tu\t1\n\t\tFlour\t1st grade\t2 70\tper cwt\tu\t1\n\t\tFlour\t2nd grade\t2 60\tper cwt\tu\t1\n\t\tCorn meal\t\t1 70\tper cwt\tu\t1\n\t\tCorn chop\t\t1 40\tper cwt\tu\t1\n\t\tBran\t\t1 00\tper cwt\tu\t1\n\t\tShorts\t\t1 10\tper cwt\tu\t1\n\t\tLard\t\t15\tper pound\tu\t1\n\t\tButter\t\t20\tper pound\tu\t1\n\t\tEggs\t\t14\tper dozen\tu\t1\n\t\tHens\t\t08\tper pound\tu\t1\n\t\tRoosters\t\t15\teach\tu\t1\n\t\tHides\t\t6\tper pound\tu\t1\n\t\tCattle butchered\t\t3½c\t\tu\t1\n\t\tHogs\t\t8¼c\t\tu\t1\n\t\tSpring Chickens\t\t10c\t\tu\t1\nN\tThe report has no town named, so the market_place is blank. The butter price is printed with an odd first glyph, read as 20. The page also has a \"Pawnee Rock\" news column, which is not a market report.",
+ "usage": {
+  "prompt_tokens": 2700,
+  "completion_tokens": 940,
+  "total_tokens": 3640,
+  "cost": 0.0148,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0148,
+   "upstream_inference_prompt_cost": 0.0054,
+   "upstream_inference_completions_cost": 0.0094
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 522,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 7.16,
+ "cost": 0.0148,
+ "error": null,
+ "model": "anthropic/claude-sonnet-5.5",
+ "id": "ML_sn83040198_19100826e1",
+ "extra": {}
+}

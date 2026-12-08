@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\nR\t3\t0.49 0.72 0.84 0.81\tL\tRAVENNA MARKET.\tRavenna\t\tBuyers pay the following prices:\t\n\t\tWheat\t \t1 10\t \tb\t1\n\t\tRye\t \t \t90\t \tb\t1\n\t\tCorn\t \t \t70\t \tb\t1\n\t\tOats\t \t \t40\t \tb\t1\n\t\tBarley\t \t \t1 00\t \tb\t1\n\t\tFlour\t \t \t6 00@7 40\t \tb\t1\n\t\tPotatoes\t \t \t30@35\t \t \tb\t1\n\t\tWhite Beans\t \t \t1 50\t \tb\t1\n\t\tGreen Apples\t \t \t75@1 00\t \tb\t1\n\t\tDried Apples\t \t \t 10\t \tb\t1\n\t\tRags\t \t \t 8\t \tb\t1\n\t\tHay \t \t 12 00@15 00\t per ton\tb\t1\n\t\tButter\t \t \t25@28\t \tb\t1\n\t\tCheese, dull\t \t \t10@14\t \tb\t1\n\t\tEggs\t \t \t22@25\t \tb\t1\n\t\tBeef\t \t \t 8@9\t \tb\t1\n\t\tTallow\t \t \t 9\t \tb\t1\n\t\tPork\t \t \t15@18\t \tb\t1\n\t\tHams\t \t \t 18\t \tb\t1\n\t\tShoulders\t \t \t 14\t \tb\t1\n\t\tSides\t \t \t 16\t \tb\t1\n\t\tLard\t \t \t 18\t \tb\t1\n\t\tHoney\t \t \t 30\t \tb\t1\n\t\tBeeswax\t \t \t25@30\t \tb\t1\nR\t1\t0.35 0.17 0.52 0.35\tL\tMARKETS.\tCleveland, Jan. 10, 1870\tJan. 10, 1870\tFlour—Market dull and steady. We quote:\t\n\t\tFlour\tCity made XXX white\t7.25@7.50\t \tb\t1\n\t\tFlour\tCountry made XX\t5.00@5.75\t \tb\t1\n\t\tWheat\t \t \t \t \t \t \nR\t1\t0.35 0.17 0.52 0.35\tL\tMARKETS.\tCleveland, Jan. 10, 1870\tJan. 10, 1870\tFlour—Market dull and steady. We quote:\t\n\t\tWheat\t \t \t \t \t \t \nR\t1\t0.35 0.17 0.52 0.35\tL\tMARKETS.\tNew York, Jan. 11, 1870\tJan. 11, 1870\tFlour and hay; dairy and declining; sales at 86c for new market.\t\n\t\tFlour\t \t \t \t \t \n\t\tHay\t \t \t \t \t \nN\tImage 1 contains a Cleveland market report which is local to the context of the paper's region (Ohio). Image 1 also contains a New York report, but it is a single line of text without a price table, so it is treated as local market info.",
+ "usage": {
+  "prompt_tokens": 1791,
+  "completion_tokens": 887,
+  "total_tokens": 2678,
+  "cost": 0.00037444,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 640,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00037444,
+   "upstream_inference_prompt_cost": 0.00013495,
+   "upstream_inference_completions_cost": 0.00023949
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 2.11,
+ "cost": 0.00037444,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_sn83035083_18700113e1",
+ "extra": {}
+}

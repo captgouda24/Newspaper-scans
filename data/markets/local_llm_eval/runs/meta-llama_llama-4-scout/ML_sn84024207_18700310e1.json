@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3 6\nR\t6\t0.485 0.306 0.617 0.568\tD\tLancaster Markets\tLancaster\t\tCorrected weekly by \t\n\t\tFlour\t\t$6.00@6.40 per bbl\t\tb\t1\n\t\tWhout\t\t$0.95@1.60 per bu\t\tb\t1\n\t\tCorn\t\t$0.55@0.60 per bu\t\tb\t1\n\t\tRye\t\t$0.65@0.70 per bu\t\tb\t1\n\t\tBarley\t\t$1.00@1.10 per bu\t\tb\t1\n\t\tOats\t\t$0.40 per bu\t\tb\t1\n\t\tPotatoes\t\t$0.50@0.60 per ?\t\tb\t1\n\t\tOnions\t\t$0.60@0.80 per ?\t\tb\t1\n\t\tButter\t\t$2.80@3.00 per lb\t\tb\t1\n\t\tLard\t\t$1.60@1.80 per ?\t\tb\t1\n\t\tHams\t\t$1.80@2.00 per ?\t\tb\t1\n\t\tSides\t\t$1.60@1.20 per ?\t\tb\t1\n\t\tShoulders\t\t$1.50@1.10 per ?\t\tb\t1\n\t\tTallow\t\t$0.80@0.90 per ?\t\tb\t1\n\t\tEggs\t\t$0.15 per doz\t\tb\t1\n\t\tHay\t\t$10 per ton\t\tb\t1\n\t\tDried Apples\t\t$0.10 per lb\t\tb\t1\n\t\tPeaches\t\t$0.10 per ?\t\tb\t1\nN\tnearby towns not specified; distant markets (Cincinnati, New York) also reported.",
+ "usage": {
+  "prompt_tokens": 5395,
+  "completion_tokens": 408,
+  "total_tokens": 5803,
+  "cost": 0.0006619,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0006619,
+   "upstream_inference_prompt_cost": 0.0005395,
+   "upstream_inference_completions_cost": 0.0001224
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 11.72,
+ "cost": 0.0006619,
+ "error": null,
+ "model": "meta-llama/llama-4-scout",
+ "id": "ML_sn84024207_18700310e1",
+ "extra": {}
+}

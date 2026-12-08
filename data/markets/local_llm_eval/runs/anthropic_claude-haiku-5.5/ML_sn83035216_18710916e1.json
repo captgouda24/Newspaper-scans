@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3 3 3\nR\t3\t0.57 0.50 0.69 0.58\tL\tAshtabula Market.\tAshtabula\tSept. 15th, 1871\tCOMMERCIAL.\tLocal by assumption: the paper's own town is not named in the OCR, so this is recorded as local. \"Dealers pay the following Prices\" are buying prices. Corn Meal and Chopped Feed are listed as selling prices per ton.\n\t\tWheat\tNo. 1 White\t$1 30@1 40\t\tb\t1\n\t\tWheat\tNo. 1 Red\t1 25@1 35\t\tb\t1\n\t\tCorn\tShelled\t60\t\tb\t1\n\t\tCorn\tIn the ear\t35\t\tb\t1\n\t\tOats\t\t37½\t\tb\t1\n\t\tButter\t\t17 to 19\t\tb\t1\n\t\tCheese\t\t7 to 8¼\t\tb\t1\n\t\tDried Apples\t\t6\t\tb\t1\n\t\tLard\t\t11\t\tb\t1\n\t\tEggs\t\t14\t\tb\t1\n\t\tPotatoes\t\t40\t\tb\t1\n\t\tCorn Meal\tPer ton, selling price\t28 00\tper ton\ts\t1\n\t\tChopped Feed\tCorn and oats\t28 00\tper ton\ts\t1\nR\t3\t0.56 0.58 0.70 0.75\tD\tCleveland Wholesale Market.\tCleveland\tWednesday, Sept. 13\t\t\tCleveland is a big city, so this report is distant. No rows transcribed.\nR\t3\t0.56 0.75 0.69 0.80\tD\tNew York Cattle Market.\tNew York\tNew York, Sept. 12th, 1871\t\t\tNew York is a big city, so this report is distant. No rows transcribed.\nN\tAshtabula is recorded as local because the paper's town is not named in the OCR. Corn Meal and Chopped Feed are included as selling prices per ton, but may be treated as feed tables. Ashtabula Market prices are printed without a unit.",
+ "usage": {
+  "prompt_tokens": 4117,
+  "completion_tokens": 3572,
+  "total_tokens": 7689,
+  "cost": 0.0021977,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0021977,
+   "upstream_inference_prompt_cost": 0.0004117,
+   "upstream_inference_completions_cost": 0.001786
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2951,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 16.48,
+ "cost": 0.0021977,
+ "error": null,
+ "model": "anthropic/claude-haiku-5.5",
+ "id": "ML_sn83035216_18710916e1",
+ "extra": {}
+}

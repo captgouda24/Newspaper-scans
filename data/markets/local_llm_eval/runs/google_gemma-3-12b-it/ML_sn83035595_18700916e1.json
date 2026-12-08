@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3 4 5\nR\t3\t0.146 0.09 0.23 0.315\tL\tOn Thursday morning,\tDelaware\t\t\t\nR\t3\t0.346 0.77 0.483 1.0\tL\tMarkets.\tDelaware\tCorrected weekly by\t\n\tsection\tcommodity_text\tgrade_text\tprice_text\tper_text\tside b/s/u\tlegible 1/0\n\tWheat\t?\t$1.00\tper bu\tb\t1\nR\t3\t0.543 0.196 0.682 0.545\tL\tDelaware Retail market.\tDelaware\t\n\tsection\tcommodity_text\tgrade_text\tprice_text\tper_text\tside b/s/u\tlegible 1/0\n\tGold\t35\tbonds 1867\tper\tb\t1\n\tFlour\tbest brands\t.97\tper bu\tb\t1\nR\t3\t0.849 0.46 0.986 0.748\tL\tCountry Produce\tDelaware\t\t\t\n\tsection\tcommodity_text\tgrade_text\tprice_text\tper_text\tside b/s/u\tlegible 1/0\n\tHOGS\tPrime\t$8 50@9 50\tper 100 lbs\tb\t1\n\tHOGS\tCommon\t875@9 25\tper 100 lbs\tb\t1\nR\t5\t0.55 0.67 0.48 0.60\tL\tNew York Live Stock Market.\tNew York\tSept. 12, 1870.\t\n\tsection\tcommodity_text\tgrade_text\tprice_text\tper_text\tside b/s/u\tlegible 1/0\n\tBEEF\tExtra\t16 1/2@17c\tper lb\tb\t1\n\tBEEF\tCommon\t13 1/2@15c\tper lb\tb\t1\n\tBEEF\tInterior\t1@1 1/8c\tper lb\tb\t1\n\tBEEF\tAverage\t13 1/4c\tper lb\tb\t1\n\tSHEEP\tExtra\t6@6 1/4c\tper lb\tb\t1\n\tSHEEP\tCommon\t5 1/2@6c\tper lb\tb\t1\n\tSHEEP\tDressed\t4@4 1/2c\tper lb\tb\t1\n\tHOGS\tAlive\t12 1/2@13c\tper lb\tb\t1\n\tHOGS\tReceipts\t17,677\tper\tb\t1\nN\tPrices for Oats, Rye, Corn, and Wheat are listed on page 3, but are not clearly formatted as a market report.",
+ "usage": {
+  "prompt_tokens": 2427,
+  "completion_tokens": 692,
+  "total_tokens": 3119,
+  "cost": 0.00022515,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00022515,
+   "upstream_inference_prompt_cost": 0.00012135,
+   "upstream_inference_completions_cost": 0.0001038
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 15.59,
+ "cost": 0.00022515,
+ "error": null,
+ "model": "google/gemma-3-12b-it",
+ "id": "ML_sn83035595_18700916e1",
+ "extra": {}
+}

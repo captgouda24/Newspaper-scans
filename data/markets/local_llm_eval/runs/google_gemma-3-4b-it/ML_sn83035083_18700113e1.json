@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t2\t0.49 0.757 0.699 0.997\tL\tOSKALOOSA MARKETS.\tOskaloosa\tCorrected Wednesday\t\t\n\t\tWheat\tNo. 2\t60@65\tper bu\tb\t1\n\t\tCorn\tNo. 2\t70@75\tper bu\tb\t1\n\t\tOats\tNo. 2\t40@45\tper bu\tb\t1\n\t\tRye\tNo. 2\t35@40\tper bu\tb\t1\n\t\tBarley\tNo. 2\t100\tper bu\tb\t1\n\t\tFlour\tNo. 2\t6 00@70\tper cwt\tb\t1\n\t\tPotatoes\tNo. 2\t.30@.35\tper bb\tb\t1\n\t\tWhite Beans\t1 50\tshoulders\t14\t1\n\t\tDried Apples\t.75@1\t10\tsides\t18\t1\n\t\tHay\tton, 12\t00@15\tcwt\tb\t1\nN\tNotes: Local market report for Oskaloosa.",
+ "usage": {
+  "prompt_tokens": 1786,
+  "completion_tokens": 279,
+  "total_tokens": 2065,
+  "cost": 0.0001758,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0001758,
+   "upstream_inference_prompt_cost": 0.00013395,
+   "upstream_inference_completions_cost": 4.185e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 2.97,
+ "cost": 0.0001758,
+ "error": null,
+ "model": "google/gemma-3-4b-it",
+ "id": "ML_sn83035083_18700113e1",
+ "extra": {}
+}

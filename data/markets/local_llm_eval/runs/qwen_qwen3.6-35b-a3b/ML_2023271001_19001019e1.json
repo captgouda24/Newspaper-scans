@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t7\nN\tNo market reports found; image contains a political article discussing Idaho's industries (mining, cattle, sheep) and historical values/prices, but no formal market report table or list.",
+ "usage": {
+  "prompt_tokens": 1689,
+  "completion_tokens": 2917,
+  "total_tokens": 4606,
+  "cost": 0.00276503,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00276503,
+   "upstream_inference_prompt_cost": 0.0001689,
+   "upstream_inference_completions_cost": 0.00259613
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2872,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "CoreWeave",
+ "finish": "stop",
+ "seconds": 15.54,
+ "cost": 0.00276503,
+ "error": null,
+ "model": "qwen/qwen3.6-35b-a3b",
+ "id": "ML_2023271001_19001019e1",
+ "extra": {}
+}

@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\n\nR\t2\t0.034 0.498 0.172 0.711\tL\tLocal Markets\tEmporia, Kans.\tJune 16, 1876\tCorn 20 to 28cts; wheat 50 to 90; oats 15cts. only, to-day; butter 10 to 12 1/4, and eggs the same; new potatoes plenty at 40 cents per peck; green peas 80cts per peck; strawberries nearly gone, not being sold below 25cts. per quart.\n\t\tCorn\t-\t20 to 28\tper cwt\t-\t0\n\t\tWheat\t-\t50 to 90\tper bu\t-\t0\n\t\tOats\t-\t15\tper bu\t-\t0\n\t\tButter\t-\t10 to 12 1/4\tper lb\t-\t0\n\t\tEggs\t-\tthe same\tper dozen\t-\t0\n\t\tNew potatoes\t-\t40\tper peck\t-\t0\n\t\tGreen peas\t-\t80\tper peck\t-\t0\n\t\tStrawberries\t-\t25\tper quart\t-\t0\n\nN\tNo market reports on pages 1 or 3 outside the transcribed box on page 2. Page 3 box 2 is an advertisement, not a market report.",
+ "usage": {
+  "prompt_tokens": 5544,
+  "completion_tokens": 344,
+  "total_tokens": 5888,
+  "cost": 0.0010624,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 640,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0010624,
+   "upstream_inference_prompt_cost": 0.0009936,
+   "upstream_inference_completions_cost": 6.88e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Mistral",
+ "finish": "stop",
+ "seconds": 8.75,
+ "cost": 0.0010624,
+ "error": null,
+ "model": "mistralai/ministral-14b-2512",
+ "id": "ML_sn82016419_18760616e1",
+ "extra": {}
+}

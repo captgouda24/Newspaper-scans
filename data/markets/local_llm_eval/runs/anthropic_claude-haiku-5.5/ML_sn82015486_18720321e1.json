@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3 3\nR\t3\t0.16 0.53 0.29 0.60\tL\tWHITE CLOUD MARKET.\tWhite Cloud\t\t\tHeading gives no date; local White Cloud list, no date printed. Includes grocery and nail prices within the list.\n\t\tWheat\tFall Wheat\t1 35@$1.50\t\tu\t1\n\t\tCorn\t\t20@22½c\t\tu\t1\n\t\tOats\t\t25c\t\tu\t1\n\t\tBarley\t\t25@50c\t\tu\t1\n\t\tPotatoes\t\t70@75c\t\tu\t1\n\t\tFlour\t\t$4.75@5.00\tper hundred\tu\t1\n\t\tPork\tClear sides\t10c\t\tu\t1\n\t\tPork\tHams\t12½c\t\tu\t1\n\t\tPork\tLard\t10c\t\tu\t1\n\t\tButter\t\t15c\t\tu\t1\n\t\tEggs\t\t10c\t\tu\t1\n\t\tHides\tDry flint\t16?c\t\tu\t0\n\t\tWool\tWashed\t40@50c\t\tu\t1\n\t\tGroceries\tSugar\t12½@16½c\t\tu\t1\n\t\tGroceries\tCoffee\t28c\t\tu\t1\n\t\tGroceries\tSalt\t$3.50\tper bbl\tu\t1\n\t\tGroceries\tDried Apples\t12½c\t\tu\t1\n\t\tGroceries\tDried Peaches\t12½c\t\tu\t1\n\t\tChickens\t\t$2.50\tper dozen\tu\t1\n\t\tNails\t\t$6.50\tper keg\tu\t1\n\t\tCottonwood Lumber\t\t$18.00@20.00\tper M\tu\t1\n\t\tHogs\t\t$3.25\tper 100 pounds, gross\tu\t1\nR\t3\t0.16 0.60 0.29 0.70\tD\tST. LOUIS MARKET.\tSt. Louis\tMarch 18\t\t\nR\t3\t0.14 0.69 0.29 0.77\tD\tCHICAGO MARKET.\tChicago\tMarch 18\t\t\nN\tImage 2 is an overlapping zoom of the Chicago Market report already in image 1; it is recorded once. The White Cloud \"Hides\" price is partly illegible.",
+ "usage": {
+  "prompt_tokens": 3412,
+  "completion_tokens": 3598,
+  "total_tokens": 7010,
+  "cost": 0.0021402,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0021402,
+   "upstream_inference_prompt_cost": 0.0003412,
+   "upstream_inference_completions_cost": 0.001799
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2943,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 16.2,
+ "cost": 0.0021402,
+ "error": null,
+ "model": "anthropic/claude-haiku-5.5",
+ "id": "ML_sn82015486_18720321e1",
+ "extra": {}
+}

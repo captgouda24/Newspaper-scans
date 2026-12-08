@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t2 3\nR\t3\t0.785 0.635 0.955 0.995\tL\tTHE BROWNVILLE MARKETS.\tBrownsville\tAugust 28, 1879.\t\t\n\tLivestock\tLive Stock\t\tbu\t1\nHogs\t\t50@2.75\t\tper bu\tselling\t1\nSteers\t\tfair to choice\t2.50@2.75\t\tper bu\tselling\t1\nCows, fat\t\t2.00@2.50\t\tper bu\tselling\t1\nR\t3\t0.783 0.569 0.957 0.923\tL\tCOMMERCIAL.\tTHE BROWNVILLE MARKETS.\tBrownsville\tAugust 28, 1879.\t\t\n\tGrain Market\tWheat, choice fall\t\t70@ 70\tselling\t1\nWheat, choice spring\t\t65@ 70\tselling\t1\nRye\t\t@ 25\tselling\t1\nBarley\t\t20@ 60\tselling\t1\nCorn\t\tin the ear\tshelled\t@ 22\tselling\t1\n\tN\tStreet Market-produce not local market report: skip.",
+ "usage": {
+  "prompt_tokens": 5980,
+  "completion_tokens": 261,
+  "total_tokens": 6241,
+  "cost": 0.0006763,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0006763,
+   "upstream_inference_prompt_cost": 0.000598,
+   "upstream_inference_completions_cost": 7.83e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 7.21,
+ "cost": 0.0006763,
+ "error": null,
+ "model": "meta-llama/llama-4-scout",
+ "id": "ML_sn84020109_18790828e1",
+ "extra": {}
+}

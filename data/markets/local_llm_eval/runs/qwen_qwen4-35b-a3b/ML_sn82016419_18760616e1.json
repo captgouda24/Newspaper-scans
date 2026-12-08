@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\nR\t2\t0.04 0.47 0.17 0.59\tL\t\tCorn 20 to 28cts; wheat 50 to 90; oats 15cts. only, to-day; butter 10 to 12½, and eggs the same; new potatoes plenty at 40 cents per peck; green peas 30cts per peck; strawberries nearly gone, not being sold below 25cts. per quart.\t\t\n\tCorn\t\t20@28\tcts\t\t1\n\tWheat\t\t50@90\tcts\t\t1\n\tOats\t\t15\tcts\t\t1\n\tButter\t\t10@12½\tcts\t\t1\n\tEggs\t\tsame\tcts\t\t1\n\tNew potatoes\t\tplenty at 40\tper peck\t\t1\n\tGreen peas\t\t30\tper peck\t\t1\n\tStrawberries\t\tnearly gone, not being sold below 25\tper quart\t\t1\nN\tMarket report on page 3 (image 2) is a short local produce price list with no heading; town not printed in the excerpt but the issue is Emporia, Kansas. Images 1 and 3 contain no market reports (article text and grocery/produce dealer ads).",
+ "usage": {
+  "prompt_tokens": 4262,
+  "completion_tokens": 708,
+  "total_tokens": 4970,
+  "cost": 0.0005106,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0005106,
+   "upstream_inference_prompt_cost": 0.00025572,
+   "upstream_inference_completions_cost": 0.00025488
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 402,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 2.89,
+ "cost": 0.0005106,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn82016419_18760616e1",
+ "extra": {}
+}

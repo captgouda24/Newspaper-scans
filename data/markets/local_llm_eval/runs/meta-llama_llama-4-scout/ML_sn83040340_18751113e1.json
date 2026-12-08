@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3 \nR\t3\t0.409 0.034 0.567 0.269\tL\tIOLA MARKET.\tOskaloosa\tCorrected Wednesday\t\t\n\t\tCattle and Hogs.\tLivestock\tLive hogs.\t\t6.50\t\tbu\ts\t1\n\t\tCattle and Hogs.\tLivestock\tDressed hogs.\t\t8.00\t\tbu\ts\t1\n\t\tCattle and Hogs.\tLivestock\tMilch cows.\t\t20.00@30.00\t\tbu\ts\t1\n\t\tCattle and Hogs.\tLivestock\tFat cattle.\t\t2.00@2.50\t\tbu\ts\t1\n\t\tGrain.\tGrain\tWheat, best.\t\t.61\t20\tbu\ts\t1\n\t\tGrain.\tGrain\tWheat, 2nd best.\t\t1.00\t\tbu\ts\t1\n\t\tGrain.\tGrain\tCorn.\t\t20 c\t\tbu\ts\t1\n\t\tGrain.\tGrain\tOats.\t\t20 c\t\tbu\ts\t1\n\t\tProduce.\tProduce\tGreen Apples.\t\t$1.00@150\t\tbu\ts\t1\n\t\tProduce.\tProduce\tBeans (Dry).\t\t1.50@2.00\t\tbu\ts\t1\n\t\tProduce.\tProduce\tBeets.\t\t50 c\t\tbu\ts\t1\n\t\tProduce.\tProduce\tTurnips.\t\t15 c\t\tbu\ts\t1\n\t\tProduce.\tProduce\tButter, 1st quality.\t\t12 1/2 c\t\tbu\ts\t1\n\t\tProduce.\tProduce\tButter, 2d quality.\t\t15 c\t\tbu\ts\t1\n\t\tProduce.\tProduce\tIrish potatoes.\t\t20 c\t\tbu\ts\t1\n\t\tProduce.\tProduce\tEggs.\t\t12 1/2 c\t\tbu\ts\t1\n\t\tProduce.\tProduce\tChickens, live, per dozen.\t\t2.00\t\tbu\ts\t1\n\t\tHides.\tHides.\tGreen.\t\t4 c\t\tbu\ts\t1\n\t\tHides.\tHides.\tDry flint.\t\t10 c\t\tbu\ts\t1\n\t\tWood.\tWood.\tHickory.\t\t.3 00@3 50\t\tbu\ts\t1\n\t\tSalt.\tSalt.\tOhio River.\t\t2 50\t\tbu\ts\t1\n\t\tSalt.\tSalt.\tSaginaw.\t\t2 70\t\tbu\ts\t1\nN\tnone",
+ "usage": {
+  "prompt_tokens": 5395,
+  "completion_tokens": 587,
+  "total_tokens": 5982,
+  "cost": 0.0007156,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0007156,
+   "upstream_inference_prompt_cost": 0.0005395,
+   "upstream_inference_completions_cost": 0.0001761
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 13.24,
+ "cost": 0.0007156,
+ "error": null,
+ "model": "meta-llama/llama-4-scout",
+ "id": "ML_sn83040340_18751113e1",
+ "extra": {}
+}

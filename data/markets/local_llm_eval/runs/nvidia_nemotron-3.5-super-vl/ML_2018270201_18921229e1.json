@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.041 0.169 0.302 0.525\tL\tHARRISON MARKET.\tHarrison\tCorrected every Thursday.\t\t\n\t\tWheat\tper bushel\t45@50\tper bushel\tu\t1\n\t\tOats\tper bushel\t30\tper bushel\tu\t1\n\t\tCorn\tper bushel\t40\tper bushel\tu\t1\n\t\tShorts\tper hundred\t1.00\tper hundred\tu\t1\n\t\tBran\tper hundred\t.90\tper hundred\tu\t1\n\t\tFeed-chopped\tper hundred\t1.25\tper hundred\tu\t1\n\t\tPotatoes\tper bushel\t.50\tper bushel\tu\t1\n\t\tButter\tper lb\t.20\tper lb\tu\t1\n\t\tEggs\tper doz\t.20\tper doz\tu\t1\n\t\tPoultry\tper doz\t2.40\tper doz\tu\t1\n\t\tHens\tper lb\t.3\tper lb\tu\t1\n\t\tBeans\tper lb\t.4%\tper lb\tu\t1\n\t\tCoal\tper ton\t4.50\tper ton\tu\t1\n\t\tWood\tper cord\t3.50\tper cord\tu\t1\n\t\tLumber-native\tper m ft\t15.00\tper m ft\tu\t1\nN\tThe market report is in a narrow left column; page box covers the column. Prices are transcribed exactly as printed, including the percent sign on beans.",
+ "usage": {
+  "prompt_tokens": 2849,
+  "completion_tokens": 373,
+  "total_tokens": 3222,
+  "cost": 0.0007563,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0007563,
+   "upstream_inference_prompt_cost": 0.0005698,
+   "upstream_inference_completions_cost": 0.0001865
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "BaseTen",
+ "finish": "stop",
+ "seconds": 1.34,
+ "cost": 0.0007563,
+ "error": null,
+ "model": "nvidia/nemotron-3.5-super-vl",
+ "id": "ML_2018270201_18921229e1",
+ "extra": {}
+}

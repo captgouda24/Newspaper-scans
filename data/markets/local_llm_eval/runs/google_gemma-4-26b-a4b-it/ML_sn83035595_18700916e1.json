@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3 4 5\nR\t2\t0.34 0.54 0.68 0.68\tL\tDelaware Retail market.\tDelaware\t\t\n\t\tFLOUR\tExtra Family\t.7 00\tper bbl.\tu\t1\n\t\tFLOUR\tBuckwheat Flour\t.6 00\tper bbl.\tu\t1\n\t\tFLOUR\tCorn Meal\t.7 00\tper bbl.\tu\t1\n\t\tSUNDRIES.\tHard-refined Sugar\t. 8\tper lb.\tu\t1\n\t\tSUNDRIES.\tCoffee A Sugar\t. 16\tper lb.\tu\t1\n\t\tSUNDRIES.\tExtra C Sugar\t. 15\tper lb.\tu\t1\n\t\tSUNDRIES.\tBrown Sugar\t. 12\tper lb.\tu\t1\n\t\tSUNDRIES.\tChoice Rio Coffee\t. 25\tper lb.\tu\t1\n\t\tSUNDRIES.\tdo Fair\t. 22\tper lb.\tu\t1\n\t\tSUNDRIES.\tJava do\t. 25\tper lb.\tu\t1\n\t\tSUNDRIES.\tRice (Carolina)\t. 35\tper lb.\tu\t1\n\t\tSUNDRIES.\tdo (Mancoon)\t. 32\tper lb.\tu\t1\n\t\tSUNDRIES.\tSyrups-Dripe\t. 10\tper lb.\tu\t1\n\t\tSUNDRIES.\tdo Golden\t. 10\tper lb.\tu\t1\n\t\tSUNDRIES.\tBest Sugar\t. 08\tper lb.\tu\t1\n\t\tSUNDRIES.\tdo Best Sugar\t. 08\tper lb.\tu\t1\n\t\tSUNDRIES.\tMackenzie, No. 1\t. 03\tper lb.\tu\t1\n\t\tSUNDRIES.\tdo No. 2\t. 02\tper lb.\tu\t1\n\t\tSUNDRIES.\tWhite Flour\t. 08\tper lb.\tu\t1\n\t\tSUNDRIES.\tBeans- Navy b/\t. 08\tper lb.\tu\t1\n\t\tSUNDRIES.\tButter b/\t. 20\tper lb.\tu\t1\n\t\tSUNDRIES.\tCheese (old) b/\t. 18\tper lb.\tu\t1\n\t\tSUNDRIES.\tEggs b/\t. 20\tper lb.\tu\t1\n\t\tSUNDRIES.\tLard b/\t. 15\tper lb.\tu\t1\n\t\tSUNDRIES.\tRaisins b/\t. 20\tper lb.\tu\t1\n\t\tSUNDRIES.\tNew Potatoes b/\t. 10\tper lb.\tu\t1\n\t\tSUNDRIES.\tSalt b/\t. 25\tper lb.\tu\t1\n\t\tSUNDRIES.\tHams- cured\t. 30\tper lb.\tu\t1\nR\t3\t0.5 0.1 0.7 0.3\tD\tCincinnati Live Stock Market.\tCincinnati\t\t\t\n\t\tBEEF CATTLE\tPrime\t5 50@6 00\tper cwt.\tu\t1\n\t\tBEEF CATTLE\tCommon\t4 50@5 00\tper cwt.\tu\t1\n\t\tHOGS\tPrime\t8 50@9 25\tper cwt.\tu\t1\n\t\tHOGS\tCommon\t8 75@9 25\tper cwt.\tu\t1\nR\t4\t0.5 0.1 0.9 0.5\tD\tNew York Live Stock Market.\tNew York\tSept. 12, 1870\t\t\n\t\tBEEF CATTLE\tExtra\t16@17c\tper lb.\tu\t1\n\t\tBEEF CATTLE\tPrime\t15@16c\tper lb.\tu\t1\n\t\tBEEF CATTLE\tCommon\t13@15c\tper lb.\tu\t1\n\t\tBEEF CATTLE\tInterior\t7@11c\tper lb.\tu\t1\n\t\tBEEF CATTLE\tAverage\t13@14c\tper lb.\tu\t1\n\t\tSHEEP\tExtra\t6@6 1/2c\tper lb.\tu\t1\n\t\tSHEEP\tPrime\t5@5 1/2c\tper lb.\tu\t1\n\t\tSHEEP\tCommon\t4@4 1/2c\tper lb.\tu\t1\n\t\tHOGS\tDressed\t12@13c\tper lb.\tu\t1\n\t\tHOGS\tAlive\t9@10c\tper lb.\tu\t1\nN\tImage 1 contains a short list of produce prices (Oats, Rye, Corn, Wheat, Flour) but no heading or location is explicitly stated in the snippet; however, it is likely local. I am skipping it as it lacks a clear market heading.\nN\tImage 2 contains a list of census/population statistics, not market reports.\nN\tImage 3 contains a list of various goods and prices (likely a dealer's list or general market summary), but it is not clearly a \"Local Market\" report with a heading. I am treating it as a local report because it lists farm/local produce like \"Oats, 33. Rye, 70c\" and is likely a local dealer's list. (Wait, the rule says \"a dealer's buying list set as a table\" is local. Image 2 is a list of prices for produce/goods).",
+ "usage": {
+  "prompt_tokens": 2427,
+  "completion_tokens": 1311,
+  "total_tokens": 3738,
+  "cost": 0.00046206,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 640,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00046206,
+   "upstream_inference_prompt_cost": 0.0001611855,
+   "upstream_inference_completions_cost": 0.0003008745
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "NextBit",
+ "finish": "stop",
+ "seconds": 13.08,
+ "cost": 0.00046206,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_sn83035595_18700916e1",
+ "extra": {}
+}

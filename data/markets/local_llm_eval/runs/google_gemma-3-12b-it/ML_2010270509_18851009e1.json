@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 3\nR\t1\t0.01 0.81 0.18 1.00\tL\tMARKET REPORT.\tFremont, Elkhorn & Mo. Valley\tCorrected weekly by C. W. COOK.\t\n\t\tProduce\tWheat\tper bu\t40\tb\t1\n\t\tProduce\tRye\tper bu\t30\tb\t1\n\t\tProduce\tOats\tper bu\t20\tb\t1\n\t\tProduce\tBarley\tper bu\t25@30\tb\t1\n\t\tProduce\tPotatoes\tper bu\t25\tb\t1\n\t\tProduce\tOnions\tper bu\t1.00\tb\t1\n\t\tProduce\tButter\tper lb\t10\tb\t1\n\t\tProduce\tEggs\tper doz\t05\tb\t1\n\t\tProduce\tFlour\tper bbl\t2.00@2.25\tb\t1\n\t\tProduce\tHay\tper ton\t2.50\tb\t1\n\t\tProduce\tGreen Hides\tper lb\t03\tb\t1\n\t\tProduce\tDry Hides\tper lb\t05\tb\t1\n\t\tProduce\tDressed Hogs\tper lb\t05\tb\t1\nN\tNo date given.",
+ "usage": {
+  "prompt_tokens": 1470,
+  "completion_tokens": 290,
+  "total_tokens": 1760,
+  "cost": 0.0001755,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0001755,
+   "upstream_inference_prompt_cost": 0.00011025,
+   "upstream_inference_completions_cost": 6.525e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 5.28,
+ "cost": 0.0001755,
+ "error": null,
+ "model": "google/gemma-3-12b-it",
+ "id": "ML_2010270509_18851009e1",
+ "extra": {}
+}

@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.23 0.69 0.41 0.737\tD\tNEW YORK, October 9, 1880. (under THE MARKETS)\tNew York\tOctober 9, 1880\t\tBig-city report\nR\t3\t0.23 0.735 0.41 0.837\tD\tST. LOUIS\tSt. Louis\t\t\tBig-city report. Its paper's home town is not shown in these images, so I treated it as distant.\nR\t3\t0.23 0.836 0.41 0.888\tD\tCHICAGO\tChicago\t\t\tBig-city report\nR\t3\t0.23 0.887 0.41 0.922\tD\tKANSAS CITY\tKansas City\t\t\tBig-city report. Its paper's home town is not shown in these images, so I treated it as distant.\nR\t3\t0.23 0.922 0.41 0.958\tD\tNEW ORLEANS\tNew Orleans\t\t\tBig-city report\nN\tThe whole \"THE MARKETS\" column of 1880-10-09 lists only big-city markets: New York, St. Louis, Chicago, Kansas City and New Orleans. No local market report appears in the images provided.",
+ "usage": {
+  "prompt_tokens": 5783,
+  "completion_tokens": 1079,
+  "total_tokens": 6862,
+  "cost": 0.022356,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.022356,
+   "upstream_inference_prompt_cost": 0.011566,
+   "upstream_inference_completions_cost": 0.01079
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 717,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 9.38,
+ "cost": 0.022356,
+ "error": null,
+ "model": "anthropic/claude-sonnet-5.5",
+ "id": "ML_sn83040340_18801015e1",
+ "extra": {}
+}

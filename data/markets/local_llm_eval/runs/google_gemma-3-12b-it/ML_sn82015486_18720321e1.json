@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3 3\nR\t3\t0.142 0.453 0.309 0.718\tL\tAgricultural Implement's of all kinds, at Marbourg & Lea's.\tMarbourg & Lea's\t\n\t\tProduce\tCommodity\tPrice\t\n\t\tCorn\t25@31\tper bu\tb\t1\n\t\tOats\t18@25\tper bu\tb\t1\n\t\tBarley\t25@30\tper bu\tb\t1\n\t\tPotatoes\t10@15\tper bu\tb\t1\n\t\tFlour\t$4.50@5.00\tper hundred\tb\t1\n\t\tHams\t12@15\tper lb\tb\t1\n\t\tLard\t10\tper lb\tb\t1\n\t\tNot.\t\n\t\tHides\tDry, 9@10\tper lb\tb\t1\n\t\tGroceries\tSugar, 11 1/4@12 1/2\tper lb\tb\t1\n\t\tDried Apples\t12 1/2\tper lb\tb\t1\n\t\tChickens\tper dozen\t$2.50\tb\t1\n\t\tCotton\tper lb\t$0.20@0.25\tb\t1\n\t\tHogs\t$3\t@4 60\tper head\tb\t1\n\t\tCattle\t$3 7/8\t@6 2/8\tper head\tb\t1\nR\t3\t0.15 0.68 0.3 0.78\tD\tCHICAGO MARKET\tChicago\tMarch 18.\t\n\t\tGrain\tCommodity\tPrice\t\n\t\tFlour\tQuiet and firm: extra spring at 6 1/2@7c.\t\n\t\tWheat\tUnsettled and irregular; No. 2 spring at $1 19 1/2@1 20 seller April at $1 17.\t\n\t\tCorn\tA shade firmer; No. 2 mixed at 36 1/2@36 3/4 for seller.\t\n\t\tOats\tA shade firmer; No. 2 at 30c.\t\n\t\tRye\tQuiet and easier at 36@37c.\t\n\t\tBarley\tDull and inactive at 48c.\t\n\t\tProvisions\tSteady: market for mess pork in better demand and firmer at $11 12 1/2@11 20; seller April $11 25@11 30.\t\n\t\tLard\tStrong at $8 25@8 30.\t\n\t\tHams\tin pickle\tSteady at 7 1/2@8c.\t\n\t\tHams\tNominal plain at 7 1/2@8c.\t\n\t\tBulk Meats\tQuiet and steady.\t\n\t\tShoulders\tAt 4c; clear rib at 5 1/2c.\t\n\t\tHogs\tMore active and steady at $4 20@4 70.\t\nN\tChicago market report.",
+ "usage": {
+  "prompt_tokens": 1463,
+  "completion_tokens": 710,
+  "total_tokens": 2173,
+  "cost": 0.00017965,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00017965,
+   "upstream_inference_prompt_cost": 7.315e-05,
+   "upstream_inference_completions_cost": 0.0001065
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 13.63,
+ "cost": 0.00017965,
+ "error": null,
+ "model": "google/gemma-3-12b-it",
+ "id": "ML_sn82015486_18720321e1",
+ "extra": {}
+}

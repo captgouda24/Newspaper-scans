@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.60 0.062 0.715 0.162\tL\tRAVENNA MARKET.\tRavenna\t\tBuyers pay the following prices:\tPaper is published in Ravenna, Ohio (dentist ad says Ravenna, Ohio), so this is local.\n\t\tWheat\t\t$1 40@1 45\t\tb\t1\n\t\tRye\t\t70\t\tb\t1\n\t\tCorn\t30c for ear, shelled\t60\t\tb\t1\n\t\tOats\t\t35\t\tb\t1\n\t\tBarley\t\t70\t\tb\t1\n\t\tBackwheat\t\t75 @ 80\tper bushel\tb\t1\n\t\tFlour\t\t7 50@9 00\t\tb\t1\n\t\tBuckwheat Flour\t\t6¼c\tper pound\tb\t1\n\t\tPotatoes\t\t45@50\t\tb\t1\n\t\tWhite Beans\t\t1 50@1 75\t\tb\t1\n\t\tGreen Apples\t\t75@1,00\t\tb\t1\n\t\tDried Apples\t\t7\t\tb\t1\n\t\tRags\t\t5\t\tb\t1\n\t\tHay\t\t12 00@15 00\tper ton\tb\t1\n\t\tFlax Seed\t\t1 55 @ 1 60\tper bu\tb\t1\n\t\tButter\t\t20\t\tb\t1\n\t\tCheese\tscarce; Retails at\t20c\t\tb\t1\n\t\tEggs\t\t20\t\tb\t1\n\t\tBeef\t\t6@6½\t\tb\t1\n\t\tTallow\t\t7\t\tb\t1\n\t\tPork—Dressed Hogs\t\t5c\t\tb\t1\n\t\tHams\t\t8\t\tb\t1\n\t\tShoulders\t\t6¼\t\tb\t1\n\t\tSides\t\t10\t\tb\t1\n\t\tLard\t\t8@10\t\tb\t1\n\t\tHoney\t\t16@18\t\tb\t1\n\t\tBeeswax\t\t25@30\t\tb\t1\nN\tFlax Straw per ton is listed with no price printed, so it is omitted. The bbox is estimated from the image ticks.",
+ "usage": {
+  "prompt_tokens": 2538,
+  "completion_tokens": 1076,
+  "total_tokens": 3614,
+  "cost": 0.015836,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.015836,
+   "upstream_inference_prompt_cost": 0.005076,
+   "upstream_inference_completions_cost": 0.01076
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 506,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 7.01,
+ "cost": 0.015836,
+ "error": null,
+ "model": "anthropic/claude-sonnet-5.5",
+ "id": "ML_sn83035083_18720222e1",
+ "extra": {}
+}

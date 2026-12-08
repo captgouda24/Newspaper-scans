@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t6\nR\t6\t0.147 0.732 0.314 1.0\tL\tTopeka Market:\tTopeka\tOct. 15\t\t\n\t\tHogs\tMixed\t$5.15@5.55\t\tb\t1\n\t\tHogs\tHeavy\t5.10@5.20\t\tb\t1\n\t\tHogs\tLight\t5.35@5.45\t\tb\t1\n\t\tCattle (Dry Lot)\tSteers\t$3.50@1.25\t\tb\t1\n\t\tCattle (Dry Lot)\tCows and Heifers\t3.00@3.50\t\tb\t1\n\t\tCattle (Grass)\tCows\t$2.50@2.75\t\tb\t1\n\t\tCattle (Grass)\tHeifers\t2.50@3.25\t\tb\t1\n\t\tCalves\tVeal Calves\t$2.50@3.25\t\tb\t1\n\t\tGrain\tNo. 2 Wheat\t.65c\t\tb\t1\n\t\tGrain\tNo. 3 Wheat\t62@63c\t\tb\t1\n\t\tGrain\tWhite Corn\t38c\t\tb\t1\n\t\tGrain\tYellow and Mixed Corn\t38c\t\tb\t1\n\t\tGrain\tNo. 2 Oats\t30c\t\tb\t1\n\t\tGrain\tNo. 3 Oats\t23c\t\tb\t1\n\t\tFruits\tColorado peaches\t$1.10\tper box\tb\t1\n\t\tFruits\tCalifornia quinces\t1.00\tper box\tb\t1\nR\t6\t0.3 0.3 0.44 0.45\tL\tTopeka Hide Market.\tTopeka\tOct. 15\t\t\n\t\tTallow\tNo. 1\t74c\t\tb\t1\nR\t6\t0.3 0.1 0.44 0.2\tD\tRange of Prices on Stocks.\tChicago\t\t\nR\t6\t0.3 0.3 0.44 0.4\tD\tChicago Livestock Market.\tChicago\t\t\nR\t6\t0.3 0.5 0.44 0.6\tD\tKansas City Livestock Market.\tKansas City\t\t\nN\tSteers price \"$3.50@1.25\" transcribed as printed. Distant markets (Chicago, New York, Kansas City, St. Louis) noted in headers but rows omitted.",
+ "usage": {
+  "prompt_tokens": 4016,
+  "completion_tokens": 12722,
+  "total_tokens": 16738,
+  "cost": 0.0063273,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0063273,
+   "upstream_inference_prompt_cost": 0.0006024,
+   "upstream_inference_completions_cost": 0.0057249
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 12114,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 29.98,
+ "cost": 0.0063273,
+ "error": null,
+ "model": "nvidia/nemotron-3.5-super-vl",
+ "id": "ML_sn82016014_19031015e1",
+ "extra": {}
+}

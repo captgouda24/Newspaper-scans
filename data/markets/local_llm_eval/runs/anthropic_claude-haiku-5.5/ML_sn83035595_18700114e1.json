@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3 4\nR\t3\t0.455 0.288 0.555 0.407\tL\tDelaware Retail Market.\tDelaware\t \tCorrected weekly by Donavin & Potwin, Wholesale and Retail Grocers and dealers in Country Produce\tRetail grocer and country produce list; sundries have no per-unit printed unless shown\n\tFlour\tFlour, best brands\t\t$6 50\tper bbl\tu\t1\n\tFlour\tFlour, extra family\t\t5 75\tper bbl\tu\t1\n\tFlour\tBuckwheat flour\t\t6 50\tper cwt\tu\t1\n\tFlour\tCorn meal\t\t1 75\tper cwt\tu\t1\n\tSundries\tHard-refined sugar\t\t$ 19\t\tu\t1\n\tSundries\tCoffee A sugar\t\t16½\t\tu\t1\n\tSundries\tExtra C sugar\t\t18\t\tu\t1\n\tSundries\tBro C sugar\t\t14\t\tu\t1\n\tSundries\tBro C sugar\tditto\t14\t\tu\t1\n\tSundries\tChoice Rio coffee\t\t28\t\tu\t1\n\tSundries\tChoice Rio coffee\tFair\t25\t\tu\t1\n\tSundries\tJava coffee\tdo\t40\t\tu\t1\n\tSundries\tRice\tCarolina\t12¼\t\tu\t1\n\tSundries\tRice\tRangoon\t11\t\tu\t1\n\tSundries\tSyrups—Drips\t\t1 25\t\tu\t1\n\tSundries\tSyrups\tGolden\t1 00\t\tu\t1\n\tSundries\tSyrups\tBest Sugar House\t1 00\t\tu\t1\n\tSundries\tSyrups\tFair\t80\t\tu\t1\n\tSundries\tMackerel\tNo. 1\t3 15\t\tu\t1\n\tSundries\tMackerel\tNo. 2\t3 00\t\tu\t1\n\tSundries\tWhite fish\t\t8 25\tkeg\tu\t1\n\tSundries\tBeans\tNavy\t2 50\tper bu\tu\t1\n\tSundries\tButter\t\t22@30\tper lb\tu\t1\n\tSundries\tCheese\told\t22\tper lb\tu\t1\n\tSundries\tCheese\tnew\t20\tper lb\tu\t1\n\tSundries\tEggs\t\t30\tper doz\tu\t1\n\tSundries\tLard\t\t25\tper lb\tu\t1\n\tSundries\tRaisins\t\t25\tper lb\tu\t1\n\tSundries\tPotatoes\t\t50\tper bu\tu\t1\n\tSundries\tSalt\t\t2 50\tper bbl\tu\t1\n\tSundries\tHams\tsugar-cured\t25\t\tu\t1\n\tSundries\tHams\thome-cured\t20\t\tu\t1\nR\t3\t0.455 0.415 0.56 0.47\tL\tDelaware Grain Market.\tDelaware\t \tCorrected weekly by Hills & Buck, Proprietors of City Mills, East Delaware\t\tOats \"00@40\" and flax seed \"000@2 25\" transcribed as printed\n\tGrain\tWheat\t\t$ 95@1 00\tper bu\tu\t1\n\tGrain\tCorn\t\t65@75\tper bu\tu\t1\n\tGrain\tOats\t\t00@40\tper bu\tu\t0\n\tGrain\tRye\t\t75@80\tper bu\tu\t1\n\tGrain\tClover seed\t\t7 00@9 00\tper bu\tu\t1\n\tGrain\tTimothy seed\t\t3 50@4 00\tper bu\tu\t1\n\tGrain\tFlax seed\t\t000@2 25\tper bu\tu\t0\n\tGrain\tFlour\t\t4 00@6 75\tper bbl\tu\t1\n\tGrain\tCorn meal\t\t1 80@2 25\tper cwt\tu\t1\n\tGrain\tSalt\t\t2 40@2 75\tper bbl\tu\t1\n\tGrain\tWater lime\t\t2 75@3 05\tper bbl\tu\t1\n\tGrain\tBran\t\t75@1 00\tper cwt\tu\t1\n\tGrain\tShorts\t\t80@1 25\tper cwt\tu\t1\n\tGrain\tMiddlings\t\t1 75@2 25\tper cwt\tu\t1\nR\t3\t0.455 0.472 0.56 0.52\tD\tCincinnati Live Stock Market.\tCincinnati\tJan. 10, 1870\t\t\t\nR\t3\t0.455 0.52 0.56 0.635\tD\tNew York Live Stock Market.\tNew York\tJan. 10, 1870\t\t\t\nN\tCincinnati and New York live stock reports are distant markets; not transcribed. Retail ads, Galleher & Pierson, Davenport & Ladd and Cox & Stayman are advertisements, not market reports.",
+ "usage": {
+  "prompt_tokens": 8200,
+  "completion_tokens": 7547,
+  "total_tokens": 15747,
+  "cost": 0.0045935,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0045935,
+   "upstream_inference_prompt_cost": 0.00082,
+   "upstream_inference_completions_cost": 0.0037735
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 6060,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 31.62,
+ "cost": 0.0045935,
+ "error": null,
+ "model": "anthropic/claude-haiku-5.5",
+ "id": "ML_sn83035595_18700114e1",
+ "extra": {}
+}

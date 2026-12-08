@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\nR\t2\t0.657 0.647 0.96 1.0\tD\tCHICAGO LIVE STOCK\tChicago\tOct. 14\t\t\n\t\tCattle\tReceipts estimated at 300 head\t$4.85@8.50\tper 100 lbs\tb\t1\n\t\tSteers\t$4.15@6.20\tper 100 lbs\tb\t1\n\t\tStockers and feeders\t$3.25@5.75\tper 100 lbs\tb\t1\n\t\tCows and heifers\t$2.00@6.75\tper 100 lbs\tb\t1\n\t\tCalves\t$5.50@9.50\tper 100 lbs\tb\t1\n\t\tHogs\tReceipts estimated at 10,000 head\t$5.95@6.70\tper 100 lbs\tb\t1\n\t\tLight\t$6.05@6.75\tper 100 lbs\tb\t1\n\t\tHeavy\t$6.00@6.75\tper 100 lbs\tb\t1\n\t\tRough\t$6.00@6.70\tper 100 lbs\tb\t1\n\t\tGood to choice heavy\t$6.20@6.70\tper 100 lbs\tb\t1\n\t\tPigs\t$3.75@5.90\tper 100 lbs\tb\t1\n\t\tSheep\tReceipts estimated at 2,500 head\tMarket slow and steady\tper 100 lbs\tb\t1\n\t\tNative\t$2.25@4.80\tper 100 lbs\tb\t1\n\t\tWestern\t$2.75@4.00\tper 100 lbs\tb\t1\n\t\tLambs\t$3.25@5.25\tper 100 lbs\tb\t1\nR\t2\t0.657 0.87 0.96 0.98\tL\tDUCK, GEESE, & TURKEY\tChicago\t\t\t\n\t\tDucks\t$1.00@1.25\tper doz\tu\t1\n\t\tGeese\t$1.50@1.75\tper doz\tu\t1\n\t\tTurkeys\t$2.00@2.50\tper doz\tu\t1\nR\t2\t0.657 0.91 0.96 0.99\tL\tCHICAGO GRAIN\tChicago\t\t\t\n\t\tWheat\tDec.\t61¾\tper bu\tu\t1\n\t\tWheat\tMay\t62¾\tper bu\tu\t1\n\t\tCorn\tDec.\t45¾\tper bu\tu\t1\n\t\tCorn\tMay\t46¼\tper bu\tu\t1\n\t\tOats\tDec.\t33¼\tper bu\tu\t1\n\t\tOats\tMay\t33¾\tper bu\tu\t1\nN\tImage 1 and 3 contain the same text as Image 2.",
+ "usage": {
+  "prompt_tokens": 1788,
+  "completion_tokens": 726,
+  "total_tokens": 2514,
+  "cost": 0.00035148,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 752,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00035148,
+   "upstream_inference_prompt_cost": 0.00013368,
+   "upstream_inference_completions_cost": 0.0002178
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Nebius",
+ "finish": "stop",
+ "seconds": 15.19,
+ "cost": 0.00035148,
+ "error": null,
+ "model": "google/gemma-3-27b-it",
+ "id": "ML_sn83025182_19111015e1",
+ "extra": {}
+}

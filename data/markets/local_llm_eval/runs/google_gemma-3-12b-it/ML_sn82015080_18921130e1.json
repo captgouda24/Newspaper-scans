@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nR\t1\t0.801 0.044 0.948 0.295\tL\tMARKET REPORTS.\tKansas City\tNov. 18\t\nN\tImage 1 contains only a heading and no market data.\nR\t2\t0.801 0.214 0.95 0.924\tD\tKANSAS CITY LIVE STOCK\tKansas City\t\t\tdistant: true\nN\tImage 2 contains distant market data, not transcribed.\nR\t3\t0.81 0.12 0.95 0.42\tL\tMARKET REPORTS.\tKansas City\tNov. 18\t",
+ "usage": {
+  "prompt_tokens": 1788,
+  "completion_tokens": 163,
+  "total_tokens": 1951,
+  "cost": 0.000170775,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000170775,
+   "upstream_inference_prompt_cost": 0.0001341,
+   "upstream_inference_completions_cost": 3.6675e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 2.9,
+ "cost": 0.000170775,
+ "error": null,
+ "model": "google/gemma-3-12b-it",
+ "id": "ML_sn82015080_18921130e1",
+ "extra": {}
+}

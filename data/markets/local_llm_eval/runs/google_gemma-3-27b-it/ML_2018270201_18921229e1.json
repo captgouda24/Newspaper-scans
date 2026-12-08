@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nR\t1\t0.041 0.169 0.302 0.525\tL\tHARRISON MARKET.\tHarrison\tCorrected every Thursday.\t\t\n\t\tWheat\tper bushel\t20\tper bu\tu\t1\n\t\tOats\tper bushel\t30\tper bu\tu\t1\n\t\tBarley\tper bushel\t40\tper bu\tu\t1\n\t\tCorn-per hundred lb\t1 00\tper hundred lb\tu\t1\n\t\tCorn-chopped-per hundred lb\t1 25\tper hundred lb\tu\t1\n\t\tPotatoes\tper bushel\t20\tper bu\tu\t1\n\t\tEggs\tper doz\t20\tper doz\tu\t1\n\t\tPoultry\tper lb\t2 40\tper lb\tu\t1\n\t\tOnions-per lb\t4 ½\tper lb\tu\t1\n\t\tCoal-per ton\t3 50\tper ton\tu\t1\n\t\tFood-per cord\t5 00\tper cord\tu\t1\n\t\tLumber-native-per m. ft\t15 00\tper m. ft\tu\t1\nN\tThe market report is very short and simple.\nR\t2\t0.171 0.475 0.359 0.765\tL\tHighest market prices paid for GRANT GUTHRIE.\tHarrison\t\t\n\t\tStrawberries\tper qt\t1 00\tper qt\tb\t1\n\t\tApples\tper bu\t50\tper bu\tb\t1\n\t\tCranberries\tper bbl\t2 50\tper bbl\tb\t1\n\t\tBalm\tper lb\t1 00\tper lb\tb\t1\n\t\tGinseng\tper lb\t3 00\tper lb\tb\t1\n\t\tTimber\tper cord\t6 00\tper cord\tb\t1\n\t\tFenced\tper rail\t12\tper rail\tb\t1\n\t\tRailroad ties\tper tie\t50\tper tie\tb\t1\n\t\tSeed oats\tper bu\t40\tper bu\tb\t1\n\t\tSeed corn\tper bu\t50\tper bu\tb\t1\n\t\tHomespun yarn\tper lb\t25\tper lb\tb\t1\n\t\tWool\tper lb\t20\tper lb\tb\t1\n\t\tRags\tper lb\t5\tper lb\tb\t1\n\t\tFeathers\tper lb\t15\tper lb\tb\t1\n\t\tChickens\tper lb\t5\tper lb\tb\t1\n\t\tTurkeys\tper lb\t6\tper lb\tb\t1\n\t\tGeese\tper lb\t4\tper lb\tb\t1\n\t\tDucks\tper lb\t4\tper lb\tb\t1\nN\tThe second report is a buying list from Grant Guthrie.",
+ "usage": {
+  "prompt_tokens": 1473,
+  "completion_tokens": 660,
+  "total_tokens": 2133,
+  "cost": 0.0003453,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0003453,
+   "upstream_inference_prompt_cost": 0.0001473,
+   "upstream_inference_completions_cost": 0.000198
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Nebius",
+ "finish": "stop",
+ "seconds": 13.5,
+ "cost": 0.0003453,
+ "error": null,
+ "model": "google/gemma-3-27b-it",
+ "id": "ML_2018270201_18921229e1",
+ "extra": {}
+}

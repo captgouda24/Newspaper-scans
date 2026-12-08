@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3 4 5\nR\t2\t0.689 0.068 0.986 0.553\tD\tCLAY, ROBINSON & CO.\tKansas City\t\tKansas City Live Stock Yards Sales\nR\t3\t0.687 0.799 0.852 1.0\tL\tChicago Live Stock Market\tChicago\tOct. 16.\t\t\n\t\tCATTLE\tReceipts\t$4.00@8.40\tper 100 lbs\tb\t1\n\t\tHOGS\tReceipts\t$5.95@6.70\tper 100 lbs\tb\t1\n\t\tSHEEP\tReceipts\t$2.20@4.00\tper 100 lbs\tb\t1\nR\t4\t0.83 0.47 0.99 0.8\tL\tWholesale Fruit & Produce Market\tChicago\tOct. 16.\t\t\n\t\tAPPLES-Jonathans\tper box\t$1.50\tb\t1\n\t\tAPPLES-Shackleford\tper box\t$1.65\tb\t1\n\t\tAPPLES-Winesaps\tper box\t$1.50\tb\t1\n\t\tCANTALOUPES-Gem\tper crate\t$1.00\tb\t1\n\t\tGRAPES-Michigan\tper basket\t18c\tb\t1\n\t\tORANGES-Valencia\tper crate\t$3.25\tb\t1\n\t\tPEACHES-Colorado\tper box\t$1.00\tb\t1\n\t\tPRUNES-Kieffer\tper crate\t$1.75\tb\t1\n\t\tBEETS\tper bushel\t75c\tb\t1\n\t\tCABBAGE-Holland\tper head\t14c\tb\t1\n\t\tCELERY-Jumbo\tper bunch\t80c\tb\t1\n\t\tTOMATOES-Per bu. basket\t$1.00\tb\t1\n\t\tPOTATOES-Home Grown\tper bushel\t$1.00\tb\t1\n\t\tPOTATOES-Sweet\tper bushel\t$1.25\tb\t1\n\t\tTURNIP-White Flat\tper bushel\t65c\tb\t1\nR\t5\t0.83 0.76 0.99 0.93\tL\tTopeka Hide Market\tTopeka, Kan.\tOct. 16.\t\t\n\t\tGREEN\tURED HIDES\tS., short haired, No. 1\t12c\tper lb\tb\t1\n\t\tGREEN\tURED HIDES\tNo. 2\t11c\tper lb\tb\t1\n\t\tTALLOW\tper lb\t5¼@4c\tb\t1\n\t\tDRY HIDES\theavy\t17c\tper lb\tb\t1\n\t\tDRY HIDES\tdry flint\t16c\tper lb\tb\t1\nR\t6\t0.83 0.89 0.99 0.97\tL\tTopeka Grain Market\tTopeka, Kan.\tOct. 16.\t\t\n\t\tKAFFIR CORN\tper cwt\t$1.25@1.30\tb\t1\n\t\tWHEAT\tper bushel\t85@90c\tb\t1\n\t\tOATS\tper bushel\t40@45c\tb\t1\n\t\tCORN\tper bushel\t65c\tb\t1\nN\tImage 1 is a distant report from Chicago. Image 2 is Kansas City Live Stock Yards. Images 3, 4, and 5 are local markets in Topeka, Kansas and Chicago.",
+ "usage": {
+  "prompt_tokens": 2426,
+  "completion_tokens": 850,
+  "total_tokens": 3276,
+  "cost": 0.00057658,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00057658,
+   "upstream_inference_prompt_cost": 0.00019408,
+   "upstream_inference_completions_cost": 0.0003825
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 15.1,
+ "cost": 0.00057658,
+ "error": null,
+ "model": "google/gemma-3-27b-it",
+ "id": "ML_sn82016014_19111016e1",
+ "extra": {}
+}

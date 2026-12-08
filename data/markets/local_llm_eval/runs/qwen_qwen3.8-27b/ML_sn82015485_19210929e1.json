@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "\n\nP\t1\nR\t1\t0.06 0.51 0.24 0.63\tL\tLOCAL MARKET QUOTATIONS\t\tSeptember 29th\t\n\t\tWheat\ttop\t$1.15\t\tu\t1\n\t\tCorn, oats and barley\t\t35c to 50c\t\tu\t1\n\t\tEggs\t\t28c\t\tu\t1\n\t\tCream\t\t34c\t\tu\t1\n\t\tHens\t\t12c to 17c\t\tu\t1\n\t\tSprings\t\t16c\t\tu\t1\n\t\tOld roosters\t\t6c\t\tu\t1\n\t\tTurkeys\t\t32c\t\tu\t1\n\t\tBran\t\t75c\t\tu\t1\n\t\tShorts\t\t$1.00\t\tu\t1\n\t\tCoal\tdelivered\t$14.50\tton\tu\t1\nN\tCorn, oats and barley line is followed by \"All local trade, none shipped.\" No town named in heading; recorded as local per \"local market\" wording.",
+ "usage": {
+  "prompt_tokens": 1961,
+  "completion_tokens": 2574,
+  "total_tokens": 4535,
+  "cost": 0.00599864,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00599864,
+   "upstream_inference_prompt_cost": 7.844e-05,
+   "upstream_inference_completions_cost": 0.0059202
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1756,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Modal",
+ "finish": "stop",
+ "seconds": 11.82,
+ "cost": 0.00599864,
+ "error": null,
+ "model": "qwen/qwen3.8-27b",
+ "id": "ML_sn82015485_19210929e1",
+ "extra": {}
+}

@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\nR\t1\t0.492 0.357 0.681 0.645\tL\tPrices paid for produce\t\t\n\tFlour\tcwt.\t2 75\tper\t1\n\tFeathers\tlb.\t10\tper\t1\n\tBuckwheat flour\tlb.\t4 50@5\tper\t1\n\tHides\tDry\tlb.\t12\tper\t1\n\tHogs\tper ton\t6 00@10\tper\t1\n\tLard\tper cwt.\t6 00@6\tper\t1\n\tMolasses—Sorghum\tgal.\t50\tper\t1\n\tSyrup\tgal.\t1 00\tper\t1\n\tOnions\tbu.\t40\tper\t1\n\tOats\tbu.\t10\tper\t1\n\tPotatoes—White\tbu.\t50@1\tper\t1\n\tRice\tper lb.\t10@\tper\t1\n\tSugar\tper lb.\t15\tper\t1\n\tTurkeys\tper lb.\t60@1\tper\t1\n\tTallow\tper lb.\t2 00@2\tper\t1\n\tTimothy seed\tper bu.\t5\tper\t1\n\tClover seed\tper bu.\t$7 00@8\tper\t1\nR\t2\t0.494 0.17 0.683 0.453\tD\tCHICAGO GRAIN\tChicago\tApril 27.\t\t\n\tWheat\tNo. 2\t70@74\trejected\t\n\tCorn\tNo. 2\t73@74\trejected\t\n\tCattle\tchoice\t3 75@5\t25.\t\n\tHogs\treceipts\t12,000\tcommon to\t\n\tDais choice\t9 87@10 00.\t\nN\tChicago Market heading is repeated on both images.\n\nR\t3\t0.5 0.24 0.67 0.52\tL\tKnoxville Market.\tKnoxville\tCorrected weekly by J. G. Rocka-, Grocer.\t\n\tApples\tGreen\tbu.\t$2 50\tper\t1\n\tDried\tlb.\t124\tper\t1\n\tBeans\tWax\tbu.\t$1 50@3\tper\t1\n\tButter\tlb.\t25\tper\t1\n\tCheese\tlb.\t15\tper\t1\n\tChickens\tdoz.\t1 75\tper\t1\n\tCoffee\tlb.\t25\tper\t1\n\tCoal oil\tgal.\t25\tper\t1\n\tCoal\tbu.\t10\tper\t1\n\tCement\tbbl.\t4 15\tper\t1\n\tEggs\tdoz.\t10\tper\t1\n\tFish—Cod\tlb.\t10\tper\t1\n\tMackerel\tlb.\t10\tper\t1\n\tWhite\tlb.\t10\tper\t1\n\tFlour\tcwt.\t2 75\tper\t1\n\tBuckwheat flour\tlb.\t4 50@5\tper\t1\n\tFeathers\tlb.\t55\tper\t1\n\tHides\tDry\tlb.\t12\tper\t1\n\tGreen\tlb.\t51\tper\t1\n\tHay\tton.\t6 00@10\tper\t1\n\tHogs\tper cwt.\t6 00@6\tper\t1\n\tLard\tper lb.\t15\tper\t1\n\tMolasses—Sorghum\tgal.\t50\tper\t1\n\tSyrup\tgal.\t1 00\tper\t1\n\tOnions\tbu.\t40\tper\t1\n\tOats\tbu.\t10\tper\t1\n\tPotatoes—White\tbu.\t50@1\tper\t1\n\tSweet\tbu.\t05\tper\t1\n\tRice\tper lb.\t1 00@1\tper\t1\n\tSugar\tper lb.\t13@\tper\t1\n\tSpring Wheat\tper bu.\t10@\tper\t1\n\tSalt\tper lb.\t2 70\tper\t1\n\tTurkeys\tper lb.\t60@1\tper\t1\n\tTallow\tper lb.\t10@\tper\t1\n\tTimothy seed\tper bu.\t2 00@2\tper\t1\n\tClover seed\tper bu.\t$7 00@8\tper\t1\nN\tKnoxville Market heading is repeated on both images.",
+ "usage": {
+  "prompt_tokens": 1785,
+  "completion_tokens": 1107,
+  "total_tokens": 2892,
+  "cost": 0.0002553,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0002553,
+   "upstream_inference_prompt_cost": 8.925e-05,
+   "upstream_inference_completions_cost": 0.00016605
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 22.02,
+ "cost": 0.0002553,
+ "error": null,
+ "model": "google/gemma-3-12b-it",
+ "id": "ML_sn82015854_18750429e1",
+ "extra": {}
+}

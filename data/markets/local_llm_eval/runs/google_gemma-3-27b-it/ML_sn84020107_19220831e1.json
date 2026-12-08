@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nR\t1\t0.035 0.763 0.192 0.97\tL\tLOCAL MARKETS.\tBeaumont\t\tClausen Produce Co.\tnote: ad for produce buying\nR\t2\t0.674 0.0 0.984 0.649\tD\tKANSAS CITY LIVE STOCK\tKansas City\tThursday, August 31, 1922\trows: []\nR\t2\t0.674 0.0 0.984 0.649\tD\tST. JOSEPH LIVE STOCK\tSt. Joseph\tThursday, August 31, 1922\trows: []\nR\t2\t0.674 0.0 0.984 0.649\tD\tOMAHA LIVE STOCK\tOmaha\tThursday, August 31, 1922\trows: []\nR\t2\t0.674 0.0 0.984 0.649\tD\tCHICAGO HOGS\tChicago\tAug. 31, 1922\trows: []\nN\t2\tdistant reports only; no local market prices",
+ "usage": {
+  "prompt_tokens": 1469,
+  "completion_tokens": 284,
+  "total_tokens": 1753,
+  "cost": 0.00018602,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 768,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00018602,
+   "upstream_inference_prompt_cost": 0.00010082,
+   "upstream_inference_completions_cost": 8.52e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Nebius",
+ "finish": "stop",
+ "seconds": 5.84,
+ "cost": 0.00018602,
+ "error": null,
+ "model": "google/gemma-3-27b-it",
+ "id": "ML_sn84020107_19220831e1",
+ "extra": {}
+}

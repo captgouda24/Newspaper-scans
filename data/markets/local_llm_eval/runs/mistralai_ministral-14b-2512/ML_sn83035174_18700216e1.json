@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.698 0.654 0.897 0.988\tL\tCLEVELAND MARKET.\tCleveland\t\tCorrected Wednesday\n\t\tHogs\tKilled\t10@12c\tper lb\tb\t1\nR\t3\t0.7 0.31 0.845 0.532\tL\tThe Markets.\tAshland, Ohio\tCorrected weekly by Jonas Stevens, Stone Corner, Ashland, Ohio\n\t\tFlour\t\t6.00\tper barrel\tb\t1\n\t\tWheat\t\t1.00\tper bushel\tb\t1\n\t\tCorn\t\t0.70\tper bushel\tb\t1\n\t\tOats\t\t0.43\tper bushel\tb\t1\n\t\tRye\t\t0.75\tper bushel\tb\t1\n\t\tBarley\t\t0.75 to 1.00\tper bushel\tb\t1\n\t\tButter\t\t0.23\tper pound\tb\t1\n\t\tEggs\t\t0.20\tper dozen\tb\t1\n\t\tCheese\t\t0.20\tper pound\tb\t1\n\t\tLard\t\t0.15\tper pound\tb\t1\n\t\tTallow\t\t0.07\tper pound\tb\t1\n\t\tBeans\t\t2.00\tper bushel\tb\t1\n\t\tDried apples\t\t0.09\tper pound\tb\t1\n\t\tDried peaches\t\t0.09\tper pound\tb\t1\n\t\tDried peaches, peeled\t\t0.15\tper pound\tb\t1\n\t\tClover seed\t\t0.75\tper bushel\tb\t1\n\t\tSalt\t\t2.80\tper barrel\tb\t1\n\t\tTimothy seed\t\t0.80\tper bushel\tb\t1\n\t\tHam\t\tper pound\tlegible: 0\n\t\tShoulder\t\tper pound\tlegible: 0\n\t\tBacon\t\tper pound\tlegible: 0\n\t\tNo. 1 white fish\t\t7.00\tper barrel\tb\t1\n\t\tNo. 1 pickeral\t\t6.00\tper half barrel\tb\t1\n\t\tWhite bass\t\t6.25\tper half barrel\tb\t1\n\t\tHerring\t\t6.00\tper half barrel\tb\t1\n\t\tCoal\t\t4.50\tper ton\tb\t1\nR\t3\t0.7 0.533 0.845 0.684\tD\tCincinnati Market.\tCincinnati\t\tCorrected Wednesday\n\t\tBeans, white\t\t2.75\tper bushel\tb\t1\n\t\tButter, lb choice Ohio\t\t0.28\tper pound\tb\t1\n\t\tCranberries, cultivated\t\t10.00\tper bl\tb\t1\n\t\tCheese, best\t\t0.18\tper pound\tb\t1\n\t\tApples\t\t3.00\tper barrel best\tb\t1\n\t\tFlour, extra\t\t5.25\tper barrel\tb\t1\n\t\tBuckwheat flour\t\t0.80\tper barrel\tb\t1\n\t\tWheat, no. 1, red\t\t1.10\tper bushel\tb\t1\n\t\tWheat, no. 2\t\t1.08\tper bushel\tb\t1\n\t\tWheat, hill\t\t1.18\tper bushel\tb\t1\n\t\tWheat, Kentucky old crop\t\t1.20\tper bushel\tb\t1\n\t\tCorn, white\t\t0.75\tper bushel\tb\t1\n\t\tCorn, yellow\t\t0.90\tper bushel\tb\t1\n\t\tOats\t\t0.50\tper bushel\tb\t1\n\t\tRye, no. 1\t\t0.91\tper bushel\tb\t1\n\t\tBarley\t\t1.25\tper bushel\tb\t1\n\t\tOnions\t\t2.25\tper barrel\tb\t1\n\t\tPotatoes\t\t1.40\tper barrel\tb\t1\n\t\tHogs\tKilled\t10@12c\tper lb\tb\t1\n\t\tLard\t\t0.18\tper pound\tb\t1\nN\tNote: \"Hogs killed\" price is ambiguous in both Cleveland and Cincinnati markets; assumed buying price due to context. Cleveland Market prices are repeated in the lower section of the image. Cincinnati Market is marked as distant due to its city name.",
+ "usage": {
+  "prompt_tokens": 6220,
+  "completion_tokens": 1066,
+  "total_tokens": 7286,
+  "cost": 0.001342,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 640,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.001342,
+   "upstream_inference_prompt_cost": 0.0011288,
+   "upstream_inference_completions_cost": 0.0002132
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Mistral",
+ "finish": "stop",
+ "seconds": 16.39,
+ "cost": 0.001342,
+ "error": null,
+ "model": "mistralai/ministral-14b-2512",
+ "id": "ML_sn83035174_18700216e1",
+ "extra": {}
+}

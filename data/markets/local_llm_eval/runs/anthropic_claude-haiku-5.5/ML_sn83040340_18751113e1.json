@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.46 0.12 0.55 0.33\tL\tIOLA MARKET\tIola\t\tFigures not dated or labelled as corrected; no per-unit printed for most items\t\n\tCATTLE AND HOGS\tLive hogs\t\t\t6.50\t\tu\t1\n\tCATTLE AND HOGS\tDressed hogs\t\t\t8.00\t\tu\t1\n\tCATTLE AND HOGS\tMilch cows\t\t\t20.00@30.00\t\tu\t1\n\tCATTLE AND HOGS\tFat cattle\t\t\t2.00@2.50\t\tu\t1\n\tGRAIN\tWheat\tbest\t$1 20\t\t\tu\t1\n\tGRAIN\tWheat\t2nd best\t1 00\t\t\tu\t1\n\tGRAIN\tCorn\t\t\t20c\t\tu\t1\n\tGRAIN\tOats\t\t\t20c\t\tu\t1\n\tPRODUCE\tGreen Apples\t\t\t$1.00@1.50\t\tu\t1\n\tPRODUCE\tBeans (Dry)\t\t\t1.50@2.00\t\tu\t1\n\tPRODUCE\tBeets\t\t\t50c\t\tu\t1\n\tPRODUCE\tTurnips\t\t\t15c\t\tu\t1\n\tPRODUCE\tButter\t1st quality\t15c\t\t\tu\t1\n\tPRODUCE\tButter\t2d quality\t12½c\t\t\tu\t1\n\tPRODUCE\tIrish potatoes\t\t\t20c\t\tu\t1\n\tPRODUCE\tEggs\t\t\t12½c\t\tu\t1\n\tPRODUCE\tChickens\tlive\t3 00\tper dozen\tu\t1\n\tHIDES\tHides\tgreen\t4c\t\t\tu\t1\n\tHIDES\tHides\tdry flint\t10c\t\t\tu\t1\n\tWOOD\tHickory\t\t\t3.00@3.50\t\tu\t1\n\tSALT\tSalt\tOhio River\t2 50\t\t\tu\t1\n\tSALT\tSalt\tSaginaw\t2 70\t\t\tu\t1\n\tPROVISIONS AT RETAIL—FLOUR\tIola Mills\tXXXX\t4 00\tper 100 lbs\ts\t1\n\tPROVISIONS AT RETAIL—FLOUR\tIola Mills\tXXX\t3 25\t\t\ts\t1\n\tPROVISIONS AT RETAIL—FLOUR\tGraham Flour\t\t\t4 00\t\ts\t1\n\tPROVISIONS AT RETAIL—FLOUR\tCorn meal\t\t1 00\tper 100 pounds\ts\t1\n\tPROVISIONS AT RETAIL—FLOUR\tSalt pork\t\t16c\tper pound\ts\t1\n\tPROVISIONS AT RETAIL—FLOUR\tSugar cured hams\t\t17c\tper pound\ts\t1\n\tPROVISIONS AT RETAIL—FLOUR\tChoice steak\t\t10c\tper pound\ts\t1\n\tCOFFEE\tBest Rio\t\t28½c\tper pound\tu\t1\n\tCOFFEE\tSecond Rio\t\t26½c\tper pound\tu\t1\n\tTEA\tImperial\t\t\t50@1.40\t\tu\t1\n\tTEA\tGunpowder\t\t\t1.25@1.50\t\tu\t1\n\tTEA\tJapan\t\t\t1 00\t\tu\t1\n\tSUGAR\tA\t\t\t12½c\t\tu\t1\n\tSUGAR\tEx C\t\t\t12¼c\t\tu\t1\n\tSUGAR\tXXX\t\t\t11¾c\t\tu\t1\n\tSUGAR\tCuba\t\t\t11c\t\tu\t1\n\tMOLASSES\tSugar house molasses\t\t\t65@80c\t\tu\t1\n\tMOLASSES\tGolden Syrup\t\t\t1.00\t\tu\t1\n\tMOLASSES\tNew Orleans\t\t\t1.00\t\tu\t1\n\tMOLASSES\tSorghum\t\t\t50c\t\tu\t1\n\tMISCELLANEOUS\tCoal oil\t\t30c\tper gallon\tu\t1\n\tMISCELLANEOUS\tStone ware\t\t12½@15c\tper gallon\tu\t1\n\tMISCELLANEOUS\tFruit jars, glass\t\t1.50@3.00\tper dozen\tu\t1\nN\tImage 2 is a retail meat market and wholesale salt advertisement, not a market report, so it is skipped. Choice Spring under Provisions has no price printed and is omitted. Some items (including Iola Mills XXX and most sections) have no unit printed, so per is left blank. The Iola Market report appears in images 1 and 3, which overlap; it is transcribed once.",
+ "usage": {
+  "prompt_tokens": 4360,
+  "completion_tokens": 3830,
+  "total_tokens": 8190,
+  "cost": 0.002351,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.002351,
+   "upstream_inference_prompt_cost": 0.000436,
+   "upstream_inference_completions_cost": 0.001915
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2434,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 15.93,
+ "cost": 0.002351,
+ "error": null,
+ "model": "anthropic/claude-haiku-5.5",
+ "id": "ML_sn83040340_18751113e1",
+ "extra": {}
+}

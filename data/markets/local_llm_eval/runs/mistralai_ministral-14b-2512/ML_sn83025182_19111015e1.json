@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\nR\t2\t0.657 0.647 0.96 1.0\tL\tLocal Grain Market.\tKeokuk\tOct. 10\t\t\n\t\tGrain\tNo. 2, Wheat, red\t\t$.83\tper bu\tb\t1\n\t\tGrain\tNo. 3, Wheat, red\t\t$.81\tper bu\tb\t1\n\t\tGrain\tNo. 2, Wheat, hard\t\t$.94\tper bu\tb\t1\n\t\tGrain\tWhite oats\t\t$.42\tper bu\tb\t1\n\t\tGrain\tMixed oats\t\t$.40\tper bu\tb\t1\n\t\tGrain\tCorn\t\t$.61\tper bu\tb\t1\nR\t2\t0.657 0.647 0.96 1.0\tL\tLocal Live Stock.\tKeokuk\tOct. 10\t\t\n\t\tLive Stock\tHogs, Good butchers\t$5.75\tper head\ts\t1\n\t\tLive Stock\tSheep, Butchers\t$3.50@4.00\tper head\ts\t1\n\t\tLive Stock\tLambs\t$6.00 to $6.50\tper head\ts\t1\n\t\tLive Stock\tCalves\t$5.00 to $6.00\tper head\ts\t1\nR\t2\t0.657 0.647 0.96 1.0\tL\tChicago Live Stock.\tChicago\tOct. 14\t\t\n\t\tLive Stock\tCattle, Beeves\t$4.85@8.50\tper head\ts\t1\n\t\tLive Stock\tCattle, Texas steers\t$4.15@6.20\tper head\ts\t1\n\t\tLive Stock\tCattle, Western steers\t$4.25@6.75\tper head\ts\t1\n\t\tLive Stock\tCattle, Stockers and feeders\t$3.25@5.75\tper head\ts\t1\n\t\tLive Stock\tCattle, Cows and heifers\t$2.00@6.75\tper head\ts\t1\n\t\tLive Stock\tCattle, Calves\t$5.50@9.50\tper head\ts\t1\n\t\tLive Stock\tHogs, Light\t$5.95@6.70\tper head\ts\t1\n\t\tLive Stock\tHogs, Mixed\t$6.05@6.75\tper head\ts\t1\n\t\tLive Stock\tHogs, Heavy\t$6.00@6.75\tper head\ts\t1\n\t\tLive Stock\tHogs, Rough\t$6.00@6.20\tper head\ts\t1\n\t\tLive Stock\tHogs, Good to choice heavy\t$6.20@6.75\tper head\ts\t1\n\t\tLive Stock\tHogs, Pigs\t$3.75@5.90\tper head\ts\t1\n\t\tLive Stock\tHogs, Bulk of sales\t$6.35@6.65\tper head\ts\t1\n\t\tLive Stock\tSheep, Native\t$2.25@4.00\tper head\ts\t1\n\t\tLive Stock\tSheep, Western\t$2.75@4.00\tper head\ts\t1\n\t\tLive Stock\tSheep, Yearlings\t$3.75@4.55\tper head\ts\t1\n\t\tLive Stock\tSheep, Native lambs\t$4.00@5.90\tper head\ts\t1\n\t\tLive Stock\tSheep, Western lambs\t$4.00@6.10\tper head\ts\t1\nR\t2\t0.657 0.647 0.96 1.0\tD\tDaily Range of Prices.\tChicago\tOct. 14\t\t\nR\t2\t0.657 0.647 0.96 1.0\tD\tThe Grain Market.\tChicago\tOct. 14\t\t\nR\t2\t0.657 0.647 0.96 1.0\tD\tThe Stock Market.\tNew York\tOct. 14\t\t\nR\t2\t0.657 0.647 0.96 1.0\tD\tSt. Louis Hay Market.\tSt. Louis\tOct. 14\t\t\nN\tImage 1 and 3 contain non-market content (ads, articles, etc.). Image 2 contains both local and distant market reports. Keokuk is considered local as it is the newspaper's own town or a nearby town.",
+ "usage": {
+  "prompt_tokens": 5227,
+  "completion_tokens": 1095,
+  "total_tokens": 6322,
+  "cost": 0.0011492,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 640,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0011492,
+   "upstream_inference_prompt_cost": 0.0009302,
+   "upstream_inference_completions_cost": 0.000219
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Mistral",
+ "finish": "stop",
+ "seconds": 17.04,
+ "cost": 0.0011492,
+ "error": null,
+ "model": "mistralai/ministral-14b-2512",
+ "id": "ML_sn83025182_19111015e1",
+ "extra": {}
+}

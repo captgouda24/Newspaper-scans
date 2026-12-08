@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t5 8\nR\t5\t0.678 0.578 0.959 0.8\tL\tLutz & Hon.\tNorth Side Public Square\t\nR\t8\t0.67 0.577 0.993 0.811\tL\tKnoxville Market.\tKnoxville\tCorrected weekly by Rockafellow & Greenlee, Grocers.\n\tsection\tcommodity_text\tgrade_text\tprice_text\tper_text\tside b/s/u\tlegible 1/0\n\t\t\tApples, dried\tlb.\t11\t \tb\t1\n\t\t\tBeans,\tbu.\t$2 00@3\t \tb\t1\n\t\t\tBeeswax,\tlb.\t25\t \tb\t1\n\t\t\tButter,\tlb.\t15@20\t \tb\t1\n\t\t\tCheese,\tlb.\t20\t \tb\t1\n\t\t\tChickens,\tdoz.\t2\t \tb\t1\n\t\t\tCoffee,\tlb.\t25\t \tb\t1\n\t\t\tCoal oil,\tgal.\t25\t \tb\t1\n\t\t\tCorn,\tbu.\t35\t \tb\t1\n\t\t\tCoal,\tlb.\t10\t \tb\t1\n\t\t\tCement,\tbbl.\t4 10\t \tb\t1\n\t\t\tEggs,\tdoz.\t81\t \tb\t1\n\t\t\tFish-Cod,\tlb.\t10\t \tb\t1\n\t\t\tMackerel,\tlb.\t8@10\t \tb\t1\n\t\t\tFlour,\tcwt.\t100\t \tb\t1\n\t\t\tFeathers,\tlb.\t5\t \tb\t1\n\t\t\tHides,\tDry,\tlb.\t12\t \tb\t1\n\t\t\tGreen,\tlb.\t51\t \tb\t1\n\t\t\tHay,\tton.\t6 00@14 00\t \tb\t1\n\t\t\tLard,\tper cwt.\t5 50@6 00\t \tb\t1\n\t\t\tMolasses-Sorghum,\tgal.\t13\t \tb\t1\n\t\t\tSyrup,\tgal.\t80@1 00\t \tb\t1\n\t\t\tOnions,\tbu.\t50\t \tb\t1\n\t\t\tPotatoes-White,\tbu.\t25\t \tb\t1\n\t\t\tRaisins,\tlb.\t25\t \tb\t1\n\t\t\tRice,\tlb.\t81\t \tb\t1\n\t\t\tSpring Wheat,\tper bu.\t1 21\t \tb\t1\n\t\t\tSugar,\tper bbl.\t90\t \tb\t1\n\t\t\tTallow,\tper lb.\t80@1 40\t \tb\t1\nR\t8\t0.678 0.837 0.85 0.943\tD\tChicago Markets.\tChicago\tAug. 9.\n\tsection\tcommodity_text\tgrade_text\tprice_text\tper_text\tside b/s/u\tlegible 1/0\n\t\t\tWHEAT\t \tFrirly active, irregular and higher. No. 1 spring 1 20 1/4; No. 2, closed 1 46 1/4 cash or August.\n\t\t\tCORN\t \tRange of prices 65@ for rejected to 71@ for high mixed.\n\t\t\tHOGS\t \tReceipts for 48 hours, 8,100; active, scarce and 1@ higher; sales chiefly at 7 75@ 12 1/2; market closed strong with about all sold.\nN\tKnoxville Market heading repeated on page 8. Chicago Markets heading on page 8.",
+ "usage": {
+  "prompt_tokens": 2110,
+  "completion_tokens": 934,
+  "total_tokens": 3044,
+  "cost": 0.0003684,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0003684,
+   "upstream_inference_prompt_cost": 0.00015825,
+   "upstream_inference_completions_cost": 0.00021015
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 19.05,
+ "cost": 0.0003684,
+ "error": null,
+ "model": "google/gemma-3-12b-it",
+ "id": "ML_sn82015854_18750812e1",
+ "extra": {}
+}

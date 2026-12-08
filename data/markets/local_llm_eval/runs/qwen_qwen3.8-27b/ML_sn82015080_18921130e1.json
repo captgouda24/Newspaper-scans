@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "\n\nP\t1 1 1\nR\t1\t0.82 0.13 0.94 0.39\tD\tKansas City Live Stock.\tKansas City\t\t\nR\t1\t0.82 0.40 0.94 0.44\tD\tChicago Live Stock.\tChicago\t\t\nR\t1\t0.82 0.44 0.94 0.47\tD\tSt. Louis\tSt. Louis\t\t\nR\t1\t0.82 0.47 0.94 0.54\tD\tKansas City Grain Market.\tKansas City\t\t\nR\t1\t0.82 0.54 0.94 0.69\tD\tChicago Grain and Provisions.\tChicago\t\t\nR\t1\t0.82 0.69 0.94 0.74\tD\tSt. Louis Grain.\tSt. Louis\t\t\nR\t1\t0.82 0.74 0.94 0.81\tD\tKansas City Produce.\tKansas City\t\t\nN\tNo local market reports in this issue. The \"MARKET REPORTS\" column is a wire-service column of distant markets only (Kansas City, Chicago, St. Louis), each carrying a city dateline, so all are recorded as distant with no rows. Non-market items on the page: \"THE INDEX FOR ALL KINDS OF JOB WORK\" (printer's ad) and the news articles \"Mr. Belmont Dead.\" and \"Death of the Navy.\"",
+ "usage": {
+  "prompt_tokens": 3238,
+  "completion_tokens": 10333,
+  "total_tokens": 13571,
+  "cost": 0.0161471,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0161471,
+   "upstream_inference_prompt_cost": 0.0006476,
+   "upstream_inference_completions_cost": 0.0154995
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 9993,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Reka",
+ "finish": "stop",
+ "seconds": 40.92,
+ "cost": 0.0161471,
+ "error": null,
+ "model": "qwen/qwen3.8-27b",
+ "id": "ML_sn82015080_18921130e1",
+ "extra": {}
+}

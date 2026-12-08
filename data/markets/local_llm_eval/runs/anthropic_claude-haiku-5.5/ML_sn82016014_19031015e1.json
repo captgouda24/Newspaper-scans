@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t6 6 6\nR\t6\t0.16 0.84 0.30 0.96\tL\tTopeka Market.\tTopeka\tOct. 15\t\tTopeka market report; the fruit section is furnished by S. E. Lux, successor to W. O. Anderson & Co.\n\tHOGS\tHogs\tMixed\t$5.15@5.55\t\tu\t1\n\tHOGS\tHogs\tHeavy\t5.10@5.20\t\tu\t1\n\tHOGS\tHogs\tLight\t5.35@5.45\t\tu\t1\n\tDRY LOT CATTLE\tSteers\t\t$3.50@4.25\t\tu\t1\n\tDRY LOT CATTLE\tCows and heifers\t\t3.00@3.50\t\tu\t1\n\tGRASS CATTLE\tCows\t\t$2.50@2.75\t\tu\t1\n\tGRASS CATTLE\tHeifers\t\t2.50@3.25\t\tu\t1\n\tCALVES\tVeal calves\t\t$2.50@3.25\t\tu\t1\n\tGRAIN\tWheat\tNo. 2\t65c\t\tu\t1\n\tGRAIN\tWheat\tNo. 3\t62@63c\t\tu\t1\n\tGRAIN\tCorn\tWhite\t38c\t\tu\t1\n\tGRAIN\tCorn\tYellow and mixed\t38c\t\tu\t1\n\tGRAIN\tOats\tNo. 2\t30c\t\tu\t1\n\tGRAIN\tOats\tNo. 3\t29c\t\tu\t1\n\tFRUITS\tColorado peaches\t\t$1.10\tper box\tu\t1\n\tFRUITS\tCalifornia quinces\t\t1.60\tper box\tu\t1\nR\t6\t0.32 0.35 0.44 0.40\tL\tTopeka Hide Market.\tTopeka\tOct. 15\tPrices paid in Topeka this week, based on Boston quotations\t\t\n\tHIDES\tGreen salt cured flat\t\t7½c\t\tb\t1\n\tHIDES\tTallow\tNo. 1\t4c\t\tb\t1\nR\t6\t0.15 0.38 0.30 0.45\tD\tChicago Livestock Market.\tChicago\t\t\t\nR\t6\t0.15 0.50 0.30 0.58\tD\tKansas City Livestock Market.\tKansas City\t\t\t\nR\t6\t0.01 0.47 0.14 0.56\tD\tKansas City Grain.\tKansas City\t\t\t\nR\t6\t0.15 0.62 0.30 0.70\tD\tKansas City Produce Market.\tKansas City\t\t\t\nR\t6\t0.32 0.63 0.44 0.70\tD\tNew York Butter Market.\tNew York\t\t\t\nR\t6\t0.32 0.74 0.44 0.78\tD\tCotton Market.\tNew York\t\t\t\nR\t6\t0.33 0.84 0.44 0.88\tD\tWool Market.\tSt. Louis\t\t\t\nN\tDistant-market bboxes are approximate. Topeka Market and Topeka Hide Market are the only local reports on this issue; the grain, livestock, produce, and cotton reports are big-city markets. The Topeka Market heading has no printed per-cwt unit, so per fields are left blank.",
+ "usage": {
+  "prompt_tokens": 5242,
+  "completion_tokens": 5111,
+  "total_tokens": 10353,
+  "cost": 0.0030797,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0030797,
+   "upstream_inference_prompt_cost": 0.0005242,
+   "upstream_inference_completions_cost": 0.0025555
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 4120,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 22.4,
+ "cost": 0.0030797,
+ "error": null,
+ "model": "anthropic/claude-haiku-5.5",
+ "id": "ML_sn82016014_19031015e1",
+ "extra": {}
+}

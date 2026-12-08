@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t2\nR\t2\t0.404 0.64 0.561 1.0\tD\tCHICAGO GRAIN\tChicago\tAug. 28.\t\n\t\tWheat\tSept.\t56½@56¾c\tper bu\tb\t1\n\t\tWheat\tDec.\t56¾@56⅞c\tper bu\tb\t1\n\t\tCorn\tSept.\t21¼c\tper bu\tb\t1\n\t\tCorn\tDec.\t21½c\tper bu\tb\t1\n\t\tOats\tSept.\t16@17c\tper bu\tb\t1\n\t\tOats\tMay\t17¼@17½c\tper bu\tb\t1\n\t\tPork\tSept.\t$8.65\tper bbl\tb\t1\n\t\tPork\tJan.\t$8.72½\tper bbl\tb\t1\n\t\tRibs\tSept.\t$5.15\tper 100 lbs\tb\t1\n\t\tRibs\tJan.\t$5.25\tper 100 lbs\tb\t1\nR\t2\t0.404 0.64 0.561 1.0\tD\tSOUTH OMAHA LIVE STOCK\tOmaha\tAug. 26.\t\n\t\tCattle\tReceipts\t$3.40@$4.25\tper cwt\tb\t1\n\t\tCattle\tNative beeves\t$3.40@$3.90\tper cwt\tb\t1\n\t\tCattle\tStockers and feeders\t$1.50@$2.10\tper cwt\tb\t1\n\t\tHogs\tReceipts\t$3.00@$3.25\tper cwt\tb\t1\n\t\tHogs\tHeavy\t$3.00@$3.05\tper cwt\tb\t1\n\t\tHogs\tLight\t$3.10@$3.25\tper cwt\tb\t1\n\t\tSheep\tReceipts\t$2.00@$2.50\tper cwt\tb\t1\n\t\tSheep\tNative wethers\t$2.00@$2.25\tper cwt\tb\t1\nN\t2\tdistant reports only.",
+ "usage": {
+  "prompt_tokens": 1149,
+  "completion_tokens": 529,
+  "total_tokens": 1678,
+  "cost": 0.00032997,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00032997,
+   "upstream_inference_prompt_cost": 9.192e-05,
+   "upstream_inference_completions_cost": 0.00023805
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 10.81,
+ "cost": 0.00032997,
+ "error": null,
+ "model": "google/gemma-3-27b-it",
+ "id": "ML_2010270504_18960828e1",
+ "extra": {}
+}

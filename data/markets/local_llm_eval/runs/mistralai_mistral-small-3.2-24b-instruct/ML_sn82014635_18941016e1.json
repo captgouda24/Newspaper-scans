@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.292 0.441 0.579 0.703\tL\tWICHITA MARKETS.\tWichita\tOct. 15\n\t\tHogs\tNo Dock\t275\t4 50\tper lb\tb\t1\n\t\tHogs\tNo Dock\t212\t4 35\tper lb\tb\t1\n\t\tHogs\tNo Dock\t224\t4 45\tper lb\tb\t1\n\t\tHogs\tNo Dock\t40\t2 45\tper lb\tb\t1\n\t\tHogs\tNo Dock\t80\t2 44\tper lb\tb\t1\n\t\tHogs\tNo Dock\t218\t4 60\tper lb\tb\t1\n\t\tCattle\t12 cws&hfrs\t799\t2 05\tper lb\tb\t1\n\t\tCattle\t7 stockers\t823\t2 75\tper lb\tb\t1\n\t\tCattle\t15 stockers\t86\t2 75\tper lb\tb\t1\n\t\tCattle\t1 cow\t980\t1 70\tper lb\tb\t1\n\t\tCattle\t1 stock str\t570\t2 60\tper lb\tb\t1\n\t\tCattle\t1 cow\t840\t1 85\tper lb\tb\t1\n\t\tCattle\t2 heifers\t1140\t2 75\tper lb\tb\t1\nR\t3\t0.292 0.611 0.453 0.861\tD\tCHICAGO MARKET.\tChicago\tOct. 15\nR\t3\t0.42 0.0 0.58 0.22\tD\tKANSAS CITY GRAIN.\tKansas City\tOct. 15\nR\t3\t0.447 0.752 0.55 0.956\tL\tCAMPBELL PRODUCE CO.\tWichita\tOct. 15\n\t\tLive Poultry\tTurkeys, over 8 lbs\t5 to 5 1/2\tper lb\tb\t1\n\t\tLive Poultry\tHens\t4 to 4 1/2\tper lb\tb\t1\n\t\tLive Poultry\tChickens, roosters\t4 to 4 1/2\tper lb\tb\t1\n\t\tLive Poultry\tSpring chickens per lot\t4 to 4 1/2\tper lb\tb\t1\n\t\tLive Poultry\tDucks\t4 to 4 1/2\tper lb\tb\t1\n\t\tEggs\tper dozen\t13\tper dozen\tb\t1\n\t\tButter\tfresh\t10 to 12\tper lb\tb\t1\nN\tImage 1 contains a distant market report for Chicago.\nN\tImage 2 contains a distant market report for Kansas City.\nN\tImage 4 contains a local market report for Wichita.",
+ "usage": {
+  "prompt_tokens": 11596,
+  "completion_tokens": 700,
+  "total_tokens": 12296,
+  "cost": 0.00125364,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00125364,
+   "upstream_inference_prompt_cost": 0.00104364,
+   "upstream_inference_completions_cost": 0.00021
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 41.99,
+ "cost": 0.00125364,
+ "error": null,
+ "model": "mistralai/mistral-small-3.2-24b-instruct",
+ "id": "ML_sn82014635_18941016e1",
+ "extra": {}
+}

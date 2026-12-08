@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3 3\nR\t3\t0.41 0.33 0.54 0.55\tL\tIOLA MARKET.\tIola\t\t\tReport spans two images (1 and 2) of page 3. No issue date is printed in the report. Salt, retail flour and provisions, coffee, tea, sugar, molasses and miscellaneous sections are not farm produce and were not transcribed. Live hogs price read as \"6 25\" (leading symbol unclear).\n\tCattle and hogs\tLive hogs\t\t6 25\t\tu\t1\n\tCattle and hogs\tDressed hogs\t\t7.00\t\tu\t1\n\tCattle and hogs\tMilch cows\t\t20 00@30 00\t\tu\t1\n\tCattle and hogs\tFat cattle\t\t2 00@2 50\t\tu\t1\n\tGrain\tWheat\tbest\t$1 00\t\tu\t1\n\tGrain\tWheat\t2nd best\t75c\t\tu\t1\n\tGrain\tCorn\t\t20 c\t\tu\t1\n\tGrain\tOats\t\t20 c\t\tu\t1\n\tProduce\tGreen Apples\t\t$1.00@1.50\t\tu\t1\n\tProduce\tBeans (Dry)\t\t1.00@1.25\t\tu\t1\n\tProduce\tBeets\t\t50 c\t\tu\t1\n\tProduce\tTurnips\t\t15 c\t\tu\t1\n\tProduce\tButter\t1st quality\t12½ c\t\tu\t1\n\tProduce\tButter\t2d quality\t10 c\t\tu\t1\n\tProduce\tIrish potatoes\t\t20 c\t\tu\t1\n\tProduce\tEggs\t\t8 c\t\tu\t1\n\tProduce\tChickens, live\tper dozen\t2 00\t\tu\t1\n\tHides\tGreen\t\t4 c\t\tu\t1\n\tHides\tDry flint\t\t10 c\t\tu\t1\n\tWood\tHickory\t\t3 00@3 50\t\tu\t1\nN\tLive hogs price: the leading \"C\" or \"$\" symbol is unclear in the OCR, so \"6 25\" is recorded without it.",
+ "usage": {
+  "prompt_tokens": 3419,
+  "completion_tokens": 2828,
+  "total_tokens": 6247,
+  "cost": 0.0017559,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0017559,
+   "upstream_inference_prompt_cost": 0.0003419,
+   "upstream_inference_completions_cost": 0.001414
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2201,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 12.79,
+ "cost": 0.0017559,
+ "error": null,
+ "model": "anthropic/claude-haiku-5.5",
+ "id": "ML_sn83040340_18760219e1",
+ "extra": {}
+}

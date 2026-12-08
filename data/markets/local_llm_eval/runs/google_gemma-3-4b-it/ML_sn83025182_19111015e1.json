@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.412 0.615 0.545 0.84\tL\tCHICAGO MARKETS.\tChicago\tDecember 14\tCorrected Wednesday\t\t\n\t\tWheat\tNo. 2\t61.5\tper bu\tb\t1\n\t\tOats\tNo. 2\t55.5\tper bu\tb\t1\n\t\tCorn\tNo. 2\t64.1\tper bu\tb\t1\n\t\tHogs\tHeavy\t$4.25\tper cwt\tb\t1\n\t\tCows\t$6.75\tper cwt\tb\t1\n\t\tCalves\t$5.50\tper cwt\tb\t1\n\t\tSteers\t$4.15\tper cwt\tb\t1\n\t\tBees\t$8.50\tper cwt\tb\t1\nR\t6\t0.657 0.950 0.96 1.000\tD\tCHICAGO GRAIN\tChicago\t\t\t\n\t\tWheat\tNo. 2\t61.5\tper bu\tb\t1\n\t\tOats\tNo. 2\t55.5\tper bu\tb\t1\n\t\tCorn\tNo. 2\t64.1\tper bu\tb\t1\n\t\tHogs\tHeavy\t$4.25\tper cwt\tb\t1\n\t\tCows\t$6.75\tper cwt\tb\t1\n\t\tCalves\t$5.50\tper cwt\tb\t1\n\t\tSteers\t$4.15\tper cwt\tb\t1\n\t\tBees\t$8.50\tper cwt\tb\t1\nR\t13\t0.4 0.72 0.68 0.9\tL\tMARKETS.\tChicago\tDecember 14\tCorrected Wednesday\t\t\n\t\tWheat\tNo. 2\t104.5\tper bu\tb\t1\n\t\tCorn\tNo. 2\t99.5\tper bu\tb\t1\n\t\tHogs\tHeavy\t$4.25\tper cwt\tb\t1\n\t\tCows\t$6.75\tper cwt\tb\t1\n\t\tCalves\t$5.50\tper cwt\tb\t1\n\t\tSteers\t$4.15\tper cwt\tb\t1\n\t\tBees\t$8.50\tper cwt\tb\t1\nN",
+ "usage": {
+  "prompt_tokens": 1788,
+  "completion_tokens": 568,
+  "total_tokens": 2356,
+  "cost": 0.0001462,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0001462,
+   "upstream_inference_prompt_cost": 8.94e-05,
+   "upstream_inference_completions_cost": 5.68e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 13.72,
+ "cost": 0.0001462,
+ "error": null,
+ "model": "google/gemma-3-4b-it",
+ "id": "ML_sn83025182_19111015e1",
+ "extra": {}
+}

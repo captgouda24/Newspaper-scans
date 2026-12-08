@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nR\t1\t0.666 0.569 0.835 0.834\tL\tASHTABULA MARKETS.\tAshtabula\tAug. 30, 1873\tDealers pay the following Prices.\tnote: \"Dealers pay...\" is the heading.\n\t\tWheat\tNo. 1 White\t1 45 to 1 50\tper bu\tu\t1\n\t\tWheat\tNo. 2 Red\t1 40\tper bu\tu\t1\n\t\tCorn\tShelled\t65\tper bu\tu\t1\n\t\tOats\tin the ear\t40\tper bu\tu\t1\n\t\tButter\t18 to 20\tper lb\tu\t1\n\t\tCheese\t10 to 11½\tper lb\tu\t1\n\t\tDried Apples\t12½ to 15\tper bu\tu\t1\n\t\tFlax\t1 15\tper bu\tu\t1\n\t\tLand\t10 to 12\tper bu\tu\t1\n\t\tPotatoes\t14 to 18\tper bu\tu\t1\n\t\tWool\t40 to 45\tper lb\tu\t1\nR\t2\t0.68 0.728 0.83 0.867\tD\tCHICAGO MARKET.\tChicago\tFrom the Chicago Tribune.\tnote: distant report from Chicago Tribune.\n\t\t\nN\tThe last lines on page 3 are \"LOCAL NOTICES.\" and are not market reports.",
+ "usage": {
+  "prompt_tokens": 1466,
+  "completion_tokens": 358,
+  "total_tokens": 1824,
+  "cost": 0.00020792,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 768,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00020792,
+   "upstream_inference_prompt_cost": 0.00010052,
+   "upstream_inference_completions_cost": 0.0001074
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Nebius",
+ "finish": "stop",
+ "seconds": 8.09,
+ "cost": 0.00020792,
+ "error": null,
+ "model": "google/gemma-3-27b-it",
+ "id": "ML_sn83035216_18730830e1",
+ "extra": {}
+}

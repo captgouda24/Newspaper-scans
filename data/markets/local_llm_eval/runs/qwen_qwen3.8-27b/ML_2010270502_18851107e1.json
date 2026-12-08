@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "\n\nP\t3\nR\t3\t0.80 0.69 0.91 0.80\tL\tNORTH PLATTE MARKETS.\tNorth Platte\t\tCorrected weekly\t\n\tFEED\tCorn\t\t85@90\tper cwt\ts\t1\n\tFEED\tOats\t\t1.15@1.10\t\ts\t1\n\tFEED\tChopped Feed\t\t1.10\tper cwt\ts\t1\n\tFEED\tShorts\t\t1.10\tper cwt\ts\t1\n\tFEED\tBran\t\t85@1.00\t\ts\t1\n\tFLOUR\tSunbeam\t\t3.50\t\ts\t1\n\tFLOUR\tOther Nebraska brands\t\t2.00@3.50\t\ts\t1\n\tFLOUR\tMinneapolis\t\t4.00\t\ts\t1\n\tPRODUCE\tBUTTER\tFair\t20\t\ts\t1\n\tPRODUCE\tBUTTER\tCreamery\t25\t\ts\t1\n\tPRODUCE\tBUTTER\tCreamery\t50\tper box\ts\t1\n\tPRODUCE\tEggs\t\t25\tper dozen\ts\t1\n\tPRODUCE\tPotatoes\t\t50\tper bushel\ts\t1\n\tPRODUCE\tBeans\t\t2.25\tper bushel\ts\t1\n\tPRODUCE\tCabbage\t\t03\tper lb\ts\t1\n\tPOULTRY\tSpring Chickens\t\t25 to 40c\t\ts\t1\nN\tDistant hint (Minneapolis) is a flour brand sold locally, not a distant market report; no distant report present.",
+ "usage": {
+  "prompt_tokens": 1948,
+  "completion_tokens": 6893,
+  "total_tokens": 8841,
+  "cost": 0.01362716,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.01362716,
+   "upstream_inference_prompt_cost": 0.00011688,
+   "upstream_inference_completions_cost": 0.01351028
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 6521,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Wafer",
+ "finish": "stop",
+ "seconds": 12.78,
+ "cost": 0.01362716,
+ "error": null,
+ "model": "qwen/qwen3.8-27b",
+ "id": "ML_2010270502_18851107e1",
+ "extra": {}
+}

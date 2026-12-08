@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t2\nR\t2\t0.49 0.85 0.6 0.99\tD\tMARKETS.\tCleveland\tJan. 10, 1870\t\tDistant market report (Cleveland is a big city).\nR\t2\t0.495 0.72 0.625 0.81\tL\tRAVENNA MARKET.\tRavenna\t\t\tLocal market report for Ravenna.\n\t\tWheat\t\t$1 10\t\tu\t1\n\t\tRye\t\t90\t\tu\t1\n\t\tCorn\t\t70\t\tu\t1\n\t\tOats\t\t40\t\tu\t1\n\t\tBarley\t\t1 00\t\tu\t1\n\t\tFlour\t\t6 00@7 40\t\tu\t1\n\t\tPotatoes\t\t30@35\t\tu\t1\n\t\tWhite Beans\t\t1 50\t\tu\t1\n\t\tGreen Apples\t\t75@1 00\t\tu\t1\n\t\tDried Apples\t\t10\t\tu\t1\n\t\tRags\t\t3\t\tu\t1\n\t\tHay\t\t12 00@15 00\tper ton\tu\t1\n\t\tButter\t\t25@28\t\tu\t1\n\t\tCheese\tdull\t10@14\t\tu\t1\n\t\tEggs\t\t22@25\t\tu\t1\n\t\tBeef\t\t8@9\t\tu\t1\n\t\tTallow\t\t9\t\tu\t1\n\t\tPork\t\t15@18\t\tu\t1\n\t\tHams\t\t18\t\tu\t1\n\t\tShoulders\t\t14\t\tu\t1\n\t\tSides\t\t16\t\tu\t1\n\t\tLard\t\t18\t\tu\t1\n\t\tHoney\t\t30\t\tu\t1\n\t\tBeeswax\t\t25@30\t\tu\t1",
+ "usage": {
+  "prompt_tokens": 3917,
+  "completion_tokens": 7749,
+  "total_tokens": 11666,
+  "cost": 0.0040746,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0040746,
+   "upstream_inference_prompt_cost": 0.00058755,
+   "upstream_inference_completions_cost": 0.00348705
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 7280,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "River",
+ "finish": "stop",
+ "seconds": 14.85,
+ "cost": 0.0040746,
+ "error": null,
+ "model": "nvidia/nemotron-3.5-super-vl",
+ "id": "ML_sn83035083_18700113e1",
+ "extra": {}
+}

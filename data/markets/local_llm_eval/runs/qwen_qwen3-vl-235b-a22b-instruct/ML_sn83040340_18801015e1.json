@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.215 0.601 0.424 0.98\tD\tTHE MARKETS.\tNew York\tCorrected Wednesday\t\t\nN\tAll markets listed are distant cities (New York, St. Louis, Chicago, Kansas City, New Orleans); no local market report found.",
+ "usage": {
+  "prompt_tokens": 4288,
+  "completion_tokens": 75,
+  "total_tokens": 4363,
+  "cost": 0.00096554,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 704,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00096554,
+   "upstream_inference_prompt_cost": 0.00082304,
+   "upstream_inference_completions_cost": 0.0001425
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 3.72,
+ "cost": 0.00096554,
+ "error": null,
+ "model": "qwen/qwen3-vl-235b-a22b-instruct",
+ "id": "ML_sn83040340_18801015e1",
+ "extra": {}
+}

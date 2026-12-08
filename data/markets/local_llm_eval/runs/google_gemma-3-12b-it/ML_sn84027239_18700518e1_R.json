@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.133 0.334 0.396 0.675\tL\tFETTERSON & LARSON.\tElkader\tWednesday, May 18, 1870\tCORRECTED BY\n\t\tPRODUCE\t\t\n\t\tWheat, No.1\t85\t\n\t\tCorn\t40@45\t\n\t\tOats\t25@30\t\n\t\tPotatoes\t25@35\t\n\t\tButter\t15@20\t\n\t\tEggs\t10\t\n\t\tGreen Apples\t40@50\t\n\t\tPortland Sugar\t12 1/2\t\n\t\tRio Coffee\t18 1/2\t\n\t\tN.O. Sugar\t12 1/2\t\n\t\tJava Coffee\t20\t\n\t\tCoffee Sugar\t15\t\n\t\tSalt\t\n\t\tBrown Sugar\t10\t\n\t\tCranberries\t7 1/2\t\n\t\tPork & Lard\t10\t\n\t\tLard\t10\t\n\t\tTurpentine\t50\t\n\t\tSpices\t\n\t\tC. & C. Sugar\t12 1/2\t\nN\tNo distant markets.",
+ "usage": {
+  "prompt_tokens": 1147,
+  "completion_tokens": 275,
+  "total_tokens": 1422,
+  "cost": 0.0001479,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0001479,
+   "upstream_inference_prompt_cost": 8.6025e-05,
+   "upstream_inference_completions_cost": 6.1875e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 6.94,
+ "cost": 0.0001479,
+ "error": null,
+ "model": "google/gemma-3-12b-it",
+ "id": "ML_sn84027239_18700518e1_R",
+ "extra": {}
+}

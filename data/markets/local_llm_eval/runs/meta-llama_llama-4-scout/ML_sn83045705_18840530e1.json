@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 3 5\nR\t1\t0.06 0.84 0.18 0.96\tL\tWICHITA MARKETS.\tWichita\t\t\t\n\t\tLivestock.\tSteers\t85@95\tbu\tu\t1\n\t\tLivestock.\tSteers\t$3 25@3 50\tbu\tu\t1\n\t\tLivestock.\tHogs\t$3 00@3 50\tbu\tu\t1\n\t\tLivestock.\tStock and feed: Hogs\t$3 00@3 50\tbu\tu\t1\n\t\tLivestock.\tS. Sheep\t$3 00@3 50\tbu\tu\t1\nR\t2\t0.81 0.415 0.95 0.58\tD\tST. LOUIS GRAIN AND PRODUCE.\tSt. Louis\t\t\t\nR\t3\t0.81 0.54 0.95 0.62\tD\tST. LOUIS GRAIN AND PRODUCE.\tSt. Louis\t\t\t\nR\t4\t0.81 0.58 0.95 0.82\tD\tCHICAGO GRAIN AND PRODUCE.\tChicago\t\t\t\nR\t5\t0.81 0.78 0.95 0.88\tD\tCHICAGO GRAIN AND PRODUCE.\tChicago\t\t\t\nN\timages contain distant market reports from St. Louis and Chicago, and a local report from Wichita.",
+ "usage": {
+  "prompt_tokens": 9258,
+  "completion_tokens": 313,
+  "total_tokens": 9571,
+  "cost": 0.0010197,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0010197,
+   "upstream_inference_prompt_cost": 0.0009258,
+   "upstream_inference_completions_cost": 9.39e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 10.11,
+ "cost": 0.0010197,
+ "error": null,
+ "model": "meta-llama/llama-4-scout",
+ "id": "ML_sn83045705_18840530e1",
+ "extra": {}
+}

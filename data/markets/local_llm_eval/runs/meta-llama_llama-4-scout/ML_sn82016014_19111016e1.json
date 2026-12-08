@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t8 \nR\t8\t0.687 0.799 0.852 1.0\tL\tChicago Live Stock Market\tChicago\tOct. 16, 1919\tChicago Tribune\t\n\t\tCATTLE\tBeef Steers\t$4.10@6.15 per cwt\tb\t1\n\t\tCATTLE\tWestern Steers\t$4.25@6.75 per cwt\tb\t1\n\t\tCATTLE\tStockers and Feeders\t$2.20@6.20 per cwt\tb\t1\n\t\tCATTLE\tCows and Heifers\t$2.20@6.20 per cwt\tb\t1\n\t\tHOGS\tHogs\t$6.06@6.75 per cwt\tb\t1\n\t\tHOGS\tLight\t$5.95@6.70 per cwt\tb\t1\n\t\tHOGS\tMixed\t$6.00@6.75 per cwt\tb\t1\n\t\tHOGS\tRough\t$6.00@6.75 per cwt\tb\t1\n\t\tHOGS\tGod to Choice Heavy\t$6.20@6.75 per cwt\tb\t1\n\t\tHOGS\tPigs\t$4.50@5.75 per cwt\tb\t1\n\t\tSHEEP\tSHEEP\t$2.20@4.00 per cwt\tb\t1\n\t\tSHEEP\tYearlings\t$3.70@4.50 per cwt\tb\t1\n\t\tSHEEP\tNative Lambs\t$4.00@6.10 per cwt\tb\t1\nN\tChicago market report.",
+ "usage": {
+  "prompt_tokens": 8823,
+  "completion_tokens": 352,
+  "total_tokens": 9175,
+  "cost": 0.0009879,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0009879,
+   "upstream_inference_prompt_cost": 0.0008823,
+   "upstream_inference_completions_cost": 0.0001056
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 7.91,
+ "cost": 0.0009879,
+ "error": null,
+ "model": "meta-llama/llama-4-scout",
+ "id": "ML_sn82016014_19111016e1",
+ "extra": {}
+}

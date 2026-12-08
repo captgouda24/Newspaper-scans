@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t5 8\nR\t8\t0.67 0.577 0.993 0.811\tL\tKnoxville Market.\tKnoxville\t\t1875-08-12\t\tNote: The heading \"Knoxville Market\" and the list of goods with prices are clearly local to Knoxville, Iowa, as indicated by the context and the mention of \"Rockafellow & Greenlee, Grocers\" in Knoxville. The date is inferred from the surrounding text.\n\t\tApples, dried\t? lb\t11 1/2\tper lb\tb\t1\n\t\tBeans, ? bu\t$2 00@3 00\tper bu\tb\t1\n\t\tBeeswax, ? lb\t15@20\tper lb\tb\t1\n\t\tButter, ? lb\t15@20\tper lb\tb\t1\n\t\tCheese, ? lb\t20\tper lb\tb\t1\n\t\tChickens, ? doz\t2 00\tper doz\tb\t1\n\t\tCoffee, ? lb\t25\tper lb\tb\t1\n\t\tCoal oil, ? gal\t25\tper gal\tb\t1\n\t\tCorn, ? bu\t35\tper bu\tb\t1\n\t\tCoal, ? bu\t10\tper bu\tb\t1\n\t\tCement, ? bbl\t4 10\tper bbl\tb\t1\n\t\tEggs, ? doz\t8 1/2\tper doz\tb\t1\n\t\tFish—Cod, ? lb\t10\tper lb\tb\t1\n\t\tMackerel, lb lb\t8@10\tper lb\tb\t1\n\t\tWhite, ? lb\t10\tper lb\tb\t1\n\t\tFlour, ? cwt\t3 00\tper cwt\tb\t1\n\t\tFeathers, ? lb\t55\tper lb\tb\t1\n\t\tHides—Dry, ? lb\t12\tper lb\tb\t1\n\t\tGreen, ? lb\t5 1/2\tper lb\tb\t1\n\t\tHay, ? ton\t6 00@14 00\tper ton\tb\t1\n\t\tHogs, per cwt\t5 50@6 00\tper cwt\tb\t1\n\t\tLard, per lb\t13@14\tper lb\tb\t1\n\t\tMolasses—Sorghum, ? gal\t50\tper gal\tb\t1\n\t\tSyrup, ? gal\t90@1 00\tper gal\tb\t1\n\t\tOnions, ? bu\t80\tper bu\tb\t1\n\t\tOats, ? bu\t40\tper bu\tb\t1\n\t\tPotatoes—White, ? bu\t25\tper bu\tb\t1\n\t\tRaisins, ? lb\t25\tper lb\tb\t1\n\t\tRice, per lb\t8 1/2@12 1/2\tper lb\tb\t1\n\t\tRags, per lb\t01\tper lb\tb\t1\n\t\tSpring Wheat, per bu\t90\tper bu\tb\t1\n\t\tSugar, per lb\t8 1/2@1 2 1/2\tper lb\tb\t1\n\t\tSalt, per bbl\t2 60\tper bbl\tb\t1\n\t\tTea, per lb\t60@1 40\tper lb\tb\t1\n\t\tTallow, per lb\t5\tper lb\tb\t1\nR\t8\t0.678 0.629 0.839 0.874\tD\tChicago Markets.\tChicago\tAug. 9.\t\t1875-08-12\t\tNote: The heading \"Chicago Markets\" and the mention of Chicago indicate this is a distant market report.\nR\t8\t0.678 0.837 0.85 0.943\tD\tChicago Markets.\tChicago\tAug. 9.\t\t1875-08-12\t\tNote: The heading \"Chicago Markets\" and the mention of Chicago indicate this is a distant market report.\nN\tNote: The OCR has some issues with character recognition, particularly with the \"?\" symbol indicating unclear text. The date is inferred from the surrounding text. The market report in Image 1 is not a market report, but an advertisement.",
+ "usage": {
+  "prompt_tokens": 5711,
+  "completion_tokens": 995,
+  "total_tokens": 6706,
+  "cost": 0.00145365,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00145365,
+   "upstream_inference_prompt_cost": 0.00085665,
+   "upstream_inference_completions_cost": 0.000597
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 13.26,
+ "cost": 0.00145365,
+ "error": null,
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "id": "ML_sn82015854_18750812e1",
+ "extra": {}
+}

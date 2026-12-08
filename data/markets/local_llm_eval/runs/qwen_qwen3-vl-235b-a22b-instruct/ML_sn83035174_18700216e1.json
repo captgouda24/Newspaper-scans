@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.70 0.31 0.85 0.68\tL\tThe Markets.\tStone Corner, Ashland, O.\tCorrected weekly by Jonas Stevens\t\t\n\t\tFlour\t@ barrel\t6,00\tb\t1\n\t\tWheat\t@ bushel\t1,00\tb\t1\n\t\tCorn\t@ bushel\t70\tb\t1\n\t\tOats\t@ bushel\t43\tb\t1\n\t\tRye\t@ bushel\t75\tb\t1\n\t\tBarley\t@ bushel\t75 to 1,00\tb\t1\n\t\tButter\t@ pound\t25\tb\t1\n\t\tEggs\t@ dozen\t20\tb\t1\n\t\tCheese\t@ pound\t20\tb\t1\n\t\tLard\t@ pounds\t16\tb\t1\n\t\tTallow\t@ pound\t7\tb\t1\n\t\tBeans\t@ bushel\t2,00\tb\t1\n\t\tDried apples\t@ pound\t9\tb\t1\n\t\tDried peaches\t@ pound\t9\tb\t1\n\t\tDried peaches\tpealed\t15\tb\t1\n\t\tClover seed\t@ bushel\t7,50\tb\t1\n\t\tSalt\t@ barrel\t2,80\tb\t1\n\t\tTimothy seed\t@ bushel\t3,00\tb\t1\n\t\tHam\t@ pound\t\tb\t1\n\t\tShoulder\t@ pound\t\tb\t1\n\t\tBacon\t@ pound\t\tb\t1\n\t\tNo. 1 white fish\t@ barrel\t7,00\tb\t1\n\t\tNo. 1 pickeral\t@ half barrel\t6,00\tb\t1\n\t\tWhite bass\t@ half barrel\t6,25\tb\t1\n\t\tHerring\t@ half barrel\t6,00\tb\t1\n\t\tCoal\t@ ton\t4,50\tb\t1\nR\t3\t0.70 0.53 0.84 0.68\tD\tCINCINNATI MARKET.\tCincinnati\t\t\t\nR\t3\t0.69 0.65 0.89 0.98\tD\tCLEVELAND MARKET.\tCleveland\t\t\t\nR\t3\t0.70 0.34 0.85 0.56\tD\tNew York Market.\tNew York\t\t\t\nR\t3\t0.70 0.34 0.85 0.56\tD\tPhiladelphia Market.\tPhiladelphia\t\t\t\nN\tAll distant market reports (Cincinnati, Cleveland, New York, Philadelphia) are from big cities and are marked as distant. The local market report is for Stone Corner, Ashland, O., corrected weekly by Jonas Stevens, and includes prices for various commodities.",
+ "usage": {
+  "prompt_tokens": 4708,
+  "completion_tokens": 630,
+  "total_tokens": 5338,
+  "cost": 0.00210824,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 704,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00210824,
+   "upstream_inference_prompt_cost": 0.00091124,
+   "upstream_inference_completions_cost": 0.001197
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 9.46,
+ "cost": 0.00210824,
+ "error": null,
+ "model": "qwen/qwen3-vl-235b-a22b-instruct",
+ "id": "ML_sn83035174_18700216e1",
+ "extra": {}
+}

@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.06 0.64 0.56 1.00\tL\tPRICES STILL GOING DOWN.\tChicago\tAug. 28, 1896\tCorn Makes a New Low Record and Wheat Drops Half a Cent.\t\n\t\tWheat\tNo. 2\t50¢\tper bu\tb\t1\n\t\tWheat\tNo. 2\t50¢@59¢\tper bu\tb\t1\n\t\tWheat\tDec.\t56@59¢\tper bu\tb\t1\n\t\tWheat\tMay\t53¢@59¢\tper bu\tb\t1\n\t\tCorn\tSept.\t21@21½¢\tper bu\tb\t1\n\t\tCorn\tMay\t25¢\tper bu\tb\t1\n\t\tOats\tSept.\t16¢\tper bu\tb\t1\n\t\tOats\tMay\t17@17½¢\tper bu\tb\t1\n\t\tPork\tSept.\t45@47½¢\tper cwt\tb\t1\n\t\tLard\tSept.\t33½¢\tper cwt\tb\t1\n\t\tLard\tJan.\t37½¢\tper cwt\tb\t1\n\t\tRinds\tSept.\t33½¢\tper cwt\tb\t1\n\t\tRinds\tJan.\t34½¢\tper cwt\tb\t1\nR\t1\t0.06 0.78 0.56 0.90\tL\tSOUTH OMAHA LIVE STOCK.\tSouth Omaha\tAug. 26, 1896\t\n\t\tCATTLE\tsteers\t$3.40@4.25\tper head\tb\t1\n\t\tCATTLE\twestern steers\t$2.75@3.65\tper head\tb\t1\n\t\tCATTLE\tTexas steers\t$2.00\tper head\tb\t1\n\t\tCATTLE\tcows and heifers\t$2.00@3.00\tper head\tb\t1\n\t\tCATTLE\tcanners\t$1.50@2.00\tper head\tb\t1\n\t\tCATTLE\tstockers and feeders\t1c higher\tper head\tb\t1\n\t\tHOGS\tReceipts\t3,393\thead\t-\n\t\tHOGS\theavy\t$2.65@2.80\tper head\tb\t1\n\t\tHOGS\tshade lower\t$2.65@2.80\tper head\tb\t1\n\t\tHOGS\tmixed\t$2.70@2.80\tper head\tb\t1\n\t\tHOGS\tlight\t$2.80@2.90\tper head\tb\t1\n\t\tHOGS\tbulk of sales\t$2.75@2.80\tper head\tb\t1\n\t\tSHEEP\tReceipts none\thead\t-\n\t\tSHEEP\tsteady; fair to choice natives\t$2.65@3.25\tper head\tb\t1\n\t\tSHEEP\tcom mon and stock sheep\t$3.00@2.65\tper head\tb\t1\n\t\tSHEEP\tlambs\t$3.00@3.50\tper head\tb\t1\nR\t1\t0.06 0.90 0.56 0.98\tL\tCHICAGO LIVE STOCK.\tChicago\tAug. 26, 1896\t\n\t\tHOGS\tReceipts\t25,000\thead\t-\n\t\tHOGS\tactive, light firm, others steady to 5c lower\t-\n\t\tHOGS\tlight\t$2.35@3.60\tper head\tb\t1\n\t\tHOGS\tmixed\t$2.90@3.55\tper head\tb\t1\n\t\tHOGS\theavy\t$2.60\tper head\tb\t1\n\t\tHOGS\trough\t$2.80@2.85\tper head\tb\t1\n\t\tCATTLE\tReceipts\t15,000\thead\t-\n\t\tCATTLE\tnatives steady to a shade higher\t-\n\t\tCATTLE\tbeeves\t$3.10@4.80\tper head\tb\t1\n\t\tCATTLE\tcows and heifers\t$1.20@3.25\tper head\tb\t1\n\t\tCATTLE\twesterns\t$2.70@3.85\tper head\tb\t1\n\t\tCATTLE\tstockers and feeders\t$2.50@3.65\tper head\tb\t1\n\t\tSHEEP\tReceipts\t12,000\thead\t-\n\t\tSHEEP\tsteady to stronger\t-\nN\tThe \"PRICES STILL GOING DOWN\" section includes Chicago grain prices, which are distant but are presented in a local context. The \"South Omaha Live Stock\" and \"Chicago Live Stock\" sections are local to the newspaper's region. The \"Chicago Live Stock\" section is technically distant but is included as it is part of the same report block as South Omaha, which is local.",
+ "usage": {
+  "prompt_tokens": 1906,
+  "completion_tokens": 1225,
+  "total_tokens": 3131,
+  "cost": 0.0006262,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0006262,
+   "upstream_inference_prompt_cost": 0.0003812,
+   "upstream_inference_completions_cost": 0.000245
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Mistral",
+ "finish": "stop",
+ "seconds": 16.56,
+ "cost": 0.0006262,
+ "error": null,
+ "model": "mistralai/ministral-14b-2512",
+ "id": "ML_2010270504_18960828e1",
+ "extra": {}
+}

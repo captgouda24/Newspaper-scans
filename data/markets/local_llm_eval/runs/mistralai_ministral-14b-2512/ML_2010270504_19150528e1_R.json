@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t8\nN\tNo market reports found in the provided image. The visible section contains only advertisements for medical services and livestock buying, not market price listings.",
+ "usage": {
+  "prompt_tokens": 1997,
+  "completion_tokens": 34,
+  "total_tokens": 2031,
+  "cost": 0.0004062,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0004062,
+   "upstream_inference_prompt_cost": 0.0003994,
+   "upstream_inference_completions_cost": 6.8e-06
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Mistral",
+ "finish": "stop",
+ "seconds": 1.44,
+ "cost": 0.0004062,
+ "error": null,
+ "model": "mistralai/ministral-14b-2512",
+ "id": "ML_2010270504_19150528e1_R",
+ "extra": {}
+}

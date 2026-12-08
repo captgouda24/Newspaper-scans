@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t6\nR\t6\t0.168 0.581 0.331 0.846\tL\tLOCAL MARKETS.\tDetroit\tCorrected weekly by\t\n\tFARM PRODUCE - Prices to retailers.\n\tApples\t$1.25@1.50\tper bushel\n\tBeans\t\n\tBeets\t$1.00\tper bushel\n\tCabbage\t$1.50\tper bushel\n\tCarrots\t30c\tper bushel\n\tCranberries\t30c\tper bushel\n\tEggs\t75c\tper doz.\n\tFlour\t$1.15\tper pound\n\tOnions\t$1.00\tper doz. bunches\n\tPotatoes\t$1.00\tper bushel\n\tPumpkins\t$1.00\tper bushel\n\tTurnips\t$1.00\tper bushel\n\tR\t6\t0.17 0.65 0.33 0.99\tL\tLOCAL MARKETS.\tDetroit\tCorrected weekly by\t\n\tFARM PRODUCE - Prices to retailers.\n\tApples\t$1.25@1.50\tper bushel\tb\t1\n\tBeans\t\n\tBeets\t$1.00\tper bushel\tb\t1\n\tCabbage\t$1.50\tper bushel\tb\t1\n\tCarrots\t30c\tper bushel\tb\t1\n\tCranberries\t30c\tper bushel\tb\t1\n\tEggs\t75c\tper doz.\tb\t1\n\tFlour\t$1.15\tper pound\tb\t1\n\tOnions\t$1.00\tper doz. bunches\tb\t1\n\tPotatoes\t$1.00\tper bushel\tb\t1\n\tPumpkins\t$1.00\tper bushel\tb\t1\n\tTurnips\t$1.00\tper bushel\tb\t1\nN\tThe market report is very short and mostly lists prices without specific commodities.",
+ "usage": {
+  "prompt_tokens": 1464,
+  "completion_tokens": 468,
+  "total_tokens": 1932,
+  "cost": 0.0001434,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0001434,
+   "upstream_inference_prompt_cost": 7.32e-05,
+   "upstream_inference_completions_cost": 7.02e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 10.29,
+ "cost": 0.0001434,
+ "error": null,
+ "model": "google/gemma-3-12b-it",
+ "id": "ML_sn83016672_18940106e1",
+ "extra": {}
+}

@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.687 0.799 0.852 0.986\tL\tOSKALOOSA MARKETS.\tOskaloosa\tCorrected Wednesday\t\t\n\t\tWheat\tNo. 2\t60@65\tper bu\tb\t1\nR\t3\t0.06 0.70 0.18 0.84\tL\tCHICAGO GRAIN\tChicago\t\t\t\n\t\tCattle\tsteady\t$4.80@8.40\tper head\ts\t1\n\t\tHogs\tReceipts estimated at 27,000. Market slow. Light, $5.95@6.70; mixed, $6.05@6.75; heavy, $6.10@6.75; pigs, $6.20@6.75\tper head\tb\t1\n\t\tSheep\tReceipts estimated at 75,000. Market slow. Native, $2.20@4.00; yearlings, $3.70@4.50; native lambs, $4.00@6.00; western lambs, $4.00@6.10\tper head\tb\t1\nR\t6\t0.5 0.1 0.7 0.3\tD\tCHICAGO GRAIN\tChicago\t\t\t\n\t\tWheat\tNo. 2\t85@90c\tper bu\tb\t1\nR\t8\t0.83 0.47 0.99 0.8\tL\tTOPEKA HIDE MARKET.\tTopeka\tOct. 16.\t\t\n\t\tGreen Hides\tNative, 1.12c; 1.0c; 1.0c; 1.0c\tper lb\ts\t1\n\t\tTallow\t54¢/4¢\tper lb\ts\t1\n\t\tWool Quotations\tKansas, Nebraska and Oklahoma. Bright medium, 15@18c; dark medium, 18@21c; light fine, 14@11c; heavy fine 11@10c. Colorado, New Mexico and Texas. Light medium, 15@13c; light fine, 14@11c; heavy fine, 12@10c.\t\nR\t10\t0.83 0.89 0.99 0.97\tL\tTOPEKA GRAIN MARKET.\tTopeka\tOct. 16.\t\t\n\t\tKaffir Corn\tPer cwt., $1.25@1.30. Wheat\t85@90c. Oats\t40@45c. Corn\t65c.\t\nN\tNone",
+ "usage": {
+  "prompt_tokens": 2426,
+  "completion_tokens": 635,
+  "total_tokens": 3061,
+  "cost": 0.0001848,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0001848,
+   "upstream_inference_prompt_cost": 0.0001213,
+   "upstream_inference_completions_cost": 6.35e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 15.92,
+ "cost": 0.0001848,
+ "error": null,
+ "model": "google/gemma-3-4b-it",
+ "id": "ML_sn82016014_19111016e1",
+ "extra": {}
+}

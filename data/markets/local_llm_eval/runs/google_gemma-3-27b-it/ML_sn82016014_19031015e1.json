@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\nR\t1\t0.147 0.732 0.314 1.0\tD\tNEW YORK BUTTER MARKET.\tNew York\t\t\t\nR\t3\t0.15 0.04 0.45 0.98\tL\tTOPEKA STATE JOURNAL\tTopeka\tOct. 15, 1903\t\t\n\t\tHogs\tHeavy\t$.5.10@5.15\tper cwt\tb\t1\n\t\tHogs\tLight\t$.5.00@5.05\tper cwt\tb\t1\n\t\tSteers\tDry Lot Cattle\t$3.50@4.25\tper cwt\tb\t1\n\t\tCows and Grass Cattle\t$2.50@2.75\tper cwt\tb\t1\n\t\tVeal Calves\t$2.50@3.25\tper cwt\tb\t1\n\t\t2 Wheat\t$0.60@.63\tper bu\tb\t1\n\t\t3 Corn\t$0.35@.38\tper bu\tb\t1\n\t\tNo. 2 Oats\t$0.28@.32\tper bu\tb\t1\n\t\tNo. 2 Barley\t$0.45\tper bu\tb\t1\n\t\tNo. 2 Rye\t$0.55\tper bu\tb\t1\n\t\tNo. 2 Flax\t$0.85\tper bu\tb\t1\nN\t1\tThe \"distant\" hints were from OCR reading city names in the images. The main market report is local to Topeka.",
+ "usage": {
+  "prompt_tokens": 1797,
+  "completion_tokens": 379,
+  "total_tokens": 2176,
+  "cost": 0.0002044,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0002044,
+   "upstream_inference_prompt_cost": 0.00014376,
+   "upstream_inference_completions_cost": 6.064e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 19.44,
+ "cost": 0.0002044,
+ "error": null,
+ "model": "google/gemma-3-27b-it",
+ "id": "ML_sn82016014_19031015e1",
+ "extra": {}
+}

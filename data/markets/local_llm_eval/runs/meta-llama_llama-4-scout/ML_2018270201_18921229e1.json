@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.041 0.169 0.302 0.525\tL\tHARRISON MARKET.\tHarrison\tCorrected every Thursday\t\t\n\t\tWheat\t\t45@50\tper bu\tb\t1\n\t\tOats\t\t20@25\tper bu\tb\t1\n\t\tCorn\t\t40@50\tper bu\tb\t1\n\t\tShorts\t\t90@100\tper hundred B.\tb\t1\n\t\tBeans\t\t15@20\tper hundred B.\tb\t1\n\t\tPeas\t\t10@12\tper hundred B.\tb\t1\n\t\tRed-chopped\t\t1@1.25\tper hundred B.\tb\t1\n\t\tPotatoes\t\t20@25\tper bushel\tb\t1\n\t\tButter\t\t20@25\tper pound\tb\t1\n\t\tEggs\t\t10@12\tper dozen\tb\t1\n\t\tPoultry\t\t8@10\tper dozen\tb\t1\n\t\tHogs\t\t$3.50@4.50 per head\tb\t1\nN\tSome distant market reports were found but they were not transcribed as they were not local.",
+ "usage": {
+  "prompt_tokens": 4049,
+  "completion_tokens": 246,
+  "total_tokens": 4295,
+  "cost": 0.0004787,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0004787,
+   "upstream_inference_prompt_cost": 0.0004049,
+   "upstream_inference_completions_cost": 7.38e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 6.14,
+ "cost": 0.0004787,
+ "error": null,
+ "model": "meta-llama/llama-4-scout",
+ "id": "ML_2018270201_18921229e1",
+ "extra": {}
+}

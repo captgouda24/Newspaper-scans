@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.42 0.0580 0.580 0.220\tL\tKANSAS CITY Grain. Dull; lower; Kansas City quotations: No. 2 hard, 47 cents; No. 2 red, 45 cents; No. 3 red, 41 cents; rejected, 42@48 cents. Mississippi River basters: No. 2 mixed, 45@50 cents; No. 2 white, 47@48 cents. Oats – Slow; No. 2 mixed, 28@29 cents. Rye – No. 2 nominally, 31@32 cents. Flaxseed, 55@56 cents. Short ribs, outside, per pound 1.15; short ribs, inside, per pound 1.05. Hay – Steady; Butter-steady and unchanged, 14@17 cents.\n\t\tsection\tGrain\tNo. 2 hard\t47\tper bu\tb\t1\n\t\tsection\tGrain\tNo. 2 red\t45\tper bu\tb\t1\n\t\tsection\tGrain\tNo. 3 red\t41\tper bu\tb\t1\n\t\tsection\tGrain\tRejected\t42@48\tper bu\tb\t1\n\t\tsection\tGrain\tMississippi River basters\t45@50\tper bu\tb\t1\n\t\tsection\tGrain\tNo. 2 white\t47@48\tper bu\tb\t1\n\t\tsection\tOats\tNo. 2 mixed\t28@29\tper bu\tb\t1\n\t\tsection\tOats\tRye\t31@32\tper bu\tb\t1\n\t\tsection\tOats\tFlaxseed\t55@56\tper bu\tb\t1\n\t\tnote\tDistant: true\nR\t6\t0.5 0.1 0.7 0.3\tD\tCHICAGO GRAIN\tChicago\t\t\t\n\t\tsection\tWheat\tNo. 2\t55\tper bu\tb\t1\n\t\tsection\tWheat\tNo. 3\t53\tper bu\tb\t1\n\t\tsection\tWheat\tNo. 4\t51@52\tper bu\tb\t1\n\t\tsection\tCorn\tNo. 1\t49\tper bu\tb\t1\n\t\tsection\tCorn\tNo. 2\t48@49\tper bu\tb\t1\n\t\tsection\tOats\tNo. 1\t47@48\tper bu\tb\t1\n\t\tsection\tOats\tNo. 2\t45@46\tper bu\tb\t1\n\t\tnote\tDistant: true\nR\t7\t0.43 0.0570 0.600 0.760\tL\tWICHITA MARKETS\tWichita\tOct. 15.\t\n\t\tsection\tHogs\tNo Dock Ave Price\tNo Dock Ave Price\t4.55@4.90\tper cwt\tb\t1\n\t\tsection\tHogs\tNo Dock Ave Price\t4.50@4.75\tper cwt\tb\t1\n\t\tsection\tHogs\tNo Dock Ave Price\t4.75@5.10\tper cwt\tb\t1\n\t\tsection\tHogs\tNo Dock Ave Price\t5.00@5.10\tper cwt\tb\t1\n\t\tsection\tHogs\tNo Dock Ave Price\t5.10@5.20\tper cwt\tb\t1\n\t\tsection\tCattle\tNo. Kind.\tAv. Pce.\tNo. Kind.\tAv. Pce.\t12 stockhrs.\t700\t$2.05\t19 stock & hfs.\t757\t$2.75\n\t\tsection\tCattle\tNo. Kind.\tAv. Pce.\tNo. Kind.\tAv. Pce.\t10 stock str....\t570\t$2.70\t1\t70\t1 bull....\t1420\t$3.25\n\t\tsection\tCattle\tNo. Kind.\tAv. Pce.\tNo. Kind.\tAv. Pce.\t2 heifers....\t840\t175\t$3.70\t2\t70\n\t\tsection\tFeeder\tNo. Kind.\tAv. Pce.\tNo. Kind.\tAv. Pce.\t1 feeder....\t1335\t$3.75\n\t\tnote\tDistant: true\nR\t8\t0.43 0.0550 0.700 0.870\tL\tCAMPBELL PRODUCE CO.\tKansas City\tOct. 15.\t\n\t\tsection\tButter\tEgg and Poultry\tBuyers and shippers of\t\n\t\tnote\tDistant: true\nN",
+ "usage": {
+  "prompt_tokens": 3387,
+  "completion_tokens": 1111,
+  "total_tokens": 4498,
+  "cost": 0.00028045,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00028045,
+   "upstream_inference_prompt_cost": 0.00016935,
+   "upstream_inference_completions_cost": 0.0001111
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 28.05,
+ "cost": 0.00028045,
+ "error": null,
+ "model": "google/gemma-3-4b-it",
+ "id": "ML_sn82014635_18941016e1",
+ "extra": {}
+}

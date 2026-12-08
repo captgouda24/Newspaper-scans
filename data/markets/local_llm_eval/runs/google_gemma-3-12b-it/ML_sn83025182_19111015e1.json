@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\nR\t1\t0.412 0.615 0.545 0.84\tL\tTHE MARKETS\tGate City Leased Wire Service.\t\nN\tDistant hint on page 2 and 3.\n\nR\t2\t0.657 0.647 0.96 1.0\tD\tCHICAGO GRAIN\tChicago\tOct. 14\t\nN\tDistant market report.\n\nR\t3\t0.4 0.72 0.68 0.9\tL\tTHE MARKETS\tGate City Leased Wire Service.\t",
+ "usage": {
+  "prompt_tokens": 1788,
+  "completion_tokens": 149,
+  "total_tokens": 1937,
+  "cost": 0.00011175,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00011175,
+   "upstream_inference_prompt_cost": 8.94e-05,
+   "upstream_inference_completions_cost": 2.235e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 3.78,
+ "cost": 0.00011175,
+ "error": null,
+ "model": "google/gemma-3-12b-it",
+ "id": "ML_sn83025182_19111015e1",
+ "extra": {}
+}

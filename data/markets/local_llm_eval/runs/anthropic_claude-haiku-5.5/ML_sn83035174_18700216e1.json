@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3 3 3 3\nR\t3\t0.73 0.37 0.83 0.545\tL\tThe Markets. Ashland Prices Current. Corrected weekly by Jonas Stevens.\tStone Corner, Ashland, O.\t\t\tLocal: the paper's own town (Ashland, O.). Prices as printed, no buy/sell wording.\n\t\tStone Corner, Ashland, O.\tFlour\t\t6,00\tper barrel\tu\t1\n\t\tStone Corner, Ashland, O.\tWheat\t\t1,00\tper bushel\tu\t1\n\t\tStone Corner, Ashland, O.\tCorn\t\t70\tper bushel\tu\t1\n\t\tStone Corner, Ashland, O.\tOats\t\t43\tper bushel\tu\t1\n\t\tStone Corner, Ashland, O.\tRye\t\t75\tper bushel\tu\t1\n\t\tStone Corner, Ashland, O.\tBarley\t\t75 to 1,00\tper bushel\tu\t1\n\t\tStone Corner, Ashland, O.\tButter\t\t25\tper pound\tu\t1\n\t\tStone Corner, Ashland, O.\tEggs\t\t20\tper dozen\tu\t1\n\t\tStone Corner, Ashland, O.\tCheese\t\t20\tper pound\tu\t1\n\t\tStone Corner, Ashland, O.\tLard\t\t15\tper pounds\tu\t1\n\t\tStone Corner, Ashland, O.\tTallow\t\t7\tper pound\tu\t1\n\t\tStone Corner, Ashland, O.\tBeans\t\t2,00\tper bushel\tu\t1\n\t\tStone Corner, Ashland, O.\tDried apples\t\t9\tper pound\tu\t1\n\t\tStone Corner, Ashland, O.\tDried peaches\t\t9\tper pound\tu\t1\n\t\tStone Corner, Ashland, O.\tDried peaches pealed\t\t15\tper pound\tu\t1\n\t\tStone Corner, Ashland, O.\tClover seed\t\t7,50\tper bushel\tu\t1\n\t\tStone Corner, Ashland, O.\tSalt\t\t2,80\tper barrel\tu\t1\n\t\tStone Corner, Ashland, O.\tTimothy seed\t\t3,00\tper bushel\tu\t1\n\t\tStone Corner, Ashland, O.\tNo. 1 white fish\t\t7,00\tper barrel\tu\t1\n\t\tStone Corner, Ashland, O.\tNo. 1 pickerel\t\t6,00\tper half barrel\tu\t1\n\t\tStone Corner, Ashland, O.\tWhite bass\t\t6,25\tper half barrel\tu\t1\n\t\tStone Corner, Ashland, O.\tHerring\t\t6,00\tper half barrel\tu\t1\n\t\tStone Corner, Ashland, O.\tCoal\t\t4,50\tper ton\tu\t1\nR\t3\t0.73 0.55 0.82 0.665\tD\tCINCINNATI MARKET\tCincinnati\t\t\t\t\t\nR\t3\t0.71 0.66 0.83 0.77\tD\tCLEVELAND MARKET\tCleveland\t\t\t\t\t\nR\t3\t0.73 0.77 0.81 0.835\tD\tNEW YORK MARKET\tNew York\t\t\t\t\t\nR\t3\t0.71 0.835 0.81 0.89\tD\tPHILADELPHIA MARKET\tPhiladelphia\t\t\t\t\t\nN\tHam, Shoulder and Bacon have dashes but no prices printed, so no rows were recorded for them. Cleveland, Cincinnati, New York and Philadelphia are big-city markets and are recorded as distant with no rows. The Wooster Hack Line item is an advertisement and was skipped.",
+ "usage": {
+  "prompt_tokens": 6326,
+  "completion_tokens": 4673,
+  "total_tokens": 10999,
+  "cost": 0.0029691,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0029691,
+   "upstream_inference_prompt_cost": 0.0006326,
+   "upstream_inference_completions_cost": 0.0023365
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3522,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 19.68,
+ "cost": 0.0029691,
+ "error": null,
+ "model": "anthropic/claude-haiku-5.5",
+ "id": "ML_sn83035174_18700216e1",
+ "extra": {}
+}

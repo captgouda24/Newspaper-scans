@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t5 8 8 8\nR\t8\t0.688 0.650 0.837 0.850\tL\tKnoxville Market.\tKnoxville\tCorrected weekly\tRockafellow & Greenlee, grocers\tHeading and list are on the Knoxville page (Knoxville is the paper's own town). Grocers' price list, so sides are unspecified. The \"per\" mark is printed as a symbol and is read here as \"per\". \"8½\" for eggs and \"11¼\", \"5¼\", \"01\" are hard to read at this scan resolution.\n\t\tApples, dried\t\t11¼\tper lb\tu\t1\n\t\tBeans\t\t2 00@3 00\tper bu\tu\t1\n\t\tBeeswax\t\t25\tper lb\tu\t1\n\t\tButter\t\t15@20\tper lb\tu\t1\n\t\tCheese\t\t20\tper lb\tu\t1\n\t\tChickens\t\t2 00\tper doz\tu\t1\n\t\tCoffee\t\t25\tper lb\tu\t1\n\t\tCoal oil\t\t25\tper gal\tu\t1\n\t\tCorn\t\t35\tper bu\tu\t1\n\t\tCoal\t\t10\tper bu\tu\t1\n\t\tCement\t\t4 10\tper bbl\tu\t1\n\t\tEggs\t\t8½\tper doz\tu\t0\n\t\tFish—Cod\t\t10\tper lb\tu\t1\n\t\tFish—Cod\tMackerel\t8@10\tper lb\tu\t1\n\t\tFish—Cod\tWhite\t10\tper lb\tu\t1\n\t\tFlour\t\t3 00\tper cwt\tu\t1\n\t\tFeathers\t\t55\tper lb\tu\t1\n\t\tHides—Dry\t\t12\tper lb\tu\t1\n\t\tHides—Green\t\t5¼\tper lb\tu\t0\n\t\tHay\t\t6 00@14 00\tper ton\tu\t1\n\t\tHogs\t\t5 50@6 00\tper cwt\tu\t1\n\t\tLard\t\t13@14\tper lb\tu\t1\n\t\tMolasses—Sorghum\t\t50\tper gal\tu\t1\n\t\tMolasses—Syrup\t\t90@1 00\tper gal\tu\t1\n\t\tOnions\t\t80\tper bu\tu\t1\n\t\tOats\t\t40\tper bu\tu\t1\n\t\tPotatoes—White\t\t25\tper bu\tu\t1\n\t\tRaisins\t\t25\tper lb\tu\t1\n\t\tRice\t\t8½ 10@12½\tper lb\tu\t0\n\t\tRags\t\t01\tper lb\tu\t0\n\t\tSpring Wheat\t\t90\tper bu\tu\t1\n\t\tSugar\t\t8½@12½\tper lb\tu\t0\n\t\tSalt\t\t2 60\tper bbl\tu\t1\n\t\tTea\t\t60@1 40\tper lb\tu\t1\n\t\tTallow\t\t5\tper lb\tu\t1\nR\t8\t0.720 0.850 0.840 0.920\tD\tChicago Markets.\tChicago\tAug. 9\t\t\t\nN\tImage 1 (page 5) is an advertisement, not a market report. The Knoxville list's rice and sugar rows are in fractions that OCR-read poorly; check before use. Rice and sugar could not be fully confirmed, so they are marked illegible.",
+ "usage": {
+  "prompt_tokens": 7653,
+  "completion_tokens": 4194,
+  "total_tokens": 11847,
+  "cost": 0.0028623,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0028623,
+   "upstream_inference_prompt_cost": 0.0007653,
+   "upstream_inference_completions_cost": 0.002097
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3239,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 18.48,
+ "cost": 0.0028623,
+ "error": null,
+ "model": "anthropic/claude-haiku-5.5",
+ "id": "ML_sn82015854_18750812e1",
+ "extra": {}
+}

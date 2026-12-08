@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3\nN\tNo market reports found in this image. The page contains general news items, advertisements, and local announcements but no structured market prices for farm produce, livestock, grain, or other commodities.",
+ "usage": {
+  "prompt_tokens": 2064,
+  "completion_tokens": 45,
+  "total_tokens": 2109,
+  "cost": 0.0003066,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 640,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0003066,
+   "upstream_inference_prompt_cost": 0.0002976,
+   "upstream_inference_completions_cost": 9e-06
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Mistral",
+ "finish": "stop",
+ "seconds": 1.89,
+ "cost": 0.0003066,
+ "error": null,
+ "model": "mistralai/ministral-14b-2512",
+ "id": "ML_sn82016419_18740417e1_R",
+ "extra": {}
+}

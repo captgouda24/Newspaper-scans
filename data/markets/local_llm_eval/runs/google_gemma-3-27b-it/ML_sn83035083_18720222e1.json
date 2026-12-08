@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t2\nR\t2\t0.588 0.0 0.733 0.253\tL\tRAVENNA MARKET.\tRavenna\tCorrected weekly by J.C. Swain\t\n\t\tWheat\t-\t$1 40@1 45\tper bu\tu\t1\n\t\tRye\t-\t80\tper bu\tu\t1\n\t\tOats\t30c for.\t80\tper bu\tu\t1\n\t\tBarley\t-\t75\tper bu\tu\t1\n\t\tBuckwheat, per bushel.\t-\t75@80\tper bu\tu\t1\n\t\tBuckwheat Flour, per pound.\t-\t4@5c\tper lb\tu\t1\n\t\tPotatoes\t-\t$0 50@1 30\tper bu\tu\t1\n\t\tWhite Beans\t-\t$1 50@1 75\tper bu\tu\t1\n\t\tDried Apples\t-\t75@1.00\tper bu\tu\t1\n\t\tRags\t-\t5\tper ton\tu\t1\n\t\tFlax Seed per bu.\t-\t$1 00@$1 60\tper bu\tu\t1\n\t\tHay\t-\t12@15\tper ton\tu\t1\n\t\tButter\t-\t20c\tper lb\tu\t1\n\t\tHoney\t-\t$0.10\tper lb\tu\t1\n\t\tBeeswax\t-\t25@30\tper lb\tu\t1\nN\tThe heading \"RAVENNA MARKET.\" is slightly cut off.",
+ "usage": {
+  "prompt_tokens": 1143,
+  "completion_tokens": 374,
+  "total_tokens": 1517,
+  "cost": 0.00022692,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00022692,
+   "upstream_inference_prompt_cost": 0.00013716,
+   "upstream_inference_completions_cost": 8.976e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 11.49,
+ "cost": 0.00022692,
+ "error": null,
+ "model": "google/gemma-3-27b-it",
+ "id": "ML_sn83035083_18720222e1",
+ "extra": {}
+}

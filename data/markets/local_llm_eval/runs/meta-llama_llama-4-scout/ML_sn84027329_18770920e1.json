@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 3\nN",
+ "usage": {
+  "prompt_tokens": 4046,
+  "completion_tokens": 8,
+  "total_tokens": 4054,
+  "cost": 0.000407,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000407,
+   "upstream_inference_prompt_cost": 0.0004046,
+   "upstream_inference_completions_cost": 2.4e-06
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 0.84,
+ "cost": 0.000407,
+ "error": null,
+ "model": "meta-llama/llama-4-scout",
+ "id": "ML_sn84027329_18770920e1",
+ "extra": {}
+}

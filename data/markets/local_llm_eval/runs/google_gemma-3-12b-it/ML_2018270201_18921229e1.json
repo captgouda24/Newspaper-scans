@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 2\n\nR\t1\t0.041 0.169 0.302 0.525\tL\tHARRISON MARKET.\tHarrison\tCorrected every Thursday\t\t\n\t\tPotatoes\tper bushel\t1\tper bushel\tb\t1\n\t\tOnions\tper bushel\t1\tper bushel\tb\t1\n\t\tBeets\tper bushel\t1\tper bushel\tb\t1\n\t\tCabbages\tper doz.\t20\tper doz.\tb\t1\n\t\tPoultry\tper lb.\t4\tper lb.\tb\t1\n\t\tHides\tbought at the barn\t3 1/2@4\tper lb.\tb\t1\n\t\tWood\tper cord\t2 50\tper cord\tb\t1\n\t\tLumber\tnative\t15\tper m. ft.\tb\t1\nN\tThe market report is short and lists only a few items.",
+ "usage": {
+  "prompt_tokens": 1473,
+  "completion_tokens": 213,
+  "total_tokens": 1686,
+  "cost": 0.0001056,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0001056,
+   "upstream_inference_prompt_cost": 7.365e-05,
+   "upstream_inference_completions_cost": 3.195e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 4.11,
+ "cost": 0.0001056,
+ "error": null,
+ "model": "google/gemma-3-12b-it",
+ "id": "ML_2018270201_18921229e1",
+ "extra": {}
+}

@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "\n\nP\t2\nR\t2\t0.41 0.66 0.56 0.79\tD\tPRICES STILL GOING DOWN.\tChicago\tAug. 26\t\tChicago grain closing prices; Chicago is a listed big city, so distant\nR\t2\t0.41 0.79 0.56 0.85\tD\tSouth Omaha Live Stock.\tSouth Omaha\tAug. 26\t\tOmaha is a listed big city, so treated as distant\nR\t2\t0.41 0.85 0.56 0.90\tD\tChicago Live Stock.\tChicago\tAug. 26\t\tChicago live stock; Chicago is a listed big city, so distant\nN\tNo local market report on this page. The three reports present (Chicago grain closing prices, South Omaha live stock, Chicago live stock) are all big-city distant markets, so no price rows are transcribed. The \"Marvelous Results\" item is a product advertisement, not a market report.",
+ "usage": {
+  "prompt_tokens": 1663,
+  "completion_tokens": 7071,
+  "total_tokens": 8734,
+  "cost": 0.01395894,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.01395894,
+   "upstream_inference_prompt_cost": 9.978e-05,
+   "upstream_inference_completions_cost": 0.01385916
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 6840,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Wafer",
+ "finish": "stop",
+ "seconds": 14.05,
+ "cost": 0.01395894,
+ "error": null,
+ "model": "qwen/qwen3.8-27b",
+ "id": "ML_2010270504_18960828e1",
+ "extra": {}
+}

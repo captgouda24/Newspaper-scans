@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 3 3\nR\t3\t0.05 0.59 0.15 0.63\tL\t\t\tto-day\t\tUnheaded short item; local by content (corn, wheat, butter, eggs, produce). Town not printed.\n\t\tCorn\t\t20 to 28cts\t\tu\t1\n\t\tWheat\t\t50 to 90\t\tu\t1\n\t\tOats\t\t15cts.\t\tu\t1\n\t\tButter\t\t10 to 12½\t\tu\t1\n\t\tEggs\t\tthe same\t\tu\t1\n\t\tNew potatoes\t\t40 cents\tper peck\tu\t1\n\t\tGreen peas\t\t30cts\tper peck\tu\t1\n\t\tStrawberries\t\tnot being sold below 25cts.\tper quart\tu\t1\nN\tPage 1 (image 1) and the page 3 advertisement (image 3) contain no market report. Strawberries line is a sale floor, not a quoted price.",
+ "usage": {
+  "prompt_tokens": 5680,
+  "completion_tokens": 1770,
+  "total_tokens": 7450,
+  "cost": 0.001453,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.001453,
+   "upstream_inference_prompt_cost": 0.000568,
+   "upstream_inference_completions_cost": 0.000885
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1505,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 8.88,
+ "cost": 0.001453,
+ "error": null,
+ "model": "anthropic/claude-haiku-5.5",
+ "id": "ML_sn82016419_18760616e1",
+ "extra": {}
+}

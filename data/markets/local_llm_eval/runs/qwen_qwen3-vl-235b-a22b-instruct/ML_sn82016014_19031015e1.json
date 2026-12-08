@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t6\nR\t6\t0.15 0.73 0.45 0.98\tL\tTopeka Market.\tTopeka\tOct. 15.\t\t\n\t\tHOGS\tMIXED\t$5.15@5.55\tper cwt\tb\t1\n\t\tHOGS\tHEAVY\t5.10@5.20\tper cwt\tb\t1\n\t\tHOGS\tLIGHT\t5.35@5.45\tper cwt\tb\t1\n\t\tDRY LOT CATTLE\tSTEERS\t$3.50@4.25\tper cwt\tb\t1\n\t\tDRY LOT CATTLE\tCOWS AND HEIFERS\t3.00@3.50\tper cwt\tb\t1\n\t\tGRASS CATTLE\tCOWS\t$2.50@2.75\tper cwt\tb\t1\n\t\tGRASS CATTLE\tHEIFERS\t2.50@3.25\tper cwt\tb\t1\n\t\tCALVES\tVEAL CALVES\t$2.50@3.25\tper cwt\tb\t1\n\t\tGRAIN\tNO. 2 WHEAT\t.65c\tper bu\tb\t1\n\t\tGRAIN\tNO. 3 WHEAT\t.62@.63c\tper bu\tb\t1\n\t\tGRAIN\tWHITE CORN\t.38c\tper bu\tb\t1\n\t\tGRAIN\tYELLOW AND MIXED CORN\t.33c\tper bu\tb\t1\n\t\tGRAIN\tNO. 2 OATS\t.30c\tper bu\tb\t1\n\t\tGRAIN\tNO. 3 OATS\t.29c\tper bu\tb\t1\n\t\tFRUITS AND VEGETABLES\tCOLORADO PEACHES\t$1.10\tper box\tb\t1\n\t\tFRUITS AND VEGETABLES\tCALIFORNIA QUINCES\t1.00\tper box\tb\t1\nR\t6\t0.15 0.04 0.45 0.73\tD\tChicago Livestock Market.\tChicago\t\t\t\nR\t6\t0.15 0.04 0.45 0.73\tD\tNew York Money Market.\tNew York\t\t\t\nR\t6\t0.15 0.04 0.45 0.73\tD\tChicago Produce Market.\tChicago\t\t\t\nR\t6\t0.15 0.04 0.45 0.73\tD\tNew York Butter Market.\tNew York\t\t\t\nR\t6\t0.15 0.04 0.45 0.73\tD\tCotton Market\tNew York\t\t\t\nR\t6\t0.15 0.04 0.45 0.73\tD\tWool Market\tSt. Louis, Mo.\t\t\t\nR\t6\t0.15 0.04 0.45 0.73\tD\tKansas City Livestock Market.\tKansas City, Mo.\t\t\t\nR\t6\t0.15 0.04 0.45 0.73\tD\tKansas City Produce Market.\tKansas City, Mo.\t\t\t\nR\t6\t0.15 0.04 0.45 0.73\tD\tSt. Louis Livestock Market.\tSt. Louis, Mo.\t\t\t\nN\tAll other market reports are distant (Chicago, New York, St. Louis, Kansas City) per rules; only Topeka Market is local. Topeka is the paper's town (Topeka State Journal) and the report is headed \"Topeka Market\" with local commodities and prices.",
+ "usage": {
+  "prompt_tokens": 3914,
+  "completion_tokens": 843,
+  "total_tokens": 4757,
+  "cost": 0.0023462,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 704,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0023462,
+   "upstream_inference_prompt_cost": 0.0007445,
+   "upstream_inference_completions_cost": 0.0016017
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 23.95,
+ "cost": 0.0023462,
+ "error": null,
+ "model": "qwen/qwen3-vl-235b-a22b-instruct",
+ "id": "ML_sn82016014_19031015e1",
+ "extra": {}
+}

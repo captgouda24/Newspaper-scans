@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3 4\nR\t3\t0.412 0.0 0.568 0.216\tL\tOWOSSO CITY MARKET.\tOwosso\tCorrected weekly\t\t\n\t\tWheat\tNo. 1\t1 00 to 1 09\tper bu\tu\t1\n\t\tCorn\t\t50\tper bu\tu\t1\n\t\tCorn\tin ear\t20 to 25\tper bu\tu\t1\n\t\tOats\t\t? to 30\tper bu\tu\t1\n\t\tBarley\tper 100 lb\t1 25 to 1 40\tper 100 lb\tu\t1\n\t\tPotatoes\t\t40\tper bu\tu\t1\n\t\tWhite Beans\t\t2 00\tper bu\tu\t1\n\t\tApples\tGreen, per bbl\t1 00\tper bbl\tu\t1\n\t\tOnions\t\t1 00\tper bu\tu\t1\n\t\tButter\t\t18\tper lb\tu\t1\n\t\tCheese\tdiary\t10\tper lb\tu\t1\n\t\tLard\t\t11\tper lb\tu\t1\n\t\tHoney\t\t14\tper lb\tu\t1\n\t\tEggs\tfresh\t10\tper doz\tu\t1\n\t\tBees wax\t\t15\tper lb\tu\t1\n\t\tTallow\t\t4\tper lb\tu\t1\n\t\tWool\t\t30 to 35\tper lb\tu\t1\n\t\tHay\tper ton\t8 00 to 10 60\tper ton\tu\t1\n\t\tDressed Hogs\t\t6 25 to 6 75\tper 100 lb\tu\t1\n\t\tHides\tgreen\t5 to 6\tper lb\tu\t1\n\t\tHides\tdry\t17 to 18\tper lb\tu\t1\n\t\tClover Seed\tPrime\t4 00 to 5 00\tper bu\tu\t1\nR\t4\t0.311 0.661 0.464 0.967\tD\tDETROIT MARKETS.\tDetroit\t\t\t\nN\tPrice for Oats in Owosso City Market is partially obscured; transcribed as \"? to 30\" for the lower bound.",
+ "usage": {
+  "prompt_tokens": 2990,
+  "completion_tokens": 535,
+  "total_tokens": 3525,
+  "cost": 0.00156696,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 704,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00156696,
+   "upstream_inference_prompt_cost": 0.00055046,
+   "upstream_inference_completions_cost": 0.0010165
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 9.88,
+ "cost": 0.00156696,
+ "error": null,
+ "model": "qwen/qwen3-vl-235b-a22b-instruct",
+ "id": "ML_sn2003060105_18810826e1",
+ "extra": {}
+}

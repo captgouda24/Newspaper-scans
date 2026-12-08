@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t2\nN\tBoth images are store advertisements (Emporia, Kansas), not market reports. They are the J.F. Stratton grain/flour/feed ad and the S.R. Hall / G.W. Fredrick groceries ads, which mention produce bought and sold but print no prices. Nothing transcribed.",
+ "usage": {
+  "prompt_tokens": 4154,
+  "completion_tokens": 104,
+  "total_tokens": 4258,
+  "cost": 0.009348,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.009348,
+   "upstream_inference_prompt_cost": 0.008308,
+   "upstream_inference_completions_cost": 0.00104
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 1.55,
+ "cost": 0.009348,
+ "error": null,
+ "model": "anthropic/claude-sonnet-5.5",
+ "id": "ML_sn82016419_18750611e1",
+ "extra": {}
+}

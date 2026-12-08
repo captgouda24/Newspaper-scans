@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.666 0.569 0.835 0.834\tL\tOSKALOOSA MARKETS.\tOskaloosa\tCorrected Wednesday\t\t\n\t\tWheat\tNo. 2\t60@65\tper bu\tb\t1\nR\t3\t0.68 0.728 0.83 0.867\tD\tCHICAGO GRAIN\tChicago\t\t\t\n\t\tWheat\tNo. 1 White\t143 to 150\tper bu\ts\t1\n\t\tCorn\tShelled Oats\t40 to 45\tper bu\ts\t1\n\t\tButter\tCream\t20\tper lb\ts\t1\n\t\tCheese\tState\t12 to 13 1/2\tper lb\ts\t1\n\t\tApples\tState\t$5 to $6.25\tper box\ts\t1\n\t\tWool\tBlack\t40 to 45\tper lb\ts\t1\nN\tThe text mentions \"LOCAL NOTICES\" at the top of the page.",
+ "usage": {
+  "prompt_tokens": 1466,
+  "completion_tokens": 251,
+  "total_tokens": 1717,
+  "cost": 9.84e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 9.84e-05,
+   "upstream_inference_prompt_cost": 7.33e-05,
+   "upstream_inference_completions_cost": 2.51e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 2.48,
+ "cost": 9.84e-05,
+ "error": null,
+ "model": "google/gemma-3-4b-it",
+ "id": "ML_sn83035216_18730830e1",
+ "extra": {}
+}

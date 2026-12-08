@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "\n\nP\t1 3\nR\t1\t0.05 0.89 0.18 0.97\tL\tMARKET REPORT.\t\t\t\tLocal to the paper's town, O'Neill, Neb. (masthead on p.3); no town named in the heading, so market_place left blank\n\t\tWheat\t\t$ 40\t\tu\t1\n\t\tRye\t\t30\t\tu\t1\n\t\tOats\t\t30\t\tu\t1\n\t\tCorn\t\t30\t\tu\t1\n\t\tBarley\t\t25@30\t\tu\t1\n\t\tPotatoes\t\t25\t\tu\t1\n\t\tOnions\t\t1.00\t\tu\t1\n\t\tButter\t\t10\t\tu\t1\n\t\tEggs\t\t.08\t\tu\t1\n\t\tFlour\t\t2.00@3.25\t\tu\t1\n\t\tHay\t\t2.50\t\tu\t1\n\t\tGreen hides\t\t.05\t\tu\t1\n\t\tDry hides\t\t.08\t\tu\t1\n\t\t?\t\t.25\t\tu\t0\nR\t3\t0.05 0.28 0.18 0.40\tL\tCaught-on-the-Fly.\t\t\t\tLocal prices from the miscellany column (note \"Buy of those who advertise\"); no town named in heading, so market_place left blank\n\t\tRye\t\t25 cts.\t\tu\t1\n\t\tOats\t\t16 cts.\t\tu\t1\n\t\tEggs\t\t10 cts.\t\tu\t1\n\t\tWheat\t\t40 cts.\t\tu\t1\n\t\tFat steers\t\t$3.\t\tu\t1\n\t\tButter\t\t12½ cts.\t\tu\t1\n\t\tHogs\t\t$2.50 and 2.75.\t\tu\t1\n\t\tFat cows\t\t$2.50 and $2.60.\t\tu\t1\nN\tBoth reports are local to the paper's town, O'Neill, Neb. (masthead top of p.3); neither heading names a town, so market_place is left blank. p.1 \"MARKET REPORT.\" contains one struck-through line carrying the price .25 (commodity illegible, recorded as ? with legible 0) and a \"Dressed Hogs\" line with no price (a dash), which was omitted. p.3 prices are taken from the \"Caught-on-the-Fly\" column; the non-price advertisement lines in that column (candies, cigars, shoes, \"want your hogs/grain\", etc.) were skipped.",
+ "usage": {
+  "prompt_tokens": 2277,
+  "completion_tokens": 10347,
+  "total_tokens": 12624,
+  "cost": 0.0209217,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0209217,
+   "upstream_inference_prompt_cost": 0.0002277,
+   "upstream_inference_completions_cost": 0.020694
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 9740,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "River",
+ "finish": "stop",
+ "seconds": 76.95,
+ "cost": 0.0209217,
+ "error": null,
+ "model": "qwen/qwen3.8-27b",
+ "id": "ML_2010270509_18851009e1",
+ "extra": {}
+}

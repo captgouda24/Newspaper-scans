@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t5 8 8 8\nR\t8\t0.67 0.577 0.993 0.811\tL\tKnoxville Market.\tKnoxville\tCorrected weekly by Rockafel-Low & Greenlee, Grocers.\t\n\t\tApples, dried\t\t11½\tper lb\t1\n\t\tBeans\t\t2 00@3 00\tper bu\t1\n\t\tBeeswax\t\t25\tper lb\t1\n\t\tButter\t\t15@20\tper lb\t1\n\t\tCheese\t\t20\tper lb\t1\n\t\tChickens\t\t2 00\tper doz\t1\n\t\tCoffee\t\t25\tper lb\t1\n\t\tCoal oil\t\t25\tper gal\t1\n\t\tCorn\t\t35\tper bu\t1\n\t\tCoal\t\t10\tper bu\t1\n\t\tCement\t\t4 10\tper bbl\t1\n\t\tEggs\t\t84\tper doz\t1\n\t\tFish—Cod\t\t10\tper lb\t1\n\t\tMackerel\t\t8@10\tper lb\t1\n\t\tWhite\t\t10\tper lb\t1\n\t\tFlour\t\t3 00\tper cwt\t1\n\t\tFeathers\t\t55\tper lb\t1\n\t\tHides—Dry\t\t12\tper lb\t1\n\t\tGreen\t\t5\tper lb\t1\n\t\tHay\t\t6 00@14 00\tper ton\t1\n\t\tHogs, per ewt\t\t5 50@6 00\tper ewt\t1\n\t\tLard, per lb\t\t13@14\tper lb\t1\n\t\tMolasses—Sorghum\t\t50\tper gal\t1\n\t\tSyrup\t\t90@1 00\tper gal\t1\n\t\tOnions\t\t80\tper bu\t1\n\t\tOats\t\t40\tper bu\t1\n\t\tPotatoes—White\t\t25\tper bu\t1\n\t\tRaisins\t\t25\tper lb\t1\n\t\tRice, per lb\t\t8@10\tper lb\t1\n\t\tRags, per lb\t\t12\tper lb\t1\n\t\tSpring Wheat, per bu\t\t90\tper bu\t1\n\t\tSugar, per lb\t\t8@12\tper lb\t1\n\t\tSalt, per bbl\t\t2 50\tper bbl\t1\n\t\tTea, per lb\t\t60@1 40\tper lb\t1\n\t\tTallow, per lb\t\t5\tper lb\t1\nR\t8\t0.678 0.837 0.85 0.943\tD\tChicago Markets.\tChicago\tAug. 9\t\nN\tImage 1: Retail ad for Lutz & Hon, not a market report.\nN\tImage 2: Contains a legal notice and a marriage announcement, not market reports.\nN\tImage 3: Knoxville Market is a local market report.\nN\tImage 4: Chicago Markets is a distant market report.",
+ "usage": {
+  "prompt_tokens": 7560,
+  "completion_tokens": 760,
+  "total_tokens": 8320,
+  "cost": 0.00087832,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 752,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00087832,
+   "upstream_inference_prompt_cost": 0.00065032,
+   "upstream_inference_completions_cost": 0.000228
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 58.52,
+ "cost": 0.00087832,
+ "error": null,
+ "model": "mistralai/mistral-small-3.2-24b-instruct",
+ "id": "ML_sn82015854_18750812e1",
+ "extra": {}
+}

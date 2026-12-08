@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t4 7\nN\tNeither image contains a market report. Page 4 shows an article on tuberculin testing of cattle, a Stockholders Meeting notice for the Baxter State Bank, and short local ads. Page 7 shows an article on British insurance. A fragment \"$7.5\" at the right edge of page 7 is part of a different column and cannot be read as a market price.",
+ "usage": {
+  "prompt_tokens": 3478,
+  "completion_tokens": 123,
+  "total_tokens": 3601,
+  "cost": 0.008186,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.008186,
+   "upstream_inference_prompt_cost": 0.006956,
+   "upstream_inference_completions_cost": 0.00123
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 2.21,
+ "cost": 0.008186,
+ "error": null,
+ "model": "anthropic/claude-sonnet-5.5",
+ "id": "ML_sn83040592_19131225e1_R",
+ "extra": {}
+}

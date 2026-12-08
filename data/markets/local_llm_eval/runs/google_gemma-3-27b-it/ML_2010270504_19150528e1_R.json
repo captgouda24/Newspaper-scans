@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.496 0.729 0.674 0.961\tL\tHogs and Cattle\t\tBought and highest market prices paid\t\n\t\tHogs\theavy\t6 1/2@7\tper cwt\tb\t1\n\t\tHogs\tmedium\t6@6 1/2\tper cwt\tb\t1\n\t\tHogs\tlight\t5 1/2@6\tper cwt\tb\t1\n\t\tCattle\tbeef\t4 1/2@5\tper cwt\tb\t1\n\t\tCattle\tstockers\t3 1/2@4\tper cwt\tb\t1\nN\tThis appears to be a buying list from C.H. Walters.",
+ "usage": {
+  "prompt_tokens": 1150,
+  "completion_tokens": 176,
+  "total_tokens": 1326,
+  "cost": 0.0001712,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0001712,
+   "upstream_inference_prompt_cost": 9.2e-05,
+   "upstream_inference_completions_cost": 7.92e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 4.48,
+ "cost": 0.0001712,
+ "error": null,
+ "model": "google/gemma-3-27b-it",
+ "id": "ML_2010270504_19150528e1_R",
+ "extra": {}
+}

@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.146 0.09 0.23 0.315\tL\t\t\tDelaware\t\tPrice list snippet, likely local grain prices.\n\t\tOats\t\t33\t\tu\t1\n\t\tRye\t\t70c\t\tu\t1\n\t\tCorn\t\t70c\t\tu\t1\n\t\tWheat\t\t$100\t\tu\t1\n\t\tFlour\t\t$6.00@7.00\tu\t1\nR\t3\t0.543 0.196 0.682 0.545\tL\tDelaware Retail market.\tDelaware\t\tCorrected weekly by Danovin & Potwin Grocers and dealers in Country Produce.\n\t\tFlour\tbest brands, w bbl.\t$7 00\t\tu\t1\n\t\tFlour\tExtra Family\t600\t\tu\t1\n\t\tBuckwheat Flour\tw cwt.\t200\t\tu\t1\n\t\tHard-refined Sugar\t\t$ 18\t\tu\t1\n\t\tCoffee\tA Sugar\t16 1/2\t\tu\t1\n\t\tCoffee\tExtra C Sugar\t15\t\tu\t1\n\t\tCoffee\tRio C Sugar\t12 1/2\t\tu\t1\n\t\tCoffee\tChoice Rio\t11\t\tu\t1\n\t\tCoffee\tFair\t25\t\tu\t1\n\t\tCoffee\tJava (Carana)\t32 1/2\t\tu\t1\n\t\tCoffee\tRio (Carana)\t12 1/2\t\tu\t1\n\t\tCoffee\t(Rangoon)\t10\t\tu\t1\n\t\tSyrups\tDrops\t1 25\t\tu\t1\n\t\tSyrups\tGolden\t1 00\t\tu\t1\n\t\tSyrups\tBest Sugar House\t1 00\t\tu\t1\n\t\tMackerel\tNo. 1\t3 15\t\tu\t1\n\t\tMackerel\tNo. 2\t3 00\t\tu\t1\n\t\tWhite Fish\tkg.\t8 25\t\tu\t1\n\t\tBeans\tNavy bu.\t2 00\t\tu\t1\n\t\tButter\t(old)\t25\t\tu\t1\n\t\tCheese\t(old) lb.\t18\t\tu\t1\n\t\tCheese\t(new)\t20\t\tu\t1\n\t\tEggs\tdoz.\t20\t\tu\t1\n\t\tLard\tlb.\t25\t\tu\t1\n\t\tRaisins\tlb.\t25\t\tu\t1\n\t\tIrish Potatoes\tbu.\t1 00\t\tu\t1\n\t\tSalt\tTobl.\t2 50\t\tu\t1\n\t\tHams\tsugar-cured\t30\t\tu\t1\n\t\tHams\thome-cured\t\tu\t0\nR\t3\t0.543 0.70 0.682 0.80\tD\tCincinnati Live Stock Market.\tCincinnati\t\tThe current prices for Cincinnati, Sept. 12, 1870.\nR\t3\t0.543 0.80 0.682 0.95\tD\tNew York Live Stock Market.\tNew York\t\tNew York, Sept. 12, 1870.\nN\tImage 1 contains a snippet of local grain prices. Image 3 contains the Delaware Retail market report and distant reports for Cincinnati and New York.",
+ "usage": {
+  "prompt_tokens": 5010,
+  "completion_tokens": 9894,
+  "total_tokens": 14904,
+  "cost": 0.00510396,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 768,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00510396,
+   "upstream_inference_prompt_cost": 0.00065166,
+   "upstream_inference_completions_cost": 0.0044523
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 9070,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "River",
+ "finish": "stop",
+ "seconds": 23.13,
+ "cost": 0.00510396,
+ "error": null,
+ "model": "nvidia/nemotron-3.5-super-vl",
+ "id": "ML_sn83035595_18700916e1",
+ "extra": {}
+}

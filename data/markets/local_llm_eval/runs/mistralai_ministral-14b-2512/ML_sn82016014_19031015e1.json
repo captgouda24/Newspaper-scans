@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\n\nR\t1\t0.014 0.106 0.444 0.627\tL\tLIVE STOCK TRADE.\tChicago\tOct. 15\t\t\n\t\tHogs\theavy\t10@12\tper cwt\tb\t1\n\t\tHogs\tlight\t12@15\tper cwt\tb\t1\n\t\tProvisions\tprovisions\t24@26\tper cwt\tb\t1\n\t\tWheat\tNo. 2\t78@79\tper bu\tb\t1\n\t\tWheat\tNo. 3\t74@75\tper bu\tb\t1\n\t\tCorn\tNo. 2\t45@46\tper bu\tb\t1\n\t\tOats\tNo. 2\t36@37\tper bu\tb\t1\n\t\tLard\tNo. 2\t6@8\tper lb\tb\t1\n\t\tRye\tNo. 2\t84@85\tper bu\tb\t1\n\t\tFlaxseed\tNo. 2\t95@96\tper bu\tb\t1\n\t\tBarley\tNo. 2\t50@55\tper bu\tb\t1\n\nR\t2\t0.147 0.732 0.314 1.000\tL\tTopeka Markets.\tTopeka\tOct. 15\t\t\n\t\tHogs\theavy\t5.15@5.55\tper cwt\tb\t1\n\t\tHogs\tlight\t5.35@5.45\tper cwt\tb\t1\n\t\tSteers\t\t3.50@4.25\tper cwt\tb\t1\n\t\tCows and Heifers\t\t3.00@3.50\tper cwt\tb\t1\n\t\tGrass Cattle\t\t2.50@3.25\tper cwt\tb\t1\n\t\tCalves\t\t2.50@3.25\tper cwt\tb\t1\n\t\tNo. 2 Wheat\t\t65\tper bu\tb\t1\n\t\tNo. 3 Wheat\t\t62@63\tper bu\tb\t1\n\t\tWhite Corn\t\t38\tper bu\tb\t1\n\t\tYellow and Mixed Corn\t\t38\tper bu\tb\t1\n\t\tNo. 2 Oats\t\t30\tper bu\tb\t1\n\t\tNo. 3 Oats\t\t29\tper bu\tb\t1\n\t\tFruits and Vegetables\tColorado peaches\tper box\t1.10\tb\t1\n\t\tFruits and Vegetables\tCalifornia quinces\tper box\t1.60\tb\t1\n\nR\t3\t0.15 0.04 0.45 0.98\tL\tRange of Prices on Stocks.\tNew York\tOct. 15\t\t\n\t\tStocks\tPeople's Gas\t24\tper share\tb\t1\n\t\tStocks\tU. S. Steel\t13\tper share\tb\t1\n\t\tStocks\tU. S. Steel, pfd\t58\tper share\tb\t1\n\t\tStocks\tAtchison, Topeka & Santa Fe\t148\tper share\tb\t1\n\t\tStocks\tNew York Central\t116\tper share\tb\t1\n\t\tStocks\tUnion Pacific\t23\tper share\tb\t1\n\t\tStocks\tKansas City Southern\t66\tper share\tb\t1\n\t\tStocks\tErie\t65\tper share\tb\t1\n\t\tStocks\tNew York Central, pfd\t116\tper share\tb\t1\n\t\tStocks\tReading\t45\tper share\tb\t1\n\t\tStocks\tNew York Central, 3%\t116\tper share\tb\t1\n\t\tStocks\tUnion Pacific, 3%\t23\tper share\tb\t1\n\t\tStocks\tBaltimore & Ohio\t22\tper share\tb\t1\n\t\tStocks\tNew York Central, 4%\t116\tper share\tb\t1\n\t\tStocks\tNew York Central, 5%\t116\tper share\tb\t1\n\t\tStocks\tNew York Central, 6%\t116\tper share\tb\t1\n\nN\tLocal markets include Chicago, Topeka, and New York stock prices. The Topeka Markets section is considered local as it pertains to the town's own market. The \"Range of Prices on Stocks\" is included as it is a local market report for New York.",
+ "usage": {
+  "prompt_tokens": 5097,
+  "completion_tokens": 1074,
+  "total_tokens": 6171,
+  "cost": 0.001119,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 640,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.001119,
+   "upstream_inference_prompt_cost": 0.0009042,
+   "upstream_inference_completions_cost": 0.0002148
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Mistral",
+ "finish": "stop",
+ "seconds": 20.0,
+ "cost": 0.001119,
+ "error": null,
+ "model": "mistralai/ministral-14b-2512",
+ "id": "ML_sn82016014_19031015e1",
+ "extra": {}
+}

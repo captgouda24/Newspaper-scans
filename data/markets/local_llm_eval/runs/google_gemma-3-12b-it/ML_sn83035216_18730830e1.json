@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3 3\n\nR\t3\t0.666 0.569 0.835 0.834\tL\tASHTABULA MARKETS.\tAshtabula\tAug. 30, 1873\t\n\t\tDealers pay the following Prices:\n\t\tWheat - No. 1 White...\t1 45 to 1 50\n\t\tCorn - No. 2...\t65\n\t\tOats - In the ear...\t18 to 20\n\t\tButter...\t15\n\t\tCheese...\t10 to 11\n\t\tNew Apples...\t15 to 25\n\t\tHams...\t8\n\t\tLard...\t8\n\t\tEggs...\t11\nR\t3\t0.68 0.728 0.83 0.867\tD\tCHICAGO PRODUCE MARKET\tChicago\tTuesday\t\t\nN\tChicago market report, distant.",
+ "usage": {
+  "prompt_tokens": 1466,
+  "completion_tokens": 218,
+  "total_tokens": 1684,
+  "cost": 0.000106,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000106,
+   "upstream_inference_prompt_cost": 7.33e-05,
+   "upstream_inference_completions_cost": 3.27e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 6.01,
+ "cost": 0.000106,
+ "error": null,
+ "model": "google/gemma-3-12b-it",
+ "id": "ML_sn83035216_18730830e1",
+ "extra": {}
+}

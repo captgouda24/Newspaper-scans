@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t2\nR\t2\t0.645 0.515 0.735 0.665\tL\tLocal Market Report.\t\t\tCorrected every Thursday morning.\tTown not printed in this crop; market_place left blank. Assumed local per rule (heading \"Local Market Report\"). Butter price read as 20 from a partly obscured glyph.\n\t\tNo. 2 Wheat\tNo. 2\t$ 90\t\tb\t1\n\t\tCorn\t\t60\t\tb\t1\n\t\tFlour\t1st grade\t2 70\tper cwt\tb\t1\n\t\tFlour\t2nd grade\t2 60\tper cwt\tb\t1\n\t\tCorn meal\t\t1 70\tper cwt\tb\t1\n\t\tCorn chop\t\t1 40\tper cwt\tb\t1\n\t\tBran\t\t1 00\tper cwt\tb\t1\n\t\tShorts\t\t1 10\tper cwt\tb\t1\n\t\tLard\t\t15\tper pound\tb\t1\n\t\tButter\t\t20\tper pound\tb\t1\n\t\tEggs\t\t14\tper dozen\tb\t1\n\t\tHens\t\t08\tper pound\tb\t1\n\t\tRoosters\t\t15\teach\tb\t1\n\t\tHides\t\t6\tper pound\tb\t1\n\t\tCattle butchered\t\t3½c\t\tb\t1\n\t\tHogs\t\t8¼c\t\tb\t1\n\t\tSpring Chickens\t\t10c\t\tb\t1\nN\tThe market block carries no town name or date in this crop. Rows are recorded as \"b\" (buying) only because the header does not say, so side is set to b; the wheat row is printed \"$ 90\" as shown.",
+ "usage": {
+  "prompt_tokens": 2700,
+  "completion_tokens": 2086,
+  "total_tokens": 4786,
+  "cost": 0.001313,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.001313,
+   "upstream_inference_prompt_cost": 0.00027,
+   "upstream_inference_completions_cost": 0.001043
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1615,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 10.72,
+ "cost": 0.001313,
+ "error": null,
+ "model": "anthropic/claude-haiku-5.5",
+ "id": "ML_sn83040198_19100826e1",
+ "extra": {}
+}

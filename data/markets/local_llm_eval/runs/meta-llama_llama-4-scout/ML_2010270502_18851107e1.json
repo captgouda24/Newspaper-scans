@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.761 0.603 0.932 0.883\tL\tNORTH PLATTE MARKETS.\tNORTH PLATTE\tCorrected weekly\t\t\n\tF\tEED.\tCorn, per cwt.\t\t$0.85@0.90\tper cwt\tb\t1\n\tF\tEED.\tOats,\t\t$1.15@1.10\tper cwt\tb\t1\n\tF\tEED.\tChopped Feed, per cwt.\t\t1.10\tper cwt\tb\t1\n\tF\tEED.\tShorts, per cwt.\t\t1.10\tper cwt\tb\t1\n\tF\tEED.\tBran,\t\t$0.85@1.00\tper cwt\tb\t1\n\tF\tFLOUR.\tSunbeam\t\t3.50\tbu\tb\t1\n\tF\tFLOUR.\tOther Nebraska brands.\t\t2.00@3.50\tbu\tb\t1\n\tF\tFLOUR.\tMinneapolis\t\t4.00\tbu\tb\t1\n\tF\tPRODUCE.\tButter--Fair,\t\t20\tbu\tb\t1\n\tF\tPRODUCE.\tButter--Creamery\t\t25\tbu\tb\t1\n\tF\tPRODUCE.\tButter--Creamery, per box\t\t50\tbu\tb\t1\n\tF\tPRODUCE.\tEggs, per dozen\t\t25\tbu\tb\t1\n\tF\tPRODUCE.\tPotatoes, per bushel\t\t50\tbu\tb\t1\n\tF\tPRODUCE.\tBeans, per bushel\t\t2.25\tbu\tb\t1\n\tF\tPRODUCE.\tCabbage, per lb.\t\t.06\tlb\tb\t1\n\tF\tPOULTRY.\tSpring Chickens\t\t25 to 40c\tbu\tu\t1\nN\tSome market data is present.",
+ "usage": {
+  "prompt_tokens": 3139,
+  "completion_tokens": 412,
+  "total_tokens": 3551,
+  "cost": 0.0004375,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0004375,
+   "upstream_inference_prompt_cost": 0.0003139,
+   "upstream_inference_completions_cost": 0.0001236
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 9.71,
+ "cost": 0.0004375,
+ "error": null,
+ "model": "meta-llama/llama-4-scout",
+ "id": "ML_2010270502_18851107e1",
+ "extra": {}
+}

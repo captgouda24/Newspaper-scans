@@ -1,0 +1,46 @@
+{
+ "schema": "market_local/v1",
+ "issue": "ML_sn84027329_18801230e1",
+ "pages_checked": [2],
+ "reports": [
+  {"page_seq": 2, "bbox": [0.678, 0.176, 0.766, 0.256], "distant": false, "heading": "Oskaloosa Markets.", "market_place": "Oskaloosa",
+   "date_text": "Wednesday, Dec. 29, 1880.", "source_text": "Corrected weekly by James McCulloch, proprietor Rock Island Elevator, Oskaloosa, Iowa.",
+   "note": "The McCulloch credit line is printed after the Grain section; it may cover only grain. Flour and feed lines carry ditto marks in the unit column with no unit visible above them in that section, so per_text left null.",
+   "rows": [
+    {"section": "Grain", "commodity_text": "Wheat", "grade_text": "milling", "price_text": "75", "per_text": "per bu", "side": "unspecified", "legible": true},
+    {"section": "Grain", "commodity_text": "Wheat", "grade_text": "Shippers", "price_text": "70a80", "per_text": "per bu", "side": "unspecified", "legible": true},
+    {"section": "Grain", "commodity_text": "Oats", "grade_text": "White", "price_text": "25", "per_text": "per bu", "side": "unspecified", "legible": true},
+    {"section": "Grain", "commodity_text": "Corn", "grade_text": null, "price_text": "25", "per_text": "per bu", "side": "unspecified", "legible": true},
+    {"section": "Grain", "commodity_text": "Rye", "grade_text": null, "price_text": "50", "per_text": "per bu", "side": "unspecified", "legible": true},
+    {"section": "Grain", "commodity_text": "Barley", "grade_text": null, "price_text": "75", "per_text": "per bu", "side": "unspecified", "legible": true},
+    {"section": "Grain", "commodity_text": "Timothy Seed", "grade_text": null, "price_text": "1 65", "per_text": "per bu", "side": "unspecified", "legible": true},
+    {"section": "Grain", "commodity_text": "Clover Seed", "grade_text": null, "price_text": "? 50", "per_text": "per bu", "side": "unspecified", "legible": false},
+    {"section": "Produce Veeetables and Fruit", "commodity_text": "Eggs", "grade_text": null, "price_text": "18a20", "per_text": "per doz", "side": "unspecified", "legible": true},
+    {"section": "Produce Veeetables and Fruit", "commodity_text": "Butter", "grade_text": null, "price_text": "18@20", "per_text": "per lb", "side": "unspecified", "legible": true},
+    {"section": "Produce Veeetables and Fruit", "commodity_text": "Cheese", "grade_text": null, "price_text": "12½@16", "per_text": "per lb", "side": "unspecified", "legible": true},
+    {"section": "Produce Veeetables and Fruit", "commodity_text": "Potatoes", "grade_text": null, "price_text": "30a40", "per_text": "per bu", "side": "unspecified", "legible": true},
+    {"section": "Produce Veeetables and Fruit", "commodity_text": "Onions", "grade_text": null, "price_text": "1 00a1 20", "per_text": "per bu", "side": "unspecified", "legible": true},
+    {"section": "Produce Veeetables and Fruit", "commodity_text": "Apples", "grade_text": null, "price_text": "30a50", "per_text": "per bu", "side": "unspecified", "legible": true},
+    {"section": "Flour, Feed, Etc.", "commodity_text": "\" Best Kansas brands", "grade_text": "Best Kansas brands", "price_text": "?80@3 50", "per_text": null, "side": "unspecified", "legible": false},
+    {"section": "Flour, Feed, Etc.", "commodity_text": "\" Mahaska co. new wheat", "grade_text": "Mahaska co. new wheat", "price_text": "2 00@2 80", "per_text": null, "side": "unspecified", "legible": true},
+    {"section": "Flour, Feed, Etc.", "commodity_text": "Graham Flour", "grade_text": null, "price_text": "2 00", "per_text": null, "side": "unspecified", "legible": true},
+    {"section": "Flour, Feed, Etc.", "commodity_text": "Corn Meal", "grade_text": null, "price_text": "70@80", "per_text": "bu", "side": "unspecified", "legible": true},
+    {"section": "Flour, Feed, Etc.", "commodity_text": "Chopped Feed", "grade_text": null, "price_text": "75@85", "per_text": null, "side": "unspecified", "legible": true}
+   ]},
+  {"page_seq": 2, "bbox": [0.678, 0.255, 0.766, 0.275], "distant": false, "heading": "LIVE STOCK.", "market_place": "Oskaloosa",
+   "date_text": null, "source_text": "Oskaloosa Live Stock Market, corrected weekly by Johnson & Hawkins.",
+   "note": "Printed directly under the Oskaloosa Markets report; OCR hint read Steers as 8 20, the zoom clearly shows 3 20.",
+   "rows": [
+    {"section": null, "commodity_text": "Cattle", "grade_text": "Steers", "price_text": "3 20@4 00", "per_text": null, "side": "unspecified", "legible": true},
+    {"section": null, "commodity_text": "Cattle", "grade_text": "Cows", "price_text": "2 00@2 75", "per_text": null, "side": "unspecified", "legible": true},
+    {"section": null, "commodity_text": "Hogs", "grade_text": null, "price_text": "3 50@4 00", "per_text": null, "side": "unspecified", "legible": true}
+   ]},
+  {"page_seq": 2, "bbox": [0.678, 0.278, 0.766, 0.316], "distant": true, "heading": "Chicago Markets.", "market_place": "Chicago",
+   "date_text": "Wednesday, December 29th 1880.", "source_text": null, "note": null, "rows": []}
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": []
+ },
+ "notes": "Region box cut the Oskaloosa report at the top; extra zoom fetched above it (heading at y~0.178). Clover Seed first digit looks like 8 but could be 3, so marked '?'. Best Kansas brands flour: first digit overprinted (looks like 2), marked '?'. Flour lines begin with ditto marks (commodity likely 'Flour' but not printed on those lines). Section heading printed as 'Veeetables' (sic)."
+}

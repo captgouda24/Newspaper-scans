@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "\n\nP\t7\nN\tNo market report. Page 7 is a political article (\"Republican Party\") on Idaho industry; figures such as sheep \"$1.15 to $2.50 per head,\" cattle \"$15 per head,\" horses \"$10 per head,\" and total values (lead $14,114,005; wool clip $442,685) appear only in prose, not as a market table or buying list. Distant hint (city name) is \"Cleveland\" referring to the administration, not a market.",
+ "usage": {
+  "prompt_tokens": 1731,
+  "completion_tokens": 746,
+  "total_tokens": 2477,
+  "cost": 0.001086225,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.001086225,
+   "upstream_inference_prompt_cost": 0.000302925,
+   "upstream_inference_completions_cost": 0.0007833
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 623,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "StreamLake",
+ "finish": "stop",
+ "seconds": 9.77,
+ "cost": 0.001086225,
+ "error": null,
+ "model": "qwen/qwen3.8-27b",
+ "id": "ML_2023271001_19001019e1",
+ "extra": {}
+}

@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3 4 5\nR\t3\t0.215 0.601 0.424 0.813\tL\tNEW YORK, OCTOBER 9, 1880.\tNew York\t\t\t\n\tCOTTON—Native\t7 25\t@\t10 25\n\tFLOUR—Good to Choice\t4 75\t@\t5 50\n\tWHEAT—Red, No. 2\t1 13\t@\t1 14\n\tCORN—No. 2\t53\t@\t54\n\tOATS—Western Mixed\t18 50\t@\t16 00\nR\t3\t0.22 0.71 0.42 0.85\tL\tST. LOUIS.\t\t\t\n\tCOTTON—Middling\t5 10\t@\t5 25\n\tBEEVES—Choice\t4 75\t@\t5 00\n\tGood to Prime\t4 25\t@\t4 75\n\tNative Cows\t2 25\t@\t3 00\n\tTexas Steers\t2 50\t@\t3 60\n\tHOGS—Common to Select\t4 50\t@\t5 00\n\tSHEEP—Fair to Choice\t3 00\t@\t4 00\n\tWHEAT—No. 2 Winter\t4 25\t@\t4 90\n\tWHEAT—No. 3\t93\t@\t97¼\n\tCORN—No. 2 Mixed\t38\t@\t38½\n\tOATS—No. 2\t29\t@\t29½\n\tRYE—No. 2\t53\t@\t54\n\tCOB—Dark Lugs\t4 00\t@\t4 25\n\tMedium Dark Leaf\t6 00\t@\t7 00\n\tLAY—Choice Timothy\t14 00\t@\t14 50\n\tBUTTER—Choice Dairy\t22\t@\t24\n\tEGGS—Choice\t16 00\t@\t17 00\nR\t3\t0.22 0.81 0.42 0.9\tL\tCHICAGO.\t\t\t\n\tATTLE—Native Steers\t4 75\t@\t5 50\n\tHOGS—Good to Choice\t4 50\t@\t5 20\n\tHEEP—Good to Choice\t4 00\t@\t4 25\n\tLOUR—Springs\t4 00\t@\t5 25\n\tWHEAT—Spring No. 2\t95\t@\t95½\n\tRed No. 2\t96\t@\t96½\n\tORN—No. 2\t39\t@\t39½\n\tATS—No. 2\t23\t@\t29½\n\tYE—\t81\t@\t82\n\tPORK—Mess\t17 75\t@\t18 00\nR\t3\t0.22 0.86 0.42 0.94\tL\tKANSAS CITY.\t\t\t\n\tATTLE—Native Steers\t2 75\t@\t3 75\n\tNative Cows\t2 40\t@\t2 80\n\tHOGS—Sales at\t4 00\t@\t4 35\n\tWHEAT—No. 3\t79\t@\t79¼\n\tNo. 3...\t77½\t@\t77½\n\tORN—No. 2 Mixed\t58\t@\n\tOATS—No. 2\t27½\t@\nR\t3\t0.22 0.9 0.42 0.98\tL\tNEW ORLEANS.\t\t\t\n\tLOUR—High Grades\t4 75\t@\t5 75\n\tORN—White\t56\t@\t58\n\tATS—Choice\t42\t@\t44\n\tLAY—Choice\t20 00\t@\t23 00\n\tPORK—Mess\t15 50\t@\t16 00\n\tACON—Clear Rib\t09½\t@\t09½\n\tOTTON—Middling\t...\t@\t11½\nN\tThe market report is a mix of distant and local markets. The heading indicates New York, St. Louis, Chicago, Kansas City, and New Orleans.",
+ "usage": {
+  "prompt_tokens": 2419,
+  "completion_tokens": 1046,
+  "total_tokens": 3465,
+  "cost": 0.00027785,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00027785,
+   "upstream_inference_prompt_cost": 0.00012095,
+   "upstream_inference_completions_cost": 0.0001569
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 24.98,
+ "cost": 0.00027785,
+ "error": null,
+ "model": "google/gemma-3-12b-it",
+ "id": "ML_sn83040340_18801015e1",
+ "extra": {}
+}

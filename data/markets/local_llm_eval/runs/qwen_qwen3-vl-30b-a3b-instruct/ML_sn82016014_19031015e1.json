@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\nR\t1\t0.014 0.106 0.444 0.627\tL\tTopeka Hide Market\tTopeka\tOct. 15\t\tNote: This is a local market report for Topeka, as indicated by the heading \"Topeka Hide Market\" and the local prices listed.\n\t\tTopeka Hide Market\t\t$6.00@7.00\tper lb\tb\t1\nR\t2\t0.147 0.732 0.314 1.0\tL\tTopeka Market\tTopeka\tOct. 15\t\tNote: This is a local market report for Topeka, as indicated by the heading \"Topeka Market\" and the local prices listed.\n\t\tTopeka Market\tHOGS\tMIXED\t$5.15@5.55\tper cwt\tb\t1\n\t\tTopeka Market\tHOGS\tHEAVY\t$5.10@5.20\tper cwt\tb\t1\n\t\tTopeka Market\tHOGS\tLIGHT\t$5.35@5.45\tper cwt\tb\t1\n\t\tTopeka Market\tDRY LOT CATTLE\tSTEEERS\t$3.50@4.25\tper cwt\tb\t1\n\t\tTopeka Market\tDRY LOT CATTLE\tCOWS AND HEIFERS\t$3.00@3.50\tper cwt\tb\t1\n\t\tTopeka Market\tGRASS CATTLE\tCOWS\t$2.50@2.75\tper cwt\tb\t1\n\t\tTopeka Market\tGRASS CATTLE\tHEIFERS\t$2.50@3.25\tper cwt\tb\t1\n\t\tTopeka Market\tVEAL CALVES\t\t$2.50@3.25\tper cwt\tb\t1\n\t\tTopeka Market\tGRAIN\tNO. 2 WHEAT\t65c\tper bu\tb\t1\n\t\tTopeka Market\tGRAIN\tNO. 3 WHEAT\t62c\tper bu\tb\t1\n\t\tTopeka Market\tGRAIN\tWHITE CORN\t38c\tper bu\tb\t1\n\t\tTopeka Market\tGRAIN\tYELLOW AND MIXED CORN\t38c\tper bu\tb\t1\n\t\tTopeka Market\tGRAIN\tNO. 2 OATS\t30c\tper bu\tb\t1\n\t\tTopeka Market\tGRAIN\tNO. 3 OATS\t29c\tper bu\tb\t1\nR\t3\t0.15 0.04 0.45 0.98\tL\tTopeka Market\tTopeka\tOct. 15\t\tNote: This is a local market report for Topeka, as indicated by the heading \"Topeka Market\" and the local prices listed.\n\t\tTopeka Market\tHOGS\tMIXED\t$5.15@5.55\tper cwt\tb\t1\n\t\tTopeka Market\tHOGS\tHEAVY\t$5.10@5.20\tper cwt\tb\t1\n\t\tTopeka Market\tHOGS\tLIGHT\t$5.35@5.45\tper cwt\tb\t1\n\t\tTopeka Market\tDRY LOT CATTLE\tSTEEERS\t$3.50@4.25\tper cwt\tb\t1\n\t\tTopeka Market\tDRY LOT CATTLE\tCOWS AND HEIFERS\t$3.00@3.50\tper cwt\tb\t1\n\t\tTopeka Market\tGRASS CATTLE\tCOWS\t$2.50@2.75\tper cwt\tb\t1\n\t\tTopeka Market\tGRASS CATTLE\tHEIFERS\t$2.50@3.25\tper cwt\tb\t1\n\t\tTopeka Market\tVEAL CALVES\t\t$2.50@3.25\tper cwt\tb\t1\n\t\tTopeka Market\tGRAIN\tNO. 2 WHEAT\t65c\tper bu\tb\t1\n\t\tTopeka Market\tGRAIN\tNO. 3 WHEAT\t62c\tper bu\tb\t1\n\t\tTopeka Market\tGRAIN\tWHITE CORN\t38c\tper bu\tb\t1\n\t\tTopeka Market\tGRAIN\tYELLOW AND MIXED CORN\t38c\tper bu\tb\t1\n\t\tTopeka Market\tGRAIN\tNO. 2 OATS\t30c\tper bu\tb\t1\n\t\tTopeka Market\tGRAIN\tNO. 3 OATS\t29c\tper bu\tb\t1\nN\tNote: The \"Topeka Market\" section appears in both Image 2 and Image 3, and the prices are identical. The \"Topeka Hide Market\" section in Image 1 is also local. The other market reports (New York, Chicago, Kansas City, etc.) are distant and are not transcribed as local.",
+ "usage": {
+  "prompt_tokens": 3914,
+  "completion_tokens": 1159,
+  "total_tokens": 5073,
+  "cost": 0.0012825,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0012825,
+   "upstream_inference_prompt_cost": 0.0005871,
+   "upstream_inference_completions_cost": 0.0006954
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 12.67,
+ "cost": 0.0012825,
+ "error": null,
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "id": "ML_sn82016014_19031015e1",
+ "extra": {}
+}

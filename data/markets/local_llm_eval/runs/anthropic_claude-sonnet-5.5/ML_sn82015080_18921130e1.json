@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\nR\t3\t0.82 0.14 0.93 0.40\tD\tKansas City Live Stock.\tKansas City\tNov. 19\t\t\nR\t2\t0.82 0.40 0.93 0.455\tD\tChicago Live Stock.\tChicago\tNov. 19\t\t\nR\t2\t0.82 0.46 0.93 0.49\tD\tSt. Louis Live Stock.\tSt. Louis\tNov. 19\t\t\nR\t2\t0.82 0.494 0.93 0.62\tD\tKansas City Grain Market.\tKansas City\tNov. 19\t\t\nR\t2\t0.82 0.627 0.93 0.76\tD\tChicago Grain and Provisions.\tChicago\tNov. 19\t\t\nR\t2\t0.82 0.77 0.93 0.793\tD\tSt. Louis Grain.\tSt. Louis\tNov. 19\t\t\nR\t2\t0.82 0.796 0.93 0.85\tD\tKansas City Produce.\tKansas City\tNov. 19\t\t\nN\tAll market reports on this page are big-city markets (Kansas City, Chicago, St. Louis). No local market report was seen in the images. Bboxes for the lower reports in image 2 are estimates read from a small overview image.",
+ "usage": {
+  "prompt_tokens": 4210,
+  "completion_tokens": 2021,
+  "total_tokens": 6231,
+  "cost": 0.02863,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.02863,
+   "upstream_inference_prompt_cost": 0.00842,
+   "upstream_inference_completions_cost": 0.02021
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1608,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 14.53,
+ "cost": 0.02863,
+ "error": null,
+ "model": "anthropic/claude-sonnet-5.5",
+ "id": "ML_sn82015080_18921130e1",
+ "extra": {}
+}

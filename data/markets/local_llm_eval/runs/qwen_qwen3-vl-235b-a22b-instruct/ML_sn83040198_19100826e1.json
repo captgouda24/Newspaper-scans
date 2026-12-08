@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t2\nR\t2\t0.602 0.433 0.898 0.768\tL\tLocal Market Report.\t\tCorrected every Thursday morning.\t\t\n\t\tWheat\tNo. 2\t90\tper bushel\tb\t1\n\t\tCorn\t\t60\tper bushel\tb\t1\n\t\tFlour\t1st grade\t2 70\tper cwt\tb\t1\n\t\tFlour\t2nd grade\t2 60\tper cwt\tb\t1\n\t\tCorn meal\t\t1 70\tper cwt\tb\t1\n\t\tCorn chop\t\t1 40\tper cwt\tb\t1\n\t\tBran\t\t1 00\tper cwt\tb\t1\n\t\tShorts\t\t1 10\tper cwt\tb\t1\n\t\tLard\t\t15\tper pound\tb\t1\n\t\tButter\t\t20\tper pound\tb\t1\n\t\tEggs\t\t14\tper dozen\tb\t1\n\t\tHens\t\t08\tper pound\tb\t1\n\t\tRoosters\t\t15\teach\tb\t1\n\t\tHides\t\t6\tper pound\tb\t1\n\t\tCattle\tbutchered\t3½c\t\tb\t1\n\t\tHogs\t\t8¾c\t\tb\t1\n\t\tSpring Chickens\t\t10c\t\tb\t1",
+ "usage": {
+  "prompt_tokens": 1978,
+  "completion_tokens": 321,
+  "total_tokens": 2299,
+  "cost": 0.00094784,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 704,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00094784,
+   "upstream_inference_prompt_cost": 0.00033794,
+   "upstream_inference_completions_cost": 0.0006099
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 7.24,
+ "cost": 0.00094784,
+ "error": null,
+ "model": "qwen/qwen3-vl-235b-a22b-instruct",
+ "id": "ML_sn83040198_19100826e1",
+ "extra": {}
+}

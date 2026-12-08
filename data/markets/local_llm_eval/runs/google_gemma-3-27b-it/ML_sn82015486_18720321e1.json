@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nR\t1\t0.142 0.453 0.309 0.718\tL\tWHITE CLOUD MARKET.\tWhite Cloud\t \t\n\t\tFall Wheat\t1 35@1.50\t\n\t\tCorn\t20@22c\t\n\t\tOats\t25c\t\n\t\tBarley\t25@30c\t\n\t\tPotatoes\t40@75c\t\n\t\tFlour\t4.50@5.00 per hundred.\t\n\t\tPork\tClear sides, 10c; Hams, 12c; Lard, 10c\t\n\t\tButter\t15c\t\n\t\tEggs\t10c\t\n\t\tHides\tDry flint, 16c\t\n\t\tWood\tWashed, 4.00@16c\t\n\t\tGroceries\tSugar, 12@16c; Coffee, 28c; Salt, per bbl, 3.00\t\n\t\tDried Apples, 12c; Dried Peaches, 12c\t\n\t\tChickens\tper dozen, $2.50\t\n\t\tNails\tper keg, $6.50\t\n\t\tCotton\tper pound, 16c\t\n\t\tHog\t1000lbs, $18.00@20.00 per M.\t\nR\t2\t0.15 0.68 0.3 0.78\tD\tCHICAGO MARKET\tChicago\tMarch 18\t\nN\tImage 1 contains ads and other non-market information. Image 2 is a distant market report.",
+ "usage": {
+  "prompt_tokens": 1463,
+  "completion_tokens": 380,
+  "total_tokens": 1843,
+  "cost": 0.00025988,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 704,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00025988,
+   "upstream_inference_prompt_cost": 8.888e-05,
+   "upstream_inference_completions_cost": 0.000171
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 7.44,
+ "cost": 0.00025988,
+ "error": null,
+ "model": "google/gemma-3-27b-it",
+ "id": "ML_sn82015486_18720321e1",
+ "extra": {}
+}

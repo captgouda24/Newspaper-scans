@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3 4\nR\t3\t0.18 0.22 0.56 0.78\tL\tOWOSSO CITY MARKET.\tOwosso\tCorrected weekly\t\t\n\t\tPatent Flour per bbl,\t\t$ 7 50\tper bbl\tu\t1\n\t\tFlour per bbl,\t\t6 50\tper bbl\tu\t1\n\t\tMeal, fine bolted, per 100 lb,\t\t1 50\tper 100 lb\tu\t1\n\t\tMeal, coarse,\t\t1 25\tper 100 lb\tu\t1\n\t\tBran per 100 lb,\t\t.75\tper 100 lb\tu\t1\n\t\tFeed per 100 lb,\t\t1 25\tper 100 lb\tu\t1\n\t\tWheat No. 1,\t\t1 00 to 1 09\tper bu\tu\t1\n\t\tCorn,\t\t.50\tper bu\tu\t1\n\t\tCorn in ear,\t\t20 to 25\tper bu\tu\t1\n\t\tOats,\t\tto 30\tper bu\tu\t1\n\t\tBarley per 100 lb,\t\t1 25 to 1 40\tper 100 lb\tu\t1\n\t\tPotatoes,\t\t.40\tper bu\tu\t1\n\t\tWhite Beans,\t\t2 00\tper bu\tu\t1\n\t\tApples, Green, per bbl,\t\t1 00\tper bbl\tu\t1\n\t\tOnions,\t\t1 00\tper bu\tu\t1\n\t\tButter,\t\t.18\tper lb\tu\t1\n\t\tCheese, diary,\t\t.10\tper lb\tu\t1\n\t\tLard,\t\t.11\tper lb\tu\t1\n\t\tHoney,\t\t.14\tper lb\tu\t1\n\t\tEggs, fresh,\t\t.10\tper doz\tu\t1\n\t\tBees wax\t\t.15\tper lb\tu\t1\n\t\tTallow,\t\t.4\tper lb\tu\t1\n\t\tWool,\t\t30 to 35\tper lb\tu\t1\n\t\tHay per ton,\t\t8 00 to 10 00\tper ton\tu\t1\n\t\tDressed Hogs,\t\t6 25 to 6 75\tper cwt\tu\t1\n\t\tHides, green,\t\t5 to 6\tper lb\tu\t1\n\t\tHides, dry,\t\t17 to 18\tper lb\tu\t1\n\t\tClover Seed Prime.\t\t4 00 to 5 00\tper bu\tu\t1\nR\t4\t0.15 0.35 0.85 0.75\tD\tDETROIT MARKETS.\tDetroit\t\t\t\nN\tMarket on page 3 is local (Owosso). Market on page 4 is distant (Detroit).\n",
+ "usage": {
+  "prompt_tokens": 3003,
+  "completion_tokens": 5130,
+  "total_tokens": 8133,
+  "cost": 0.004866,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.004866,
+   "upstream_inference_prompt_cost": 0.0003003,
+   "upstream_inference_completions_cost": 0.0045657
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 4424,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "CoreWeave",
+ "finish": "stop",
+ "seconds": 27.31,
+ "cost": 0.004866,
+ "error": null,
+ "model": "qwen/qwen3.6-35b-a3b",
+ "id": "ML_sn2003060105_18810826e1",
+ "extra": {}
+}

@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3 6\nR\t3\t0.06 0.70 0.18 0.84\tL\tOSKALOOSA MARKETS.\tOskaloosa\tCorrected Wednesday\t\t\nN\tArticle mentions prices, but no specific market report.\nR\t3\t0.5 0.1 0.7 0.3\tD\tCHICAGO GRAIN\tChicago\t\t\t\n\tWheat\t51\t51%\t\n\tCorn\t49\t49%\t\n\tOats\t48%\t48%\t\n\tMay\t47%\t47%\t\n\tJune\t49%\t49%\t\n\tLard\t12 60\t12 52½\t\n\tRibs\t7 65\t7 65\t\n\tOct.\t6 67½\t6 67½\t\n\tNov.\t6 32½\t6 32½\t\nR\t3\t0.42 0.0 0.58 0.22\tD\tKANSAS CITY, MO.\tKansas City\tOct. 15.\t\t\n\tWheat\tNo. 2 hard, 47 cents; No. 2 red, 45½ cents; No. 3 red, 41 cents.\n\tCorn\tNo. 2 mixed, 45@46 cents.\n\tOats\tNo. 2 mixed, 28@29 cents.\n\tRye\t31@32 cents.\n\tEggs\tSteady, 18@21 cents.\n\tCreamery, 18@21 cents.\nR\t3\t0.447 0.752 0.55 0.956\tL\tHODGES & SEYMOUR.\tKansas City\t\n\tEggs and Poultry\tper pound\t5 to 8\t\n\tRoosters\tper lb\t4 to 7\t\n\tChickens\tper lb\t1 to 4\t\n\tButter fresh\tper dozen\t10 to 12\nR\t3\t0.43 0.16 0.57 0.48\tD\tCHICAGO, Oct. 15.\tChicago\t\t\t\n\tHogs\t\n\tNo Dock Ave Price\tNo Dock Ave Price\t\n\t70\t215\t4 50\t4\t80\t267\t4 50\t\n\t40\t246\t4 45\t5\t40\t320\t4 60\t\n\t80\t218\t4 65\t6\t80\t254\t4 65\t\nR\t3\t0.43 0.6 0.57 0.76\tL\tWICHITA MARKET\tWichita\tOct. 15.\t\t\n\tHogs\t\n\tHog market—Representative sales\t\n\tNo. Kind\tAv. Pce.No. Kind\tAv. Pce.\t\n\t12 stockers\t.88\t2 00 19 cws & hfs\t.77\t2 05\t\n\t15 stockers\t.81\t1 70 1 cow\t.11\t1 80\t\n\t1 cow\t.98\t1 85 1 feeder\t.13\t3 75\t\n\t2 heifers\t.11\t2 75 2 heifers\t.91\t3 10\t\nR\t3\t0.43 0.72 0.57 0.87\tL\tBUTTER, EGGS and POULTRY\tKansas City\t\n\tTurkeys\tover 8 lbs.\t5 to 8\t\n\tHens\t5 to 10\t\n\tChickens\troosters\t4 to 7\t\n\tSpring chickens\t1 to 4\t\n\tEggs fresh\t10 to 12\t\nN\tNo other market reports found.",
+ "usage": {
+  "prompt_tokens": 3387,
+  "completion_tokens": 912,
+  "total_tokens": 4299,
+  "cost": 0.00030615,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00030615,
+   "upstream_inference_prompt_cost": 0.00016935,
+   "upstream_inference_completions_cost": 0.0001368
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 14.87,
+ "cost": 0.00030615,
+ "error": null,
+ "model": "google/gemma-3-12b-it",
+ "id": "ML_sn82014635_18941016e1",
+ "extra": {}
+}

@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.25 0.36 0.85 0.95\tD\tKansas City Live Stock.\tKansas City\tNov. 18\t\t\nR\t1\t0.8 0.6 0.95 0.75\tD\tSt. Louis Grain.\tSt. Louis\t\t\nR\t1\t0.8 0.75 0.95 0.85\tD\tKansas City Produce.\tKansas City\t\t\nR\t1\t0.8 0.85 0.95 0.95\tD\tChicago Live Stock.\tChicago\tNov. 19\t\t\nN\tNo local market reports found; all visible reports are for distant major cities (Kansas City, Chicago, St. Louis).",
+ "usage": {
+  "prompt_tokens": 3285,
+  "completion_tokens": 7797,
+  "total_tokens": 11082,
+  "cost": 0.0040014,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0040014,
+   "upstream_inference_prompt_cost": 0.00049275,
+   "upstream_inference_completions_cost": 0.00350865
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 7616,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 34.25,
+ "cost": 0.0040014,
+ "error": null,
+ "model": "nvidia/nemotron-3.5-super-vl",
+ "id": "ML_sn82015080_18921130e1",
+ "extra": {}
+}

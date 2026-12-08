@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.84 0.503 0.946 0.680\tL\tASHLAND PRICE CURRENT\tAshland, O.\t\tCorrected weekly by Stofer & Kagey, West End of Main Street, Ashland, O.\t\n\t\tFlour\t\t7,00\tper barrel\tu\t1\n\t\tWheat\t\t1,35\tper bushel\tu\t1\n\t\tCorn\t\t40\tper bushel\tu\t1\n\t\tOats\t\t35\tper bushel\tu\t1\n\t\tRye\t\t80\tper bushel\tu\t1\n\t\tBarley\t\t75 to 85\tper bushel\tu\t1\n\t\tButter\t\t18\tper pound\tu\t1\n\t\tEggs\t\t16\tper dozen\tu\t1\n\t\tCheese\t\t14\tper pound\tu\t1\n\t\tLard\t\t5\tper pounds\tu\t1\n\t\tTallow\t\t7\tper pound\tu\t1\n\t\tBeans\t\t1.50\tper bushel\tu\t1\n\t\tDried apples\t\t3\tper pound\tu\t1\n\t\tDried peaches\t\t7\tper pound\tu\t1\n\t\tDried peaches\tpealed\t10\t\tu\t1\n\t\tClover seed\t\t6,10\tper bushel\tu\t1\n\t\tSalt\t\t2,50\tper barrel\tu\t1\n\t\tTimothy seed\t\t4,00\tper bushel\tu\t1\n\t\tHam\t\t8@12\tper pound\tu\t1\n\t\tShoulder\t\t8\tper pound\tu\t1\n\t\tBacon\t\t6\tper pound\tu\t1\n\t\tWhite fish\tNo. 1\t8,50\tper barrel\tu\t1\n\t\tPickerel\tNo. 1\t7,00\tper half barrel\tu\t1\n\t\tWhite bass\t\t6,00\tper half barrel\tu\t1\n\t\tHerring\t\t6,50\tper half barrel\tu\t1\n\t\tCoal\t\t4,00\tper ton\tu\t1\n\t\tFlaxseed\t\t1,00\tper bushel\tu\t1\n\t\tPotatoes\t\t35\tper bushel\tu\t1\n\t\tOnions\t\t50 to 65\tper bushel\tu\t1\n\t\tGreen Apples\t\t4?\tper bu.\tu\t1\nR\t3\t0.838 0.686 0.946 0.739\tD\tCLEVELAND MARKET\tCleveland\t\t\t\t\nR\t3\t0.838 0.743 0.946 0.803\tD\tPittsburgh Market\tPittsburgh\t\t\t\t\nN\tGreen Apples price partly obscured, last digit possibly 7. Ashland column prices have no printed unit marker beyond the ℔ symbol (transcribed as per pound).",
+ "usage": {
+  "prompt_tokens": 3832,
+  "completion_tokens": 1623,
+  "total_tokens": 5455,
+  "cost": 0.023894,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.023894,
+   "upstream_inference_prompt_cost": 0.007664,
+   "upstream_inference_completions_cost": 0.01623
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 848,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 11.29,
+ "cost": 0.023894,
+ "error": null,
+ "model": "anthropic/claude-sonnet-5.5",
+ "id": "ML_sn83035174_18711018e1_R",
+ "extra": {}
+}

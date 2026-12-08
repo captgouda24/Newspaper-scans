@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3 3 3 3 3\nR\t3\t0.23 0.68 0.42 0.74\tD\tTHE MARKETS. (New York)\tNew York\tOctober 9, 1880\t\tDistant city market; \"THE MARKETS.\" column heading is shared by all five city reports.\nR\t3\t0.22 0.735 0.42 0.835\tD\tST. LOUIS.\tSt. Louis\t\t\tDistant city market.\nR\t3\t0.22 0.836 0.42 0.885\tD\tCHICAGO.\tChicago\t\t\tDistant city market.\nR\t3\t0.22 0.887 0.42 0.92\tD\tKANSAS CITY.\tKansas City\t\t\tDistant city market.\nR\t3\t0.22 0.92 0.42 0.955\tD\tNEW ORLEANS.\tNew Orleans\t\t\tDistant city market.\nN\tPage 3 has only city-market reports (\"THE MARKETS\"); no local market report. Bboxes are approximate, read from the overlapping crops.",
+ "usage": {
+  "prompt_tokens": 5783,
+  "completion_tokens": 1630,
+  "total_tokens": 7413,
+  "cost": 0.0013933,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0013933,
+   "upstream_inference_prompt_cost": 0.0005783,
+   "upstream_inference_completions_cost": 0.000815
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1313,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 8.63,
+ "cost": 0.0013933,
+ "error": null,
+ "model": "anthropic/claude-haiku-5.5",
+ "id": "ML_sn83040340_18801015e1",
+ "extra": {}
+}

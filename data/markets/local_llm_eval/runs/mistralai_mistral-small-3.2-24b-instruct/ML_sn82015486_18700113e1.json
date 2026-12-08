@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.65 0.70 0.95 0.88\tL\tMARKETS.\tWhite Cloud\t\t\t\n\t\tWheat\t\t50@80\tper bu\tu\t1\n\t\tCorn\t\t35\tper bu\tu\t1\n\t\tOats\t\t25@30\tper bu\tu\t1\n\t\tBarley\t\t65@80\tper bu\tu\t1\n\t\tPotatoes\t\t20\tper bu\tu\t1\n\t\tFlour\t\t100 2.25@3.00\tper bbl\tu\t1\n\t\tBacon\t\t18\tper lb\tu\t1\n\t\tHams\t\t18@19\tper lb\tu\t1\n\t\tLard\t\t20\tper lb\tu\t1\n\t\tButter\t\t25\tper lb\tu\t1\n\t\tEggs\t\t25\tper doz\tu\t1\n\t\tHides, dry\t\t15\tper lb\tu\t1\n\t\tSalt\t\t4.50\tper bbl\tu\t1\n\t\tSugar\t\t14@20\tper lb\tu\t1\n\t\tCoffee\t\t25@28\tper lb\tu\t1\n\t\tWool, washed\t\t35@50\tper lb\tu\t1\n\t\tDried Apples\t\t12 1/2\tper lb\tu\t1\n\t\tDried Peaches\t\t15\tper lb\tu\t1\n\t\tFence Wire\t\t9 1/2\tper lb\tu\t1\n\t\tFence Nails\t\t6.00\tper kg\tu\t1\n\t\tLumber\t\t1.75\tper 100 ft\tu\t1\n\t\tHogs\t\t7.50\tper 100 gross\tu\t1\nN\tThe market report includes prices for White Cloud, St. Joseph, and St. Louis. Only White Cloud is considered local as per the rules.",
+ "usage": {
+  "prompt_tokens": 2198,
+  "completion_tokens": 466,
+  "total_tokens": 2664,
+  "cost": 0.00033762,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00033762,
+   "upstream_inference_prompt_cost": 0.00019782,
+   "upstream_inference_completions_cost": 0.0001398
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 36.12,
+ "cost": 0.00033762,
+ "error": null,
+ "model": "mistralai/mistral-small-3.2-24b-instruct",
+ "id": "ML_sn82015486_18700113e1",
+ "extra": {}
+}

@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3 \nR\t3\t0.06 0.70 0.18 0.84\tL\tMcGregor Wholesale Market Report.\tMcGregor\tWheat, No. 1., No. 2., 85, 65\tButter, firkin, roll, 15@20 \n\t\tWheat\tNo. 1.\t85\tper bu\tb\t1\n\t\tWheat\tNo. 2.\t65\tper bu\tb\t1\n\t\tButter\tfirkin\t15 cents\tper firkin\tb\t1\n\t\tButter\troll\t20 cents\tper roll\tb\t1\nN\tWeather, Markets, &c. Very warm days and pleasantly cool mornings. No rain yet but daily expected. River rising a little. Produce deliveries more liberal. Capt. Hoffman, the city weigher, reports 93 teams on Tuesday, of this week. Wheat 80 ; Oats 50 ; Corn, none; it would bring 70 to 80 cents if in market. Potatoes, by the load, 65 to 70, depending or quality. Groceries, as reported to us by Peterson & Larson, without change worth noting. Gold near 115 and on a stand.",
+ "usage": {
+  "prompt_tokens": 3133,
+  "completion_tokens": 254,
+  "total_tokens": 3387,
+  "cost": 0.0003895,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0003895,
+   "upstream_inference_prompt_cost": 0.0003133,
+   "upstream_inference_completions_cost": 7.62e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 7.43,
+ "cost": 0.0003895,
+ "error": null,
+ "model": "meta-llama/llama-4-scout",
+ "id": "ML_sn84027239_18700518e1_R",
+ "extra": {}
+}

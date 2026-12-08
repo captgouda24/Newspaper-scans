@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3 4 5\nR\t1\t0.806 0.024 0.953 0.432\tL\tWICHITA MARKETS.\tWichita\tCorrected weekly by\t\n\tProduce\tWholesale\tRetail\n\tPotatoes, per bu\t12 1/2@15\n\tButter\t18@20\n\tEggs\t15\n\tShipping steers, best\t5 50@6 00\n\tFat shipping hogs\t4 50@5 25\n\tSheep\t3 50@4 00\nN\t\"Wichita Markets\" heading is a bit cut off at the top.\n\nR\t1\t0.81 0.415 0.95 0.58\tD\tCHICAGO GRAIN\tChicago\t\t\t\nN\tDistant market report.\n\nR\t1\t0.81 0.54 0.95 0.62\tD\tSt. Louis Grain and Produce\tSt. Louis\tMay 29, 1884\t\nN\tDistant market report.\n\nR\t1\t0.81 0.58 0.95 0.82\tD\tChicago Grain and Produce\tChicago\tMay 29, 1884\t\nN\tDistant market report.\n\nR\t1\t0.81 0.78 0.95 0.88\tD\tChicago Live Stock\tChicago\tMay 29, 1884\t\nN\tDistant market report.",
+ "usage": {
+  "prompt_tokens": 2426,
+  "completion_tokens": 366,
+  "total_tokens": 2792,
+  "cost": 0.0002643,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0002643,
+   "upstream_inference_prompt_cost": 0.00018195,
+   "upstream_inference_completions_cost": 8.235e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 8.66,
+ "cost": 0.0002643,
+ "error": null,
+ "model": "google/gemma-3-12b-it",
+ "id": "ML_sn83045705_18840530e1",
+ "extra": {}
+}

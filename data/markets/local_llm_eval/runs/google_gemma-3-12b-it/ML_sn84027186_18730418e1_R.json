@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.442 0.551 0.677 0.845\tL\tIndependence Markets.\tIndependence\tIowa, April 3d by T. Smith, Mr. Atas Britten, singer to Miss Mary E. Thatcher, all of Branden.\t\n\t\tWheat\t?\t$1.10@1.15\tper bu\tb\t1\n\t\tCorn\tSeed\t18@20\tper bu\tb\t1\n\t\tOats\t?\t35@40\tper bu\tb\t1\n\t\tPotatoes\t?\t30@35\tper bu\tb\t1\n\t\tBeans\t?\t$1.00\tper bu\tb\t1\n\t\tGreen Apples\t?\t$1.50\tper bu\tb\t1\n\t\tDried Apples\t?\t$1.75\tper bu\tb\t1\n\t\tHides\t?\t18@20\tper lb\tb\t1\n\t\tWool\t?\t35@50\tper lb\tb\t1\nN\tNo other market reports found.",
+ "usage": {
+  "prompt_tokens": 1147,
+  "completion_tokens": 254,
+  "total_tokens": 1401,
+  "cost": 9.545e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 9.545e-05,
+   "upstream_inference_prompt_cost": 5.735e-05,
+   "upstream_inference_completions_cost": 3.81e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 6.47,
+ "cost": 9.545e-05,
+ "error": null,
+ "model": "google/gemma-3-12b-it",
+ "id": "ML_sn84027186_18730418e1_R",
+ "extra": {}
+}

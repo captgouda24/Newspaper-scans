@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\nR\t1\t0.546 0.461 0.703 0.677\tL\tAshtabula Market.\tAshtabula\tSept. 15th, 1871.\t\t\n\t\tWheat\tNo 1, White\t$1 30@1 40\tper bu\tb\t1\n\t\tDo—No. 1 Red\t1 25@1 60\tper bu\tb\t1\n\t\tCorn—Shelled\t60\tper bu\tb\t1\n\t\tDo—In the ear\t35\tper bu\tb\t1\n\t\tOats\t37½\tper bu\tb\t1\n\t\tButter\t17 to 19\tper lb\tb\t1\n\t\tCheese\t7 to 8½\tper lb\tb\t1\n\t\tDried Apples\t6\tper lb\tb\t1\nR\t2\t0.55 0.56 0.7 0.76\tL\tCleveland Wholesale Market.\tCleveland\tWEDNESDAY, Sept. 13.\t\t\n\t\tFlour\tCity made\t$7.50@7.80\tper bbl\tb\t1\n\t\tDo\tWhite XXX\t7.25@7.50\tper bbl\tb\t1\n\t\tDo\tAmber XX\t6.75@7.00\tper bbl\tb\t1\n\t\tDo\tNo. 2 Red XX\t6.50@6.75\tper bbl\tb\t1\n\t\tDo\tSpring XX\t6.75@7.50\tper bbl\tb\t1\n\t\tDo\tCountry brands\t6.75@7.50\tper bbl\tb\t1\n\t\tDo\tRed XX\t6.50@6.75\tper bbl\tb\t1\n\t\tDo\tAmber XX\t6.50@6.75\tper bbl\tb\t1\nR\t3\t0.55 0.72 0.7 0.82\tD\tNew York Cattle Market.\tNew York\tNEW YORK, Sept. 12th, 1871.\t\t\nN\tThe last report is a distant market.",
+ "usage": {
+  "prompt_tokens": 1781,
+  "completion_tokens": 516,
+  "total_tokens": 2297,
+  "cost": 0.00022504,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00022504,
+   "upstream_inference_prompt_cost": 0.00014248,
+   "upstream_inference_completions_cost": 8.256e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 15.96,
+ "cost": 0.00022504,
+ "error": null,
+ "model": "google/gemma-3-27b-it",
+ "id": "ML_sn83035216_18710916e1",
+ "extra": {}
+}

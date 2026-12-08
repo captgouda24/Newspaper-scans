@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t2\nR\t2\t0.49 0.757 0.699 0.997\tL\tCLEVELAND MARKETS.\tCleveland\tJan. 10, 1870\t\t\nN\tImage 1. The heading is partially cut off.\nR\t2\t0.495 0.72 0.625 0.81\tL\tRAVENNA MARKET.\tRavenna\t\t\n\tWheat\t1 10\tb\t1\n\tRye\t\tb\t1\n\tCorn\t70\tb\t1\n\tOats\t40\tb\t1\n\tBarley\t1 00\tb\t1\n\tFlour\t6 00@7 40\tb\t1\n\tPotatoes\t30@35\tb\t1\n\tWhite Beans\t1 50\tb\t1\n\tGreen Apples\t75@1 00\tb\t1\n\tDried Apples\t10\tb\t1\n\tRags\t3\tb\t1\n\tHay\t12@15 00\tb\t1\n\tBeeswax\t25@30\tb\t1\n\tButter\t25@28\tb\t1\n\tCheese\t10@15\tb\t1\n\tEggs\t22@25\tb\t1\n\tBeef\t8@9\tb\t1\n\tTallow\t9\tb\t1\n\tPork\t15@18\tb\t1\n\tHams\t18\tb\t1\n\tSides\t18\tb\t1\n\tLard\t18\tb\t1\n\tHoney\t30\tb\t1\nR\t2\t0.812 0.829 0.954 1.0\tL\tOF PRODUCE.\tRavenna\t\t\nN\tImage 2. \"Highest Market Price paid for all kinds\" is a heading, not a market report.",
+ "usage": {
+  "prompt_tokens": 1786,
+  "completion_tokens": 452,
+  "total_tokens": 2238,
+  "cost": 0.00023565,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00023565,
+   "upstream_inference_prompt_cost": 0.00013395,
+   "upstream_inference_completions_cost": 0.0001017
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 9.59,
+ "cost": 0.00023565,
+ "error": null,
+ "model": "google/gemma-3-12b-it",
+ "id": "ML_sn83035083_18700113e1",
+ "extra": {}
+}

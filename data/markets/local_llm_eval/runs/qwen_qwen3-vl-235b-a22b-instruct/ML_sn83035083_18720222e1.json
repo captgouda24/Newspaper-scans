@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t2\nR\t2\t0.588 0.0 0.733 0.253\tL\tRAVENNA MARKET.\tRavenna, Ohio\t\t\t\n\t\tWheat\t\t$1 40@1 45\tper bu\tb\t1\n\t\tRye\t\t70\tper bu\tb\t1\n\t\tCorn, 30c for ear, shelled\t\t60\tper bu\tb\t1\n\t\tOats\t\t85\tper bu\tb\t1\n\t\tBarley\t\t70\tper bu\tb\t1\n\t\tBackwheat, per bushel\t\t.75 @ .80\tper bu\tb\t1\n\t\tFlour\t\t7 50@9 00\tper bu\tb\t1\n\t\tBuckwheat Flour, per pound\t\t6¼c\tper lb\tb\t1\n\t\tPotatoes\t\t45@50\tper bu\tb\t1\n\t\tWhite Beans\t\t1 50@1 75\tper bu\tb\t1\n\t\tGreen Apples\t\t75@1.00\tper bu\tb\t1\n\t\tDried Apples\t\t7\tper bu\tb\t1\n\t\tRags\t\t5\tper bu\tb\t1\n\t\tHay @ ton\t\t12 00@15 00\tper ton\tb\t1\n\t\tFlax Seed per bu\t\t1 55 @ 1 60\tper bu\tb\t1\n\t\tFlax Straw per ton\t\t?\tper ton\tb\t0\n\t\tButter\t\t20\tper lb\tb\t1\n\t\tCheese scree; Retails at\t\t20c\tper lb\tb\t1\n\t\tEggs\t\t20\tper doz\tb\t1\n\t\tBeef\t\t6@6½\tper lb\tb\t1\n\t\tTallow\t\t7\tper lb\tb\t1\n\t\tPork—Dressed Hogs\t\t5c\tper lb\tb\t1\n\t\tHams\t\t8\tper lb\tb\t1\n\t\tShoulders\t\t6½\tper lb\tb\t1\n\t\tSides\t\t10\tper lb\tb\t1\n\t\tLard\t\t8@10\tper lb\tb\t1\n\t\tHoney\t\t16@18\tper lb\tb\t1\n\t\tBeeswax\t\t25@30\tper lb\tb\t1\nN\tFlax Straw per ton price is unreadable (legible 0). \"Cheese scree; Retails at\" is transcribed as printed; likely a typo for \"Cheese, screen; Retails at\".",
+ "usage": {
+  "prompt_tokens": 1882,
+  "completion_tokens": 602,
+  "total_tokens": 2484,
+  "cost": 0.00084136,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 720,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00084136,
+   "upstream_inference_prompt_cost": 0.0003116,
+   "upstream_inference_completions_cost": 0.00052976
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 28.73,
+ "cost": 0.00084136,
+ "error": null,
+ "model": "qwen/qwen3-vl-235b-a22b-instruct",
+ "id": "ML_sn83035083_18720222e1",
+ "extra": {}
+}

@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3 4 5\nR\t1\t0.164 0.190 0.212 0.212\tL\t\t\tDelaware\t\tShort item between local news paragraphs, no heading; unclear whether these are Delaware market prices or buying prices, recorded as local\n\t\tOats\t\t33.\t\tu\t1\n\t\tRye\t\t70c.\t\tu\t1\n\t\tCorn\t\t70c.\t\tu\t1\n\t\tWheat\t\t$1 00.\t\tu\t1\n\t\tFlour\t\t$6.00@7.00\t\tu\t1\nR\t3\t0.562 0.322 0.662 0.449\tL\tDelaware Retail Market.\tDelaware\tCorrected weekly\tDONAVIN & POTWIN, Wholesale and Retail Grocers and dealers in Country Produce.\tRetail grocer's price list. Buckwheat Flour per cwt and Hams, home-cured have no price printed, so no rows. Sugar fractions are hard to read.\n\tFLOUR\tFlour, best brands\t \t$7 00\tper bbl\ts\t1\n\tFLOUR\tFlour\tExtra Family\t6 00\tper bbl\ts\t1\n\tFLOUR\tCorn Meal\t\t2 00\tper cwt\ts\t1\n\tSUNDRIES\tHard-refined Sugar\t\t$ 18\t\ts\t1\n\tSUNDRIES\tCoffee A Sugar\t\t16?\t\ts\t0\n\tSUNDRIES\tExtra C Sugar\t\t15\t\ts\t1\n\tSUNDRIES\tBro C Sugar\t\t12?\t\ts\t0\n\tSUNDRIES\tBro C Sugar\tsecond line (ditto marks)\t11\t\ts\t1\n\tSUNDRIES\tRio Coffee\tChoice\t25\t\ts\t1\n\tSUNDRIES\tRio Coffee\tFair\t22\t\ts\t1\n\tSUNDRIES\tJava Coffee\t\t35\t\ts\t1\n\tSUNDRIES\tRice (Carolina)\t\t12?\t\ts\t0\n\tSUNDRIES\tRice (Rangoon)\t\t10\t\ts\t1\n\tSUNDRIES\tSyrups—Drips\t\t1 25\t\ts\t1\n\tSUNDRIES\tSyrups\tGolden\t1 00\t\ts\t1\n\tSUNDRIES\tSyrups\tBest Sugar House\t1 00\t\ts\t1\n\tSUNDRIES\tSyrups\tFair\t80\t\ts\t1\n\tSUNDRIES\tMackerel\tNo. 1\t3 15\t\ts\t1\n\tSUNDRIES\tMackerel\tNo. 2\t3 00\t\ts\t1\n\tSUNDRIES\tWhite Fish\t\t8 25\tper keg\ts\t1\n\tSUNDRIES\tBeans—Navy\t\t2 00\tper bu\ts\t1\n\tSUNDRIES\tButter\t\t25\tper lb\ts\t1\n\tSUNDRIES\tCheese\told\t18\tper lb\ts\t1\n\tSUNDRIES\tCheese\tnew\t20\tper lb\ts\t1\n\tSUNDRIES\tEggs\t\t20\tper doz\ts\t1\n\tSUNDRIES\tLard\t\t25\tper lb\ts\t1\n\tSUNDRIES\tRaisins\t\t25\tper lb\ts\t1\n\tSUNDRIES\tNew Potatoes\t\t1 00\tper bu\ts\t1\n\tSUNDRIES\tSalt\t\t2 50\tper bbl\ts\t1\n\tSUNDRIES\tHams\tsugar-cured\t30\t\ts\t1\nR\t3\t0.562 0.451 0.662 0.493\tD\tCincinnati Live Stock Market.\tCincinnati\tCINCINNATI, Sept. 12, 1870.\t\t\nR\t5\t0.561 0.498 0.661 0.610\tD\tNew York Live Stock Market.\tNew York\tNEW YORK, Sept. 12, 1870.\t\t\nN\tThe Money list (Gold, U.S. bonds) under MARKETS is not a produce price and was skipped. Image 2 (a township statistics table), image 4 (grocery ads) and the \"Pay Cash for Country Produce\" ads have no prices and were skipped.",
+ "usage": {
+  "prompt_tokens": 6354,
+  "completion_tokens": 2681,
+  "total_tokens": 9035,
+  "cost": 0.039518,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.039518,
+   "upstream_inference_prompt_cost": 0.012708,
+   "upstream_inference_completions_cost": 0.02681
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1378,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 19.37,
+ "cost": 0.039518,
+ "error": null,
+ "model": "anthropic/claude-sonnet-5.5",
+ "id": "ML_sn83035595_18700916e1",
+ "extra": {}
+}

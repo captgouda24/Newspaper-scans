@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\nR\t1\t0.014 0.106 0.444 0.627\tD\tRange of Prices on Stocks.\tNew York\tOct. 15.\t\t\n\tGrain, Provisions, Cotton and Stock.\nR\t2\t0.147 0.732 0.314 1.0\tD\tCOFFEE—Market steady.\tNew York\tOct. 15.\t\t\nR\t3\t0.15 0.04 0.45 0.98\tL\tTOPEKA STATE JOURNAL\tTopeka\tOct. 15.\t\t\n\tRange of Prices on Stocks.\n\tGrain, Provisions, Cotton and Stock.\n\t\n\tWheat\tNo. 2\t65\tper bu\tb\t1\n\tWheat\tNo. 3\t64\tper bu\tb\t1\n\tWheat\tNo. 4\t63\tper bu\tb\t1\n\tWheat\tNo. 5\t62\tper bu\tb\t1\n\tCorn\tNo. 2\t45\tper bu\tb\t1\n\tCorn\tNo. 3\t44\tper bu\tb\t1\n\tOats\tWhite\t32\tper bu\tb\t1\n\tOats\tGray\t31\tper bu\tb\t1\n\tBarley\tNo. 2\t55\tper bu\tb\t1\n\tFlour\tPatent\t$4.50\tper bbl\tb\t1\n\tFlour\tFamily\t$4.00\tper bbl\tb\t1\n\tHogs\tCommon to Fair\t$5.15@5.25\tper 100 lbs\tb\t1\n\tCattle\tSteers\t$3.50@4.35\tper 100 lbs\tb\t1\n\tCattle\tHeifers\t$2.50@2.75\tper 100 lbs\tb\t1\n\tCattle\tCows\t$2.40@3.10\tper 100 lbs\tb\t1\n\tVeal\tCalves\t$3.50@5.60\tper 100 lbs\tb\t1\n\tButter\tFancy\t20@22\tper lb\tb\t1\n\tEggs\tFresh\t15@16\tper doz\tb\t1\n\tPotatoes\t$0.25\tper bu\tb\t1\n\tBeans\tNavy\t$1.25\tper bu\tb\t1\n\tBeans\tWhite\t$1.50\tper bu\tb\t1\n\tApples\tRed\t$0.35\tper bu\tb\t1\n\tApples\tBaldwin\t$0.40\tper bu\tb\t1\nN\tThe page contains distant market reports for New York and Chicago.",
+ "usage": {
+  "prompt_tokens": 1797,
+  "completion_tokens": 664,
+  "total_tokens": 2461,
+  "cost": 0.000284175,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000284175,
+   "upstream_inference_prompt_cost": 0.000134775,
+   "upstream_inference_completions_cost": 0.0001494
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 14.68,
+ "cost": 0.000284175,
+ "error": null,
+ "model": "google/gemma-3-12b-it",
+ "id": "ML_sn82016014_19031015e1",
+ "extra": {}
+}

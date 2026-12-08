@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3\nN\tNo local market prices found; page contains general news items and advertisements only, with no specific unit prices for farm produce, livestock, hides, or other commodities.",
+ "usage": {
+  "prompt_tokens": 1785,
+  "completion_tokens": 1413,
+  "total_tokens": 3198,
+  "cost": 0.00097425,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00097425,
+   "upstream_inference_prompt_cost": 0.00026775,
+   "upstream_inference_completions_cost": 0.0007065
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1373,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 4.7,
+ "cost": 0.00097425,
+ "error": null,
+ "model": "nvidia/nemotron-3.5-super-vl",
+ "id": "ML_sn82016419_18740417e1_R",
+ "extra": {}
+}

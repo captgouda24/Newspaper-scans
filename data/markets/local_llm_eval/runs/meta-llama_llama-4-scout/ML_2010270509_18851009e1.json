@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 3\nR\t1\t0.001 0.187 0.807 1.000\tL\tMARKET REPORT.\tO'Neill\t\tCorrected \n\tWheat\t\t$ 40\t\tper bu\tb\t1\nR\t3\t0.019 0.139 0.196 0.430\tL\tCaught-on-the-Fly.\t\tO'Neill\t\t\n\tWheat\t\t40 cts.\t\tcts.\tu\t1\nN\tCorrected weekly, likely local market report.",
+ "usage": {
+  "prompt_tokens": 3469,
+  "completion_tokens": 114,
+  "total_tokens": 3583,
+  "cost": 0.0003811,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0003811,
+   "upstream_inference_prompt_cost": 0.0003469,
+   "upstream_inference_completions_cost": 3.42e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 3.61,
+ "cost": 0.0003811,
+ "error": null,
+ "model": "meta-llama/llama-4-scout",
+ "id": "ML_2010270509_18851009e1",
+ "extra": {}
+}

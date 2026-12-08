@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3 3 3\nR\t3\t0.55 0.49 0.70 0.58\tL\tAshtabula Market\tAshtabula\tSept. 15th, 1871\tDealers pay the following Prices.\tDealer buying list; Ashtabula taken as the paper's town.\n\t\tWheat\tNo. 1, White\t$1 30@1 40\t\tb\t1\n\t\tWheat\tNo. 1 Red\t1 25@1 25\t\tb\t1\n\t\tCorn\tShelled\t60\t\tb\t1\n\t\tCorn\tIn the ear\t25\t\tb\t1\n\t\tOats\t\t37½\t\tb\t1\n\t\tButter\t\t17 to 19\t\tb\t1\n\t\tCheese\t\t7 to 8½\t\tb\t1\n\t\tDried Apples\t\t6\t\tb\t1\n\t\tLard\t\t11\t\tb\t1\n\t\tEggs\t\t14\t\tb\t1\n\t\tPotatoes\t\t40\t\tb\t1\n\t\tCorn Meal\t\t28 00\tper ton\ts\t1\n\t\tChopped Feed\tCorn and oats\t28 00\t\tu\t1\nR\t3\t0.55 0.58 0.70 0.75\tD\tCleveland Wholesale Market\tCleveland\tWednesday, Sept. 13.\t\t\nR\t3\t0.55 0.75 0.70 0.81\tD\tNew York Cattle Market\tNew York\tSept. 12th, 1871.\t\t\nN\tThe three images are overlapping crops of page 3. Ashtabula recorded as local (dealer buying list in the paper's town); Cleveland and New York are big-city market reports, noted only.",
+ "usage": {
+  "prompt_tokens": 3079,
+  "completion_tokens": 10587,
+  "total_tokens": 13666,
+  "cost": 0.00399606,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00399606,
+   "upstream_inference_prompt_cost": 0.00018474,
+   "upstream_inference_completions_cost": 0.00381132
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 10160,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Morph",
+ "finish": "stop",
+ "seconds": 77.19,
+ "cost": 0.00399606,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn83035216_18710916e1",
+ "extra": {}
+}

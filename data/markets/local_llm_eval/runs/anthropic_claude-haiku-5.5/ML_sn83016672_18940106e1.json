@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t6\nR\t6\t0.19 0.68 0.31 0.96\tL\tLOCAL MARKETS.\t\tUndated\tFarm produce prices to retailers\t\tMarket town not printed; section header says \"Farm produce, prices to retailers.\" Poultry, seeds and fruit lines follow the grocery list under the same heading and are included as local. Poultry prices \"1?@11c\" and \"13@14c\" are uncertain.\n\tFarm produce\tApples\t\t$1.20@1.50\tper bushel\tu\t1\n\tFarm produce\tBeans\tHand-picked\t$1.50\tper bushel\tu\t1\n\tFarm produce\tBeets\t\t35@40c\tper bushel\tu\t1\n\tFarm produce\tButter\tDairy\t18@20c\tper pound\tu\t1\n\tFarm produce\tButter\tPrime, extra creamery\t30c\tper pound\tu\t1\n\tFarm produce\tCarrots\t\t30c\tper bushel\tu\t1\n\tFarm produce\tCelery\t\t18@20c\tper dozen stalks\tu\t1\n\tFarm produce\tCabbage\t\t50@75c\tper dozen\tu\t1\n\tFarm produce\tCheese\t\t11@13c\tper pound\tu\t1\n\tFarm produce\tEggs\t\t20c\tper dozen\tu\t1\n\tFarm produce\tHoney\tFancy white\t14c\tper pound\tu\t1\n\tFarm produce\tLettuce\tHot-house\t15c\tper pound\tu\t1\n\tFarm produce\tOnions\t\t35@50c\tper bushel\tu\t1\n\tFarm produce\tPotatoes\t\t45@50c\tper bushel\tu\t1\n\tFarm produce\tParsley\t\t25c\tper dozen\tu\t1\n\tFarm produce\tParsnips\t\t50c\tper bushel\tu\t1\n\tFarm produce\tSpinach\t\t40@50c\tper bushel\tu\t1\n\tFarm produce\tSquashes\t\t1½@2c\tper pound\tu\t1\n\tFarm produce\tVegetable oysters\t\t20@25c\tper dozen bunches\tu\t1\n\tFarm produce\tPieplant\t\t10c\tper pound\tu\t1\n\tFarm produce\tMushrooms\t\t30c\tper dozen\tu\t1\n\tFarm produce\tGreen onions\t\t15@20c\tper dozen bunches\tu\t1\n\tPoultry\tDressed chicken\t\t1?@11c\tper pound\tu\t0\n\tPoultry\tDressed hen\t\t9c\tper pound\tu\t1\n\tPoultry\tDressed turkeys\t\t13@14c\tper pound\tu\t0\n\tPoultry\tDressed duck\t\t10@11c\tper pound\tu\t1\n\tPoultry\tDucks\t\t8@10c\tper pound\tu\t1\n\tPoultry\tChickens\t\t6½@7½c\tper pound\tu\t1\n\tPoultry\tChicken coops\t\t75c\teach\tu\t1\n\tSeeds\tMedium clover\t\t$5.25@6.00\tper bushel\tu\t1\n\tSeeds\tMammoth clover\t\t$5.25@6.00\tper bushel\tu\t1\n\tSeeds\tTimothy seed\t\t$1.25@2.50\tper bushel\tu\t1\nR\t6\t0.19 0.59 0.31 0.64\tD\tChicago Livestock. Union Stock Yards\tChicago\tJan. 5\t\t\t\nR\t6\t0.19 0.645 0.31 0.68\tD\tDetroit Grain\tDetroit, Mich.\tJan. 5\t\t\t\nN\tGroceries and provisions wholesale prices (sugar, syrups, molasses, canned goods, coffee, lard, fruits) under the LOCAL MARKETS heading were not transcribed because they are not farm produce or livestock. The Chicago and Detroit reports are distant.",
+ "usage": {
+  "prompt_tokens": 3560,
+  "completion_tokens": 5419,
+  "total_tokens": 8979,
+  "cost": 0.0030655,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0030655,
+   "upstream_inference_prompt_cost": 0.000356,
+   "upstream_inference_completions_cost": 0.0027095
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 4216,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 23.45,
+ "cost": 0.0030655,
+ "error": null,
+ "model": "anthropic/claude-haiku-5.5",
+ "id": "ML_sn83016672_18940106e1",
+ "extra": {}
+}

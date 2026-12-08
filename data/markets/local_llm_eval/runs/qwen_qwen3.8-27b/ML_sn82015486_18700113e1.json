@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "\n\nP\t3\nR\t3\t0.06 0.71 0.18 0.84\tL\tMARKETS.\tWhite Cloud, St. Joseph\t\t\tTable has three place columns; White Cloud and St. Joseph are local (column name placed in section field); the St. Louis column is a big-city market and is reported separately as distant. Grade and per-unit are parsed out of the left-hand label.\n\tWhite Cloud.\tWheat\t\t50@80\t\tu\t1\n\tSt. Joseph.\tWheat\t\t50@95\t\tu\t1\n\tWhite Cloud.\tCorn\t\t35\t\tu\t1\n\tSt. Joseph.\tCorn\t\t50@60\t\tu\t1\n\tWhite Cloud.\tOats\t\t25@30\t\tu\t1\n\tSt. Joseph.\tOats\t\t35\t\tu\t1\n\tWhite Cloud.\tBarley\t\t65@80\t\tu\t1\n\tSt. Joseph.\tBarley\t\t40@70\t\tu\t1\n\tWhite Cloud.\tPotatoes\t\t20\t\tu\t1\n\tSt. Joseph.\tPotatoes\t\t25@30\t\tu\t1\n\tWhite Cloud.\tFlour\t\t2.25@3.00\t$100\tu\t1\n\tSt. Joseph.\tFlour\t\t2.75@3.25\t$100\tu\t1\n\tSt. Joseph.\tBacon\t\t18@19\t$ lb\tu\t1\n\tSt. Joseph.\tHams\t\t18@19\t\tu\t1\n\tWhite Cloud.\tLard\t\t20\t\tu\t1\n\tSt. Joseph.\tLard\t\t15@16\t\tu\t1\n\tWhite Cloud.\tButter\t\t25\t\tu\t1\n\tSt. Joseph.\tButter\t\t25@30\t\tu\t1\n\tWhite Cloud.\tEggs\t\t25\t$ doz.\tu\t1\n\tSt. Joseph.\tEggs\t\t23@28\t$ doz.\tu\t1\n\tWhite Cloud.\tHides\tflint\t15\t$ lb\tu\t1\n\tSt. Joseph.\tHides\tflint\t17\t$ lb\tu\t1\n\tWhite Cloud.\tSalt\t\t4.50\t$ bbl.\tu\t1\n\tSt. Joseph.\tSalt\t\t3.25\t$ bbl.\tu\t1\n\tWhite Cloud.\tSugar\t\t14@20\t$ lb\tu\t1\n\tSt. Joseph.\tSugar\t\t15@18\t$ lb\tu\t1\n\tWhite Cloud.\tCoffee\t\t25@28\t\tu\t1\n\tSt. Joseph.\tCoffee\t\t21@25\t\tu\t1\n\tWhite Cloud.\tWool\twashed\t35@50\t\tu\t1\n\tSt. Joseph.\tWool\twashed\t47@50\t\tu\t1\n\tWhite Cloud.\tDried Apples\t\t12½\t\tu\t1\n\tSt. Joseph.\tDried Apples\t\t8½@9\t\tu\t1\n\tWhite Cloud.\tDried Peaches\t\t15\t\tu\t1\n\tSt. Joseph.\tDried Peaches\t\t11@12\t\tu\t1\n\tWhite Cloud.\tFence Wire\t\t9½\t\tu\t1\n\tWhite Cloud.\tFence Nails\t\t6.00\t$ kg.\tu\t1\n\tSt. Joseph.\tFence Nails\t\t5.25\t$ kg.\tu\t1\n\tWhite Cloud.\tLumber\t\t1.75\t$ 100 ft.\tu\t1\n\tWhite Cloud.\tHogs\t\t7.50\t$ 100 gross\tu\t1\n\tSt. Joseph.\tHogs\t\t7.00@8.00\t$ 100 gross\tu\t1\nR\t3\t0.06 0.71 0.18 0.84\tD\tMARKETS.\tSt. Louis\t\t\t\nN\tSt. Louis column of the same MARKETS. table is a distant big-city market, so its prices are not transcribed (rows left empty). Blank cells in the original (e.g. Bacon/Hams at White Cloud, Fence Wire at St. Joseph, Lumber at St. Joseph) produce no row. No buying/selling labels printed, so side is unspecified.",
+ "usage": {
+  "prompt_tokens": 1823,
+  "completion_tokens": 10748,
+  "total_tokens": 12571,
+  "cost": 0.0164866,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0164866,
+   "upstream_inference_prompt_cost": 0.0003646,
+   "upstream_inference_completions_cost": 0.016122
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 9742,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Reka",
+ "finish": "stop",
+ "seconds": 61.25,
+ "cost": 0.0164866,
+ "error": null,
+ "model": "qwen/qwen3.8-27b",
+ "id": "ML_sn82015486_18700113e1",
+ "extra": {}
+}

@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t2 3\nR\t3\t0.783 0.569 0.957 0.923\tD\tCHICAGO GRAIN\tChicago\tAugust 26, 1879\tinst.\n\tHogs\tmedium packing\t$3.20@$3.60\n\tHogs\tchoice heavy\t$3.35@$3.60\n\tCattle\t$4.00@$460\n\tWheat\tNo. 2 spring\t86@94c\n\tCorn\tlower; No. 2 mixed\t31@32c\nR\t3\t0.785 0.635 0.955 0.995\tL\tBROWNVILLE MARKETS.\tBrownville\tAugust 28, 1879\tCORRECTED BY B.M. BAILEY, STOCK DEALER\n\tGRAIN MARKET.\n\tWheat\tchoice fall\t$70@76\n\tRye\tspring\t65@70\n\tBarley\n\tCorn-in the ear\n\tCorn-shelled\n\tSTREET MARKET-PRODUCE.\n\tEggs\n\tButter\n\tLard\n\tPotatoes\n\tOnions\n\tV., O.\n\tChickens, old, per dozen\n\tTurkeys, dressed\n\tChickens, dressed, p lb\n\tWood, p cord\n\tHay, p ton\n\tFlour, p bbl\n\tS. T. Davis\n\tGlen Rock fall wheat\n\tNemaha bay wheat\n\tGenoa bay wheat\n\tWheat, No. 2 spring\n\tCorn, No. 2\n\tOats\n\tLive Stock\n\tHogs\n\tSteers, fair to choice\n\tCows, fat\n\tLIVE STOCK.\n\tHogs\n\tSteers, fair to choice\n\tCows, fat\nN\tChicago market report is distant.",
+ "usage": {
+  "prompt_tokens": 1793,
+  "completion_tokens": 436,
+  "total_tokens": 2229,
+  "cost": 0.00015505,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00015505,
+   "upstream_inference_prompt_cost": 8.965e-05,
+   "upstream_inference_completions_cost": 6.54e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 10.0,
+ "cost": 0.00015505,
+ "error": null,
+ "model": "google/gemma-3-12b-it",
+ "id": "ML_sn84020109_18790828e1",
+ "extra": {}
+}

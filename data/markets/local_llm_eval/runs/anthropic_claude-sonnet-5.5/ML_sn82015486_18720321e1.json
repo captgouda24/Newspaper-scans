@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.16 0.538 0.289 0.600\tL\tWHITE CLOUD MARKET\tWhite Cloud\t\t\t\n\t\tFall Wheat\t\t1 35@$1.50\t\t\tu\t1\n\t\tCorn\t\t20@22½\t\t\tu\t1\n\t\tOats\t\t25c\t\t\tu\t1\n\t\tBarley\t\t25@50c\t\t\tu\t1\n\t\tPotatoes\t\t70@75c\t\t\tu\t1\n\t\tFlour\t\t$4.75@5.00\tper hundred\tu\t1\n\t\tPork\tClear sides\t10c\t\t\tu\t1\n\t\tHams\t\t12½c\t\t\tu\t1\n\t\tLard\t\t10c\t\t\tu\t1\n\t\tButter\t\t15c\t\t\tu\t1\n\t\tEggs\t\t10c\t\t\tu\t1\n\t\tHides\tDry flint\t16?c\t\t\tu\t1\n\t\tWool\tWashed\t40@50c\t\t\tu\t1\n\t\tGroceries: Sugar\t\t12½@16?c\t\t\tu\t1\n\t\tGroceries: Coffee\t\t28c\t\t\tu\t1\n\t\tGroceries: Salt\t\t$3.50\tper bbl.\tu\t1\n\t\tGroceries: Dried Apples\t\t12½c\t\t\tu\t1\n\t\tGroceries: Dried Peaches\t\t12½c\t\t\tu\t1\n\t\tChickens\t\t$2.50\tper dozen\tu\t1\n\t\tNails\t\t$6.50\tper keg\tu\t1\n\t\tCottonwood Lumber\t\t$18.00@20.00\tper M.\tu\t1\n\t\tHogs\tgross\t$3.25\tper 100 pounds\tu\t1\nR\t3\t0.16 0.605 0.289 0.696\tD\tST. LOUIS MARKET\tSt. Louis\tSt. Louis, March 18\t\t\nR\t3\t0.16 0.698 0.289 0.762\tD\tCHICAGO MARKET\tChicago\tChicago, March 18\t\t\nN\tWhite Cloud (a Kansas town) market is the local one. The fractions in the printed prices (sugar upper range, dried hides) were hard to read and are marked ?.",
+ "usage": {
+  "prompt_tokens": 3412,
+  "completion_tokens": 1745,
+  "total_tokens": 5157,
+  "cost": 0.024274,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.024274,
+   "upstream_inference_prompt_cost": 0.006824,
+   "upstream_inference_completions_cost": 0.01745
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1133,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 12.76,
+ "cost": 0.024274,
+ "error": null,
+ "model": "anthropic/claude-sonnet-5.5",
+ "id": "ML_sn82015486_18720321e1",
+ "extra": {}
+}

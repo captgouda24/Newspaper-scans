@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t7\nR\t7\t0.621 0.436 0.806 0.725\tD\tCHICAGO GRAIN\tChicago\t\t\t\nN\tNo local market report found. The image contains general text about the economy and agriculture, but no specific price listings for local markets.",
+ "usage": {
+  "prompt_tokens": 1152,
+  "completion_tokens": 70,
+  "total_tokens": 1222,
+  "cost": 9.55e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 704,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 9.55e-05,
+   "upstream_inference_prompt_cost": 6.4e-05,
+   "upstream_inference_completions_cost": 3.15e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 3.26,
+ "cost": 9.55e-05,
+ "error": null,
+ "model": "google/gemma-3-27b-it",
+ "id": "ML_2023271001_19001019e1",
+ "extra": {}
+}

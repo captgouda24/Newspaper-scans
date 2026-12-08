@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nR\t1\t0.06 0.185 0.18 0.275\tL\tHARRISON MARKET.\tHarrison\t\tCorrected every Thursday\t\n\t\tWheat\t\t45@50\tper bushel\tu\t1\n\t\tOats\t\t30\tper bushel\tu\t1\n\t\tCorn\t\t40\tper bushel\tu\t1\n\t\tShorts\t\t1 00\tper hundred\tu\t1\n\t\tBran\t\t90\tper hundred\tu\t1\n\t\tFeed-chopped\t\t1 25\tper hundred\tu\t1\n\t\tPotatoes\t\t50\tper bushel\tu\t1\n\t\tButter\t\t2?\tper lb\tu\t1\n\t\tEggs\t\t20\tper doz\tu\t1\n\t\tPoultry\t\t2 40\tper doz\tu\t1\n\t\tOnions\t\t3\tper lb\tu\t1\n\t\tBeans\t\t4½\tper lb\tu\t1\n\t\tCoal\t\t4 50\tper ton\tu\t1\n\t\tWood\t\t3 50\tper cord\tu\t1\n\t\tLumber\tnative\t15 00\tper m. ft.\tu\t1\nN\tImage 2 has no market prices. The local item \"Highest market prices paid for wheat\" (Grant Guthrie) gives no price. The butter price reads like \"29\" but looks doubtful, so I marked it 2?. The coal and lumber rows are printed in the same table and are included.",
+ "usage": {
+  "prompt_tokens": 3667,
+  "completion_tokens": 1099,
+  "total_tokens": 4766,
+  "cost": 0.018324,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.018324,
+   "upstream_inference_prompt_cost": 0.007334,
+   "upstream_inference_completions_cost": 0.01099
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 686,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 8.28,
+ "cost": 0.018324,
+ "error": null,
+ "model": "anthropic/claude-sonnet-5.5",
+ "id": "ML_2018270201_18921229e1",
+ "extra": {}
+}

@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.059 0.415 0.241 0.724\tL\tLOCAL MARKET QUOTATIONS.\tOskaloosa\tSeptember 29th\t\t\n\t\tWheat\ttop\t$1.15\tper bu\tu\t1\n\t\tCorn, oats and barley\t\t35c to 50c\tper bu\tu\t1\n\t\tEggs\t\t28c\tper doz\tu\t1\n\t\tCream\t\t34c\tper qt\tu\t1\n\t\tHens\t\t12c to 17c\tper doz\tu\t1\n\t\tSprings\t\t16c\tper doz\tu\t1\n\t\tOld roosters\t\t6c\tper doz\tu\t1\n\t\tTurkeys\t\t32c\tper lb\tu\t1\n\t\tBran\t\t75c\tper bu\tu\t1\n\t\tShorts\t\t$1.00\tper bu\tu\t1\n\t\tCoal\tdelivered, ton\t$14.50\tper ton\tu\t1\nN\tAll prices are for local trade, none shipped; “local market today” implies Oskaloosa as market_place.",
+ "usage": {
+  "prompt_tokens": 1906,
+  "completion_tokens": 278,
+  "total_tokens": 2184,
+  "cost": 0.00085102,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 704,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00085102,
+   "upstream_inference_prompt_cost": 0.00032282,
+   "upstream_inference_completions_cost": 0.0005282
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 5.4,
+ "cost": 0.00085102,
+ "error": null,
+ "model": "qwen/qwen3-vl-235b-a22b-instruct",
+ "id": "ML_sn82015485_19210929e1",
+ "extra": {}
+}

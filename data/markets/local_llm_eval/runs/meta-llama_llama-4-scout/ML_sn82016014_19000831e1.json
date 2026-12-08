@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t6\nR\t6\t0.06 0.70 0.18 0.84\tL\tTOPEKA MARKETS Today\tTopeka, Aug. 31.\tCorrected Wednesday\t(local market)\n\t\tCATTLE\t\t$3.00@3.15\tb\t1\n\t\tHEIFERS\t\t$3.00@3.25\tb\t1\n\t\tHOGS\t\tLIGHT—$4.70@4.90\tb\t1\n\t\tHOGS\t\tMEDIUM AND HEAVY—$4.70@4.85\tb\t1\n\t\tNO. 2 WHEAT\t\t63c\tb\t1\n\t\tNO. 2 MIXED CORN\t\t34½c\tb\t1\n\t\tNO. 2 WHITE CORN\t\t35½c\tb\t1\n\t\tNO. 2 OATS\t\t24c\tb\t1\n\t\tHAY\t\t$5.00@5.50\tb\t1\n\t\tEGGS\t\t12 cents.\tu\t1\n\t\tCHICKENS\t\t6½ cents.\tu\t1\n\t\tBUTTER\t\t16 cents.\tu\t1\nR\t6\t0.82 0.47 0.97 0.53\tD\tCOTTON MARKET\tNew York, Aug. 31.\t(distant market)\t\nN\t(local market reports also on page 6)",
+ "usage": {
+  "prompt_tokens": 5835,
+  "completion_tokens": 308,
+  "total_tokens": 6143,
+  "cost": 0.0006759,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0006759,
+   "upstream_inference_prompt_cost": 0.0005835,
+   "upstream_inference_completions_cost": 9.24e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 4.39,
+ "cost": 0.0006759,
+ "error": null,
+ "model": "meta-llama/llama-4-scout",
+ "id": "ML_sn82016014_19000831e1",
+ "extra": {}
+}

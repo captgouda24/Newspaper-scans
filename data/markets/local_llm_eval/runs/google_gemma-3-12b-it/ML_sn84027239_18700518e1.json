@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.133 0.334 0.396 0.675\tL\tFETTERSON & LARSON.\tElkader\tWednesday, May 18, 1870\tCORRECTED BY\n\t\tPRODUCE\n\t\tWheat, No. 1\t85\n\t\tCorn\t40@45\n\t\tOats\t25@30\n\t\tPotatoes\t25@35\n\t\tButter\t15@20\n\t\tEggs\t10@12\n\t\tGreen Apples\t40@50\n\t\tSugar\t10\n\t\tRio Coffee\t12\n\t\tJava Coffee\t14\n\t\tCoffee Sugar\t12 1/2\n\t\tCrickers\t7 1/2\n\t\tLard\t11\n\t\tHam\t12\n\t\tShoulders\t6\n\t\tSides\t7\n\t\tBacon\t11\n\t\tTurkeys\t5@8\nN\tNo distant markets.",
+ "usage": {
+  "prompt_tokens": 1145,
+  "completion_tokens": 225,
+  "total_tokens": 1370,
+  "cost": 9.1e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 9.1e-05,
+   "upstream_inference_prompt_cost": 5.725e-05,
+   "upstream_inference_completions_cost": 3.375e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 5.96,
+ "cost": 9.1e-05,
+ "error": null,
+ "model": "google/gemma-3-12b-it",
+ "id": "ML_sn84027239_18700518e1",
+ "extra": {}
+}

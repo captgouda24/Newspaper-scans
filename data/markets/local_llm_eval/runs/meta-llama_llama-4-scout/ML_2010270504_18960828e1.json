@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t2\nR\t2\t0.404 0.64 0.561 1.0\tD\tCHICAGO GRAIN\tChicago\tAug 26\tCHICAGO TRIBUNE\t\n\t\tGrain\t\tSept\t56 45/100\tDec.\t59 3/4\tc\tb\t1\n\t\tCorn\tSept.\t21@21 1/2\tMay\t25 3/4\tc\tb\t1\n\t\tOats\tSept.\t16\tc\tMay\t17 1/7\tc\tb\t1\n\t\tWheat\tSept.\t58 45/100\tDec.\t59 3/4\tc\tb\t1\n\t\tPork\tSept.\t$5.45\tJan.\t$6.77 1/2\tl\tb\t1\n\t\tLard\tSept.\t$3.32 1/2\tJan.\t$3.72 1/2\tl\tb\t1\n\t\tRibs\tSept.\t$3.14 1/2\tJan.\t$3.43 1/2\tl\tb\t1\nN\tChicago Board of Trade prices; note distant market.",
+ "usage": {
+  "prompt_tokens": 2414,
+  "completion_tokens": 249,
+  "total_tokens": 2663,
+  "cost": 0.0003161,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0003161,
+   "upstream_inference_prompt_cost": 0.0002414,
+   "upstream_inference_completions_cost": 7.47e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 5.89,
+ "cost": 0.0003161,
+ "error": null,
+ "model": "meta-llama/llama-4-scout",
+ "id": "ML_2010270504_18960828e1",
+ "extra": {}
+}

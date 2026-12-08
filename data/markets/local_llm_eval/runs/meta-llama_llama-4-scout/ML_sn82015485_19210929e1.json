@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.06 0.70 0.24 0.84\tL\tLOCAL MARKET QUOTATIONS.\tRussell\tCorrected Wednesday\tSeptember 29th\t\t\n\tWheat\ttop\t$1.15\t\tbu\tb\t1\n\tWheat \ttop \t$1.15 \t\tbu \ts\t1\n\tCorn, oats and barley\t\t35c to 50c\t\tbu\tb\t1\n\tEggs\t\t28c\t\tdz\tb\t1\n\tCream\t\t34c\tqt\tb\t1\n\tHens\t\t12c to 17c\t\then\tb\t1\n\tSprings\t\t16c\ts\t\tb\t1\n\tOld roosters\t\t6c\t\trooster\tb\t1\n\tTurkeys\t\t32c\t\tturkey\tb\t1\n\tBran\t\t75c\ts\tb\t1\n\tShorts\t\t$1.00\ts\tb\t1\n\tCoal, delivered, ton\t\t$14.50\tton\tb\t1\nN\tnone close",
+ "usage": {
+  "prompt_tokens": 3132,
+  "completion_tokens": 235,
+  "total_tokens": 3367,
+  "cost": 0.0003837,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0003837,
+   "upstream_inference_prompt_cost": 0.0003132,
+   "upstream_inference_completions_cost": 7.05e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 5.63,
+ "cost": 0.0003837,
+ "error": null,
+ "model": "meta-llama/llama-4-scout",
+ "id": "ML_sn82015485_19210929e1",
+ "extra": {}
+}

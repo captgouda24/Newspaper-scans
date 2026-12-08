@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\nR\t1\t0.42 0.70 0.54 0.84\tD\tTHE MARKETS\tChicago\tOct. 14\t\t\nR\t2\t0.66 0.70 0.80 0.93\tD\tDaily Range of Prices.\tChicago\tOct. 14\t\t\nR\t2\t0.66 0.93 0.80 1.0\tD\tSt. Louis Hay Market.\tSt. Louis\tOct. 14\t\t\nR\t2\t0.80 0.72 0.96 0.85\tD\tChicago Live Stock.\tChicago\tOct. 14\t\t\nR\t2\t0.80 0.86 0.96 0.93\tL\tLocal Grain Market.\tKeokuk\tOct. 10\t\t\n\t\tWheat\tNo. 2, red\t.83\t\tu\t1\n\t\tWheat\tNo. 3, red\t.81\t\tu\t1\n\t\tWheat\tNo. 2, hard\t.94\t\tu\t1\n\t\tWhite oats\t\t.42\t\tu\t1\n\t\tMixed oats\t\t.40\t\tu\t1\n\t\tCorn\t\t.61\t\tu\t1\nR\t2\t0.80 0.94 0.96 1.0\tL\tLocal Live Stock.\tKeokuk\tOct. 10\t\t\n\t\tHogs\tGood butchers\t$5.75\t\tu\t1\n\t\tSheep\tButchers\t$3.50@4.00\t\tu\t1\n\t\tLambs\t\t$6 to $6.50\t\tu\t1\n\t\tCalves\t\t$5.00 to $6.00\t\tu\t1\nR\t3\t0.54 0.78 0.68 0.90\tD\tThe Stock Market.\tNew York\tOct. 14\t\t\nN\tImages 1 and 3 overlap showing the same Chicago grain narrative (distant, no price table). Keokuk taken as local (nearby town). The $ sign is printed only before the first Keokuk grain price.",
+ "usage": {
+  "prompt_tokens": 4083,
+  "completion_tokens": 5691,
+  "total_tokens": 9774,
+  "cost": 0.00229374,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00229374,
+   "upstream_inference_prompt_cost": 0.00024498,
+   "upstream_inference_completions_cost": 0.00204876
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 5182,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Morph",
+ "finish": "stop",
+ "seconds": 45.59,
+ "cost": 0.00229374,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn83025182_19111015e1",
+ "extra": {}
+}

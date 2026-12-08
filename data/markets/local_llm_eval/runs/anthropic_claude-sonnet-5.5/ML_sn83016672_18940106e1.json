@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nR\t1\t0.17 0.59 0.33 0.65\tD\tChicago Livestock\tChicago\tJan. 5\tUnion Stock Yards, Chicago\t\nR\t1\t0.17 0.645 0.33 0.68\tD\tDetroit Grain\tDetroit\tJan. 5\t\t\nR\t2\t0.17 0.68 0.33 0.97\tL\tLOCAL MARKETS.\t\t\tFARM PRODUCE—Prices to retailers\tTown not named in the visible area. The heading is the paper's own local markets block, set directly below the Chicago and Detroit reports. The Groceries and Provisions-Wholesale list is included only for cheese, poultry, lard and seed.\n\tFarm produce\tApples\t\t$1.20@1.30\tper bushel\tu\t1\n\tFarm produce\tBeans\tHand-picked\t$1.50\tper bushel\tu\t1\n\tFarm produce\tBeets\t\t35@40c\tper bushel\tu\t1\n\tFarm produce\tButter\tDairy\t18@20c\tper pound\tu\t1\n\tFarm produce\tButter\tprime, extra creamery\t30c\tper pound\tu\t1\n\tFarm produce\tCarrots\t\t30c\tper bushel\tu\t1\n\tFarm produce\tCelery\t\t18@20c\tper dozen stalks\tu\t1\n\tFarm produce\tCabbage\t\t50@75c\tper doz.\tu\t1\n\tFarm produce\tCheese\t\t11@13c\tper pound\tu\t1\n\tFarm produce\tEggs\t\t20c\tper dozen\tu\t1\n\tFarm produce\tHoney\tFancy white\t14c\tper pound\tu\t1\n\tFarm produce\tLettuce\tHot-house\t15c\tper pound\tu\t1\n\tFarm produce\tOnions\t\t35@50c\tper bushel\tu\t1\n\tFarm produce\tPotatoes\t\t45@50c\tper bushel\tu\t1\n\tFarm produce\tParsley\t\t25c\tper dozen\tu\t1\n\tFarm produce\tParsnips\t\t50c\tper bushel\tu\t1\n\tFarm produce\tSpinach\t\t40@50c\tper bushel\tu\t1\n\tFarm produce\tSquashes\t\t1?@2c\tper pound\tu\t1\n\tFarm produce\tVegetable Oysters\t\t20@25c\tper dozen bunches\tu\t1\n\tFarm produce\tPieplant\t\t10c\tper pound\tu\t1\n\tFarm produce\tMushrooms\t\t50c\tper dozen\tu\t1\n\tFarm produce\tGreen Onions\t\t15@20c\tper dozen bunches\tu\t1\n\tGroceries and Provisions—Wholesale\tCheese\tFull cream\t1?@14c\t\tu\t1\n\tGroceries and Provisions—Wholesale\tPoultry\tDressed chicken\t1?@11c\t\tu\t0\n\tGroceries and Provisions—Wholesale\tPoultry\tdressed hen\t?c\t\tu\t0\n\tGroceries and Provisions—Wholesale\tPoultry\tdressed turkeys\t10@11c\t\tu\t0\n\tGroceries and Provisions—Wholesale\tPoultry\tdressed duck\t10@11c\t\tu\t0\n\tGroceries and Provisions—Wholesale\tPoultry\tducks\t8@10c\tper pound\tu\t0\n\tGroceries and Provisions—Wholesale\tPoultry\tchickens\t6?@7?c\tper pound\tu\t0\n\tGroceries and Provisions—Wholesale\tPoultry\tchicken coops\t75c\teach\tu\t0\n\tGroceries and Provisions—Wholesale\tLard\tCompound, tierces\t6?c\t\tu\t0\n\tGroceries and Provisions—Wholesale\tLard\tcompound, 50-pound tins\t6?c\t\tu\t0\n\tGroceries and Provisions—Wholesale\tLard\tpure, tierces\t8?c\t\tu\t0\n\tGroceries and Provisions—Wholesale\tLard\tpure, 50-pound tins\t8?c\t\tu\t0\n\tGroceries and Provisions—Wholesale\tLard\tkettle rendered, tierces\t9?c\t\tu\t0\n\tGroceries and Provisions—Wholesale\tLard\tkettle rendered, 50-pound tins\t9?c\t\tu\t0\n\tGroceries and Provisions—Wholesale\tSeed\tMedium clover\t$5.25@6.00\tper bushel\tu\t0\n\tGroceries and Provisions—Wholesale\tSeed\tmammoth clover\t$5.25@6.00\tper bushel\tu\t0\n\tGroceries and Provisions—Wholesale\tSeed\ttimothy\t$2.?5@2.30\tper bushel\tu\t0\nN\tA Chicago grain report is partly cut off at the top of image 1 and was not recorded. In the wholesale grocery list I skipped sugar, syrup, molasses, canned goods, coffee, fruits and candies as store goods. The print there is blurry and many fractions are marked ?.",
+ "usage": {
+  "prompt_tokens": 3560,
+  "completion_tokens": 3402,
+  "total_tokens": 6962,
+  "cost": 0.04114,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.04114,
+   "upstream_inference_prompt_cost": 0.00712,
+   "upstream_inference_completions_cost": 0.03402
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1793,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 21.22,
+ "cost": 0.04114,
+ "error": null,
+ "model": "anthropic/claude-sonnet-5.5",
+ "id": "ML_sn83016672_18940106e1",
+ "extra": {}
+}

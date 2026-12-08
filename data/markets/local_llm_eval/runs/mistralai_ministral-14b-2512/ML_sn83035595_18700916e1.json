@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.543 0.196 0.682 0.545\tL\tMARKETS.\tDelaware Retail market\tCorrected weekly by DONAVAN & POTWIN\t\n\t\tFlour\tbest brands\t$7.00\tper bbl\tb\t1\n\t\tFlour\tExtra Family\t$6.50\tper bbl\tb\t1\n\t\tBuckwheat Flour\t¾ cwt.\t$2.00\tper cwt\tb\t1\n\t\tCorn Meal\t¾ cwt.\t$2.00\tper cwt\tb\t1\n\t\tHard-refined Sugar\t$18\tper cwt\tb\t1\n\t\tCoffee A Sugar\t$16\tper cwt\tb\t1\n\t\tExtra C Sugar\t$15\tper cwt\tb\t1\n\t\tBro C Sugar\t$12\tper cwt\tb\t1\n\t\tChoice Rio Coffee\t$12\tper lb\tb\t1\n\t\tJava do\t$12\tper lb\tb\t1\n\t\tRice (Carolina)\t$12\tper cwt\tb\t1\n\t\tSyrups-Drips\t$1.25\tper gal\tb\t1\n\t\tBest Sugar House\t$1.00\tper lb\tb\t1\n\t\tMackerel, No. 1\t$8.15\tper keg\tb\t1\n\t\tWhite Fish\t$8.25\tper keg\tb\t1\n\t\tBeans—Navy\t$2.00\tper bu\tb\t1\n\t\tButter\t$25\tper lb\tb\t1\n\t\tCheese (old)\t$18\tper lb\tb\t1\n\t\tEggs\t$0.25\tper doz\tb\t1\n\t\tLard\t$25\tper lb\tb\t1\n\t\tRaisins\t$1.25\tper lb\tb\t1\n\t\tNew Potatoes\t$1.00\tper bu\tb\t1\n\t\tSalt\t$2.50\tper bbl\tb\t1\n\t\tHams—sugar-cured\t$30\tper lb\tb\t1\nR\t3\t0.55 0.48 0.67 0.63\tD\tCincinnati Live Stock Market.\tCincinnati\tSept. 12, 1870\t\nR\t3\t0.849 0.46 0.986 0.748\tL\tCOUNTRY PRODUCE\tDelaware\tHighest market price paid for\t\n\t\tOats\t33¢\tper bu\tb\t1\n\t\tRye\t70¢\tper bu\tb\t1\n\t\tCorn\t70¢\tper bu\tb\t1\n\t\tWheat\t$1.00\tper bu\tb\t1\n\t\tFlour\t$6.00@7.00\tper bbl\tb\t1\nN\tImage 1: No market report; contains general news and unrelated articles.\nN\tImage 2: Tax valuation lists and crop statistics; not a market report.\nN\tImage 5: New York Live Stock Market is distant (New York).",
+ "usage": {
+  "prompt_tokens": 6313,
+  "completion_tokens": 742,
+  "total_tokens": 7055,
+  "cost": 0.0012958,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 640,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0012958,
+   "upstream_inference_prompt_cost": 0.0011474,
+   "upstream_inference_completions_cost": 0.0001484
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Mistral",
+ "finish": "stop",
+ "seconds": 14.1,
+ "cost": 0.0012958,
+ "error": null,
+ "model": "mistralai/ministral-14b-2512",
+ "id": "ML_sn83035595_18700916e1",
+ "extra": {}
+}

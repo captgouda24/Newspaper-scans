@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nR\t1\t0.168 0.581 0.331 0.846\tL\tUNION STOCK YARDS.\tChicago\tJanuary 5.\t\n\t\tCattle-Receipts, 5,000; common to extra, $1.25@3.65; cows and heifers, $1.25@3.75; calves, $2.25@4.00.\n\t\tHogs-Receipts, 32,000; heavy, $3.65@3.75; mixed, $3.55@3.65; light, $3.00@3.30; choice, $4.25@3.50.\n\t\tSheep-Receipts, 5,000; poor to choice, $1.00@3.65; lambs, $2.75@4.85.\nR\t2\t0.17 0.65 0.33 0.99\tL\tLOCAL MARKETS.\tChicago\t\n\t\tApples-$1.30@1.50 per bushel. Beans-Hand-picked, $1.30 per bushel. Butter-Dairy, 18@20c per pound; prime, extra creamery, 30c. Cabbage-30c per bushel. Celery-$2.50@3.00 per dozen stalks. Carrots-50c per dozen. Cauliflower-$1.00 per head. Cucumbers-30c per dozen. Eggs-14c per dozen.\n\t\tPotatoes-$0.70 per bushel. Onions-$0.75 per bushel. Parsnips-30c per bushel. Squash-$0.25@0.30 per bushel. Turnips-$0.25 per bushel.\n\t\tGroceries and Provisions- Wholesale\n\t\tSugar...$2.80 No. 7......$3.00\n\t\tCut Loaf...4.30 No. 8......3.10\n\t\tPowdered...4.50 No. 9......3.20\n\t\tGranulated...4.40 No. 10.....3.30\n\t\tCoffee...$0.10@0.12 per pound. Tea...$0.30@0.50 per pound.\n\t\tMolasses-$0.25@0.35 per gallon. Rice-$3.50@4.00 per 100 pounds.\n\t\tFlour-$4.50@5.00 per barrel. Pork-$12.00@12.50 per barrel.\n\t\tLard-$8.00@8.50 per 100 pounds. Oatmeal-$3.00@3.50 per barrel.\nN\tThe \"UNION STOCK YARDS\" report is in Chicago, a distant market, but is included as it is labelled as a local report.",
+ "usage": {
+  "prompt_tokens": 1464,
+  "completion_tokens": 675,
+  "total_tokens": 2139,
+  "cost": 0.00022512,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00022512,
+   "upstream_inference_prompt_cost": 0.00011712,
+   "upstream_inference_completions_cost": 0.000108
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 19.99,
+ "cost": 0.00022512,
+ "error": null,
+ "model": "google/gemma-3-27b-it",
+ "id": "ML_sn83016672_18940106e1",
+ "extra": {}
+}

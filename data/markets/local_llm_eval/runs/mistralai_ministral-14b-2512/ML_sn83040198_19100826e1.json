@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t2\nR\t2\t0.602 0.433 0.898 0.768\tL\tLocal Market Report.\tOskaloosa\tCorrected every Thursday morning\n\t\tWheat\tNo. 2\t90\tper bu\tb\t1\n\t\tCorn\t\t60\tper bu\tb\t1\n\t\tFlour\t1st grade\t2.70\tper cwt\tb\t1\n\t\tFlour\t2nd grade\t2.60\tper cwt\tb\t1\n\t\tCorn meal\t\t1.70\tper cwt\tb\t1\n\t\tCorn chop\t\t1.40\tper cwt\tb\t1\n\t\tBran\t\t1.00\tper cwt\tb\t1\n\t\tShorts\t\t1.10\tper cwt\tb\t1\n\t\tLard\t\t15\tper lb\tb\t1\n\t\tButter\t\t20\tper lb\tb\t1\n\t\tEggs\t\t14\tper dozen\tb\t1\n\t\tHens\t\t8\tper lb\tb\t1\n\t\tRoosters\t\t15\teach\tb\t1\n\t\tHides\t\t6\tper lb\tb\t1\n\t\tCattle butchered\t\t3½\tc\t0\n\t\tHogs\t\t8½\tc\t0\n\t\tSpring Chickens\t\t10\tc\t0",
+ "usage": {
+  "prompt_tokens": 2441,
+  "completion_tokens": 322,
+  "total_tokens": 2763,
+  "cost": 0.0004374,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 640,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0004374,
+   "upstream_inference_prompt_cost": 0.000373,
+   "upstream_inference_completions_cost": 6.44e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Mistral",
+ "finish": "stop",
+ "seconds": 5.68,
+ "cost": 0.0004374,
+ "error": null,
+ "model": "mistralai/ministral-14b-2512",
+ "id": "ML_sn83040198_19100826e1",
+ "extra": {}
+}

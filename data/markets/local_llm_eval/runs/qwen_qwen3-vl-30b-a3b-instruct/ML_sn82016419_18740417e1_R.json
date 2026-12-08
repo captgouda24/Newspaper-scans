@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.021 0.303 0.151 0.579\tL\tLOCAL MARKETS.\t\tApril 17, 1874\t\tNote: The heading \"LOCAL MARKETS.\" is not explicitly present, but the content includes local market prices and transactions, such as \"Farmers, you can always sell castor beans for a good cash price\" and \"Epstein & Co. paid out eleven hundred dollars for hides last Thursday.\" These are local market activities, so the section is classified as local.\n\t\tCastor beans\t\t1.00\tper lb\tb\t1\n\t\tHides\t\t1.00\tper lb\tb\t1\nN\tNote: The section is classified as local because it contains local market transactions and prices, even though the heading \"LOCAL MARKETS.\" is not explicitly present.",
+ "usage": {
+  "prompt_tokens": 1697,
+  "completion_tokens": 193,
+  "total_tokens": 1890,
+  "cost": 0.00037035,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00037035,
+   "upstream_inference_prompt_cost": 0.00025455,
+   "upstream_inference_completions_cost": 0.0001158
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 1.94,
+ "cost": 0.00037035,
+ "error": null,
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "id": "ML_sn82016419_18740417e1_R",
+ "extra": {}
+}

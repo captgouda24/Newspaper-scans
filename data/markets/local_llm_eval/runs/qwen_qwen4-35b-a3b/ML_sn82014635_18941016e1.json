@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3 4 5 6 7 8\nR\t1\t0.06 0.61 0.49 0.99\tD\tChicago Market.\tChicago\tOct. 15\t\t\nR\t1\t0.50 0.09 0.99 0.30\tD\tOMAHA.\tOmaha\tOct. 15\t\t\nR\t1\t0.50 0.47 0.99 0.68\tD\tKANSAS CITY.\tKansas City\tOct. 15\t\t\nR\t2\t0.06 0.86 0.99 0.99\tD\tSt. Louis Grain.\tSt. Louis\tOct. 15\t\t\nR\t3\t0.10 0.23 0.90 0.58\tD\tKansas City Grain.\tKansas City\tOct. 15\t\t\nR\t3\t0.30 0.57 0.90 0.79\tD\tCOTTON MARKET.\tNew Orleans\tOct. 15\t\t\nR\t3\t0.18 0.80 0.90 0.99\tD\tBIG RECEIPTS—LOWER HOGS.\tChicago\tOct. 15\t\t\nR\t7\t0.03 0.15 0.97 0.63\tL\tWICHITA MARKETS\tWichita\tOct. 15\t\t\n\tHOGS\tHogs\t\t4 50\t\tu\t1\n\tHOGS\tHogs\t\t4 35\t\tu\t1\n\tHOGS\tHogs\t\t4 45\t\tu\t1\n\tHOGS\tHogs\t\t4 50\t\tu\t1\n\tHOGS\tHogs\t\t4 65\t\tu\t1\n\tHOGS\tHogs\t\t4 60\t\tu\t1\n\tHOGS\tHogs\t\t4 50\t\tu\t1\n\tHOGS\tHogs\t\t4 50\t\tu\t1\n\tHOGS\tHogs\t\t4 60\t\tu\t1\n\tHOGS\tHogs\t\t4 05\t\tu\t1\n\tHOGS\tHogs\t\t4 65\t\tu\t1\n\tCATTLE\tCattle\t12 cws&hfrs\t$2 05\t\tu\t1\n\tCATTLE\tCattle\t7 stockers\t2 75\t\tu\t1\n\tCATTLE\tCattle\t15 stockers\t2 75\t\tu\t1\n\tCATTLE\tCattle\t1 cow\t1 70\t\tu\t1\n\tCATTLE\tCattle\t1 stock str\t2 60\t\tu\t1\n\tCATTLE\tCattle\t1 cow\t1 85\t\tu\t1\n\tCATTLE\tCattle\t2 heifers\t2 75\t\tu\t1\n\tCATTLE\tCattle\t19 cws & hfs\t$2 05\t\tu\t1\n\tCATTLE\tCattle\t6 stockers\t2 75\t\tu\t1\n\tCATTLE\tCattle\t1 cow\t2 65\t\tu\t1\n\tCATTLE\tCattle\t1 bull\t1 80\t\tu\t1\n\tCATTLE\tCattle\t3 stock strs\t2 25\t\tu\t1\n\tCATTLE\tCattle\t1 feeder\t3 75\t\tu\t1\n\tCATTLE\tCattle\t2 heifers\t2 10\t\tu\t1\nR\t8\t0.05 0.16 0.95 0.63\tL\tCAMPBELL PRODUCE CO.\tWichita\tOct. 15\tA. E. Lawrence, Manager.\t\n\tLive Poultry\tTurkeys\tover 8 lbs\t5 to 5½\tper lb\tb\t1\n\tLive Poultry\tHens\t\t4 to 4½\tper lb\tb\t1\n\tLive Poultry\tChickens\troosters\t2\tper lb\tb\t1\n\tLive Poultry\tSpring chickens\t\t4 to 4½\tper lb\tb\t1\n\tLive Poultry\tDucks\t\t4 to 4½\tper lb\tb\t1\n\tEggs\tEggs\twithout cases\t13\tper dozen\tb\t1\n\tButter\tButter\tfresh\t10 to 12\t\tb\t1\nN\tWichita is the paper's town (Daily Eagle, Tuesday Morning); its stock-yard report and the Campbell Produce Co. buying list are local. Chicago, Omaha, Kansas City, St. Louis and New Orleans reports are distant and noted only.",
+ "usage": {
+  "prompt_tokens": 8677,
+  "completion_tokens": 8306,
+  "total_tokens": 16983,
+  "cost": 0.00351078,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00351078,
+   "upstream_inference_prompt_cost": 0.00052062,
+   "upstream_inference_completions_cost": 0.00299016
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 7288,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 34.18,
+ "cost": 0.00351078,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn82014635_18941016e1",
+ "extra": {}
+}

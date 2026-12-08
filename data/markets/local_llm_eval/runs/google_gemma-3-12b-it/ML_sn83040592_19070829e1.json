@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.339 0.72 0.52 0.984\tL\tPrices subject to market change\tWest of Cooper's, Baxter Spring\t\n\t\tPoultry\tHens, per pound\t.07\tc\tb\t1\n\t\tPoultry\tSpring chicken, 2 lbs and over\t.07\tc\tb\t1\n\t\tPoultry\tRoosters, old, each\t.15\tc\tb\t1\n\t\tPoultry\tYoung gobblers\t.07\tc\tb\t1\n\t\tPoultry\tBroilers, 1 1/2 lbs, per lb\t.09\tc\tb\t1\n\t\tPoultry\tOld gobblers, per lb\t.07\tc\tb\t1\n\t\tPoultry\tGeese, per lb\t.04\tc\tb\t1\n\t\tPoultry\tDucks, per lb\t.05\tc\tb\t1\n\t\tPoultry\tYoung ducks, per lb\t.05\tc\tb\t1\n\t\tPoultry\tEggs, per dozen\t.15\tc\tb\t1\n\t\tDairy\tButter per lb\t.14\tc\tb\t1\n\t\tHides\tGreen hides, per lb\t.05 1/2\tc\tb\t1\nN\tNo date given.",
+ "usage": {
+  "prompt_tokens": 1143,
+  "completion_tokens": 306,
+  "total_tokens": 1449,
+  "cost": 0.000154575,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000154575,
+   "upstream_inference_prompt_cost": 8.5725e-05,
+   "upstream_inference_completions_cost": 6.885e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 7.51,
+ "cost": 0.000154575,
+ "error": null,
+ "model": "google/gemma-3-12b-it",
+ "id": "ML_sn83040592_19070829e1",
+ "extra": {}
+}

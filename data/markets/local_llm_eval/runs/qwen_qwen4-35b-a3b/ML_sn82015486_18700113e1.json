@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.05 0.67 0.19 0.84\tL\tMARKETS.\tWhite Cloud\t\t\tFirst column of three-market table; White Cloud taken as the paper's town/local.\n\t\tWheat\t\t50@80\t\t\tu\t1\n\t\tCorn\t\t35\t\t\tu\t1\n\t\tOats\t\t25@30\t\t\tu\t1\n\t\tBarley\t\t65@80\t\t\tu\t1\n\t\tPotatoes\t\t20\t\t\tu\t1\n\t\tFlour\t\t2.25@3.00\tper 100\tu\t1\n\t\tLard\t\t20\t\t\tu\t1\n\t\tButter\t\t25\t\t\tu\t1\n\t\tEggs\t\t25\tper doz.\tu\t1\n\t\tHides, flint\t\t15\tper lb\tu\t1\n\t\tSalt\t\t4.50\tper bbl.\tu\t1\n\t\tSugar\t\t14@20\tper lb\tu\t1\n\t\tCoffee\t\t25@28\t\t\tu\t1\n\t\tWool, washed\t\t35@50\t\t\tu\t1\n\t\tDried Apples\t\t12½\t\t\tu\t1\n\t\tDried Peaches\t\t15\t\t\tu\t1\n\t\tFence Wire\t\t9½\t\t\tu\t1\n\t\tLumber\t\t1.75\tper 100 ft.\tu\t1\n\t\tHogs\t\t7.50\tper 100 gross\tu\t1\nR\t3\t0.05 0.67 0.19 0.84\tL\tMARKETS.\tSt. Joseph\t\t\tSecond column; nearby town recorded as local.\n\t\tWheat\t\t50@95\t\t\tu\t1\n\t\tCorn\t\t50@60\t\t\tu\t1\n\t\tOats\t\t35\t\t\tu\t1\n\t\tBarley\t\t40@70\t\t\tu\t1\n\t\tPotatoes\t\t25@30\t\t\tu\t1\n\t\tFlour\t\t2 75@3.25\tper 100\tu\t1\n\t\tBacon\t\t18@19\tper lb\tu\t1\n\t\tHams\t\t18@19\t\t\tu\t1\n\t\tLard\t\t15@16\t\t\tu\t1\n\t\tButter\t\t25@30\t\t\tu\t1\n\t\tEggs\t\t23@28\tper doz.\tu\t1\n\t\tHides, flint\t\t17\tper lb\tu\t1\n\t\tSalt\t\t3.25\tper bbl.\tu\t1\n\t\tSugar\t\t15@18\tper lb\tu\t1\n\t\tCoffee\t\t21@25\t\t\tu\t1\n\t\tWool, washed\t\t47@50\t\t\tu\t1\n\t\tDried Apples\t\t8½@9\t\t\tu\t1\n\t\tDried Peaches\t\t11@12\t\t\tu\t1\n\t\tFence Nails\t\t5.25\tper kg.\tu\t1\n\t\tHogs\t\t7.00@8.00\tper 100 gross\tu\t1\nR\t3\t0.05 0.67 0.19 0.84\tL\tMARKETS.\tSt. Louis\t\t\tRead as St. Louis, Michigan (listed with Michigan towns White Cloud and St. Joseph); if it is the large city it should be distant.\n\t\tWheat\t\t85@1 20\t\t\tu\t1\n\t\tCorn\t\t72@81\t\t\tu\t1\n\t\tOats\t\t47@48\t\t\tu\t1\n\t\tBarley\t\t70@1.50\t\t\tu\t1\n\t\tPotatoes\t\t32@40\t\t\tu\t1\n\t\tFlour\t\t2.00@3.00\tper 100\tu\t1\n\t\tBacon\t\t14@18\tper lb\tu\t1\n\t\tHams\t\t21\t\t\tu\t1\n\t\tLard\t\t16½@18\t\t\tu\t1\n\t\tButter\t\t23@36\t\t\tu\t1\n\t\tEggs\t\t33@37\tper doz.\tu\t1\n\t\tHides, flint\t\t19@20\tper lb\tu\t1\n\t\tSalt\t\t2.75\tper bbl.\tu\t1\n\t\tSugar\t\t11@15½\tper lb\tu\t1\n\t\tCoffee\t\t20@25\t\t\tu\t1\n\t\tWool, washed\t\t51@53\t\t\tu\t1\n\t\tDried Apples\t\t6@7¾\t\t\tu\t1\n\t\tDried Peaches\t\t8@9½\t\t\tu\t1\n\t\tFence Nails\t\t5.25\tper kg.\tu\t1\n\t\tHogs\t\t8.50@9.00\tper 100 gross\tu\t1\nN\tThe per-unit mark (a P-like abbreviation) before 100, lb, doz., bbl., kg., 100 ft., 100 gross is rendered as \"per\". Blank cells (e.g. Bacon/Hams at White Cloud, Fence Wire at St. Joseph/St. Louis) carry no price and are omitted.",
+ "usage": {
+  "prompt_tokens": 1793,
+  "completion_tokens": 11672,
+  "total_tokens": 13465,
+  "cost": 0.0043095,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0043095,
+   "upstream_inference_prompt_cost": 0.00010758,
+   "upstream_inference_completions_cost": 0.00420192
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 10438,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 69.36,
+ "cost": 0.0043095,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn82015486_18700113e1",
+ "extra": {}
+}

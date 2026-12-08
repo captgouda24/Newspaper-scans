@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.06 0.32 0.88 0.68\tL\tLOCAL MARKET QUOTATIONS\t\t\tSeptember 29th.\t\t\n\t\tWheat\ttop\t$1.15\t\t\tu\t1\n\t\tCorn, oats and barley\t\t35c to 50c\t\t\tu\t1\n\t\tEggs\t\t28c\t\t\tu\t1\n\t\tCream\t\t34c\t\t\tu\t1\n\t\tHens\t\t12c to 17c\t\t\tu\t1\n\t\tSprings\t\t16c\t\t\tu\t1\n\t\tOld roosters\t\t6c\t\t\tu\t1\n\t\tTurkeys\t\t32c\t\t\tu\t1\n\t\tBran\t\t75c\t\t\tu\t1\n\t\tShorts\t\t$1.00\t\t\tu\t1\n\t\tCoal, delivered\t\t$14.50\tton\tu\t1",
+ "usage": {
+  "prompt_tokens": 1990,
+  "completion_tokens": 4441,
+  "total_tokens": 6431,
+  "cost": 0.00238577,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00238577,
+   "upstream_inference_prompt_cost": 0.0002985,
+   "upstream_inference_completions_cost": 0.00208727
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 4214,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "CoreWeave",
+ "finish": "stop",
+ "seconds": 7.55,
+ "cost": 0.00238577,
+ "error": null,
+ "model": "nvidia/nemotron-3.5-super-vl",
+ "id": "ML_sn82015485_19210929e1",
+ "extra": {}
+}

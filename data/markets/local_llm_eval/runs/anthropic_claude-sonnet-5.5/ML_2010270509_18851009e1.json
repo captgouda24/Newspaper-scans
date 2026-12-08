@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 3\nR\t1\t0.023 0.900 0.167 0.966\tL\tMARKET REPORT.\tO'Neill\t\t\tPrinted in the Fremont, Elkhorn & Mo. Valley time-table column; the town is inferred from \"O'Neill\" in the agent line.\n\t\tWheat\t\t$ 40\t\tu\t1\n\t\tRye\t\t30\t\tu\t1\n\t\tOats\t\t20\t\tu\t1\n\t\tCorn\t\t30\t\tu\t1\n\t\tBarley\t\t25@30\t\tu\t1\n\t\tPotatoes\t\t25\t\tu\t1\n\t\tOnions\t\t1.00\t\tu\t1\n\t\tButter\t\t10\t\tu\t1\n\t\tEggs\t\t08\t\tu\t1\n\t\tFlour\t\t2.00@3.25\t\tu\t1\n\t\tHay\t\t2.50\t\tu\t1\n\t\tGreen hides\t\t05\t\tu\t1\n\t\tDry hides\t\t08\t\tu\t1\n\t\tDea???\t\t25\t\tu\t0\nR\t3\t0.038 0.260 0.132 0.330\tL\tCaught-on-the-Fly\tO'Neill\tO'Neill, Neb., Friday, Oct. 9, 1885\tThe Frontier local column\tShort local price items in the paper's own town column.\n\t\tRye\t\t25 cts.\t\tu\t1\n\t\tOats\t\t16 cts.\t\tu\t1\n\t\tEggs\t\t10 cts.\t\tu\t1\n\t\tWheat\t\t40 cts.\t\tu\t1\n\t\tFat steers\t\t$3\t\tu\t1\n\t\tButter\t\t12½ cts.\t\tu\t1\n\t\tHogs\t\t$2.50 and 2.75\t\tu\t1\n\t\tFat cows\t\t$2.50 and $2.60\t\tu\t1\nN\tIn the Market Report the \"Dea???\" line is partly obscured. The \"Dressed Hogs\" line has only a dash rule and no price, so no row was made. Merchant ads in the Caught-on-the-Fly column were skipped.",
+ "usage": {
+  "prompt_tokens": 3074,
+  "completion_tokens": 1413,
+  "total_tokens": 4487,
+  "cost": 0.020278,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.020278,
+   "upstream_inference_prompt_cost": 0.006148,
+   "upstream_inference_completions_cost": 0.01413
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 840,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 10.33,
+ "cost": 0.020278,
+ "error": null,
+ "model": "anthropic/claude-sonnet-5.5",
+ "id": "ML_2010270509_18851009e1",
+ "extra": {}
+}

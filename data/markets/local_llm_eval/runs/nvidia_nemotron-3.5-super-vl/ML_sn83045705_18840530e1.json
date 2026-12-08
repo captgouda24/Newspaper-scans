@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.13 0.21 0.87 0.57\tL\tWICHITA MARKETS.\tWichita\t\t\n\t\tLive Stock\t\tShipping steers\t$5 00@5 50\t\tb\t1\n\t\tLive Stock\t\tButchers' steers\t3 35@5 00\t\tb\t1\n\t\tLive Stock\t\tButchers' heifers\t4 00@4 50\t\tb\t1\n\t\tLive Stock\t\tFat shipping hogs, best\t4 00@4 55\t\tb\t1\n\t\tLive Stock\t\tStock and feeding hogs\t4 00@4 40\t\tb\t1\n\t\tLive Stock\t\tSheep\t3 00@3 50\t\tb\t1\n\t\tProduce\t\tPotatoes, per bu\t80\t1 00\t\tb\t1\n\t\tProduce\t\tPotatoes, new, per peck\t15\t\t15\t\tb\t1\n\t\tProduce\t\tEggs\t18@12\t\t18@15\t\tb\t1\n\t\tProduce\t\tButter\t19@20\t\t19@20\t\tb\t1\n\t\tProduce\t\tCheese\t17\t\t20\t\tb\t1\n\t\tProduce\t\tLard\t10\t\t15\t\tb\t1\n\t\tProduce\t\tChickens, per lb\t\teach, 35\t\tb\t1\n\t\tProduce\t\tHens, per dozen\t3 50\t\t15\t\tb\t1\n\t\tProduce\t\tBacon\t10\t\t10\t\tb\t1\n\t\tProduce\t\tShoulders\t8\t\t10\t\tb\t1\n\t\tProduce\t\tHams\t14\t\t10\t\tb\t1\n\t\tProduce\t\tLard, meal\t1 60\t\t1 20\t\tb\t1\n\t\tProduce\t\tFlour, high patent\t\t3 50\t\tb\t1\n\t\tProduce\t\tFlour, patent\t\t2 65@2 75\t\tb\t1\n\t\tProduce\t\tFlour, XXX\t\t2 45@2 50\t\tb\t1\n\t\tProduce\t\tCorn meal\t\t2 00\t\tb\t1\n\t\tProduce\t\tChop feed\t\t1 00\t\tb\t1\n\t\tProduce\t\tBran\t\t85\t\tb\t1\n\t\tProduce\t\tShorts\t\t80\t\tb\t1\n\t\tGrain\t\tMilling wheat\t\t90@95\t\tb\t1\n\t\tGrain\t\tShipping wheat\t\t50@75\t\tb\t1\n\t\tGrain\t\tCorn\t\t35@40\t\tb\t1\n\t\tGrain\t\tCorn, pure white\t\t35@40\t\tb\t1\nR\t1\t0.13 0.57 0.87 0.82\tD\tMARKETS BY TELEGRAPH.\tNew York\tNew York, May 29, 1884.\tNew York Money Market; Sterling Exchange; Government Bonds; State Securities; Railway Bonds; Kansas City Live Stock; Chicago Grain and Produce; Atchison Board; Chicago Live Stock.\t\nR\t1\t0.13 0.82 0.87 0.88\tD\tSt. Louis Grain and Produce.\tSt. Louis\tSr. Louis, May 29, 1884.\t\nR\t1\t0.13 0.88 0.87 0.95\tD\tSt. Louis Live Stock.\tSt. Louis\tSr. Louis, May 29, 1884.\t\nR\t1\t0.13 0.95 0.87 1.00\tD\tChicago Grain and Produce.\tChicago\tCHICAGO, May 29, 1884.\t\nR\t1\t0.13 1.00 0.87 1.00\tD\tChicago Live Stock.\tChicago\tChicago, May 29, 1884.\t\nN\tThe issue contains only distant market reports (New York, St. Louis, Chicago) and no local Wichita price rows beyond the WICHITA MARKETS heading block; the Wichita block is transcribed as local.",
+ "usage": {
+  "prompt_tokens": 4995,
+  "completion_tokens": 1054,
+  "total_tokens": 6049,
+  "cost": 0.001526,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.001526,
+   "upstream_inference_prompt_cost": 0.000999,
+   "upstream_inference_completions_cost": 0.000527
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "BaseTen",
+ "finish": "stop",
+ "seconds": 3.06,
+ "cost": 0.001526,
+ "error": null,
+ "model": "nvidia/nemotron-3.5-super-vl",
+ "id": "ML_sn83045705_18840530e1",
+ "extra": {}
+}

@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.041 0.169 0.302 0.525\tL\tHARRISON MARKET.\tHarrison\tCorrected every Thursday\n\t\tWheat\tNo. 1\t45@50\tper bu\tb\t1\n\t\tWheat\tNo. 2\t40\tper bu\tb\t1\n\t\tOats\tNo. 1\t40\tper bu\tb\t1\n\t\tOats\tNo. 2\t35\tper bu\tb\t1\n\t\tPotatoes\tNo. 1\t1.00\tper 100 lb\tb\t1\n\t\tPotatoes\tNo. 2\t0.90\tper 100 lb\tb\t1\n\t\tHay\tChopped\t1.25\tper 100 lb\tb\t1\n\t\tPotatoes\tNo. 3\t0.75\tper 100 lb\tb\t1\n\t\tEggs\tper dozen\t20\tper dozen\tb\t1\n\t\tPoultry\tper lb\t24\tper lb\tb\t1\n\t\tButter\tper lb\t40\tper lb\tb\t1\n\t\tHides\tper dozen\t20\tper dozen\tb\t1\n\t\tWood\tper cord\t3.50\tper cord\tb\t1\n\t\tTimber\tNative\t15.00\tper m. ft.\tb\t1\nN\tNo other market reports found in the provided images.",
+ "usage": {
+  "prompt_tokens": 3479,
+  "completion_tokens": 351,
+  "total_tokens": 3830,
+  "cost": 0.000766,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000766,
+   "upstream_inference_prompt_cost": 0.0006958,
+   "upstream_inference_completions_cost": 7.02e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Mistral",
+ "finish": "stop",
+ "seconds": 6.32,
+ "cost": 0.000766,
+ "error": null,
+ "model": "mistralai/ministral-14b-2512",
+ "id": "ML_2018270201_18921229e1",
+ "extra": {}
+}

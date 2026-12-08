@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3 4 5 6\nR\t3\t0.436 0.322 0.572 0.568\tL\tDelaware Grain Market\tDelaware\tCorrected weekly by\t\n\tCoffee\tFair\t40\tper lb\tb\t1\n\tRice (Carolina)\t12 1/4\tper lb\tb\t1\n\tSyrups-Drips\t1 25\tper lb\tb\t1\n\tGolden\t1 00\tper lb\tb\t1\n\tBest Sugar House\t1 00\tper lb\tb\t1\n\tMackerel, No. 1\t8 15\tper bbl\tb\t1\n\tWhite Fish\t2 25\tper keg\tb\t1\n\tBeans, Navy\t2 50\tper bu\tb\t1\n\tButter\t@30\tper lb\tb\t1\n\tCheese (old)\t20\tper lb\tb\t1\n\tdo (new)\t20\tper lb\tb\t1\n\tEggs\t@20\tper doz\tb\t1\n\tLard\t@25\tper lb\tb\t1\n\tRaisins\t@30\tper lb\tb\t1\n\tPotatoes\t@50\tper bbl\tb\t1\n\tSalt\t@2 50\tper bbl\tb\t1\n\tHams-sugar-cured\t20\tper lb\tb\t1\n\tdo home-cured\t20\tper lb\tb\t1\nR\t3\t0.468 0.158 0.544 0.37\tD\tCHICAGO GRAIN\tChicago\t\t\t\nN\tOCR is poor on page 3, many prices are unreadable.\nR\t3\t0.437 0.487 0.566 0.652\tL\tNew York Live Stock Market\tNew York\tJan. 10, 1870.\t\n\tBeef Cattle\tPer lb\t17 1/2c\n\tPrime\t18 1/2c\n\tCommon\t16 1/2c\n\tInferior\t13@15c\n\tAverage\t14 1/2c\n\tSheep\tPer lb\t10 1/2c\n\tPrime\t11@12c\n\tCommon\t4@4 1/2c\n\tHogs\tPer lb\t9@10c\n\tCommon\t9 1/2@10c\n\tReceipts: Cattle 4,790; Sheep 20,100; Hogs 8,760",
+ "usage": {
+  "prompt_tokens": 2756,
+  "completion_tokens": 611,
+  "total_tokens": 3367,
+  "cost": 0.00022945,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00022945,
+   "upstream_inference_prompt_cost": 0.0001378,
+   "upstream_inference_completions_cost": 9.165e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 14.85,
+ "cost": 0.00022945,
+ "error": null,
+ "model": "google/gemma-3-12b-it",
+ "id": "ML_sn83035595_18700114e1",
+ "extra": {}
+}

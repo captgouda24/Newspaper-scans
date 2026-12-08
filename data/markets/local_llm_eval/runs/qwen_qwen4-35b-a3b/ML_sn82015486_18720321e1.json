@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nR\t1\t0.14 0.53 0.30 0.605\tL\tWHITE CLOUD MARKET.\tWhite Cloud\t\t\n\t\tFall Wheat\t\t1 35@1 50\t\tu\t1\n\t\tCorn\t\t20@22½\t\tu\t1\n\t\tOats\t\t25c\t\tu\t1\n\t\tBarley\t\t25@50c\t\tu\t1\n\t\tPotatoes\t\t70@75c\t\tu\t1\n\t\tFlour\t\t$4.75@5.00\tper hundred\tu\t1\n\t\tPork\tClear sides\t10c\t\tu\t1\n\t\tHams\t\t12½c\t\tu\t1\n\t\tLard\t\t10c\t\tu\t1\n\t\tButter\t\t15c\t\tu\t1\n\t\tEggs\t\t10c\t\tu\t1\n\t\tHides\tDry flint\t16½c\t\tu\t1\n\t\tWool\tWashed\t40@50c\t\tu\t1\n\t\tSugar\t\t12½@16½c\t\tu\t1\n\t\tCoffee\t\t28c\t\tu\t1\n\t\tSalt\t\t$3.50\tper bbl.\tu\t1\n\t\tDried Apples\t\t12½c\t\tu\t1\n\t\tDried Peaches\t\t12½c\t\tu\t1\n\t\tChickens\t\t$2.50\tper dozen\tu\t1\n\t\tNails\t\t$6.50\tper keg\tu\t1\n\t\tCottonwood Lumber\t\t$18.00@20.00\tper M\tu\t1\n\t\tHogs\t\t$3.25\tper 100 pounds, gross\tu\t1\nR\t1 2\t0.14 0.605 0.30 0.695\tD\tST. LOUIS MARKET.\tSt. Louis\tMarch 18.\t\t\nR\t1 2\t0.14 0.695 0.30 0.765\tD\tCHICAGO MARKET.\tChicago\tMarch 18.\t\t\nN\tWhite Cloud Market taken as local (paper's town); St. Louis and Chicago are distant city markets. The Groceries line was split into separate commodity rows (Sugar, Coffee, Salt, Dried Apples, Dried Peaches).",
+ "usage": {
+  "prompt_tokens": 2529,
+  "completion_tokens": 8415,
+  "total_tokens": 10944,
+  "cost": 0.00318114,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00318114,
+   "upstream_inference_prompt_cost": 0.00015174,
+   "upstream_inference_completions_cost": 0.0030294
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 7857,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Featherless",
+ "finish": "stop",
+ "seconds": 22.65,
+ "cost": 0.00318114,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn82015486_18720321e1",
+ "extra": {}
+}

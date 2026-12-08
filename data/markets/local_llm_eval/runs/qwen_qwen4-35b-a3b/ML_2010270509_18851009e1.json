@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 3\nR\t1\t0.02 0.89 0.16 0.98\tL\tMARKET REPORT.\t\t\t\tOwn-town report; place not printed (paper is O'Neill, Neb., per page 3 masthead).\n\t\tWheat\t\t$ 40\t\tu\t1\n\t\tRye\t\t30\t\tu\t1\n\t\tOats\t\t20\t\tu\t1\n\t\tCorn\t\t30\t\tu\t1\n\t\tBarley\t\t25@30\t\tu\t1\n\t\tPotatoes\t\t25\t\tu\t1\n\t\tOnions\t\t1.00\t\tu\t1\n\t\tButter\t\t10\t\tu\t1\n\t\tEggs\t\t08\t\tu\t1\n\t\tFlour\t\t2.00@3.25\t\tu\t1\n\t\tHay\t\t2.50\t\tu\t1\n\t\tGreen hides\t\t05\t\tu\t1\n\t\tDry hides\t\t08\t\tu\t1\nR\t3\t0.04 0.24 0.14 0.34\tL\tCaught-on-the-Fly.\t\t\t\tLocal price column in the paper's own town; place not printed.\n\t\tRye\t\t25\tcts\tu\t1\n\t\tOats\t\t16\tcts\tu\t1\n\t\tEggs\t\t10\tcts\tu\t1\n\t\tWheat\t\t40\tcts\tu\t1\n\t\tFat steers\t\t$3\t\tu\t1\n\t\tButter\t\t12½\tcts\tu\t1\n\t\tHogs\t\t$2.50 and 2.75\t\tu\t1\n\t\tFat cows\t\t$2.50 and $2.60\t\tu\t1\nN\tPage 1: struck-through line after Dry hides (commodity and price 25 both struck) not transcribed; Dressed Hogs line has no price printed.",
+ "usage": {
+  "prompt_tokens": 2247,
+  "completion_tokens": 10939,
+  "total_tokens": 13186,
+  "cost": 0.00337158,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00337158,
+   "upstream_inference_prompt_cost": 8.988e-05,
+   "upstream_inference_completions_cost": 0.0032817
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 10489,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Venice",
+ "finish": "stop",
+ "seconds": 29.21,
+ "cost": 0.00337158,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_2010270509_18851009e1",
+ "extra": {}
+}

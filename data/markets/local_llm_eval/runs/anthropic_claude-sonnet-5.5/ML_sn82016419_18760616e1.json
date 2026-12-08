@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 3\nR\t3\t0.054 0.598 0.152 0.626\tL\t\tEmporia\tto-day\t\tShort local item with no heading; Emporia, Kansas paper, mentions Emporia merchants and Merchant street.\n\t\tCorn\t\t20 to 28cts\t\t\tu\t1\n\t\tWheat\t\t50 to 90\t\t\tu\t1\n\t\tOats\t\t15cts. only\t\t\tu\t1\n\t\tButter\t\t10 to 12½\t\t\tu\t1\n\t\tEggs\t\tthe same\t\t\tu\t1\n\t\tPotatoes\tnew\t40 cents\tper peck\tu\t1\n\t\tGreen peas\t\t30cts\tper peck\tu\t1\n\t\tStrawberries\t\tnot being sold below 25cts.\tper quart\tu\t1\nN\tImages 1 and 3 have no market reports (an article column and a grocery ad). On the eggs line, \"the same\" refers to butter's 10 to 12½.",
+ "usage": {
+  "prompt_tokens": 5680,
+  "completion_tokens": 830,
+  "total_tokens": 6510,
+  "cost": 0.01966,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.01966,
+   "upstream_inference_prompt_cost": 0.01136,
+   "upstream_inference_completions_cost": 0.0083
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 556,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 6.75,
+ "cost": 0.01966,
+ "error": null,
+ "model": "anthropic/claude-sonnet-5.5",
+ "id": "ML_sn82016419_18760616e1",
+ "extra": {}
+}

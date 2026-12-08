@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.22 0.33 0.89 0.70\tL\tNORTH PLATTE MARKETS.\tNorth Platte\t\t\tHeader: SELLING PRICE. CORRECTED WEEKLY.\n\tFEED\tCorn\tper cwt\t$85@90\tper cwt\ts\t1\n\tFEED\tOats\t\" \"\t115@1.10\t\" \"\ts\t1\n\tFEED\tChopped Feed\tper cwt\t1.10\tper cwt\ts\t1\n\tFEED\tShorts\tper cwt\t1.10\tper cwt\ts\t1\n\tFEED\tBran\t\" \"\t85@1.00\t\" \"\ts\t1\n\tFLOUR\tSunbeam\t\t3.50\t\ts\t1\n\tFLOUR\tOther Nebraska brands\t\t2.00@3.50\t\ts\t1\n\tFLOUR\tMinneapolis\t\t4.00\t\ts\t1\n\tPRODUCE\tButter—Fair\t\t20\t\ts\t1\n\tPRODUCE\tCreamery\t\t25\t\ts\t1\n\tPRODUCE\tCreamery\tper box\t50\tper box\ts\t1\n\tPRODUCE\tEggs\tper dozen\t25\tper dozen\ts\t1\n\tPRODUCE\tPotatoes\tper bushel\t50\tper bushel\ts\t1\n\tPRODUCE\tBeans\tper bushel\t2.25\tper bushel\ts\t1\n\tPRODUCE\tCabbage\tper lb\t03\tper lb\ts\t1\n\tPOULTRY\tSpring Chickens\t\t25 to 40c\t\ts\t1",
+ "usage": {
+  "prompt_tokens": 1933,
+  "completion_tokens": 4851,
+  "total_tokens": 6784,
+  "cost": 0.00271545,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00271545,
+   "upstream_inference_prompt_cost": 0.00028995,
+   "upstream_inference_completions_cost": 0.0024255
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 4448,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 12.65,
+ "cost": 0.00271545,
+ "error": null,
+ "model": "nvidia/nemotron-3.5-super-vl",
+ "id": "ML_2010270502_18851107e1",
+ "extra": {}
+}

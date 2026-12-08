@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.06 0.55 0.24 0.72\tL\tLOCAL MARKET QUOTATIONS.\tOgallala\tSeptember 29th\tThe following prices prevail on the local market today, September 29th. Wheat, top------$1.15 Corn, oats and barley, from 35c to 50c. All local trade, none shipped. Eggs-----------28c Cream-----------34c Hens-----------12c to 17c Springs-----------16c Old roosters-----------6c Turkeys-----------32c Bran-----------75c Shorts-----------$1.00 Coal, delivered, ton-----------$14.50\n\t\tWheat\ttop\t1.15\tper bu\tu\t1\n\t\tCorn\t-\t35c\tper bu\tb\t1\n\t\tCorn\t-\t50c\tper bu\tb\t1\n\t\tOats\t-\t35c\tper bu\tb\t1\n\t\tOats\t-\t50c\tper bu\tb\t1\n\t\tBarley\t-\t35c\tper bu\tb\t1\n\t\tBarley\t-\t50c\tper bu\tb\t1\n\t\tEggs\t-\t28c\tper dz\tu\t1\n\t\tCream\t-\t34c\tper qt\tu\t1\n\t\tHens\t-\t12c\tper lb\tb\t1\n\t\tHens\t-\t17c\tper lb\tb\t1\n\t\tSprings\t-\t16c\tper lb\tu\t1\n\t\tOld roosters\t-\t6c\tper lb\tu\t1\n\t\tTurkeys\t-\t32c\tper lb\tu\t1\n\t\tBran\t-\t75c\tper bu\tu\t1\n\t\tShorts\t-\t1.00\tper lb\tu\t1\n\t\tCoal\tdelivered\t14.50\tper ton\tu\t1",
+ "usage": {
+  "prompt_tokens": 2354,
+  "completion_tokens": 466,
+  "total_tokens": 2820,
+  "cost": 0.000564,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000564,
+   "upstream_inference_prompt_cost": 0.0004708,
+   "upstream_inference_completions_cost": 9.32e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Mistral",
+ "finish": "stop",
+ "seconds": 7.49,
+ "cost": 0.000564,
+ "error": null,
+ "model": "mistralai/ministral-14b-2512",
+ "id": "ML_sn82015485_19210929e1",
+ "extra": {}
+}

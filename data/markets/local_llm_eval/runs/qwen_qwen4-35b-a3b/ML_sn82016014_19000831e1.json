@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\nR\t1\t0.68 0.54 0.82 0.65\tL\tTopeka Markets Today.\tTopeka\tAug. 31.\t\t\n\t\tCATTLE\tCOWS\t$3.00@3.15\t\tu\t1\n\t\tCATTLE\tHEIFERS\t$3.00@3.25\t\tu\t1\n\t\tHOGS\tLIGHT\t$4.70@4.90\t\tu\t1\n\t\tHOGS\tMEDIUM AND HEAVY\t$4.70@4.85\t\tu\t1\n\t\tGRAIN\tWHEAT\tNo. 2\t63c\t\tu\t1\n\t\tGRAIN\tMIXED CORN\tNo. 2\t34½c\t\tu\t1\n\t\tGRAIN\tWHITE CORN\tNo. 2\t35½c\t\tu\t1\n\t\tGRAIN\tOATS\tNo. 2\t24c\t\tu\t1\n\t\tGRAIN\tHAY\t\t$5.00@5.50\t\tu\t1\n\t\tPRODUCE\tEGGS\t\t12 cents\t\tu\t1\n\t\tPRODUCE\tCHICKENS\t\t6½ cents\t\tu\t1\n\t\tPRODUCE\tBUTTER\t\t16 cents\t\tu\t1\nR\t1 3\t0.68 0.65 0.82 0.71\tL\tTopeka Hide Market.\tTopeka\tAug. 31.\t\tNet prices paid in Topeka this week (buying).\n\t\tHides\tGREEN SALT CURED\t\t6½c\t\tb\t1\n\t\tHides\tNO. 1 TALLOW\t\t3½c\t\tb\t1\n\t\tHides\tGREEN-SALT HALF CURED\t\t5½c\t\tb\t1\nR\t1\t0.82 0.55 0.975 0.59\tD\tRanges of Prices on Stocks.\tGalveston, Texas\tAug. 31.\t\t\nR\t1\t0.82 0.76 0.975 0.80\tD\tRange of Prices. NEW YORK.\tNew York\t\t\t\nR\t1\t0.82 0.80 0.975 0.85\tD\tRange of Prices. KANSAS CITY.\tKansas City\t\t\t\nR\t1\t0.82 0.85 0.975 0.90\tD\tRange of Prices. CHICAGO.\tChicago\t\t\t\nR\t2\t0.82 0.48 0.97 0.51\tD\tCotton Market.\tNew York\tAug. 31.\t\t\nR\t2\t0.82 0.505 0.97 0.53\tD\tButter Market.\tNew York\tAug. 31.\t\t\nN\tRight column of page 6 contains distant city quotations (Galveston cotton; New York, Kansas City, Chicago grain/stock range tables; New York cotton and butter) recorded as D with no rows. The equity \"Stocks\" table (Sugar, railroads, etc.) and \"Market Gossip\" are not produce market reports and were skipped.",
+ "usage": {
+  "prompt_tokens": 3664,
+  "completion_tokens": 5601,
+  "total_tokens": 9265,
+  "cost": 0.00182686,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00182686,
+   "upstream_inference_prompt_cost": 0.00014656,
+   "upstream_inference_completions_cost": 0.0016803
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 4865,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Venice",
+ "finish": "stop",
+ "seconds": 17.27,
+ "cost": 0.00182686,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn82016014_19000831e1",
+ "extra": {}
+}

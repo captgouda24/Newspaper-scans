@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.602 0.433 0.898 0.768\tL\tLocal Market Report.\tPawnee Rock\tCorrected every Thursday morning.\t\n\t\tCorn\tNo. 2 Wheat per bushel\t90\tper bu\tb\t1\n\t\tCorn\t2nd grade flour per cwt\t2 60\tper cwt\tb\t1\n\t\tCorn\tmeal per cwt\t1 70\tper cwt\tb\t1\n\t\tCorn\tCrop per cwt\t1 40\tper cwt\tb\t1\n\t\tShorts per cwt\t1 10\tper cwt\tb\t1\n\t\tLard per pound\t15\tper lb\tb\t1\n\t\tButter per pound\t20\tper lb\tb\t1\n\t\tEggs per dozen\t14\tper doz\tb\t1\n\t\tHens per pound\t08\tper lb\tb\t1\n\t\tRoosters, each\t15\teach\tb\t1\n\t\tHides per pound\t10\tper lb\tb\t1\n\t\tCattle butchered\t3 8/10\tper lb\tb\t1\n\t\tSpring Chickens\t10c\tper lb\tb\t1\nN\tNo distant markets found.",
+ "usage": {
+  "prompt_tokens": 1145,
+  "completion_tokens": 295,
+  "total_tokens": 1440,
+  "cost": 0.0001015,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0001015,
+   "upstream_inference_prompt_cost": 5.725e-05,
+   "upstream_inference_completions_cost": 4.425e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 6.96,
+ "cost": 0.0001015,
+ "error": null,
+ "model": "google/gemma-3-12b-it",
+ "id": "ML_sn83040198_19100826e1",
+ "extra": {}
+}
