@@ -1,0 +1,96 @@
+{
+ "issue": "ML_sn84020107_18860315e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_crane_ver01:data:0052"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_crane_ver01:data:0053"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_crane_ver01:data:0054"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_crane_ver01:data:0055"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_18860315_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.444,
+    0.728,
+    0.59,
+    0.931
+   ],
+   "ocr_hint": "! Cattle \u2014 Receipts 1,800. Slow,\ni Shinning steers, $3 00(a/t 50; Stockers\nami feeders, S3 00(s4 8*5; cows, hulls and\nj mixed. *1 00fa4 25; hulk. $3 0u(<ra 20;\n",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84020107_18860315_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.71,
+    0.219,
+    0.849,
+    0.414
+   ],
+   "ocr_hint": "11 hies, wool, and tai.i.ow. i\nHides\u2014tireen. 4c.\nTai.i.ow\u20141c.\nFat I loos\u2014;i Vn3H5.\nFat Cows\u20142 55(531*1.\nSHEEP\u20142 51K*3 1*1.\nHi tchers' Steers\u20143 T.Vaj 25.\nStock S",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_18860315_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.738,
+    0.017,
+    0.849,
+    0.111
+   ],
+   "ocr_hint": "CITY MARKETS. ^\nf4liOC:KRUE$.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "dropped": 0,
+  "audit": true
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true
+ }
+}
