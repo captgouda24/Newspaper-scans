@@ -1,0 +1,111 @@
+{
+ "issue": "ML_sn85038180_18810818e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": false,
+   "note": "OCR unreadable: 'NoneType' object has no attribute 'group'"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4424,
+   "ocr_real_words": 0.94,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.003,
+   "ocr_q": 0.952,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_konscak_ver01:data::mnt:ra.iarchives.com:data01:jobq:root:projects:production:newspaper:CMU:NDNP_2014:batch_mimtptc_douglas:CMU-0537:ocr:00257"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8182,
+   "ocr_real_words": 0.876,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.879,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_konscak_ver01:data::mnt:ra.iarchives.com:data01:jobq:root:projects:production:newspaper:KHS:NDNP_2015:batch_khi_brooks:AWR_18990105-19001227:ocr:0499b"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5159,
+   "ocr_real_words": 0.927,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.939,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_konscak_ver01:data::mnt:ra.iarchives.com:data01:jobq:root:projects:production:newspaper:KHS:NDNP_2015:batch_khi_brooks:AWR_18990105-19001227:ocr:0500a"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038180_18810818_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.48,
+    0.873,
+    0.595,
+    0.986
+   ],
+   "ocr_hint": "Potatoes, earlv. 1-2 bushel 1 00\nPotatoes, late. 1-2 bushel. 1 u\nPotatoes, sweet, 1-2 bushel 1 otl\nWhite wheat. 1-2 ini-hel 1 \"0\nRed wheat. 1-2 bushel 1 00\nOats",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038180_18810818_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.482,
+    0.728,
+    0.608,
+    0.827
+   ],
+   "ocr_hint": "Pair Chinese geese 2 00 1 00\nPair common geese 1 00 50\nPair turkeys 1 00 50\nPair Cochin chickens 1 00 50\nPair Bramah chit-kens 1 00 50\nPair Black Spanish 1 no 5",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038180_18810818_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.293,
+    0.588,
+    0.412,
+    0.675
+   ],
+   "ocr_hint": "Country Produce",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [
+  1
+ ],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}
