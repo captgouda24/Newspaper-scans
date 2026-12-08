@@ -1,0 +1,202 @@
+{
+ "issue": "ML_sn82014635_18960417e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7257,
+   "ocr_real_words": 0.899,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.889,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6547,
+   "ocr_real_words": 0.87,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.85,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 8,
+   "ocr_words": 7460,
+   "ocr_real_words": 0.9,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.079,
+   "ocr_q": 0.884,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6229,
+   "ocr_real_words": 0.911,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.913,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5639,
+   "ocr_real_words": 0.924,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.916,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4359,
+   "ocr_real_words": 0.943,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.948,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5688,
+   "ocr_real_words": 0.877,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.849,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4646,
+   "ocr_real_words": 0.926,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.931,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn82014635_18960417_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.299,
+    0.442,
+    0.444,
+    0.603
+   ],
+   "ocr_hint": "Wheat Csh\" 65 C514 65 65U\nJuly C6 37 G6 00\nMay GSi G3 05 G5\nCorn Cash . 258 29 29& 25\nMay 30H\nOats Cash . 19\nMay 19?i 19 19 19\nPork Cash . S55 S 55\nMay 8 50 8 G",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn82014635_18960417_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.459,
+    0.369,
+    0.544,
+    0.451
+   ],
+   "ocr_hint": "FOREIGN MARKETS",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn82014635_18960417_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.595,
+    0.108,
+    0.665,
+    0.191
+   ],
+   "ocr_hint": "Sterling Markets-Sterling Exchange Easier.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "page_filter": {
+  "usual_pages": [
+   3,
+   7,
+   10
+  ],
+  "dropped": 2
+ },
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "box": [
+     0.299,
+     0.566,
+     0.443,
+     0.807
+    ],
+    "ocr_hint": "salable at 52.50ti3.75. The bulk of the\nsales being at $3.12S'??3 00, with Texans sell selling -\ning selling at $3.255.30. Lambs sold at $3.84.55.\nReceipts Catt",
+    "distant_cities": [
+     "kansas city",
+     "st louis"
+    ]
+   },
+   {
+    "page_seq": 3,
+    "box": [
+     0.433,
+     0.031,
+     0.576,
+     0.281
+    ],
+    "ocr_hint": "New York, April 16. Butter Receipts,\n4.S17 packages: market steady; western\ncreamery, ll17c; Elgins, 17c.\nEggs Receipts. 21.053 packages; market\nquiet; western,",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}
