@@ -51,6 +51,10 @@ def main():
     order = lambda h: (int(h["image"]), h["side"], int(h.get("band") or 0), int(h["column"]), int(float(h["y"])))
     heads.sort(key=order)
     colheads = defaultdict(list)    # (img, side, col) -> heading heights, filled as pages are loaded
+    rules = defaultdict(list)       # (img, side) -> heights of full-width rules and city headings (band breaks)
+    for r in csv.DictReader(gzip.open(Path(a.index) / f"{a.vol}_headings.csv.gz", "rt")):
+        if r["kind"] in ("rule", "wide") and lo <= int(r["image"]) <= hi:
+            rules[(int(r["image"]), r["side"])].append(int(float(r["y"])))
 
     geo, box, scale, dims = {}, {}, {}, {}
     def page(img):
@@ -92,30 +96,40 @@ def main():
         col = min(max(col, 1), ncol)     # headings just outside the text box are indexed as column 0 or ncol+1
         if h["kind"] == "wide":
             col = 1                       # a full-width city heading: its listing fills every column of the band below
-        cur = (img, side, col); ystart = y - PAD * lh; n0 = sum(len(v) for v in spans.values()); before = {k: list(v) for k, v in spans.items()}
+        cur = (img, side, col); ystart = y - PAD * lh; before = {k: list(v) for k, v in spans.items()}
+        # bands: full-width rules and city headings split a page side into bands; a listing that moves to the next
+        # column restarts at the top of its band, and a band that ends above the page bottom ends the listing
+        rl = rules.get((img, side), [])
+        btop = max([r for r in rl if r <= y + 1] or [box[img][side][0]])
+        bbot = min([r for r in rl if r > y + 10 * lh] or [box[img][side][1]])   # (a city heading has its own rule ~6 lines below)
         while True:
             ci, cs, cc = cur
             page(ci)
-            top, bot = box[ci].get(cs, (0, 0))
+            top, bot = box[ci].get(cs, (0, 0)); end = min(bot, bbot)
             # end at the first heading physically below in this column, whatever its name (sort order can differ:
             # city bands, bank lists, misread headings)
-            below = [hy for hy in colheads.get(cur, []) if hy > ystart + PAD * lh + 1]
+            below = [hy for hy in colheads.get(cur, []) if ystart + PAD * lh + 1 < hy < end]
             if below:
                 spans[cur].append((max(top, ystart), min(below) + PAD * lh, h["town"])); break
-            spans[cur].append((max(top, ystart), bot, h["town"]))
+            spans[cur].append((max(top, ystart), end + (PAD * lh if end < bot else 0), h["town"]))
             got = sum((y1_ - y0_) / lh for k_, v in spans.items() for (y0_, y1_, t_) in v[len(before.get(k_, [])):])
             if got > max(3 * int(h["n_lines"] or 0), 60):
                 break       # the next heading was not read: stop at 3x the town's OCR line count (60 lines at least)
-            # continue at the top of the next column / side / image
             sides = sorted(geo[ci]); nc = len(geo[ci][cs]) - 1
-            if cc < nc: cur = (ci, cs, cc + 1)
-            elif sides.index(cs) + 1 < len(sides): cur = (ci, sides[sides.index(cs) + 1], 1)
+            if cc < nc:
+                cur = (ci, cs, cc + 1); ystart = btop; continue
+            if bbot < bot - 2 * lh:
+                break       # a band in the middle of the page (a city): its last column ends the listing
+            if sides.index(cs) + 1 < len(sides): cur = (ci, sides[sides.index(cs) + 1], 1)
             else:
                 if ci + 1 not in a.images: break
                 page(ci + 1)
                 if not geo[ci + 1]: break        # a map or blank spread: the listing does not continue there
                 cur = (ci + 1, sorted(geo[ci + 1])[0], 1)
-            ystart = box[cur[0]].get(cur[1], (0, 0))[0]
+            # a new page side: its first band
+            btop = box[cur[0]][cur[1]][0]; ystart = btop
+            rl = rules.get((cur[0], cur[1]), [])
+            bbot = min([r for r in rl if r > btop + 0.05 * (box[cur[0]][cur[1]][1] - btop)] or [box[cur[0]][cur[1]][1]])
         span_lines = sum((y1 - y0) / lh for k_, v in spans.items() for (y0, y1, t_) in v[len(before.get(k_, [])):])
         rows_t.append(dict(image=img, side=side, column=col, y=y, town=h["town"], county=h["county"], state=h["state"],
                            span_lines=round(span_lines), n_lines=h["n_lines"], next_town=nxt["town"] if nxt else ""))
