@@ -1,0 +1,96 @@
+{
+ "issue": "ML_sn84020107_18950216e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 4,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_crane_ver01:data:0600"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_crane_ver01:data:0601"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_crane_ver01:data:0602"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_crane_ver01:data:0603"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_18950216_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.44,
+    0.497,
+    0.58,
+    0.676
+   ],
+   "ocr_hint": "Quotations for gold this morning ara\nfrom i to I and 1 per cent, without any\ntransactions. The syndicate deposited\nwith the sub treasury today an addi additiona",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_18950216_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.473,
+    0.769,
+    0.549,
+    0.853
+   ],
+   "ocr_hint": "Live Stock Markets.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "box": [
+     0.565,
+     0.146,
+     0.704,
+     0.247
+    ],
+    "ocr_hint": "WJ; corn 445; oats 285; pork 10.12; lard\n0.52; ribs 5.27. Uraln Markets.\nChicago, Feb. 16.\u2014Closing whea",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}
