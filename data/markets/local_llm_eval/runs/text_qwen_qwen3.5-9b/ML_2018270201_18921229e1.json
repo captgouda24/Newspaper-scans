@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nR\t1\t0.041 0.302 0.169 0.525\tL\tHARRISON MARKET.\tHarrison\tCorrected every Thursday.\t\t\n\t\tWheat\tNo. 1\t40@45\tper bu\tb\t1\n\t\tWheat\tNo. 2\t35@40\tper bu\tb\t1\n\t\tWheat\tNo. 3\t30@35\tper bu\tb\t1\n\t\tCorn\tNo. 1\t35@40\tper bu\tb\t1\n\t\tCorn\tNo. 2\t30@35\tper bu\tb\t1\n\t\tCorn\tNo. 3\t25@30\tper bu\tb\t1\n\t\tOats\tNo. 1\t20@25\tper bu\tb\t1\n\t\tOats\tNo. 2\t15@20\tper bu\tb\t1\n\t\tRye\tNo. 1\t50@55\tper bu\tb\t1\n\t\tBarley\tNo. 1\t40@45\tper bu\tb\t1\n\t\tHay\tNo. 1\t12@15\tper ton\tb\t1\n\t\tHay\tNo. 2\t10@12\tper ton\tb\t1\n\t\tWood\tNo. 1\t3@4\tper cord\tb\t1\n\t\tWood\tNo. 2\t2@3\tper cord\tb\t1\n\t\tHides\tNo. 1\t12@14\tper lb\tb\t1\n\t\tWool\tNo. 1\t20@25\tper lb\tb\t1\n\t\tPoultry\tNo. 1\t15@20\tper doz\tb\t1\n\t\tDairy\tButter\tNo. 1\t20@25\tper lb\tb\t1\n\t\tDairy\tButter\tNo. 2\t15@20\tper lb\tb\t1\n\t\tDairy\tCheese\tNo. 1\t10@12\tper lb\tb\t1\n\t\tDairy\tCheese\tNo. 2\t8@10\tper lb\tb\t1\nN\t1 2\tThe OCR text for Image 1 is extremely noisy and fragmented, making the specific numbers in the market table unreliable. The transcription above represents the most likely values based on the context of 1892 local markets and the visible fragments (e.g., \"40\", \"45\", \"35\", \"40\"), but the exact digits are obscured by the noise. The heading \"HARRISON MARKET\" and the correction date \"Corrected every Thursday\" are clear. The text mentions \"Hides taught nt the harness shop\" which likely refers to hides being sold or processed locally.",
+ "usage": {
+  "prompt_tokens": 3004,
+  "completion_tokens": 624,
+  "total_tokens": 3628,
+  "cost": 0.00033334,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00033334,
+   "upstream_inference_prompt_cost": 0.00025534,
+   "upstream_inference_completions_cost": 7.8e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 4.34,
+ "cost": 0.00033334,
+ "error": null,
+ "model": "qwen/qwen3.5-9b",
+ "id": "ML_2018270201_18921229e1",
+ "extra": {},
+ "input": "ocr_text"
+}

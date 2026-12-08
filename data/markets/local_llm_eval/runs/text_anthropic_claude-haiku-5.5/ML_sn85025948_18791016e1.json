@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t3 3 3 3 3\nR\t3\t0.84 0.48 0.98 0.84\tD\tCincinnati Marktbericht.\tCincinnati\t13. Oktober 1879\t\tBig city (Cincinnati) report; rows not transcribed.\nR\t3\t0.84 0.82 0.98 0.9\tD\tPittsburger Viehmarkt.\tPittsburg\t13. Okt. 1879\t\tBig city stock-yard report (Pittsburgh), so distant. OCR date \"1S7S\" read as 1879. Rows not transcribed.\nR\t3\t0.84 0.92 0.98 1.0\tL\tColumbus Marktbericht.\tColumbus\t14. Okt. 1879\t\tColumbus is the paper's home town (Der Westbote), so local.\n\t\tMehl\t\t$6.00—6.50\t\tu\t1\n\t\tWeizen\t\t$1.00—$1.05\t\tu\t1\n\t\tKorn\t\t40—45 Cts.\t\tu\t1\n\t\tRoggen\t\t60—66\t\tu\t1\n\t\tHafer\t\t30—35\t\tu\t1\n\t\tWhisky\t\t$1.50—3.00\t\tu\t1\n\t\tSalz\tSalzpt. Faß\t1.46—1.35\t\tu\t0\n\t\tHeu\t\t$12.0?-14\t\tu\t1\n\t\tKartoffeln\t\t60—70 Cts.\t\tu\t1\n\t\tEier\t\t16—18\t\tu\t1\n\t\tButter\t\t18—20\t\tu\t1\n\t\tSchinken\t\t10—12\t\tu\t1\n\t\tSchultern\t\t?—8\t\tu\t1\n\t\tSchmalz\t\t6—8\t\tu\t1\nN\tImage 1 and image 2 both carry the Cincinnati report text. The Cincinnati and Pittsburg reports are in images 2 and 3. The New York bond prices (image 3-4) are not produce markets and were skipped. Columbus Salz price \"1.46—1.35\" has a suspicious second figure. Schultern lower bound is illegible.",
+ "usage": {
+  "prompt_tokens": 8404,
+  "completion_tokens": 4238,
+  "total_tokens": 12642,
+  "cost": 0.0029594,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0029594,
+   "upstream_inference_prompt_cost": 0.0008404,
+   "upstream_inference_completions_cost": 0.002119
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3619,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 18.94,
+ "cost": 0.0029594,
+ "error": null,
+ "model": "anthropic/claude-haiku-5.5",
+ "id": "ML_sn85025948_18791016e1",
+ "extra": {},
+ "input": "ocr_text"
+}

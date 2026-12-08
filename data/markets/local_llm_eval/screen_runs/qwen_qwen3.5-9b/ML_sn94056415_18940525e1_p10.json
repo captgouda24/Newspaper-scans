@@ -1,0 +1,44 @@
+{
+ "ok": true,
+ "text": "```json\n{\"market_report\": \"none\", \"local_quarters\": [], \"confidence\": \"high\"}\n```",
+ "usage": {
+  "prompt_tokens": 11407,
+  "completion_tokens": 25,
+  "total_tokens": 11432,
+  "cost": 0.00097272,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00097272,
+   "upstream_inference_prompt_cost": 0.000969595,
+   "upstream_inference_completions_cost": 3.125e-06
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 10.51,
+ "cost": 0.00097272,
+ "error": null,
+ "verdict": {
+  "market_report": "none",
+  "local_quarters": [],
+  "confidence": "high"
+ },
+ "reasoning_tokens": 0,
+ "model": "qwen/qwen3.5-9b",
+ "issue": "ML_sn94056415_18940525e1",
+ "page_seq": 10,
+ "page_id": "sn94056415_18940525_e1_s10",
+ "images": 5,
+ "extra": {}
+}

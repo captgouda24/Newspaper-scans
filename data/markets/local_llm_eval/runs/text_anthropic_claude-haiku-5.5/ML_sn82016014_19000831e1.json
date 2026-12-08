@@ -1,11 +1,11 @@
 {
  "ok": true,
- "text": "P\t6 6 6\nR\t6\t0.68 0.60 0.90 0.72\tL\tTopeka Markets Today\tTopeka\tAug. 31\t\tTopeka paper's own town; heading in image 1 and market quoted for Aug. 31\n\tCattle\tCows\t$3.00@3.15\tper cwt?\tu\t1\n\tCattle\tHeifers\t$3.00@3.25\t\tu\t1\n\tHogs\tLight\t$4.70@4.90\t\tu\t1\n\tHogs\tMedium and heavy\t$4.70@4.85\t\tu\t1\n\tGrain\tNo. 2 wheat\t63c\t\tu\t1\n\tGrain\tNo. 2 mixed corn\t34?c\t\tu\t0\n\tGrain\tNo. 2 white corn\t35c\t\tu\t1\n\tGrain\tNo. 2 oats\t24c\t\tu\t1\n\tHay\t\t$5.00@5.50\t\tu\t1\n\tEggs\t\t12 cents\t\tu\t1\n\tChickens\t\t6 cents\t\tu\t1\n\tButter\t\t16 cents\t\tu\t1\nR\t6\t0.69 0.63 0.84 0.71\tL\tTopeka Side Market.\tTopeka\tAug. 31\t\tLocal buying prices paid in Topeka this week; heading cut off, taken from image 3 text\n\tHides\tGreen salt cured\t6c\t\tu\t1\n\tTallow\tNo. 1\t3c\t\tu\t1\n\tHides\tGreen salt half cured\t5c\t\tu\t1\nR\t6\t0.68 0.78 0.97 0.91\tD\tRange of Prices (grain futures: New York, Kansas City, Chicago)\tNew York; Kansas City; Chicago\tAug. 31\t\t\tDistant city grain quotations; no rows\nR\t6\t0.82 0.49 0.97 0.53\tD\tNew York Butter Market\tNew York\tAug. 31\t\t\tDistant; no rows\nR\t6\t0.82 0.47 0.97 0.52\tD\tNew York Cotton Market\tNew York\tAug. 31\t\t\tDistant; no rows\nN\tTopeka Markets heading and rows read from OCR of image 1; per-unit for cattle, hogs and hay not printed. Fragment \"fancy, 16c\" and \"EGGS Fresh, 12c\" at top of image 1 not clearly tied to a market, so omitted. Stock and grain futures tables skipped as distant or not produce markets.",
+ "text": "P\t6 6 6\nR\t6\t0.68 0.60 0.80 0.72\tL\tTopeka Markets Today\tTopeka\tAug. 31\t\tPaper's town taken as Topeka (Topeka grain firm and Topeka market heading). Bbox estimated from region position.\n\t\tCattle\tCows\t\t3.00@3.15\t\t\tu\t1\n\t\tCattle\tHeifers\t\t3.00@3.25\t\t\tu\t1\n\t\tHogs\tLight\t\t4.70@4.90\t\t\tu\t1\n\t\tHogs\tMedium and heavy\t\t4.70@4.85\t\t\tu\t1\n\t\tGrain\tNo. 2 wheat\t\t63c\t\t\tu\t1\n\t\tGrain\tNo. 2 mixed corn\t\t34?c\t\t\tu\t0\n\t\tGrain\tNo. 2 white corn\t\t35c\t\t\tu\t1\n\t\tGrain\tNo. 2 oats\t\t24c\t\t\tu\t1\n\t\tHay\tHay\t\t5.00@5.50\t\t\tu\t1\n\t\tProduce\tEggs\t\t12 cents\t\t\tu\t1\n\t\tProduce\tChickens\t\t6 cents\t\t\tu\t1\n\t\tProduce\tButter\t\t16 cents\t\t\tu\t1\nR\t6\t0.68 0.70 0.82 0.78\tL\tTopeka Side Market\tTopeka\tAug. 31\t\tNet prices paid in Topeka this week, based on Chicago and Boston quotations.\n\t\tHides\tGreen salt cured\t\t6c\t\tb\t1\n\t\tTallow\tNo. 1 tallow\t\t3c\t\tb\t1\n\t\tHides\tGreen salt half cured\t\t5c\t\tb\t1\nR\t6\t0.68 0.60 0.97 0.91\tD\tRange of Prices, New York stocks\tNew York\tAug. 31\t\t\tStock quotations; not local.\nR\t6\t0.68 0.75 0.97 0.91\tD\tRange of Prices, Kansas City and Chicago\tKansas City; Chicago\tAug. 31\t\t\tFutures quotations; not local.\nR\t6\t0.82 0.47 0.97 0.53\tD\tButter Market\tNew York\tAug. 31\t\t\tNot local.\nR\t6\t0.82 0.40 0.97 0.47\tD\tCotton Market\tNew York; Galveston\tAug. 31\t\t\tNot local.\nN\tRegion 1 also holds a retail ad (\"fancy, 16c\"; \"EGGS Fresh, 12c\") above the Topeka markets, not transcribed. Mixed corn price \"34HC\" read as 34 with a fraction unclear.",
  "usage": {
   "prompt_tokens": 5969,
-  "completion_tokens": 3538,
-  "total_tokens": 9507,
-  "cost": 0.0023659,
+  "completion_tokens": 3582,
+  "total_tokens": 9551,
+  "cost": 0.0023879,
   "is_byok": false,
   "prompt_tokens_details": {
    "cached_tokens": 0,
@@ -14,20 +14,20 @@
    "video_tokens": 0
   },
   "cost_details": {
-   "upstream_inference_cost": 0.0023659,
+   "upstream_inference_cost": 0.0023879,
    "upstream_inference_prompt_cost": 0.0005969,
-   "upstream_inference_completions_cost": 0.001769
+   "upstream_inference_completions_cost": 0.001791
   },
   "completion_tokens_details": {
-   "reasoning_tokens": 2775,
+   "reasoning_tokens": 2800,
    "image_tokens": 0,
    "audio_tokens": 0
   }
  },
  "provider": "Claude Platform on AWS",
  "finish": "stop",
- "seconds": 16.24,
- "cost": 0.0023659,
+ "seconds": 16.4,
+ "cost": 0.0023879,
  "error": null,
  "model": "anthropic/claude-haiku-5.5",
  "id": "ML_sn82016014_19000831e1",

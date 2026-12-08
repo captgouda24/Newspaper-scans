@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.497 0.031 0.635 0.312\tL\tMANCHESTER MARKETS.\tManchester\t\t\t\n\t\tButter\t\t\tper lb\tu\t0\n\t\tEggs\t\t\tper doz\tu\t0\n\t\tOats\t\t\tper bu\tu\t0\n\t\tPotatoes\t\t\tper bu\tu\t0\n\t\tCorn\t\t\tper bu\tu\t0\n\t\tTame Hay\tloose\t\tu\t0\n\t\tTame Hay\tbaled\t\tu\t0\n\t\tWild Hay\tloose\t\tu\t0\n\t\tWild Hay\tbaled\t\tu\t0\n\t\tSpring Chickens\t\t\tu\t0\n\t\tHens\t\t\tu\t0\n\t\tTurkeys\t\t\tu\t0\n\t\tDucks\t\t\tu\t0\n\t\tRoosters\t\t\tu\t0\n\t\tVeal Calves\t\t\tu\t0\n\t\tHogs\t\t\tu\t0\n\t\tSpring Wheat\tNo. 1\t\tu\t0\n\t\tSpring Wheat\tNo. 2\t\tu\t0\n\t\tWinter Wheat\tNo. 1\t\tu\t0\n\t\tWinter Wheat\tNo. 2\t\tu\t0\nN\tAll prices are illegible in the OCR text; commodity names and grades are transcribed but no price values could be read.",
+ "usage": {
+  "prompt_tokens": 1448,
+  "completion_tokens": 294,
+  "total_tokens": 1742,
+  "cost": 0.00019272,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00019272,
+   "upstream_inference_prompt_cost": 8.688e-05,
+   "upstream_inference_completions_cost": 0.00010584
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Morph",
+ "finish": "stop",
+ "seconds": 3.28,
+ "cost": 0.00019272,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn84038306_19121023e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ },
+ "input": "ocr_text"
+}

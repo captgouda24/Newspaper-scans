@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nR\t1\t0.0 0.0 0.0 0.0\tD\tCincinnati Market\tCincinnati\tMarch 7\t\t\nR\t2\t0.0 0.0 0.0 0.0\tD\tYork Citytlo Market\tYork City\tMarch 7\t\t\nR\t2\t0.0 0.0 0.0 0.0\tL\tLancaster Markets\tLancaster\t\t\n\t2\tFlour\tbbl\t80@90\tper bbl\tu\t1\n\t2\tWheat\tbu\t93@100\tper bu\tu\t1\n\t2\tCorn\tbu\t65@70\tper bu\tu\t1\n\t2\tRye\tbu\t65@70\tper bu\tu\t1\n\t2\tBarley\tbu\t100@110\tper bu\tu\t1\n\t2\tOats\tbu\t40@50\tper bu\tu\t1\n\t2\tPotatoes\tbu\tnear 50@60\tper bu\tu\t1\n\t2\tOnions\tbu\t60@80\tper bu\tu\t1\n\t2\tButter\tlb\t28@30\tper lb\tu\t1\n\t2\tLard\tlb\t16@18\tper lb\tu\t1\n\t2\tHams\tlb\t18@20\tper lb\tu\t1\n\t2\tSides\tlb\t16@18\tper lb\tu\t1\n\t2\tShoulders\tlb\t15@16\tper lb\tu\t1\n\t2\tTallow\tlb\t8@10\tper lb\tu\t1\n\t2\tMess Pork\tlb\t15@16\tper lb\tu\t1\n\t2\tHay\tton\t10@12\tper ton\tu\t1\n\t2\tDried Apples\tlb\t10@12\tper lb\tu\t1\n\t2\tPeaches\tlb\t10@12\tper lb\tu\t1\nN\t1\tOCR text for Image 1 is extremely noisy and fragmented; the \"Cincinnati Market\" report is readable but contains many OCR errors (e.g., \"lour\" for \"Flour\", \"GIESY\" for \"GIESY\", \"rssldeooa\" for \"shoulders\"). The \"Local Notices\" section contains ads and a lecture notice, not market prices.\nN\t2\tOCR text for Image 2 is noisy; \"York Ciittlo Market\" is clearly \"York City Cattle Market\" (or similar local market) but the OCR reads \"York Ciittlo\". The table data is legible enough to transcribe.\nN\t3\tImage 3 contains an ad for \"QUEENS WARE AND GLASSWARE\" and a \"Country Produce WANTED\" notice but no specific price list or market report table.",
+ "usage": {
+  "prompt_tokens": 2900,
+  "completion_tokens": 635,
+  "total_tokens": 3535,
+  "cost": 0.000325875,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000325875,
+   "upstream_inference_prompt_cost": 0.0002465,
+   "upstream_inference_completions_cost": 7.9375e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 4.67,
+ "cost": 0.000325875,
+ "error": null,
+ "model": "qwen/qwen3.5-9b",
+ "id": "ML_sn84024207_18700310e1",
+ "extra": {},
+ "input": "ocr_text"
+}

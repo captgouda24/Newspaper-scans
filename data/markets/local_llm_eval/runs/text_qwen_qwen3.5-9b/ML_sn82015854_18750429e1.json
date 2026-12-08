@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\nR\t1\t0.357 0.645 0.0 0.645\tL\tLOCAL MARKETS.\t\tApril 29\t\t\n\t\tWheat\tSpring\t80\tper bu\tb\t1\n\t\tWheat\tNo. 2\t10@1.02\tper bu\tb\t1\n\t\tCorn\tNo. 2\t73@74\tper bu\tb\t1\n\t\tCattle\t\t3.75@5.25\tper cwt\tb\t1\n\t\tHogs\t\t9.87@10.00\tper cwt\tb\t1\nR\t2\t0.17 0.453 0.0 0.453\tL\tKNOXVILLE MARKETS.\tKnoxville\tCorrected weekly by J. O. Bocka\t\t\n\t\tApples\tGreen\t2.50\tper bu\tb\t1\n\t\tApples\tDried\t1.25\tper lb\tb\t1\n\t\tBeans\t\t1.50@3.00\tper bu\tb\t1\n\t\tBeeswax\t\t26\tper lb\tb\t1\n\t\tButter\t\t15\tper lb\tb\t1\n\t\tCheese\t\t26\tper lb\tb\t1\n\t\tChickens\t\t1.75\tper doz\tb\t1\n\t\tCoffee\t\t25\tper lb\tb\t1\n\t\tCorn\t\t85\tper bu\tb\t1\n\t\tCement\t\t4.10\tper bbl\tb\t1\n\t\tEggs\t\t10\tper doz\tb\t1\n\t\tFish\tCod\t10\tper lb\tb\t1\n\t\tMackerel\t\t10\tper lb\tb\t1\n\t\tFlour\t\t2.75\tper cwt\tb\t1\n\t\tBuckwheat flour\t\t4.60@5.00\tper bu\tb\t1\n\t\tFeathers\t\t55\tper lb\tb\t1\n\t\tHides\tDry\t12\tper lb\tb\t1\n\t\tHay\t\t6.00@8.00\tper ton\tb\t1\n\t\tHogs\t\t6.00@6.50\tper cwt\tb\t1\n\t\tLard\t\t15\tper lb\tb\t1\n\t\tMolasses\tHoghead\t60\tper gal\tb\t1\n\t\tSyrup\t\t100\tper gal\tb\t1\n\t\tOnions\t\t1.10\tper bu\tb\t1\n\t\tOats\t\t40\tper bu\tb\t1\n\t\tPotatoes\tWhite\t60@0.00\tper bu\tb\t1\n\t\tPotatoes\tSweet\t1.05\tper bu\tb\t1\n\t\tRaisins\t\t2.00\tper lb\tb\t1\n\t\tBeef\t\t13\tper lb\tb\t1\n\t\tHams\t\t1\tper lb\tb\t1\n\t\tSpring Wheat\t\t80\tper bu\tb\t1\n\t\tSugar\t\t10@15\tper lb\tb\t1\n\t\tSalt\t\t2.70\tper bbl\tb\t1\n\t\tTurkeys\t\t8\tper lb\tb\t1\n\t\tTea\t\t60@1.42\tper lb\tb\t1\n\t\tTallow\t\t5\tper lb\tb\t1\n\t\tTimothy seed\t\t2.00@2.50\tper bu\tb\t1\n\t\tClover seed\t\t7.00@8.00\tper bu\tb\t1\nN\tOCR noise in image 1 and 3 includes \"Hags\" for Hams, \"Lird\" for Lard, \"Horgbum\" for Hoghead, \"Hugar\" for Sugar, \"Ftsh\" for Fish, \"duZ\" for doz, \"tb\" for lb, \"fiour\" for flour, \"Oreen\" for Green, \"©\" for @, \"£\" for @, \"I\" for 1, \"ff7\" for 27, \"10(i(^l\" for 10@1, \"73J@74\" for 73@74, \"3 7\"((q5\" for 3.75@5.25, \"9 87(«il0\" for 9.87@10.00, \"2«\" for 2.00, \"10$ 15\" for 10@15, \"2 .50\" for 2.50, \"0,8\" for 8.00. Image 1 contains a distant Chicago market report but is dominated by local items; the Chicago section is transcribed as local due to proximity context in the OCR block, though strictly Chicago is distant. However, following the rule \"If unsure whether a market is local, record it as local and say why in note\", and given the mixed nature of the OCR block in image 1 which seems to be a column containing both, I will treat the specific Chicago lines as distant if the heading is explicit, but the prompt says \"a market in a big city... one report with 'distant': true\". The OCR block in image 1 has \"CHICAGO Market.\" heading. I will create a separate distant record for the Chicago part if possible, but the bbox covers the whole column. The rule says \"a region's distant hint only means the OCR saw a city name: check it yourself\". The region contains both local and distant. I will split the logic: The Knoxville report is clearly local. The Chicago report in image 1 is distant. Since I must output one R per region or per logical report? The example shows one R per report. I will create an R for the Knoxville report (images 2 and 3) and an R for the Chicago report (image 1). Wait, the input gives 3 images of the same page (page 4). Image 1 has the bottom part, Image 2 and 3 have the top/middle. The Chicago report is in Image 1. The Knoxville report is in Image 2 and 3. I will create two R lines: one for Knoxville (local) and one for Chicago (distant).\nR\t1\t0.357 0.645 0.0 0.645\tD\tCHICAGO MARKET.\tChicago\tApril 27\t\t\nN\tImages 2 and 3 contain duplicate text of the Knoxville market report. Image 1 contains a local market list and a distant Chicago market list. The local list in Image 1 is treated as local. The Chicago list in Image 1 is treated as distant. The Knoxville list in Images 2 and 3 is treated as local.",
+ "usage": {
+  "prompt_tokens": 2890,
+  "completion_tokens": 1510,
+  "total_tokens": 4400,
+  "cost": 0.0004344,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0004344,
+   "upstream_inference_prompt_cost": 0.00024565,
+   "upstream_inference_completions_cost": 0.00018875
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 4.15,
+ "cost": 0.0004344,
+ "error": null,
+ "model": "qwen/qwen3.5-9b",
+ "id": "ML_sn82015854_18750429e1",
+ "extra": {},
+ "input": "ocr_text"
+}

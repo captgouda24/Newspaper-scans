@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "\n\nP\t2\nN\tNo market report in this image; the visible text is a Republican party political platform/editorial (franchise, corruption, Credit Mobilier, \"back bay steal\"), with no produce, livestock, grain, or price listings.",
+ "usage": {
+  "prompt_tokens": 1379,
+  "completion_tokens": 501,
+  "total_tokens": 1880,
+  "cost": 0.000814622,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 768,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000814622,
+   "upstream_inference_prompt_cost": 0.000113222,
+   "upstream_inference_completions_cost": 0.0007014
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 447,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Tenstorrent",
+ "finish": "stop",
+ "seconds": 3.89,
+ "cost": 0.000814622,
+ "error": null,
+ "model": "qwen/qwen3.8-27b",
+ "id": "ML_sn84027398_18730717e1",
+ "extra": {}
+}

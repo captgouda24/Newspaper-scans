@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\n\nR\t2\t0.498 0.5 0.711 0.711\tL\tLocal Markets\tEmporia\tJune 16, 1876\tCorn 20 to28cU; wheat W to 00; oaU 15cti. only, to-day ; butter 10 to 12jj, and eggs the same; new potatoes plenty at 40 cents per peck ; green peas 80c ts per peck ; strawberries nearly gone, not being sold below SActs, per quart.\tnote: \"Local Markets\" heading inferred from context of prices listed\n\t\tCorn\t\t20 to 28\tper bu\tb\t1\n\t\tWheat\t\tW to 00\tper bu\tb\t0\n\t\tOats\t\t15\tper bu\tb\t1\n\t\tButter\t\t10 to 12\tper lb\tb\t0\n\t\tEggs\t\t10 to 12\tper doz\tb\t1\n\t\tNew Potatoes\t\t40\tper peck\tb\t1\n\t\tGreen Peas\t\t80\tper peck\tb\t0\n\t\tStrawberries\t\t50\tper quart\tb\t0\n\nN\tImage 1: No market data found. Image 3: Grocery ad, not a market report.",
+ "usage": {
+  "prompt_tokens": 2662,
+  "completion_tokens": 319,
+  "total_tokens": 2981,
+  "cost": 0.000395175,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000395175,
+   "upstream_inference_prompt_cost": 0.000299475,
+   "upstream_inference_completions_cost": 9.57e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 3.28,
+ "cost": 0.000395175,
+ "error": null,
+ "model": "mistralai/mistral-small-3.2-24b-instruct",
+ "id": "ML_sn82016419_18760616e1",
+ "extra": {},
+ "input": "ocr_text"
+}

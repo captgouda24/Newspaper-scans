@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t10\nR\t10\t0.23 0.16 0.76 0.76\tL\tMEDINA MARKETS\tMedina\tThursday noon\t\t\n\tMarket prices\tPrime Cattle\t$14.00\t\tu\t1\n\tMarket prices\tCows\t$8.00 to $9.00\t\tu\t1\n\tMarket prices\tBulls\t$6.00 to $9.00\t\tu\t1\n\tMarket prices\tVeal Calves\t$14.00\t\tu\t1\n\tMarket prices\tHogs, heavy\t$19.00\t\tu\t1\n\tMarket prices\tHeavy Yorkers\t$19.00\t\tu\t1\n\tMarket prices\tPigs\t$18.00\t\tu\t1\n\tMarket prices\tChoice Ewes\t$10.00\t\tu\t1\n\tMarket prices\tLambs\t$12.00 to $14.00\t\tu\t1\n\tMarket prices\tSpringers\t32\t\tu\t1\n\tMarket prices\tFowls\t32\t\tu\t1\n\tGENERAL PRODUCE\tButter\t\t30c to 45c\t\tb\t1\n\tGENERAL PRODUCE\tEggs\t\t45c\t\tb\t1\n\tGENERAL PRODUCE\tPotatoes\t\t$1.25\t\tb\t1\n\tGENERAL PRODUCE\tBeans, bushel\t\t$6.00\t\tb\t1\n\tGENERAL PRODUCE\tLard, per pound\t\t.35c\t\tb\t1\n\tGRAIN, FLOUR AND SEEDS\tWheat\t\t$2.50\tper bu\tb\t1\n\tGRAIN, FLOUR AND SEEDS\tOats\t\t.70\tper bu\tb\t1\n\tGRAIN, FLOUR AND SEEDS\tTimothy seed\t\t$5.50\t\ts\t1\n\tGRAIN, FLOUR AND SEEDS\tFlour, per barrel, blended\t\t$13.60\t\ts\t1\n\tGRAIN, FLOUR AND SEEDS\tFlour, per 1-4 barrel\t\t$3.40\t\ts\t1\n\tGRAIN, FLOUR AND SEEDS\tBran, cwt.\t\t$2.65\t\ts\t1\n\tGRAIN, FLOUR AND SEEDS\tMiddlings, cwt.\t\t$2.80-$3.20\t\ts\t1\n\tGRAIN, FLOUR AND SEEDS\tChop\t\t$3.40\t\ts\t1\n\tGRAIN, FLOUR AND SEEDS\tScratch Grains\t\t$4.50\t\ts\t1\n\tGRAIN, FLOUR AND SEEDS\tChick Feed, cwt.\t\t$5.50\t\ts\t1\n\tGRAIN, FLOUR AND SEEDS\tBeef Scrap, cwt.\t\t$6.00\t\ts\t1\n\tGRAIN, FLOUR AND SEEDS\tCorn meal, per 10 pounds\t\t.50c\t\ts\t1\n\tGRAIN, FLOUR AND SEEDS\tGraham, per 10 pounds\t\t.75\t\ts\t1\n\tGRAIN, FLOUR AND SEEDS\tCorn, bushel\t\t$2.00 to $2.10\t\ts\t1",
+ "usage": {
+  "prompt_tokens": 1139,
+  "completion_tokens": 772,
+  "total_tokens": 1911,
+  "cost": 0.000366455,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 768,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000366455,
+   "upstream_inference_prompt_cost": 0.000103975,
+   "upstream_inference_completions_cost": 0.00026248
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "ModelRun",
+ "finish": "stop",
+ "seconds": 3.9,
+ "cost": 0.000366455,
+ "error": null,
+ "model": "google/gemma-4-31b-it",
+ "id": "ML_sn84028262_19190530e1",
+ "extra": {}
+}

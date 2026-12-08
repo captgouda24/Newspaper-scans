@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\nR\t1\t0.56 0.60 0.692 0.72\tL\tFINDLAY MARKETS\tFindlay\tAugust 28, 1873\tFindlay Jeffersonian\t\t\n\tWheat\t\t80@1.15\tper bu\tu\t0\n\tCorn\tunshelled\t70@75\tc\tu\t0\n\tOats\t\t30@35\tc\tu\t0\n\tPotatoes\t\t40@60\t\tu\t0\n\tApples\t\tgreen 75\tc\tu\t0\n\tBeans\t\t$2.50@3.00\t\tu\t0\n\tButter\t\tfirm 12@20\tc\tu\t0\n\tEggs\t\tfirm 14\tc\tu\t0\n\tLard\t\t7\tc\tu\t0\n\tHay\t\ttimothy $12.00\tper ton\tu\t0\n\tBuckwheat\t\t25\tc\tu\t0\n\tTallow\t\thogs 7\tc\tu\t0\n\tDry pelts\t\tgreen 7\tc\tu\t0\n\tBeef Hams\t\t10\tc\tu\t0\n\tBeef Hams\t\tshoulder 7\tc\tu\t0\n\tSalt\t\tsalts 2.25\tbarrel\tu\t0\n\tWool\t\tfleece 25\tc\tu\t0\nR\t1 2\t0.56 0.72 0.692 0.87\tD\tLIVE STOCK MARKETS\tBuffalo\tAugust 27\t\t\nR\t2 3\t0.566 0.87 0.678 0.97\tD\tCHICAGO LIVE STOCK\tChicago\tAugust 27\t\t\nN\tFindlay market prices are heavily garbled by OCR; most price digits are uncertain and marked illegible. Buffalo and Chicago reports are distant city livestock market reports.",
+ "usage": {
+  "prompt_tokens": 3832,
+  "completion_tokens": 430,
+  "total_tokens": 4262,
+  "cost": 0.00038472,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00038472,
+   "upstream_inference_prompt_cost": 0.00022992,
+   "upstream_inference_completions_cost": 0.0001548
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Featherless",
+ "finish": "stop",
+ "seconds": 2.27,
+ "cost": 0.00038472,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn85026034_18730829e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ },
+ "input": "ocr_text"
+}

@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1\n\nR\t1\t0.133 0.334 0.396 0.675\tL\tMcGregor Wholesale Market Report.\tMcGregor\tWednesday, May 18, 1870\tWheat, No. 2\t65\tper bu\tb\t1\n\t\tWheat, No. 3\t66\tper bu\tb\t1\n\t\tCorn\t50\tper bu\tb\t1\n\t\tBarley\t60\tper bu\tb\t1\n\t\tOats\t50\tper bu\tb\t1\n\t\tFlour\t4@6\tper bu\tb\t1\n\t\tPotatoes, bag\t75\tper bu\tb\t1\n\t\tButter, firkin\t190\tper lb\tb\t1\n\t\tButter, roll\t20@22\tper lb\tb\t1\n\t\tEggs\t10\tper doz\tb\t1\n\t\tDried Apples\t9@12\tper bu\tb\t1\n\t\tGreen Apples\t4\tper bu\tb\t1\n\t\tPortland Sugar\t11\tper lb\tb\t1\n\t\tRio Coffee\t21@24\tper lb\tb\t1\n\t\tCuba Sugar, com.\t12@14\tper lb\tb\t1\n\t\tCoffee, to chests\t11\tper lb\tb\t1\n\t\tCoffee Supir\t8@10\tper lb\tb\t1\n\t\tPow'd A Cr'aU'tl\tper lb\tb\t1\n\t\tSyrup\t65@70\tper gal\tb\t1\n\t\tMulngsc.-\t66@70\tper gal\tb\t1\n\t\tflue cut\t65@70\tper gal\tb\t1\n\t\tCandy\t18@19\tper lb\tb\t1\n\t\tSalt, coarse\t3\tper bu\tb\t1\n\t\tRaiting, layer\t5\tper bu\tb\t1\n\t\tRaiting, fine\t3\tper bu\tb\t1\n\t\tWhiskey\t1\tper gal\tb\t1\n\t\tKerosene Oil\t31\tper gal\tb\t1\n\t\tMackerel, bbl.\t1\tper lb\tb\t1\n\t\tWhite, bbl.\t00\tper lb\tb\t1\n\t\tKitt\t10\tper lb\tb\t1\n\t\tKitt-i\t10\tper lb\tb\t1\n\t\tTront, bbl.\t7\tper lb\tb\t1\n\t\tCod, summerant\t00\tper lb\tb\t1\n\t\tKitts\t2\tper lb\tb\t1\n\t\tPlaster Pari\tper lb\tb\t1\n\t\tWater Linn1\t5\tper lb\tb\t1\n\t\tWater Linn1\t12\tper lb\tb\t1\n\nN\tThe heading \"McGregor Wholesale Market Report\" suggests this is a local market report for McGregor. The prices are listed in a tabular format, which is typical for market reports. The commodities include grains, produce, groceries, and fish, which are common in local market reports. The date is clearly stated as Wednesday, May 18, 1870. The prices are listed with \"per\" units, which is standard for market reports. The side is marked as \"b\" (buying) for all prices, as this appears to be a dealer's buying list. The legibility is marked as 1 (legible) for all prices, as they are clearly printed in the OCR text.",
+ "usage": {
+  "prompt_tokens": 2954,
+  "completion_tokens": 806,
+  "total_tokens": 3760,
+  "cost": 0.000574125,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000574125,
+   "upstream_inference_prompt_cost": 0.000332325,
+   "upstream_inference_completions_cost": 0.0002418
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 9.32,
+ "cost": 0.000574125,
+ "error": null,
+ "model": "mistralai/mistral-small-3.2-24b-instruct",
+ "id": "ML_sn84027239_18700518e1_R",
+ "extra": {},
+ "input": "ocr_text"
+}

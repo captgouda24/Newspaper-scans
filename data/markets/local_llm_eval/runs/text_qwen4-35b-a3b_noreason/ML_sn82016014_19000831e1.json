@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\nR\t1\t0.679 0.535 0.975 0.91\tL\tTopeka Markets Today\tTopeka\tAug. 31\t\t\n\t\tCattle\tCows\t$3.00@3.15\tper head\tu\t1\n\t\tCattle\tHeifers\t$3.00@3.25\tper head\tu\t1\n\t\tHogs\tLight\t$4.70@4.90\tper head\tu\t1\n\t\tHogs\tMedium and heavy\t$4.70@4.85\tper head\tu\t1\n\t\tGrain\tWheat\tNo. 2\t63c\tper bu\tu\t1\n\t\tGrain\tMixed corn\tNo. 2\t34c\tper bu\tu\t1\n\t\tGrain\tWhite corn\tNo. 2\t35c\tper bu\tu\t1\n\t\tGrain\tOats\tNo. 2\t24c\tper bu\tu\t1\n\t\tHay\t\tNo grade\t$5.00@5.50\tper ton\tu\t1\n\t\tProduce\tEggs\t\t12 cents\tper dozen\tu\t1\n\t\tProduce\tChickens\t\t6 cents\tper lb\tu\t1\n\t\tProduce\tButter\t\t16 cents\tper lb\tu\t1\nR\t1\t0.679 0.63 0.83 0.72\tL\tTopeka Side Market\tTopeka\tAug. 31\tNet prices paid in Topeka this week; based on Chicago and Boston quotations.\n\t\tPacking\tHogs\tGreen salt cured\t6c\tper lb\tb\t1\n\t\tPacking\tHogs\tGreen salt half cured\t5c\tper lb\tb\t1\n\t\tPacking\tHogs\tNo. 1 tallow\t3c\tper lb\tb\t1\nR\t1\t0.679 0.72 0.975 0.91\tD\tMarket Gossip\tTopeka\tAug. 31\t\t\nR\t2\t0.82 0.47 0.97 0.53\tD\tCotton Market\tNew York\tAug. 31\t\t\nR\t2\t0.82 0.49 0.97 0.53\tD\tButter Market\tNew York\tAug. 31\t\t\nN\tTopeka is a Kansas state capital and county seat, treated as local. Image 3 overlaps image 1 (same Topeka Side Market and Market Gossip text) and is not listed separately. Image 1 also contains distant market reports (New York, Kansas City, Chicago, Liverpool, Paris, St. Louis, Galveston cotton, Omaha, St. Joe) and stock/provision price tables furnished by J. C. Goings of Topeka; these are not transcribed as local.",
+ "usage": {
+  "prompt_tokens": 5002,
+  "completion_tokens": 664,
+  "total_tokens": 5666,
+  "cost": 0.00053916,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00053916,
+   "upstream_inference_prompt_cost": 0.00030012,
+   "upstream_inference_completions_cost": 0.00023904
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 2.96,
+ "cost": 0.00053916,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn82016014_19000831e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ },
+ "input": "ocr_text"
+}

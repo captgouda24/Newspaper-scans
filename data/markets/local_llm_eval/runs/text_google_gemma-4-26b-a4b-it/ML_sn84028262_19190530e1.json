@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t10\nR\t10\t0.488 0.58 0.668 0.58\tL\tMEDINA MARKETS\tMedina\t\tMarket prices are corrected every Thursday noon: 1\n\t\tPrime Cattle\t\t$14.00\t\tb\t1\n\t\tCows\t\t$8.00 to $9.00\t\tb\t1\n\t\tBulls\t\t$6.00 to $9.00\t\tb\t1\n\t\tVeal Calves\t\t$14.00\t\tb\t1\n\t\tHogs, heavy\t\t$19.00\t\tb\t1\n\t\tHogs, heavy 1 uncers\t\t$19.00\t\tb\t1\n\t\tPigs\t\t$18.00\t\tb\t1\n\t\tChoice Ewes\t\t$10.00\t\tb\t1\n\t\tLambs\t\t$12.00 to $14.00\t\tb\t1\n\t\tFowls\t\t32\t\tb\t1\n\t\tButter\t\t30c to 45c\t\tb\t1\n\t\tEggs\t\t45c\t\tb\t1\n\t\tPotatoes\t\t$1.25\t\tb\t1\n\t\tBeans, bushel\t\t26.00\t\tb\t1\n\t\tLard, best per pound\t\t35c\t\tb\t1\n\t\tWheat\t\t82.50\t\tb\t1\n\t\tTimothy seed\t\t$5.50\t\ts\t1\n\t\tFlour, per barrel, mended\t\t$13.60\t\ts\t1\n\t\tFlour, per 1-4 barrel\t\t?\t\ts\t1\n\t\tBran, cwt\t\t$2.65\t\ts\t1\n\t\tMiddlings, cwt\t\t$2.80-$3.20\t\ts\t1\n\t\tChop\t\t$3.40\t\ts\t1\n\t\tScratch Grains\t\t$4.50\t\ts\t1\n\t\tChick Feed, cwt\t\t$5.50\t\ts\t1\n\t\tBeef Scrap, cwt\t\t$6.00\t\ts\t1\n\t\tCorn meal, per 10 pounds\t\t50c\t\ts\t1\n\t\tGraham, per 10 pounds\t\t75c\t\ts\t1\n\t\tCorn, bushel\t\t$2.00 to $2.10\t\ts\t1\nN\tOCR \"heavy 1 oncers\" likely \"heavy 1 uncer\" or \"heavy 1 ounce\"; \"82.50\" for Wheat likely \"$2.50\" or similar given context, but transcribed as printed. \"Flour, per 1-4 harrel . .SUM\" is unreadable.",
+ "usage": {
+  "prompt_tokens": 1792,
+  "completion_tokens": 594,
+  "total_tokens": 2386,
+  "cost": 0.000239139,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 896,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000239139,
+   "upstream_inference_prompt_cost": 0.000102816,
+   "upstream_inference_completions_cost": 0.000136323
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "NextBit",
+ "finish": "stop",
+ "seconds": 3.14,
+ "cost": 0.000239139,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_sn84028262_19190530e1",
+ "extra": {},
+ "input": "ocr_text"
+}

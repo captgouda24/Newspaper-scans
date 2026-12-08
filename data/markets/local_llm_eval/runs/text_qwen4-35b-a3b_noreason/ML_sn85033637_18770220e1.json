@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\nR\t1\t0.632 0.10 0.769 0.27\tL\tMARKETS.\tHillsdale\tCorrected every Monday by J. A. Norton, Feb. 13, 1877\t\t\n\tWheat\tExtra White\t?\tper bu\tu\t0\n\tWheat\tNo. 1 white\t?\tper bu\tu\t0\n\tWheat\tNo. 2 red\t?\tper bu\tu\t0\n\tWheat\tAmb\t?\tper bu\tu\t0\n\tWheat\tAmb No. 3\t?\tper bu\tu\t0\n\tWheat\t?\t?\t?\tper bu\tu\t0\n\tWheat flour\t?\t?\t?\tper bbl\tu\t0\n\tOats\t?\t?\t?\tper bu\tu\t0\n\tCorn\tShelled\t?\tper bu\tu\t0\n\tCorn\t?\t?\t?\tper bu\tu\t0\n\tHogs\tEars\t?\tper lb\tu\t0\n\tRye\t?\t?\t?\tper bu\tu\t0\n\tBuckwheat flour\t?\t?\t?\tper bbl\tu\t0\n\tClover seed\t?\t?\tper lb\tu\t0\n\tBeans\t?\t?\t?\tu\tu\t0\n\tPotatoes\tHillsdale Co.\t?\t?\tu\tu\t0\n\tPotatoes\tfrom around\t?\t?\tu\tu\t0\n\tPork\t?\t?\t?\tu\tu\t0\n\tPork\t?\t?\t?\tu\tu\t0\n\tButter\t?\t?\t?\tu\tu\t0\n\tEggs\t?\t?\t?\tu\tu\t0\n\tTallow\t?\t?\t?\tu\tu\t0\n\tWool\t?\t?\t?\tu\tu\t0\n\tRye apples\t?\t?\t?\tu\tu\t0\n\tDried apples\t?\t?\t?\tu\tu\t0\n\t?\t?\t?\t?\tu\tu\t0\n\tCherries\t?\t?\t?\tu\tu\t0\n\tHens\t?\t?\t?\tu\tu\t0\n\tGeese\t?\t?\t?\tu\tu\t0\n\tCalf hides\t?\t?\t?\tu\tu\t0\nR\t2\t0.64 0.22 0.76 0.50\tD\tDetroit market\tDetroit\tFeb. 17, 1877\t\t\nR\t3\t0.64 0.46 0.76 0.55\tD\tDetroit market\tDetroit\tFeb. 17, 1877\t\t\nR\t3\t0.64 0.50 0.76 0.55\tD\tChicago market\tChicago\tFeb. 17, 1877\t\t\nR\t3\t0.64 0.52 0.76 0.55\tD\tNew York market\tNew York\tFeb. 17, 1877\t\t\nR\t3\t0.64 0.53 0.76 0.55\tD\tLiverpool market\tLiverpool\tFeb. 17, 1877\t\t\nN\tAll prices in the Hillsdale market report are illegible in the OCR; the commodity names are partially readable but prices cannot be transcribed. Image 2 contains a Detroit market report (Feb. 17, 1877) with prices for flour, wheat, corn, oats, barley, peas, butter, dried apples, eggs, honey, onions, potatoes, clover seed, tallow. Image 3 contains fragments of Detroit, Chicago, New York, and Liverpool market reports, all distant.",
+ "usage": {
+  "prompt_tokens": 3551,
+  "completion_tokens": 823,
+  "total_tokens": 4374,
+  "cost": 0.00050934,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00050934,
+   "upstream_inference_prompt_cost": 0.00021306,
+   "upstream_inference_completions_cost": 0.00029628
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 4.67,
+ "cost": 0.00050934,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn85033637_18770220e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ },
+ "input": "ocr_text"
+}

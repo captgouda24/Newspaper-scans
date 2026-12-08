@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nR\t1 2\t0.82 0.48 0.967 0.70\tL\tASHLAND PRICE CURRENT\tAshland, O.\t\tCorrected weekly by Stover & Raney, West End of Main Street, Ashland, O.\t\n\t\tFlour\t\t7,00\tbarrel\tu\t1\n\t\tWheat\t\t1,35\tbushel\tu\t1\n\t\tCorn\t\t40\tbushel\tu\t1\n\t\tOats\t\t35\tbushel\tu\t1\n\t\tRye\t\t80\tbushel\tu\t1\n\t\tBarley\t\t75 to 85\tbushel\tu\t1\n\t\tButter\t\t18\tpound\tu\t1\n\t\tEggs\t\t16\tdozen\tu\t1\n\t\tCheese\t\t?\tpound\tu\t0\n\t\tLard\t\t?\t\tu\t0\n\t\tTallow\t\t7\tpound\tu\t1\n\t\tBeans\t\t1,50\tbushel\tu\t1\n\t\tDried apples\t\t\tpound\tu\t0\n\t\tDried peaches\t\t7\tpound\tu\t1\n\t\tDried peaches\tpeeled\t\t\tu\t0\n\t\tClover seed\t\t\tbushel\tu\t0\n\t\tSalt\t\t2,50\tbarrel\tu\t1\n\t\tTimothy seed\t\t4,00\tbushel\tu\t1\n\t\t?\t\t?\tpound\tu\t0\n\t\tShoulder\t\t?\tpound\tu\t0\n\t\t?\t\t\tpound\tu\t0\n\t\tWhite fish\tNo. 1\t8,50\tbarrel\tu\t1\n\t\tPickerel\tNo. 1\t7,00\thalf barrel\tu\t1\n\t\tWhite bass\t\t6,00\thalf barrel\tu\t1\n\t\tHerring\t\t6,50\thalf barrel\tu\t1\n\t\t?\t\t4,00\tton\tu\t0\n\t\tFlaxseed\t\t1,00\tbushel\tu\t1\n\t\tPotatoes\t\t35\tbushel\tu\t1\n\t\tOnions\t\t50 to 65\tbushel\tu\t1\n\t\tGreen apples\t\t\tbushel\tu\t0\nR\t1 2\t0.821 0.698 0.967 0.752\tD\tCLEVELAND MARKET\tCleveland\t\t\t\nR\t2\t0.821 0.752 0.967 0.817\tD\tPITTSBURGH MARKET\tPittsburgh\t\t\t\nN\tImages 1 and 2 overlap: the tail of the Ashland list (Salt through Green Apples) and the CLEVELAND MARKET heading appear in both; the Ashland bbox spans both regions.\nN\tAshland flour price OCR reads \"7,100\"; transcribed as 7,00 (last digit uncertain).\nN\tSeveral Ashland lines are partly illegible in the OCR: three lines after Timothy seed (commodity names unreadable, one price \"B\" possibly 8), the line reading \"per ton 4,00\" (commodity unreadable), and Cheese, Lard, Dried apples, Dried peaches peeled, Clover seed, Green Apples have no readable price.\nN\tCleveland and Pittsburgh are big-city market reports, noted only, no rows transcribed.\nN\tSkipped as non-market: jewelry/hardware ad (Henry F. Van Tilburg), Pancoast's Drug Store perfume ad, Bridge Notice (seated proposals to Nov. 11, 1871).",
+ "usage": {
+  "prompt_tokens": 2334,
+  "completion_tokens": 9707,
+  "total_tokens": 12041,
+  "cost": 0.00300546,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00300546,
+   "upstream_inference_prompt_cost": 9.336e-05,
+   "upstream_inference_completions_cost": 0.0029121
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 8897,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Venice",
+ "finish": "stop",
+ "seconds": 27.29,
+ "cost": 0.00300546,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn83035174_18711018e1_R",
+ "extra": {},
+ "input": "ocr_text"
+}

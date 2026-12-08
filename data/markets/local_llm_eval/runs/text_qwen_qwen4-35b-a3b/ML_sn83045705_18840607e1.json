@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3 4 5\nR\t1\t0.581 0.50 0.727 0.60\tL\tWICHITA MARKETS\tWichita\t\t\tWichita, Kansas: heading OCR'd \"WKJH1TA MARKEJS\"; in‑state market of this Kansas paper, recorded as local. Table has Wholesale / Retail columns (headings garbled in OCR).\n\tLive Stock\tShipping steers\t\t\tu\t0\n\tLive Stock\tButchers' steers\t\t2?5@4?00\t\tu\t0\n\tLive Stock\tFat cows and heifers\t\t4?@4??\t\tu\t0\n\tLive Stock\tFat shipping hogs\tbest\t\t\tu\t0\n\tLive Stock\tStock and feeding hogs\t\t4?@4?40\t\tu\t0\n\tLive Stock\tSheep\t\t\tu\t0\n\tProduce\tPotatoes\t\t80\tper bu\tu\t0\n\tProduce\tPotatoes\t\t1 00\tper bu\tu\t0\n\tProduce\tPotatoes, new\t\t15\tper peck\tu\t0\n\tProduce\tEggs\t\t1?@2?\t\tu\t0\n\tProduce\tButter\t\t20\t\tu\t0\n\tProduce\tCheese\t\t17\t\tu\t1\n\tProduce\tChickens\t\t\tper lb\tu\t0\n\tProduce\tChickens\t\t\tper dozen\tu\t0\n\tProduce\tS. O. Hams\t\t??@15\t\tu\t0\n\tProduce\tS. C. H. Bacon\t\t12?\t\tu\t0\n\tProduce\tBacon sides\t\t??@12\t\tu\t0\n\tProduce\tL. S. Sides\t\t10\t\tu\t0\n\tProduce\tShoulders\t\t12\t\tu\t1\n\tProduce\tLard\t\t??@1 20\t\tu\t0\n\tProduce\tCorn meal\t\t1 00\t\tu\t0\n\tProduce\tCorn meal\t\t3 50\t\tu\t0\n\tProduce\tFlour\thigh patent\t2?5@2??\t\tu\t0\n\tProduce\tFlour\tpatent\t2 45@2?5\t\tu\t0\n\tProduce\tFlour\tXXX\t2 00\t\tu\t1\n\tProduce\tChop feed\t\t80@1?00\t\tu\t0\n\tProduce\tBran\t\t\tu\t0\n\tProduce\tShorts\t\t\tu\t0\n\tProduce\tMilling wheat\t\t50@75\t\tu\t0\n\tProduce\tShipping wheat\t\t\tu\t0\n\tProduce\tCorn\t\t2?@30\t\tu\t0\n\tProduce\tOats\t\t\tu\t0\n\tProduce\tCorn, pure white\t\t55@?0\t\tu\t0\nR\t1\t0.581 0.60 0.727 0.71\tD\tNEW YORK MONEY MARKET\tNew York\tJune 6, 1884\t\t\nR\t1 2\t0.585 0.68 0.72 0.71\tD\tKANSAS CITY LIVE STOCK\tKansas City\tJune 6, 1884\t\t\nR\t2 3\t0.585 0.70 0.72 0.77\tD\tST. LOUIS GRAIN AND PRODUCE\tSt. Louis\tJune 6, 1884\t\t\nR\t3 4 5\t0.585 0.76 0.72 0.87\tD\tCHICAGO GRAIN AND PRODUCE\tChicago\tJune 6, 1884\t\t\nR\t4 5\t0.585 0.85 0.72 0.94\tD\tCHICAGO LIVE STOCK\tChicago\tJune 6, 1884\t\t\nN\tThe Wichita Markets table is badly garbled by the OCR: nearly all Live Stock prices and most Produce prices are unreadable, so those rows carry only the digits that can be trusted (marked ?) and legible 0. A stray line \". 3 l3 -Vt\" after the feeding‑hogs line and a line reading \"Cralr\" (unreadable, between Shorts and Milling wheat) could not be assigned to a commodity. The Wholesale/Retail column split of each figure could not be trusted, so side is left unspecified.",
+ "usage": {
+  "prompt_tokens": 4596,
+  "completion_tokens": 16000,
+  "total_tokens": 20596,
+  "cost": 0.00603576,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00603576,
+   "upstream_inference_prompt_cost": 0.00027576,
+   "upstream_inference_completions_cost": 0.00576
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 14988,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "AkashML",
+ "finish": "length",
+ "seconds": 65.5,
+ "cost": 0.00603576,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn83045705_18840607e1",
+ "extra": {},
+ "input": "ocr_text"
+}

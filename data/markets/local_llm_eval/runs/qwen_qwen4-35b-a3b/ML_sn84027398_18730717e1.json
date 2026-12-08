@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1\nN\tOnly image (page 2) contains political platform resolutions and unrelated article fragments; no market report present.",
+ "usage": {
+  "prompt_tokens": 1813,
+  "completion_tokens": 881,
+  "total_tokens": 2694,
+  "cost": 0.00042594,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00042594,
+   "upstream_inference_prompt_cost": 0.00010878,
+   "upstream_inference_completions_cost": 0.00031716
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 852,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Io Net",
+ "finish": "stop",
+ "seconds": 7.57,
+ "cost": 0.00042594,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn84027398_18730717e1",
+ "extra": {}
+}

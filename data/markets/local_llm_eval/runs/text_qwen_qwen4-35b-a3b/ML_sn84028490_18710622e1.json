@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.436 0.090 0.579 0.110\tD\tCleveland Market.\tCleveland\tJune 21\t\t\nR\t1\t0.436 0.110 0.579 0.165\tD\tNew York Market.\tNew York\t\t\nN\tRegion contains only distant city market letters (Cleveland, New York) plus a real-estate transfer list (acre/lot sale prices) and advertisements, which are not market reports. The \"Latest\" paragraph (wheat, corn, pork, beef, lard, eggs) follows the New York letter and belongs to it. No local (Canton-area) market report appears in this region.",
+ "usage": {
+  "prompt_tokens": 2260,
+  "completion_tokens": 3837,
+  "total_tokens": 6097,
+  "cost": 0.00151692,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00151692,
+   "upstream_inference_prompt_cost": 0.0001356,
+   "upstream_inference_completions_cost": 0.00138132
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3672,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Featherless",
+ "finish": "stop",
+ "seconds": 13.88,
+ "cost": 0.00151692,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn84028490_18710622e1",
+ "extra": {},
+ "input": "ocr_text"
+}

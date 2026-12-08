@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t8\nR\t8\t0.212 0.92 0.388 0.98\tL\tTHE MARKETS.\t\t\tCorrected every Wednesday.\tPaper's own market list; town not printed in the region, recorded as local.\n\tCorn Meal\tOhio Standard\t8? cts.\t\tu\t1\n\tCorn Meal\tFamily Favorite\t8? cts.\t\tu\t1\n\tButter\tDairy\t12 cts.\tlb.\tu\t1\n\tFlour\tFamily and Feed\t$4.9?\tsack\tu\t1\n\tCorn Meal\t\t$?.50\tcwt.\tu\t1\n\tChop\t\t?\tcwt.\tu\t0\n\tMiddlings\t\t?\tcwt.\tu\t0\n\tBran\t\t?\tcwt.\tu\t0\n\tOil Meal\t\t?\tcwt.\tu\t0\n\tGrain\tCorn\tshelled\t30 cts.\t\tu\t1\n\tGrain\tWheat\t\t55 cts.\t\tu\t1\n\tGrain\tWheat\tOntario\t?\t\tu\t0\n\tGeneral Provisions\tEggs\t\t14 cts.\tdoz.\tu\t1\n\tGeneral Provisions\tTallow\t\t?\t2 ?\tu\t0\n\tGeneral Provisions\tPotatoes\t\t?\t\tu\t0\nN\tOCR of this region is badly degraded: prices for Chop, Middlings, Bran, Oil Meal, Tallow and Potatoes are unreadable and left blank/?. \"Corn Meal ... 8? cts.\" appears twice (Ohio Standard / Family Favorite); the second reads \"8 Kcts\", probably 85 cts. The line \"Wheat, 55 cts -Onto. 55 cts.\" is uncertain — the third item may be a grade (Ontario) or another grain. Flour price \"(49\" read as $4.9?; corn meal per cwt. \"$.S0\" read as $?.50.",
+ "usage": {
+  "prompt_tokens": 1567,
+  "completion_tokens": 9473,
+  "total_tokens": 11040,
+  "cost": 0.0035043,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0035043,
+   "upstream_inference_prompt_cost": 9.402e-05,
+   "upstream_inference_completions_cost": 0.00341028
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 9031,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Featherless",
+ "finish": "stop",
+ "seconds": 44.48,
+ "cost": 0.0035043,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn84028272_18961007e1_R",
+ "extra": {},
+ "input": "ocr_text"
+}

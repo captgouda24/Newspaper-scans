@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t2\nR\t2\t0.794 0.013 0.956 0.344\tL\tCOMPLETE MARKET REPORTS\tKansas City\tCorrected weekly by the Kansas City Board of Trade\t\n\t\tCATTLE-Heavy\t\t2 00 @ 3 60\tbu\tb\t1\n\t\tHOGES-Choice to heavy\t\t5 15 @ 6 20\tbu\tb\t1\n\t\tWHEAT-No. 2 hard\t\t69 @ 78\tbu\tb\t1\n\t\tCORN-No. 2 Mixed\t\t25 @ 28\tbu\tb\t1\n\t\tOATS-No. 2\t\t23 50 @ 24 25\tbu\tb\t1\n\t\tHAY-Choicetimeithy\t\t8 01 @ 9 35\tbu\tb\t1\n\t\tBUTTER\t\t18 @ 20\tper lb\tb\t1\n\t\tEGGS\t\t14 50\tper dozen\tb\t1\nR\t2\t0.000 0.000 0.000 0.000\tD\tWHEAT-No. 2 hard\tChicago\t(No date text visible in this section)\t\n\t\tWHEAT-No. 2 hard\t\t75 @ 75\tbu\tb\t0\nR\t2\t0.000 0.000 0.000 0.000\tD\tST. LOUIS LIVE STOCK\tSt. Louis\t(No date text visible)\t\n\t\tBEEVES\t\t4 00 @ 5 00\tper head\tb\t0\n\t\tSTOCKERS & FEEDERS\t\t2 40 @ 4 75\tper head\tb\t0\n\t\tSOUTHERN STEERS\t\t2 00 @ 4 75\tper head\tb\t0\nN\tNotes: Non-market content starts after the live stock section in Kansas City. The distant Chicago and St. Louis sections are not local markets.\nR\t2\t0.000 0.000 0.000 0.000\tL\tWichita Grain\tWichita\t(No direct heading for local grain prices visible in this image snippet)\t\n\t\tWheat: December\t\t77 5/8 @ 77 1/2\tper bushel (Calls)\tb\t0 (legible: false)\nR\t2\t0.000 0.000 0.000 0.000\tL\tWichita Live Stock\tWichita\t(No clear local live stock market heading)\t\n\t\tHOGES\t\t123 head sold\t4 65 @ 5 62 5/8\tper head\tb\t0 (legible: partial)\nR\t2\t0.000 0.000 0.000 0.000\tL\tChicago Live Stock\tChicago (Note: Chicago is distant, but this section is local to the image's Wichita context)\tN\tChicago Live Stock prices are distant; this is likely a misplaced distant report mistakenly noted as local.\n\t\tBEES\t\t4 57 @ 5 95\tper head\tb\t0\n\t\tCOWS AND HEIFERS\t\t2 95 @ 4 65\tper head\tb\t0\n\t\tSTOCKERS & FEEDERS\t\t2 50 @ 4 50\tper head\tb\t0\n\t\tTEXAS FED BEEVES\t\t5 10 @ 5 50\tper head\tb\t0\nN\tNotes: Chicago Live Stock prices are distant; this section is not local to Kansas City. The image does not provide a clear local market report for Kansas City beyond the initial report.",
+ "usage": {
+  "prompt_tokens": 2117,
+  "completion_tokens": 900,
+  "total_tokens": 3017,
+  "cost": 0.00023258,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 768,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00023258,
+   "upstream_inference_prompt_cost": 0.00014258,
+   "upstream_inference_completions_cost": 9e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Mistral",
+ "finish": "stop",
+ "seconds": 3.85,
+ "cost": 0.00023258,
+ "error": null,
+ "model": "mistralai/ministral-3b-2512",
+ "id": "ML_sn84029696_19001013e1",
+ "extra": {}
+}

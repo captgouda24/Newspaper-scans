@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t8\nR\t8\t0.212 0.768 0.388 1.0\tL\tTHE MARKETS.\tCORRECTED EVERY WEDNESDAY.\t\tCorrected every Wednesday\n\t\tCHEESE\tOhio Standard\t8\tcts.\tu\t1\n\t\tCHEESE\tFamily Favorite\t8.5\tcts.\tu\t1\n\t\tBUTTER\tDairy\t12\tcts.\tu\t1\n\t\tFLOUR AND FEED\tFlour\t1.1\tper sack (49 lbs.)\tb\t1\n\t\tFLOUR AND FEED\tCorn Meal\t0.80\tper cwt.\tb\t1\n\t\tFLOUR AND FEED\tChop\t0.85\tper cwt.\tb\t1\n\t\tFLOUR AND FEED\tMiddlings\t0.65\tper cwt.\tb\t1\n\t\tFLOUR AND FEED\tBran\t0.60\tper cwt.\tb\t1\n\t\tFLOUR AND FEED\tOil Meal\t1.20\tper cwt.\tb\t1\n\t\tGRAIN\tCorn shelled\t30\tcts.\tb\t1\n\t\tGRAIN\tWheat\t65\tcts.\tb\t1\n\t\tGRAIN\tOats\t18\tcts.\tb\t1\n\t\tGENERAL PRODUCE\tEggs\t14\tper dozen\tb\t1\n\t\tGENERAL PRODUCE\tTallow\t2\tper lb.\tb\t1\n\t\tGENERAL PRODUCE\tPotatoes\t30\tcts.\tb\t1",
+ "usage": {
+  "prompt_tokens": 1978,
+  "completion_tokens": 392,
+  "total_tokens": 2370,
+  "cost": 0.00022675,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00022675,
+   "upstream_inference_prompt_cost": 0.00014835,
+   "upstream_inference_completions_cost": 7.84e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 4.06,
+ "cost": 0.00022675,
+ "error": null,
+ "model": "mistralai/mistral-small-3.2-24b-instruct",
+ "id": "ML_sn84028272_18961007e1_R",
+ "extra": {}
+}

@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nN\tNo market reports found. Image 1 contains legal notices (sheriff's sale, executor's sale), a glass/wall-paper ad, and a grain/dealer advertisement for Emporia. Image 2 contains a local news item about flood/crop damage, an executor's sale notice, a grocery ad, and stray/strayed notices. None constitute a local market price report.",
+ "usage": {
+  "prompt_tokens": 2157,
+  "completion_tokens": 86,
+  "total_tokens": 2243,
+  "cost": 0.00016038,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00016038,
+   "upstream_inference_prompt_cost": 0.00012942,
+   "upstream_inference_completions_cost": 3.096e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 1.85,
+ "cost": 0.00016038,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn82016419_18750611e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ },
+ "input": "ocr_text"
+}

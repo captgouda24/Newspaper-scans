@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3 4 5 6 7\nR\t1\t0.154 0.063 0.291 0.276\tL\tLocal Markets\t\tCorrected Wednesday\t\tnote: \"New corn U selling at 2025c per bush-4, old ia worth 29c Oats, 1820c Hay, $300 to $4 per ton.\"\n\t\tNew corn\t\t20@25\tper bush\tb\t1\n\t\tOld corn\t\t29\tper bush\tb\t1\n\t\tOats\t\t18@20\tper bush\tb\t1\n\t\tHay\t\t300@400\tper ton\tb\t1\nR\t2\t0.561 0.137 0.791 0.392\tD\tSt. Louis Produce Market\tSt. Louis\tSeptember 21\t\tnote: \"Ht. Louis Produce Market\" is a distant market report.\nR\t3\t0.56 0.31 0.68 0.44\tD\tSt. Louis Livestock Market\tSt. Louis\tSeptember 20\t\tnote: \"Ht. Louis Llvo Stoolc Markot\" is a distant market report.\nR\t4\t0.56 0.4 0.68 0.48\tD\tNew York Produce Market\tNew York\tSeptember 16\t\tnote: \"New Yorlc Produce Market\" is a distant market report.\nR\t5\t0.56 0.44 0.68 0.56\tD\tChicago Produce Market\tChicago\tSeptember 15\t\tnote: \"Cliioufjo Produco Mnrltet\" is a distant market report.\nR\t6\t0.56 0.52 0.68 0.63\tD\tCincinnati Livestock Market\tCincinnati\tSeptember 15\t\tnote: \"CUloatgo LlvoHtook Market\" is a distant market report.\nR\t7\t0.56 0.59 0.68 0.67\tL\tLocal Notices\t\t\t\tnote: \"VEC. Aden's wanted\" is not a market report.",
+ "usage": {
+  "prompt_tokens": 6828,
+  "completion_tokens": 517,
+  "total_tokens": 7345,
+  "cost": 0.0006155,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0006155,
+   "upstream_inference_prompt_cost": 0.0005121,
+   "upstream_inference_completions_cost": 0.0001034
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 7.33,
+ "cost": 0.0006155,
+ "error": null,
+ "model": "mistralai/mistral-small-3.2-24b-instruct",
+ "id": "ML_sn84027691_18760928e1",
+ "extra": {},
+ "input": "ocr_text"
+}

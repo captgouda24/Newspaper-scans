@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t5\n\nR\t5\t0.764 0.138 0.964 0.391\tL\tCANTON RETAIL MARKET.\t\tDemocrat Office, Canton, Ohio, July 15th, 1876\tCorrected by Sexauer & Stump\nN\tRetail prices only, not local market prices.\n\n---\nR\t5\t0.77 0.19 0.94 0.61\tL\tCANTON GRAIN MARKET.\t\tDemocrat Office, Canton, Ohio, July 15th, 1876\nWheat\t\t$1.12 to $1.20 per bushel\nN\tRange prices only, no specific buying/selling side.\n\n---\nR\t5\t0.77 0.6 0.94 0.66\tL\tCANTON GRAIN MARKET.\t\tDemocrat Office, Canton, Ohio, July 15th, 1876\nOats\t\t55c to 60c\nCorn\t\t85c to 90c\nRye\t\t90c per bushel\nN\tMarket notes only, no specific price rows.\n\n---\nR\t5\t0.77 0.63 0.94 0.76\tL\tCANTON WOOL MARKET.\t\tDemocrat Office, Canton, Ohio, July 15th, 1876\nWool\t\t40c to 45c per lb\nN\tMarket notes only, no specific price rows.\n\n---\nR\t5\t0.77 0.74 0.94 0.83\tD\tCLEVELAND\t\tJuly 14, 1876\nN\tdistant: true (cleveland is a big city)\n\n---\nR\t5\t0.77 0.79 0.94 0.89\tD\tPHILADELPHIA\t\tJuly 14, 1876\nN\tdistant: true\n\n---\nR\t5\t0.77 0.85 0.94 0.94\tL\tPITTSBURGH LIVE STOCK MARKET.\tEast Liberty, Pa., July 14, 1876\n\nCattle:\nChoice 1,400 lbs steers\t$7.00 @ $7.25\nChoice 1,300 lbs steers\t$6.75 @ $7.00\nPrime 1,200 lbs steers\t$6.50 @ $6.75\nGood 1,100 lbs steers\t$6.00 @ $6.50\n\nHogs:\nBest Philadelphia\t$7.65 @ $7.80\nTurkers\t\t$7.60 @ $7.65\nGood Mixed\t\t$7.50 @ $7.60\n\nSheep:\nBest 90 to 110 lbs\t$5.00 @ $5.40\nCommon 70 to 75 lbs\t$4.75 @ $4.85\nScalawags\t\t$3.00 @ $3.40\n\n---\nN\tLive stock prices from Pittsburgh market, local to East Liberty, PA.",
+ "usage": {
+  "prompt_tokens": 7975,
+  "completion_tokens": 748,
+  "total_tokens": 8723,
+  "cost": 0.00080318,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 768,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00080318,
+   "upstream_inference_prompt_cost": 0.00072838,
+   "upstream_inference_completions_cost": 7.48e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Mistral",
+ "finish": "stop",
+ "seconds": 4.4,
+ "cost": 0.00080318,
+ "error": null,
+ "model": "mistralai/ministral-3b-2512",
+ "id": "ML_sn84028490_18750715e1",
+ "extra": {}
+}

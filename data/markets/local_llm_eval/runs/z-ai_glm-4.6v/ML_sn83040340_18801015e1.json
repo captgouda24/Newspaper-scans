@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.215 0.601 0.424 0.813\tD\tNEW YORK, October 9, 1880.\tNew York\tOctober 9, 1880\t\t\nR\t3\t0.22 0.71 0.42 0.85\tD\tST. LOUIS.\tSt. Louis\t\t\nR\t3\t0.22 0.81 0.42 0.9\tD\tCHICAGO.\tChicago\t\t\nR\t3\t0.22 0.86 0.42 0.94\tD\tKANSAS CITY.\tKansas City\t\t\nR\t3\t0.22 0.9 0.42 0.98\tD\tNEW ORLEANS.\tNew Orleans",
+ "usage": {
+  "prompt_tokens": 5223,
+  "completion_tokens": 2856,
+  "total_tokens": 8079,
+  "cost": 0.00395555,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 727,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00395555,
+   "upstream_inference_prompt_cost": 0.00138515,
+   "upstream_inference_completions_cost": 0.0025704
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2683,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Z.AI",
+ "finish": "stop",
+ "seconds": 92.34,
+ "cost": 0.00395555,
+ "error": null,
+ "model": "z-ai/glm-4.6v",
+ "id": "ML_sn83040340_18801015e1",
+ "extra": {}
+}

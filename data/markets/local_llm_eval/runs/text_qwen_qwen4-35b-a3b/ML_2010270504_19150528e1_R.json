@@ -1,11 +1,11 @@
 {
  "ok": true,
- "text": "P\t1\nN\tImage 1 (page 8) contains only advertisements (Dr. J. S. Twinem, John S. Twinem physician/surgeon, Memorial Hospital nurses) and unrelated news fragments; no market report present.",
+ "text": "P\t1\nN\tImage 1 (page 8) is business cards/ads only; the sole market-related item is an ad \"Hogs ... Bought and highest market prices paid\" (C. H. Walters) with no prices printed, so no market report rows were transcribed.",
  "usage": {
   "prompt_tokens": 1452,
-  "completion_tokens": 114,
-  "total_tokens": 1566,
-  "cost": 9.228e-05,
+  "completion_tokens": 193,
+  "total_tokens": 1645,
+  "cost": 0.00011598,
   "is_byok": false,
   "prompt_tokens_details": {
    "cached_tokens": 0,
@@ -14,20 +14,20 @@
    "video_tokens": 0
   },
   "cost_details": {
-   "upstream_inference_cost": 9.228e-05,
+   "upstream_inference_cost": 0.00011598,
    "upstream_inference_prompt_cost": 5.808e-05,
-   "upstream_inference_completions_cost": 3.42e-05
+   "upstream_inference_completions_cost": 5.79e-05
   },
   "completion_tokens_details": {
-   "reasoning_tokens": 63,
+   "reasoning_tokens": 131,
    "image_tokens": 0,
    "audio_tokens": 0
   }
  },
  "provider": "Venice",
  "finish": "stop",
- "seconds": 1.28,
- "cost": 9.228e-05,
+ "seconds": 1.72,
+ "cost": 0.00011598,
  "error": null,
  "model": "qwen/qwen4-35b-a3b",
  "id": "ML_2010270504_19150528e1_R",

@@ -1,0 +1,35 @@
+{
+ "ok": false,
+ "text": "",
+ "usage": {
+  "prompt_tokens": 2269,
+  "completion_tokens": 16000,
+  "total_tokens": 18269,
+  "cost": 0.03149614,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.03149614,
+   "upstream_inference_prompt_cost": 0.00013614,
+   "upstream_inference_completions_cost": 0.03136
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 16005,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Wafer",
+ "finish": "length",
+ "seconds": 36.73,
+ "cost": 0.03149614,
+ "error": "empty reply",
+ "model": "qwen/qwen3.8-27b",
+ "id": "ML_sn84027239_18700518e1_R",
+ "extra": {}
+}

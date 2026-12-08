@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t2 3 4\nR\t2\t0.43 0.48 0.57 0.58\tL\tMARKET REPORT.\tSomerset\t \tCORRECTED WEEKLY BY A. R. YOST.\tLocal Somerset produce and bacon report, Ohio. Heading and date from the page.\n\t\tButter\t\t25\tper lb\tu\t1\n\t\tEggs\t\t22\t\tu\t1\n\t\tPotatoes\t\t70\tper bush\tu\t1\n\t\tOnions\t\t1 0?\tper bush\tu\t0\n\t\tLard\t\t7\tper lb\tu\t1\n\t\tFeathers\t\t65\tper lb\tu\t1\n\t\tRags\t\t3\t\tu\t1\n\t\tCountry Soap\t\t5@6\tper lb\tu\t1\n\t\tWhite Beans\t\t2 00\tper bush\tu\t1\n\t\tBeeswax\t\t25\tper lb\tu\t1\n\t\tBacon\tHogs Round\t8½\t\tu\t1\n\t\tBacon\tHams\t13\t\tu\t1\n\t\tBacon\tShoulders\t6¼@7\t\tu\t1\n\t\tBacon\tSides\t7\t\tu\t1\nR\t2\t0.43 0.54 0.57 0.58\tL\tSomerset Grain Market.\tSomerset\t\tCORRECTED BY ARNOLD & HELSER.\tLocal grain report, Somerset, Ohio.\n\t\tGrain\tWheat\told $1 25\tper bush\tu\t1\n\t\tGrain\tWheat\tnew 1 25\tper bush\tu\t1\n\t\tGrain\tCorn\tnew 35; old 45\tper bush\tu\t1\n\t\tGrain\tRye\t50\tper bush\tu\t1\n\t\tGrain\tOats\t25\tper bush\tu\t1\n\t\tGrain\tTimothy Seed\t$3.00\t\tu\t1\n\t\tGrain\tFlax Seed\t$1.25\t\tu\t1\nR\t2\t0.43 0.58 0.57 0.715\tD\tStock Markets.\tPittsburg\t\t\tPittsburgh live stock report, a big-city market; not transcribed.\nN\tImage 1 also holds the Pittsburg stock report (distant). Images 2 and 3 are store advertisements and image 3 (\"Country Produce\" purchase notice) is an advertisement, not a market report. Onions price is partly illegible (\"1 09\" or \"1 00\").",
+ "usage": {
+  "prompt_tokens": 4446,
+  "completion_tokens": 3404,
+  "total_tokens": 7850,
+  "cost": 0.0021466,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0021466,
+   "upstream_inference_prompt_cost": 0.0004446,
+   "upstream_inference_completions_cost": 0.001702
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2687,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 16.32,
+ "cost": 0.0021466,
+ "error": null,
+ "model": "anthropic/claude-haiku-5.5",
+ "id": "ML_sn85038088_18731128e1",
+ "extra": {}
+}

@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\nR\t1\t0.49 0.74 0.60 0.87\tD\tCincinnati Market.\tCincinnati\tMarch 7.\t\t\nR\t2\t0.50 0.40 0.59 0.51\tL\tLancaster Markets.\tLancaster\t\t\tLancaster is the paper's town\n\t\tFlour\t\t$6 00@6 40\tper bbl\tu\t1\n\t\tWheat\t\t95@1 60\tper bu\tu\t1\n\t\tCorn\t\t55@60\tper bu\tu\t1\n\t\tRye\t\t65@70\tper bu\tu\t1\n\t\tBarley\t\t100@110\tper bu\tu\t1\n\t\tOats\t\t40\tper bu\tu\t1\n\t\tPotatoes\tnew\t50@60\tper bu\tu\t1\n\t\tOnions\t\t60@80\tper bu\tu\t1\n\t\tButter\t\t28@30\tper lb\tu\t1\n\t\tLard\t\t16@18\tper lb\tu\t1\n\t\tHams\t\t18@20\tper lb\tu\t1\n\t\tSides\t\t16@12\tper lb\tu\t1\n\t\tShoulders\t\t15@10\tper lb\tu\t1\n\t\tTallow\t\t8½@9\tper lb\tu\t1\n\t\tEggs\t\t15\tper coz.\tu\t1\n\t\tHay\t\t10\tper ton\tu\t1\n\t\tDried Apples\t\t—\tper lb\tu\t1\n\t\tPeaches\t\t10\tper lb\tu\t1\nR\t2\t0.49 0.52 0.60 0.57\tD\tNew York Cattle Market.\tNew York\tMarch 7.\t\t\nN\tImage 3 is a dealer advertisement (\"Country Produce Wanted! Highest Market Price Paid\", Tallmadge Block, Lancaster), not a market report; skipped.",
+ "usage": {
+  "prompt_tokens": 3361,
+  "completion_tokens": 7782,
+  "total_tokens": 11143,
+  "cost": 0.00246904,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00246904,
+   "upstream_inference_prompt_cost": 0.00013444,
+   "upstream_inference_completions_cost": 0.0023346
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 7313,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Venice",
+ "finish": "stop",
+ "seconds": 21.26,
+ "cost": 0.00246904,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn84024207_18700310e1",
+ "extra": {}
+}

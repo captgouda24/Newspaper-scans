@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.104 0.428 0.245 0.895\tL\tTHE MARKETS.\tNew York\tCorrected Wednesday\n\t\tLive Stock\tNew York\t$11.50@13.75\n\t\tLive Stock\tSheep\tLive\t$40.00@52.75\n\t\tBreadstuffs\tFlour—Good to choice\t$5.60\n\t\tBreadstuffs\tWhite\t$1.19@1.23\n\t\tBreadstuffs\tSpring wheat\t$1.20\n\t\tBreadstuffs\tOats—Mixed\t$1.20@1.25\n\t\tLive Stock\tPork—New Mess.\t$9.25\n\t\tWool\t$0.15@0.16\n\t\tLive Stock\tChicago\tChoice\t$3.00@3.50\n\t\tLive Stock\tMedium\t$2.50@3.00\n\t\tLive Stock\tSheep—Good to choice\t$3.00\n\t\tLive Stock\tProvisions\t$4.00@4.50\n\t\tLive Stock\tButter—Choice\t$12.55\n\t\tEggs\t$1.40@1.50\n\t\tLive Stock\tPork—New Mess.\t$19.20\n\t\tBreadstuffs\tFlour—spring\t$1.75@2.00\n\t\tBreadstuffs\tCorn—No. 2\t$0.75@0.80\n\t\tBreadstuffs\tOats—No. 1\t$1.00@1.05\n\t\tLive Stock\tRye—No. 1\t$1.01@1.02\n\t\tLive Stock\tCommon Boards\t$1.00\n\t\tLive Stock\tFencing\t$1.00@1.10\n\t\tLive Stock\t\"4\" Shingles\t$2.60@3.00\n\t\tLive Stock\tLath\t$1.00\nN\tNo local markets in New York city itself; all prices are distant or city-based. Headings like \"THE MARKETS\" often refer to broader regional prices, not strictly local. The \"New York\" heading here is likely a central market hub, not a local town market.",
+ "usage": {
+  "prompt_tokens": 1631,
+  "completion_tokens": 561,
+  "total_tokens": 2192,
+  "cost": 0.0001616,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 640,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0001616,
+   "upstream_inference_prompt_cost": 0.0001055,
+   "upstream_inference_completions_cost": 5.61e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Mistral",
+ "finish": "stop",
+ "seconds": 2.62,
+ "cost": 0.0001616,
+ "error": null,
+ "model": "mistralai/ministral-3b-2512",
+ "id": "ML_sn84038485_18750722e1",
+ "extra": {}
+}

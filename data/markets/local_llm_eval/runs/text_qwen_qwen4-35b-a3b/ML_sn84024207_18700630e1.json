@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3 4 5 6\nR\t2\t0.29 0.60 0.43 0.82\tL\tTHE MARKETS. Lancaster Retail Market.\tLancaster\t\t\t\n\tFamily Flour\t\t?0@10.00\tper bbl\tu\t0\n\tExtra\t\t\tper bbl\tu\t0\n\tWheat\t\t$1.1?\t\tu\t0\n\tOats\t\t\tper bushel\tu\t0\n\tCorn\t\t75@80c\tper bushel\tu\t1\n\tMeal\t\t$1.00\tper bushel\tu\t1\n\tButter\t\t\tper lb\tu\t0\n\tLard\t\t\tper lb\tu\t0\n\tEggs\t\t\tper dozen\tu\t0\n\tHay\t\t\tper ton\tu\t0\n\tCoffee\t\t\tper lb\tu\t0\n\tTobacco\t\t\tper lb\tu\t0\n\tGreen Apples\t\t$1.00\t\tu\t0\n\tOnions\t\t75@1.00\tper bushel\tu\t0\n\tTea\t\t$1.10@?50\tper lb\tu\t0\n\tSugar\tBrown\t10@12c\tper lb\tu\t0\n\tSugar\tCrushed\t\tper lb\tu\t0\n\tSugar\tPowdered\t\tper lb\tu\t0\n\tSugar\tGranulated\t\tper lb\tu\t0\n\tHam\t\t\tper lb\tu\t0\n\tSide\t\t15\tper lb\tu\t1\n\tChickens, dressed\t\t10@12c\t\tu\t1\n\tFeathers\t\t\tu\t0\n\tWool\t\t\tu\t0\n\tLouisville Cement\t\t\tu\t0\n\tLand Plaster\t\t$2.25\t\tu\t0\nR\t2\t0.393 0.11 0.538 0.17\tD\tBALTIMORE MARKET\tBaltimore\tJune 27\t\t\nR\t2\t0.393 0.17 0.538 0.215\tD\tCOLUMBUS MARKET\tColumbus\tJune 27\t\t\nR\t2\t0.393 0.215 0.538 0.275\tD\tCINCINNATI MARKET\tCincinnati\tJune 27\t\t\nR\t2\t0.29 0.71 0.43 0.85\tD\tNEW YORK CATTLE MARKET\tNew York\tJune 27\t\t\nR\t2\t0.29 0.85 0.43 0.975\tD\tNEW YORK MARKET\tNew York\tJune 27\t\t\nN\tThe local list is headed \"THE MARKETS / Lancaster Retail Market\" and is introduced by a \"Corrected weekly by ...\" line naming a grocer and produce dealer whose name and address are illegible in the OCR, so source_text is left blank.\nN\tMost prices in the Lancaster list are badly garbled by OCR (flour, butter, lard, eggs, hay, coffee, tobacco, feathers, wool, cement); only the digits that could be trusted were copied, the rest left blank or marked ?.\nN\tA line reading \"Coffee ... .15\" followed by the grades Crushed / Powdered / Granulated is too damaged to assign confidently; the grades were taken as sugar grades.\nN\tImage 3 (page 4) is a Columbus store/stabling advertisement offering \"Country Produce Wanted - Highest Market Price Paid\"; no prices, skipped.",
+ "usage": {
+  "prompt_tokens": 5143,
+  "completion_tokens": 10626,
+  "total_tokens": 15769,
+  "cost": 0.00413394,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00413394,
+   "upstream_inference_prompt_cost": 0.00030858,
+   "upstream_inference_completions_cost": 0.00382536
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 9846,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 54.75,
+ "cost": 0.00413394,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn84024207_18700630e1",
+ "extra": {},
+ "input": "ocr_text"
+}

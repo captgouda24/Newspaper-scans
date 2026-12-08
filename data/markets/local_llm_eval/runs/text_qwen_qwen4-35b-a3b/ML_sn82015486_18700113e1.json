@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.05 0.66 0.195 0.78\tL\tMARKETS.\tWhite Cloud; St. Joseph; St. Louis\t\t\n\tOne table headed \"MARKETS.\" with three price columns (White Cloud, St. Joseph, St. Louis); recorded as local because it is the paper's own market list for its town, though the St. Louis column is a distant-city quotation. OCR of the figures is badly garbled, so almost every price is doubtful.\n\t\tWheat\t\t50@80 50@95 65@120\t\tu\t0\n\t\tCorn\t\t35@50 50?70 72@81\t\tu\t0\n\t\tOats\t\t25@30 ? 35@47\t\tu\t0\n\t\tBarley\t\t?0@80 40@70 70@1.50\t\tu\t0\n\t\tPotatoes\t\t50@50 50@30 32@40\t\tu\t0\n\t\tFlour\t\t5.00@5.50 ? 2.00@3.00\t\tu\t0\n\t\tBacon\t\t18@19 ?14@18\t\tu\t0\n\t\tHam\t\t20@19 ?\t\tu\t0\n\t\tLard\t\t15@16 ?16@18\t\tu\t0\n\t\tButter\t\t25@25 30@36\t\tu\t0\n\t\tEggs\t\t25@23 23@33\tper dox\tu\t0\n\t\tHides\tdry flint\t15 17 19@20\t\tu\t0\n\t\tSalt\t\t 40 ? ?.75\tper bbl\tu\t0\n\t\t?\t\t\t\tu\t0\n\t\tCoffee\t\t25@23 21@25 20@25\t\tu\t0\n\t\tWool\twashed\t35@50 47@50 51@53\t\tu\t0\n\t\tDried apples\t\t12 ? 8@9 6@7\t\tu\t0\n\t\tPeaches\t\t15 ? 12 8@9\t\tu\t0\n\t\tFence wire\t\t$1?\t\tu\t0\n\t\tFence nails\t\t?00 5.25 ?\tper kg\tu\t0\n\t\tLumber\t\t1.75\tper 100 ft\tu\t0\n\t\tHay\t\t\t\tu\t0\nN\tCommodity names partly reconstructed from very corrupt OCR (\"Wheal\"=Wheat, \"Xard\"=Lard, \"BaUer\"=Butter, \"XumWr\"=Lumber, \"Hoj\"=Hay, \"fenew'Nalls\"=Fence nails); one line beginning \"Si?r\" is illegible as to commodity. Range separators (@) inferred from context; digits themselves unverified. Rest of the region is local news items, a \"THIEF\" notice and a medicine advertisement — not market reports.",
+ "usage": {
+  "prompt_tokens": 1864,
+  "completion_tokens": 11144,
+  "total_tokens": 13008,
+  "cost": 0.00412368,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00412368,
+   "upstream_inference_prompt_cost": 0.00011184,
+   "upstream_inference_completions_cost": 0.00401184
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 10426,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 65.62,
+ "cost": 0.00412368,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn82015486_18700113e1",
+ "extra": {},
+ "input": "ocr_text"
+}

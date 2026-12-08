@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3 3\nR\t3\t0.744 0.06 0.931 0.203\tL\tMARKETS.\tHillsdale\tJanuary 17, 1876.\t\t\n\tProduce\tFLOUR, white wheat.\t\t7 00\tper bu\tu\t1\n\tProduce\tFLOUR, red wheat.\t\t4 00\tper bu\tu\t1\n\tProduce\tWHEAT, extra dress\t1 20@1 25\tper bu\tu\t1\n\tProduce\tWHEAT, No. 1 Treadwell.\t1 15@1 20\tper bu\tu\t1\n\tProduce\tWHEAT, No. 2 White.\t1 00@1 05\tper bu\tu\t1\n\tProduce\tWHEAT, Red\t1 00@1 12\tper bu\tu\t1\n\tProduce\tBUCKWHEAT\t\t? 00\tper bu\tu\t1\n\tProduce\tOATS\t\t30\tper bu\tu\t1\n\tProduce\tCORN, shelled.\t\t50\tper bu\tu\t1\n\tProduce\tCORN, Ears,\t\t60\tper bu\tu\t1\n\tProduce\tRYE\t\t75\tper bu\tu\t1\n\tProduce\tTIMOTHY SEED.\t\t2 00\tper bu\tu\t1\n\tProduce\tCLOVER SEED.\t\t2 00\tper bu\tu\t1\n\tProduce\tBEANS\t\t5 00\tper bu\tu\t1\n\tProduce\tPOTATOES\t\t? 00\tper bu\tu\t1\n\tLivestock\tPORK, Dressed\t7 00@8 00\tper cwt\tu\t1\n\tLivestock\tPORK, Live\t5 00@6 00\tper cwt\tu\t1\n\tDairy\tBUTTER\t\t15\tper lb\tu\t1\n\tDairy\tLARD\t\t10\tper lb\tu\t1\n\tDairy\tTALLOW\t\t15\tper lb\tu\t1\n\tDairy\tCHEESE\t\t? 00\tper lb\tu\t1\n\tPoultry\tEGGS\t\t? 00\tper doz\tu\t1\n\tProduce\tCRANBERRIES, per bushel\t2 25@2 50\tper bu\tu\t1\n\tProduce\tDRIED APPLES\t\t? 00\tper bu\tu\t1\n\tProduce\tDRIED PEACHES\t\t? 00\tper bu\tu\t1\n\tPoultry\tTURKEYS\t\t14\tper head\tu\t1\n\tPoultry\tCHICKENS\t\t10\tper head\tu\t1\n\tWood\tWOOD, Beach and Maple.\t\t? 00\tper cord\tu\t1\n\tWood\tWOOD, Oak.\t\t? 00\tper cord\tu\t1\n\tLivestock\tGREEN HIDES\t\t? 00\tper hide\tu\t1\n\tLivestock\tCALF HIDES\t\t? 00\tper hide\tu\t1\nR\t3\t0.75 0.19 0.87 0.26\tD\tNEW YORK MARKET.\tNew York\tJan. 17.\t\t\t\nR\t3\t0.75 0.19 0.87 0.26\tD\tTOLEDO MARKET.\tToledo\tJan. 15.\t\t\t\nR\t3\t0.75 0.19 0.87 0.26\tD\tCHICAGO MARKET.\tChicago\tJan. 17.\t\t\t",
+ "usage": {
+  "prompt_tokens": 1487,
+  "completion_tokens": 833,
+  "total_tokens": 2320,
+  "cost": 0.00043192,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 538,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00043192,
+   "upstream_inference_prompt_cost": 0.0001487,
+   "upstream_inference_completions_cost": 0.00028322
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "KT",
+ "finish": "stop",
+ "seconds": 4.57,
+ "cost": 0.00043192,
+ "error": null,
+ "model": "google/gemma-4-31b-it",
+ "id": "ML_sn85033637_18760118e1",
+ "extra": {}
+}

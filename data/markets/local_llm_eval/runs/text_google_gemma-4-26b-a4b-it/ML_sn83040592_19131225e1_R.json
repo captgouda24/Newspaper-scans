@@ -1,11 +1,11 @@
 {
  "ok": true,
- "text": "P\t4 7\nN\tImage 1 contains news about livestock disease and a bank meeting, but no market reports. Image 2 contains political/insurance text.",
+ "text": "P\t4 7\nN\tImage 1 contains news about livestock disease and a bank meeting notice; Image 2 contains political/insurance text. No market reports found.",
  "usage": {
   "prompt_tokens": 1877,
-  "completion_tokens": 36,
-  "total_tokens": 1913,
-  "cost": 0.0001175805,
+  "completion_tokens": 37,
+  "total_tokens": 1914,
+  "cost": 0.00011781,
   "is_byok": false,
   "prompt_tokens_details": {
    "cached_tokens": 896,
@@ -14,9 +14,9 @@
    "video_tokens": 0
   },
   "cost_details": {
-   "upstream_inference_cost": 0.0001175805,
+   "upstream_inference_cost": 0.00011781,
    "upstream_inference_prompt_cost": 0.0001093185,
-   "upstream_inference_completions_cost": 8.262e-06
+   "upstream_inference_completions_cost": 8.4915e-06
   },
   "completion_tokens_details": {
    "reasoning_tokens": 0,
@@ -26,8 +26,8 @@
  },
  "provider": "NextBit",
  "finish": "stop",
- "seconds": 0.74,
- "cost": 0.0001175805,
+ "seconds": 0.62,
+ "cost": 0.00011781,
  "error": null,
  "model": "google/gemma-4-26b-a4b-it",
  "id": "ML_sn83040592_19131225e1_R",

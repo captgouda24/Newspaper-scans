@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t10 10\nR\t10\t0.51 0.07 0.66 0.11\tL\tDenison Local Markets.\tDenison\t\n\t\tDenison Local Markets\tWheat\t\t65c\t\tu\t1\n\t\tDenison Local Markets\tCorn\t\t34\t\tu\t1\n\t\tDenison Local Markets\tOats\t\t27c\t\tu\t1\n\t\tDenison Local Markets\tHogs\t\t6.00\t\tu\t1\n\t\tDenison Local Markets\tEggs\t\t13\t\tu\t1\n\t\tDenison Local Markets\tButter\t\t11\t\tu\t1\nR\t10\t0.51 0.11 0.67 0.41\tD\tLatest Chicago Markets.\tChicago\tChicago, May 15, 1903\tFurnished by Weare Commission Co., through R. E. Grason, Mgr. Denison Office.\t\nN\tDenison box lists no per-unit for any price. Eggs and butter units are not printed.",
+ "usage": {
+  "prompt_tokens": 3290,
+  "completion_tokens": 2224,
+  "total_tokens": 5514,
+  "cost": 0.001441,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.001441,
+   "upstream_inference_prompt_cost": 0.000329,
+   "upstream_inference_completions_cost": 0.001112
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1934,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 10.84,
+ "cost": 0.001441,
+ "error": null,
+ "model": "anthropic/claude-haiku-5.5",
+ "id": "ML_sn84038095_19030516e1",
+ "extra": {}
+}

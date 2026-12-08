@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.412 0.695 0.57 0.97\tL\tDowagiac Prices Current.\tDowagiac\tCorrected Wednesday July 2, 1879\tCurrent prices paid by dealers and shippers for the articles named when brought to market in good order.\n\t\tWheat White\t\t9@10@2\tper bu\tb\t1\n\t\tWheat Red\t\t4@9@5\tper bu\tb\t1\n\t\tOats\t\t2@25\tper bu\tb\t1\n\t\tBeans\t\t50@120\tper bu\tb\t1\n\t\tCorn Snollod\t\t33\tper bu\tb\t1\n\t\tPotatoes new\t\t75@80\tper bu\tb\t1\n\t\tClover Seed\t\t1@00@3@50\tper bu\tb\t1\n\t\tTimothy Seed\t\t1@00@25\tper bu\tb\t1\n\t\tHides (ireen\t\t05\tper lb\tb\t1\n\t\tlii Jos Dry\t\t5@10\tper lb\tb\t1\n\t\tSheep Pelts\t\t20@40\teach\tb\t1\n\t\tApples Dried\t\t15\tper lb\tb\t1\n\t\tApples lireon\t\t25@30\tper bu\tb\t1\n\t\tButter\t\t6\tper lb\tb\t1\n\t\tLard\t\t4.15\tper lb\tb\t1\n\t\tTallow\t\t5\tper lb\tb\t1\n\t\tHams\t\t07\tper lb\tb\t1\n\t\tShoulders\t\t5\tper lb\tb\t1\n\t\tEggs\t\t8\tper dz\tb\t1\n\t\tp rd\t\t50@00\tper 100 lb\tb\t1\n\t\tcjrttle.\t\t50@300\tper 100 lb\tb\t1\nN\tNote: \"lii Jos Dry\" appears to be a misread of \"Hog Dry\" or similar; \"Snollod\" likely \"Shellod\" for shelled corn; \"lireon\" likely \"fresh\" for apples.",
+ "usage": {
+  "prompt_tokens": 1916,
+  "completion_tokens": 511,
+  "total_tokens": 2427,
+  "cost": 0.0002459,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0002459,
+   "upstream_inference_prompt_cost": 0.0001437,
+   "upstream_inference_completions_cost": 0.0001022
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 6.27,
+ "cost": 0.0002459,
+ "error": null,
+ "model": "mistralai/mistral-small-3.2-24b-instruct",
+ "id": "ML_sn85033611_18790702e1",
+ "extra": {},
+ "input": "ocr_text"
+}

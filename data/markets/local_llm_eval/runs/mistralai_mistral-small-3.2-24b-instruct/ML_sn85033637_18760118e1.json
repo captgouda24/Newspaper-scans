@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.744 0.000 0.931 0.203\tL\tMARKETS.\tHilldale\tJanuary 17, 1875\n\t\tFLOUR\twhite wheat\t7 00\tper bbl\tb\t1\n\t\tFLOUR\tred wheat\t6 00\tper bbl\tb\t1\n\t\tWHEAT\textra Des Moines\t1 20\tper bu\tb\t1\n\t\tWHEAT\tNo. 1 Treadwell\t1 15\tper bu\tb\t1\n\t\tWHEAT\tNo. 3 White\t1 00\tper bu\tb\t1\n\t\tWHEAT\tRed\t1 19\tper bu\tb\t1\n\t\tBUCKWHEAT\t\t1 00\tper bu\tb\t1\n\t\tOATS\t\t2 00\tper bu\tb\t1\n\t\tCORN\tShelled\t5 00\tper bu\tb\t1\n\t\tCORN\tEars\t2 50\tper bu\tb\t1\n\t\tRYE\t\t7 50\tper bu\tb\t1\n\t\tTIMOTHY SEED\t\t2 00\tper bu\tb\t1\n\t\tCLOVER SEED\t\t7 00\tper bu\tb\t1\n\t\tBEANS\t\t5 00\tper bu\tb\t1\n\t\tPOTATOES\t\t7 00\tper bu\tb\t1\n\t\tPORK\tDressed\t7 00\tper bu\tb\t1\n\t\tPORK\tLive\t5 00\tper bu\tb\t1\n\t\tBUTTER\t\t15\tper lb\tb\t1\n\t\tLARD\t\t18\tper lb\tb\t1\n\t\tTALLOW\t\t6\tper lb\tb\t1\n\t\tCHEESE\t\t15\tper lb\tb\t1\n\t\tEGGS\t\t20\tper doz\tb\t1\n\t\tCRANBERRIES\t\t2 25\tper bushel\tb\t1\n\t\tDRIED APPLES\t\t1 75\tper bu\tb\t1\n\t\tDRIED PEACHES\t\t1 16\tper bu\tb\t1\n\t\tTURKEYS\t\t1 18\tper lb\tb\t1\n\t\tCHICKENS\t\t10\tper lb\tb\t1\n\t\tWOOD\tBeach and Maple\t4 00\tper cord\tb\t1\n\t\tWOOD\tOak\t3 50\tper cord\tb\t1\n\t\tGREEN HIDES\t\t6\tper lb\tb\t1\n\t\tCALF HIDES\t\t11\tper lb\tb\t1\nR\t3\t0.750 0.190 0.870 0.260\tD\tTOLEDO MARKET.\tToledo\tJan. 15\nR\t3\t0.750 0.190 0.870 0.260\tD\tCHICAGO MARKET.\tChicago\tJan. 17\nN\tNew York Market section is not transcribed as it is a distant market and not in a table format.",
+ "usage": {
+  "prompt_tokens": 3960,
+  "completion_tokens": 750,
+  "total_tokens": 4710,
+  "cost": 0.000447,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000447,
+   "upstream_inference_prompt_cost": 0.000297,
+   "upstream_inference_completions_cost": 0.00015
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 18.24,
+ "cost": 0.000447,
+ "error": null,
+ "model": "mistralai/mistral-small-3.2-24b-instruct",
+ "id": "ML_sn85033637_18760118e1",
+ "extra": {}
+}

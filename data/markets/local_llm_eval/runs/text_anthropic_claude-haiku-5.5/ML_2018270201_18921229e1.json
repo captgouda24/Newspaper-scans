@@ -1,11 +1,11 @@
 {
  "ok": true,
- "text": "P\t1 2\nR\t1\t0.04 0.20 0.30 0.36\tL\tHARRISON MARKET.\tHarrison\tCorrected every Thursday.\tCorrected every Thursday.\tLocal market list in a small town. OCR is badly garbled, so the prices are uncertain and marked illegible.\n\t\tWheat\t\t4?\tper bu\tu\t0\n\t\tCorn\t\t3?\tper bu\tu\t0\n\t\tHay\t\t9?\tper hundred\tu\t0\n\t\tWood or coal (unclear)\t\t3?\tper cord\tu\t0\nN\tHarrison market list is largely unreadable in the OCR. Commodity names and prices are partial guesses, so only the layout and the Thursday correction line are reliable. Image 2 has no market report.",
+ "text": "P\t1 2\nR\t1\t0.041 0.22 0.302 0.36\tL\tHARRISON MARKET.\tHarrison\tCorrected every Thursday\t\tCommodity names and most prices are illegible in the OCR; rows kept as unreadable placeholders.\n\t\t?\t?\t?\tper bushel\tu\t0\n\t\t?\t?\t4?\tper bushel\tu\t0\n\t\t?\t?\t?\tper hundred\tu\t0\n\t\t?\t?\t9?\tper hundred\tu\t0\n\t\t?\t?\t3?\tper cord\tu\t0\nR\t2\t0.171 0.475 0.359 0.765\tN\t\t\t\t\nN\tPage 1 Harrison market column is badly garbled OCR; commodities and prices are not legible. Image 2 holds local news and ads only, no market report.",
  "usage": {
-  "prompt_tokens": 4058,
-  "completion_tokens": 1902,
-  "total_tokens": 5960,
-  "cost": 0.0013568,
+  "prompt_tokens": 4062,
+  "completion_tokens": 2083,
+  "total_tokens": 6145,
+  "cost": 0.0014477,
   "is_byok": false,
   "prompt_tokens_details": {
    "cached_tokens": 0,
@@ -14,20 +14,20 @@
    "video_tokens": 0
   },
   "cost_details": {
-   "upstream_inference_cost": 0.0013568,
-   "upstream_inference_prompt_cost": 0.0004058,
-   "upstream_inference_completions_cost": 0.000951
+   "upstream_inference_cost": 0.0014477,
+   "upstream_inference_prompt_cost": 0.0004062,
+   "upstream_inference_completions_cost": 0.0010415
   },
   "completion_tokens_details": {
-   "reasoning_tokens": 1659,
+   "reasoning_tokens": 1836,
    "image_tokens": 0,
    "audio_tokens": 0
   }
  },
  "provider": "Claude Platform on AWS",
  "finish": "stop",
- "seconds": 9.69,
- "cost": 0.0013568,
+ "seconds": 10.39,
+ "cost": 0.0014477,
  "error": null,
  "model": "anthropic/claude-haiku-5.5",
  "id": "ML_2018270201_18921229e1",

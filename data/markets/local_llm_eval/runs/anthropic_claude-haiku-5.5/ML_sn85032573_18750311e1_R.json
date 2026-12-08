@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t2 2\nR\t2\t0.645 0.03 0.79 0.90\tL\tMARKETS. Wichita Wholesale and Retail Prices Current.\tWichita\tMarch 1875\t\tLocal by heading (Wichita is the paper's town). Only farm-produce, livestock and grain sections transcribed; grocery, tobacco, flour, fish, dried fruit, nut, candle and liquor sections skipped. Units often not printed.\n\t\tBeef cattle gross\t?\t2 55@4 00\t \tu\t0\n\t\tPork, live\t?\t3 50@4 00\t \tu\t0\n\t\tSheep\t?\t2 00@4 00\t \tu\t0\n\t\tVeal calf, each\t?\t5 00@7 00\teach\tu\t0\n\t\tWheat, Fall\t?\t1 00\t \tu\t1\n\t\tCorn, per bushel\t?\t80 85\tper bu\tu\t1\n\t\tOats\t?\t75 75\t \tu\t1\n\t\tHay, per ton\t?\t5 00\tper ton\tu\t1\n\t\tApples\t?\t1 50@2 00\t \tu\t0\n\t\tTapsu\t?\t75 1 65\t \tu\t0\n\t\tButter\t?\t25 35\t \tu\t0\n\t\tCabbage, per head\t?\t12½ 25\tper head\tu\t0\n\t\tNew Potatoes, per bushel\t?\t1 50 2 00\tper bu\tu\t0\n\t\tSpring Chickens, per dozen\t?\t2 50@3 50\tper doz\tu\t0\n\t\tButter, per lb, choice\t?\t20 25\tper lb\tu\t0\n\t\tEggs, per dozen\t?\t20 25\tper doz\tu\t0\n\t\tOnions, per bushel\t?\t2 50 2 50\tper bu\tu\t0\n\t\tNavy Beans, per bushel\t?\t3 25 3 50\tper bu\tu\t0\n\t\tBuffalo dried\t?\t10 12\t \tu\t0\n\t\tLard\t?\t15 20\t \tu\t0\nN\tImage 1 is a low-resolution crop; many figures are uncertain and marked legible 0 or with ? where unclear. Several rows have no unit printed. Hides, pelts and wool section is not legible in the crops. Distinct Chicago/distant reports: none on this page.",
+ "usage": {
+  "prompt_tokens": 2536,
+  "completion_tokens": 2917,
+  "total_tokens": 5453,
+  "cost": 0.0017121,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0017121,
+   "upstream_inference_prompt_cost": 0.0002536,
+   "upstream_inference_completions_cost": 0.0014585
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2200,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 13.76,
+ "cost": 0.0017121,
+ "error": null,
+ "model": "anthropic/claude-haiku-5.5",
+ "id": "ML_sn85032573_18750311e1_R",
+ "extra": {}
+}

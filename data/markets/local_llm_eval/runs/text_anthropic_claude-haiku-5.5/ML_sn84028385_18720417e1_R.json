@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.651 0.0 0.888 0.14\tL\tTHE MARKET REPORT.\tWarren\tWarren, Ohio, April 15\tCorrected weekly\tHeading and date OCR-garbled; retail list not transcribed\n\t\tMarket Report\t\tBeans\t\t2.00\tper bushel\tu\t1\n\t\tMarket Report\t\tFlour\t\t?\tper barrel\tu\t0\n\t\tMarket Report\t\tHay\t\t?\tper ton\tu\t0\n\t\tMarket Report\t\tOats\t\t40c\t\tu\t1\n\t\tMarket Report\t\tCorn\told ear\t?5c\t\tu\t0\n\t\tMarket Report\t\tCorn\tshelled\t6?c\t\tu\t0\n\t\tMarket Report\t\tButter\tfresh roll\t22\t\tu\t1\n\t\tMarket Report\t\tTallow\t\t?\t\tu\t0\n\t\tMarket Report\t\tCheese\tfactory\t12c\t\tu\t1\n\t\tMarket Report\t\tHams\tcountry cured\t?c\t\tu\t0\n\t\tMarket Report\t\tLard\tcountry rendered\t?c\t\tu\t0\n\t\tMarket Report\t\tPork\t\t$1?.00\tper cwt\tu\t0\n\t\tMarket Report\t\tPotatoes\t\t?\t\tu\t0\n\t\tMarket Report\t\tFlax seed\t\t?\t\tu\t0\n\t\tMarket Report\t\tPoultry\tturkeys live\t10c\t\tu\t1\n\t\tMarket Report\t\tPoultry\tturkeys dressed\t15c\t\tu\t1\n\t\tMarket Report\t\tPoultry\tchickens live\t7c\t\tu\t1\n\t\tMarket Report\t\tPoultry\tchickens dressed\t10c\t\tu\t1\n\t\tMarket Report\t\tHides\tgreen\t?7c\t\tu\t0\n\t\tMarket Report\t\tHides\tcalfskins\t12?5\t\tu\t0\n\t\tMarket Report\t\tPelts\t\t?\t\tu\t0\nR\t3\t0.645 0.22 0.755 0.36\tD\tCleveland Wholesale Market.\tCleveland\tMonday evening, April 15, 1872\t\t\tCleveland is a large city\nR\t3\t0.645 0.46 0.79 0.53\tD\tButter and Cheese Market.\tNew York; Pittsburgh\tApril 15; April 8\t\t\tButter and cheese quotations from New York and Pittsburgh\nR\t3\t0.649 0.55 0.79 0.63\tL\tEast Liberty Live Stock Market.\tEast Liberty, PA\tApril 15\t\t\tLocal-region stock yard report (East Liberty stock yards near Pittsburgh); treated as local stock-yard report, distance uncertain\n\t\tCattle Market\tBest\t\t5,50a7,00\t\t\tu\t1\n\t\tCattle Market\tStockers\t\t4,25a5,25\t\t\tu\t1\n\t\tSheep Market\tBest\t\t8,50a9,25\t\t\tu\t1\n\t\tSheep Market\tMedium\t\t7,50a8,00\t\t\tu\t1\n\t\tSheep Market\tCommon\t\t5,50a7,00\t\t\tu\t1\n\t\tHogs Market\tPhiladelphia\t\t5,00a5,10\t\t\tu\t1\n\t\tHogs Market\tYorkers\t\t4,?5a4,60\t\t\tu\t0\nR\t3\t0.649 0.63 0.79 0.67\tD\tPhiladelphia Live Stock Market.\tPhiladelphia\tApril 15\t\t\t\nR\t3\t0.649 0.67 0.79 0.76\tD\tNew York Live Stock Market.\tNew York\tApril 15\t\t\t\nN\tThe Warren Retail Price Current (corrected weekly by Camp, Randall & Co.) lists retail grocery prices and was not transcribed. Warren produce prices are partly illegible; several digits are uncertain.",
+ "usage": {
+  "prompt_tokens": 6450,
+  "completion_tokens": 5952,
+  "total_tokens": 12402,
+  "cost": 0.003621,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.003621,
+   "upstream_inference_prompt_cost": 0.000645,
+   "upstream_inference_completions_cost": 0.002976
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 4847,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 26.25,
+ "cost": 0.003621,
+ "error": null,
+ "model": "anthropic/claude-haiku-5.5",
+ "id": "ML_sn84028385_18720417e1_R",
+ "extra": {},
+ "input": "ocr_text"
+}

@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3 4 5\n\nR\t3\t0.543 0.196 0.682 0.545\tL\tMARKETS.\tDelaware\tCorrected' weekly by DONAVIJt &  POTWTN-\t\tThe Delaware Retail market.\n\t\tFLOUR\tFlefcr, best brands\t7.00\tper bbl\tb\t1\n\t\tFLOUR\tniXtra\t7.00\tper bbl\tb\t1\n\t\tBuckwheat Flour\t\t1.00\tper cwt\tb\t1\n\t\tCorn Meal\t\t2.00\tper cwt\tb\t1\n\t\tSUNDRIES\tHard-refined Sugar\t18\tper lb\tb\t1\n\t\tSUNDRIES\tCoffee A Sugar\t16\tper lb\tb\t1\n\t\tSUNDRIES\tExtra C Sugar\t15\tper lb\tb\t1\n\t\tSUNDRIES\tBro C Sugar\t12\tper lb\tb\t1\n\t\tSUNDRIES\tChoice Rio Coffee\t25\tper lb\tb\t1\n\t\tSUNDRIES\tFair Coffee\t22\tper lb\tb\t1\n\t\tSUNDRIES\tJava Coffee\t35\tper lb\tb\t1\n\t\tSUNDRIES\tRice (Carolina)\t12\tper lb\tb\t1\n\t\tSUNDRIES\tRice (Rangoon)\t10\tper lb\tb\t1\n\t\tSUNDRIES\tSyrupsi Dri ps\t1.25\tper lb\tb\t1\n\t\tSUNDRIES\tBest Sugar House\t1.00\tper lb\tb\t1\n\t\tSUNDRIES\tFair Sugar House\t0.80\tper lb\tb\t1\n\t\tSUNDRIES\tMackerel, No. 1\t8.15\tper lb\tb\t1\n\t\tSUNDRIES\tMackerel, No. 2\t3.00\tper lb\tb\t1\n\t\tSUNDRIES\tWhite Fish\t8.25\tper keg\tb\t1\n\t\tSUNDRIES\tBeans Navy\t2.00\tper 1H bu\tb\t1\n\t\tSUNDRIES\tButter\t0.25\tper 19 lb\tb\t1\n\t\tSUNDRIES\tCheese (old)\t0.18\tper lb\tb\t1\n\t\tSUNDRIES\tCheese (new)\t0.20\tper lb\tb\t1\n\t\tSUNDRIES\tEggs\t20\tper doz\tb\t1\n\t\tSUNDRIES\tLard\t0.25\tper lb\tb\t1\n\t\tSUNDRIES\tRaisins\t0.25\tper lb\tb\t1\n\t\tSUNDRIES\tNew Potatoes\t1.00\tper S bu\tb\t1\n\t\tSUNDRIES\tSalt\t2.50\tper bbl\tb\t1\n\t\tSUNDRIES\ttiaras sugar-curea\t0.30\tper lb\tb\t1\n\t\tSUNDRIES\tao home-curea\t\tper lb\tb\t1\n\nR\t3\t0.543 0.196 0.682 0.545\tD\tCincinnati Live Stock Market.\tCincinnati\tSept, 12, 1870.\t\tThe current prices for the week at both the markets were as follows:\nR\t3\t0.543 0.196 0.682 0.545\tD\tNew York Live. Stock Market.\tNew York\tSept. 12, 1870.\t\tThe current prices for the week at all the markets were as follows:\n\nN\tImage 1 contains fragments of train schedules and unrelated text. Image 2 contains census data and farm statistics, not market prices. Image 4 contains retail ads and unrelated text. Image 5 contains fragments of market reports and unrelated text.",
+ "usage": {
+  "prompt_tokens": 4922,
+  "completion_tokens": 924,
+  "total_tokens": 5846,
+  "cost": 0.00055395,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00055395,
+   "upstream_inference_prompt_cost": 0.00036915,
+   "upstream_inference_completions_cost": 0.0001848
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 10.49,
+ "cost": 0.00055395,
+ "error": null,
+ "model": "mistralai/mistral-small-3.2-24b-instruct",
+ "id": "ML_sn83035595_18700916e1",
+ "extra": {},
+ "input": "ocr_text"
+}

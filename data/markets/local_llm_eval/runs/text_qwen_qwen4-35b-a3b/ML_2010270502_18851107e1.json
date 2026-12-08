@@ -1,11 +1,11 @@
 {
  "ok": true,
- "text": "P\t1\nR\t1\t0.761 0.745 0.932 0.835\tL\tNORTH PLATTE MARKETS. SELLING PRICE. CORRECTED WEEKLY.\tNorth Platte\tCorrected weekly\t\t\n\tFEED\tCorn\t\t???\tper cwt\tu\t0\n\tFEED\tOats\t\t1.15@1.?\t\tu\t1\n\tFEED\tChopped Feed\t\t1.10\tper cwt\tu\t1\n\tFEED\tShorts\t\t???\tper cwt\tu\t0\n\tFEED\tBran\t\t???\t\tu\t0\n\tFEED\tSunbeam\t\t3.50\t\tu\t1\n\tFEED\tOther Nebraska brands\t\t2.00@2.50\t\tu\t1\n\tFEED\tMinneapolis\t\t???\t\tu\t0\n\tPRODUCE\tButter\tFair\t30\t\tu\t1\n\tPRODUCE\tCreamery\t\t???\t\tu\t0\n\tPRODUCE\tCreamery\t\t???\tper box\tu\t0\n\tPRODUCE\tEggs\t\t35\tper dozen\tu\t1\n\tPRODUCE\tPotatoes\t\t???\tper bushel\tu\t0\n\tPRODUCE\tBeans\t\t2.?\tper bushel\tu\t1\n\tPRODUCE\tPackaging\t\t03\tper lb\tu\t1\n\tPOULTRY\tSpring Chickens\t\t35@?\t\tu\t1\nN\tDistant hint was a false positive: the report is North Platte's own (paper's town), selling prices corrected weekly. OCR badly garbled several prices (corn, shorts, bran, Minneapolis, potatoes, creamery) so they are left illegible; commodity name 'Packaging' and 'Spring Chickens 35@?' are uncertain readings of the OCR. Region also carries unrelated stove and cook-stove ads and a real-estate notice, skipped.",
+ "text": "P\t1\nR\t1\t0.77 0.74 0.93 0.83\tL\tNORTH PLATTE MARKETS.\tNorth Platte\tCorrected weekly\t\t\n\tNOTE: heading printed as \"NOBTH PLATTE 3CABKKT9L / SEIXrXG PRICE. CORRECTED WXKXT.T.\"; local town report (distant hint was a false alarm); many prices unreadable in OCR.\n\tFeed\tCorn\t\t?\tper cwt\ts\t0\n\tFeed\tOats\t\t?\t\ts\t0\n\tFeed\tChopped Feed\t\t1.10\tper cwt\ts\t1\n\tFeed\tShorts\t\t?\tper cwt\ts\t0\n\tFeed\tBran\t\t?\t\ts\t0\n\tFeed\tSunbeam\t\t?.50\t\ts\t0\n\tFeed\tOther Nebraska brands\t\t2.00@?.50\t\ts\t0\n\tFeed\tMinneapolis\t\t?\t\ts\t0\n\tProduce\tButter\tFair\t30\t\ts\t1\n\tProduce\tCreamery\t\t?\t\ts\t0\n\tProduce\tCreamery\t\t?\tper box\ts\t0\n\tProduce\tEggs\t\t35\tper dozen\ts\t1\n\tProduce\tPotatoes\t\t?\tper bushel\ts\t0\n\tProduce\tBeans\t\t2.?5\tper bushel\ts\t0\n\tProduce\tCabbage\t\t03\tper lb\ts\t1\n\tPoultry\tSpring Chickens\t\t35@?\t\ts\t0\nN\tRegion also holds a dry-goods/stove advertisement and a \"NOTICE\" to the unknown owner of listed real estate — not market matter, skipped. Commodity names corrected from obvious OCR garble (\"KEED\"=FEED, \"FROD-rOE\"=PRODUCE, \"Bctter\"=Butter, \"rotatoes\"=Potatoes, \"Laooage\"=Cabbage, the last uncertain). Prices for Corn, Oats, Shorts, Bran, Sunbeam, Minneapolis, Creamery, Potatoes and Spring Chickens are not legible in the OCR and were not guessed.",
  "usage": {
   "prompt_tokens": 1775,
-  "completion_tokens": 6416,
-  "total_tokens": 8191,
-  "cost": 0.0019958,
+  "completion_tokens": 5931,
+  "total_tokens": 7706,
+  "cost": 0.00224166,
   "is_byok": false,
   "prompt_tokens_details": {
    "cached_tokens": 0,
@@ -14,20 +14,20 @@
    "video_tokens": 0
   },
   "cost_details": {
-   "upstream_inference_cost": 0.0019958,
-   "upstream_inference_prompt_cost": 7.1e-05,
-   "upstream_inference_completions_cost": 0.0019248
+   "upstream_inference_cost": 0.00224166,
+   "upstream_inference_prompt_cost": 0.0001065,
+   "upstream_inference_completions_cost": 0.00213516
   },
   "completion_tokens_details": {
-   "reasoning_tokens": 5985,
+   "reasoning_tokens": 5445,
    "image_tokens": 0,
    "audio_tokens": 0
   }
  },
- "provider": "Venice",
+ "provider": "Makora",
  "finish": "stop",
- "seconds": 25.57,
- "cost": 0.0019958,
+ "seconds": 31.53,
+ "cost": 0.00224166,
  "error": null,
  "model": "qwen/qwen4-35b-a3b",
  "id": "ML_2010270502_18851107e1",

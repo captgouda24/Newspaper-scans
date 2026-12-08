@@ -1,11 +1,11 @@
 {
  "ok": true,
- "text": "P\t3\nR\t3\t0.546 0.461 0.703 0.677\tD\tCleveland Wholesale Market\tCleveland\tSept. 13\tDealers pay the following Prices, Cleveland Wholesale Market. WEDNESDAY, Sept. 13.\t\nR\t3\t0.55 0.56 0.7 0.76\tD\tNew York Cattle Market\tNew York\tSept. 12, 1871\tNew York Cattle Market. NEW YORK, SEPT. 12, 1871.\t\nR\t3\t0.55 0.72 0.7 0.82\tD\tNew York Cattle Market\tNew York\tSept. 12, 1871\tNew York Cattle Market. NEW YORK, SEPT. 12, 1871.\t\nN\tImage 1 contains an Ashtabula Market report, but Ashtabula is a smaller town/port; however, the text is heavily fragmented and mixed with Cleveland/New York data, making it unreliable for transcription.",
+ "text": "P\t1 2 3\nR\t1\t0.55 0.67 0.70 0.60\tL\tAshtabula Market—Sept. 15th, 1871.\tAshtabula\t\t\n\t\tWheat\tNo 1, White\t40\t\tb\t1\n\t\tWheat\tNo. 1 Red\t35\t\tb\t1\n\t\tCobs\tShelled\t25\t\tb\t1\nR\t2\t0.55 0.70 0.70 0.70\tD\tCleveland Wholesale Market.\tCleveland\tWEDNESDAY, Sept. 13.\t\t\n\t\tFLOUR\tWhite XXX\t?\tper\tu\t1\n\t\tFLOUR\tAmber XX\t?\tper\tu\t1\n\t\tFLOUR\tNo. 1 Red XX\t?\tper\tu\t1\n\t\tFLOUR\tNo. 9 Red X\t?\tper\tu\t1\n\t\tFLOUR\tWhite XX\t?\tper\tu\t1\n\t\tFLOUR\tRed XX\t?\tper\tu\t1\n\t\tFLOUR\tAllllier XX\t?\tper\tu\t1\n\t\tWHEAT\tNo. 1, red winter\t1.80\t\tb\t1\n\t\tWHEAT\tNo. 2\t1.83\t\tb\t1\n\t\tCORN\tNo. 1 mixed\t80c\t\tb\t1\n\t\tCORN\tears\t59\t\tb\t1\n\t\tOATS\tNo. 1 State\t88c\t\tb\t1\n\t\tBUTTER\tPrime\t?\t\tb\t1\n\t\tBUTTER\tcommon to good\t15?8c\t\tb\t1\n\t\tEGGS\tby the package\t?\tper\tb\t1\n\t\tCHEESE\tfactory\t?\t\tb\t1\n\t\tBEANS\tprime hand picked\t2,00?3.5?\t\tb\t1\n\t\tSMOKED MEATS\tSugar-cured Hams\t15c\t\tb\t1\n\t\tSMOKED MEATS\tdried Beef\t10c\t\tb\t1\n\t\tPOTATOES\tEarly etc.\t?\t\tb\t1\n\t\tONIONS\tfirm\t?\t\tb\t1\n\t\tVINEGAR\tPare cider\t?\t\tb\t1\n\t\tSALT\tPine\t?\t\tb\t1\n\t\tSALT\tCoarse\t?\t\tb\t1\nR\t3\t0.55 0.72 0.70 0.82\tD\tNew York Cattle Market.\tNew York\tNEW YORK, SEPT. 12, 1871.\t\t\n\t\tCattle\tPrime to extra Bullocks\t?\tper lb\tu\t1\n\t\tCattle\tFirst quality\t?\tper lb\tu\t1\n\t\tCattle\tMedium, or good, fair quality\t?\tper lb\tu\t1\n\t\tCattle\tordinary thin Steers, Oxen and Cows\t?\tper lb\tu\t1\n\t\tCattle\tInferior or lowest grade\t?\tper lb\tu\t1\nN\tImage 1: Ashtabula is a local market for the region. Image 2: Cleveland is a large city, but the report is a \"Wholesale Market\" which often functions as a regional hub; however, per rules, Cleveland is a major city and treated as distant. Image 3: New York is distant.",
  "usage": {
   "prompt_tokens": 2775,
-  "completion_tokens": 249,
-  "total_tokens": 3024,
-  "cost": 0.0003522,
+  "completion_tokens": 757,
+  "total_tokens": 3532,
+  "cost": 0.0005046,
   "is_byok": false,
   "prompt_tokens_details": {
    "cached_tokens": 0,
@@ -14,9 +14,9 @@
    "video_tokens": 0
   },
   "cost_details": {
-   "upstream_inference_cost": 0.0003522,
+   "upstream_inference_cost": 0.0005046,
    "upstream_inference_prompt_cost": 0.0002775,
-   "upstream_inference_completions_cost": 7.47e-05
+   "upstream_inference_completions_cost": 0.0002271
   },
   "completion_tokens_details": {
    "reasoning_tokens": 0,
@@ -26,8 +26,8 @@
  },
  "provider": "CoreWeave",
  "finish": "stop",
- "seconds": 2.02,
- "cost": 0.0003522,
+ "seconds": 4.28,
+ "cost": 0.0005046,
  "error": null,
  "model": "google/gemma-4-26b-a4b-it",
  "id": "ML_sn83035216_18710916e1",

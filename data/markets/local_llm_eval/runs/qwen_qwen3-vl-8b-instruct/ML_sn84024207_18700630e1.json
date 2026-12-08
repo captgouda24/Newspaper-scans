@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t2 4\nR\t2\t0.287 0.473 0.434 0.687\tL\tLancaster Retail Market.\tLancaster\tCorrected weekly by BUTLER, BRO. & Co., Grocers and Produce Dealers, one door West of Reber, Kutz & Ulrick's.\t\n\t\tsection\tcommodity_text\tgrade_text\tprice_text\tper_text\tside b/s/u\tlegible\n\t\t0\tFamily Flour\t?\tbbl\t$6.00@\t?\tb\t1\n\t\t0\tExtra “\t?\tbbl\t5.50@\t?\tb\t1\n\t\t0\tWheat\t?\tbushel\t1.10\t?\tb\t1\n\t\t0\tOats\t?\tbushel\t45@\t?\tb\t1\n\t\t0\tCorn\t?\tbu\t75@80c\t?\tb\t1\n\t\t0\tMeal\t?\tbu\t1.00\t?\tb\t1\n\t\t0\tButter\t?\t1b\t15@13c\t?\tb\t1\n\t\t0\tLard\t?\t1b\t18c\t?\tb\t1\n\t\t0\tEggs\t?\tdozen\t15c\t?\tb\t1\n\t\t0\tHay\t?\tton\t8@10\t?\tb\t1\n\t\t0\tCoffee\t?\t1b\t22@25c\t?\tb\t1\n\t\t0\tTobacco\t?\t1b\t80@1.00\t?\tb\t1\n\t\t0\tGreen Apples\t?\t?\t75\t1.00\tb\t1\n\t\t0\tOnions\t?\tbu\t75\t1.00\tb\t1\n\t\t0\tTea\t?\t1b\t1.40 1.80\tb\t1\n\t\t0\tSugar\t?\t1b Brown\t10 14c\tb\t1\n\t\t0\tA Coffee\t?\t?\t15\tb\t1\n\t\t0\tCrushed.\t?\t?\t162 3/4\tb\t1\n\t\t0\tPowdered.\t?\t?\t162 3/4\tb\t1\n\t\t0\tGranulated.\t?\t?\t162 3/4\tb\t1\n\t\t0\tHam\t?\t1b\t18 22c\tb\t1\n\t\t0\tSide\t?\t1b\t15\tb\t1\n\t\t0\tChickens, dressed\t?\t?\t10 12 1/2\tb\t1\n\t\t0\tFeathers\t?\t?\t60 75\tb\t1\n\t\t0\tWool\t?\t?\t35@40c\tb\t1\n\t\t0\tLouisville Cement\t?\t?\t$3 00\tb\t1\n\t\t0\tLand Plaster\t?\t?\t$3 25\tb\t1\n\t\t0\tCalcined Plaster\t?\tN. Jersey\t$4 09\tb\t1\n\t\t0\tCalcined Plaster\t?\tSandusky\t$3 50\tb\t1\nR\t2\t0.393 0.032 0.538 0.275\tD\tBaltimore Market.\tBaltimore\tJune 27.\t\nR\t2\t0.393 0.275 0.538 0.45\tD\tColumbus Market.\tColumbus\tJune 27.\t\nR\t2\t0.393 0.45 0.538 0.65\tD\tCincinnati Market.\tCincinnati\tJune 27.\t\nR\t2\t0.29 0.532 0.43 0.742\tL\tLancaster Retail Market.\tLancaster\tCorrected weekly by BUTLER, BRO. & Co., Grocers and Produce Dealers, one door West of Reber, Kutz & Ulrick's.\t\nR\t2\t0.29 0.7 0.43 0.892\tD\tNew York Cattle Market.\tNew York\tJune 27.\t\nR\t2\t0.29 0.852 0.43 0.975\tD\tNew York Market.\tNew York\tJune 27.\t\nN\tImages 3 and 6 are not market reports; Image 3 is a \"Country Produce WANTED!\" ad, Image 6 is a partial view of the New York Market report.",
+ "usage": {
+  "prompt_tokens": 5295,
+  "completion_tokens": 1044,
+  "total_tokens": 6339,
+  "cost": 0.00201523,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 704,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00201523,
+   "upstream_inference_prompt_cost": 0.00123223,
+   "upstream_inference_completions_cost": 0.000783
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 22.61,
+ "cost": 0.00201523,
+ "error": null,
+ "model": "qwen/qwen3-vl-8b-instruct",
+ "id": "ML_sn84024207_18700630e1",
+ "extra": {}
+}

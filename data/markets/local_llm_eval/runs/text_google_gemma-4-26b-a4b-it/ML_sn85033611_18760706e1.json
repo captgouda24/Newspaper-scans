@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.73 0.75 0.95 0.98\tL\tDOWAGIAC PRICES CURRENT.\tDowagiac\tJune 28, '76\tCOBBKCTED W8KKLY BT COOPER t MOBHBB. Wbdkksdat Mohniho, June 28, '76 Current price paid by dealers and shippers for the articles named when brought to market in good order. Wheat White per bushel Si 15ntl 23 Wheat Red per bushel 1 lOai 15 Oats, per bushel 28 a 31 Beans, per bushel 50h75 Cora Shelled per bushel 35 Potatoes new per basket 15 Clover Seed, per bushel 8 00a8 50 Timothy Seed, per bushel 1 76a2 00 Hides tire cn per pound 04 Hides Dry per pound 10al2)4 Sheep Pelts, each 60al 50 Apples Dried per pound 06 Apples Green per bushel 50 Butter, per pouna 12al4 Lard, per poui;d 12Ji Tallow, per pound 07 Hams, per pound 12 Shoulders, per pound o9 Eggs, per dosen t 10 Wood, per cord . 50 Hay Extra per ton tSalO 00 Cattle, per nnndred lbs , 2 50a3 50 Live Hogs, per hundred 5 poj 50 i. ! hnpfred 7 60a9 00\t\n\t\tWheat\tWhite\t15? 23\tper bushel\tb\t0\n\t\tWheat\tRed\t1? 15\tper bushel\tb\t0\n\t\tOats\t\t28a31\tper bushel\tb\t1\n\t\tBeans\t\t50?75\tper bushel\tb\t0\n\t\tCorn\tShelled\t35\tper bushel\tb\t0\n\t\tPotatoes\tnew\t15\tper basket\tb\t1\n\t\tClover Seed\t\t8 00a8 50\tper bushel\tb\t0\n\t\tTimothy Seed\t\t1 76a2 00\tper bushel\tb\t0\n\t\tHides\ttire cn\t04\tper pound\tb\t0\n\t\tHides\tDry\t10a12)4\tper pound\tb\t0\n\t\tSheep Pelts\t\t60a1 50\teach\tb\t0\n\t\tApples\tDried\t06\tper pound\tb\t1\n\t\tApples\tGreen\t50\tper bushel\tb\t1\n\t\tButter\t\t12a14\tper pound\tb\t0\n\t\tLard\t\t12?1\tper pound\tb\t0\n\t\tTallow\t\t07\tper pound\tb\t1\n\t\tHams\t\t12\tper pound\tb\t1\n\t\tShoulders\t\t09\tper pound\tb\t1\n\t\tEggs\t\t10\tper dozen\tb\t1\n\t\tWood\t\t50\tper cord\tb\t1\n\t\tHay\tExtra\t1?a10 00\tper ton\tb\t0\n\t\tCattle\t\t2 50a3 50\tper hundred lbs\tb\t0\n\t\tLive Hogs\t\t5 ?0? 50\tper hundred\tb\t0\n\t\tLive Hogs\t\t7 60a9 00\tper hundred\tb\t0\nN\tOCR errors in prices (e.g., \"Si 15ntl 23\", \"1 lOai 15\", \"50h75\", \"1 76a2 00\", \"12al4\", \"12Ji\", \"tSalO 00\", \"5 poj 50\")",
+ "usage": {
+  "prompt_tokens": 1660,
+  "completion_tokens": 854,
+  "total_tokens": 2514,
+  "cost": 0.00037998,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00037998,
+   "upstream_inference_prompt_cost": 0.0001494,
+   "upstream_inference_completions_cost": 0.00023058
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 1.35,
+ "cost": 0.00037998,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_sn85033611_18760706e1",
+ "extra": {},
+ "input": "ocr_text"
+}

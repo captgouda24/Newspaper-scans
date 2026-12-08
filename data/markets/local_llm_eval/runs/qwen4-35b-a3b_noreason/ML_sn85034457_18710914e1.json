@@ -1,0 +1,39 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3 4 5\nR\t1\t0.13 0.40 0.82 0.77\tL\tEATON MARKET.\tEaton\t\tRevised weekly by George Lockwood, Wholesale and Retail Dealer in Family Groceries and Fine Tea's\t\n\t\tBUYING\tFlour\t\t$ 5 50\tper bbl\tu\t1\n\t\tSELLING\tFlour\t\t$ 5 75\tper bbl\ts\t1\n\t\tBUYING\tPotatoes\t\t60\tper bushel\tu\t1\n\t\tSELLING\tPotatoes\t\t60\tper bushel\ts\t1\n\t\tBUYING\tWheat\t\t1 10\tper bu\tu\t1\n\t\tSELLING\tWheat\t\t1 10\tper bu\ts\t1\n\t\tBUYING\tCorn\t\t40\tper bu\tu\t1\n\t\tSELLING\tCorn\t\t40\tper bu\ts\t1\n\t\tBUYING\tClover Seed\t\t6 20\tper bu\tu\t1\n\t\tSELLING\tClover Seed\t\t6 20\tper bu\ts\t1\n\t\tBUYING\tButter\t\t16\tper lb\tu\t1\n\t\tSELLING\tButter\t\t20\tper lb\ts\t1\n\t\tBUYING\tLard\t\t10\tper lb\tu\t1\n\t\tSELLING\tLard\t\t15\tper lb\ts\t1\n\t\tBUYING\tEggs\t\t12@15\tper doz\tu\t1\n\t\tSELLING\tEggs\t\t12@15\tper doz\ts\t1\n\t\tBUYING\tMolasses\t\t20\tper quart\tu\t1\n\t\tSELLING\tMolasses\t\t20\tper quart\ts\t1\n\t\tBUYING\tNew Orleans Molasses\t\t25\tper quart\tu\t1\n\t\tSELLING\tNew Orleans Molasses\t\t25\tper quart\ts\t1\n\t\tBUYING\tSyrup\t\t30@35\tu\t1\n\t\tSELLING\tSyrup\t\t30@35\tu\t1\n\t\tBUYING\tSugar\t\t12@14\tu\t1\n\t\tSELLING\tSugar\t\t12@14\tu\t1\n\t\tBUYING\tCorn Meal\t\t1@1 1/4\tper lb\tu\t1\n\t\tSELLING\tCorn Meal\t\t1@1 1/4\tper lb\ts\t1\n\t\tBUYING\tTea\t\t1 60@2 00\tper lb\tu\t1\n\t\tSELLING\tTea\t\t1 60@2 00\tper lb\ts\t1\n\t\tBUYING\tSalt\t\t2 75\tper bbl\tu\t1\n\t\tSELLING\tSalt\t\t2 75\tper bbl\ts\t1\n\t\tBUYING\tMackerel\t\tsingle\t10@16\tu\t1\n\t\tSELLING\tMackerel\t\tsingle\t10@16\ts\t1\n\t\tBUYING\tMackerel\t\tby the kit\t2 00\tu\t1\n\t\tSELLING\tMackerel\t\tby the kit\t2 00\ts\t1\n\t\tBUYING\tWhite fish\t\tsingle\t12@15\tu\t1\n\t\tSELLING\tWhite fish\t\tsingle\t12@15\ts\t1\n\t\tBUYING\tHay\t\t16 00\tper ton\tu\t1\n\t\tSELLING\tHay\t\t16 00\tper ton\ts\t1\nR\t3\t0.44 0.00 0.60 0.22\tD\tCINCINNATI MARKETS.\tCincinnati\t\t\nR\t4\t0.44 0.17 0.60 0.45\tD\tCINCINNATI MARKETS.\tCincinnati\t\t\nR\t5\t0.45 0.02 0.59 0.71\tD\tCINCINNATI MARKETS.\tCincinnati\t\t\nN\tImage 2 is a grocery advertisement, not a market report. Image 5 is a full-page view of the Cincinnati Markets report already captured in Images 3 and 4.",
+ "usage": {
+  "prompt_tokens": 5257,
+  "completion_tokens": 958,
+  "total_tokens": 6215,
+  "cost": 0.0006603,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0006603,
+   "upstream_inference_prompt_cost": 0.00031542,
+   "upstream_inference_completions_cost": 0.00034488
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Morph",
+ "finish": "stop",
+ "seconds": 12.02,
+ "cost": 0.0006603,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn85034457_18710914e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ }
+}

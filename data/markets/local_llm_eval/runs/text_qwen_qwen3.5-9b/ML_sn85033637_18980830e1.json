@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nR\t1\t0.548 0.63 0.712 0.957\tL\tHILLSDALE MARKETS.\tHillsdale\tCorrected every Monday by Fruble & Kinyon\t\t\n\t\tPRICKS PAID POR PRODUCJD FROM WAOONfl.\t\t\t\n\t\tRDTTKU.perlb\t14Q\t15\t\t\t\n\t\tPOTATOES, per bush\tSfla\t80\t\t\t\n\t\tKOOS,pordor\t11\t\t\t\n\t\tHONKV.porlb\t10a\t\t\t\n\t\tBRANS, per bush\t80\t\t\t\n\t\tCHKKSK.perlb\ta\t\t\t\n\t\tUKD, por\tTb\t\t\t\n\t\tDEIK0 FUU1T\t\t\t\n\t\tApples Evaporated, per lb....\t8Q\t\t\t\n\t\tQuartered, per lb\t8\t\t\t\n\t\tCherries, per lb\tB&\t\t\t\n\t\tPeaches, per lb\tW4\t\t\t\n\t\tOltKKN APPLES, per bbl\t7f\t\t\t\n\t\tCO UN-Ear, per bush\t0vj\t\t\t\n\t\tShelled, per bush\t35 a\t\t\t\n\t\tOATS, per bush\to\t\t\t\n\t\tiw k, per bush\tJEva\t\t\t\n\t\tWHEAT White.\t58 lb, tost, per bus\ta\t\t\t\n\t\tKod.\tb9 lb. test.\t\t\t\n\t\tH AI . per ton\t5 ooaa s 00\t\t\t\n\t\tl;M)VF,K SEED, perbush\tt 0062 S 28\t\t\t\n\t\tTIMOTHY UBED. selling, per bush.\t1 60\t\t\t\n\t\tRETAIL PRICES.\t\t\t\n\t\tFLOUR-Family, per bbl\t4 40Q\t\t\t\n\t\tPatent, per bbl\t4 a\t.\t\t\t\n\t\tCORN MEAL, pcrowt\t100\t\t\t\nN\tOCR is extremely noisy in image 1; many words are garbled (e.g., \"PRICKS PAID POR PRODUCJD FROM WAOONfl\", \"RDTTKU\", \"KOOS\", \"HONKV\", \"CHKKSK\", \"UKD\", \"DEIK0 FUU1T\", \"OltKKN\", \"CO UN-Ear\", \"iw k\", \"tost\", \"Kod\", \"H AI\", \"l;M)VF,K\", \"TIMOTHY UBED\", \"pcrowt\"). Commodity names and prices were transcribed as literally as possible based on visible digits and context, marking illegible parts with ? or copying the OCR string if it was the only representation. Image 2 contains no market reports.",
+ "usage": {
+  "prompt_tokens": 2375,
+  "completion_tokens": 569,
+  "total_tokens": 2944,
+  "cost": 0.000273,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000273,
+   "upstream_inference_prompt_cost": 0.000201875,
+   "upstream_inference_completions_cost": 7.1125e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 4.15,
+ "cost": 0.000273,
+ "error": null,
+ "model": "qwen/qwen3.5-9b",
+ "id": "ML_sn85033637_18980830e1",
+ "extra": {},
+ "input": "ocr_text"
+}

@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nR\t2\t0.18 0.84 0.18 0.84\tD\tCHICAGO GRAIN\tChicago\t\t\t\nR\t2\t0.18 0.84 0.18 0.84\tD\tCHICAGO CATTLE\tChicago\t\t\t\nR\t2\t0.18 0.84 0.18 0.84\tD\tCHICAGO HOGS\tChicago\t\t\t\nR\t2\t0.18 0.84 0.18 0.84\tD\tCHICAGO SHEEP\tChicago\t\t\t\nR\t2\t0.18 0.84 0.18 0.84\tD\tMILWAUKEE GRAIN\tMilwaukee\t\t\t\nR\t2\t0.18 0.84 0.18 0.84\tD\tMILWAUKEE CATTLE\tMilwaukee\t\t\t\nR\t2\t0.18 0.84 0.18 0.84\tD\tMILWAUKEE HOGS\tMilwaukee\t\t\t\nR\t2\t0.18 0.84 0.18 0.84\tD\tDETROIT CATTLE\tDetroit\t\t\t\nR\t2\t0.18 0.84 0.18 0.84\tD\tDETROIT HOGS\tDetroit\t\t\t\nR\t2\t0.18 0.84 0.18 0.84\tD\tTOLEDO GRAIN\tToledo\t\t\t\nR\t2\t0.18 0.84 0.18 0.84\tD\tTOLEDO CATTLE\tToledo\t\t\t\nR\t2\t0.18 0.84 0.18 0.84\tD\tNEW YORK GRAIN\tNew York\t\t\t\nR\t2\t0.18 0.84 0.18 0.84\tD\tNEW YORK CATTLE\tNew York\t\t\t\nR\t2\t0.18 0.84 0.18 0.84\tD\tNEW YORK HOGS\tNew York\t\t\t\nR\t2\t0.18 0.84 0.18 0.84\tD\tST. LOUIS GRAIN\tSt. Louis\t\t\t\nR\t2\t0.18 0.84 0.18 0.84\tD\tST. LOUIS CATTLE\tSt. Louis\t\t\t\nR\t2\t0.18 0.84 0.18 0.84\tD\tST. LOUIS HOGS\tSt. Louis\t\t\t\nR\t2\t0.18 0.84 0.18 0.84\tD\tINDIANAPOLIS CATTLE\tIndianapolis\t\t\t\nR\t2\t0.18 0.84 0.18 0.84\tD\tINDIANAPOLIS HOGS\tIndianapolis\t\t\t\nR\t2\t0.18 0.84 0.18 0.84\tD\tCINCINNATI GRAIN\tCincinnati\t\t\t\nR\t2\t0.18 0.84 0.18 0.84\tD\tCINCINNATI CATTLE\tCincinnati\t\t\t\nR\t2\t0.18 0.84 0.18 0.84\tD\tCINCINNATI HOGS\tCincinnati\t\t\t\nR\t2\t0.18 0.84 0.18 0.84\tD\tKANSAS CITY GRAIN\tKansas City\t\t\t\nR\t2\t0.18 0.84 0.18 0.84\tD\tKANSAS CITY CATTLE\tKansas City\t\t\t\nR\t2\t0.18 0.84 0.18 0.84\tD\tKANSAS CITY HOGS\tKansas City\t\t\t\nN\t2\tMarket reports are distant (Chicago, Milwaukee, Detroit, Toledo, New York, St. Louis, Indianapolis, Cincinnati, Kansas City). No local market prices found.",
+ "usage": {
+  "prompt_tokens": 3229,
+  "completion_tokens": 903,
+  "total_tokens": 4132,
+  "cost": 0.00077468,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00077468,
+   "upstream_inference_prompt_cost": 0.00054893,
+   "upstream_inference_completions_cost": 0.00022575
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 2.14,
+ "cost": 0.00077468,
+ "error": null,
+ "model": "qwen/qwen3.5-9b",
+ "id": "ML_sn85033781_18881017e1",
+ "extra": {}
+}

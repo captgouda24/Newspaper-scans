@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.794 0.013 0.956 0.344\tD\tCOMPLETE MARKET REPORTS\tKansas City\t\t\t\nR\t1\t0.794 0.013 0.956 0.344\tD\tChicago Live Stock\tChicago\t\t\t\nR\t1\t0.794 0.013 0.956 0.344\tD\tCotton\tLiverpool / New York / Galveston\t\t\t\nR\t1\t0.794 0.013 0.956 0.344\tD\tWichita Grain\tWichita\t\t\t\nR\t1\t0.794 0.013 0.956 0.344\tD\tWichita Live Stock\tWichita\t\t\t\nR\t1\t0.794 0.013 0.956 0.344\tD\tChicago Live Stock\tChicago\t\t\t\nN\tAll market reports in this issue are from distant cities (Kansas City, Chicago, Liverpool, New York, Galveston, Wichita). No local market report found. The OCR text is heavily garbled throughout.",
+ "usage": {
+  "prompt_tokens": 1788,
+  "completion_tokens": 270,
+  "total_tokens": 2058,
+  "cost": 0.00020448,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00020448,
+   "upstream_inference_prompt_cost": 0.00010728,
+   "upstream_inference_completions_cost": 9.72e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 11.89,
+ "cost": 0.00020448,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn84029696_19001013e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ },
+ "input": "ocr_text"
+}

@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3\nN\tNo market reports found in the provided image. The image contains an advertisement for a provision store in Eaton, Ohio, but no local or distant market prices.",
+ "usage": {
+  "prompt_tokens": 1885,
+  "completion_tokens": 38,
+  "total_tokens": 1923,
+  "cost": 0.000148975,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000148975,
+   "upstream_inference_prompt_cost": 0.000141375,
+   "upstream_inference_completions_cost": 7.6e-06
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 1.02,
+ "cost": 0.000148975,
+ "error": null,
+ "model": "mistralai/mistral-small-3.2-24b-instruct",
+ "id": "ML_sn85034457_18710420e1",
+ "extra": {}
+}

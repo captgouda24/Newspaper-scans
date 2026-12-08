@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t8\nR\t8\t0.358 0.309 0.541 0.606\tL\tCANTON RETAIL MARKET.\tCanton, Ohio\tDec. 26, 1878\t\t\n\t\tApple Butter, ? gal\t45\tper ? gal\tu\t1\n\t\tButter, lb\t?\tper lb\tu\t1\n\t\tLard 1 lb\t?\tper lb\tu\t1\n\t\tOnions, bush\t60\tper bush\tu\t1\n\t\tOranges, doz\t25?0\tper doz\tu\t1\n\t\tCabbage, head\t?\tper head\tu\t1\n\t\tPotatoes, bush, new\t75\tper bush\tu\t1\n\t\tTurnips\t20\tper ?\tu\t1\n\t\tApples, dried, 1 lb\t5\tper lb\tu\t1\n\t\tPeaches, dried, pared, 1 lb\t50?0\tper lb\tu\t1\n\t\tSoup beans, qt\t8\tper qt\tu\t1\n\t\tFlour, 1 sack\t$1 20\tper sack\tu\t1\n\t\tGraham Flour, lb\t2J\tper lb\tu\t1\n\t\tFish, bbl\t25\tper bbl\tu\t1\n\t\tFish, No. 1, bbl\t?\tper bbl\tu\t1\n\t\tFish, No. 2, bbl\t?\tper bbl\tu\t1\n\t\tFish, No. 3, bbl\t?\tper bbl\tu\t1\n\t\tPickerel, Full Weight, No. 1, bbl\t? 4 00\tper bbl\tu\t1\n\t\tPickerel, Full Weight, No. 2, bbl\t? 2 00\tper bbl\tu\t1\n\t\tPickerel, Full Weight, No. 3, bbl\t? 2 00\tper bbl\tu\t1\n\t\tChickens, alive, ft\t15?20\tper ft\tu\t1\n\t\tChickens, alive, lb\t? 8\tper lb\tu\t1\n\t\tSyrups, Silver Drip, ? gal\t5\tper ? gal\tu\t1\n\t\tSyrups, Good\t? 55\tper ?\tu\t1\n\t\tSyrups, Common Drip, ? gal\t50\tper ? gal\tu\t1\n\t\tSyrups, N. O. Molasses\t? 55\tper ?\tu\t1\n\t\tSugar, Cut Loaf\t? 11\tper ?\tu\t1\n\t\tSugar, Crushed\t? 11\tper ?\tu\t1\n\t\tSugar, A\t? 10\tper ?\tu\t1\n\t\tFresh Pork Shoulders, lb\t7\tper lb\tu\t1\n\t\tBeef Steaks, ft lb\t? 10?14\tper ft lb\tu\t1\n\t\tHams, sugar cured\t? 10\tper ?\tu\t1\n\t\tBreakfast Bacon\t6\tper ?\tu\t1\n\t\tBeef\t? 8\tper ?\tu\t1\nN\tThe OCR is very noisy; many prices contain question marks where digits are unclear. The report is a retail price list for Canton, Ohio.",
+ "usage": {
+  "prompt_tokens": 2435,
+  "completion_tokens": 750,
+  "total_tokens": 3185,
+  "cost": 0.00055511,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 768,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00055511,
+   "upstream_inference_prompt_cost": 0.00025511,
+   "upstream_inference_completions_cost": 0.0003
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 5.7,
+ "cost": 0.00055511,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_sn84028490_18781226e1",
+ "extra": {},
+ "input": "ocr_text"
+}

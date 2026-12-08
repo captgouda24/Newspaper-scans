@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 3 3\nR\t3\t0.39 0.775 0.50 0.955\tL\tJACKSON MARKETS.\tJackson\tCorrected weekly\tCorrected weekly by Rice & Colvin, Main Street, Jackson, O.\tLocal market; the \"a\" in prices appears to be the printed \"@\" sign. Images 2 and 3 overlap; the Timothy row is from image 3.\n\tDealers paying\tWheat\t \t$1 50a 1 56\tbu\tb\t1\n\tDealers paying\tCorn\t\t65a 70\t \tb\t1\n\tDealers paying\tOats\t\t40a\t\tb\t1\n\tDealers paying\tFlax Seed\t\t1 75a 1 80\t\tb\t1\n\tDealers paying\tPotatoes\t\t1 25a 1 50\t\tb\t1\n\tDealers paying\tWhite Beans\t\t1 75a 2 25\t\tb\t1\n\tDealers paying\tApples, Dried\t\t2 50a 2 75\t\tb\t1\n\tDealers paying\tCoal\t\t09a\t\tb\t1\n\tDealers paying\tFeathers\t\t65a\t\tb\t1\n\tDealers paying\tButter\t\t25a 00\t\tb\t1\n\tDealers paying\tBacon, Hams\t\t11a 12½\t\tb\t1\n\tDealers paying\tBacon, Sides\t\t11a 12½\t\tb\t1\n\tDealers paying\tBacon, Shoulders\t\t10a\t\tb\t1\n\tDealers paying\tLard\t\ta 10\t\tb\t1\n\tDealers paying\tTallow\t\t08a\t\tb\t1\n\tDealers paying\tWool\t\t28a 40\t\tb\t1\n\tDealers paying\tChickens\t \ta 3 00\tdoz\tb\t1\n\tDealers paying\tEggs\t\t10\t\tb\t1\n\tDealers paying\tHay\t\t13 00a\tton\tb\t1\n\tDealers paying\tClover Seed\t\t00\tlb\tb\t0\n\tRetail prices\tSugar, N.O.\t\t11a 12½\tlb\ts\t1\n\tRetail prices\tSugar, Refined, Crushed & Powdered\t\ta 15\tlb\ts\t1\n\tRetail prices\tCoffee, Rio\t\t33½a 35\tlb\ts\t1\n\tRetail prices\tCoffee, Java\t\t50a\t\tlb\ts\t1\n\tRetail prices\tTea, Imperial\t\t70a 1 20\tlb\ts\t1\n\tRetail prices\tTea, Black\t\t50a 1 00\tlb\ts\t1\n\tRetail prices\tTea, Y.H.\t\t60a 1 40\tlb\ts\t0\n\tRetail prices\tCandles, Common\t\t17a\t\ts\t1\n\tRetail prices\tCandles, Star\t\t25a\t\ts\t1\n\tRetail prices\tSoap\t\t6¼a 12½\t\ts\t1\n\tRetail prices\tRice\t\t10a 12½\t\ts\t1\n\tRetail prices\tCheese\t\t20a\t\ts\t1\n\tRetail prices\tTobacco\t\t00a 1 00\t\ts\t1\n\tRetail prices\tFish, Mackerel\t\ta\t\ts\t0\n\tRetail prices\tFish, White\t\ta\t\ts\t0\n\tRetail prices\tCorn Meal\t\t75a\tbu\ts\t1\n\tRetail prices\tFlour\t\t7 50a 8 40\tbbl\ts\t1\n\tRetail prices\tSalt\t\t2 25a\t\ts\t1\n\tRetail prices\tMolasses, N.O.\t\t1 00a\tgal\ts\t1\n\tRetail prices\tMolasses, Sorghum\t\t60a\tgal\ts\t1\n\tRetail prices\tMolasses, Golden Syrup\t\t1 00a\tgal\ts\t1\n\tRetail prices\tLard Oil\t\t1 00a\t\ts\t1\n\tRetail prices\tCarbon Oil\t\t35a\t\ts\t1\n\tRetail prices\tVinegar\t\t40a\t\ts\t1\n\tRetail prices\tTimothy\t\t4 00a\t\tu\t1\nN\tOnly one market report in this issue (Jackson Markets, Jackson, O.). Price columns are ranges, with the first column the low and the second the high. The \"a\" appears where \"@\" is printed. Some second-column values are partly overlapped and some dashes/leaders are unclear; unit for several rows is not printed.",
+ "usage": {
+  "prompt_tokens": 5188,
+  "completion_tokens": 4565,
+  "total_tokens": 9753,
+  "cost": 0.0028013,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0028013,
+   "upstream_inference_prompt_cost": 0.0005188,
+   "upstream_inference_completions_cost": 0.0022825
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3219,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 19.95,
+ "cost": 0.0028013,
+ "error": null,
+ "model": "anthropic/claude-haiku-5.5",
+ "id": "ML_sn85038180_18740528e1",
+ "extra": {}
+}

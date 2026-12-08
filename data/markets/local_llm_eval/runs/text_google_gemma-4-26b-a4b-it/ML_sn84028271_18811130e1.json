@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.35 0.85 0.94 0.54\tL\tCheese.\tWellington\tNov. 29\tThe market is dull and prices have fallen off about one cent since last week. We quote, buying, naked, 10c ; billing, boxed, 11c.\t\n\t\tCheese\tnaked\t10c\tper\tb\t1\n\t\tCheese\tboxed\t11c\tper\tb\t1\nR\t3\t0.45 0.85 0.94 0.54\tL\tHmphtKHTO for Week Ending Nov. 29 .'\tWellington\tNov. 29\t\n\t\tFlour\tper sack (49 lbs)\t1.25\t2.50\tper sack\tu\t1\n\t\tBuckwh't flour\tper cwt\t2.50\t?\tper cwt\tu\t1\n\t\tGraham flour\tper cwt\t3.50\t?\tper cwt\tu\t1\n\t\tCorn meal\tper cwt\t1.50\t?\tper cwt\tu\t1\n\t\tChop\tper cwt\t1.50\t?\tper cwt\tu\t1\n\t\tHickory nuts\t?\t0.85@1.00\tper\tu\t1\n\t\tMiddlings\tper cwt\t1.50\t?\tper cwt\tu\t1\n\t\tShorts\tper cwt\t1.10\t?\tper cwt\tu\t1\n\t\tBran\tper cwt\t1.00\t?\tper cwt\tu\t1\n\t\tOil Meal\tper cwt\t1.50\t?\tper cwt\tu\t1\n\t\tClover Seed\t?\t4.50@5.00\tper bush\tu\t1\n\t\tTimothy Seed\t?\t2.75@3.00\tper bush\tu\t1\n\t\tCorn, shelled\t?\t0.73@0.78\tper bush\tu\t1\n\t\tCorn, in ear\t?\t0.73@0.78\tper bush\tu\t1\n\t\tOats\t?\t0.40@0.45\tper bush\tu\t1\n\t\tWheat\t?\t1.22@1.30\tper bush\tu\t1\n\t\tnay\t?\t10.00@12.00\tper ton\tu\t1\nR\t3\t0.65 0.85 0.94 0.54\tL\tGeneral Produce.\tWellington\t\tCOKBBCTBD BT BALDWIN. LiONPOn & Co.\t\n\t\tButter, dairy\t?\t0.25@0.27\tper lb\tu\t1\n\t\tButter, creamery\t?\t0.35@0.37\tper lb\tu\t1\n\t\tChickens,dressed\t?\t0.08@0.10\tper lb\tu\t1\n\t\tEggs\t?\t0.25@0.27\tper doz\tu\t1\n\t\tBeef\t?\t5.00@6.00\tper cwt\tu\t1\n\t\tHam, smoked\t?\t0.10\tper lb\tu\t1\n\t\tPotatoes\t?\t1.00@1.20\tper bush\tu\t1\n\t\tApples, green\t?\t1.00@1.25\tper bush\tu\t1\n\t\tApples, dried\t?\t0.04\tper ?\tu\t1\nN\tHmphtKHTO is likely a misreading of a heading like \"Market Report\". Wheat price 1:30 is likely 1.30.",
+ "usage": {
+  "prompt_tokens": 2270,
+  "completion_tokens": 865,
+  "total_tokens": 3135,
+  "cost": 0.000401114,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 896,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000401114,
+   "upstream_inference_prompt_cost": 0.000167564,
+   "upstream_inference_completions_cost": 0.00023355
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 1.68,
+ "cost": 0.000401114,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_sn84028271_18811130e1",
+ "extra": {},
+ "input": "ocr_text"
+}

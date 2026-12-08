@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.06 0.70 0.18 0.84\tL\tOSKALOOSA MARKETS.\tOskaloosa\tCorrected Wednesday\t\t\n\t\tWheat\tNo. 2\t60@65\tper bu\tb\t1\nN\tNo market reports found. The page is filled with poetry and religious content.",
+ "usage": {
+  "prompt_tokens": 1470,
+  "completion_tokens": 87,
+  "total_tokens": 1557,
+  "cost": 0.0001233,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0001233,
+   "upstream_inference_prompt_cost": 0.00011025,
+   "upstream_inference_completions_cost": 1.305e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 1.92,
+ "cost": 0.0001233,
+ "error": null,
+ "model": "google/gemma-3-4b-it",
+ "id": "ML_sn85038153_19001228e1",
+ "extra": {}
+}

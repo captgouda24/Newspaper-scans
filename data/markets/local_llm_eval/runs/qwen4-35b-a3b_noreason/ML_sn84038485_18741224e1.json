@@ -1,0 +1,39 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nR\t1\t0.34 0.22 0.66 0.94\tD\tTHE MARKETS.\tNew York\t\t\nR\t1\t0.34 0.26 0.66 0.38\tD\tTHE MARKETS.\tChicago\t\t\nR\t1\t0.34 0.38 0.66 0.48\tD\tTHE MARKETS.\tCincinnati\t\t\nR\t1\t0.34 0.48 0.66 0.56\tD\tTHE MARKETS.\tMilwaukee\t\t\nR\t1\t0.34 0.56 0.66 0.62\tD\tTHE MARKETS.\tToledo\t\t\nR\t1\t0.34 0.62 0.66 0.66\tD\tTHE MARKETS.\tDetroit\t\t\nR\t1\t0.34 0.66 0.66 0.70\tD\tTHE MARKETS.\tBuffalo\t\t\nR\t2\t0.14 0.35 0.84 0.65\tL\tToledo Market.\tToledo\t\t\t\n\t\tFlour\t\t$2.30\tper cwt\tu\t1\n\t\tHogs\tLive\t5.80@6.00\tper cwt\tu\t1\n\t\tWheat\tNo. 1\t68\tu\t1\n\t\tWheat\tNo. 2\t65\tu\t1\n\t\tWheat\tNo. 3\t60\tu\t1\n\t\tWheat\tRejected\t57\tu\t1\n\t\tBarley\tNo. 2\t1.05\tu\t1\n\t\tBarley\tNo. 3\t95\tu\t1\n\t\tBarley\tRejected\t85\tu\t1\n\t\tOats\t\t35@40\tu\t1\n\t\tFlax Seed\t\t1.40@1.50\tu\t1\n\t\tCorn\tShelled\t45\tu\t1\n\t\tCorn\tIn the ear\t42\tu\t1\n\t\tOnions\t\t1.00\tu\t1\n\t\tPotatoes\t\t40@50\tu\t1\n\t\tButter\t\t18@25\tper lb\tu\t1\n\t\tLard\t\t15\tu\t1\n\t\tEggs\t\t15\tper doz\tu\t1\n\t\tTurkey\tLive\t6\tu\t1\n\t\tChickens\tLive\t3\tu\t1\n\t\tIllinois Apples\tper bbl. 3.25\tRetail\t3.25\tper bbl\tu\t1\n\t\tMichigan Apples\tper bbl. 4.25\tRetail\t4.25\tper bbl\tu\t1\nN\tToledo is listed as a distant city in the general markets section on page 1, but has its own dedicated local market report on page 2; recorded as local.",
+ "usage": {
+  "prompt_tokens": 3240,
+  "completion_tokens": 670,
+  "total_tokens": 3910,
+  "cost": 0.0004356,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0004356,
+   "upstream_inference_prompt_cost": 0.0001944,
+   "upstream_inference_completions_cost": 0.0002412
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Featherless",
+ "finish": "stop",
+ "seconds": 3.23,
+ "cost": 0.0004356,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn84038485_18741224e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ }
+}

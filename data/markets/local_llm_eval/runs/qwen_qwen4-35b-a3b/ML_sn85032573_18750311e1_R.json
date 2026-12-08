@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nN\tBoth images show page 2, which is a dealer's \"WHOLESALE AND RETAIL PRICES Current\" selling list (store advertisement), including sections such as CATTLE—WHOLESALS and GRAIN, ETC.; per the rules a store retail/selling list is not a market report, so no rows transcribed.",
+ "usage": {
+  "prompt_tokens": 1878,
+  "completion_tokens": 2092,
+  "total_tokens": 3970,
+  "cost": 0.0008658,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0008658,
+   "upstream_inference_prompt_cost": 0.00011268,
+   "upstream_inference_completions_cost": 0.00075312
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2014,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 9.21,
+ "cost": 0.0008658,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn85032573_18750311e1_R",
+ "extra": {}
+}

@@ -1,11 +1,11 @@
 {
- "ok": false,
- "text": "",
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.06 0.70 0.18 0.84\tL\tWICHITA MARKETS.\tWichita\tCorrected Wednesday\t\t\n\t\tWheat\tNo. 2\t60@65\tper bu\tb\t1\nR\t1\t0.5 0.1 0.7 0.3\tD\tCHICAGO GRAIN\tChicago\t\t\t\nR\t1\t0.5 0.1 0.7 0.3\tD\tST. LOUIS GRAIN AND PRODUCE\tSt. Louis\t\t\t\nR\t1\t0.5 0.1 0.7 0.3\tD\tKANSAS CITY LIVE STOCK\tKansas City\t\t\t\nR\t1\t0.5 0.1 0.7 0.3\tD\tCHICAGO LIVE STOCK\tChicago\t\t\t\nN\t1\tMarket reports are distant (Chicago, St. Louis, Kansas City) per rules. Wichita Markets is local.",
  "usage": {
-  "prompt_tokens": 4767,
-  "completion_tokens": 16000,
-  "total_tokens": 20767,
-  "cost": 0.0044767,
+  "prompt_tokens": 4769,
+  "completion_tokens": 213,
+  "total_tokens": 4982,
+  "cost": 0.00043199,
   "is_byok": false,
   "prompt_tokens_details": {
    "cached_tokens": 0,
@@ -14,21 +14,21 @@
    "video_tokens": 0
   },
   "cost_details": {
-   "upstream_inference_cost": 0.0044767,
-   "upstream_inference_prompt_cost": 0.0004767,
-   "upstream_inference_completions_cost": 0.004
+   "upstream_inference_cost": 0.00043199,
+   "upstream_inference_prompt_cost": 0.000405365,
+   "upstream_inference_completions_cost": 2.6625e-05
   },
   "completion_tokens_details": {
-   "reasoning_tokens": 16000,
+   "reasoning_tokens": 0,
    "image_tokens": 0,
    "audio_tokens": 0
   }
  },
- "provider": "Parasail",
- "finish": "length",
- "seconds": 146.16,
- "cost": 0.0044767,
- "error": "empty reply",
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 2.36,
+ "cost": 0.00043199,
+ "error": null,
  "model": "qwen/qwen3.5-9b",
  "id": "ML_sn83045705_18840530e1",
  "extra": {}

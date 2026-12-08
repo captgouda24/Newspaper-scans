@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\nR\t1\t0.0 0.0 0.139 0.246\tD\tCHICAGO STOCK MARKET.\tChicago\tDecember 24\nR\t1\t0.0 0.25 0.139 0.503\tD\tK. C. PRODUCE MARKET.\tKansas City, Mo.\tDecember 24\nR\t1\t0.0 0.5 0.139 0.753\tD\tK. C. STOCK MARKET.\tKansas City, Mo.\tDecember 24\nR\t2\t0.0 0.0 0.139 0.346\tL\tHOME MARKETS.\t\tCorrected Wednesday\n\t\tWheat\tNo. 2\t75@85\tper bu\tb\t1\n\t\tWheat\tNo. 3\t65@70\tper bu\tb\t1\n\t\tWheat\trejected\t60\tper bu\tb\t1\n\t\tOats\t\t176\tper bu\tb\t1\n\t\tCorn\t\tFrom wagons\t24@25\tper bu\tb\t1\n\t\tPotatoes\tDealers prices\twholesale\tEarly rose\t25@27\tper bu\tb\t1\n\t\tPotatoes\tDealers prices\twholesale\tPeach Bows\t45@50\tper bu\tb\t1\n\t\tFlour\tWholesale, choice Family\tXXXX\t27 75\tper bbl\tb\t1\n\t\tFlour\tWholesale, choice Family\tGolden Eagle\t25\tper bbl\tb\t1\n\t\tFlour\tWholesale, choice Family\tDexter\t22 19\tper bbl\tb\t1\n\t\tFlour\tWholesale, choice Family\tWestern Rose\t21 50\tper bbl\tb\t1\n\t\tFlour\tWholesale, choice Family\tWaldron W.\t22 75\tper bbl\tb\t1\n\t\tFlour\tWholesale, choice Family\tXXX\t22\tper bbl\tb\t1\n\t\tButter\tWholesale\t12 1/2@13\tper lb\tb\t1\n\t\tButter\tretail\t15@16\tper lb\tb\t1\n\t\tOnions\t\t50\tper bushel\tb\t1\n\t\tOnions\tretail\t50@75\tper bushel\tb\t1\n\t\tPoultry\tChickens\t1 50@2 00\tper dozen\tb\t1\n\t\tPoultry\tChickens\tretail\t1 75@2 00\tper dozen\tb\t1\n\t\tPoultry\tTurkeys\tdressed\tretail\t1 50@2 00\tper dozen\tb\t1\n\t\tPoultry\tGeese\tdressed\tretail\t1 50@2 00\tper dozen\tb\t1\n\t\tPoultry\tDucks\tdressed\tretail\t2 00@2 25\tper dozen\tb\t1\n\t\tBroomcorn\t\t80 90\tper ton\tb\t1\n\t\tBacon\tretail\t1 00\tper side\tb\t1\n\t\tHams\tretail\t1 75\tper lb\tb\t1\n\t\tHoney\t\t35\tper pound\tb\t1\n\t\tChamberberries\t\t45\tper bbl\tb\t1\n\t\tOranges\t\t25\tper bbl\tb\t1\n\t\tBeef Cows\t\t2 1/4@2 3/4\tper head\tb\t1\n\t\tBeef Steers\t\t2 1/4@2 3/4\tper head\tb\t1\n\t\tVeal\t\t1 40@1 45\tper head\tb\t1\n\t\tMutton\t\t2 00@2 30\tper head\tb\t1\n\t\tHogs\t\t2 00@2 25\tper cwt\tb\t1\nR\t3\t0.0 0.0 0.139 0.246\tD\tST. LOUIS PRODUCE MARKET.\tSt. Louis\tDecember 24\nR\t3\t0.0 0.25 0.139 0.503\tD\tST. LOUIS STOCK MARKET.\tSt. Louis\tDecember 24\nR\t3\t0.0 0.5 0.139 0.753\tD\tCHICAGO PRODUCE MARKET.\tChicago\tDecember 24",
+ "usage": {
+  "prompt_tokens": 4613,
+  "completion_tokens": 1083,
+  "total_tokens": 5696,
+  "cost": 0.000562575,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000562575,
+   "upstream_inference_prompt_cost": 0.000345975,
+   "upstream_inference_completions_cost": 0.0002166
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 18.23,
+ "cost": 0.000562575,
+ "error": null,
+ "model": "mistralai/mistral-small-3.2-24b-instruct",
+ "id": "ML_sn84027691_18781226e1",
+ "extra": {}
+}

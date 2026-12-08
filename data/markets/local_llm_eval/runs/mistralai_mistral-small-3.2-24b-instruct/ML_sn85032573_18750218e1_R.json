@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nR\t1\t0.524 0.105 0.66 0.331\tL\tWholesale and Retail Prices\t\tCorrected Wednesday\t\n\t\tWheat, Fall\t\t1 06\tper bu\tb\t1\n\t\tCorn, per bushel\t\t1 15\tper bu\tb\t1\n\t\tOats\t\t75\tper bu\tb\t1\n\t\tHay, per ton\t\t4 80\tper ton\tb\t1\n\t\tBeef cattle gross\t\t2 50@4 00\tper head\tb\t1\n\t\tPork, live\t\t3 50@4 00\tper head\tb\t1\n\t\tSheep\t\t2 00@4 00\tper head\tb\t1\n\t\tVeal calf, each\t\t5 00@7 00\tper head\tb\t1\n\t\tApples\t\t1 50@2 00\tper bu\tb\t1\n\t\tTapsu\t\t75\tper bu\tb\t1\n\t\tButter\t\t40\tper lb\tb\t1\n\t\tCabbage, per head\t\t12 1/2\tper head\tb\t1\n\t\tNew Potatoes, per bushel\t60\tper bu\tb\t1\n\t\tSpring Chickens, per dozen\t1 50\tper dozen\tb\t1\nN\tImage 1 is a subset of Image 2, showing a detailed section of the wholesale and retail prices.",
+ "usage": {
+  "prompt_tokens": 2769,
+  "completion_tokens": 355,
+  "total_tokens": 3124,
+  "cost": 0.000278675,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000278675,
+   "upstream_inference_prompt_cost": 0.000207675,
+   "upstream_inference_completions_cost": 7.1e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 3.76,
+ "cost": 0.000278675,
+ "error": null,
+ "model": "mistralai/mistral-small-3.2-24b-instruct",
+ "id": "ML_sn85032573_18750218e1_R",
+ "extra": {}
+}

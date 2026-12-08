@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nR\t1\t0.43 0.69 0.57 0.88\tD\tTHE MARKETS.\tVarious\t\t\t\nR\t2\t0.43 0.43 0.57 0.60\tL\tToledo Market.\tToledo\t\n\t\tFlour, per cwt.\t\t2.30\tper cwt\ts\t1\n\t\tHogs, Live, per cwt.\t\t5.80@6.00\tper cwt\ts\t1\n\t\tWheat, No. 1\t\t68c\tper bu\ts\t1\n\t\tWheat, No. 2\t\t60c\tper bu\ts\t1\n\t\tWheat, \"Rejected\"\t\t57c\tper bu\ts\t1\n\t\tBarley, No. 2\t\t1.05@\tper bu\ts\t1\n\t\tBarley, \"Rejected\"\t\t95c\tper bu\ts\t1\n\t\tOats\t\t85c\tper bu\ts\t1\n\t\tOats, \"Rejected\"\t\t35@40\tper bu\ts\t1\n\t\tFlax Seed, Corn-Shelled\t\t1.40@1.50\tper bu\ts\t1\n\t\tCorn-In the ear.\t\t42c\tper bu\ts\t1\n\t\tOnions.\t\t1.00@\tper cwt\ts\t1\n\t\tPotatoes\t\t40c\tper cwt\ts\t1\n\t\tButter, per lb.\t\t18c@\tper lb\ts\t1\n\t\tLard.\t\t15c@\tper lb\ts\t1\n\t\tEggs, Doz.\t\t15c\tper doz\ts\t1\n\t\tTurkey, Live.\t\t6c\tper lb\ts\t1\n\t\tChickens, Live.\t\t3c\tper lb\ts\t1\n\t\tIllinois Apples, bbl. 3.25, Retail.\t\t\t\n\t\tMichigan Apples, bbl. 4.25, Retail.\t\t\t\nN\tImage 1 contains several distant market reports (Cornwall, Toledo, Cleveland, Buffalo) which are noted as distant per rules.",
+ "usage": {
+  "prompt_tokens": 1482,
+  "completion_tokens": 490,
+  "total_tokens": 1972,
+  "cost": 0.0002952,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0002952,
+   "upstream_inference_prompt_cost": 0.0001482,
+   "upstream_inference_completions_cost": 0.000147
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "CoreWeave",
+ "finish": "stop",
+ "seconds": 4.08,
+ "cost": 0.0002952,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_sn84038485_18741224e1",
+ "extra": {}
+}

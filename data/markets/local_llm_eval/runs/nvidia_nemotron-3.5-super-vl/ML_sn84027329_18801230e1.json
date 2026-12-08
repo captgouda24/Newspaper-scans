@@ -1,0 +1,35 @@
+{
+ "ok": false,
+ "text": "",
+ "usage": {
+  "prompt_tokens": 1783,
+  "completion_tokens": 16000,
+  "total_tokens": 17783,
+  "cost": 0.00736761,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 768,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00736761,
+   "upstream_inference_prompt_cost": 0.00016761,
+   "upstream_inference_completions_cost": 0.0072
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 16000,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "River",
+ "finish": "length",
+ "seconds": 139.33,
+ "cost": 0.00736761,
+ "error": "empty reply",
+ "model": "nvidia/nemotron-3.5-super-vl",
+ "id": "ML_sn84027329_18801230e1",
+ "extra": {}
+}

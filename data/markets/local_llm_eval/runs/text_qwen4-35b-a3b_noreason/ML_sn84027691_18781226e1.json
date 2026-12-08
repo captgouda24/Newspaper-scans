@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\nR\t2\t0.856 0.548 0.995 0.797\tD\tCHICAGO STOCK MARKET\tChicago\tDecember 31\t\t\nR\t1\t0.856 0.0 0.995 0.346\tL\tHOME MARKETS.\t\t\tCity market report; town not named in the heading, recorded as local\n\tHay\tChoice\t57 00\tper ton\tu\t1\n\tHay\tto choice\t?\tper ton\tu\t0\n\tRye\t?\t35c\tper bushel\tu\t1\n\tBarley\t?\t23@25\tper barrel\tu\t1\n\tEggs\tfresh\t?\tper dozen\tu\t0\n\tLard\t?\t?\tper lb\tu\t0\n\tWheat\tNo. 2\t7?s\tper bushel\tu\t1\n\tWheat\tNo. 3\t5?\tper bushel\tu\t0\n\tWheat\trejected\t60\tper bushel\tu\t1\n\tCorn\t?\t10c\tper bushel\tu\t1\n\tCorn from wagons\t?\t21\tper bushel\tu\t1\n\tPotatoes\tEarly Rose\t?\tper bushel\tu\t0\n\tPotatoes\t?\t?\tper bushel\tu\t0\n\tFlour\tChoice Family XXXX\t?\t?\tu\t0\n\tFlour\tGolden Rattle\t?\t?\tu\t0\n\tFlour\tDexter\t?\t?\tu\t0\n\tFlour\tWestern Rose\t?\t?\tu\t0\n\tFlour\tWaldron W.\t?\t?\tu\t0\n\tFlour\tPremium XXXX\t?\t?\tu\t0\n\tButter\t?\t?\t?\tu\t0\n\tBeans\t?\t?\tper ton\tu\t0\n\tOnions\t?\t?\tper bushel\tu\t0\n\tPoultry\tChickens\t?\t?\teach\tu\t0\n\tPoultry\tTurkeys\tdressed\t10c\tper pound\tu\t1\n\tPoultry\tCheese\t?\t10c\tper pound\tu\t1\n\tMush\t?\t?\tper ton\tu\t0\n\tBacon\tSides\t?\t10c\t?\tu\t0\n\tHoney\t?\t?\tper pound\tu\t0\n\tCider\t?\t?\tper bbl\tu\t0\n\tCider Vinegar\t?\t?\tper bbl\tu\t0\nR\t2\t0.856 0.0 0.995 0.346\tD\tNEW YORK MONEY MARKET\tNew York\tDecember 2?\t\t\nR\t2\t0.856 0.0 0.995 0.346\tD\tNEW YORK PRODUCE MARKET\tNew York\tDecember 31\t\t\nR\t3\t0.858 0.315 0.996 0.563\tD\tST. LOUIS PRODUCE MARKET\tSt. Louis\tDecember 24\t\t\nR\t3\t0.858 0.315 0.996 0.563\tD\tST. LOUIS STOCK MARKET\tSt. Louis\tDecember 2?\t\t\nR\t3\t0.858 0.315 0.996 0.563\tD\tCHICAGO PRODUCE MARKET\tChicago\tDecember 31\t\t\nN\tHome Markets heading has no town name; treated as local. Prices are heavily garbled by OCR and many values are illegible (marked legible 0). Kansas City Produce Market and Kansas City Stock Market also appear in image 1 but fall outside its page box; they are distant city reports and are omitted per rules.",
+ "usage": {
+  "prompt_tokens": 4957,
+  "completion_tokens": 843,
+  "total_tokens": 5800,
+  "cost": 0.0006009,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0006009,
+   "upstream_inference_prompt_cost": 0.00029742,
+   "upstream_inference_completions_cost": 0.00030348
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 4.88,
+ "cost": 0.0006009,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn84027691_18781226e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ },
+ "input": "ocr_text"
+}

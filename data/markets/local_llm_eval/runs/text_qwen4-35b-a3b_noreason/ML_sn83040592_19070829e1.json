@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.339 0.72 0.52 0.984\tL\tPAY THE Best Prices at all times for the following.\tunknown\t\t\n\t\tunspecified\tHens\t\t07\tper pound\tu\t1\n\t\tunspecified\tSpring chicken\t2 1/2 lb and over\t09\tper lb\tu\t1\n\t\tunspecified\tBroilers\t1 1/2 to 2 lbs\t09\tper lb\tu\t1\n\t\tunspecified\tRoosters\told\t15\teach\tu\t1\n\t\tunspecified\tRoosters\tyoung\t19\teach\tu\t1\n\t\tunspecified\tTurkeys\t\t07\tper lb\tu\t1\n\t\tunspecified\tYoung gobblers\t\t07\tper lb\tu\t1\n\t\tunspecified\tOld gobblers\t\t07\tper lb\tu\t1\n\t\tunspecified\tGoose\t\t04\tper lb\tu\t1\n\t\tunspecified\tDucks\t\t09\tper lb\tu\t1\n\t\tunspecified\tYoung ducks\t\t06\tper lb\tu\t1\n\t\tunspecified\tEggs\t\t19\tper dozen\tu\t1\n\t\tunspecified\tButter\t\t14\tper lb\tu\t1\n\t\tunspecified\tGreen hides\t\t08\tper lb\tu\t1\nN\tMarket place not clearly identified from OCR; heading appears to be a dealer's buying list. \"Boosters\" corrected to \"Roosters\", \"Batter\" to \"Butter\", \"bides\" to \"hides\", \"Docks\" to \"Ducks\", \"Sen\" to \"Sea\" or similar. Prices subject to market change noted.",
+ "usage": {
+  "prompt_tokens": 1449,
+  "completion_tokens": 377,
+  "total_tokens": 1826,
+  "cost": 0.00022266,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00022266,
+   "upstream_inference_prompt_cost": 8.694e-05,
+   "upstream_inference_completions_cost": 0.00013572
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 2.39,
+ "cost": 0.00022266,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn83040592_19070829e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ },
+ "input": "ocr_text"
+}

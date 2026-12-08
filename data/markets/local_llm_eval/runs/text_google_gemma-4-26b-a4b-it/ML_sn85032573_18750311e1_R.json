@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t2\nR\t2\t0.645 0.025 0.79 0.975\tD\tWichita Wholesale and Retail Prices Current.\tWichita\t\t\t\n\t\tTEAS\tImperial\tJo SMI\tper lb\tu\t1\n\t\tTEAS\tJapan\t90 I ol 3\tper lb\tu\t1\n\t\tCOFFEE\tJava\t33\tper lb\tu\t1\n\t\tCOFFEE\tNew Orleans\t19 liH\tper lb\tu\t1\n\t\tCOFFEE\tNew York\tUK Wi I\tper lb\tu\t1\n\t\tTOBACCO\tSattiral Leaf\t0.3.1:0\tper lb\tu\t1\n\t\tCATTLE\tBeef cattle grou\t1 in vj\tper head\tu\t1\n\t\tCATTLE\tPork, live\t3 UH-H\tper head\tu\t1\n\t\tCATTLE\tVeal calf\t1 0\"(T 00\teach\tu\t1\n\t\tGRAIN\tWheat, Fall\t1 00\tper bu\tu\t1\n\t\tGRAIN\tCorn, jter btuhel\tso\tper bu\tu\t1\n\t\tFISH\tSo. 1 Slakerel\t11 5 li\tper bbl\tu\t1\n\t\tFISH\tSo. -1 do.\t19 50 i;i.\tper bbl\tu\t1\n\t\tFISH\tSmoked dj. Iiox\tt5\tper box\tu\t1\n\t\tFRUIT\tRaising, seedless\t4 00 2.1\tper bu\tu\t1\n\t\tFRUIT\tdo. lajers\t4 Si 25\tper bu\tu\t1\n\t\tFRUIT\tCurrants\t19 12'\tper bu\tu\t1\n\t\tFRUIT\tApples\t14'i\tper bu\tu\t1\n\t\tFRUIT\tPeaches\tli 12'\tper bu\tu\t1\n\t\tNUTS\tAlmonds\t2 S3\tper lb\tu\t1\n\t\tNUTS\tFilberts\tId 3.1\tper lb\tu\t1\n\t\tNUTS\tEnglish Walnuts\t23 S.\tper lb\tu\t1\n\t\tNUTS\tPecans\t20 20\tper lb\tu\t1\n\t\tNUTS\tFigs\t23 10\tper lb\tu\t1\n\t\tLIQUORS\tAlcohol\t3 W 3 00\tper gal\tu\t1\n\t\tLIQUORS\tOld rye whiskies\t100 H 00\tper gal\tu\t1\n\t\tSPICES\tBlack Peppcr\t52\tper lb\tu\t1\n\t\tSPICES\tNutiiK'S-So.\t140\tper lb\tu\t1\n\t\tSPICES\tMustird\t35\tper lb\tu\t1\n\t\tOILS\tUnseed, billed\t15\tper gal\tu\t1\n\t\tOILS\tLard oil\tton\tper ton\tu\t1\n\t\tBUILDING\tOak trained\t15'ne\tper lb\tu\t1\n\t\tBUILDING\tTarred b-uid\t3\tper unit\tu\t1\n\t\tBUILDING\tTarred looflns\t4\tper unit\tu\t1\n\t\tTIMBER\twill I timber\t3A\tper unit\tu\t1\n\t\tTIMBER\ttnrb\t3J?s.4re4. M.94\tper unit\tu\t1\n\t\tHAY\tHayjoaker\tU\tper unit\tu\t1\nN\tThe report is for Wichita, which is a major city/wholesale center; however, the prompt asks to transcribe local markets. Wichita is the primary market for this region. The text is very noisy OCR.",
+ "usage": {
+  "prompt_tokens": 6754,
+  "completion_tokens": 853,
+  "total_tokens": 7607,
+  "cost": 0.00064389696,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00064389696,
+   "upstream_inference_prompt_cost": 0.00041631656,
+   "upstream_inference_completions_cost": 0.0002275804
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Io Net",
+ "finish": "stop",
+ "seconds": 7.83,
+ "cost": 0.00064389696,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_sn85032573_18750311e1_R",
+ "extra": {},
+ "input": "ocr_text"
+}

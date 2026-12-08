@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.651 0.0 0.888 0.323\tL\tTHE MARKET REPORT.\tWarren, Ohio\tApril 16, 1872\n\t\tBeans\t\t2.00\tper bushel\tb\t1\n\t\tFlour\t\t7.50 to 9.50\tper bbl\tb\t1\n\t\tHay\t\t8.00@18.00\tper ton\tb\t1\n\t\tOats\t\t40c\tper bushel\tb\t1\n\t\tCorn (old)\t35c\tper bushel\tb\t1\n\t\tCorn (shelled)\t65c\tper bushel\tb\t1\n\t\tDried Apples\t2 to 2.50\tper bbl\tb\t1\n\t\tButter (fresh roll)\t32c\tper lb\tb\t1\n\t\tTallow\t\t6 to 7c\tper lb\tb\t1\n\t\tCheese (factory)\t12c\tper lb\tb\t1\n\t\tHams (country cured)\t9c\tper lb\tb\t1\n\t\tEggs\t\t16c\tper dozen\tb\t1\n\t\tLard (country rendered)\t8c\tper lb\tb\t1\n\t\tPork\t\t1.50@2.50\tper cwt\tb\t1\n\t\tPotatoes\t\t50c\tper bbl\tb\t1\n\t\tFlax Seed\t\t1.75\tper bbl\tb\t1\n\t\tPoultry (turkeys live)\t10c\tper lb\tb\t1\n\t\tPoultry (chickens live)\t7c\tper lb\tb\t1\n\t\tHides (green)\t75c\tper hide\tb\t1\n\t\tHides (calf skins)\t12.50\tper dozen\tb\t1\nR\t3\t0.645 0.215 0.755 0.535\tD\tCleveland Wholesale Market.\tCleveland\tApril 15, 1872\nR\t3\t0.649 0.467 0.79 0.775\tD\tButter and Cheese Market.\tNew York\tApril 15, 1872\nR\t3\t0.649 0.467 0.79 0.775\tD\tEast Liberty Live Stock Market.\tEast Liberty, PA\tApril 15, 1872\nR\t3\t0.649 0.467 0.79 0.775\tD\tPhiladelphia Live Stock Market.\tPhiladelphia\tApril 15, 1872\nR\t3\t0.649 0.467 0.79 0.775\tD\tNew York Live Stock Market.\tNew York\tApril 15, 1872\nN\tImage 1 contains distant market reports for New York, Pittsburgh, East Liberty, Philadelphia, and New York Live Stock Market.",
+ "usage": {
+  "prompt_tokens": 4942,
+  "completion_tokens": 716,
+  "total_tokens": 5658,
+  "cost": 0.00051385,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00051385,
+   "upstream_inference_prompt_cost": 0.00037065,
+   "upstream_inference_completions_cost": 0.0001432
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 11.63,
+ "cost": 0.00051385,
+ "error": null,
+ "model": "mistralai/mistral-small-3.2-24b-instruct",
+ "id": "ML_sn84028385_18720417e1_R",
+ "extra": {}
+}

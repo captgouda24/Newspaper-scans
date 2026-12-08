@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t8 8 8 8 8\nR\t8\t0.687 0.80 0.852 0.94\tD\tCHICAGO LIVE STOCK MARKET\tChicago\tOct. 16\t\t\t\nR\t8\t0.687 0.90 0.852 1.0\tD\tDAILY MOVEMENT OF PRODUCE\tChicago\tOct. 16\t\t\t\nR\t8\t0.689 0.10 0.986 0.30\tD\tCHICAGO GRAIN MARKET\tChicago\tOct. 16\t\t\t\nR\t8\t0.689 0.30 0.986 0.40\tD\tCHICAGO PRODUCE MARKET\tChicago\tOct. 16\t\t\t\nR\t8\t0.689 0.40 0.986 0.47\tD\tNEW YORK PRODUCE MARKET\tNew York\tOct. 16\t\t\t\nR\t8\t0.689 0.47 0.986 0.53\tD\tKANSAS CITY LIVE STOCK\tKansas City\tOct. 16\t\t\tKansas City stock yards sales reported by Clay, Robinson & Co.\nR\t8\t0.83 0.50 0.99 0.60\tL\tTOPEKA MARKET (LIVE STOCK)\tTopeka\tOct. 16\tfurnished by Chas. Wolff Packing Co.\tPacking company buying prices in the paper's own town. Some hog and steer figures garbled in OCR.\n\t\tHogs\tMixed and butchers\t5.90@6.10\t\tb\t1\n\t\tHogs\tHeavy\t?\t\tb\t0\n\t\tHogs\tLight\t?\t\tb\t0\n\t\tCattle\tGood to choice corn fed\t4.76@6.3?\t\tb\t0\nR\t8\t0.83 0.66 0.99 0.73\tL\tBUTTER AND EGGS\tTopeka\tOct. 16\tfurnished by a creamery\tSource is unclear; the quoted prices are Chicago and New York, and the place is inferred from the local heading.\n\t\tEggs\tChicago\t20\t\tu\t1\n\t\tEggs\tNew York\t23@25\t\tu\t1\n\t\tButter\tCreamery, Chicago\t2?\t\tu\t0\n\t\tButter\tCreamery, New York\t30@31\t\tu\t1\n\t\tButter\tCreamery, Elgin\t29\t\tu\t1\nR\t8\t0.83 0.76 0.99 0.93\tL\tTOPEKA HIDE MARKET\tTopeka\tOct. 16\tquotations furnished by James C. Smith Hide Co., 108 East Third St.\tWool and hide prices are partly garbled in OCR; uncertain digits marked ?.\n\t\tHides\tDry flint, heavy\t17\tper lb\ts\t1\n\t\tHides\tDry flint, fallen heavy\t?\tper lb\ts\t0\n\t\tHides\tDry flint, light, under 16 lbs\t?\tper lb\ts\t0\n\t\tHides\tDry flint, culls\t10\tper lb\ts\t1\n\t\tHides\tDry salt, heavy\t13\tper lb\ts\t1\n\t\tHides\tDry salt, light, under 16 lbs\t12\tper lb\ts\t1\n\t\tHides\tGreen salted, short haired, No. 1\t12\tper lb\ts\t1\n\t\tTallow\t\t6.4?\tper lb\ts\t0\n\t\tWool\tKansas, Nebraska, Oklahoma, bright medium\t1?@13\tper lb\ts\t0\n\t\tWool\tKansas, Nebraska, Oklahoma, dark medium\t1?@12\tper lb\ts\t0\n\t\tWool\tKansas, Nebraska, Oklahoma, light fine\t1?@1?\tper lb\ts\t0\n\t\tWool\tKansas, Nebraska, Oklahoma, heavy fine\t1?@1?\tper lb\ts\t0\n\t\tWool\tColorado, New Mexico, Texas, light medium\t1?@1?\tper lb\ts\t0\n\t\tWool\tColorado, New Mexico, Texas, heavy fine\t12@16\tper lb\ts\t0\nR\t8\t0.83 0.89 0.99 0.97\tL\tTOPEKA GRAIN MARKET\tTopeka\tOct. 16\tfurnished by J. B. Billard, corner Kansas ave. and Curtis\t\n\t\tKaffir corn\tPer cwt\t1.2?@1.?0\t\tb\t0\n\t\tWheat\t\t85@90\t\tb\t1\n\t\tOats\t\t44@45\t\tb\t1\n\t\tCorn\t\t66\t\tb\t1\nR\t8\t0.83 0.47 0.99 0.76\tL\tWHOLESALE FRUIT AND PRODUCE MARKET\tTopeka (inferred)\tOct. 16\tfurnished by Kam'l K. Lux, commission merchant\tMarket place not printed; recorded as local because the paper is in Topeka and the dealer's list is printed in its market pages. Only a few of the many rows are transcribed.\n\t\tApples\tBarreled Jonathan, per bbl\t4.?\t\tu\t0\n\t\tApples\tBarreled Grimes Golden, per standard bu bbl\t\tper bu bbl\tu\t1\n\t\tApples\tWinter Winesap, per standard 3 bu bbl\t4.25\tper bbl\tu\t1\n\t\tApples\tWinter Ben Davis, per standard 3 bu bbl\t3.50\tper bbl\tu\t1\n\t\tApples\tWinter Gano, per standard bu bbl\t3.75\tper bbl\tu\t1\n\t\tCranberries\t\t7.?\tper bbl\tu\t0\nN\tMarket report hint \"Topeka\" comes from the paper's own heading; the Wolff packing list and Billard grain list are dated Oct. 16. Several hide, wool, and fruit figures are too garbled to read reliably.",
+ "usage": {
+  "prompt_tokens": 8560,
+  "completion_tokens": 7513,
+  "total_tokens": 16073,
+  "cost": 0.0046125,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0046125,
+   "upstream_inference_prompt_cost": 0.000856,
+   "upstream_inference_completions_cost": 0.0037565
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 5656,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 32.43,
+ "cost": 0.0046125,
+ "error": null,
+ "model": "anthropic/claude-haiku-5.5",
+ "id": "ML_sn82016014_19111016e1",
+ "extra": {},
+ "input": "ocr_text"
+}

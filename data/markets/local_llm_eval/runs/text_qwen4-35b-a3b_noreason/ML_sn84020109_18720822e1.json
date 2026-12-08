@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nR\t1 2\t0.813 0.191 0.95 0.54\tL\tMARKET REPORTS.\tBrownville?\t\tCorrected weekly by...\tThe town is not certain from the OCR; recorded as local per rules.\n\t\tProduce and Provision\tSpring Wheat\t?@?\tcts. per bushel\tu\t0\n\t\tProduce and Provision\tYellow Corn\t?\tcts.\tu\t0\n\t\tProduce and Provision\tWhite Corn\t?\tcts.\tu\t0\n\t\tProduce and Provision\tOats\t?\tcts.\tu\t0\n\t\tProduce and Provision\tRye\t?\tcts.\tu\t0\n\t\tProduce and Provision\tBarley\t20@27\tcts.\tu\t1\n\t\tProduce and Provision\tFlour\tbest quality\t?$?@?$\t\tu\t0\n\t\tProduce and Provision\tFlour\tSpring\t$1.00\t\tu\t1\n\t\tProduce and Provision\tChickens\tlive\t?$?@?$\tper dozen\tu\t0\n\t\tProduce and Provision\tButter\tchoice\t?@?\tcts.\tu\t0\n\t\tProduce and Provision\tEggs\t?\t?\tcts.\tu\t0\n\t\tProduce and Provision\tPotatoes\t?\tcts.\tu\t0\n\t\tProduce and Provision\tCanvas-backed Beans\t?\t?\tcts.\tu\t0\n\t\tProduce and Provision\tBeans\tcountry\t?\tcts.\tu\t0\n\t\tProduce and Provision\tShoulders\t?\tcts.\tu\t0\n\t\tProduce and Provision\tSides\t?\tcts.\tu\t0\n\t\tProduce and Provision\tHogs?\t?\tcts.\tu\t0\n\t\tGroceries\tSugar\tNew York A\t?\tfor $1\tu\t0\n\t\tGroceries\tSugar\tNew Orleans\t?\tcts. for $1\tu\t0\n\t\tGroceries\tCoffee\tchoice\t? to ?\tcts. to the $1\tu\t0\n\t\tGroceries\tImperial Tea\t?\t?$?@?$\t\tu\t0\n\t\tGroceries\tGun Powder Tea\t?\t?$?@?$\t\tu\t0\n\t\tGroceries\tJapan Tea\t?\t?$?@?$\t\tu\t0\n\t\tGroceries\tBlack Tea\t?\t75@?$\tper lb\tu\t0\n\t\tGroceries\tDried Apples\t?\t?\tcts.\tu\t0\n\t\tGroceries\tDried Peaches\t?\t?\tcts.\tu\t0\n\t\tGroceries\tRice\t?\t?\tcts.\tu\t0\n\t\tGroceries\tCheese\tN.Y. Factory\t?\tcts.\tu\t0\n\t\tGroceries\tSalt\tNew York\t?$\t\tu\t0\n\t\tGroceries\tSalt\tOhio River\t?$?@?$\t\tu\t0\n\t\tGroceries\tSyrup\tcommon\t?\tcts.\tu\t0\n\t\tGroceries\tSyrup\tgolden\t$1.00\t\tu\t1\n\t\tGroceries\tSyrup\tsugar loaf\t$1.25\t\tu\t0\n\t\tGroceries\tCoal Oil\t?\tcts.\tu\t0\n\t\tGroceries\tMackerel\tNo. 3\t?$?@?$\tper kit\tu\t0\n\t\tGroceries\tWhite Fish\tNo. 1\t?$?@?$\tper kit\tu\t0\n\t\tGroceries\tPure Cider Vinegar\t?\t?\tcts.\tu\t0\n\t\tLive Stock\tCattle\t?\texceedingly dull; see note\t\t\tu\t0\n\t\tLive Stock\tSteers corn fed\t?\t?\tcts. per lb\tu\t0\n\t\tLive Stock\tSteers grass fed\t?\t?$?@?$\t\tu\t0\n\t\tLive Stock\tCows\t?\t?$?\t\tu\t0\n\t\tLive Stock\tHogs\tactive\t?\t\tu\t0\n\t\tLive Stock\tSheep\t?\t?$?@?\tper head\tu\t0\nN\tImages 1 and 2 overlap heavily (same market report); transcribed once. The market_place is uncertain — possibly Brownville, Nebraska based on nearby text mentioning Brownville and Tecumseh. The Live Stock section heading is badly garbled in OCR (\"coiski:ctei wki:ki.i n sfcor mioniCKLK\"). Most prices are illegible due to severe OCR corruption of old print.",
+ "usage": {
+  "prompt_tokens": 2466,
+  "completion_tokens": 1000,
+  "total_tokens": 3466,
+  "cost": 0.000464184,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 768,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000464184,
+   "upstream_inference_prompt_cost": 0.000104184,
+   "upstream_inference_completions_cost": 0.00036
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Alibaba",
+ "finish": "stop",
+ "seconds": 8.04,
+ "cost": 0.000464184,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn84020109_18720822e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ },
+ "input": "ocr_text"
+}

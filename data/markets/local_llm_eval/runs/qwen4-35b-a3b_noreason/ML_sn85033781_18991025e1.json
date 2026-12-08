@@ -1,0 +1,39 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nR\t1\t0.45 0.24 0.84 0.78\tD\tTHE MARKETS.\tNew York, Chicago, Milwaukee, Kansas City, St. Louis, Omaha\tOct. 23\t\t\nR\t2\t0.04 0.00 0.22 0.23\tL\tOur Local Markets.\t\t\tFollowing are the prices paid by our merchants and dealers for the products named:\t\n\tb\tFat cattle\t\ton foot\t3 to 4c\tper head\tb\t1\n\tb\tHogs\talive\t4½c dressed\t5½c\tper lb\tb\t1\n\tb\tSheep\t\t3 to 4c\tper head\tb\t1\n\tb\tSpring Chickens\t\t7c\teach\tb\t1\n\tb\tButter\t\t16c\tper lb\tb\t1\n\tb\tEggs\t\t16c\tper dozen\tb\t1\n\tb\tPotatoes\tnew\t30c\tper bu\tb\t1\n\tb\tWheat\twhite\t63c\tper bu\tb\t1\n\tb\tWheat\tRed\t63c\tper bu\tb\t1\n\tb\tOats\tnew\t25c\tper bu\tb\t1\n\tb\tCorn\t\t35c\tper bu\tb\t1\n\tb\tRye\t\t52c\tper bu\tb\t1\n\tb\tBuckwheat\t\t60c\tper bu\tb\t1",
+ "usage": {
+  "prompt_tokens": 3525,
+  "completion_tokens": 320,
+  "total_tokens": 3845,
+  "cost": 0.000237,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000237,
+   "upstream_inference_prompt_cost": 0.000141,
+   "upstream_inference_completions_cost": 9.6e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Venice",
+ "finish": "stop",
+ "seconds": 2.24,
+ "cost": 0.000237,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn85033781_18991025e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ }
+}

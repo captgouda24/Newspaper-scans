@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t6\nR\t6\t0.55 0.65 0.85 0.75\tL\tLive Stock Prices Higher.\t\t\n\t\tMares\theavy\t195\tper head\ts\t1\n\t\tMules\tgood\t200\t\ts\t1\nN\tThe report mentions Norton and Fort Collins, but describes general price trends in Western Kansas and specific sales by a dealer; recorded as local because it discusses regional livestock values.",
+ "usage": {
+  "prompt_tokens": 1667,
+  "completion_tokens": 105,
+  "total_tokens": 1772,
+  "cost": 0.0001982,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0001982,
+   "upstream_inference_prompt_cost": 0.0001667,
+   "upstream_inference_completions_cost": 3.15e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "CoreWeave",
+ "finish": "stop",
+ "seconds": 0.75,
+ "cost": 0.0001982,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_sn85032585_19071019e1",
+ "extra": {},
+ "input": "ocr_text"
+}

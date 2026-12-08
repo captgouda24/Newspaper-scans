@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t4\nR\t4\t0.63 0.71 0.85 0.95\tL\tHILLSDALE MARKETS.\tHillsdale\t\tCorrected every Monday by FrUbleAc Klnyon\t\t\n\t\tPRICES PAID FOR PRODUCE.\t\n\t\tPOTATOES\tper lb\t1 1/4 0 15\tb\t1\n\t\tCORN\tper bu\t1 1/4\tb\t1\n\t\tOATS\tper bu\t1 1/4\tb\t1\n\t\tBRANS\tper bu\t80\tb\t1\n\t\tCHICKENS\tper lb\t6\tb\t1\n\t\tEGGS\tper doz\t1 1/4\tb\t1\n\t\tDRIED FRUIT\t\n\t\tApples Evaporated\tper lb\t80\tb\t1\n\t\tQuartered\tper lb\t8\tb\t1\n\t\tCherries\tper lb\t8 &\tb\t1\n\t\tPeaches\tper lb\t1 1/4\tb\t1\n\t\tCOOKED APPLES\tper bbl\t7 1/2\tb\t1\n\t\tCOW-PEAS\t\n\t\tUn-Ear\tper bu\t5/4\tb\t1\n\t\tShelled\tper bu\t35 @\tb\t1\n\t\tOATS\tper bu\t0\tb\t1\n\t\tWHEAT\t\n\t\tWhite\t58 lb test\tper bu\t85\tb\t1\n\t\tRed\t58 lb test\tper bu\t80\tb\t1\n\t\tHAY\tper ton\t5 00 @ 5 00\tb\t1\n\t\tTIMOTHY SEED\tper bu\t2 82 @ 2 88\tb\t1\n\t\tTIMOTHY HAY\tselling\tper bu\t1 60\ts\t1\nN\tOCR is very noisy; \"POTATOES, per bush Sfla 80\" interpreted as 1 1/4 0 15 based on context and common prices; \"COW-PEAS\" likely \"COW-PEAS\"; \"Un-Ear\" likely \"Un-ear\" or similar; \"5 00 @ 5 00\" for hay; \"2 82 @ 2 88\" for Timothy seed.",
+ "usage": {
+  "prompt_tokens": 2370,
+  "completion_tokens": 516,
+  "total_tokens": 2886,
+  "cost": 0.0003918,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0003918,
+   "upstream_inference_prompt_cost": 0.000237,
+   "upstream_inference_completions_cost": 0.0001548
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "CoreWeave",
+ "finish": "stop",
+ "seconds": 3.02,
+ "cost": 0.0003918,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_sn85033637_18980830e1",
+ "extra": {},
+ "input": "ocr_text"
+}

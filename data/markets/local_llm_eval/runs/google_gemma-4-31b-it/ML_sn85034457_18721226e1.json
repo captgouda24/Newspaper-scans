@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t2 4\nR\t2\t0.37 0.41 0.64 0.64\tD\tCINCINNATI MARKETS.\tCincinnati\tWEDNESDAY, DEC. 12TH\t\nR\t4\t0.42 0.43 0.59 0.63\tD\tNEW YORK.\tNew York\t\t\t\nR\t4\t0.42 0.63 0.59 0.71\tD\tCHICAGO.\tChicago\t\t\t\nR\t4\t0.42 0.71 0.59 0.78\tD\tST. LOUIS.\tSt. Louis\t\t\t\nR\t4\t0.42 0.78 0.59 0.83\tD\tCINCINNATI.\tCincinnati\t\t\t\nR\t4\t0.42 0.83 0.59 0.88\tD\tMILWAUKEE.\tMilwaukee\t\t\t\nR\t4\t0.42 0.88 0.59 0.93\tD\tCLEVELAND\tCleveland\t\t\t\nR\t4\t0.42 0.93 0.59 0.99\tD\tTOLEDO.\tToledo\t\t\t",
+ "usage": {
+  "prompt_tokens": 1800,
+  "completion_tokens": 295,
+  "total_tokens": 2095,
+  "cost": 0.0002933,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 640,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0002933,
+   "upstream_inference_prompt_cost": 0.000193,
+   "upstream_inference_completions_cost": 0.0001003
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "ModelRun",
+ "finish": "stop",
+ "seconds": 2.66,
+ "cost": 0.0002933,
+ "error": null,
+ "model": "google/gemma-4-31b-it",
+ "id": "ML_sn85034457_18721226e1",
+ "extra": {}
+}

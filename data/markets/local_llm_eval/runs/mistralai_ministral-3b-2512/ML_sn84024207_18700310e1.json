@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3 3 4\n\nR\t3\t0.473 0.306 0.64 0.568\tL\tCincinnati Market.\tCincinnati\tMarch 7\t\t\n\t\tFlour\tUnchanged\t\t\tunspecified\t0\n\t\tGrain\tWheat dull and unchanged\t\tunspecified\t0\n\t\tGrain\tCorn 68@74c.\t\t\tper bu\tb\t1\n\t\tGrain\tOats dull at 48@54c.\t\tper bu\tb\t1\n\t\tGrain\tRye dull and unchanged\t\tunspecified\t0\n\t\tGrain\tBarley neglected at 90@1 10.\t\tper bu\tb\t1\n\t\tProvisions\tMess pork sold at $26 50 for the purpose\t\tunspecified\t0\n\t\tProvisions\tBulk shoulders at 9½@03¾c, closing at the inside rate; bulk sides offered at 13c, 14½@14½c for rib, clear rib and clear\t\tunspecified\t0\n\t\tProvisions\tBacon dull; shoulders can be bought at 11½c; clear sides at 15½c; clear rib sold at 15c. Sugar cured hams dull at 17@18c. Lard dull and nominal at 14c for kettle, and 13@13½c for steam; country kettle rendered was offered at 13½c; no buyers.\t\tunspecified\t0\n\t\tProduce\tButter firm owing to light supply at 30@35c. Cheese 18@17½c, and dull. Eggs firm at 20c. Clover seed dull at 13½@14c. Timothy scarce at $1 50@1 60. Flax declining at $1 90@$2.\t\tunspecified\t0\nN\tSome prices are unclear or not fully legible; \"Wheat dull and unchanged\" and \"Barley neglected\" lack specific price ranges.\n\nR\t3\t0.485 0.744 0.64 1.00\tL\tLancaster Markets.\tLancaster\tMarch 7\t\t\n\t\tFlour\tbbl. $6 00@6 40\tper bbl\tb\t1\n\t\tWheat\tbu. 95@1 60\tper bu\tb\t1\n\t\tCorn\t\"\t55@60\tper bu\tb\t1\n\t\tRye\t\"\t65@70\tper bu\tb\t1\n\t\tBarley\t\"\t100@110\tper bu\tb\t1\n\t\tOats\t\"\t40\tper bu\tb\t1\n\t\tPotatoes\t\"\tnew 50@60\tper bu\tb\t1\n\t\tOnions\t\"\t60@80\tper bu\tb\t1\n\t\tButter\t1b. 28@30\tper lb\tb\t1\n\t\tLard\t\"\t16@18\tper lb\tb\t1\n\t\tHams\t\"\t18@20\tper lb\tb\t1\n\t\tSides\t\"\t16@12\tper lb\tb\t1\n\t\tShoulders\t\"\t15@10\tper lb\tb\t1\n\t\tTallow\t\"\t81@9\tper lb\tb\t1\n\t\tEggs\tGoz. 15\tper dozen\tb\t1\n\t\tHay\tton\t10\tper ton\tb\t1\n\t\tDried Apples 1b.\t10\tper lb\tb\t1\nN\tSome prices are in cents (c) or dollars ($) with minor formatting inconsistencies; \"Peaches\" not priced.\n\nR\t4\t0.267 0.310 0.412 0.520\tN\tCountry Produce Wanted!\tLocal advertisement, no market prices.",
+ "usage": {
+  "prompt_tokens": 4316,
+  "completion_tokens": 912,
+  "total_tokens": 5228,
+  "cost": 0.0004652,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 640,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0004652,
+   "upstream_inference_prompt_cost": 0.000374,
+   "upstream_inference_completions_cost": 9.12e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Mistral",
+ "finish": "stop",
+ "seconds": 3.95,
+ "cost": 0.0004652,
+ "error": null,
+ "model": "mistralai/ministral-3b-2512",
+ "id": "ML_sn84024207_18700310e1",
+ "extra": {}
+}

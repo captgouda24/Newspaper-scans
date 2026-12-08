@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 3\nR\t1\t0.48 0.42 0.65 0.75\tL\tTHE MARKETS.\tTipton\tNovember 27, 1872\t\t\n\t\tWheat, No. 2\tspring\t1 07\tper bu\ts\t1\n\t\tWheat, No. 3\t\t59c\tper bu\ts\t1\n\t\tCorn\t\t25@34\tper bu\ts\t1\n\t\tOats\t\t25@34\tper bu\ts\t1\n\t\tRye\t\t62@64\tper bu\ts\t1\n\t\tButter\t\t29@32\tper bu\tlb\ts\t1\n\t\tCattle\t\t3 00@4 00\tper cwt\ts\t1\n\t\tHog, live\t\t3 85@4 00\tper cwt\ts\t1\nR\t3\t0.48 0.69 0.65 0.88\tL\tDAVENPORT, November 27, 1872.\tDavenport\t\t\t\n\t\tWheat, new\t\t75@1,08\tper bu\ts\t1\n\t\tCorn\t\t20@25\tper bu\ts\t1\n\t\tOats\t\t15@20\tper bu\ts\t1\n\t\tBarley\t\t25@40\tper bu\ts\t1\n\t\tRye\t\t35@40\tper bu\ts\t1\n\t\tPotatoes, new\t\t15@22\tper bu\ts\t1\n\t\tHogs, live\t\t3 25@3 50\tper cwt\ts\t1\nR\t3\t0.48 0.88 0.61 0.98\tL\tSTANWOOD, Nov. 27, 1872.\tStanwood\t\t\t\n\t\tSpring wheat, No. 1\t\t$1,15\tper bu\ts\t1\n\t\tdo No. 2\t\t95c\tper bu\ts\t1\n\t\tdo No. 3\t\t85@90\tper bu\ts\t1\n\t\tCorn in the ear\t\t18 ots.\tper bu\ts\t1\n\t\tShelled corn\t\t20 do\tper bu\ts\t1\n\t\tOats, No. 2\t\t15 do\tper bu\ts\t1\n\t\tRejected Oats\t\t12 do\tper bu\ts\t1\n\t\tRye\t\t40 do\tper bu\ts\t1\n\t\tBarley, No. 2\t\t45 do\tper bu\ts\t1\n\t\tdo No. 3\t\t20 do\tper bu\ts\t1\n\t\tPotatoes\t\t25 do\tper bu\ts\t1\n\t\tTimothy hay\t\t22.50\tper ton\ts\t1\n\t\tLive hogs\t\t$3,25@4,00\tper cwt\ts\t1\nN\tThe \"THE MARKETS\" heading in Image 2 appears to be a local summary for Tipton based on the context of the newspaper.",
+ "usage": {
+  "prompt_tokens": 1804,
+  "completion_tokens": 725,
+  "total_tokens": 2529,
+  "cost": 0.000326622,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 768,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000326622,
+   "upstream_inference_prompt_cost": 0.000130872,
+   "upstream_inference_completions_cost": 0.00019575
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 2.01,
+ "cost": 0.000326622,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_sn84027398_18721128e1",
+ "extra": {}
+}

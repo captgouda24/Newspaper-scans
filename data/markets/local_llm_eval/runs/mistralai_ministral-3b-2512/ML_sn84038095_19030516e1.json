@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t10 10\n\nR\t10\t0.498 0.000 0.700 0.395\tL\tDenison Local Markets.\n\t\tWheat\t\t60.00\tper cwt\tb\t1\n\t\tCorn\t\t34.00\tper bu\tb\t1\n\t\tOats\t\t27.00\tper cwt\tb\t1\n\t\tHogs\t\t55c\tper lb\tb\t1\n\t\tEggs\t\t13\tper dozen\tb\t1\n\t\tButter\t\t11\tper lb\tb\t1\n\nR\t10\t0.510 0.090 0.670 0.440\tD\tLatest Chicago Markets\tChicago\tMay 15, 1908\tWEARE COMMISSION CO.\n\tWheat\tNo. 2, N.S.\t80-82\tper bu\tb\t1\n\tWheat\t3. Spr.\t73-80\tper bu\tb\t1\n\tCorn\tNo. 2\t46½-45\tper bu\tb\t1\n\tCorn\t2. W.\t46½-48\tper bu\tb\t1\n\tCorn\t2. Y.\t44½-45\tper bu\tb\t1\n\tCorn\t3. W.\t47-47½\tper bu\tb\t1\n\tCorn\t3. Y.\t47-47½\tper bu\tb\t1\n\tOats\tNo. 2\t32½-32\tper bu\tb\t1\n\tOats\t2. W.\t37-38\tper bu\tb\t1\n\tOats\t3.\t31½-32\tper bu\tb\t1\n\tOats\t3. W.\t35-36\tper bu\tb\t1\n\tOats\t4. W.\t33-34½\tper bu\tb\t1\n\tOats\tStandard\t36-37\tper bu\tb\t1\n\tCattle\tBeeves\t400-565\tper cwt\tb\t1\n\tCattle\tCows and H.\t160-450\tper head\tb\t1\n\tCattle\tStockers and Feeders\t300-490\tper head\tb\t1\n\tHogs\tLight\t615-650\tper cwt\tb\t1\n\tHogs\tMixed\t635-680\tper cwt\tb\t1\n\tHogs\tHeavy\t675-695\tper cwt\tb\t1\n\tHogs\tRough\t635-665\tper cwt\tb\t1\n\tSheep\tNatives\t625-600\tper cwt\tunspecified\t0\n\tSheep\tLambs\t450-760\tper cwt\tunspecified\t0\n\nN\tChicago distant market prices listed; note \"Established 1862\" is not a market report. Local prices for Denison are not fully visible in these images.",
+ "usage": {
+  "prompt_tokens": 3090,
+  "completion_tokens": 713,
+  "total_tokens": 3803,
+  "cost": 0.0003227,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 640,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0003227,
+   "upstream_inference_prompt_cost": 0.0002514,
+   "upstream_inference_completions_cost": 7.13e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Mistral",
+ "finish": "stop",
+ "seconds": 5.85,
+ "cost": 0.0003227,
+ "error": null,
+ "model": "mistralai/ministral-3b-2512",
+ "id": "ML_sn84038095_19030516e1",
+ "extra": {}
+}

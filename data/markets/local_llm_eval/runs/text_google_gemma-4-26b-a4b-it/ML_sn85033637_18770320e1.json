@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.743 0.88 0.88 0.486\tL\tMARKETS.\tDetroit\tMarch 19, 1877\tMARKETS. Corrected every Monday by E. A. Nirkis. Detroit, March 19, 1877.\t\n\t\tFIXTURE, white wheat\tNo. 2\t70-75\tper bu\tu\t1\n\t\tWHEAT, Extra White\tNo. 1\t40-45\tper bu\tu\t1\n\t\tWHEAT, No. 1 White\tNo. 1\t38-45\tper bu\tu\t1\n\t\tWHEAT, No. 1 White\tNo. 1\t38-44\tper bu\tu\t1\n\t\tWHEAT, Amber\tNo. 1\t30-34\tper bu\tu\t1\n\t\tWHEAT, Amber No. 1\tNo. 1\t30-34\tper bu\tu\t1\n\t\tWOOL\tNo. 1\t40-44\tper bu\tu\t1\n\t\tBLACK WHEAT\tNo. 1\t40\tper bu\tu\t1\n\t\tBLACK WHEAT, flour\tNo. 1\t35-40\tper bu\tu\t1\n\t\tOATS\tNo. 1\t24-28\tper bu\tu\t1\n\t\tCORN, Shelled\tNo. 1\t34-38\tper bu\tu\t1\n\t\tCORN, Ear\tNo. 1\t30-34\tper bu\tu\t1\n\t\tCLOVER SEED\tNo. 1\t30-34\tper bu\tu\t1\n\t\tBEANS\tNo. 1\t30-34\tper bu\tu\t1\n\t\tPOTATOES, inside Co.\tNo. 1\t10-14\tper bu\tu\t1\n\t\tPOTATOES, from abroad\tNo. 1\t8-14\tper bu\tu\t1\n\t\tPORK, In-dressed\tNo. 1\t30-34\tper bu\tu\t1\n\t\tPORK, Live\tNo. 1\t30-34\tper bu\tu\t1\n\t\tBUTTER\tNo. 1\t14-17\tper bu\tu\t1\n\t\tLARD\tNo. 1\t14\tper bu\tu\t1\n\t\tTALLOW\tNo. 1\t14\tper bu\tu\t1\n\t\tEGGS\tNo. 1\t14\tper bu\tu\t1\n\t\tGREEN APPLES\tNo. 1\t4\tper bu\tu\t1\n\t\tDRIED APPLES\tNo. 1\t4\tper bu\tu\t1\n\t\tPICKLED CUCUMBERS\tNo. 1\t8-14\tper bu\tu\t1\n\t\tTURKEY\tNo. 1\t8-14\tper bu\tu\t1\n\t\tCHICKENS\tNo. 1\t4-10\tper bu\tu\t1\n\t\tGREEN HIDES\tNo. 1\t4-6\tper bu\tu\t1\n\t\tCALF HIDES\tNo. 1\t4\tper bu\tu\t1\nR\t3\t0.75 0.39 0.87 0.66\tD\tWHEAT Holders firm\tNew York\tMarch 17\tWHEAT Holders firm; shlMier holdiug off; prices aloul same s hwtweek; No. 2 Chicago, f 1 W, WUllO Micu., nouiiuai a i o\t\nN\tThe OCR text for the Detroit market is extremely noisy; prices and grades are estimated based on the most legible digits. The \"Distant\" report for New York is inferred from the text \"New York\" appearing in the context of wheat reports.",
+ "usage": {
+  "prompt_tokens": 4506,
+  "completion_tokens": 892,
+  "total_tokens": 5398,
+  "cost": 0.000515151,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 896,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000515151,
+   "upstream_inference_prompt_cost": 0.000310437,
+   "upstream_inference_completions_cost": 0.000204714
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "NextBit",
+ "finish": "stop",
+ "seconds": 4.22,
+ "cost": 0.000515151,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_sn85033637_18770320e1",
+ "extra": {},
+ "input": "ocr_text"
+}

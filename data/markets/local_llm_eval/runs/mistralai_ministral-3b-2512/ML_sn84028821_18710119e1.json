@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.542 0.254 0.683 0.804\tL\tMILLERSBURG MARKET.\tMillerburg\tJanuary 18, 1871\tCorrected by J. & T. Herzer, General Produce and Commission Merchants\n\t\tFLOUR, Retail\tNo. 1\t96¢\tper bu\n\t\tWHEAT, No. 1\tRed\t1.00\tper bushel\n\t\tWHEAT, No. 2\tRed\t1.00\tper bushel\n\t\tRYE\t\t1.00\tper bushel\n\t\tCLAY SEED\t\t1.00\tper bushel\n\t\tCLUVER SEED\t\t1.00\tper bushel\n\t\tFLAX SEED\t\t1.00\tper bushel\n\t\tHORSE HAIR\t\t1.00\tper lb\n\t\tPOTATOES\t\t75¢\tper cwt\n\t\tBUTTER\t\t(in roll) 18¢\tper lb\n\t\tHAM\t\t10¢\tper lb\n\t\tTALLOW OIL\t\t10¢\tper gal\n\t\tAPPLES\t\tGreen\t75¢\tper bushel\n\t\tDRIED PEACHES\t\t10¢\tper lb\n\t\tFEATHERS\t\t10¢\tper lb\n\t\tWOOL\t\t15¢\tper lb\n\t\tDEESED HOG'S\t\t1.00\tper cwt\nN\tMarket prices corrected weekly; includes local produce and commodities.\n\nR\t3\t0.000 0.000 0.000 0.000\tN\t(No market report in this bbox)\nR\t3\t0.000 0.000 0.000 0.000\tN\t(Cleveland Money Market unrelated to commodities)\nR\t3\t0.000 0.000 0.000 0.000\tL\tCleveland Market.\tMillerburg (likely misplaced or unrelated to the bbox)\tJanuary 18, 1871\n\t\tFLOUR-White XX, country brands\t1.25\tper cwt\n\t\tAMBER XX\t\t1.00\tper cwt\n\t\tWHEAT-No. 1 Red Winter\t1.00\tper bushel\n\t\tWHEAT-No. 2 Red Winter\t1.00\tper bushel\n\t\tEARNS-On track\t\t1.00\tper bushel\n\t\tBARLEY-No. 1\t1.00\tper bushel\n\t\tLARD-Light rendered in kegs\t18¢\tper lb\n\t\tSMOKED MEATS-Hams\t\t1.00\tper cwt\n\t\tDRESSED HOG'S-Extra nice\t\t1.00\tper cwt\n\t\tBUTTER-Choice rice\t\t1.00\tper cwt\n\t\tAPPLES-Green\t\t1.00\tper bushel\n\t\tSEEDS-Clover Seed\t\t1.00\tper cwt\n\t\tSALT-Onondaga and Saginaw, fine\t\t1.00\tper cwt\n\nR\t3\t0.000 0.000 0.000 0.000\tL\tPITTSBURG MARKET.\tPittsburgh (likely misplaced or distant hint)\tJanuary 18, 1871\n\t\tWHEAT-White\t\t1.25\tper bushel\n\t\tWHEAT-No. 1 Red Winter\t\t1.00\tper bushel\n\t\tDATES\t\t67¢\tper bushel\n\t\tBARLEY-White Wheat\t\t1.00\tper bushel\n\t\tFLOUR-White XX\t\t1.00\tper cwt\n\t\tFLOUR-Red Winter\t\t1.00\tper cwt\n\t\tCORN-MEAL\t\t1.00\tper bushel\n\t\tBUTTER-Fresh Roll\t\t13¢\tper lb\n\t\tPOTATOES-Cured\t\t1.00\tper cwt\n\t\tCHEESE\t\t1.00\tper cwt\n\t\tSHOULDERS\t\t1.00\tper cwt\n\t\tFEATHERS\t\t1.00\tper cwt\n\t\tRAGS\t\t1.00\tper cwt\n\nN\tThe distant hint in the image (Millerburg bbox) is likely incorrect; the actual market reports are in Cleveland and Pittsburgh, but the bbox does not cover the full market listings. The image section for Pittsburgh Market is not fully captured in the provided bbox.",
+ "usage": {
+  "prompt_tokens": 1528,
+  "completion_tokens": 1134,
+  "total_tokens": 2662,
+  "cost": 0.0002086,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 640,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0002086,
+   "upstream_inference_prompt_cost": 9.52e-05,
+   "upstream_inference_completions_cost": 0.0001134
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Mistral",
+ "finish": "stop",
+ "seconds": 4.47,
+ "cost": 0.0002086,
+ "error": null,
+ "model": "mistralai/ministral-3b-2512",
+ "id": "ML_sn84028821_18710119e1",
+ "extra": {}
+}

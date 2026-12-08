@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "```\nP\t3\n\nR\t3\t0.56 0.13 0.79 0.39\tD\tST. LOUIS PRODUCE MARKET\tSt. Louis\tSeptember 25\t\tnote: distant city market\nR\t3\t0.56 0.31 0.68 0.44\tL\tSt. Louis Produce Market\tSt. Louis\tSeptember 25\t\tLocal produce market\n\t\tWheat\tNo. 2\tfall\t$1 15½ bid\tSeptember\t1\tlegible\n\t\tWheat\tNo. 3\tdo\t$1 06½\tSeptember\t1\tlegible\n\t\tWheat\tNo. 4\tdo\t$1 02¾\tSeptember\t1\tlegible\n\t\tWheat\tUnsettled\tNo. 2 mixed\t40½¢ spot; 40½¢ September\t1\tlegible\n\t\tRye\tHigher\tNo. 2 mixed\t37c.\t\t1\tlegible\n\t\tBarley\tUnchanged\tonly best qualities wanted\t\t1\tlegible\n\t\tWhisky\tSteady\t$1 09\t\t1\tlegible\n\t\tButter\tFirm\tselected dairy\t25¢/28c prime\t18¢/22c\t1\tlegible\n\t\tHogs\tQuiet\t16@16¢\t\t1\tlegible\n\t\tHay\tFirm\tfor best timothy\t$10@13\t\t1\tlegible\n\t\tPork\tQuiet\t$17 5¢\t\t1\tlegible\n\t\tDry Salt Meats\tQuiet\twinter meat offered in car lots\t7¾@9¢/9¢\t1\tlegible\n\t\tBacon\tDull\t7¾@9¢/9¢@10¢/10½¢\t\t1\tlegible\n\t\tLard\tQuiet\tsummer, $10½\t\t1\tlegible\n\nR\t3\t0.56 0.40 0.68 0.48\tL\tSt. Louis Live Stock Market\tSt. Louis\tSeptember 26\tLocal stock market\n\t\tHogs\tActive\tlight shipping\t$5 50@5 65; Yorckers, $5 60@5 85; bacon, $5 70@5 80; butchers, $5 80@5 90; extra, $6 (0.96 10)\tReceips, 1,800\t1\tlegible\n\t\tHogs\tSlow\tprime to choice steers\t$4 70@4 5; good $4 45@4 60; medium to fair, $4 25; pony, $3 50; cows and heifers, $2 25; stockers, $2 25@2 35; good to choice through exans, $2 90@3 40; common to air, $2 25@2 75\tReceipts, 1,200\t1\tlegible\n\t\tHogs\tSteady\tstockers, $2 25@3; matton, $3 1¾@4¾\tReceipts, 8 0\t1\tlegible\n\nR\t3\t0.56 0.44 0.68 0.56\tL\tNew York Produce Market\tNew York\tSeptember 26\tLocal distant city market (not local)\nR\t3\t0.56 0.52 0.68 0.63\tL\tChicago Produce Market\tChicago\tSeptember 26\tLocal distant city market (not local)\nR\t3\t0.56 0.59 0.68 0.67\tL\tChicago Live Stock Market\tChicago\tSeptember 26\tLocal distant city market (not local)\n\t\tCattle\tReceipts, 4,500\tQuiet; cows and calves, $2 40@4; extra prime lots steers sold at $4 85\t\t1\tlegible\n\t\tHogs\tReceipts, 12,000\tGood demand and higher for good grades; sales, $5 75@6 20; $5 90@6 10; Philadelphia $6 15@6 25\t1\tlegible\n\t\tPork\tReceipts, 480\tFairy active and 15@ higher for extras, sales, $3 50@4 75\t\t1\tlegible\n```\n\nN\tNotes: The provided images include distant city markets (St. Louis, Chicago, New York) which are not local markets per the rules. Only the St. Louis Live Stock Market and Produce Market sections are transcribed as local markets, with the rest noted as distant city markets. The legibility is confirmed for all price rows.",
+ "usage": {
+  "prompt_tokens": 9205,
+  "completion_tokens": 1156,
+  "total_tokens": 10361,
+  "cost": 0.0009785,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 640,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0009785,
+   "upstream_inference_prompt_cost": 0.0008629,
+   "upstream_inference_completions_cost": 0.0001156
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Mistral",
+ "finish": "stop",
+ "seconds": 6.52,
+ "cost": 0.0009785,
+ "error": null,
+ "model": "mistralai/ministral-3b-2512",
+ "id": "ML_sn84027691_18760928e1",
+ "extra": {}
+}

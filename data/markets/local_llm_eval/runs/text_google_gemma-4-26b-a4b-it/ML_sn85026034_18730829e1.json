@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.56 0.69 0.82 0.84\tL\tFINDLAY MARKETS.\tFindlay\tAugust 28, 1873\t\t\n\t\tWheat\t  \t  \t  \t  \t  \t\n\t\tOats\t  \t  \t  \t  \t  \t\n\t\tCorn\t  \t  \t  \t  \t  \t\n\t\tHay\t  \t  \t  \t  \t  \t\n\t\tButter\t  \t  \t  \t  \t  \t\n\t\tEggs\t  \t  \t  \t  \t  \t\n\t\tHogs\t  \t  \t  \t  \t  \t\n\t\tLard\t  \t  \t  \t  \t  \t\n\t\tBeans\t  \t  \t  \t  \t  \t\n\t\tBeeswax\t  \t25\tper\t  \t1\n\t\tTallow\t  \t7\tper\t  \t1\n\t\tDry Fruits\t  \t7\tper\t  \t1\n\t\tHams\t10\t  \t  \tper\tb\t1\n\t\tSalt-Pork\t7\t  \t  \tper\tb\t1\nR\t3\t0.56 0.68 0.67 0.91\tD\tLIVE STOCK MARKETS.\tBuffalo\tAugust 27\t\t\nR\t3\t0.56 0.87 0.67 0.97\tD\tCHICAGO,\tChicago\tAugust 27\t\t\nN\tThe Buffalo and Chicago reports are distant markets.",
+ "usage": {
+  "prompt_tokens": 3818,
+  "completion_tokens": 348,
+  "total_tokens": 4166,
+  "cost": 0.000337671,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 896,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000337671,
+   "upstream_inference_prompt_cost": 0.000257805,
+   "upstream_inference_completions_cost": 7.9866e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "NextBit",
+ "finish": "stop",
+ "seconds": 2.03,
+ "cost": 0.000337671,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_sn85026034_18730829e1",
+ "extra": {},
+ "input": "ocr_text"
+}

@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nR\t1\t0.412 0.0 0.568 0.216\tL\tOWOSSO CITY MARKET\tCorrected Weekly\t\t\n\t\tFlour\tPatent, per fold\t\t7 50\tper fold\tu\t1\n\t\tFlour\tMf fold\t\t0 50\tper fold\tu\t1\n\t\tMeal\ttin, bolted\t\t1 50\tper 100 lb\tu\t1\n\t\tMeal\tnoant\t\t1 S3\t\tu\t0\n\t\tGrati\tight 10011)\t\t73\t\tu\t0\n\t\tFwd\tir 100 lb\t\t1 5\tper 100 lb\tu\t0\n\t\tWheat\tNo. I\t\t1 00 to 1 0U\t\tu\t0\n\t\tCorn\t\t\t50\t\tu\t1\n\t\tCorn in ear\t\t\t30 to Sft\t\tu\t0\n\t\tOat\t\t\ttn:W\t\tu\t0\n\t\tBarley\tper 100 lb\t\tI to 1 40\tper 100 lb\tu\t0\n\t\tPotatoes\t\t\t40\t\tu\t1\n\t\tWhite Beans\t\t\t2 00\t\tu\t1\n\t\tappim\tQrsen\t\t1 no\tper bbl\tu\t0\n\t\tOlllolUi\t\t\ttoo\t\tu\t0\n\t\tButter\t\t\t\tu\t0\n\t\tC'lieeMe\tdiary\t\t10\tper lb\tu\t1\n\t\tLard\t\t\tII\t\tu\t0\n\t\tHoney\t\t\t14\t\tu\t1\n\t\tEtfKH\tfresh\t\tM\t\tu\t0\n\t\tEtfKH\tless wan  i\t\tIf\t\tu\t0\n\t\tTallow\t\t\t4\t\tu\t1\n\t\tWocA, -Hay .\tSUUt..\t1014)\t\tu\t0\n\t\tWocA, -Hay .\t\t\tf i to 3ft\tper ton\tu\t0\n\t\tDietmcd HufO\t\t\tinto\t\tu\t0\n\t\tHide,,\tffprtm.\t\t6 to 6\t\tu\t0\n\t\tHida.\tdry\t\t17 to IS\t\tu\t0\n\t\tClover Heud\tPrima\t\t4 00 to 5 00\t\tu\t1\nR\t2\t0.311 0.661 0.464 0.967\tD\tDETROIT MARKETS.\tDetroit\t\t\tOCR very noisy; prices not transcribed",
+ "usage": {
+  "prompt_tokens": 2799,
+  "completion_tokens": 593,
+  "total_tokens": 3392,
+  "cost": 0.00038142,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00038142,
+   "upstream_inference_prompt_cost": 0.00016794,
+   "upstream_inference_completions_cost": 0.00021348
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Featherless",
+ "finish": "stop",
+ "seconds": 3.74,
+ "cost": 0.00038142,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn2003060105_18810826e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ },
+ "input": "ocr_text"
+}

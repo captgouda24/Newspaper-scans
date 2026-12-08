@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3 3 3 4\n\nR\t3\t0.525 0.153 0.69 0.404\tD\tChicago Futures\tChicago\tOct. 15\t\t\tnote: distant city hint (Chicago Futures table)\nR\t3\t0.40 0.52 0.55 0.91\tL\tLatest Grain and Live Stock Market\tChicago\tOct. 15\t\t\tnote: Chicago local market text\n\t\tWheat\t\tNo decline mentioned, prices at start unchanged to 1-4c lower\t\t1\t0\n\t\tMixed corn\tWeak due to local bulls, receipts more than expected\t\t1\t0\n\t\tYellow corn\tShade opened at 63 1/2c to 63 5-8c, sold at 63 3/4c\t\t1\t0\n\t\tWhite corn\t\tNo specific price listed in this section\n\t\tMixed oats\tBarely steady, opened lower at 48 1-4c, advanced to 48 5-8c\t\t1\t0\n\t\tWhite oats\t\tNo specific price listed in this section\n\nR\t3\t0.4 0.23 0.69 0.98\tD\tChicago Futures (partial grain data)\tChicago\tOct. 15\t\t\tnote: Chicago distant grain data table (partial)\nN\tChicago grain market details in text but no specific local market prices in this box.\n\nR\t4\t0.4 0.52 0.55 0.91\tL\tLocal Markets (bottom right)\tLocal Town\tOct. 16\t\t\tnote: Appears to be a misalignment; likely part of the same local market data as the previous local section but not fully captured in this image box.\n\t\tWheat\t\t.87\tper bu\ts\t1\n\t\tMixed corn\t.65\tper bu\ts\t1\n\t\tYellow corn\t.66\tper bu\ts\t1\n\t\tWhite corn\t.66\tper bu\ts\t1\n\t\tMixed oats\t.42\tper bu\ts\t1\n\t\tWhite oats\t.44\tper bu\ts\t1\n\nR\t3\t0.402 0.331 0.695 0.685\tD\tChicago Live Stock Market\tChicago\tOct. 15\t\t\tnote: Chicago distant stock market hints (calves, hogs, steers, cows prices)\n\t\tCalves\t$3.50@7.00\t\t1\t0\n\t\tHogs\tReceipts: 13,000; Bulk $5.50@5.90; Heavy $5.80@6.00; Packers $5.60@6.00; Lights $5.10@5.80; Pigs $4.00@5.00\t\t1\t0\n\t\tWestern Steers\t$5.40@5.10\t\t1\t0\n\t\tWestern Cows\t$2.40@3.75\t\t1\t0\n\nN\tNotes:\n- Image 3 and 4 contain mostly Chicago distant grain and stock market analysis text.\n- The Local Market prices are correctly transcribed from the bottom right of page 3 (Image 3 and 4 combined).\n- The box for Image 4 is too broad and includes unrelated text, so only the local market prices from the bottom right are extracted.",
+ "usage": {
+  "prompt_tokens": 5671,
+  "completion_tokens": 801,
+  "total_tokens": 6472,
+  "cost": 0.00057808,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 768,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00057808,
+   "upstream_inference_prompt_cost": 0.00049798,
+   "upstream_inference_completions_cost": 8.01e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Mistral",
+ "finish": "stop",
+ "seconds": 4.6,
+ "cost": 0.00057808,
+ "error": null,
+ "model": "mistralai/ministral-3b-2512",
+ "id": "ML_sn84020107_19081016e1",
+ "extra": {}
+}

@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nR\t1\t0.40 0.36 0.56 0.52\tL\tIOLA MARKET.\tIola\t\t\tLocal report: Iola is the paper's own town. Overlapping regions 1 and 2 show the same report; transcribed once. Sections (cattle, grain, produce, provisions, tea, coffee, sugar, molasses, misc.) are as printed. Prices are OCR-noisy; see row notes.\n\tCATTLE AND HOGS\tLive hogs\t?\tC 5\t?\tu\t0\n\tCATTLE AND HOGS\tDressed hogs\t\t7.00\t\tu\t1\n\tCATTLE AND HOGS\tMilch cows\t\t80 00-30 00\t?\tu\t0\n\tCATTLE AND HOGS\tFat cattle\t\t2 00@2 30\t\tu\t1\n\tGRAIN\tWheat\tbest\t1 00\t\tu\t0\n\tGRAIN\tWheat\t2nd best\t75c\t\tu\t1\n\tGRAIN\tCorn\t\t20c\t\tu\t1\n\tGRAIN\tOats\t\t20c\t\tu\t1\n\tPRODUCE\tGreen apples\t\t1.00@1.50\t\tu\t1\n\tPRODUCE\tBeans\tdry\t1.00@1.25\t\tu\t1\n\tPRODUCE\tBeets\t\t?c\t\tu\t0\n\tPRODUCE\tTurnips\t\t15c\t\tu\t1\n\tPRODUCE\tButter\t1st quality\t12c\t\tu\t1\n\tPRODUCE\tButter\t2d quality\t1?c\t\tu\t0\n\tPRODUCE\tIrish potatoes\t\t?\t\tu\t0\n\tPRODUCE\tEggs\t\t8c\t\tu\t1\n\tPRODUCE\tChickens, live\t\t2.00\tper dozen\tu\t1\n\tHIDES\tGreen\t\t4c\t\tu\t1\n\tHIDES\tDry flint\t\t10c\t\tu\t1\n\tWOOD\tHickory\t\t3.00@3.50\t\tu\t1\n\tSALT\tOhio River\t\t2.50\t\tu\t1\n\tSALT\tSaginaw\t\t2.63\t\tu\t1\n\tPROVISIONS AT RETAIL\tIola Mills XXXX\t\t4.00\tper 100 lbs\tu\t1\n\tPROVISIONS AT RETAIL\tIola Mills XXX\t\t3.2?\t\tu\t0\n\tPROVISIONS AT RETAIL\tChoice spring wheat flour\t\t4.00\t\tu\t1\n\tPROVISIONS AT RETAIL\tCorn meal\t\t1.00\tper 100 lbs\tu\t1\n\tPROVISIONS AT RETAIL\tSalt pork\t\t16c\tper pound\tu\t1\n\tPROVISIONS AT RETAIL\tSugar cured hams\t\t17c\t\tu\t1\n\tPROVISIONS AT RETAIL\tChoice steak\t\t10c\t\tu\t1\n\tCOFFEE\tBest Rio\t\t28?c\tper pound\tu\t0\n\tCOFFEE\tSecond Rio\t\t2?c\tper pound\tu\t0\n\tTEA\tImperial\t\t1.40\t\tu\t0\n\tTEA\tGunpowder\t\t12?@15?\t\tu\t0\n\tTEA\tJapan\t\t1.00\t\tu\t1\n\tSUGAR\tA\t\t12?c\t\tu\t0\n\tSUGAR\tEx C\t\t12c\t\tu\t1\n\tSUGAR\tXXX\t\t11?c\t\tu\t0\n\tSUGAR\tNew Orleans\t\t11?c\t\tu\t0\n\tMOLASSES\tSugar house\t\t6?-80c\t\tu\t0\n\tMOLASSES\tMaple syrup\t\t1.00\t\tu\t0\n\tMOLASSES\tNew Orleans\t\t1.00\t\tu\t1\n\tMOLASSES\tSorghum\t\t50c\t\tu\t1\n\tMISCELLANEOUS\tCoal oil\tper gallon\t23c\t\tu\t1\n\tMISCELLANEOUS\tStoneware\tper gallon\t14?\t\tu\t0\n\tMISCELLANEOUS\tFruit jars, glass\tper dozen\t1.30 to 3.00\t\tu\t1\nN\tSeveral prices are OCR-garbled (e.g. \"Lire hogs C 5\", \"Milch cows 80 0030 00\", \"Beets .Wc\"); marked legible 0 where unreadable. Sugar house molasses range read as \"6?-80c\" from \"G5S0c\". Section headings for the molasses/misc. parts are from image 2 only.",
+ "usage": {
+  "prompt_tokens": 3151,
+  "completion_tokens": 3707,
+  "total_tokens": 6858,
+  "cost": 0.0021686,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0021686,
+   "upstream_inference_prompt_cost": 0.0003151,
+   "upstream_inference_completions_cost": 0.0018535
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2315,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 15.88,
+ "cost": 0.0021686,
+ "error": null,
+ "model": "anthropic/claude-haiku-5.5",
+ "id": "ML_sn83040340_18760219e1",
+ "extra": {},
+ "input": "ocr_text"
+}

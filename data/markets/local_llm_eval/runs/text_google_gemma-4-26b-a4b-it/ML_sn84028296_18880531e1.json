@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t5 10\nR\t5\t0.17 0.23 0.35 0.61\tL\tTHE MARKETS.\tNapoleon, Ohio\tMay 30, 1888\t\t\n\t\tapples, green\tpal\t1 00\tper [?]\tu\t1\n\t\tApples, Irled\t[?]\t18\tper lb\tu\t1\n\t\tButter\t[?]\t12\tper [?]\tu\t1\n\t\t[?]\t[?]\t7\tper [?]\tu\t1\n\t\tBean\t[?]\t1\tper bu\tu\t1\n\t\tSmoked Bacon\t[?]\t10\t[?]\tu\t1\n\t\tSmoked Shoulders\t[?]\t13\t[?]\tu\t1\n\t\tChickens, live\t[?]\t[?]\t[?]\tu\t1\n\t\tHides, green\t[?]\t[?]\t[?]\tu\t1\n\t\tSheep pelts\t[?]\t[?]\t[?]\tu\t1\n\t\tWheat, No. 1\t[?]\t84\t[?]\tu\t1\n\t\tRye\t[?]\t[?]\t[?]\tu\t1\n\t\tCorn, per cwt new\t[?]\t30\tper cwt\tu\t1\n\t\tOats\t[?]\t[?]\t[?]\tu\t1\n\t\tWheat\t[?]\t60\t[?]\tu\t1\n\t\tRoller's No. 1 flour\t[?]\t20\tper sack\tu\t1\n\t\tRoller's No. 2 flour\t[?]\t30\tper sack\tu\t1\n\t\tRoller's No. 3 flour\t[?]\t75\tper sack\tu\t1\n\t\tRoller's No. 4 flour\t[?]\t1 00\tper sack\tu\t1\n\t\tCorn and Oats, chopped\t[?]\t1 10\tper cwt\tu\t1\n\t\tPoultry, chopped\t[?]\t80\tper cwt\tu\t1\n\t\tSaltpeter\t[?]\t90\t[?]\tu\t1\n\t\tWhite Lime\t[?]\t1 35\t[?]\tu\t1\n\t\tKalsene Plaster\t[?]\t2 50\t[?]\tu\t1\n\t\tPlaster, Hair per bu\t[?]\t2 00\tper bu\tu\t1\n\t\tBlacksmith's coal\t[?]\t[?]\t[?]\tu\t1\n\t\tBolted Meal\t[?]\t40\tper sack\tu\t1\n\t\tOats and Corn, chopped\t[?]\t1 10\tper cwt\tu\t1\n\t\tScreenings, chopped\t[?]\t90\tper cwt\tu\t1\n\t\tBuckwheat\t[?]\t60\t[?]\tu\t1\n\t\tMichigan salt\t[?]\t90\tper bbl\tu\t1\n\t\tBuckwheat bran\t[?]\t[?]\t[?]\tu\t1\n\t\tBuckwheat flour\t[?]\t[?]\t[?]\tu\t1\n\t\tGenoa lime\t[?]\t[?]\t[?]\tu\t1\n\t\tCement\t[?]\t1 85\tper bbl\tu\t1\n\t\tPlaster\t[?]\t2 70\t[?]\tu\t1\n\t\tHair per bu\t[?]\t[?]\t[?]\tu\t1\nN\tOCR is very noisy; many prices and commodities are partially illegible or contain placeholder characters.",
+ "usage": {
+  "prompt_tokens": 3428,
+  "completion_tokens": 800,
+  "total_tokens": 4228,
+  "cost": 0.00041157,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 896,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00041157,
+   "upstream_inference_prompt_cost": 0.00022797,
+   "upstream_inference_completions_cost": 0.0001836
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "NextBit",
+ "finish": "stop",
+ "seconds": 3.44,
+ "cost": 0.00041157,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_sn84028296_18880531e1",
+ "extra": {},
+ "input": "ocr_text"
+}

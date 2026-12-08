@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.333 0.766 0.464 0.98\tL\tABILENE MARKETS\tAbilene\tAug 31, 1893\tABILENE MARKETS AIIILKHK KaH AUZUlt SI, IVt lliltUrCJO,l - 1180 HtfU. I'\"r lui ' Yonnrtilckei.i'r il-e Turkeys f-er lb ilYU. 8 I'utuloA'' '0 Flour pur I ihi , ... I 81HHH1 lings l-r KM , IH Oiw.iKirlWIIis... -Ii S3- Bteerierllll IISU.SU Wkot,No.!,)lt Wheat No,3, soft \" WtieatNo.S. Irnri) . t Wlioat.Ko.il. I1 Corn, ' Uj , \" cut. .. . ?V to In 'Iho her It a tn ly her tho M. of la >>>\t\n\t\tButter\t\t180\tper lb\t\t1\n\t\tHogs\t\t8\tper lb\t\t1\n\t\tPoultry\t\t0\tper lb\t\t1\n\t\tFlour\t\t1.80@1.85\tper bu\t\t1\n\t\tHogs\t\t1.10\tper lb\t\t1\n\t\tSteers\t\t1.10@1.25\tper lb\t\t1\n\t\tWheat\tNo. 1\t?\tper bu\t\t1\n\t\tWheat\tNo. 3, soft\t?\tper bu\t\t1\n\t\tWheat\tNo. 3, hard\t?\tper bu\t\t1\n\t\tWheat\tNo. 1\t?\tper bu\t\t1\n\t\tCorn\t\t?\tper bu\t\t1\n\t\tCorn\t\t?\tper bu\t\t1\n\t\tCorn\t\t?\tper bu\t\t1\nN\tOCR is extremely noisy; many commodity names and prices are garbled or missing digits (represented as ?). The report header \"ABILENE MARKETS\" and date \"Aug 31, 1893\" are legible. Prices like \"180\" for butter likely mean 18 cents, and \"8\" for turkeys likely means 8 cents, but the OCR text lacks the decimal points.",
+ "usage": {
+  "prompt_tokens": 1488,
+  "completion_tokens": 539,
+  "total_tokens": 2027,
+  "cost": 0.00038771,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00038771,
+   "upstream_inference_prompt_cost": 0.00025296,
+   "upstream_inference_completions_cost": 0.00013475
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 2.72,
+ "cost": 0.00038771,
+ "error": null,
+ "model": "qwen/qwen3.5-9b",
+ "id": "ML_sn84029386_18930831e1_R",
+ "extra": {},
+ "input": "ocr_text"
+}

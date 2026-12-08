@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\nR\t1 3\t0.409 0.034 0.567 0.269\tL\tIOLA MARKET.\tIola\t\t\"Corrected weekly by...\"\t\t\n\t\tCattle\tLive hogs\t6.50\tper head\tu\t1\n\t\tCattle\tDressed hogs\t8.00\tper head\tu\t1\n\t\tCattle\tFat cattle\t6.00@8.50\tper head\tu\t0\n\t\tGrain\tWheat\tbest\t1.20\tper bushel\tu\t1\n\t\tGrain\tWheat\t2nd best\t1.00\tper bushel\tu\t1\n\t\tGrain\tCorn\t\t?\tper bushel\tu\t0\n\t\tGrain\tOats\t\t20\tper bushel\tu\t1\n\t\tProduce\tGreen Apples\t\t1.00@1.50\tper bushel\tu\t0\n\t\tProduce\tBeans (Dry)\t\t1.50@2.00\tper bushel\tu\t0\n\t\tProduce\tBeets\t\t?\tper unit\tu\t0\n\t\tProduce\tTurnips\t\t?\tper unit\tu\t0\n\t\tProduce\tButter\t\t13\tper lb\tu\t1\n\t\tProduce\tButter\t2d quality\t?\tper lb\tu\t0\n\t\tProduce\tIrish Potatoes\t\t25\tper bushel\tu\t0\n\t\tProduce\tSweet Potatoes\t\t1.40\tper bushel\tu\t0\n\t\tProduce\tChickens, live\t\t?\tper dozen\tu\t0\n\t\tHay\tGreen\t\t?\tper ton\tu\t0\n\t\tHay\tFlint\t\t10\tper ton\tu\t0\n\t\tWood\tHickory\t1.00@1.50\tper cord\tu\t0\n\t\tSalt\tOhio River\t\t2.50\tper bushel\tu\t0\n\t\tSalt\tBasinav\t\t2.70\tper bushel\tu\t0\n\t\tProvisions (Retail)\tFLOUR\tIola Mills, XXX\t4.00\tper 100 lbs\tu\t1\n\t\tProvisions (Retail)\tFLOUR\tIola Mills, XXX\t3.25\tper 100 lbs\tu\t0\n\t\tProvisions (Retail)\tFLOUR\tChoice Spring\t?\tper barrel\tu\t0\n\t\tProvisions (Retail)\tFLOUR\tGraham\t4.00\tper barrel\tu\t0\n\t\tProvisions (Retail)\tCorn Meal\t\t1.00\tper 100 pounds\tu\t1\n\t\tProvisions (Retail)\tSalt Pork\t\t15\tper pound\tu\t0\n\t\tProvisions (Retail)\tCured Hams\t\t17\tper lb\tu\t1\n\t\tProvisions (Retail)\tSteak\tChoice\t10\tper lb\tu\t0\n\t\tProvisions (Retail)\tMeat\tFirst\t?\tper pound\tu\t0\n\t\tProvisions (Retail)\tMeat\tSecond\t?\tper pound\tu\t0\n\t\tTea\tImperial\t\t50@1.40\tper lb\tu\t0\n\t\tTea\tGunpowder\t\t1.20@1.75\tper lb\tu\t0\n\t\tTea\tJapan\t\t1.00\tper lb\tu\t1\n\t\tSugar\tA\t\t?\tper lb\tu\t0\n\t\tSugar\tExC\t\t?\tper lb\tu\t0\n\t\tSugar\tXXX\t\t?\tper lb\tu\t0\n\t\tSugar\tCuba\t\t?\tper lb\tu\t0\n\t\tMolasses\tSugar House\t\t65@70\tper gal\tu\t0\n\t\tMolasses\tGolden Drop\t\t1.00\tper unit\tu\t0\n\t\tMolasses\tNew Orleans\t\t1.00\tper unit\tu\t0\n\t\tMolasses\tPurchase\t\t50\tper unit\tu\t0\n\t\tMiscellaneous\tCoal Oil\t\t35\tper gallon\tu\t0\n\t\tMiscellaneous\tCrockery Ware\t\t1.50\tper gallon\tu\t0\n\t\tMiscellaneous\tFruit Jars, Glass\t\t1.00\tper dozen\tu\t0\nR\t2\t0.528 0.644 0.686 0.975\tL\tPRICES PAID FOR COUNTRY PRODUCE\tIola\t\t\"The Huthot Market Price, W a r&i in cash.\"\tAd for A. A. & L. C. Munger, successors to Richard Proctor and Adam Maier; prices paid for country produce; no prices printed in this region\nN\tImages 1 and 3 overlap; image 3 extends the market report with Tea, Sugar, Molasses, and Miscellaneous sections. OCR is very noisy throughout; many prices are uncertain. \"Corn ale\" likely means \"Corn — ?\" (price unreadable). \"Mdclicovts S0K30 0u\" and \"Fat tattle UO&2 SO\" are heavily garbled. \"ba?inav\" may be a salt source name. \"Huthot Market Price\" in image 2 is likely \"Wholesale Market Price\" or similar but is an advertisement with no prices printed.",
+ "usage": {
+  "prompt_tokens": 3167,
+  "completion_tokens": 1209,
+  "total_tokens": 4376,
+  "cost": 0.00062526,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00062526,
+   "upstream_inference_prompt_cost": 0.00019002,
+   "upstream_inference_completions_cost": 0.00043524
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 7.81,
+ "cost": 0.00062526,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn83040340_18751113e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ },
+ "input": "ocr_text"
+}

@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3 4 3\nR\t3\t0.61 0.31 0.72 0.41\tL\tJACKSON MARKETS.\tJackson\tCorrected weekly by Rice & Colvin, Main Street, Jackson, O.\t\tLocal buying list from Jackson, Ohio (the paper's own town). \"a\" in prices appears to stand for \"@\" and is transcribed as printed.\n\t\tWheat\t\t$ 1 10a1 15\t\tb\t1\n\t\tCorn\t\t60a 65\t\tb\t1\n\t\tOats\t\t50a\t\tb\t1\n\t\tFlax Seed\t\t1 75a 1 80\t\tb\t1\n\t\tPotatoes\t\t1 00a 1 20\t\tb\t1\n\t\tWhite Beans\t\t1 75a 2 25\t\tb\t1\n\t\tApples, green\t\ta 75\tper bu\tb\t1\n\t\tCoal\t\t07a 08\t\tb\t1\n\t\tFeathers\t\t60a 65\tper lb\tb\t1\n\t\tButter\t\ta 25\t\tb\t1\n\t\tBacon\tHams\t11a 12½\t\tb\t1\n\t\tBacon\tSides\t11a 12½\t\tb\t1\n\t\tBacon\tShoulders\t10a\t\tb\t1\n\t\tLard\t\t...a 15\t\tb\t1\n\t\tTallow\t\t6a 8\t\tb\t1\n\t\tWool\t\t28a 40\t\tb\t1\n\t\tChickens\t\t2 00a 2 40\tper doz\tb\t1\n\t\tEggs\t\t20\t\tb\t1\n\t\tHay\t\t17 50a\tper ton\tb\t1\n\t\tClover Seed\t\t10\tper lb\tb\t1\nN\tRetail Prices list (sugar, coffee, tea, etc.) on the same column is retail, not a market report, so it was skipped. \"@\" appears as \"a\" throughout the list. Ambiguous bacon/lard/eggs price columns recorded as printed.",
+ "usage": {
+  "prompt_tokens": 5848,
+  "completion_tokens": 3268,
+  "total_tokens": 9116,
+  "cost": 0.0022188,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0022188,
+   "upstream_inference_prompt_cost": 0.0005848,
+   "upstream_inference_completions_cost": 0.001634
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2709,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 15.27,
+ "cost": 0.0022188,
+ "error": null,
+ "model": "anthropic/claude-haiku-5.5",
+ "id": "ML_sn85038180_18750218e1",
+ "extra": {}
+}

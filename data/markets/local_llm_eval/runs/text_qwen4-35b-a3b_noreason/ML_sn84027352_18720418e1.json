@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\nR\t1\t0.846 0.348 0.99 0.709\tD\tST. LOUIS, FLOUR, WHEAT, CORN, ETC.\tSt. Louis\tApril 17\t\t\nR\t1\t0.846 0.45 0.99 0.55\tD\tST. LOUIS, HOGS\tSt. Louis\tApril 17\t\t\nR\t1\t0.846 0.55 0.99 0.65\tD\tNEW YORK MARKET\tNew York\tApril 17\t\t\nR\t1\t0.846 0.65 0.99 0.709\tD\tCHICAGO MARKET\tChicago\tApril 17\t\t\nR\t1\t0.846 0.67 0.99 0.709\tD\tCHICAGO CATTLE AND HOG MARKET\tChicago\tApril 17\t\t\nR\t1\t0.846 0.69 0.99 0.709\tD\tNEW YORK STOCK MARKET\tNew York\tApril 17\t\t\nR\t2\t0.854 0.699 0.981 0.797\tD\tNEW YORK STOCK MARKET\tNew York\tApril 17\t\t\nR\t3\t0.854 0.762 0.978 0.989\tL\tOMAHA MARKET\tOmaha\tApril 18, 1872\tCorrected by J. R. YOCBO & Co., Grocers.\tHeading and attribution garbled in OCR; town name uncertain — could be OMAHA or similar Nebraska/Iowa town; recorded as local per rules\n\t\tGrain\tWinter\t?\tper bushel\tu\t0\n\t\tGrain\tMarina\t?\tper bushel\tu\t0\n\t\tGrain\tBuckwheat\t?\tper bushel\tu\t0\n\t\tFlour\t9 hundred\t?\tper unit\tu\t0\n\t\tCorn Meal\t?\t?\t?\tper unit\tu\t0\n\t\tRye\t?\t?\t?\tper unit\tu\t0\n\t\tCorn\tIn ear\t?\tper unit\tu\t0\n\t\tCorn\tShelled\t?\tper unit\tu\t0\n\t\tBarley\t?\t?\t?\tper unit\tu\t0\n\t\tOats\t?\t?\t?\tper unit\tu\t0\n\t\tTimothy Seed\t?\t?\t?\tper unit\tu\t0\n\t\tClover Seed\tCommon\t5.80\tper unit\tu\t0\n\t\tClover Seed\tMammoth\t?\tper unit\tu\t0\n\t\tHides\tDry flint\t?\tper unit\tu\t0\n\t\tHides\tSalted\t?\tper unit\tu\t0\n\t\tHides\tMacklp\t?\tper unit\tu\t0\n\t\tHides\tSkin calf\t?\tper unit\tu\t0\n\t\tFurs\t?\t?\t?\tper unit\tu\t0\n\t\tBeeswax\t?\t?\t?\tper unit\tu\t0\n\t\tFire\t?\t?\tper bbl\tu\t0\n\t\tObstreved\t?\t?\tper unit\tu\t0\n\t\tBetter\t?\t?\tper unit\tu\t0\n\t\tLard\t?\t?\tper unit\tu\t0\n\t\tTallow\t?\t?\tper unit\tu\t0\n\t\tPotatoes\t?\t?\tper unit\tu\t0\n\t\tHams\tSugar cured\t?\tper unit\tu\t0\n\t\tHams\tCountry cured\t?\tper unit\tu\t0\n\t\tHog Hams\t?\t?\tper unit\tu\t0\n\t\tSugar Cured\t?\t?\tper unit\tu\t0\n\t\tCheese\t?\t?\tper unit\tu\t0\n\t\tTea\tImperial\t?\tper unit\tu\t0\n\t\tTea\tHysons\t?\tper unit\tu\t0\n\t\tTea\tGunpowder\t?\tper unit\tu\t0\n\t\tSugar\tBrown\t?\tper unit\tu\t0\n\t\tSugar\tLight Orleans\t?\tper unit\tu\t0\n\t\tSugar\tMarludi yellow\t?\tper unit\tu\t0\n\t\tCoffee\t?\t?\tper unit\tu\t0\n\t\tCoffee\tWhite crumbed\t?\tper unit\tu\t0\n\t\tCoffee\tJava Rio\t?\tper unit\tu\t0\n\t\tCoffee\tLaaula\t1.1\tper unit\tu\t0\n\t\tSyrup\tSugar Drip\t1.1\tper unit\tu\t0\n\t\tSyrup\t?\t?\tper unit\tu\t0\n\t\tPoultry\tDry Turkeys\t?\tper unit\tu\t0\n\t\tRum\tNo. 1 Milk\t?\tper unit\tu\t0\nN\tAll three images are from page 2. Image 1 contains distant market reports for St. Louis, New York, and Chicago (grain, provisions, cattle/hogs, stocks). Images 2–3 contain a local grocery/produce market report attributed to \"J. R. YOCBO & Co., Grocers\" — the town name is heavily garbled in OCR and could not be reliably identified; recorded as local per rules. The local report's prices are almost entirely illegible due to severe OCR degradation of old print; only a few fragmentary price digits were captured.",
+ "usage": {
+  "prompt_tokens": 2947,
+  "completion_tokens": 1221,
+  "total_tokens": 4168,
+  "cost": 0.00061638,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00061638,
+   "upstream_inference_prompt_cost": 0.00017682,
+   "upstream_inference_completions_cost": 0.00043956
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 6.96,
+ "cost": 0.00061638,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn84027352_18720418e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ },
+ "input": "ocr_text"
+}

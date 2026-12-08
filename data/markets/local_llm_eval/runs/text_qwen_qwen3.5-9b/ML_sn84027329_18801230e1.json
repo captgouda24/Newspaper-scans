@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.159 0.414 0.657 0.784\tL\tOSKALOOSA MARKET..\tOskaloosa\tWednesday, Dec. 1880\tCorrected weekly by James McCulloch, proprietor Bock Island Elevator, Oskaloosa. lowa.\t\t\n\t\tWheat\tmilling\t75\tper bu\tb\t1\n\t\tWheat\tShippers\t70@80\tper bu\ts\t1\n\t\tOats\tWhite\t25\tper bu\tb\t1\n\t\tCorn\t\t25\tper bu\tb\t1\n\t\tBuckwheat\t\t75\tper bu\tb\t1\n\t\tTimothy Hay\t\t1\tper ton\tb\t1\n\t\tClover Hay\t\t1\tper ton\tb\t1\nR\t1\t0.414 0.784 0.657 0.784\tL\tOSKALOOSA MARKET..\tOskaloosa\tWednesday, Dec. 1880\tPr&duca Veeetafcies ar,a Fruit\t\t\n\t\tPotatoes\tper bu\t30@35\tper bu\tb\t1\n\t\tOnions\tper bu\t00@25\tper bu\tb\t1\n\t\tApples\tper bu\t50@75\tper bu\tb\t1\nR\t1\t0.414 0.784 0.657 0.784\tL\tOSKALOOSA MARKET..\tOskaloosa\tWednesday, Dec. 1880\tFleur, Feed. Etc,\t\t\n\t\tWheat\tBest Kansas brands\t4.00@4.80\tper bu\tb\t1\n\t\tWheat\tMahaska new wheat\t4.00@4.80\tper bu\tb\t1\n\t\tGraham Flour\t8.00\tper bu\tb\t1\n\t\tCorn Meal\tper bu\t70@80\tper bu\tb\t1\n\t\tCrushed Feed\t7.50\tper bu\tb\t1\nR\t1\t0.414 0.784 0.657 0.784\tL\tOSKALOOSA LIVE STOCK MARKET..\tOskaloosa\tWednesday, Dec. 1880\tCorrected weekly by Johnson & Hawkins.\t\t\n\t\tCattle\tSteers\t8.20@14.00\tper cwt\tb\t1\n\t\tCattle\tCows\t2.00@2.75\tper cwt\tb\t1\n\t\tHogs\t\t3.50@4.00\tper cwt\tb\t1\nR\t1\t0.414 0.784 0.657 0.784\tD\tCHICAGO MARKETS\tChicago\tWednesday, December 21st 1880\t\t\t\nN\t1\tThe text contains significant OCR noise (e.g., \"fi^LOOO.O 1 0\", \"tW»,<KJO,OO('\") and fragmented sentences in the first column and the advertisement section. The market reports were transcribed based on legible numbers and standard formatting for that era. The \"Chicago Markets\" section date appears garbled as \"Slab l>->O\" but contextually refers to December 21st, 1880, consistent with the Oskaloosa report date of Dec 18, 1880 (likely a Thursday market report referencing the previous Wednesday's close or a specific date format error in OCR). The \"Fleur, Feed\" section likely refers to \"Flour, Feed\". The \"Pr&duca Veeetafcies\" refers to \"Produce Vegetables and Fruit\".",
+ "usage": {
+  "prompt_tokens": 2313,
+  "completion_tokens": 836,
+  "total_tokens": 3149,
+  "cost": 0.000301105,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000301105,
+   "upstream_inference_prompt_cost": 0.000196605,
+   "upstream_inference_completions_cost": 0.0001045
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 3.13,
+ "cost": 0.000301105,
+ "error": null,
+ "model": "qwen/qwen3.5-9b",
+ "id": "ML_sn84027329_18801230e1",
+ "extra": {},
+ "input": "ocr_text"
+}

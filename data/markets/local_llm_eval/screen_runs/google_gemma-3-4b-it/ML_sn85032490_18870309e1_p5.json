@@ -1,0 +1,49 @@
+{
+ "ok": true,
+ "text": "{\"market_report\": \"local\", \"local_quarters\": [\"r1c1\", \"r2c1\", \"r1c2\", \"r2c2\"], \"confidence\": \"high\"}",
+ "usage": {
+  "prompt_tokens": 1718,
+  "completion_tokens": 44,
+  "total_tokens": 1762,
+  "cost": 0.00013545,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00013545,
+   "upstream_inference_prompt_cost": 0.00012885,
+   "upstream_inference_completions_cost": 6.6e-06
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 3.47,
+ "cost": 0.00013545,
+ "error": null,
+ "verdict": {
+  "market_report": "local",
+  "local_quarters": [
+   "r1c1",
+   "r2c1",
+   "r1c2",
+   "r2c2"
+  ],
+  "confidence": "high"
+ },
+ "reasoning_tokens": 0,
+ "model": "google/gemma-3-4b-it",
+ "issue": "ML_sn85032490_18870309e1",
+ "page_seq": 5,
+ "page_id": "sn85032490_18870309_e1_s05",
+ "images": 5,
+ "extra": {}
+}

@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\nR\t1\t0.56 0.516 0.692 0.823\tL\tFINDLAY MARKETS\tFindlay\tAugust 28, 1873\t\tnote: local market report for Findlay\n\t\tWheat\tNo. 1\t11@12\tper bu\tb\t1\n\t\tOats\tWhite\tVy:ocen!a\tper bu\tb\t1\n\t\tPork\t\t10@11\tper lb\tb\t1\n\t\tHams\t\t10@11\tper lb\tb\t1\n\t\tShoulder\t\t7@8\tper lb\tb\t1\n\t\tSALT\t\t12@13\tper barrel\tb\t1\n\t\tWool\t\t18@19\tper lb\tb\t1\nR\t1\t0.56 0.686 0.678 0.91\tD\tLIVE STOCK MARKETS.\tBuffalo\tAugust. 27\t\tnote: distant market report for Buffalo\nR\t2\t0.566 0.686 0.678 0.91\tD\tLIVE STOCK MARKETS.\tBuffalo\tAugust. 27\t\tnote: distant market report for Buffalo\nR\t3\t0.566 0.87 0.678 0.97\tD\tAugust 27. CHICAGO,\tChicago\tAugust 27\t\tnote: distant market report for Chicago\nN\tThe OCR text contains fragments of neighboring columns, making some prices and commodities hard to read. The \"FINDLAY MARKETS\" section is clearly local, while the other sections are distant market reports.",
+ "usage": {
+  "prompt_tokens": 3788,
+  "completion_tokens": 404,
+  "total_tokens": 4192,
+  "cost": 0.0003649,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0003649,
+   "upstream_inference_prompt_cost": 0.0002841,
+   "upstream_inference_completions_cost": 8.08e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 8.2,
+ "cost": 0.0003649,
+ "error": null,
+ "model": "mistralai/mistral-small-3.2-24b-instruct",
+ "id": "ML_sn85026034_18730829e1",
+ "extra": {},
+ "input": "ocr_text"
+}

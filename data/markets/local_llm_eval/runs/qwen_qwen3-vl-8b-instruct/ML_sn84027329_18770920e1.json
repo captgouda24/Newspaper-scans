@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 3\nR\t1\t0.14 0.687 0.274 0.985\tL\tPRODUCE DEALERS.\tOskaloosa\t\tNew Sharon, Searsboro, Beacon and Oskaloosa. E. E. TUCKER.\tNote: This is a dealer's buying list, not a market report; it lists towns where cash is taken for produce, not prices. Not a market report per rules.\nR\t3\t0.054 0.683 0.174 0.892\tL\tAT THE LOWEST CASH PRICE.\tOskaloosa\t\tCounty Produce taken in exchange for goods at CASH PRICE.\tNote: This is an advertisement for exchanging produce for goods at cash price, not a market report with prices. Not a market report per rules.\nN\tNo market reports found. Both images are ads or exchange notices, not price lists or market reports.",
+ "usage": {
+  "prompt_tokens": 2651,
+  "completion_tokens": 210,
+  "total_tokens": 2861,
+  "cost": 0.00072873,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 704,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00072873,
+   "upstream_inference_prompt_cost": 0.00057123,
+   "upstream_inference_completions_cost": 0.0001575
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 5.25,
+ "cost": 0.00072873,
+ "error": null,
+ "model": "qwen/qwen3-vl-8b-instruct",
+ "id": "ML_sn84027329_18770920e1",
+ "extra": {}
+}

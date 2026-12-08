@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\n\nR\t1\t0.409 0.034 0.567 0.269\tL\tIOLA MARKET.\tIola\t\tLive hops 6.50\n\t\tLive hops\t\t6.50\t\tunspecified\t1\n\t\tDressed hogs\t\t8.00\t\tunspecified\t1\n\t\tMedicovts\t\t50@30\t\tunspecified\t1\n\t\tFat cattle\t\t10@20\t\tunspecified\t1\n\t\tWheat, best\t\t1.20\t\tper bu\tunspecified\t1\n\t\tWheat, 2nd best\t\t1.00\t\tper bu\tunspecified\t1\n\t\tOats\t\t20c\t\tunspecified\t1\n\t\tGreen Apples\t\t1.00@1.50\t\tunspecified\t1\n\t\tHeaus(Drv)\t\t1.50@1.00\t\tunspecified\t1\n\t\tButter, 1st quality\t\t13c\t\tunspecified\t1\n\t\tButter, 2nd quality\t\t12c\t\tunspecified\t1\n\t\tIrish potatoes\t\t2t\t\tunspecified\t1\n\t\tChickens, live\t\tper dozen\t20\t\tunspecified\t1\n\t\tGreen c\t\t10c\t\tunspecified\t1\n\t\tHickory\t\t1.00@1.50\t\tunspecified\t1\n\t\tOhm Kiver\t\t2.30\t\tunspecified\t1\n\t\tba?inav\t\t2.70\t\tunspecified\t1\n\t\tIola Mills, .WW.\t\t4.00\t\tper lb\tunspecified\t1\n\t\tIola Mills, XXX\t\t3.21\t\tunspecified\t1\n\t\tChoice Miring\t\t4.00\t\tunspecified\t1\n\t\tCorn meal\t\t1.00\t\tper 100 pounds\tunspecified\t1\n\t\t:..lt porl.\t\t15c\t\tper pound\tunspecified\t1\n\t\tu,ircured hams\t\t17c\t\tunspecified\t1\n\t\tChoicesteak\t\t10r\t\tunspecified\t1\n\t\tHist Kin.\t\t15c\t\tper pound\tunspecified\t1\n\t\tsecond Kio\t\t18c\t\tper pound\tunspecified\t1\n\t\tImpirial\t\t50@21.40\t\tunspecified\t1\n\t\tUuniHiwder\t\t1.20@1.10\t\tunspecified\t1\n\t\tJspan\t\t1.00\t\tunspecified\t1\n\t\tA U,'c\t\tunspecified\tunspecified\t0\n\t\tExC l-iVc\t\tunspecified\tunspecified\t0\n\t\tX.X ?' c\t\tunspecified\tunspecified\t0\n\t\tCuba He\t\tunspecified\tunspecified\t0\n\t\tSujar house molas-es\t\t65@60c\t\tunspecified\t1\n\t\tColden rup\t\t1.00\t\tunspecified\t1\n\t\tNiu Orleans\t\t1.00\t\tunspecified\t1\n\t\tsurclmm\t\t50c\t\tunspecified\t1\n\t\tCoil oil\t\t30c\t\tper gallon\tunspecified\t1\n\t\ttone ware\t\t15c\t\tper dozen\tunspecified\t1\n\t\tFruit jars\t\t1.50@0.00\t\tper dozen\tunspecified\t1\n\nN\tThe \"IOLA MARKET\" report is clearly local as it lists prices for farm produce, livestock, and other commodities specific to the town of Iola. The OCR text is noisy, leading to some unclear or misread prices (e.g., \"Medicovts S0K30 0u\" likely means \"Medicovts 50@30\"). Some prices are incomplete or unreadable (e.g., \"A U,'c\"). The report includes both wholesale and retail prices, but only the market prices are transcribed.",
+ "usage": {
+  "prompt_tokens": 3151,
+  "completion_tokens": 974,
+  "total_tokens": 4125,
+  "cost": 0.0006466875,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0006466875,
+   "upstream_inference_prompt_cost": 0.0003544875,
+   "upstream_inference_completions_cost": 0.0002922
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 10.68,
+ "cost": 0.0006466875,
+ "error": null,
+ "model": "mistralai/mistral-small-3.2-24b-instruct",
+ "id": "ML_sn83040340_18751113e1",
+ "extra": {},
+ "input": "ocr_text"
+}

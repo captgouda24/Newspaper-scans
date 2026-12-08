@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t2 3\nR\t3\t0.73 0.27 0.86 0.43\tL\tPAINESVILLE MARKET.\tPainesville\tOct. 20\t\t\n\t\tSpring Wheat Flour\t\t\tu\t0\n\t\tXX Red Winter\t\t6 50\t\tb\t1\n\t\tXX Red Winter\t\t7 00\t\ts\t1\n\t\tXXX Amber\t\t8 00\t\tb\t1\n\t\tXXX White\t\t9 00\t\tb\t1\n\t\tRye\tForward\t5 00\tper cwt\tu\t1\n\t\tBuckwheat Flour\t\t12 00\tper cwt\tu\t1\n\t\tCorn Meal\tcar\t1 50@2 60\t\tu\t1\n\t\tChop Feed\tcar\t1 50@2 60\t\tu\t0\n\t\tSalt\t\t2 60\tper bbl\tu\t1\n\t\tNo. 1 Messenger\t\t12 00\tper bbl\tu\t1\n\t\tNo. 1 White Fish\t\t6 00\tper ½ bbl\tu\t1\n\t\tNo. 1 Trout\t\t5 40\tper ½ bbl\tu\t1\n\t\tPotatoes\t\t45\tper bu\tu\t0\n\t\tWhite Wheat\tnew\t1 40@1 50\t\tu\t1\n\t\tRed Wheat\t\t1 30@1 40\t\tu\t1\n\t\tCorn, shelled\t\t65\t\tu\t1\n\t\tCorn, shelled\t\t74\t\ts\t1\n\t\tCorn, ear\t\t62\t\tu\t1\n\t\tCorn, ear\t\t70\t\ts\t1\n\t\tOats\t\t37\t\tu\t1\n\t\tOats\t\t43\t\ts\t1\n\t\tBarley\t\t1 10\t\tu\t1\n\t\tBarley\t\t1 25\t\ts\t1\n\t\tLard\t\t10\t\tu\t1\n\t\tLard\t\t14\t\ts\t1\n\t\tCheese\t\t13\t\tu\t1\n\t\tCheese\t\t15\t\ts\t1\n\t\tTallow\t\t7\t\tu\t1\n\t\tTallow\t\t8\t\ts\t1\n\t\tChickens\t8 lbs.\t14\t\tu\t1\n\t\tChickens\t8 lbs.\t16\t\ts\t1\n\t\tHams\t\t15½\t\tu\t1\n\t\tHams\t\t16\t\ts\t1\n\t\tShoulders\t\t9½\t\tu\t1\n\t\tShoulders\t\t13\t\ts\t1\n\t\tDried Hogs\t\t5 00\t\tu\t1\n\t\tBeef\t\t5 00@7 00\t\tu\t1\n\t\tBeeswax\t\t25\t\tu\t1\n\t\tBeeswax\t\t37\t\ts\t1\n\t\tBeans\t\t1 25@2 00\t\tu\t1\n\t\tBeans\t\t2 25\t\ts\t1\n\t\tGreen Apples\t\t50@60\t\tu\t1\n\t\tGreen Apples\t\t75\t\ts\t1\n\t\tCheese\t\t13 00\t\tu\t1\n\t\tQuinces\t\t1 00@1 50\t\tu\t1\n\t\tQuinces\t\t1 25@1 75\t\ts\t1\nR\t3\t0.73 0.43 0.86 0.58\tD\tCleveland.\tCleveland\tOct. 30\t\t\nR\t3\t0.73 0.58 0.86 0.66\tD\tCincinnati.\tCincinnati\tOct. 20\t\t\nR\t3\t0.73 0.66 0.86 0.72\tD\tToledo.\tToledo\tOct. 20\t\t\nN\tPage 2 has only descriptive headings (The Markets etc.), no price list. Painesville is the paper's town (local); Cleveland, Cincinnati, Toledo are big-city reports (distant), Cleveland noted though geographically near Painesville. Several Painesville figures partly illegible; side given as u where column unclear.",
+ "usage": {
+  "prompt_tokens": 1923,
+  "completion_tokens": 7546,
+  "total_tokens": 9469,
+  "cost": 0.00283194,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00283194,
+   "upstream_inference_prompt_cost": 0.00011538,
+   "upstream_inference_completions_cost": 0.00271656
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 6570,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 32.83,
+ "cost": 0.00283194,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn84028193_18711021e1",
+ "extra": {}
+}

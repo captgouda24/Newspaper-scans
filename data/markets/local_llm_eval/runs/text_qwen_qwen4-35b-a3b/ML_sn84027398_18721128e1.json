@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\nR\t2\t0.475 0.79 0.686 0.82\tD\tCHICAGO, NOVEMBER 17, 1872.\tChicago\tNovember 17, 1872.\t\tDistant city market report; rows not transcribed.\nR\t2\t0.475 0.82 0.686 0.85\tL\tLEAVENWORTH, KANSAS.\tLeavenworth, Kan.\tNov. 27, 1872.\t\tNot the paper's own town (Tipton, Ia. appears in the ads of image 1) but a neighbouring-state produce market; recorded local per rule. Prices in this block are almost wholly illegible in the OCR.\n\t\tWheat\tnew\t\t\tu\t0\n\t\tCorn\t\t\t?\t\tu\t0\n\t\tOats\t\t\t\tu\t0\n\t\tBarley\t\t\t\tu\t0\n\t\tRye\t\t\t\tu\t0\n\t\tPotatoes\t\t\t?\t\tu\t0\nR\t2 3\t0.475 0.85 0.686 0.88\tL\tSPRINGFIELD.\tSpringfield\tNov. 27, 1872.\t\tHeading printed as \"MpacATura. Kov. S7,1I7S.\" (Springfield, Nov. 27, 1872); recorded local per rule (town not in the distant-city list). One further line \"-v 16\" had no readable commodity and was omitted.\n\t\tWheat\tnew\t\t\tu\t0\n\t\tBarley\t\t40@70\t\tu\t1\n\t\tPotatoes\tnew\t\t\tu\t0\n\t\tHogs\t\t\t\tu\t0\nR\t2 3\t0.48 0.885 0.61 0.96\tL\tGRANDVIEW.\tGrandview\tNov. 27, 1872.\t\tHeading printed as \"ffrAWWeon, JTbv. S7, 1S7S.\" (Grandview, Nov. 27, 1872); recorded local per rule. A line reading \"lie)sated Oata.—IS\" was too garbled to transcribe and was omitted.\n\t\tWheat\tNo. 1\t91@?\t\tu\t0\n\t\tWheat\tdo\t\t\tu\t0\n\t\tWheat\tdo\t86@90\t\tu\t1\n\t\tCorn\tin the ear\t18\tctts.\tu\t1\n\t\tCorn\tshelled\t90\tdo\tu\t1\n\t\tOats\tNo. 2\t?\tdo\tu\t0\n\t\tRye\t\t\t\tu\t0\n\t\tBarley\tNo.\t\t\tu\t0\nN\tImage 1 (page 1) is entirely retail/professional advertising (piano agency, tailor, two Tipton meat-market ads) with no price list, so nothing was taken from it. The market column on page 3 is heavily garbled by OCR: most Leavenworth and Springfield prices are unreadable and are left blank or marked ? rather than guessed. Chicago (Nov. 17) is a distant city report and is noted only.",
+ "usage": {
+  "prompt_tokens": 2729,
+  "completion_tokens": 9108,
+  "total_tokens": 11837,
+  "cost": 0.00344262,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00344262,
+   "upstream_inference_prompt_cost": 0.00016374,
+   "upstream_inference_completions_cost": 0.00327888
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 8386,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 37.41,
+ "cost": 0.00344262,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn84027398_18721128e1",
+ "extra": {},
+ "input": "ocr_text"
+}

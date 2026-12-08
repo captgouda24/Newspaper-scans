@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.39 0.05 0.50 0.27\tL\tWOODSFIELD PRODUCE MARKET\tWoodsfield\tSaturday, November 25, 1871\tCorrected weekly\t\tLocal (Woodsfield town market).\n\t\tWheat\t\t1 25a1 30\tper bushel\tu\t1\n\t\tFlour\t\t6.50@8,00\tper barrel\tu\t1\n\t\tFlour\t\t3.50@4 00\tper hundred\tu\t1\n\t\tCorn\t\t50\tper bushel\tu\t1\n\t\tOats\t\t35\tper bushel\tu\t1\n\t\tBeans\t\t1.25\tper bushel\tu\t1\n\t\tFlax-seed\t\t1.50\tper bushel\tu\t1\n\t\tBarley\t\t1.00\tper bushel\tu\t1\n\t\tButter\t\t15\tper lb\tu\t1\n\t\tEggs\t\t15\tper dozen\tu\t1\n\t\tFish\t\t8a10c\tper lb\tu\t1\n\t\tRags\t\t3\tper lb\tu\t1\n\t\tCoffee\t\t25@30\t\tu\t1\n\t\tTimothy seed\t\t3.50\t\tu\t1\n\t\tClover seed\t\t6.00\t\tu\t1\n\t\tDried apples\t\t1.50\t\tu\t1\n\t\tDried peaches\t\t2.00\t\tu\t1\n\t\tApples, picked\t\t40\t\tu\t1\n\t\tSalt\t\t3.00\t\tu\t1\n\t\tHay\t\t12.00\tper ton\tu\t1\n\t\tWood\t\t3,00\tper cord\tu\t1\n\t\tOnions\t\t50\tper bushel\tu\t1\n\t\tPotatoes\t\t46\t\tu\t1\n\t\tCorn meal\t\t60\tper bushel\tu\t1\n\t\tSorghum molasses\t\t60\tper bbl\tu\t1\n\t\tSocks\t\t40@50\tper pair\tu\t1\n\t\tBacon\t\t10@12\tper pound\tu\t1\n\t\tBeef\t\t8a10\tper pound\tu\t1\n\t\tTallow\t\t10\t\tu\t1\n\t\tCandles\t\t20\t\tu\t1\n\t\tLard\t\t15\t\tu\t1\n\t\tCoal\t\t15\t\tu\t1\n\t\tBeeswax\t\t25\t\tu\t1\n\t\tSoap (country)\t\t6\t\tu\t1\n\t\tFeathers\t\t60a75\t\tu\t1\n\t\tTea\t\t$1,50@2,00\t\tu\t1\n\t\tSyrup\t\t1,40\tper gallon\tu\t1\n\t\tMolasses\t\t75@1,20\tper gallon\tu\t1\n\t\tSugar\t\t14@20\tper pound\tu\t1\n\t\tSugar (maple)\t\t16\t\tu\t1\n\t\tHogs\tfat on foot\t3?\t\tu\t0\nR\t3\t0.39 0.27 0.50 0.43\tD\tBaltimore Live Stock Market.\tBaltimore\tNovember 16\t\tPrices to-day (Nov. 16 report)\tDistant: Baltimore is a major city stock market; no rows.\nR\t3\t0.39 0.43 0.50 0.51\tD\tCincinnati Live Stock Market.\tCincinnati\tNovember 29\t\t\tDistant: Cincinnati city market; no rows.\nR\t3\t0.39 0.51 0.50 0.58\tD\tPittsburgh Cattle Market.\tPittsburgh\tNovember 29\t\t\tDistant: Pittsburgh city market; no rows.\nN\tThe New York Money Market (November 23) is a money report, not a produce market, so it was skipped. Woodsfield price column for coffee, flour, and hogs had no per-unit text; hog price \"3?\" is partly unreadable.",
+ "usage": {
+  "prompt_tokens": 4024,
+  "completion_tokens": 5140,
+  "total_tokens": 9164,
+  "cost": 0.0029724,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0029724,
+   "upstream_inference_prompt_cost": 0.0004024,
+   "upstream_inference_completions_cost": 0.00257
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 4083,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 22.53,
+ "cost": 0.0029724,
+ "error": null,
+ "model": "anthropic/claude-haiku-5.5",
+ "id": "ML_sn85038115_18711128e1",
+ "extra": {}
+}

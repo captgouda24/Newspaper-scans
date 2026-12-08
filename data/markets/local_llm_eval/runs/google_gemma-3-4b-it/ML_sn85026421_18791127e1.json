@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t2\t0.611\t0.756\t0.344\t0.608\tL\tDETROIT MARKETS\tDetroit\tDecember 29, 1879\tWeekly\t\n\t\tFlour\tNo. 1 white\t6.00\t6 00\t\n\t\tFlour\tState brands\t5.75\t5 75\t\n\t\tWheat\tNo. 2\t55\t55\t\n\t\tCorn\tbushel\t60\t60\t\n\t\tLow grades\t4.00\t4 00\t\n\t\tRye\t\t5.00\t5 00\t\n\t\tBuckwheat\t6.00\t6 00\t\n\t\tWheat\tExtra white\t1.15\t1 15\t\n\t\tBarley\t1.35\t1 35\t\n\t\tCorn\t40\t40\t\n\t\tBuckwheat\t60\t60\t\n\t\tHay\tton\t16.00\t16 00\t\n\t\tSalt\tbbl\t1.00\t1 00\t\n\t\tOat meal per lb\t5c\t5 \nN\tNotes\tThe issue contains advertisements for land sales and various goods.\t",
+ "usage": {
+  "prompt_tokens": 2112,
+  "completion_tokens": 286,
+  "total_tokens": 2398,
+  "cost": 0.0001342,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0001342,
+   "upstream_inference_prompt_cost": 0.0001056,
+   "upstream_inference_completions_cost": 2.86e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 6.27,
+ "cost": 0.0001342,
+ "error": null,
+ "model": "google/gemma-3-4b-it",
+ "id": "ML_sn85026421_18791127e1",
+ "extra": {}
+}

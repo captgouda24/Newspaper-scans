@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3 3\nR\t3\t0.50 0.04 0.61 0.20\tL\tSt. Clairsville Retail Market.\tSt. Clairsville\tCorrected by Carroll & Giffin\t\t\tLocal retail market in the paper's own town, corrected by local dealers.\n\t\tretail\tWheat flour\t\t$8 25\tper bbl\tu\t1\n\t\tretail\tBuckwheat flour\t\t4½c\tper lb\tu\t1\n\t\tretail\tWheat\t\t$1 15\tper bush\tu\t1\n\t\tretail\tCorn\t\t70c\tper bush\tu\t1\n\t\tretail\tCorn meal\t\t80c\tper bush\tu\t1\n\t\tretail\tOats\t\t45c\tper bushel\tu\t1\n\t\tretail\tClover seed\t\t$7 75\tper bush\tu\t1\n\t\tretail\tTimothy seed\t\t$6\tper bus\tu\t1\n\t\tretail\tHay\t\t$8 00\tper ton\tu\t1\n\t\tretail\tPotatoes\t\t$1 20\tper bush\tu\t1\n\t\tretail\tOnions\t\t$1 20\tper bush\tu\t1\n\t\tretail\tDried apples\t\t8c\tper lb\tu\t1\n\t\tretail\tDried peaches\t\t15c\tper lb\tu\t1\n\t\tretail\tHams\t\t15c\tper lb\tu\t1\n\t\tretail\tSides\t\t13c\tper lb\tu\t1\n\t\tretail\tShoulders\t\t12c\tper lb\tu\t1\n\t\tretail\tFish\tMackerel No. 2\t$8 00\thalf bbl\tu\t1\n\t\tretail\tFish\tMackerel No. 3\t$6 50\thalf bbl\tu\t1\n\t\tretail\tLake Herring\t\t$4 50\thalf bbl\tu\t1\n\t\tretail\tButter\t\t28c\tper lb\tu\t1\n\t\tretail\tEggs\t\t15c\tper doz\tu\t1\n\t\tretail\tLard\t\t15c\tper lb\tu\t1\n\t\tretail\tCheese\t\t20@25c\tper lb\tu\t1\n\t\tretail\tTallow\t\t8@10cts\tper lb\tu\t1\n\t\tretail\tBees Wax\t\t40c\tper lb\tu\t1\n\t\tretail\tFeathers\t\t75c\tper lb\tu\t1\n\t\tretail\tCoffee\t\t20@23c\tper lb\tu\t1\n\t\tretail\tSugar N. O.\t\t12½@15c\tper lb\tu\t1\n\t\tretail\tSugar White\t\t16½@18c\tper lb\tu\t1\n\t\tretail\tTea\t\t$1 25@1 85\tper lb\tu\t1\n\t\tretail\tRice\t\t10c\tper lb\tu\t1\n\t\tretail\tN. O. Molasses\t\t$1 00\tper gallon\tu\t1\n\t\tretail\tSalt\t\t$2 50\tper bbl\tu\t1\nR\t3\t0.50 0.20 0.61 0.32\tD\tPittsburgh Produce Market.\tPittsburgh\tFrom the Pittsburgh papers of Monday\tFrom the Pittsburgh papers of Monday\t\tBig city market (Pittsburgh) copied from Pittsburgh papers; not local.\nR\t3\t0.50 0.33 0.61 0.35\tD\tBaltimore Market.\tBaltimore\tMarch 11\tBaltimore\t\tBig city market (Baltimore); not local.\nN\tImages 1 and 2 both show page 3 and overlap; the St. Clairsville list is taken from image 1 and checked against image 2. Pittsburgh and Baltimore reports are treated as distant. Market date for St. Clairsville is not printed in the block.",
+ "usage": {
+  "prompt_tokens": 3600,
+  "completion_tokens": 4137,
+  "total_tokens": 7737,
+  "cost": 0.0024285,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0024285,
+   "upstream_inference_prompt_cost": 0.00036,
+   "upstream_inference_completions_cost": 0.0020685
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3047,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 17.15,
+ "cost": 0.0024285,
+ "error": null,
+ "model": "anthropic/claude-haiku-5.5",
+ "id": "ML_sn85026241_18710316e1",
+ "extra": {}
+}

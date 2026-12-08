@@ -1,0 +1,39 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\nR\t1\t0.14 0.18 0.50 0.34\tD\tChicago Grain and Provisions\tChicago\tOct. 9\t\t\nR\t1\t0.14 0.34 0.50 0.52\tD\tChicago Live Stock\tChicago\tOct. 9\t\t\nR\t1\t0.14 0.52 0.50 0.72\tD\tKansas City Live Stock\tKansas City\tOct. 9\t\t\nR\t2\t0.10 0.09 0.90 0.14\tL\tMarkets\tRoss\t\t\t\n\t\tGrain\tCorn\t31½c\t\tper bu\tu\t1\n\t\tGrain\tOats\t18c\t\tper bu\tu\t1\n\t\tGrain\tWheat\t61½c\t\tper bu\tu\t1\n\t\tGrain\tBarley\t42c\t\tper bu\tu\t1\nN\t\"South Omaha Live Stock\" (image 3) is a live-stock market report for South Omaha, a stock-yard town, but it falls outside the fetched image box [0.349, 0.133, 0.526, 0.391] and cannot be transcribed.",
+ "usage": {
+  "prompt_tokens": 4075,
+  "completion_tokens": 296,
+  "total_tokens": 4371,
+  "cost": 0.00035106,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00035106,
+   "upstream_inference_prompt_cost": 0.0002445,
+   "upstream_inference_completions_cost": 0.00010656
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 3.62,
+ "cost": 0.00035106,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn87057934_19001011e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3 4\nR\t4\t0.61 0.44 0.76 0.67\tD\tDETROIT MARKETS\tDetroit\t\t\tAlso partly shown in image 1 (page 2); same report\nR\t3\t0.39 0.05 0.51 0.20\tL\tMarket.\tBaldwin, Mich.\tNov. 27, 1879\t(Corrected weekly.)\tLocal by \"Corrected weekly\" rule; Baldwin is not the paper's town, so locality is uncertain\n\t\tFlour\tper bbl\t6 00 @ 7 00\tper bbl\tu\t1\n\t\tWheat\tper bushel\t85 @ 1 00\tper bushel\tu\t1\n\t\tPotatoes, new\t\t40 to 50\t\tu\t1\n\t\tPork\tper lb\t6 to 8c\tper lb\tu\t1\n\t\tApples, Dried\tper lb\t6 to 8c\tper lb\tu\t1\n\t\tBeans\tper bush\t1 25 to 1 75\tper bush\tu\t1\n\t\tOnions\t\t1 00 to 1 25\t\tu\t1\n\t\tTurnips\t\t25 to 30c\t\tu\t1\n\t\tRye\t\t60 to 75c\t\tu\t1\n\t\tTimothy\t\t2 50 to 3 00\t\tu\t1\n\t\tClover\t\t6 00\t\tu\t1\n\t\tBuckwheat\t\t50 to 60c\t\tu\t1\n\t\tShingles\tper M\t1 00 to 2 00\tper M\tu\t1\n\t\tLumber\tcommon\t6 00\tper M\tu\t1\n\t\tCorn\tbush\t60 to 70\tbush\tu\t1\n\t\tMeal\tcwt\t1 40 @ 1 50\tper cwt\tu\t1\n\t\tChickens\tdressed\t8c to 10c\t\tu\t1\n\t\tFresh Beef\tper cwt\t7 00 @ 8 00\tper cwt\tu\t1\n\t\tEggs\tper doz\t12½ to 15c\tper doz\tu\t1\n\t\tPlaster\tper bbl\t1 50\tper bbl\tu\t1\n\t\tButter\tper lb\t18 to 22\tper lb\tu\t1\n\t\tCheese\t\t12½ to 15c\tper lb\tu\t1\n\t\tWood\tcord stove length\t75 @ 1 00\tper cord\tu\t1\n\t\tFeed\tper cwt\t1 25 to 1 50\tper cwt\tu\t1\n\t\tBrick\tper M\t11 00\tper M\tu\t1\n\t\tLime\tper bbl\t1 50\tper bbl\tu\t1\n\t\tOats\tbush\t45 @ 55c\tper bush\tu\t1\n\t\tHay\tton\t16 00 to 20 00\tper ton\tu\t1\n\t\tSalt\tper bbl\t1 00\tper bbl\tu\t1\n\t\tOat meal\tper lb\t5c\tper lb\tu\t1\nN\tImage 2 is a land advertisement, not a market report. Image 3's market appears to be the Baldwin report; the \"Farming in Michigan PAYS BEST\" ad below it was excluded. Several Baldwin rows use ditto marks, so per-units are inferred from the row above and marked as ditto-based where unprinted (Potatoes, Onions, Turnips, Rye, Timothy, Clover, Buckwheat and Cheese per fields left blank or taken from context).",
+ "usage": {
+  "prompt_tokens": 6744,
+  "completion_tokens": 3697,
+  "total_tokens": 10441,
+  "cost": 0.0025229,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0025229,
+   "upstream_inference_prompt_cost": 0.0006744,
+   "upstream_inference_completions_cost": 0.0018485
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2673,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 16.07,
+ "cost": 0.0025229,
+ "error": null,
+ "model": "anthropic/claude-haiku-5.5",
+ "id": "ML_sn85026421_18791127e1",
+ "extra": {}
+}

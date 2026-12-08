@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 3\nN\tPage 1 has a dealer advertisement (E. E. Tucker, \"Cash for Grain, Seeds, Live Stock, Hides and Wool\") with no prices listed. Page 3 has a retail \"Lowest Cash Price\" goods ad. Neither is a market report.",
+ "usage": {
+  "prompt_tokens": 3560,
+  "completion_tokens": 409,
+  "total_tokens": 3969,
+  "cost": 0.0005605,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0005605,
+   "upstream_inference_prompt_cost": 0.000356,
+   "upstream_inference_completions_cost": 0.0002045
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 307,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 2.37,
+ "cost": 0.0005605,
+ "error": null,
+ "model": "anthropic/claude-haiku-5.5",
+ "id": "ML_sn84027329_18770920e1",
+ "extra": {}
+}

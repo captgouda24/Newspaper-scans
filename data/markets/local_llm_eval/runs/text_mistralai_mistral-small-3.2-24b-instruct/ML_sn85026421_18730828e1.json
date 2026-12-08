@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 2\n\nR\t1\t0.465 0.555 0.608 0.769\tL\tMARKETS.\tChase, Mich.\tAug. 28th, 1873\tFlour.. $9 50\n\t\tFlour\t\t$9 50\tper bu\tunspecified\t1\n\t\tWheat\t\t1 75\tper bu\tunspecified\t1\n\t\tCorn\t\t70\tper bu\tunspecified\t1\n\t\tOats\t\t80\tper bu\tunspecified\t1\n\t\tRye\t\t80\tper bu\tunspecified\t1\n\t\tBarley\t\t40\tper bu\tunspecified\t1\n\t\tClover Seed\t\t$6 25\tper bu\tunspecified\t1\n\t\tTimothy Seed\t\t4 50\tper bu\tunspecified\t1\n\t\tApples\t\tGreen\t1 00\tper bu\tunspecified\t1\n\t\tApples\t\tDried\t1 00\tper bu\tunspecified\t1\n\t\tPork\t\t$19\tper lb\tunspecified\t1\n\t\tButter\t\t20\tper lb\tunspecified\t1\n\t\tHams\t\t18\tper lb\tunspecified\t1\n\t\tShoulders\t\t12\tper lb\tunspecified\t1\n\t\tMaple Sugar\t\t12\tper lb\tunspecified\t1\n\t\tLard\t\t14\tper lb\tunspecified\t1\n\t\tTallow\t\t10\tper lb\tunspecified\t1\n\t\tFeathers\t\t1 25\tper lb\tunspecified\t1\n\t\tHides\t\t50\tper lb\tunspecified\t1\n\t\tCans\t\t$2 75\tper lb\tunspecified\t1\n\t\tCranberries\t\t12\tper quart\tunspecified\t1\n\t\tOnions\t\t1 50\tper bu\tunspecified\t1\n\t\tSheep\t\t2 25\tper lb\tunspecified\t1\n\nN\tThe \"Shmcsi\" entry is likely \"Sheep\" based on context. The \"Peed\" and \"liny\" entries are unreadable and omitted. The \"Kfi8S\" entry is likely \"Hams\" based on context. The \"ruUtoej\" entry is likely \"Rye\" based on context. The \"lhtrlcy\" entry is likely \"Oats\" based on context. The \"I cans\" entry is likely \"Cans\" based on context. The \"I'ork\" entry is likely \"Pork\" based on context. The \"Huttcr\" entry is likely \"Butter\" based on context. The \"Kfi8S\" entry is likely \"Hams\" based on context. The \"Mapl Sugar\" entry is likely \"Maple Sugar\" based on context. The \"Shmcsi\" entry is likely \"Sheep\" based on context.",
+ "usage": {
+  "prompt_tokens": 2023,
+  "completion_tokens": 680,
+  "total_tokens": 2703,
+  "cost": 0.000287725,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000287725,
+   "upstream_inference_prompt_cost": 0.000151725,
+   "upstream_inference_completions_cost": 0.000136
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 12.29,
+ "cost": 0.000287725,
+ "error": null,
+ "model": "mistralai/mistral-small-3.2-24b-instruct",
+ "id": "ML_sn85026421_18730828e1",
+ "extra": {},
+ "input": "ocr_text"
+}

@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3\n\nR\t3\t0.53 0.73 0.69 1.00\tL\tDOWAGIAC PRICES CURRENT.\tDowagiac\tWednesday Morning, June 28, '76\tCorrected weekly by Cooper & Mosher.\n\n\t\tWheat, White\t\t31 15@1 23\tper bushel\tb\t1\n\t\tWheat, Red\t\t11 10@1 15\tper bushel\tb\t1\n\t\tOats\t\t28 31\tper bushel\tb\t1\n\t\tBeans\t\t50 75\tper bushel\tb\t1\n\t\tCorn, Shelled\t\t35\tper bushel\tb\t1\n\t\tPotatoes, new\t\t15\tper bushel\tb\t1\n\t\tClover Seed\t\t8 60@8 50\tper bushel\tb\t1\n\t\tTimothy Seed\t\t17 5@2 00\tper bushel\tb\t1\n\t\tHides, Green\t\t04\tper pound\tb\t0\n\t\tHides, Dry\t\t10 12@1 50\tper pound\tb\t1\n\t\tSheep Pelts\t\t50@1 50\teach\tb\t0\n\t\tApples, Dried\t\t06\tper pound\tb\t0\n\t\tApples, Green\t\t50\tper bushel\tb\t1\n\t\tButter\t\t12 14\tper pound\tb\t1\n\t\tLard\t\t12 1/2\tper pound\tb\t1\n\t\tTallow\t\t07\tper pound\tb\t0\n\t\tHams\t\t12\tper pound\tb\t0\n\t\tShoulders\t\t09\tper pound\tb\t0\n\t\tEggs\t\t10\tper dozen\tb\t1\n\t\tWood\t\t1 50\tper cord\tb\t1\n\t\tHay, Extra\t\t8 10 00\tper ton\tb\t1\n\t\tCattle\t\t2 50@3 50\tper hundred lbs\tb\t1\n\t\tLive Hogs\t\t5 00@5 50\tper hundred lbs\tb\t1\n\nN\tAll prices are local to Dowagiac, as indicated by the heading \"DOWAGIAC PRICES CURRENT\" and the context of weekly corrected market prices in the local town.",
+ "usage": {
+  "prompt_tokens": 2222,
+  "completion_tokens": 556,
+  "total_tokens": 2778,
+  "cost": 0.0002202,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 640,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0002202,
+   "upstream_inference_prompt_cost": 0.0001646,
+   "upstream_inference_completions_cost": 5.56e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Mistral",
+ "finish": "stop",
+ "seconds": 2.74,
+ "cost": 0.0002202,
+ "error": null,
+ "model": "mistralai/ministral-3b-2512",
+ "id": "ML_sn85033611_18760706e1",
+ "extra": {}
+}

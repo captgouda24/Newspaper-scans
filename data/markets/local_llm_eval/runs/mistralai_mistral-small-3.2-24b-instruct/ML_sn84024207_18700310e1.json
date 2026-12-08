@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3 3\nR\t3\t0.485 0.306 0.617 0.568\tL\tLancaster Markets.\tLancaster\t\t\n\t\tFlour\tbbl\t6 00@6 40\tper bbl\tu\t1\n\t\tWheat\tbu\t95@1 60\tper bu\tu\t1\n\t\tCorn\tbu\t55@60\tper bu\tu\t1\n\t\tRye\tbu\t65@70\tper bu\tu\t1\n\t\tBarley\tbu\t100@110\tper bu\tu\t1\n\t\tOats\tbu\t40\tper bu\tu\t1\n\t\tPotatoes\tbu\tnew 50@60\tper bu\tu\t1\n\t\tOnions\tbu\t60@80\tper bu\tu\t1\n\t\tButter\tlb\t28@30\tper lb\tu\t1\n\t\tLard\tlb\t16@18\tper lb\tu\t1\n\t\tHams\tlb\t18@20\tper lb\tu\t1\n\t\tSides\tlb\t16@12\tper lb\tu\t1\n\t\tShoulders\tlb\t15@10\tper lb\tu\t1\n\t\tTallow\tlb\t8@9\tper lb\tu\t1\n\t\tEggs\tGz\t15\tper Gz\tu\t1\n\t\tHay\tton\t10\tper ton\tu\t1\n\t\tDried Apples\tlb\t10\tper lb\tu\t1\n\t\tPeaches\tlb\t10\tper lb\tu\t1\nR\t3\t0.485 0.306 0.617 0.568\tD\tNew York Cattle Market.\tNew York, March 7.\t\t\nN\tImage 1: Cincinnati Market is a distant market report. Image 3: Grocery ad is not a market report.",
+ "usage": {
+  "prompt_tokens": 4316,
+  "completion_tokens": 455,
+  "total_tokens": 4771,
+  "cost": 0.0004147,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0004147,
+   "upstream_inference_prompt_cost": 0.0003237,
+   "upstream_inference_completions_cost": 9.1e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 7.07,
+ "cost": 0.0004147,
+ "error": null,
+ "model": "mistralai/mistral-small-3.2-24b-instruct",
+ "id": "ML_sn84024207_18700310e1",
+ "extra": {}
+}

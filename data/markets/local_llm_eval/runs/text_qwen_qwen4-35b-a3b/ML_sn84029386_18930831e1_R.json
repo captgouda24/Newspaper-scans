@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t5\nR\t5\t0.333 0.83 0.464 0.93\tL\tABILENE MARKETS\tAbilene\t\t\tLocal: market list for Abilene, Kan. (the paper's own town); dateline and nearly all prices garbled in the OCR.\n\t\tButter\t\t\tper lb\tu\t0\n\t\tHams\t\t\tper lb\tu\t0\n\t\tYoung chickens\t\t\tper lb\tu\t0\n\t\tTurkeys\t\t\tper lb\tu\t0\n\t\tPotatoes\t\t\tu\t0\n\t\tFlour\t\t\tu\t0\n\t\tWheat\tNo. 2\t\tu\t0\n\t\tWheat\tNo. 3\t\tu\t0\n\t\tWheat\tNo. 3\t\tu\t0\n\t\tWheat\tNo. 4\t\tu\t0\n\t\tCorn\t\t\tu\t0\nN\tAbilene, Kan. market list; the dateline prints as \"AIIILKHK KaH AUZUlt SI, IVt\" (apparently Abilene, Kan., August 31, 1893) but is left blank as unreadable. Every price figure in the block is too corrupted to copy (e.g. \"1180\", \"ilYU. 8\", \"S3-\", \"IISU.SU\"), so all rows carry an empty price_text with legible 0. Two further lines (one possibly a beef-steers line, one a produce line) were too garbled to identify and are omitted. The rest of the region is railroad/World's Fair excursion advertising, not market matter.",
+ "usage": {
+  "prompt_tokens": 1498,
+  "completion_tokens": 6781,
+  "total_tokens": 8279,
+  "cost": 0.00209422,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00209422,
+   "upstream_inference_prompt_cost": 5.992e-05,
+   "upstream_inference_completions_cost": 0.0020343
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 6423,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Venice",
+ "finish": "stop",
+ "seconds": 18.3,
+ "cost": 0.00209422,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn84029386_18930831e1_R",
+ "extra": {},
+ "input": "ocr_text"
+}

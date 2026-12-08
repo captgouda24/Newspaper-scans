@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.442 0.551 0.677 0.845\tL\tINDEPENDENCE MARKETS.\tIndependence\tCorrected by J. Kenton & Co.\t\tnote: \"Independence Markets\" implies local to Independence, Iowa\n\t\tWHEAT\tNo. 1\t75\tper bu\tb\t1\n\t\tWHEAT\tSeed\t1.1\tper bu\tb\t1\n\t\tWHEAT\tMichigan White\t1.5\tper bu\tb\t1\n\t\tCORN\t\t1.0\tper bu\tb\t1\n\t\tOATS\t\t1.25\tper bu\tb\t1\n\t\tBAUI.KY\t\t1.1\tper bu\tb\t1\n\t\tTIMOTHY HEED\t\t2.0\tper bu\tb\t1\n\t\tPOTATOKS\t\t0.75\tper bu\tb\t1\n\t\tBEANS\t\t0.75\tper bu\tb\t1\n\t\tTAIXOW\t\t0.07\tper bu\tb\t1\n\t\tCHICKENS\t\t0.07\tper lb\tb\t1\n\t\tBUTTKK\t\t0.07\tper lb\tb\t1\n\t\tKUCS\t\t0.07\tper lb\tb\t1\n\t\tHIDES—Green\t\t0.07\tper lb\tb\t1\n\t\tHIDES—Pelte\t\t0.10\tper lb\tb\t1\n\t\tHIDES—Flint\t\t0.10\tper lb\tb\t1\n\t\tHIDES—Salted\t\t0.10\tper lb\tb\t1\n\t\tHIDES—Deacon Skins\t0.07\tper lb\tb\t1\nN\tnote: \"Grubby and damaged hides two-thirds price good\" is a note, not a price row",
+ "usage": {
+  "prompt_tokens": 2345,
+  "completion_tokens": 442,
+  "total_tokens": 2787,
+  "cost": 0.000264275,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000264275,
+   "upstream_inference_prompt_cost": 0.000175875,
+   "upstream_inference_completions_cost": 8.84e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 5.58,
+ "cost": 0.000264275,
+ "error": null,
+ "model": "mistralai/mistral-small-3.2-24b-instruct",
+ "id": "ML_sn84027186_18730418e1_R",
+ "extra": {},
+ "input": "ocr_text"
+}

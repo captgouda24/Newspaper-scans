@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nR\t1 2\t0.67 0.71 0.835 0.76\tL\tTHE MARKETS. Ashtabula Market.\tAshtabula\tAug. 30, 1873\t\tDealer's buying list, headed \"Dealers pay the following prices\"; OCR of this crop is badly degraded, most prices unreadable.\n\tWheat\tNo. 1 White State\t\t\tb\t0\n\tWheat\tNo. 1 Red ?\t\t\tb\t0\n\tCorn\tShelled\t?\t\tb\t0\n\tCorn\tIn the ear\t?\t\tb\t0\n\tOats\tOld\t40\t\tb\t1\n\tBarley\t\t?\t\tb\t0\n\tPotatoes\t\t?\t\tb\t0\n\tWool\t\t41 to 45\t\tb\t0\nR\t1 2\t0.68 0.755 0.83 0.82\tD\tCHICAGO MARKET\tChicago\t\tFrom the Chicago Tribune.\t\nN\tAshtabula list: after \"Barley\" several further lines (rye/seed, hay, clover, corn-and-oats line, etc.) are too garbled in the OCR to transcribe and were omitted; the identifications \"Potatoes\" and \"Wool\" are uncertain guesses from the fragments \"Pottob\" and \"Wm\". The Chicago report is a syndicated distant market report (Chicago Tribune) and is noted only.",
+ "usage": {
+  "prompt_tokens": 2967,
+  "completion_tokens": 15143,
+  "total_tokens": 18110,
+  "cost": 0.0056295,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0056295,
+   "upstream_inference_prompt_cost": 0.00017802,
+   "upstream_inference_completions_cost": 0.00545148
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 14811,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 69.89,
+ "cost": 0.0056295,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn83035216_18730830e1",
+ "extra": {},
+ "input": "ocr_text"
+}

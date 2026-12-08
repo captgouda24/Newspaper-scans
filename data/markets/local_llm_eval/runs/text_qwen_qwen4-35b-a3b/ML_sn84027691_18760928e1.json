@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3 4 5 6 7\nR\t1\t0.154 0.128 0.291 0.148\tL\t\tLeavenworth\t\t\tNo heading printed: short local news item giving prices current in the paper's own city; town taken as Leavenworth, Kan. (paper's city, cf. \"Platte County people were in the city\", \"agents at Leavenworth\")\n\t\tCorn\tnew\t20@25c\tper bushel\ts\t1\n\t\tCorn\told\t29c\tper bushel\ts\t1\n\t\tOats\t\t18@20c\t\ts\t1\n\t\tHay\t\t$3.00 to $4.00\tper ton\ts\t1\nR\t2\t0.56 0.28 0.68 0.35\tD\tMarkets by Telegraph. New York Money Market\tNew York\t\t\tGeneral heading \"Markets by Telegraph\" over the telegraphed city reports; date line illegible in OCR\nR\t2 3\t0.56 0.36 0.68 0.41\tD\tSt. Louis Produce Market\tSt. Louis\tSeptember 21\t\t\nR\t3 4\t0.56 0.41 0.68 0.465\tD\tSt. Louis Live Stock Market\tSt. Louis\tSeptember 20\t\t\nR\t4 5\t0.56 0.465 0.68 0.54\tD\tNew York Produce Market\tNew York\t\t\t\nR\t5 6\t0.56 0.54 0.68 0.60\tD\tChicago Produce Market\tChicago\t\t\t\nR\t6 7\t0.56 0.60 0.68 0.645\tD\tChicago Live Stock Market\tChicago\t\t\t\nN\tSkipped as not market reports: Humphreys' medicine advertisement and its numbered complaint list with prices (image 2); commission-house advertisements (J. W. Adams & Co., St. Louis; A. J. Thompson & Co., Chicago) with references; probate \"Notice of Final Settlement\" (Estate of James W. Walsh, Leavenworth County); \"Special Notices\" (Wanted, J. W. Ash & Co., St. Louis); local gossip items and a railway foreclosure notice. All telegraphed market reports are for big cities (New York, St. Louis, Chicago) and are noted only, with no rows.",
+ "usage": {
+  "prompt_tokens": 6910,
+  "completion_tokens": 13318,
+  "total_tokens": 20228,
+  "cost": 0.00520908,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00520908,
+   "upstream_inference_prompt_cost": 0.0004146,
+   "upstream_inference_completions_cost": 0.00479448
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 12751,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Io Net",
+ "finish": "stop",
+ "seconds": 112.06,
+ "cost": 0.00520908,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn84027691_18760928e1",
+ "extra": {},
+ "input": "ocr_text"
+}

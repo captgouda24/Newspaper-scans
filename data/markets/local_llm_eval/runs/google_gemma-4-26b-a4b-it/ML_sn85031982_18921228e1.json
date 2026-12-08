@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t13\nR\t13\t0.44 0.55 0.95 0.78\tD\tTHE MARKETS.\tKansas City\tDecember 26, 1892.\t\t\t\n\t\tCATTLE\tsteers\t3,00@8 00\tper head\tu\t1\n\t\tCATTLE\tcows, feeders and feeders\t1 50@4 00\tper head\tu\t1\n\t\tCATTLE\tstockers and feeders\t2 00@3 75\tper head\tu\t1\n\t\tHOGS\tAll grades\t5 80@6 45\tper head\tu\t1\n\t\tHOGS\tbulk\t6 25@6 35\tper head\tu\t1\nN\tImage 1 contains a summary of cattle/hog receipts and price trends but lacks a formal market report table; it is treated as part of the context for the Kansas City report.",
+ "usage": {
+  "prompt_tokens": 1803,
+  "completion_tokens": 219,
+  "total_tokens": 2022,
+  "cost": 0.00016956612,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00016956612,
+   "upstream_inference_prompt_cost": 0.00011113692,
+   "upstream_inference_completions_cost": 5.84292e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Io Net",
+ "finish": "stop",
+ "seconds": 2.83,
+ "cost": 0.00016956612,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_sn85031982_18921228e1",
+ "extra": {}
+}

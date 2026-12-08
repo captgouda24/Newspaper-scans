@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\nR\t1\t0.088 0.709 0.228 1.0\tD\tTHE MARKETS.\tNew York\t\trcstoration of 55 for in on (lie houses throughout much Wey-telegram contin- in five car an- trrito rzt-'?ovil'ian anti Maine, Chr\nR\t1\t0.192 0.428 0.331 0.674\tD\tTHE MARKETS.\tSt. Louis\t\tTHE latest reports from St. Louis give the following as the current prices for leading staples: Flour—XXX. Fall, £5.00@5.50\nR\t3\t0.094 0.802 0.337 1.0\tL\tToledo Market.\tToledo\t\tToledo Market.\n\t\tBeeves\t\t3.00@4.00\tper cwt\tb\t1\n\t\tHogs\tLive\t7.50@7.80\tper cwt\tb\t1\n\t\tWheat\tNo. 1\t\tper bu\tb\t0\n\t\tWheat\tNo. 2\t\tper bu\tb\t0\n\t\tWheat\tRejected\t\tper bu\tb\t0\n\t\tBarley\tNo. 2\t\tper bu\tb\t0\n\t\tBarley\tRejected\t\tper bu\tb\t0\n\t\tOats\t\tper bu\tb\t0\n\t\tFlaxseed\t\tper bu\tb\t0\n\t\tCorn\tNew\t\tper bu\tb\t0\n\t\tCorn\tShelled\t\tper bu\tb\t0\n\t\tCorn\tIn the ear\t\tper bu\tb\t0\n\t\tOnions\t\tper bu\tb\t0\n\t\tPotatoes\t\tper bu\tb\t0\n\t\tButter\t\tper lb\tb\t0\n\t\tLard\t\tper lb\tb\t0\n\t\tEggs\t\tper doz\tb\t0\nN\tThe prices for Wheat, Barley, Oats, Flaxseed, Corn, Onions, Potatoes, Butter, Lard, and Eggs in the Toledo Market report are not legible.",
+ "usage": {
+  "prompt_tokens": 4817,
+  "completion_tokens": 506,
+  "total_tokens": 5323,
+  "cost": 0.0006937125,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0006937125,
+   "upstream_inference_prompt_cost": 0.0005419125,
+   "upstream_inference_completions_cost": 0.0001518
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 10.66,
+ "cost": 0.0006937125,
+ "error": null,
+ "model": "mistralai/mistral-small-3.2-24b-instruct",
+ "id": "ML_sn84038485_18760316e1",
+ "extra": {},
+ "input": "ocr_text"
+}

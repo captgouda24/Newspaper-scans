@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3 4 5\nR\t1 2\t0.802 0.55 0.984 0.751\tD\tCincinnati Market Report\tCincinnati\t13. Oktober 1879\t\t\nR\t2 3 4\t0.84 0.72 0.98 0.91\tD\tPittsburg Stock Market\tPittsburg\t13. Okt. 1879\t\t\nR\t4 5\t0.84 0.92 0.98 1.0\tD\tColumbus Market Report\tColumbus\t14. Okt. 1879\t\t\nN\tAll market reports in this issue are from distant cities (Cincinnati, Pittsburg, Columbus) in German-language columns; no local market report found.",
+ "usage": {
+  "prompt_tokens": 6490,
+  "completion_tokens": 184,
+  "total_tokens": 6674,
+  "cost": 0.00045564,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00045564,
+   "upstream_inference_prompt_cost": 0.0003894,
+   "upstream_inference_completions_cost": 6.624e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Io Net",
+ "finish": "stop",
+ "seconds": 2.53,
+ "cost": 0.00045564,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn85025948_18791016e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ },
+ "input": "ocr_text"
+}

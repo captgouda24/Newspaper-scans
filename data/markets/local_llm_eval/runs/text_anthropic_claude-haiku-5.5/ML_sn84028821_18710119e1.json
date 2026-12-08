@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.542 0.44 0.683 0.56\tL\tMarket.\t\tJANUARY 18, 1871\tCORRECTED BY H. & B. HERZER. General Produce and Commission Merchants.\tTown not printed in this region; dealer's list treated as local per rule. Heading and date OCR-read; prices partly garbled.\n\t\tFlour\tRetail\t5 00\tper bbl\t\t1\n\t\tWheat\tNo. 1\t1 15\tper bu\tu\t1\n\t\tWheat\tNo. Red\t1 03\tper bu\tu\t1\n\t\tCorn\tnew\t13?\tper bu\tu\t1\n\t\tOats\tnew\t40\tper bu\tu\t1\n\t\tClover Seed\t\t?\tper bu\tu\t0\n\t\tTimothy Seed\t\t1 00\tper bu\tu\t1\n\t\tWhite Beans\t\t1 50\tper bu\tu\t1\n\t\tPotatoes\t\t?\tper bu\tu\t0\n\t\tHay\t\t?\tper ton\tu\t0\n\t\tEggs\t\t25\tper doz\tu\t1\n\t\tButter\tin roll\t20\tper lb\tu\t1\n\t\tCheese\t\t13\tper lb\tu\t1\n\t\tLard\t\t10\tper lb\tu\t1\n\t\tShoulders\t\t7\tper lb\tu\t1\n\t\tDried Apples\t\t5\tper lb\tu\t1\n\t\tDried Peaches\t\t7to8\tper lb\tu\t1\n\t\tPared Peaches\t\t11\tper lb\tu\t1\n\t\tRags\t\t3\tper lb\tu\t1\n\t\tFeathers\t\t75\tper lb\tu\t1\n\t\tSalt\tretail\t2 60\tper bbl\tu\t1\n\t\tWood\t\t3 50(24 00\tper cord\tu\t0\n\t\tDressed Hogs\t\t66\tper cwt\tu\t1\nR\t3\t0.542 0.56 0.683 0.61\tD\tCleveland Market.\tCleveland\tTUESDAY, Jan. 18, 1871\t\tCleveland is a big city; distant report.\nR\t3\t0.542 0.66 0.683 0.72\tD\tPittsburg Market.\tPittsburg\tPITTSBURG, Jan. 18, 1871\t\tPittsburgh is a big city; distant report.\nN\tPage 3 region also holds Cleveland Money Market (securities, not transcribed). Herzer list is the only local report; its town is not printed in the OCR text. Several prices are OCR-garbled and marked ?.",
+ "usage": {
+  "prompt_tokens": 4168,
+  "completion_tokens": 3509,
+  "total_tokens": 7677,
+  "cost": 0.0021713,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0021713,
+   "upstream_inference_prompt_cost": 0.0004168,
+   "upstream_inference_completions_cost": 0.0017545
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2749,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 15.87,
+ "cost": 0.0021713,
+ "error": null,
+ "model": "anthropic/claude-haiku-5.5",
+ "id": "ML_sn84028821_18710119e1",
+ "extra": {},
+ "input": "ocr_text"
+}

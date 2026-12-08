@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.06 0.70 0.18 0.84\tL\tCORRECTED WHEAT BY H. B. HANLON\tWellington\tWeek Ending Nov. 29\tCorrected Wheat by H. B. Hanlon.\t\n\t\tFlour\tper sack (49 lbs)\t1.25@2.50\tper sack\tu\t1\n\t\tBuckwheat flour\t\t2.50\tper cwt\tu\t1\n\t\tGraham flour\t\t3.50\tper cwt\tu\t1\n\t\tCorn meal\t\t1.50\tper cwt\tu\t1\n\t\tChop\t\t1.50\tper cwt\tu\t1\n\t\tHickory nuts\t\t0.85@1.00\t\tu\t1\n\t\tMiddlings\t\t1.50\tper cwt\tu\t1\n\t\tShorts\t\t1.10\tper cwt\tu\t1\n\t\tBran\t\t1.00\tper cwt\tu\t1\n\t\tOil Meal\t\t1.50\tper cwt\tu\t1\n\t\tClover Seed\t\t4.50@5.00\tper bush\tu\t1\n\t\tTimothy Seed\t\t2.75@3.00\tper bush\tu\t1\n\t\tCorn\tshelled\t0.73@0.78\tper bush\tu\t1\n\t\tCorn\tin ear\t0.73@0.78\tper bush\tu\t1\n\t\tOats\t\t0.40@0.45\tper bush\tu\t1\n\t\tWheat\t\t1.22@1.30\tper bush\tu\t1\n\t\tHay\t\t10.00@12.00\tper ton\tu\t1\nR\t1\t0.06 0.70 0.18 0.84\tL\tGENERAL PRODUCE\tCorrected by Baldwin, London & Co.\tWeek Ending Nov. 29\tCorrected by Baldwin, London & Co.\t\n\t\tButter\tdairy\t0.25@0.27\tper lb\tu\t1\n\t\tButter\tcreamery\t0.35@0.37\tper lb\tu\t1\n\t\tChickens\tdressed\t0.08@0.10\tper lb\tu\t1\n\t\tEggs\t\t0.25@0.27\tper doz\tu\t1\n\t\tBeef\t\t5.00@6.00\tper cwt\tu\t1\n\t\tHam\tsmoked\t0.10\tper lb\tu\t1\n\t\tPotatoes\t\t1.00@1.20\tper bush\tu\t1\n\t\tApples\tgreen\t1.00@1.25\tper bush\tu\t1\n\t\tApples\tdried\t0.04\tper lb\tu\t1\nN\tOCR is noisy; some prices have OCR artifacts (e.g. \"1:30)\" for 1.30, \"nay\" for Hay, \"bnsb\" for bush, \"b\" for lb). Cheese market note mentions dull market with prices fallen off about one cent: buying naked 10c, billing boxed 11½c. Receipts for week ending Nov. 29: Cheese 1,403 boxes 56,021 pounds; Butter 509 pkgs 29,045 pounds.",
+ "usage": {
+  "prompt_tokens": 2301,
+  "completion_tokens": 792,
+  "total_tokens": 3093,
+  "cost": 0.00042318,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00042318,
+   "upstream_inference_prompt_cost": 0.00013806,
+   "upstream_inference_completions_cost": 0.00028512
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 5.17,
+ "cost": 0.00042318,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn84028271_18811130e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ },
+ "input": "ocr_text"
+}

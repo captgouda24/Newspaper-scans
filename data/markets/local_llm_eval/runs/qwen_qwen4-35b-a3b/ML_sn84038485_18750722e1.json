@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "1\nR\t1\t0.11 0.56 0.24 0.62\tD\tNEW YORK.\tNew York\t\t\nR\t1\t0.11 0.62 0.24 0.68\tD\tCHICAGO.\tChicago\t\t\nR\t1\t0.11 0.69 0.24 0.71\tD\tCINCINNATI.\tCincinnati\t\t\nR\t1\t0.11 0.71 0.24 0.74\tD\tST. LOUIS.\tSt. Louis\t\t\nR\t1\t0.11 0.74 0.24 0.76\tD\tMILWAUKEE.\tMilwaukee\t\t\nR\t1\t0.11 0.77 0.24 0.78\tD\tDETROIT.\tDetroit\t\t\nR\t1\t0.11 0.78 0.24 0.80\tD\tTOLEDO.\tToledo\t\t\nR\t1\t0.11 0.80 0.24 0.82\tD\tCLEVELAND.\tCleveland\t\t\nR\t1\t0.11 0.82 0.24 0.83\tD\tBUFFALO.\tBuffalo\t\t\nR\t1\t0.11 0.83 0.24 0.86\tL\tEAST LIBERTY.\tEast Liberty\t\t\tEast Liberty is a town, not a major city, so treated as local; hogs line partly unclear.\n\tLIVE Stock\tBeves\tBest\t$6.75@7.00\t\tu\t1\n\tLIVE Stock\tBeves\tmedium\t$5.75@6.00\t\tu\t1\n\tLIVE Stock\tHogs\tYorks\t$7.25@8.00? 7.50\t\tu\t0\n\tLIVE Stock\t?\t\t$6.50@7.75\t\tu\t0\n\tLIVE Stock\tSheep\tBest\t$4.75@5.00\t\tu\t1\n\tLIVE Stock\tSheep\tmedium\t$4.00@4.50\t\tu\t1\nN\tAll other headings (NEW YORK, CHICAGO, CINCINNATI, ST. LOUIS, MILWAUKEE, DETROIT, TOLEDO, CLEVELAND, BUFFALO) are big-city markets, noted as distant with no rows. The article \"A Present to the Man He Robbed.\" is not a market report and is skipped.",
+ "usage": {
+  "prompt_tokens": 1392,
+  "completion_tokens": 6468,
+  "total_tokens": 7860,
+  "cost": 0.002412,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.002412,
+   "upstream_inference_prompt_cost": 8.352e-05,
+   "upstream_inference_completions_cost": 0.00232848
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 5889,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Morph",
+ "finish": "stop",
+ "seconds": 59.05,
+ "cost": 0.002412,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn84038485_18750722e1",
+ "extra": {}
+}

@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t8\nR\t8\t0.23 0.86 0.37 0.94\tL\tTHE MARKETS.\t\t\tCorrected every Wednesday\t\tTown not printed; treated as local because the report is \"Corrected every Wednesday\" with produce, grain, and feed prices.\n\tCheese\tCheese\tOhio Standard\t8 cts.\t\tu\t1\n\tCheese\tCheese\tFamily Favorite\t8½ cts.\t\tu\t1\n\tButter\tButter\tDairy\t12 cts.\tper lb\tu\t1\n\tFlour and Feed\tFlour\tFlour\t$1.\tper sack (49 lbs.)\tu\t1\n\tFlour and Feed\tCorn Meal\tCorn Meal\t$.80\tper cwt\tu\t1\n\tFlour and Feed\tChop\tChop\t$.85\tper cwt\tu\t1\n\tFlour and Feed\tMiddlings\tMiddlings\t$.65 cts.\tper cwt\tu\t1\n\tFlour and Feed\tBran\tBran\t60 cts.\tper cwt\tu\t1\n\tFlour and Feed\tOil Meal\tOil Meal\t($1.20.\tper cwt\tu\t1\n\tGrain\tCorn (shelled)\tCorn (shelled)\t30 cts.\t\tu\t1\n\tGrain\tWheat\tWheat\t65 cts.\t\tu\t1\n\tGrain\tOats\tOats\t18 cts.\t\tu\t1\n\tGeneral Produce\tEggs\tEggs\t14 cts.\tper dozen\tu\t1\n\tGeneral Produce\tTallow\tTallow\t2 cts.\tper lb\tu\t1\n\tGeneral Produce\tPotatoes\tPotatoes\t30 cts.\t\tu\t1\nN\tThe market heading does not name a town. Oil Meal price is printed as \"($1.20.\" and is transcribed as printed.",
+ "usage": {
+  "prompt_tokens": 2248,
+  "completion_tokens": 2694,
+  "total_tokens": 4942,
+  "cost": 0.0015718,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0015718,
+   "upstream_inference_prompt_cost": 0.0002248,
+   "upstream_inference_completions_cost": 0.001347
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2102,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 12.06,
+ "cost": 0.0015718,
+ "error": null,
+ "model": "anthropic/claude-haiku-5.5",
+ "id": "ML_sn84028272_18961007e1_R",
+ "extra": {}
+}

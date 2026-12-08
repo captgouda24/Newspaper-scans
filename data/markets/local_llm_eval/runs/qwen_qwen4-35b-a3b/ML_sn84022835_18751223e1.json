@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3 4\nR\t1\t0.25 0.70 0.39 0.85\tL\tLincoln Market.\tLincoln\tNov 12th 1875\tFrom the State Journal\tLincoln is a nearby town (not in the distant-city list); recorded as local.\n\t\tWheat\tactive\t75\tcents\tu\t1\n\t\tCorn\tinactive and dull\t15@20\t\tu\t1\n\t\tOats\tdull and heavy\t20@23\t\tu\t1\n\t\tBarley\tactive; No. 2\t45@50\t\tu\t1\n\t\tPotatoes\tdull and heavy\t10@15\t\tu\t1\n\t\tBeef cattle\t\t2@3\tper cwt\tu\t1\n\t\tHogs\t\t5@6\tper cwt\tu\t1\n\t\tSheep\t\t2 50@4 00\tper head\tu\t1\n\t\tTurnips\t\t10@20\tper bu\tu\t1\n\t\tChickens\tspring\t1 75@2 25\tper doz\tu\t1\n\t\tButter\t\t15@20\t\tu\t1\n\t\tEggs\tdull and lower\t10@12½\t\tu\t1\n\t\tHides\tgreen salt\t5@6\t\tu\t1\n\t\tHides\tgreen\t4½@5\t\tu\t1\n\t\tHides\tgreen calf\t8@10\t\tu\t1\n\t\tHides\tdry\t11@12\t\tu\t1\n\t\tHay\t\t3 50@4 00\tper ton\tu\t1\nR\t3\t0.43 0.14 0.62 0.20\tD\tNEW YORK.\tNew York\t\t\nR\t3\t0.43 0.21 0.62 0.29\tD\tCHICAGO.\tChicago\t\t\nR\t3\t0.43 0.29 0.62 0.34\tD\tST. LOUIS.\tSt. Louis\t\t\nR\t2\t0.43 0.34 0.62 0.39\tD\tCINCINNATI.\tCincinnati\t\t\nR\t2\t0.43 0.39 0.62 0.44\tD\tMILWAUKEE.\tMilwaukee\t\t\nR\t2\t0.43 0.44 0.62 0.51\tD\tDES MOINES.\tDes Moines\t\t\nN\tRed Cloud Retail Market (images 1 and 4) is a store retail price list, skipped per rules. Rye in Lincoln Market: no offerings, prices nominal, no price printed. Lincoln Market dated Nov 12th 1875 as printed. Distant hint on image 3 verified as distant city markets.",
+ "usage": {
+  "prompt_tokens": 5225,
+  "completion_tokens": 14997,
+  "total_tokens": 20222,
+  "cost": 0.00571242,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00571242,
+   "upstream_inference_prompt_cost": 0.0003135,
+   "upstream_inference_completions_cost": 0.00539892
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 14344,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Featherless",
+ "finish": "stop",
+ "seconds": 40.03,
+ "cost": 0.00571242,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn84022835_18751223e1",
+ "extra": {}
+}

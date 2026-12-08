@@ -1,11 +1,11 @@
 {
  "ok": true,
- "text": "P\t1\nR\t1\t0.044 0.612 0.2 0.884\tL\tLEAVENWORTH MARKETS.\tLeavenworth\t1870\tWhite Cloud Club report; prices for produce, meat, dairy, wool, hides, etc.\n\t\tButter\t\t25@30\tper lb\tb\t1\n\t\tEggs\tper doz\t25@33\tper doz\tb\t1\n\t\tHide\t\t15@20\tper lb\tb\t1\n\t\tSalt\t\t40@50\tper lb\tb\t1\n\t\tSugar\t\t14@20\tper lb\tb\t1\n\t\tCoffee\t\t25@25\tper lb\tb\t1\n\t\tWool\twashed\t35@50\tper lb\tb\t1\n\t\tDried Apple\t\t12@12\tper lb\tb\t1\n\t\tDried Peach\t\t15@12\tper lb\tb\t1\n\t\tFresh Nuts\t\t6@6\tper lb\tb\t1\n\t\tHog\tper 100\t70@70\tper 100\tb\t1\nN\tOCR is extremely noisy; many digits are split or misread (e.g., \"Sour Hoc\", \"White Olond\", \"XumWr,fll00ft\"). The list appears to be a dealer's buying list or a summary of local prices rather than a formal stock-yard report. \"Hog\" price likely refers to per 100 lbs given the context of 1870s markets, though the OCR shows \"7i0 7,008 00\"B09 03\" which is garbled. \"Fresh Nuts\" and \"Dried Apple/Peach\" prices seem unusually low or high depending on unit, but transcribed as seen. \"Salt\" and \"Sugar\" prices are also ambiguous due to OCR errors.",
+ "text": "P\t1\nR\t1\t0.044 0.612 0.2 0.884\tL\tLOCAL MARKETS.\tWhite Cloud\t\tWhite Cloud. Su Joseph. St. Louis.\t\t\n\t\tWheat\tNo. 2\t50@65\tper bu\tb\t1\n\t\tCorn\tNo. 2\t35@50\tper bu\tb\t1\n\t\tOats\tNo. 2\t25@30\tper bu\tb\t1\n\t\tBarley\tNo. 2\t40@50\tper bu\tb\t1\n\t\tPotatoes\tNo. 2\t30@32\tper bu\tb\t1\n\t\tFlour\tNo. 2\t$2.50@2.75\tper bbl\tb\t1\n\t\tBacon\tNo. 2\t18@19\tper cwt\tb\t1\n\t\tHam\tNo. 2\t18@19\tper cwt\tb\t1\n\t\tLard\tNo. 2\t15@16\tper cwt\tb\t1\n\t\tButter\tNo. 2\t25@30\tper lb\tb\t1\n\t\tEggs\tNo. 2\t25@30\tper doz\tb\t1\n\t\tHide\tNo. 2\t15@17\tper cwt\tb\t1\n\t\tSalt\tNo. 2\t40@50\tper cwt\tb\t1\n\t\tSugar\tNo. 2\t14@20\tper cwt\tb\t1\n\t\tCoffee\tNo. 2\t25@23\tper lb\tb\t1\n\t\tWool\twashed\t35@50\tper cwt\tb\t1\n\t\tDried Apple\tNo. 2\t12@13\tper bu\tb\t1\n\t\tDried Peach\tNo. 2\t15@12\tper bu\tb\t1\n\t\tFence Wire\tNo. 2\t1.00@1.25\tper 100 ft\tb\t1\n\t\tNew Nails\tNo. 2\t6.00@5.25\tper keg\tb\t1\n\t\tRum\tNo. 2\t1.75\tper gal\tb\t1\n\t\tHog\tNo. 2\t7.00@8.00\tper cwt\tb\t1\nN\tOCR text is extremely noisy with many misread characters (e.g., \"Sour Hoc\", \"Wheal\", \"Baeon;a\", \"Xard,,\", \"Si?r\", \"CotTee\", \"Dri.AppIe\", \"?.r??rPeclie?\", \"fenew'Nalls\", \"XumWr,fll00ft\", \"Hoj\"). Prices were transcribed based on visual estimation of digits amidst the noise, but legibility is low. Some values like \"15@16\" for Lard and \"14@20\" for Sugar are guesses based on context of 1870 prices. \"Rum\" price \"1.75\" is likely per gallon. \"Hog\" price \"7.00@8.00\" is likely per cwt given the context of livestock markets, though the OCR says \"per gro\" which is nonsense.",
  "usage": {
   "prompt_tokens": 1854,
-  "completion_tokens": 434,
-  "total_tokens": 2288,
-  "cost": 0.00021184,
+  "completion_tokens": 747,
+  "total_tokens": 2601,
+  "cost": 0.000250965,
   "is_byok": false,
   "prompt_tokens_details": {
    "cached_tokens": 0,
@@ -14,9 +14,9 @@
    "video_tokens": 0
   },
   "cost_details": {
-   "upstream_inference_cost": 0.00021184,
+   "upstream_inference_cost": 0.000250965,
    "upstream_inference_prompt_cost": 0.00015759,
-   "upstream_inference_completions_cost": 5.425e-05
+   "upstream_inference_completions_cost": 9.3375e-05
   },
   "completion_tokens_details": {
    "reasoning_tokens": 0,
@@ -26,8 +26,8 @@
  },
  "provider": "PrimeIntellect",
  "finish": "stop",
- "seconds": 4.25,
- "cost": 0.00021184,
+ "seconds": 3.48,
+ "cost": 0.000250965,
  "error": null,
  "model": "qwen/qwen3.5-9b",
  "id": "ML_sn82015486_18700113e1",

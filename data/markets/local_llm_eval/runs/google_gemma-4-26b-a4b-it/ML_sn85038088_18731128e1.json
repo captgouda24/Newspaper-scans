@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t2 3 4\nR\t2\t0.38 0.48 0.82 0.61\tL\tMARKET REPORT.\tSomerset\t\tCorrected weekly by A. R. Yost.\t\t\n\t\tButter\t \t20\tper [unprinted]\ts\t1\n\t\tEggs\t \t25\tper [unprinted]\ts\t1\n\t\tPotatoes\t \t20\tper [unprinted]\ts\t1\n\t\tOnions\t \t10\tper [unprinted]\ts\t1\n\t\tLard\t \t7\tper [unprinted]\ts\t1\n\t\tFeathers\t \t1\tper [unprinted]\ts\t1\n\t\tRags\t \t5\tper [unprinted]\ts\t1\n\t\tCountry Soap\t \t3@5\tper [unprinted]\ts\t1\n\t\tWhite Beans\t \t2\tper [unprinted]\ts\t1\n\t\tBeeswax\t \t25\tper [unprinted]\ts\t1\n\t\tHogs\t \t8 1/2\tper [unprinted]\ts\t1\n\t\tBacon\t \t13\tper [unprinted]\ts\t1\n\t\tShoulders\t \t6 3/4\tper [unprinted]\ts\t1\nR\t2\t0.58 0.59 0.78 0.60\tL\tSomerset Grain Market.\tSomerset\t\tCorrected by Arnold & Helser.\t\t\n\t\tWheat\t \t1 25\tper [unprinted]\ts\t1\n\t\tNew Wheat\t \t1 25\tper [unprinted]\ts\t1\n\t\tCorn\t \t35\tper [unprinted]\ts\t1\n\t\tOats\t \t45\tper [unprinted]\ts\t1\n\t\tOats\t \t25\tper [unprinted]\ts\t1\n\t\tTimothy Seed\t \t3.00\tper [unprinted]\ts\t1\n\t\tFlax Seed\t \t1.25\tper [unprinted]\ts\t1\nR\t2\t0.61 0.61 0.82 0.98\tL\tStock Markets.\tPittsburg\tNovember 26\t\n\t\tCattle\t \t[unprinted]\t[unprinted]\t[unprinted]\t[unprinted]\t1\n\t\tHogs\t \t[unprinted]\t[unprinted]\t[unprinted]\t[unprinted]\t1\n\t\tSheep\t \t[unprinted]\t[unprinted]\t[unprinted]\t[unprinted]\t1\nN\tThe Stock Markets report for Pittsburg is a narrative text rather than a table, but contains specific price points for cattle, hogs, and sheep.",
+ "usage": {
+  "prompt_tokens": 1793,
+  "completion_tokens": 644,
+  "total_tokens": 2437,
+  "cost": 0.000303762,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 768,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000303762,
+   "upstream_inference_prompt_cost": 0.000129882,
+   "upstream_inference_completions_cost": 0.00017388
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 3.91,
+ "cost": 0.000303762,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_sn85038088_18731128e1",
+ "extra": {}
+}

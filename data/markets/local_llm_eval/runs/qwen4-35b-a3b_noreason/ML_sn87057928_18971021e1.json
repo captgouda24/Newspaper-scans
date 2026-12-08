@@ -1,0 +1,39 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\nR\t3\t0.33 0.35 0.51 0.57\tL\tAudubon Markets.\tAudubon\tCorrected every Thursday.\t\t\n\t\tWheat\t\t66 to 68c\tper bu\tu\t1\n\t\tCorn\t\t13 to 14 1/2c\tper bu\tu\t1\n\t\tOats\t\t14 1/2c\tper bu\tu\t1\n\t\tBarley\t\t16c\tper bu\tu\t1\n\t\tTimothy Seed\t\t90c to $1\tper bu\tu\t1\n\t\tRye\t\t30c\tper bu\tu\t1\n\t\tButter\t\t10 to 14c\tper lb\tu\t1\n\t\tEggs\t\t12c\tper dz\tu\t1\n\t\tPotatoes\t\t40c\tper bu\tu\t1\n\t\tHogs\t\t$3.40\tper cwt\tu\t1\n\t\tCattle\t\t$4.00\tper cwt\tu\t1\nN\tImages 1 and 2 contain no market reports; image 1 is \"LIVE STOCK POINTERS\" and image 2 is an article \"BETTER TIMES AHEAD.\"",
+ "usage": {
+  "prompt_tokens": 4053,
+  "completion_tokens": 289,
+  "total_tokens": 4342,
+  "cost": 0.00034722,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00034722,
+   "upstream_inference_prompt_cost": 0.00024318,
+   "upstream_inference_completions_cost": 0.00010404
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "AkashML",
+ "finish": "stop",
+ "seconds": 2.99,
+ "cost": 0.00034722,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn87057928_18971021e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ }
+}

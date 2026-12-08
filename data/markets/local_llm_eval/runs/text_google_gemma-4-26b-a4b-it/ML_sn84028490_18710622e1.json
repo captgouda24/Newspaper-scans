@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.436 0.0 0.579 0.254\tD\tCleveland Market.\tCleveland\t\tJune 21\t\tWheat dull and low for No. 1 red western. Corn demand fair and steady; high mixed held at 62c; low mixed. Oats firm at 5c; some asking 5 10. Petroleum active at 21 24c crude.\nR\t3\t0.436 0.0 0.579 0.254\tD\tNew York Market.\tNew York\t\tJune 21\t\tCotton dull and shady. Flour dull but unchanged; superfine western and State 66 67; common to good extra 6 10; western extra 6 70; Ohio extra 6 60.\nR\t3\t0.436 0.0 0.579 0.254\tD\tNew York Market.\tNew York\t\tJune 21\t\tWheat dull and declined; spring red and amber 1 67. Corn dull and drooping. Oats dull and nominal; western and Ohio 65 66. Wool strong; extra Ohio 67 68; pulled 66 67; tubbed 50. Lard firm; prime steam 14 15; kettle dried 10 11; October 10. Butter quiet; state 8 9. Cheese 10 14.\nR\t3\t0.436 0.0 0.579 0.254\tD\tNew York Market.\tNew York\t\tJune 21\t\tWheat dull and drooping; spring at 1 46 47; red and amber 1 56 57. Corn heavy; westerns mixed at 74 75. Beef prime mess heavy at 1 10. Lard firm; November and December 10. Eggs steady at 17 18.\nN\tOCR text contains many misread characters and fragmented lines.",
+ "usage": {
+  "prompt_tokens": 2254,
+  "completion_tokens": 468,
+  "total_tokens": 2722,
+  "cost": 0.0001768635,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0001768635,
+   "upstream_inference_prompt_cost": 0.0001004157,
+   "upstream_inference_completions_cost": 7.64478e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Darkbloom",
+ "finish": "stop",
+ "seconds": 3.81,
+ "cost": 0.0001768635,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_sn84028490_18710622e1",
+ "extra": {},
+ "input": "ocr_text"
+}

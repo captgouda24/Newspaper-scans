@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t6 7\nR\t6\t0.81 0.54 0.99 0.75\tL\tHILLSBORO MARKETS.\tHillsboro\tTuesday, Dec. 26, 1899\tCorrected Weekly by Richards, Stevens & Co., Retail Grocers\tHillsboro, Ohio; \"Buying Prices\" table is the local dealers' list. Retail and live stock sections are under the same heading. Per-unit not printed for most rows.\n\t\tbuying\tWheat, bushel\t\t65\t\tb\t1\n\t\tbuying\tCorn, New\t\t33\t\tb\t1\n\t\tbuying\tOats\t\t25\t\tb\t1\n\t\tbuying\tPotatoes\t\t40a 45\t\tb\t1\n\t\tbuying\tWhite Beans, bushel\t\t-\t\tb\t0\n\t\tbuying\tButter\t\t12a 14\t\tb\t1\n\t\tbuying\tEggs, dozen\t\t18\tdozen\tb\t1\n\t\tbuying\tYoung Chickens\t\t5\t\tb\t1\n\t\tbuying\tChickens\tper lb\t5\tlb\tb\t1\n\t\tbuying\tTurkeys\tper lb\t6\tlb\tb\t1\n\t\tbuying\tDuck\tper lb\t6?\tlb\tb\t0\n\t\tbuying\tBacon, Hams\tpound\t7a 8\tlb\tb\t1\n\t\tbuying\tBacon, Sides\t\t5½\t\tb\t1\n\t\tbuying\tBacon, Shoulders\t\t6\t\tb\t1\n\t\tbuying\tLard\t\t6\t\tb\t1\n\t\tbuying\tHay\tton\t8a 900\t\tb\t0\n\t\tretail\tEx. C Sugar\t\t5½\t\ts\t1\n\t\tretail\tA Sugar\t\t5½\t\ts\t0\n\t\tretail\tGranulated Sugar\t\t5½\t\ts\t0\n\t\tretail\tCut Loaf and Powdered Sugar\t\t6½\t\ts\t1\n\t\tretail\tCoffee, Rio\t\t10a 15\t\ts\t1\n\t\tretail\tTea, Imperial, Y. H. and G. P.\t\t25a 80\t\ts\t1\n\t\tretail\tTea, Black\t\t30a 80\t\ts\t1\n\t\tretail\tCheese, factory\t\t15a 19\t\ts\t0\n\t\tretail\tFlour, good family brands\tcwt\t1 80a 2 00\t\ts\t0\n\t\tretail\tFlour, good family brands\tbbl\t\t\ts\t0\n\t\tretail\tMolasses, N. O.\tgallon\ta 45\t\ts\t0\n\t\tretail\tSorghum\t\t40\t\ts\t0\n\t\tretail\tGolden Syrup\t\t25\t\ts\t0\n\t\tretail\tCoal Oil\t\t10a\t\ts\t0\n\t\tretail\tSalt\t\t\t\ts\t0\n\t\tretail\tHams, city sugar cured\tpound\t12a\t\ts\t0\n\t\tlive stock\tBeeves\tcwt gross\t3 00a 3 8?\t\tu\t0\n\t\tlive stock\tBeeves, shipping\t\t4 00a 4 50\t\tu\t1\n\t\tlive stock\tSheep and Lambs\tper cwt\t3 00a 4 00\t\tu\t1\n\t\tlive stock\tHogs\tcwt gross\t3 25a 3 75\t\tu\t1\n\t\tlive stock\tStock Hogs\tgross\t3 40a 3 75\t\tu\t0\n\t\tlive stock\tMilch cows with calves\t\t20 00a 35 00\t\tu\t1\nR\t7\t0.34 0.72 0.34 0.96\tD\tTHE MARKETS.\tCincinnati\tDec. 23\tCincinnati, Dec. 23 (heading and table)\tDistant city market. Same page also lists Chicago, New York, Baltimore, Indianapolis and Louisville tables, all distant.\nN\tImage 2 Cincinnati table includes multiple cities (Chicago, New York, Baltimore, Indianapolis, Louisville). Only Hillsboro is local. The Retail Grocers \"a\" separator is unclear in several rows; those rows are marked legible 0 where the figures were hard to read.",
+ "usage": {
+  "prompt_tokens": 3184,
+  "completion_tokens": 4997,
+  "total_tokens": 8181,
+  "cost": 0.0028169,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0028169,
+   "upstream_inference_prompt_cost": 0.0003184,
+   "upstream_inference_completions_cost": 0.0024985
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3790,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 22.17,
+ "cost": 0.0028169,
+ "error": null,
+ "model": "anthropic/claude-haiku-5.5",
+ "id": "ML_sn85038161_18991228e1_R",
+ "extra": {}
+}

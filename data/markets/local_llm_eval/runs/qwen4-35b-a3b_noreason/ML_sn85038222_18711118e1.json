@@ -1,0 +1,39 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.12 0.33 0.86 0.90\tL\tMcArthur Market.\tMcArthur\t\t\n\tNote: McArthur is a town in Ohio (near Chillicothe, referenced in the adjacent ad), so this local market report is transcribed as local.\t\tlegible 1",
+ "usage": {
+  "prompt_tokens": 1673,
+  "completion_tokens": 77,
+  "total_tokens": 1750,
+  "cost": 0.0001281,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0001281,
+   "upstream_inference_prompt_cost": 0.00010038,
+   "upstream_inference_completions_cost": 2.772e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Alibaba",
+ "finish": "stop",
+ "seconds": 3.05,
+ "cost": 0.0001281,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn85038222_18711118e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ }
+}

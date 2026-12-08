@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t2\nR\t2\t0.06 0.11 0.52 0.28\tD\tCOMPLETE MARKET REPORTS.\tKansas City\t19000830\tKansas City.\t\nR\t2\t0.11 0.28 0.52 0.28\tD\tCOMPLETE MARKET REPORTS.\tChicago\t19000830\tChicago.\t\nR\t2\t0.28 0.34 0.52 0.34\tD\tCOMPLETE MARKET REPORTS.\tSt. Louis\t19000830\tSt. Louis Live Stock.\t\nR\t2\t0.34 0.42 0.52 0.42\tD\tCOMPLETE MARKET REPORTS.\tWichita Grain\t19000830\tWichita Grain.\t\nR\t2\t0.42 0.50 0.52 0.50\tD\tCOMPLETE MARKET REPORTS.\tWichita Live Stock\t19000830\tWichita Live Stock.\t\nR\t2\t0.50 0.58 0.52 0.58\tD\tCOMPLETE MARKET REPORTS.\tChicago Live Stock\t19000830\tChicago Live Stock.\t\nN\tThe heading \"COMPLETE MARKET REPORTS\" covers multiple distant markets (Kansas City, Chicago, St. Louis, Wichita, Chicago).",
+ "usage": {
+  "prompt_tokens": 1159,
+  "completion_tokens": 334,
+  "total_tokens": 1493,
+  "cost": 0.00016825,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 640,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00016825,
+   "upstream_inference_prompt_cost": 7.807e-05,
+   "upstream_inference_completions_cost": 9.018e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 3.27,
+ "cost": 0.00016825,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_sn85030287_19000830e1",
+ "extra": {}
+}

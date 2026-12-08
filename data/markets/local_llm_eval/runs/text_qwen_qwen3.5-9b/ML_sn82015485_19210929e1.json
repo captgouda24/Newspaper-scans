@@ -1,11 +1,11 @@
 {
  "ok": true,
- "text": "P\t1\nR\t1\t0.059 0.415 0.241 0.724\tL\tLOCAL MARKET QUOTATIONS\tClay Center\tCorrected Wednesday\t\tLOCAL MARKET QUOTATIONS The following prices prevail on the local market today, September 2Sth. Wheat, top ; $1.15 Corn, oats and barley, from 35c to 50c. All local trade, none Eggs c 28c Cream 34c Hens 12c to 17c Springs 1 16c Old roosters 6c Turkeys : 32c Bran 75c Shorts $1.00 Coal, delivered, ton - $14.50\n\t1\t0.059 0.415 0.241 0.724\t\tLOCAL MARKET QUOTATIONS\tClay Center\tCorrected Wednesday\t\tLOCAL MARKET QUOTATIONS The following prices prevail on the local market today, September 2Sth. Wheat, top ; $1.15 Corn, oats and barley, from 35c to 50c. All local trade, none Eggs c 28c Cream 34c Hens 12c to 17c Springs 1 16c Old roosters 6c Turkeys : 32c Bran 75c Shorts $1.00 Coal, delivered, ton - $14.50\n\t1\t0.059 0.415 0.241 0.724\t\tWheat\tNo. 1\t1.15\tper bu\tb\t1\n\t1\t0.059 0.415 0.241 0.724\t\tCorn\t\t35@50\tper bu\tu\t1\n\t1\t0.059 0.415 0.241 0.724\t\tOats\t\t35@50\tper bu\tu\t1\n\t1\t0.059 0.415 0.241 0.724\t\tBarley\t\t35@50\tper bu\tu\t1\n\t1\t0.059 0.415 0.241 0.724\t\tEggs\t\t28\tper doz\tu\t1\n\t1\t0.059 0.415 0.241 0.724\t\tCream\t\t34\tper gal\tu\t1\n\t1\t0.059 0.415 0.241 0.724\t\tHens\t\t12@17\tper doz\tu\t1\n\t1\t0.059 0.415 0.241 0.724\t\tSprings\t\t16\tper doz\tu\t1\n\t1\t0.059 0.415 0.241 0.724\t\tRoosters\t\t6\tper doz\tu\t1\n\t1\t0.059 0.415 0.241 0.724\t\tTurkeys\t\t32\tper doz\tu\t1\n\t1\t0.059 0.415 0.241 0.724\t\tBran\t\t75\tper ton\tu\t1\n\t1\t0.059 0.415 0.241 0.724\t\tShorts\t\t1.00\tper ton\tu\t1\n\t1\t0.059 0.415 0.241 0.724\t\tCoal\t\t14.50\tper ton\tu\t1\nN\tSeptember 28th misread as 2Sth; \"reacher\" is OCR error for \"reached\"; \"1 16c\" likely means 16c; \"Old roosters\" listed separately from \"Hens\"; \"Springs\" likely refers to spring chickens.",
+ "text": "P\t1\nR\t1\t0.059 0.415 0.241 0.724\tL\tLOCAL MARKET QUOTATIONS\tClay Center\tSeptember 28th\tLOCAL, MARKET QUOTATIONS The following prices prevail on the local market today, September 28th. Wheat, top $1.15 Corn, oats and barley, from 35c to 50c. All local trade, none shipped. Eggs c 28c Cream 34c Hens 12c to 17c Springs 1 16c Old roosters 6c Turkeys : 32c Bran 75c Shorts $1.00 Coal, delivered, ton - $14.50\t\t\n\t\tWheat\tTop\t1.15\tper bu\tb\t1\n\t\tCorn\tOats and Barley\t\t35@50\tper bu\tu\t1\n\t\tEggs\t\t\t28\tper doz\tu\t1\n\t\tCream\t\t\t34\tper gal\tu\t1\n\t\tHens\t\t\t12@17\tper doz\tu\t1\n\t\tSprings\t\t\t16\tper doz\tu\t1\n\t\tRoosters\tOld\t\t6\tper doz\tu\t1\n\t\tTurkeys\t\t\t32\tper doz\tu\t1\n\t\tBran\t\t\t75\tper ton\tu\t1\n\t\tShorts\t\t\t1.00\tper ton\tu\t1\n\t\tCoal\t\t\t14.50\tper ton\tu\t1\nN\tOCR text contains significant noise at the bottom of the page (random words like \"ground\", \"ear\", \"came\", \"hot\", \"out\", \"drift\", \"the\", \"to\", \"nature\", \"farmer\", \"fore\", \"for\", \"what\", \"and\", \"He\", \"got\", \"dark\", \"sleep\", \"ery\", \"the\", \"out\", \"he\", \"prised\", \"on\", \"where\", \"he\", \"The\", \"door\", \"that\", \"to\", \"as\", \"corn\", \"had\") which appears to be a scanning artifact or misalignment from a neighboring column or page, not part of the market report. The date \"28th\" was inferred from context \"September 2Sth\" where 'S' is a common OCR error for '8'.",
  "usage": {
   "prompt_tokens": 1523,
-  "completion_tokens": 944,
-  "total_tokens": 2467,
-  "cost": 0.000247455,
+  "completion_tokens": 534,
+  "total_tokens": 2057,
+  "cost": 0.00039241,
   "is_byok": false,
   "prompt_tokens_details": {
    "cached_tokens": 0,
@@ -14,9 +14,9 @@
    "video_tokens": 0
   },
   "cost_details": {
-   "upstream_inference_cost": 0.000247455,
-   "upstream_inference_prompt_cost": 0.000129455,
-   "upstream_inference_completions_cost": 0.000118
+   "upstream_inference_cost": 0.00039241,
+   "upstream_inference_prompt_cost": 0.00025891,
+   "upstream_inference_completions_cost": 0.0001335
   },
   "completion_tokens_details": {
    "reasoning_tokens": 0,
@@ -26,8 +26,8 @@
  },
  "provider": "PrimeIntellect",
  "finish": "stop",
- "seconds": 2.74,
- "cost": 0.000247455,
+ "seconds": 1.21,
+ "cost": 0.00039241,
  "error": null,
  "model": "qwen/qwen3.5-9b",
  "id": "ML_sn82015485_19210929e1",

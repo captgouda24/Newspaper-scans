@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t6 6\nR\t6\t0.168 0.581 0.331 0.70\tD\tChicago Livestock\tChicago\tJan.\t\tDistant market report, not transcribed.\nR\t6\t0.168 0.63 0.331 0.67\tD\tDetroit grain\tDetroit\tJan. 5\t\tDistant market report, not transcribed.\nR\t6\t0.17 0.67 0.33 0.80\tL\tLOCAL MARKETS. Farm produce, prices to retailers\tNot printed\tNot printed\t\tOCR is badly garbled; only a few entries are partly readable, and the commodity names are uncertain.\n\tFarm produce\tButter, dairy\tprime\t18-?\tper lb\tu\t0\n\tFarm produce\tPotatoes(?)\t\t53@60c\tper bu\tu\t0\n\tFarm produce\tApples(?)\t\t1.30(?)\tper bu\tu\t0\nN\tImage 2 repeats the lower part of image 1. The Local Markets section is mostly illegible OCR, so most prices are not transcribed. The grocery wholesale list (coffee, sugar, canned goods) is not farm produce and was skipped.",
+ "usage": {
+  "prompt_tokens": 4651,
+  "completion_tokens": 3051,
+  "total_tokens": 7702,
+  "cost": 0.0019906,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0019906,
+   "upstream_inference_prompt_cost": 0.0004651,
+   "upstream_inference_completions_cost": 0.0015255
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2674,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 15.07,
+ "cost": 0.0019906,
+ "error": null,
+ "model": "anthropic/claude-haiku-5.5",
+ "id": "ML_sn83016672_18940106e1",
+ "extra": {},
+ "input": "ocr_text"
+}

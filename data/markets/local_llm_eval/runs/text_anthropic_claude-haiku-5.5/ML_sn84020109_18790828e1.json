@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t2 3 3\nR\t2\t0.063 0.87 0.212 0.96\tD\tChicago market reports\tChicago\t2?th inst.\t\t\nR\t3\t0.78 0.66 0.96 0.99\tL\tTHE BROWNVILLE MARKETS\tBrownville\tAugust 28, 1879\tFollowing are the quotations yesterday noon, the time of going to press. Corrected by W. B. Bailey, Stock Dealer and Shipper; W. W. Hackett, Grain Dealer; and C. E. Zettt, Dealer (street market produce).\tRetail grocery and flour prices omitted (store retail, not farm produce). Several price strings are heavily garbled in OCR; doubtful digits marked ?.\n\tLivestock\tHogs\t\t3?25@?73\tper cwt?\tu\t1\n\tLivestock\tSteers\tfair to choice\t?50@?75\t\tu\t0\n\tLivestock\tCows\tfat\t2.00@2.50\t\tu\t1\n\tGrain\tWheat\tchoice fall\t6?70 ? 70\t\tu\t0\n\tGrain\tWheat\tspring\t65@70\t\tu\t1\n\tGrain\tRye\t\t25\t\tu\t1\n\tGrain\tBarley\t\t28@60\t\tu\t1\n\tGrain\tCorn\tin the ear\t21\t\tu\t1\n\tGrain\tCorn\tshelled\t22\t\tu\t1\n\tProduce\tCorn meal\tper 100 lbs\t?\t\tu\t0\n\tProduce\tButter\t\t10@12\tper lb\tu\t1\n\tProduce\tEggs\t\t10\t\tu\t1\n\tProduce\tLard\t\t7@10\t\tu\t1\n\tProduce\tPotatoes\t\t25\t\tu\t1\n\tProduce\tApples\t\t1.00@1.25\t\tu\t1\n\tProduce\tOnions\t\t?50\t\tu\t0\n\tProduce\tChickens\told\t2.00@2.25\tper dozen\tu\t1\n\tProduce\tChickens\tspring\t50@75\tper dozen\tu\t1\n\tProduce\tChickens\tdressed\t?6@5?3\t\tu\t0\n\tProduce\tTurkeys\tdressed\t?1?@7?\t\tu\t0\n\tProduce\tWood\t\t2.35@3.00?\tper cord\tu\t0\n\tProduce\tHay\t\t4?50@5.00\tper ton\tu\t0\nN\tNotes: Chicago report is distant (no rows). Brownville bbox and Brownville report appear in two overlapping page-3 images; transcribed once. Hogs and steers ranges are unclear in OCR. Corn meal price illegible.",
+ "usage": {
+  "prompt_tokens": 4848,
+  "completion_tokens": 3846,
+  "total_tokens": 8694,
+  "cost": 0.0024078,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0024078,
+   "upstream_inference_prompt_cost": 0.0004848,
+   "upstream_inference_completions_cost": 0.001923
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3032,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 18.42,
+ "cost": 0.0024078,
+ "error": null,
+ "model": "anthropic/claude-haiku-5.5",
+ "id": "ML_sn84020109_18790828e1",
+ "extra": {},
+ "input": "ocr_text"
+}

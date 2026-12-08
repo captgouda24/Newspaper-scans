@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t2 3\n\nR\t3\t0.726 0.252 0.864 0.764\tL\tPAINEVILLE MARKET.\tPainesville, Oct. 20\tPainesville\tCommercial Section\n\t\tSpring Wheat Flour\tXXX Amber\t6.50\tb\n\t\tSpring Wheat Flour\tXXX White\t9.00\tb\n\t\tCorn Meal, car.\tper cwt\t4.00\tb\n\t\tGrain Meal, car.\tper cwt\t1.50\tb\n\t\tChop Feed, car.\tper cwt\t1.60\tb\n\t\tNo.1 White Fish\tper 5 lb\t6.00\tb\n\t\tPotatoes, new\t45 store\t4.00\tb\n\t\tRed Wheat\t36@49\tper bu\ts\n\t\tRye, shelled\t74\ts\n\t\tCorn, enr.\t62\ts\n\t\tBuckwheat\t43\ts\n\t\tButter\t25\ts\n\t\tCheese\t13\ts\n\t\tHogs, live\t14\ts\n\t\tDressed Hogs\t5.00\ts\n\t\tBeef, No. 2\t2.50@60\tper cwt\ts\n\t\tDried Apples\t50@60\tper cwt\ts\n\t\tHay\t10@15\tper ton\ts\n\t\tOats, No. 2\t30@35\tper ton\ts\n\t\tLive Chickens\t9@10\tper dozen\ts\n\t\tGreen Apples\tAt 3.00@3.50\tper barrel\ts\n\t\tSweet Potatoes\tAt 3.00@3.50\tper bushel\ts\n\nN\tLocal market prices from Painesville, Ohio, with some grain and livestock items listed. Some prices are marked as \"s\" for selling, \"b\" for buying.",
+ "usage": {
+  "prompt_tokens": 2367,
+  "completion_tokens": 452,
+  "total_tokens": 2819,
+  "cost": 0.0002243,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 640,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0002243,
+   "upstream_inference_prompt_cost": 0.0001791,
+   "upstream_inference_completions_cost": 4.52e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Mistral",
+ "finish": "stop",
+ "seconds": 2.94,
+ "cost": 0.0002243,
+ "error": null,
+ "model": "mistralai/ministral-3b-2512",
+ "id": "ML_sn84028193_18711021e1",
+ "extra": {}
+}

@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.72 0.51 0.82 0.65\tL\tLOCAL PRODUCE MARKET.\tFindlay, O.\tDecember 26, 1878\t\tFindlay, Ohio is not the paper's town (masthead: Middletown, Conn.). Recorded as local because it is a small town, not a listed big city.\n\tLocal Produce Market\tChickens\t\t4 cts.\t\tu\t1\n\tLocal Produce Market\tDucks\t\t4 cts.\t\tu\t1\n\tLocal Produce Market\tGeese\t\t4 cts.\t\tu\t1\n\tLocal Produce Market\tTurkeys\t\t6 cts.\t\tu\t1\n\tLocal Produce Market\tBacon\t\t4@6 cts.\tper lb\tu\t1\n\tLocal Produce Market\tShoulders\t\t4@6c\tper lb\tu\t1\n\tLocal Produce Market\tHams\t\t6@8c\t\tu\t1\n\tLocal Produce Market\tEggs\t\t18 cents\t\tu\t1\n\tLocal Produce Market\tButter\t\t6@12 cents\t\tu\t1\n\tLocal Produce Market\tHides\tgreen\t4@5 cents\t\tu\t1\n\tLocal Produce Market\tHides\tdry\t10 cents\t\tu\t1\n\tLocal Produce Market\tCalf\tgreen\t6@8 cents\t\tu\t1\n\tLocal Produce Market\tSheep Pelts\t\t25c@75c\t\tu\t1\n\tLocal Produce Market\tTallow\t\t5 cents\t\tu\t1\n\tLocal Produce Market\tLard\t\t5c\t\tu\t1\n\tLocal Produce Market\tFlax seed\t\t$1 10\t\tu\t1\n\tLocal Produce Market\tRags\t\t1 cent\t\tu\t1\n\tLocal Produce Market\tBeeswax\t\t20 cents\t\tu\t1\n\tLocal Produce Market\tTimothy Seed\t\t75@$1 00\tper bu\tu\t1\n\tLocal Produce Market\tClover Seed\t\t6\tper lb\tu\t1\n\tLocal Produce Market\tOats\t\t20 cents\t\tu\t1\n\tLocal Produce Market\tPotatoes\t\t40@50 cts.\tper bu\tu\t1\n\tLocal Produce Market\tDried apples\t\t2\tper lb\tu\t1\n\tTo-day's Grain Market\tWheat\tNew No. 1\t85c\t\tb\t1\n\tTo-day's Grain Market\tNew Ear Corn\t\t36c\tper 100 lbs\tb\t1\n\tTo-day's Grain Market\tOats\t\t20c\tper bu\tb\t1\nN\tThe grain prices are stated as paid today by G. W. Myers at the L. E. & L. Rv. elevators, so side is recorded as buying. The produce list does not state a side. The heading date is a Findlay, O. market report, not the paper's own town, and the masthead says Middletown, Conn.",
+ "usage": {
+  "prompt_tokens": 2160,
+  "completion_tokens": 2930,
+  "total_tokens": 5090,
+  "cost": 0.001681,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.001681,
+   "upstream_inference_prompt_cost": 0.000216,
+   "upstream_inference_completions_cost": 0.001465
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2053,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 12.64,
+ "cost": 0.001681,
+ "error": null,
+ "model": "anthropic/claude-haiku-5.5",
+ "id": "ML_sn85026034_18781227e1",
+ "extra": {}
+}

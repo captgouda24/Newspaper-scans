@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\nR\t1\t0.088 0.80 0.228 0.86\tD\tTHE MARKETS. NEW YORK.\tNew York\t\t\tLive stock and breadstuffs report for New York, in a big city; not local.\nR\t1\t0.088 0.86 0.228 0.92\tD\tCHICAGO.\tChicago\t\t\tChicago report in a big city; not local.\nR\t1\t0.088 0.92 0.228 0.97\tD\tEAST LIBERTY.\tEast Liberty\t\t\tEast Liberty stock yards (Pittsburgh area) live stock report; treated as distant, not the paper's own town.\nR\t1\t0.192 0.50 0.331 0.62\tD\tSt. Louis prices (unheaded paragraph)\tSt. Louis\t\t\tReport of leading staples at St. Louis, a big city; not local.\nR\t2\t0.094 0.88 0.337 0.95\tD\tToledo Market.\tToledo\t\t\tToledo is a big city; not local. Rows not transcribed.\nN\tThe paper's own town and nearby markets are not shown in these regions. The OCR is noisy in the market blocks and the exact prices are not transcribed for distant reports.",
+ "usage": {
+  "prompt_tokens": 6317,
+  "completion_tokens": 1766,
+  "total_tokens": 8083,
+  "cost": 0.0015147,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0015147,
+   "upstream_inference_prompt_cost": 0.0006317,
+   "upstream_inference_completions_cost": 0.000883
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1383,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 8.79,
+ "cost": 0.0015147,
+ "error": null,
+ "model": "anthropic/claude-haiku-5.5",
+ "id": "ML_sn84038485_18760316e1",
+ "extra": {},
+ "input": "ocr_text"
+}

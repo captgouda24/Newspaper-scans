@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t3 4 4 3\nR\t3\t0.246 0.64 0.396 0.80\tL\tQuotations from the State Journal (Lincoln) street market\tLincoln\ttoday\t\tFrom the State Journal; reprinted report of the Lincoln street quotations, included as local because it is a nearby market report with no town given. Many figures are garbled.\n\tMarket\tWheat\tactive\t70\tper bu\t\t0\n\tMarket\tOats\tdull and heavy\t20?2?\tper bu\t\t0\n\tMarket\tBarley\tNo. 2\t4?\tper bu\t\t0\n\tMarket\tBeef cattle\tcwt\t2?.3?\tper cwt\t\t0\n\tMarket\tHogs\tcwt\to'O\tper cwt\t\t0\n\tMarket\tSheep\tper head\t2.50@4.00\tper head\t\t1\n\tMarket\tTurnips\tper bu\t10@20\tper bu\t\t1\n\tMarket\tChickens, spring\tper doz\t17@25\tper doz\t\t1\n\tMarket\tButter\t\t1,20\t\t\t0\nR\t3\t0.25 0.80 0.39 0.95\tL\tRed Cloud Retail Market\tRed Cloud\tCorrected weekly\tcorrected weekly by r. BAfM\tRetail prices in the paper's own town; OCR badly garbled, only trusted figures transcribed.\n\tRetail\tTea\t\t75@$1.00\tper lb\t\t1\n\tRetail\tEggs\t\t10\tper doz\tb\t1\n\tRetail\tHides, green\t\t4?\tper lb\t\t0\n\tRetail\tHides, cured salt\t\t10\t\tb\t1\n\tRetail\tHides, dry\t\t11@12\t\tb\t1\nR\t4\t0.425 0.243 0.648 0.519\tD\tST. LOUIS / CINCINNATI / MILWAUKEE / DES MOINES grain and provision quotations\tSt. Louis; Cincinnati; Milwaukee; Des Moines\t\t\tDistant city markets; no rows.\nR\t4\t0.425 0.079 0.579 0.299\tD\tNEW YORK / CHICAGO markets\tNew York; Chicago\t\t\tDistant city markets; no rows.\nN\tImage 2 and 3 are the same page-4 market column repeated; Des Moines is not in the listed big cities but is distant from Red Cloud. Image 1 and 4 overlap on the Red Cloud market.",
+ "usage": {
+  "prompt_tokens": 5851,
+  "completion_tokens": 3547,
+  "total_tokens": 9398,
+  "cost": 0.0023586,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0023586,
+   "upstream_inference_prompt_cost": 0.0005851,
+   "upstream_inference_completions_cost": 0.0017735
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2797,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 16.83,
+ "cost": 0.0023586,
+ "error": null,
+ "model": "anthropic/claude-haiku-5.5",
+ "id": "ML_sn84022835_18751223e1",
+ "extra": {},
+ "input": "ocr_text"
+}

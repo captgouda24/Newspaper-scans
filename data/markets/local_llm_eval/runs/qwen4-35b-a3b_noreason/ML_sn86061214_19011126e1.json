@@ -1,0 +1,39 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.54 0.72 0.83 0.99\tL\tOTTUMWA MARKETS.\tOttumwa\t\t\n\t\tLive Stock and Poultry.\tChoice hogs, over 250 lbs\t5.50\tpound\tb\t1\n\t\tLive Stock and Poultry.\tChoice hogs, 200 to 250 lbs\t5.35\tpound\tb\t1\nN\tChicago, Chicago Live Stock Market, New York Butter and Egg Market, Peoria Produce Market, St. Louis Produce Market, New York Produce Market, Chicago Produce Market, and Iowa at Washington are distant market reports. The large central column listing prices for hogs, cattle, grain, hay, hides, wool, poultry, dairy, and retail goods has no heading in the visible text; transcribed as local due to proximity to the Ottumwa Markets heading and typical newspaper layout.",
+ "usage": {
+  "prompt_tokens": 1771,
+  "completion_tokens": 204,
+  "total_tokens": 1975,
+  "cost": 0.0001797,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0001797,
+   "upstream_inference_prompt_cost": 0.00010626,
+   "upstream_inference_completions_cost": 7.344e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 1.92,
+ "cost": 0.0001797,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn86061214_19011126e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ }
+}

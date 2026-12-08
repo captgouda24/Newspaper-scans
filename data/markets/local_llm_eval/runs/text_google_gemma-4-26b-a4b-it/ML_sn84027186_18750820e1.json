@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.13 0.72 0.36 0.98\tL\tINDEPENDENCE MARKETS,\tIndependence\t\t\n\t\tGRAIN AND SEEDS\tWheat\t\t.90\tper bu\tu\t1\n\t\tGRAIN AND SEEDS\tCorn\tper 100lbs\t.50\tper 100lbs\tu\t1\n\t\tGRAIN AND SEEDS\tOats\t\t.50\tper bu\tu\t1\n\t\tGRAIN AND SEEDS\tBarley\t.50@.75\tper bu\tu\t1\n\t\tGRAIN AND SEEDS\tTimothy Seed\t\t2.00\tper bu\tu\t1\n\t\tGRAIN AND SEEDS\tClover Seed\t.00@.7.50\tper bu\tu\t1\n\t\tWOOL, LIVE STOCK, AND HIDES\tWool— Fleece Washed\t.30@.40\tper lb\tu\t1\n\t\tWOOL, LIVE STOCK, AND HIDES\tWool— Unwashed\t.25\tper lb\tu\t1\n\t\tWOOL, LIVE STOCK, AND HIDES\tLive Cattle\t4.50@5.00\tper cwt\tu\t1\n\t\tWOOL, LIVE STOCK, AND HIDES\tLive Hogs\t5.75@10.00\tper cwt\tu\t1\n\t\tWOOL, LIVE STOCK, AND HIDES\tHides—Green\tPelts\t.07@.10\tper lb\tu\t1\n\t\tWOOL, LIVE STOCK, AND HIDES\tHides—Green\tFlint\t.12@.14\tper lb\tu\t1\n\t\tWOOL, LIVE STOCK, AND HIDES\tHides—Green\tSalted\t.07@.10\tper lb\tu\t1\n\t\tWOOL, LIVE STOCK, AND HIDES\tHides—Green\tDecou Skins\t.30@.50\tper lb\tu\t1\n\t\tFLOUR AND FEED\tFlour\tv cwt\t\tv\tu\t1\n\t\tFLOUR AND FEED\tGraham Flour\tv cwt\t\tv\tu\t1\n\t\tFLOUR AND FEED\tBranks v cwt\t\tv\tu\t1\n\t\tFLOUR AND FEED\tBran v cwt\t\tv\tu\t1\n\t\tFLOUR AND FEED\tGround Feed\tcwt\t\tv\tu\t1\n\t\tFLOUR AND FEED\tCorn Meal\tcwt\t\tv\tu\t1\n\t\tPROVISIONS\tPotatoes\t\t.40\tper cwt\tu\t1\n\t\tPROVISIONS\tLard\t\t.12@.15\tper cwt\tu\t1\n\t\tPROVISIONS\tTallow\t\t.07\tper cwt\tu\t1\n\t\tPROVISIONS\tLard\t\t.14@.18\tper cwt\tu\t1\n\t\tPROVISIONS\tChickens\t\t.14@.18\tper cwt\tu\t1\n\t\tPROVISIONS\tFirkin Butter\t\t.14@.18\tper cwt\tu\t1\n\t\tPROVISIONS\tRoll Butter\t\t.14@.18\tper cwt\tu\t1\n\t\tPROVISIONS\tEggs\t\t.16\tper cwt\tu\t1\nN\tThe OCR text for image 1 and 3 are nearly identical; image 3 is the primary source for the market report. Prices for Flour/Feed and some Provisions are partially illegible due to OCR noise.",
+ "usage": {
+  "prompt_tokens": 4000,
+  "completion_tokens": 776,
+  "total_tokens": 4776,
+  "cost": 0.00044982,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 896,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00044982,
+   "upstream_inference_prompt_cost": 0.000271728,
+   "upstream_inference_completions_cost": 0.000178092
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "NextBit",
+ "finish": "stop",
+ "seconds": 4.95,
+ "cost": 0.00044982,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_sn84027186_18750820e1",
+ "extra": {},
+ "input": "ocr_text"
+}

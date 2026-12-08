@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3 4\nR\t1\t0.53 0.29 0.65 0.45\tL\tPAINESVILLE MARKET\tPainesville\tDec. 29, P. M.\tJournal Office\tHeading and dateline garbled in OCR (\"I'.tnKSVlLLE MARKET\", \"Dee. 296 P. M.\"); list headed \"Buying. Selling.\" but most lines give one price or a two-figure range, so side is left unspecified.\n\t\tFlour\tXX Spring Wheat\t6 50\t\tu\t1\n\t\tFlour\tXX Red Winter\t7 00\t\tu\t1\n\t\tFlour\tXX Amber\t8 50\t\tu\t0\n\t\tFlour\tXXX White\t9 00\t\tu\t1\n\t\tFlour\t?\t5 00\t\tu\t0\n\t\tFlour\tGraham\t4 00\tper cwt\tu\t1\n\t\tFlour\tBuckwheat\t5 00\tper cwt\tu\t1\n\t\tCorn Meal\tcar\t1 40@1 50\tper cwt\tu\t0\n\t\t? feed\tcar\t1 40@1 50\tper cwt\tu\t0\n\t\tSalt\t\t2 70\tper bbl\tu\t1\n\t\tMackerel\tNo. 1\t?3 00\t\tu\t0\n\t\tWhite Fish\tNo. 1\t6 50\tper bbl\tu\t1\n\t\tTrout\tNo. 1\t5 40\tper bbl\tu\t1\n\t\tPotatoes\t\t60@75\t\tu\t1\n\t\tWheat\twhite, new\t1 50\t\tu\t1\n\t\tWheat\tred\t1 40\t\tu\t1\n\t\tRye\t\t75\t\tu\t1\n\t\tCorn\tshelled\t55\t\tu\t1\n\t\tCorn\tear, new\t?0\t\tu\t0\n\t\tOats\t\t35@45\t\tu\t1\n\t\tButter\t\t20@55\t\tu\t1\n\t\tLard\t\t12\t\tu\t0\n\t\tCheese\t\t14@10\t\tu\t0\n\t\tTallow\t\t7@8\t\tu\t0\n\t\tChickens\t\t10@12\tper lb\tu\t1\n\t\tShoulders\t\t7@13\t\tu\t0\n\t\tHogs\tdressed\t5 00\t\tu\t1\n\t\tBeef\t\t50@57 00\t\tu\t0\n\t\tEggs\t\t30@85\t\tu\t0\n\t\tBeans\t\t1 25@1 60\t\tu\t0\n\t\tDried Apples\t\t5 to 40c\t\tu\t0\n\t\tGreen Apples\t\t75@1 00\t\tu\t0\n\t\tHay\t\t12 00\t\tu\t1\nR\t1 2 4\t0.53 0.45 0.66 0.53\tD\tCLEVELAND\tCleveland\tDec. 22\t\tWholesale selling prices of a lake city; distant report, no rows.\nR\t2 4\t0.53 0.50 0.66 0.55\tD\tCHICAGO\tChicago\tDec. 29\t\tDistant city report, no rows.\nR\t2\t0.53 0.55 0.66 0.60\tD\tCINCINNATI\tCincinnati\tDec. 29\t\tDistant city report, no rows.\nR\t2\t0.53 0.60 0.66 0.63\tD\tTOLEDO\tToledo\t\t\tDistant city report, no rows; dateline garbled (\"Dec. 20\").\nR\t2\t0.53 0.63 0.66 0.66\tD\tNEW YORK LIVE STOCK\tNew York\tDec. 29\t\tDistant city report, no rows.\nN\tOnly local market report is the Painesville",
+ "usage": {
+  "prompt_tokens": 5237,
+  "completion_tokens": 16000,
+  "total_tokens": 21237,
+  "cost": 0.00607422,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00607422,
+   "upstream_inference_prompt_cost": 0.00031422,
+   "upstream_inference_completions_cost": 0.00576
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 15053,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "length",
+ "seconds": 79.28,
+ "cost": 0.00607422,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn84028193_18711230e1",
+ "extra": {},
+ "input": "ocr_text"
+}

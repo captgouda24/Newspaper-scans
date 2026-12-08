@@ -1,0 +1,39 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3 4\nR\t1 3\t0.14 0.46 0.85 0.57\tD\tLATEST REPORTS FROM ST. LOUIS\tSt. Louis\t\t\nR\t2 4\t0.55 0.37 0.99 0.88\tD\tTHE MARKETS.\tNew York; Chicago; East Liberty\t\t",
+ "usage": {
+  "prompt_tokens": 5893,
+  "completion_tokens": 91,
+  "total_tokens": 5984,
+  "cost": 0.00038634,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00038634,
+   "upstream_inference_prompt_cost": 0.00035358,
+   "upstream_inference_completions_cost": 3.276e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 1.67,
+ "cost": 0.00038634,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn84038485_18760928e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ }
+}

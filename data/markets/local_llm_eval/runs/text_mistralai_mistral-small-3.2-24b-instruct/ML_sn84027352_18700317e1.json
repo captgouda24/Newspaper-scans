@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\n\nR\t1\t0.305 0.523 0.533 0.745\tL\tPROVISIONS, GROCERIES, GRAIN, HIDES, Ac.\tOttumwa\tMarch 161870\tFLOUR— »*,«0@4,50\n\t\tFlour\t\t60@65\tper bu\tb\t1\n\t\tFlour\tBuoswboot\t15.00\tper bu\tb\t1\n\t\tWHEAT\tWinter\t1.10\tper bu\tb\t0\n\t\tWHEAT\tSpring\t20@60\tper bu\tb\t1\n\t\tWHEAT\tFall\t20@00\tper bu\tb\t1\n\t\tWHEAT\tBy\t46\tper bu\tb\t0\n\t\tCORN\t\t\tper bu\tb\t0\n\t\tOATS\t\t13.00@3.10\tper bu\tb\t1\n\t\tHE EDS\tTimothy\t10.60@12.50\tper bu\tb\t1\n\t\tHE EDS\tClover\t12.5@2.10\tper bu\tb\t1\n\t\tHE EDS\tFlax\t\tper bu\tb\t0\n\t\tHE EDS\tBroom-Corn Seed\tLW\tper bu\tb\t0\n\t\tHides\tUry 'iint\t1\tper bu\tb\t0\n\t\tHides\tDry Hal leu\t14\tper bu\tb\t0\n\t\tHides\tGreen\t\tper bu\tb\t0\n\t\tHides\tGreen Salted\t\tper bu\tb\t0\n\t\tHides\tOreeo Kip\tBal2\tper bu\tb\t0\n\t\tHides\tOp en Calf\t\tper bu\tb\t0\n\t\tHides\tI'elts\t19*100\tper bu\tb\t0\n\t\tBeeswax\t\t40\tper lb\tb\t1\n\t\tButter\t\t15\tper lb\tb\t1\n\t\tRgn\t\t26\tper lb\tb\t1\n\t\tTallow\t\t10\tper lb\tb\t1\n\t\tFeathers\t\tMOW\tper lb\tb\t0\n\t\tHams\tSugar cured\t26\tper lb\tb\t1\n\t\tHams\tCountry -ured\t30\tper lb\tb\t1\n\t\tCorn Meal\t\tseat,io\tper lb\tb\t0\n\t\tSngai B-oWa\t\t1\tper lb\tb\t0\n\t\tI lgbt\t\t1\tper lb\tb\t0\n\t\tOoffe^'A\"\t\t15\tper lb\tb\t1\n\t\tCoffee \"C\t\t50\tper lb\tb\t1\n\t\tCoffee\tWhite Crushed\t\tper lb\tb\t0\n\t\tCoffee\tJava\t40\tper lb\tb\t1\n\t\tCoffee\tRio\t35S38\tper lb\tb\t1\n\t\tCoffee\tLaguira\t30\tper lb\tb\t1\n\t\tTea\tImperial\t\tper lb\tb\t0\n\t\tTea\tY. Hysoc\t\tper lb\tb\t0\n\t\tGunpowder\t\tper lb\tb\t0\n\t\tSyrups\tSugar Drip\t\tper lb\tb\t0\n\t\tSyrups\tSilver Dilp.\t\tper lb\tb\t0\n\t\tSugar\tHoise\t\tper lb\tb\t0\n\t\tSorghuir\t\t1b\tper lb\tb\t0\n\t\tCraokeis\t\t1@50\tper lb\tb\t1\n\t\tCoal Oil\t\t50\tper lb\tb\t1\n\nR\t2\t0.31 0.468 0.44 0.539\tL\tOttumwa Live Stock Market\tOttumwa\tMarch 15\tWo can hear of no operations in live hogs, while our butchers aro paying 5o for bullocks, and 4c for cows and heifers for home use.\tnote: \"bullocks\" and \"cows and heifers\" are local livestock prices\n\t\tBullocks\t\t5o\tper lb\tb\t0\n\t\tCows\t\t4c\tper lb\tb\t0\n\t\tHeifers\t\t4c\tper lb\tb\t0\n\nR\t3\t0.31 0.503 0.44 0.795\tL\tSTOCK MARKET.\tOttumwa\tMarch 161870\tCattle  4*a6i\n\t\tCattle\t\t4*a6i\tper lb\tb\t0\n\nN\tThe \"New York Markets\" heading in image 3 is not transcribed as a distant market report because it lacks price details. The \"JUST ARRIVED\" section in image 1 is not transcribed as it is an ad, not a market report.",
+ "usage": {
+  "prompt_tokens": 3050,
+  "completion_tokens": 1145,
+  "total_tokens": 4195,
+  "cost": 0.000686625,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000686625,
+   "upstream_inference_prompt_cost": 0.000343125,
+   "upstream_inference_completions_cost": 0.0003435
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 15.39,
+ "cost": 0.000686625,
+ "error": null,
+ "model": "mistralai/mistral-small-3.2-24b-instruct",
+ "id": "ML_sn84027352_18700317e1",
+ "extra": {},
+ "input": "ocr_text"
+}

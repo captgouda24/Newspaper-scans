@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.531 0.735 0.69 1.0\tL\tDOWAGIAC PRICES CURRENT.\tDowagiac\tCorrected Wednesday Morning, June 28, '76\tCorrected weekly by Cooper & Moerer.\tCurrent price paid by dealers and shippers for the articles named when brought to market in good order.\n\t\tBuyer\tWheat\tWhite\t1 15@1 23\tper bushel\tb\t1\n\t\tBuyer\tWheat\tRed\t1 10@1 15\tper bushel\tb\t1\n\t\tBuyer\tOats\t\t28@31\tper bushel\tb\t1\n\t\tBuyer\tBeans\t\t50@75\tper bushel\tb\t1\n\t\tBuyer\tCorn\tShelled\t35\tper bushel\tb\t1\n\t\tBuyer\tPotatoes\tnew\t15\tper basket\tb\t1\n\t\tBuyer\tClover Seed\t\t8 00@8 50\tper bushel\tb\t1\n\t\tBuyer\tTimothy Seed\t\t1 75@2 00\tper bushel\tb\t1\n\t\tBuyer\tHides\tCure (sic)\t04\tper pound\tb\t1\n\t\tBuyer\tHides\tDry\t10@12\tper pound\tb\t1\n\t\tBuyer\tSheep Pelts\t\t50@1 50\teach\tb\t1\n\t\tBuyer\tApples\tDried\t06\tper pound\tb\t1\n\t\tBuyer\tApples\tGreen\t50\tper bushel\tb\t1\n\t\tBuyer\tButter\t\t12@14\tper pound\tb\t1\n\t\tBuyer\tLard\t\t12\tper pound\tb\t1\n\t\tBuyer\tTallow\t\t07\tper pound\tb\t1\n\t\tBuyer\tHams\t\t12\tper pound\tb\t1\n\t\tBuyer\tShoulders\t\t09\tper pound\tb\t1\n\t\tBuyer\tEggs\t\t10\tper dozen\tb\t1\n\t\tBuyer\tWood\t\t50\tper cord\tb\t1\n\t\tBuyer\tHay\tExtra\t75@10 00\tper ton\tb\t1\n\t\tBuyer\tCattle\t\t2 50@3 50\tper hundred lbs\tb\t1\n\t\tBuyer\tLive Hogs\t\t5 50@5 50\tper hundred\tb\t1\n\t\tBuyer\t(?)\t\t7 50@9 00\t\tb\t0\nN\tOCR is very noisy throughout; several prices and commodity names are uncertain. \"Hides tire cn\" read as \"Hides Cure\". \"Live Hogs, per hundred 5 poj 50\" is illegible. Last row commodity name unreadable. \"Corrected weekly by Cooper & Moerer\" (names from garbled OCR).",
+ "usage": {
+  "prompt_tokens": 1668,
+  "completion_tokens": 646,
+  "total_tokens": 2314,
+  "cost": 0.00033264,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00033264,
+   "upstream_inference_prompt_cost": 0.00010008,
+   "upstream_inference_completions_cost": 0.00023256
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Io Net",
+ "finish": "stop",
+ "seconds": 6.62,
+ "cost": 0.00033264,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn85033611_18760706e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ },
+ "input": "ocr_text"
+}

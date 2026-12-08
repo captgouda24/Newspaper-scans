@@ -1,0 +1,39 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.22 0.24 0.82 0.31\tD\tTHE MARKETS.\tNew York\t\t\t\nR\t1\t0.22 0.31 0.82 0.40\tD\tCHICAGO\tChicago\t\t\t\nR\t1\t0.22 0.40 0.82 0.47\tD\tCINCINNATI\tCincinnati\t\t\t\nR\t1\t0.22 0.47 0.82 0.56\tD\tST. LOUIS\tSt. Louis\t\t\t\nR\t1\t0.22 0.56 0.82 0.65\tD\tMILWAUKEE\tMilwaukee\t\t\t\nR\t1\t0.22 0.65 0.82 0.70\tD\tDETROIT\tDetroit\t\t\t\nR\t1\t0.22 0.70 0.82 0.76\tD\tTOLEDO\tToledo\t\t\t\nR\t1\t0.22 0.76 0.82 0.80\tD\tCLEVELAND\tCleveland\t\t\t\nR\t1\t0.22 0.80 0.82 0.83\tD\tBUFFALO\tBuffalo\t\t\t\nR\t1\t0.22 0.83 0.82 0.89\tD\tEAST LIBERTY\tEast Liberty\t\t\t\nN\tAll market reports in this issue are from distant cities; no local market report found.",
+ "usage": {
+  "prompt_tokens": 1393,
+  "completion_tokens": 343,
+  "total_tokens": 1736,
+  "cost": 0.00015862,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00015862,
+   "upstream_inference_prompt_cost": 5.572e-05,
+   "upstream_inference_completions_cost": 0.0001029
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Venice",
+ "finish": "stop",
+ "seconds": 1.72,
+ "cost": 0.00015862,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn84038485_18750722e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ }
+}

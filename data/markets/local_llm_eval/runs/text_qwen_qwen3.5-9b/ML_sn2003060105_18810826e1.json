@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nR\t1\t0.0 0.216 0.412 0.568\tL\tOWOSSO CITY MARKET\tCorrected weekly by\tOWOSSO CITY MARKET\tCorrected weekly by\n\t\tWheat\tNo. 1\t1 00 to 1 00\tper bu\tunspecified\t1\n\t\tCorn\t\t50\tper bu\tunspecified\t1\n\t\tCorn in ear\t\t30 to 35\tper bu\tunspecified\t1\n\t\tOats\t\t?\tper bu\tunspecified\t1\n\t\tBarley\tper 100 lb\t1 to 1 40\tper 100 lb\tunspecified\t1\n\t\tPotatoes\t\t40\tper bu\tunspecified\t1\n\t\tWhite Beans\t\t2 00\tper bu\tunspecified\t1\n\t\tApples\tGreen, per bbl\t1 00\tper bbl\tunspecified\t1\n\t\tButter\t\t?\tper lb\tunspecified\t1\n\t\tCheese\tdairy\t10\tper lb\tunspecified\t1\n\t\tLard\t\t?\tper lb\tunspecified\t1\n\t\tHoney\t\t14\tper lb\tunspecified\t1\n\t\tEggs\tfresh\t?\tper doz\tunspecified\t1\n\t\tTallow\t\t4\tper lb\tunspecified\t1\n\t\tWool\t\t?\tper lb\tunspecified\t1\n\t\tHay\t\t?\tper ton\tunspecified\t1\n\t\tDried Beef\t\t?\tper lb\tunspecified\t1\n\t\tHides\tgreen\t6 to 6\tper lb\tunspecified\t1\n\t\tHides\tdry\t17 to 18\tper lb\tunspecified\t1\n\t\tClover Seed\tPrima\t4 00 to 5 00\tper cwt\tunspecified\t1\nR\t2\t0.5 0.967 0.311 0.464\tD\tDETROIT MARKETS\t\tDetroit\t\t\t\nN\t1\tOCR text for \"OWOSSO CITY MARKET\" is extremely noisy; many prices are represented as single digits or question marks (e.g., \"Corn, 50\", \"Oat, tn:W\", \"Butter,\"). \"Meal, uoant\" likely means \"Meal, ground\". \"appim, Qrsen\" likely means \"Apples, Green\". \"C'lieeMe\" is \"Cheese\". \"WocA, -Hay\" is \"Wool, Hay\". \"Dietmcd HufO\" is \"Dried Beef\". \"Hide,, ffprtm.\" is \"Hides, green\".\nN\t2\tOCR text for \"DETROIT MARKETS\" is very noisy. \"API'I.BS pe obi i'i\" is likely \"APPLES per bbl\". \"One Mule yniieUed\" is \"One Mule yoked\". \"MBANS Quod unMioriod\" is \"BEANS, good, per bu\". \"HI'TTEH Bent RSSdSS\" is \"BUTTER, sold\". \"cheese Ohio and MIchlfan\" is \"Cheese, Ohio and Michigan\". \"Oom\" is \"Corn\". \"Dhiei) KMU it Applet\" is \"Dried Apples\". \"Koos\" is \"Hogs\". \"Oosraa middling\" is \"Cotton, middling\". \"Ki.oitb White Wheat\" is \"Choice White Wheat\". \"ovions\" is \"Onions\". \"HALT\" is \"Halt\" (likely Hay or a typo for Hops/Hay). \"Haalnaw\" is \"Hams\". \"V HI AT\" is \"WHEAT\". \"Feeble Ladles\" is an ad for Hop Bitters, not a market price.",
+ "usage": {
+  "prompt_tokens": 2788,
+  "completion_tokens": 842,
+  "total_tokens": 3630,
+  "cost": 0.00068446,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00068446,
+   "upstream_inference_prompt_cost": 0.00047396,
+   "upstream_inference_completions_cost": 0.0002105
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 3.44,
+ "cost": 0.00068446,
+ "error": null,
+ "model": "qwen/qwen3.5-9b",
+ "id": "ML_sn2003060105_18810826e1",
+ "extra": {},
+ "input": "ocr_text"
+}

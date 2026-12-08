@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t2\n\nR\t2\t0.674 0.000 0.984 0.649\tD\tTHURSDAY MARKETS\tOmaha, Nebr.\tAug 31, 1922\tLocal distant hint (Chicago/Kansas City region visible)\n\nR\t2\t0.035 0.763 0.192 0.970\tL\tCLAUSSEN PRODUCE CO.\tBeatrice\tNo date specified (advertisement)\n\n\t\tPoultry\t\t$0.70 per lb\tb\t1\n\t\tEggs\t\t$0.15 per dozen\tb\t1\n\t\tCream\t\t$0.20 per qt\tb\t1\n\nR\t2\t0.000 0.000 0.000 0.000\tL\tTHURSDAY MARKETS\tBlack Bros.\tThursday, Aug 31, 1922\n\n\t\tNew wheat\t82¢\tper bu\tb\t1\n\t\tOld wheat\t86¢\tper bu\tb\t1\n\t\tYellow corn\t40¢\tper bu\tb\t1\n\t\tWhite corn\t35¢\tper bu\tb\t1\n\t\tOld roasters\t5¢\tper lb\tb\t1\n\t\tCream\t\t28¢\tper qt\tb\t1\n\t\tEggs\t\t28¢\tper dozen\tb\t1\n\t\tHens\t\t15¢\tper dozen\tb\t1\n\t\tSpring chickens\t15¢\tper dozen\tb\t1\n\t\tGeese\t\t26¢\tper dozen\tb\t1\n\t\tTurkeys\t\t26¢\tper dozen\tb\t1\n\t\tCentral Co-op Creamery Co. Ducks\t10¢\tper dozen\tb\t1\n\t\tBeatrice Creamery Co. Sweet cream\t28¢\tper qt\tb\t1\n\t\tChurning cream\t28¢\tper qt\tb\t1\n\nN\tNotes: The distant hint suggests Omaha is a regional market, but the heading explicitly states \"THURSDAY MARKETS\" as local. The ad for Claussen Produce Co. is an advertisement, not a market report. The rest of the page is local market prices for Beatrice and surrounding areas.",
+ "usage": {
+  "prompt_tokens": 2923,
+  "completion_tokens": 540,
+  "total_tokens": 3463,
+  "cost": 0.0003463,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0003463,
+   "upstream_inference_prompt_cost": 0.0002923,
+   "upstream_inference_completions_cost": 5.4e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Mistral",
+ "finish": "stop",
+ "seconds": 3.04,
+ "cost": 0.0003463,
+ "error": null,
+ "model": "mistralai/ministral-3b-2512",
+ "id": "ML_sn84020107_19220831e1",
+ "extra": {}
+}

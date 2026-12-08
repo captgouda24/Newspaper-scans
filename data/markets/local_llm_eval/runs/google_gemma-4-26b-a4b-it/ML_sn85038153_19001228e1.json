@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.4 0.35 0.95 0.75\tL\tTHE MARKETS.\tBELLEFONTAINE\t\tRETAIL—BUYING PRICES.\n\t\tBacon\tunsmoked\t6c\t\t1\n\t\tBacon\tswine\t30c\t\t1\n\t\tButter\tcheese yellow\t12 1/4c\t\t1\n\t\tYoung chickens\tlive\t2c\t\t1\n\t\tEggs\tper doz.\t20c\t\t1\n\t\tPotatoes\tper bushel\t45c\t\t1\n\t\tLard\tleaf\t7c\t\t1\n\t\tLard\ttail\t3c\t\t1\n\t\tBeans\twhite, per 50 lb.\t8 1/2c\t\t1\n\t\tBeans\tbroad, per 100 lb.\t15c\t\t1\n\t\tCoffee\tgreen, per 10 lb.\t12 1/2c\t\t1\n\t\tCoffee\troasted, per 10 lb.\t12 3/4c\t\t1\n\t\tCorn meal\t6-sack, new\t10c\t\t1\n\t\tFlour\t4 lb. sack, new\t10c\t\t1\n\t\tHominy\tper 10 lb.\t25 1/2c\t\t1\n\t\tMolasses\tgood, per gal.\t25 4/5c\t\t1\n\t\tStarch\tper 10 lb.\t5 1/2c\t\t1\n\t\tPeaches\tper can\t15c\t\t1\nR\t3\t0.45 0.1 0.95 0.65\tL\tBUFFALO STOCK MARKETS.\tBuffalo\t\t\t\n\t\tEast Buffalo, Dec 27.\tcattle 29 cars, sheep and lambs 19 cars, hogs 25 cars. Shipments: cattle 44 cars, sheep and lambs 7 cars, hogs 23 cars. Cattle—nominally unchanged.\t\n\t\tCattle\tCalves—to extra\t7 5/8@7 3/4\tper cwt\ts\t1\n\t\tCattle\tLambs—to extra\t5 3/4@5 3/4\tper cwt\ts\t1\n\t\tSheep—to extra\t3 00@3 00\tper cwt\ts\t1\n\t\tHogs\tHeavy\t5 10@5 12\tper cwt\ts\t1\nR\t3\t0.45 0.1 0.95 0.65\tL\tGRAIN MARKETS.\tBuffalo\t\t\t\n\t\tWheat\tNew York\t78\tper bu\tu\t1\n\t\tWheat\tChicago\t60%\tper bu\tu\t1\n\t\tWheat\tToledo\t70\tper bu\tu\t1\n\t\tWheat\tBellefontaine\t70\tper bu\tu\t1\n\t\tCorn\tNew York\t45%\tper bu\tu\t1\n\t\tCorn\tChicago\t38%\tper bu\tu\t1\n\t\tCorn\tToledo\t38%\tper bu\tu\t1\n\t\tCorn\tBellefontaine\t38%\tper bu\tu\t1\n\t\tOats\tNew York\t25%\tper bu\tu\t1\n\t\tOats\tChicago\t22%\tper bu\tu\t1\n\t\tOats\tToledo\t22%\tper bu\tu\t1\n\t\tOats\tBellefontaine\t22%\tper bu\tu\t1\nN\tThe first R line is for retail buying prices; the second and third are for livestock and grain markets in Buffalo.",
+ "usage": {
+  "prompt_tokens": 1483,
+  "completion_tokens": 808,
+  "total_tokens": 2291,
+  "cost": 0.00029773,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00029773,
+   "upstream_inference_prompt_cost": 0.00010381,
+   "upstream_inference_completions_cost": 0.00019392
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "AkashML",
+ "finish": "stop",
+ "seconds": 7.11,
+ "cost": 0.00029773,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_sn85038153_19001228e1",
+ "extra": {}
+}

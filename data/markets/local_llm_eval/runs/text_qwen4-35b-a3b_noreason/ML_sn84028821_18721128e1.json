@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\nR\t1\t0.532 0.0 0.677 0.203\tL\tMillersburg Market\tMillersburg\tNov. 21, 1872\t\t\n\t\tFlour\t\t?\tper bbl retail\tu\t0\n\t\tWheat\tWhite\t?\tper bush\tu\t0\n\t\tWheat\tRed\t?\tper bush\tu\t0\n\t\tCorn\tNew\t35@?\tper bush\tu\t0\n\t\tRye\t\t?\t\tu\t0\n\t\tBarley\t\t?\t\tu\t0\n\t\tOats\tNew\t?\tper bush\tu\t0\n\t\tClover Seed\t\t?\tper bush\tu\t0\n\t\tTimothy Seed\t\t?\tper bush\tu\t0\n\t\tWhite Flax Seed\t\t?\tper bush\tu\t0\n\t\tHens\t\t?\tper\tu\t0\n\t\tPotatoes\t\t?\tper\tu\t0\n\t\tHay\t\t10.?\tper ton\tu\t0\n\t\tEggs\t\t?\tper doz\tu\t0\n\t\tButter\tIn roll\t?\tper lb\tu\t0\n\t\tCheese\t\t?\tper\tu\t0\n\t\tLard\t\t?\tper\tu\t0\n\t\tHams\t\t?\tper\tu\t0\n\t\tTallow\t\t?\tper lb\tu\t0\n\t\tDried Apples\t\t?\tper lb\tu\t0\n\t\tDried Peaches\t\t?\tper lb\tu\t0\n\t\tPrepared Peaches\t\t15\tper\tu\t0\n\t\tRags\t\t?\tper lb\tu\t0\n\t\tFeathers\t\t?\tper lb\tu\t0\n\t\tSalt\t\t2.?\tbbl retail\tu\t0\n\t\tSalt\t\t?\tper lb\tu\t0\n\t\tWood\t\t3.?\tper cord\tu\t0\n\t\tDressed Hogs\t\t?\t\tu\t0\nR\t1\t0.532 0.0 0.677 0.203\tD\tCleveland Money Market\tCleveland\tNov. 27, 1872\t\t\nR\t2\t0.532 0.236 0.677 0.575\tD\tCleveland Market\tCleveland\tNov. 27, 1872\t\t\nR\t2\t0.532 0.236 0.677 0.575\tD\tPittsburg Market\tPittsburg\tNov. 27, 1872\t\t\nR\t2\t0.532 0.236 0.677 0.575\tD\tNew York Market\tNew York\tNov. 27, 1872\t\t\nN\tOnly one local market report found (Millersburg, Nov. 21, 1872); OCR is heavily degraded with many prices unreadable. Cleveland, Pittsburg, and New York are distant city markets. Image 3 is an overlapping region of images 1 and 2.",
+ "usage": {
+  "prompt_tokens": 3855,
+  "completion_tokens": 694,
+  "total_tokens": 4549,
+  "cost": 0.00048114,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00048114,
+   "upstream_inference_prompt_cost": 0.0002313,
+   "upstream_inference_completions_cost": 0.00024984
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 8.06,
+ "cost": 0.00048114,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn84028821_18721128e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ },
+ "input": "ocr_text"
+}

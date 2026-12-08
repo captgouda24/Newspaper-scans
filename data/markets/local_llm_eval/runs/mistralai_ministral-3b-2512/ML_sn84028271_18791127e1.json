@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3 4\nR\t3\t0.579 0.37 0.725 0.774\tL\tTHE MARKETS.\tWellington\tCorrected weekly by Baldwin & Co.\t\n\t\tCheese\tbuying (naked)\t10@11 c\tper lb\tb\t1\n\t\tCheese\tbilling (boxed)\t11@12 c\tper lb\tb\t1\n\t\tButter\tpkgs.\t436\t25,155 lbs\tper lb\tb\t1\nN\tNote: Cheese prices are quoted for the week ending Nov. 25, but the market section is labeled as Wellington Produce Market.\n\nR\t3\t0.529 0.595 0.653 0.806\tL\tWellington Produce Market.\tWellington\tCorrected weekly by Baldwin & Co.\n\t\tApples, dried\tper lb.\t0.05\tper bu.\tb\t1\n\t\tGeese dressed\tper lb.\t0.75\tper ton\tb\t1\n\t\tHays\tper ton\t80.00\tper bu.\tb\t1\n\t\tBeeswax\tper lb.\t0.08\tper bu.\tb\t1\n\t\tHides smoked\tper lb.\t0.08\tper bu.\tb\t0\n\t\tChicken dressed\tper lb.\t0.67\tper bu.\tb\t1\n\t\tPotatoes\tper bu.\t0.50\tper bu.\tb\t1\n\t\tSalt, Common\tper bu.\t0.10\tper bu.\tb\t1\n\t\tSalt, Solar\tper bu.\t0.10\tper bu.\tb\t1\n\t\tButter\tper lb.\t0.243\tper lb.\tb\t1\n\t\tTimothy seed\tper bu.\t2.00\tper bu.\tb\t1\n\t\tFeathers\tper lb.\t0.05\tper lb.\tb\t1\n\t\tWool\tper lb.\t0.033\tper lb.\tb\t1\n\nR\t3\t0.529 0.595 0.653 0.806\tL\tGrain, Flour and Feed.\tWellington\tCorrected weekly by H. B. Hamlin\n\t\tFlour, White\tper cwt.\t15.00\tper sack\tb\t1\n\t\tFlour, Best Red\tper sack\t9.00\tper sack\tb\t1\n\t\tCorn, shelled\tper bu.\t0.45\tper bu.\tb\t1\n\t\tOats\tper bu.\t0.40\tper bu.\tb\t1\n\t\tClover seed\tper bu.\t0.50\tper bu.\tb\t1\n\t\tBuckwheat flour\tper cwt.\t2.00\tper cwt.\tb\t1\n\t\tBolted meal\tper cwt.\t0.45\tper cwt.\tb\t1\n\t\tMiddlings\tper cwt.\t0.30\tper cwt.\tb\t1\n\t\tShorts\tper cwt.\t0.35\tper cwt.\tb\t1\n\t\tOil Meal\tper cwt.\t0.50\tper cwt.\tb\t1",
+ "usage": {
+  "prompt_tokens": 3653,
+  "completion_tokens": 780,
+  "total_tokens": 4433,
+  "cost": 0.0003857,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 640,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0003857,
+   "upstream_inference_prompt_cost": 0.0003077,
+   "upstream_inference_completions_cost": 7.8e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Mistral",
+ "finish": "stop",
+ "seconds": 3.47,
+ "cost": 0.0003857,
+ "error": null,
+ "model": "mistralai/ministral-3b-2512",
+ "id": "ML_sn84028271_18791127e1",
+ "extra": {}
+}

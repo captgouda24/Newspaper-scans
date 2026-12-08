@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.806 0.19 0.953 0.34\tL\tWICHITA MARKETS.\tWichita\t\tLive Stock, Produce (Wholesale) and Grain\tHeading and body partly garbled in OCR; prices mostly unreadable. Bbox estimated from the region box.\n\tLive Stock\tShipping steers\t\t?\tper cwt?\tu\t0\n\tLive Stock\tButchers' steers\t\t3.3?\t\tu\t1\n\tLive Stock\tFat cows and heifers\t\t?\t\tu\t0\n\tLive Stock\tFat shipping hogs, best\t\t4.?\t\tu\t0\n\tLive Stock\tStockers and feeders\t\t?\t\tu\t0\n\tLive Stock\tSheep\t\t3.00@3.?0\t\tu\t1\n\tProduce\tPotatoes\t\t?\tper bu\tu\t0\n\tProduce\tPotatoes, new\t\t?\tper peck\tu\t0\n\tProduce\tEggs\t\t?@13\t\tu\t0\n\tProduce\tButter\t\t?20\t\tu\t0\n\tProduce\tChickens\t\t?\tper lb\tu\t0\n\tProduce\tChickens\t\t?\tper doz\tu\t0\n\tProduce\tBacon\t\t?\t\tu\t0\n\tProduce\tShoulders\t\t?-10\t\tu\t0\n\tProduce\tHams\t\t?-16\t\tu\t0\n\tProduce\tCorn meal\t\t1?@1?0\t\tu\t0\n\tProduce\tFlour, high patent\t\t3.?\t\tu\t0\n\tProduce\tFlour, XXXX\t\t2.4?@2.?\t\tu\t0\n\tGrain\tMilling wheat\t\t?\t\tu\t0\n\tGrain\tShipping wheat\t\t?\t\tu\t0\n\tGrain\tCorn\t\t3?\t\tu\t0\n\tGrain\tOats\t\t?\t\tu\t0\n\tGrain\tCorn, pure white\t\t3?\t\tu\t0\nR\t1\t0.806 0.36 0.953 0.44\tD\tKANSAS CITY LIVE STOCK\tKansas City\t\t\tDistant market; bbox estimated.\nR\t1\t0.81 0.42 0.95 0.50\tD\tST. LOUIS GRAIN AND PRODUCE\tSt. Louis\t\t\tDistant market; bbox estimated.\nR\t1\t0.81 0.52 0.95 0.58\tD\tST. LOUIS LIVE STOCK\tSt. Louis\t\t\tDistant market; bbox estimated.\nR\t1\t0.81 0.59 0.95 0.76\tD\tCHICAGO GRAIN AND PRODUCE\tChicago\t\t\tDistant market; bbox estimated.\nR\t1\t0.81 0.76 0.95 0.84\tD\tCHICAGO LIVE STOCK\tChicago\t\t\tDistant market; bbox estimated.\nN\tWichita market heading and prices are heavily corrupted in OCR; most prices recorded as unreadable. Several Wichita item columns and units were not clearly printed. Local-market value check for New York Money Market skipped (not a produce/commodity report).",
+ "usage": {
+  "prompt_tokens": 6776,
+  "completion_tokens": 4766,
+  "total_tokens": 11542,
+  "cost": 0.0030606,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0030606,
+   "upstream_inference_prompt_cost": 0.0006776,
+   "upstream_inference_completions_cost": 0.002383
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3810,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 20.44,
+ "cost": 0.0030606,
+ "error": null,
+ "model": "anthropic/claude-haiku-5.5",
+ "id": "ML_sn83045705_18840530e1",
+ "extra": {},
+ "input": "ocr_text"
+}

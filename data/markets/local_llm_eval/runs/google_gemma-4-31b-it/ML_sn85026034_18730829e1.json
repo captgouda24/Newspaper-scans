@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.56 0.34 0.68 0.65\tL\tFINDLAY MARKETS.\tFindlay\tFindlay, August 23, 1873\t\t\n\t\tWHEAT\t\t1.25\tper bu\tb\t1\n\t\tOATS\t\t25\tcents\tb\t1\n\t\tCORN\t10 to 20\tcents\tb\t1\n\t\tPOTATOES\t\t40@60\tcents\tb\t1\n\t\tFEATHERS\t\t50@60\tcents\tb\t1\n\t\tAPPLES\tGreen\t20 to 30\tcents\tb\t1\n\t\tAPPLES\t\t\t2.00\tper bbl\tb\t1\n\t\tBUTTER\t\t12@14\tcents\tb\t1\n\t\tEGGS\t\t14\tcents\tb\t1\n\t\tLARD\t\t7\tcents\tb\t1\n\t\tHAY\tUnchanged\t10@12\tper ton\tb\t1\n\t\tBEESWAX\tGood\t25\tcents\tb\t1\n\t\tTALLOW\tSells\t7\tcents\ts\t1\n\t\tHIDES\tDry\t7\tcents\ts\t1\n\t\tHIDES\tGreen\t7\tcents\ts\t1\n\t\tBACON\tHans\t10\tcents\ts\t1\n\t\tBACON\tSide and Shoulder\t7\tcents\ts\t1\n\t\tSALT\tSells\t2.25\tper barrel\ts\t1\n\t\tWOOL\tSteady\t11\tcents\ts\t1\nR\t3\t0.68 0.68 0.87 0.91\tD\tLIVE STOCK MARKETS.\tBuffalo\tAugust 27\t\t\nR\t3\t0.87 0.68 0.97 0.97\tD\tCHICAGO, August 27.\tChicago\tAugust 27\t\t",
+ "usage": {
+  "prompt_tokens": 1822,
+  "completion_tokens": 468,
+  "total_tokens": 2290,
+  "cost": 0.00038687,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00038687,
+   "upstream_inference_prompt_cost": 0.00022775,
+   "upstream_inference_completions_cost": 0.00015912
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "NextBit",
+ "finish": "stop",
+ "seconds": 16.76,
+ "cost": 0.00038687,
+ "error": null,
+ "model": "google/gemma-4-31b-it",
+ "id": "ML_sn85026034_18730829e1",
+ "extra": {}
+}

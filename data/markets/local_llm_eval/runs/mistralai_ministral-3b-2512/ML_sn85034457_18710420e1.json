@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3\n\nN\tNo market prices or local market reports found in this image; it is an advertisement for a provision store in Eaton, Ohio, listing general goods and business details.\n\n---\n*(No further records due to no market data present.)*",
+ "usage": {
+  "prompt_tokens": 1885,
+  "completion_tokens": 52,
+  "total_tokens": 1937,
+  "cost": 0.0001361,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 640,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0001361,
+   "upstream_inference_prompt_cost": 0.0001309,
+   "upstream_inference_completions_cost": 5.2e-06
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Mistral",
+ "finish": "stop",
+ "seconds": 0.84,
+ "cost": 0.0001361,
+ "error": null,
+ "model": "mistralai/ministral-3b-2512",
+ "id": "ML_sn85034457_18710420e1",
+ "extra": {}
+}

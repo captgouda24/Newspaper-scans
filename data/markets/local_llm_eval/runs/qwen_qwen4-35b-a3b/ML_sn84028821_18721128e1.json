@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3 3 3\nR\t3\t0.15 0.33 0.85 0.82\tL\tMillersburg Market.\tMillersburg\tNov. 21, 1872\t\tMillersburg treated as local (town market, paper's own town or nearby).\n\t\tFLOUR\tRetail,\t8 60 9 00\tper bbl\tu\t1\n\t\tWHEAT\tWhite\t1,50@1,60\tper bush\tu\t1\n\t\tWHEAT\tRed\t1,40@1,50\tper bush\tu\t1\n\t\tCORN\t(new)\t35@40\tper bush\tu\t1\n\t\tRYE\t\t60\t\tu\t1\n\t\tBARLEY\t\t50\t\tu\t1\n\t\tOATS\tnew\t28\tper bush\tu\t1\n\t\tCLOVER SEED\t\t5 00\tper bush\tu\t1\n\t\tTIMOTHY SEED\t\t3,00@3,25\t\tu\t1\n\t\tWHITE BEANS\t\t1 50\t\tu\t1\n\t\tPOTATOES\t\t50\t\tu\t1\n\t\tHAY\t\t10 00\tper ton\tu\t1\n\t\tEGGS\t\t20\tper doz\tu\t1\n\t\tBUTTER\t(in roll)\t20\tper lb\tu\t1\n\t\tCHEESE\t\t12\t\tu\t1\n\t\tLARD\t\t6\t\tu\t1\n\t\tHAMS\t\t14\t\tu\t1\n\t\tSHOULDERS\t\t8\tper lb\tu\t1\n\t\tTALLOW\t\t7\t\tu\t1\n\t\tDRIED APPLES\t\t4\tper lb\tu\t1\n\t\tDRIED PEACHES\t\t6\tper lb\tu\t1\n\t\tPARED PEACHES\t\t15\t\tu\t1\n\t\tRAGS\t\t3\tper lb\tu\t1\n\t\tFEATHERS\t\t85\tper lb\tu\t1\n\t\tSALT\t\t2 50\tper bbl\tu\t1\n\t\tWOOL\t\t55@6\tper lb\tu\t1\n\t\tWOOD\t\t3 50@4 00\tper cord\tu\t1\nR\t3\t0.15 0.82 0.85 1.00\tD\tCleveland Money Market.\tCleveland\tNov. 27, 1872\t\t\nR\t3\t0.10 0.21 0.90 0.89\tD\tCleveland Market.\tCleveland\tNov. 27, 1872\t\t\nR\t3\t0.14 0.29 0.86 0.53\tD\tPittsburg Market.\tPittsburg\tNov. 27, 1872\t\t\nR\t3\t0.18 0.53 0.82 0.73\tD\tNew York Market.\tNew York\tNov. 27, 1872\t\t\nN\tFLAX SEED and DRESSED HOGS lines in Millersburg Market printed no price; Cleveland Money Market is a securities table recorded as distant with no rows.",
+ "usage": {
+  "prompt_tokens": 2837,
+  "completion_tokens": 12748,
+  "total_tokens": 15585,
+  "cost": 0.0047595,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0047595,
+   "upstream_inference_prompt_cost": 0.00017022,
+   "upstream_inference_completions_cost": 0.00458928
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 12017,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Morph",
+ "finish": "stop",
+ "seconds": 130.44,
+ "cost": 0.0047595,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn84028821_18721128e1",
+ "extra": {}
+}

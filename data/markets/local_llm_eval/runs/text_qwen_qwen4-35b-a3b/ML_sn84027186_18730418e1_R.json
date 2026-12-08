@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.45 0.64 0.67 0.755\tL\tINDEPENDENCE MARKETS.\tIndependence\t\t\n\tWheat\t\t?\t\tu\t0\n\tWheat\tSeed\t?\t\tu\t0\n\tWheat\tMichigan White\t1.5\t\tu\t0\n\tOats\t\t?\t\tu\t0\n\tTimothy Seed\t\t?\t\tu\t0\n\tBeans\t\t.75@1.00\t\tu\t1\n\tTallow\t\t.07\t\tu\t0\n\tHides\tGreen\t.07\t\tu\t0\n\tHides\tPelts\t?\t\tu\t0\n\tHides\tFlint\t?\t\tu\t0\n\tHides\tSalted\t?\t\tu\t0\n\tDeacon Skins\t\t?\t\tu\t0\n\tHides\tGrubby and damaged\ttwo-thirds price of good\t\tu\t1\nR\t3\t0.45 0.755 0.67 0.845\tL\tINDEPENDENCE LUMBER LIST.\tIndependence\t\tCorrected by S. Kenton & Co.\n\tLumber\t1st Clear, Dressed\t?\t\tu\t0\n\tLumber\t2d Clear, Dressed\t?3 00\t\tu\t0\n\tLumber\t1st Common, Dressed\t42 00\t\tu\t1\n\tLumber\tStock Board, Dressed\t88 00\t\tu\t1\n\tLumber\t2d Common Boards, rough\t25 00\t\tu\t1\n\tLumber\tFencing\t23 00\tin feet\tu\t1\n\tLumber\tall other lengths\t22 00\t\tu\t1\n\tLumber\tFencing and ?\t20 00\t\tu\t1\n\tLumber\tScantling and Joist, 12, 14 and 1? feet\t22 00\t\tu\t1\n\tLumber\tScantling ?,? and 16 feet\t24 00\t\tu\t1\n\tLumber\tNo. 1 Flooring\t45 00\t\tu\t1\n\tLumber\tNo. 2 Flooring\t87 00\t\tu\t1\n\tLumber\tNo. 1 Siding\t28 00\t\tu\t1\n\tLumber\tNo. 2 Siding\t25 00\t\tu\t1\n\tLumber\tNo. 1 Ceiling\t85 00\t\tu\t1\n\tLumber\tNo. 2 Ceiling\t80 00\t\tu\t1\n\tLumber\tStaves and Shingles\t5 25\t\tu\t1\n\tLumber\tA No. 1 Shingles\t?\t\tu\t0\n\tLumber\tPickets, flat\t23 00\t\tu\t1\n\tLumber\tSquare\t25 00\t\tu\t1\n\tLumber\tLath\t4 00\t\tu\t1\n\tLumber\tBuilding Paper\t?\t\tu\t0\n\tLumber\tWooden Eave Spouts\t?\tper foot\tu\t0\n\tLumber\tDoors and Sash\tat Dubuque prices\t\tu\t1\n\tLumber\tDressing\t$2 00\tper thousand feet\tu\t1\nN\tRegion also holds non-market matter (water-works/paving article, marriage notice, new advertisements). The Independence Markets list is badly garbled: Wheat, Wheat Seed, Oats, Timothy Seed, Hides (Green, Pelts, Flint, Salted) and Deacon Skins prices are unreadable and given as ?; Corn, Barley, Potatoes, Chickens, Butter and Eggs are printed with no legible price. \"Grubby and damaged hides two-thirds price of good\" is a pricing rule, not a figure. The lumber list (heading OCR'd \"INDEPENDENCE LUMBER KET,\" = LIST) is a local dealer's selling list corrected by S. Kenton & Co.; several figures doubtful ($ misread as 8, etc.). \"From 2 to 5 per cent discount for cash\" is a discount term, not a price row.",
+ "usage": {
+  "prompt_tokens": 2340,
+  "completion_tokens": 14356,
+  "total_tokens": 16696,
+  "cost": 0.00530856,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00530856,
+   "upstream_inference_prompt_cost": 0.0001404,
+   "upstream_inference_completions_cost": 0.00516816
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 13454,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Io Net",
+ "finish": "stop",
+ "seconds": 117.06,
+ "cost": 0.00530856,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn84027186_18730418e1_R",
+ "extra": {},
+ "input": "ocr_text"
+}

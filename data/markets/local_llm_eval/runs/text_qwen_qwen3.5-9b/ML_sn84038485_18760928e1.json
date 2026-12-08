@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3 4\nR\t1\t0.205 0.646 0.345 0.871\tD\tNEW YORK MARKETS.\tNew York\t\t\t\nR\t2\t0.725 0.732 1.0 1.0\tD\tNEW YORK MARKETS.\tNew York\t\t\t\nR\t2\t0.729 0.745 0.948 1.0\tD\tCHICAGO MARKETS.\tChicago\t\t\t\nR\t2\t0.729 0.745 0.948 1.0\tD\tEAST LIBERTY MARKETS.\tEast Liberty\t\t\t\nN\t1\tOCR text contains fragments of a story about a boy and water, a report on Dubuque water system, St. Louis staple prices (distant), and news on Bulgaria.\nN\t2\tOCR text contains fragments of a story about a boy and water, a report on Dubuque water system, St. Louis staple prices (distant), and news on Bulgaria.\nN\t3\tOCR text contains fragments of a story about a boy and water, a report on Dubuque water system, St. Louis staple prices (distant), and news on Bulgaria.\nN\t4\tOCR text contains fragments of a story about a boy and water, a report on Dubuque water system, St. Louis staple prices (distant), and news on Bulgaria.",
+ "usage": {
+  "prompt_tokens": 5383,
+  "completion_tokens": 320,
+  "total_tokens": 5703,
+  "cost": 0.000497555,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000497555,
+   "upstream_inference_prompt_cost": 0.000457555,
+   "upstream_inference_completions_cost": 4e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 2.3,
+ "cost": 0.000497555,
+ "error": null,
+ "model": "qwen/qwen3.5-9b",
+ "id": "ML_sn84038485_18760928e1",
+ "extra": {},
+ "input": "ocr_text"
+}

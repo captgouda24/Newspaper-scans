@@ -135,7 +135,12 @@ def run(model, par, budget, overview_only, tag, max_tokens, extra):
         paths = views_for(tid, pg)
         if not paths:
             return f.name, "no views"
-        r = chat(OPENROUTER, model, messages(paths, pg, overview_only), max_tokens=max_tokens, extra=extra, timeout=600)
+        msgs = messages(paths, pg, overview_only)
+        for k in range(5):      # upstream rate limits (429) and transient 5xx: back off and retry
+            r = chat(OPENROUTER, model, msgs, max_tokens=max_tokens, extra=extra, timeout=600)
+            if not re.match(r"HTTP (429|5\d\d)", r.get("error") or ""):
+                break
+            time.sleep(10 * 2 ** k)
         if (r.get("error") or "").startswith("HTTP 402"):
             stop.set()
         r["verdict"] = parse(r.get("text")) if r.get("ok") else None

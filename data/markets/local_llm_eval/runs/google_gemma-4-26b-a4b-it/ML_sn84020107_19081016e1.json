@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.00 0.15 0.55 0.35\tD\tChicago Futures.\tChicago\t\t\t\n\t\tWheat\tMay\t1.02%\t1.03%\t1.02%\t1.03%\tu\t1\n\t\tWheat\tJuly\t98\t98%\t97%\t98%\tu\t1\n\t\tWheat\tDec.\t99 1/2\t1.00%\t99 1/4\t1.00%\tu\t1\n\t\tCorn\tMay\t62 1/2\t63 1/2\t62 1/4\t63%\tu\t1\n\t\tCorn\tJuly\t62 1/2\t62 1/2\t62 1/4\t62 1/4\tu\t1\n\t\tCorn\tDec.\t63\t63 1/4\t62 1/2\t63 1/4\tu\t1\nR\t3\t0.40 0.00 0.69 0.35\tD\tChicago Futures.\tChicago\t\t\t\n\t\tWheat\tMay\t1.02%\t1.03%\t1.02%\t1.03%\tu\t1\n\t\tWheat\tJuly\t98\t98%\t97%\t98%\tu\t1\n\t\tWheat\tDec.\t99 1/2\t1.00%\t99 1/4\t1.00%\tu\t1\n\t\tCorn\tMay\t62 1/2\t63 1/2\t62 1/4\t63%\tu\t1\n\t\tCorn\tJuly\t62 1/2\t62 1/2\t62 1/4\t62 1/4\tu\t1\n\t\tCorn\tDec.\t63\t63 1/4\t62 1/2\t63 1/4\tu\t1\nR\t3\t0.40 0.35 0.69 0.50\tD\tKansas City Cash Market.\tKansas City\t\t\t\n\t\tWheat\tNo. 2 hard wheat\t.95\t.96\tu\t1\n\t\tWheat\tNo. 3 hard wheat\t.92 1/2\t.92 3/4\tu\t1\n\t\tWheat\tNo. 4 hard wheat\t.91\t.96\tu\t1\n\t\tCorn\tNo. 2 mixed corn\t.71 1/4\tu\t1\n\t\tCorn\tNo. 3 mixed corn\t.62 1/2\tu\t1\n\t\tCorn\tNo. 2 yellow corn\t.71 1/2\tu\t1\n\t\tCorn\tNo. 3 yellow corn\t.71\tu\t1\n\t\tCorn\tNo. 2 white corn\t.71 1/2\tu\t1\n\t\tCorn\tNo. 3 white corn\t.71\tu\t1\n\t\tOats\tNo. 2 mixed oats\t47 1/2\t48 1/2\tu\t1\n\t\tOats\tNo. 3 mixed oats\t47 1/4\tu\t1\n\t\tOats\tNo. 2 white oats\t48 1/2\t50\tu\t1\n\t\tOats\tNo. 3 white oats\t47 1/2\t48 1/2\tu\t1\nR\t3\t0.40 0.52 0.69 0.98\tD\tKansas City Live Stock Market.\tKansas City\t\t\t\nR\t3\t0.40 0.00 0.69 0.23\tD\tChicago Futures.\tChicago\t\t\t\n\t\tWheat\tMay\t1.02%\t1.03%\t1.02%\t1.03%\tu\t1\n\t\tWheat\tJuly\t98\t98%\t97%\t98%\tu\t1\n\t\tWheat\tDec.\t99 1/2\t1.00%\t99 1/4\t1.00%\tu\t1\n\t\tCorn\tMay\t62 1/2\t63 1/2\t62 1/4\t63%\tu\t1\n\t\tCorn\tJuly\t62 1/2\t62 1/2\t62 1/4\t62 1/4\tu\t1\n\t\tCorn\tDec.\t63\t63 1/4\t62 1/2\t63 1/4\tu\t1\nR\t3\t0.00 0.52 0.69 0.98\tL\tLocal Markets.\tChicago\t\t\t\n\t\tWheat\tWheat\t.87\tu\t1\n\t\tCorn\tMixed corn\t.65\tu\t1\n\t\tCorn\tYellow corn\t.66\tu\t1\n\t\tCorn\tWhite corn\t.66\tu\t1\n\t\tOats\tMixed oats\t.42\tu\t1\n\t\tOats\tWhite oats\t.44\tu\t1\nR\t3\t0.40 0.00 0.69 0.23\tD\tKansas City Live Stock Market.\tKansas City\t\t\t\nN\tChicago Futures and Kansas City markets are distant. Local Markets section refers to Chicago local market.",
+ "usage": {
+  "prompt_tokens": 2111,
+  "completion_tokens": 1249,
+  "total_tokens": 3360,
+  "cost": 0.00052722,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00052722,
+   "upstream_inference_prompt_cost": 0.00018999,
+   "upstream_inference_completions_cost": 0.00033723
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 3.23,
+ "cost": 0.00052722,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_sn84020107_19081016e1",
+ "extra": {}
+}

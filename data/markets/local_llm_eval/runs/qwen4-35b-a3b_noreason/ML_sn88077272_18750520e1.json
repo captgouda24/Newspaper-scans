@@ -1,0 +1,39 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3 4 5 6 7 8 9\nR\t1\t0.24 0.39 0.40 0.55\tL\tEATON MARKETS.\tEaton\t\t\t\n\t\tPRODUCE\t\t\t\t\t\t\t\t\t\n\t\tButter\t\t\t25@30\tper lb\tu\t1\n\t\tPotatoes\t\t\t1.00@1.25\tper bus\tu\t1\n\t\tEggs\t\t\t10@12\tper doz\tu\t1\n\t\tLard\t\t\t14@16\tper lb\tu\t1\n\t\tFlour\t\t\t5.50\tper bbl\tu\t1\n\t\tOnions\t\t\t1.50@2.00\tper bus\tu\t1\n\t\tBacon, Clear Sides\t\t\t11@12\t\tu\t1\n\t\tShoulders\t\t\t9½-11\t\tu\t1\n\t\tGRAIN\t\t\t\t\t\t\t\t\t\n\t\tWheat\t\t\t1.15\tper bus\tu\t1\n\t\tCorn\t\t\t65\tper bus\tu\t1\n\t\tBarley\t\t\t1.35\tper bus\tu\t1\n\t\tOats\t\t\t55\tper bus\tu\t1\n\t\tRye\t\t\t90\tper bus\tu\t1\n\t\tTimothy-seed\t\t\t2.00\tper bus\tu\t1\n\t\tFlax-seed\t\t\t1.50\tper bus\tu\t1\nN\tImage 2 is a store advertisement (TOHN LANDIR, groceries/provisions), not a market report. Images 3–5 are narrative market articles with prices embedded in prose; the breadstuffs table in Image 4 appears to be from a distant city market report (references New York, Liverpool) and is not transcribed as local. Images 6–9 are \"Telegraphic Market Reports\" for New York, St. Louis, Milwaukee, Cincinnati, Toledo, Detroit, Cleveland — all distant cities.",
+ "usage": {
+  "prompt_tokens": 6486,
+  "completion_tokens": 429,
+  "total_tokens": 6915,
+  "cost": 0.0005436,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0005436,
+   "upstream_inference_prompt_cost": 0.00038916,
+   "upstream_inference_completions_cost": 0.00015444
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 3.41,
+ "cost": 0.0005436,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn88077272_18750520e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ }
+}

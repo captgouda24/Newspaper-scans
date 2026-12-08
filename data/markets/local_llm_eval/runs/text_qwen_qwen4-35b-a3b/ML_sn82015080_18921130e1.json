@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 1 1\nR\t1\t0.81 0.17 0.95 0.30\tD\tMARKET REPORTS.—KANSAS CITY LIVE STOCK\tKansas City\tNov. 19\t\tColumn heading \"MARKET REPORTS.\" then \"Kansas City Live stock.\" (OCR \"Kensae Cite\"); distant city report, sales table not transcribed\nR\t1\t0.81 0.30 0.95 0.36\tD\tCHICAGO LIVE STOCK\tChicago\tNov. 19\t\tOCR \"Chicago I.lve Stock\"\nR\t1\t0.81 0.36 0.95 0.40\tD\tST. LOUIS LIVE STOCK\tSt. Louis\tNov. 19\t\tOCR \"si. Loals I.lve Stock\"\nR\t1\t0.81 0.40 0.95 0.47\tD\tKANSAS CITY GRAIN MARKET\tKansas City\tNov. 19\t\tOCR heading \"Kaoeae City t.raln Market\"; text is grain prices, so read as Grain Market\nR\t1\t0.81 0.47 0.95 0.55\tD\tCHICAGO GRAIN AND PROVISIONS\tChicago\tNov. 19\t\tOpening/Highest/Lowest/Closing table, distant\nR\t1\t0.81 0.55 0.95 0.59\tD\tST. LOUIS GRAIN\tSt. Louis\tNov. 19\t\tOCR \"St. Loots Urmtn\"\nR\t1\t0.81 0.59 0.95 0.66\tD\tKANSAS CITY PRODUCE\tKansas City\tNov. 19\t\tOCR \"Kansas City Prodo.ee\"; dateline \"Ma, Nov 19\" (Mo.)\nN\tNo local market report in this issue: the only market matter is the \"MARKET REPORTS\" column of distant-city reports (Kansas City, Chicago, St. Louis), so no price rows are given. The three OCR regions are overlapping crops of the same right-hand column of page 1, so the bboxes are rough estimates; the Kansas City live-stock sales table is split across images 1, 2 and 3.",
+ "usage": {
+  "prompt_tokens": 8592,
+  "completion_tokens": 11719,
+  "total_tokens": 20311,
+  "cost": 0.00473436,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00473436,
+   "upstream_inference_prompt_cost": 0.00051552,
+   "upstream_inference_completions_cost": 0.00421884
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 11195,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 42.77,
+ "cost": 0.00473436,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn82015080_18921130e1",
+ "extra": {},
+ "input": "ocr_text"
+}

@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t2 4\nR\t2\t0.55 0.50 0.68 0.57\tL\tCINCINNATI MARKETS.\tCincinnati\tFROM DAILY ENQ'R OF WEDNESDAY, DEC 12TH\tEATON, OHIO\tRecorded as local: the report is credited to Eaton, Ohio, though the heading names Cincinnati. Several prices are uncertain.\n\t\tButter\t\t20@22\t\t\tu\t1\n\t\tCheese\t\t15@15\t\t\tu\t1\n\t\tCoffee\t\t23@24\t\t\tu\t1\n\t\tCoal\t\t18@22\t\t\tu\t1\n\t\tEggs\t\t?@18\t\t\tu\t0\n\t\tFlour\t\t$5 00@7 65?\t\t\tu\t0\n\t\tEntre (rib)\t\t6 50@7 80?\t\t\tu\t0\n\t\tFamily\t\t?\t\t\tu\t0\n\t\tWheat\t\t$1 56@1 57\t\t\tu\t1\n\t\tCorn\t\t40@45\t\t\tu\t1\n\t\tOats\t\t31@35\t\t\tu\t1\n\t\tRye\t\t85@90\t\t\tu\t1\n\t\tSugar\t\t9 1/4@10 1/4\t\t\tu\t1\n\t\tRefined\t\t11 1/4@12 1/4\t\t\tu\t1\n\t\tMolasses\t\t60@65\t\t\tu\t1\n\t\tRefined (molasses)\t\t?\t\t\tu\t0\n\t\tPetroleum\t\t21@23\t\t\tu\t1\n\t\tLard oil\t\t?@75\t\t\tu\t0\n\t\tLinseed oil\t\t?@80\t\t\tu\t0\n\t\tPotatoes\t\t75@80\tper bushel\t\tu\t1\n\t\tMess forks\t\t12 75@13 50\t\t\tu\t1\n\t\tHams\t\t?\t\t\tu\t0\n\t\tSides\t\t7@7 1/2\t\t\tu\t0\n\t\tShoulders\t\t6@8 1/2\t\t\tu\t1\n\t\tLard\t\t8 3/4@9\t\t\tu\t1\n\t\tHogs (gross)\t\t$4 60@5 00\t\t\tu\t1\n\t\tChickens\t\t$3 00@4 00\t\t\tu\t1\nR\t4\t0.44 0.65 0.57 0.95\tD\tThe Markets.\tNew York; Chicago; St. Louis; Cincinnati; Milwaukee; Cleveland; Toledo\t\t\tDistant-market list covering several big cities; no local content.\nN\tImage 1 is recorded as local on the basis of the Eaton, Ohio credit line, which is uncertain. Several cells in the Cincinnati table are illegible or ambiguous.",
+ "usage": {
+  "prompt_tokens": 4930,
+  "completion_tokens": 4409,
+  "total_tokens": 9339,
+  "cost": 0.0026975,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0026975,
+   "upstream_inference_prompt_cost": 0.000493,
+   "upstream_inference_completions_cost": 0.0022045
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3682,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 20.32,
+ "cost": 0.0026975,
+ "error": null,
+ "model": "anthropic/claude-haiku-5.5",
+ "id": "ML_sn85034457_18721226e1",
+ "extra": {}
+}

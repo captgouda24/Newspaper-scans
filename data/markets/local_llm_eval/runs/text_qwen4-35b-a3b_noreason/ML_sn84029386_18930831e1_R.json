@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.333 0.82 0.464 0.98\tL\tABILENE MARKETS\tAbilene, Kansas\t\t\n\tN\tOCR is badly degraded; most prices are unreadable and marked legible=0. Commodity names corrected from context where possible.\n\t\tButter\tCreamery\t?\tper lb\tu\t0\n\t\tHens\t?\t?\tper lb\tu\t0\n\t\tTurkeys\t?\t?\tper lb\tu\t0\n\t\tPotatoes\t?\t?\t?\tu\t0\n\t\tFlour\t?\t?\t?\tper lb\tu\t0\n\t\tEggs\t?\t?\t?\tper dz\tu\t0\n\t\tOnions\t?\t?\t?\t?\tu\t0\n\t\tBeeves\t?\t?\t?\t?\tu\t0\n\t\tWheat\tNo. 2\t?\t?\tu\t0\n\t\tWheat\tNo. 3, soft\t?\t?\tu\t0\n\t\tWheat\tNo. 3, hard\t?\t?\tu\t0\n\t\tWheat\tNo. 4\t?\t?\tu\t0\n\t\tCorn\t?\t?\t?\tu\t0\n\t\tRye\t?\t?\t?\tu\t0",
+ "usage": {
+  "prompt_tokens": 1499,
+  "completion_tokens": 290,
+  "total_tokens": 1789,
+  "cost": 0.00019434,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00019434,
+   "upstream_inference_prompt_cost": 8.994e-05,
+   "upstream_inference_completions_cost": 0.0001044
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "AkashML",
+ "finish": "stop",
+ "seconds": 1.68,
+ "cost": 0.00019434,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn84029386_18930831e1_R",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ },
+ "input": "ocr_text"
+}

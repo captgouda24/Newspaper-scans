@@ -1,11 +1,11 @@
 {
  "ok": true,
- "text": "P\t2 3\nR\t2\t0.49 0.71 0.88 0.89\tL\t[No heading]\tEmporia\t\tCorn 20 to 28c; wheat W to 00; oats 15ct; only, to-day ; butter 10 to 12c, and eggs the same; new potatoes plenty at 40 cents per peck ; green peas 8c per peck ; strawberries nearly gone,\tEmporia\t\t\n\t\t[No heading]\t\tCorn\t\t20 to 28c\t\tc\t1\n\t\t[No heading]\t\twheat\t\tW to 00\t\tu\t1\n\t\t[No heading]\t\toats\t\t15c\t\tu\t1\n\t\t[No heading]\t\tbutter\t\t10 to 12c\t\tu\t1\n\t\t[No heading]\t\teggs\t\tthe same\t\tu\t1\n\t\t[No heading]\t\tnew potatoes\t\t40c\t\tper peck\tu\t1\n\t\t[No heading]\t\tgreen peas\t\t8c\t\tper peck\tu\t1\nN\tThe text \"Corn 20 to 28c...\" is a short item/list of local prices in Emporia. Note: OCR for wheat \"W to 00\" is unreadable/noisy.",
+ "text": "P\t2 3\nR\t2\t0.498 0.682 0.711 0.172\tL\tLocal Markets\tEmporia\t\tCorn 20 to 28c; wheat W to 00; oats 15ct; butter 10 to 12c; eggs the same; new potatoes 40c per peck; green peas 80cts per peck; strawberries 8cts per quart.\tnote: heading is implied by context of local prices in Emporia.\n\t\tCorn\t\t\t20 to 28c\tper c\tu\t1\n\t\twheat\t\t\tW to 00\tper c\tu\t1\n\t\toats\t\t\t15ct\tper c\tu\t1\n\t\tbutter\t\t\t10 to 12c\tper c\tu\t1\n\t\teggs\t\t\t10 to 12c\tper c\tu\t1\n\t\tnew potatoes\t\t40c\tper peck\tu\t1\n\t\tgreen peas\t\t80cts\tper peck\tu\t1\n\t\tstrawberries\t\t8cts\tper quart\tu\t1\nN\tOCR text for wheat is \"W to 00\", likely \"50 to 60\" or similar, but transcribed exactly as printed.",
  "usage": {
   "prompt_tokens": 2654,
-  "completion_tokens": 290,
-  "total_tokens": 2944,
-  "cost": 0.000280424,
+  "completion_tokens": 283,
+  "total_tokens": 2937,
+  "cost": 0.0002337075,
   "is_byok": false,
   "prompt_tokens_details": {
    "cached_tokens": 896,
@@ -14,9 +14,9 @@
    "video_tokens": 0
   },
   "cost_details": {
-   "upstream_inference_cost": 0.000280424,
-   "upstream_inference_prompt_cost": 0.000202124,
-   "upstream_inference_completions_cost": 7.83e-05
+   "upstream_inference_cost": 0.0002337075,
+   "upstream_inference_prompt_cost": 0.000168759,
+   "upstream_inference_completions_cost": 6.49485e-05
   },
   "completion_tokens_details": {
    "reasoning_tokens": 0,
@@ -24,10 +24,10 @@
    "audio_tokens": 0
   }
  },
- "provider": "Makora",
+ "provider": "NextBit",
  "finish": "stop",
- "seconds": 1.1,
- "cost": 0.000280424,
+ "seconds": 1.7,
+ "cost": 0.0002337075,
  "error": null,
  "model": "google/gemma-4-26b-a4b-it",
  "id": "ML_sn82016419_18760616e1",

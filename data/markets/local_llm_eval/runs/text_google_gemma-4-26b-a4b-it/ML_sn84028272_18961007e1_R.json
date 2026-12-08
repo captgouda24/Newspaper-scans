@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t8\nR\t8\t0.768 0.85 0.95 1.0\tL\tTHE MARKETS.\tunknown\tCorrected every Wednesday\tCORRECTED EVERY WEDNESDAY. CmtF.SE OhioStandard.8cts.: Family Favorite 8 Kcts. RiiTTKR Dairy. iieT lb.. 12 cts. Tfmmt and Feed Flour, per enck. (49 ttifO HI.: Corn Meal, per cwt.. $.S0 Chop, pw cwt.. Middlings, per cwt.. f.rtocts.; Bran, per cwt.,MJ ct. ; Oil Mm!, ner cwt.. (?.'-' . Grain Corn lilleiU, 30 cte; Wieat, fiScti -Onto. lSot. (Jeneral PRobi CE-Egp\". per do? \"li. 14 cts.; Tallcw, pir 2 ttu. rotatoes cts, will keeps or i milr base :i I.'\n\t\tCoffee\tStandard\t8\tcts\tu\t1\n\t\tCoffee\tFamily Favorite\t8\tcts\tu\t1\n\t\tDairy\tRiiTTKR\t12\tcts\tu\t1\n\t\tFlour\tTfmmt and Feed\t?\tper enck\tu\t0\n\t\tCorn Meal\tunknown\t?S0\tper cwt\tu\t1\n\t\tChop\tunknown\t?\tper cwt\tu\t1\n\t\tMiddlings\tunknown\tf.rtocts\tper cwt\tu\t1\n\t\tBran\tunknown\tMJ\tper cwt\tu\t1\n\t\tOil Mm!\tunknown\t?\tper cwt\tu\t1\n\t\tCorn\tGrain Corn lilleiU\t30\tcts\tu\t1\n\t\tWheat\tunknown\t?Scti\tper bu\tu\t1\n\t\tGeneral Produce\tunknown\t14\tcts\tu\t1\n\t\tTallow\tunknown\t?\tper ??\tu\t1\n\t\tPotatoes\tunknown\t?\tcts\tu\t1\nN\tOCR is very noisy; many commodity names and prices are illegible or corrupted.",
+ "usage": {
+  "prompt_tokens": 1578,
+  "completion_tokens": 474,
+  "total_tokens": 2052,
+  "cost": 0.000195228,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 896,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000195228,
+   "upstream_inference_prompt_cost": 8.6445e-05,
+   "upstream_inference_completions_cost": 0.000108783
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "NextBit",
+ "finish": "stop",
+ "seconds": 2.58,
+ "cost": 0.000195228,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_sn84028272_18961007e1_R",
+ "extra": {},
+ "input": "ocr_text"
+}

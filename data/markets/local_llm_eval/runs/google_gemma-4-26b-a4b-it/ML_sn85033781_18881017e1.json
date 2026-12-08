@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nR\t2\t0.21 0.44 0.58 0.95\tD\tTHE MARKETS.\tCHICAGO\t\t\n\t\tCATTLE—Prime Steers.\t6.50\tper cwt\ts\t1\n\t\tHOGS—Shipping Grades.\t5.25\tper cwt\ts\t1\n\t\tWHEAT—No. 2.\t1.10\tper bu\ts\t1\n\t\tWHEAT—No. 1.\t1.15\tper bu\ts\t1\n\t\tCORN—Sweet Creamery.\t?\tper bu\ts\t0\n\t\tCORN—Full Cream.\t?\tper bu\ts\t0\n\t\tPOTATOES—Cash, per bu.\t10@12\tper bu\ts\t1\n\t\tPOTATOES—No. 1.\t14@15\tper bu\ts\t1\nR\t2\t0.21 0.44 0.35 0.55\tD\tTHE MARKETS.\tMILWAUKEE\t\t\n\t\tWHEAT—Cash.\t1.01\tper bu\ts\t1\n\t\tWHEAT—No. 2.\t?\tper bu\ts\t0\n\t\tCORN—No. 2.\t?\tper bu\ts\t0\n\t\tCORN—No. 1.\t?\tper bu\ts\t0\n\t\tOATS—No. 2.\t?\tper bu\ts\t0\n\t\tOATS—No. 1.\t?\tper bu\ts\t0\n\t\tPORK—New Mex.\t14.75\tper cwt\ts\t1\nR\t2\t0.21 0.44 0.35 0.75\tD\tTHE MARKETS.\tST. LOUIS\t\t\n\t\tCATTLE—No. 2.\t4.00\tper cwt\ts\t1\n\t\tCATTLE—No. 1.\t5.25\tper cwt\ts\t1\n\t\tHOGS—No. 2.\t2.50\tper cwt\ts\t1\n\t\tHOGS—No. 1.\t3.75\tper cwt\ts\t1\n\t\tCORN—No. 2.\t?\tper bu\ts\t0\n\t\tCORN—No. 1.\t?\tper bu\ts\t0\n\t\tOATS—No. 2.\t?\tper bu\ts\t0\n\t\tOATS—No. 1.\t?\tper bu\ts\t0\n\t\tPORK—New Mex.\t1.10\tper cwt\ts\t1\nR\t2\t0.21 0.44 0.35 0.85\tD\tTHE MARKETS.\tINDIANAPOLIS\t\t\n\t\tCATTLE.\t5.00\tper cwt\ts\t1\n\t\tHOGS—No. 2.\t2.25\tper cwt\ts\t1\n\t\tHOGS—No. 1.\t3.25\tper cwt\ts\t1\n\t\tRYE—No. 2.\t?\tper bu\ts\t0\n\t\tRYE—No. 1.\t?\tper bu\ts\t0\nR\t2\t0.21 0.44 0.35 0.95\tD\tTHE MARKETS.\tCINCINNATI\t\t\n\t\tWHEAT—No. 2.\t1.11\tper bu\ts\t1\n\t\tWHEAT—No. 1.\t1.15\tper bu\ts\t1\n\t\tRYE—No. 2.\t?\tper bu\ts\t0\n\t\tRYE—No. 1.\t?\tper bu\ts\t0\nR\t2\t0.21 0.44 0.35 1.0\tD\tTHE MARKETS.\tKANSAS CITY\t\t\n\t\tCATTLE—Choice.\t4.50\tper cwt\ts\t1\n\t\tCATTLE—Medium.\t3.25\tper bu\ts\t1\n\t\tCATTLE—Commons.\t2.50\tper cwt\ts\t1\n\t\tHOGS—No. 2.\t3.00\tper cwt\ts\t1\n\t\tHOGS—No. 1.\t4.50\tper cwt\ts\t1\nN\tThe markets listed are distant cities (Chicago, Milwaukee, St. Louis, Indianapolis, Cincinnati, Kansas City).",
+ "usage": {
+  "prompt_tokens": 1514,
+  "completion_tokens": 1038,
+  "total_tokens": 2552,
+  "cost": 0.000237006,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000237006,
+   "upstream_inference_prompt_cost": 6.74487e-05,
+   "upstream_inference_completions_cost": 0.0001695573
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Darkbloom",
+ "finish": "stop",
+ "seconds": 11.11,
+ "cost": 0.000237006,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_sn85033781_18881017e1",
+ "extra": {}
+}

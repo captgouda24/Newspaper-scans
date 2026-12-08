@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\n\nR\t1\t0.743 0.166 0.88 0.486\tL\tMARKETS.\tDetroit\tMarch 19, 1877\tCorrected every Monday by E. A. Nurkis.\tFIXIUR, whit wheat  t7 eo-s\ntoe 1 te\nWHF.A, Extra Wh'iti..'\".\".'.\".'.'  1 404 1 iw\nWIIKAT. No. I White  1 SB 4 1 45\nW Ilk AT. No. t White  1 S&4\nWIIKAT, Amber  , 1 S0u\nWIIKAT, Amber No. t  1 14\nwool  tO 4 40\nBICKWHKAT  4 0\nBl'CKWUkAT riour  os S 00\nOATH  E&4 t\nCORN, Shelled  b04 4\nCORN, Ear.  S0t4 U\nKYK a .\nti m n Yi r 'sV. fcu!.'.'.'  (4 S\nCLOVEK SEED.  S 00(4 S\nBKANS  1 0O-4 S 10\nPotatoes iiiiisdei Co  1 004 1 19\nPOTATOES from abroad  SV4\nPORK, In-eased  a A0.4 s 00\nPORK. Live  00.4 s\nBl'TT'KK  114 17\nLARD  1K4  11\nTAI.IJW  'ijt\nCUKES B.  4  it\nEGGS ,  14\nGltEKM APPLES\nDill ED APPLES  4\nPKIKD PKACUES.  84\nTURKEY  fH  S-4  11\nCHICKENS  4  10\nGKKKN HIDES.  t.4  6ft\nCALF UIU3...  A\nEgg scarce and wanted. Butter In good\ndemand. Lard wanted. Diicd apples dulL\nPotatoes wau ted -noue offend.\n\t\tFIXIUR\t\t1 404 1 iw\tb\t1\n\t\tWIIKAT. No. I White\t\t1 SB 4 1 45\tb\t1\n\t\tW Ilk AT. No. t White\t\t1 S&4\tb\t1\n\t\tWIIKAT, Amber\t\t1 S0u\tb\t1\n\t\tWIIKAT, Amber No. t\t\t1 14\tb\t1\n\t\twool\t\t1O 4 40\tb\t1\n\t\tBICKWHKAT\t\t4 0\tb\t1\n\t\tBl'CKWUkAT riour\t\tos S 00\tb\t1\n\t\tOATH\t\tE&4 t\tb\t1\n\t\tCORN, Shelled\t\tb04 4\tb\t1\n\t\tCORN, Ear.\t\tS0t4 U\tb\t1\n\t\tKYK a .\t\t(4 S\tb\t1\n\t\tCLOVEK SEED.\t\tS 00(4 S\tb\t1\n\t\tBKANS\t\t1 0O-4 S 10\tb\t1\n\t\tPotatoes iiiiisdei Co\t\t1 004 1 19\tb\t1\n\t\tPOTATOES from abroad\t\tSV4\tb\t1\n\t\tPORK, In-eased\t\ta A0.4 s 00\tb\t1\n\t\tPORK. Live\t\t00.4 s\tb\t1\n\t\tBl'TT'KK\t\t114 17\tb\t1\n\t\tLARD\t\t1K4  11\tb\t1\n\t\tTAI.IJW\t\t'ijt\tb\t1\n\t\tCUKES B.\t\t4  it\tb\t1\n\t\tEGGS\t\t14\tb\t1\n\t\tGltEKM APPLES\t\t4\tb\t1\n\t\tDill ED APPLES\t\t4\tb\t1\n\t\tPKIKD PKACUES.\t\t84\tb\t1\n\t\tTURKEY\t\tfH  S-4  11\tb\t1\n\t\tCHICKENS\t\t4  10\tb\t1\n\t\tGKKKN HIDES.\t\tt.4  6ft\tb\t1\n\t\tCALF UIU3...\t\tA\tb\t1\n\nR\t2\t0.56 0.1 0.798 0.3\tD\tChicago, March 17, 1877\tChicago\tMarch 17, 1877\t\tnote: distant market report\n\nR\t3\t0.39 0.1 0.66 0.3\tD\tChicago, March 17, 1877\tChicago\tMarch 17, 1877\t\tnote: distant market report\n\nN\tThe \"FIXIUR\" heading appears to be a misprint for \"FLOUR\" based on context. The Detroit market report includes prices for various commodities, including wheat, corn, potatoes, pork, butter, lard, eggs, apples, turkeys, chickens, hides, and calves. The distant market reports from Chicago include prices for wheat, corn, barley, beans, butter, tallow, and other commodities.",
+ "usage": {
+  "prompt_tokens": 4532,
+  "completion_tokens": 1293,
+  "total_tokens": 5825,
+  "cost": 0.0005985,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0005985,
+   "upstream_inference_prompt_cost": 0.0003399,
+   "upstream_inference_completions_cost": 0.0002586
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 14.98,
+ "cost": 0.0005985,
+ "error": null,
+ "model": "mistralai/mistral-small-3.2-24b-instruct",
+ "id": "ML_sn85033637_18770320e1",
+ "extra": {},
+ "input": "ocr_text"
+}

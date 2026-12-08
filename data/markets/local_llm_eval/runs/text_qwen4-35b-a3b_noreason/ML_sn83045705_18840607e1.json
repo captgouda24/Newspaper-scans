@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3 4 5\nR\t1\t0.581 0.42 0.727 0.71\tL\tWINNIWA MARKETS.\tWinnipeg\tJune 6\t\t\n\t\tLive Stock\tShipping steers\t\t$3.50@5.00\tper head\tb\t0\n\t\tLive Stock\tButcher's steers\t\t$2.25@4.00\tper head\tb\t0\n\t\tLive Stock\tFat cows and heifers\t\t$1.50@4.00\tper head\tb\t0\n\t\tLive Stock\tFat shipping hogs, best\t\t$4.00@4.40\tper head\tb\t0\n\t\tLive Stock\tStock and feeding hogs\t\t$3.30@4.40\tper head\tb\t0\n\t\tLive Stock\tSheep\t\t\tper head\tb\t0\n\t\tProduce\tPotatoes\t17 bu\t0.80@1.00\tper bu\twholesale\t1\n\t\tProduce\tPotatoes\tnew\t0.75\tper bu\tretail\t1\n\t\tProduce\tPotatoes\tnew\t0.15\tper peck\tretail\t1\n\t\tProduce\tEggs\t\t0.10@0.20\teach\tretail\t0\n\t\tProduce\tButter\t\t\tper lb\tretail\t0\n\t\tProduce\tButter\t\t\t0.20\tper lb\tretail\t0\n\t\tProduce\tCheese\t\t\t0.17\tper lb\tretail\t0\n\t\tProduce\tChickens\tper lb\t0.08\tper lb\tretail\t0\n\t\tProduce\tChickens\teach\t0.75\teach\tretail\t0\n\t\tProduce\tChickens\tdozen\t1.75\tdoz\tretail\t0\n\t\tProduce\tS. O. Hams\t\t0.13@0.15\tlb\tretail\t0\n\t\tProduce\tS. C. H. Bacon\t\t0.12\tlb\tretail\t0\n\t\tProduce\tBacon sides\t\t0.12\tlb\tretail\t0\n\t\tProduce\tL. S. Sides\t\t0.10\tlb\tretail\t0\n\t\tProduce\tShoulders\t\t0.12\tlb\tretail\t0\n\t\tProduce\tLard\t\t0.12\tlb\tretail\t0\n\t\tProduce\tCorn meal\t\t1.00@3.50\tper unit\twholesale\t0\n\t\tProduce\tFlour\thigh patent\t2.55@2.75\tper unit\twholesale\t0\n\t\tProduce\tFlour\tpatent\t2.45@2.65\tper unit\twholesale\t0\n\t\tProduce\tFlour\tXX\t2.00\tper unit\twholesale\t0\n\t\tProduce\tFlour\tXXX\t\t\twholesale\t0\n\t\tProduce\tChop feed\t\t0.80@1.00\tper unit\twholesale\t0\n\t\tProduce\tBran\t\t\tper unit\twholesale\t0\n\t\tProduce\tShorts\t\t\tper unit\twholesale\t0\n\t\tProduce\tGrain\tMilling wheat\t0.50@0.75\tper bu\twholesale\t0\n\t\tProduce\tGrain\tShipping wheat\t\t\twholesale\t0\n\t\tProduce\tGrain\tCorn\t0.28@0.30\tper bu\twholesale\t0\n\t\tProduce\tGrain\tOats\t\t\twholesale\t0\n\t\tProduce\tGrain\tCorn, pure white\t0.35@0.40\tper bu\twholesale\t0\nR\t1\t0.581 0.55 0.727 0.71\tD\tNEW YORK MONEY MARKET\tNew York\tJune 6, 1884\t\t\nR\t2\t0.585 0.68 0.72 0.752\tD\tKANSAS CITY LIVE STOCK\tKansas City\tJune 6, 1884\t\t\nR\t3\t0.585 0.72 0.72 0.817\tD\tST. LOUIS GRAIN AND PRODUCE\tSt. Louis\tJune 6, 1884\t\t\nR\t4\t0.585 0.79 0.72 0.897\tD\tCHICAGO GRAIN AND PRODUCE\tChicago\tJune 6, 1884\t\t\nR\t5\t0.585 0.87 0.72 0.967\tD\tCHICAGO LIVE STOCK\tChicago\tJune 6, 1884\t\t\nN\tWinnipeg market report is extremely garbled in OCR; most prices are uncertain. The heading reads WINNIWA but is likely WINNIPEG. The report has Wholesale and Retail columns for Produce. Images 2-5 overlap with image 1 and contain only distant market reports (New York, Kansas City, St. Louis, Chicago).",
+ "usage": {
+  "prompt_tokens": 4597,
+  "completion_tokens": 1183,
+  "total_tokens": 5780,
+  "cost": 0.0007017,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0007017,
+   "upstream_inference_prompt_cost": 0.00027582,
+   "upstream_inference_completions_cost": 0.00042588
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "AkashML",
+ "finish": "stop",
+ "seconds": 6.0,
+ "cost": 0.0007017,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn83045705_18840607e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ },
+ "input": "ocr_text"
+}

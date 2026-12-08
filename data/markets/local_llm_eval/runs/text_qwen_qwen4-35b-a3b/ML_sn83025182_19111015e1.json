@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t13 13 13\nR\t13\t0.412 0.615 0.545 0.84\tD\tTHE MARKETS. The Grain Market.\tChicago\tOct. 14\t[Gate City Leased Wire Service.]\tSame article also appears in image 3 (overlapping region of the same column)\nR\t13\t0.657 0.775 0.80 0.98\tD\tDaily Range of Prices.\tChicago\tOct. 14\t\tLeft sub-column of image 2; wheat, corn, oats, pork, lard, short ribs quotations, not transcribed\nR\t13\t0.80 0.855 0.96 0.885\tD\tSt. Louis Hay Market.\tSt. Louis\tOct. 14\t\t\nR\t13\t0.80 0.88 0.96 0.95\tD\tChicago Live Stock.\tChicago\tOct. 14\t\t\nR\t13\t0.79 0.94 0.96 0.975\tL\tLocal Grain Market.\tKeokuk\tOct. 10\t\t\n\t\tWheat\tNo. 2 red\t.83\t\tu\t1\n\t\tWheat\tNo. 3 red\t81\t\tu\t1\n\t\tWheat\tNo. 2 hard\t94\t\tu\t1\n\t\tOats\twhite\t42\t\tu\t1\n\t\tOats\tmixed\t40\t\tu\t1\n\t\tCorn\t\t61\t\tu\t1\nR\t13\t0.79 0.972 0.96 1.0\tL\tLocal Live Stock.\tKeokuk\tOct. 10\t\tfurnished today by Joseph Haubert\n\t\tHogs\tgood butchers\t$5.75\t\tu\t1\n\t\tSheep\tbutchers\t$3.50@4.00\t\tu\t1\n\t\tLambs\t\t$6 to $6.50\t\tu\t1\n\t\tCalves\t\t$5.00 to $6.00\t\tu\t1\nN\tKeokuk is the paper's town (Gate City service); its two reports are the only local ones.\nN\tKeokuk datelines OCR as \"Oct. 10\" while the Chicago datelines read Oct. 14; copied as printed.\nN\tCalves price last figure partly illegible in OCR (\"$C.0(\"); read as $6.00.\nN\tGrain prices printed without units; first line carries a \"$\" sign, the rest are bare figures.\nN\tImages 1 and 3 are overlapping regions of the same page-13 column carrying the same Chicago grain article.",
+ "usage": {
+  "prompt_tokens": 3074,
+  "completion_tokens": 9986,
+  "total_tokens": 13060,
+  "cost": 0.0037794,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0037794,
+   "upstream_inference_prompt_cost": 0.00018444,
+   "upstream_inference_completions_cost": 0.00359496
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 9348,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 42.87,
+ "cost": 0.0037794,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn83025182_19111015e1",
+ "extra": {},
+ "input": "ocr_text"
+}

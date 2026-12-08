@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 7 9\nR\t7\t0.66 0.73 0.81 0.84\tL\tABILENE MARKETS.\tAbilene\tOct. 21, 1897\t\t\tAbilene, Kas., Oct. 21, 1897. Table headed \"Abilene Markets\"; dated line taken from the heading. Heading and table are local to the paper's town.\n\t\tButter\tgood\t10@15\t\t\tu\t1\n\t\tEggs\t \t11\tper doz\tu\t1\n\t\tHens\t\t4½\t\tu\t1\n\t\tSpring Chickens\t\t4½\t\tu\t1\n\t\tDucks and geese\t\t4\t\tu\t1\n\t\tTurkeys\t \t5\tper lb alive\tu\t1\n\t\tNew Potatoes\t\t60@75\tper bu\tu\t1\n\t\tFlour\t\t2 20@2 40\tper 100 lbs\tu\t1\n\t\tHogs\t\t3 10@3 20\tper 100 lbs\tu\t1\n\t\tCows\t\t2 75@3 00\tper 100 lbs\tu\t1\n\t\tSteers\t\t3 50@4 00\tper 100 lbs\tu\t1\n\t\tSheep\t\t2 00@3 00\ton foot\tu\t1\n\t\tNew wheat\tNo. 2\t74\t\tu\t1\n\t\tNew wheat\tNo 3\t70\t\tu\t1\n\t\tCorn\t\t20@18\t\tu\t1\n\t\tRye\t\t20@25\t\tu\t1\n\t\tOats\t\t15@17\t\tu\t1\nR\t7\t0.66 0.87 0.81 0.95\tD\tBUTTER MARKET\tKansas City; Chicago; New York\t\t\t\n\nN\tCorn is printed \"20 @ 18\" (higher low than high), which may be an OCR or print error; transcribed as printed. Several price lines have no unit printed (butter, hens, chickens, ducks, wheat, corn, rye, oats), so per_text is left empty. The Butter Market block below the local table is quoted from Kansas City, Chicago and New York and is not transcribed as local. Page 1 and page 9 contain no market price report (page 9 is a grain-market commentary and visible-supply note).",
+ "usage": {
+  "prompt_tokens": 3532,
+  "completion_tokens": 2304,
+  "total_tokens": 5836,
+  "cost": 0.0015052,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0015052,
+   "upstream_inference_prompt_cost": 0.0003532,
+   "upstream_inference_completions_cost": 0.001152
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1659,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 11.57,
+ "cost": 0.0015052,
+ "error": null,
+ "model": "anthropic/claude-haiku-5.5",
+ "id": "ML_sn84029386_18971021e1",
+ "extra": {}
+}

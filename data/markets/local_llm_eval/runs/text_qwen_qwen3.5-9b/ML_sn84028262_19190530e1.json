@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t10\nR\t10\t0.156 0.668 0.156 0.58\tL\tMEDINA MARKETS\tMedina\tCorrected every Thursday noon\t\t\n\t\tPrime Cattle\t\t$14.00\tper cwt\t\t\n\t\tCows\t\t$8.00 to $9.00\tper cwt\t\t\n\t\tBulls\t\t$6.00 to $9.00\tper cwt\t\t\n\t\tVeal Calves\t\t$14.00\tper cwt\t\t\n\t\tHogs, heavy\t\t$19.00\tper cwt\t\t\n\t\tHeavy 1 oncers\t\t$19.00\tper cwt\t\t\n\t\tPigs\t\t$18.00\tper cwt\t\t\n\t\tChoice Ewes\t\t$10.00\tper cwt\t\t\n\t\tLambs\t\t$12.00 to $14.00\tper cwt\t\t\n\t\tspringers\t\t32\tper cwt\t\t\n\t\tFowls\t\t32\tper cwt\t\t\n\t\tButter\t\t30c to 45c\tper lb\t\t\n\t\tEggs\t\t45c\tper doz\t\t\n\t\tPotatoes\t\t$1.25\tper bu\t\t\n\t\tBeans, bushel\t\t26.00\tper bu\t\t\n\t\tLard, best\t\t35c\tper lb\t\t\n\t\tWheat\t\t82.50\tper bu\t\t\n\t\tTimothy seed\t\t$5.50\tper bu\t\t\n\t\tFlour, per barrel, mended\t\t$13.60\tper bbl\t\t\n\t\tFlour, per 1-4 barrel\t\tSUM\tper bbl\t\t\n\t\tBran, cwt\t\t$2.65\tper cwt\t\t\n\t\tMiddlings, cwt\t\t$2.80-$3.20\tper cwt\t\t\n\t\tChop\t\t$3.40\tper cwt\t\t\n\t\tScratch Grains\t\t$4.50\tper cwt\t\t\n\t\tChick Feed, cwt\t\t$5.50\tper cwt\t\t\n\t\tBeef Scrap, cwt\t\t$6.00\tper cwt\t\t\n\t\tCorn meal, per 10 pounds\t\t50c\tper 10 lbs\t\t\n\t\tGraham, per 10 pounds\t\t.75\tper 10 lbs\t\t\n\t\tCorn, bushel\t\t$2.00 to $2.10\tper bu\t\t\nN\tOCR noise in \"Heavy 1 oncers\" (likely \"Heavy 100 lbs\" or similar), \"SUM\" for flour price (likely $13.60 or similar), \"32\" for springers/fowls (likely cents), \"82.50\" for wheat (likely cents, formatted as dollars by OCR or typo), \"1-4 barrel\" likely \"1/4 barrel\".",
+ "usage": {
+  "prompt_tokens": 1789,
+  "completion_tokens": 671,
+  "total_tokens": 2460,
+  "cost": 0.00047188,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00047188,
+   "upstream_inference_prompt_cost": 0.00030413,
+   "upstream_inference_completions_cost": 0.00016775
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 1.66,
+ "cost": 0.00047188,
+ "error": null,
+ "model": "qwen/qwen3.5-9b",
+ "id": "ML_sn84028262_19190530e1",
+ "extra": {},
+ "input": "ocr_text"
+}

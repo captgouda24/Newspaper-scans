@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3 3 3\nR\t3\t0.56 0.60 0.69 0.81\tL\tFINDLAY MARKETS.\tFindlay\tFriday, August 28, 1873\tJefferson Office\tLocally printed market list for the paper's town.\n\t\tWheat\t\t$1 25@1 20\t\tu\t1\n\t\tOats\t\t25@30 cents\t\tu\t1\n\t\tCorn\t\t40 to 50 cents\t\tu\t1\n\t\tFeathers\t\t50@60 cents\t\tu\t1\n\t\tPotatoes\t\t40@65\t\tu\t1\n\t\tApples\tGreen\t25@30 cents\t\tu\t1\n\t\tBeans\t\t$2 00\t\tu\t1\n\t\tButter\t\t12@14 cents\t\tu\t1\n\t\tEggs\t\t14 cents\t\tu\t1\n\t\tLard\t\t7 cents\t\tu\t1\n\t\tHay\t\t$10 00@12 00\tper ton\tu\t1\n\t\tBeeswax\t\t25 cents\t\tu\t1\n\t\tTallow\t\t7 cents\t\ts\t1\n\t\tHides\tDry\t14 cents\t\tu\t1\n\t\tHides\tGreen\t7 cts\t\tu\t1\n\t\tBacon\tHams\t10 cts\t\tu\t1\n\t\tBacon\tSide and Shoulder\t7 c\t\tu\t1\n\t\tSalt\t\t$2 25\tbarrel\ts\t1\n\t\tWool\t\t35@41 cents\t\tu\t1\nR\t3\t0.56 0.70 0.68 0.96\tD\tLIVE STOCK MARKETS.\tBuffalo; Chicago\tAugust 27\t\tDistant city stock-yard reports (Buffalo and Chicago); no rows transcribed.\nN\tLive Stock Markets section gives Buffalo and Chicago reports, treated as distant. Findlay list is the local market. Some figures in the Findlay list are faint (wheat range, wool range); transcribed as best legible.",
+ "usage": {
+  "prompt_tokens": 3150,
+  "completion_tokens": 5073,
+  "total_tokens": 8223,
+  "cost": 0.0016479,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0016479,
+   "upstream_inference_prompt_cost": 0.000126,
+   "upstream_inference_completions_cost": 0.0015219
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 4590,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Venice",
+ "finish": "stop",
+ "seconds": 17.0,
+ "cost": 0.0016479,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn85026034_18730829e1",
+ "extra": {}
+}

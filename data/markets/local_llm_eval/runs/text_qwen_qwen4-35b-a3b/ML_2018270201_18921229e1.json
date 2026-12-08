@@ -1,11 +1,11 @@
 {
  "ok": true,
- "text": "P\t1 1\nR\t1\t0.041 0.20 0.18 0.38\tL\tHARRISON MARKET.\tHarrison\tCorrected every Thursday.\t\tHarrison, Neb. produce list; OCR of the list is badly degraded, most prices only partly readable\n\t\tWheat\t\t40\tper bu\tu\t0\n\t\tButter\t\t\tper hundred\tu\t0\n\t\tTurkeys\t\t2.00\tper pair\tu\t0\n\t\tPoultry\t\t\tper dozen\tu\t0\n\t\tEggs\t\t40\tper dozen\tu\t0\n\t\tWood\t\t3.00\tper cord\tu\t0\nN\tImage 1 also carries a \"HARRISON MARKET\" list whose lines are almost unreadable (a \"per bushel\" item, a \"per hundred\" item, \"per cord 3\", \"Corrected every Thursday\"); only the rows above could be identified, all marked illegible. Image 2 contains only news matter, including the item \"Highest market prices paid for wheat. Grant Oituimh.\" with no prices printed, so no report was taken from it.",
+ "text": "P\t1 2\nR\t1\t0.045 0.23 0.175 0.42\tL\tHARRISON MARKET.\tHarrison\tCorrected every Thursday.\t\t\n\tWheat\t\t4?@4?\tper bu\tu\t0\n\tCorn\t\t?\tper hundred lb\tu\t0\n\t?\t\t9?\tper hundred\tu\t0\n\t?\t\t3?\tper cord\tu\t0\nN\tImage 1 carries a short \"HARRISON MARKET\" list (Harrison, the paper's own town, \"Corrected every Thursday\"), but the OCR of that column is badly garbled and merged with the neighbouring social column; only fragments of commodity names and figures are legible, so the rows are given only as far as they can be trusted and are marked illegible. Image 2 is local news/social items with no market report.",
  "usage": {
-  "prompt_tokens": 3017,
-  "completion_tokens": 7017,
-  "total_tokens": 10034,
-  "cost": 0.00222578,
+  "prompt_tokens": 3014,
+  "completion_tokens": 4873,
+  "total_tokens": 7887,
+  "cost": 0.00193512,
   "is_byok": false,
   "prompt_tokens_details": {
    "cached_tokens": 0,
@@ -14,20 +14,20 @@
    "video_tokens": 0
   },
   "cost_details": {
-   "upstream_inference_cost": 0.00222578,
-   "upstream_inference_prompt_cost": 0.00012068,
-   "upstream_inference_completions_cost": 0.0021051
+   "upstream_inference_cost": 0.00193512,
+   "upstream_inference_prompt_cost": 0.00018084,
+   "upstream_inference_completions_cost": 0.00175428
   },
   "completion_tokens_details": {
-   "reasoning_tokens": 6764,
+   "reasoning_tokens": 4679,
    "image_tokens": 0,
    "audio_tokens": 0
   }
  },
- "provider": "Venice",
+ "provider": "AkashML",
  "finish": "stop",
- "seconds": 33.11,
- "cost": 0.00222578,
+ "seconds": 20.36,
+ "cost": 0.00193512,
  "error": null,
  "model": "qwen/qwen4-35b-a3b",
  "id": "ML_2018270201_18921229e1",

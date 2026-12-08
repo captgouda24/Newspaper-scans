@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.702 0.416 0.837 0.735\tL\tLocal Produce Market.\tFindlay, O.\tDecember 26, 1878\t\t\n\t\tChickens\t\t\t4 cts\t\tlb\t1\n\t\tDucks\t\t\t4 cts\t\tlb\t1\n\t\tGeese\t\t\t4 cts\t\tlb\t1\n\t\tTurkeys\t\t\t6 cts\t\tlb\t1\n\t\tBacon\t\t\t46 cts\t\tper lb\tu\t1\n\t\tShoulders\t\t\t46c\t\tper lb\tu\t1\n\t\tHams\t\t\t68c\t\t\t\t1\n\t\tEggs\t\t\t18 cents\t\t\t\t1\n\t\tButter\t\t\t6?2 cents\t\t\t\t1\n\t\tHides\tgreen\t\t4?5 cents\t\t\t\t1\n\t\tHides\tdry\t\t10 cents\t\t\t\t1\n\t\tHides\tCalf, green\t\t6?3 cents\t\t\t\t1\n\t\tSheep Pelts\t\t\t25@75c\t\t\t\t1\n\t\tTallow\t\t\t5 cents\t\t\t\t1\n\t\tLard\t\t\t8c\t\t\t\t1\n\t\tFlax seed\t\t\t$1 10\t\t\t\t1\n\t\tRags\t\t\t1 cent\t\t\t\t1\n\t\tBeeswax\t\t\t20 cents\t\t\t\t1\n\t\tTimothy Seed\t\t\t75@$1 00\t\tper bu\tu\t1\n\t\tClover Seed\t\t\t6\t\tper ?\tu\t1\n\t\tOats\t\t\t20 cents\t\tper bu\tu\t1\n\t\tPotatoes\t\t\t40@30 cts\t\tper bu\tu\t1\n\t\tDried apples\t\t\t2\t\tper lb\tu\t1\nR\t3\t0.702 0.416 0.837 0.735\tL\tLocal Grain Market.\tFindlay, O.\tDecember 26, 1878\t\tThe above prices are paid to-day by C. V. Hibbs, at the L. E. & L. RY. elevators.\n\t\tWheat\tNew No. 1\t85c\t\t\t\tb\t1\n\t\tCorn\tNew Ear\t\t36c\t\tper 100 lbs\tb\t1\n\t\tOats\t\t\t20c\t\tper bu\tb\t1\nN\tOCR merged two adjacent column headings (\"Local Produce Market\" and \"Local Grain Market\") into garbled interleaved lines; both reports are from Findlay, O., dated December 26, 1878. Several price digits are uncertain due to OCR noise (Butter \"6?2\", Hides green \"4?5\", Calf green \"6?3\", Sheep Pelts range \"25@75c\", Timothy Seed \"$1 00\", Clover Seed unit). The region also contains non-market items (advertisements, business notices, removal notice) which were skipped.",
+ "usage": {
+  "prompt_tokens": 2213,
+  "completion_tokens": 669,
+  "total_tokens": 2882,
+  "cost": 0.00037362,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00037362,
+   "upstream_inference_prompt_cost": 0.00013278,
+   "upstream_inference_completions_cost": 0.00024084
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 3.03,
+ "cost": 0.00037362,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn85026034_18781227e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ },
+ "input": "ocr_text"
+}

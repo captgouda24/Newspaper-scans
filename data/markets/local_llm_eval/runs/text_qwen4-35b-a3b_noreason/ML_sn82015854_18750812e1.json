@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3 4\nR\t2 3\t0.67 0.577 0.993 0.874\tL\tKNOXVILLE MARKETS.\tKnoxville\tCorrected weekly\t\t\n\t\tGeneral\t\tApples, dried\t\tper bu\tu\t0\n\t\tGeneral\t\tBeans\t\t$2.00@3.00\tper bu\tu\t0\n\t\tGeneral\t\tBeeswax\t\t\tper lb\tu\t0\n\t\tGeneral\t\tButter\t\t\t6@?\tper lb\tu\t0\n\t\tGeneral\t\tCheese\t\t\t?\tper lb\tu\t0\n\t\tGeneral\t\tChickens\t\t\t?\tper dozen\tu\t0\n\t\tGeneral\t\tCoffee\t\t\t?\tper lb\tu\t0\n\t\tGeneral\t\tCoal oil\t\t\t?\tper gal\tu\t0\n\t\tGeneral\t\tCoal\t\t\t?\tper bu\tu\t0\n\t\tGeneral\t\tCement\t\t\t?\tper bbl\tu\t0\n\t\tGeneral\t\tCloves\t\t\t?\t\t\tu\t0\n\t\tGeneral\t\tFish Cod\t\t\t10\t\t\tu\t0\n\t\tGeneral\t\tMackerel\t\t\t8@?\tper lb\tu\t0\n\t\tGeneral\t\tFish, White\t\t\t?\tper lb\tu\t0\n\t\tGeneral\t\tFlour\t\t\t?\tper ewt\tu\t0\n\t\tGeneral\t\tFeathers\t\t\t?\tper lb\tu\t0\n\t\tGeneral\t\tHides—Dry\t\t\t12\tper lb\tu\t0\n\t\tGeneral\t\tHides—Green\t\t\t?\tper lb\tu\t0\n\t\tGeneral\t\tHay\t\t\t?\tper ton\tu\t0\n\t\tGeneral\t\tHogs\t\t\t?\tper cwt\tu\t0\n\t\tGeneral\t\tLard\t\t\t1.10@1.14\tper lb\tu\t0\n\t\tGeneral\t\tMolasses—Sorghum\t\t\t50\tper gal\tu\t0\n\t\tGeneral\t\tMolasses—?\t\t\t?\tper gal\tu\t0\n\t\tGeneral\t\tOnions\t\t\t?\tper bu\tu\t0\n\t\tGeneral\t\tOats\t\t\t?\tper bu\tu\t0\n\t\tGeneral\t\tPotatoes—White\t\t\t?\tper bu\tu\t0\n\t\tGeneral\t\tRaisins\t\t\t?\tper bu\tu\t0\n\t\tGeneral\t\tRye\t\t\t?\tper lb\tu\t0\n\t\tGeneral\t\tSalt\t\t\t?\tper lb\tu\t0\n\t\tGeneral\t\tSpring Wheat\t\t\t?\tper bu\tu\t0\n\t\tGeneral\t\tSugar\t\t\t?\t\t\tu\t0\n\t\tGeneral\t\tSalt\t\t\t?\tper bbl\tu\t0\n\t\tGeneral\t\tTea\t\t\t2.00@?\tper lb\tu\t0\n\t\tGeneral\t\tTallow\t\t\t?\tper lb\tu\t0\nR\t3 4\t0.678 0.837 0.85 0.943\tD\tCHICAGO MARKETS.\tChicago\tChicago, Aug. ?\t\t\nN\tMany prices in Knoxville Markets are illegible due to poor OCR quality; transcribed only where digits were clearly readable.",
+ "usage": {
+  "prompt_tokens": 3203,
+  "completion_tokens": 729,
+  "total_tokens": 3932,
+  "cost": 0.00034682,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00034682,
+   "upstream_inference_prompt_cost": 0.00012812,
+   "upstream_inference_completions_cost": 0.0002187
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Venice",
+ "finish": "stop",
+ "seconds": 3.87,
+ "cost": 0.00034682,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn82015854_18750812e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ },
+ "input": "ocr_text"
+}

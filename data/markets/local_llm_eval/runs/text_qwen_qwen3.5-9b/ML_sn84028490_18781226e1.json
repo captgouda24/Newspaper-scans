@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.358 0.309 0.541 0.606\tL\tCANTON RETAIL MARKET.\tCanton\tCanton, Ohio, Dec. 26, 1878.\t\t\n\t\tButter\tUnsalted\t45\tper lb\tb\t1\n\t\tButter\tApple Butter\t? gal\t45\tper gal\tb\t1\n\t\tCheese\t1 lb\tjaaiS\tper lb\tb\t1\n\t\tEggs\t1 doS\tper doz\tb\t1\n\t\tLard\t1 lb\t0\tper lb\tb\t1\n\t\tOnions\tbush\t60\tper bush\tb\t1\n\t\tCherries\tdried\t6\tper lb\tb\t1\n\t\tOranges\tdoz\tZWiO\tper doz\tb\t1\n\t\tFrench Currants\t?\tper lb\tb\t1\n\t\tCalibuge\thead\tM\tper head\tb\t1\n\t\tCranberries\t? qk\t10\tper qk\tb\t1\n\t\tPotatoes\tbush\tnew\t75\tper bush\tb\t1\n\t\tRaisins\tlb\t8\tper lb\tb\t1\n\t\tTurnips\t?\t20\tper bush\tb\t1\n\t\tPrunes\tTurkish\t1lb\t9\tper lb\tb\t1\n\t\tApples\tdried\t?lb\t5\tper lb\tb\t1\n\t\tPrunes\tFrench\t?\t2\tper lb\tb\t1\n\t\tSoup beans\t? qt\t8\tper qt\tb\t1\n\t\tPeaches\tdried\tpared\t?\tper lb\tb\t1\n\t\tFlour\t1 sack\t$1 20\tper sack\tb\t1\n\t\tCorn Meal\tlb\t2\tper lb\tb\t1\n\t\tGraham Flour\t? lb\t2J\tper lb\tb\t1\n\t\tHominy\t?\t4\tper lb\tb\t1\n\t\tNo. 1\t?\tbhl\t25\tper bbl\tb\t1\n\t\tNo. 1\t?\tbhl\tno\tper bbl\tb\t1\n\t\t?\t?\t?\t2\tno\tper bbl\tb\t1\n\t\t?\t?\t?\t80\tper bbl\tb\t1\n\t\t?\t?\t?\t15\tper bbl\tb\t1\n\t\tPickerel\tFull Weight\tNo. 1\tbhl\t$4 00\tper bbl\tb\t1\n\t\tPickerel\tFull Weight\tNo. 2\tbhl\tM25\tper bbl\tb\t1\n\t\tPickerel\tFull Weight\t?\tbhl\t1.2 00\tper bbl\tb\t1\n\t\tPickerel\tFull Weight\t?\tbhl\t175\tper bbl\tb\t1\n\t\tPickerel\tFull Weight\t?\tbhl\t.75\tper bbl\tb\t1\n\t\tChickens\talive\t1520\tper doz\tb\t1\n\t\tTurkeys\tlive\t1lb\t6\tper lb\tb\t1\n\t\tChickens\tdressed\t?\t10\tper doz\tb\t1\n\t\tSyrup\tSilver Drip\t? gal\t5\tper gal\tb\t1\n\t\tSyrup\tCommon Drip\t? gal\t50\tper gal\tb\t1\n\t\tSyrup\tGood\t?\t55\tper gal\tb\t1\n\t\tSyrup\tN. O. Molasses\t?\t55\tper gal\tb\t1\n\t\tCut Loaf Sugar\tlb\t11\tper lb\tb\t1\n\t\tCut Loaf Sugar\tCrushed\t?\t11\tper lb\tb\t1\n\t\tCut Loaf Sugar\tCrystallized\t?\t?\tper lb\tb\t1\n\t\tCut Loaf Sugar\t?\t?\t?\tper lb\tb\t1\n\t\tBeef SteakB\t? lb\t10fo)14\tper lb\tb\t1\n\t\tBreakfast Bacon\t?\t6\tper lb\tb\t1\n\t\tHams\tsugar cured\tVtt) 10\tper lb\tb\t1\n\t\tBeef\t?\t(a 8\tper lb\tb\t1\nN\tOCR text for image 1 is extremely noisy and fragmented; many prices and commodity names are partially illegible or misread (e.g., \"jaaiS\" for Cheese price, \"ZWiO\" for Oranges, \"? gal\" for Apple Butter). The section \"Markets\" appears to be the only coherent market report in this image, though the surrounding text contains fragments of other ads and legal notices.",
+ "usage": {
+  "prompt_tokens": 2429,
+  "completion_tokens": 1037,
+  "total_tokens": 3466,
+  "cost": 0.00033609,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00033609,
+   "upstream_inference_prompt_cost": 0.000206465,
+   "upstream_inference_completions_cost": 0.000129625
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 5.87,
+ "cost": 0.00033609,
+ "error": null,
+ "model": "qwen/qwen3.5-9b",
+ "id": "ML_sn84028490_18781226e1",
+ "extra": {},
+ "input": "ocr_text"
+}

@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.588 0.0 0.733 0.253\tL\tEA VENNA MARKET.\tEavenna\tFebruary 14th\tBuyers pay the following prices :Wheat. . . . $1 ami 45Eye... TOCom, 30c for ear, shelled (56Oats, 85Barley 70Bactw heat, per bushel 75(880Flour : 1 50 9 00Ruckwheat Flour, per pound 65cPotatoes, 45 oOWhite Beans 1 501 15Green Apples 751,00Dried Apples 7Rags 5Hay V ton IS 00(515 00Flax Seed per Im.,.. 1 55 & 1 60Flax straw per ton tButter SOCheese scree ; Retails at 30cEggs. -. SOBeef.-. 86Tallow...-. 7Pork Dressed Hogs 5cHams 8Shoulders ..-, 6JiSides toLard - . S10Honev 1618Beeswax I 530\n\t\tWheat\t\t1.45\tper bu\tb\t1\n\t\tOats\t\t0.85\tper bu\tb\t1\n\t\tBarley\t\t0.70\tper bu\tb\t1\n\t\tRye\t\t0.75\tper bu\tb\t1\n\t\tFlour\t\t1.50\tper lb\tb\t1\n\t\tFlour\t\t9.00\tper bbl\tb\t1\n\t\tRye Flour\t\t0.65\tper lb\tb\t1\n\t\tPotatoes\t\t0.45\tper bu\tb\t1\n\t\tWhite Beans\t\t1.50\tper bu\tb\t1\n\t\tWhite Beans\t\t1.50\tper bu\tb\t1\n\t\tGreen Apples\t\t0.75\tper bu\tb\t1\n\t\tGreen Apples\t\t1.00\tper bu\tb\t1\n\t\tDried Apples\t\t0.70\tper bu\tb\t1\n\t\tRags\t\t0.05\tper lb\tb\t1\n\t\tHay\t\t15.00\tper ton\tb\t1\n\t\tHay\t\t15.00\tper ton\tb\t1\n\t\tFlax Seed\t\t1.55\tper lb\tb\t1\n\t\tFlax Seed\t\t1.60\tper lb\tb\t1\n\t\tButter\t\t0.50\tper lb\tb\t1\n\t\tCheese\t\t0.30\tper lb\tb\t1\n\t\tEggs\t\t0.50\tper doz\tb\t1\n\t\tBeef\t\t0.86\tper lb\tb\t1\n\t\tTallow\t\t0.07\tper lb\tb\t1\n\t\tPork\t\t0.05\tper lb\tb\t1\n\t\tHams\t\t0.08\tper lb\tb\t1\n\t\tShoulders\t\t0.06\tper lb\tb\t1\n\t\tLard\t\t0.10\tper lb\tb\t1\n\t\tHoney\t\t0.16\tper lb\tb\t1\n\t\tHoney\t\t0.18\tper lb\tb\t1\n\t\tBeeswax\t\t1.53\tper lb\tb\t1\nN\t\"Eye... TO\" appears to be a misread commodity; \"Bactw heat\" likely \"Brack heat\" or similar; \"Ruckwheat\" likely \"Rye\"; \"scree\" likely \"sells\"; \"Im.\" likely \"lb\"; \"V\" likely \"per\"; \"ton t\" likely \"ton\"; \"Honev\" likely \"Honey\"; \"Do\" likely \"Doz\"",
+ "usage": {
+  "prompt_tokens": 1717,
+  "completion_tokens": 915,
+  "total_tokens": 2632,
+  "cost": 0.0004676625,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0004676625,
+   "upstream_inference_prompt_cost": 0.0001931625,
+   "upstream_inference_completions_cost": 0.0002745
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 10.75,
+ "cost": 0.0004676625,
+ "error": null,
+ "model": "mistralai/mistral-small-3.2-24b-instruct",
+ "id": "ML_sn83035083_18720222e1",
+ "extra": {},
+ "input": "ocr_text"
+}

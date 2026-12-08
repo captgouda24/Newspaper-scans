@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t6 7\nR\t6\t0.14 0.44 0.76 0.85\tL\tHILLSBORO MARKETS.\tHillsboro\tTuesday, Dec. 26, 1899\tRichards, Stevens & Co\n\t\tWheat\tbushel\t65\t\tu\t1\n\t\tCorn\tNew\t33\t\tu\t1\n\t\tOats\t\t25\t\tu\t1\n\t\tPotatoes\t\t40@45\t\tu\t1\n\t\tWhite Beans\tbushel\t\tu\t1\n\t\tButter\t\t12@14\t\tu\t1\n\t\tEggs\tdozen\t18\t\tu\t1\n\t\tYoung Chickens\t\t5\t\tu\t1\n\t\tChickens\tper lb\t5\t\tu\t1\n\t\tTurkeys\tper lb\t6\t\tu\t1\n\t\tDuck\tper lb\t7@8\t\tu\t1\n\t\tBacon\tHams, pound\t7@8\t\tu\t1\n\t\tBacon\tSides\t\t5 1/2\t\tu\t1\n\t\tBacon\tShoulders\t\tu\t1\n\t\tLard\t\t6\t\tu\t1\n\t\tHay\tton\t8@900\t\tu\t1\nR\t7\t0.15 0.63 0.34 0.99\tD\tTHE MARKETS.\tCincinnati\t\t\nR\t7\t0.15 0.63 0.34 0.99\tD\tCHICAGO\tChicago\t\t\nR\t7\t0.15 0.63 0.34 0.99\tD\tNEW YORK\tNew York\t\t\nR\t7\t0.15 0.63 0.34 0.99\tD\tBALTIMORE\tBaltimore\t\t\nR\t7\t0.15 0.63 0.34 0.99\tD\tINDIANAPOLIS\tIndianapolis\t\t\nR\t7\t0.15 0.63 0.34 0.99\tD\tLOUISVILLE\tLouisville\t\t\nN\tPage 6 contains retail prices for store goods (sugar, coffee, etc) which were skipped.",
+ "usage": {
+  "prompt_tokens": 1471,
+  "completion_tokens": 490,
+  "total_tokens": 1961,
+  "cost": 0.000312075,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 768,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000312075,
+   "upstream_inference_prompt_cost": 0.000145475,
+   "upstream_inference_completions_cost": 0.0001666
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "ModelRun",
+ "finish": "stop",
+ "seconds": 4.17,
+ "cost": 0.000312075,
+ "error": null,
+ "model": "google/gemma-4-31b-it",
+ "id": "ML_sn85038161_18991228e1_R",
+ "extra": {}
+}

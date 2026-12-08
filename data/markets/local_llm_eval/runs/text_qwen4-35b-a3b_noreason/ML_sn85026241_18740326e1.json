@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.482 0.057 0.634 0.512\tD\tPITTSBURGH MARKETS\tPittsburgh\tMonday\tFrom the Commercial of Monday.\tNote: Pittsburgh is not among the listed distant cities but is a large-city market report, not local.\nR\t1\t0.482 0.057 0.634 0.512\tD\tPITTSBURGH CATTLE MARKET\tPittsburgh\tMarch 3\t\t\nN\tOnly one image provided; it contains distant market reports (Pittsburgh Markets, Pittsburgh Cattle Market) and a local retail price list (St. Clairsville Retail Market) that is too garbled to transcribe reliably. No local farm-produce market report was identified.",
+ "usage": {
+  "prompt_tokens": 3185,
+  "completion_tokens": 177,
+  "total_tokens": 3362,
+  "cost": 0.00025482,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00025482,
+   "upstream_inference_prompt_cost": 0.0001911,
+   "upstream_inference_completions_cost": 6.372e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "AkashML",
+ "finish": "stop",
+ "seconds": 1.69,
+ "cost": 0.00025482,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn85026241_18740326e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ },
+ "input": "ocr_text"
+}

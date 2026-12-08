@@ -1,0 +1,28 @@
+{
+ "schema": "market_local/v1",
+ "issue": "ML_sn85033781_18800827e1",
+ "pages_checked": [1, 2],
+ "reports": [
+  {"page_seq": 1, "bbox": [0.50, 0.824, 0.657, 0.846], "distant": false, "heading": null, "market_place": null,
+   "date_text": null, "source_text": null,
+   "note": "Untitled item in local news column: 'Our market is about as follows:'. Place not printed; presumably Paw Paw (paper's town), recorded as local.",
+   "rows": [
+    {"section": null, "commodity_text": "Corn", "grade_text": null, "price_text": "85c", "per_text": null, "side": "unspecified", "legible": true},
+    {"section": null, "commodity_text": "oats", "grade_text": null, "price_text": "22@24c.", "per_text": null, "side": "unspecified", "legible": true},
+    {"section": null, "commodity_text": "wool", "grade_text": null, "price_text": "35@40c.", "per_text": null, "side": "unspecified", "legible": true},
+    {"section": null, "commodity_text": "clover seed", "grade_text": null, "price_text": "$4.00", "per_text": null, "side": "unspecified", "legible": true},
+    {"section": null, "commodity_text": "wheat", "grade_text": null, "price_text": "85@88c.", "per_text": null, "side": "unspecified", "legible": true},
+    {"section": null, "commodity_text": "potatoes", "grade_text": "early rose", "price_text": "20@25c.", "per_text": null, "side": "unspecified", "legible": true},
+    {"section": null, "commodity_text": "live hogs", "grade_text": null, "price_text": "$3.60@4.90", "per_text": "per cwt", "side": "unspecified", "legible": true}
+   ]},
+  {"page_seq": 2, "bbox": [0.78, 0.665, 0.94, 0.94], "distant": true, "heading": "THE MARKETS.", "market_place": null,
+   "date_text": null, "source_text": null,
+   "note": "Wire-service table with sections NEW YORK, CHICAGO, MILWAUKEE, ST. LOUIS, CINCINNATI, TOLEDO, DETROIT, INDIANAPOLIS, EAST LIBERTY, PA.; all distant from Paw Paw.",
+   "rows": []}
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": []
+ },
+ "notes": "Page 1 printed 'ros e' for 'rose' (spacing); grade recorded as 'early rose'. Page 2 region was the multi-city 'THE MARKETS.' table, recorded as one distant report (market_place null since it covers several cities)."
+}

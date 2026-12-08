@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3 4\nR\t1\t0.205 0.646 0.345 0.871\tL\tSt. Louis give the following as the current prices for leading staples:\tSt. Louis\t\tFlour—XXX.Fall. $5.00@5.50; Wheat—No. 2 Red Fall, $1.16@1.16½; No. 3 Red Winter, $1.06@1.07c; Corn—No. 2 Mixed, 42@42½c; Oats—No. 2, 34@34½c; Rye—No. 2, 60@61c. Pork—$17.00@17.50; Lard—10@10½c; Hogs—$5.75@6.25; Cattle $3.50@4.25.\n\t\tFlour\tXXX.Fall\t5.00@5.50\tper bu\tu\t1\n\t\tWheat\tNo. 2 Red Fall\t1.16@1.16½\tper bu\tu\t1\n\t\tWheat\tNo. 3 Red Winter\t1.06@1.07c\tper bu\tu\t1\n\t\tCorn\tNo. 2 Mixed\t42@42½c\tper bu\tu\t1\n\t\tOats\tNo. 2\t34@34½c\tper bu\tu\t1\n\t\tRye\tNo. 2\t60@61c\tper bu\tu\t1\n\t\tPork\t\t17.00@17.50\tper bu\tu\t1\n\t\tLard\t\t10@10½c\tper bu\tu\t1\n\t\tHogs\t\t5.75@6.25\tper bu\tu\t1\n\t\tCattle\t\t3.50@4.25\tper bu\tu\t1\nR\t2\t0.725 0.732 1.0 1.0\tD\tTHE MARKETS.\tNew York\t\t\t\t—Chicago Tribune.\nR\t3\t0.211 0.649 0.351 0.873\tL\tSt. Louis give the following as the current prices for leading staples:\tSt. Louis\t\tFlour—XXX.Fall. $5.00@5.50; Wheat—No. 2 Red Fall, $1.16@1.16½; No. 3 Red Winter, $1.06@1.07c; Corn—No. 2 Mixed, 42@42½c; Oats—No. 2, 34@34½c; Rye—No. 2, 60@61c. Pork—$17.00@17.50; Lard—10@10½c; Hogs—$5.75@6.25; Cattle $3.50@4.25.\n\t\tFlour\tXXX.Fall\t5.00@5.50\tper bu\tu\t1\n\t\tWheat\tNo. 2 Red Fall\t1.16@1.16½\tper bu\tu\t1\n\t\tWheat\tNo. 3 Red Winter\t1.06@1.07c\tper bu\tu\t1\n\t\tCorn\tNo. 2 Mixed\t42@42½c\tper bu\tu\t1\n\t\tOats\tNo. 2\t34@34½c\tper bu\tu\t1\n\t\tRye\tNo. 2\t60@61c\tper bu\tu\t1\n\t\tPork\t\t17.00@17.50\tper bu\tu\t1\n\t\tLard\t\t10@10½c\tper bu\tu\t1\n\t\tHogs\t\t5.75@6.25\tper bu\tu\t1\n\t\tCattle\t\t3.50@4.25\tper bu\tu\t1\nR\t4\t0.729 0.745 0.948 1.0\tD\tTHE MARKETS.\tNew York\t\t\t\t—Chicago Tribune.\nN\tThe distant market reports are from Chicago Tribune and are marked as distant.",
+ "usage": {
+  "prompt_tokens": 7681,
+  "completion_tokens": 1015,
+  "total_tokens": 8696,
+  "cost": 0.000779075,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000779075,
+   "upstream_inference_prompt_cost": 0.000576075,
+   "upstream_inference_completions_cost": 0.000203
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 12.89,
+ "cost": 0.000779075,
+ "error": null,
+ "model": "mistralai/mistral-small-3.2-24b-instruct",
+ "id": "ML_sn84038485_18760928e1",
+ "extra": {}
+}

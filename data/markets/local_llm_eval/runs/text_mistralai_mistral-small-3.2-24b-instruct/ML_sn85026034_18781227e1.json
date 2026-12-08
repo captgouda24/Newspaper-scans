@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.702 0.416 0.837 0.735\tL\t'78. Local Produce Market.\tFindlay\tDecember 26, 1878\t'78. Local FINDLAY, Produce O., December Market. 26, 1878.\n\t\tChickens\t\t4 cts\tper\tunspecified\t1\n\t\tDucks\t\t4 cts\tper\tunspecified\t1\n\t\tGeese\t\t4 cts\tper\tunspecified\t1\n\t\tTurkeys\t\t6 cts\tper\tunspecified\t1\n\t\tBacon\t\t46 cts\tper lb\tunspecified\t1\n\t\tShoulders\t\t46 cts\tper lb\tunspecified\t1\n\t\tHams\t\t68 cts\tper\tunspecified\t1\n\t\tEggs\t\t18 cents\tper\tunspecified\t1\n\t\tButter\t\t612 cents\tper\tunspecified\t1\n\t\tHides, green\t\t4i5 cents\tper\tunspecified\t1\n\t\tHides, dry\t\t10 cents\tper\tunspecified\t1\n\t\tCalf, green\t\t6(3 cents\tper\tunspecified\t1\n\t\tSheep Pelts\t\t25c75c\tper\tunspecified\t1\n\t\tTallow\t\t5 cents\tper\tunspecified\t1\n\t\tLard\t\tSc\tper\tunspecified\t0\n\t\tFlax seed\t\tfl 10\tper\tunspecified\t0\n\t\tRags\t\t1 cent\tper\tunspecified\t1\n\t\tBeeswax\t\t20 cents\tper\tunspecified\t1\n\t\tTimothy Seed\t\t75$1 00\tper bu\tunspecified\t0\n\t\tClover Seed\t\t6\tper 2\tunspecified\t1\n\t\tOats\t\t20 cents\tper bu\tunspecified\t1\n\t\tPotatoes\t\t40&30 cts\tper bu\tunspecified\t1\n\t\tDried apples\t\t2\tper lb\tunspecified\t1\nR\t1\t0.702 0.416 0.837 0.735\tL\t'78. Local FINDLAY, To-day's Produce O., December Grain Market. Market. 26, 1878.\tFindlay\tDecember 26, 1878\t'78. Local FINDLAY, To-day's Produce O., December Grain Market. Market. 26, 1878.\n\t\tWheat, New No. 1\t\t85c\tper\tunspecified\t1\n\t\tNew Ear Corn\t\t36c\tper 100 lbs\tunspecified\t1\n\t\tOats\t\t20c\tper bu\tunspecified\t1\nN\tThe price for \"Lard\" is unclear (Sc), and \"Timothy Seed\" has a possible range (75$1 00). The \"Flax seed\" price (fl 10) is also unclear.",
+ "usage": {
+  "prompt_tokens": 2189,
+  "completion_tokens": 730,
+  "total_tokens": 2919,
+  "cost": 0.0004652625,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0004652625,
+   "upstream_inference_prompt_cost": 0.0002462625,
+   "upstream_inference_completions_cost": 0.000219
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 11.28,
+ "cost": 0.0004652625,
+ "error": null,
+ "model": "mistralai/mistral-small-3.2-24b-instruct",
+ "id": "ML_sn85026034_18781227e1",
+ "extra": {},
+ "input": "ocr_text"
+}

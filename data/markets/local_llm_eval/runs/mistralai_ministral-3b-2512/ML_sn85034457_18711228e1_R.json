@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3 3 4\n\nR\t3\t0.172 0.722 0.341 0.985\tD\tCINCINNATI MARKETS.\tFROM DAILY ENQ'R OF WEDNESDAY, DEC. 12TH\t\tnote: Distant market hinted by partial city name in image box but no clear distant market report present in this image.\n\nR\t3\t0.295 0.294 0.462 0.54\tL\tEATON MARKET.\tREVISED WEEKLY BY GEORGE LOCKWOOD\tDec. 12, 1871\n\t\tBUYING\tFLOUR, per bbl.\t\t$6.50\n\t\tBUYING\tPOTATOES, per bushel.\t1.23\n\t\tBUYING\tWHEAT, do do.\t1.23\n\t\tBUYING\tCLOVER SEED, do do.\t6.25\n\t\tBUYING\tBUTTER, per lb.\t18\n\t\tBUYING\tLARD, per lb.\t7\n\t\tBUYING\tEGGS, per doz.\t25\n\t\tBUYING\tMOLASSES, per quart.\t20\n\t\tBUYING\tNEW ORLEANS SYRUP, do do.\t30@25\n\t\tBUYING\tSUGAR, per lb.\t12.50@10.34\n\t\tBUYING\tCORN MEAL, per lb.\t1.50\n\t\tBUYING\tTEA, per lb.\t160@2\n\t\tBUYING\tSALT, per bbl.\t3\n\t\tBUYING\tMACKEREL, single.\t10@16\n\t\tBUYING\tWHITE FISH, single.\t12.50\n\t\tBUYING\tHAY, per ton.\t14.00\n\t\tBUYING\tCHICKENS, $7.75@$8.00 pr doz.\tTurkeys $1.00\n\t\tBUYING\tDucks $3.00 pr doz.\n\t\tSELLING\tFLOUR, per bbl.\t$3.75\n\t\tSELLING\tPOTATOES, per bushel.\t$8.00\n\t\tSELLING\tWHEAT, do do.\t1.43\n\t\tSELLING\tCLOVER SEED, do do.\t6.25\n\t\tSELLING\tBUTTER, per lb.\t20\n\t\tSELLING\tLARD, per lb.\t10\n\t\tSELLING\tEGGS, per doz.\t25\n\t\tSELLING\tMOLASSES, per quart.\t20\n\t\tSELLING\tNEW ORLEANS SYRUP, do do.\t30@25\n\t\tSELLING\tSUGAR, per lb.\t12.50@10.34\n\t\tSELLING\tCORN MEAL, per lb.\t1.50\n\t\tSELLING\tTEA, per lb.\t2.00\n\t\tSELLING\tSALT, per bbl.\t3.00\n\t\tSELLING\tMACKEREL, single.\t2.00\n\t\tSELLING\tWHITE FISH, single.\t12.50\n\t\tSELLING\tHAY, per ton.\t14.00\n\t\tSELLING\tCHICKENS\t$8.00 pr doz.\n\t\tSELLING\tTURKEYS\t$1.00 pr doz.\n\t\tSELLING\tDucks\t$3.00 pr doz.\n\nN\tNote: Eaton Market prices are local and detailed in a buying/selling table format.\n\nR\t4\t0.426 0.473 0.591 0.899\tD\tTHE MARKETS.\tCHICAGO\t\tnote: Distant market hinted but no clear local market report in this image.\n\nN\tChicago and other distant markets listed but no local market data in this image.",
+ "usage": {
+  "prompt_tokens": 4805,
+  "completion_tokens": 977,
+  "total_tokens": 5782,
+  "cost": 0.0005206,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 640,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0005206,
+   "upstream_inference_prompt_cost": 0.0004229,
+   "upstream_inference_completions_cost": 9.77e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Mistral",
+ "finish": "stop",
+ "seconds": 5.05,
+ "cost": 0.0005206,
+ "error": null,
+ "model": "mistralai/ministral-3b-2512",
+ "id": "ML_sn85034457_18711228e1_R",
+ "extra": {}
+}

@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.84 0.33 0.98 0.86\tD\tCincinnati Marktbericht\tCincinnati\t13. Oktober 1879\t\t\n\t\tCotton\tMiddling\t10\tCts\tper Pfd\tb\t1\n\t\tCotton\tordinär\t?\tCts\tper Pfd\tb\t1\n\t\tBesenkorn\tChoice\t5\t-\tCts\tper Pfd\tb\t1\n\t\tBesenkorn\tMedium\t5\t-\tCts\tper Pfd\tb\t1\n\t\tBesenkorn\tGreen Stalk\t4\t-\t4\tCts\tper Pfd\tb\t1\n\t\tBesenkorn\tRed Tip\t3\t-\t4\tCts\tper Pfd\tb\t1\n\t\tBohnen\tordentlich\t1.00\t-\t1.40\tper Büschel\tb\t1\n\t\tBohnen\tbeste\t1.45\t-\t1.66\tper Büschel\tb\t1\n\t\tButter\tDairy\t14\t-\t15\tCts\tper Pfd\tb\t1\n\t\tButter\tPrima\t12\t-\t13\tCts\tper Pfd\tb\t1\n\t\tButter\tgute\t10\t-\t11\tCts\tper Pfd\tb\t1\n\t\tButter\tgeringere\t7\t-\t9\tCts\tper Pfd\tb\t1\n\t\tEier\tfrische\t13\t-\tCts\tper Dutzend\tb\t1\n\t\tEisen\tHanging Rock Foundry\t36.00\t-\t42.00\tper 1000\tb\t1\n\t\tEisen\tHanging Rock Mill\t35.00\t-\t36.00\tper 1000\tb\t1\n\t\tEisen\tCut wheel\t40.00\t-\t45.00\tper 1000\tb\t1\n\t\tEisen\tRaw Coal und Coke\t34.00\t-\t38.00\tper 1000\tb\t1\n\t\tEisen\tMill\t30.00\t-\t33.00\tper 1000\tb\t1\n\t\tEisen\talte Raile\t31.00\t-\t32.00\tper 1000\tb\t1\n\t\tEisen\tWrought Scrap\t1.40\t-\t1.60\tper 1000\tb\t1\n\t\tEisen\tCast Scrap\t1.10\t-\t1.50\tper 1000\tb\t1\nR\t3\t0.84 0.82 0.98 0.91\tD\tPittsburger Viehmarkt\tPittsburg\t13. Okt. 1879\t\t\n\t\tRindvieh\tAuserlesenes\t6.00\t-\tCts\tper 100\tb\t1\n\t\tRindvieh\tButcher\t5.00\t-\t5.75\tper 100\tb\t1\n\t\tRindvieh\tgutes bis mittelgutes\t4.00\t-\t5.00\tper 100\tb\t1\n\t\tRindvieh\tordinäres bis fair\t3.00\t-\t4.00\tper 100\tb\t1\n\t\tRindvieh\tBulls und Kühe\t2.00\t-\t3.00\tper 100\tb\t1\n\t\tSaugkälber\t-\t4\t-\t5\tCts\tper Pfd\tb\t1\n\t\tSchafe\t-\t3\t-\t4\tCts\tper Pfd\tb\t1\n\t\tLämmer\tFrühjahr\t3\t-\t5\tCts\tper Pfd\tb\t1\n\t\tSchweine\t-\t3.75\t-\t4.25\tper Centner\tb\t1\nR\t3\t0.84 0.92 0.98 1.00\tD\tColumbus Marktbericht\tColumbus\t14. Okt. 1879\t\t\n\t\tWeizen\t-\t1.00\t-\t1.05\tper 100\tb\t1\n\t\tKorn\t-\t.40\t-\t.45\tCts\tper 100\tb\t1\n\t\tRoggen\t-\t60\t-\t66\tCts\tper 100\tb\t1\n\t\tHafer\t-\t30\t-\t35\tCts\tper 100\tb\t1\n\t\tWhisky\t-\t1.50\t-\t3.00\tper 100\tb\t1\n\t\tSalz\tFaß\t1.46\t-\t1.35\tper 100\tb\t1\n\t\tKartoffeln\t-\t60\t-\t70\tCts\tper 100\tb\t1\n\t\tEier\t-\t16\t-\t18\tCts\tper 100\tb\t1\n\t\tButter\t-\t18\t-\t20\tCts\tper 100\tb\t1\n\t\tSchinken\t-\t10\t-\t12\tCts\tper 100\tb\t1\n\t\tSchultern\t-\t7\t-\t8\tCts\tper 100\tb\t1\n\t\tSchmalz\t-\t6\t-\t8\tCts\tper 100\tb\t1\n\t\tHeu\t-\t12.00\t-\t14.00\tper 100\tb\t1\nN\tImage 1 contains a local market report for an unspecified town (likely Iowa based on text) but the heading is missing or cut off; it is treated as local because it lists farm produce and livestock prices.\nN\tImage 2/3/4/5 are distant markets (Cincinnati, Pittsburg, New York, Columbus).",
+ "usage": {
+  "prompt_tokens": 6439,
+  "completion_tokens": 1396,
+  "total_tokens": 7835,
+  "cost": 0.0007786935,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 896,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0007786935,
+   "upstream_inference_prompt_cost": 0.0004583115,
+   "upstream_inference_completions_cost": 0.000320382
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "NextBit",
+ "finish": "stop",
+ "seconds": 6.83,
+ "cost": 0.0007786935,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_sn85025948_18791016e1",
+ "extra": {},
+ "input": "ocr_text"
+}

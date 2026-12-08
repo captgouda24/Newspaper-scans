@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t2\nR\t2\t0.42 0.06 0.58 0.10\tD\tKansas City.\tKansas City\t\t\nR\t2\t0.42 0.10 0.58 0.12\tD\tChicago.\tChicago\t\t\nR\t2\t0.42 0.12 0.58 0.14\tD\tSt. Louis Live Stock.\tSt. Louis\t\t\nR\t2\t0.42 0.14 0.58 0.16\tD\tCotton.\tLiverpool, New York, Galveston\t\t\nR\t2\t0.42 0.16 0.58 0.21\tD\tWichita Grain.\tWichita\t\t\nR\t2\t0.42 0.21 0.58 0.22\tD\tWichita Live Stock.\tWichita\t\t\nR\t2\t0.42 0.22 0.58 0.25\tD\tChicago Live Stock.\tChicago\t\t\nN\tThe only market content on the page is the \"COMPLETE MARKET REPORTS\" block; every section (Kansas City, Chicago, St. Louis, cotton at Liverpool/New York/Galveston, Wichita grain and live stock, Chicago live stock) is a distant city market, so no local rows were transcribed. The remainder of the page is news articles (\"THE LATEST NEWS IN BRIEF\" etc.).",
+ "usage": {
+  "prompt_tokens": 1672,
+  "completion_tokens": 6893,
+  "total_tokens": 8565,
+  "cost": 0.002552616,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 512,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.002552616,
+   "upstream_inference_prompt_cost": 7.1136e-05,
+   "upstream_inference_completions_cost": 0.00248148
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 6569,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Alibaba",
+ "finish": "stop",
+ "seconds": 38.79,
+ "cost": 0.002552616,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn85030287_19000830e1",
+ "extra": {}
+}

@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "\n\nP\t8\nN\tArticle describing a 'Cloak Parlor' and its clothing prices (cloaks, wraps, coats), not an agricultural market report.",
+ "usage": {
+  "prompt_tokens": 1750,
+  "completion_tokens": 1526,
+  "total_tokens": 3276,
+  "cost": 0.0005565,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 576,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0005565,
+   "upstream_inference_prompt_cost": 0.000175,
+   "upstream_inference_completions_cost": 0.0003815
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1490,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 15.42,
+ "cost": 0.0005565,
+ "error": null,
+ "model": "qwen/qwen3.5-9b",
+ "id": "ML_sn84024501_18861124e1",
+ "extra": {}
+}

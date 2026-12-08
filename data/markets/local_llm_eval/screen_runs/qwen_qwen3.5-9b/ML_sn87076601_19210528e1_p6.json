@@ -1,0 +1,44 @@
+{
+ "ok": true,
+ "text": "\n\n{\"market_report\": \"none\", \"local_quarters\": [], \"confidence\": \"high\"}",
+ "usage": {
+  "prompt_tokens": 10538,
+  "completion_tokens": 1791,
+  "total_tokens": 12329,
+  "cost": 0.00150155,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00150155,
+   "upstream_inference_prompt_cost": 0.0010538,
+   "upstream_inference_completions_cost": 0.00044775
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1769,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 24.67,
+ "cost": 0.00150155,
+ "error": null,
+ "verdict": {
+  "market_report": "none",
+  "local_quarters": [],
+  "confidence": "high"
+ },
+ "reasoning_tokens": 1769,
+ "model": "qwen/qwen3.5-9b",
+ "issue": "ML_sn87076601_19210528e1",
+ "page_seq": 6,
+ "page_id": "sn87076601_19210528_e1_s06",
+ "images": 5,
+ "extra": {}
+}

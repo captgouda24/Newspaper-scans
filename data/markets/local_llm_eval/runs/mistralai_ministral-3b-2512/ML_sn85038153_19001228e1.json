@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3 3\n\nR\t3\t0.81 0.356 0.965 0.761\tL\tBELLEFONTAINE MARKETS.\tBellefontaine\tCorrected by Carter Brothers\tRETAIL-BUYING PRICES\n\t\tBacon, smoked\t\t-\t-\n\t\tBeeswax\t\t20c\t-\n\t\tButter, choice yellow\t12@14c\t-\n\t\tYoung chickens, live\tper 5, 8c\t-\n\t\tEggs, per dozen\t20c\t-\n\t\tHoney, 15c\t-\n\t\tMolasses, good\tper gal.\t25@40c\t-\n\t\tTallow\t3c\t-\n\t\tBeans, white\tper lb\t50c, 64c\t-\n\t\tBrooms, each\t15@40c\t-\n\t\tCoffee, green\tper lb\t100@25c\t-\n\t\tCoffee, roasted\tper lb\t13@25c\t-\n\t\tCorn meal, 6-8 sack\textra 10c\t-\n\t\tFlour, 4 bbl.\t58c\t-\n\t\tHominy, per lb\t20c\t-\n\t\tMolasses, good\tper gal.\t25@40c\t-\n\t\tStarch, per lb\t50@10c\t-\n\t\tPeaches, per can\t15@25c\t-\n\nR\t3\t0.81 0.356 0.965 0.761\tL\tBELLEFONTAINE MARKETS.\tBellefontaine\tCorrected by Carter Brothers\tSELLING PRICES\n\t\tBeans, white\tper lb\t64c\t-\n\t\tBrooms, each\t15@40c\t-\n\t\tCoffee, green\tper lb\t100@25c\t-\n\t\tFlour, 4 bbl.\t58c\t-\n\t\tHoney, 15c\t-\n\t\tMolasses, good\tper gal.\t25@40c\t-\n\nR\t3\t0.81 0.356 0.965 0.761\tL\tBUFFALO STOCK MARKETS.\tBuffalo\tEast Buffalo, Dec. 27\n\t\tReceipts, cattle\t29 cars, sheep and lambs\t19 cars, hogs 23 cars\n\t\tCattle\tnominally unchanged\n\t\tCalves\tChoice to extra\t$7.50-$7.75\n\t\tLambs\tChoice to extra\t$5.50-$5.80\n\t\tSheep\tChoice to extra\t$5.00-$5.30\n\t\tHogs\tHeavy\t$3.10-$3.12; pigs\t$2.50-$3.00\n\nR\t3\t0.81 0.356 0.965 0.761\tL\tGRAIN MARKETS.\tBellefontaine\n\t\tWhent\tCorn\tOats\n\t\tNew York\t78%\t45%\t31%\n\t\tChicago\t70%\t36%\t32%\n\t\tTeledo\t70%\t36%\t34%\n\nN\tNotes: No distant markets detected. All market prices are local to Bellefontaine and nearby areas.",
+ "usage": {
+  "prompt_tokens": 3343,
+  "completion_tokens": 800,
+  "total_tokens": 4143,
+  "cost": 0.0003567,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 640,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0003567,
+   "upstream_inference_prompt_cost": 0.0002767,
+   "upstream_inference_completions_cost": 8e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Mistral",
+ "finish": "stop",
+ "seconds": 4.8,
+ "cost": 0.0003567,
+ "error": null,
+ "model": "mistralai/ministral-3b-2512",
+ "id": "ML_sn85038153_19001228e1",
+ "extra": {}
+}

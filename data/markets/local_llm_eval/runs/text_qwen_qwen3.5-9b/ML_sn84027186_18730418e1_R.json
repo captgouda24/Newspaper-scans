@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.442 0.551 0.677 0.845\tL\tINDEPENDENCE MARKETS.\tIndependence\tApril 18\tIndependence Markets.\t\t\n\t\tWheat\tNo. 2\t75@80\tper bu\tb\t1\n\t\tWheat\tSeed\t1.50\tper bu\ts\t1\n\t\tCorn\t\t1.25\tper bu\ts\t1\n\t\tOats\t\t1.25\tper bu\ts\t1\n\t\tHay\tTimothy\t2.50\tper ton\ts\t1\n\t\tPotatoes\t\t.75\tper bu\ts\t1\n\t\tBeans\t\t.75@1.00\tper bu\ts\t1\n\t\tTallow\t\t.07\tper lb\ts\t1\n\t\tChickens\t\t\tper lb\ts\t1\n\t\tButter\t\t\tper lb\ts\t1\n\t\tEggs\t\t\tper doz\ts\t1\n\t\tHides\tGreen\t.07@.10\tper lb\ts\t1\n\t\tHides\tPelts\t.10@.12\tper lb\ts\t1\n\t\tHides\tFlint\t\tper lb\ts\t1\n\t\tHides\tSalted\t\tper lb\ts\t1\n\t\tHides\tDeacon Skins\t.08@.10\tper lb\ts\t1\nR\t1\t0.442 0.551 0.677 0.845\tL\tINDEPENDENCE LUMBER MARKET.\tIndependence\tApril 18\tIndependence Lumber Market.\t\t\n\t\tLumber\t1st Clear Dressed\t40.00\tper M\ts\t1\n\t\tLumber\t2d do do\t33.00\tper M\ts\t1\n\t\tLumber\t1st Common do\t42.00\tper M\ts\t1\n\t\tLumber\tStock Board do\t88.00\tper M\ts\t1\n\t\tLumber\t2d Common Boards rough\t25.00\tper M\ts\t1\n\t\tLumber\tFencing\t23.00\tper M\ts\t1\n\t\tLumber\tAll other lengths\t22.00\tper M\ts\t1\n\t\tLumber\tBeaming and Bracing\t20.00\tper M\ts\t1\n\t\tLumber\tJoist 12,14 and 16 feet\t22.00\tper M\ts\t1\n\t\tLumber\tScantling 8 and 16 feet\t24.00\tper M\ts\t1\n\t\tLumber\tNo. 1 Flooring\t45.00\tper M\ts\t1\n\t\tLumber\tNo. 2\t37.00\tper M\ts\t1\n\t\tLumber\tNo. 1 Siding\t28.00\tper M\ts\t1\n\t\tLumber\tNo. 2\t25.00\tper M\ts\t1\n\t\tLumber\tNo. 1 Ceiling\t35.00\tper M\ts\t1\n\t\tLumber\tNo. 2\t30.00\tper M\ts\t1\n\t\tLumber\tStaves and Shingles\t5.25\tper M\ts\t1\n\t\tLumber\tNo. 1 Shingles\t5.00\tper M\ts\t1\n\t\tLumber\tPickets flat\t23.00\tper M\ts\t1\n\t\tLumber\tPickets square\t25.00\tper M\ts\t1\n\t\tLumber\tLath\t4.00\tper M\ts\t1\n\t\tLumber\tBuilding Paper\t\tper 100\ts\t1\n\t\tLumber\tWooden Eaves Spouts\t1.00\tper foot\ts\t1\nN\t1\tThe OCR text for the Independence Markets section is extremely noisy, with many words appearing as gibberish (e.g., \"WHEAT .7.VTft*l.(\", \"BAUI.KY\", \"JiEANS\"). Prices were extracted based on context and standard formatting for that era, but legibility is low. The Lumber Market section is also noisy but more readable. The \"Independence Markets\" header appears to be split across lines in the OCR.",
+ "usage": {
+  "prompt_tokens": 2330,
+  "completion_tokens": 963,
+  "total_tokens": 3293,
+  "cost": 0.000318425,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000318425,
+   "upstream_inference_prompt_cost": 0.00019805,
+   "upstream_inference_completions_cost": 0.000120375
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 4.47,
+ "cost": 0.000318425,
+ "error": null,
+ "model": "qwen/qwen3.5-9b",
+ "id": "ML_sn84027186_18730418e1_R",
+ "extra": {},
+ "input": "ocr_text"
+}

@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.212 0.768 0.388 1.0\tL\tTHE MARKETS.\tOhio Standard\tCorrected Every Wednesday\t\t\n\t\tWheat\t\t65@70\tper bu\tu\t1\n\t\tCorn\t\t30\tper bu\tb\t1\n\t\tGeneral Produce\tEggs\t14\tper doz\tu\t1\n\t\tGeneral Produce\tTallow\t\tper 2 lbs\tu\t1\n\t\tGeneral Produce\tPotatoes\t\tcts\tu\t1\nN\tOCR text is extremely noisy and fragmented; many prices and commodity names are illegible or split across lines (e.g., \"CmtF.SE OhioStandard.8cts.\", \"RiiTTKR Dairy. iieT lb.. 12 cts.\", \"Grain Corn lilleU, 30 cte; Wieat, fiScti -Onto. lSot.\"). The transcription above represents the most legible fragments interpreted as market data, though significant uncertainty exists. \"Tallow\" price unit is unclear (\"per 2 ttu\" likely \"per 2 lbs\"). \"Potatoes\" price is missing value. \"General Produce\" header used for fragmented items.",
+ "usage": {
+  "prompt_tokens": 1557,
+  "completion_tokens": 266,
+  "total_tokens": 1823,
+  "cost": 0.000165595,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000165595,
+   "upstream_inference_prompt_cost": 0.000132345,
+   "upstream_inference_completions_cost": 3.325e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 2.12,
+ "cost": 0.000165595,
+ "error": null,
+ "model": "qwen/qwen3.5-9b",
+ "id": "ML_sn84028272_18961007e1_R",
+ "extra": {},
+ "input": "ocr_text"
+}

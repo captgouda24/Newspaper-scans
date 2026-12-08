@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t2 2\nR\t2\t0.06 0.70 0.18 0.64\tL\tTHURSDAY MARKETS LOCAL\tBeatrice\tCorrected Wednesday\t\t\n\t\tNew wheat\t\t82c\tper bu\tb\t1\n\t\tOld wheat\t\t86c\tper bu\tb\t1\n\t\tYellow corn\t\t43c\tper bu\tb\t1\n\t\tWhite and mixed corn\t\t40c\tper bu\tb\t1\n\t\tOats\t\t35c\tper bu\tb\t1\n\t\tOld roosters\t\t6c\tper doz\tb\t1\n\t\tCream\t\t28c\tper gal\tb\t1\n\t\tEggs\t\t15c\tper doz\tb\t1\n\t\tHens\t\t15c\tper doz\tb\t1\n\t\tSprings\t\t16c\tper doz\tb\t1\n\t\tDucks\t\t10c\tper doz\tb\t1\n\t\tGeese\t\t6c\tper doz\tb\t1\n\t\tTurkeys\t\t26c\tper doz\tb\t1\n\t\tDucks\t\t10c\tper doz\tb\t1\n\t\tTurkeys\t\t26c\tper doz\tb\t1\n\t\tHens\t\t15c\tper doz\tb\t1\n\t\tBroilers\t\t16c\tper doz\tb\t1\n\t\tCream\t\t28c\tper gal\tb\t1\n\t\tEggs\t\t19c\tper doz\tb\t1\n\t\tHens\t\t15c\tper doz\tb\t1\n\t\tSprings\t\t16c\tper doz\tb\t1\n\t\tEggs\t\t19c\tper doz\tb\t1\n\t\tCream\t\t28c\tper gal\tb\t1\n\t\tOld roosters\t\t6c\tper doz\tb\t1\n\t\tDucks\t\t10c\tper doz\tb\t1\n\t\tOld roosters\t\t6c\tper doz\tb\t1\n\t\tGeese\t\t6c\tper doz\tb\t1\n\t\tTurkeys\t\t26c\tper doz\tb\t1\n\t\tSweet cream\t\t38c\tper gal\tb\t1\n\t\tChurning cream\t\t28c\tper gal\tb\t1\nR\t2\t0.5 0.1 0.7 0.3\tD\tOMAHA LIVE STOCK\tOmaha\t\t\t\nR\t2\t0.5 0.1 0.7 0.3\tD\tKANSAS CITY LIVE STOCK\tKansas City\t\t\t\nR\t2\t0.5 0.1 0.7 0.3\tD\tST. JOSEPH LIVE STOCK\tSt. Joseph\t\t\t\nR\t2\t0.5 0.1 0.7 0.3\tD\tCHICAGO GRAIN\tChicago\t\t\t\nN\t2\tNotes: Image 1 contains ads for Clausen Produce Co. and Penner's Pharmacy but no market prices. Image 2 contains local market data for Beatrice (Claussen, Central Co-Op) and distant market reports for Omaha, Kansas City, St. Joseph, and Chicago. OCR noise present in price tables (e.g., \"1®®\" for 10c, split fractions).\nN\t2\tNotes: Distant market reports for Omaha, Kansas City, St. Joseph, and Chicago are included as per rules for big city markets. Local market for Beatrice is transcribed.",
+ "usage": {
+  "prompt_tokens": 3575,
+  "completion_tokens": 770,
+  "total_tokens": 4345,
+  "cost": 0.00080025,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00080025,
+   "upstream_inference_prompt_cost": 0.00060775,
+   "upstream_inference_completions_cost": 0.0001925
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 1.73,
+ "cost": 0.00080025,
+ "error": null,
+ "model": "qwen/qwen3.5-9b",
+ "id": "ML_sn84020107_19220831e1",
+ "extra": {},
+ "input": "ocr_text"
+}

@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nN\tNo market reports found in the provided regions. Image 1 contains an article about tuberculosis testing of cattle, a stockholders meeting notice for Baxter State Bank, and brief advertisements. Image 2 contains an article about the British Insurance Act.",
+ "usage": {
+  "prompt_tokens": 1864,
+  "completion_tokens": 56,
+  "total_tokens": 1920,
+  "cost": 0.000132,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000132,
+   "upstream_inference_prompt_cost": 0.00011184,
+   "upstream_inference_completions_cost": 2.016e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 0.86,
+ "cost": 0.000132,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn83040592_19131225e1_R",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ },
+ "input": "ocr_text"
+}

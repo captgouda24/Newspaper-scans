@@ -1,0 +1,39 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nR\t1\t0.646 0.091 0.785 0.442\tL\tCATTLE—WHOLESALES.\t\t\n\t\tCattle\tgross\t2 5/4@4 00\tper cwt\tu\t1\n\t\tPork\tlive\t3 30@4 00\tper cwt\tu\t1\n\t\tSheep\tdo\t2 00@4 00\tper cwt\tu\t1\n\t\tVeil calf\teach\t3 00@7 00\t\teach\tu\t1\nR\t1\t0.646 0.225 0.785 0.285\tL\tGRAIN, ETC.\t\t\n\t\tWheat\tFair\t1 50\tper bu\tu\t1\n\t\tCorn\tper bushel\t\t80@85\tper bu\tu\t1\n\t\tOats\t\t\t75\tper bu\tu\t1\n\t\tIlay\tper ton\t\t3 00\tper ton\tu\t1\nR\t1\t0.646 0.285 0.785 0.405\tL\tCOUNTRY PRODUCE, MEATS, POULTRY, AND FRESH FISH.\t\t\n\t\tApples\t\t\t1 50@2 00\tper ?\tu\t1\n\t\tTapsu\t\t\t75 1 25\tper ?\tu\t1\n\t\tBater\t\t\t35\tper ?\tu\t1\n\t\tCabbage\tper head\t\t12 1/2 25\tper head\tu\t1\n\t\tNew Potatoes\tper bushel\t\t1 50 2 00\tper bu\tu\t1\n\t\tSpring Chickens\tper dozen\t\t2 50@3 50\tper dozen\tu\t1\n\t\tButter\tper lb, choice\t\t25\tper lb\tu\t1\n\t\tEggs\tper dozen\t\t20\tper dozen\tu\t1\n\t\tOnions\tper bushel\t\t2 50 2 50\tper bu\tu\t1\n\t\tNavy Beans\t\t\t3 25 3 50\tper ?\tu\t1\n\t\tBuffalo dried\t\t\t10\tper ?\tu\t1\n\t\tLard\t\t\t15\tper ?\tu\t1\n\t\tTurkeys\tdressed\t\t1 00\tper ?\tu\t1\n\t\tDucks\t\t\t?\tper ?\tu\t0\n\t\tBlack and speckled hens\tper lb\t\t25\tper lb\tu\t1\n\t\tWhite fish and Chicago trout\t\t\t?\tper ?\tu\t0\n\t\tCat\t\t\t10 12 1/2\tper ?\tu\t1\nR\t2\t0.645 0.025 0.79 0.975\tL\tWHOLESALE AND RETAIL PRICES.\t\tCurrent\tWholesale and Retail Prices. Current.\nN\tHeading \"CATTLE—WHOLESALES.\" and \"GRAIN, ETC.\" and \"COUNTRY PRODUCE...\" appear to be a local dealer's price list. The heading \"WHOLESALE AND RETAIL PRICES.\" on page 2 is a general price list. The town name is not visible in the provided images.",
+ "usage": {
+  "prompt_tokens": 1879,
+  "completion_tokens": 752,
+  "total_tokens": 2631,
+  "cost": 0.00038346,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00038346,
+   "upstream_inference_prompt_cost": 0.00011274,
+   "upstream_inference_completions_cost": 0.00027072
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 3.08,
+ "cost": 0.00038346,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn85032573_18750311e1_R",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ }
+}

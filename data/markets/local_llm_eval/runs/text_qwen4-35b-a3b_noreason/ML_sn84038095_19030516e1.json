@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nR\t1 2\t0.50 0.00 0.70 0.12\tL\tDenison Local Markets.\tDenison\t\t\nR\t1 2\t0.50 0.12 0.70 0.40\tD\tLatest Chicago Markets.\tChicago\tMay 15, 1903\tFurnished by WE ARE COMMISSION CO., R. E. Grason, Mgr. Denison Office.\t\n\tN\tOCR is very noisy; \"CO«N 34?\" likely Corn 34½; \"BUTTER II I\" likely Butter 11 or 11½; Chicago wheat \"88-S2\" likely 80-82; \"3, Spr 73-tfO\" likely No. 3 Spring 73-76; \"3U-32\" likely 31-32; \"Stadarnd\" likely Standard; \"Kough\" likely Rough; \"Cows and\" likely Cows and Canners; \"675-605\" likely 675-685; \"625-600\" likely 625-650; Western sheep price unreadable",
+ "usage": {
+  "prompt_tokens": 2196,
+  "completion_tokens": 276,
+  "total_tokens": 2472,
+  "cost": 0.00023112,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00023112,
+   "upstream_inference_prompt_cost": 0.00013176,
+   "upstream_inference_completions_cost": 9.936e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "AkashML",
+ "finish": "stop",
+ "seconds": 2.14,
+ "cost": 0.00023112,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn84038095_19030516e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ },
+ "input": "ocr_text"
+}

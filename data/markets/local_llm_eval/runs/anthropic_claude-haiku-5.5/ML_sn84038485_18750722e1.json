@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.115 0.520 0.240 0.605\tD\tTHE MARKETS. NEW YORK\tNew York\t\t\t\nR\t1\t0.115 0.610 0.240 0.678\tD\tTHE MARKETS. CHICAGO\tChicago\t\t\t\nR\t1\t0.115 0.685 0.240 0.710\tD\tTHE MARKETS. CINCINNATI\tCincinnati\t\t\t\nR\t1\t0.115 0.717 0.240 0.738\tD\tTHE MARKETS. ST. LOUIS\tSt. Louis\t\t\t\nR\t1\t0.115 0.741 0.240 0.760\tD\tTHE MARKETS. MILWAUKEE\tMilwaukee\t\t\t\nR\t1\t0.115 0.764 0.240 0.779\tD\tTHE MARKETS. DETROIT\tDetroit\t\t\t\nR\t1\t0.115 0.783 0.240 0.798\tD\tTHE MARKETS. TOLEDO\tToledo\t\t\t\nR\t1\t0.115 0.799 0.240 0.808\tD\tTHE MARKETS. CLEVELAND\tCleveland\t\t\t\nR\t1\t0.115 0.815 0.240 0.831\tD\tTHE MARKETS. BUFFALO\tBuffalo\t\t\t\nR\t1\t0.115 0.833 0.240 0.848\tD\tTHE MARKETS. EAST LIBERTY\tEast Liberty\tStock-yard report, East Liberty (Pittsburgh area); not local to the paper's town\t\nN\tColumn is an OCR-scanned fragment; the market block is a single column of distant city quotations (New York, Chicago, Cincinnati, St. Louis, Milwaukee, Detroit, Toledo, Cleveland, Buffalo, East Liberty). No local (paper-town) market prices visible. Bbox values are approximate from the page-box layout.",
+ "usage": {
+  "prompt_tokens": 1890,
+  "completion_tokens": 3181,
+  "total_tokens": 5071,
+  "cost": 0.0017795,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0017795,
+   "upstream_inference_prompt_cost": 0.000189,
+   "upstream_inference_completions_cost": 0.0015905
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2580,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 14.06,
+ "cost": 0.0017795,
+ "error": null,
+ "model": "anthropic/claude-haiku-5.5",
+ "id": "ML_sn84038485_18750722e1",
+ "extra": {}
+}

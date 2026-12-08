@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1\n\nR\t1\t0.358 0.309 0.541 0.606\tL\tCANTON RETAIL MARKET.\tCanton\tDec. 26, 1878\t\tnote: \"Canton\" is the paper's town, so local\n\n\t\tApple Butter\t? gal\t45\tper gal\tb\t1\n\t\tButter\tlb\t?\tper lb\tb\t0\n\t\tLard\tlb\t0\tper lb\tb\t1\n\t\tOnions\tbush\t60\tper bush\tb\t1\n\t\tOranges\tdoz\t20\tper doz\tb\t1\n\t\tPotatoes\tbush, new\t75\tper bush\tb\t1\n\t\tTurnips\tbush\t20\tper bush\tb\t1\n\t\tApples\tdried, 1 lb\t5\tper lb\tb\t1\n\t\tPeaches\tdried, pared\t?\tper ?\tb\t0\n\t\tFlour\t1 sack\t1.20\tper sack\tb\t1\n\t\tCorn Meal\tlb\t2\tper lb\tb\t1\n\t\tGraham Flour\t? lb\t25\tper lb\tb\t0\n\t\tHominy\tlb\t4\tper lb\tb\t1\n\t\tPickerel, Full Weight\tNo. 1, bbl\t4.00\tper bbl\tb\t1\n\t\tPickerel, Full Weight\tNo. 2, bbl\t2.50\tper bbl\tb\t1\n\t\tPickerel, Full Weight\tNo. 3, bbl\t1.20\tper bbl\tb\t1\n\t\tPickerel, Full Weight\tNo. 4, bbl\t75\tper bbl\tb\t1\n\t\tChickens\talive\t1520\tper ?\tb\t0\n\t\tTurkeys\talive, lb\t6\tper lb\tb\t1\n\t\tTurkeys\tdressed, lb\t10\tper lb\tb\t1\n\t\tSilver Drip\t? gal\t5\tper gal\tb\t0\n\t\tCommon Drip\t? gal\t50\tper gal\tb\t0\n\t\tGood Drip\t?\t?\tper ?\tb\t0\n\t\tN. O. Molasses\t?\t?\tper ?\tb\t0\n\t\tCutLoarSugar\tTUb\t11\tper TUb\tb\t1\n\t\tCrushed Sugar\t?\t?\tper ?\tb\t0\n\t\tFancy Sugar\t?\t?\tper ?\tb\t0\n\t\tFresh Pork Shoulders\tlb\t7\tper lb\tb\t1\n\t\tBeef SteakB\tlb\t1014\tper lb\tb\t0\n\t\tBreakfast Bacon\tlb\t6\tper lb\tb\t1\n\t\tHams, sugar cured\tlb\t10\tper lb\tb\t1\n\t\tBeef\tlb\t8\tper lb\tb\t1\n\nN\tThe \"Canton Retail Market\" is clearly local as it is in the paper's town. The prices are for retail, not wholesale, but they are included as they fit the \"prices paid for produce\" rule. Some prices are unclear (marked with ?). The \"Turkeys\" price is ambiguous (1520 likely refers to a range or quantity, not a price). The \"Pickerel\" prices are for barrels, which is a local market commodity. The \"Chickens\" price is unclear (1520 may be a quantity, not a price). The \"Silver Drip\" and \"Common Drip\" prices are unclear (likely molasses or syrup). The \"Beef SteakB\" price is unclear (1014 may be a typo for 10-14).",
+ "usage": {
+  "prompt_tokens": 2438,
+  "completion_tokens": 840,
+  "total_tokens": 3278,
+  "cost": 0.00035085,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00035085,
+   "upstream_inference_prompt_cost": 0.00018285,
+   "upstream_inference_completions_cost": 0.000168
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 13.17,
+ "cost": 0.00035085,
+ "error": null,
+ "model": "mistralai/mistral-small-3.2-24b-instruct",
+ "id": "ML_sn84028490_18781226e1",
+ "extra": {},
+ "input": "ocr_text"
+}

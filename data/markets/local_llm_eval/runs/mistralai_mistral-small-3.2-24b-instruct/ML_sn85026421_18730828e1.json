@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.465 0.555 0.608 0.769\tL\tMARKETS.\tChase, Mich.\tAug. 28th, 1873\n\t\tFlour\t\t9 50\tper lb\tb\t1\n\t\tWheat\t\t1 75\tper bu\tb\t1\n\t\tCorn\t\t70\tper bu\tb\t1\n\t\tBarley\t\t80@90\tper bu\tb\t1\n\t\tRye\t\t80\tper bu\tb\t1\n\t\tOats\t\t40\tper bu\tb\t1\n\t\tPotatoes\t\t62½\tper bu\tb\t1\n\t\tClover Seed\t\t6@6 25\tper bu\tb\t1\n\t\tTimothy Seed\t\t4 50\tper bu\tb\t1\n\t\tApples\t\tGreen\t1 00\tper bu\tb\t1\n\t\tApples\t\tDried\t10c\tper bu\tb\t1\n\t\tPork\t\t$19\tper bbl\tb\t1\n\t\tButter\t\t20\tper lb\tb\t1\n\t\tEggs\t\t18\tper bu\tb\t1\n\t\tShoulders\t\t12½\tper lb\tb\t1\n\t\tMaple Sugar\t\t12½\tper lb\tb\t1\n\t\tLard\t\t14\tper lb\tb\t1\n\t\tTallow\t\t10\tper lb\tb\t1\n\t\tFeathers\t\t1 25\tper lb\tb\t1\n\t\tFeed\t\t1 60\tper bu\tb\t1\n\t\tHay\t\t20\tper ton\tb\t1\n\t\tHides\t\t5@6½\tper lb\tb\t1\n\t\tBeans\t\t2 75\tper bu\tb\t1\n\t\tCranberries\t\t12½c\tper quart\tb\t1\n\t\tOnions\t\t1 50\tper bu\tb\t1\n\t\tShingles\t\t2 25@4 00\tper M\tb\t1\nN\tThe market report is for Chase, Mich., which is likely the local market for the newspaper.",
+ "usage": {
+  "prompt_tokens": 4112,
+  "completion_tokens": 511,
+  "total_tokens": 4623,
+  "cost": 0.0004106,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0004106,
+   "upstream_inference_prompt_cost": 0.0003084,
+   "upstream_inference_completions_cost": 0.0001022
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 12.25,
+ "cost": 0.0004106,
+ "error": null,
+ "model": "mistralai/mistral-small-3.2-24b-instruct",
+ "id": "ML_sn85026421_18730828e1",
+ "extra": {}
+}

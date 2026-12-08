@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t2 3\nR\t2\t0.485 0.306 0.617 0.568\tL\tLancaster Markets.\tLancaster\t\t\n\t\tFlour\tbbl.\t80@80\tper\ts\t1\n\t\tWheat\tbu.\t93 1/2\tper\ts\t1\n\t\tCorn\t\"\t5(a@60\tper\ts\t1\n\t\tRye\t\"\t65@70\tper\ts\t1\n\t\tBarley\t\"\t10@10\tper\ts\t1\n\t\tOats\t\"\t40\tper\ts\t1\n\t\tPoultry\t\"\t50@60\tper\ts\t1\n\t\tOnions\t\"\t6@6\tper\ts\t1\n\t\tButter\tlb.\t28@30\tper\ts\t1\n\t\tLard\t\"\t16@18\tper\ts\t1\n\t\tHams\t\"\t18@20\tper\ts\t1\n\t\tSides\t\"\t1c@12\tper\ts\t1\n\t\tShoulders\t\"\t15@10\tper\ts\t1\n\t\tTallow\t\"\t8!0\tper\ts\t1\n\t\tMuss\t\"\t15\tper\ts\t1\n\t\tHay\tton\t10\tper\ts\t1\n\t\tPouches\t\"\t10\tper\ts\t1\nR\t3\t0.744 0.485 0.64 0.568\tD\tCincinnati Market.\tCincinnati\tMarch 7\t\t\n\t\tWheat\t\t\tdull and unchanged\t\t\t1\n\t\tCorn\t\t\t65@70\t\t\t1\n\t\tOats\t\t\t45@50\t\t\t1\n\t\tRye\t\t\tstill and unchanged\t\t\t1\n\t\tBarley\t\t\tneglected at 10, the latter an extreme rate for prime fall\t\t\t1\n\t\tMess pork\t\t\t?20 50\t\t\t1\n\t\tshoulders\t\t\t6!t50\t\t\t1\n\t\tbulk sides\t\t\t13c\t\t\t1\n\t\tBacon\t\t\t11.5c\t\t\t1\n\t\tclear sides\t\t\t15c\t\t\t1\n\t\tclear rib\t\t\t15c\t\t\t1\n\t\tcured hams\t\t\t17 3/4 c\t\t\t1\n\t\tLard (kettle)\t\t\t14c\t\t\t1\n\t\tLard (steam)\t\t\t13 1/2 c\t\t\t1\n\t\tcountry kettle corn\t\t\t13c\t\t\t1\n\t\tButter\t\t\t30 3/4 c\t\t\t1\n\t\tCheese\t\t\t17c\t\t\t1\n\t\tEggs\t\t\t27c\t\t\t1\n\t\tClover seed\t\t\t13@14c\t\t\t1\n\t\tTimothy\t\t\t$1 53/4 16\t\t\t1\n\t\tFlax\t\t\t$1 00@$2\t\t\t1\nR\t3\t0.485 0.568 0.617 0.617\tD\tYork Cattle Market.\tNew York\tMarch 7\t\t\n\t\tBeefs\t\t\t12!21c\t\t\t1\n\t\tfat cattle\t\t\t16\tper\ts\t1\n\t\tMissouri cattle\t7c wt\t15(a@15c\t\t\t1\n\t\tIllinois steers\t80 cwt\t14@14\t\t\t1\n\t\tIllinois steers\t7t.f cwt\t14@14\t\t\t1\nN\tImage 1 contains a Cincinnati market report; Image 2 contains Lancaster (local) and New York (distant) reports.",
+ "usage": {
+  "prompt_tokens": 2911,
+  "completion_tokens": 794,
+  "total_tokens": 3705,
+  "cost": 0.00047637,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00047637,
+   "upstream_inference_prompt_cost": 0.00026199,
+   "upstream_inference_completions_cost": 0.00021438
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 2.35,
+ "cost": 0.00047637,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_sn84024207_18700310e1",
+ "extra": {},
+ "input": "ocr_text"
+}

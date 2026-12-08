@@ -1,11 +1,11 @@
 {
  "ok": true,
- "text": "P\t1 3\nR\t1\t0.001 0.807 0.187 1.0\tL\tMARKET REPORT.\tO'Neill\t\t\tLocal list in the O'Neill Frontier. The heading and date are not in this region text, so the date is blank. Barley, Flour and Hay prices are OCR-doubtful.\n\tMARKET REPORT\tWheat\t\t$ 40\t\tu\t1\n\tMARKET REPORT\tRye\t\t30\t\tu\t1\n\tMARKET REPORT\tOats\t\t20\t\tu\t1\n\tMARKET REPORT\tCorn\t\t30\t\tu\t1\n\tMARKET REPORT\tBarley\t\t23&30\t\tu\t0\n\tMARKET REPORT\tPotatoes\t\t25\t\tu\t1\n\tMARKET REPORT\tOnions\t\t1.00\t\tu\t1\n\tMARKET REPORT\tButter\t\t10\t\tu\t1\n\tMARKET REPORT\tPeas\t\t\tu\t0\n\tMARKET REPORT\tDressed Hogs\t\t\tu\t0\n\tMARKET REPORT\tFlour\t\t2.00@8.25\t\tu\t0\n\tMARKET REPORT\tHay\t\t2.50\t\tu\t1\n\tMARKET REPORT\tGreen hides\t\t05\t\tu\t1\n\tMARKET REPORT\tDry hides\t\t08\t\tu\t1\nR\t3\t0.019 0.139 0.196 0.43\tL\tCaught-on-the-Fly\tO'Neill\tFriday, Oct. i), 1n85\t\tLocal prices in a short news item (\"Caught-on-the-Fly\"). Treated as local because it lists local buying prices. The date is OCR-garbled.\n\tCaught-on-the-Fly\tEggs\t\t10 cts\t\tu\t1\n\tCaught-on-the-Fly\tOats\t\t16 cts\t\tu\t1\n\tCaught-on-the-Fly\tWheat\t\t40 cts\t\tu\t1\n\tCaught-on-the-Fly\tlive\t\t25 cts\t\tu\t0\n\tCaught-on-the-Fly\tButter (printed as \"Halier\")\t\t?? cts\t\tu\t0\n\tCaught-on-the-Fly\tFat steers\t\t$3\t\tu\t1\n\tCaught-on-the-Fly\tHogs\t\t3.5? and 3.75\t\tu\t0\n\tCaught-on-the-Fly\tFat cows\t\t$2.50 and $2.00\t\tu\t1\nN\tPage 3 item: \"live\" for the first price is unclear and may be a misreading. The butter price is unreadable. The Page 1 Flour quote \"2.00@8.25\" looks like an OCR error for a lower second figure.",
+ "text": "P\t1 3\nR\t1\t0.001 0.86 0.187 0.99\tL\tMARKET REPORT.\tO'Neill\t\t\n\t\tWheat\t \t$ 40\t?\tu\t1\n\t\tRye\t\t30\t?\tu\t1\n\t\tOats\t\t20\t?\tu\t1\n\t\tCorn\t\t30\t?\tu\t1\n\t\tBarley\t\t23&30\t?\tu\t1\n\t\tPotatoes\t\t25\t?\tu\t1\n\t\tOnions\t\t1.00\t?\tu\t1\n\t\tButter\t\t10\t?\tu\t1\n\t\tFlour\t\t2.00@8.25\t?\tu\t0\n\t\tHay\t\t2.50\t?\tu\t1\n\t\tGreen hides\t\t05\t?\tu\t1\n\t\tDry hides\t\t08\t?\tu\t1\nR\t3\t0.019 0.25 0.196 0.37\tL\tCaught-on-the-Fly\tNeligh?\t\t\n\t\tCaught-on-the-Fly\tOats\t16\tcts\tu\t1\n\t\tCaught-on-the-Fly\tEggs\t10\tcts\tu\t1\n\t\tCaught-on-the-Fly\tWheat\t40\tcts\tu\t1\n\t\tCaught-on-the-Fly\tFat steers\t3\t?\tu\t1\n\t\tCaught-on-the-Fly\tHogs\t$3 5?\t?\tu\t0\n\t\tCaught-on-the-Fly\tHogs\t3.75\t?\tu\t1\n\t\tCaught-on-the-Fly\tFat cows\t2.50\t?\tu\t1\n\t\tCaught-on-the-Fly\tFat cows\t2.00\t?\tu\t1\nN\tPage 1 report has no date and no town line; O'Neill is inferred from the O'Neill agent in the adjacent timetable. Unlabeled \"08\" line and \"Dressed Hogs\" (no price) skipped. Barley \"23&30\" and Flour \"2.00@8.25\" copied as printed and may be OCR errors. Page 3 \"Caught-on-the-Fly\" items are short local quotes; the \"live 25 cts\" line and heifer price are illegible and not transcribed.",
  "usage": {
   "prompt_tokens": 2785,
-  "completion_tokens": 2693,
-  "total_tokens": 5478,
-  "cost": 0.001625,
+  "completion_tokens": 2512,
+  "total_tokens": 5297,
+  "cost": 0.0015345,
   "is_byok": false,
   "prompt_tokens_details": {
    "cached_tokens": 0,
@@ -14,20 +14,20 @@
    "video_tokens": 0
   },
   "cost_details": {
-   "upstream_inference_cost": 0.001625,
+   "upstream_inference_cost": 0.0015345,
    "upstream_inference_prompt_cost": 0.0002785,
-   "upstream_inference_completions_cost": 0.0013465
+   "upstream_inference_completions_cost": 0.001256
   },
   "completion_tokens_details": {
-   "reasoning_tokens": 1876,
+   "reasoning_tokens": 1862,
    "image_tokens": 0,
    "audio_tokens": 0
   }
  },
  "provider": "Claude Platform on AWS",
  "finish": "stop",
- "seconds": 12.43,
- "cost": 0.001625,
+ "seconds": 11.76,
+ "cost": 0.0015345,
  "error": null,
  "model": "anthropic/claude-haiku-5.5",
  "id": "ML_2010270509_18851009e1",

@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.588 0.0 0.733 0.253\tL\tVALENN A MARKET.\tValenna\tFebruary 14th\tEA VENN A MARKET. Buyers pay the following prices\tHeading OCR'd as \"EA VENN A MARKET\"; likely \"VALENN A MARKET\" or \"VALENTINE'S MARKET\" — town name uncertain. Source line: \"EAKEE WILSOK. February 14th, by Be-r\"\n\t\tproduce\tWheat\t\t$1 45\tper bu\tu\t1\n\t\tproduce\t\"Eye\" (Rye?)\t\t?\tper bu\tu\t0\n\t\tproduce\tCorn\t\t30c for ear, shelled\tper bu\tu\t1\n\t\tproduce\tOats\t\t85\tper bu\tu\t1\n\t\tproduce\tBarley\t\t70\tper bu\tu\t1\n\t\tproduce\tBuckwheat\t\t75@80\tper bu\tu\t1\n\t\tproduce\tFlour\t\t1 50@9 00\tper bu\tu\t1\n\t\tproduce\tBuckwheat Flour\t\t65c\tper lb\tu\t1\n\t\tproduce\tPotatoes\t\t45\tper bu\tu\t1\n\t\tproduce\tWhite Beans\t\t1 50@1 15\tper bu\tu\t1\n\t\tproduce\tGreen Apples\t\t75@1 00\tper bu\tu\t1\n\t\tproduce\tDried Apples\t\t?\tper bu\tu\t0\n\t\tproduce\tRags\t\t5\tper lb\tu\t1\n\t\tproduce\tHay\t\t$15 00@$15 00\tper ton\tu\t0\n\t\tproduce\tFlax Seed\t\t1 55@1 60\tper lb\tu\t1\n\t\tproduce\tFlax Straw\t\t?\tper ton\tu\t0\n\t\tproduce\tButter\t\t?\tper lb\tu\t0\n\t\tproduce\tCheese\t\t?\tper lb\tu\t0\n\t\tproduce\tEggs\t\t?\tper dz\tu\t0\n\t\tproduce\tBeef\t\t8@6\tper lb\tu\t0\n\t\tproduce\tTallow\t\t7\tper lb\tu\t1\n\t\tproduce\tPork\t\t?\tper lb\tu\t0\n\t\tproduce\tDressed Hogs\t\t5c\tper lb\tu\t1\n\t\tproduce\tHams\t\t8\tper lb\tu\t1\n\t\tproduce\tShoulders\t\t6?\tper lb\tu\t0\n\t\tproduce\tSides\t\t?\tper lb\tu\t0\n\t\tproduce\tLard\t\t$10\tper lb\tu\t0\n\t\tproduce\tHoney\t\t16@18\tper lb\tu\t1\n\t\tproduce\tBeeswax\t\t$30\tper lb\tu\t0\nN\tMany prices are illegible due to OCR noise; marked legible 0 where digits cannot be trusted. \"Eye\" is likely \"Rye\" but not certain. Cheese line includes \"Retails at 30c\". Source attribution line reads \"EAKEE WILSOK\" which may be a garbled name.",
+ "usage": {
+  "prompt_tokens": 1732,
+  "completion_tokens": 726,
+  "total_tokens": 2458,
+  "cost": 0.00036528,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00036528,
+   "upstream_inference_prompt_cost": 0.00010392,
+   "upstream_inference_completions_cost": 0.00026136
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "AkashML",
+ "finish": "stop",
+ "seconds": 2.66,
+ "cost": 0.00036528,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn83035083_18720222e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ },
+ "input": "ocr_text"
+}

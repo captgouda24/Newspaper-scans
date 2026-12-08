@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nR\t1\t0.666 0.569 0.835 0.834\tL\tTHE MARKETS.\tAshtabula\tAug. 30, 1873\tDealers pay the following prices.\t\n\tWheat\tNo. 2\t?\tper bu\tu\t0\n\tWheat\tNo. 1 Red\t?\tper bu\tu\t0\n\tCorn\tShelled\tMix?\t?\tper bu\tu\t0\n\tCorn\tIn the ear\t?\t?\tper bu\tu\t0\n\tOats\told\t40\tper bu\tu\t1\n\tBuckwheat\t?\t?\tper bu\tu\t0\n\tCheese\t?\t?\tper lb\tu\t0\n\tButter\tFancy\t? to ?\tper lb\tu\t0\n\tButter\t?\t?\tper lb\tu\t0\n\tLake\t?\t?\tper lb\tu\t0\n\tEggs\t?\t14 to 15\tper dz\tu\t1\n\tPotatoes\t?\t?\tper bu\tu\t0\n\tGrass Seed\t?\t?\tper lb\tu\t0\n\tHides\tFresh and salt\t?\tper lb\tu\t0\n\tWool\t?\t41 to 45\tper lb\tu\t1\nR\t1 2\t0.68 0.728 0.83 0.867\tD\tCHICAGO MARKET\tChicago\t\tFrom the Chicago Tribune.\t\nN\tAshtabula market prices are almost entirely illegible in the OCR; only Oats 40, Eggs 14 to 15, and Wool 41 to 45 are readable. Image 2 overlaps image 1 and contains no additional market content.",
+ "usage": {
+  "prompt_tokens": 2968,
+  "completion_tokens": 400,
+  "total_tokens": 3368,
+  "cost": 0.00032208,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00032208,
+   "upstream_inference_prompt_cost": 0.00017808,
+   "upstream_inference_completions_cost": 0.000144
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "AkashML",
+ "finish": "stop",
+ "seconds": 1.44,
+ "cost": 0.00032208,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn83035216_18730830e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ },
+ "input": "ocr_text"
+}

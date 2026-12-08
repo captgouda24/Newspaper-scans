@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.59 0.75 0.95 0.98\tL\tURBANA RETAIL MARKETS.\tUrbana\t\tCAREFULLY CORRECTED EVERY WEEK BY S. L. P. STONE. GROCER AND PROVISION DEALER URBANA. O.\n\t\tBarley nominal\t?\t?\tu\t0\n\t\tOats\t?\t?\tu\t0\n\t\tCorn Field\t?\t?\tu\t0\n\t\tCorn (car)\t40\t?\tper bu\tu\t1\n\t\tHay (Kewanee)\t?\t?\t?\t?\tu\t0\n\t\tRice (refined)\t?\t?\t?\t?\tu\t0\n\t\tWheat (brown)\t?\t?\t?\t?\tu\t0\n\t\tWool (New Orleans)\t45-50\t?\t?\t?\tu\t1\n\t\tPeaches (dried)\t12\t?\t?\t?\tu\t1\n\t\tApples (dried)\t5-6\t?\t?\t?\tu\t1\n\t\tSyrup\t13.12\t?\t?\t?\tu\t1\n\t\tCoffee\t?\t?\t?\t?\tu\t0\n\t\tOnions\t1.10\t?\t?\t?\tu\t1\n\t\tJava\t?\t?\t?\t?\tu\t0\n\t\tButter\t17.50\t?\t?\t?\tu\t1\n\t\tImperial Tea\t1.00\t?\t?\t?\tu\t1\n\t\tBrooms\t2.00-4.00\t?\t?\t?\tu\t1\n\t\tY. H. Tea\t1.25\t?\t?\t?\tu\t1\n\t\tBeeswax\t?\t?\t?\t?\tu\t0\n\t\tSalt\t?\t?\t?\t?\tu\t0\n\t\tCheese\t?\t?\t?\t?\tu\t0\n\t\tBran\t?\t?\t?\t?\tu\t0\n\t\tEggs\t?\t?\t?\t?\tu\t0\n\t\tFlour (hrlK)\t?\t?\t?\t?\tu\t0\n\t\tFlour (superfine)\t?\t?\t?\t?\tu\t0\n\t\tFlour (extra family)\t?\t?\t?\t?\tu\t0\n\t\tFlour (middling)\t1.70\t?\tper lb\tu\t1\n\t\tFlour (middling)\t1.73\t?\tper lb\tu\t1\n\t\tBeef (ult)\t?\t?\t?\t?\tu\t0\n\t\tFish (mackerel)\t?\t?\t?\t?\tu\t0\n\t\tFish (lake)\t?\t?\t?\t?\tu\t0\n\t\tTallow\t?\t?\t?\t?\tu\t0\n\t\tDried beef\t?\t?\t?\t?\tu\t0\n\t\tPotatoes (new)\t?\t?\t?\t?\tu\t0\n\t\tMeal\t?\t?\t?\t?\tu\t0\n\t\tFlax Seed\t1.50\t?\tper bu\tu\t1\n\t\tTimothy\t?\t?\t?\t?\tu\t0\n\t\tClover\t?\t?\t?\t?\tu\t0\n\t\tWood\t3.00\t?\tper cord\tu\t1\n\t\tWood\t4.00\t?\tper cord\tu\t1\n\t\tCoal\t?\t?\t?\t?\tu\t0\n\t\tCoal\t?\t?\t?\t?\tu\t0\n\t\tSheep pelts\t?\t?\t?\t?\tu\t0\n\t\tHams\t?\t?\t?\t?\tu\t0\n\t\tChickens\t5\t?\tper lb\tu\t1\n\t\tRice\t10.00-12.00\t?\t?\t?\tu\t1\n\t\tOil (per gal)\t40\t?\t?\t?\tu\t1\n\t\tWhiskey (corn)\t1.00\t?\t?\t?\tu\t1\n\t\tWhiskey (flour)\t5.00\t?\t?\t?\tu\t1\n\t\tFeathers\t44-50\t?\tper lb\tu\t1\nN\tThe OCR is very noisy; many prices are illegible or contain fragments of other words. Wheat and Wool prices are partially legible.",
+ "usage": {
+  "prompt_tokens": 2284,
+  "completion_tokens": 1006,
+  "total_tokens": 3290,
+  "cost": 0.0004822,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 960,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0004822,
+   "upstream_inference_prompt_cost": 0.0001804,
+   "upstream_inference_completions_cost": 0.0003018
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "CoreWeave",
+ "finish": "stop",
+ "seconds": 6.49,
+ "cost": 0.0004822,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_sn85026309_18711227e1",
+ "extra": {},
+ "input": "ocr_text"
+}

@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nR\t2\t0.726 0.40 0.864 0.61\tL\tPAINESVILLE MARKET.\tPainesville\tOct. 20\tJournal Office\tMarket report of the Journal; buying and selling columns printed side by side, so side is unspecified. OCR of values partly garbled.\n\t\tFlour\tXX Spring Wheat\t6 50\t\tu\t1\n\t\tFlour\tXX Red Winter\t7 00\t\tu\t1\n\t\tFlour\tXXX Amber\t8 0?\t\tu\t0\n\t\tFlour\tXXX White\t9 00\t\tu\t1\n\t\tFlour\tFine\t5 00\t\tu\t1\n\t\tFlour\tGraham\t4 00\tper cwt\tu\t1\n\t\tFlour\tBuckwheat\t5 00\tper cwt\tu\t1\n\t\tCorn Meal\tcar\t1 60\tper cwt\tu\t1\n\t\tChop Feed\tcar\t1 50@1 60\tper cwt\tu\t1\n\t\tSalt\t\t2 60\tper bbl\tu\t1\n\t\tMackerel\tNo. 1\t1S 09\tper bbl\tu\t0\n\t\tWhite Fish\tNo. 1\t6 50\tper bbl\tu\t1\n\t\tTrout\tNo. 1\t? 40\t\tu\t0\n\t\tPotatoes\tcar\t45\tper bu\tu\t1\n\t\tPotatoes\tstore\t60\tper bu\tu\t1\n\t\tWheat\tWhite, new\t1 40@1 50\t\tu\t1\n\t\tWheat\tRed\t1 30@1 40\t\tu\t1\n\t\tCorn\tshelled\t65@74\t\tu\t1\n\t\tCorn\tear\t2 70\t\tu\t1\n\t\tBuckwheat\t\t7?\t\tu\t0\n\t\tOats\t\t37@43\t\tu\t1\n\t\tButter\t\t22\t\tu\t1\n\t\tLard\t\t10@14\t\tu\t1\n\t\tCheese\t\t13@15\t\tu\t1\n\t\tTallow\t\t6\t\tu\t1\n\t\tChickens\tlive\t14@19\tper lb\tu\t1\n\t\tHams\t\t16\t\tu\t1\n\t\tShoulders\t\t13\t\tu\t1\n\t\tDressed Hogs\t\t5 00\t\tu\t1\n\t\tBeef\t\t6 00@7 00\t\tu\t1\n\t\tEggs\t\t?\t\tu\t0\n\t\tBeans\t\t1 20@2 00\tper bu\tu\t1\n\t\tApples\tGreen\t50@60\t\tu\t1\n\t\tHay\t\t12 00\t\tu\t1\n\t\tQuinces\t\t1 00@1 50\t\tu\t1\nR\t2\t0.726 0.61 0.864 0.68\tD\tCLEVELAND MARKET\tCleveland\tOct. 20\t\t\t\nR\t2\t0.726 0.68 0.864 0.72\tD\tCINCINNATI MARKET\tCincinnati\tOct. 20\t\t\t\nR\t2\t0.726 0.72 0.864 0.75\tD\tTOLEDO MARKET\tToledo\tOct. 20\t\t\t\nN\tPaineville table has separate Buying and Selling headings but OCR values cannot be assigned to columns, so side is unspecified. Some prices (Corn Meal, Chop Feed, Quinces, Beans, Green Apples) have run-together second values. Cleveland, Cincinnati and Toledo are big-city reports and are noted only.",
+ "usage": {
+  "prompt_tokens": 4753,
+  "completion_tokens": 4130,
+  "total_tokens": 8883,
+  "cost": 0.0025403,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0025403,
+   "upstream_inference_prompt_cost": 0.0004753,
+   "upstream_inference_completions_cost": 0.002065
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3136,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 18.68,
+ "cost": 0.0025403,
+ "error": null,
+ "model": "anthropic/claude-haiku-5.5",
+ "id": "ML_sn84028193_18711021e1",
+ "extra": {},
+ "input": "ocr_text"
+}

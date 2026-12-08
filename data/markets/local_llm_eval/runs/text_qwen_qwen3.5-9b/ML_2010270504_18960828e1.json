@@ -1,34 +1,34 @@
 {
- "ok": true,
- "text": "P\t1\nR\t1\t0.0 0.95 0.15 0.95\tD\tCHICAGO GRAIN\tChicago\tAug. 20\t\t\n\t\tWheat\tSep t.\t5635oc\tper bu\tu\t0\n\t\tWheat\tDec.\t5059c\tper bu\tu\t0\n\t\tWheat\tCash No. 2 red\t?\tper bu\tu\t0\nR\t1\t0.0 0.95 0.15 0.95\tD\tSOUTH OMAHA LIVE STOCK\tSouth Omaha\tAug. 20\t\t\n\t\tCattle\tstronger native beef steers\t$3.40@3.50\tper head\tu\t0\n\t\tCattle\twestern steers\t$2.75@3.63\tper head\tu\t0\n\t\tCattle\tTexas steers\t$2.10@2.90\tper head\tu\t0\n\t\tCattle\tcows and heifers\t$2.00@3.00\tper head\tu\t0\n\t\tCattle\tcanners\t$1.50@2.00\tper head\tu\t0\n\t\tCattle\tstockers and feeders\t$2.75@3.50\tper head\tu\t0\n\t\tCattle\tcalves\t$3.10@5.25\tper head\tu\t0\n\t\tCattle\tbulls, stags, etc.\t?\tper head\tu\t0\n\t\tHogs\theavy\t$2.65@2.80\tper head\tu\t0\n\t\tHogs\tmixed\t$2.70@2.80\tper head\tu\t0\n\t\tHogs\tlight\t$2.80@2.90\tper head\tu\t0\n\t\tSheep\tfair to choice natives\t$2.60@3.25\tper head\tu\t0\n\t\tSheep\tfair to choice westerns\t$2.00@3.00\tper head\tu\t0\n\t\tSheep\tcommon and stock sheep\t$1.00@2.65\tper head\tu\t0\nR\t1\t0.0 0.95 0.15 0.95\tD\tCHICAGO LIVE STOCK\tChicago\tAug. 20\t\t\n\t\tHogs\tlight\t$3.25@3.50\tper head\tu\t0\n\t\tHogs\tmixed\t$2.90@3.50\tper head\tu\t0\n\t\tHogs\theavy\t$2.90@3.50\tper head\tu\t0\n\t\tCattle\tbeeves\t$3.10@4.80\tper head\tu\t0\n\t\tCattle\tcows and heifers\t$1.20@3.90\tper head\tu\t0\n\t\tCattle\tTexas steers\t$2.40@3.25\tper head\tu\t0\n\t\tCattle\twesterns\t$2.70@3.85\tper head\tu\t0\n\t\tSheep\t?\t?\t?\t?\tu\t0\nN\t1\tThe text contains distant market reports (Chicago, South Omaha) and an advertisement for Dr. King's New Discovery. No local market prices were found.",
+ "ok": false,
+ "text": "",
  "usage": {
-  "prompt_tokens": 2381,
-  "completion_tokens": 741,
-  "total_tokens": 3122,
-  "cost": 0.00029501,
+  "prompt_tokens": 2380,
+  "completion_tokens": 16000,
+  "total_tokens": 18380,
+  "cost": 0.004238,
   "is_byok": false,
   "prompt_tokens_details": {
-   "cached_tokens": 0,
+   "cached_tokens": 576,
    "cache_write_tokens": 0,
    "audio_tokens": 0,
    "video_tokens": 0
   },
   "cost_details": {
-   "upstream_inference_cost": 0.00029501,
-   "upstream_inference_prompt_cost": 0.000202385,
-   "upstream_inference_completions_cost": 9.2625e-05
+   "upstream_inference_cost": 0.004238,
+   "upstream_inference_prompt_cost": 0.000238,
+   "upstream_inference_completions_cost": 0.004
   },
   "completion_tokens_details": {
-   "reasoning_tokens": 0,
+   "reasoning_tokens": 16000,
    "image_tokens": 0,
    "audio_tokens": 0
   }
  },
- "provider": "PrimeIntellect",
- "finish": "stop",
- "seconds": 4.54,
- "cost": 0.00029501,
- "error": null,
+ "provider": "Parasail",
+ "finish": "length",
+ "seconds": 146.24,
+ "cost": 0.004238,
+ "error": "empty reply",
  "model": "qwen/qwen3.5-9b",
  "id": "ML_2010270504_18960828e1",
  "extra": {},

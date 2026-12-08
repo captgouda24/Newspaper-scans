@@ -1,22 +1,22 @@
 {
  "ok": true,
- "text": "P\t8\nN\tNo market reports found in the provided OCR text. The text contains medical advertisements and hospital information.",
+ "text": "P\t8\nR\t8\t0.729 0.75 0.961 0.90\tL\tHogs an\t[not specified]\t\tBought and highest market prices paid\tnote: Fragmentary text; appears to be a dealer's advertisement for hogs.\nN\tOCR is very noisy; text is highly fragmented and likely part of a business card or small ad.",
  "usage": {
   "prompt_tokens": 1455,
-  "completion_tokens": 26,
-  "total_tokens": 1481,
-  "cost": 0.0001533,
+  "completion_tokens": 89,
+  "total_tokens": 1544,
+  "cost": 9.364772e-05,
   "is_byok": false,
   "prompt_tokens_details": {
-   "cached_tokens": 0,
+   "cached_tokens": 768,
    "cache_write_tokens": 0,
    "audio_tokens": 0,
    "video_tokens": 0
   },
   "cost_details": {
-   "upstream_inference_cost": 0.0001533,
-   "upstream_inference_prompt_cost": 0.0001455,
-   "upstream_inference_completions_cost": 7.8e-06
+   "upstream_inference_cost": 9.364772e-05,
+   "upstream_inference_prompt_cost": 6.990252e-05,
+   "upstream_inference_completions_cost": 2.37452e-05
   },
   "completion_tokens_details": {
    "reasoning_tokens": 0,
@@ -24,10 +24,10 @@
    "audio_tokens": 0
   }
  },
- "provider": "CoreWeave",
+ "provider": "Io Net",
  "finish": "stop",
- "seconds": 0.61,
- "cost": 0.0001533,
+ "seconds": 2.38,
+ "cost": 9.364772e-05,
  "error": null,
  "model": "google/gemma-4-26b-a4b-it",
  "id": "ML_2010270504_19150528e1_R",

@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3 3 3 3 3\nR\t3\t0.85 0.35 0.97 0.79\tD\tCincinnati Marktbericht.\tCincinnati\tCincinnati, 13. Oktober 1879\t\t\t\nR\t3\t0.85 0.83 0.97 0.89\tD\tPittsburger Viehmarkt.\tPittsburg\tPittsburg, 13. Okt. 1879\t\t\t\nR\t3\t0.87 0.94 0.97 0.98\tL\tColumbus Marktbericht.\tColumbus\tColumbus, 14. Okt. 1879\t\tColumbus is the paper's own town.\t\n\t\tMehl\t\t$6.00—6.50\t\tu\t1\n\t\tWeizen\t\t$1.00—$1.05\t\tu\t1\n\t\tKorn\t\t40—45 Cts.\t\tu\t1\n\t\tRoggen\t\t60—65\t\"\tu\t1\n\t\tHafer\t\t30—35\t\"\tu\t1\n\t\tWhisky\t\t$1.50—3.00\t\"\tu\t1\n\t\tSalzpr. Faß\t\t1.45—1.35\t\tu\t1\n\t\tKartoffeln\t\t60—70 Cts.\t\tu\t1\n\t\tEier\t\t15—18\t\"\tu\t1\n\t\tButter\t\t18—20\t\"\tu\t1\n\t\tSchinken\t\t10—12\t\tu\t1\n\t\tSchultern\t\t6—8\t\"\tu\t1\n\t\tSchmalz\t\t6—8\t\"\tu\t1\n\t\tHeu\t\t$12.00—14.00\t\"\tu\t1\nN\tCincinnati and Pittsburg reports are distant (no rows). New York Gelmarkt is bond prices, not a produce market, so skipped. Columbus Salzpr. Faß is printed 1.45—1.35 (second figure lower than first), transcribed as printed. Ditto marks (\") transcribed as printed in per_text.",
+ "usage": {
+  "prompt_tokens": 5915,
+  "completion_tokens": 4116,
+  "total_tokens": 10031,
+  "cost": 0.0026495,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0026495,
+   "upstream_inference_prompt_cost": 0.0005915,
+   "upstream_inference_completions_cost": 0.002058
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3543,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 19.87,
+ "cost": 0.0026495,
+ "error": null,
+ "model": "anthropic/claude-haiku-5.5",
+ "id": "ML_sn85025948_18791016e1",
+ "extra": {}
+}

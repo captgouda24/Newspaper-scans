@@ -1,0 +1,44 @@
+{
+ "ok": true,
+ "text": "{\"market_report\": \"none\", \"local_quarters\": [], \"confidence\": \"high\"}",
+ "usage": {
+  "prompt_tokens": 10932,
+  "completion_tokens": 166,
+  "total_tokens": 11098,
+  "cost": 0.00071568,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00071568,
+   "upstream_inference_prompt_cost": 0.00065592,
+   "upstream_inference_completions_cost": 5.976e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 145,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 4.8,
+ "cost": 0.00071568,
+ "error": null,
+ "verdict": {
+  "market_report": "none",
+  "local_quarters": [],
+  "confidence": "high"
+ },
+ "reasoning_tokens": 145,
+ "model": "qwen/qwen4-35b-a3b",
+ "issue": "ML_sn88059319_18960828e1",
+ "page_seq": 2,
+ "page_id": "sn88059319_18960828_e1_s02",
+ "images": 5,
+ "extra": {}
+}

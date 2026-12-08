@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3 3 4 4 4\nR\t3\t0.18 0.46 0.30 0.55\tL\tEATON MARKET.\tEaton\t\t\tRevised weekly by George Lockwood, wholesale and retail dealer in family groceries and fine teas\tDealer's buying and selling list set as a table; Eaton is the paper's own town. No date printed in the box.\n\t\tFlour\tper bbl\t5 50\t\tb\t1\n\t\tFlour\tper bbl\t5 75\t\ts\t1\n\t\tPotatoes\t\t60\tper bushel\ts\t1\n\t\tWheat\t\t1 10\tdo\tb\t1\n\t\tCorn\t\t40\tdo\tb\t1\n\t\tClover Seed\t\t6 20\tdo\tb\t1\n\t\tButter\t\t16\tper lb\tb\t1\n\t\tButter\t\t20\tper lb\ts\t1\n\t\tLard\t\t10\tper lb\tb\t1\n\t\tLard\t\t15\tper lb\ts\t1\n\t\tEggs\t\t12½\tper doz\tb\t1\n\t\tEggs\t\t15\tper doz\ts\t1\n\t\tMolasses\t\t20\tper quart\ts\t1\n\t\tNew Orleans\t\t25\tdo\ts\t1\n\t\tSyrup\t\t30@35\tdo\ts\t1\n\t\tSugar\t\t12½@13¾?\tper lb\ts\t0\n\t\tCorn Meal\t\t1¼?\tper lb\ts\t0\n\t\tTea\t\t1 60@2 00\tper lb\ts\t1\n\t\tSalt\t\t2 75\tper bbl\ts\t1\n\t\tMackerel\tsingle\t10@16\t\ts\t1\n\t\tMackerel\tdo by the kit\t2 00\t\ts\t1\n\t\tWhite fish\tsingle\t12½\t\ts\t1\n\t\tHay\t\t16 00\tper ton\ts\t1\nR\t4\t0.47 0.05 0.58 0.67\tD\tCINCINNATI MARKETS\tCincinnati\t\t\t\nN\tImage 2 is a grocery advertisement, not a market report. The Cincinnati report is a distant city market and is noted only. Sugar and corn meal prices are uncertain OCR and marked illegible. Potatoes-to-wheat/corn/clover \"do\" units are taken from the preceding \"per bushel\" line.",
+ "usage": {
+  "prompt_tokens": 6987,
+  "completion_tokens": 3923,
+  "total_tokens": 10910,
+  "cost": 0.0026602,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0026602,
+   "upstream_inference_prompt_cost": 0.0006987,
+   "upstream_inference_completions_cost": 0.0019615
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3261,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 18.0,
+ "cost": 0.0026602,
+ "error": null,
+ "model": "anthropic/claude-haiku-5.5",
+ "id": "ML_sn85034457_18710914e1",
+ "extra": {}
+}

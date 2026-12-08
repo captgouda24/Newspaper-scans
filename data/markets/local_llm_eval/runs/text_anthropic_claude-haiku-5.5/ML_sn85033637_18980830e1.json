@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t4 5\nR\t4\t0.55 0.66 0.71 0.95\tL\tHILLSDALE MARKETS.\tHillsdale\tCorrected every Monday\t\tPrices paid for produce from wagons. Corrected by \"FrUbleAc Klnyon\" (OCR; name uncertain). Some prices illegible.\n\tProduce paid\tButter\t \t14@15\tper lb\tb\t1\n\tProduce paid\tPotatoes\t \tS?a 80\tper bush\tb\t0\n\tProduce paid\tEggs\t \t11\tper doz\tb\t1\n\tProduce paid\tHoney\t \t10a\tper lb\tb\t0\n\tProduce paid\tBeans\t \t80\tper bush\tb\t1\n\tProduce paid\tCheese\t \t?\tper lb\tb\t0\n\tDried fruit\tApples, evaporated\t \t8@?\tper lb\ts\t0\n\tDried fruit\tApples, quartered\t \t8\tper lb\ts\t1\n\tDried fruit\tCherries\t \tB&\tper lb\ts\t0\n\tDried fruit\tPeaches\t \tW4\tper lb\ts\t0\n\tProduce paid\tGreen apples\t \t7?\tper bbl\tb\t0\n\tProduce paid\tCorn, ear\t \t0vj\tper bush\tb\t0\n\tProduce paid\tCorn, shelled\t \t35@?\tper bush\tb\t0\n\tProduce paid\tOats\t \t?\tper bush\tb\t0\n\tProduce paid\tRye\t \t?\tper bush\tb\t0\n\tProduce paid\tWheat\tWhite, 58 lb test\t?\tper bus\tb\t0\n\tProduce paid\tWheat\tRed, 59 lb test\t?\tper bus\tb\t0\n\tProduce paid\tHay\t \t5 00@8 00\tper ton\tu\t0\n\tProduce paid\tClover seed\t \tt 0062 S 28\tper bush\tu\t0\n\tProduce paid\tTimothy seed\tselling\t1 60\tper bush\ts\t1\n\tRetail prices\tFlour\tFamily\t4 40\tper bbl\ts\t0\n\tRetail prices\tFlour\tPatent\t4 a\tper bbl\ts\t0\n\tRetail prices\tCorn meal\t \t100\tper cwt\ts\t0\nN\tWheat-to-retail and seed lines are heavily garbled in OCR; prices with legible 0 are partial or unreadable. Page 5 region has classified ads and local news only, no market report.",
+ "usage": {
+  "prompt_tokens": 3244,
+  "completion_tokens": 2820,
+  "total_tokens": 6064,
+  "cost": 0.0017344,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0017344,
+   "upstream_inference_prompt_cost": 0.0003244,
+   "upstream_inference_completions_cost": 0.00141
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2020,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 12.52,
+ "cost": 0.0017344,
+ "error": null,
+ "model": "anthropic/claude-haiku-5.5",
+ "id": "ML_sn85033637_18980830e1",
+ "extra": {},
+ "input": "ocr_text"
+}

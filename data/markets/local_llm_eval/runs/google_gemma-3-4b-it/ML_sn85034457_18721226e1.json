@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t2\t0.532 0.402 0.697 0.663\tL\tOSKALOOSA MARKETS.\tOskaloosa\tCorrected Wednesday\t\t\n\t\tBUTTER\t...\t15.25\tlb\t1\t1\n\t\tMOLASSES\t...\t60.75\tlb\t1\t1\n\t\tWHEAT\t...\t60@65\tbu\tb\t1\n\t\tOATS\t...\t50@55\tbu\tb\t1\n\t\tSHORL DERS\t...\t25@30\tlb\tb\t1\n\t\tPORK\t...\t8.50@9.00\tlb\tb\t1\n\t\tHOGS\t...\t5.00@5.25\tlb\tb\t1\n\t\tFLOUR\t...\t12.00\tbu\tb\t1\n\t\tRYE\t...\t2.50@3.00\tbu\tb\t1\n\t\tCOURN\t...\t1.50@1.75\tbu\tb\t1\n\t\tEGGS\t...\t5.00@6.00\tdoz\tb\t1\n\t\tHONEY\t...\t2.00@2.50\tlb\tb\t1\n\t\tSAKE\t...\t1.00@1.25\tlb\tb\t1\n\t\tNOTES\t...\t...\t...\t...\t...\t...\t1\nN\tnotes (odd)\tThe image contains no explicit market reports.\t\nR\t4\t0.422 0.583 0.587 0.999\tD\tCHICAGO GRAIN\tChicago\t\t\t\n\t\tWHEAT\t...\t1.80\tbu\tb\t1\n\t\tOATS\t...\t1.25\tbu\tb\t1\n\t\tBARLEY\t...\t1.10\tbu\tb\t1\n\t\tPORK\t...\t7.00@7.25\tlb\tb\t1\n\t\tHOGS\t...\t5.00@5.25\tlb\tb\t1\n\t\tFLOUR\t...\t12.00\tbu\tb\t1\n\t\tCOURN\t...\t1.50@1.75\tbu\tb\t1\n\t\tEGGS\t...\t5.00@6.00\tdoz\tb\t1\n\t\tNOTES\t...\t...\t...\t...\t...\t...\t1\nR\t4\t0.423 0.552 0.587 0.814\tD\tCHICAGO GRAIN\tChicago\t\t\t\n\t\tWHEAT\t...\t1.80\tbu\tb\t1\n\t\tOATS\t...\t1.25\tbu\tb\t1\n\t\tBARLEY\t...\t1.10\tbu\tb\t1\n\t\tPORK\t...\t7.00@7.25\tlb\tb\t1\n\t\tHOGS\t...\t5.00@5.25\tlb\tb\t1\n\t\tFLOUR\t...\t12.00\tbu\tb\t1\n\t\tCOURN\t...\t1.50@1.75\tbu\tb\t1\n\t\tEGGS\t...\t5.00@6.00\tdoz\tb\t1\n\t\tNOTES\t...\t...\t...\t...\t...\t...\t1",
+ "usage": {
+  "prompt_tokens": 1803,
+  "completion_tokens": 781,
+  "total_tokens": 2584,
+  "cost": 0.00016825,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00016825,
+   "upstream_inference_prompt_cost": 9.015e-05,
+   "upstream_inference_completions_cost": 7.81e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 12.83,
+ "cost": 0.00016825,
+ "error": null,
+ "model": "google/gemma-3-4b-it",
+ "id": "ML_sn85034457_18721226e1",
+ "extra": {}
+}

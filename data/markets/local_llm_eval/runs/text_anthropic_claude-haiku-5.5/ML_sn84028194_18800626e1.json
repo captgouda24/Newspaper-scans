@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nR\t1\t0.722 0.37 0.857 0.52\tL\tPAINESV'LE MARKET.\tPainesville\tFriday, June th?S, 1880\tOffice of Northern Ohio Journal\tBuying/selling column header OCR'd as \"lying. Selling\"; side unspecified. Prices are a dealer's list; per units mostly not printed.\n\t\tFlour\tXX Red Winter\t6 00\tper bbl\tu\t1\n\t\tFlour\tXXX Amber\t8 00\t\tu\t1\n\t\tFlour\tXiX White Wheat\t7 00\t\tu\t1\n\t\tGraham Flour\t\t7 00\tper bbl\tu\t1\n\t\tCorn Meal\t\t1 10\tper cwt\tu\t1\n\t\tBran\t\t90\tper cwt\tu\t1\n\t\tChop Feed\t\t1 ?0\tper cwt\tu\t0\n\t\tSalt\t\t1 60\tper dol?\tu\t0\n\t\tMackerel\t\t16 00\tper bbl?\tu\t0\n\t\tNo.1 White Fish\t\t6 60\tper bbl\tu\t1\n\t\tNo.1 Trout\t\t5?5\tper bbl\tu\t0\n\t\tWhite Wheat\t\t1 05\t\tu\t1\n\t\tRye\t\t60\t\tu\t1\n\t\tCorn, shelled\t\t48\t\tu\t1\n\t\tEar Corn\t\t48\tper 10 lbs\tu\t1\n\t\tOats\t\t85\t\tu\t1\n\t\tButter\t\t1 15\t\tu\t0\n\t\tLard\t\t7 10\t\tu\t0\n\t\tCheese\t\t12@16\t\tu\t1\n\t\tTallow\t\t5@6\t\tu\t1\n\t\tChickens\t\t1 10\tper lb?\tu\t0\n\t\tHams\t\t10@14\t\tu\t1\n\t\tDressed Hogs\t\t6 00\t\tu\t1\n\t\tBeef\t\t4?@6 00\t\tu\t0\n\t\tEggs\t\t12@15\t\tu\t1\n\t\tPotatoes\t\t80?40\t\tu\t0\n\t\tBeans\t\t1 00@1 25\t\tu\t1\n\t\tDried Apples\t\t7@10\t\tu\t1\n\t\tHay\t\t8 00@10 00\t\tu\t1\nR\t1\t0.73 0.50 0.85 0.78\tD\tCLEVELAND MARKET\tCleveland\t\t\tBig-city wholesale report (Cleveland); distant, no rows transcribed. Same report appears in both images.\nN\tImages 1 and 2 overlap: the Painesville list is printed in both; the Cleveland market continues into image 2. Painesville side (buying/selling) is not clearly printed.",
+ "usage": {
+  "prompt_tokens": 4398,
+  "completion_tokens": 2970,
+  "total_tokens": 7368,
+  "cost": 0.0019248,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0019248,
+   "upstream_inference_prompt_cost": 0.0004398,
+   "upstream_inference_completions_cost": 0.001485
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2200,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 13.31,
+ "cost": 0.0019248,
+ "error": null,
+ "model": "anthropic/claude-haiku-5.5",
+ "id": "ML_sn84028194_18800626e1",
+ "extra": {},
+ "input": "ocr_text"
+}

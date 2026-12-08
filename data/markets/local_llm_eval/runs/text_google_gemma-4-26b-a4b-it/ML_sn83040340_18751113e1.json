@@ -1,11 +1,11 @@
 {
  "ok": true,
- "text": "P\t3\nR\t3\t0.409 0.034 0.567 0.269\tL\tIOLA MARKET.\tIola\t\n\t\tLive hogs\t \t6.50\t \tu\t1\n\t\tDressed hogs\t \t8.00\t \tu\t1\n\t\tHogs, medium\t \t20 to 30\t \tu\t1\n\t\tFat cattle\t \t20 to 50\t \tu\t1\n\t\tWheat, best\t \t1.20\t \tu\t1\n\t\tWheat, 2nd best\t \t1.00\t \tu\t1\n\t\tCorn\t \t \t \tu\t1\n\t\tOats\t \t \t20c\t \tu\t1\n\t\tGreen Apples\t \t \t1.00 to 1.50\t \tu\t1\n\t\tBeans (Dry)\t \t \t1.50\t \tu\t1\n\t\tBeets\t \t \t \tu\t1\n\t\tTurnips\t \t \t \tu\t1\n\t\tButter, 1st quality\t \t \t13c\t \tu\t1\n\t\tButter, 2nd quality\t \t \t \tu\t1\n\t\tIrish potatoes\t \t \t2?\t \tu\t1\n\t\tChickens, live, per dozen\t \t \t \tu\t1\n\t\tGreen corn\t \t \t \tu\t1\n\t\tCorn, flint\t \t \t10c\t \tu\t1\n\t\tHickory\t \t \t \tu\t1\n\t\tOak timber\t \t \t2.50\t \tu\t1\n\t\tBarley\t \t \t2.70\t \tu\t1\n\t\tIola Mills, No. 2\t \t \t4.00\t \tu\t1\n\t\tIola Mills, No. 3\t \t \t3.25\t \tu\t1\n\t\tCorn meal per 100 pounds\t \t \t1.00\t \tu\t1\n\t\tLard per pound\t \t \t1?c\t \tu\t1\n\t\tUncured hams\t \t \t17c\t \tu\t1\n\t\tChoicesteak\t \t \t \tu\t1\n\t\tHam, kind, per pound\t \t \t \tu\t1\n\t\tSecond kind per pound\t \t \t \tu\t1\nN\tOCR is very noisy; prices for butter, potatoes, and lard contain questionable digits.",
+ "text": "P\t3\nR\t3\t0.409 0.034 0.567 0.269\tL\tIOLA MARKET.\tIola\tCorrected weekly\t\t\n\t\tCATTLE AND HOGS\t \t \t \t \n\t\tLive hogs\t\t6.50\t\tb\t1\n\t\tDressed hogs\t\t8.00\t\tb\t1\n\t\tMed. hogs\t\t30.00\t\tb\t1\n\t\tFat cattle\t\t2.50\t\tb\t1\n\t\tGRAIN\t \t \t \t \n\t\tWheat, best\t\t1.20\t\tb\t1\n\t\tWheat, 2nd best\t\t1.00\t\tb\t1\n\t\tCorn\t\t?\t\tb\t1\n\t\tOats\t\t20c\t\tb\t1\n\t\tFRUIT\t \t \t \t \n\t\tGreen Apples\t\t1.00/1.50\t\tb\t1\n\t\tBeans (Dry)\t\t1.50/1.00\t\tb\t1\n\t\tMelons\t\t?\t\tb\t1\n\t\tTurnips\t\t?\t\tb\t1\n\t\tBUTTER\t \t \t \t \n\t\tButter, 1st quality\t\t13c\t\tb\t1\n\t\tButter, 2nd quality\t\t?\t\tb\t1\n\t\tIrish potatoes\t\t2?\t\tb\t1\n\t\tEggs\t\t?\t\tb\t1\n\t\tChickens, live, per dozen\t\t?\t\tb\t1\n\t\tWOOD\t \t \t \t \n\t\tHickory\t\t?\t\tb\t1\n\t\tOak, White\t\t2.50/2.70\t\tb\t1\n\t\tALT.\t \t \t \t \n\t\tOak, White\t\t2.50/2.70\t\tb\t1\n\t\tnote\tThe OCR is very noisy; prices for corn, apples, and some others are illegible.\nR\t3\t0.409 0.034 0.567 0.269\tL\tPROVISIONS AT RETAIL\tIola\t \t\t\n\t\tCorn meal per 100 pounds\t\t1.00\t\tb\t1\n\t\tLard per pound\t\t?\t\tb\t1\n\t\tUncured hams\t\t17c\t\tb\t1\n\t\tChoicesteak\t\t?\t\tb\t1\n\t\tHam, 1st Kilo per pound\t\t?\t\tb\t1\n\t\tHam, 2nd Kilo per pound\t\t?\t\tb\t1",
  "usage": {
   "prompt_tokens": 3157,
-  "completion_tokens": 610,
-  "total_tokens": 3767,
-  "cost": 0.0003472335,
+  "completion_tokens": 559,
+  "total_tokens": 3716,
+  "cost": 0.000335529,
   "is_byok": false,
   "prompt_tokens_details": {
    "cached_tokens": 896,
@@ -14,9 +14,9 @@
    "video_tokens": 0
   },
   "cost_details": {
-   "upstream_inference_cost": 0.0003472335,
+   "upstream_inference_cost": 0.000335529,
    "upstream_inference_prompt_cost": 0.0002072385,
-   "upstream_inference_completions_cost": 0.000139995
+   "upstream_inference_completions_cost": 0.0001282905
   },
   "completion_tokens_details": {
    "reasoning_tokens": 0,
@@ -26,8 +26,8 @@
  },
  "provider": "NextBit",
  "finish": "stop",
- "seconds": 3.32,
- "cost": 0.0003472335,
+ "seconds": 3.15,
+ "cost": 0.000335529,
  "error": null,
  "model": "google/gemma-4-26b-a4b-it",
  "id": "ML_sn83040340_18751113e1",

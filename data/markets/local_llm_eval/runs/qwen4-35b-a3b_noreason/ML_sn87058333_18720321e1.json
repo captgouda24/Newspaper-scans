@@ -1,0 +1,39 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.52 0.26 0.95 0.53\tL\tTOLEDO MARKET REPORT.\tToledo\tMarch 20, 1872.\tCorrected weekly.\tToledo is a nearby city; recorded as local.\n\t\tWheat\t\t\t$1.01 to $1.07\tper bu\tu\t1\n\t\tOats\t\t\t20\tper bu\tu\t1\n\t\tCorn\t\t\t16 to 18\tper bu\tu\t1\n\t\tFlour\t\t\t$3.80\tper cwt\tu\t1\n\t\tGraham Flour\t\t\t$3.30\tper cwt\tu\t1\n\t\tCorn Meal\t\t\t1.00\tper cwt\tu\t1\n\t\tBran\t\t\t60\tper cwt\tu\t1\n\t\tMiddlings\t\t\t1.00\tper cwt\tu\t1\n\t\tChopped Feed\t\t\t1.00\tper cwt\tu\t1\n\t\tMill Feed\t\t\t50\tper cwt\tu\t1\nR\t3\t0.52 0.53 0.95 0.70\tD\tCHICAGO MARKETS.\tChicago\tMarch 18, 1872.\t\t\nR\t3\t0.52 0.70 0.95 0.87\tD\tST. LOUIS MARKETS.\tSt. Louis\tMarch 18, 1872.\t\t",
+ "usage": {
+  "prompt_tokens": 2287,
+  "completion_tokens": 342,
+  "total_tokens": 2629,
+  "cost": 0.00019408,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00019408,
+   "upstream_inference_prompt_cost": 9.148e-05,
+   "upstream_inference_completions_cost": 0.0001026
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Venice",
+ "finish": "stop",
+ "seconds": 1.93,
+ "cost": 0.00019408,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn87058333_18720321e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ }
+}

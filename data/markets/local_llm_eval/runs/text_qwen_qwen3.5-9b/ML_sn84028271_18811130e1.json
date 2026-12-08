@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.173 0.941 0.173 0.544\tL\tHAMPTON MARKETS FOR WEEK ENDING NOV. 29.\tHampton\tCorrected Wednesday\t\t\n\t\tButter\tnaked\t10c\tper lb\tb\t1\n\t\tButter\tbilling\t11c\tper lb\tb\t1\n\t\tFlour\tper sack\t1.25@2.50\tper sack\tu\t1\n\t\tBuckwheat flour\tper cwt\t2.50\tper cwt\tu\t1\n\t\tGraham flour\tper cwt\t3.50\tper cwt\tu\t1\n\t\tCorn meal\tper cwt\t1.50\tper cwt\tu\t1\n\t\tChop\tper cwt\t1.50\tper cwt\tu\t1\n\t\tHickory nuts\tper cwt\t0.85@1.00\tper cwt\tu\t1\n\t\tMiddlings\tper cwt\t1.50\tper cwt\tu\t1\n\t\tShorts\tper cwt\t1.10\tper cwt\tu\t1\n\t\tBran\tper cwt\t1.00\tper cwt\tu\t1\n\t\tOil Meal\tper cwt\t1.50\tper cwt\tu\t1\n\t\tClover Seed\tper bush\t4.50@5.00\tper bush\tu\t1\n\t\tTimothy Seed\tper bush\t2.75@3.00\tper bush\tu\t1\n\t\tCorn shelled\tper bush\t0.73@0.78\tper bush\tu\t1\n\t\tCorn in ear\tper bush\t0.73@0.78\tper bush\tu\t1\n\t\tOats\tper bush\t0.40@0.45\tper bush\tu\t1\n\t\tWheat\tper bush\t1.22@1.30\tper bush\tu\t1\n\t\tHay\tper ton\t10.00@12.00\tper ton\tu\t1\n\t\tButter\tdairy\t0.25@0.27\tper lb\tu\t1\n\t\tButter\tcreamery\t0.35@0.37\tper lb\tu\t1\n\t\tChickens\tdressed\t0.08@0.10\tper lb\tu\t1\n\t\tEggs\tper doz\t0.25@0.27\tper doz\tu\t1\n\t\tBeef\tper cwt\t5.00@6.00\tper cwt\tu\t1\n\t\tHam\tsmoked\t0.10\tper lb\tu\t1\n\t\tPotatoes\tper bush\t1.00@1.20\tper bush\tu\t1\n\t\tApples\tgreen\t1.00@1.25\tper bush\tu\t1\n\t\tApples\tdried\t0.04\tper lb\tu\t1\nN\tOCR text for image 1 is extremely noisy and fragmented, making full transcription of the article content impossible; market tables were extracted from the clearer sections.",
+ "usage": {
+  "prompt_tokens": 2290,
+  "completion_tokens": 713,
+  "total_tokens": 3003,
+  "cost": 0.000283775,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000283775,
+   "upstream_inference_prompt_cost": 0.00019465,
+   "upstream_inference_completions_cost": 8.9125e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 2.59,
+ "cost": 0.000283775,
+ "error": null,
+ "model": "qwen/qwen3.5-9b",
+ "id": "ML_sn84028271_18811130e1",
+ "extra": {},
+ "input": "ocr_text"
+}

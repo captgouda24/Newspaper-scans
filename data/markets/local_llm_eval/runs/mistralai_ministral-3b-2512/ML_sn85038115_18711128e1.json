@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3\n\nR\t3\t0.372 0.000 0.522 0.448\tL\tWOODSFIELD PRODUCE MARKET. CORRECTED WEEKLY\tWoodsfield\tSaturday, November 25, 1871\n\t\tWheat\tper bushel\t25@30\tb\t1\n\t\tFlour\tper barrel\t6.50@8.00\tb\t1\n\t\tFlour\tper hundred\t3.50@4.00\tb\t1\n\t\tCorn\tper bushel\t3.50@4.00\tb\t1\n\t\tOats\t\"\t3.25\tb\t1\n\t\tFlax-seed\t\"\t1.50\tb\t1\n\t\tBarley\t\"\t1.50\tb\t1\n\t\tButter\tper lb.\t1.00\tb\t1\n\t\tEggs\tper dozen\t15\tb\t1\n\t\tFish\tper lb.\t8.00@10.00\ts\t1\n\t\tRags\tper lb.\t8.00@10.00\ts\t1\n\t\tCoffee\t\"\t25@30\ts\t1\n\t\tTimothy seed\t\"\t3.50\tb\t1\n\t\tClover seed\t\"\t6.00\tb\t1\n\t\tDried Apples\t\"\t1.50\ts\t1\n\t\tDried Peaches\t\"\t2.00\ts\t1\n\t\tApples, picked\t\"\t40\tb\t1\n\t\tSalt\t\"\t3.00@4.00\ts\t1\n\t\tHay\tper ton\t12.00\tb\t1\n\t\tWood\tper cord\t3.00\tb\t1\n\t\tOnions\tper bushel\t50\ts\t1\n\t\tPotatoes\t\"\t40\tb\t1\n\t\tCorn meal\tper bushel\t60\tb\t1\n\t\tSorghum moiases\tby the bbl.\t60\ts\t1\n\t\tSocks\tper pair\t40@50\ts\t1\n\t\tBacon\tper pound\t10@12\ts\t1\n\t\tBeef\tper pound\t8.00\ts\t1\n\t\tTallow\t\"\t10\ts\t1\n\t\tCandies\t\"\t15\ts\t1\n\t\tLard\t\"\t10\ts\t1\n\t\tWool\t\"\t15\ts\t1\n\t\tBeeswax\t\"\t2.50\ts\t1\n\t\tSoap\t(country)\t6\ts\t1\n\t\tFeathers\t\"\t6.00@7.50\ts\t1\n\t\tTea\t$1.50@2.00\ts\t1\n\t\tSyrup\tper gallon\t1.40@1.75\ts\t1\n\t\tMolasses\t\"\t15@17.50\ts\t1\n\t\tSugar\tper pound\t1.40@1.60\ts\t1\n\t\tHogs (fat, on foot)\t3@4 per head\ts\t1\n\nR\t3\t0.375 0.405 0.518 0.530\tD\tBaltimore Live Stock Market\tBaltimore\tNovember 16\nN\tPrices are detailed but are not local markets; distant: true\n\nR\t3\t0.375 0.491 0.518 0.596\tL\tCincinnati Live Stock Market\tCincinnati\tNovember 29\n\t\tBeef Cattle\tCommon to fair butchers' Cattle\t$2 75a3 50\tb\t0\n\t\tBeef Cattle\tPrime\t$3 75a4\ts\t0\n\t\tBeef Cattle\tShipping Cattle\t$4 25a4 50 per cental live weight\ts\t0\n\t\tSheep\tCommon to prime\t$2 50a4 25 per cental gross\ts\t0\n\t\tHogs\tLight to heavy averages\t$4 25a4 30 per cwt, gross\ts\t0\nN\tGrades and prices are not clearly legible for some commodities; inferred from context.\n\nR\t3\t0.375 0.491 0.518 0.596\tL\tPittsburgh Cattle Market\tPittsburgh\tNovember 20\n\t\tSheep\tCommon to fair\t4a4 1/2c per head\ts\t0\n\t\tSheep\tMedium to good\t5a5 1/2c per head\ts\t0\n\t\tSheep\tExtra grade\t6a 6 1/4c per head\ts\t0\n\t\tLambs\t\"\t$2a5 per head\ts\t0\n\t\tHogs\t\"\t4 1/4a5e gross\ts\t0\nN\tSome prices are partially obscured and inferred from context; \"per head\" and \"per cwt\" are noted but not fully legible in detail.",
+ "usage": {
+  "prompt_tokens": 3849,
+  "completion_tokens": 1175,
+  "total_tokens": 5024,
+  "cost": 0.0004448,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 640,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0004448,
+   "upstream_inference_prompt_cost": 0.0003273,
+   "upstream_inference_completions_cost": 0.0001175
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Mistral",
+ "finish": "stop",
+ "seconds": 4.82,
+ "cost": 0.0004448,
+ "error": null,
+ "model": "mistralai/ministral-3b-2512",
+ "id": "ML_sn85038115_18711128e1",
+ "extra": {}
+}

@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1\n\nR\t1\t0.339 0.72 0.52 0.984\tL\tPAY THE Best Prices\t\t\tHena, per pound 07 c\n\t\tHena\t\t07\tc\tunspecified\t1\n\t\tspring cblcken,2l6a and over\t\t09\tc\tunspecified\t1\n\t\tBroilers, 1H to 2 ibo.\t\t09\tc\tunspecified\t1\n\t\tBoosters, old\t\t15\tc\tunspecified\t1\n\t\tBoosters, young\t\t19\tc\tunspecified\t1\n\t\tSen Turkeys\t\t07\tc\tunspecified\t1\n\t\tToang gobblers\t\t07\tc\tunspecified\t1\n\t\tOld gobblers\t\t07\tc\tunspecified\t1\n\t\tGeese\t\t04\tc\tunspecified\t1\n\t\tDocks\t\t09\tc\tunspecified\t1\n\t\tYoung docks\t\t00\tc\tunspecified\t1\n\t\tEggs\t\t19\tc\tunspecified\t1\n\t\tBatter\t\t14\tc\tunspecified\t1\n\t\tGreen bides\t\t08\tc\tunspecified\t1\n\nN\tNote: \"spring cblcken\" likely means \"spring chickens\"; \"Toang\" likely \"Young\"; \"bides\" likely \"hides\"; \"Batter\" likely \"Butter\". Prices are in cents per unit (lb or dozen).",
+ "usage": {
+  "prompt_tokens": 1452,
+  "completion_tokens": 347,
+  "total_tokens": 1799,
+  "cost": 0.0001783,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0001783,
+   "upstream_inference_prompt_cost": 0.0001089,
+   "upstream_inference_completions_cost": 6.94e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 4.62,
+ "cost": 0.0001783,
+ "error": null,
+ "model": "mistralai/mistral-small-3.2-24b-instruct",
+ "id": "ML_sn83040592_19070829e1",
+ "extra": {},
+ "input": "ocr_text"
+}

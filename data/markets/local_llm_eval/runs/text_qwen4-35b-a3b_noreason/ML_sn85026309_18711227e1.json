@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.28 0.598 0.444 0.885\tL\tURBANA RETAIL MARKETS.\tUrbana\t\t\n\t\tBarley\tnominal\tnominal\t\tb\t1\n\t\tRye\t\t3.30\t\tb\t1\n\t\tCorn\t\t60\t\tb\t1\n\t\tCorn\tmeal\t40\t\tb\t1\n\t\tRye\t\t40\t\tb\t1\n\t\tRye\t\t40\t\tb\t1\n\t\tWheat\tNo. 2\t1.00\t\tb\t1\n\t\tWheat\t(dressed)\t1.00\t\tb\t1\n\t\tWool\t\t45@50\t\tb\t1\n\t\tPeaches\tdried\t12@15\t\tb\t1\n\t\tApples\tdried\t5@6\t\tb\t1\n\t\tBuckwheat\t\t1.00@1.00\t\tb\t1\n\t\tOnions\t\t1.00\t\tb\t1\n\t\tButter\t\t17@20\t\tb\t1\n\t\tBrooms\t\t2.00@4.00\t\tb\t1\n\t\tBeeswax\t\t.35\t\tb\t1\n\t\tCheese\t\t15@20\t\tb\t1\n\t\tEggs\t\t20@25\t\tb\t1\n\t\tFlour\tsuperfine\t11.70\t\tb\t1\n\t\tFlour\textra family\t7.00\t\tb\t1\n\t\tFish\tmackerel\t15@25\t\tb\t1\n\t\tFish\tcake\t.40\t\tb\t1\n\t\tDried beef\t\t12@15\t\tb\t1\n\t\tFlax seed\tper bu\t1.50\t\tb\t1\n\t\tTimothy seed\t\t5.00@5.50\t\tb\t1\n\t\tClover seed\t\t.00\t\tb\t1\n\t\tWood\tper cord\t3.00@4.00\t\tb\t1\n\t\tCoal\t\t10@15\t\tb\t1\n\t\tSheep pelts\t\t25@50\t\tb\t1\n\t\tHams\t\t10@12\t\tb\t1\n\t\tLard\t\t60\t\tb\t1\n\t\tLard\trefined\t1.00@1.25\t\tb\t1\n\t\tMolasses\tOrleans\t.75\t\tb\t1\n\t\tMolasses\tNorthern\t.75\t\tb\t1\n\t\tSyrup\t\t3.00\t\tb\t1\n\t\tRio Coffee\t\t.25\t\tb\t1\n\t\tJava Coffee\t\t.35\t\tb\t1\n\t\tImperial Tea\t\t1.00\t\tb\t1\n\t\tY. H. Tea\t\t1.00@2.00\t\tb\t1\n\t\tSalt\t\t.25\t\tb\t1\n\t\tBran\tper lb\t1.00\t\tb\t1\n\t\tPork\t\t1.00\t\tb\t1\n\t\tMackerel\tper lb\t1.75\t\tb\t1\n\t\tBeef\t\t.00\t\tb\t1\n\t\tTallow\t\t.05\t\tb\t1\n\t\tPotatoes\tnew\t.50@1.00\t\tb\t1\n\t\tMeal\t\t.50\t\tb\t1\n\t\tChickens\tper lb\t.05\t\tb\t1\n\t\tRice\t\t10@12\t\tb\t1\n\t\tCoil Oil\tper gal\t.40\t\tb\t1\n\t\tWhiskey\tcorn\t1.00@3.00\t\tb\t1\n\t\tWhiskey\tbourbon\t3.00@4.00\t\tb\t1\n\t\tFeathers\tper lb\t.40@.50\t\tb\t1\nN\tOCR is heavily garbled; many prices are uncertain or partially unreadable. The heading reads \"THE MARKETS. CAREFULLY CORRECTED EVERY WEEK BY S. L. P. STONE. GROCER AND PROVISION DEALER URBANA. O.\" followed by \"URBANA RETAIL MARKETS.\" Some rows are marked legible 0 due to unreadable prices.",
+ "usage": {
+  "prompt_tokens": 2279,
+  "completion_tokens": 983,
+  "total_tokens": 3262,
+  "cost": 0.00049062,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00049062,
+   "upstream_inference_prompt_cost": 0.00013674,
+   "upstream_inference_completions_cost": 0.00035388
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 6.08,
+ "cost": 0.00049062,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn85026309_18711227e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ },
+ "input": "ocr_text"
+}

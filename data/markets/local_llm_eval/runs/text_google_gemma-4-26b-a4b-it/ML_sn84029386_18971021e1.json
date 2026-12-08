@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t2 3\nR\t2\t0.64 0.82 0.75 0.93\tL\tABILENE MARKETS,\tAbilene, Kas.\tOct. 21, 1897\t\t\n\t\tButter\tgood\t10\tper lb\ts\t1\n\t\tEggs\tper dot\t11\tper dot\ts\t1\n\t\tSpring Chicken\t44\tper lb\ts\t1\n\t\tDuck and Goose\t4\tper lb\ts\t1\n\t\tTurkeys\tper lb\t5\tper lb\ts\t1\n\t\tPotatoes\tnew\tper bu\t10 @ 14\tper bu\tu\t1\n\t\tFlour\tper 100 lbs\t2.00 @ 2.50\tper 100 lbs\tu\t1\n\t\tOats\tper 100 lbs\t3.10 @ 3.50\tper 100 lbs\tu\t1\n\t\tCow\tper 100 lbs\t2.00 @ 3.00\tper 100 lbs\tu\t1\n\t\tSteers\tper 100 lbs\t8.50 @ 10.00\tper 100 lbs\tu\t1\n\t\tSheep\ton foot\t3.00 @ 5.00\tper head\tu\t1\n\t\tWheat\tnew\tNo. 2\t.74\tper bu\tu\t1\n\t\tWheat\tnew\tNo. 1\t.70\tper bu\tu\t1\n\t\tCorn\t80\tper bu\tu\t1\n\t\tOats\t20 @ 25\tper bu\tu\t1\nR\t2\t0.75 0.85 0.90 0.93\tL\tBUTTER MARKET.\tDickinson county\tweek ending today\t\t\n\t\tcreamery\t\t14 1/2\tper lb\tu\t1\n\t\tdairy\t\t12 1/2\tper lb\tu\t1\nR\t3\t0.03 0.21 0.21 0.69\tD\tGRAIN MARKET\tChicago\t\t\t\nN\tImage 1 is a retail advertisement for a grocery and clothing store.\nN\tImage 3 contains general news and grain supply statistics, but no specific market price table.",
+ "usage": {
+  "prompt_tokens": 2710,
+  "completion_tokens": 532,
+  "total_tokens": 3242,
+  "cost": 0.0004306,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0004306,
+   "upstream_inference_prompt_cost": 0.000271,
+   "upstream_inference_completions_cost": 0.0001596
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "CoreWeave",
+ "finish": "stop",
+ "seconds": 3.09,
+ "cost": 0.0004306,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_sn84029386_18971021e1",
+ "extra": {},
+ "input": "ocr_text"
+}

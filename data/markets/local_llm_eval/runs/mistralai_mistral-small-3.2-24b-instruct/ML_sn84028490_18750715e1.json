@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t5\nR\t5\t0.77 0.19 0.94 0.61\tL\tCANTON GRAIN MARKET.\tCanton\tJuly 15th, 1876\t\tnote: local grain market\n\t\tWheat\t\t$1.12 to $1.20\tper bu\tu\t1\n\t\tOats\t\t56c to 60c\tper bu\tu\t1\n\t\tCorn\t\t85c to 90c\tper bu\tu\t1\n\t\tRye\t\t90c\tper bu\tu\t1\nR\t5\t0.77 0.6 0.94 0.66\tL\tCANTON WOOL MARKET.\tCanton\t\t\tnote: local wool market\n\t\tWool\t\t40c to 45c\tper lb\tu\t1\nR\t5\t0.77 0.63 0.94 0.76\tL\tPITTSBURGH LIVE STOCK MARKET.\tEast Liberty, PA\tJuly 14, 1876\t\tnote: local livestock market\n\t\tCattle\tChoice, 1,400 lbs\t$7.00@7.25\tper head\tu\t1\n\t\tCattle\tChoice, 1,300 lbs\t$6.75@7.00\tper head\tu\t1\n\t\tCattle\tPrime, 1,200 lbs\t$6.50@6.75\tper head\tu\t1\n\t\tCattle\tGood, 1,100 lbs\t$6.00@6.50\tper head\tu\t1\n\t\tHogs\tBest Philadelphias\t$7.65@7.80\tper head\tu\t1\n\t\tHogs\tLurkers\t$7.60@7.65\tper head\tu\t1\n\t\tHogs\tGood Mixed\t$7.50@7.60\tper head\tu\t1\n\t\tSheep\tBest, 90 to 110 lbs\t$5.00@5.40\tper head\tu\t1\n\t\tSheep\tCommon, 70 to 75 lbs\t$4.75@4.85\tper head\tu\t1\n\t\tSheep\tScalawags\t$3.00@3.40\tper head\tu\t1\nR\t5\t0.77 0.74 0.94 0.83\tD\tCLEVELAND.\tCleveland\tJuly 14\t\tnote: distant market\nR\t5\t0.77 0.79 0.94 0.89\tD\tPHILADELPHIA.\tPhiladelphia\tJuly 14\t\tnote: distant market\nR\t5\t0.77 0.85 0.94 0.94\tD\tNEW YORK PRODUCE MARKET.\tNew York\tJuly 14\t\tnote: distant market\nR\t5\t0.77 0.85 0.94 0.94\tD\tPITTSBURGH WOOL MARKET.\tPittsburgh\tJuly 14\t\tnote: distant market\nN\tThe Canton Retail Market section is a retail price list and not a market report for farm produce, livestock, grain, etc.",
+ "usage": {
+  "prompt_tokens": 7975,
+  "completion_tokens": 777,
+  "total_tokens": 8752,
+  "cost": 0.00092077,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 752,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00092077,
+   "upstream_inference_prompt_cost": 0.00068767,
+   "upstream_inference_completions_cost": 0.0002331
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 66.48,
+ "cost": 0.00092077,
+ "error": null,
+ "model": "mistralai/mistral-small-3.2-24b-instruct",
+ "id": "ML_sn84028490_18750715e1",
+ "extra": {}
+}

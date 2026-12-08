@@ -97,3 +97,16 @@ GitHub: https://github.com/captgouda24/Newspaper-scans (public since 2026-12-05)
   - Page-level scores: `data/markets/screen_test_scores.csv`. Write-up: `notes/screen_test.md`. Scorer: `scripts/markets/screen_test/score.py`.
 - **Size:** 1.2 MB, our own outputs (public-domain newspapers).
 - **Location:** this repository, branch `claude/commodity-lookup`.
+
+## Local / open-weight LLM evaluation for market_local (branch claude/local-llm-markets, 2026-12-08)
+- **Eval set (in git):** `data/markets/local_llm_eval/`. `catalog.csv` lists the 9,150 finished market_local issues
+  on `queue-state`. `sample.csv` is the 210-issue sample (seed 7). `issues/<id>/` holds params.json,
+  regions.json, ref.json (the Claude/Codex reading copied from `queue-state` results/market_local) and zooms.json.
+  `runs/<model>/<id>.json` holds the model replies, `screen_runs/` the screen replies, `ocr_text/` the LoC OCR
+  text, and `replicate_agreement.json` the agreement between two production readers. Produced by
+  `scripts/markets/local_llm/{catalog,sample_eval,fetch_eval,replicate_agreement}.py`.
+- **Zoom crops (Hugging Face):** `market_local/local_llm_eval/zooms_v1.tar` in the public HF dataset
+  `captgouda24/newspaper-ads-data`. 125 MB, 210 issues, sha256 `2e2177d0749ec6d8baf6d37d578d1013ed277d96042844c5c741487cda87f073`. Crops of Library of Congress Chronicling
+  America page images (public domain), fetched 2026-12-08 by `fetch_eval.py` (prefetch_zooms on each issue's
+  regions.json, plus an extra zoom of any reference report outside them). Extract into `work/local_llm/` to get
+  `work/local_llm/eval/<id>/pages/...`.

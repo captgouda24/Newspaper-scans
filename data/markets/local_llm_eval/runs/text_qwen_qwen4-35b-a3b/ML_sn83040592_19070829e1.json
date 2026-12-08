@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t2\nR\t2\t0.34 0.79 0.52 0.94\tL\tPAY THE Best Prices at all times for the following.\t\t\tDealer's buying list (poultry, game, eggs, butter, hides); town not printed in this region, recorded as local per rule\n\t\tHens\t\t07 c\tper lb\tb\t1\n\t\tSpring chickens\t2½ lb. and over\t09 c\tper lb\tb\t1\n\t\tBroilers\t1½ to 2 lbs.\t09 c\tper lb\tb\t1\n\t\tRoosters\told\t15 c\teach\tb\t1\n\t\tRoosters\tyoung\t19 c\teach\tb\t1\n\t\tSpring Turkeys\t\t07 c\tper lb\tb\t1\n\t\tYoung gobblers\t\t07 c\tper lb\tb\t1\n\t\tOld gobblers\t\t07 c\tper lb\tb\t1\n\t\tGeese\t\t04 c\tper lb\tb\t1\n\t\tDucks\t\t09 c\tper lb\tb\t1\n\t\tYoung ducks\t\t?? c\tper lb\tb\t0\n\t\tEggs\t\t19 c\tper doe.\tb\t1\n\t\tButter\t\t14 c\tper lb\tb\t1\n\t\tGreen hides\t\t08 c\tper lb\tb\t1\nN\tList closes with \"Prices subject to market change\". Region also contains unrelated fragments of neighbouring columns (a city-council item, an advertisement fragment), not transcribed.",
+ "usage": {
+  "prompt_tokens": 1448,
+  "completion_tokens": 1421,
+  "total_tokens": 2869,
+  "cost": 0.00059844,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00059844,
+   "upstream_inference_prompt_cost": 8.688e-05,
+   "upstream_inference_completions_cost": 0.00051156
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1076,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "AkashML",
+ "finish": "stop",
+ "seconds": 3.71,
+ "cost": 0.00059844,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn83040592_19070829e1",
+ "extra": {},
+ "input": "ocr_text"
+}

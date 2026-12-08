@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1\nN\tImage 1 is a column of local news notes; it contains only the remark \"City markets and news items crowded out by the rush of new advertisements\" and two hide items with no prices (\"Epateln & Co. paid out eleven hundred dollars for hides last Thursday\"; \"Lhh Martin brought five wagon loads of hides from Eureka last Friday\"). No market prices are printed in this issue, so no rows are recorded.",
+ "usage": {
+  "prompt_tokens": 1695,
+  "completion_tokens": 344,
+  "total_tokens": 2039,
+  "cost": 0.000171,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000171,
+   "upstream_inference_prompt_cost": 6.78e-05,
+   "upstream_inference_completions_cost": 0.0001032
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 251,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Venice",
+ "finish": "stop",
+ "seconds": 1.65,
+ "cost": 0.000171,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn82016419_18740417e1_R",
+ "extra": {},
+ "input": "ocr_text"
+}

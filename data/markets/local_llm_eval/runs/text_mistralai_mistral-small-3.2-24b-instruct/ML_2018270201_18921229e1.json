@@ -1,11 +1,11 @@
 {
  "ok": true,
- "text": "P\t1\n\nR\t1\t0.041 0.169 0.302 0.525\tL\tHARRISON MARKET.\tHarrison\tCorrected every Thursday\t\tnote: \"Corrected every Thursday\" suggests local market\n\t\tWheat\tNo. 2\t60\tper bu\tb\t1\n\t\tOats\tNo. 1\t40\tper bu\tb\t1\n\t\tCorn\tNo. 2\t45\tper bu\tb\t1\n\t\tHogs\tlight\t10\tper hundred lb\tb\t1\n\t\tHogs\theavy\t11\tper hundred lb\tb\t1\n\t\tTurkeys\t\t10\tper head\tb\t1\n\t\tPoultry\t\t20\tper dozen\tb\t1\n\t\tEggs\t\t20\tper dozen\tb\t1\n\t\tHides\t\t3\tper hide\tb\t1\n\t\tWool\t\t15\tper lb\tb\t1\n\t\tCoal\t\t3\tper cord\tb\t1\n\nN\tNote: The OCR text is very noisy, but the \"HARRISON MARKET\" heading and the \"Corrected every Thursday\" line strongly suggest this is a local market report. Prices are transcribed as they appear, with obvious commodity names corrected (e.g., \"Wheat\" from \"Wli-pT\"). Some prices may be split or misread due to OCR errors.",
+ "text": "P\t1 2\n\nR\t1\t0.041 0.169 0.302 0.525\tL\tHARRISON MARKET.\tHarrison\tCorrected every Thursday\t\tnote: \"Corrected every Thursday\" suggests local market report\n\t\tWheat\tNo. 2\t60@65\tper bu\tb\t1\n\t\tOats\tNo. 1\t40\tper bu\tb\t1\n\t\tCorn\tNo. 2\t35\tper bu\tb\t1\n\t\tButter\tNo. 1\t20\tper lb\tb\t1\n\t\tHides\tNo. 1\t9\tper hundred lb\tb\t1\n\t\tWool\tNo. 2\t15\tper lb\tb\t1\n\t\tTurkey\tNo. 1\t30\tper lb\tb\t1\n\t\tPork\tNo. 1\t12\tper lb\tb\t1\n\t\tCalves\tNo. 1\t3\tper hundred lb\tb\t1\n\t\tWood\tNo. 1\t3\tper cord\tb\t1\n\nN\tNote: The text contains fragments of social news and advertisements, but no distant market reports were identified. The \"HARRISON MARKET\" section appears to be the only market report in the provided OCR text.",
  "usage": {
-  "prompt_tokens": 2956,
-  "completion_tokens": 332,
-  "total_tokens": 3288,
-  "cost": 0.0002881,
+  "prompt_tokens": 2977,
+  "completion_tokens": 306,
+  "total_tokens": 3283,
+  "cost": 0.000284475,
   "is_byok": false,
   "prompt_tokens_details": {
    "cached_tokens": 0,
@@ -14,9 +14,9 @@
    "video_tokens": 0
   },
   "cost_details": {
-   "upstream_inference_cost": 0.0002881,
-   "upstream_inference_prompt_cost": 0.0002217,
-   "upstream_inference_completions_cost": 6.64e-05
+   "upstream_inference_cost": 0.000284475,
+   "upstream_inference_prompt_cost": 0.000223275,
+   "upstream_inference_completions_cost": 6.12e-05
   },
   "completion_tokens_details": {
    "reasoning_tokens": 0,
@@ -26,8 +26,8 @@
  },
  "provider": "DeepInfra",
  "finish": "stop",
- "seconds": 6.71,
- "cost": 0.0002881,
+ "seconds": 4.37,
+ "cost": 0.000284475,
  "error": null,
  "model": "mistralai/mistral-small-3.2-24b-instruct",
  "id": "ML_2018270201_18921229e1",

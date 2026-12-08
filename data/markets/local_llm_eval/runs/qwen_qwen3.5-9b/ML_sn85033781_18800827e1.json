@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\nR\t1\t0.486 0.723 0.667 0.94\tL\tOur market is about as follows:\tCorrected Wednesday\t\t\n\t\t1\t0.486 0.723 0.667 0.94\tL\tOur market is about as follows:\tCorrected Wednesday\t\t\n\t\tCorn\t\t85c\tper bu\tb\t1\n\t\tOats\t\t22@24c\tper bu\tb\t1\n\t\tWool\t\t35@40c\tper lb\tb\t1\n\t\tClover seed\t\t$4.00\tper bu\tb\t1\n\t\tWheat\t\t85@88c\tper bu\tb\t1\n\t\tPotatoes\t\t20@25c\tper bu\tb\t1\n\t\tLive hogs\t\t$3.60@4.90\tper cwt\tb\t1\nR\t2\t0.809 0.564 0.908 0.777\tD\tNEW YORK.\tNew York\t\t\t\nR\t3\t0.77 0.645 0.95 0.96\tD\tNEW YORK.\tNew York\t\t\t\nN\t1\tNo market report found in the newspaper issue.\nN\t2\tNo market report found in the newspaper issue.\nN\t3\tNo market report found in the newspaper issue.",
+ "usage": {
+  "prompt_tokens": 3901,
+  "completion_tokens": 330,
+  "total_tokens": 4231,
+  "cost": 0.000372835,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000372835,
+   "upstream_inference_prompt_cost": 0.000331585,
+   "upstream_inference_completions_cost": 4.125e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 2.31,
+ "cost": 0.000372835,
+ "error": null,
+ "model": "qwen/qwen3.5-9b",
+ "id": "ML_sn85033781_18800827e1",
+ "extra": {}
+}

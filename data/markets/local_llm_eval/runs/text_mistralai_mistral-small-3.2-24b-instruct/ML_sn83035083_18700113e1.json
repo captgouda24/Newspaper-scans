@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\n\nR\t1\t0.49 0.757 0.699 0.997\tL\tRAVENNA MARKET.\tRavenna\t\tBuyers pay the following prices :\tnote: \"Ravenna\" is the paper's town\n\t\tWheat\t\t110\tper bu\tb\t1\n\t\tRye\t\t11\tper bu\tb\t1\n\t\tCom\t\tS21S5\tper bu\tb\t0\n\t\tOats\t\tBeef\t\tper bu\tb\t0\n\t\tBarley\t\t1100\tper bu\tb\t0\n\t\tFlour\t\t000740\tper bu\tb\t0\n\t\tPotatoes\t\t3035\tper bu\tb\t0\n\t\tWhite nouns\t\t160\tper bu\tb\t0\n\t\tGreen Apples\t\t75100\tper bu\tb\t0\n\t\tDried Apples\t\t10\tper bu\tb\t1\n\t\tBass\t\t8\tper bu\tb\t1\n\t\tUay 9 ton\t\t12001500\tper bu\tb\t0\n\t\tlleeswax\t\t2530\tper bu\tb\t0\n\t\tButter\t\t558\tper lb\tb\t0\n\t\tCheese, dull\t\t14\tper lb\tb\t0\n\t\tPork\t\t1518\tper lb\tb\t0\n\t\tHams\t\t18\tper lb\tb\t1\n\t\tshoulders\t\t14\tper lb\tb\t1\n\t\tSides\t\t18\tper lb\tb\t1\n\t\tLard\t\t18\tper lb\tb\t1\n\t\tTallow\t\tper lb\tb\t0\n\t\tHonev\t\t80\tper lb\tb\t0\n\nR\t2\t0.812 0.829 0.954 1.0\tL\tOF PRODUCE.\tRavenna\t\tHighest Market rrtce paid for all kinds\tnote: \"Ravenna\" is the paper's town\n\t\tPRODUCE\t\tper bu\tb\t0\n\nR\t3\t0.495 0.72 0.625 0.81\tL\tRAVENNA MARKET.\tRavenna\t\tBuyers pay the following prices :\tnote: \"Ravenna\" is the paper's town\n\t\tWheat\t\t110\tper bu\tb\t1\n\t\tRye\t\t11\tper bu\tb\t1\n\t\tCom\t\tS21S5\tper bu\tb\t0\n\t\tOats\t\tBeef\t\tper bu\tb\t0\n\t\tBarley\t\t1100\tper bu\tb\t0\n\t\tFlour\t\t000740\tper bu\tb\t0\n\t\tPotatoes\t\t3035\tper bu\tb\t0\n\t\tWhite nouns\t\t160\tper bu\tb\t0\n\t\tGreen Apples\t\t75100\tper bu\tb\t0\n\t\tDried Apples\t\t10\tper bu\tb\t1\n\t\tBass\t\t8\tper bu\tb\t1\n\t\tUay 9 ton\t\t12001500\tper bu\tb\t0\n\t\tlleeswax\t\t2530\tper bu\tb\t0\n\t\tButter\t\t558\tper lb\tb\t0\n\t\tCheese, dull\t\t14\tper lb\tb\t0\n\t\tPork\t\t1518\tper lb\tb\t0\n\t\tHams\t\t18\tper lb\tb\t1\n\t\tshoulders\t\t14\tper lb\tb\t1\n\t\tSides\t\t18\tper lb\tb\t1\n\t\tLard\t\t18\tper lb\tb\t1\n\t\tTallow\t\tper lb\tb\t0\n\t\tHonev\t\t80\tper lb\tb\t0\n\nN\tNote: \"Com\" is likely \"Corn\" but transcribed as printed. \"lleeswax\" is likely \"beeswax\" but transcribed as printed. \"Uay 9 ton\" is unclear but transcribed as printed. \"White nouns\" is likely \"White beans\" but transcribed as printed. \"Honev\" is likely \"Honey\" but transcribed as printed. \"rrtce\" is likely \"price\" but transcribed as printed.",
+ "usage": {
+  "prompt_tokens": 3296,
+  "completion_tokens": 1023,
+  "total_tokens": 4319,
+  "cost": 0.0006777,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0006777,
+   "upstream_inference_prompt_cost": 0.0003708,
+   "upstream_inference_completions_cost": 0.0003069
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 25.76,
+ "cost": 0.0006777,
+ "error": null,
+ "model": "mistralai/mistral-small-3.2-24b-instruct",
+ "id": "ML_sn83035083_18700113e1",
+ "extra": {},
+ "input": "ocr_text"
+}

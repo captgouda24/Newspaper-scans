@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.81 0.356 0.965 0.761\tL\tBELLEFONTAINE MARKETS.\tBellefontaine\tCorrected by Carter Brothers\t\tnote: \"Bellefontaine\" is the paper's town\n\t\tBacon, smoked\t\t20\tper lb\tb\t1\n\t\tBeeswax\t\t20\tper lb\tb\t1\n\t\tButter, choice yellow\t12@14\tper lb\tb\t1\n\t\tYoung chickens, live\tper D\t8\tper lb\tb\t1\n\t\tEggs\t\t20\tper dozen\tb\t1\n\t\tHoney\t\t15\tper lb\tb\t1\n\t\tPotatoes\t\t45\tper bu\tb\t1\n\t\tTallow\t\t7\tper lb\tb\t1\n\t\tBeans, white\t\t50@60\tper pd\ts\t1\n\t\tBrooms\t\t15@40\tper sc\ts\t1\n\t\tCoffee, green\t\t100@125\tper lb\ts\t1\n\t\tCoffee, roasted\t\t120@150\tper lb\ts\t1\n\t\tCorn meal, 6-5 sack\t\t10\tper bbl\ts\t1\n\t\tFlour\t\t5\tper bbl\ts\t1\n\t\tHominy\t\t15\tper bu\ts\t1\n\t\tMolasses, good\t\t25@40\tper gal\ts\t1\n\t\tStarch\t\t50@60\tper lb\ts\t1\n\t\tPeaches\t\t15@25\tper can\ts\t1\nR\t3\t0.81 0.356 0.965 0.761\tL\tBUFFALO STOCK MARKETS.\tBuffalo\tDec. 27\t\tnote: \"Buffalo\" is a distant city but the report is for local stock markets\n\t\tCattle\t\t29\tper car\tu\t1\n\t\tSheep and lambs\t\t19\tper car\tu\t1\n\t\tShipments\t\tCattle\t44\tcars\tu\t1\n\t\tShipments\t\tHogs\t25\tcars\tu\t1\n\t\tShipments\t\tLambs\t17\tcars\tu\t1\n\t\tCattle\t\tnominally\tunchanged\tu\t1\n\t\tCalves\t\tChoice to extra\t75@75\tper 100\tlbs\tu\t1\n\t\tLambs\t\tChoice to extra\t55@50\tper 100\tlbs\tu\t1\n\t\tSheep\t\tChoice to extra\t55@50\tper 100\tlbs\tu\t1\n\t\tHogs\t\tHeavy\t10@12\tper 100\tlbs\tu\t1\n\t\tHogs\t\tPigs\t25@30\tper 100\tlbs\tu\t1\nR\t3\t0.81 0.356 0.965 0.761\tL\tGRAIN MARKETS.\t\t\t\tnote: \"Grain Markets\" likely refers to local grain markets\n\t\tWheat\t\tNew York\t\t78\tper bu\tu\t1\n\t\tWheat\t\tChicago\t\t70\tper bu\tu\t1\n\t\tWheat\t\tToledo\t\t70\tper bu\tu\t1\n\t\tWheat\t\tBellefontaine\t\t68\tper bu\tu\t1\n\t\tCorn\t\tNew York\t\t45\tper bu\tu\t1\n\t\tCorn\t\tChicago\t\t36\tper bu\tu\t1\n\t\tCorn\t\tToledo\t\t36\tper bu\tu\t1\n\t\tCorn\t\tBellefontaine\t\t32\tper bu\tu\t1\n\t\tOats\t\tNew York\t\t31\tper bu\tu\t1\n\t\tOats\t\tChicago\t\t28\tper bu\tu\t1\n\t\tOats\t\tToledo\t\t28\tper bu\tu\t1\n\t\tOats\t\tBellefontaine\t\t22\tper bu\tu\t1\nN\tImage 1 contains no market reports.",
+ "usage": {
+  "prompt_tokens": 3343,
+  "completion_tokens": 982,
+  "total_tokens": 4325,
+  "cost": 0.000447125,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000447125,
+   "upstream_inference_prompt_cost": 0.000250725,
+   "upstream_inference_completions_cost": 0.0001964
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 14.17,
+ "cost": 0.000447125,
+ "error": null,
+ "model": "mistralai/mistral-small-3.2-24b-instruct",
+ "id": "ML_sn85038153_19001228e1",
+ "extra": {}
+}

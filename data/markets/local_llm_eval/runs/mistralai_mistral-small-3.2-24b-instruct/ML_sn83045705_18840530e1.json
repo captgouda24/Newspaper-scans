@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.81 0.415 0.95 0.58\tL\tWICHITA MARKETS.\tWichita\tLive Stock\tFinance and Commerce\n\t\tShipping steers\t\t65@6@5@50\tper lb\tb\t1\n\t\tButchers' steers\t\t3 25@25\tper lb\tb\t1\n\t\tFat cows and heifers\t\t3 25@25\tper lb\tb\t1\n\t\tFat shipping hogs, best\t\t6 60@65\tper cwt\tb\t1\n\t\tSheep\t\t3 60@3 50\tper cwt\tb\t1\n\t\tPotatoes\t\t80\tper bu\tb\t1\n\t\tPotatoes, new, per peck\t\t75\tper peck\tb\t1\n\t\tEggs\t\t12\tper doz\tb\t1\n\t\tButter\t\t12@12\tper lb\tb\t1\n\t\tCheese\t\t18@20\tper lb\tb\t1\n\t\tLard\t\t17\tper bbl\tb\t1\n\t\tChickens, per dozen\t\t3 50\tper doz\tb\t1\n\t\tBacon\t\t10\tper lb\tb\t1\n\t\tHams\t\t14\tper lb\tb\t1\n\t\tFlour, high patent\t\t2 65@2 65\tper bbl\tb\t1\n\t\tFlour, XXX\t\t2 45@2 65\tper bbl\tb\t1\n\t\tBran\t\t80\tper bu\tb\t1\n\t\tMilling wheat\t\t90@95\tper bu\tb\t1\n\t\tShipping wheat\t\t90@95\tper bu\tb\t1\n\t\tCorn\t\t31@32\tper bu\tb\t1\n\t\tOats\t\t28@30\tper bu\tb\t1\nR\t1\t0.81 0.54 0.95 0.62\tD\tSt. Louis Grain and Produce.\tSt. Louis\tMay 29, 1884\nR\t1\t0.81 0.58 0.95 0.82\tD\tChicago Grain and Produce.\tChicago\tMay 29, 1884\nR\t1\t0.81 0.78 0.95 0.88\tD\tChicago Live Stock.\tChicago\tMay 29, 1884",
+ "usage": {
+  "prompt_tokens": 6266,
+  "completion_tokens": 599,
+  "total_tokens": 6865,
+  "cost": 0.00058975,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00058975,
+   "upstream_inference_prompt_cost": 0.00046995,
+   "upstream_inference_completions_cost": 0.0001198
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 10.25,
+ "cost": 0.00058975,
+ "error": null,
+ "model": "mistralai/mistral-small-3.2-24b-instruct",
+ "id": "ML_sn83045705_18840530e1",
+ "extra": {}
+}

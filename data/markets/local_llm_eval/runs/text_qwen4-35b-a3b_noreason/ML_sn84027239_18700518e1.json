@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.133 0.334 0.396 0.675\tL\tMcGregor Wholesale Market Report.\tMcGregor\tWednesday, May 1?, 1870\tCorrected by Peterson & Larson, Wholesale Dealers and Grocers.\t\n\t\tPRODUCE\tWheat\tNo. 2\t?\tper bu\tu\t0\n\t\tPRODUCE\tWheat\tNo. 3\t?\tper bu\tu\t0\n\t\tPRODUCE\tCorn\t\t?\tper bu\tu\t0\n\t\tPRODUCE\tBarley\t\t?\tper bu\tu\t0\n\t\tPRODUCE\tOats\t\t50\tper bu\tu\t1\n\t\tPRODUCE\tFlour\t\t4@6 00\tper ?\tu\t1\n\t\tPRODUCE\tPotatoes\t\tfresh, 1 75\tper ?\tu\t0\n\t\tPRODUCE\tButter\t\tfresh, firkin, ?\tper lb\tu\t0\n\t\tPRODUCE\tLard\t\t20@22\tper ?\tu\t0\n\t\tPRODUCE\tEggs\t\t10\tper ?\tu\t1\n\t\tPRODUCE\tDried Apples\t\t8@12?\tper ?\tu\t0\n\t\tPRODUCE\tGreen Apples\t\t4 00\tper ?\tu\t1\n\t\tGROCERIES\tPortland Sugar\t\t11\tper ?\tu\t0\n\t\tGROCERIES\tCuba Sugar\t\tcom. 12@?\tper ?\tu\t0\n\t\tGROCERIES\tCoffee\t\t?\tper ?\tu\t0\n\t\tGROCERIES\tCom Sugar\t\t?\tper ?\tu\t0\n\t\tGROCERIES\tPow'd Crackers\t\t?\tper ?\tu\t0\n\t\tGROCERIES\tSyrup\t\t65@?\tper ?\tu\t0\n\t\tGROCERIES\tMolasses\t\t60@?\tper ?\tu\t0\n\t\tGROCERIES\tCandy\t\t18@19\tper ?\tu\t0\n\t\tGROCERIES\tRaisins\t\tlayer, Mew\t5 50\tper ?\tu\t0\n\t\tGROCERIES\tAlcohol\t\t2 20\tper ?\tu\t1\n\t\tGROCERIES\tWhiskey\t\t? 06\tper ?\tu\t0\n\t\tGROCERIES\tRio Coffee\t\t?\tper ?\tu\t0\n\t\tGROCERIES\tJava Coffee\t\t39@34\tper ?\tu\t0\n\t\tGROCERIES\tCrackers\t\t7@8\tper ?\tu\t0\n\t\tGROCERIES\tSal.\t\t9@11\tper ?\tu\t0\n\t\tGROCERIES\tTobacco\t\tplug, 50@75\tper ?\tu\t0\n\t\tGROCERIES\tTobacco\t\tsmoking, 25@30\tper ?\tu\t0\n\t\tGROCERIES\tTobacco\t\tfine cut, 65@1 10\tper ?\tu\t0\n\t\tGROCERIES\tSalt\t\tcoarse, 3 25\tper ?\tu\t1\n\t\tGROCERIES\tSalt\t\tfine, 3 25\tper ?\tu\t1\n\t\tGROCERIES\tSalt\t\tDairy, 6 75\tper ?\tu\t0\n\t\tGROCERIES\tKerosene Oil\t\t31\tper ?\tu\t0\n\t\tFISH\tMackerel\t\t1 00\tper bbl\tu\t0\n\t\tFISH\tKittats\t\t?\tper ?\tu\t0\n\t\tFISH\tTrout\t\t?\tper bbls\tu\t0\n\t\tFISH\tKittys\t\t2 25\tper ?\tu\t0\n\t\tFISH\tWhite Fish\t\thlbbl, 60\tper ?\tu\t0\n\t\tFISH\tKitt?\t\t?\tper ?\tu\t0\n\t\tFISH\tCod\t\tsummer and ?\tper ?\tu\t0\n\t\tMISCELLANEOUS\tPlaster Paris\t\t?\tper bbl\tu\t0\n\t\tMISCELLANEOUS\tWater Lime\t\t?\tper bbl\tu\t0\nN\tMany prices in the McGregor Wholesale Market Report are illegible due to poor OCR quality; only a few prices could be confidently transcribed. The \"Weather, Markets, &c.\" section above the formal report mentions wheat at $1, oats at 50, corn at 70-80 cents, and potatoes at 60-70 per load, but these appear to be informal narrative rather than a structured price list.",
+ "usage": {
+  "prompt_tokens": 2960,
+  "completion_tokens": 1048,
+  "total_tokens": 4008,
+  "cost": 0.00055488,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00055488,
+   "upstream_inference_prompt_cost": 0.0001776,
+   "upstream_inference_completions_cost": 0.00037728
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "AkashML",
+ "finish": "stop",
+ "seconds": 4.78,
+ "cost": 0.00055488,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn84027239_18700518e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ },
+ "input": "ocr_text"
+}

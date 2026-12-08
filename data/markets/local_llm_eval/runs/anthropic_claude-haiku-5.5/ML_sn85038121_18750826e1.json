@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\nR\t1\t0.62 0.85 0.74 0.95\tD\tLive Stock Markets.\tCincinnati\tAug. 21\t\t\t\nR\t3\t0.73 0.115 0.85 0.27\tL\tGallipolis Prices Current.\tGallipolis\tFor the week ending Aug. 25, 1875.\tCorrected weekly by D. S. Ford.\tBuying prices for country produce; dealers' buying list.\n\t\tWheat\tred, per bush.\t1 40@0 00\tper bu\tb\t1\n\t\tWheat\twhite\t1 50@0 00\tper bu\tb\t1\n\t\tCorn\t\t70@80\t\tb\t1\n\t\tRye\t\t1 30@00\t\tb\t1\n\t\tBarley\t\t1 15@00\t\tb\t1\n\t\tSugar Cane Seed\tper bush\t25\tper bu\tb\t1\n\t\tOats\t\t45@50\t\tb\t1\n\t\tFlaxseed\t\t1 75\t\tb\t1\n\t\tFlour\t\t3 75@4 25\tper cwt\tb\t1\n\t\tCorn Meal\tbush\t80\tper bu\tb\t1\n\t\tPotatoes\tbush\t40@50\tper bu\tb\t1\n\t\tWhite Beans\t\t1 50@1 75\t\tb\t1\n\t\tDried Apples\tbush\t1 00@1 50\tper bu\tb\t1\n\t\tdo Peaches do\t\t2 00@2 50\t\tb\t1\n\t\tFeathers\tlb\t50\tper lb\tb\t1\n\t\tButter\t\t18 to 20\t\tb\t1\n\t\tEggs\tdoz\t10@12½\tper doz\tb\t1\n\t\tBacon\tHams\t14@00\t\tb\t1\n\t\tBacon\tSides\t14@00\t\tb\t1\n\t\tBacon\tShoulders\t12½\t\tb\t1\n\t\tHay\tton\t14 00@16 00\tper ton\tb\t1\n\t\tSorghum Molasses\tgal\t45@50\tper gal\tb\t1\n\t\tGreen Hides\tlb\t5 to 6\tper lb\tb\t1\nN\tImage 1 (Cincinnati live stock) is a distant report, so no rows. Gallipolis report: \"Buckwheat flour, cwt\" shows only dots (no price), so no row was made. Butter, Corn and Bacon show no unit in print, so per is blank. Retail prices and the Probate Notice below the Gallipolis table are not market reports and were skipped. Cattle, hog, sheep and lamb prices in the Cincinnati report were not transcribed because it is distant.",
+ "usage": {
+  "prompt_tokens": 4507,
+  "completion_tokens": 3589,
+  "total_tokens": 8096,
+  "cost": 0.0022452,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0022452,
+   "upstream_inference_prompt_cost": 0.0004507,
+   "upstream_inference_completions_cost": 0.0017945
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2809,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 15.84,
+ "cost": 0.0022452,
+ "error": null,
+ "model": "anthropic/claude-haiku-5.5",
+ "id": "ML_sn85038121_18750826e1",
+ "extra": {}
+}

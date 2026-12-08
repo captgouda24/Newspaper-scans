@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t13 13 13\nR\t13\t0.73 0.42 0.95 0.52\tD\tTHE MARKETS.\tKansas City\tDecember 26, 1892\t\t\t\nN\tKansas City is a distant city market, so the report is recorded without price rows. The cattle-receipts article on the left of the page (image 1) is prose, not a market report, and is skipped.",
+ "usage": {
+  "prompt_tokens": 3816,
+  "completion_tokens": 1214,
+  "total_tokens": 5030,
+  "cost": 0.0009886,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0009886,
+   "upstream_inference_prompt_cost": 0.0003816,
+   "upstream_inference_completions_cost": 0.000607
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1097,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 6.5,
+ "cost": 0.0009886,
+ "error": null,
+ "model": "anthropic/claude-haiku-5.5",
+ "id": "ML_sn85031982_18921228e1",
+ "extra": {}
+}

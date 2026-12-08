@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.19 0.43 0.31 0.51\tD\tCleveland Market.\tCleveland\t\t\t\n\t\tWheat\tdull and closed\t4@5\tper bu\ts\t1\n\t\tWheat\tNo. 1\t5@6\tper bu\ts\t1\n\t\tCorn\twestern extra\t5@6\tper bu\ts\t1\n\t\tOats\tfirm\t5@5\tper bu\ts\t1\n\t\tOats\tsome making\t5@5\tper bu\ts\t1\n\t\tRye\tflour\t4@5\tper bu\ts\t1\n\t\tWool\tstrong\t5@6\tper bu\ts\t1\n\t\tWool\tpulled\t5@6\tper bu\ts\t1\n\t\tWool\tstubbed\t5@6\tper bu\ts\t1\n\t\tCorn\tmeal\t14@15\tper bu\ts\t1\n\t\tBeef\t_\t_\t_\t_\t_\t0\n\t\tBeef\t_\t_\t_\t_\t_\t0\n\t\tLard\tfirm\t_\t_\t_\t_\t0\n\t\tLard\tprime\t_\t_\t_\t_\t0\n\t\tLard\tmiddle\t_\t_\t_\t_\t0\n\t\tLard\tkitchen\t_\t_\t_\t_\t0\n\t\tButter\t_\t_\t_\t_\t_\t0\n\t\tCheese\t_\t_\t_\t_\t_\t0\nR\t3\t0.31 0.43 0.45 0.51\tD\tNew York Market.\tNew York\t\t\t\n\t\tCorn\tdull and a shade lower\t_\t_\t_\t_\t0\n\t\tFlour\tdull but unchanged\t_\t_\t_\t_\t0\n\t\tFlour\tsuperfine western\t5@6\tper bu\ts\t1\n\t\tFlour\twestern extra\t5@7\tper bu\ts\t1\n\t\tCorn\tOhio extra\t6@7\tper bu\ts\t1\n\t\tCorn\tOhio extra\t6@7\tper bu\ts\t1\n\t\tCornmeal\tsteady\t_\t_\t_\t_\t0\n\t\tWhisky\t_\t_\t_\t_\t_\t0\n\t\tCorn\tdull and declined\t1@1.57\tper bu\ts\t1\n\t\tCorn\tdull and nominal\t_\t_\t_\t_\t0\n\t\tWool\tstrong\t_\t_\t_\t_\t0\n\t\tWool\textra Ohio\t_\t_\t_\t_\t0\n\t\tWool\tpulled\t_\t_\t_\t_\t0\n\t\tWool\tstubbed\t_\t_\t_\t_\t0\n\t\tCorn\tmeal\t14@15\tper bu\ts\t1\n\t\tBeef\t_\t_\t_\t_\t_\t0\n\t\tBeef\t_\t_\t_\t_\t_\t0\n\t\tLard\t_\t_\t_\t_\t_\t0\n\t\tLard\t_\t_\t_\t_\t_\t0\n\t\tLard\t_\t_\t_\t_\t_\t0\n\t\tLard\t_\t_\t_\t_\t_\t0\n\t\tButter\t_\t_\t_\t_\t_\t0\n\t\tCheese\t_\t_\t_\t_\t_\t0\nN\tCleveland Market is listed as D because it is a major regional market, though the prompt rules suggest checking if it's a big city; Cleveland is a major city. New York is explicitly distant.",
+ "usage": {
+  "prompt_tokens": 1157,
+  "completion_tokens": 802,
+  "total_tokens": 1959,
+  "cost": 0.0002431935,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 768,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0002431935,
+   "upstream_inference_prompt_cost": 5.91345e-05,
+   "upstream_inference_completions_cost": 0.000184059
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "NextBit",
+ "finish": "stop",
+ "seconds": 6.93,
+ "cost": 0.0002431935,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_sn84028490_18710622e1",
+ "extra": {}
+}

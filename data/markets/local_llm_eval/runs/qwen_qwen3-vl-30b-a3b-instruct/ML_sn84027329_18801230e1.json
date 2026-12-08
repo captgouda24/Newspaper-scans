@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t2\nR\t2\t0.657 0.159 0.784 0.414\tL\tOskaloosa Market.\tOskaloosa\tWednesday, Dec. 29, 1880.\t\t1\n\t\tWheat—milling\t\t75\tper bu\tb\t1\n\t\tWheat—Shippers\t\t70@80\tper bu\tb\t1\n\t\tOats—White\t\t25\tper bu\tb\t1\n\t\tCorn\t\t25\tper bu\tb\t1\n\t\tHay\t\t50\tper bu\tb\t1\n\t\tHarley\t\t75\tper bu\tb\t1\n\t\tTimothy Seed\t\t1 65\tper bu\tb\t1\n\t\tClover Seed\t\t8 50\tper bu\tb\t1\n\t\tEggs\t\t18@20\tper doz\tb\t1\n\t.Butter\t\t18@20\tper doz\tb\t1\n\t\tCheese\t\t12@16\tper lb\tb\t1\n\t\tPotatoes\t\t30@40\tper bu\tb\t1\n\t\tOnions\t\t1 20@20\tper bu\tb\t1\n\t\tAPPLES\t\t30@50\tper bu\tb\t1\n\t\tFlour, Feed, Etc.\tBest Kansas brands\t\t2@2 50\tper bu\tb\t1\n\t\tFlour, Feed, Etc.\tMahaska co. new wheat\t\t2 00@2 80\tper bu\tb\t1\n\t\tFlour, Feed, Etc.\tGraham Flour\t\t2 00\tper bu\tb\t1\n\t\tFlour, Feed, Etc.\tCorn Meal\t\t75@80\tper bu\tb\t1\n\t\tFlour, Feed, Etc.\tChopped Feed\t\t75@85\tper bu\tb\t1\n\t\tLIVE STOCK.\tCattle—Steers, 3 20@4 00\t\t2 75\tper bu\tb\t1\n\t\tLIVE STOCK.\tHogs, 3 50@4 00\t\t2 75\tper bu\tb\t1\nR\t2\t0.5 0.414 0.7 0.65\tD\tChicago Markets.\tChicago\tWednesday, December 29th 1880.\t\t1\nN\tNote: The \"Chicago Markets\" section is a distant market report, as Chicago is a major city. The \"Oskaloosa Market\" section is local, as Oskaloosa is the town of the newspaper. The \"LIVE STOCK\" section is local, as it is part of the Oskaloosa Market report. The \"Flour, Feed, Etc.\" section is local, as it is part of the Oskaloosa Market report. The \"Produce Vegetables and Fruit\" section is local, as it is part of the Oskaloosa Market report.",
+ "usage": {
+  "prompt_tokens": 1743,
+  "completion_tokens": 684,
+  "total_tokens": 2427,
+  "cost": 0.00067185,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00067185,
+   "upstream_inference_prompt_cost": 0.00026145,
+   "upstream_inference_completions_cost": 0.0004104
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 26.89,
+ "cost": 0.00067185,
+ "error": null,
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "id": "ML_sn84027329_18801230e1",
+ "extra": {}
+}

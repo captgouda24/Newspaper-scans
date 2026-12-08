@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nR\t2\t0.338 0.680 0.470 0.770\tD\tCHICAGO\tChicago\t\t\t\nR\t2\t0.338 0.744 0.470 0.768\tD\tMILWAUKEE\tMilwaukee\t\t\t\nR\t2\t0.338 0.764 0.470 0.786\tD\tDETROIT\tDetroit\t\t\t\nR\t2\t0.338 0.789 0.470 0.810\tD\tTOLEDO\tToledo\t\t\t\nR\t2\t0.338 0.805 0.470 0.838\tD\tNEW YORK\tNew York\t\t\t\nR\t2\t0.338 0.837 0.470 0.860\tD\tST. LOUIS\tSt. Louis\t\t\t\nR\t2\t0.338 0.861 0.470 0.879\tD\tINDIANAPOLIS\tIndianapolis\t\t\tLarge city market, treated as distant.\nR\t2\t0.338 0.884 0.470 0.907\tD\tCINCINNATI\tCincinnati\t\t\t\nR\t2\t0.338 0.914 0.470 0.929\tD\tKANSAS CITY\tKansas City\t\t\t\nN\tThe \"THE MARKETS.\" block has only big-city reports (Chicago, Milwaukee, Detroit, Toledo, New York, St. Louis, Indianapolis, Cincinnati, Kansas City), so all are distant with no rows. Image 1 is the masthead only, and the other text on image 2 (election statistics, articles) is not market material. The issue date is not visible in the crop.",
+ "usage": {
+  "prompt_tokens": 4370,
+  "completion_tokens": 2377,
+  "total_tokens": 6747,
+  "cost": 0.0016255,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0016255,
+   "upstream_inference_prompt_cost": 0.000437,
+   "upstream_inference_completions_cost": 0.0011885
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1897,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 11.64,
+ "cost": 0.0016255,
+ "error": null,
+ "model": "anthropic/claude-haiku-5.5",
+ "id": "ML_sn85033781_18881017e1",
+ "extra": {}
+}

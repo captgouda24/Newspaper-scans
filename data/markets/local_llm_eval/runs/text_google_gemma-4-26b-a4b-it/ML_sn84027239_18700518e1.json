@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.33 0.67 0.33 0.67\tL\tMcGregor Wholesale Market Report.\tMcGregor\tWednesday, May 18, 1870\t\t\n\t\tWheat\tNo. 2\t85\tper bu\tu\t1\n\t\tOats\t \t50\tper bu\tu\t1\n\t\tBarley\t \t \t60\tper bu\tu\t1\n\t\tCorn\t \t \t \tper bu\tu\t1\n\t\tPotatoes\t \t \t0- to 70\tper load\tu\t1\n\t\tButter\t \t \t \tper firkin\tu\t1\n\t\tEggs\t \t \t \tper doz\tu\t1\n\t\tApples\t \t \t \tper barrel\tu\t1\nN\tThe \"Wheat\" price \"85\" is likely a typo or misread in OCR (possibly 5 or 6), but transcribed as printed. \"Potatoes\" price is a range. \"Corn\" has no price listed.",
+ "usage": {
+  "prompt_tokens": 2938,
+  "completion_tokens": 245,
+  "total_tokens": 3183,
+  "cost": 0.0002467125,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 896,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0002467125,
+   "upstream_inference_prompt_cost": 0.000190485,
+   "upstream_inference_completions_cost": 5.62275e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "NextBit",
+ "finish": "stop",
+ "seconds": 1.56,
+ "cost": 0.0002467125,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_sn84027239_18700518e1",
+ "extra": {},
+ "input": "ocr_text"
+}

@@ -1,22 +1,22 @@
 {
  "ok": true,
- "text": "P\t3\nR\t3\t0.76 0.60 0.93 0.88\tL\tWEEKLY PRICE. CORRECTED WEEKLY.\tNorth Platte\t\t\n\t\tgrain\tCorn\tper cwt\t?\tu\t1\n\t\tgrain\tOats\tper cwt\t?\tu\t1\n\t\tgrain\tChopped Feed\tper cwt\t1.10\tu\t1\n\t\tgrain\tShorts\tper cwt\t?\tu\t1\n\t\tgrain\tBran\tper cwt\t?\tu\t1\n\t\tgrain\tSunbeam\tper cwt\t?\tu\t1\n\t\tgrain\tOther Nebraska brands\tper cwt\t2.00@2.50\tu\t1\n\t\tproduce\tButter Fair\t?\t30\tu\t1\n\t\tproduce\tCreamery\t?\t?\tu\t1\n\t\tproduce\tEggs\tper dozen\t35\tu\t1\n\t\tproduce\tPotatoes\tper bushel\t?\tu\t1\n\t\tproduce\tBeans\tper bushel\t2.25\tu\t1\n\t\tproduce\tCabbage\tper lb\t?\t0.3\tu\t1\n\t\tpoultry\tSpring Chickens\t?\t35\tu\t1\nN\tThe OCR is very noisy; prices for Corn, Oats, Shorts, Bran, Sunbeam, Creamery, Potatoes, Cabbage, and Spring Chickens are partially illegible or contain questionable characters.",
+ "text": "P\t3\nR\t3\t0.76 0.60 0.93 0.88\tL\tWEEKLY PRICE. CORRECTED WEEKLY.\tNorth Platte\t\t\n\t\tFEED.\t\n\t\tCorn\tper cwt\t??\tu\t0\n\t\tOats\tper cwt\t1.15@1.20\tu\t1\n\t\tChopped Feed\tper cwt\t1.10\tu\t1\n\t\tShorts\tper cwt\t??\tu\t0\n\t\tBran\tper cwt\t??\tu\t0\n\t\tSunbeam\tper cwt\t3.50\tu\t1\n\t\tOther Nebraska brands\tper cwt\t2.00@2.50\tu\t1\n\t\tPOULTRY.\t\n\t\tSpring Chickens\tper doz\t35@45\tu\t1\nN\tThe text contains \"Minneapolis\" but it is listed as a brand/source for Sunbeam, not a market report for Minneapolis. The report is for North Platte.",
  "usage": {
   "prompt_tokens": 1781,
-  "completion_tokens": 322,
-  "total_tokens": 2103,
-  "cost": 0.0002101455,
+  "completion_tokens": 230,
+  "total_tokens": 2011,
+  "cost": 0.0001991,
   "is_byok": false,
   "prompt_tokens_details": {
-   "cached_tokens": 0,
+   "cached_tokens": 960,
    "cache_write_tokens": 0,
    "audio_tokens": 0,
    "video_tokens": 0
   },
   "cost_details": {
-   "upstream_inference_cost": 0.0002101455,
-   "upstream_inference_prompt_cost": 0.0001362465,
-   "upstream_inference_completions_cost": 7.3899e-05
+   "upstream_inference_cost": 0.0001991,
+   "upstream_inference_prompt_cost": 0.0001301,
+   "upstream_inference_completions_cost": 6.9e-05
   },
   "completion_tokens_details": {
    "reasoning_tokens": 0,
@@ -24,10 +24,10 @@
    "audio_tokens": 0
   }
  },
- "provider": "NextBit",
+ "provider": "CoreWeave",
  "finish": "stop",
- "seconds": 2.59,
- "cost": 0.0002101455,
+ "seconds": 1.59,
+ "cost": 0.0001991,
  "error": null,
  "model": "google/gemma-4-26b-a4b-it",
  "id": "ML_2010270502_18851107e1",

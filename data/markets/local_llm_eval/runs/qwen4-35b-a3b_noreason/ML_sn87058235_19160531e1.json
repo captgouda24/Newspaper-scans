@@ -1,0 +1,39 @@
+{
+ "ok": true,
+ "text": "P\t2 8\nN\tNo market reports found. Page 2 contains articles about a P.G.A. convention, the Woldum Produce company egg business, and a historical clipping about June 1816. Page 8 contains a display advertisement for The Adams Seed Co. regarding wool.",
+ "usage": {
+  "prompt_tokens": 2845,
+  "completion_tokens": 64,
+  "total_tokens": 2909,
+  "cost": 0.00019374,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00019374,
+   "upstream_inference_prompt_cost": 0.0001707,
+   "upstream_inference_completions_cost": 2.304e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "AkashML",
+ "finish": "stop",
+ "seconds": 1.45,
+ "cost": 0.00019374,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn87058235_19160531e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ }
+}

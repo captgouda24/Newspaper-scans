@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3 4\nR\t1 4\t0.611 0.344 0.756 0.608\tD\tDETROIT MARKETS\tDetroit\t\t\nR\t4\t0.38 0.035 0.51 0.23\tL\tMarket. (Corrected weekly.)\tBelding, Mich.\tNov. 27, 1879\t\tCorrected weekly by...; town name OCR-garbled (\"UuKlwIn, Mich.\"), recorded as local per rule\n\t\tFlour\t\t.08@.09\tper lb\tu\t0\n\t\tWheat\t\t40@50c\tper bu\tu\t0\n\t\tPork\t\t? to ?\tper lb\tu\t0\n\t\tApples\tDried\t? to ?\tper ?\tu\t0\n\t\tOnions\t\t? to ?\tper ?\tu\t0\n\t\tTurnips\t\t25@30c\tper ?\tu\t0\n\t\tTimothy\t\t2 50\tper ?\tu\t0\n\t\tClover\t\t6 00\tper ?\tu\t0\n\t\tBuckwheat\t\t60@70c\tper ?\tu\t0\n\t\tShingles\t\t1 00 to 2 00\tper M\tu\t1\n\t\tLumber\tCommon\t?\tper ?\tu\t0\n\t\tCorn\t\t60 to 70\tper bush\tu\t1\n\t\tHay\t\t1 40\tper cwt\tu\t0\n\t\tChickens\tDressed\t8c to 10c\tper lb\tu\t1\n\t\tFresh Beef\t\t7 00 @ 8 00\tper cwt\tu\t1\n\t\tEggs\t\t? to 18c\tper doz\tu\t0\n\t\tPotatoes\t\t1\tper bbl\tu\t0\n\t\tButter\t\t18 to 22\tper lb\tu\t1\n\t\tCheese\t\t? to 10c\tper lb\tu\t0\n\t\tWood\t? length\t75 @ 1 00\tper cord\tu\t0\n\t\tFeed\t\t1 25 to 1 80\tper cwt\tu\t1\n\t\tBrick\t\t?\tper M\tu\t0\n\t\tLime\t\t?\tper ?\tu\t0\n\t\tOats\t\t?\tper bush\tu\t0\n\t\tHay\t\t? to 20 00\tper ton\tu\t0\n\t\tSalt\t\t1 00\tper bbl\tu\t1\n\t\tOat meal\t\t6c\tper lb\tu\t1\nN\tImages 1 and 4 are the same Detroit Markets column on page 2 (image 4 extends it with the game, fish, provisions, salt and wood lines plus a Detroit Stock Market receipt summary); recorded as one distant report. Image 2 is a land/railway advertisement (Pere Marquette Railway, Grand Rapids & Indiana land sales) - not a market report.",
+ "usage": {
+  "prompt_tokens": 4788,
+  "completion_tokens": 692,
+  "total_tokens": 5480,
+  "cost": 0.0005364,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0005364,
+   "upstream_inference_prompt_cost": 0.00028728,
+   "upstream_inference_completions_cost": 0.00024912
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "AkashML",
+ "finish": "stop",
+ "seconds": 5.46,
+ "cost": 0.0005364,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn85026421_18791127e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ },
+ "input": "ocr_text"
+}

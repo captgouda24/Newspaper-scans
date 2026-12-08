@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t2 2 2\nR\t2\t0.495 0.72 0.665 0.86\tL\tRAVENNA MARKET\tRavenna\tBuyers pay the following prices\t\t\tBuyers pay the following prices. Report continues into image 1; no date printed for this report. Rye, butter and cheese prices are garbled. No prices printed for Oats, Beef or Tallow.\n\t\tWheat\t\t1 10\tper bu\tb\t1\n\t\tRye\t\t?\tper bu\tb\t0\n\t\tCorn\t\t52?55\tper bu\tb\t0\n\t\tOats\t\t\t\tb\t0\n\t\tBarley\t\t1 00\tper bu\tb\t1\n\t\tFlour\t\t0 00@7 40\tper bbl\tb\t0\n\t\tPotatoes\t\t30@35\tper bu\tb\t1\n\t\tWhite beans\t\t1 60\tper bu\tb\t1\n\t\tGreen Apples\t\t75@1 00\tper bu\tb\t1\n\t\tDried Apples\t\t10\tper lb\tb\t1\n\t\tBass\t\t8\t\tb\t1\n\t\tHay\t\t12 00@15 00\tper ton\tb\t1\n\t\tButter\t\tS5S8\tper lb\tb\t0\n\t\tCheese\t\t?14\tper lb\tb\t0\n\t\tBeef\t\t\t\tb\t0\n\t\tTallow\t\t\t\tb\t0\n\t\tPork\t\t15@18\tper lb\tb\t1\n\t\tHams\t\t18\tper lb\tb\t1\n\t\tShoulders\t\t14\tper lb\tb\t1\n\t\tSides\t\t18\tper lb\tb\t1\n\t\tLard\t\t18\tper lb\tb\t1\n\t\tHoney\t\t80\t\tb\t1\n\t\tBeeswax\t\t25@30\tper lb\tb\t1\nR\t2\t0.49 0.84 0.70 0.92\tD\tMARKETS.\tCleveland\tJan. 10, 1870\t\t\tCleveland market, big city: distant\nR\t2\t0.49 0.92 0.70 0.97\tD\t\tNew York\tJan. 11, 1870\t\t\tNew York market, big city: distant\nN\tImage 3 and image 1 both show the Ravenna report; the OCR for numbers is unreliable (e.g. \"Bass\" may be a garbled commodity name). Corn, butter and cheese prices are doubtful.",
+ "usage": {
+  "prompt_tokens": 4321,
+  "completion_tokens": 5432,
+  "total_tokens": 9753,
+  "cost": 0.0031481,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0031481,
+   "upstream_inference_prompt_cost": 0.0004321,
+   "upstream_inference_completions_cost": 0.002716
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 4760,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 25.54,
+ "cost": 0.0031481,
+ "error": null,
+ "model": "anthropic/claude-haiku-5.5",
+ "id": "ML_sn83035083_18700113e1",
+ "extra": {},
+ "input": "ocr_text"
+}

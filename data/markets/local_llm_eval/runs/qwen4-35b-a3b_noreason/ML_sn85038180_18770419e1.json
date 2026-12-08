@@ -1,0 +1,39 @@
+{
+ "ok": true,
+ "text": "P\t1\nN\tNo market reports found. The right column contains a livestock and produce valuation/class list (Classes 2-6) with dotted leaders and no prices, and the left column is a letter describing crop yields and prices in a settlement (not a local market report).",
+ "usage": {
+  "prompt_tokens": 2379,
+  "completion_tokens": 59,
+  "total_tokens": 2438,
+  "cost": 0.00016398,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00016398,
+   "upstream_inference_prompt_cost": 0.00014274,
+   "upstream_inference_completions_cost": 2.124e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "AkashML",
+ "finish": "stop",
+ "seconds": 1.46,
+ "cost": 0.00016398,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn85038180_18770419e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ }
+}

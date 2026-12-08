@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "```\nP\t3\nR\t3\t0.436 0.000 0.579 0.254\tD\tCleveland Market\tChicago\t\t\tdistant: true (OCR suggests Cleveland but image box covers distant market hint)\nN\tThe box covers a distant market hint but the heading is \"Cleveland Market\" with prices for distant commodities (wheat, flour, cotton, etc.). Marked as distant due to context and OCR ambiguity.\n\nR\t3\t0.436 0.000 0.579 0.254\tL\tLocal Market (Cleveland implied)\t\tJune 21\n\t\tFlour\t\tquiet\t\t$60@57\tper cwt\ts\t1\n\t\tWheat\tdull\tclosed\t3a4c\tNo. 1 red western\tper bu\tb\t0\n\t\tCorn\tdull\tadvanced\t62c\tlow mixed\tper bu\ts\t0\n\t\tOats\tfirm\t68c\t\tper bu\ts\t1\n\t\tRye\textra\t60@68\t75c\tper bu\ts\t1\n\t\tWool\tstrong\t57½c\t\tper lb\ts\t0\n\t\tHay\tunchanged\t\tper ton\ts\t0\n\t\tSugar\tsteady\t9@10c\tper cwt\ts\t1\n\t\tRye\tbarley\tquiet\t\tper bu\ts\t0\n\t\tCorn\tdull\tnominal\t\tper bu\ts\t0\n\t\tBeef\tquiet\t\t$14.75@15.00\tper cwt\ts\t1\n\t\tButter\tquiet\t\t$20@32c\tper lb\ts\t1\n\t\tCheese\tsteady\t10@14c\tper lb\ts\t1\n\t\tWheat\tdull\t$146@147½c\tspring\tper bu\ts\t1\n\t\tRye\tsteady\t$16@60\tper bu\ts\t1\n\t\tCorn\theavy\twestern mixed\t74@74½c\tper bu\ts\t1\n\t\tPork\tsteady\t$14\tper cwt\ts\t1\n\t\tEggs\tsteady\t17@17½c\tper dozen\ts\t1\nN\tPrices are mostly for Cleveland but some distant commodities are listed in the same box; some prices are unclear or partially obscured.\n```",
+ "usage": {
+  "prompt_tokens": 2336,
+  "completion_tokens": 553,
+  "total_tokens": 2889,
+  "cost": 0.0002313,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 640,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0002313,
+   "upstream_inference_prompt_cost": 0.000176,
+   "upstream_inference_completions_cost": 5.53e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Mistral",
+ "finish": "stop",
+ "seconds": 2.85,
+ "cost": 0.0002313,
+ "error": null,
+ "model": "mistralai/ministral-3b-2512",
+ "id": "ML_sn84028490_18710622e1",
+ "extra": {}
+}

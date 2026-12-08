@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3\nN\tImages contain retail advertisements and business news (\"Produce taken in\", \"Change of Firm\"), but no specific market price reports.",
+ "usage": {
+  "prompt_tokens": 1482,
+  "completion_tokens": 31,
+  "total_tokens": 1513,
+  "cost": 0.000110262,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 768,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000110262,
+   "upstream_inference_prompt_cost": 0.000101892,
+   "upstream_inference_completions_cost": 8.37e-06
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 0.87,
+ "cost": 0.000110262,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_sn85038088_18760331e1",
+ "extra": {}
+}

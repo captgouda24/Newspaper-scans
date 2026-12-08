@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "\n\nP\t2\nN\tAdvertisements for M. M. Conner (Marble) and John McPherson (General Store) in Brownville, Nebraska. Mentions 'Country Produce Taken in Exchange for Goods' but no specific prices listed.",
+ "usage": {
+  "prompt_tokens": 2301,
+  "completion_tokens": 1144,
+  "total_tokens": 3445,
+  "cost": 0.0005161,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 576,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0005161,
+   "upstream_inference_prompt_cost": 0.0002301,
+   "upstream_inference_completions_cost": 0.000286
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1091,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 11.05,
+ "cost": 0.0005161,
+ "error": null,
+ "model": "qwen/qwen3.5-9b",
+ "id": "ML_sn84020109_18770816e1_R",
+ "extra": {}
+}

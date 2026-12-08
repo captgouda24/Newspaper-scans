@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3 3 4\nR\t3\t0.29 0.29 0.46 0.54\tD\tCINCINNATI MARKETS.\tCincinnati\tDec. 15th\tFROM DAILY ENQ'R OF WEDNESDAY, DEC. 15TH\t\nR\t4\t0.47 0.47 0.59 0.89\tL\tEATON MARKET.\tEaton\tREVISED WEEKLY BY GEORGE LOCKWOOD\t\n\t\tFlour, per bbl.\t\t6 50\ts\t1\n\t\tPotatoes, per bushel.\t\t6 75\ts\t1\n\t\twheat, do\t\t1 23\ts\t1\n\t\tcorn, do\t\t25\ts\t1\n\t\tClover Seed, do\t\t6 20\ts\t1\n\t\tButter, per lb.\t\t18\ts\t1\n\t\tLard, per lb.\t\t7\ts\t1\n\t\tEggs, per doz.\t\t25\ts\t1\n\t\tMolasses, per quart.\t\t20\ts\t1\n\t\tNew Orleans, do.\t\t? 20\ts\t1\n\t\tSyrup, do.\t\t30@35\ts\t1\n\t\tSugar, per lb.\t\t12 1/2@16 1/2\ts\t1\n\t\tCorn Meal, per lb.\t\t1 1/2\ts\t1\n\t\tTea, per lb.\t\t1 60@\ts\t1\n\t\tSalt, per bbl.\t\t3 00\ts\t1\n\t\tMackerel, single.\t\t10@16\ts\t1\n\t\tdo by the kit.\t\t2 00\ts\t1\n\t\tWhite fish, staple.\t\t12 1/2\ts\t1\n\t\tHay, per ton.\t\t? 00\ts\t1\n\t\tChickens, $? 00 prdoz.\t\t? 00\ts\t1\n\t\tDucks, $? 00 pr doz.\t\t? 00\ts\t1\n\t\tTurkeys 75@\t$1.00\ts\t1\nN\tImage 3 contains a large list of distant markets (Chicago, New York, Cincinnati, St. Louis, Milwaukee, Toledo) but only the Eaton Market report is transcribed as local.",
+ "usage": {
+  "prompt_tokens": 1831,
+  "completion_tokens": 529,
+  "total_tokens": 2360,
+  "cost": 0.000236997,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 640,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000236997,
+   "upstream_inference_prompt_cost": 0.0001155915,
+   "upstream_inference_completions_cost": 0.0001214055
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "NextBit",
+ "finish": "stop",
+ "seconds": 7.1,
+ "cost": 0.000236997,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_sn85034457_18711228e1_R",
+ "extra": {}
+}

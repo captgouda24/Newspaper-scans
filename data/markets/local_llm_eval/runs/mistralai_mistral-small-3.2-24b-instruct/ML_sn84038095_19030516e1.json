@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t10\nR\t10\t0.498 0.0 0.7 0.395\tL\tDenison Local Markets.\tDenison\t\tWHEAT\t55c HOG\t6.00\tb\t1\n\t\tWHEAT\t\t55c\tper bu\tb\t1\n\t\tHOG\t\t6.00\tper lb\tb\t1\n\t\tEGGS\t\t34c\tper dz\tb\t1\n\t\tBUTTER\t\t27c\tper lb\tb\t1\nR\t10\t0.51 0.09 0.67 0.44\tD\tLatest Chicago Markets.\tChicago\tMay 15, 1903\t\tnote: Distant market report from Chicago\nN\tImage 1 and 2 are from the same page and contain both local and distant market reports.",
+ "usage": {
+  "prompt_tokens": 3090,
+  "completion_tokens": 205,
+  "total_tokens": 3295,
+  "cost": 0.00027275,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00027275,
+   "upstream_inference_prompt_cost": 0.00023175,
+   "upstream_inference_completions_cost": 4.1e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 2.43,
+ "cost": 0.00027275,
+ "error": null,
+ "model": "mistralai/mistral-small-3.2-24b-instruct",
+ "id": "ML_sn84038095_19030516e1",
+ "extra": {}
+}

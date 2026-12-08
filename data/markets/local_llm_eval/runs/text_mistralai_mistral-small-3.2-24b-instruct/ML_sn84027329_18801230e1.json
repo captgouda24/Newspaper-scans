@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1\n\nR\t1\t0.657 0.159 0.784 0.414\tL\tOSKALOOSA MARKET.\tOskaloosa\tWednesday, Dec. 1880\tCorrected weekly by James McCulloch, proprietor Bock Island Elevator, Oskaloosa. lowa.\n\t\tWheat\tMilling\t75\tper bu\tb\t1\n\t\tWheat\tShippers\t70@80\tper bu\tb\t1\n\t\tOats\tWhite\t25\tper bu\tb\t1\n\t\tOats\tWhite\t25\tper bu\tb\t1\n\t\tCorn\t\t25\tper bu\tb\t1\n\t\tRye\t\t75\tper bu\tb\t1\n\t\tTimothy Hay\t\t?\tper ?\t?\t0\n\t\tClover Hay\t\t?\tper ?\t?\t0\n\t\tEggs\tper dozen\t15@20\tper ?\tb\t1\n\t\tButter\tper lb\t?\tper ?\t?\t0\n\t\tCheese\tper lb\t?\tper ?\t?\t0\n\t\tPotatoes\tper bu\t30@35\tper ?\tb\t1\n\t\tOats\tKansas\t20@25\tper ?\tb\t1\n\t\tFlour\t\t?\tper ?\t?\t0\n\t\tBest Kansas brands\t\t?\tper ?\t?\t0\n\t\tMahaska new wheat\t\t400@280\tper ?\tb\t1\n\t\tGraham Flour\t\t800\tper ?\tb\t1\n\t\tCorn Meal\tper bu\t700@00\tper ?\tb\t1\n\t\tChopped Feed\t\t7500\tper ?\tb\t1\n\t\tCattle\tSteers\t20@24\tper ?\tb\t1\n\t\tCattle\tCows\t200@275\tper ?\tb\t1\n\t\tHogs\t\t350@400\tper ?\tb\t1\n\nR\t1\t0.657 0.159 0.784 0.414\tD\tCHICAGO MARKETS\tChicago\tWednesday, December 23 1880\n\t\tWheat\tJanuary\t95@95\tper ?\t?\t1\n\t\tWheat\tFebruary\t95@95\tper ?\t?\t1\n\t\tWheat\tMarch\t95@95\tper ?\t?\t1\n\t\tOats\tJanuary\t36@36\tper ?\t?\t1\n\t\tOats\tFebruary\t36@36\tper ?\t?\t1\n\t\tOats\tMay\t36@36\tper ?\t?\t1\n\t\tPorx\tJanuary\t185\tper ?\t?\t1\n\t\tCattle\tShipping\t475@550\tper ?\t?\t1\n\t\tCattle\tCommon\t480@450\tper ?\t?\t1\n\t\tHogs\tMixed packing\t440@465\tper ?\t?\t1\n\t\tHogs\tChoice heavy\t475@503\tper ?\t?\t1\n\nN\tThe \"Timothy Hay\" and \"Clover Hay\" prices are unreadable. The \"Butter\" and \"Cheese\" prices are also unreadable. The \"Flour\" price is unreadable. The \"per\" unit for some commodities is unclear. The \"Chicago Markets\" report is marked as distant.",
+ "usage": {
+  "prompt_tokens": 2332,
+  "completion_tokens": 830,
+  "total_tokens": 3162,
+  "cost": 0.00041984,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 976,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00041984,
+   "upstream_inference_prompt_cost": 0.00017084,
+   "upstream_inference_completions_cost": 0.000249
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 66.02,
+ "cost": 0.00041984,
+ "error": null,
+ "model": "mistralai/mistral-small-3.2-24b-instruct",
+ "id": "ML_sn84027329_18801230e1",
+ "extra": {},
+ "input": "ocr_text"
+}

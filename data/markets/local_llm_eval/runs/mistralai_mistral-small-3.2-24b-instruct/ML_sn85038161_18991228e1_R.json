@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t6 7\nR\t6\t0.809 0.442 0.992 0.849\tL\tHILLSBORO MARKETS.\tHillsboro\tCorrected Weesly by Richards, Stevens & Co. Retail Grocers. Buying Prices.\tDec. 26, 1899\n\t\tWheat\tbushel, New\t65\tper bu\tb\t1\n\t\tCorn\tbushel\t39\tper bu\tb\t1\n\t\tOats\tbushel\t25\tper bu\tb\t1\n\t\tPotatoes\tbushel\t40\tper bu\tb\t1\n\t\tWhite Beans\tbushel\t45\tper bu\tb\t1\n\t\tButter\tpound\t12\tper lb\tb\t1\n\t\tEggs\tdosen\t18\tper dz\tb\t1\n\t\tYoung Chickens\tper lb\t5\tper lb\tb\t1\n\t\tChickens\tper lb\t6\tper lb\tb\t1\n\t\tTurkey\tper lb\t6\tper lb\tb\t1\n\t\tDuck\tper lb\t7\tper lb\tb\t1\n\t\tBacon\tHams, pound\t7\tper lb\tb\t1\n\t\tBacon\tSides\t5\tper lb\tb\t1\n\t\tBacon\tShoulders\t5\tper lb\tb\t1\n\t\tLard\tton\t6\tper lb\tb\t1\n\t\tHay\tton\t900\tper ton\tb\t1\nR\t7\t0.151 0.634 0.338 0.992\tD\tTHE MARKETS.\tCincinnati\tDec. 22\nN\tImage 2 contains distant market reports for Cincinnati, Chicago, New York, Baltimore, Indianapolis, and Louisville.",
+ "usage": {
+  "prompt_tokens": 2989,
+  "completion_tokens": 417,
+  "total_tokens": 3406,
+  "cost": 0.000307575,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000307575,
+   "upstream_inference_prompt_cost": 0.000224175,
+   "upstream_inference_completions_cost": 8.34e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 4.87,
+ "cost": 0.000307575,
+ "error": null,
+ "model": "mistralai/mistral-small-3.2-24b-instruct",
+ "id": "ML_sn85038161_18991228e1_R",
+ "extra": {}
+}

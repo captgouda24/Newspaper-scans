@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3 4\nR\t3\t0.49 0.75 0.60 0.87\tD\tCincinnati Market.\tCincinnati\tMarch 7.\t\t\nR\t3\t0.505 0.405 0.58 0.515\tL\tLancaster Markets.\tLancaster\t\t\tNo date printed in heading; recorded as local because Lancaster is the paper's town (the Country Produce ad gives Lancaster, Ohio).\n\t\tFlour\t\t$6 00@6 40\tbbl\tu\t1\n\t\tWheat\t\t95@1 00\tbu\tu\t1\n\t\tCorn\t\t55@60\tbu\tu\t1\n\t\tRye\t\t65@70\tbu\tu\t1\n\t\tBarley\t\t100@110\tbu\tu\t1\n\t\tOats\t\t40\tbu\tu\t1\n\t\tPotatoes\tnew\t50@60\tbu\tu\t1\n\t\tOnions\t\t?0@80\tbu\tu\t1\n\t\tButter\t\t28@30\tlb\tu\t1\n\t\tLard\t\t16@18\tlb\tu\t1\n\t\tHams\t\t18@20\tlb\tu\t1\n\t\tSides\t\t16@12\tlb\tu\t1\n\t\tShoulders\t\t15@10\tlb\tu\t1\n\t\tTallow\t\t8½@9\tlb\tu\t1\n\t\tEggs\t\t15\tdoz\tu\t1\n\t\tHay\t\t10\tton\tu\t1\n\t\tDried Apples\t\t—\tlb\tu\t1\n\t\tPeaches\t\t10\tlb\tu\t1\nR\t3\t0.49 0.515 0.60 0.57\tD\tNew York Cattle Market.\tNew York\tMarch 7.\t\t\nN\tLancaster Markets: the Sides row prints 16@12, which is lower than the Shoulders range; transcribed as printed. Onions and Tallow have unclear characters (marked ? or read as 8½). The Corn and Wheat per-unit ditto marks were read as bu. The Country Produce ad on page 4 is a retail/wanted notice, not a market report, so it was skipped.",
+ "usage": {
+  "prompt_tokens": 4465,
+  "completion_tokens": 4201,
+  "total_tokens": 8666,
+  "cost": 0.002547,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.002547,
+   "upstream_inference_prompt_cost": 0.0004465,
+   "upstream_inference_completions_cost": 0.0021005
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3590,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 19.51,
+ "cost": 0.002547,
+ "error": null,
+ "model": "anthropic/claude-haiku-5.5",
+ "id": "ML_sn84024207_18700310e1",
+ "extra": {}
+}

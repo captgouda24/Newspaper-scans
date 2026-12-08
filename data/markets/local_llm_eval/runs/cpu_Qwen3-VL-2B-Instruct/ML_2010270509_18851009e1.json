@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nR\t1\t0.001 0.807 0.187 1.0\tL\tFremont Elkhorn & Mo. Valley Time Table.\tFremont Elkhorn & Mo. Valley Time Table.\t2010270509_18851009_e1_s01\tNote: This is a time table, not a market report.\nR\t2\t0.019 0.139 0.196 0.43\tD\tTWO PAPERS FOR THE PRICE OF ONE.\tO'Neill, Neb.\tOct. 9, 1885\t2010270509_18851009_e1_s03\tNote: This is a subscription advertisement, not a market report.\nR\t2\t0.019 0.139 0.196 0.43\tD\tTWO PAPERS FOR THE PRICE OF ONE.\tO'Neill, Neb.\tOct.",
+ "error": null,
+ "usage": {
+  "prompt_tokens": 2222,
+  "completion_tokens": 240
+ },
+ "finish": "loop",
+ "seconds": 52.2,
+ "ttft_s": 12.7,
+ "prefill_tok_s": 174.8,
+ "decode_tok_s": 6.05,
+ "cost": 0,
+ "model": "Qwen/Qwen3-VL-2B-Instruct",
+ "id": "ML_2010270509_18851009e1",
+ "provider": "cpu-transformers",
+ "image_sizes": [
+  [
+   620,
+   911
+  ],
+  [
+   591,
+   1362
+  ]
+ ],
+ "rss_peak_gb": 5.89,
+ "settings": {
+  "dtype": "bf16",
+  "threads": 4,
+  "max_pixels": 1100000,
+  "max_new_tokens": 2000,
+  "gemma_budget": null,
+  "cache": "dynamic",
+  "decoding": "greedy",
+  "torch": "2.15.0+cu132",
+  "load_s": 2.0
+ }
+}

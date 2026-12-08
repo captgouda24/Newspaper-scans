@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3 4 5\nR\t1\t0.0 0.9 0.0 0.9\tL\tLOCAL MARKETS.\tCTTSB (Creston)\tOct 20\t\t\n\t\tButter\tgood\t85\tper lb\tb\t1\n\t\tHens\t\t100\tper 100 lbs\tb\t1\n\t\tDucks and geese\t\t100\tper 100 lbs\tb\t1\n\t\tHogs\t\t100\tper 100 lbs\tb\t1\n\t\tCows\t\t100\tper 100 lbs\tb\t1\n\t\tSteers\t\t100\tper 100 lbs\tb\t1\n\t\tSheep\t\tfoot\t5.50@6.00\tper head\tb\t1\n\t\tPotatoes\t\t50\tper bu\tb\t1\n\t\tWheat\tNo. 2\t5.00@5.50\tper bu\tb\t1\n\t\tWheat\tNo. 1\t5.00@5.50\tper bu\tb\t1\n\t\tWheat\tNo. 4\t5.00@5.50\tper bu\tb\t1\nR\t2\t0.0 0.0 0.0 0.0\tD\tCHICAGO GRAIN\tChicago\tOct 20\t\t\nR\t2\t0.0 0.0 0.0 0.0\tD\tST. LOUIS GRAIN\tSt. Louis\tOct 20\t\t\nR\t2\t0.0 0.0 0.0 0.0\tD\tKANSAS CITY GRAIN\tKansas City\tOct 20\t\t\nR\t2\t0.0 0.0 0.0 0.0\tD\tKANSAS CITY POULTRY\tKansas City\tOct 20\t\t\nR\t2\t0.0 0.0 0.0 0.0\tD\tKANSAS CITY VEGETABLES\tKansas City\tOct 20\t\t\nN\t1\tThe OCR text for the local market section is extremely noisy and fragmented, making it impossible to transcribe with certainty. The heading appears to be \"LOCAL MARKETS\" or \"CTTSB MARK BY\" (likely Creston Markets). Prices are listed but digits are often split or misread (e.g., \"85\" for butter, \"100\" for poultry). The date is inferred as Oct 20 from the issue date.\nN\t2 3 4 5\tThe distant market reports (Chicago, St. Louis, Kansas City) are present in the OCR text for images 2, 3, 4, and 5. However, the text is heavily corrupted with OCR errors (e.g., \"tl,17l.l\", \"Bflttttc\", \"Mtfwe\"). Per the rules, for distant markets, I will record the report header but leave the rows empty as the data is too noisy to transcribe reliably without guessing, and the rule states \"A wrong number is worse than a missing one.\" The specific prices listed in the noisy text (like \"t4.00e.l0\") are ambiguous.\nN\t3\tThe text in image 3 contains a fragment of the local butter market (\"Prices for creamery butter...\") but is mostly garbled.\nN\t5\tContains a long list of Kansas City vegetable prices (Potatoes, Sweet corn, Onions, etc.) but the OCR is very poor (e.g., \"SKrteo\", \"Hk1.\").",
+ "usage": {
+  "prompt_tokens": 3388,
+  "completion_tokens": 781,
+  "total_tokens": 4169,
+  "cost": 0.000385605,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000385605,
+   "upstream_inference_prompt_cost": 0.00028798,
+   "upstream_inference_completions_cost": 9.7625e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 5.49,
+ "cost": 0.000385605,
+ "error": null,
+ "model": "qwen/qwen3.5-9b",
+ "id": "ML_sn84029386_19041020e1",
+ "extra": {},
+ "input": "ocr_text"
+}

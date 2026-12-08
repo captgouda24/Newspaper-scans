@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nR\t1\t0.088 0.709 0.228 1.0\tD\tTHE MARKETS.\tNew York; Chicago; East Liberty\t\t\t\nR\t2\t0.094 0.802 0.337 1.0\tL\tToledo Market.\tToledo\t\t\n\t\tLive Stock\tCattle\t3.00@4.00\tper cwt\tu\t1\n\t\tLive Stock\tHogs, Live\t\t7.50@7.80\tper cwt\tu\t1\n\t\tLive Stock\tWheat, No. 2\t\t?\tper bu\tu\t0\n\t\tLive Stock\tWheat, No. 3\t\t?\tper bu\tu\t0\n\t\tLive Stock\tWheat, Rejected\t\t?\tper bu\tu\t0\n\t\tLive Stock\tBarley, No. 2\t\t?\tper bu\tu\t0\n\t\tLive Stock\tBarley, Rejected\t\t?\tper bu\tu\t0\n\t\tLive Stock\tOats\t\t?\tper bu\tu\t0\n\t\tLive Stock\tFlax Seed\t\t?\tper bu\tu\t0\n\t\tLive Stock\tNew Corn\t\t?\tper bu\tu\t0\n\t\tLive Stock\tCorn—Shelled\t\t?\tper bu\tu\t0\n\t\tLive Stock\tCorn—in the ear\t\t?\tper bu\tu\t0\n\t\tLive Stock\tOnions\t\t?\tper ?\tu\t0\n\t\tLive Stock\tPotatoes\t\t?\tper ?\tu\t0\n\t\tLive Stock\tButter, per lb\t\t?\tper lb\tu\t0\n\t\tLive Stock\tLard\t\t?\tper ?\tu\t0\n\t\tLive Stock\tEggs\t\t?\tper ?\tu\t0\nN\tToledo is not a major distant market city, so recorded as local; prices are almost entirely illegible in the OCR. Image 2 contains a St. Louis price paragraph (flour, wheat, corn, oats, rye, barley, pork, lard, hogs, cattle) but it is embedded in a news article, not a formal market report, so not recorded.",
+ "usage": {
+  "prompt_tokens": 4811,
+  "completion_tokens": 492,
+  "total_tokens": 5303,
+  "cost": 0.00046578,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00046578,
+   "upstream_inference_prompt_cost": 0.00028866,
+   "upstream_inference_completions_cost": 0.00017712
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Io Net",
+ "finish": "stop",
+ "seconds": 5.87,
+ "cost": 0.00046578,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn84038485_18760316e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ },
+ "input": "ocr_text"
+}

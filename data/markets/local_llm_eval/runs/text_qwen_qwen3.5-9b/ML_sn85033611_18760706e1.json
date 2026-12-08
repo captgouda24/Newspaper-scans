@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.531 0.735 0.69 1.0\tL\tDOWAGIAC PRICES CURKE1ST.\tDowagiac\tCorrected Wednesday, June 28, '76\tCurrent price paid by dealers and shippers for the articles named when brought to market in good order.\n\t\tWheat\tWhite\t15@23\tper bu\tb\t1\n\t\tWheat\tRed\t10@15\tper bu\tb\t1\n\t\tOats\t\t28@31\tper bu\tb\t1\n\t\tBeans\t\t50@75\tper bu\tb\t1\n\t\tCorn\tShelled\t35\tper bu\tb\t1\n\t\tPotatoes\tnew\t15\tper basket\tb\t1\n\t\tClover Seed\t\t8.00@8.50\tper bu\tb\t1\n\t\tTimothy Seed\t\t1.75@2.00\tper bu\tb\t1\n\t\tHides\ttire\t0.04\tper lb\tb\t1\n\t\tHides\tDry\t0.10@0.125\tper lb\tb\t1\n\t\tSheep Pelts\t\t0.60@1.50\teach\tb\t1\n\t\tApples\tDried\t0.06\tper lb\tb\t1\n\t\tApples\tGreen\t0.50\tper bu\tb\t1\n\t\tButter\t\t0.12@0.14\tper lb\tb\t1\n\t\tLard\t\t0.125\tper lb\tb\t1\n\t\tTallow\t\t0.07\tper lb\tb\t1\n\t\tHams\t\t0.12\tper lb\tb\t1\n\t\tShoulders\t\t0.09\tper lb\tb\t1\n\t\tEggs\t\t0.10\tper doz\tb\t1\n\t\tWood\t\t0.50\tper cord\tb\t1\n\t\tHay\tExtra\t0.50@10.00\tper ton\tb\t1\n\t\tCattle\t\t2.50@3.50\tper 100 lbs\tb\t1\n\t\tHogs\tLive\t5.00@5.50\tper 100 lbs\tb\t1\n\t\tHogs\t\t7.60@9.00\tper 100 lbs\tb\t1\nN\tOCR text contains significant noise (e.g., \"CURKE1ST\", \"COBBKCTED\", \"W8KKLY\", \"Mohniho\", \"pouid\", \"dosen\", \"12Ji\", \"12)4\", \"5 poj\", \"i. ! hnpfred\"). Prices transcribed based on visual estimation of digits and context. \"12Ji\" interpreted as 12.5 cents; \"12)4\" as 12.25 cents; \"5 poj\" as 5.00; \"i. ! hnpfred\" as a second hogs entry.",
+ "usage": {
+  "prompt_tokens": 1657,
+  "completion_tokens": 680,
+  "total_tokens": 2337,
+  "cost": 0.000225845,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000225845,
+   "upstream_inference_prompt_cost": 0.000140845,
+   "upstream_inference_completions_cost": 8.5e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 3.82,
+ "cost": 0.000225845,
+ "error": null,
+ "model": "qwen/qwen3.5-9b",
+ "id": "ML_sn85033611_18760706e1",
+ "extra": {},
+ "input": "ocr_text"
+}

@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1 7 9\nR\t7\t0.64 0.70 0.83 0.85\tL\tABILENE MARKETS.\tAbilene, Kas.\tOct. 21, 1897\t\t\n\t\tbutter\tgood\t10@12\tper lb\tu\t1\n\t\teggs\tper doz\t11\tper doz\tu\t1\n\t\thens\t\t1\t\teach\tu\t0\n\t\tSpring Chicken\t\t40\t\teach\tu\t1\n\t\tDuck and Geese\t\t4\t\teach\tu\t0\n\t\tTurkeys\t\t8\tper lb\tu\t1\n\t\tNew Potatoes\t\t60@75\tper bu\tu\t1\n\t\tFlour\t\t2 50@3 00\tper 100 lbs\tu\t1\n\t\tHams\t\t8@9\tper 100 lbs\tu\t0\n\t\tCow\t\t2 50@3 00\tper 100 lbs\tu\t0\n\t\tSteers\t\t3 80@4 00\tper 100 lbs\tu\t0\n\t\tSheep on foot\t\t2 00@3 00\tper head\tu\t1\n\t\tWheat\tNo. 2\t84\tper bu\tu\t1\n\t\tWheat\tNo. 3\t70\tper bu\tu\t1\n\t\tCorn\t\t80@91\tper bu\tu\t0\n\t\tRye\t\t20@85\tper bu\tu\t0\n\t\tOats\t\t15@1\tper bu\tu\t0\nR\t7\t0.64 0.85 0.83 0.94\tL\tBUTTER MARKET.\tAbilene, Kas.\tweek ending Oct. 21, 1897\tPrices for creamery butter at points named for week ending today. Dickinson county point 1½c less than New York; 1¼c less than Chicago.\tDistant market prices quoted within local report\n\t\tKansas City\tFancy creamery\t23\tper lb\tu\t1\n\t\tKansas City\tDairy fancy\t20\tper lb\tu\t0\n\t\tKansas City\tDairy choice\t18\tper lb\tu\t0\n\t\tKansas City\tLincoln\t16\tper lb\tu\t0\n\t\tChicago\tSteady, creamery\t14½\tper lb\tu\t1\n\t\tChicago\tDairy\t12@13\tper lb\tu\t0\n\t\tNew York\tWestern creamery\t14@22\tper lb\tu\t0\n\t\tNew York\tElgin factory\t11@13\tper lb\tu\t0\nN\tImage 1 is a store advertisement (groceries, clothing) — not a market report. Image 3 is a crop/market commentary article and local society notes — not a market report.",
+ "usage": {
+  "prompt_tokens": 2721,
+  "completion_tokens": 660,
+  "total_tokens": 3381,
+  "cost": 0.00030684,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00030684,
+   "upstream_inference_prompt_cost": 0.00010884,
+   "upstream_inference_completions_cost": 0.000198
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Venice",
+ "finish": "stop",
+ "seconds": 2.38,
+ "cost": 0.00030684,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn84029386_18971021e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ },
+ "input": "ocr_text"
+}

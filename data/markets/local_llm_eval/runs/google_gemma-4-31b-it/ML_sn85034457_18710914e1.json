@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3 4\nR\t3\t0.361 0.324 0.609 0.724\tL\tEATON MARKET.\tEaton\t\tGeorge Lockwood\t\n\t\tFlour\tper bbl.\t5 50\tper bbl\tb\t1\n\t\tFlour\tper bbl.\t5 75\tper bbl\ts\t1\n\t\tPotatoes\tper bushel\t60\tper bu\tu\t1\n\t\twheat\tdo\t1 10\tper bu\tu\t1\n\t\tcorn\tdo\t40\tper bu\tu\t1\n\t\tClover Seed\tdo\t6 20\tper lb\tu\t1\n\t\tButter\tper lb.\t16\tper lb\tu\t1\n\t\tButter\tper lb.\t20\tper lb\ts\t1\n\t\tLaed\tper lb.\t15\tper lb\tu\t1\n\t\tEggs\tper doz\t12 1/2\tper doz\tu\t1\n\t\tEggs\tper doz\t15\tper doz\ts\t1\n\t\tMolasses\tper quart\t\t\tu\t1\n\t\tNew Orleans\tdo\t30@35\tper quart\tu\t1\n\t\tSyrup\tdo\t\t\tu\t1\n\t\tSugar\tper lb.\t12 1/2\tper lb\tu\t1\n\t\tCorn Meal\tper lb.\t1 60@1 65\tper lb\tu\t1\n\t\tTea\tper lb.\t1 60@2 00\tper lb\tu\t1\n\t\tsalt\tper lb.\t12\tper lb\tu\t1\n\t\tMackerel\tsingle\t10@16\tper lb\tu\t1\n\t\tMackerel\tby the kit.\t2 00\tper kit\tu\t1\n\t\tWhite fish\tsingle\t12\tper lb\tu\t1\n\t\tHay\tper ton\t16 00\tper ton\tu\t1\nR\t4\t0.442 0.0 0.604 0.223\tD\tCINCINNATI MARKETS.\tCincinnati\t\t\t",
+ "usage": {
+  "prompt_tokens": 2454,
+  "completion_tokens": 495,
+  "total_tokens": 2949,
+  "cost": 0.0004137,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 736,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0004137,
+   "upstream_inference_prompt_cost": 0.0002454,
+   "upstream_inference_completions_cost": 0.0001683
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "CoreWeave",
+ "finish": "stop",
+ "seconds": 9.11,
+ "cost": 0.0004137,
+ "error": null,
+ "model": "google/gemma-4-31b-it",
+ "id": "ML_sn85034457_18710914e1",
+ "extra": {}
+}

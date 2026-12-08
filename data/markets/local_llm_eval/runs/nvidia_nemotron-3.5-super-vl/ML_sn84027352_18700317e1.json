@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.305 0.523 0.533 0.795\tL\tPROVISIONS, GROCERIES, GRAIN, HIDES, &c.\tOttumwa\tMarch 16 1870\tOttumwa Courier\t\n\t\tFLOUR—\t\t$2,40@4.50\t\tu\t1\n\t\tBuckwheat Flour\t\t$5.00\t\tu\t1\n\t\tWheat\tWinter\t$1.00@1.10\t\tu\t1\n\t\tWheat\tSpring\t20@60\t\tu\t1\n\t\tWheat\tNew Sprng\t20@60\t\tu\t1\n\t\tWheat\tFall\t20@60\t\tu\t1\n\t\tRye\t\t45\t\tu\t1\n\t\tCorn\t\t50\t\tu\t1\n\t\tOats\t\t38\t\tu\t1\n\t\tNE EDS\tTimothy\t$3.00@3.50\t\tu\t1\n\t\tClover\t\t$10.50@12.50\t\tu\t1\n\t\tFlax\t\t1'25@2.00\t\tu\t1\n\t\tBroom-Corn Seed\t\t1.50\t\tu\t1\n\t\tHides\tDry Mint\t16\t\tu\t1\n\t\tHides\tDry Salted\t14\t\tu\t1\n\t\tHides\tGreen\t7\t\tu\t1\n\t\tHides\tGreen Salted\t7?@8\t\tu\t1\n\t\tHides\tGreen Kip\t6@7\t\tu\t1\n\t\tHides\tGreen Calf\t9@12\t\tu\t1\n\t\tIvelts\t\t10@100\t\tu\t1\n\t\tBeeswax\t\t25\t\tu\t1\n\t\tPotatoes\t\t40\t\tu\t1\n\t\tButter\t\t30\t\tu\t1\n\t\tEggs\t\t15\t\tu\t1\n\t\tLard\t\t25\t\tu\t1\n\t\tTallow\t\t10\t\tu\t1\n\t\tFeathers\t\t50@65\t\tu\t1\n\t\tHands\tSugar cured\t25\t\tu\t1\n\t\tHams\tCountry cured\t20\t\tu\t1\n\t\tCheese\t\t30\t\tu\t1\n\t\tCorn Meal\t\t85@1,10\t\tu\t1\n\t\tSugar\tBrown\t16\t\tu\t1\n\t\tSugar\tI light\t19\t\tu\t1\n\t\tCoffee\t\"A\"\t20\t\tu\t1\n\t\tCoffee\t\"C\"\t18\t\tu\t1\n\t\tCoffee\tWhite Crushed\t20\t\tu\t1\n\t\tCoffee\tJava\t40\t\tu\t1\n\t\tCoffee\tRio\t25@38\t\tu\t1\n\t\tCoffee\tLeguiru\t30\t\tu\t1\n\t\tTea\tImperial\t$1.50@2.00\t\tu\t1\n\t\tTea\tY. Hyson\t$1.50@2.00\t\tu\t1\n\t\tTea\tGunpowder\t$1.50@2.00\t\tu\t1\n\t\tSyrup\tSugar Drip\t$1.25\t\tu\t1\n\t\tSyrup\tSilver Drip\t1.50\t\tu\t1\n\t\tSyrup\tSugar House\t90@1.00\t\tu\t1\n\t\tSyrup\tSorghum\t75\t\tu\t1\n\t\tCrackers\t\t12@30\t\tu\t1\n\t\tCoal Oil\t\t60\t\tu\t1\nR\t3\t0.31 0.468 0.44 0.539\tL\tOttumwa Live Stock Market.\tOttumwa\tMarch 15\tOttumwa Courier\t\n\t\tStock\tBullocks\t\t5c\t\tb\t1\n\t\tStock\tCows\tand heifers\t4c\t\tb\t1\nR\t3\t0.31 0.75 0.44 0.795\tL\tSTOCK MARKET.\tOttumwa\tMarch 16 1870\tOttumwa Courier\t\n\t\tStock\tCattle\t\t4@54\t\tu\t1\n\t\tStock\tHogs\t\t7@8\t\tu\t1\nR\t3\t0.31 0.75 0.44 0.795\tD\tNew York Markets.\tNew York\tMarch 12\tOttumwa Courier\tDistant market report, no rows transcribed.\nN\tImages 1 and 3 overlap; provisions list transcribed once covering both. New York Markets is a distant market.",
+ "usage": {
+  "prompt_tokens": 3946,
+  "completion_tokens": 13024,
+  "total_tokens": 16970,
+  "cost": 0.00635286,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 768,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00635286,
+   "upstream_inference_prompt_cost": 0.00049206,
+   "upstream_inference_completions_cost": 0.0058608
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 11875,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "River",
+ "finish": "stop",
+ "seconds": 132.89,
+ "cost": 0.00635286,
+ "error": null,
+ "model": "nvidia/nemotron-3.5-super-vl",
+ "id": "ML_sn84027352_18700317e1",
+ "extra": {}
+}

@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t3 6\nR\t3\t0.761 0.603 0.932 0.883\tL\tNORTH PLATTE MARKETS.\tNorth Platte, Neb.\tCorrected weekly by...\tNote: The market is in North Platte, Nebraska, which is a local market. The OCR sees \"North Platte\" and the context is a local market for farm produce, so it is local.\n\t\tCorn, per cwt\t\t85@90\tper bu\tb\t1\n\t\tOats, “\t\t115@1.10\tper bu\tb\t1\n\t\tChopped Feed, per cwt\t\t1.10\tper bu\tb\t1\n\t\tShorts, per cwt\t\t1.10\tper bu\tb\t1\n\t\tBran, “\t\t85@160\tper bu\tb\t1\n\t\tSunbeam\t\t3.50\tper bu\tb\t1\n\t\tOther Nebraska brands\t\t2.00@3.50\tper bu\tb\t1\n\t\tMinneapolis\t\t4.00\tper bu\tb\t1\n\t\tBUTTER—Fair\t\t20\tper bu\tb\t1\n\t\tCreamery\t\t25\tper bu\tb\t1\n\t\tCreamery, per box\t\t50\tper bu\tb\t1\n\t\tEggs, per dozen\t\t25\tper bu\tb\t1\n\t\tPotatoes, per bushel\t\t50\tper bu\tb\t1\n\t\tBeans, per bushel\t\t2.25\tper bu\tb\t1\n\t\tCabbage, per lb\t\t03\tper bu\tb\t1\n\t\tSpring Chickens\t\t25 to 40c\tper bu\tb\t1\nN\tNote: The OCR has a typo in \"03\" for cabbage, but it is likely a typo in the OCR. The price is 3 cents per pound, so it should be 3c. The price is 3c per pound, so it should be 3c. The price is 3c per pound, so it should be 3c. The price is 3c per pound, so it should be 3c. The price is 3c per pound, so it should be 3c. The price is 3c per pound, so it should be 3c. The price is 3c per pound, so",
+ "error": null,
+ "usage": {
+  "prompt_tokens": 1893,
+  "completion_tokens": 544
+ },
+ "finish": "loop",
+ "seconds": 168.7,
+ "ttft_s": 11.5,
+ "prefill_tok_s": 165.0,
+ "decode_tok_s": 3.45,
+ "cost": 0,
+ "model": "Qwen/Qwen3-VL-2B-Instruct",
+ "id": "ML_2010270502_18851107e1",
+ "provider": "cpu-transformers",
+ "image_sizes": [
+  [
+   698,
+   1500
+  ]
+ ],
+ "rss_peak_gb": 5.68,
+ "settings": {
+  "dtype": "bf16",
+  "threads": 4,
+  "max_pixels": 1100000,
+  "max_new_tokens": 2000,
+  "gemma_budget": null,
+  "cache": "dynamic",
+  "decoding": "greedy",
+  "torch": "2.15.0+cu132",
+  "load_s": 2.0
+ }
+}

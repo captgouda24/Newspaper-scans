@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.212 0.768 0.388 1.0\tL\tTHE MARKETS.\tOskaloosa\tCorrected every Wednesday\t\t\n\t\tCheese\tOhio Standard, 8 cts.; Family Favorite 8½ cts.\t\tper lb.\t\t1\n\t\tButter\tDairy, per lb., 12 cts.\t\tper lb.\t\t1\n\t\tFlour and Feed\tFlour, per sack, (49 lbs.) $1.; Corn Meal, per cwt., $.80\t\tper cwt.\t\t1\n\t\tFlour and Feed\tChop, per cwt., $.85; Middlings, per cwt., $.65 cts.; Bran, per cwt., .60 cts.; Oil Meal, per cwt., ($1.20)\t\tper cwt.\t\t1\n\t\tGrain\tCorn shelled, 30 cts.; Wheat, 65 cts.; Oats, 18 cts.\t\tper bu.\t\t1\n\t\tGeneral Produce\tEggs, per dozen, 14 cts.; Tallow, per lb., 2 cts.\t\tper lb.\t\t1\n\t\tGeneral Produce\tPotatoes 30 cts.\t\tper bu.\t\t1\nN\tNote: The market report is labeled \"THE MARKETS.\" and is corrected every Wednesday. The location is inferred as Oskaloosa, Iowa, based on the newspaper's name and context. The prices are for local produce, dairy, and grains. The report includes a range for cheese and a range for wheat. The price for oil meal is in parentheses, indicating a possible estimate or special note. The price for potatoes is listed without a grade.",
+ "usage": {
+  "prompt_tokens": 1649,
+  "completion_tokens": 403,
+  "total_tokens": 2052,
+  "cost": 0.00048915,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00048915,
+   "upstream_inference_prompt_cost": 0.00024735,
+   "upstream_inference_completions_cost": 0.0002418
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 14.7,
+ "cost": 0.00048915,
+ "error": null,
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "id": "ML_sn84028272_18961007e1_R",
+ "extra": {}
+}

@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.286 0.5 0.537 0.736\tL\tCHEROKEE COUNTY AND FOR ADVANCING THE LOW-\tCHEROKEE\tDecember 24\tCorrected Wednesday\t\t\n\t\t\n\t\tCattle\tNo data\t26,050\t0.00\tb\t1\n\t\tHogs\t53,368\tNo data\t53.368\t0.00\tb\t1\n\t\tSheep\t6,499\tNo data\t6,499\t0.00\tb\t1\nN\tThe text describes cattle receipts and prices for the week ending December 24, 1892, in Cherokee County. It mentions prices ranging from 25c to 50c higher than the previous week.",
+ "usage": {
+  "prompt_tokens": 1788,
+  "completion_tokens": 190,
+  "total_tokens": 1978,
+  "cost": 0.0001084,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0001084,
+   "upstream_inference_prompt_cost": 8.94e-05,
+   "upstream_inference_completions_cost": 1.9e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 3.84,
+ "cost": 0.0001084,
+ "error": null,
+ "model": "google/gemma-3-4b-it",
+ "id": "ML_sn85031982_18921228e1",
+ "extra": {}
+}

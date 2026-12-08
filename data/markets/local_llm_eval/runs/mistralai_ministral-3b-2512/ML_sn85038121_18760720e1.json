@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\n\nR\t3\t0.713 0.000 0.865 0.533\tD\tCINCINNATI MARKET\tJuly 17, 1876\tGallipolis Prices Current (Corrected weekly by D.S. Ford)\n\n\t\tWheat, prime to choice red\t10 00@15 00\n\t\tWheat, choice red to choice white\t8 00@10 00\n\t\tEar corn sold moderately at 47c @ 49c\n\t\tCommon, 25¢ to 3c\n\t\tFair to medium, 3c to 5c\n\t\tGood butcher grade, 5c to 6c\n\t\tCommon and fair to good light, 60¢ to 46¢\n\t\tFair to good heavy, 60¢ to 66¢\n\t\tFair and market quiet at 25¢ to 35¢ per lb. gross\n\t\tRye\t1 30@00\n\t\tBarley\t1 15@00\n\t\tSugar Cane Seed, per bush\t40@00\n\t\tOats\t1 25@00\n\t\tFlaxseed\t1 35@00\n\t\tFlour, cwt\t3 00@3 25\n\t\tBuckwheat flour, cwt\t2 50@3 00\n\t\tCorn Meal, cwt\t2 00@3 00\n\t\tWhite Beans\t90@00\n\t\tDried Apples, per bush\t0 00@0 00\n\t\tDo Peaches do\t30@40\n\t\tButter\t12¢ to 15¢\n\t\tEggs, doz\t8¢\n\t\tBacon Hams\t13@00\n\t\tSides do Shoulders\t11\n\t\tHay, ton\t14 00@16 00\n\t\tSorghum Molasses, gal\t35@40\n\t\tGreen Hides, per lb\t5 to 6\n\nN\tNo local market prices found in these images; distant market data from Cincinnati is included.",
+ "usage": {
+  "prompt_tokens": 4127,
+  "completion_tokens": 535,
+  "total_tokens": 4662,
+  "cost": 0.00039708,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 768,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00039708,
+   "upstream_inference_prompt_cost": 0.00034358,
+   "upstream_inference_completions_cost": 5.35e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Mistral",
+ "finish": "stop",
+ "seconds": 3.06,
+ "cost": 0.00039708,
+ "error": null,
+ "model": "mistralai/ministral-3b-2512",
+ "id": "ML_sn85038121_18760720e1",
+ "extra": {}
+}

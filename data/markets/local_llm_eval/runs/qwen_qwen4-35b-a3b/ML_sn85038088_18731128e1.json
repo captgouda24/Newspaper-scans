@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t2 3 4\nR\t2\t0.44 0.48 0.56 0.57\tL\tMARKET REPORT.\tSomerset\t\tCorrected weekly by A. R. Yost.\t\n\tPRODUCE\tButter\t\t25\tper lb\tu\t1\n\tPRODUCE\tEggs\t\t22\tper\tu\t1\n\tPRODUCE\tPotatoes\t\t70\tper bush\tu\t1\n\tPRODUCE\tOnions\t\t1 00\tper bush\tu\t1\n\tPRODUCE\tLard\t\t7\tper lb\tu\t1\n\tPRODUCE\tFeathers\t\t65\tper lb\tu\t1\n\tPRODUCE\tRags\t\t3\t\tu\t1\n\tPRODUCE\tCountry Soap\t\t5@6\tper lb\tu\t1\n\tPRODUCE\tWhite Beans\t\t2 00\tper bush\tu\t1\n\tPRODUCE\tBeeswax\t\t25\tper lb\tu\t1\n\tBACON\tHogs\tround\t8 1/2\t\tu\t1\n\tBACON\tHams\t\t13\t\tu\t1\n\tBACON\tShoulders\t\t6 3/4@7\t\tu\t1\n\tBACON\tSides\t\t7\t\tu\t1\nR\t2\t0.44 0.575 0.56 0.63\tL\tSomerset Grain Market.\tSomerset\t\tCorrected by Arnold & Helper.\t\n\t\tOld Wheat\t\t1 25\tper bush\tu\t1\n\t\tNew Wheat\t\t1 25\tper bush\tu\t1\n\t\tCorn\t\tnew 35; old 45\tper bush\tu\t1\n\t\tRye\t\t50\tper bush\tu\t1\n\t\tOats\t\t25\tper bush\tu\t1\n\t\tTimothy Seed\t\t.300\t\tu\t1\n\t\tFlax Seed\t\t1.25\t\tu\t1\nR\t2\t0.44 0.63 0.56 0.715\tD\tStock Markets.\tPittsburg\tNovember 26\t\t\nN\tImage 2 (Weaver's Produce Store) and image 3 (W. H. Darst country-produce notice and dry-goods ads) are store/dealer advertisements, not market reports. Pittsburg stock report treated as distant.",
+ "usage": {
+  "prompt_tokens": 3308,
+  "completion_tokens": 5720,
+  "total_tokens": 9028,
+  "cost": 0.00225768,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00225768,
+   "upstream_inference_prompt_cost": 0.00019848,
+   "upstream_inference_completions_cost": 0.0020592
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 5183,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 28.86,
+ "cost": 0.00225768,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn85038088_18731128e1",
+ "extra": {}
+}

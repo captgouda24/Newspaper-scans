@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\nR\t1\t0.192 0.428 0.331 0.674\tD\tTHE MARKETS.\tNew York\t\tLive Stock—Beef Cattle—$9.00@12.50. Hogs—Live, $8.50@8.75. Sheep—Good to choice, $5.75@5.50. Breadstuffs—Flour—Good to choice, $5.30@5.75; white wheat extra, $5.80@7.75. Wheat—No 2 Chicago, $1.24@1.26; No. 2 Milwaukee spring, $1.24@1.27. Rye—Western, 80@82c. Barley—Mixed Western, 70@75c. Corn—Mixed Western, 62½@63c. Oats—Mixed Western, 43@44c. Provisions.—Pork—Mess, $22.90@22.95. Lard—Prime Steam, 13½@13¾c. Cheese—6@12½c. Wool—Domestic fleece, 45@65c. Live Stock.—Beeves—Choice, $5.25@5.65; good, $4.40@4.90; medium, $4.00@4.30; butcher’s stock, $3.00@3.75; stock cattle, $3.2@3.75. Hogs—Live, $7.85@8.75. Sheep—Good to choice, $4.75@6.00. Provisions.—Butter—Choice, 32@36c. Eggs—Fresh, 15@15½c. Pork—Mess, $22.05@22.10 Lard—$13.00@13.12½. Breadstuffs.—Flour—White Winter Extra, $4.75@7.50; spring extra, $4.00@5.25. Wheat—Spring, No. 2, 97½@97¾c. Corn—No. 2, 42½@43c. Oats—No. 2, 32@32½c. Rye—No. 2 63@63½c. Barley—No. 2, 55@59c. Lumber—First and Second Clear, $40.00@42.00; Common Boards, $11.00@12.00; Fencing, $12.00@13.00; “A” Shingles, $2.50@3.00; Lath, $1.75@2.00. East Liberty. Live Stock.—Beeves—Best, $6.00@6.25; medium, $5.00@5.59. Hogs—Yorkers, $8.25@8.75; Philadelphias, $9.40@9.60. Sheep—Best, $6.00@7.00; medium, $4.25@5.50.\nR\t3\t0.094 0.802 0.337 1.0\tL\tToledo Market.\tToledo\t\tCattle, Live\t3.00@4.00\tper cwt\tb\t1\n\t\tHogs, Live\t6.50@7.30\tper cwt\tb\t1\n\t\tWheat, No. 1\t75@\tper bu\tb\t1\n\t\tWheat, No. 2\t70@\tper bu\tb\t1\n\t\tWheat, No. 3\t65@\tper bu\tb\t1\n\t\tBarley, No. 2\t40@\tper bu\tb\t1\n\t\tBarley, No. 3\t30@\tper bu\tb\t1\n\t\tOats\t20@\tper bu\tb\t1\n\t\tFlax Seed\t1.15@\tper bu\tb\t1\n\t\tNew Corn\t20@\tper bu\tb\t1\n\t\tCorn—Shelled\t25@\tper bu\tb\t1\n\t\tCorn—In the ear\t15@\tper bu\tb\t1\n\t\tOnions\t75@\tper bu\tb\t1\n\t\tPotatoes\t25@\tper bu\tb\t1\n\t\tButter, per lb\t15@\tper lb\tb\t1\n\t\tLard\t20@\tper lb\tb\t1\n\t\tEggs\t10½@\tper doz\tb\t1",
+ "usage": {
+  "prompt_tokens": 5107,
+  "completion_tokens": 1110,
+  "total_tokens": 6217,
+  "cost": 0.0009075375,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0009075375,
+   "upstream_inference_prompt_cost": 0.0005745375,
+   "upstream_inference_completions_cost": 0.000333
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 14.0,
+ "cost": 0.0009075375,
+ "error": null,
+ "model": "mistralai/mistral-small-3.2-24b-instruct",
+ "id": "ML_sn84038485_18760316e1",
+ "extra": {}
+}

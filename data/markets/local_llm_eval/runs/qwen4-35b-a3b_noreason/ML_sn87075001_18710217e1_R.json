@@ -1,0 +1,39 @@
+{
+ "ok": true,
+ "text": "P\t3 4\nR\t3\t0.15 0.44 0.85 0.50\tL\tHome Markets\t\t\t\n\t\tButter\t\tretailing at 20 cents\tper pound\tu\t1\n\t\tEggs\t\tretailing at 20 cents\tper dozen\tu\t1\n\t\tWheat\t\tworth $1.10\t\tat the mills\tu\t1\n\t\tFlour\t\t$6.50\t\tper barrel\tu\t1\n\t\tFlour\t\t$1.75\t\tper sack\tu\t1\n\t\tCorn\t\tnot to be had at any price\t\t\tu\t1\n\t\tPotatoes\t\tretailing at $1\t\tper bushel\tu\t1\n\t\tPotatoes\t\tretailing at 30 cents\t\tper peck\tu\t1\nR\t4\t0.15 0.68 0.85 0.92\tD\tMARKETS.\tNew York\t\t\t\nN\tHome markets report on page 3 has no formal heading; market_place inferred from text \"home markets\". Page 4 distant markets (New York, Chicago, Cincinnati, St. Louis, Milwaukee) noted but not transcribed.",
+ "usage": {
+  "prompt_tokens": 2543,
+  "completion_tokens": 266,
+  "total_tokens": 2809,
+  "cost": 0.00024834,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00024834,
+   "upstream_inference_prompt_cost": 0.00015258,
+   "upstream_inference_completions_cost": 9.576e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 2.06,
+ "cost": 0.00024834,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn87075001_18710217e1_R",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ }
+}

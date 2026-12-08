@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nR\t1 2\t0.50 0.06 0.67 0.13\tL\tDenison Local Markets.\tDenison\t\t\n\t\tWHEAT\t\t55c\t\tu\t1\n\t\tHOGS\t\t6.00\t\tu\t1\n\t\tCORN\t\t34\t\tu\t1\n\t\tEGGS\t\t13\t\tu\t1\n\t\tOATS\t\t27c\t\tu\t1\n\t\tBUTTER\t\t11\t\tu\t1\nR\t1 2\t0.50 0.14 0.67 0.44\tD\tLatest Chicago Markets.\tChicago\tMay 15, 1903\tWEARE COMMISSION CO.\tdistant city report; rows omitted\nN\tBoth images show the same page-10 column (image 2 overlaps image 1 lower). \"Denison Local Markets\" is the paper's own town (local); \"Latest Chicago Markets\" is a big-city (Chicago) report so recorded as distant with no rows. Date \"CHICAGO, May 15, 1903\" belongs to the Chicago report.",
+ "usage": {
+  "prompt_tokens": 2436,
+  "completion_tokens": 3434,
+  "total_tokens": 5870,
+  "cost": 0.0013824,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0013824,
+   "upstream_inference_prompt_cost": 0.00014616,
+   "upstream_inference_completions_cost": 0.00123624
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3170,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 22.28,
+ "cost": 0.0013824,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn84038095_19030516e1",
+ "extra": {}
+}

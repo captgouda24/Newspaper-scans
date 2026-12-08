@@ -1,0 +1,39 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\nR\t1\t0.34 0.35 0.87 0.90\tD\tTHE MARKETS.\tNew York\t\t\nR\t1\t0.34 0.36 0.87 0.55\tD\tTHE MARKETS.\tChicago\t\t\nR\t1\t0.34 0.72 0.87 0.87\tD\tTHE MARKETS.\tEast Liberty\t\t\nR\t2\t0.10 0.42 0.48 0.58\tD\tTHE LATEST REPORTS FROM ST. LOUIS\tSt. Louis\t\t\nR\t3\t0.49 0.52 0.97 0.85\tL\tToledo Market.\tToledo\t\t\t\n\tCattle\t\t\t3.00@4.00\tper cwt\tu\t1\n\tHogs, Live\t\tper cwt\t6.50@7.30\tper cwt\tu\t1\n\tWheat\tNo. 1\t\t75@\tper bu\tu\t1\n\tWheat\tNo. 2\t\t70@\tper bu\tu\t1\n\tWheat\t\" 3\t\t55@\tper bu\tu\t1\n\tWheat\t\" Rejected\t\t40@\tper bu\tu\t1\n\tBarley\tNo. 2\t\t40@\tper bu\tu\t1\n\tBarley\t\" \" 3\t\t30@\tper bu\tu\t1\n\tBarley\t\" Rejected\t\t10@\tper bu\tu\t1\n\tOats\t\t\t20@\tper bu\tu\t1\n\tFlax Seed\t\t\t1.15@\tper bu\tu\t1\n\tNew Corn\t\t\t20@\tper bu\tu\t1\n\tCorn—Shelled\t\t\t25@\tper bu\tu\t1\n\tCorn—in the ear\t\t\t15@\tper bu\tu\t1\n\tOnions\t\t\t75@\t\t\tu\t1\n\tPotatoes\t\t\t35@\t\t\tu\t1\n\tButter\t\tper lb\t15@\tper lb\tu\t1\n\tLard\t\t\t20@\t\t\tu\t1\n\tEggs\t\t\" Doz\t10@?\tper doz\tu\t1\nN\tToledo is not a major distant market city; recorded as local per rules. The last digit of Eggs price is unclear.",
+ "usage": {
+  "prompt_tokens": 4022,
+  "completion_tokens": 544,
+  "total_tokens": 4566,
+  "cost": 0.00043716,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00043716,
+   "upstream_inference_prompt_cost": 0.00024132,
+   "upstream_inference_completions_cost": 0.00019584
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 2.8,
+ "cost": 0.00043716,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn84038485_18760316e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ }
+}

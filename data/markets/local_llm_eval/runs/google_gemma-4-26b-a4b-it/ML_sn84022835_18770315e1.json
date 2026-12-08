@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3 4\nR\t3\t0.47 0.47 0.89 0.95\tL\tRED CLOUD CURRENT MARKET REPORT:\tRed Cloud\tCorrected weekly by S. Garber.\t\t\n\t\tWheat\tper bushel\t.80\tper bu\tu\t1\n\t\tCorn\tper bushel\t.25\tper bu\tu\t1\n\t\tPotatoes\tper bushel\t.25\tper bu\tu\t1\n\t\tOats\tper bushel\t.20\tper bu\tu\t1\n\t\tBarley\tper bushel\t.25\tper bu\tu\t1\n\t\tEggs\tper dozen\t?\tper doz\tu\t1\n\t\tButter\tper pound\t.15\tper lb\tu\t1\n\t\tLard\tper pound\t.10\tper lb\tu\t1\n\t\tOnions\tper bushel\t?\tper bu\tu\t1\n\t\tPrid apples\t10 lbs for\t1.00\tper 10 lbs\tu\t1\n\t\tSalt Lake peaches\t5 lbs for\t1.00\tper 5 lbs\tu\t1\n\t\tSugar\t6 1/2 lbs for\t1.00\tper 6 1/2 lbs\tu\t1\n\t\tSugar\t7 lbs for\t1.00\tper 7 lbs\tu\t1\n\t\tNew Orleans sugar\t8 lbs for\t1.00\tper 8 lbs\tu\t1\n\t\tBest Rio Coffee\t3 1/2 lbs for\t1.00\tper 3 1/2 lbs\tu\t1\n\t\tRice\t3 lbs for\t1.00\tper 3 lbs\tu\t1\n\t\tPrunes\t9 lbs for\t1.00\tper 9 lbs\tu\t1\n\t\tBlackberries\t6 lbs for\t1.00\tper 6 lbs\tu\t1\n\t\tCurrants\t8 lbs for\t1.00\tper 8 lbs\tu\t1\nR\t4\t0.06 0.06 0.25 0.16\tD\tTHE MARKETS.\tNew York\t\t\t\nR\t4\t0.25 0.25 0.45 0.35\tD\tTHE MARKETS.\tChicago\t\t\t\nR\t4\t0.45 0.45 0.65 0.55\tD\tTHE MARKETS.\tSt. Louis\t\t\t\nR\t4\t0.65 0.65 0.85 0.75\tD\tTHE MARKETS.\tCincinnati\t\t\t\nR\t4\t0.85 0.85 0.95 0.95\tD\tTHE MARKETS.\tMilwaukee\t\t\t\nN\tImage 1 contains a local market for Red Cloud. Images 2-6 contain distant markets (New York, Chicago, St. Louis, Cincinnati, Milwaukee, Des Moines).",
+ "usage": {
+  "prompt_tokens": 2733,
+  "completion_tokens": 659,
+  "total_tokens": 3392,
+  "cost": 0.00034428332,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00034428332,
+   "upstream_inference_prompt_cost": 0.00016846212,
+   "upstream_inference_completions_cost": 0.0001758212
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Io Net",
+ "finish": "stop",
+ "seconds": 5.67,
+ "cost": 0.00034428332,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_sn84022835_18770315e1",
+ "extra": {}
+}

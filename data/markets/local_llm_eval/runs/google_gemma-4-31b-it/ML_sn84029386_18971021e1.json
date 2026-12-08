@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 7 9\nR\t7\t0.64 0.63 0.83 0.94\tL\tABILENE MARKETS.\tAbilene\tOct. 21, 1897\t\t\n\tProduce\tButter good\t\t10 @ 15\t\tb\t1\n\tProduce\tEggs, per doz.\t\t11\t\tb\t1\n\tProduce\tHens\t\t4\t\tb\t1\n\tProduce\tSpring Chickens\t\t4 1/2\t\tb\t1\n\tProduce\tDucks and geese\t\t4\t\tb\t1\n\tProduce\tTurkeys per lb alive\t\t5\t\tb\t1\n\tProduce\tNew Potatoes per bu\t\t60 @ 75\t\tb\t1\n\tProduce\tFlour per 100 lbs\t\t2 20 @ 2 40\t\tb\t1\n\tLivestock\tHogs per 100 lbs\t\t3 10 @ 3 20\t\tb\t1\n\tLivestock\tCows per 100 lbs\t\t2 75 @ 3 00\t\tb\t1\n\tLivestock\tSteers per 100 lbs\t\t3 50 @ 4 00\t\tb\t1\n\tLivestock\tSheep on foot\t\t2 00 @ 3 00\t\tb\t1\n\tGrain\tNew wheat No. 2\t\t74\t\tb\t1\n\tGrain\tNew wheat No. 3\t\t70\t\tb\t1\n\tGrain\tCorn\t\t20 @ 18\t\tb\t1\n\tGrain\tRye\t\t20 @ 25\t\tb\t1\n\tGrain\tOats\t\t15 @ 17\t\tb\t1\nR\t7\t0.82 0.63 0.85 0.84\tD\tBUTTER MARKET.\tChicago\t\t\t\nN\tButter Market report contains local Dickinson county prices and distant Kansas City, Chicago, and New York prices. Local prices are in a descriptive paragraph rather than a table.",
+ "usage": {
+  "prompt_tokens": 1792,
+  "completion_tokens": 487,
+  "total_tokens": 2279,
+  "cost": 0.00034478,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 538,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00034478,
+   "upstream_inference_prompt_cost": 0.0001792,
+   "upstream_inference_completions_cost": 0.00016558
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "KT",
+ "finish": "stop",
+ "seconds": 4.02,
+ "cost": 0.00034478,
+ "error": null,
+ "model": "google/gemma-4-31b-it",
+ "id": "ML_sn84029386_18971021e1",
+ "extra": {}
+}

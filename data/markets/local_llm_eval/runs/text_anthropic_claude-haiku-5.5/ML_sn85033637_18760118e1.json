@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nR\t1\t0.744 0.00 0.931 0.17\tL\tUillsoals. January IT, 178. (OCR; probably January 17, 1876)\t\t\tTown name is garbled in OCR and unconfirmed. Recorded as local because it is a produce and grain list in the paper's own market column. Prices are largely illegible; only fragments are kept.\n\t\tWinter white wheat\t\t??\tper bu\tu\t0\n\t\tWinter red wheat\t\t4?\tper bu\tu\t0\n\t\tWheat, No. 1\t\t1?14\tper bu\tu\t0\n\t\tWheat, No. 2\t\t1?4\tper bu\tu\t0\n\t\tWheat, Red\t\t1?04\tper bu\tu\t0\n\t\tOats\t\t\t?\tper bu\tu\t0\n\t\tCorn, shelled\t\t\t4?\tper bu\tu\t0\n\t\tRye\t\t\t4?\tper bu\tu\t0\n\t\tTimothy seed\t\t\t4?\tper bu\tu\t0\n\t\tClover seed\t\t\t4?\tper bu\tu\t0\n\t\tPork, dressed\t\t\t?\tper lb\tu\t0\n\t\tButter\t\t\tl-4?\tper lb\tu\t0\n\t\tLard\t\t\t?\tper lb\tu\t0\n\t\tCranberries\t\t\t?\tper bu\tu\t0\n\t\tDried apples\t\t\t14\tper lb\tu\t0\n\t\tTurkeys\t\t\t44\tper lb\tu\t0\n\t\tWood, beech and maple\t\t\t4?\tper cord\tu\t0\n\t\tHides\t\t\t?\tper lb\tu\t0\n\t\tCalf skins\t\t\tf?\tper lb\tu\t0\nR\t1\t0.744 0.09 0.931 0.13\tD\tNEW YORK MARKET\tNew York\tJan. 17\t\tFlour, wheat, corn, oats, and dressed hog quotations from the New York market.\t\t\nR\t2\t0.75 0.19 0.87 0.22\tD\tTOLEDO MARKET\tToledo\tJan. 17\t\tWheat, corn and dressed hog quotations from the Toledo market.\t\t\nR\t2\t0.75 0.22 0.87 0.26\tD\tCHICAGO MARKET\tChicago\tJan. 17\t\tChicago grain report.\t\t\nN\tPage 3 holds the local list, which is heavily damaged by OCR. The heading town name is not confirmed. Distant reports (New York, Toledo, Chicago) are listed with no rows.",
+ "usage": {
+  "prompt_tokens": 3150,
+  "completion_tokens": 3357,
+  "total_tokens": 6507,
+  "cost": 0.0019935,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0019935,
+   "upstream_inference_prompt_cost": 0.000315,
+   "upstream_inference_completions_cost": 0.0016785
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2617,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 15.02,
+ "cost": 0.0019935,
+ "error": null,
+ "model": "anthropic/claude-haiku-5.5",
+ "id": "ML_sn85033637_18760118e1",
+ "extra": {},
+ "input": "ocr_text"
+}

@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\nR\t1\t0.68 0.575 0.80 0.625\tL\tTOPEKA MARKETS TODAY\tTopeka\tAug. 31\t\t\n\tCATTLE\tCows\t\t$3.00@3.15\t\tu\t1\n\tCATTLE\tHeifers\t\t$3.00@3.25\t\tu\t1\n\tHOGS\tHogs\tLight\t$4.70@4.90\t\tu\t1\n\tHOGS\tHogs\tMedium and heavy\t$4.70@4.85\t\tu\t1\n\tGRAIN\tWheat\tNo. 2\t63c\t\tu\t1\n\tGRAIN\tMixed corn\tNo. 2\t34c\t\tu\t1\n\tGRAIN\tWhite corn\tNo. 2\t35c\t\tu\t1\n\tGRAIN\tOats\tNo. 2\t24c\t\tu\t1\n\tHAY\tHay\t\t$5.00@5.50\t\tu\t1\n\tPRODUCE\tEggs\t\t12 cents\t\tu\t1\n\tPRODUCE\tChickens\t\t6 cents\t\tu\t1\n\tPRODUCE\tButter\t\t16 cents\t\tu\t1\nR\t1 3\t0.68 0.615 0.83 0.66\tL\tTOPEKA SIDE MARKET\tTopeka\tAug. 31\tBased on Chicago and Boston quotations. The following are net prices paid in Topeka this week\t\n\t\tGreen salt cured\t\t\t6c\t\tb\t1\n\t\tNo. 1 tallow\t\t\t3c\t\tb\t1\n\t\tGreen salt half cured\t\t\t5c\t\tb\t1\nR\t2\t0.82 0.485 0.97 0.505\tD\tCOTTON MARKET\tNew York\tAug. 31\t\t\nR\t2\t0.82 0.505 0.97 0.53\tD\tBUTTER MARKET\tNew York\tAug. 31\t\t\nR\t1\t0.68 0.80 0.97 0.82\tD\tMARKET GOSSIP (SUGAR AND COFFEE)\tNew York\tAug. 31\t\t\nR\t1\t0.68 0.82 0.97 0.835\tD\tCOTTON\tGalveston, Texas\tAug. 31\t\t\nR\t1\t0.68 0.85 0.97 0.91\tD\tRANGE OF PRICES (PROVISIONS AND GRAIN)\tNew York, Kansas City, Chicago\tAug. 31\t\t\nN\tImages 1 and 3 overlap on the same page; the Topeka Side Market list appears in both, so its R line carries both page_seq values.\nN\tNeither Topeka list prints units of measure (bu, lb, ton, head, dozen); per_text left empty rather than supplied.\nN\tTopeka Side Market items are hide and tallow quotations (green salt cured / half cured hides, No. 1 tallow); commodity names copied as printed, side = b because the list says \"net prices paid in Topeka this week\".\nN\tFragment lines \"fancy, 16c.\" and \"EGGS Fresh, 12c.\" immediately above the Topeka Markets heading look like the tail of a preceding retail advertisement; not transcribed.\nN\t\"Market Gossip\" (J. C. Goings) is cable, receipt and shipment news from London, Liverpool, Paris, Antwerp, Chicago, New York, Omaha, St. Joe, St. Louis, Kansas City, Minneapolis and Duluth, with no local prices; not transcribed.\nN\tNew York stock quotations (\"Ranges of Prices on Stocks\") and the New York/Kansas City/Chicago produce tables are distant market quotations, noted only.",
+ "usage": {
+  "prompt_tokens": 5001,
+  "completion_tokens": 8578,
+  "total_tokens": 13579,
+  "cost": 0.00338814,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00338814,
+   "upstream_inference_prompt_cost": 0.00030006,
+   "upstream_inference_completions_cost": 0.00308808
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 7694,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "AkashML",
+ "finish": "stop",
+ "seconds": 15.37,
+ "cost": 0.00338814,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn82016014_19000831e1",
+ "extra": {},
+ "input": "ocr_text"
+}

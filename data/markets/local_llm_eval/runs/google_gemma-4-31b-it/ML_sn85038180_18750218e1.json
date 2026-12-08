@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3 4 3\nR\t3\t0.60 0.29 0.73 0.52\tL\tJACKSON MARKETS.\tJackson\tCorrected weekly by Rice & Colvin, Main Street, Jackson, O.\t\t\n\t\tWheat\tbu\t1 10a 1\tper bu\tb\t1\n\t\tCorn\tbu\t60a\tper bu\tb\t1\n\t\tOats\tbu\t50a\tper bu\tb\t1\n\t\tFlax Seed\tbu\t1 75a 1 80\tper bu\tb\t1\n\t\tPotatoes\tbu\t1 00a 1 20\tper bu\tb\t1\n\t\tWhite Beans\tbu\t1 75a 2 25\tper bu\tb\t1\n\t\tApples, green\tper bu\ta 75\tper bu\tb\t1\n\t\tCoal\t\t07a 08\tper\tb\t1\n\t\tFeathers\tlb\t60a\tper lb\tb\t1\n\t\tButter\tlb\ta 25\tper lb\tb\t1\n\t\tBacon, Hams\t\t11a 12 1/2\tper\tb\t1\n\t\tBacon, Sides\t\t11a 12 1/2\tper\tb\t1\n\t\tBacon, Shoulders\t\t10a\tper\tb\t1\n\t\tLard\t\ta 15\tper\tb\t1\n\t\tTallow\t\t6a 8\tper\tb\t1\n\t\tWool\tlb\t28\tper lb\tb\t1\n\t\tChickens\tdoz\t2 00a 2 40\tper doz\tb\t1\n\t\tEggs\t\t20\tper\tb\t1\n\t\tHay\tton\t17 50a\tper ton\tb\t1\n\t\tClover Seed\tlb\t10\tper lb\tb\t1\nN\tRetail prices skipped per rules.",
+ "usage": {
+  "prompt_tokens": 1819,
+  "completion_tokens": 455,
+  "total_tokens": 2274,
+  "cost": 0.00034418,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 640,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00034418,
+   "upstream_inference_prompt_cost": 0.00018948,
+   "upstream_inference_completions_cost": 0.0001547
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 4.13,
+ "cost": 0.00034418,
+ "error": null,
+ "model": "google/gemma-4-31b-it",
+ "id": "ML_sn85038180_18750218e1",
+ "extra": {}
+}

@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 3\n\nR\t3\t0.054 0.683 0.174 0.892\tL\tLOWEST CASH PRICE Country Produce\tLocal Market (no explicit town, but context implies local to Iowa/Oskaloosa region)\t1877-09-20\t\"CASH FOR GRAIN, SEEDS, LIVE STOCK, HIDES AND WOOL\" (advertisement listing local dealers)\n\nN\tNo explicit market prices found in this image. The text is an advertisement for cash deals but does not list specific prices for commodities.\n\n---\nNo further market price records found in this issue.",
+ "usage": {
+  "prompt_tokens": 3365,
+  "completion_tokens": 148,
+  "total_tokens": 3513,
+  "cost": 0.00028218,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 768,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00028218,
+   "upstream_inference_prompt_cost": 0.00026738,
+   "upstream_inference_completions_cost": 1.48e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Mistral",
+ "finish": "stop",
+ "seconds": 2.54,
+ "cost": 0.00028218,
+ "error": null,
+ "model": "mistralai/ministral-3b-2512",
+ "id": "ML_sn84027329_18770920e1",
+ "extra": {}
+}

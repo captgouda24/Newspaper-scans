@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 3 3\nR\t3\t0.48 0.79 0.61 0.85\tD\tTHE MARKETS.\tChicago\tNovember 27, 1872\t\t\nR\t3\t0.48 0.85 0.61 0.89\tL\tTHE MARKETS.\tDavenport\tNovember 27, 1872\t\tIowa town, treated as local\n\t\tWheat\tnew\t$ 75@1,08\t\tu\t1\n\t\tCorn\t\t20@ 25\t\tu\t1\n\t\tOats\t\t18@ 24\t\tu\t1\n\t\tBarley\t\t25@ 70\t\tu\t1\n\t\tRye\t\t45\t\tu\t1\n\t\tPotatoes\t\t15@ 22\t\tu\t1\nR\t3\t0.48 0.89 0.61 0.93\tL\tTHE MARKETS.\tMuscatine\tNov. 27, 1872\t\tIowa town, treated as local\n\t\tWheat\tnew\t$ 75@1 00\t\tu\t1\n\t\tCorn\t\t20 @ 25\t\tu\t1\n\t\tRye\t\t40@52\t\tu\t1\n\t\tOats\t\t15@16\t\tu\t1\n\t\tBarley\t\t40@70\t\tu\t1\n\t\tLard\t\t7\t\tu\t1\n\t\tPotatoes\tnew\t30@40\t\tu\t1\n\t\tHogs\tlive\t3 25@3,50\t\tu\t1\nR\t3\t0.48 0.92 0.61 0.98\tL\tTHE MARKETS.\tStanwood\tNov. 27, 1872\t\tIowa town, treated as local\n\t\tSpring wheat\tNo. 1\t$1,15\t\tu\t1\n\t\tSpring wheat\tNo. 2\t95\t\tu\t1\n\t\tSpring wheat\tNo. 3\t85@90\t\tu\t1\n\t\tCorn in the car\t\t18 cts.\t\tu\t1\n\t\tShelled corn\t\t20 do\t\tu\t1\n\t\tOats\tNo. 2\t16 do\t\tu\t1\n\t\tRejected Oats\t\t12 do\t\tu\t1\n\t\tRye\t\t40 do\t\tu\t1\n\t\tBarley\tNo. 2\t45 do\t\tu\t1\n\t\tBarley\tNo. 3\t30 do\t\tu\t1\n\t\tPotatoes\t\t25 do\t\tu\t1\n\t\tTimothy seed\t\t$2.50\t\tu\t1\n\t\tLive hogs\t\t$3,25@4,0\t\tu\t1\nN\tImage 1 contains only retail meat-market and tailor advertisements (no price list), skipped. Chicago report is a distant big-city market (rows omitted). Images 2 and 3 overlap on the Muscatine/Stanwood block.",
+ "usage": {
+  "prompt_tokens": 3723,
+  "completion_tokens": 7099,
+  "total_tokens": 10822,
+  "cost": 0.00227862,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00227862,
+   "upstream_inference_prompt_cost": 0.00014892,
+   "upstream_inference_completions_cost": 0.0021297
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 6390,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Venice",
+ "finish": "stop",
+ "seconds": 18.71,
+ "cost": 0.00227862,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn84027398_18721128e1",
+ "extra": {}
+}

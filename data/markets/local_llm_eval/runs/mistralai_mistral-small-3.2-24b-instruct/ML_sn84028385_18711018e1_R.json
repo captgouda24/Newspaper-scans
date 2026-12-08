@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.64 0.531 0.788 0.798\tD\tPittsburgh Live Stock Market.\tPittsburgh\tSaturday Evening, October 13, 1871\nR\t3\t0.646 0.0 0.787 0.266\tL\tTHE MARKET REPORT.\tWarren, Ohio\tOct. 17, 1871\n\t\tBeans\t\t$2.00\tper bushel\tb\t1\n\t\tFlour\t\t$6.00 to $8.00\tper bbl\tb\t1\n\t\tHay\t\t$10@$12\tper ton\tb\t1\n\t\tOats\t\t40c\tper bushel\tb\t1\n\t\tCorn, Ear\t35c\tper bushel\tb\t1\n\t\tCorn, Shelled\t62c\tper bushel\tb\t1\n\t\tDried Apples\t5 to 6c\tper lb\tb\t1\n\t\tButter, Fresh Roll\t18 to 20c\tper lb\tb\t1\n\t\tTallow\t\t7 to 8c\tper lb\tb\t1\n\t\tCheese, Factory\t12c\tper lb\tb\t1\n\t\tEggs\t\t20c\tper dozen\tb\t1\n\t\tLard, Country rendered\t10 to 12½c\tper lb\tb\t1\n\t\tPotatoes\t\t40c\tper bushel\tb\t1\n\t\tWool\t\t38@42c\tper lb\tb\t1\n\t\tFlax Seed\t\t1.65\tper bushel\tb\t1\n\t\tHides, Green\t\t6@6¼c\tper lb\tb\t1\n\t\tHides, Calf skins\t\t10@12c\tper lb\tb\t1\n\t\tWood, Stove length\t\t$2.00@2.50\tper cord\tb\t1\n\t\tWood, Three-feet\t\t$3.00@3.50\tper cord\tb\t1\nR\t3\t0.76 0.01 0.87 0.23\tL\tCAMP, RANDALL & CO.\tWarren, Ohio\tOct. 17, 1871\n\t\tWheat, White\t\t$1.20@1.40\tper bushel\tb\t1\n\t\tWheat, Amber\t\t1.40\tper bushel\tb\t1\n\t\tWheat, No. 1 Red\t\t1.30\tper bushel\tb\t1\n\t\tWheat, No. 2 Red\t\t1.10\tper bushel\tb\t1\n\t\tRye, No. 1\t\t80c\tper bushel\tb\t1\n\t\tRye, No. 2\t\t70c\tper bushel\tb\t1\n\t\tCorn, shelled, No. 1\t\t60c\tper bushel\tb\t1\n\t\tCorn, shelled, No. 2\t\t55c\tper bushel\tb\t1\n\t\tOats\t\t35c\tper bushel\tb\t1\n\t\tSnow Flake, Ky, White\t\t$9.00\tper barrel\ts\t1\n\t\tMagnolia, White\t\t9.09\tper barrel\ts\t1\n\t\tStar Mills XX White Michigan\t\t8.50\tper barrel\ts\t1\n\t\tWestern Reserve Mills, pure Amber\t\t8.00\tper barrel\ts\t1\n\t\tSuperior Mills XXX Red\t\t7.00\tper barrel\ts\t1\n\t\tAtlantic XX\t\t6.50\tper barrel\ts\t1\n\t\tFlorence XX Spring\t\t7.00\tper barrel\ts\t1\n\t\tEmpire Common\t\t6.00\tper barrel\ts\t1\n\t\tB. W. Flour\t\t5.50\tper sack\ts\t1\n\t\tCorn Meal\t\t1.75\tper hundredweight\ts\t1\n\t\tCorn Meal, boiled\t\t2.00\tper hundredweight\ts\t1\n\t\tChop Feed, O. & C. pure\t\t1.75\tper hundredweight\ts\t1\n\t\tBarley pure\t\t1.85\tper hundredweight\ts\t1\n\t\tMidlings (fine)\t\t1.75\tper hundredweight\ts\t1\n\t\tMidlings (coarse)\t\t1.50\tper hundredweight\ts\t1\n\t\tShorts\t\t1.00\tper hundredweight\ts\t1\n\t\tOil Meal\t\t90c\tper hundredweight\ts\t1\n\t\tOats, old shelled\t\t75c\tper bushel\ts\t1\n\t\tSalt, Saginaw\t\t2.50\tper barrel\ts\t1\n\t\tSalt, York State\t\t2.40\tper barrel\ts\t1\n\t\tSalt, F. F. D.\t\t4.00\tper barrel\ts\t1\n\t\tSalt, New Lisbon\t\t2.60\tper barrel\ts\t1\n\t\tWhite Lime\t\t1.50\tper barrel\ts\t1\n\t\tLouisville Cement\t\t2.25\tper barrel\ts\t1\n\t\tWater Cement\t\t2.25\tper barrel\ts\t1\nN\tButter and Cheese Market mentions New York and Cincinnati, but not transcribed as market reports.",
+ "usage": {
+  "prompt_tokens": 4670,
+  "completion_tokens": 1260,
+  "total_tokens": 5930,
+  "cost": 0.000903375,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000903375,
+   "upstream_inference_prompt_cost": 0.000525375,
+   "upstream_inference_completions_cost": 0.000378
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 15.79,
+ "cost": 0.000903375,
+ "error": null,
+ "model": "mistralai/mistral-small-3.2-24b-instruct",
+ "id": "ML_sn84028385_18711018e1_R",
+ "extra": {}
+}

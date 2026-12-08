@@ -6,17 +6,18 @@ For each eval issue with zooms.json: fetch the ALTO OCR of each zoom's page from
 scripts/loc_rate.py via prelocate.fetch; page IIIF bases come from the issue lookup the zoom fetch already cached in
 work/local_llm/eval/<id>/pages/_issues.json, so no extra loc.gov JSON request), keep the words whose centre lies in
 the zoom box, and rebuild printed lines:
-  - words grouped by ALTO TextLine;
-  - fragments on the same printed row within one column joined left to right (the rule of locate.lines: a table's
-    price column is often a separate TextLine/TextBlock);
-  - rows clustered into columns by horizontal overlap (rows wider than 60% of the zoom are not used to define
-    columns), and read column by column, top to bottom.
+  - words grouped by ALTO TextLine (fragments);
+  - the page's printed columns found from its body-text TextBlocks (page_columns), each fragment assigned to the
+    column holding its centre (so text of a neighbouring column caught at the zoom's edge is never interleaved);
+  - fragments on the same printed row of the same column joined left to right (a table's price column is often a
+    separate TextLine/TextBlock);
+  - columns read left to right, each top to bottom (headlines wider than 1.5 columns before the column they top).
 Writes data/markets/local_llm_eval/ocr_text/<id>.json:
   {"zooms": {"1": {"text", "page_seq", "page_id", "box", "n_words", "mean_wc", "q", "real_word_share",
                    "clean_token_share", "digit_token_share"}, ...},
    "issue": {"n_words", "mean_wc", "q", "band", "ref_price_hit", "ref_commodity_hit", "ref_rows"}}
-OCR quality: ALTO's WC is 1.0 on every word in these files (see scripts/markets/ocr_quality.py), so it is recorded but
-useless. q = ocr_quality's dictionary share (relative to the language ceiling) x clean-token share, WITHOUT the page
+OCR quality: mean_wc = mean ALTO word confidence; about 1/3 of these pages carry WC="1.0" on every word (no
+information, see scripts/markets/ocr_quality.py), the rest real values from the batch's OCR vendor. q = ocr_quality's dictionary share (relative to the language ceiling) x clean-token share, WITHOUT the page
 word-count scaling (a zoom has 50-500 words). band: good q>=0.6, fair 0.4-0.6, poor <0.4 (zoom-level thresholds,
 lower than the page ones because price tables are full of numbers and abbreviations).
 ref_price_hit / ref_commodity_hit (reference-aware, positive issues only): share of the reference local rows whose
@@ -71,6 +72,7 @@ def parse_alto(fp):
     for blk in re.finditer(r"<TextBlock\b([^>]*)>(.*?)</TextBlock>", x, re.S):
         b = dict(_ATTR.findall(blk.group(1)))
         bx0 = float(b.get("HPOS", 0)) / W; bx1 = (float(b.get("HPOS", 0)) + float(b.get("WIDTH", 0))) / W
+        bid = b.get("ID", str(len(lines)))
         for ln in re.finditer(r"<TextLine\b[^>]*>(.*?)</TextLine>", blk.group(2), re.S):
             ws = []
             for s in re.finditer(r"<String\b([^>]*)/?>", ln.group(1)):
@@ -83,72 +85,84 @@ def parse_alto(fp):
                 wc = float(a["WC"]) if a.get("WC") else None
                 ws.append(((h) / W, v / H, (h + w) / W, (v + hh) / H, t, wc))
             if ws:
-                lines.append(dict(words=ws, bx0=bx0, bx1=bx1))
+                lines.append(dict(words=ws, bx0=bx0, bx1=bx1, block=bid))
     return lines
 
 
-def zoom_lines(lines, box):
-    """Words of the page inside box (by centre) rebuilt into reading-order text lines."""
+def page_columns(lines):
+    """The page's printed columns as x-intervals: TextBlocks of body text (5+ lines, 4-35% of the page wide),
+    clustered by horizontal overlap; each cluster's interval is the median left / right edge of its blocks."""
+    blocks = {}
+    for L in lines:
+        b = blocks.setdefault(L["block"], dict(x0=L["bx0"], x1=L["bx1"], n=0)); b["n"] += 1
+    body = sorted((b for b in blocks.values() if b["n"] >= 5 and 0.04 <= b["x1"] - b["x0"] <= 0.35), key=lambda b: b["x0"])
+    cl = []
+    for b in body:
+        for c in cl:
+            m0, m1 = statistics.median(x["x0"] for x in c), statistics.median(x["x1"] for x in c)
+            if min(m1, b["x1"]) - max(m0, b["x0"]) > 0.5 * min(m1 - m0, b["x1"] - b["x0"]):
+                c.append(b); break
+        else:
+            cl.append([b])
+    cols = sorted([statistics.median(x["x0"] for x in c), statistics.median(x["x1"] for x in c)] for c in cl)
+    # overlapping clusters (a page whose layout changes down the page): keep both; assignment picks by centre
+    return cols
+
+
+def _col(cols, x0, x1):
+    if not cols:
+        return 0
+    xc = (x0 + x1) / 2
+    inside = [i for i, c in enumerate(cols) if c[0] - 0.003 <= xc <= c[1] + 0.003]
+    if inside:          # the narrowest column holding the centre
+        return min(inside, key=lambda i: cols[i][1] - cols[i][0])
+    return min(range(len(cols)), key=lambda i: min(abs(xc - cols[i][0]), abs(xc - cols[i][1])))
+
+
+def zoom_lines(lines, box, cols=None):
+    """Words of the page inside box (by centre) rebuilt into reading-order text lines.
+    cols: page_columns(lines). Each TextLine fragment is assigned to the page column holding its centre; fragments on
+    the same printed row of the same column are joined left to right; columns are read left to right, each top to
+    bottom (a fragment wider than 1.5 columns, e.g. a headline over two columns, is read before the columns it tops)."""
     X0, Y0, X1, Y1 = box
+    cols = page_columns(lines) if cols is None else cols
     segs = []
     for L in lines:
         ws = [w for w in L["words"] if X0 <= (w[0] + w[2]) / 2 <= X1 and Y0 <= (w[1] + w[3]) / 2 <= Y1]
         if not ws:
             continue
         ws.sort(key=lambda w: w[0])
-        segs.append(dict(x0=min(w[0] for w in ws), y0=min(w[1] for w in ws), x1=max(w[2] for w in ws),
-                         y1=max(w[3] for w in ws), t=" ".join(w[4] for w in ws), bx0=L["bx0"], bx1=L["bx1"], words=ws))
-    # 1. join fragments on the same printed row within one column (locate.lines rule)
+        x0, x1 = min(w[0] for w in ws), max(w[2] for w in ws)
+        c = _col(cols, x0, x1)
+        wide = bool(cols) and x1 - x0 > 1.5 * (cols[c][1] - cols[c][0])
+        segs.append(dict(x0=x0, y0=min(w[1] for w in ws), x1=x1, y1=max(w[3] for w in ws), col=-1 if wide else c,
+                         t=" ".join(w[4] for w in ws), words=ws))
     segs.sort(key=lambda s: s["x0"])
     rows = []
     for s in segs:
         yc = (s["y0"] + s["y1"]) / 2
         best = None
         for r in rows:
-            if (0.005 < s["x0"] - r["x0"] < 0.17 and abs(yc - r["yc"]) < max(r["h"], 0.002) * 0.6 and s["x0"] >= r["x1"] - 0.01
-                    and (s["x0"] < r["bx1"] - 0.005 or (r["x1"] > r["bx1"] - 0.03 and s["x0"] - r["x1"] < 0.06
-                                                         and s["bx0"] >= r["bx1"] - 0.01 and s["bx1"] - s["bx0"] < 0.08))):
+            if r["col"] == s["col"] and abs(yc - r["yc"]) < max(r["h"], 0.002) * 0.6 and s["x0"] >= r["x1"] - 0.01:
                 best = r
                 break
         if best:
             best["t"] += "  " + s["t"]; best["x1"] = max(best["x1"], s["x1"]); best["words"] += s["words"]
         else:
-            rows.append(dict(s, yc=yc, h=s["y1"] - s["y0"], fx1=s["x1"], words=list(s["words"])))
+            rows.append(dict(s, yc=yc, h=s["y1"] - s["y0"], words=list(s["words"])))
     if not rows:
         return [], []
-    # 2. columns: union of the x-intervals of the rows' first fragments (a joined fragment can be a mis-join across
-    #    the gutter, so it does not define columns); rows spanning more than one printed column do not take part
-    for r in rows:
-        r["cx0"], r["cx1"] = r["x0"], r["fx1"]
-    thr = max(1.4 * statistics.median(r["cx1"] - r["cx0"] for r in rows), 0.6 * (X1 - X0))
-    narrow = [r for r in rows if r["cx1"] - r["cx0"] < thr]
-    cols = []
-    for r in sorted(narrow, key=lambda r: r["cx0"]):
-        for c in cols:
-            ov = min(c[1], r["cx1"]) - max(c[0], r["cx0"])
-            if ov > 0.25 * min(c[1] - c[0], r["cx1"] - r["cx0"]):
-                c[0] = min(c[0], r["cx0"]); c[1] = max(c[1], r["cx1"]); break
-        else:
-            cols.append([r["cx0"], r["cx1"]])
-    cols.sort()
-
-    def col_of(r):
-        if len(cols) <= 1:
-            return 0
-        if r["cx1"] - r["cx0"] >= thr:
-            return -1
-        ov = [min(c[1], r["cx1"]) - max(c[0], r["cx0"]) for c in cols]
-        return max(range(len(cols)), key=lambda i: ov[i])
-
-    order = sorted(rows, key=lambda r: r["y0"])
-    if len(cols) > 1:
-        # wide rows (headlines across columns) above all columns come first, the rest column by column, top to
-        # bottom; wide rows lower down go at the end
-        wide = [r for r in rows if col_of(r) < 0]
-        rest = [r for r in rows if col_of(r) >= 0]
-        top = min((r["y0"] for r in rest), default=1)
-        order = sorted([w for w in wide if w["y0"] <= top], key=lambda r: r["y0"]) + \
-            sorted(rest, key=lambda r: (col_of(r), r["y0"])) + sorted([w for w in wide if w["y0"] > top], key=lambda r: r["y0"])
+    wide = sorted([r for r in rows if r["col"] < 0], key=lambda r: r["y0"])
+    rest = [r for r in rows if r["col"] >= 0]
+    order = []
+    for c in sorted({r["col"] for r in rest}, key=lambda c: cols[c][0] if cols else 0):
+        cr = sorted([r for r in rest if r["col"] == c], key=lambda r: r["y0"])
+        # wide rows above this column's first row and not yet placed go first
+        top = cr[0]["y0"]
+        while wide and wide[0]["y0"] <= top:
+            order.append(wide.pop(0))
+        order += cr
+    order += wide
     words = [w for r in order for w in r["words"]]
     return [r["t"] for r in order], words
 
@@ -177,18 +191,19 @@ def one(tid, force=False):
     zooms = json.load(open(ISSUES / tid / "zooms.json"))
     prm = json.load(open(ISSUES / tid / "params.json"))
     pages = {p["page_id"]: p for p in prm["pages"]}
-    parsed, res, allw, missing = {}, {}, [], []
+    parsed, cols, res, allw, missing = {}, {}, {}, [], []
     for k, z in enumerate(zooms, 1):
         pid = z["page_id"]
         if pid not in parsed:
             fp = alto_path(pages[pid], tid)
             parsed[pid] = parse_alto(fp) if fp else None
+            cols[pid] = page_columns(parsed[pid]) if parsed[pid] else []
         if parsed[pid] is None:
             missing.append(k)
             res[str(k)] = dict(text="", page_seq=z["page_seq"], page_id=pid, box=z["box"], n_words=0, mean_wc=None,
                                q=0.0, note="no ALTO OCR for this page")
             continue
-        lines, words = zoom_lines(parsed[pid], z["box"])
+        lines, words = zoom_lines(parsed[pid], z["box"], cols[pid])
         wcs = [w[5] for w in words if w[5] is not None]
         allw += words
         res[str(k)] = dict(text="\n".join(lines), page_seq=z["page_seq"], page_id=pid, box=z["box"], n_words=len(words),

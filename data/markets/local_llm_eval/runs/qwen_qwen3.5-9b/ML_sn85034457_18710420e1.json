@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3\nN\tNo local market report found. The image contains a retail advertisement for \"Hiram Shank & Son\" in Eaton, Ohio, dated Jan. 12, 1871, which lists items they buy (Bacon, Eggs, Potatoes, Butter) but does not provide specific market prices or a market report.",
+ "usage": {
+  "prompt_tokens": 1585,
+  "completion_tokens": 73,
+  "total_tokens": 1658,
+  "cost": 0.00014385,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00014385,
+   "upstream_inference_prompt_cost": 0.000134725,
+   "upstream_inference_completions_cost": 9.125e-06
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 1.64,
+ "cost": 0.00014385,
+ "error": null,
+ "model": "qwen/qwen3.5-9b",
+ "id": "ML_sn85034457_18710420e1",
+ "extra": {}
+}

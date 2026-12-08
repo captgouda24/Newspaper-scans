@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 3\nR\t1\t0.01 0.87 0.185 0.96\tL\tMARKET REPORT.\t\t\tNo town named in the report; recorded as local as the paper's own market list. Region also holds post-office hours and a Fremont, Elkhorn & Mo. Valley timetable (not market matter).\n\t\tWheat\t\t40\t\tu\t1\n\t\tRye\t\t30\t\tu\t1\n\t\tOats\t\t20\t\tu\t1\n\t\tCorn\t\t30\t\tu\t1\n\t\tBarley\t\t23@30\t\tu\t1\n\t\tPotatoes\t\t25\t\tu\t1\n\t\tOnions\t\t1.00\t\tu\t1\n\t\tButter\t\t10\t\tu\t1\n\t\tFlour\t\t2.00@?25\t\tu\t1\n\t\tHay\t\t2.50\t\tu\t1\n\t\tGreen hides\t\t05\t\tu\t1\n\t\tDry hides\t\t08\t\tu\t1\n\t\tPeas\t\t\tu\t0\n\t\tDressed Hogs\t\t\tu\t0\nR\t3\t0.02 0.26 0.195 0.33\tL\tCauarht-on-the-Fly.\t\t\tHeading garbled in the OCR; the price list under it looks like a local buying list. Region also holds a subscription offer and short shop ads (not market matter).\n\t\tlive\t\t25\tcts.\tu\t0\n\t\tOats\t\t16\tcts.\tu\t1\n\t\tEggs\t\t10\tcts.\tu\t1\n\t\tWheat\t\t40\tcts.\tu\t1\n\t\tFat steers\t\t$3\t\tu\t1\n\t\tButter\t\t?\tcts.\tu\t0\n\t\tHogs\t\t$3.50 and 3.75\t\tu\t1\n\t\tFat cows\t\t$2.50 and $2.00\t\tu\t1\nN\tImage 1: OCR shows a doubtful '$' before the wheat figure (40) and a stray '08' on the line after Butter; the second digit of the Flour upper figure is unreadable. Image 2: first list line and the Butter figure are unreadable in the OCR; the list is followed by 'Buy of those who advertise' and a lecture notice for Oct. 17th.",
+ "usage": {
+  "prompt_tokens": 2104,
+  "completion_tokens": 9457,
+  "total_tokens": 11561,
+  "cost": 0.00353076,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00353076,
+   "upstream_inference_prompt_cost": 0.00012624,
+   "upstream_inference_completions_cost": 0.00340452
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 8907,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 44.0,
+ "cost": 0.00353076,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_2010270509_18851009e1",
+ "extra": {},
+ "input": "ocr_text"
+}

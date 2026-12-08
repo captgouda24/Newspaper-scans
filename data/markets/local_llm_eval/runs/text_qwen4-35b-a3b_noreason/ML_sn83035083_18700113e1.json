@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\nR\t3\t0.495 0.72 0.625 0.81\tL\tRavenna Market.\tRavenna\t\tBuyers pay the following prices :\t\n\t\tWheat\t\t$1 10\t\t?\t1\n\t\tRye\t\t\t?\t\t?\t0\n\t\tCorn\t\t$2?5\t\t?\t0\n\t\tOats\t\t\t?\t\t?\t0\n\t\tBarley\t\t\t?\t\t?\t0\n\t\tFlour\t\t\t?\t\t?\t0\n\t\tPotatoes\t\t30@35\t\t?\t1\n\t\tWhite onions\t\t1 60\t\t?\t1\n\t\tGreen Apples\t\t75@1 00\t\t?\t1\n\t\tDried Apples\t\t\t?\t\t?\t0\n\t\tBass\t\t\t?\t\t?\t0\n\t\tHay\t\tton\t12 00@15 00\t\t?\t1\n\t\tBeef\t\t\t?\t\t?\t0\n\t\tTallow\t\t\t?\t\t?\t0\n\t\tPork\t\t\t15?18\t\t?\t0\n\t\tHams\t\t\t?\t\t?\t0\n\t\tshoulders\t\t\t14\t\t?\t1\n\t\tSides\t\t\t?\t\t?\t0\n\t\tLard\t\t\t?\t\t?\t0\n\t\tHoney\t\t\t?\t\t?\t0\n\t\tBeeswax\t\t.25@.30\t\t?\t1\n\t\tButter\t\t\t$5?8\t\t?\t0\n\t\tCheese\t\tdull\t\t?\t\t?\t0\nR\t1\t0.49 0.757 0.699 0.997\tD\tCleveland Markets\tCleveland\tCleveland, Jan. 10, 1870\t\t\nR\t1\t0.49 0.757 0.699 0.997\tD\tNew York Markets\tNew York\tNew York, Jan. 11, 1870\t\t\nN\tImage 2 is a store ad (Beecher & Kinmonth, Ravenna) with a \"Highest Market price paid for all kinds of Produce\" claim but no prices listed. Image 1 repeats the same Ravenna Market table as image 3. Many prices in the Ravenna Market table are illegible due to OCR noise.",
+ "usage": {
+  "prompt_tokens": 3314,
+  "completion_tokens": 559,
+  "total_tokens": 3873,
+  "cost": 0.00040008,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00040008,
+   "upstream_inference_prompt_cost": 0.00019884,
+   "upstream_inference_completions_cost": 0.00020124
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 3.52,
+ "cost": 0.00040008,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn83035083_18700113e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ },
+ "input": "ocr_text"
+}

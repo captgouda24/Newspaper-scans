@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nR\t1 2\t0.465 0.62 0.608 0.805\tL\tMARKETS.\tChase, Mich.\tAug. 28th, 1873.\t\t\n\t\tFlour\t\t\t$9 50\t\tu\t1\n\t\tWheat\t\t\t1 75\t\tu\t1\n\t\tCorn\t\t\t70\t\tu\t1\n\t\tBarley\t\t\t80@90\t\tu\t1\n\t\tRye\t\t\t80\t\tu\t1\n\t\tOats\t\t\t40\t\tu\t1\n\t\tPotatoes\t\t\t62@?\t\tu\t0\n\t\tClover Seed\t\t\t$6 25\t\tu\t1\n\t\tTimothy Seed\t\t\t4 50\t\tu\t1\n\t\tApples\t\tGreen\t1 00\tper ?\tu\t1\n\t\tApples\t\tDried\t10\tper ?\tu\t1\n\t\tPork\t\t\t$19 Lbl\t\tu\t0\n\t\tButter\t\t\t20\t\tu\t1\n\t\tEggs\t\t\t18\t\tu\t1\n\t\tShoulders\t\t\t12\t\tu\t1\n\t\tMaple Sugar\t\t\t12\t\tu\t1\n\t\tLard\t\t\t14\t\tu\t1\n\t\tTallow\t\t\t10\t\tu\t1\n\t\tFeathers\t\t\t1 25\t\tu\t1\n\t\tSeed\t\t\t?\t\tu\t0\n\t\tHay\t\t\t$20\t\tu\t1\n\t\tHides\t\t\t50\t\tu\t1\n\t\tBeans\t\t\t$2 75\t\tu\t1\n\t\tCranberries\t\t\t1 20\tper quart\tu\t1\n\t\tOnions\t\t\t1 50\t\tu\t1\n\t\tSweet potatoes\t\t\t2 25@4 00\t\tu\t0\nN\tBoth images are overlapping OCR of the same market report on page 3; transcribed once. \"Pork\" price \"$19 Lbl\" is illegible OCR. \"Potatoes\" price \"C2J\" and \"Sweet potatoes\" price \"2 254 00\" are uncertain. \"Seed\" price is unreadable.",
+ "usage": {
+  "prompt_tokens": 2006,
+  "completion_tokens": 506,
+  "total_tokens": 2512,
+  "cost": 0.00023204,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00023204,
+   "upstream_inference_prompt_cost": 8.024e-05,
+   "upstream_inference_completions_cost": 0.0001518
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Venice",
+ "finish": "stop",
+ "seconds": 1.99,
+ "cost": 0.00023204,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn85026421_18730828e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ },
+ "input": "ocr_text"
+}

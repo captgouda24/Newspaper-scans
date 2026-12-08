@@ -1,0 +1,39 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\nR\t1\t0.10 0.46 0.90 0.58\tL\tOur market is about as follows:\t\tLansing\t\t\n\t\tCorn\t\t85c\t\tb\t1\n\t\tOats\t\t22@24c\t\tb\t1\n\t\tWool\t\t35@40c\t\tb\t1\n\t\tClover seed\t\t$4.00\t\tb\t1\n\t\tWheat\t\t85@88c\t\tb\t1\n\t\tPotatoes\tearly rose\t20@25c\t\tb\t1\n\t\tLive hogs\t\t$3.60@4.90\tper cwt\tb\t1\nR\t2\t0.809 0.564 0.908 0.777\tD\tTHE MARKETS.\tNew York\t\t\t\nR\t3\t0.77 0.645 0.95 0.96\tD\tTHE MARKETS.\tNew York\t\t\t\nN\tImages 2 and 3 are overlapping crops of the same distant market table on page 2 (New York, Chicago, Milwaukee, St. Louis, Cincinnati, Toledo, Detroit, Indianapolis, East Liberty PA). The local report on page 1 is an untitled paragraph beginning \"Our market is about as follows:\" in a Lansing-area paper (references to Lansing, Pipestone, Tutton brothers).",
+ "usage": {
+  "prompt_tokens": 3912,
+  "completion_tokens": 321,
+  "total_tokens": 4233,
+  "cost": 0.00035028,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00035028,
+   "upstream_inference_prompt_cost": 0.00023472,
+   "upstream_inference_completions_cost": 0.00011556
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 1.63,
+ "cost": 0.00035028,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn85033781_18800827e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ }
+}

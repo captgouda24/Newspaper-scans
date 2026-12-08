@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t6\nR\t6\t0.679 0.535 0.975 0.91\tL\tTopeka Markets Today\tTopeka\tAug. 31\t\tCorrected Wednesday\n\t<CATTLE<COWS<><$3.00@3.15<<b<1\n\t<CATTLE<HEIFERS<><$3.00@3.25<<b<1\n\t<CATTLE<HOGS<LIGHT<$4.70@4.90<<b<1\n\t<CATTLE<HOGS<MEDIUM AND HEAVY<$4.70@4.85<<b<1\n\t<GRAIN<WHEAT<No. 2<63c<per bu<b<1\n\t<GRAIN<CORN<No. 2 Mixed<34½c<per bu<b<1\n\t<GRAIN<CORN<No. 2 White<35½c<per bu<b<1\n\t<GRAIN<OATS<No. 2<24c<per bu<b<1\n\t<GRAIN<HAY<><$5.00@5.50<<b<1\n\t<PRODUCE<EGGS<><12 cents<<b<1\n\t<PRODUCE<CHICKENS<><6½ cents<<b<1\n\t<PRODUCE<BUTTER<><16 cents<<b<1\n\t<Hide Market<HIDES<GREEN SALT CURED<6½c<<b<1\n\t<Hide Market<TALLOW<NO. 1<3½c<<b<1\n\t<Hide Market<HIDES<GREEN-SALT HALF CURED<5½c<<b<1\nR\t6\t0.82 0.47 0.97 0.53\tD\tCotton Market\tNew York\tAug. 31\t\t\nR\t6\t0.82 0.47 0.97 0.53\tD\tButter Market\tNew York\tAug. 31\t\t\nN\tTopeka Markets Today corrected Wednesday",
+ "usage": {
+  "prompt_tokens": 4363,
+  "completion_tokens": 4791,
+  "total_tokens": 9154,
+  "cost": 0.00544005,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 723,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00544005,
+   "upstream_inference_prompt_cost": 0.00112815,
+   "upstream_inference_completions_cost": 0.0043119
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 4242,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Z.AI",
+ "finish": "stop",
+ "seconds": 176.76,
+ "cost": 0.00544005,
+ "error": null,
+ "model": "z-ai/glm-4.6v",
+ "id": "ML_sn82016014_19000831e1",
+ "extra": {}
+}

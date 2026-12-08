@@ -1,11 +1,11 @@
 {
  "ok": true,
- "text": "P\t1\n\nN\tNo market reports found in the provided OCR text. The text appears to be an article discussing political and economic topics, with no mention of local or distant market prices for farm produce, livestock, grain, etc.",
+ "text": "P\t1\n\nN\tNo market reports found in the provided OCR text. The text appears to be a political article discussing economic benefits under Republican policies, with no mention of local or distant market prices.",
  "usage": {
   "prompt_tokens": 1867,
-  "completion_tokens": 50,
-  "total_tokens": 1917,
-  "cost": 0.00018303,
+  "completion_tokens": 43,
+  "total_tokens": 1910,
+  "cost": 0.0002229375,
   "is_byok": false,
   "prompt_tokens_details": {
    "cached_tokens": 0,
@@ -14,9 +14,9 @@
    "video_tokens": 0
   },
   "cost_details": {
-   "upstream_inference_cost": 0.00018303,
-   "upstream_inference_prompt_cost": 0.00016803,
-   "upstream_inference_completions_cost": 1.5e-05
+   "upstream_inference_cost": 0.0002229375,
+   "upstream_inference_prompt_cost": 0.0002100375,
+   "upstream_inference_completions_cost": 1.29e-05
   },
   "completion_tokens_details": {
    "reasoning_tokens": 0,
@@ -24,10 +24,10 @@
    "audio_tokens": 0
   }
  },
- "provider": "Parasail",
+ "provider": "DeepInfra",
  "finish": "stop",
- "seconds": 3.83,
- "cost": 0.00018303,
+ "seconds": 1.66,
+ "cost": 0.0002229375,
  "error": null,
  "model": "mistralai/mistral-small-3.2-24b-instruct",
  "id": "ML_2023271001_19001019e1",

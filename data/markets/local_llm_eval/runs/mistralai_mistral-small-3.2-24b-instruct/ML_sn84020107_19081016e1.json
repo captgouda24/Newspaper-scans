@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.525 0.153 0.69 0.404\tL\tLatest Grain and Live Stock Market\t\t\t3.40; calves, $3.50@7.00; western steers, $5.40@5.10; western cows, $2.40@3.75. Hogs---Receipts, 13,000. Market strong to 5c higher. Bulk of sales, $5.50@5.90; heavy, $5.80@6.00; packers and butchers, $5.60@6.00; lights, $5.10@5.80; pigs, $4.00@5.00.\n\t\tcalves\t\t$3.40\t\t1\n\t\tcalves\t\t$3.50@7.00\t\t1\n\t\twestern steers\t\t$5.40@5.10\t\t1\n\t\twestern cows\t\t$2.40@3.75\t\t1\n\t\tHogs\t\t$5.50@5.90\t\t1\n\t\tHogs\t\t$5.80@6.00\t\t1\n\t\tHogs\t\t$5.60@6.00\t\t1\n\t\tHogs\t\t$5.10@5.80\t\t1\n\t\tpigs\t\t$4.00@5.00\t\t1\nR\t3\t0.4 0.52 0.55 0.91\tD\tLATEST GRAIN AND LIVE STOCK MARKET\tChicago\tOct. 15\nR\t3\t0.4 0.23 0.69 0.98\tD\tKansas City Live Stock Market.\tKansas City\tOct. 15\nR\t3\t0.402 0.331 0.695 0.685\tD\tChicago Futures.\tChicago\nR\t3\t0.525 0.153 0.69 0.404\tL\tLocal Markets.\t\t\tWheat\t.87\n\t\tWheat\t\t.87\t\t1\n\t\tMixed corn\t\t.65\t\t1\n\t\tYellow corn\t\t.66\t\t1\n\t\tWhite corn\t\t.66\t\t1\n\t\tMixed oats\t\t.42\t\t1\n\t\tWhite oats\t\t.44\t\t1",
+ "usage": {
+  "prompt_tokens": 5671,
+  "completion_tokens": 604,
+  "total_tokens": 6275,
+  "cost": 0.000546125,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000546125,
+   "upstream_inference_prompt_cost": 0.000425325,
+   "upstream_inference_completions_cost": 0.0001208
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 13.37,
+ "cost": 0.000546125,
+ "error": null,
+ "model": "mistralai/mistral-small-3.2-24b-instruct",
+ "id": "ML_sn84020107_19081016e1",
+ "extra": {}
+}

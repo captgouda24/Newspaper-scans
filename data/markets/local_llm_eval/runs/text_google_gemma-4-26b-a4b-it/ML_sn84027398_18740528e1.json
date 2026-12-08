@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t2\nR\t2\t0.379 0.427 0.615 0.787\tL\tWEEKLY MARKET REVIEW. Tipton Market.\tTipton\tMay 28 1874\t\t\n\t\tWheat\trs.\t?\tper\tu\t0\n\t\tOats\t35\t40\tper\tu\t0\n\t\tCorn\t4\t5\tper\tu\t0\n\t\tBarley\t80\t(31. 100\tper\tu\t0\n\t\tRye\t80\tper\tu\t0\n\t\toats, feeding\t20\t25\tper\tu\t0\n\t\tClover\t7\t(H)\tper\tu\t0\n\t\tBlue grass\t1\t1 1/2\tper\tu\t0\n\t\tCulley\t0\t0.5\tper\tu\t0\n\t\tHay\t4\t4.5\tper\tu\t0\n\t\tFlour, at retail, per barrel\t1\t75\t1\t0\tu\t0\n\t\tCorn meal\t4\t?\tper\tu\t0\n\t\tOats\t1\t?\tper\tu\t0\nR\t2\t0.45 0.55 0.65 0.75\tL\tMuscatine Market.\tMuscatine\tMay 10 1874\t\t\n\t\tWheat, new\t?\t?\tper\tu\t0\n\t\tCorn\t?\t?\tper\tu\t0\n\t\tRye\t75\t80\tper\tu\t0\n\t\tOats\t40\t49\tper\tu\t0\n\t\tBarley\t?\t?\tper\tu\t0\n\t\tHurley\t106\t125\tper\tu\t0\n\t\tLard\t?\t?\tper\tu\t0\n\t\tPotatoes, new\t?\t1.50\tper\tu\t0\n\t\tHogs, live\t4\t7.65\tper\tu\t0\nR\t2\t0.55 0.65 0.75 0.85\tL\tDavenport Market.\tDavenport\tMay 30 1874\t\t\n\t\tWheat, new\t1\t?\tper\tu\t0\n\t\tCorn\t?\t?\tper\tu\t0\n\t\tOats\t?\t?\tper\tu\t0\n\t\tBarley\t70\t?\tper\tu\t0\n\t\tRye\t70\tper\tu\t0\n\t\tPotatoes\t1.35\t1.50\tper\tu\t0\nR\t2\t0.65 0.75 0.85 0.95\tD\tChicago Market.\tChicago\tMay 28 1874\t\t\nN\tMuscatine date 1871 is likely an OCR error or old header; Davenport date 30 May 1874 is likely 1874.",
+ "usage": {
+  "prompt_tokens": 2718,
+  "completion_tokens": 681,
+  "total_tokens": 3399,
+  "cost": 0.0003299445,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 896,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0003299445,
+   "upstream_inference_prompt_cost": 0.000173655,
+   "upstream_inference_completions_cost": 0.0001562895
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "NextBit",
+ "finish": "stop",
+ "seconds": 3.58,
+ "cost": 0.0003299445,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_sn84027398_18740528e1",
+ "extra": {},
+ "input": "ocr_text"
+}

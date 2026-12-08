@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3 4\nR\t1 2 3 4\t0.402 0.331 0.695 0.685\tD\tLATEST GRAIN AND LIVE STOCK MARKET\tChicago\tOct. 15\t\t\nN\tNo local market report found in this issue. The market report is a distant Chicago grain and live stock market report (Oct. 15) with Kansas City sub-reports, furnished by Christie Grain Co. of Beatrice, Nebraska. Other content includes real estate transfers, local political nominations, a ministerial association report, a city ordinance, and a Hall's Catarrh Cure advertisement.",
+ "usage": {
+  "prompt_tokens": 6183,
+  "completion_tokens": 143,
+  "total_tokens": 6326,
+  "cost": 0.00042246,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00042246,
+   "upstream_inference_prompt_cost": 0.00037098,
+   "upstream_inference_completions_cost": 5.148e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Io Net",
+ "finish": "stop",
+ "seconds": 1.74,
+ "cost": 0.00042246,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn84020107_19081016e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ },
+ "input": "ocr_text"
+}

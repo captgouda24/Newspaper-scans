@@ -1,0 +1,39 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.17 0.29 0.84 0.57\tL\tLocal Produce Market.\tFindlay, O.\tDecember 26, 1878.\t\t\n\t\tChickens\t\t\t4 cts.\t\te\t1\n\t\tDucks\t\t\t4 cts.\t\te\t1\n\t\tGeese\t\t\t4 cts.\t\te\t1\n\t\tTurkeys\t\t\t6 cts.\t\te\t1\n\t\tBacon\t\t\t4@6 cts.\tper lb.\te\t1\n\t\tShoulders\t\t\t4@6 cts.\tper lb.\te\t1\n\t\tHams\t\t\t6@8c.\t\te\t1\n\t\tEggs\t\t\t18 cts.\t\te\t1\n\t\tButter\t\t\t6@12 cents.\t\te\t1\n\t\tHides, green\t\t\t44@5 cents.\t\te\t1\n\t\tHides, dry\t\t\t10 cents.\t\te\t1\n\t\tCalf, green\t\t\t6@8 cents.\t\te\t1\n\t\tSheep Pelts\t\t\t25c.@75c.\t\te\t1\n\t\tTallow\t\t\t5 cents.\t\te\t1\n\t\tLard\t\t\t5c.\t\te\t1\n\t\tFlax seed\t\t\t$1 10.\t\te\t1\n\t\tRags\t\t\t1 cent.\t\te\t1\n\t\tBeeswax\t\t\t20 cents.\t\te\t1\n\t\tTimothy Seed\t\t\t75@$1 00\tper bu.\te\t1\n\t\tClover Seed\t\t\t6 per lb.\t\te\t1\n\t\tOats\t\t\t20 cts.\t\te\t1\n\t\tPotatoes\t\t\t40@50 cts.\tper bu.\te\t1\n\t\tDried apples\t\t\t2 per lb.\t\te\t1\nR\t1\t0.19 0.59 0.84 0.71\tL\tTo-day's Grain Market.\tFindlay, O.\tDecember 26, 1878.\tPrices are paid to-day by G. W. Myers, at the L. E. & L. Rv. elevators\t\n\t\tWheat\tNo. 1\t85c.\t\te\t1\n\t\tNew, Ear Corn\t\t\t36c\tper 100 lbs.\te\t1\n\t\tOats\t\t\t20c\tper bu.\te\t1\nN\t\"side\" marked as \"e\" (extending to both buying and selling) because the paper states prices are \"paid\" by the dealer.",
+ "usage": {
+  "prompt_tokens": 1581,
+  "completion_tokens": 599,
+  "total_tokens": 2180,
+  "cost": 0.0003105,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0003105,
+   "upstream_inference_prompt_cost": 9.486e-05,
+   "upstream_inference_completions_cost": 0.00021564
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Morph",
+ "finish": "stop",
+ "seconds": 7.73,
+ "cost": 0.0003105,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn85026034_18781227e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ }
+}

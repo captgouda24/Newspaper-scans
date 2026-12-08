@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.82 0.45 0.945 0.54\tL\tTHE MARKETS. BELLEFONTAINE MARKETS.\tBellefontaine\t \tCorrected by Carter Brothers\t\t\n\tRetail buying prices\tBacon, smoked\t\t6c\t\tb\t1\n\tRetail buying prices\tBeeswax\t\t20c\t\tb\t1\n\tRetail buying prices\tButter\tchoice yellow\t12@14c\t\tb\t1\n\tRetail buying prices\tYoung chickens\tlive\t6c\tper lb\tb\t1\n\tRetail buying prices\tEggs\t\t20c\tper dozen\tb\t1\n\tRetail buying prices\tHoney\t\t15c\t\tb\t1\n\tRetail buying prices\tPotatoes\t\t45c\t\tb\t1\n\tRetail buying prices\tLard\tleaf\t7c\t\tb\t1\n\tRetail buying prices\tTallow\t\t3c\t\tb\t1\n\tSelling prices\tBeans\twhite\t5c, 6¼c\tper pd\ts\t1\n\tSelling prices\tBrooms\t\t15@40c\teach\ts\t1\n\tSelling prices\tCoffee\tgreen\t10@25c\tper lb\ts\t1\n\tSelling prices\tCoffee\troasted\t12@35c\tper lb\ts\t1\n\tSelling prices\tCorn meal\t6-lb sack, new\t10c\t\ts\t1\n\tSelling prices\tFlour\t\t58c\tper ¼ bbl.\ts\t1\n\tSelling prices\tHominy\t\t3c\tper lb\ts\t1\n\tSelling prices\tMolasses\tgood\t25@40c\tper gal.\ts\t1\n\tSelling prices\tStarch\t\t5@10c\tper lb\ts\t1\n\tSelling prices\tPeaches\t\t15@25c\tper can\ts\t1\nR\t3\t0.82 0.54 0.945 0.59\tD\tBUFFALO STOCK MARKETS.\tBuffalo\tDec. 27\t\t\t\nR\t3\t0.82 0.585 0.945 0.615\tL\tGRAIN MARKETS.\tBellefontaine\t\t\n\tGrain markets\tWheat\t\t\t70\t\tu\t1\n\tGrain markets\tCorn\t\t\t32\t\tu\t1\n\tGrain markets\tOats\t\t\t22\t\tu\t1\nN\tThe Bellefontaine grain row (70 / 32 / 22) is transcribed as local; the New York, Chicago and Toledo rows in the same table are distant and not transcribed. The Buffalo stock report is distant (big city, no rows). Image 1 (page 3 sermons and program) is not a market report. The Corn and Oats figures for Bellefontaine are low-resolution OCR reads.",
+ "usage": {
+  "prompt_tokens": 3541,
+  "completion_tokens": 4049,
+  "total_tokens": 7590,
+  "cost": 0.0023786,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0023786,
+   "upstream_inference_prompt_cost": 0.0003541,
+   "upstream_inference_completions_cost": 0.0020245
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3210,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 18.05,
+ "cost": 0.0023786,
+ "error": null,
+ "model": "anthropic/claude-haiku-5.5",
+ "id": "ML_sn85038153_19001228e1",
+ "extra": {}
+}

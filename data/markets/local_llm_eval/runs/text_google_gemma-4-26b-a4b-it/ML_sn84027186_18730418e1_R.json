@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.55 0.67 0.75 0.84\tL\tIndependence Markets.\tIndependence\tApril 14\tCORRECTED BY J. KENTON & CO.\t\t\n\t\tWHEAT\tSeed\t44\tper bu\tu\t1\n\t\tWHEAT\tMichigan White\t1.5\tper bu\tu\t1\n\t\tCORN\t\t\t\n\t\tOATS\t\t\t\n\t\tBARLEY\t\t\t\n\t\tTIMOTHY HEED\t2.25\tper bu\tu\t1\n\t\tPOTATOES\t\t\t\n\t\tBEANS\t.75@1\tper bu\tu\t1\n\t\tOATS\t.07\tper bu\tu\t1\n\t\tCHICKENS\t\t\t\n\t\tBUTTER\t\t\t\n\t\tEGGS\t\t\t\n\t\tHIDES\tGreen\t.07\tper lb\tu\t1\n\t\tHIDES\tPelted\t.10\tper lb\tu\t1\n\t\tHIDES\tFlint\t?\tper lb\tu\t0\n\t\tHIDES\tSalted\t?\tper lb\tu\t0\n\t\tHIDES\tDeacon Skins\t.10\tper lb\tu\t1\nN\tLumber prices included in local market transcription; skipped as they are retail/dealer lists.",
+ "usage": {
+  "prompt_tokens": 2332,
+  "completion_tokens": 284,
+  "total_tokens": 2616,
+  "cost": 0.0003184,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0003184,
+   "upstream_inference_prompt_cost": 0.0002332,
+   "upstream_inference_completions_cost": 8.52e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "CoreWeave",
+ "finish": "stop",
+ "seconds": 2.2,
+ "cost": 0.0003184,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_sn84027186_18730418e1_R",
+ "extra": {},
+ "input": "ocr_text"
+}

@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t2\nR\t2\t0.854 0.70 0.981 0.797\tD\tST. LOUIS\tSt. Louis\tApril 17\t\n\t\tFlour\tFirm\t?\tper\tu\t1\n\t\tWheat\tlight\t?\tper\tu\t1\n\t\tCorn\tSteady No. 2 mixed\t?\tper\tu\t1\n\t\tOats\tSteady No. 2 mixed\t?\tper\tu\t1\n\t\tRye\tQuiet No. 2\t80\tper\tu\t1\n\t\tBarley\tQuiet\t60@75\tper\tu\t1\n\t\tPork\tDull lower\t12\tper\tu\t1\n\t\tBacon\tshoulders\t5\tper\tu\t1\n\t\tBacon\tribs\t7\tper\tu\t1\n\t\tHogs\tQuiet\t3.50@4.60\tper\tu\t1\nR\t2\t0.854 0.797 0.981 0.989\tD\tNEW YORK\tNew York\tApril 17\t\n\t\tWheat\tChicago sold\t1.25@1.51\tper\tu\t1\n\t\tCorn\tSteady\t70@71\tper\tu\t1\n\t\tOats\tQuiet\t52@53\tper\tu\t1\n\t\tPork\tDull lower\t13.38\tper\tu\t1\n\t\tLard\tQuiet\t?\tper\tu\t1\nR\t2\t0.854 0.797 0.981 0.989\tD\tCHICAGO\tChicago\tApril 17\t\n\t\tWheat\tHigher\t1.26@1.27\tper\tu\t1\n\t\tCorn\tHigher\t40@41\tper\tu\t1\n\t\tRye\tSteady\t70\tper\tu\t1\n\t\tBarley\tFirm\t56@57\tper\tu\t1\n\t\tPork\tQuiet\t11.80\tper\tu\t1\n\t\tLard\tFirm\t?\tper\tu\t1\nR\t2\t0.854 0.797 0.981 0.989\tD\tCHICAGO\tChicago\tApril 17\t\n\t\tHogs\tReceipts 9220\t4.20@4.35\tper\tu\t1\nN\tThe OCR for image 1 is extremely noisy; prices for St. Louis and Chicago are estimated based on legible digits.",
+ "usage": {
+  "prompt_tokens": 2914,
+  "completion_tokens": 588,
+  "total_tokens": 3502,
+  "cost": 0.000323595,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 896,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000323595,
+   "upstream_inference_prompt_cost": 0.000188649,
+   "upstream_inference_completions_cost": 0.000134946
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "NextBit",
+ "finish": "stop",
+ "seconds": 3.83,
+ "cost": 0.000323595,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_sn84027352_18720418e1",
+ "extra": {},
+ "input": "ocr_text"
+}

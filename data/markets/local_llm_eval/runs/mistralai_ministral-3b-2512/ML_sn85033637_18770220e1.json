@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3\n\nR\t3\t0.632 0.002 0.769 0.27\tL\tMARKETS.\tHillsdale\tCorrected over Monday by E. A. Norris\tHillsdale, Feb. 19, 1877\n\t\tFLOUR, white wheat\t87 90 7 50\n\t\tFLOUR, red wheat\t8 50 7 60\n\t\tWHEAT, Extra White\t1 40 1 45\n\t\tWHEAT, No. 1 White\t1 35 1 40\n\t\tWHEAT, No. 2 White\t1 30 1 35\n\t\tWHEAT, Amber No. 2\t1 30 1 35\n\t\tWOOL\n\t\tRUCKWHEAT FLOUR\t45 50\n\t\tBUCKWHEAT FLOUR\t45 50\n\t\tCORN, Shelled\t50 55\n\t\tCORN, Ears\t55 60\n\t\tTIMOTHY SEED\n\t\tCLOVER SEED\t8 00 8 00\n\t\tBEANS\n\t\tPOTATOES Hillside Co.\t1 00 1 15\n\t\tPOTATOES from abroad\n\t\tPORK, Dressed\t5 50 6 00\n\t\tPORK, Live\t4 00 5 00\n\t\tBUTTER\t13 50 15\n\t\tLARD\n\t\tTALLOW\n\t\tCHEESE\n\t\tEGGS\t19 60 14\n\t\tGREEN APPLES\n\t\tDRIED APPLES\n\t\tDRIED PEACHES\n\t\tTURKEYS\n\t\tCHICKENS\n\t\tGREEN HIDES\n\t\tCALF HIDES\nN\tNote: The prices for wheat and other grains are listed in cents per bushel (bbl) or per hundredweight (cwt), but the exact unit is not consistently clear. The prices for other commodities are listed in dollars and cents per unit.\n\nR\t3\t0.64 0.22 0.76 0.50\tD\tDetroit\tDetroit, Feb. 17, 1877\t(Note: Distant market, not local)\n\t\trows: []\n\nR\t3\t0.64 0.46 0.76 0.55\tD\tNew York\tNew York, Feb. 17\t(Note: Distant market, not local)\n\t\trows: []\n\nN\tNote: The distant market entries from Detroit and New York are included but not transcribed as local markets. The detailed livestock and grain prices in the middle section of Image 2 and Image 3 are not fully legible for the specific commodity grades and prices in the provided boxes.",
+ "usage": {
+  "prompt_tokens": 4363,
+  "completion_tokens": 672,
+  "total_tokens": 5035,
+  "cost": 0.0004459,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 640,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0004459,
+   "upstream_inference_prompt_cost": 0.0003787,
+   "upstream_inference_completions_cost": 6.72e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Mistral",
+ "finish": "stop",
+ "seconds": 3.48,
+ "cost": 0.0004459,
+ "error": null,
+ "model": "mistralai/ministral-3b-2512",
+ "id": "ML_sn85033637_18770220e1",
+ "extra": {}
+}

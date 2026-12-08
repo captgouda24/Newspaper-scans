@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nR\t1 2\t0.524 0.105 0.66 0.331\tD\tWHOLESALE PRICES CURRENT (retail price column)\t\t\tHeading not legible in OCR; section headings TEAS, COFFEE, SUGAR, FLOUR, ROPE, TOBACCO, CATTLE WHOLESALS, GRAIN ETC., SOAP, FISH, SYRUP, COUNTRY PRODUCE MEATS FOWL AND FRESH FISH, DRIED FRUITS, NUTS, CANDLES, WINES AND LIQUORS, SPICES, PRESERVED FRUITS, HIDES PELTS ETC., BOOTS AND SHOES, OILS, BUILDING PAPER, BUILDING MATERIAL, LUMBER, MISCELLANEOUS, CASTOR OIL, COTTON, FEATHERS, DRY GOODS visible but prices unreadable\nN\tOnly one market report in the issue: a long wholesale/retail price-current table on page 2 (images 1 and 2 overlap it). The heading is illegible in the OCR (fragments \"Wiifeha IThoIcMle and Ketail Price\" and \"Kwssft'Carrent\"), so the market place cannot be read; treated as distant because the table lists Chicago-made goods, Chicago river lath, Chicago trout and New York/Orleans sugar, i.e. a big-city wholesale list rather than a local farm-produce quotation. Every price line is too garbled by OCR to transcribe reliably, so no rows are given. Other content on these regions is sheriff's sale notices, tax-list figures and general news, which are skipped.",
+ "usage": {
+  "prompt_tokens": 7485,
+  "completion_tokens": 368,
+  "total_tokens": 7853,
+  "cost": 0.00058158,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00058158,
+   "upstream_inference_prompt_cost": 0.0004491,
+   "upstream_inference_completions_cost": 0.00013248
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 2.26,
+ "cost": 0.00058158,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn85032573_18750218e1_R",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ },
+ "input": "ocr_text"
+}

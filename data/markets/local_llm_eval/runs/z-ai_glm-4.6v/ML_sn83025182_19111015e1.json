@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t13\nR\t13\t0.412 0.615 0.545 0.84\tD\tTHE MARKETS\tChicago\tOct. 14\t[Gate City Leased Wire Service.]\tdistant\nR\t13\t0.657 0.647 0.96 1.0\tL\tLocal Grain Market\tKeokuk\tOct. 10\t\t\n\t\tLocal Grain Market\tNo. 2, Wheat, red\t$.83\tper bu\tu\t1\n\t\tLocal Grain Market\tNo. 3, Wheat, red\t$.81\tper bu\tu\t1\n\t\tLocal Grain Market\tNo. 2, Wheat, hard\t$.94\tper bu\tu\t1\n\t\tLocal Grain Market\tWhite oats\t$.42\tper bu\tu\t1\n\t\tLocal Grain Market\tMixed oats\t$.40\tper bu\tu\t1\n\t\tLocal Grain Market\tCorn\t$.61\tper bu\tu\t1\nR\t13\t0.657 0.647 0.96 1.0\tL\tLocal Live Stock\tKeokuk\tOct. 10\tfurnished today by Joseph Haubert\n\t\tLocal Live Stock\tHogs—Good butchers\t$5.75\tper head\tu\t1\n\t\tLocal Live Stock\tSheep—Butchers\t$3.50@4.00\tper head\tu\t1\n\t\tLocal Live Stock\tLambs\t$6 to $6.50\tper head\tu\t1\n\t\tLocal Live Stock\tCalves\t$5.00 to $6.00\tper head\tu\t1\nR\t13\t0.657 0.647 0.96 1.0\tD\tSt. Louis Hay Market\tSt. Louis\tOct. 14\t\t\nR\t13\t0.4 0.72 0.68 0.9\tD\tTHE MARKETS\tChicago\tOct. 14\t[Gate City Leased Wire Service.]\tdistant",
+ "usage": {
+  "prompt_tokens": 4927,
+  "completion_tokens": 2862,
+  "total_tokens": 7789,
+  "cost": 0.00387315,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 723,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00387315,
+   "upstream_inference_prompt_cost": 0.00129735,
+   "upstream_inference_completions_cost": 0.0025758
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2435,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Z.AI",
+ "finish": "stop",
+ "seconds": 89.74,
+ "cost": 0.00387315,
+ "error": null,
+ "model": "z-ai/glm-4.6v",
+ "id": "ML_sn83025182_19111015e1",
+ "extra": {}
+}

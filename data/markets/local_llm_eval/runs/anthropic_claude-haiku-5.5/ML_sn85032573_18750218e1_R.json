@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nR\t2\t0.52 0.04 0.665 0.98\tL\tWICHITA WHOLESALE AND RETAIL PRICES CURRENT.\tWichita\t\t\tHeading is \"Wichita Wholesale and Retail Prices Current\"; the list is a grocery and produce price current, not a pure farm-produce report. Only the grain, produce and livestock sections are transcribed. Column headings (wholesale/retail) are not visible, so side is unspecified. Local by default because Wichita is not on the distant list and the paper's town is unclear. Spring Chickens line is cut off.\n\tGrain, Etc.\tWheat\tFall\t1 00\t\t\tu\t1\n\tGrain, Etc.\tCorn\t \t1 15\tper bushel\t\tu\t1\n\tGrain, Etc.\tCorn\t \t1 25\tper bushel\t\tu\t1\n\tGrain, Etc.\tOats\t\t75\t\tu\t1\n\tGrain, Etc.\tOats\t\t75\t\tu\t1\n\tGrain, Etc.\tHay\t\t4 80\tper ton\tu\t1\n\tCountry Produce, Meats, Fowl, and Fresh Fish\tApples\t\t1 50@2 00\t\tu\t1\n\tCountry Produce, Meats, Fowl, and Fresh Fish\tTapsu\t\t75\t\tu\t1\n\tCountry Produce, Meats, Fowl, and Fresh Fish\tTapsu\t\t1 05\t\tu\t1\n\tCountry Produce, Meats, Fowl, and Fresh Fish\tButter\t\t40\t\tu\t1\n\tCountry Produce, Meats, Fowl, and Fresh Fish\tButter\t\t4?\t \tu\t0\n\tCountry Produce, Meats, Fowl, and Fresh Fish\tCabbage\tper head\t12½\t\tu\t1\n\tCountry Produce, Meats, Fowl, and Fresh Fish\tCabbage\tper head\t25\t\tu\t1\n\tCountry Produce, Meats, Fowl, and Fresh Fish\tNew Potatoes\tper bushel\t1 05\t\tu\t1\n\tCattle—Wholesals\tBeef cattle\tgross\t2 50@4 00\t\tu\t1\n\tCattle—Wholesals\tPork\tlive\t3 50@4 00\t\tu\t1\n\tCattle—Wholesals\tSheep\t\t2 00@4 00\t\tu\t1\n\tCattle—Wholesals\tVeal calf\teach\t5 00@7 00\t\tu\t1\nN\tOverview image (image 2) is too small to read; prices above come from the zoomed crop (image 1). Butter right-hand value is partly obscured. Rows for Spring Chickens and beyond on the produce list are cut off in the crop and are not transcribed.",
+ "usage": {
+  "prompt_tokens": 2968,
+  "completion_tokens": 3932,
+  "total_tokens": 6900,
+  "cost": 0.0022628,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0022628,
+   "upstream_inference_prompt_cost": 0.0002968,
+   "upstream_inference_completions_cost": 0.001966
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3054,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 17.18,
+ "cost": 0.0022628,
+ "error": null,
+ "model": "anthropic/claude-haiku-5.5",
+ "id": "ML_sn85032573_18750218e1_R",
+ "extra": {}
+}

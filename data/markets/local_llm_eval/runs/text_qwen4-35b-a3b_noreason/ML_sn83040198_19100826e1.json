@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.602 0.433 0.898 0.768\tL\tLocal Market Report.\t\tCorrected every Thursday morning.\t\t\n\t\tNo. 2 Wheat\t\t\tper bushel\tu\t1\n\t\tCorn\t\t\t60\tper bushel\tu\t1\n\t\tFlour\t1st grade\t2 70\tper cwt\tu\t1\n\t\tFlour\t2nd grade\t2 60\tper cwt\tu\t1\n\t\tCorn meal\t\t\t1 70\tper cwt\tu\t1\n\t\tCorn chop\t\t\t1 40\tper cwt\tu\t1\n\t\tBran\t\t\t1 00\tper cwt\tu\t1\n\t\tShort\t\t\t1 10\tper cwt\tu\t1\n\t\tLard\t\t\t15\tper pound\tu\t1\n\t\tButter\t\t\t50\tper pound\tu\t1\n\t\tEggs\t\t\t14\tper dozen\tu\t1\n\t\tHens\t\t\t08\tper pound\tu\t1\n\t\tRoosters\t\t\t15\teach\tu\t1\n\t\tHides\t\t\t?\tper pound\tu\t0\n\t\tCattle\tbutchered\t3\tc\t\tu\t1\n\t\tHogs\t\t8\tc\t\tu\t1\n\t\tSpring Chickens\t\t10\tc\t\tu\t1\nN\tSome prices are unclear: Hides per pound is illegible; Corn price may be missing or partially unreadable; Butter, Eggs, Lard, Roosters, Spring Chickens units (cents vs other) not explicitly stated in the OCR text.",
+ "usage": {
+  "prompt_tokens": 1809,
+  "completion_tokens": 369,
+  "total_tokens": 2178,
+  "cost": 0.00024138,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00024138,
+   "upstream_inference_prompt_cost": 0.00010854,
+   "upstream_inference_completions_cost": 0.00013284
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 2.02,
+ "cost": 0.00024138,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn83040198_19100826e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ },
+ "input": "ocr_text"
+}

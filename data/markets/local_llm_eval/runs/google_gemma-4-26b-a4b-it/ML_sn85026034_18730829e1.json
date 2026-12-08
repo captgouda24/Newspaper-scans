@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.34 0.34 0.61 0.59\tL\tFINDLAY MARKETS.\tFindlay\tFriday, August 29, 1873\t\t\n\t\tWHEAT\t \t1 25\tper bu\ts\t1\n\t\tOATS\t \t2 1/2\tper bu\ts\t1\n\t\tCORN\t \t2 1/2 to 3\tper bu\ts\t1\n\t\tFEATHERS\t \t50@60\tper lb\ts\t1\n\t\tPOTATOES\t \t20@65\tper bu\ts\t1\n\t\tAPPLES\tGreen\t2 1/2 to 3\tper bu\ts\t1\n\t\tBUTTER\t \t12@14\tper cwt\ts\t1\n\t\tEGGS\t \t14\tper ctn\ts\t1\n\t\tLARD\t \t7\tper ctn\ts\t1\n\t\tHAY\t \t10@12\tper per\ts\t1\n\t\tBERXWAX\t \t25\tper ctn\ts\t1\n\t\tTALLOW\t \t7\tper ctn\ts\t1\n\t\tHIDES\tGreen\t7\tper ctn\ts\t1\n\t\tBACON\tHans etc.\t \t7\tper cwt\ts\t1\n\t\tSALT\t \t2 1/2\tper barrel\ts\t1\n\t\tWOOL\tSteady\t \t5 1/2\tper cwt\ts\t1\nR\t3\t0.62 0.63 0.91 0.81\tD\tLIVE STOCK MARKETS.\tBuffalo\tAugust 27\t\t\nR\t3\t0.88 0.88 0.99 0.99\tD\tCHICAGO, August 27.\tChicago\t\t\t\nN\tBuffalo and Chicago are distant markets.",
+ "usage": {
+  "prompt_tokens": 1822,
+  "completion_tokens": 445,
+  "total_tokens": 2267,
+  "cost": 0.00025789,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 640,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00025789,
+   "upstream_inference_prompt_cost": 0.00013774,
+   "upstream_inference_completions_cost": 0.00012015
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 3.02,
+ "cost": 0.00025789,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_sn85026034_18730829e1",
+ "extra": {}
+}

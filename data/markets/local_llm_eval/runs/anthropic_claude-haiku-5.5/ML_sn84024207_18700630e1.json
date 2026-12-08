@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t2 4\nR\t2\t0.305 0.553 0.420 0.720\tL\tTHE MARKETS. Lancaster Retail Market.\tLancaster\tCorrected weekly\tCorrected weekly by Butler, Bro. & Co., Grocers and Produce Dealers, one door West of Reber, Kutz & Ulrick's\tAlso partly on image 1 (page 2). Side not stated, so unspecified. Printed price form \"75 1.00\" for apples has no dash.\n\t\tFamily Flour\t\t$6.00@\tbbl\tu\t1\n\t\tExtra\t\t$5.50@\tbbl\tu\t1\n\t\tWheat\t\t1.10\t\tu\t1\n\t\tOats\t\t45@\tbushel\tu\t1\n\t\tCorn\t\t75@80c\tbu\tu\t1\n\t\tMeal\t\t1.00\tbu\tu\t1\n\t\tButter\t\t15@18c\tlb\tu\t1\n\t\tLard\t\t18c\tlb\tu\t1\n\t\tEggs\t\t15c\tdoz\tu\t1\n\t\tHay\t\t8@10\tton\tu\t1\n\t\tCoffee\t\t22@25c\tlb\tu\t1\n\t\tTobacco\t\t80@1.00\tlb\tu\t1\n\t\tGreen Apples\t\t75 1.00\t\tu\t1\n\t\tOnions\t\t75 1.00\tbu\tu\t1\n\t\tTea\t\t1.40 1.80\tlb\tu\t1\n\t\tSugar\tBrown\t10 14c\tlb\tu\t1\n\t\tSugar\tA Coffee\t15\tlb\tu\t1\n\t\tSugar\tCrushed\t16⅔c\tlb\tu\t0\n\t\tSugar\tPowdered\t16⅔c\tlb\tu\t0\n\t\tSugar\tGranulated\t16⅔c\tlb\tu\t0\n\t\tHam\t\t18 22c\tlb\tu\t1\n\t\tSide\t\t15\tlb\tu\t1\n\t\tChickens\tdressed\t10 12½c\t\tu\t1\n\t\tFeathers\t\t60 75\t\tu\t1\n\t\tWool\t\t35@40c\t\tu\t1\n\t\tLouisville Cement\t\t$3 00\t\tu\t1\n\t\tLand Plaster\t\t$3 25\t\tu\t1\n\t\tCalcined Plaster\tN. Jersey\t$4 00\t\tu\t1\n\t\tCalcined Plaster\tSandusky\t$3 50\t\tu\t1\nR\t2\t0.410 0.058 0.520 0.110\tD\tBaltimore Market.\tBaltimore\tJune 27\t\tBaltimore is a large city; distant report, no rows.\nR\t2\t0.410 0.115 0.520 0.175\tL\tColumbus Market.\tColumbus\tJune 27\t\tColumbus is a nearby Ohio town, so recorded as local; Columbus report is not from Lancaster itself.\n\t\tFlour\t\t$5 50a8 50\tbbl\tu\t1\n\t\tGrain\tCorn\t80a86c\t\tu\t1\n\t\tGrain\tWheat\t$1 10\t\tu\t1\n\t\tGrain\tOats\t55a60c\t\tu\t1\n\t\tProvisions\tHams\t21a23c\twhole-sale\tu\t1\n\t\tProvisions\tHams\t22c\tretail\tu\t1\n\t\tProvisions\tShoulders\t14½c\twhole-sale\tu\t1\n\t\tProvisions\tShoulders\t18c\tretail\tu\t1\n\t\tProvisions\tPlain bacon\t16½c\twhole-sale\tu\t1\n\t\tProvisions\tPlain bacon\t20c\tretail\tu\t1\n\t\tProvisions\tDried beef\t22a28c\t\tu\t1\n\t\tButter\t\t18a25\t\tu\t1\n\t\tCheese\tFactory\t14c\t\tu\t1\n\t\tEggs\tScarce\t17a20c\t\tu\t1\n\t\tWool\t\t35a40c\t\tu\t1\nR\t2\t0.410 0.177 0.520 0.268\tD\tCincinnati Market.\tCincinnati\tJune 27\t\tCincinnati is a large city; distant report, no rows.\nR\t2\t0.305 0.720 0.420 0.875\tD\tNew York Cattle Market.\tNew York\tJune 27\t\tDistant report, no rows.\nR\t2\t0.305 0.875 0.420 0.955\tD\tNew York Market.\tNew York\tJune 27\t\tDistant report, no rows.\nN\tImage 3 (page 4) is a Country Produce Wanted advertisement, not a market report. Lancaster rows were taken from image 4 (fuller copy); image 1 matches. Two sugar and tobacco-type figures are blurred: the 16⅔c fractions for Crushed, Powdered and Granulated sugar are marked illegible. Extra flour uses a ditto mark for \"bbl\". Retail vs wholesale side not stated for Lancaster.",
+ "usage": {
+  "prompt_tokens": 7108,
+  "completion_tokens": 6740,
+  "total_tokens": 13848,
+  "cost": 0.0040808,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0040808,
+   "upstream_inference_prompt_cost": 0.0007108,
+   "upstream_inference_completions_cost": 0.00337
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 5282,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 28.72,
+ "cost": 0.0040808,
+ "error": null,
+ "model": "anthropic/claude-haiku-5.5",
+ "id": "ML_sn84024207_18700630e1",
+ "extra": {}
+}

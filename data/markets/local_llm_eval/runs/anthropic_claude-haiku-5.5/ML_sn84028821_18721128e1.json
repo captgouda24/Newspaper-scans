@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3 3 3\nR\t3\t0.55 0.06 0.66 0.17\tL\tMillersburg Market.\tMillersburg\tNov. 21, 1872\t\t\n\tFlour\tRetail\t8 60 9 00\tbbl\tu\t1\n\tWheat\tWhite\t1,50a1,60\tbush\tu\t1\n\tWheat\tRed\t1,40a1,50\tbush\tu\t1\n\tCorn\t\t35a40\tper bush (new)\tu\t1\n\tRye\t\t\t60\tu\t1\n\tBarley\t\t\t50\tu\t1\n\tOats\tnew\t28\tper bush\tu\t1\n\tClover Seed\t\t5 00\tper bush\tu\t1\n\tTimothy Seed\t\t3,00a3,25\tper bush\tu\t1\n\tWhite Beans\t\t\t1 50\tu\t1\n\tPotatoes\t\t\t50\tu\t1\n\tHay\t\t10 00\tper ton\tu\t1\n\tEggs\t\t20\tper doz\tu\t1\n\tButter\tin roll\t20\tper lb\tu\t1\n\tCheese\t\t\t12\tu\t1\n\tLard\t\t\t6\tu\t1\n\tHams\t\t\t14\tu\t1\n\tShoulders\t\t8\tper lb\tu\t1\n\tTallow\t\t\t7\tu\t1\n\tDried Apples\t\t4\tper lb\tu\t1\n\tDried Peaches\t\t6\tper lb\tu\t1\n\tPared Peaches\t\t\t15\tu\t1\n\tRags\t\t\t3\tu\t1\n\tFeathers\t\t85\tper lb\tu\t1\n\tSalt\tretail\t2 50\tper bbl\tu\t1\n\tWool\t\t55@6\tper lb\tu\t1\n\tWood\t\t3 50@4 00\tper cord\tu\t1\nR\t3\t0.55 0.22 0.66 0.34\tD\tCleveland Market\tCleveland\tNov. 27, 1872\t\t\nR\t3\t0.55 0.33 0.66 0.41\tD\tPittsburg Market\tPittsburg\tNov. 27, 1872\t\t\nR\t3\t0.55 0.41 0.66 0.48\tD\tNew York Market\tNew York\tNov. 27, 1872\t\t\nN\tMillersburg list is retail-style with no buying/selling split, so side is unspecified. Flax Seed and Dressed Hogs have no printed price and are omitted. The Cleveland Money Market (securities rates) is financial, not a produce market, and is skipped. Cleveland, Pittsburg and New York are big-city reports and are noted only.",
+ "usage": {
+  "prompt_tokens": 3859,
+  "completion_tokens": 4164,
+  "total_tokens": 8023,
+  "cost": 0.0024679,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0024679,
+   "upstream_inference_prompt_cost": 0.0003859,
+   "upstream_inference_completions_cost": 0.002082
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3394,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 19.27,
+ "cost": 0.0024679,
+ "error": null,
+ "model": "anthropic/claude-haiku-5.5",
+ "id": "ML_sn84028821_18721128e1",
+ "extra": {}
+}

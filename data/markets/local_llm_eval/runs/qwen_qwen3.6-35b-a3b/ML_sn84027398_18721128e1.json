@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "\n\nP\t2 3\nR\t2\t0.48 0.71 0.68 0.80\tD\tCHICAGO, NOVEMBER 27, 1872.\tChicago\tNovember 27, 1872.\t\t\nR\t2\t0.48 0.80 0.68 0.85\tL\tDAVENPORT, NOVEMBER 27, 1872.\tDavenport\tNovember 27, 1872.\t\t\n\t\tWheat, new\t\t$ .75 @ 1.00\t\t1\n\t\tCorn\t\t20 @ 25\t\t1\n\t\tOats\t\t18 @ 24\t\t1\n\t\tBarley\t\t25 @ 70\t\t1\n\t\tRye\t\t45\t\t1\n\t\tPotatoes\t\t15 @ 22\t\t1\nR\t2\t0.48 0.85 0.68 0.90\tL\tMUSCATINE, NOV. 27, 1872.\tMuscatine\tNov. 27, 1872.\t\t\n\t\tWheat, new\t\t$ .75 @ 1.00\t\t1\n\t\tCorn\t\t20 @ 25\t\t1\n\t\tRye\t\t40 @ 52\t\t1\n\t\tOats\t\t15 @ 16\t\t1\n\t\tBarley\t\t40 @ 70\t\t1\n\t\tLard\t\t7\t\t1\n\t\tPotatoes, new\t\t30 @ 40\t\t1\n\t\tHogs, live\t\t3 25 @ 3.50\t\t1\nR\t2\t0.48 0.90 0.68 0.98\tL\tSTANWOOD, NOV. 27, 1872.\tStanwood\tNov. 27, 1872.\t\t\n\t\tSpring wheat\tNo. 1\t$1.15\t\t1\n\t\tSpring wheat\tNo. 2\t.95\t\t1\n\t\tSpring wheat\tNo. 3\t85 @ 90\t\t1\n\t\tCorn in the ear\t\t18 cts.\t\t1\n\t\tCorn\tShelled\t20 do\t\t1\n\t\tOats\tNo. 2\t16 do\t\t1\n\t\tOats\tRejected\t12 do\t\t1\n\t\tRye\t\t40 do\t\t1\n\t\tBarley\tNo. 2\t45 do\t\t1\n\t\tBarley\tNo. 3\t20 do\t\t1\n\t\tPotatoes\t\t25 do\t\t1\n\t\tTimothy seed\t\t$2.50\t\t1\n\t\tLive hogs\t\t$3.25 @ 4.0\t\t1",
+ "usage": {
+  "prompt_tokens": 3711,
+  "completion_tokens": 13371,
+  "total_tokens": 17082,
+  "cost": 0.012405,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.012405,
+   "upstream_inference_prompt_cost": 0.0003711,
+   "upstream_inference_completions_cost": 0.0120339
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 12699,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "AkashML",
+ "finish": "stop",
+ "seconds": 35.11,
+ "cost": 0.012405,
+ "error": null,
+ "model": "qwen/qwen3.6-35b-a3b",
+ "id": "ML_sn84027398_18721128e1",
+ "extra": {}
+}

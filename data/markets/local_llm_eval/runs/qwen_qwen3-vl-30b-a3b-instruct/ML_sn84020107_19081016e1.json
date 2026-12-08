@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3 4\nR\t1\t0.402 0.331 0.695 0.685\tL\tLocal Markets.\t\tOct. 15\t\tNote: \"Local Markets\" heading present, prices listed for local commodities.\n\t\tWheat\t\t.87\tper bu\tb\t1\n\t\tMixed corn\t\t.65\tper bu\tb\t1\n\t\tYellow corn\t\t.66\tper bu\tb\t1\n\t\tWhite corn\t\t.66\tper bu\tb\t1\n\t\tMixed oats\t\t.42\tper bu\tb\t1\n\t\tWhite oats\t\t.44\tper bu\tb\t1\nR\t2\t0.525 0.153 0.69 0.404\tL\tLocal Markets.\t\tOct. 15\t\tNote: \"Local Markets\" heading present, prices listed for local commodities.\n\t\tWheat\t\t.87\tper bu\tb\t1\n\t\tMixed corn\t\t.65\tper bu\tb\t1\n\t\tYellow corn\t\t.66\tper bu\tb\t1\n\t\tWhite corn\t\t.66\tper bu\tb\t1\n\t\tMixed oats\t\t.42\tper bu\tb\t1\n\t\tWhite oats\t\t.44\tper bu\tb\t1\nR\t3\t0.4 0.52 0.55 0.91\tD\tCHICAGO GRAIN\tChicago\tOct. 15\t\tNote: \"Chicago\" is a distant market.\nR\t4\t0.4 0.23 0.69 0.98\tL\tLocal Markets.\t\tOct. 15\t\tNote: \"Local Markets\" heading present, prices listed for local commodities.\n\t\tWheat\t\t.87\tper bu\tb\t1\n\t\tMixed corn\t\t.65\tper bu\tb\t1\n\t\tYellow corn\t\t.66\tper bu\tb\t1\n\t\tWhite corn\t\t.66\tper bu\tb\t1\n\t\tMixed oats\t\t.42\tper bu\tb\t1\n\t\tWhite oats\t\t.44\tper bu\tb\t1\nN\tNote: Image 1, 2, 3, 4 all show \"Local Markets\" section with prices for local commodities. Image 1, 2, 4 have the same content. Image 3 has a different layout but same content. Image 4 has a distant hint but the market is local.",
+ "usage": {
+  "prompt_tokens": 4308,
+  "completion_tokens": 571,
+  "total_tokens": 4879,
+  "cost": 0.0009888,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0009888,
+   "upstream_inference_prompt_cost": 0.0006462,
+   "upstream_inference_completions_cost": 0.0003426
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 17.4,
+ "cost": 0.0009888,
+ "error": null,
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "id": "ML_sn84020107_19081016e1",
+ "extra": {}
+}

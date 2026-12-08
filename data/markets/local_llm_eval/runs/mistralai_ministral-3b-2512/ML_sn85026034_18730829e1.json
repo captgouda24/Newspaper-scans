@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3\n\nR\t3\t0.56 0.516 0.692 0.823\tD\tFINDLAY MARKETS.\tFindlay, August 28, 1874\n\t\tWheat\t\t$1 25 1/2\n\t\tOats\t\t25¢\n\t\tCorn\t\t40¢\n\t\tPotatoes\t40¢/55¢\n\t\tApples\t\t25¢/30¢\n\t\tBeans\t\t$2 00\n\t\tButter\t\t12¢\n\t\tEggs\t\t14¢\n\t\tLard\t\t7¢\n\t\tHay\t\t$10 00/12 60 per ton\n\t\tBeeswax\t\t25¢\n\t\tTallow\t\t7 cents\n\t\tHides\t\tDry 1¢, Green 7 cts.\n\t\tBacon\t\t10 cts., Side and Shoulder, 7 cents\n\t\tSalt\t\t$2 25/barrel\n\t\tWool\t\t55¢/11 cents\n\nN\tLocal market report from Findlay, likely the town itself.\n\nR\t3\t0.566 0.686 0.678 0.91\tL\tLIVE STOCK MARKETS.\tBuffalo, August 27\n\t\tIllinois steers\t1120@1620 lbs, $5.30@6.50\n\t\tOhio steers\t947@1210 lbs, $4.00@5.25\n\t\tIndiana steers\t1132@1468 lbs, $5.55@6.25\n\t\tTexas steers\t952@1107 lbs, $3.37@4.50\n\t\tMichigan steers\t947@1106 lbs, $3.87@4.00\n\t\tKentucky steers\t1417 lbs, $5.85\n\t\tMichigan sheep\t68@69 lbs, $4.00@5.25\n\t\tOhio sheep\t68@79 lbs, $4.00@4.25\n\t\tIndiana sheep\t59@62 lbs, $4.80\n\t\tCanada lambs\t70@94 lbs, $6.25@6.50\n\t\tMichigan and Indiana hogs\t177@247 lbs, $4.70@5.05\n\t\tDesirable corn-fed hogs\t$5.00@5.10\n\t\tGrassers hogs\t$4.50@4.80\n\nN\tLive stock market report from Buffalo, which is a distant city, not the local town.\n\nR\t3\t0.566 0.87 0.678 0.97\tL\tLIVE STOCK MARKETS.\tChicago, August 27\n\t\tShipping steers\t$5.25@5.70\n\t\tChoice butchers' steers\t$4.85@5.05\n\t\tTexas steers\t$1.62@3.25\n\t\tHogs (fair to good heavy)\t$4.30@4.50\n\t\tHogs (good)\t$4.60@4.75\n\nN\tChicago is a distant city, so this report is marked distant by the city name in the text. However, the content is about Chicago stock markets, so it is not local. The report is included as distant.",
+ "usage": {
+  "prompt_tokens": 4082,
+  "completion_tokens": 855,
+  "total_tokens": 4937,
+  "cost": 0.0004361,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 640,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0004361,
+   "upstream_inference_prompt_cost": 0.0003506,
+   "upstream_inference_completions_cost": 8.55e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Mistral",
+ "finish": "stop",
+ "seconds": 4.37,
+ "cost": 0.0004361,
+ "error": null,
+ "model": "mistralai/ministral-3b-2512",
+ "id": "ML_sn85026034_18730829e1",
+ "extra": {}
+}

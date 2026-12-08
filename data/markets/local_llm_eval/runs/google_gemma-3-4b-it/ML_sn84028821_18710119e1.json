@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.542 0.254 0.683 0.804\tL\tMILLERSBURG MARKET.\tMillersburg\tJanuary 18, 1871\tThe Sun\tNote: distant hint - \"Cleveland Money Market\" and \"Pittsburgh Market\"\n\t\tWheat\tNo. 2\t0.35\tper lb\ts\t1\n\t\tCorn\tNo. 2\t0.40\tper lb\ts\t1\n\t\tWood\tGrade A\t0.55\tper ft\ts\t1\n\t\tTin\tKitchen\t0.65\tper lb\ts\t1\n\t\tEggs\tFirst Prod\t0.75\tper doz\ts\t1\n\t\tPotatoes\tNo. 1\t0.85\tper bushel\ts\t1\nN\tThe report includes distant hints for Cleveland Money Market and Pittsburgh Market.",
+ "usage": {
+  "prompt_tokens": 1149,
+  "completion_tokens": 203,
+  "total_tokens": 1352,
+  "cost": 5.611e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 5.611e-05,
+   "upstream_inference_prompt_cost": 4.596e-05,
+   "upstream_inference_completions_cost": 1.015e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 3.71,
+ "cost": 5.611e-05,
+ "error": null,
+ "model": "google/gemma-3-4b-it",
+ "id": "ML_sn84028821_18710119e1",
+ "extra": {}
+}

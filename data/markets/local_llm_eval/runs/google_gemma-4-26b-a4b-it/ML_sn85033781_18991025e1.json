@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nR\t1\t0.42 0.38 0.65 0.65\tD\tTHE MARKETS.\tNew York\tOct. 23\t\nR\t2\t0.04 0.10 0.22 0.15\tL\tOur Local Markets.\t\tFollowing are the prices paid by our merchants and dealers for the products named:\n\t\tFat cattle on foot\t \t3 to 4c\t \t1\n\t\tHogs, alive\t \t4 1/2c\t \t1\n\t\tHogs, dressed\t \t5 1/2c\t \t1\n\t\tSheep\t \t3 to 4c\t \t1\n\t\tSpring Chickens\t \t7c\t \t1\n\t\tButter\t \t16c\t \t1\n\t\tEggs\t \t16c\t \t1\n\t\tPotatoes—new\t \t30c\t \t1\n\t\tWheat—white\t \t63c\t \t1\n\t\tWheat—Red\t \t63c\t \t1\n\t\tOats—new\t \t25c\t \t1\n\t\tCorn\t \t35c\t \t1\n\t\tRye\t \t52c\t \t1\n\t\tBuckwheat\t \t60c\t \t1\nN\tImage 1 contains distant markets for New York, Chicago, Milwaukee, Kansas City, St. Louis, and Omaha.",
+ "usage": {
+  "prompt_tokens": 1493,
+  "completion_tokens": 335,
+  "total_tokens": 1828,
+  "cost": 0.000213,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 736,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000213,
+   "upstream_inference_prompt_cost": 0.0001125,
+   "upstream_inference_completions_cost": 0.0001005
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "CoreWeave",
+ "finish": "stop",
+ "seconds": 2.68,
+ "cost": 0.000213,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_sn85033781_18991025e1",
+ "extra": {}
+}

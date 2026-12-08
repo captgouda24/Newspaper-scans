@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 2 2\nR\t1\t0.486 0.723 0.667 0.94\tL\tOur market is about as follows:\t\t\tCorn, 85c; oats 22@24c.; wool 35@40c.; clover seed $4.00; wheat 85@88c.; potatoes—early rose 20@25c.; live hogs $3.60@4.90 per cwt.\t\n\t\tCorn\t\t85c\t\t1\n\t\tOats\t\t22@24c\t\t1\n\t\tWool\t\t35@40c\t\t1\n\t\tClover seed\t\t$4.00\t\t1\n\t\tWheat\t\t85@88c\t\t1\n\t\tPotatoes—early rose\t\t20@25c\t\t1\n\t\tLive hogs\t\t$3.60@4.90\tper cwt\t1\nR\t2\t0.809 0.564 0.908 0.777\tD\tTHE MARKETS.\tNEW YORK\t\t\t\nR\t2\t0.77 0.645 0.95 0.96\tD\tTHE MARKETS.\tCHICAGO\t\t\t\nR\t2\t0.77 0.645 0.95 0.96\tD\tTHE MARKETS.\tMILWAUKEE\t\t\t\nR\t2\t0.77 0.645 0.95 0.96\tD\tTHE MARKETS.\tST. LOUIS\t\t\t\nR\t2\t0.77 0.645 0.95 0.96\tD\tTHE MARKETS.\tCINCINNATI\t\t\t\nR\t2\t0.77 0.645 0.95 0.96\tD\tTHE MARKETS.\tTOLEDO\t\t\t\nR\t2\t0.77 0.645 0.95 0.96\tD\tTHE MARKETS.\tDETROIT\t\t\t\nR\t2\t0.77 0.645 0.95 0.96\tD\tTHE MARKETS.\tINDIANAPOLIS\t\t\t\nR\t2\t0.77 0.645 0.95 0.96\tD\tTHE MARKETS.\tEAST LIBERTY, PA\t\t\t",
+ "usage": {
+  "prompt_tokens": 5043,
+  "completion_tokens": 608,
+  "total_tokens": 5651,
+  "cost": 0.00063627,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00063627,
+   "upstream_inference_prompt_cost": 0.00045387,
+   "upstream_inference_completions_cost": 0.0001824
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 13.81,
+ "cost": 0.00063627,
+ "error": null,
+ "model": "mistralai/mistral-small-3.2-24b-instruct",
+ "id": "ML_sn85033781_18800827e1",
+ "extra": {}
+}

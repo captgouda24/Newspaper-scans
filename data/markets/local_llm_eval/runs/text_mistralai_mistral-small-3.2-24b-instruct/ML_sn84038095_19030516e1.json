@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 2\n\nR\t1\t0.498 0.0 0.7 0.395\tL\tDenison Local Markets.\tDenison\tCorrected Wednesday\tWHEAT 55c HOGS 6.00\n\t\tWHEAT\t\t55c\tper bu\tunspecified\t1\n\t\tCO«N\t\t34?\tper bu\tunspecified\t0\n\t\tOATS\t\t27c\tper bu\tunspecified\t1\n\t\tEGGS\t\t1 3\tper ?\tunspecified\t0\n\t\tBUTTER\t\t11 1\tper ?\tunspecified\t0\n\nR\t2\t0.51 0.09 0.67 0.44\tD\tLatest Chicago Markets.\tChicago\tMay 15, 1003\tThe following was the range of prices\n\t\tat the cloae of today's markets\n\t\tMarkets close steady on Cattle and\n\t\tSheep. Hogs 5 to it) dents eigher.\n\t\tWeather map shows clear for Iowa\n\t\ttonight and Saturday.\n\t\tWHEAT.\tNo. 2. N. S\t88-S2\tper ?\tunspecified\t0\n\t\tWHEAT.\t3, Spr\t73-tfO\tper ?\tunspecified\t0\n\t\tCORN.\tNo. 2\t-45\tper ?\tunspecified\t0\n\t\tCORN.\t2-W\t46|\tper ?\tunspecified\t0\n\t\tCORN.\t47i_48\t47-47*\tper ?\tunspecified\t0\n\t\tCORN.\t8. W\t44S-45*\tper ?\tunspecified\t0\n\t\tOATS.\tNo. 2-\t32A\tper ?\tunspecified\t0\n\t\tOATS.\t2. W\t37-38\tper ?\tunspecified\t0\n\t\tOATS.\t3-\t3U-32\tper ?\tunspecified\t0\n\t\tOATS.\t3. W\t35-30\tper ?\tunspecified\t0\n\t\tOATS.\t4. VV\t33-34-.'.\tper ?\tunspecified\t0\n\t\tOATS.\tStadarnd\t36-3\"\tper ?\tunspecified\t0\n\t\tCATTLE.\tReceipts\t2,000\tper ?\tunspecified\t0\n\t\tCATTLE.\tBeeves\t400-565\tper ?\tunspecified\t0\n\t\tCATTLE.\tCows and\t160-450\tper ?\tunspecified\t0\n\t\tCATTLE.\tStockers and Feeders\t300-490\tper ?\tunspecified\t0\n\t\tHOGS.\tReceipts today\t17.000\tper ?\tunspecified\t0\n\t\tHOGS.\tLeftover\t2500\tper ?\tunspecified\t0\n\t\tHOGS.\tLight\t615 650\tper ?\tunspecified\t0\n\t\tHOGS.\tMixed\t635-680\tper ?\tunspecified\t0\n\t\tHOGS.\tHeavy\t675-605\tper ?\tunspecified\t0\n\t\tHOGS.\tKough\t635-665\tper ?\tunspecified\t0\n\t\tHOGS.\tES'5mates for tomorrow\t10,000\tper ?\tunspecified\t0\n\t\tSHEEP.\tReceipts for today\t4 000\tper ?\tunspecified\t0\n\t\tSHEEP.\tNatives\t625-600\tper ?\tunspecified\t0\n\t\tSHEEP.\tWestern\t\tper ?\tunspecified\t0\n\t\tSHEEP.\tLambs\t450-760\tper ?\tunspecified\t0\n\nN\tNote: \"CO«N\" corrected to \"CORN\" for commodity name. \"1 3\" and \"11 1\" in local prices may be misread (e.g., \"13\" and \"11\" respectively). Distant Chicago report has many unreadable prices due to OCR errors.",
+ "usage": {
+  "prompt_tokens": 2174,
+  "completion_tokens": 1011,
+  "total_tokens": 3185,
+  "cost": 0.00036525,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00036525,
+   "upstream_inference_prompt_cost": 0.00016305,
+   "upstream_inference_completions_cost": 0.0002022
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 24.76,
+ "cost": 0.00036525,
+ "error": null,
+ "model": "mistralai/mistral-small-3.2-24b-instruct",
+ "id": "ML_sn84038095_19030516e1",
+ "extra": {},
+ "input": "ocr_text"
+}

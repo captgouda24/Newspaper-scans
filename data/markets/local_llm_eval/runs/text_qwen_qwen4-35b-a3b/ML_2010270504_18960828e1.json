@@ -1,11 +1,11 @@
 {
  "ok": true,
- "text": "P\t2\nR\t2\t0.404 0.67 0.561 0.75\tD\tPRICES CURRENT (Wheat Drops Half a Cent)\tChicago\t\t\nR\t2\t0.404 0.74 0.561 0.80\tD\tSOUTH OMAHA LIVE STOCK\tSouth Omaha\t\t\nR\t2\t0.404 0.78 0.561 0.83\tD\tCHICAGO LIVE STOCK\tChicago\t\t\nR\t2\t0.404 0.85 0.561 0.94\tD\tPRICES STILL GOING DOWN. Corn Makes a New Low Record\tChicago\tAug. 20\t\t\nR\t2\t0.404 0.93 0.561 0.97\tD\tSOUTH OMAHA LIVE STOCK\tSouth Omaha\tAug. 20\t\t\nR\t2\t0.404 0.96 0.561 1.0\tD\tCHICAGO LIVE STOCK\tChicago\tAug. 26\t\t\nN\tNo local market report in this issue's supplied region: every price item is a big-city/stock-yard report (Chicago provisions, corn, wheat, oats, hogs, cattle, sheep; South Omaha live stock), so all are recorded as distant with no rows.\nN\tRegion also carries non-market matter: an article on the late Sultan of Turkey (\"Marvelous Results\" heading nearby) and a Dr. King's New Discovery testimonial ad (50 cents and $1.00) - not market reports.\nN\tOCR of the price columns is badly garbled (e.g. \"CORN 5fept., 21's21 j: May. 2oc.\", \"PORK Sept., 5 Jan . G 7\", \"$2.7532.8 '\"), so no figures were transcribed even as rows; the region's edges also hold fragments of the neighbouring column.",
+ "text": "P\t1\nR\t1\t0.404 0.70 0.561 0.85\tD\tPRICES STILL GOING DOWN.\tChicago\tAug. 20\t\t\nR\t1\t0.404 0.85 0.561 0.92\tD\tSouth Omaha Live Stock.\tSouth Omaha\tAug. 20\t\t\nR\t1\t0.404 0.92 0.561 0.99\tD\tChicago Live Stock.\tChicago\tAug. 26\t\t\nN\tNo local market report in this issue; the only market matter is three distant reports (Chicago grain/provisions, South Omaha live stock, Chicago live stock) in one column region. Region also holds a political article, a Sudan/sultanate paragraph, and a \"Marvelous Results\" patent-medicine ad. Date of the third report is OCR'd \"Aug. 2G\", read as Aug. 26; prices in all three reports are badly garbled and were not transcribed.",
  "usage": {
-  "prompt_tokens": 2391,
-  "completion_tokens": 3807,
-  "total_tokens": 6198,
-  "cost": 0.00151398,
+  "prompt_tokens": 2392,
+  "completion_tokens": 3153,
+  "total_tokens": 5545,
+  "cost": 0.0012786,
   "is_byok": false,
   "prompt_tokens_details": {
    "cached_tokens": 0,
@@ -14,20 +14,20 @@
    "video_tokens": 0
   },
   "cost_details": {
-   "upstream_inference_cost": 0.00151398,
-   "upstream_inference_prompt_cost": 0.00014346,
-   "upstream_inference_completions_cost": 0.00137052
+   "upstream_inference_cost": 0.0012786,
+   "upstream_inference_prompt_cost": 0.00014352,
+   "upstream_inference_completions_cost": 0.00113508
   },
   "completion_tokens_details": {
-   "reasoning_tokens": 3363,
+   "reasoning_tokens": 2920,
    "image_tokens": 0,
    "audio_tokens": 0
   }
  },
  "provider": "Makora",
  "finish": "stop",
- "seconds": 12.98,
- "cost": 0.00151398,
+ "seconds": 16.28,
+ "cost": 0.0012786,
  "error": null,
  "model": "qwen/qwen4-35b-a3b",
  "id": "ML_2010270504_18960828e1",

@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3 4 5\nR\t1\t0.50 0.727 0.665 0.971\tL\tLocal Markets\t \t \t \tHeading garbled (\"CTTSB MARK BY.\" may be a town name); town not printed in the OCR text. Prices are mostly unreadable.\n\t\tButter\tgood\t?\t\tu\t0\n\t\tEggs\t\t?\tper doz\tu\t0\n\t\tHens\t\t\tper lb\tu\t0\n\t\tDucks and geese\t\t\tper lb\tu\t0\n\t\tFlour\t\t?\tper 100 lbs\tu\t0\n\t\tHogs\t\t?\tper 100 lbs\tu\t0\n\t\tCows\t\t?\tper 100 lbs\tu\t0\n\t\tSteers\t\t?\tper 100 lbs\tu\t0\n\t\tSheep\t\t?\ton foot\tu\t0\n\t\tPotatoes\t\t50?\tper bu\tu\t0\n\t\tWheat\tNo. 2\t?\t\tu\t0\n\t\tWheat\tNo. 1\t?\t\tu\t0\n\t\tWheat\tNo. 4\t?\t\tu\t0\n\t\tWheat\trejected\t?\t\tu\t0\n\t\tCorn\t\t\t \tu\t0\n\t\tOats\t\t\t \tu\t0\nR\t2\t0.488 0.586 0.755 0.856\tD\tMARKETS BY TELEGRAPH. Live Stock.\tKansas City\tOct. 19 (per OCR)\t\t\tKansas City live stock market by telegraph; distant city, rows not transcribed.\nR\t2\t0.488 0.586 0.755 0.856\tD\tMARKETS BY TELEGRAPH. Live Stock.\tSt. Louis\tOct. 19 (per OCR)\t\t\tSt. Louis live stock market by telegraph; distant city, rows not transcribed.\nR\t2\t0.488 0.586 0.755 0.856\tD\tMARKETS BY TELEGRAPH. Live Stock.\tChicago\tOct. 19 (per OCR)\t\t\tChicago live stock market by telegraph; distant city, rows not transcribed.\nR\t2\t0.488 0.586 0.755 0.856\tD\tMARKETS BY TELEGRAPH. Grain.\tKansas City\tOct. 19 (per OCR)\t\t\tKansas City grain market by telegraph; distant city, rows not transcribed.\nR\t2\t0.488 0.586 0.755 0.856\tD\tMARKETS BY TELEGRAPH. Grain.\tChicago\tOct. 19 (per OCR)\t\t\tChicago grain market by telegraph; distant city, rows not transcribed.\nR\t4\t0.496 0.821 0.67 0.89\tD\tGrain (St. Louis and Chicago)\tSt. Louis\tOct. 19 (per OCR)\t\t\tSt. Louis grain market by telegraph; distant city, rows not transcribed.\nR\t5\t0.496 0.88 0.67 1.0\tD\tKansas City produce\tKansas City\tOct. 19 (per OCR)\t\t\tKansas City wholesale produce (poultry, butter, potatoes, etc.); distant city, rows not transcribed.\nN\tLocal Markets block on page 5 is badly garbled; no town name is legible. Creamery butter note (Dickinson county price compared with New York and Chicago) is a dealer note, not transcribed as prices. Local prices recorded as illegible. Page 8 markets by telegraph are distant (Kansas City, St. Louis, Chicago).",
+ "usage": {
+  "prompt_tokens": 4393,
+  "completion_tokens": 3782,
+  "total_tokens": 8175,
+  "cost": 0.0023303,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0023303,
+   "upstream_inference_prompt_cost": 0.0004393,
+   "upstream_inference_completions_cost": 0.001891
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2681,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 15.78,
+ "cost": 0.0023303,
+ "error": null,
+ "model": "anthropic/claude-haiku-5.5",
+ "id": "ML_sn84029386_19041020e1",
+ "extra": {},
+ "input": "ocr_text"
+}

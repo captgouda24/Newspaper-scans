@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3\n\nR\t3\t0.813 0.191 0.939 0.454\tL\tMARKET REPORTS.\tLocal\tCorrected weekly by M'Coy Brothers\tProduct and Provision\n\t\tSpring Wheat\t75@85\tcts.\tper bushel\tb\t1\n\t\tYellow Corn\t15\tcts.\tper bu\ts\t1\n\t\tWhite Corn\t20\tcts.\tper bu\ts\t1\n\t\tOats\t15\tcts.\tper bu\ts\t1\n\t\tRye\t25@27\tcts.\tper bu\ts\t1\n\t\tBarley\t20@25\tcts.\tper bu\ts\t1\n\t\tFlour, best quality Fall\t$5.50\tper bu\tb\t1\n\t\tFlour, Spring\t$4.00\tper bu\tb\t1\n\t\tChickens, live\t$1.50@$2.00\tper dozen\tb\t1\n\t\tEggs, per dozen\t8\tcts.\tper dozen\ts\t1\n\t\tButter, choic\t8@12½\tcts.\tper lb\ts\t1\n\t\tOnions\t$1.00\tper bu\tb\t1\n\t\tPotatoes\t30\tcts.\tper bu\ts\t1\n\t\tCanvassed Hams\t4@15\tcts.\tper lb\ts\t1\n\t\tHams, country\t9\tcts.\tper lb\ts\t1\n\t\tShoulders\t6\tcts.\tper lb\ts\t1\n\t\tSides\t10\tcts.\tper lb\ts\t1\n\t\tLard\t8\tcts.\tper lb\ts\t1\n\nR\t3\t0.82 0.26 0.95 0.54\tL\tLIVE STOCK.\tCorn-fed Steers\tCorrected weekly by M'Coy Brothers\n\t\tSpring Wheat\t(duplicate entry, same as above)\n\t\tCattle, exceedingly dull\tCorn fed Steers\t465\tcts.\tper pound\tb\t1\n\t\tGrass fed Steers\t36@38\tcts.\tper pound\ts\t1\n\t\tCows, fat\t23@26\tcts.\tper pound\ts\t1\n\t\tHogs, active\t3\tcts.\tper head\ts\t0\n\t\tSheep\t$1.50@$2.00\tper head\tb\t1\n\nN\tMarket reports are local to the town where \"M'Coy Brothers\" is likely based (no distant city mentioned; \"Corrected weekly by M'Coy Brothers\" implies local correction). The live stock section is part of the local market report.",
+ "usage": {
+  "prompt_tokens": 3146,
+  "completion_tokens": 642,
+  "total_tokens": 3788,
+  "cost": 0.0003788,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0003788,
+   "upstream_inference_prompt_cost": 0.0003146,
+   "upstream_inference_completions_cost": 6.42e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Mistral",
+ "finish": "stop",
+ "seconds": 3.06,
+ "cost": 0.0003788,
+ "error": null,
+ "model": "mistralai/ministral-3b-2512",
+ "id": "ML_sn84020109_18720822e1",
+ "extra": {}
+}

@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3 4 5 6\nR\t1\t0.566 0.793 0.257 0.405\tL\tHASTINGS MARKETS.\tHastings\tCorrected weekly by H. Gaber\t\t\n\t\tWheat\tper bushel\t.80\tper bu\tb\t1\n\t\tCorn\tper bushel\t20\tper bu\tb\t1\n\t\tPotatoes\tper bushel\t4r\tper bu\tb\t1\n\t\tOats\tper bushel\t'20\tper bu\tb\t1\n\t\tBarley\tper bushel\t\tper bu\tb\t1\n\t\tEggs\tper dozen\tOb\tper doz\tb\t1\n\t\tButter\tper pound\t15\tper lb\tb\t1\n\t\tLard\tper pound\tJO\tper lb\tb\t1\n\t\tOnions\tper bushel\t75\tper bu\tb\t1\n\t\tPr'd apples\t10 t for\t1 00\tper 100\tb\t1\n\t\tSsh Lake peaches\t5 lbs for\t1 00\tper 5 lbs\tb\t1\n\t\tA Sugar\t1 m for\t1 00\tper 100\tb\t1\n\t\tC Sugar\tT tns for\t1 00\tper 100\tb\t1\n\t\tNew Orleans aug-tr\tS ih- for\t1 00\tper 100\tb\t1\n\t\tBeat Rio Coffe\t33 lbs for\t1 00\tper 100\tb\t1\n\t\tRice\tD loa for\t1 00\tper 100\tb\t1\n\t\tPrunes\t9 ft for\t1 00\tper 100\tb\t1\n\t\tBlackberries\t6 fta for\t1 00\tper 100\tb\t1\n\t\tCurrants\t8 tt for\t100\tper 100\tb\t1\n\t\tTeas\tfrom\t40 cts. to $IXK\tper Jb.\tper lb\tb\t1\n\t\tMuelins\t10 to\t1J\tpel yard\tper yard\tb\t1\n\t\tDucks\tfrom\t17 to\t2n\tcts. jwryard\tper yard\tb\t1\n\t\tPrints\t9\"\tcts\tr yard\tper yard\tb\t1\nR\t2\t0.0 0.165 0.341 0.436\tD\tTHE MARKETS.\tTopeka\t\t\t\nR\t3\t0.035 0.119 0.315 0.458\tD\tTHE MARKETS.\tTopeka\t\t\t\nR\t4\t0.079 0.164 0.315 0.458\tD\tTHE MARKETS.\tTopeka\t\t\t\nR\t5\t0.124 0.195 0.315 0.458\tD\tTHE MARKETS.\tTopeka\t\t\t\nR\t6\t0.182 0.244 0.315 0.458\tD\tDBA MOUIM.\tDBA MOUIM\t\t\t\n\t\tFloor\tWholesale\t3 75\tper bu\tb\t1\n\t\tFloor\tWholesale\t425\tper bu\tb\t1\n\t\tr XicStb DOW\t80\tper bu\tb\t1\n\t\tr XicStb DOW\t125\tper bu\tb\t1\n\t\tisOsO\t25\tper bu\tb\t1\n\t\tUIm\t20\tper bu\tb\t1\n\t\tUIm\t23\tper bu\tb\t1\n\t\tH ari0\t45\tper bu\tb\t1\n\t\tKyo\t50\tper bu\tb\t1\n\t\tE( K\t15\tper bu\tb\t1\n\t\tE( K\tIS\tper bu\tb\t1\nN\tImages 2-6 contain heavily garbled OCR of distant market reports (Topeka, DBA MOUIM) with illegible commodity names and prices; only the header and a few legible price fragments from Image 6 were transcribed. Image 1 contains a local market report for Hastings, Neb.",
+ "usage": {
+  "prompt_tokens": 3080,
+  "completion_tokens": 961,
+  "total_tokens": 4041,
+  "cost": 0.000381925,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000381925,
+   "upstream_inference_prompt_cost": 0.0002618,
+   "upstream_inference_completions_cost": 0.000120125
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 5.11,
+ "cost": 0.000381925,
+ "error": null,
+ "model": "qwen/qwen3.5-9b",
+ "id": "ML_sn84022835_18770315e1",
+ "extra": {},
+ "input": "ocr_text"
+}

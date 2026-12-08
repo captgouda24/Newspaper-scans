@@ -1,0 +1,39 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3 4 5 6 7 8\nR\t1\t0.14 0.04 0.28 0.22\tD\tPeoria Grain.\tPeoria\tOct. 16\t\t\nR\t1\t0.14 0.22 0.28 0.30\tD\tSt. Louis Grain.\tSt. Louis\tOct. 16\t\t\nR\t1\t0.14 0.30 0.28 0.42\tD\tKansas City Grain.\tKansas City\tOct. 16\t\t\nR\t1\t0.14 0.42 0.28 0.70\tD\tNew York Produce.\tNew York\tOct. 16\t\t\nR\t1\t0.14 0.70 0.28 0.84\tD\tLiverpool Grain.\tLiverpool\tOct. 16\t\t\nR\t1\t0.14 0.84 0.28 0.94\tD\tThe Money Market.\tNew York\tOct. 16\t\t\nR\t1\t0.14 0.94 0.28 0.99\tD\tNew York Exchange.\tChicago\tOct. 16\t\t\nR\t2\t0.13 0.03 0.28 0.17\tD\tChicago Grain\tChicago\tOct. 16\t\t\nR\t2\t0.13 0.17 0.28 0.42\tD\tChicago Produce.\tChicago\tOct. 16\t\t\nR\t2\t0.13 0.42 0.28 0.65\tD\tRange of Prices.\tChicago\t\t\t\nR\t4\t0.36 0.27 0.49 0.42\tD\tChicago Livestock.\tChicago\tOct. 16\t\t\nR\t4\t0.36 0.42 0.49 0.56\tD\tTHE DAY BEFORE (For Comparison.)\tChicago\tOct. 14\t\t\nR\t4\t0.49 0.27 0.63 0.42\tD\tKansas City Livestock.\tKansas City\tOct. 16\t\t\nR\t4\t0.49 0.42 0.63 0.56\tD\tOmaha Livestock.\tOmaha\tOct. 16\t\t\nR\t4\t0.49 0.56 0.63 0.70\tD\tSt. Louis Livestock.\tSt. Louis\tOct. 16\t\t\nR\t4\t0.36 0.56 0.49 0.70\tD\tRepresentative Cattle Sales.\tChicago\t\t\t\nR\t4\t0.49 0.70 0.63 0.81\tD\tRepresentative Hog Sales.\tChicago\t\t\t\nR\t6\t0.13 0.03 0.26 0.47\tD\tChicago Grain\tChicago\tOct. 16\t\t\nR\t8\t0.35 0.40 0.49 0.81\tD\tChicago Livestock.\tChicago\tOct. 16\t\t\nR\t8\t0.35 0.56 0.49 0.70\tD\tTHE DAY BEFORE (For Comparison.)\tChicago\tOct. 14\t\t\nR\t8\t0.35 0.56 0.49 0.70\tD\tRepresentative Cattle Sales.\tChicago\t\t\t\nR\t8\t0.35 0.70 0.49 0.81\tD\tRepresentative Hog Sales.\tChicago\t\t\t\nN\tNo local market reports found in this issue. Image 3 is a newspaper headline article. Image 5 is an article about potato profits in Grundy Center. Image 7 is an article about the local cattle trade.",
+ "usage": {
+  "prompt_tokens": 8162,
+  "completion_tokens": 898,
+  "total_tokens": 9060,
+  "cost": 0.000813,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000813,
+   "upstream_inference_prompt_cost": 0.00048972,
+   "upstream_inference_completions_cost": 0.00032328
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Io Net",
+ "finish": "stop",
+ "seconds": 7.17,
+ "cost": 0.000813,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn85049554_19051016e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ }
+}

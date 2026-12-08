@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nR\t1\t0.722 0.279 0.857 0.579\tL\tPAINESVILLE MARKET.\tPainesville\tFriday, June 25, 1880.\tOffice of Northern Ohio Journal.\t\t\n\t\tFlour\tXX Red Winter\t5 60\tper bbl\tu\t1\n\t\tFlour\tXXX Amber\t8 00\tper bbl\tu\t1\n\t\tFlour\tXXX White Wheat\t7 00\tper bbl\tu\t1\n\t\tFlour\tGraham Flour\t\t7 00\tper bbl\tu\t1\n\t\tFlour\tCorn Meal\t\t1 10\tper cwt\tu\t1\n\t\tFlour\tBran\t\t90\tper cwt\tu\t1\n\t\tFlour\tChop Feed\t\t1 80\tper cwt\tu\t1\n\t\tProvisions\tSalt\t\t1 60\tper doi\tu\t1\n\t\tProvisions\tNo. 1 Mackerel\t\t16 00\tper doi\tu\t1\n\t\tProvisions\tNo. 1 White Fish\t\t6 60\tper bbl\tu\t1\n\t\tProvisions\tNo. 1 Trout\t\t5 50\tper bbl\tu\t1\n\t\tGrain\tWhite Wheat\t\t1 05\t\tu\t1\n\t\tGrain\tRye\t\t60\t\tu\t1\n\t\tGrain\tCorn, shelled\t\t48\t\tu\t1\n\t\tGrain\tEar Corn\t\t48\tper 10 lbs\tu\t1\n\t\tGrain\tOats\t\t85\t\tu\t1\n\t\tProvisions\tButter\t\t1 15\t\tu\t1\n\t\tProvisions\tLard\t\t7 10\t\tu\t1\n\t\tProvisions\tCheese\t\t12 16\t\tu\t1\n\t\tProvisions\tTallow\t\t5 6\t\tu\t1\n\t\tProvisions\tChickens\t\tlb\t1 10\tper lb\tu\t1\n\t\tProvisions\tHams\t\t10 14\t\tu\t1\n\t\tProvisions\tShoulders\t\t?\t\tu\t0\n\t\tLive Stock\tDressed Hogs\t\t6 00\t\tu\t1\n\t\tProvisions\tBeef\t\t4@6 00\t\tu\t1\n\t\tProvisions\tEggs\t\t12 15\t\tu\t1\n\t\tProvisions\tPotatoes\t\t30@40\t\tu\t1\n\t\tProvisions\tBeans\t\t1 00@1 25\t\tu\t1\n\t\tProvisions\tDried Apples\t\t07@10\t\tu\t1\n\t\tGrain\tHay\t\t8 00@10 00\t\tu\t1\nR\t1 2\t0.722 0.465 0.857 0.78\tD\tCLEVELAND MARKET\tCleveland\tFriday, June 26th, 1880.\tOffice of Northern Ohio Journal.\t\t\nN\tBoth images are from page 2. Painesville Market is treated as local (small Ohio town, likely the paper's own town or nearby). Cleveland Market is treated as distant. Image 2 overlaps image 1 at the Painesville/Cleveland boundary. Some OCR digits are uncertain: Painesville Flour XX Red Winter first digit unclear (5 or 1); No. 1 Trout price unclear (5S5→5 50); Lard price (7,10→7 10); Tallow (5 6); Hams (10 14); Beef (4tf→4@6); Potatoes (80 40→30@40); Dried Apples (07 10); Shoulders price illegible. Cleveland report has extensive OCR corruption throughout.",
+ "usage": {
+  "prompt_tokens": 3666,
+  "completion_tokens": 890,
+  "total_tokens": 4556,
+  "cost": 0.00054036,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00054036,
+   "upstream_inference_prompt_cost": 0.00021996,
+   "upstream_inference_completions_cost": 0.0003204
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 4.87,
+ "cost": 0.00054036,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn84028194_18800626e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ },
+ "input": "ocr_text"
+}

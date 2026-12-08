@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.542 0.45 0.683 0.62\tL\tMarket.\t?\tCorrected by H. & B. Herzer, Jan. 18, 1871\tGeneral Produce and Commission Merchants. Town not stated in OCR; recorded as local per rule.\n\t\tRetail\tFlour\t\t$5.00\tper bbl\tu\t1\n\t\tRetail\tWheat\tNo. 1\t$1.15\tper bushel\tu\t1\n\t\tRetail\tWheat\tRed\t$1.03\tper bushel\tu\t1\n\t\tRetail\tCorn\tNew\t$1.13\tper bushel\tu\t1\n\t\tRetail\tRye\t\t$1.00\tper bushel\tu\t0\n\t\tRetail\tOats\tNew\t40c\tper bushel\tu\t1\n\t\tRetail\tClover Seed\t\t$1.00\tper bushel\tu\t0\n\t\tRetail\tTimothy Seed\t\t$1.00\tper bushel\tu\t1\n\t\tRetail\tBarley\t\t$1.50\tper bushel\tu\t0\n\t\tRetail\tWhite Beans\t\t$1.50\tper bushel\tu\t1\n\t\tRetail\tPotatoes\t\t$4.00\tper bushel\tu\t0\n\t\tRetail\tHay\t\t$25.00\tper ton\tu\t0\n\t\tRetail\tEggs\t\t60c\tper dozen\tu\t1\n\t\tRetail\tButter\tIn roll\t20c\tper lb\tu\t1\n\t\tRetail\tCheese\t\t13c\tper lb\tu\t1\n\t\tRetail\tLard\t\t10c\tper lb\tu\t1\n\t\tRetail\tHams\t\t?\tper lb\tu\t0\n\t\tRetail\tTallow\t\t7c\tper lb\tu\t1\n\t\tRetail\tShoulders\t\t7c\tper lb\tu\t1\n\t\tRetail\tDried Apples\t\t5c\tper lb\tu\t1\n\t\tRetail\tDried Peaches\t\t7 to 8c\tper lb\tu\t1\n\t\tRetail\tPared Peaches\t\t11c\tper lb\tu\t0\n\t\tRetail\tRags\t\t3c\tper lb\tu\t1\n\t\tRetail\tFeathers\t\t75c\tper lb\tu\t1\n\t\tRetail\tSalt\t\t$2.60\tper dozen\tu\t0\n\t\tRetail\tWool\t\t40c\tper lb\tu\t0\n\t\tRetail\tWood\t\t$3.50 to $4.00\tper cord\tu\t0\n\t\tRetail\tDressed Hogs\t\t$6.00\tper cwt\tu\t0\nR\t1\t0.542 0.62 0.683 0.72\tD\tCleveland Money Market\tCleveland\tTUESDAY, Jan. 18, 1871\t\t\nR\t1\t0.542 0.72 0.683 0.804\tD\tCleveland Market\tCleveland\tTUESDAY, Jan. 18, 1871\t\t\nR\t1\t0.542 0.78 0.683 0.90\tD\tPittsburg Market\tPittsburg\tJan. 18, 1871\t\t\nN\tMarket town not stated in OCR for the local report; recorded as local per rule. Cleveland, Cleveland Money Market, and Pittsburg reports treated as distant.",
+ "usage": {
+  "prompt_tokens": 3280,
+  "completion_tokens": 802,
+  "total_tokens": 4082,
+  "cost": 0.00048552,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00048552,
+   "upstream_inference_prompt_cost": 0.0001968,
+   "upstream_inference_completions_cost": 0.00028872
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 3.83,
+ "cost": 0.00048552,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn84028821_18710119e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ },
+ "input": "ocr_text"
+}

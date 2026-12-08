@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\nR\t1\t0.428 0.395 0.674 0.795\tD\tTHE MARKETS.\tNEW YORK\t\t\n\t\tLIVE STOCK—Beef Cattle—$9.00@$12.50. Hogs—Live—$8.50@$7.50. Sheep—$5.75@$5.50.\n\t\tBREADSTUFFS—Flour—Good to choice, $5.90@5.75; white extra, $5.80@5.75. Wheat—No 2 Chicago, $1.23@1.26; No 2 Milwaukee spring, $1.23@1.27. Rye—Western, 82c@84c. Barley—70c@75c. Corn—Mixed Western, 62c@65c. Mixed Western, 43c@44c.\n\t\tPROVISIONS—Pork—Mess, $22.90@22.95. Lard—Prime Steam, 13 1/4 c@13 c. Cheese—6 1/2 c@6 1/4 c. Wool—Domestic fleece, 45c@45c.\n\t\tLIVE STOCK.—Beeves—Choice, $5.25@5.65; good, $4.40@4.90; medium, $4.00@4.30; butchers', stock, $3.00@3.75; stock cattle, $3.2@3.75. Hogs—Live, $7.85@7.50. Sheep—Good to choice, $4.75@4.60.\n\t\tPROVISIONS.—Butter—Choice, 32c@36c. Eggs—Fresh, 15 1/2 c@15 c. Pork—Mess, $22.05@22.10. Lard—$13.00@13.12 1/2.\n\t\tLIVE STOCK.—Beeves—Best, $6.00@6.25; medium, $5.00@5.50. Hogs—Yorkers, $8.25@8.75; Philadelphia, $9.40@9.69. Sheep—Best, $6.00@7.00; medium, $4.25@5.50.\nR\t2\t0.45 0.65 0.65 0.75\tD\tThe latest reports from St. Louis give the following as the current prices for leading staples:\tSt. Louis\t\t\t\n\t\tFlour—XXX. Fall, $5.00@5.50;\n\t\tWheat—No. 2 Red Winter, $1.48@1.48 1/2; No 3 Red Winter, $1.33@1.34;\n\t\tCorn—No. 2 Mixed, 30 1/2 @30 1/2 c;\n\t\tOats—No. 2, 32 1/2 @32 1/2 c;\n\t\tRye—No. 2, 63 1/4 c;\n\t\tBarley—No. 2, 70c;\n\t\tNo. 2, $22.50@22.75;\n\t\tShoulders—8 5/8 c@8 c;\n\t\tLard—$13.12@13.25;\n\t\tHogs—Shipping, $7.50@7.80;\n\t\tPacking, $7.90@8.25; Extra, $8.60@8.75;\n\t\tCattle—Shipping, $4.75@5.35;\n\t\tPony Steers, $3.75@4.25;\n\t\tFeeders, $4.00@4.25.\nR\t3\t0.75 0.58 0.95 0.72\tL\tToledo Market.\tToledo\t\t\t\n\t\tCattle\t \t3.00@4.00\tper\tu\t1\n\t\tHogs, Live, per cwt.\t \t6.50@7.50\tper\tu\t1\n\t\tWheat, No. 1\t \t75c\tper\tu\t1\n\t\tWheat, No. 2\t \t55c\tper\tu\t1\n\t\tBarley, No. 2\t \t40c\tper\tu\t1\n\t\tNo. 2\t \t30c\tper\tu\t1\n\t\tOats\t \t25c\tper\tu\t1\n\t\tFlax Seed\t \t1.15c\tper\tu\t1\n\t\tNew Corn\t \t30c\tper\tu\t1\n\t\tCorn—Shelled\t \t15c\tper\tu\t1\n\t\tCorn—In the ear\t \t75c\tper\tu\t1\n\t\tOnions\t \t25c\tper\tu\t1\n\t\tPotatoes\t \t15c\tper\tu\t1\n\t\tButter, per lb.\t \t15c\tper\tu\t1\n\t\tLard\t \t20c\tper\tu\t1\n\t\tEggs, Doz.\t \t10 1/2 c\tper\tu\t1\nN\tImage 1 contains distant markets for New York and East Liberty. Image 2 contains distant market for St. Louis. Image 3 contains local market for Toledo.",
+ "usage": {
+  "prompt_tokens": 1842,
+  "completion_tokens": 1296,
+  "total_tokens": 3138,
+  "cost": 0.000573,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000573,
+   "upstream_inference_prompt_cost": 0.0001842,
+   "upstream_inference_completions_cost": 0.0003888
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "CoreWeave",
+ "finish": "stop",
+ "seconds": 10.31,
+ "cost": 0.000573,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_sn84038485_18760316e1",
+ "extra": {}
+}

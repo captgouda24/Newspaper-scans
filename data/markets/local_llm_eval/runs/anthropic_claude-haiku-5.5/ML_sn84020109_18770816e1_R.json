@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t2\nN\tImage 1 (page 2) is a retail advertisement (M. M. Conner marble works; John McPherson, dealer in goods, clothing and groceries, taking country produce in exchange for goods). It contains no market prices.",
+ "usage": {
+  "prompt_tokens": 3164,
+  "completion_tokens": 274,
+  "total_tokens": 3438,
+  "cost": 0.0004534,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0004534,
+   "upstream_inference_prompt_cost": 0.0003164,
+   "upstream_inference_completions_cost": 0.000137
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 194,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 2.41,
+ "cost": 0.0004534,
+ "error": null,
+ "model": "anthropic/claude-haiku-5.5",
+ "id": "ML_sn84020109_18770816e1_R",
+ "extra": {}
+}

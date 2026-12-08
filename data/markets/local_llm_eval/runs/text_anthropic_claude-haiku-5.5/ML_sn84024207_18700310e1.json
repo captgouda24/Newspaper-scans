@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t3 3 4\nR\t3\t0.473 0.78 0.64 0.92\tD\tCincinnati Market.\tCincinnati\tCincinnati, March 7.\t\t\nR\t3\t0.485 0.40 0.617 0.50\tL\tLancaster Markets.\tLancaster\t \t\tLancaster, Ohio is the paper's own town. No date printed. OCR is heavily garbled; uncertain prices are marked legible 0.\n\tFlour\t \t80 00@ 40\tbbl\tu\t1\n\tWheat\t \t93?1 00\tbu\tu\t0\n\tCorn\t \t?5@?0\tbu\tu\t0\n\tRye\t \t?5@70\tbu\tu\t0\n\tBarley\t \t1?00@1 10\tbu\tu\t0\n\tOats\t \t40\tbu\tu\t1\n\tPotatoes\t \t50@60\tbu\tu\t1\n\tOnions\t \t?0@?0\tbu\tu\t0\n\tButter\t \t25@30\tlb\tu\t1\n\tLard\t \t16@18\tlb\tu\t1\n\tHams\t \t15@20\tlb\tu\t1\n\tSides\t \t10@12\tlb\tu\t0\n\tShoulders\t \t1510\tlb\tu\t0\n\tTallow\t \t8?0\tlb\tu\t0\n\tMess Pork\t \t15?\tbbl\tu\t0\n\tHay\t \t10\tton\tu\t1\n\tPouches\t \t10\tlb\tu\t1\nR\t3\t0.485 0.50 0.617 0.568\tD\tNew York Cattle Market.\tNew York\tNew York, March 7.\t\t\nN\tPage 4 \"Country Produce WANTED! Highest Market Price Paid\" is a store advertisement, not a market report, so it is skipped. \"Pouches\" may be dried peaches; \"Dried Apples\" has no printed price.",
+ "usage": {
+  "prompt_tokens": 3807,
+  "completion_tokens": 4166,
+  "total_tokens": 7973,
+  "cost": 0.0024637,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0024637,
+   "upstream_inference_prompt_cost": 0.0003807,
+   "upstream_inference_completions_cost": 0.002083
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3569,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 18.7,
+ "cost": 0.0024637,
+ "error": null,
+ "model": "anthropic/claude-haiku-5.5",
+ "id": "ML_sn84024207_18700310e1",
+ "extra": {},
+ "input": "ocr_text"
+}

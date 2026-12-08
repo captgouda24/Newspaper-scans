@@ -1,0 +1,39 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\nR\t2 3\t0.445 0.877 0.615 0.97\tL\tLOCAL MARKET.\tWebster City\t\t\t\n\t\tShelled corn\t\t\t$1.35\t\tbu\t1\n\t\tEar corn\t\t\t1.30\t\tbu\t1\n\t\tOats\t\t\t.60\t\tbu\t1\n\t\tWheat\t\t\t2.25\t\tbu\t1\n\t\tBarley\t\t\t.75\t\tbu\t1\n\t\tEggs\t\t\t.42\t\tdoz\t1\n\t\tButter\t\t\t.45\t\tlb\t1\nN\t\"DAILY MARKETS\" heading with \"Furnished by the E. W. Wagner company, Fort Dodge. H. M. Sharpe, manager. Phone 5700, Webster City exchange.\" is a market narrative (no prices). \"RANGE IN PRICES\" table (Corn, Oats, Wheat with Open/High/Low/Close) and \"LIVE STOCK RECEIPTS\" (Hogs 33,000, Cattle 2,000, Sheep 2,000) are not transcribed as they are distant market data and receipts, not local prices.",
+ "usage": {
+  "prompt_tokens": 3348,
+  "completion_tokens": 285,
+  "total_tokens": 3633,
+  "cost": 0.00030348,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00030348,
+   "upstream_inference_prompt_cost": 0.00020088,
+   "upstream_inference_completions_cost": 0.0001026
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Morph",
+ "finish": "stop",
+ "seconds": 4.32,
+ "cost": 0.00030348,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn85050913_19200823e1_R",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ }
+}

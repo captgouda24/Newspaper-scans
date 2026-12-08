@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\nR\t1\t0.743 0.30 0.88 0.486\tL\tMARKETS.\tHillsdale\tCorrected every Monday by E. A. Harris. March 19, 1877.\t\t\n\tFLOUR\tExtra White\t\t$4.40@5.10\tper ?\tu\t0\n\tFLOUR\t?\t\t$5.00@5.10\tper ?\tu\t0\n\tWHEAT\tNo. 1 White\t\t$1.38@1.45\tper ?\tu\t0\n\tWHEAT\tNo. 2 White\t\t$1.38\tper ?\tu\t0\n\tWHEAT\tAmber\t\t$1.30\tper ?\tu\t0\n\tWHEAT\tAmber No. 2\t\t$1.14\tper ?\tu\t0\n\tWOOL\t\t\t30@40\tper ?\tu\t0\n\tBUCKWHEAT\t\t\t$4.00\tper ?\tu\t0\n\tBUCKWHEAT flour\t\t$5.00\tper ?\tu\t0\n\tOATS\t\t$.84\tper ?\tu\t0\n\tCORN\tShelled\t\t$.60@.4?\tper ?\tu\t0\n\tCORN\tEar\t\t$.80@1.00\tper ?\tu\t0\n\tRYE\t\t?\tper ?\tu\t0\n\tCLOVER SEED\t\t$8.00@8.50\tper ?\tu\t0\n\tBEANS\t\t$1.00@1.10\tper ?\tu\t0\n\tPOTATOES\t?\t\t$1.00@1.10\tper ?\tu\t0\n\tPOTATOES\tfrom abroad\t\t$.75\tper ?\tu\t0\n\tPORK\tIn-barrels\t\t$8.00@9.00\tper ?\tu\t0\n\tPORK\tLive\t\t$6.00@8.00\tper ?\tu\t0\n\tBUTTER\t\t$.14@.17\tper ?\tu\t0\n\tLARD\t\t$.18@.19\tper ?\tu\t0\n\tTALLOW\t\t?\tper ?\tu\t0\n\tCHEESE\t\t$.?@.?\tper ?\tu\t0\n\tEGGS\t\t$.?@.14\tper ?\tu\t0\n\tGREEN APPLES\t\t?\tper ?\tu\t0\n\tDRIED APPLES\t\t$.?\tper ?\tu\t0\n\tDRIED PEACHES\t\t$.?\tper ?\tu\t0\n\tTURKEY\t\t$.?@.?\tper ?\tu\t0\n\tCHICKENS\t\t$.?@.10\tper ?\tu\t0\n\tGREEN HIDES\t\t$.?@.60\tper ?\tu\t0\n\tCALF SKINS\t\t?\tper ?\tu\t0\nR\t2\t0.744 0.56 0.881 0.798\tD\tDETROIT MARKET\tDetroit\tMarch 17, 1877\t\t\nR\t2\t0.744 0.68 0.881 0.798\tD\tNEW YORK MARKET\tNew York\tMarch 17\t\t\nR\t3\t0.75 0.39 0.88 0.66\tD\tDETROIT MARKET\tDetroit\tMarch 17, 1877\t\t\nN\tImages 1 and 3 overlap; the Hillsdale market report appears only in image 1. The heading reads \"Corrected every Monday by E. A. Harris\" (OCR: \"Nurkis\"). The date line reads \"March 19, 1877\" (OCR: \"Virch 19, 1977\"). The Hillsdale price table is extremely poorly OCR'd; most prices are uncertain and marked legible 0. Detroit and New York market reports are distant.",
+ "usage": {
+  "prompt_tokens": 4551,
+  "completion_tokens": 908,
+  "total_tokens": 5459,
+  "cost": 0.00059994,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00059994,
+   "upstream_inference_prompt_cost": 0.00027306,
+   "upstream_inference_completions_cost": 0.00032688
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "AkashML",
+ "finish": "stop",
+ "seconds": 19.09,
+ "cost": 0.00059994,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn85033637_18770320e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ },
+ "input": "ocr_text"
+}

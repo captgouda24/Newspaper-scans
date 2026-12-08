@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.76 0.26 0.87 0.41\tL\tMARKETS.\tHillsdale, Mich.\tMarch 19, 1877\tCorrected every Monday by E. A. Norris.\tLocal paper's own town. Several price cells are cut off or hard to read, so values are partial.\n\t\tFlour\twhite wheat\t7 00@\t \tu\t0\n\t\tFlour\tred wheat\t6 50@7 00\t\tu\t1\n\t\tWheat\tExtra White\t1 40@1 50\t\tu\t1\n\t\tWheat\tNo. 1 White\t1 35@1 45\t\tu\t1\n\t\tWheat\tNo. 2 White\t1 35@\t\tu\t0\n\t\tWheat\tAmber\t1 30@\t\tu\t0\n\t\tWheat\tAmber No. 2\t1 26@\t\tu\t0\n\t\tWool\t\t30@40\t\tu\t1\n\t\tBuckwheat\t\t?@80\t\tu\t0\n\t\tBuckwheat Flour\t\t6?@8 00\t\tu\t0\n\t\tOats\t\t35@38\t\tu\t1\n\t\tCorn\tShelled\t50@54\t\tu\t1\n\t\tCorn\tEars\t25@30\t\tu\t1\n\t\tRye\t\t?\t\tu\t0\n\t\tTimothy Seed\t\t?@2\t\tu\t0\n\t\tClover Seed\t\t8 00@8 25\t\tu\t1\n\t\tBeans\t\t1 00@2 00\t\tu\t1\n\t\tPotatoes\tHillsdale Co.\t1 00@1 15\t\tu\t1\n\t\tPotatoes\tfrom abroad\t85@\t\tu\t0\n\t\tPork\tDressed\t5 50@6 00\t\tu\t1\n\t\tPork\tLive\t4 00@5\t\tu\t0\n\t\tButter\t\t12@17\t\tu\t1\n\t\tLard\t\t10@11\t\tu\t1\n\t\tTallow\t\t7@\t\tu\t0\n\t\tCheese\t\t?@13\t\tu\t0\n\t\tEggs\t\t10@\t\tu\t0\n\t\tGreen Apples\t\t22@\t\tu\t0\n\t\tDried Apples\t\t4@4½\t\tu\t1\n\t\tDried Peaches\t\t8@10\t\tu\t1\n\t\tTurkeys\t\t8@11\t\tu\t1\n\t\tChickens\t\t8@10\t\tu\t1\n\t\tGreen Hides\t\t?@5½\t\tu\t0\n\t\tCalf Hides\t\t9@10\t\tu\t1\nR\t3\t0.75 0.41 0.87 0.64\tD\tDETROIT, March 17, 1877\tDetroit\t\t\t\nR\t3\t0.75 0.64 0.87 0.71\tD\tNEW YORK, March 17.\tNew York\t\t\t\nN\tHillsdale list is a long table with many cut-off or smudged cells; the Detroit and New York reports are distant city markets and were not transcribed. Columns in the Hillsdale table and the Detroit/New York reports overlap in the page layout, so bounding boxes are approximate.",
+ "usage": {
+  "prompt_tokens": 4696,
+  "completion_tokens": 3869,
+  "total_tokens": 8565,
+  "cost": 0.0024041,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0024041,
+   "upstream_inference_prompt_cost": 0.0004696,
+   "upstream_inference_completions_cost": 0.0019345
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3010,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 16.58,
+ "cost": 0.0024041,
+ "error": null,
+ "model": "anthropic/claude-haiku-5.5",
+ "id": "ML_sn85033637_18770320e1",
+ "extra": {}
+}

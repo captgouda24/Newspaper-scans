@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t5 8 5 8 8\nR\t5\t0.50 0.83 0.67 0.925\tL\tLocal Markets.\t\t\tTown and date not visible in crop; left edge of text cut off, so some commodity names are partial.\n\t\t?utter\tgood\t14\t\tb\t1\n\t\tEggs\tpe. doz\t15\t\tb\t1\n\t\t?ens\t\t3\t\tb\t0\n\t\tDucks and geese\t\t8\t\tb\t1\n\t\t?lour\t\t1 30 @ 1 40\tper 100 lbs\tb\t1\n\t\t?ogs\t\t4 75 @ 5 10\tper 100 lbs\tb\t1\n\t\t?ows\t\t2 00 @ 3 00\tper 100 lbs\tb\t1\n\t\t?teers\t\t2 00 @ 3 50\tper 100 lbs\tb\t1\n\t\t?heep on foot\t\t?00 @ 4 00\t\tb\t0\n\t\tPotatoes\t\t60\t\tb\t1\n\t\tWheat\tNo. 2\t94\t\tb\t1\n\t\tWheat\tNo. 3\t90 @ 92\t\tb\t1\n\t\tWheat\tNo. 4\t80 @ 87\t\tb\t1\n\t\tWheat\trejected\t62 @ 75\t\tb\t1\n\t\t?orn\t\t38\t\tb\t0\n\t\tRye\t\t55\t\tb\t1\n\t\t?ats\t\t30\t\tb\t0\nR\t5\t0.485 0.908 0.661 0.971\tL\tBUTTER MARKET\tDickinson county\tWeek ending today\t\t\tDickinson county price named as 1¼ cents less than New York; no local price figure printed. Kansas City and Chicago butter lines are distant and not transcribed.\nR\t8\t0.51 0.70 0.67 0.727\tD\tLive Stock. Kansas City, Oct. 18.\tKansas City\tOct. 18\tMarkets by Telegraph\t\t\nR\t8\t0.51 0.728 0.67 0.747\tD\tLive Stock. St. Louis, Oct. 18.\tSt. Louis\tOct. 18\tMarkets by Telegraph\t\t\nR\t8\t0.51 0.75 0.67 0.775\tD\tLive Stock. Chicago, Oct. 18.\tChicago\tOct. 18\tMarkets by Telegraph\t\t\nR\t8\t0.51 0.79 0.67 0.84\tD\tGrain. Kansas City, Oct. 18.\tKansas City\tOct. 18\tMarkets by Telegraph\t\t\nR\t4\t0.496 0.82 0.67 0.87\tD\tGrain. Chicago, Oct. 18.\tChicago\tOct. 18\tMarkets by Telegraph\t\t\nR\t4\t0.496 0.87 0.67 0.89\tD\tGrain. St. Louis, Oct. 18.\tSt. Louis\tOct. 18\tMarkets by Telegraph\t\t\nR\t5\t0.50 0.90 0.67 0.975\tD\tProduce. Kansas City, Oct. 18.\tKansas City\tOct. 18\tProduce\t\t\nN\tButter market text is partly distant; Dickinson county is the paper's own county, so it was recorded as local with no price figures. The local market heading lacks a town name and date in the crop. Several left-edge characters are cut off and marked with ?.",
+ "usage": {
+  "prompt_tokens": 5144,
+  "completion_tokens": 6034,
+  "total_tokens": 11178,
+  "cost": 0.0035314,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0035314,
+   "upstream_inference_prompt_cost": 0.0005144,
+   "upstream_inference_completions_cost": 0.003017
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 5019,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 27.86,
+ "cost": 0.0035314,
+ "error": null,
+ "model": "anthropic/claude-haiku-5.5",
+ "id": "ML_sn84029386_19041020e1",
+ "extra": {}
+}

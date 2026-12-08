@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nR\t1 2\t0.168 0.581 0.331 0.99\tL\tLOCAL MARKETS.\t?\t?\t\t\n\tN\tBoth images are from page 6 and overlap; the LOCAL MARKETS section is extremely garbled in OCR. Most prices are illegible. A Detroit provision market report and a Milwaukee grain report (Jan. 5) appear as distant market reports above the LOCAL MARKETS heading.\nR\t1 2\t0.168 0.581 0.331 0.70\tD\tDETROIT PROVISIONS\tDetroit\tJan.\t\t\t\nR\t1 2\t0.168 0.581 0.331 0.70\tD\tMILWAUKEE GRAIN\tMilwaukee\tJan. 5\t\t\t\n\tN\tBoth distant reports are too garbled to transcribe reliably.",
+ "usage": {
+  "prompt_tokens": 3504,
+  "completion_tokens": 207,
+  "total_tokens": 3711,
+  "cost": 0.00028476,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00028476,
+   "upstream_inference_prompt_cost": 0.00021024,
+   "upstream_inference_completions_cost": 7.452e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "AkashML",
+ "finish": "stop",
+ "seconds": 1.07,
+ "cost": 0.00028476,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn83016672_18940106e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ },
+ "input": "ocr_text"
+}

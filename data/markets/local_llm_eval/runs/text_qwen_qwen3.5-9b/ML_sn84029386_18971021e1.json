@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\nR\t2\t0.634 0.827 0.18 0.938\tL\tABILENE MARKETS.\tAbilene\tOct. 21, 1897\tOCR text is noisy; many prices are split or illegible.\n\t\tWheat\tNo. 2\t?4\tper bu\tu\t0\n\t\tWheat\tNo. 2\t70\tper bu\tu\t0\n\t\tCorn\t\t80@85\tper bu\tu\t0\n\t\tRye\t\t20@25\tper bu\tu\t0\n\t\tOats\t\t15@16\tper bu\tu\t0\n\t\tButter\tgood\t10@11\tper lb\tu\t0\n\t\tEggs\t\t?\tper doz\tu\t0\n\t\tSpring Chicken\t\t4@?\tper lb\tu\t0\n\t\tDuck and Goose\t\t4\tper lb\tu\t0\n\t\tTurkeys\t\t?\tper lb\tu\t0\n\t\tNew Potatoes\t\t?@?\tper bu\tu\t0\n\t\tFlour\t\t?\tper 100 lbs\tu\t0\n\t\tHay\t\t?@?\tper 100 lbs\tu\t0\n\t\tCow\t\t?@?\tper 100 lbs\tu\t0\n\t\tSteers\t\t?@?\tper 100 lbs\tu\t0\n\t\tSheep\t\t?@?\ton foot\tu\t0\nN\tOCR quality is very poor in Image 2; many digits are missing or replaced by '?'. The header date \"Oct. 21, 1897\" is inferred from the issue date and the text \"October 21, 1897\" at the bottom of the market section, though the main header says \"Oct. 81, 1W.\" which is clearly garbled. Prices like \"10 Mi\" for butter and \"?.\" for potatoes are transcribed as best as possible from the visual noise.",
+ "usage": {
+  "prompt_tokens": 2710,
+  "completion_tokens": 460,
+  "total_tokens": 3170,
+  "cost": 0.00028785,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00028785,
+   "upstream_inference_prompt_cost": 0.00023035,
+   "upstream_inference_completions_cost": 5.75e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 3.3,
+ "cost": 0.00028785,
+ "error": null,
+ "model": "qwen/qwen3.5-9b",
+ "id": "ML_sn84029386_18971021e1",
+ "extra": {},
+ "input": "ocr_text"
+}

@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t5\nR\t5\t0.464 0.766 0.98 0.90\tL\tABILENE MARKETS.\tAbilene\tAugust 31, 1893\t\t\n\t\tButter\tgood\t15 @ 20\t\tu\t1\n\t\tHogs\tper doz\t10\t\tu\t1\n\t\tYoung chickens\tper\t8\t\tu\t1\n\t\tTurkeys\tper lb alive\t9\t\tu\t1\n\t\tPotatoes\t\t\t\t\tu\t1\n\t\tFlour\tper l\t80 @ 250\t\tu\t1\n\t\tHogs\tper 100 lbs\t25 @ 45\t\tu\t1\n\t\tSows\tper 100 lbs\t5 @ 20\t\tu\t1\n\t\tSteers\tper 100 lbs\t250 @ 385\t\tu\t1\n\t\tWheat\tNo. 2, soft\t46\t\tu\t1\n\t\tWheat\tNo. 3, soft\t42\t\tu\t1\n\t\tWheat\tNo. 2, hard\t45\t\tu\t1\n\t\tWheat\tNo. 3, hard\t40\t\tu\t1\n\t\tCorn\t\t25\t\tu\t1\n\t\tRye\t\t30\t\tu\t1\nN\tPotatoes price is illegible/missing.",
+ "usage": {
+  "prompt_tokens": 1156,
+  "completion_tokens": 324,
+  "total_tokens": 1480,
+  "cost": 0.00021626,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 768,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00021626,
+   "upstream_inference_prompt_cost": 0.0001061,
+   "upstream_inference_completions_cost": 0.00011016
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "ModelRun",
+ "finish": "stop",
+ "seconds": 2.31,
+ "cost": 0.00021626,
+ "error": null,
+ "model": "google/gemma-4-31b-it",
+ "id": "ML_sn84029386_18930831e1_R",
+ "extra": {}
+}

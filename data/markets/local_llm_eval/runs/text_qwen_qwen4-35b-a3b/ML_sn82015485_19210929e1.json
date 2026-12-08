@@ -1,11 +1,11 @@
 {
  "ok": true,
- "text": "P\t1\nR\t1\t0.06 0.60 0.24 0.68\tL\tLOCAL MARKET QUOTATIONS\t\t\tSeptember 28th\tThe following prices prevail on the local market today, September 28th.\tHeading and list printed in the paper's own town column; town name not given in the region.\n\t\tWheat\ttop\t$1.15\t\tu\t1\n\t\tCorn, oats and barley\t\t35c to 50c\t\tu\t1\n\t\tEggs\t\t28c\t\tu\t1\n\t\tCream\t\t34c\t\tu\t1\n\t\tHens\t\t12c to 17c\t\tu\t1\n\t\tSprings\t\t16c\t\tu\t1\n\t\tOld roosters\t\t6c\t\tu\t1\n\t\tTurkeys\t\t32c\t\tu\t1\n\t\tBran\t\t75c\t\tu\t1\n\t\tShorts\t\t$1.00\t\tu\t1\n\t\tCoal\tdelivered\t$14.50\tton\tu\t1\nN\tLine \"Corn, oats and barley, from 35c to 50c. All local trade, none shipped.\" is printed as one combined line; the qualifier \"All local trade, none shipped\" is not a price. OCR noise: \"September 2Sth\" read as 28th; stray characters after \"Eggs\" and in \"Springs 1 16c\" ignored. Coal is not farm produce but is printed inside the same local market list, so it is transcribed. Surrounding news items (wedding, Mike Hildebrand killed) are not market matter.",
+ "text": "P\t1\nR\t1\t0.06 0.48 0.24 0.58\tL\tLOCAL MARKET QUOTATIONS\t\t\tSeptember 28th\tHeading printed as \"LOCAL, MARKET QUOTATIONS\"; town name not printed in the region (adjacent news items mention Russell and Collyer township), recorded as local as the paper's own market\n\t\tWheat\ttop\t$1.15\t\tu\t1\n\t\tCorn, oats and barley\t\tfrom 35c to 50c\t\tu\t1\n\t\tEggs\t\t28c\t\tu\t1\n\t\tCream\t\t34c\t\tu\t1\n\t\tHens\t\t12c to 17c\t\tu\t1\n\t\tSprings\t\t16c\t\tu\t1\n\t\tOld roosters\t\t6c\t\tu\t1\n\t\tTurkeys\t\t32c\t\tu\t1\n\t\tBran\t\t75c\t\tu\t1\n\t\tShorts\t\t$1.00\t\tu\t1\n\t\tCoal\tdelivered\t$14.50\tper ton\tu\t1\nN\tOCR noise: \"Eggs c 28c\" and \"Springs 1 16c\" contain stray characters, read as 28c and 16c; \"September 2Sth\" read as September 28th. No units printed except for coal (per ton). Region also contains non-market news items (wedding clipping, \"MIKE HILDEBRAND KILLED\"), skipped.",
  "usage": {
   "prompt_tokens": 1533,
-  "completion_tokens": 1998,
-  "total_tokens": 3531,
-  "cost": 0.00081126,
+  "completion_tokens": 1984,
+  "total_tokens": 3517,
+  "cost": 0.00080622,
   "is_byok": false,
   "prompt_tokens_details": {
    "cached_tokens": 0,
@@ -14,20 +14,20 @@
    "video_tokens": 0
   },
   "cost_details": {
-   "upstream_inference_cost": 0.00081126,
+   "upstream_inference_cost": 0.00080622,
    "upstream_inference_prompt_cost": 9.198e-05,
-   "upstream_inference_completions_cost": 0.00071928
+   "upstream_inference_completions_cost": 0.00071424
   },
   "completion_tokens_details": {
-   "reasoning_tokens": 1615,
+   "reasoning_tokens": 1632,
    "image_tokens": 0,
    "audio_tokens": 0
   }
  },
- "provider": "Makora",
+ "provider": "AkashML",
  "finish": "stop",
- "seconds": 7.85,
- "cost": 0.00081126,
+ "seconds": 29.44,
+ "cost": 0.00080622,
  "error": null,
  "model": "qwen/qwen4-35b-a3b",
  "id": "ML_sn82015485_19210929e1",

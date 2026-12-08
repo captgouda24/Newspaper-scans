@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3\n\nR\t3\t0.00 0.30 0.25 0.55\tL\tMARKETS.\tHilldale\tCorrected every Monday by E. A. Norris.\tMarch 19, 1877\n\t\tFLOUR, white wheat.\t$7 00@\n\t\tFLOUR, red wheat.\t6 50@7 10\n\t\tWHEAT, Extra White.\t40@\n\t\tWHEAT, No. 1 White.\t35@1 45\n\t\tWHEAT, No. 2 White.\t35@\n\t\tWHEAT, Amber.\t30@\n\t\tWOOL.\tAmber No. 2.\t30@49\n\t\tBUCKWHEAT.\t$8 00\n\t\tOATS.\t55@28\n\t\tCORN, Shelled.\t50@54\n\t\tCORN, Ears.\t25@20\n\t\tTIMOTHY SEED.\t8@2\n\t\tCLover SEED.\t8@25\n\t\tBEANS.\t100@2 00\n\t\tPOTATOES Hillside Co.\t852\n\t\tPORK, Dressed.\t50@6 00\n\t\tPORK, Live.\t4 00@5\n\t\tBUTTER.\t12@18c\n\t\tLARD.\t13@11\n\t\tTALLOW.\t7@11\n\t\tEGGS.\t10@\n\t\tGREEN APPLES.\t22@\n\t\tDRIED APPLES.\t44@41c\n\t\tDRIED PEACHES.\t50@10\n\t\tTURKEYS.\t8@10\n\t\tCHICKENS.\t8@10\n\t\tGREEN HIDES.\t8@5\n\t\tCALEF HIDES.\t8@5\nN\tEggs scarce and wanted. Butter in good demand. Lard wanted. Dried apples dull. Potatoes wanted—none offered.\n\nR\t3\t0.743 0.166 0.88 0.486\tL\tDRUG SUNDRIES.\tHilldale\tMarch 19, 1877 (partial)\nN\tNon-market text, partial heading only\n\nR\t3\t0.744 0.56 0.881 0.798\tD\tNew York\tNew York\tMarch 17, 1877\n\trows: []\nN\tdistant hint: city name \"New York\" but no clear market report table\n\nR\t3\t0.75 0.39 0.87 0.66\tL\tLIVE STOCK REPORTS.\tHilldale\tMarch 19, 1877\n\t\tCATTLE.\tshade down at $3 75@4 25\n\t\tSHEEP.\tSteady at $4 25@4 50 for 80 to 90 pounds; extra, $5 00@5 50\n\t\tHOGGS.\tFully 25c lower; light, $4 50; heavy $4 90@5 25\n\t\tDRESSED HOGGS.\t$6 50@6 75\n\t\tMESS PORK.\tDeclined to $14 50@15 00\n\t\tLARD.\tSteady at 9¢@10c\n\t\tSMOKED HAMS.\t11½@12c\nN\tLive stock market details, but no specific local buying/selling prices\n\nR\t3\t0.75 0.66 0.87 0.80\tL\tWHEAT (partial details)\tHilldale\tMarch 19, 1877\n\t\tWHEAT.\t2½@8c lower than last Saturday\n\t\tWHEAT, Extra White.\t$1 54½@1 55\n\t\tWHEAT, No. 1 White.\t$1 50½\n\t\tWHEAT, No. 1 Amber.\t$1 48\nN\tPartial wheat price details, incomplete data\n\n---\nN\tIssue contains mostly non-market reports and partial market listings. Main local market report is Hilldale's weekly corrected prices on March 19, 1877.",
+ "usage": {
+  "prompt_tokens": 4560,
+  "completion_tokens": 1049,
+  "total_tokens": 5609,
+  "cost": 0.00049178,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 768,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00049178,
+   "upstream_inference_prompt_cost": 0.00038688,
+   "upstream_inference_completions_cost": 0.0001049
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Mistral",
+ "finish": "stop",
+ "seconds": 5.0,
+ "cost": 0.00049178,
+ "error": null,
+ "model": "mistralai/ministral-3b-2512",
+ "id": "ML_sn85033637_18770320e1",
+ "extra": {}
+}

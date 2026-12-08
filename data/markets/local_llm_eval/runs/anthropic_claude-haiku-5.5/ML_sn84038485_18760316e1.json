@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 1 2\nR\t1\t0.09 0.80 0.23 0.85\tD\tTHE MARKETS.\tNew York\t\t\tLive Stock, Breadstuffs, Provisions, Wool; big-city report, no rows\nR\t1\t0.09 0.85 0.23 0.90\tD\tTHE MARKETS.\tChicago\t\t\tLive Stock, Breadstuffs, Provisions, Lumber; big-city report, no rows\nR\t1\t0.09 0.92 0.23 0.95\tD\tTHE MARKETS.\tEast Liberty\t\t\tLive Stock report for East Liberty (Pittsburgh stock yards); big-city report, no rows\nR\t2\t0.19 0.51 0.33 0.57\tD\t\tSt. Louis\t\tThe latest reports from St. Louis give the following as the current prices for leading staples\tArticle paragraph; big-city report, no rows\nR\t2\t0.21 0.90 0.32 0.97\tL\tToledo Market.\tToledo\t\t\tRecorded as local: Toledo is a nearby Iowa town (Mr. Will Clark of Toledo is named in the same column), so this is a local buying list, not the Ohio city\n\t\tCattle\t\t3.00@4.00\t\tb\t1\n\t\tHogs\tLive\t6.50@7.30\tper cwt\tb\t1\n\t\tWheat\tNo. 1\t75@\t\tb\t1\n\t\tWheat\tNo. 2\t70@\t\tb\t1\n\t\tWheat\tNo. 3\t55@\t\tb\t1\n\t\tWheat\tRejected\t40@\t\tb\t1\n\t\tBarley\tNo. 2\t40@\t\tb\t1\n\t\tBarley\tNo. 3\t30@\t\tb\t1\n\t\tBarley\tRejected\t10@\t\tb\t1\n\t\tOats\t\t20@\t\tb\t1\n\t\tFlax Seed\t\t1.15@\t\tb\t1\n\t\tNew Corn\t\t20@\t\tb\t1\n\t\tCorn\tShelled\t25@\t\tb\t1\n\t\tCorn\tIn the ear\t15@\t\tb\t1\n\t\tOnions\t\t75@\t\tb\t1\n\t\tPotatoes\t\t35@\t\tb\t1\n\t\tButter\t\t15@\tper lb\tb\t1\n\t\tLard\t\t20@\tper lb\tb\t1\n\t\tEggs\t\t10?\tper doz\tb\t0\nN\tToledo report has open-ended prices (\"75@\", \"40@\", etc.) with no upper figure printed. Egg price is partly overprinted and marked ?. The St. Louis and Toledo reports are both in the paper's news/column text; the Toledo Market table has no printed date.",
+ "usage": {
+  "prompt_tokens": 5256,
+  "completion_tokens": 7015,
+  "total_tokens": 12271,
+  "cost": 0.0040331,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0040331,
+   "upstream_inference_prompt_cost": 0.0005256,
+   "upstream_inference_completions_cost": 0.0035075
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 6225,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 31.9,
+ "cost": 0.0040331,
+ "error": null,
+ "model": "anthropic/claude-haiku-5.5",
+ "id": "ML_sn84038485_18760316e1",
+ "extra": {}
+}

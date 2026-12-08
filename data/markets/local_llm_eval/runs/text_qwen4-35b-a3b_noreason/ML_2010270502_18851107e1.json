@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.761 0.603 0.932 0.883\tL\tNORTH PLATTE MARKETS.\tNorth Platte\tCorrected Weekly\t\t\n\t\tFeed\tCorn\t?\tper cwt\tu\t0\n\t\tFeed\tOats\t\t?\tper bu\tu\t0\n\t\tFeed\tChopped Feed\t\t1.10\tper cwt\tu\t1\n\t\tFeed\tShorts\t\t?\tper cwt\tu\t0\n\t\tFeed\tBran\t\t?\tper cwt\tu\t0\n\t\tFeed\tSunbeam\t\t3.50\tper cwt\tu\t1\n\t\tFeed\tOther Nebraska brands\t\t2.00@2.50\tper cwt\tu\t1\n\t\tFeed\tMinneapolis\t\t?\tper cwt\tu\t0\n\t\tProduce\tButter\tFair\t30\tper lb\tu\t1\n\t\tProduce\tCreamery\t\t?\tper box\tu\t0\n\t\tProduce\tEggs\t\t35\tper dozen\tu\t1\n\t\tProduce\tPotatoes\t\t?\tper bushel\tu\t0\n\t\tProduce\tBeans\t\t2.50\tper bushel\tu\t1\n\t\tProduce\tLard\t\t03\tper lb\tu\t1\n\t\tPoultry\tSpring Chickens\t\t35@40\teach\tu\t1\nN\tMany prices are illegible due to poor OCR quality; the heading reads \"SELLING PRICE. CORRECTED WEEKLY.\" suggesting all prices are selling prices. The region also contains a notice about unknown real estate owners and a cook stove advertisement, which are not market reports.",
+ "usage": {
+  "prompt_tokens": 1776,
+  "completion_tokens": 382,
+  "total_tokens": 2158,
+  "cost": 0.00024408,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00024408,
+   "upstream_inference_prompt_cost": 0.00010656,
+   "upstream_inference_completions_cost": 0.00013752
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "AkashML",
+ "finish": "stop",
+ "seconds": 1.84,
+ "cost": 0.00024408,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_2010270502_18851107e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ },
+ "input": "ocr_text"
+}

@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.419 0.000 0.582 0.348\tL\tCOMPLETE MARKET REPORTS.\tKansas City\t\tCorrected Wednesday\t\n\t\tHogs\tHeavy\t4 90 @ 5 90\tper 100 lbs\tb\t1\n\t\tWheat\tNo. 2 hard\t65 @ 65½\tper bu\tb\t1\n\t\tCorn\tNo. 2\t36 @ 36½\tper bu\tb\t1\n\t\tOats\tNo. 2\t24½ @ 24¾\tper bu\tb\t1\n\t\tHay\tChoice timothy\t9 50\tper ton\tb\t1\n\t\tHay\tChoice prairie\t6 25 @ 6 50\tper ton\tb\t1\n\t\tButter\t\t16 @ 16½\tper lb\tb\t1\n\t\tEggs\t\t12 @ 12½\tper doz\tb\t1\nR\t1\t0.419 0.000 0.582 0.348\tD\tCHICAGO GRAIN\tChicago\t\tCorrected Wednesday\t\nR\t1\t0.419 0.000 0.582 0.348\tD\tST. LOUIS LIVE STOCK\tSt. Louis\t\tCorrected Wednesday\t\nR\t1\t0.419 0.000 0.582 0.348\tD\tWICHITA GRAIN\tWichita\t\tCorrected Wednesday\t\nR\t1\t0.419 0.000 0.582 0.348\tD\tWICHITA LIVE STOCK\tWichita\t\tCorrected Wednesday\t\nR\t1\t0.419 0.000 0.582 0.348\tD\tCHICAGO LIVE STOCK\tChicago\t\tCorrected Wednesday\t\nN\tThe distant market reports (Chicago, St. Louis, Wichita) are included but not transcribed due to the rules.",
+ "usage": {
+  "prompt_tokens": 2007,
+  "completion_tokens": 507,
+  "total_tokens": 2514,
+  "cost": 0.00030265,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 752,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00030265,
+   "upstream_inference_prompt_cost": 0.00015055,
+   "upstream_inference_completions_cost": 0.0001521
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 41.85,
+ "cost": 0.00030265,
+ "error": null,
+ "model": "mistralai/mistral-small-3.2-24b-instruct",
+ "id": "ML_sn85030287_19000830e1",
+ "extra": {}
+}

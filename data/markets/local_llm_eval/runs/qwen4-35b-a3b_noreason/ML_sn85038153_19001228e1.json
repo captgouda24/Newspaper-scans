@@ -1,0 +1,39 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nR\t2\t0.82 0.27 0.96 0.44\tL\tTHE MARKETS.\tBELLEGFONTAINE MARKETS.\t\tCorrected by Carter Brothers.\t\n\t\tRETAIL—BUYING PRICES.\tBacon, smoked\t\t6c\tlb\tu\t1\n\t\tRETAIL—BUYING PRICES.\tBeeswax\t\t20c\tlb\tu\t1\n\t\tRETAIL—BUYING PRICES.\tButter\tchoice yellow\t12@14c\tlb\tu\t1\n\t\tRETAIL—BUYING PRICES.\tYoung chickens\tlive,\t6c\teach\tu\t1\n\t\tRETAIL—BUYING PRICES.\tEggs\t\t20c\tdozen\tu\t1\n\t\tRETAIL—BUYING PRICES.\tHoney\t\t15c\tlb\tu\t1\n\t\tRETAIL—BUYING PRICES.\tPotatoes\t\t45c\tbu\tu\t1\n\t\tRETAIL—BUYING PRICES.\tLard\tleaf,\t7c\tlb\tu\t1\n\t\tRETAIL—BUYING PRICES.\tTallow\t\t3c\tlb\tu\t1\n\t\tSELLING PRICES.\tBeans\twhite, per pd\t6¼c\tpd\tu\t1\n\t\tSELLING PRICES.\tBrooms\t\teach, 15@40c\teach\tu\t1\n\t\tSELLING PRICES.\tCoffee\tgreen, per lb\t10@25c\tlb\tu\t1\n\t\tSELLING PRICES.\tCoffee\troasted, per lb\t12@25c\tlb\tu\t1\n\t\tSELLING PRICES.\tCorn meal\t6-lb sack, new\t10c\tsack\tu\t1\n\t\tSELLING PRICES.\tFlour\t½ bbl.\t58c\tbbl\tu\t1\n\t\tSELLING PRICES.\tHominy\tper lb\t2c\tlb\tu\t1\n\t\tSELLING PRICES.\tMolasses\tgood, per gal.\t25@40c\tgal\tu\t1\n\t\tSELLING PRICES.\tStarch\tper lb\t5@10c\tlb\tu\t1\n\t\tSELLING PRICES.\tPeaches\tper can\t15@25c\tcan\tu\t1\nR\t2\t0.82 0.45 0.96 0.56\tL\tBUFFALO STOCK MARKETS.\tBuffalo\tDec. 27.\t\t\n\t\tCattle—nominally unchanged.\tCattle\tChoice to extra\t$7.50@$7.75\thead\tu\t1\n\t\tCattle—nominally unchanged.\tCalves\tChoice to extra\t$5.50@$6.00\thead\tu\t1\n\t\tCattle—nominally unchanged.\tLambs\tChoice to extra\t$5.50@$6.00\thead\tu\t1\n\t\tCattle—nominally unchanged.\tSheep\tChoice to extra\t$5.50@$6.00\thead\tu\t1\n\t\tCattle—nominally unchanged.\tHogs\tHeavy\t$5.10@$5.12\thead\tu\t1\n\t\tCattle—nominally unchanged.\tHogs\tpigs\t$5.30@$5.30\thead\tu\t1\nR\t2\t0.82 0.56 0.96 0.62\tD\tGRAIN MARKETS.\tNew York\t\t\t\nR\t2\t0.82 0.56 0.96 0.62\tD\tGRAIN MARKETS.\tChicago\t\t\t\nR\t2\t0.82 0.56 0.96 0.62\tD\tGRAIN MARKETS.\tToledo\t\t\t\nR\t2\t0.82 0.56 0.96 0.62\tD\tGRAIN MARKETS.\tBellefontaine\t\t\t\nN\tBuffalo is treated as local because it is the nearest city to the paper's home town Bellefontaine, Ohio, and the stock report is dated specifically for that nearby market. The Grain Markets table lists New York, Chicago, and Toledo as distant, while Bellefontaine is the local market.",
+ "usage": {
+  "prompt_tokens": 2613,
+  "completion_tokens": 945,
+  "total_tokens": 3558,
+  "cost": 0.00049698,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00049698,
+   "upstream_inference_prompt_cost": 0.00015678,
+   "upstream_inference_completions_cost": 0.0003402
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Io Net",
+ "finish": "stop",
+ "seconds": 10.28,
+ "cost": 0.00049698,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn85038153_19001228e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ }
+}

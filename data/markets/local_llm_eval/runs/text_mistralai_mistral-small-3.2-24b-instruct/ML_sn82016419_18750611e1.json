@@ -1,22 +1,22 @@
 {
  "ok": true,
- "text": "P\t1 2\n\nR\t1\t0.741 0.752 0.877 0.991\tL\tEMPORIA, KANSAS,\tEmporia\tJune 11, 1875\tProduce, Bacon. Salt\tnote: \"Produce, Bacon. Salt\" appears to be a dealer's buying list; market_place inferred as Emporia from context\n\t\tProduce\tunspecified\t5\tper unspecified\tb\t1\n\t\tBacon\tunspecified\t10\tper unspecified\tb\t1\n\t\tSalt\tunspecified\tunspecified\tper unspecified\tb\t0\n\nN\tImage 2 contains no market reports; text is mostly unrelated to market prices.",
+ "text": "P\t1 2\n\nN\tNo market reports found in the provided OCR text regions. The text appears to contain legal notices, advertisements, and other non-market content.",
  "usage": {
   "prompt_tokens": 2139,
-  "completion_tokens": 165,
-  "total_tokens": 2304,
-  "cost": 0.00020361,
+  "completion_tokens": 37,
+  "total_tokens": 2176,
+  "cost": 0.000167825,
   "is_byok": false,
   "prompt_tokens_details": {
-   "cached_tokens": 960,
+   "cached_tokens": 0,
    "cache_write_tokens": 0,
    "audio_tokens": 0,
    "video_tokens": 0
   },
   "cost_details": {
-   "upstream_inference_cost": 0.00020361,
-   "upstream_inference_prompt_cost": 0.00015411,
-   "upstream_inference_completions_cost": 4.95e-05
+   "upstream_inference_cost": 0.000167825,
+   "upstream_inference_prompt_cost": 0.000160425,
+   "upstream_inference_completions_cost": 7.4e-06
   },
   "completion_tokens_details": {
    "reasoning_tokens": 0,
@@ -24,10 +24,10 @@
    "audio_tokens": 0
   }
  },
- "provider": "Parasail",
+ "provider": "DeepInfra",
  "finish": "stop",
- "seconds": 3.95,
- "cost": 0.00020361,
+ "seconds": 0.52,
+ "cost": 0.000167825,
  "error": null,
  "model": "mistralai/mistral-small-3.2-24b-instruct",
  "id": "ML_sn82016419_18750611e1",

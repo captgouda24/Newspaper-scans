@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.06 0.70 0.18 0.84\tD\tCHICAGO FUTURES.\tChicago\t\t\t\nR\t3\t0.06 0.70 0.18 0.84\tD\tKANSAS CITY OASH MARKET.\tKansas City\t\t\t\nR\t3\t0.06 0.70 0.18 0.84\tL\tLOCAL MARKETS.\t\t\t\n\t\t3\t0.06 0.70 0.18 0.84\tL\tLOCAL MARKETS.\t\t\t\n\t\tWheat\t\t.87\tper bu\t\t\t\n\t\tMixed corn\t\t.65\tper bu\t\t\t\n\t\tYellow corn\t\t.66\tper bu\t\t\t\n\t\tWhite corn\t\t.66\tper bu\t\t\t\n\t\tMixed oats\t\t.42\tper bu\t\t\t\n\t\tWhite oats\t\t.44\tper bu\t\t\t\nN\t3\tChicago Futures table is distant; Local Markets section is local.",
+ "usage": {
+  "prompt_tokens": 4323,
+  "completion_tokens": 228,
+  "total_tokens": 4551,
+  "cost": 0.000395955,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000395955,
+   "upstream_inference_prompt_cost": 0.000367455,
+   "upstream_inference_completions_cost": 2.85e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 1.92,
+ "cost": 0.000395955,
+ "error": null,
+ "model": "qwen/qwen3.5-9b",
+ "id": "ML_sn84020107_19081016e1",
+ "extra": {}
+}

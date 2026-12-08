@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.133 0.42 0.396 0.675\tL\tMcGregor Wholesale Market Report.\tMcGregor\tWednesday, May 1*. l-70\tCorrected by Peterson & Larson\t\t\n\t\tPRODUCE\tWheat\tNo. 2\t85\t\t\t1\n\t\tPRODUCE\tWheat\tNo. 3\t66\t\t\t1\n\t\tPRODUCE\tCorn\t\t\t80\t\t\t1\n\t\tPRODUCE\tBarley\t\t\t+&(< 60\t\t\t0\n\t\tPRODUCE\tOats\t\t\t50\t\t\t1\n\t\tPRODUCE\tFleur\t\t\t4@ 6 00\t\t\t1\n\t\tPRODUCE\tPotatoes\tper bu\t1 75\t\t\t1\n\t\tPRODUCE\tButter\tr, firkin\t]fig90\t\t\t0\n\t\tPRODUCE\troll\t\t\t20f.'22\t\t\t0\n\t\tPRODUCE\tEggs\t\t\t10\t\t\t1\n\t\tPRODUCE\tDried Apples\t\t\t9(312%\t\t\t0\n\t\tPRODUCE\tGreen Apples\t\t\t4 00\t\t\t1\n\t\tGROCERIES\tPortland Sugar\t\t\t11\t\t\t1\n\t\tGROCERIES\tCuba Sugar\tcom.\t12(a\"\t\t\t0\n\t\tGROCERIES\ttf. O coin to chVe\tl-\"\t1-'i\t\t\t0\n\t\tGROCERIES\tCoffee Sugar\t\t\t8aKiHtiif\t0\n\t\tGROCERIES\tPow'd A Cr'aU'tl\t\t\tfi0(rt75\t\t\t0\n\t\tGROCERIES\tSyrup\t\t\t65 (a 1 1T\t\t\t0\n\t\tGROCERIES\tMulngsc.-\t\t\t66(r!H)\t\t\t0\n\t\tGROCERIES\tCandy\t\t\t18(iil9\t\t\t0\n\t\tGROCERIES\tRaising\tlayer\tMew\t5 50\t\t\t1\n\t\tGROCERIES\tAlcohol\t\t\t2 20\t\t\t1\n\t\tGROCERIES\tWhiskey\t\t\t*1 06\t\t\t1\n\t\tGROCERIES\tRio Coffee\t\t\t21024\t\t\t0\n\t\tGROCERIES\tJava Coffee\t\t\t39^34\t\t\t0\n\t\tGROCERIES\tCrackers\t\t\t7®8\t\t\t1\n\t\tGROCERIES\tTobacco\tplug\tfl0(rt75\t\t\t0\n\t\tGROCERIES\tTobacco\tsmoking\t25(£30\t\t\t0\n\t\tGROCERIES\tTobacco\tfine cut\t65ffil 10\t\t\t0\n\t\tGROCERIES\tSalt\tcoarse\t3 25\t\t\t1\n\t\tGROCERIES\tSalt\tfine\t3 25\t\t\t1\n\t\tGROCERIES\tDairy\t\t\t6 76\t\t\t1\n\t\tGROCERIES\tKerosene Oil\t\t\t31\t\t\t1\n\t\tFISH\tMackerel\tU bbl\t1  14 00\t\t\t1\n\t\tFISH\tKitt tts\t\tbbl\t•loi)\t\t\t0\n\t\tFISH\tTront,*^bblU\tn\t7 00\t\t\t0\n\t\tFISH\tK itts\t\t\t2 25\t\t\t1\n\t\tFISH\tWhite\tU bbl\t00\t\t\t1\n\t\tFISH\tKitt-i VM\t\t\t\t0\n\t\tFISH\tCod\tsummer and\tw\t\t0\n\t\tMISCELLANEOUS\tPlaster Pari  ii no (Ymi lit. I..\t\tui?-\\ i\t\t\t0\n\t\tMISCELLANEOUS\tWater Linn1  5 .0 11., V,\t\t12\t\t\t0\nN\tThe heading date is garbled in OCR (\"May 1*. l-70\"). Many price values are heavily corrupted by OCR; legible=0 where digits cannot be trusted. The \"Weather, Markets\" paragraph above the table gives a brief narrative of local McGregor produce prices (wheat $?, oats 50, corn 70–80 cents potential, potatoes 60–70/load) but is not set as a formal market table.",
+ "usage": {
+  "prompt_tokens": 2961,
+  "completion_tokens": 959,
+  "total_tokens": 3920,
+  "cost": 0.0005229,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0005229,
+   "upstream_inference_prompt_cost": 0.00017766,
+   "upstream_inference_completions_cost": 0.00034524
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 4.6,
+ "cost": 0.0005229,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn84027239_18700518e1_R",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ },
+ "input": "ocr_text"
+}

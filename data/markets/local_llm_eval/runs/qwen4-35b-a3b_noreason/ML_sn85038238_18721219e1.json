@@ -1,0 +1,39 @@
+{
+ "ok": true,
+ "text": "P\t3 4\nR\t3\t0.15 0.35 0.87 0.65\tL\tMARKET REPORTS. Markets.\t\t\nOur dealers are paying the following prices for country produce:\t\t\n\tWheat\t\t\t$1 30\tper bu\tb\t1\n\tCorn\told\t\t35\tper bu\tb\t1\n\tCorn\tnew\t\t30\tper bu\tb\t1\n\tClover seed\t\t4 75\tper lb\tb\t1\n\tOats\t\t25\tper bu\tb\t1\n\tButter\t\t17@ 16\tper lb\tb\t1\n\tEggs\t\t24\tper dz\tb\t1\n\tLard\t\t5\tper lb\tb\t1\n\tPotatoes\t\t40@ 45\tper bu\tb\t1\n\tFlour\tretail\t8 00\t\tper bbl\tu\t1\nN\tFirst report is a local dealer's buying list; second (East Liberty) is a nearby-town stock-yard report recorded as local per rules.\nR\t4\t0.05 0.23 0.95 0.97\tD\tTHE MARKETS.\tNew York, Chicago, Cincinnati, St. Louis, Milwaukee, Cleveland, Detroit, Toledo\tDec. 13, 1872",
+ "usage": {
+  "prompt_tokens": 2611,
+  "completion_tokens": 297,
+  "total_tokens": 2908,
+  "cost": 0.00026358,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00026358,
+   "upstream_inference_prompt_cost": 0.00015666,
+   "upstream_inference_completions_cost": 0.00010692
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Alibaba",
+ "finish": "stop",
+ "seconds": 5.17,
+ "cost": 0.00026358,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn85038238_18721219e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nN\tNo local market reports found. Image 1 contains an article on tuberculosis testing in Topeka/Wichita and a bank meeting notice. Image 2 contains a fragment of an article on British Insurance Act with a stray \"$7.50\" in the margin not associated with a market table.\nN\t1\t0.325 0.354 0.505 0.668\tArticle on TB testing and Baxter State Bank meeting.\nN\t2\t0.003 0.355 0.195 0.605\tFragment on British Insurance Act; stray \"$7.50\" in text body not a market report.",
+ "usage": {
+  "prompt_tokens": 1853,
+  "completion_tokens": 158,
+  "total_tokens": 2011,
+  "cost": 0.000177255,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000177255,
+   "upstream_inference_prompt_cost": 0.000157505,
+   "upstream_inference_completions_cost": 1.975e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 1.23,
+ "cost": 0.000177255,
+ "error": null,
+ "model": "qwen/qwen3.5-9b",
+ "id": "ML_sn83040592_19131225e1_R",
+ "extra": {},
+ "input": "ocr_text"
+}

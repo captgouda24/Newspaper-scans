@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t2 3\nN\tNo market report in either region. Image 1 is editorial text on Topeka and Wichita business. Image 2 holds a railroad advertisement, a dry goods ad, and Sedgwick County tax notices. Kansas City and St. Louis appear only in the railroad ad.",
+ "usage": {
+  "prompt_tokens": 4082,
+  "completion_tokens": 403,
+  "total_tokens": 4485,
+  "cost": 0.0006097,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0006097,
+   "upstream_inference_prompt_cost": 0.0004082,
+   "upstream_inference_completions_cost": 0.0002015
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 305,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 2.81,
+ "cost": 0.0006097,
+ "error": null,
+ "model": "anthropic/claude-haiku-5.5",
+ "id": "ML_sn85032573_18740423e1_R",
+ "extra": {},
+ "input": "ocr_text"
+}

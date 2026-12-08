@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\nR\t1\t0.856 0.548 0.995 0.797\tL\tHOME MARKETS.\tKansas City\tDecember 26\t\tnote: \"HOME MARKETS\" suggests local to Kansas City\n\t\tWHEAT\tNo. 2\t75@78\tper bu\tb\t1\n\t\tWHEAT\trejected\t60\tper bu\tb\t1\n\t\tOATS\t\t10\tper bu\tb\t1\n\t\tPOTATOES\t\t21\tper bu\tb\t1\n\t\tFLOUR\tchoice Family XXXX\t17 2/30\tper bbl\tb\t1\n\t\tFLOUR\tGolden Kattle\t15\tper bbl\tb\t1\n\t\tFLOUR\tDexter\t2\tper bbl\tb\t1\n\t\tFLOUR\tWestern Rose\t1 1/50\tper bbl\tb\t1\n\t\tFLOUR\tWaldron W.\t1 7/7\tper bbl\tb\t1\n\t\tFLOUR\tPremium. XXXX\t13 50\tper bbl\tb\t1\n\t\tBUTTER\t\t15\tper lb\tb\t1\n\t\tBUTTER\t\t18\tper lb\ts\t1\n\t\tBACON\t\t10\tper lb\tb\t1\n\t\tBACON\t\t17\tper lb\ts\t1\n\t\tHONEY\t\t15\tper lb\tb\t1\n\t\tCRANBERRIES\t\t15 25\tper bbl\tb\t1\n\t\tOATMEAL\t\t15 25\tper bbl\tb\t1\n\t\tBEEF\t\t1 25\tper cwt\tb\t1\nR\t2\t0.856 0.0 0.995 0.346\tL\tHOME MARKETS.\tKansas City\tDecember 26\t\tnote: \"HOME MARKETS\" suggests local to Kansas City\n\t\tBEEF\t\t1 25\tper cwt\tb\t1\nR\t3\t0.858 0.315 0.996 0.563\tD\tST. LOUIS PRODUCE MARKET\tSt. Louis\tDecember 24\t\tnote: \"ST. LOUIS\" is a distant market\nR\t3\t0.858 0.315 0.996 0.563\tD\tST. LOUIS STOCK MARKET\tSt. Louis\tDecember 24\t\tnote: \"ST. LOUIS\" is a distant market\nR\t3\t0.858 0.315 0.996 0.563\tD\tCHICAGO PRODUCE MARKET\tChicago\tDecember 24\t\tnote: \"CHICAGO\" is a distant market\nN\tThe \"HOME MARKETS\" reports are likely local to Kansas City, as they are labeled as such. The other reports are from distant markets (St. Louis, Chicago).",
+ "usage": {
+  "prompt_tokens": 4920,
+  "completion_tokens": 723,
+  "total_tokens": 5643,
+  "cost": 0.0007704,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0007704,
+   "upstream_inference_prompt_cost": 0.0005535,
+   "upstream_inference_completions_cost": 0.0002169
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 10.9,
+ "cost": 0.0007704,
+ "error": null,
+ "model": "mistralai/mistral-small-3.2-24b-instruct",
+ "id": "ML_sn84027691_18781226e1",
+ "extra": {},
+ "input": "ocr_text"
+}

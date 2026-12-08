@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t3 3 3 3\nR\t3\t0.70 0.40 0.85 0.53\tL\t\t\tJonas Stevens, Store Corner, Ashland, O.\tDealer's buying list (table) in an Ashland store ad; no heading or date printed. Some prices unreadable in OCR.\n\t\tFlour\tper barrel\t?\tper barrel\tb\t0\n\t\tWheat\tper bushel\t1,00\tper bushel\tb\t1\n\t\tCorn\tper bushel\t1,70?\tper bushel\tb\t0\n\t\tOats\tper bushel\t4?\tper bushel\tb\t0\n\t\tRye\tper bushel\t1,75\tper bushel\tb\t1\n\t\tBarley\tper bushel\t? to 1,00\tper bushel\tb\t0\n\t\tButter\tper pound\t?\tper pound\tb\t0\n\t\tEggs\tper dozen\t20\tper dozen\tb\t1\n\t\tCheese\tper pound\t?\tper pound\tb\t0\n\t\tLard\tper pound\t?\tper pound\tb\t0\n\t\tTallow\tper pound\t7\tper pound\tb\t1\n\t\tDried apples\tper pound\t9\tper pound\tb\t1\n\t\tDried peaches (pealed)\tper pound\t15\tper pound\tb\t1\n\t\tClover seed\tper bushel\t?\tper bushel\tb\t0\n\t\tTimothy seed\tper bushel\t?\tper bushel\tb\t0\n\t\tNo. 1 white fish\tper barrel\t7,00\tper barrel\tb\t1\n\t\tNo. 1 pickerel\thalf barrel\t6,00\thalf barrel\tb\t1\n\t\tHerring\thalf barrel\t6,00\thalf barrel\tb\t1\n\t\tCoal\tper ton\t40\tper ton\tb\t0\nR\t3\t0.698 0.66 0.897 0.80\tD\tCLEVELAND MARKET.\tCleveland\t\t\tBig city; distant report, rows not transcribed. Also partly repeated in image 4.\nR\t3\t0.698 0.80 0.897 0.88\tD\tPHILADELPHIA MARKET.\tPhiladelphia\t\t\tBig city; distant report, rows not transcribed.\nR\t3\t0.70 0.50 0.855 0.568\tD\tCINCINNATI MARKET.\tCincinnati\t\t\tBig city; distant report, rows not transcribed. Also partly repeated in image 4.\nN\tAshland list has no printed heading or date; the Coal line and the Herring/pickerel lines were placed from the OCR's fragments and may be misaligned. Image 3 and 4 repeat parts of image 2 and the Cincinnati and Cleveland reports.",
+ "usage": {
+  "prompt_tokens": 6338,
+  "completion_tokens": 3442,
+  "total_tokens": 9780,
+  "cost": 0.0023548,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0023548,
+   "upstream_inference_prompt_cost": 0.0006338,
+   "upstream_inference_completions_cost": 0.001721
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2617,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 15.8,
+ "cost": 0.0023548,
+ "error": null,
+ "model": "anthropic/claude-haiku-5.5",
+ "id": "ML_sn83035174_18700216e1",
+ "extra": {},
+ "input": "ocr_text"
+}

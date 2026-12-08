@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t2\t0.33 0.37 0.53 0.67\tL\tNORTHERN OHIO JOURNAL.\tDefiance\tDecember 28 1878\tCorrected Weekly\t\n\t\tButter\tChoice quality\t16\tper lb\tb\t1\n\t\tEggs\tFirst quality\t12\tper doz\tb\t1\n\t\tFlour\tBuckwheat\t5\tper bbl\tb\t1\n\t\tFlour\tCorn Meal\t5\tper bbl\tb\t1\n\t\tFlour\tShorts Meal\t5\tper bbl\tb\t1\n\t\tHay\tStraw\t3\tper ton\tb\t1\n\t\tPotatoes\tYellow\t25\tper barrel\tb\t1\n\t\tPotatoes\tRed\t25\tper barrel\tb\t1\n\t\tPork\tDressed\t8\tper 100 lbs\tb\t1\n\t\tPork\tSides\t7\tper 100 lbs\tb\t1\n\t\tWool\tBlack\t3\tper lb\tb\t1\n\t\tWool\tGray\t3\tper lb\tb\t1\nN\tNone",
+ "usage": {
+  "prompt_tokens": 1791,
+  "completion_tokens": 255,
+  "total_tokens": 2046,
+  "cost": 0.00011505,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00011505,
+   "upstream_inference_prompt_cost": 8.955e-05,
+   "upstream_inference_completions_cost": 2.55e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 4.91,
+ "cost": 0.00011505,
+ "error": null,
+ "model": "google/gemma-3-4b-it",
+ "id": "ML_sn84028194_18781228e1",
+ "extra": {}
+}

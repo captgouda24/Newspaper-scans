@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.17 0.18 0.27 0.20\tL\t(untitled local item: \"New corn is selling at\")\t\t\tLocal item without a market heading; text describes Kansas local prices, so recorded as local.\n\t\tCorn\tnew\t20@25\tper bu\tu\t1\n\t\tCorn\told\t29\tper bu\tu\t1\n\t\tOats\t\t18@20c\t\tu\t1\n\t\tHay\t\t$3 50 to $4\tper ton\tu\t1\nR\t3\t0.56 0.27 0.68 0.34\tD\tNew York Money Market\tNew York\tSeptember 26\t\t\t\nR\t3\t0.56 0.33 0.68 0.41\tD\tSt. Louis Produce Market\tSt. Louis\tSeptember 25\t\t\t\nR\t3\t0.56 0.41 0.68 0.46\tD\tSt. Louis Live Stock Market\tSt. Louis\tSeptember 26\t\t\t\nR\t3\t0.56 0.46 0.68 0.54\tD\tNew York Produce Market\tNew York\tSeptember 26\t\t\t\nR\t3\t0.56 0.54 0.68 0.61\tD\tChicago Produce Market\tChicago\tSeptember 26\t\t\t\nR\t3\t0.56 0.61 0.68 0.65\tD\tChicago Live Stock Market\tChicago\tSeptember 26\t\t\t\nN\tDistant city reports are recorded without rows. The local item has no date, heading, or market place printed, so those fields are blank. The \"Oats\" and \"Hay\" prices have no per-unit printed except as shown.",
+ "usage": {
+  "prompt_tokens": 9216,
+  "completion_tokens": 3156,
+  "total_tokens": 12372,
+  "cost": 0.0024996,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0024996,
+   "upstream_inference_prompt_cost": 0.0009216,
+   "upstream_inference_completions_cost": 0.001578
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2693,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 15.35,
+ "cost": 0.0024996,
+ "error": null,
+ "model": "anthropic/claude-haiku-5.5",
+ "id": "ML_sn84027691_18760928e1",
+ "extra": {}
+}

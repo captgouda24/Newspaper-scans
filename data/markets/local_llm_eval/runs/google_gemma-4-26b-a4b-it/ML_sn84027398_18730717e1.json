@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t2\nN\tImage contains only a political article; no market reports found.",
+ "usage": {
+  "prompt_tokens": 1139,
+  "completion_tokens": 19,
+  "total_tokens": 1158,
+  "cost": 9.1494e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 9.1494e-05,
+   "upstream_inference_prompt_cost": 8.71335e-05,
+   "upstream_inference_completions_cost": 4.3605e-06
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "NextBit",
+ "finish": "stop",
+ "seconds": 0.73,
+ "cost": 9.1494e-05,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_sn84027398_18730717e1",
+ "extra": {}
+}

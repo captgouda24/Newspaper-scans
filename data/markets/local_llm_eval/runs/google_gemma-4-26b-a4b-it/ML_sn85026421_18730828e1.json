@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nR\t1 2\t0.41 0.41 0.85 0.91\tL\tMARKETS.\tCHASE, MICH.\tAug. 28th, 1873.\t\n\t\tFlour\t\t9 50\t\t1\n\t\tWheat\t\t1 75\t\t1\n\t\tCorn\t\t70\t\t1\n\t\tBarley\t\t80@90\t\t1\n\t\tRye\t\t80\t\t1\n\t\tOats\t\t40\t\t1\n\t\tPotatoes\t\t62 1/2\t\t1\n\t\tClover Seed\t\t$6@6 25\t\t1\n\t\tTimothy Seed\t\t4 50\t\t1\n\t\tApples\t\tGreen, 1 00; Dried, 10c\t\t1\n\t\tPork\t\t$19 bbl\t\t1\n\t\tButter\t\t20\t\t1\n\t\tEggs\t\t18\t\t1\n\t\tShoulders\t\t12 1/2\t\t1\n\t\tMaple Sugar\t\t12 1/2\t\t1\n\t\tLard\t\t14\t\t1\n\t\tTallow\t\t10\t\t1\n\t\tFeathers\t\t1 25\t\t1\n\t\tFeed\t\t1 60\t\t1\n\t\tHay\t\t20\t\t1\n\t\tHides\t\t5@6 1/2\t\t1\n\t\tBeans\t\t$2 75\t\t1\n\t\tCranberries\t\t12 1/4 quart\t\t1\n\t\tOnions\t\t1 50\t\t1\n\t\tShingles\t\t2 25@4 00\t\t1\nN\tImage 1 contains a distant market report for Chicago (top section), but it is not a full market report, just a snippet of text.",
+ "usage": {
+  "prompt_tokens": 1514,
+  "completion_tokens": 379,
+  "total_tokens": 1893,
+  "cost": 0.00012935835,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00012935835,
+   "upstream_inference_prompt_cost": 6.74487e-05,
+   "upstream_inference_completions_cost": 6.190965e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Darkbloom",
+ "finish": "stop",
+ "seconds": 4.29,
+ "cost": 0.00012935835,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_sn85026421_18730828e1",
+ "extra": {}
+}

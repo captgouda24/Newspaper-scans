@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 1 2\nR\t2\t0.713 0.0 0.865 0.533\tL\tGallipolis Prices Current.\tGallipolis\tJuly 19, 1876\tD. S. FORD\n\t\tWheat, red\tper bush.\t90@00\tper bu\tb\t1\n\t\tWheat\twhite\t\t\tper bu\tb\t1\n\t\tCorn\t\t\t50@40\tper bu\tb\t1\n\t\tRye\t\t\t1@50\tper bu\tb\t1\n\t\tSugar Cane Seed, per bush\t\t40@00\tper bu\tb\t1\n\t\tFlaxseed\t\t3 00@3 25\tper bu\tb\t1\n\t\tFour, cwt\t\t\t\tper cwt\tb\t1\n\t\tCorn Meal, bush\t\t20@30\tper bu\tb\t1\n\t\tPotatoes, bush\t\t90@1 00\tper bu\tb\t1\n\t\tWhite Beans\t\t\tper bu\tb\t1\n\t\tDried Apples\tbush\t\t\tper bu\tb\t1\n\t\tPeaches\t\t\t\tper bu\tb\t1\n\t\tButter\t\t\t12 1/2 to 15\tper lb\tb\t1\n\t\tEggs\tdoz\t\t13@10\tper doz\tb\t1\n\t\tBacon Hams\t\t\t\tper lb\tb\t1\n\t\tHides\t\t\t\tper lb\tb\t1\n\t\tShoulders\t\t11 00@16 00\tper lb\tb\t1\n\t\tHay\tton\t\t\tper ton\tb\t1\n\t\tSorghum Molasses\tgal\t\t35@40\tper gal\tb\t1\n\t\tGreen Hides\t\t\t\tper lb\tb\t1\nR\t2\t0.713 0.0 0.865 0.533\tD\tCincinnati Market.\tCincinnati\tJuly 17—Wednesday\t\t\nN\tRetail prices listed under Gallipolis Prices Current were skipped per rules.",
+ "usage": {
+  "prompt_tokens": 1798,
+  "completion_tokens": 490,
+  "total_tokens": 2288,
+  "cost": 0.0003464,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 752,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0003464,
+   "upstream_inference_prompt_cost": 0.0001798,
+   "upstream_inference_completions_cost": 0.0001666
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "CoreWeave",
+ "finish": "stop",
+ "seconds": 5.64,
+ "cost": 0.0003464,
+ "error": null,
+ "model": "google/gemma-4-31b-it",
+ "id": "ML_sn85038121_18760720e1",
+ "extra": {}
+}

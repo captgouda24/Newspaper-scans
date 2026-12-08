@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t3 3 3\nR\t3\t0.31 0.63 0.44 0.75\tL\tPROVISIONS, GROCERIES, GRAIN, HIDES, &c.\tOttumwa\t\t\tDealer's buying list in the local column; OCR very noisy, most prices partly illegible\n\t\tFlour\t\t\t?@4,50\t\tu\t0\n\t\tBuckwheat Flour\t\t\t15,00\t\tu\t1\n\t\tWheat\tWinter\t?@?@?\t\tu\t0\n\t\tWheat\tNew Spring\t20@60\t\tu\t0\n\t\tWheat\tFall\t20@00\t\tu\t0\n\t\tRye\t\t\t46\t\tu\t0\n\t\tOats\t\t\t3.00@3.?0\t\tu\t0\n\tSeeds\tTimothy\t\t\t10.60@12.50\t\tu\t1\n\tSeeds\tClover\t\t\t1.25@2.00\t\tu\t1\n\t\tBroom-Corn Seed\t\t\t?\t\tu\t0\n\tHides\tDry salt\t\t\t?\t\tu\t0\n\tHides\tDry\t\t\t14\t\tu\t1\n\tHides\tGreen kip\t\t\t?@12\t\tu\t0\n\t\tPelts\t\t\t19@1.00 26\t\tu\t0\n\t\tBeeswax\t\t\t40\t\tu\t1\n\t\tButter\t\t\t15\t\tu\t1\n\t\tEggs\t\t\t26\t\tu\t1\n\t\tTallow\t\t\t10\t\tu\t1\n\t\tFeathers\t\t\t?\t\tu\t0\n\tHams\tSugar cured\t\t\t26\t\tu\t1\n\t\tCountry cured\t\t\t30\t\tu\t0\n\t\tCorn Meal\t\t\t?\t\tu\t0\n\t\tSugar\t\t\t?\t\tu\t0\n\t\tLight\t\t\t?\t\tu\t0\n\tCoffee\tA\t\t\t18\t\tu\t1\n\tCoffee\tC\t\t\t?0\t\tu\t0\n\tCoffee\tJava\t\t\t40\t\tu\t1\n\tCoffee\tRio\t\t\t35@38\t\tu\t1\n\tCoffee\tLaguiro\t\t\t30\t\tu\t1\n\tTea\tY. Hyson\t\t\t?\t\tu\t0\n\tTea\tGunpowder\t\t\t?\t\tu\t0\n\t\tSilver Dip\t\t\t?\t\tu\t0\n\t\tCrackers\t\t\t?@?\t\tu\t0\n\t\tCoal Oil\t\t\t?0\t\tu\t0\nR\t3\t0.31 0.75 0.44 0.765\tL\tSTOCK MARKET.\tOttumwa\t\t\tContinuation of the same local column\n\t\tCattle\t\t\t4@??\t\tu\t0\nR\t3\t0.31 0.50 0.44 0.525\tL\tOttumwa Live Stock Market\tOttumwa\tMarch 15\t\tNo dealings in hogs; butchers' buying prices\n\t\tBullocks\t\t\t5?\t\tb\t0\n\t\tCows and heifers\t\t\t4?\t\tb\t0\nR\t3\t0.31 0.765 0.44 0.785\tD\tNew York Markets\tNew York\tMarch 12\t\t\nN\tAll three regions are page 3; the dealer's list appears in images 1 and 3, the live-stock item in image 2.\nN\t\"DRY GOODS AT RETAIL\" in the same column is a store retail ad and was skipped, as were the book-advertisement and seed-store notices.\nN\tOCR is badly garbled throughout the dealer's list; prices shown with ? are unreadable in the OCR and were not guessed.\nN\tLine read \"Rgn 26\" taken as Eggs; \"Sngai B-oWa\" and \"I lgbt\" taken as Sugar and Light; \"Laguira\" kept as printed (Laguyra coffee).\nN\tLive-stock item prints \"paying 5o for bullocks, and 4c for cows and heifers\" - the unit is illegible (probably dollars), so the figures are marked doubtful.\nN\tNew York market report is a distant city report; no legible price rows in the OCR.",
+ "usage": {
+  "prompt_tokens": 3046,
+  "completion_tokens": 11831,
+  "total_tokens": 14877,
+  "cost": 0.00367114,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00367114,
+   "upstream_inference_prompt_cost": 0.00012184,
+   "upstream_inference_completions_cost": 0.0035493
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 10862,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Venice",
+ "finish": "stop",
+ "seconds": 30.7,
+ "cost": 0.00367114,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn84027352_18700317e1",
+ "extra": {},
+ "input": "ocr_text"
+}

@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.0 0.253 0.588 0.733\tL\tEAVENNA MARKET.\tEavenna\tCorrected weekly by...\t\t\n\t\tWheat\tNo. 1\t1.45\tper bu\tb\t1\n\t\tWheat\tNo. 2\t1.45\tper bu\tb\t1\n\t\tCorn\t30c for ear, shelled\t30\tper ear\tb\t1\n\t\tOats\t85\tper bu\tb\t1\n\t\tBarley\t70\tper bu\tb\t1\n\t\tBuckwheat\t75\tper bu\tb\t1\n\t\tFlour\t1.50\tper bu\tb\t1\n\t\tFlour\t9.00\tper bu\tb\t1\n\t\tRye Flour\t0.65\tper lb\tb\t1\n\t\tPotatoes\t45\tper bu\tb\t1\n\t\tWhite Beans\t1.50\tper bu\tb\t1\n\t\tGreen Apples\t75\tper bu\tb\t1\n\t\tDried Apples\t1.00\tper bu\tb\t1\n\t\tRags\t5\tper lb\tb\t1\n\t\tHay\t15.00\tper ton\tb\t1\n\t\tFlax Seed\t1.55\tper bu\tb\t1\n\t\tFlax Seed\t1.60\tper bu\tb\t1\n\t\tFlax straw\t?\tper ton\tb\t1\n\t\tButter\t50\tper lb\tb\t1\n\t\tCheese\t?\tper lb\tb\t1\n\t\tEggs\t50\tper doz\tb\t1\n\t\tBeef\t86\tper cwt\tb\t1\n\t\tTallow\t7\tper lb\tb\t1\n\t\tPork\t5\tper lb\tb\t1\n\t\tHams\t8\tper lb\tb\t1\n\t\tShoulders\t6.5\tper lb\tb\t1\n\t\tSides\t?\tper lb\tb\t1\n\t\tLard\t10\tper lb\tb\t1\n\t\tHoney\t16\tper lb\tb\t1\n\t\tBeeswax\t1.50\tper lb\tb\t1\nN\tOCR text is extremely noisy with many misread characters (e.g., \"Cojtspika\", \"EA VENN A\", \"Bactw heat\", \"fcggS\", \"Honev\", \"Beeswax I 530\"). Prices were transcribed based on visual estimation of digits where possible, but many values are uncertain due to the poor quality of the OCR source. \"Cheese scree\" likely indicates a missing price or a specific grade not fully legible. \"Flax straw per ton t\" has a missing price. \"Sides to\" has a missing price. \"Beeswax I 530\" is interpreted as 1.50.",
+ "usage": {
+  "prompt_tokens": 1721,
+  "completion_tokens": 646,
+  "total_tokens": 2367,
+  "cost": 0.000227035,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000227035,
+   "upstream_inference_prompt_cost": 0.000146285,
+   "upstream_inference_completions_cost": 8.075e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 3.15,
+ "cost": 0.000227035,
+ "error": null,
+ "model": "qwen/qwen3.5-9b",
+ "id": "ML_sn83035083_18720222e1",
+ "extra": {},
+ "input": "ocr_text"
+}

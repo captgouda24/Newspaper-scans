@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.442 0.551 0.677 0.845\tL\tIndependence Markets.\tIndependence\t\t\"Corrected Wednesday\"\t\t\n\t\tWheat\tSeed\t.75@1.00\tper bu\tb\t1\n\t\tWheat\tMichigan White\t1.10@1.15\tper bu\tb\t1\n\t\tCorn\t\t18@.30\tper bu\tb\t1\n\t\tOats\t\t18@.20\tper bu\tb\t1\n\t\tBarley\t\t25@.45\tper bu\tb\t1\n\t\tTimothy Seed\t\t2.50@3.00\tper bu\tb\t1\n\t\tPotatoes\t\t25@.30\tper bu\tb\t1\n\t\tBeans\t\t.75@1.00\tper bu\tb\t1\n\t\tTallow\t\t.07\tper bu\tb\t1\n\t\tChickens\t\t.08\tper do\tb\t1\n\t\tButter\t\t14@.18\tper lb\tb\t1\n\t\tEggs\t\t10@.11\tper do\tb\t1\n\t\tHides\tGreen\t.10@.15\tper lb\tb\t1\n\t\tHides\tPelts\t.07@.08\tper lb\tb\t1\n\t\tHides\tFlint\t12@.14\tper lb\tb\t1\n\t\tHides\tSalted\t.10@.12\tper lb\tb\t1\n\t\tHides\tDeacon Skins\t.40@.50\tper lb\tb\t1\nN\t\"Grubby and damaged hides two-thirds price of good.\" is a note about the hides prices.",
+ "usage": {
+  "prompt_tokens": 2214,
+  "completion_tokens": 406,
+  "total_tokens": 2620,
+  "cost": 0.0005757,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0005757,
+   "upstream_inference_prompt_cost": 0.0003321,
+   "upstream_inference_completions_cost": 0.0002436
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 11.12,
+ "cost": 0.0005757,
+ "error": null,
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "id": "ML_sn84027186_18730418e1_R",
+ "extra": {}
+}

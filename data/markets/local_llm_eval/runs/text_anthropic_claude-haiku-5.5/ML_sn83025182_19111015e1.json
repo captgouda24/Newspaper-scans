@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\nR\t1\t0.412 0.615 0.545 0.84\tD\tThe Grain Market.\tChicago\tCHICAGO, Oct. 14\t\t[Gate City Leased Wire Service.] Distant Chicago grain narrative; no price rows.\nR\t2\t0.66 0.70 0.90 0.80\tD\tDaily Range of Prices\tChicago\tCHICAGO, Oct. 14\t\tDistant Chicago futures table; no price rows.\nR\t2\t0.66 0.80 0.90 0.84\tD\tSt. Louis Hay Market\tSt. Louis\tST. LOUIS, Oct. 14\t\tDistant St. Louis hay report; no price rows.\nR\t2\t0.66 0.84 0.92 0.92\tD\tChicago Live Stock\tChicago\tCHICAGO, Oct. 14\t\tDistant Chicago live stock report; no price rows.\nR\t2\t0.66 0.93 0.92 0.97\tL\tLocal Grain Market.\tKeokuk\tKEOKUK, Oct. 10\t\tKeokuk is the paper's own town (Gate City); the OCR reads \"Oot.\" and \"Oct. 10\" although the issue is dated Oct. 15. Page position estimated.\n\t\tNo. 2 Wheat\tred\t83\t\tu\t1\n\t\tNo. 3 Wheat\tred\t81\t\tu\t1\n\t\tNo. 2 Wheat\thard\t94\t\tu\t1\n\t\tWhite oats\t\t42\t\tu\t1\n\t\tMixed oats\t\t40\t\tu\t1\n\t\tCorn\t\t61\t\tu\t1\nR\t2\t0.66 0.96 0.92 1.0\tL\tLocal Live Stock.\tKeokuk\tKEOKUK, Oct. 10\t\tMarket furnished by Joseph Haubert. Position estimated; region edge may cut the final lines.\n\t\tHogs\tgood butchers\t5.75\t\tu\t1\n\t\tSheep\tbutchers\t3.50@4.00\t\tu\t1\n\t\tLambs\t\t6 to 6.50\t\tu\t1\n\t\tCalves\t\t5.00 to ?.0?\t\tu\t0\nR\t3\t0.4 0.72 0.68 0.9\tD\tThe Grain Market.\tChicago\tCHICAGO, Oct. 14\t\tDuplicate of the page 13 Chicago grain narrative (image 1); no price rows.\nN\tImage 3 also contains the New York stock market article, which is not a produce market and is not transcribed.\nN\tThe Keokuk grain and live stock prices carry no per-unit or buying/selling wording, so per and side are left blank or unspecified. The Hogs price \"55.75\" is read as $5.75 with the leading digit taken to be a misread \"$\".",
+ "usage": {
+  "prompt_tokens": 3818,
+  "completion_tokens": 4063,
+  "total_tokens": 7881,
+  "cost": 0.0024133,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0024133,
+   "upstream_inference_prompt_cost": 0.0003818,
+   "upstream_inference_completions_cost": 0.0020315
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3197,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 18.78,
+ "cost": 0.0024133,
+ "error": null,
+ "model": "anthropic/claude-haiku-5.5",
+ "id": "ML_sn83025182_19111015e1",
+ "extra": {},
+ "input": "ocr_text"
+}

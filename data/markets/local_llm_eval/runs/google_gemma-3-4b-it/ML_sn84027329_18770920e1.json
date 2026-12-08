@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.14 0.687 0.274 0.985\tL\tIMPROVED FARMS, Liberty and Union Street.\tOskaloosa\tCorrected Wednesday\t\t\n\t\tnote\tAdvertisement for loan.\nR\t3\t0.054 0.683 0.174 0.892\tD\tCHICAGO GRAIN\tChicago\t\t\t\n\t\tnote\tAdvertisement for lowest cash price.\nN",
+ "usage": {
+  "prompt_tokens": 1467,
+  "completion_tokens": 112,
+  "total_tokens": 1579,
+  "cost": 4.892e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 768,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 4.892e-05,
+   "upstream_inference_prompt_cost": 4.332e-05,
+   "upstream_inference_completions_cost": 5.6e-06
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 2.28,
+ "cost": 4.892e-05,
+ "error": null,
+ "model": "google/gemma-3-4b-it",
+ "id": "ML_sn84027329_18770920e1",
+ "extra": {}
+}

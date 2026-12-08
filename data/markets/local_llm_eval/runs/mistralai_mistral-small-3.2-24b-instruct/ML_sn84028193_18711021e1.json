@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nR\t2\t0.726 0.252 0.864 0.764\tL\tPAINESVILLE MARKET.\tPainesville\tOct. 20\t\tnote: local market report for Painesville\n\t\tSpring Wheat Flour\t\t65.00\tper bbl\ts\t1\n\t\tAmber Flour\t\t80.00\tper bbl\ts\t1\n\t\tWhite Flour\t\t90.00\tper bbl\ts\t1\n\t\tGraham Flour\t\t40.00\tper cwt\ts\t1\n\t\tCorn Meal\t\t1.50\tper cwt\ts\t1\n\t\tChop Feed\t\t1.50\tper cwt\ts\t1\n\t\tNo. 1 Mackerel\t\t18.00\tper bbl\ts\t1\n\t\tNo. 1 White Fish\t\t16.00\tper bbl\ts\t1\n\t\tPotatoes\t\t45.00\tper bbl\ts\t1\n\t\tRed Wheat\t\t65.00\tper bu\ts\t1\n\t\tBuckwheat\t\t62.00\tper bu\ts\t1\n\t\tButter\t\t25.00\tper lb\ts\t1\n\t\tCheese\t\t18.00\tper lb\ts\t1\n\t\tHams\t\t14.00\tper lb\ts\t1\n\t\tBacon\t\t15.00\tper lb\ts\t1\n\t\tBeef\t\t5.00\tper lb\ts\t1\n\t\tPork\t\t5.00\tper lb\ts\t1\n\t\tBeans\t\t2.50\tper bu\ts\t1\n\t\tDried Apples\t\t50.00\tper bbl\ts\t1\n\t\tHay\t\t15.00\tper ton\ts\t1\n\t\tQuilting\t\t1.00\tper yd\ts\t1\nR\t2\t0.726 0.252 0.864 0.764\tD\tCleveland Market.\tCleveland\tOct. 29\t\tnote: distant market report\nR\t2\t0.726 0.252 0.864 0.764\tD\tCincinnati Market.\tCincinnati\tOct. 29\t\tnote: distant market report\nR\t2\t0.726 0.252 0.864 0.764\tD\tToledo Market.\tToledo\tOct. 29\t\tnote: distant market report\nN\tNo market prices found in image 1.",
+ "usage": {
+  "prompt_tokens": 2367,
+  "completion_tokens": 626,
+  "total_tokens": 2993,
+  "cost": 0.00040083,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00040083,
+   "upstream_inference_prompt_cost": 0.00021303,
+   "upstream_inference_completions_cost": 0.0001878
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 26.06,
+ "cost": 0.00040083,
+ "error": null,
+ "model": "mistralai/mistral-small-3.2-24b-instruct",
+ "id": "ML_sn84028193_18711021e1",
+ "extra": {}
+}

@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nR\t2\t0.69 0.25 0.83 0.30\tL\tTHURSDAY MARKETS. LOCAL. Black Bros.\tBeatrice\t\tThursday\t\n\t\n\tNew wheat\t\t82c\t\tb\t1\n\tOld wheat\t\t86c\t\tb\t1\n\tYellow corn\t\t43c\t\tb\t1\n\tWhite and mixed\t\t40c\t\tb\t1\n\tOats\t\t35c\t\tb\t1\nR\t2\t0.69 0.31 0.83 0.36\tL\tClaussen Produce Co.\tBeatrice\t\tThursday\t\n\t\n\tOld roosters\t\t6c\t\tb\t1\n\tCream\t\t28c\t\tb\t1\n\tEggs\t\t15c\t\tb\t1\n\tHens\t\t15c\t\tb\t1\n\tSprings\t\t16c\t\tb\t1\n\tDucks\t\t10c\t\tb\t1\n\tGeese\t\t6c\t\tb\t1\n\tTurkeys\t\t26c\t\tb\t1\nR\t2\t0.69 0.37 0.83 0.41\tL\tCentral Co-Op. Creamery Co.\tBeatrice\t\tThursday\t\n\t\n\tDucks\t\t10c\t\tb\t1\n\tTurkeys\t\t26c\t\tb\t1\n\tHens\t\t15c\t\tb\t1\n\tBroilers\t\t16c\t\tb\t1\n\tCream\t\t28c\t\tb\t1\n\tEggs\t\t19c\t\tb\t1\nR\t2\t0.69 0.41 0.83 0.47\tL\tFurnished by Swift & Co.\tBeatrice\t\tThursday\t\n\t\n\tHens\t\t15c\t\tb\t1\n\tSprings\t\t16c\t\tb\t1\n\tEggs\t\t19c\t\tb\t1\n\tCream\t\t28c\t\tb\t1\n\tOld roosters\t\t6c\t\tb\t1\n\tDucks\t\t10c\t\tb\t1\n\tGeese\t\t6c\t\tb\t1\n\tTurkeys\t\t26c\t\tb\t1\nR\t2\t0.69 0.47 0.83 0.49\tL\tBeatrice Creamery Co.\tBeatrice\t\tThursday\t\n\t\n\tSweet cream\t\t38c\t\tb\t1\n\tChurning cream\t\t25c\t\tb\t0\n\tEggs\t\t18c\t\tb\t1\nN\tMarket column headed \"THURSDAY MARKETS / LOCAL\". Dealer lists (Black Bros., Claussen, Central Co-Op, Swift, Beatrice Creamery) are read as prices paid (side b); the issue does not say so explicitly. No issue date is printed in the local block, only \"Thursday\". Beatrice Creamery \"Churning cream\" figure is hard to read in the scan; recorded as 25c but marked illegible. Bboxes are approximate to about 0.01-0.02.\nR\t2\t0.69 0.49 0.83 0.55\tD\tOmaha Cash Grain\tOmaha\t\t\t\nR\t2\t0.69 0.575 0.83 0.61\tD\tOmaha Live Stock\tOmaha\t\t\t\nR\t2\t0.83 0.09 0.95 0.15\tD\tKansas City Live Stock\tKansas City\t\t\t\nR\t2\t0.83 0.235 0.95 0.27\tD\tSt. Joseph Live Stock\tSt. Joseph\t\t\t\nR\t2\t0.83 0.265 0.95 0.30\tD\tChicago grain and futures (Vanderslice Dynds Co.)\tChicago\t\t\t\nR\t2\t0.83 0.30 0.95 0.335\tD\tKansas City Futures and Cash\tKansas City\t\t\t\nR\t2\t0.83 0.02 0.95 0.09\tD\tLive stock (top of column, heading cut off)\t\t\t\t\nN\tLocal block is the Beatrice \"THURSDAY MARKETS / LOCAL\" section on page 2. Distant city reports are noted only. Image 1 (ads for Beatrice produce buyers and a drug store) has no market report. Bboxes for the right-column reports are approximate.",
+ "usage": {
+  "prompt_tokens": 3138,
+  "completion_tokens": 7882,
+  "total_tokens": 11020,
+  "cost": 0.0042548,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0042548,
+   "upstream_inference_prompt_cost": 0.0003138,
+   "upstream_inference_completions_cost": 0.003941
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 6666,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 36.6,
+ "cost": 0.0042548,
+ "error": null,
+ "model": "anthropic/claude-haiku-5.5",
+ "id": "ML_sn84020107_19220831e1",
+ "extra": {}
+}

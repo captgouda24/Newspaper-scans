@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 1 1 1 1\nR\t1\t0.58 0.40 0.73 0.62\tL\tWICHITA MARKETS.\tWichita\t\t\tLive Stock and Produce sections; OCR noisy, doubtful digits marked ?. Local by heading.\n\t\tLive Stock\tShipping steers\t\t?@4 ?\t\t0\n\t\tLive Stock\tButchers' steers\t\t3 25@4 00\t\t1\n\t\tLive Stock\tFat cows and heifers\t\t4 ??@4 ??\t\t0\n\t\tLive Stock\tStock and feeding hogs\t\t4 ?0@4 40\t\t0\n\t\tLive Stock\tSheep\t\t3 ??\t\t0\n\t\tProduce\tPotatoes\twholesale\t50\tper bu\tu\t1\n\t\tProduce\tPotatoes\tretail\t75\tper bu\tu\t1\n\t\tProduce\tPotatoes\tunclear\t1 00\t\t0\n\t\tProduce\tPotatoes, new\tpeck\t15\tper peck\tu\t1\n\t\tProduce\tEggs\t\t\tper doz\tu\t0\n\t\tProduce\tButter\t\t20\t\tu\t1\n\t\tProduce\tCheese\t\t17\t\tu\t1\n\t\tProduce\tChickens\teach\t??\t\tu\t0\n\t\tProduce\tChickens\tper doz\t1?\t\tu\t0\n\t\tProduce\tS. C. Hams\t\t15\t\tu\t1\n\t\tProduce\tS. C. Bulk Bacon\t\t12?\t\tu\t0\n\t\tProduce\tBacon sides\t\t12\t\tu\t1\n\t\tProduce\tD. S. Sides\t\t10\t\tu\t1\n\t\tProduce\tShoulders\t\t12\t\tu\t1\n\t\tProduce\tLard\t\t1 20\t\tu\t1\n\t\tProduce\tCorn meal\t\t1 00\t\tu\t0\n\t\tProduce\tCorn meal\t\t3 50\t\tu\t0\n\t\tProduce\tFlour, high patent\t\t2 ?5@2 ?0\t\tu\t0\n\t\tProduce\tFlour, patent\t\t2 45@2 05\t\tu\t0\n\t\tProduce\tFlour, XXX\t\t2 00\t\tu\t0\n\t\tProduce\tChop feed\t\t80@1 00\t\tu\t0\n\t\tProduce\tMilling wheat\t\t50@75\tper bu\tu\t1\n\t\tProduce\tShipping wheat\t\t\tper bu\tu\t0\n\t\tProduce\tCorn\t\t2?@30\tper bu\tu\t0\n\t\tProduce\tCorn, pure white\t\t55@?0\tper bu\tu\t0\nR\t1\t0.58 0.60 0.73 0.66\tD\tKansas City Live Stock.\tKansas City\tJune ?, 1884\t\t\tDistant market; no rows.\nR\t1\t0.58 0.66 0.73 0.74\tD\tSt. Louis Grain and Produce.\tSt. Louis\tJune 6, 1884\t\t\tDistant market; no rows.\nR\t1\t0.58 0.74 0.73 0.82\tD\tChicago Grain and Produce.\tChicago\tJune 6, 1884\t\t\tDistant market; no rows.\nR\t1\t0.58 0.84 0.73 0.97\tD\tChicago Live Stock.\tChicago\tJune 6, 1884\t\t\tDistant market; no rows.\nN\tWichita report is the only local market; Wichita is the paper's own town by heading. Live stock per-unit and produce unit labels are not clearly printed; left blank. Many digits unreadable in OCR.",
+ "usage": {
+  "prompt_tokens": 5943,
+  "completion_tokens": 5199,
+  "total_tokens": 11142,
+  "cost": 0.0031938,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0031938,
+   "upstream_inference_prompt_cost": 0.0005943,
+   "upstream_inference_completions_cost": 0.0025995
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 4157,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 23.37,
+ "cost": 0.0031938,
+ "error": null,
+ "model": "anthropic/claude-haiku-5.5",
+ "id": "ML_sn83045705_18840607e1",
+ "extra": {},
+ "input": "ocr_text"
+}

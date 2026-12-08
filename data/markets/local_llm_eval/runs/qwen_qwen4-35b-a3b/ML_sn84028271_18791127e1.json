@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 3 4\nR\t3\t0.58 0.41 0.72 0.55\tL\tTHE MARKETS\t\t\n\t\tCheese\tnaked (buying)\t10@11\tcents\tb\t1\n\t\tCheese\tbaling (boxed)\t11@12\tcents\tu\t0\nR\t3\t0.58 0.55 0.72 0.66\tL\tWellington Produce Market.\tWellington\tCorrected weekly by Baldwin, Laun-don & Co.\t\t\n\t\tApples, dried\t\t4\tper lb\tu\t1\n\t\tApples, green\t\t75\tper bu\tu\t1\n\t\tBeeswax\t\t25\tper lb\tu\t0\n\t\tBeans\t\t1 50\tper bu\tu\t1\n\t\tBuckwheat\t\t70\tper bu\tu\t1\n\t\tChickens dressed\t\t6@7\tper lb\tu\t0\n\t\tClover seed\t\t4 75\tper bu\tu\t1\n\t\tCalf skins\t\t?7\tper lb\tu\t0\n\t\tDeacon skins\t\t4@5\tper lb\tu\t1\n\t\tDucks dressed\t\t10\tper lb\tu\t1\n\t\tButter\tDairy\t24@?\tper lb\tu\t0\n\t\tButter\tCreamery\t?\tper lb\tu\t0\n\t\tEggs\t\t50\tper doz\tu\t1\n\t\tPeppers\t\t70\tper lb\tu\t0\n\t\tGeese dressed\t\t05\tper lb\tu\t1\n\t\tHay\t\t8 00\tper ton\tu\t1\n\t\tHams smoked\t\t?8\tper lb\tu\t0\n\t\tHides, green\t\t6@8\tper lb\tu\t1\n\t\tMaple sugar\t\t8@10\tper lb\tu\t1\n\t\tPotatoes\t\t50\tper bu\tu\t0\n\t\tRags\t\t1\tper lb\tu\t1\n\t\tSalt, fine\t\t2 00\tper sack\tu\t1\n\t\tSalt, Ashton\t\t?2\tper lb\tu\t0\n\t\tSalt, Common\t\t1 40\tper bbl\tu\t1\n\t\tSalt, Solar\t\t?2 00\tper lb\tu\t0\n\t\tSheep pelts\t\t25@30\tper lb\tu\t0\n\t\tTurkeys dressed\t\t?8 10\tper lb\tu\t0\n\t\tTimothy seed\t\t2 00\tper bu\tu\t1\n\t\tWool\t\t25@35\tper lb\tu\t0\nR\t3\t0.58 0.66 0.72 0.78\tL\tGrain, Flour and Feed.\t\tCorrected weekly by H. B. Hamlin.\t\t\n\t\tFlour\tBest White\t1 65\tper sack\tu\t1\n\t\tFlour\tBest Red\t1 50\tper sack\tu\t1\n\t\tFlour\tNo. 2\t1 00\tper sack\tu\t1\n\t\tFlour\tGraham\t2 00\tper cwt\tu\t1\n\t\tFlour\tBuckwheat\t2 50\t\tu\t1\n\t\tMeal\tBolted\t1 10\tper cwt\tu\t1\n\t\tMeal\t\t1 10\tper cwt\tu\t0\n\t\tMeal\tCorn\t1 20\tper cwt\tu\t1\n\t\tMiddlings\t\t1 10\tper cwt\tu\t1\n\t\tShorts\t\t1 85\tper cwt\tu\t1\n\t\tOil Meal\t\t1 50\tper cwt\tu\t1\n\t\tBran\t\t50\tper cwt\tb\t1\n\t\tBran\t\t15 00\tper ton\tb\t1\n\t\tCorn\tshelled\t45\tper bu\tb\t1\n\t\tCorn\tin ear\t40\tper bu\tb\t1\n\t\tOats\t\t40\tper bu\tb\t1\n\t\tClover seed\t\t4 10\tper bu\tb\t0\n\t\tTimothy seed\t\t2 60\tper bu\tb\t1\nN\tImage 1 (page 1) and image 3 (page 4) contain only dealer ads (lumber, meat markets, livery, bones, etc.), no price lists. Cheese quote under \"THE MARKETS\" has no place stated; treated as local. Several produce/grain figures partly illegible in scan; marked ? and legible 0 where unclear.",
+ "usage": {
+  "prompt_tokens": 2893,
+  "completion_tokens": 6489,
+  "total_tokens": 9382,
+  "cost": 0.00250962,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00250962,
+   "upstream_inference_prompt_cost": 0.00017358,
+   "upstream_inference_completions_cost": 0.00233604
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 5439,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Morph",
+ "finish": "stop",
+ "seconds": 43.79,
+ "cost": 0.00250962,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn84028271_18791127e1",
+ "extra": {}
+}

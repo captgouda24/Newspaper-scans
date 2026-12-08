@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.65 0.10 0.75 0.23\tL\tMARKETS.\tHillsdale\tCorrected every Monday by E. A. Norris\tHillsdale, Feb. 19 1877\tHillsdale paper's own town market. Two unlabelled price columns; recorded as side u.\n\t\tFlour, white wheat\t-\t7 00@7 50\tper bbl\tu\t1\n\t\tFlour, red wheat\t-\t6 50@7 00\tper bbl\tu\t0\n\t\tWheat\tExtra White\t1 40@1 45\tper bu\tu\t1\n\t\tWheat\tNo. 1 White\t1 35@1 40\tper bu\tu\t1\n\t\tWheat\tNo. 2 White\t1 35@\tper bu\tu\t0\n\t\tWheat\tAmber\t1 30@\tper bu\tu\t0\n\t\tWool\t\t30@40\tper lb\tu\t0\n\t\tBuckwheat flour\t\t5 00@6 00\tper cwt\tu\t0\n\t\tClover seed\t\t8 00@8 50\tper bu\tu\t0\n\t\tBeans\t\t1 00@3 00\tper bu\tu\t0\n\t\tPotatoes\tHillsdale Co.\t1 00@1 15\tper bu\tu\t0\n\t\tPork\tDressed\t5 00@6 00\tper cwt\tu\t0\n\t\tPork\tLive\t4 00@5 00\tper cwt\tu\t0\n\t\tButter\t\t19@20\tper lb\tu\t0\n\t\tLard\t\t10@\tper lb\tu\t0\n\t\tTallow\t\t7@\tper lb\tu\t0\n\t\tEggs\t\t12@14\tper doz\tu\t0\n\t\tCalf hides\t\t10\tper lb\tu\t0\nR\t3\t0.64 0.245 0.76 0.477\tD\tDETROIT, Feb. 17, 1877.\tDetroit\t\t\tBig-city market commentary; no rows.\nR\t3\t0.65 0.48 0.75 0.52\tD\tNEW YORK, Feb. 17.\tNew York\t\t\tBig-city market report; no rows.\nR\t3\t0.65 0.525 0.75 0.54\tD\tLIVERPOOL, Feb. 17.\tLiverpool\t\t\tForeign market dateline; no rows.\nN\tHillsdale table column headings are not printed, so side is u throughout. Several figures are partly illegible at this scale; those rows are marked legible 0. The Detroit and New York reports are commentary, not local prices.",
+ "usage": {
+  "prompt_tokens": 4525,
+  "completion_tokens": 3880,
+  "total_tokens": 8405,
+  "cost": 0.0023925,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0023925,
+   "upstream_inference_prompt_cost": 0.0004525,
+   "upstream_inference_completions_cost": 0.00194
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3110,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 18.37,
+ "cost": 0.0023925,
+ "error": null,
+ "model": "anthropic/claude-haiku-5.5",
+ "id": "ML_sn85033637_18770220e1",
+ "extra": {}
+}

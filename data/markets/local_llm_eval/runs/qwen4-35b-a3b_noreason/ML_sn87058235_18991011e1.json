@@ -1,0 +1,39 @@
+{
+ "ok": true,
+ "text": "P\t6 7\nR\t7\t0.39 0.22 0.99 0.99\tD\tTHE MARKETS.\tChicago\tOct. 7\t\t\nR\t7\t0.39 0.72 0.99 0.82\tD\tChicago Live Stock.\tChicago\t\t\t\nR\t7\t0.39 0.82 0.99 0.92\tD\tChicago Grain.\tChicago\t\t\t\nR\t7\t0.32 0.72 0.39 0.99\tD\tMilwaukee Grain.\tMilwaukee\t\t\t\nR\t7\t0.32 0.88 0.39 0.99\tD\tDetroit Grain.\tDetroit\t\t\t\nN\tPage 6 is a tax valuation article, not a market report. The Markets section on page 7 contains only distant city reports (Chicago, Milwaukee, Detroit).",
+ "usage": {
+  "prompt_tokens": 2539,
+  "completion_tokens": 205,
+  "total_tokens": 2744,
+  "cost": 0.00022614,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00022614,
+   "upstream_inference_prompt_cost": 0.00015234,
+   "upstream_inference_completions_cost": 7.38e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Io Net",
+ "finish": "stop",
+ "seconds": 2.41,
+ "cost": 0.00022614,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn87058235_18991011e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t13 13 13\n\nR\t13\t0.286 0.50 0.537 0.736\tL\tTHE MARKETS.\tKansas City\tDecember 26, 1892\tTHE MARKETS.\t\n\t\tCATTLE\tSteers\t$3.00@8.00\tper cwt\tb\t1\n\t\tCATTLE\tCows\t$1.50@4.00\tper cwt\tb\t1\n\t\tCATTLE\tStockers and Feeders\t$2.00@3.75\tper cwt\tb\t1\n\t\tHogs\tAll grades\t$5.80@6.45\tper cwt\tb\t1\n\t\tHogs\tBlk\t$6.25@6.35\tper cwt\tb\t1\n\t\tSHEEP\tMarket\tnone\t(shipments only)\tN\tMarket dull, no receipts recorded\n\nN\tReceipts and shipments data not directly tied to prices; prices are clearly listed for cattle, hogs, and sheep in Kansas City.",
+ "usage": {
+  "prompt_tokens": 3627,
+  "completion_tokens": 260,
+  "total_tokens": 3887,
+  "cost": 0.0003311,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 640,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0003311,
+   "upstream_inference_prompt_cost": 0.0003051,
+   "upstream_inference_completions_cost": 2.6e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Mistral",
+ "finish": "stop",
+ "seconds": 1.85,
+ "cost": 0.0003311,
+ "error": null,
+ "model": "mistralai/ministral-3b-2512",
+ "id": "ML_sn85031982_18921228e1",
+ "extra": {}
+}

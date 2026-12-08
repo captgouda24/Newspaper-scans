@@ -1,0 +1,39 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.55 0.34 1.00 0.55\tD\tMarket Reports\tToledo\tAug. 28, 1872\t\t\nR\t3\t0.55 0.56 1.00 0.68\tD\tMarket Reports\tChicago\tAug. 26, 1872\t\t\nR\t3\t0.55 0.69 1.00 0.79\tD\tMarket Reports\tSt. Louis\tAug. 26, 1872\t\t\nN\tToledo, Chicago, and St. Louis are all major cities and treated as distant markets. The \"Butter and Eggs!\" section below is a retail advertisement by a local dealer, not a market report.",
+ "usage": {
+  "prompt_tokens": 2286,
+  "completion_tokens": 178,
+  "total_tokens": 2464,
+  "cost": 0.00020124,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00020124,
+   "upstream_inference_prompt_cost": 0.00013716,
+   "upstream_inference_completions_cost": 6.408e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "AkashML",
+ "finish": "stop",
+ "seconds": 1.85,
+ "cost": 0.00020124,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn87058333_18720829e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ }
+}

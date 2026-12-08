@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.482 0.057 0.634 0.512\tD\tPittsburgh Markets.\tPittsburgh\tMarch 23\tFrom the Commercial of Monday.\nR\t3\t0.482 0.057 0.634 0.512\tL\tSt. Clairsville Retail Market.\tSt. Clairsville\tMarch 23\n\t\tFlour\t\t88 00@90\tper bbl\tb\t1\n\t\tFlour\t\t88 00@90\tper bbl\tb\t1\n\t\tCorn\t\t50c\tper bush\tb\t1\n\t\tOats\t\t50c\tper bush\tb\t1\n\t\tHams\t\t18 00@20\tper 100\tlb\tb\t1\n\t\tBacon\t\t20c\tper lb\tb\t1\n\t\tButter\t\t25c\tper lb\tb\t1\n\t\tLard\t\t12c\tper lb\tb\t1\n\t\tCheese\t\t12c\tper lb\tb\t1\n\t\tEggs\t\t20c\tper doz\tb\t1\n\t\tChickens\t\t25c\tper lb\tb\t1\n\t\tFish, Mackerel\tNo. 2\t2 ½ bbl.\t8 50@9 00\tper bbl\tb\t1\n\t\tButter\t\t25c\tper lb\tb\t1\n\t\tTea\t\t75c\tper lb\tb\t1\n\t\tSugar, White\t\t11 00@12c\tper lb\tb\t1\n\t\tSugar, Brown\t\t10 00@11c\tper lb\tb\t1\n\t\tCoffee\t\t30c\tper lb\tb\t1\n\t\tRice\t\t75c\tper lb\tb\t1\n\t\tSyrup\t\t75c\tper bush\tb\t1\n\t\tClover seed\t\t4 00\tper bush\tb\t1\nR\t3\t0.482 0.057 0.634 0.512\tL\tPittsburgh Cattle Market.\tPittsburgh\tMarch 23\nN\tThe \"Pittsburgh Markets\" report is marked as distant because it is a major city market. The \"St. Clairsville Retail Market\" and \"Pittsburgh Cattle Market\" are treated as local as they are specific to the region.",
+ "usage": {
+  "prompt_tokens": 1744,
+  "completion_tokens": 586,
+  "total_tokens": 2330,
+  "cost": 0.000248,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000248,
+   "upstream_inference_prompt_cost": 0.0001308,
+   "upstream_inference_completions_cost": 0.0001172
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 6.09,
+ "cost": 0.000248,
+ "error": null,
+ "model": "mistralai/mistral-small-3.2-24b-instruct",
+ "id": "ML_sn85026241_18740326e1",
+ "extra": {}
+}

@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.321 0.426 0.46 0.684\tD\tST. LOUIS MARKETS\tSt. Louis\tCorrected weekly by the St. Louis Gazette\t\nN\tThe image contains distant city hints but no clear market report table or local commodity prices.\n\nN\tNo market report found in this image.",
+ "usage": {
+  "prompt_tokens": 3371,
+  "completion_tokens": 87,
+  "total_tokens": 3458,
+  "cost": 0.0002882,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 640,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0002882,
+   "upstream_inference_prompt_cost": 0.0002795,
+   "upstream_inference_completions_cost": 8.7e-06
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Mistral",
+ "finish": "stop",
+ "seconds": 1.3,
+ "cost": 0.0002882,
+ "error": null,
+ "model": "mistralai/ministral-3b-2512",
+ "id": "ML_sn85032573_18740423e1_R",
+ "extra": {}
+}

@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.58 0.37 0.72 0.55\tL\tWellington Produce Market.\tWellington\tNovember 25\t\t\n\t\tApples, dried\tlb\t4\t?\tb\t1\n\t\tApples, green\tbu\t7.5\t?\tb\t1\n\t\tDewax\tlb\t2\t?\tb\t1\n\t\tBeans\tbu\t1.50\t?\tb\t1\n\t\tBuckwheat\tbu\t7\t?\tb\t1\n\t\tChickens (dried)\tlb\t.75\t?\tb\t1\n\t\tClover seed\tbu\t4.75\t?\tb\t1\n\t\tDecan Skins\tlb\t3.00\t?\tb\t1\n\t\tDuck (dried)\tlb\t.10\t?\tb\t1\n\t\tButter Salt\tbbl\t3.00\t?\tb\t1\n\t\tCreamer\tlb\t.10\t?\tb\t1\n\t\tFeathers\tlb\t.75\t?\tb\t1\n\t\tGrain, Flour and Feed\tsection\t-\t-\t-\t-\t-\n\t\tCorn, white\tbu\t.165\t?\tb\t1\n\t\tCorn, Red\tbu\t.150\t?\tb\t1\n\t\tCorn, No. 2\tbu\t.1.10\t?\tb\t1\n\t\tGraham\tcwt\t.30\t?\tb\t1\n\t\tBolted Meal\tcwt\t.1.10\t?\tb\t1\n\t\tMeal\tcwt\t.1.11\t?\tb\t1\n\t\tCorn\tcwt\t.1.10\t?\tb\t1\n\t\tMidlinings\tcwt\t.1.01\t?\tb\t1\n\t\tShorts\tcwt\t.85\t?\tb\t1\n\t\tOil Meal\tcwt\t.1.50\t?\tb\t1\n\t\tBuckwheat Flour\tcwt\t.3.50\t?\tb\t1\n\t\tCorn, in ear\tbu\t.50\t?\tb\t1\n\t\tCorn, shelled\tbu\t.45\t?\tb\t1\n\t\tOats\tbu\t.55\t?\tb\t1\n\t\tOats, wheat\tbu\t1.10\t?\tb\t1\n\t\tClover seed\tbu\t.50\t?\tb\t1\n\t\tTimothy seed\tbu\t.3.50\t?\tb\t1\n\t\tTimothy seed\tbu\t.3.20\t?\tb\t1\n\t\tCorn, shelled\tbu\t.45\t?\tb\t1\n\t\tCorn, in ear\tbu\t.45\t?\tb\t1\n\t\tOats\tbu\t.55\t?\tb\t1\n\t\tWheat, wheat\tbu\t1.10\t?\tb\t1\n\t\tClover seed\tbu\t.50\t?\tb\t1\n\t\tTimothy seed\tbu\t.3.50\t?\tb\t1\n\t\tR\t3\t0.58 0.37 0.72 0.55\tL\tTHE MARKETS\t-\tNovember 25\t\t\n\t\tCHEESE\t-\t-\t-\t-\t-\t-\n\t\tCheese, naked\tlb\t.10\t?\tb\t1\n\t\tCheese, boxed\tlb\t.12\t?\tb\t1\nN\tWellington Produce Market is local; Wellington is a town in Iowa. The cheese/butter section is part of the same market report.",
+ "usage": {
+  "prompt_tokens": 3758,
+  "completion_tokens": 817,
+  "total_tokens": 4575,
+  "cost": 0.00085292,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00085292,
+   "upstream_inference_prompt_cost": 0.00052612,
+   "upstream_inference_completions_cost": 0.0003268
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "SiliconFlow",
+ "finish": "stop",
+ "seconds": 5.43,
+ "cost": 0.00085292,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_sn84028271_18791127e1",
+ "extra": {},
+ "input": "ocr_text"
+}

@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.419 0.0 0.582 0.348\tL\tCOMPLETE MARKET REPORTS.\t\tCorrected Wednesday\tCATTUB Hemvy 4 90 M\n\t\tCATTLE\tHeavy\t4 90\tper M\tunspecified\t1\n\t\tHOGS\tChoice to heavy\t11K OSS\tper\tunspecified\t0\n\t\tWHEAT\tNo. 2 hard\t60 65\tper bu\tunspecified\t0\n\t\tCORN\tNo. 36\t60\tper bu\tunspecified\t0\n\t\tOATS\tNo. 2\t24\tper bu\tunspecified\t0\n\t\tHAY\tChoice timothy\t9 50\tper\tunspecified\t0\n\t\tHAY\tChoice prairie\t25 6 50\tper\tunspecified\t0\n\t\tBUTTER\t\t18X\tper lb\tunspecified\t0\n\t\tBOOS\t\t13 t\tper\tunspecified\t0\nR\t1\t0.419 0.0 0.582 0.348\tD\tChicago\tChicago\t\tWHEAT No. 1 hard....- 70 T.X\nR\t1\t0.419 0.0 0.582 0.348\tD\tSt. Louis Stock.\tSt. Louis\t\tBEEVES .. 4 60 0 00\nR\t1\t0.419 0.0 0.582 0.348\tD\tWichita Grain.\tWichita\t\tWHEAT Pa- HIeh- Low- Tod7. Y'day\nR\t1\t0.419 0.0 0.582 0.348\tD\tWichita Live Stock.\tWichita\t\tHOGS. 47 head sold 4 53 5 90\nR\t1\t0.419 0.0 0.582 0.348\tD\tChicago Live Stock.\tChicago\t\tBEEVES 4 63 6 00\nN\t\"CATTUB\" likely \"CATTLE\"; \"OSS\" unclear; \"BOOS\" unclear; \"T.X\" unclear; \"Pa-\" unclear; \"HIeh-\" unclear; \"Low-\" unclear; \"Tod7.\" unclear; \"Y'day\" unclear; \"4 53 5 90\" unclear; \"4 63 6 00\" unclear",
+ "usage": {
+  "prompt_tokens": 1901,
+  "completion_tokens": 608,
+  "total_tokens": 2509,
+  "cost": 0.000264175,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000264175,
+   "upstream_inference_prompt_cost": 0.000142575,
+   "upstream_inference_completions_cost": 0.0001216
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 9.07,
+ "cost": 0.000264175,
+ "error": null,
+ "model": "mistralai/mistral-small-3.2-24b-instruct",
+ "id": "ML_sn85030287_19000830e1",
+ "extra": {},
+ "input": "ocr_text"
+}

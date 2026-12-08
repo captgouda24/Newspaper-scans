@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.482 0.057 0.634 0.512\tL\tOSKALOOSA MARKETS.\tOskaloosa\tCorrected Wednesday\t\t\n\t\tProduce and General.\t.\t.\t.\t.\t.\t.\n\t\tWheat\tNo. 2\t60@65\tper bu\tb\t1\n\t\tCorn\tNo. 2\t40@45\tper bu\tb\t1\n\t\tHay\t$8@10\tper ton\tb\t1\n\t\tButter\t20\tper lb\tb\t1\nN\tThe market is well supplied.",
+ "usage": {
+  "prompt_tokens": 1149,
+  "completion_tokens": 150,
+  "total_tokens": 1299,
+  "cost": 7.245e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 7.245e-05,
+   "upstream_inference_prompt_cost": 5.745e-05,
+   "upstream_inference_completions_cost": 1.5e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 1.63,
+ "cost": 7.245e-05,
+ "error": null,
+ "model": "google/gemma-3-4b-it",
+ "id": "ML_sn85026241_18740326e1",
+ "extra": {}
+}

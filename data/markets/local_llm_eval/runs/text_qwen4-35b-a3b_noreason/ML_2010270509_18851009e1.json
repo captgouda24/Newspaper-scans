@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1 3\nR\t1\t0.001 0.807 0.187 1.0\tL\tMARKET REPORT.\tO'Neill\t\t\n\t\tGrain\tWheat\t40\tper bu\tu\t1\n\t\tGrain\tRye\t30\tper bu\tu\t1\n\t\tGrain\tOats\t20\tper bu\tu\t1\n\t\tGrain\tCorn\t30\tper bu\tu\t1\n\t\tGrain\tBarley\t23@30\tper bu\tu\t1\n\t\tProduce\tPotatoes\t25\tper bu\tu\t1\n\t\tProduce\tOnions\t1.00\tper bu\tu\t1\n\t\tDairy\tButter\t10\tper lb\tu\t1\n\t\tProduce\tFlour\t2.00@3.25\tper bu\tu\t1\n\t\tProduce\tHay\t2.50\tper ton\tu\t1\n\t\tHides\tGreen hides\t\t05\tper lb\tu\t1\n\t\tHides\tDry hides\t\t08\tper lb\tu\t1\n\t\tLive stock\tDressed Hogs\t\t\tu\t0\nR\t3\t0.019 0.139 0.196 0.43\tL\tLOCAL MARKET\tO'Neill\tFriday, Oct. 9, 1885\t\t\n\t\tGrain\tCorn\t25\tper bu\tu\t1\n\t\tGrain\tOats\t16\tper bu\tu\t1\n\t\tDairy\tEggs\t10\tper dz\tu\t1\n\t\tGrain\tWheat\t40\tper bu\tu\t1\n\t\tLive stock\tFat steers\t\t$3.00\tper head\tu\t1\n\t\tDairy\tButter\tVi@?\tper lb\tu\t0\n\t\tLive stock\tHogs\t\t$3.50 and $3.75\tper head\tu\t1\n\t\tLive stock\tFat cows\t\t$2.50 and $2.00\tper head\tu\t1\nN\tImage 1: \"Unions\" corrected to \"Onions\"; \"Mutter\" corrected to \"Butter\"; \"Bay\" corrected to \"Hay\"; \"Dressed Hogs\" price unreadable; \"pea^«\" line illegible. Image 2: \"Halier\" corrected to \"Butter\"; price \"Vi}!\" unreadable; \"Corn\" price \"25\" inferred from OCR fragment \"live 25 cts.\"",
+ "usage": {
+  "prompt_tokens": 2105,
+  "completion_tokens": 562,
+  "total_tokens": 2667,
+  "cost": 0.00032862,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00032862,
+   "upstream_inference_prompt_cost": 0.0001263,
+   "upstream_inference_completions_cost": 0.00020232
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "AkashML",
+ "finish": "stop",
+ "seconds": 2.97,
+ "cost": 0.00032862,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_2010270509_18851009e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ },
+ "input": "ocr_text"
+}

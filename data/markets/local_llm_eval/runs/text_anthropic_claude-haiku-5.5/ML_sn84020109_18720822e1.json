@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t3 3\nR\t3\t0.81 0.25 0.95 0.50\tL\tMARKET REPORTS. Produce and Provision.\t\t\tHeading is printed; no town or date is printed in the OCR text. Prices are OCR-garbled, so several are doubtful.\n\t\tSpring Wheat\t\t75@85?\tper bu\tu\t0\n\t\tYellow Corn\t\t?\tper bu\tu\t0\n\t\tWhite Corn\t\t20\tper bu\tu\t1\n\t\tOats\t\t15\tper bu\tu\t1\n\t\tRye\t\t23?\tper bu\tu\t0\n\t\tBarley\t\t20@27\tper bu\tu\t1\n\t\tFlour, best quality\t\t5.50?\tper bbl\tu\t0\n\t\tFlour, spring\t\t?1.00\tper bbl\tu\t0\n\t\tChickens, live\t\t?\tper dozen\tu\t0\n\t\tEggs\t\t8?\tper dozen\tu\t0\n\t\tButter, choice\t\t6?12\tper lb\tu\t0\n\t\tPotatoes\t\t50\tper bu\tu\t1\n\t\tCanvassed hams\t\t11@15?\tper lb\tu\t0\n\t\tHams, country\t\t?\tper lb\tu\t0\n\t\tShoulders\t\t6\tper lb\tu\t1\n\t\tSides\t\t10\tper lb\tu\t1\n\t\tLard\t\t14?\tper lb\tu\t0\nR\t3\t0.82 0.42 0.95 0.54\tL\tLIVE STOCK (corrected weekly; heading garbled)\t\t\tHeading unreadable. Recorded as local because it is unclear whether it is a stock-yard town or a distant city.\n\t\tCattle\tCorn-fed steers\t?\tper lb\tu\t0\n\t\tCattle\tGrass-fed steers\t?\tper lb\tu\t0\n\t\tCattle\tCows\t?\tunspecified\tu\t0\n\t\tHogs\tactive\t?\tunspecified\tu\t0\n\t\tSheep\t\t32?\tper head\tu\t0\nN\tGroceries (sugar, coffee, tea, salt, syrup, coal oil, mackerel, vinegar, etc.) and the retail \"Red Store\" ad were skipped as not farm-produce markets. Onion line is unreadable and was omitted. The market place is not printed in the OCR text.",
+ "usage": {
+  "prompt_tokens": 3263,
+  "completion_tokens": 3026,
+  "total_tokens": 6289,
+  "cost": 0.0018393,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0018393,
+   "upstream_inference_prompt_cost": 0.0003263,
+   "upstream_inference_completions_cost": 0.001513
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2336,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 14.16,
+ "cost": 0.0018393,
+ "error": null,
+ "model": "anthropic/claude-haiku-5.5",
+ "id": "ML_sn84020109_18720822e1",
+ "extra": {},
+ "input": "ocr_text"
+}

@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3 4 5\nR\t1 2\t0.22 0.698 0.42 0.736\tD\tTHE MARKETS.\tNew York\tOctober 9, 1880\t\tDistant city market report (New York); heading printed as \"NEW YORK, October 9, 1880.\" under column head \"the markets.\"\nR\t1 2 3\t0.22 0.736 0.42 0.836\tD\tST. LOUIS.\tSt. Louis\t\tDistant city market report; rows include cattle, cotton, beef, hogs, sheep, flour, wheat, corn, oats, rye, tobacco, hay, butter, eggs, pork, bacon, lard, wool.\nR\t2 3 4\t0.22 0.838 0.42 0.888\tD\tCHICAGO.\tChicago\t\tDistant city market report; cattle, hogs, sheep, flour, wheat, corn, oats, rye, pork.\nR\t3 4 5\t0.22 0.882 0.42 0.912\tD\tKANSAS CITY.\tKansas City\t\tDistant city market report; cattle, hogs, wheat, corn, oats.\nR\t4 5\t0.22 0.916 0.42 0.956\tD\tNEW ORLEANS.\tNew Orleans\t\tDistant city market report; flour, corn, oats, hay, pork, bacon, cotton.\nN\tNo local market report appears in the OCR text: every market report on page 3 is a big-city report (New York, St. Louis, Chicago, Kansas City, New Orleans) under the column head \"the markets.\" The rest of the OCR is advertisements and stray fragments. OCR is badly garbled in the price lists (e.g. \"SOUX\", \"UEEVJSS\", \"riOGS\", \"ffl\" for \"@\", \"95X\" for \"95@\").",
+ "usage": {
+  "prompt_tokens": 3149,
+  "completion_tokens": 5307,
+  "total_tokens": 8456,
+  "cost": 0.00209946,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00209946,
+   "upstream_inference_prompt_cost": 0.00018894,
+   "upstream_inference_completions_cost": 0.00191052
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 4837,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 26.1,
+ "cost": 0.00209946,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn83040340_18801015e1",
+ "extra": {},
+ "input": "ocr_text"
+}

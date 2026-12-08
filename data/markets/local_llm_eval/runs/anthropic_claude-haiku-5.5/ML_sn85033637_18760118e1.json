@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.76 0.05 0.87 0.16\tL\tMARKETS.\tHillsdale\tJanuary 17, 1875\t\t\tLocal: a Hillsdale produce table printed under \"Hillsdale, January 17, 1875.\" Lower bounds are blank on many rows, so those prices are shown as printed with \"@\".\n\tHillsdale\tFLOUR, white wheat\t\t@7 00\t\tu\t1\n\tHillsdale\tFLOUR, red wheat\t\t@6 00\t\tu\t1\n\tHillsdale\tWHEAT, extra Dishl\t\t1 20@1 25\t\tu\t1\n\tHillsdale\tWHEAT, No. 1 Treadwell\t\t1 15@1 20\t\tu\t1\n\tHillsdale\tWHEAT, No. 2 White\t\t1 00@1 05\t\tu\t1\n\tHillsdale\tWHEAT, Red\t\t1 10@1 12\t\tu\t1\n\tHillsdale\tBUCKWHEAT\t\t@50\t\tu\t1\n\tHillsdale\tOATS\t\t20@35\t\tu\t1\n\tHillsdale\tCORN, Shelled\t\t@40\t\tu\t1\n\tHillsdale\tCORN, Ears\t\t@90\t\tu\t0\n\tHillsdale\tRYE\t\t@75\t\tu\t1\n\tHillsdale\tTIMOTHY SEED\t\t@2 00\t\tu\t1\n\tHillsdale\tCLOVER SEED\t\t@7 00\t\tu\t1\n\tHillsdale\tBEANS\t\t50@1 00\t\tu\t1\n\tHillsdale\tPOTATOES\t\t@20\t\tu\t1\n\tHillsdale\tPORK, Dressed\t\t7 00@7 50\t\tu\t1\n\tHillsdale\tPORK, Live\t\t5 00@5 50\t\tu\t1\n\tHillsdale\tBUTTER\t\t15@20\t\tu\t1\n\tHillsdale\tLARD\t\t@12\t\tu\t1\n\tHillsdale\tTALLOW\t\t@5\t\tu\t1\n\tHillsdale\tCHEESE\t\t@15\t\tu\t1\n\tHillsdale\tEGGS\t\t@20\t\tu\t1\n\tHillsdale\tCRANBERRIES\tper bushel\t2 25@\t\tu\t1\n\tHillsdale\tDRIED APPLES\t\t7@8\t\tu\t1\n\tHillsdale\tDRIED PEACHES\t\t14@16\t\tu\t1\n\tHillsdale\tTURKEYS\t\t@12\t\tu\t1\n\tHillsdale\tCHICKENS\t\t@10\t\tu\t1\n\tHillsdale\tWOOD, Beech and Maple\t\t4 00@4 50\t\tu\t1\n\tHillsdale\tWOOD, Oak\t\t@3 50\t\tu\t1\n\tHillsdale\tGREEN HIDES\t\t6@7\t\tu\t1\n\tHillsdale\tCALF HIDES\t\t@11\t\tu\t1\nR\t3\t0.76 0.16 0.87 0.20\tD\tNEW YORK MARKET.\tNew York\tJan. 17\t\t\tDistant (New York city market).\nR\t3\t0.77 0.20 0.85 0.25\tD\tTOLEDO MARKET.\tToledo\tJan. 15\t\t\tDistant (Toledo city market).\nR\t3\t0.76 0.25 0.87 0.27\tD\tCHICAGO MARKET.\tChicago\tJan. 17\t\t\tDistant (Chicago city market). Heading is cut across the image edge.\nN\tHillsdale rows have blank lower bounds where only one figure is printed. The FLOUR white wheat lower figure is not visible. CORN, Ears \"90\" is hard to read.",
+ "usage": {
+  "prompt_tokens": 4190,
+  "completion_tokens": 5398,
+  "total_tokens": 9588,
+  "cost": 0.003118,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.003118,
+   "upstream_inference_prompt_cost": 0.000419,
+   "upstream_inference_completions_cost": 0.002699
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 4254,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 24.65,
+ "cost": 0.003118,
+ "error": null,
+ "model": "anthropic/claude-haiku-5.5",
+ "id": "ML_sn85033637_18760118e1",
+ "extra": {}
+}

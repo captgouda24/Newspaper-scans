@@ -1,0 +1,44 @@
+{
+ "ok": true,
+ "text": "{\"market_report\": \"none\", \"local_quarters\": [], \"confidence\": \"high\"}",
+ "usage": {
+  "prompt_tokens": 15708,
+  "completion_tokens": 140,
+  "total_tokens": 15848,
+  "cost": 0.0016408,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0016408,
+   "upstream_inference_prompt_cost": 0.0015708,
+   "upstream_inference_completions_cost": 7e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 111,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 3.13,
+ "cost": 0.0016408,
+ "error": null,
+ "verdict": {
+  "market_report": "none",
+  "local_quarters": [],
+  "confidence": "high"
+ },
+ "reasoning_tokens": 111,
+ "model": "anthropic/claude-haiku-5.5",
+ "issue": "ML_sn84028296_18880531e1",
+ "page_seq": 9,
+ "page_id": "sn84028296_18880531_e1_s09",
+ "images": 5,
+ "extra": {}
+}

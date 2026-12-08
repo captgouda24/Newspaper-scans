@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3 6\nR\t3\t0.06 0.70 0.18 0.84\tL\tCincinnati Market.\tCincinnati\tMarch 7.\t\t\n\t\tFLOUR\t\tUnchanged\t\t\t\n\t\tGRAIN\tWheat\t\t68@74\tper bu\t\t\t\n\t\tGRAIN\tOats\t\t48@54\tper bu\t\t\t\n\t\tGRAIN\tRye\t\t90@100\tper bu\t\t\t\n\t\tGRAIN\tBarley\t\t90@100\tper bu\t\t\t\n\t\tPROVISIONS\tMess pork\t\t36@50\tper cwt\t\t\t\n\t\tPROVISIONS\tBulk shoulders\t\t9½@9¾\tper cwt\t\t\t\n\t\tPROVISIONS\tBulk sides\t\t13c\t\t\t\n\t\tPROVISIONS\tRib\t\t14½@14¾\tper cwt\t\t\t\n\t\tPROVISIONS\tBacon\t\t11½c\t\t\t\n\t\tPROVISIONS\tClear sides\t\t15¼c\t\t\t\n\t\tPROVISIONS\tClear rib\t\t15c\t\t\t\n\t\tPROVISIONS\tSugar cured hams\t\t17@18c\t\t\t\n\t\tPROVISIONS\tLard\t\t14c\t\t\t\n\t\tPROVISIONS\tCountry kettle rendered\t\t13½c\t\t\t\n\t\tPRODUCE\tButter\t\t30@35c\t\t\t\n\t\tPRODUCE\tCheese\t\t16@17½c\t\t\t\n\t\tPRODUCE\tEggs\t\t20c\t\t\t\n\t\tSEED\tClover seed\t\t13½@14c\t\t\t\n\t\tSEED\tTimothy\t\t4.50@4.60\tper bu\t\t\t\n\t\tSEED\tFlax\t\t1.90@2.00\tper bu\t\t\t\nR\t6\t0.5 0.1 0.7 0.3\tD\tLancaster Markets.\tLancaster\t\t\t\n\t\tFlour\t\tbbl.\t6.00@6.40\tper bbl\t\t\t\n\t\tWheat\t\tbu.\t95@1.00\tper bu\t\t\t\n\t\tCorn\t\tbu.\t55@60\tper bu\t\t\t\n\t\tRye\t\tbu.\t65@70\tper bu\t\t\t\n\t\tBarley\t\tbu.\t100@110\tper bu\t\t\t\n\t\tOats\t\tbu.\t40\tper bu\t\t\t\n\t\tPotatoes\t\tbu.\t50@60\tper bu\t\t\t\n\t\tOnions\t\tbu.\t60@80\tper bu\t\t\t\n\t\tButter\t\tlb.\t28@30\tper lb\t\t\t\n\t\tLard\t\tlb.\t16@18\tper lb\t\t\t\n\t\tHams\t\tlb.\t18@20\tper lb\t\t\t\n\t\tSides\t\tlb.\t16@12\tper lb\t\t\t\n\t\tShoulders\t\tlb.\t15@10\tper lb\t\t\t\n\t\tTallow\t\tlb.\t8½@9\tper lb\t\t\t\n\t\tEggs\t\tDoz.\t15\tper doz\t\t\t\n\t\tHay\t\tton\t10\tper ton\t\t\t\n\t\tDried Apples\t\tlb.\t10\tper lb\t\t\t\n\t\tPeaches\t\tlb.\t10\tper lb\t\t\t\nR\t6\t0.5 0.1 0.7 0.3\tD\tNew York Cattle Market.\tNew York\tMarch 7.\t\t\n\t\tBEEVES\t\t12@16¼\tper cwt\t\t\t\n\t\tBEEVES\t\tFat cattle\t\t16c\t\t\t\n\t\tBEEVES\t\t60 fat Missouri cattle\t\t15@16¼\tper cwt\t\t\t\n\t\tBEEVES\t\t80 Illinois steers\t\t14@16c\tper cwt\t\t\t\nN\t3\tThere is a \"Local Notices\" section on page 3, but it contains no market prices.\nN\t6\tThere is a \"Country Produce Wanted\" ad on page 6, but it contains no market prices.",
+ "usage": {
+  "prompt_tokens": 3351,
+  "completion_tokens": 893,
+  "total_tokens": 4244,
+  "cost": 0.00039646,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00039646,
+   "upstream_inference_prompt_cost": 0.000284835,
+   "upstream_inference_completions_cost": 0.000111625
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 6.03,
+ "cost": 0.00039646,
+ "error": null,
+ "model": "qwen/qwen3.5-9b",
+ "id": "ML_sn84024207_18700310e1",
+ "extra": {}
+}

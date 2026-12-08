@@ -1,0 +1,39 @@
+{
+ "ok": true,
+ "text": "P\t2\nR\t2\t0.12 0.15 0.88 0.31\tD\tCOMPLETE MARKET REPORTS.\tKansas City\t\t\t\nR\t2\t0.12 0.27 0.88 0.34\tD\tChicago\tChicago\t\t\t\nR\t2\t0.12 0.34 0.88 0.39\tD\tSt. Louis Live Stock.\tSt. Louis\t\t\t\nR\t2\t0.12 0.40 0.88 0.45\tD\tCotton.\tLiverpool\t\t\t\nR\t2\t0.12 0.45 0.88 0.62\tD\tWichita Grain\tWichita\t\t\t\nR\t2\t0.12 0.60 0.88 0.65\tD\tWichita Live Stock.\tWichita\t\t\t\nR\t2\t0.12 0.64 0.88 0.71\tD\tChicago Live Stock.\tChicago\t\t\t\nN\tWichita Grain and Wichita Live Stock recorded as distant because Wichita is a major regional market hub.",
+ "usage": {
+  "prompt_tokens": 1673,
+  "completion_tokens": 255,
+  "total_tokens": 1928,
+  "cost": 0.00019218,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00019218,
+   "upstream_inference_prompt_cost": 0.00010038,
+   "upstream_inference_completions_cost": 9.18e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 1.47,
+ "cost": 0.00019218,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn85030287_19000830e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ }
+}

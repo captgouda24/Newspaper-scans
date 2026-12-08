@@ -1,0 +1,39 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\nR\t1\t0.31 0.36 0.87 0.88\tL\tMARKETS.\tHillsdale\tCorrected every Monday by E. A. Norris.\tHillsdale, Feb. 19 1877.\n\t\tFLOUR\twhite wheat\t$7 00@$7 50\tper lb\tu\t1\n\t\tFLOUR\tred wheat\t$6 50@$7 00\tper lb\tu\t1\n\t\tWHEAT\tExtra White\t1 40@$1 45\tper bu\tu\t1\n\t\tWHEAT\tNo. 1 White\t1 35@$1 40\tper bu\tu\t1\n\t\tWHEAT\tNo. 2 White\t1 30@$1 35\tper bu\tu\t1\n\t\tWHEAT\tAmber\t1 30@$1 35\tper bu\tu\t1\n\t\tWHEAT\tAmber No. 2\t1 20@$1 25\tper bu\tu\t1\n\t\tWOOL\t\t30@40\tper lb\tu\t1\n\t\tBUCKWHEAT\t\t60@80\tper lb\tu\t1\n\t\tBUCKWHEAT Flour\t\t$6 00\tper lb\tu\t1\n\t\tOATS\t\t40@45\tper bu\tu\t1\n\t\tCORN\tShelled\t50@55\tper bu\tu\t1\n\t\tCORN\tEars\t25@30\tper bu\tu\t1\n\t\tRYE\t\t60\tper bu\tu\t1\n\t\tTIMOOTHY SEED\t\t$3 2\tper cwt\tu\t1\n\t\tCLOVER SEED\t\t$0 08\tper lb\tu\t1\n\t\tBEANS\t\t1 00@$2 00\tper bu\tu\t1\n\t\tPOTATOES\tHillsdale Co.\t1 00@$1 15\tper bu\tu\t1\n\t\tPOTATOES\tfrom abroad\t80@85\tper bu\tu\t1\n\t\tPORK\tDressed\t$5 00@$6 00\tper cwt\tu\t1\n\t\tPORK\tLive\t4 00@5 5\tper cwt\tu\t1\n\t\tBUTTER\t\t12@15\tper lb\tu\t1\n\t\tLARD\t\t10@12\tper lb\tu\t1\n\t\tTALLOW\t\t7@8\tper lb\tu\t1\n\t\tCHEESE\t\t10@12\tper lb\tu\t1\n\t\tEGGS\t\t12@14\tper dz\tu\t1\n\t\tGREEN APPLES\t\t22@25\tper bu\tu\t1\n\t\tDRIED APPLES\t\t4@4¼\tper lb\tu\t1\n\t\tDRIED PEACHES\t\t8@10\tper lb\tu\t1\n\t\tTURKEYS\t\t10@12\tper lb\tu\t1\n\t\tCHICKENS\t\t5@8\tper lb\tu\t1\n\t\tGREEN HIDES\t\t5@5¼\tper lb\tu\t1\n\t\tCALF HIDES\t\t5@10\tper lb\tu\t1\nR\t2\t0.64 0.22 0.76 0.50\tD\tDetroit\tDetroit\tFeb. 17, 1877\t\t\nR\t3\t0.64 0.46 0.76 0.55\tD\tNew York\tNew York\tFeb. 17\t\t\nR\t3\t0.64 0.52 0.76 0.55\tD\tLiverpool\tLiverpool\tFeb. 17\t\t\nN\tDetroit, New York, and Liverpool reports are distant city market reports. The Hillsdale report is local. The heading \"TIMOOTHY SEED\" is transcribed as printed (likely a typo for TIMOTHY). Prices for CHEESE and TURKEYS are partially unclear but best estimates are given.",
+ "usage": {
+  "prompt_tokens": 3365,
+  "completion_tokens": 925,
+  "total_tokens": 4290,
+  "cost": 0.0005349,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0005349,
+   "upstream_inference_prompt_cost": 0.0002019,
+   "upstream_inference_completions_cost": 0.000333
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 10.65,
+ "cost": 0.0005349,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn85033637_18770220e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ }
+}

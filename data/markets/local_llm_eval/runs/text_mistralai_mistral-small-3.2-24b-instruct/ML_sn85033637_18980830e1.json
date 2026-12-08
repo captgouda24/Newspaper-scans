@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 2\n\nR\t1\t0.548 0.63 0.712 0.957\tL\tHILLSDALE MARKETS.\tHillsdale\tCorrected every Monday by FrUbleAc Klnyon\tPRICKS PAID POR PRODUCJD FROM WAOONfl.\tnote: \"PRICKS\" likely \"PRICES\", \"WAOONfl.\" likely \"WASHINGTON\"\n\t\tPOTATOES\t\t$1.40@1.50\tper bush\tb\t1\n\t\tPOTATOES\t\t11\tper lb\tb\t1\n\t\tHONEY\t\t10@11\tper lb\tb\t1\n\t\tBRANS\t\t$0.80\tper bush\tb\t1\n\t\tCHICKEN\t\t$0.08\tper lb\tb\t1\n\t\tEGGS\t\t$0.06\tper lb\tb\t1\n\t\tApples Evaporated\t\t$0.08\tper lb\tb\t1\n\t\tApples Quartered\t\t$0.08\tper lb\tb\t1\n\t\tCherries\t\t$0.08@0.09\tper lb\tb\t1\n\t\tPeaches\t\t$0.14\tper lb\tb\t1\n\t\tCOOKING APPLES\t\t$7.00\tper bbl\tb\t1\n\t\tCOUNTRY-EAR CORN\t\t$0.05@0.06\tper bush\tb\t1\n\t\tShelled CORN\t\t$0.35@0.36\tper bush\tb\t1\n\t\tOATS\t\t$0.60\tper bush\tb\t1\n\t\tRYE\t\t$0.62@0.63\tper bush\tb\t1\n\t\tWHEAT White\t\t$0.58\tper lb\ttest\tb\t1\n\t\tWHEAT Red\t\t$0.59\tper lb\ttest\tb\t1\n\t\tHAY\t\t$5.00@6.00\tper ton\tb\t1\n\t\tCL0VER SEED\t\t$1.00@1.06\tper bush\tb\t1\n\t\tTIMOTHY SEED\t\t$1.60\tper bush\tb\t1\n\t\tFLOUR-Family\t\t$4.40@4.50\tper bbl\tb\t1\n\t\tFLOUR-Patent\t\t$4.00\tper bbl\tb\t1\n\t\tCORN MEAL\t\t$0.10\tper lb\tb\t1\n\nN\tImage 2 contains no market reports.",
+ "usage": {
+  "prompt_tokens": 2388,
+  "completion_tokens": 616,
+  "total_tokens": 3004,
+  "cost": 0.00045345,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00045345,
+   "upstream_inference_prompt_cost": 0.00026865,
+   "upstream_inference_completions_cost": 0.0001848
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 8.92,
+ "cost": 0.00045345,
+ "error": null,
+ "model": "mistralai/mistral-small-3.2-24b-instruct",
+ "id": "ML_sn85033637_18980830e1",
+ "extra": {},
+ "input": "ocr_text"
+}

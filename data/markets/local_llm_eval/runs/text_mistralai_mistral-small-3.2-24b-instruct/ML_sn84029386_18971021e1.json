@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\n\nR\t2\t0.64 0.634 0.827 0.938\tL\tABILENE MARKETS.\tAbilene\tOct. 21, 1897\tButter good 10 Mi\n\t\tButter\t\t10\tper lb\tb\t1\n\t\tEggs\t\t11\tper doz\tb\t1\n\t\tSpring Chicken\t\t40\tper lb\tb\t1\n\t\tDuck and Goose\t\t4\tper lb\tb\t1\n\t\tTurkeys\t\t5\tper lb\tb\t1\n\t\tNew Potatoes\t\t10 4J ?\tper bu\tb\t0\n\t\tFlour\t\t2 50 2 51\tper 100 lbs\tb\t1\n\t\tHogs\t\t3 10 3\tper 100 lbs\tb\t1\n\t\tCows\t\t2 25 3\tper 100 lbs\tb\t1\n\t\tSteers\t\t8 15 18\tper 100 lbs\tb\t1\n\t\tSheep\t\t1 20 3\tper 100 lbs\tb\t1\n\t\tNew wheat No. 2\t\t64\tper bu\tb\t1\n\t\tNew wheat No. 1\t\t70\tper bu\tb\t1\n\t\tCorn\t\t80\tper bu\tb\t1\n\t\tRye\t\t20 25\tper bu\tb\t1\n\t\tOats\t\t15\tper bu\tb\t1\n\nR\t2\t0.64 0.634 0.827 0.938\tD\tKANSA8'(,'iTY-l''uni7 wiparator\tKansas City\t\tPriced for creamery butter at point named for week ending today. Dickinson county print IV4 iviiim less than New York; 114 cutitu M;ss than L'lili'iitfo.l\n\t\tKANSA8'(,'iTY-l''uni7 wiparator\tKansas City\t\tKansa, LFIrst W. John sued Eighth n\n\t\tKANSA8'(,'iTY-l''uni7 wiparator\tKansas City\t\tIn the prnhiite court of said county.\n\t\tKANSA8'(,'iTY-l''uni7 wiparator\tKansas City\t\tSaid\n\t\tKANSA8'(,'iTY-l''uni7 wiparator\tKansas City\t\tIn\n\t\tKANSA8'(,'iTY-l''uni7 wiparator\tKansas City\t\tKansa,\n\t\tKANSA8'(,'iTY-l''uni7 wiparator\tKansas City\t\tLFIrst\n\t\tKANSA8'(,'iTY-l''uni7 wiparator\tKansas City\t\tW.\n\t\tKANSA8'(,'iTY-l''uni7 wiparator\tKansas City\t\tJohn\n\t\tKANSA8'(,'iTY-l''uni7 wiparator\tKansas City\t\tsued\n\t\tKANSA8'(,'iTY-l''uni7 wiparator\tKansas City\t\tEighth\n\t\tKANSA8'(,'iTY-l''uni7 wiparator\tKansas City\t\tn\n\t\tKANSA8'(,'iTY-l''uni7 wiparator\tKansas City\t\tntliied\n\t\tKANSA8'(,'iTY-l''uni7 wiparator\tKansas City\t\tlivered,\n\t\tKANSA8'(,'iTY-l''uni7 wiparator\tKansas City\t\tat W\n\t\tKANSA8'(,'iTY-l''uni7 wiparator\tKansas City\t\tdisir\n\t\tKANSA8'(,'iTY-l''uni7 wiparator\tKansas City\t\tash\n\t\tKANSA8'(,'iTY-l''uni7 wiparator\tKansas City\t\tcal\n\t\tKANSA8'(,'iTY-l''uni7 wiparator\tKansas City\t\tLot\n\nN\tThe \"New Potatoes\" price has a questionable digit (?). The Kansas City report is marked as distant but contains legal text, not market prices.",
+ "usage": {
+  "prompt_tokens": 2697,
+  "completion_tokens": 976,
+  "total_tokens": 3673,
+  "cost": 0.0005962125,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0005962125,
+   "upstream_inference_prompt_cost": 0.0003034125,
+   "upstream_inference_completions_cost": 0.0002928
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 14.53,
+ "cost": 0.0005962125,
+ "error": null,
+ "model": "mistralai/mistral-small-3.2-24b-instruct",
+ "id": "ML_sn84029386_18971021e1",
+ "extra": {},
+ "input": "ocr_text"
+}

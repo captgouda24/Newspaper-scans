@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t5\nR\t5\t0.333 0.766 0.464 0.98\tL\tABILENE MARKETS.\tAbilene\tAugust 31, 1893\t\n\t\tButter\tgood\t15@20\tper lb\tb\t1\n\t\tHogs\tper doz\t10\tper lb\tb\t1\n\t\tYoung chickens\tper lb\t15@17\tper lb\tb\t1\n\t\tTurkeys\tper lb\t8@9\tper lb\tb\t1\n\t\tEggs\tper doz\t18@20\tper doz\tb\t1\n\t\tFlour\tper bbl\t4 25@4 50\tper bbl\tb\t1\n\t\tHides\tper 100 lbs\t2 50@3 00\tper 100 lbs\tb\t1\n\t\tWool\tper 100 lbs\t25@30\tper 100 lbs\tb\t1\n\t\tWheat\tNo. 2, soft\t46\tper bu\tb\t1\n\t\tWheat\tNo. 3, soft\t45\tper bu\tb\t1\n\t\tWheat\tNo. 2, hard\t40\tper bu\tb\t1\n\t\tWheat\tNo. 3\t40\tper bu\tb\t1\n\t\tCorn\t35\tper bu\tb\t1\n\t\tOats\t30\tper bu\tb\t1",
+ "usage": {
+  "prompt_tokens": 1453,
+  "completion_tokens": 346,
+  "total_tokens": 1799,
+  "cost": 0.000178175,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000178175,
+   "upstream_inference_prompt_cost": 0.000108975,
+   "upstream_inference_completions_cost": 6.92e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 4.75,
+ "cost": 0.000178175,
+ "error": null,
+ "model": "mistralai/mistral-small-3.2-24b-instruct",
+ "id": "ML_sn84029386_18930831e1_R",
+ "extra": {}
+}

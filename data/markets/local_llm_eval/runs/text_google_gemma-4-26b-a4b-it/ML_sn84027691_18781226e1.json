@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t2 2 3\nR\t2\t0.856 0.0 0.995 0.346\tL\tHOME MARKETS.\t\t\n\t\tButter\tchoice\t57 00\tper ton\ts\t1\n\t\tButter\t\t35c\tper lb\tu\t1\n\t\tEggs\t\t23c 30c\tper barrel\tu\t1\n\t\tEggs\t\t1c\tper bushel\tu\t1\n\t\tMilk\tWholesale\t16c\tper qt\tu\t1\n\t\tMilk\tretail\t25c\tper qt\tu\t1\n\t\tLard\t\t\t\t\tu\t1\n\t\tOnions\t\t570c\tper bushel\tu\t1\n\t\tOnions\tRetail\t11c\tper bushel\tu\t1\n\t\tPoultry-Chicken\t\t30c\tper unit\ts\t1\n\t\tPoultry-Chicken\tretail\t3 10c\tper dozen\tu\t1\n\t\tPoultry-turkeys, dressed\tretail\t10c\tper pound\tu\t1\n\t\tPoultry-ducks\teach, dressed\t10c\tper unit\tu\t1\n\t\tPork\textra burl\t\t\tper ton\tu\t1\n\t\tBacon\tretail\t10c\tfor sides\tu\t1\n\t\tBacon\thams\t17c\t\tu\t1\n\t\tHoney\t\t\tper pound\tu\t1\n\t\tOysters\t\t\tper bbl\tu\t1\n\t\tOysters\t\t25c\tper bbl\tu\t1\nR\t2\t0.548 0.856 0.797 0.995\tL\tKANSAS CITY PRODUCE\tKansas City, Mo. December 21.\t\t\n\t\tWheat\tNo. 2\t75c 80c\tper bu\tu\t1\n\t\tWheat\tNo. 4\t70c\tper bu\tu\t1\n\t\tCorn\tReceipt 21,573\t20,180\t\tper bu\tu\t1\n\t\tCorn\tNo. 2\t22c\tper bu\tu\t1\n\t\tCorn\trejected\t2tc\tper bu\tu\t1\n\t\tOats\tNo. 2\t51c\tper bu\tu\t1\n\t\tOats\tlow\t18 73a 18 50\tper bu\tu\t1\n\t\tFlour\tCountry brands\tXXX\t\tper bbl\tu\t1\n\t\tFlour\t\t17 2 30\tper bbl\tu\t1\n\t\tPotatoes\t\t\t45c\tper side\tu\t1\n\t\tPotatoes\t\t\t45c\tper side\tu\t1\n\t\tPotatoes\t\t\t35c\tper side\tu\t1\nR\t2\t0.548 0.856 0.797 0.995\tL\tK-C STOCK MARKET\tKansas City, Mo. December\t\n\t\tCattle\tnative snippers\t13 00 3 &\tper cwt\tu\t1\n\t\tCattle\tnative stockers and feeder\t12 80 15\tper cwt\tu\t1\n\t\tCattle\tnative cows\t11 00 73\tper cwt\tu\t1\n\t\tCattle\tColorado\t12 80 3 13\tper cwt\tu\t1\n\t\tCattle\tTexas steers, corn fed\t12 40 15\tper cwt\tu\t1\n\t\tHogs\tchoice pack hog\t12 00 2 83\tper cwt\tu\t1\n\t\tHogs\tlight shipping\t7 75 14\tper cwt\tu\t1\nR\t2\t0.548 0.856 0.797 0.995\tD\tCHICAGO STOCK MARKET\tChicago, December 31.\t\t\n\t\tHogs, Dressed\t\t\t10 50\tper cwt\ts\t1\n\t\tCattle\tReceipts\t\t\t\tu\t1\n\t\tCattle\tfat heavy cattle\t\t\t\tu\t1\n\t\tCattle\tstackers\t\t100 2 91\tper cwt\tu\t1\n\t\tCattle\tsteers\t\t\t30\tper cwt\tu\t1\n\t\tCattle\tcows\t\t10 12 70\tper cwt\tu\t1\nR\t2\t0.315 0.58 0.563 0.996\tD\tNEW YORK MARKET MARKET\tNew York, December 31.\t\t\nR\t2\t0.315 0.58 0.563 0.996\tD\tNEW YORK PRODUCE MARKET\tNew York, December 31.\t\t\nR\t3\t0.315 0.58 0.563 0.996\tD\tST. LOUIS PRODUCE MARKET\tSt. Louis, December 31.\t\t\nR\t3\t0.315 0.58 0.563 0.996\tD\tST. LOUIS STOCK MARKET\tSt. Louis, December 31.\t\t\nR\t3\t0.315 0.58 0.563 0.996\tD\tCHICAGO PRODUCE MARKET\tChicago, December 31.\t\t\nN\tImage 1 contains fragments of a local market (likely poultry/eggs) but the heading is cut off. Image 2 contains \"HOME MARKETS\" which is local. Image 2 also contains \"KANSAS CITY PRODUCE\" and \"K-C STOCK MARKET\" which are local to Kansas City. Image 2 contains \"NEW YORK MARKET\" which is distant. Image 3 contains \"ST. LOUIS\" and \"CHICAGO\" which are distant.",
+ "usage": {
+  "prompt_tokens": 4951,
+  "completion_tokens": 1355,
+  "total_tokens": 6306,
+  "cost": 0.0008536,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 960,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0008536,
+   "upstream_inference_prompt_cost": 0.0004471,
+   "upstream_inference_completions_cost": 0.0004065
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "CoreWeave",
+ "finish": "stop",
+ "seconds": 8.38,
+ "cost": 0.0008536,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_sn84027691_18781226e1",
+ "extra": {},
+ "input": "ocr_text"
+}

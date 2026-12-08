@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\nR\t2\t0.498 0.172 0.711\tL\tCORN WHEAT OATS BUTTER EGGS POTATOES PEAS STRAWBERRIES\t20 to 28cU; wheat W to 00; oaU 15cti. only, to-day ; butter 10 to 12jj, and eggs the same; new potatoes plenty at 40 cents per peck ; green peas 80c ts per peck ; strawberries nearly gone, not being sold below SActs, per quart.\t\tNote: OCR noise in prices (cU, jj, SActs). Context suggests local Emporia, KS market.\n\t\t2\t0.498 0.172 0.711\tL\tCORN\t20 to 28cU\tper bu\t\t1\n\t\t2\t0.498 0.172 0.711\tL\tWHEAT\tW to 00\tper bu\t\t1\n\t\t2\t0.498 0.172 0.711\tL\tOATS\t15cti. only\tper bu\t\t1\n\t\t2\t0.498 0.172 0.711\tL\tBUTTER\t10 to 12jj\tper lb\t\t1\n\t\t2\t0.498 0.172 0.711\tL\tEGGS\tthe same\tper doz\t\t1\n\t\t2\t0.498 0.172 0.711\tL\tPOTATOES\t40 cents\tper peck\t\t1\n\t\t2\t0.498 0.172 0.711\tL\tPEAS\t80c ts\tper peck\t\t1\n\t\t2\t0.498 0.172 0.711\tL\tSTRAWBERRIES\tnot below SActs\tper quart\t\t1\nN\tOCR text is extremely noisy; prices like \"W to 00\" and \"12jj\" are likely misreadings of standard local prices (e.g., Wheat 70-80c, Butter 10-12c). \"SActs\" likely means 50 cents. Region 1 and 3 contain no market data.",
+ "usage": {
+  "prompt_tokens": 2671,
+  "completion_tokens": 541,
+  "total_tokens": 3212,
+  "cost": 0.00029466,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00029466,
+   "upstream_inference_prompt_cost": 0.000227035,
+   "upstream_inference_completions_cost": 6.7625e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 8.55,
+ "cost": 0.00029466,
+ "error": null,
+ "model": "qwen/qwen3.5-9b",
+ "id": "ML_sn82016419_18760616e1",
+ "extra": {},
+ "input": "ocr_text"
+}

@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\nR\t1\t0.45 0.50 0.65 0.65\tD\tCINCINNATI MARKETS.\tCincinnati\tDec. 12th\t\tnote: Distant market report for Cincinnati\nR\t2\t0.58 0.58 0.58 0.99\tL\tThe Markets.\tCincinnati\t\t\tnote: Local market report for Cincinnati\n\t\tCincinnati\tFlour\t\t75 00@77 75\tper\tbu\tb\t1\n\t\tCincinnati\tWheat\t\t1 54@1 55\tper\tbu\tb\t1\n\t\tCincinnati\tCorn\t\t40@41\tper\tbu\tb\t1\n\t\tCincinnati\tOats\t\t27@28\tper\tbu\tb\t1\n\t\tCincinnati\tRye\t\t72@75\tper\tbu\tb\t1\n\t\tCincinnati\tBarley\t\t12 00@12 50\tper\tbu\tb\t1\n\t\tCincinnati\tLard\t\t7 75@8\tper\tbu\tb\t1\n\t\tCincinnati\tHogs\t\t3 65@3 80\tper\tbu\tb\t1\nR\t3\t0.55 0.55 0.58 0.81\tD\tThe Markets.\tNew York\t\t\tnote: Distant market report for New York\nR\t3\t0.55 0.55 0.58 0.81\tD\tThe Markets.\tChicago\t\t\tnote: Distant market report for Chicago\nR\t3\t0.55 0.55 0.58 0.81\tD\tThe Markets.\tSt. Louis\t\t\tnote: Distant market report for St. Louis\nR\t3\t0.55 0.55 0.58 0.81\tD\tThe Markets.\tMilwaukee\t\t\tnote: Distant market report for Milwaukee\nR\t3\t0.55 0.55 0.58 0.81\tD\tThe Markets.\tCleveland\t\t\tnote: Distant market report for Cleveland\nR\t3\t0.55 0.55 0.58 0.81\tD\tThe Markets.\tToledo\t\t\tnote: Distant market report for Toledo",
+ "usage": {
+  "prompt_tokens": 4792,
+  "completion_tokens": 557,
+  "total_tokens": 5349,
+  "cost": 0.0007062,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0007062,
+   "upstream_inference_prompt_cost": 0.0005391,
+   "upstream_inference_completions_cost": 0.0001671
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 7.88,
+ "cost": 0.0007062,
+ "error": null,
+ "model": "mistralai/mistral-small-3.2-24b-instruct",
+ "id": "ML_sn85034457_18721226e1",
+ "extra": {}
+}

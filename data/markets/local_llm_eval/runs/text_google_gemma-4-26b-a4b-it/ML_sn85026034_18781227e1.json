@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.41 0.73 0.65 0.83\tL\tLocal Produce Market.\tFindlay\tDecember 26, 1878\t\t\n\t\tProduce\tChickens\t4 cts.\tper\tu\t1\n\t\tProduce\tDucks\t4 cts.\tper\tu\t1\n\t\tProduce\tGeese\t4 cts.\tper\tu\t1\n\t\tProduce\tTurkeys\t6 cts.\tper\tu\t1\n\t\tProduce\tBacon\t46 cts.\tper lb.\tu\t1\n\t\tProduce\tShoulders\t46c\tper lb.\tu\t1\n\t\tProduce\tHams\t68c.\tper\tu\t1\n\t\tProduce\tEggs\t18 cents.\tper\tu\t1\n\t\tProduce\tButter\t6-12 cents.\tper\tu\t1\n\t\tProduce\tHides, green\t4-15 cents.\tper\tu\t1\n\t\tProduce\tHides, dry\t10 cents.\tper\tu\t1\n\t\tProduce\tCalf, green\t6-8 cents.\tper\tu\t1\n\t\tProduce\tSheep Pelts\t25-75c.\tper\tu\t1\n\t\tProduce\tTallow\t5 cents.\tper\tu\t1\n\t\tProduce\tLard\tSc.\tper\tu\t1\n\t\tProduce\tFlax seed\t10.\tper\tu\t1\n\t\tProduce\tRags\t1 cent.\tper\tu\t1\n\t\tProduce\tBeeswax\t20 cents.\tper\tu\t1\n\t\tProduce\tTimothy Seed\t75-1.00\tper bu.\tu\t1\n\t\tProduce\tClover Seed\t6 per 2.\tper\tu\t1\n\t\tProduce\tOats\t20 cents.\tper\tu\t1\n\t\tProduce\tPotatoes\t40-30 cts.\tper bu.\tu\t1\n\t\tProduce\tDried apples\t2 per lb.\tper lb.\tu\t1\nR\t3\t0.65 0.73 0.83 0.83\tL\tLocal Grain Market.\tFindlay\tDecember 26, 1878\t\t\n\t\tGrain\tWheat, New No. 1\t85c\tper\tu\t1\n\t\tGrain\tNew Ear Corn\t36c\tper 100 lbs.\tu\t1\n\t\tGrain\tOats\t20c\tper bu.\tu\t1\nN\tThe OCR for \"Geese\" is \"Oeeae\" and \"Timothy Seed\" price \"75$1 00\" is interpreted as 75-1.00. \"Lard Sc.\" is unreadable.",
+ "usage": {
+  "prompt_tokens": 2199,
+  "completion_tokens": 624,
+  "total_tokens": 2823,
+  "cost": 0.000329654,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 896,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000329654,
+   "upstream_inference_prompt_cost": 0.000161174,
+   "upstream_inference_completions_cost": 0.00016848
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 0.97,
+ "cost": 0.000329654,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_sn85026034_18781227e1",
+ "extra": {},
+ "input": "ocr_text"
+}

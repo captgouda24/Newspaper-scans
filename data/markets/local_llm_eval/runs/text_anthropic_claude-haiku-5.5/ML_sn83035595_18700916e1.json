@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t3 5\nR\t3\t0.543 0.30 0.682 0.46\tL\tMARKETS. Delaware Retail market.\tDelaware\tCorrected weekly by DONAVIN & POTWIN\t\tWholesale and retail grocers and dealers in Country Produce. Listed as a retail price list; sides marked selling. Date line not printed. Heading OCR partly garbled.\n\t\tFlour\tbest brands\t7 00\tper bbl\ts\t1\n\t\tFlour\tExtra family\t?00\t\ts\t0\n\t\tCorn Meal\t\t2 00\tper cwt\ts\t0\n\t\tHard-refined Sugar\t\t18\t\ts\t1\n\t\tCoffee A Sugar\t\t16?\t \ts\t0\n\t\tExtra C Sugar\t\t15\t\ts\t1\n\t\tBro C Sugar\t\t12?\t\ts\t0\n\t\tChoice Rio Coffee\t\t25\t\ts\t1\n\t\tRio Coffee\tFair\t22\t\ts\t1\n\t\tJava Coffee\t\t35\t\ts\t1\n\t\tRice\tCarolina\t12?\t\ts\t0\n\t\tRice\tRangoon\t10\t\ts\t1\n\t\tSyrups/Drips\t\t1 25\t\ts\t1\n\t\tSyrups\tGolden\t1 00\t\ts\t1\n\t\tSyrups\tBest Sugar House\t1 00\t\ts\t1\n\t\tSyrups\tFair\t80\t\ts\t1\n\t\tMackerel\tNo. 1\t8 15\t\ts\t1\n\t\tMackerel\tNo. 2\t3 00\t\ts\t1\n\t\tWhite Fish\tkeg\t8 25\t\ts\t1\n\t\tBeans\tNavy\t2 00\tper bu\ts\t1\n\t\tButter\t\t25\tper lb\ts\t1\n\t\tCheese\told\t18\tper lb\ts\t1\n\t\tCheese\tnew\t20\tper lb\ts\t1\n\t\tEggs\t\t20\tper doz\ts\t1\n\t\tLard\t\t25\tper lb\ts\t1\n\t\tRaisins\t\t25\tper lb\ts\t1\n\t\tNew Potatoes\t\t1 00\tper bu\ts\t1\n\t\tSalt\t\t2 50\tper bbl\ts\t1\n\t\tBacon\tsugar-cured\t30\t\ts\t0\nR\t3\t0.543 0.40 0.682 0.50\tD\tCincinnati Live Stock Market.\tCincinnati\tSept. 12, 1870\t\t\t\nR\t5\t0.543 0.50 0.682 0.62\tD\tNew York Live Stock Market.\tNew York\tSept. 12, 1870\t\t\t\nN\tDelaware Retail market is a grocer's price list including sundries and country produce; included as local because it is the paper's own town. Side marked s (retail selling) by inference from the heading. Some digits are unreadable OCR (Flour extra family, coffee A sugar, Bro C sugar, Rice Carolina, Bacon). Section and bbox positions are estimates.",
+ "usage": {
+  "prompt_tokens": 6182,
+  "completion_tokens": 4249,
+  "total_tokens": 10431,
+  "cost": 0.0027427,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0027427,
+   "upstream_inference_prompt_cost": 0.0006182,
+   "upstream_inference_completions_cost": 0.0021245
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3370,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 19.84,
+ "cost": 0.0027427,
+ "error": null,
+ "model": "anthropic/claude-haiku-5.5",
+ "id": "ML_sn83035595_18700916e1",
+ "extra": {},
+ "input": "ocr_text"
+}

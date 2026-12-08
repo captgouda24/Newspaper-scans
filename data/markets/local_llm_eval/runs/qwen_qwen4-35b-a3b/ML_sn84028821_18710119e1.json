@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.04 0.13 0.96 0.42\tL\tMillersburg Market.\tMillersburg\tJanuary 15, 1871\tCORRECTED BY H. B. HERZER, General Produce and Commission Merchants.\t\n\tFLOUR\t20 bbl., Retail\t?\tper bbl\tu\t0\n\tWHEAT\tNo. 1\t?\tper bush\tu\t0\n\tWHEAT\tNo. 2, Red\t?\tper bush\tu\t0\n\tCORN\t\t?\tper bush\tu\t0\n\tRYE\t\t?\t\tu\t0\n\tBARLEY\t\t?\t\tu\t0\n\tCLOVER SEED\t\t?\t\tu\t0\n\tTIMOTHY SEED\t\t?\t\tu\t0\n\tCHAFF SEED\t\t?\t\tu\t0\n\tWHITE BEANS\t\t?\t\tu\t0\n\tPOTATOES\t\t?\t\tu\t0\n\tHAY\t\t?\tper ton\tu\t0\n\tEGGS\tPer doz.\t?\tper doz\tu\t0\n\tBUTTER\t(in roll)\t?\tper lb\tu\t0\n\tCHEESE\t\t?\tper lb\tu\t0\n\tLARD\t\t?\tper lb\tu\t0\n\tHAM\t\t?\tper lb\tu\t0\n\tSHOULDERS\t\t?\tper lb\tu\t0\n\tFALLOW\t\t?\t\tu\t0\n\tDRIED APPLES\t\t?\tper lb\tu\t0\n\tDRIED PEACHES\t\t?\tper lb\tu\t0\n\tRAGS\t\t?\tper lb\tu\t0\n\tFEATHERS\t\t?\tper lb\tu\t0\n\tSALT\t\t?\tper doz\tu\t0\n\tWOOL\t\t?\tper lb\tu\t0\n\tWOOD\tper cord\t?\tper cord\tu\t0\n\tDRESSED HOGS\t\t?\t\tu\t0\nR\t3\t0.61 0.61 0.96 0.82\tD\tCleveland Market.\tCleveland\tTuesday, Jan. 15, 1871\t\t\nR\t3\t0.81 0.81 0.96 0.97\tD\tPittsburg Market.\tPittsburg\tJan. 18, 1871\t\t\nN\tCleveland Money Market (Tuesday, Jan. 10, 1871) is a financial/stock report, not farm produce, so skipped. Millersburg price column is too small/blurry to read reliably, so prices given as ? with legible 0.",
+ "usage": {
+  "prompt_tokens": 1303,
+  "completion_tokens": 7177,
+  "total_tokens": 8480,
+  "cost": 0.0026619,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0026619,
+   "upstream_inference_prompt_cost": 7.818e-05,
+   "upstream_inference_completions_cost": 0.00258372
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 6589,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 41.04,
+ "cost": 0.0026619,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn84028821_18710119e1",
+ "extra": {}
+}

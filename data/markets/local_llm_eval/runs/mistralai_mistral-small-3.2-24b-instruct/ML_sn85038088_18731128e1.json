@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\nR\t1\t0.431 0.387 0.566 0.715\tL\tMARKET REPORT. CORRECTED WEEKLY BY A. R. YOST. PRODUCE.\tSomerset\tCorrected weekly by A. R. Yost.\n\t\tButter\t\t25\tper lb\tunspecified\t1\n\t\tEggs\t\t22\tper bush\tunspecified\t1\n\t\tPotatoes\t\t70\tper bush\tunspecified\t1\n\t\tOnions\t\t1\tper bush\tunspecified\t1\n\t\tLard\t\t17\tper bush\tunspecified\t1\n\t\tFeathers\t\t65\tper bush\tunspecified\t1\n\t\tLags\t\t3\tper bush\tunspecified\t1\n\t\tCountry Soap\t\t5\tper bush\tunspecified\t1\n\t\tWhite Beans\t\t2\tper bush\tunspecified\t1\n\t\tBeeswax\t\t25\tper bush\tunspecified\t1\n\t\tHogs Round\t\t8\tper bush\tunspecified\t1\n\t\tHams\t\t13\tper bush\tunspecified\t1\n\t\tShoulders\t\t6\tper bush\tunspecified\t1\n\t\tSides\t\t7\tper bush\tunspecified\t1\nR\t1\t0.431 0.387 0.566 0.715\tL\tSomerset Grain Market. CORRECTED BY ARNOLD & HELSER.\tSomerset\tCorrected by Arnold & Helser.\n\t\tOld Wheat\t\t1.25\tper bush\tunspecified\t1\n\t\tNew Wheat\t\t1.25\tper bush\tunspecified\t1\n\t\tCorn\t\t35\tper bush\tunspecified\t1\n\t\tRye\t\t50\tper bush\tunspecified\t1\n\t\tOats\t\t25\tper bush\tunspecified\t1\n\t\tTimothy Seed\t\t3.00\tper bush\tunspecified\t1\n\t\tFlax Seed\t\t1.25\tper bush\tunspecified\t1\nR\t1\t0.431 0.387 0.566 0.715\tL\tStock Markets.\tPittsburg\tNovember 26.\n\t\tCattle\t\t5\tper cwt\tunspecified\t1\n\t\tSteers\t\t5\tper cwt\tunspecified\t1\n\t\tHogs\t\t4\tper cwt\tunspecified\t1\n\t\tSheep\t\t3\tper cwt\tunspecified\t1\nN\tImage 2 and 3 are retail ads, not market reports.",
+ "usage": {
+  "prompt_tokens": 4306,
+  "completion_tokens": 631,
+  "total_tokens": 4937,
+  "cost": 0.000673725,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000673725,
+   "upstream_inference_prompt_cost": 0.000484425,
+   "upstream_inference_completions_cost": 0.0001893
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 19.82,
+ "cost": 0.000673725,
+ "error": null,
+ "model": "mistralai/mistral-small-3.2-24b-instruct",
+ "id": "ML_sn85038088_18731128e1",
+ "extra": {}
+}

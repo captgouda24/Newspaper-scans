@@ -1,0 +1,35 @@
+{
+ "ok": false,
+ "text": "",
+ "usage": {
+  "prompt_tokens": 1991,
+  "completion_tokens": 16000,
+  "total_tokens": 17991,
+  "cost": 0.0145991,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0145991,
+   "upstream_inference_prompt_cost": 0.0001991,
+   "upstream_inference_completions_cost": 0.0144
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 16000,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "AkashML",
+ "finish": "length",
+ "seconds": 42.66,
+ "cost": 0.0145991,
+ "error": "empty reply",
+ "model": "qwen/qwen3.6-35b-a3b",
+ "id": "ML_sn83040198_19100826e1",
+ "extra": {}
+}

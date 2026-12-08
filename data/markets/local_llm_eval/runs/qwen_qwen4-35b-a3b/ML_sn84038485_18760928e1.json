@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nR\t1 2\t0.22 0.74 0.33 0.79\tD\t\tSt. Louis\t\t\tStaple prices quoted in article text: \"The latest reports from St. Louis give the following as the current prices for leading staples\"\nR\t1 2\t0.85 0.79 0.96 0.97\tD\tTHE MARKETS.\tNew York; Chicago; East Liberty\t\t\t\nN\tOnly distant market reports present (St. Louis staple-price paragraph on both pages; THE MARKETS table with New York, Chicago, East Liberty sections on both pages). No local market report found.",
+ "usage": {
+  "prompt_tokens": 5892,
+  "completion_tokens": 4917,
+  "total_tokens": 10809,
+  "cost": 0.00212364,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00212364,
+   "upstream_inference_prompt_cost": 0.00035352,
+   "upstream_inference_completions_cost": 0.00177012
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 4766,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 20.9,
+ "cost": 0.00212364,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn84038485_18760928e1",
+ "extra": {}
+}

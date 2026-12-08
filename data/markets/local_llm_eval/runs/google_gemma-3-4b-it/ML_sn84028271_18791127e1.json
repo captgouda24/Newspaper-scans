@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.094 0.638 0.178 0.841\tL\tLUMBER YARD.\tLUMBERYARD\tCorrected Wednesday\t\t\n\t\tWood Matching. Planting, etc. done to order.\t.065\t\n\t\tPine, Poplar, etc.\t.070\t\n\t\tCedar, etc.\t.070\t\n\t\tShingles, Doors, Saws, Mouldings and Dressed Lumber of all kinds.\t.000\t\nN\n",
+ "usage": {
+  "prompt_tokens": 1790,
+  "completion_tokens": 127,
+  "total_tokens": 1917,
+  "cost": 6.259e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 768,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 6.259e-05,
+   "upstream_inference_prompt_cost": 5.624e-05,
+   "upstream_inference_completions_cost": 6.35e-06
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 2.82,
+ "cost": 6.259e-05,
+ "error": null,
+ "model": "google/gemma-3-4b-it",
+ "id": "ML_sn84028271_18791127e1",
+ "extra": {}
+}

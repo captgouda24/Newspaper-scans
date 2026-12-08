@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.104 0.428 0.245 0.895\tD\tTHE MARKETS\tNew York\t\t\t\nR\t1\t0.104 0.428 0.245 0.895\tD\tTHE MARKETS\tChicago\t\t\t\nR\t1\t0.104 0.428 0.245 0.895\tD\tTHE MARKETS\tCincinnati\t\t\t\nR\t1\t0.104 0.428 0.245 0.895\tD\tTHE MARKETS\tSt. Louis\t\t\t\nR\t1\t0.104 0.428 0.245 0.895\tD\tTHE MARKETS\tMilwaukee\t\t\t\nR\t1\t0.104 0.428 0.245 0.895\tD\tTHE MARKETS\tDetroit\t\t\t\nR\t1\t0.104 0.428 0.245 0.895\tD\tTHE MARKETS\tToledo\t\t\t\nR\t1\t0.104 0.428 0.245 0.895\tD\tTHE MARKETS\tCleveland\t\t\t\nR\t1\t0.104 0.428 0.245 0.895\tD\tTHE MARKETS\tBuffalo\t\t\t\nR\t1\t0.104 0.428 0.245 0.895\tD\tTHE MARKETS\tEast Liberty\t\t\t\nN\tOnly distant city market reports (New York, Chicago, Cincinnati, St. Louis, Milwaukee, Detroit, Toledo, Cleveland, Buffalo, East Liberty); no local market report in this issue.",
+ "usage": {
+  "prompt_tokens": 3519,
+  "completion_tokens": 402,
+  "total_tokens": 3921,
+  "cost": 0.00035586,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00035586,
+   "upstream_inference_prompt_cost": 0.00021114,
+   "upstream_inference_completions_cost": 0.00014472
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Featherless",
+ "finish": "stop",
+ "seconds": 1.77,
+ "cost": 0.00035586,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn84038485_18750722e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ },
+ "input": "ocr_text"
+}

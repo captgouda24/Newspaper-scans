@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 2 4\nR\t1\t0.205 0.646 0.345 0.871\tD\tThe latest reports from St. Louis\tSt. Louis\t\t\t\nR\t2\t0.725 0.732 1.0 1.0\tD\tTHE MARKETS.\tNEW YORK\t\t\t\n\t\tLIVESTOCK\tCattle\t8.60\t@$10.19\tb\t1\n\t\tLIVESTOCK\tSheep\t4.00\t\tu\t1\n\t\tFLOUR\tGood to Choice\t6.15\t\tu\t1\n\t\tWHEAT\tNo. 2 Chicago (New)\t1.16\t\tu\t1\n\t\tCORN\tWestern Mixed\t5.00\t\tu\t1\n\t\tOATS\tWestern Mixed and State\t.34\t\tu\t1\n\t\tRYE\tWestern\t?\t\tu\t1\n\t\tPORK\tMess\t16.80\t\tu\t1\n\t\tLARD\tSteam\t10.40\t\tu\t1\n\t\tCHEESE\t?\t\t\tu\t1\n\t\tWOOL\tDomestic Fleece\t.35\t\tu\t1\nR\t2\t0.725 0.732 1.0 1.0\tD\tTHE MARKETS.\tCHICAGO\t\t\t\n\t\tBEEVES\tChoice\t4.75\t?\tb\t1\n\t\tBEEVES\tGood\t4.40\t?\tb\t1\n\t\tBEEVES\tMedium\t3.80\t6.15\tu\t1\n\t\tHOGS\tLight\t6.10\t5.65\tb/s\t1\n\t\tHOGS\tHeavy\t6.00\t\tu\t1\n\t\tSHEEP\tGood\t3.50\t3.75\tb/s\t1\n\t\tSHEEP\tChoice\t4.00\t4.20\tb/s\t1\n\t\tBUTTER\tChoice Yellow\t?\t\t\tu\t1\n\t\tBUTTER\tGood\t?\t\t\tu\t1\n\t\tEGGS\tFresh\t?\t\t\tu\t1\n\t\tFLOUR\tChoice Winter\t6.50\t5.25\tb/s\t1\n\t\tFLOUR\tChoice Spring\t5.75\t?\tb/s\t1\n\t\tFLOUR\tPatent\t6.50\t\tu\t1\n\t\tGRAIN\tWheat No. 2 Spring\t1.06\t1.07\tu\t1\n\t\tGRAIN\tCorn No. 2\t.47\t.47\tu\t1\n\t\tGRAIN\tOats No. 2\t.34\t.34\tu\t1\n\t\tGRAIN\tRye No. 2\t.64\t.64\tu\t1\n\t\tPORK\tMess\t16.65\t?\tb/s\t1\n\t\tLARD\t1st\t10.00\t11.00\tb/s\t1\n\t\tLUMBER\tCommon and Fencing\t3.50\t3.75\tb/s\t1\n\t\tLUMBER\tShingles\t2.35\t\tu\t1\n\t\tLUMBER\tLath\t1.35\t\tu\t1\nR\t2\t0.725 0.732 1.0 1.0\tD\tTHE MARKETS.\tEAST LIBERTY\t\t\t\n\t\tCATTLE\tBest\t5.00\t5.86\tb/s\t1\n\t\tCATTLE\tMedium\t4.60\t?\tb/s\t1\n\t\tHOGS\tYorkers\t6.25\t6.80\tb/s\t1\n\t\tHOGS\tPhiladelphia\t5.60\t5.00\tb/s\t1\n\t\tSHEEP\tBest\t4.75\t\tu\t1\n\t\tSHEEP\tMedium\t?\t\t\tu\t1\nN\tImage 1/3 contains a St. Louis report, but it is a distant market. Image 2/4 contains New York, Chicago, and East Liberty markets.",
+ "usage": {
+  "prompt_tokens": 5322,
+  "completion_tokens": 926,
+  "total_tokens": 6248,
+  "cost": 0.000585378,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 896,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000585378,
+   "upstream_inference_prompt_cost": 0.000372861,
+   "upstream_inference_completions_cost": 0.000212517
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "NextBit",
+ "finish": "stop",
+ "seconds": 4.15,
+ "cost": 0.000585378,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_sn84038485_18760928e1",
+ "extra": {},
+ "input": "ocr_text"
+}

@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3\nN\tRetail ads are skipped per rules; \"URBANA RETAIL MARKETS\" is a retail price list.",
+ "usage": {
+  "prompt_tokens": 1166,
+  "completion_tokens": 30,
+  "total_tokens": 1196,
+  "cost": 0.00012132,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 640,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00012132,
+   "upstream_inference_prompt_cost": 0.00011112,
+   "upstream_inference_completions_cost": 1.02e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 0.92,
+ "cost": 0.00012132,
+ "error": null,
+ "model": "google/gemma-4-31b-it",
+ "id": "ML_sn85026309_18700713e1",
+ "extra": {}
+}

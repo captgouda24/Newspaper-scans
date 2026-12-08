@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.402 0.331 0.695 0.685\tD\tLATEST GRAIN AND LIVE STOCK MARKET\tChicago\tOct. 15\t\tnote: distant market report\nR\t3\t0.4 0.52 0.55 0.91\tL\tKansas City Live Stock Market.\tKansas City\tOct. 15\t\tnote: local market report for Kansas City\n\t\tCattle\tNative steers\t4.75@7.50\tper\tunspecified\t1\n\t\tCattle\tSouthern steers\t2.90@4.40\tper\tunspecified\t1\n\t\tCattle\tSouthern cows\t2.00@3.25\tper\tunspecified\t1\n\t\tCattle\tNative cows and heifers\t2.00@5.25\tper\tunspecified\t1\n\t\tCattle\tStockers and feeders\t2.80@4.80\tper\tunspecified\t1\n\t\tCattle\tBulls\t2.00@3.40\tper\tunspecified\t1\n\t\tCattle\tCalves\t3.50@7.00\tper\tunspecified\t1\n\t\tCattle\tWestern steers\t3.40@5.10\tper\tunspecified\t1\n\t\tCattle\tWestern cows\t2.40@3.75\tper\tunspecified\t1\n\t\tHogs\tBulk of sales\t5.50@5.90\tper\tunspecified\t1\n\t\tHogs\tHeavy\t5.80@6.00\tper\tunspecified\t1\n\t\tHogs\tBarkers and butchers\t5.60@6.00\tper\tunspecified\t1\n\t\tHogs\tLights\t5.10@5.50\tper\tunspecified\t1\n\t\tHogs\tPigs\t4.00@5.00\tper\tunspecified\t1\nN\tnote: image 4 contains a distant market report for Chicago, but it is not transcribed as it is a duplicate of the report in image 1",
+ "usage": {
+  "prompt_tokens": 6146,
+  "completion_tokens": 498,
+  "total_tokens": 6644,
+  "cost": 0.000840825,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000840825,
+   "upstream_inference_prompt_cost": 0.000691425,
+   "upstream_inference_completions_cost": 0.0001494
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 7.95,
+ "cost": 0.000840825,
+ "error": null,
+ "model": "mistralai/mistral-small-3.2-24b-instruct",
+ "id": "ML_sn84020107_19081016e1",
+ "extra": {},
+ "input": "ocr_text"
+}

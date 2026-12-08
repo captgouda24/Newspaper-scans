@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3 4\nR\t1\t0.611 0.344 0.756 0.608\tD\tDETROIT MARKETS\tDetroit\t\tDetroit Markets\nR\t3\t0.38 0.035 0.51 0.23\tL\tMarquette Markets.\tMarquette\tNov. 27, 1879\t(Corrected. wsskly.l  !)\tnote: \"wsskly\" is likely \"weekly\"\n\t\tFlour\t\t1 00 to 1 75\tper lb\tunspecified\t1\n\t\tWheat\t\t40 to 60\tper bu\tunspecified\t1\n\t\tPork\t\t6 00 to 10 00\tper lb\tunspecified\t1\n\t\tHogs\t\t2 00 to 3 00\tper lb\tunspecified\t1\n\t\tOnions\t\t25 to 30\tper bu\tunspecified\t1\n\t\tTurnips\t\t25 to 30\tper bu\tunspecified\t1\n\t\tTimothy\t\t2 50 to 3 00\tper bu\tunspecified\t1\n\t\tClover\t\t6 00 to 00 00\tper bu\tunspecified\t0\n\t\tShingles\t\t1 00 to 2 00\tper M\tunspecified\t1\n\t\tCorn\t\t40 to 70\tper bu\tunspecified\t1\n\t\tMead\t\t1 40 to 1 50\tper cwt\tunspecified\t1\n\t\tChickens dressed\t\t8c to 10c\tper lb\tunspecified\t1\n\t\tFresh Beef\t\t7 00 to 8 00\tper cwt\tunspecified\t1\n\t\tEggs\t\t18 to 22\tper doz\tunspecified\t1\n\t\tButter\t\t18 to 22\tper lb\tunspecified\t1\n\t\tCheese\t\t44 to 100\tper lb\tunspecified\t1\n\t\tWood\t\t75 00 to 1 00\tper cord\tunspecified\t1\n\t\tFeed\t\t125 to 1 50\tper cwt\tunspecified\t1\n\t\tOats\t\t1 00 to 1 25\tper bu\tunspecified\t1\n\t\tHay\t\t20 00 to 20 00\tper ton\tunspecified\t1\n\t\tSalt\t\t1 00 to 1 00\tper bbl\tunspecified\t1\n\t\tOatmeal\t\t6c\tper lb\tunspecified\t1\nN\tImage 1 and 4 contain the same Detroit Markets report, but only one is transcribed to avoid duplication. Image 2 is an ad and not a market report.",
+ "usage": {
+  "prompt_tokens": 4767,
+  "completion_tokens": 687,
+  "total_tokens": 5454,
+  "cost": 0.000494925,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000494925,
+   "upstream_inference_prompt_cost": 0.000357525,
+   "upstream_inference_completions_cost": 0.0001374
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 8.15,
+ "cost": 0.000494925,
+ "error": null,
+ "model": "mistralai/mistral-small-3.2-24b-instruct",
+ "id": "ML_sn85026421_18791127e1",
+ "extra": {},
+ "input": "ocr_text"
+}

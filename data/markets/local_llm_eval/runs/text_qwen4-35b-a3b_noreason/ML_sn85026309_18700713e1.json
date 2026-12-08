@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.792 0.033 0.936 0.282\tL\tCAREFULLY CORRECTED WEEK BY\tSupplies, O.\t\t\n\t\tBarley\t\t$3.00\tper bu\tu\t0\n\t\tHams\t\tdry\tsalt\tu\t0\n\t\tCorn shelled\t\t$1.15\tper bu\tu\t0\n\t\tShoulders\t\t\tu\t0\n\t\tLard\t\t\tu\t0\n\t\tHay\t\t\tu\t0\n\t\tWheat (white)\t\t\tu\t0\n\t\tWheat (red)\t\t$1.15\tper bu\tu\t0\n\t\tSugar (refined)\t\t\tu\t0\n\t\tSugar (brown)\t\t\tu\t0\n\t\tWool\t\t\tu\t0\n\t\tMolasses (Orleans)\t\t\tu\t0\n\t\tMolasses (Cotton)\t\t\tu\t0\n\t\tMolasses (Sugar)\t\t\tu\t0\n\t\tPeaches (dried)\t\t\tu\t0\n\t\tApples (dried)\t\t\tu\t0\n\t\tBeans\t\t$1.50@4.00\tper bu\tu\t0\n\t\tOnions\t\t$0.75\tper bu\tu\t0\n\t\tButter\t\t$0.17\tper lb\tu\t0\n\t\tBrooms\t\t$5.00@6.00\tper dozen\tu\t0\n\t\tBeeswax\t\t\tu\t0\n\t\tSalt\t\t\tu\t0\n\t\tCheese\t\t\tu\t0\n\t\tBran\t\t\tu\t0\n\t\tFresh\t\t\tu\t0\n\t\tShorts\t\t\tu\t0\n\t\tFlour (superfine)\t\t$5.00\tper bb\tu\t0\n\t\tFlour (extra family)\t\t$6.00\tper bb\tu\t0\n\t\tMiddlings (per 100)\t\t\tu\t0\n\t\tFish (mackerel)\t\t\tu\t0\n\t\tBeef\t\t\tu\t0\n\t\tTallow\t\t\tu\t0\n\t\tDried beef\t\t\tu\t0\n\t\tPotatoes (new)\t\t\tu\t0\n\t\tMeal\t\t\tu\t0\n\t\tFlax Seed (per bu)\t\t$1.90\tper bu\tu\t0\n\t\tChickens\t\t\tu\t0\n\t\tTimothy\t\t$4.00\tper bu\tu\t0\n\t\tRice\t\t\tu\t0\n\t\tClover\t\t$4.00\tper bu\tu\t0\n\t\tCoil Oil (per gal)\t\t\tu\t0\n\t\tWood (per cord)\t\t$4.00\tper cord\tu\t0\n\t\tWhisky\t\t\tu\t0\n\t\tCoal (per bu)\t\t\tu\t0\n\t\tBourbon\t\t\tu\t0\n\t\tSheep pelts\t\t\tu\t0\n\t\tFeathers (per lb)\t\t\tu\t0\n\t\tApple (green)\t\t\tu\t0\nN\tOCR is extremely noisy; most prices are illegible. The heading reads \"CAREFULLY CORRECTED WEEK BY S. L. ROYCE, GROCER AND PROVISION DEALER, SUPPLIES, O.\" The town name in the OCR (\"PUB rTA, o.\" / \"UBBAJTA\") is unclear. The book-binding price list below the market report is not a market report and is skipped.",
+ "usage": {
+  "prompt_tokens": 1852,
+  "completion_tokens": 766,
+  "total_tokens": 2618,
+  "cost": 0.00038688,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00038688,
+   "upstream_inference_prompt_cost": 0.00011112,
+   "upstream_inference_completions_cost": 0.00027576
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Io Net",
+ "finish": "stop",
+ "seconds": 9.69,
+ "cost": 0.00038688,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn85026309_18700713e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ },
+ "input": "ocr_text"
+}

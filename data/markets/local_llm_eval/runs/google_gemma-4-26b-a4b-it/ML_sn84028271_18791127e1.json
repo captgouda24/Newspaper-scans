@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\nR\t2\t0.45 0.55 0.72 0.77\tL\tTHE MARKETS\tWellington\tNov. 25\t\n\t\tCHEESE\tnaked\t10@11\tc\tb\t1\n\t\tCHEESE\tbilling\t11\tc\tb\t1\nR\t2\t0.45 0.55 0.72 0.77\tL\tWellington Produce Market.\tWellington\tCorrected weekly by Baldwin, Laundon & Co.\t\t\n\t\tApples, dried\t \t.05\tper lb\ts\t1\n\t\tApples, green\t \t.75\tper bu\ts\t1\n\t\tBeans, raw\t \t.75\tper bu\ts\t1\n\t\tBuckwheat, wheat\t \t.50\tper bu\ts\t1\n\t\tCorn, buckwheat\t \t.50\tper bu\ts\t1\n\t\tClover seed, bu\t \t.50\tper bu\ts\t1\n\t\tClover seed, c\t \t.40\tper bu\ts\t1\n\t\tDucks, dressed\t \t.60\tper lb\ts\t1\n\t\tDucks, dressed\t \t.50\tper lb\ts\t1\n\t\tDairy, \t \t.25\tper lb\ts\t1\n\t\tCreamery, \t \t.25\tper lb\ts\t1\n\t\tFeathers, bu\t \t.20\tper bu\ts\t1\n\t\tGeese dressed\t \t.05\tper lb\ts\t1\n\t\tHams smoked\t \t.08\tper lb\ts\t1\n\t\tHides, green\t \t.08\tper lb\ts\t1\n\t\tMaple Sugar, bu\t \t.30\tper lb\ts\t1\n\t\tMaple Sugar, c\t \t.25\tper lb\ts\t1\n\t\tSalt, mutton\t \t.40\tper lb\ts\t1\n\t\tSalt, mutton, bu\t \t.40\tper lb\ts\t1\n\t\tSalt, mutton, c\t \t.40\tper lb\ts\t1\n\t\tSheep Pets, lb\t \t.25\tper lb\ts\t1\n\t\tShip Pets, bu\t \t.25\tper bu\ts\t1\n\t\tTimothy seed, bu\t \t.20\tper bu\ts\t1\n\t\tTimothy seed, c\t \t.20\tper bu\ts\t1\n\t\tWool, bu\t \t.35\tper lb\ts\t1\n\t\tWool, c\t \t.35\tper lb\ts\t1\nR\t2\t0.55 0.75 0.85 0.95\tL\tGrain, Flour and Feed.\tWellington\tCorrected weekly by H. B. Hamlin.\t\t\n\t\tFLOUR, SELLING.\t\n\t\tBuck wheat, white\t \t.50\tper bu\ts\t1\n\t\tBuck wheat, red\t \t.45\tper bu\ts\t1\n\t\tBran, corn, bu\t \t.50\tper bu\ts\t1\n\t\tCorn, shelled, bu\t \t.40\tper bu\ts\t1\n\t\tCorn, shelled, c\t \t.40\tper bu\ts\t1\n\t\tOats, bu\t \t.40\tper bu\ts\t1\n\t\tOats, c\t \t.40\tper bu\ts\t1\n\t\tOats, Timothy seed, bu\t \t.30\tper bu\ts\t1\n\t\tOats, Timothy seed, c\t \t.30\tper bu\ts\t1\n\t\tGRAIN, SELLING.\t\n\t\tGraham, wheat\t \t.60\tper bu\ts\t1\n\t\tGraham, corn\t \t.50\tper bu\ts\t1\n\t\tOats, bu\t \t.40\tper bu\ts\t1\n\t\tOats, c\t \t.40\tper bu\ts\t1\n\t\tOats, Timothy seed, bu\t \t.30\tper bu\ts\t1\n\t\tOats, Timothy seed, c\t \t.30\tper bu\ts\t1\n\t\tPAYING.\t\n\t\tCorn, shelled, bu\t \t.45\tper bu\tb\t1\n\t\tCorn, shelled, c\t \t.40\tper bu\tb\t1\n\t\tOats, bu\t \t.35\tper bu\tb\t1\n\t\tOats, c\t \t.30\tper bu\tb\t1\n\t\tWheat, bu\t \t.60\tper bu\tb\t1\n\t\tWheat, c\t \t.50\tper bu\tb\t1\n\t\tTimothy seed, bu\t \t.30\tper bu\tb\t1\n\t\tTimothy seed, c\t \t.30\tper bu\tb\t1\nN\tImage 1 is a retail ad for a Lumber Yard and Jeweler, not a market report.",
+ "usage": {
+  "prompt_tokens": 1806,
+  "completion_tokens": 1164,
+  "total_tokens": 2970,
+  "cost": 0.000380817,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 640,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000380817,
+   "upstream_inference_prompt_cost": 0.000113679,
+   "upstream_inference_completions_cost": 0.000267138
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "NextBit",
+ "finish": "stop",
+ "seconds": 7.15,
+ "cost": 0.000380817,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_sn84028271_18791127e1",
+ "extra": {}
+}

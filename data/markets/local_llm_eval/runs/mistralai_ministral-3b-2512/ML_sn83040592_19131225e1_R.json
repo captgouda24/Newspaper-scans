@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t4 7\nR\t4\t0.325 0.354 0.505 0.668\tL\tStockholders Meeting of Baxter State Bank, Baxter Springs, KS\tBaxter Springs, KS\tDec. 4th 1913\tW. W. Wyatt, Cashier\nN\tNo market prices found in this image.\n\nN\tNo market-related content in this image.",
+ "usage": {
+  "prompt_tokens": 3277,
+  "completion_tokens": 96,
+  "total_tokens": 3373,
+  "cost": 0.0002797,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 640,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0002797,
+   "upstream_inference_prompt_cost": 0.0002701,
+   "upstream_inference_completions_cost": 9.6e-06
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Mistral",
+ "finish": "stop",
+ "seconds": 1.71,
+ "cost": 0.0002797,
+ "error": null,
+ "model": "mistralai/ministral-3b-2512",
+ "id": "ML_sn83040592_19131225e1_R",
+ "extra": {}
+}

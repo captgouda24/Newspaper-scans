@@ -1,11 +1,11 @@
 {
  "ok": true,
- "text": "P\t1\nR\t1\t0.059 0.415 0.241 0.724\tL\tLOCAL MARKET QUOTATIONS\tClay Center\tSeptember 2Sth\tThe following prices prevail on the local market today, September 2Sth. Wheat, top ; $1.15 Corn, oats and barley, from 35c to 50c. All local trade, none Eggs c 28c Cream 34c Hens 12c to 17c Springs 1 16c Old roosters 6c Turkeys : 32c Bran 75c Shorts $1.00 Coal, delivered, ton - $14.50\n\t\tWheat\ttop\t$1.15\tper bu\tb\t1\n\t\tCorn, oats and barley\t\tfrom 35c to 50c\tper bu\tb\t1\n\t\tEggs\t\t28c\tper doz\tb\t1\n\t\tCream\t\t34c\tper qt\tb\t1\n\t\tHens\t\t12c to 17c\tper lb\tb\t1\n\t\tSprings\t1\t16c\tper lb\tb\t1\n\t\tOld roosters\t\t6c\tper lb\tb\t1\n\t\tTurkeys\t\t32c\tper lb\tb\t1\n\t\tBran\t\t75c\tper bu\tb\t1\n\t\tShorts\t\t$1.00\tper bu\tb\t1\n\t\tCoal\t\t$14.50\tper ton\tb\t1\nN\t\"September 2Sth\" likely a typo for \"September 29th\"; \"Springs 1 16c\" may be \"Spring chickens 16c\"",
+ "text": "P\t1\nR\t1\t0.059 0.415 0.241 0.724\tL\tLOCAL MARKET QUOTATIONS\t\tSeptember 2Sth\tThe following prices prevail on the local market today, September 2Sth. Wheat, top ; $1.15 Corn, oats and barley, from 35c to 50c. All local trade, none shipped. Eggs c 28c Cream 34c Hens 12c to 17c Springs 1 16c Old roosters 6c Turkeys : 32c Bran 75c Shorts $1.00 Coal, delivered, ton - $14.50\n\t\tWheat\ttop\t$1.15\tper bu\tb\t1\n\t\tCorn, oats and barley\t\tfrom 35c to 50c\tper bu\tb\t1\n\t\tEggs\t\t28c\tper doz\tb\t1\n\t\tCream\t\t34c\tper qt\tb\t1\n\t\tHens\t\t12c to 17c\tper lb\tb\t1\n\t\tSprings\t1\t16c\tper lb\tb\t1\n\t\tOld roosters\t\t6c\tper lb\tb\t1\n\t\tTurkeys\t\t32c\tper lb\tb\t1\n\t\tBran\t\t75c\tper bu\tb\t1\n\t\tShorts\t\t$1.00\tper bu\tb\t1\n\t\tCoal\t\t$14.50\tper ton\tb\t1\nN\t\"September 2Sth\" likely a typo for \"September 29th\" (date in page_id is 19210929)",
  "usage": {
   "prompt_tokens": 1535,
-  "completion_tokens": 412,
-  "total_tokens": 1947,
-  "cost": 0.0002962875,
+  "completion_tokens": 406,
+  "total_tokens": 1941,
+  "cost": 0.000196325,
   "is_byok": false,
   "prompt_tokens_details": {
    "cached_tokens": 0,
@@ -14,9 +14,9 @@
    "video_tokens": 0
   },
   "cost_details": {
-   "upstream_inference_cost": 0.0002962875,
-   "upstream_inference_prompt_cost": 0.0001726875,
-   "upstream_inference_completions_cost": 0.0001236
+   "upstream_inference_cost": 0.000196325,
+   "upstream_inference_prompt_cost": 0.000115125,
+   "upstream_inference_completions_cost": 8.12e-05
   },
   "completion_tokens_details": {
    "reasoning_tokens": 0,
@@ -26,8 +26,8 @@
  },
  "provider": "DeepInfra",
  "finish": "stop",
- "seconds": 4.61,
- "cost": 0.0002962875,
+ "seconds": 10.53,
+ "cost": 0.000196325,
  "error": null,
  "model": "mistralai/mistral-small-3.2-24b-instruct",
  "id": "ML_sn82015485_19210929e1",

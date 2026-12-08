@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "\n\nP\t1\nR\t1\t0.35 0.86 0.41 0.95\tL\tABILENE MARKETS.\tAbilene\tAugust 31, 1893\t\t\n\t\tButter good\t\t\t15@20\t\tu\t1\n\t\tEggs per doz\t\t\t10\t\tu\t1\n\t\tYoung chickens per\t\t\t8\t\tu\t1\n\t\tTurkeys per lb alive\t\t\t9\t\tu\t1\n\t\tHogs\t\t\t1.80@2.50\t\tu\t1\n\t\tCows per 100 lbs\t\t\t1.50@2.30\t\tu\t1\n\t\tSteers per 100 lbs\t\t\t2.50@3.35\t\tu\t1\n\t\tWheat, No. 2, soft\t\t\t46\t\tu\t1\n\t\tWheat, No. 3, soft\t\t\t42\t\tu\t1\n\t\tWheat, No. 2, hard\t\t\t45\t\tu\t1\n\t\tWheat, No. 3\t\t\t40\t\tu\t1\n\t\tCorn\t\t\t39\t\tu\t1\n\t\tOats\t\t\t33\t\tu\t1\nN",
+ "usage": {
+  "prompt_tokens": 1240,
+  "completion_tokens": 10401,
+  "total_tokens": 11641,
+  "cost": 0.00272425,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 576,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00272425,
+   "upstream_inference_prompt_cost": 0.000124,
+   "upstream_inference_completions_cost": 0.00260025
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 10118,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 101.58,
+ "cost": 0.00272425,
+ "error": null,
+ "model": "qwen/qwen3.5-9b",
+ "id": "ML_sn84029386_18930831e1_R",
+ "extra": {}
+}

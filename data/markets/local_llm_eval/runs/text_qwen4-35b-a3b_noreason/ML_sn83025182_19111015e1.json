@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\nR\t2\t0.412 0.615 0.545 0.84\tD\tTHE MARKETS — The Grain Market\tChicago\tOct. 14\t\t\nR\t2\t0.657 0.647 0.96 1.0\tD\tDaily Range of Prices\tChicago\tOct. 14\t\t\nR\t2\t0.657 0.647 0.96 1.0\tD\tSt. Louis Hay Market\tSt. Louis\tOct. 14\t\t\nR\t2\t0.657 0.647 0.96 1.0\tD\tChicago Live Stock\tChicago\tOct. 14\t\t\nR\t2\t0.4 0.72 0.68 0.9\tD\tTHE MARKETS — The Grain Market\tChicago\tOct. 14\t\t\nR\t2\t0.657 0.647 0.96 1.0\tL\tLocal Grain Market\tKeokuk\tOct. 10\t\t\n\tWheat\tNo. 2, red\t$?\t\tb\tu\t0\n\tWheat\tNo. 3, red\t$1?\t\tb\tu\t0\n\tWheat\tNo. 2, hard\t$?\t\tb\tu\t0\n\tOats\twhite\t\t42\t\tb\tu\t1\n\tOats\tmixed\t\t40\t\tb\tu\t1\n\tCorn\t\t\t61\t\tb\tu\t1\nR\t2\t0.657 0.647 0.96 1.0\tL\tLocal Live Stock\tKeokuk\tOct. 10\t\t\n\tHogs\tGood butchers\t$5.75\t\tb\tu\t1\n\tSheep\tButchers\t$3.50@4.00\t\tb\tu\t1\n\tLambs\t\t\t$6 to $6.50\t\tb\tu\t1\n\tCalves\t\t\t$5.00 to $6.00\t\tb\tu\t1\nN\tImage 1 and image 3 are overlapping OCR of the same Chicago grain article (distant). Image 2 contains both distant reports (Chicago, St. Louis) and local Keokuk market reports. Local grain prices for wheat are mostly illegible due to OCR noise; only oats and corn prices are clear.",
+ "usage": {
+  "prompt_tokens": 3075,
+  "completion_tokens": 531,
+  "total_tokens": 3606,
+  "cost": 0.00037566,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00037566,
+   "upstream_inference_prompt_cost": 0.0001845,
+   "upstream_inference_completions_cost": 0.00019116
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 2.8,
+ "cost": 0.00037566,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn83025182_19111015e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ },
+ "input": "ocr_text"
+}

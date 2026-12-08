@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\nR\t1\t0.51 0.48 0.70 0.68\tD\tLive Stock Markets.\tCINCINNATI\tAug. 21.\t\t\t\nR\t2\t0.12 0.38 0.85 0.88\tL\tGallipolis Prices Current.\tGallipolis\tAug. 25, 1875.\t\t\n\t\tWheat, red, per bush,\twhite,\t40@00\t1 50@00\tper bu\tb\t1\n\t\tCorn,\t1\t70@80\tper bu\tb\t1\n\t\tRye,\t1\t30@00\tper bu\tb\t1\n\t\tBarley,\t1\t15@00\tper bu\tb\t1\n\t\tSugar Cane Seed, per bush,\t25\t45@00\tper bush\tb\t1\n\t\tOats,\t1\t75\tper bu\tb\t1\n\t\tFlour, cwt\t3 75@4 25\tper cwt\tb\t1\n\t\tBuckwheat flour, cwt\t\t\t\tper cwt\tb\t1\n\t\tCorn Meal, bush\t\t\t\tper bush\tb\t1\n\t\tPotatoes,\tbush\t40@50\tper bush\tb\t1\n\t\tWhite Beans\tbush\t1 50@1 75\tper bush\tb\t1\n\t\tDried Apples\tbush\t1 00@1 50\tper bush\tb\t1\n\t\tdo Peaches\tdo\t2 00@2 50\tper bush\tb\t1\n\t\tFeathers\tlb\t18 to 20\tper lb\tb\t1\n\t\tButter\t\t\t\t\tb\t1\n\t\tEggs\tdoz\t10@12 1/2\tper doz\tb\t1\n\t\tBacon Hams\t\t14@00\tper unit\tb\t1\n\t\tdo Sides\t\t14@00\tper unit\tb\t1\n\t\tdo Shoulders\t\t12 1/2\tper unit\tb\t1\n\t\tHay\tton\t14 00@16 00\tper ton\tb\t1\n\t\tSorghum Molasses\tgal\t45@50\tper gal\tb\t1\n\t\tGreen Hides,\tlb\t5 to 6\tper lb\tb\t1\nR\t3\t0.12 0.38 0.85 0.88\tL\tRETAIL PRICES.\tGallipolis\tAug. 25, 1875.\t\t\n\t\tSugar, N O\tlb\t10@12 1/2\tper lb\tb\t1\n\t\tdo Refined, Crus'd & Pow'd\tlb\t12 1/2\tper lb\tb\t1\n\t\tCoffee, Rio\t\t25 to 30\tper unit\tb\t1\n\t\tTeas—Imperial, Y H and G P\t\t1 00@1 00\tper unit\tb\t1\n\t\tdo Black\t\t1 00@1 00\tper unit\tb\t1\n\t\tdo Japan\t\t1 50\tper unit\tb\t1\n\t\tCandles, common\t\t1 50\tper unit\tb\t1\n\t\tdo star\t\t20 to 25\tper unit\tb\t1\n\t\tButter\t\t\t\t\tb\t1\n\t\tLard\t\t15@18\tper unit\tb\t1\n\t\tEggs\tdoz\t12 1/2\tper doz\tb\t1\n\t\tFlour, good family br'ds, cwt\t4 00@4 25\tper cwt\tb\t1\n\t\tdo do\tbbl\t8 00@8 50\tper bbl\tb\t1\n\t\tCorn-Meal\tbush\t1 00\tper bush\tb\t1\n\t\tMolasses, N O\tSorghum\t60@80\tper unit\tb\t1\n\t\tGolden Syrup\t\t\t\t\tb\t1\n\t\tLard Oil\t\t1 25 to 1 40\tper unit\tb\t1\n\t\tCoal Oil\t\t\t\t\tb\t1\n\t\tFeathers\tlb\t\t\tper lb\tb\t1\n\t\tWhite Beans\tgal\t1 50\tper gal\tb\t1\n\t\tSalt, Kan. and Ohio,\tbbl\t40\tper bbl\tb\t1\n\t\tPotatoes\tbush\t50@60\tper bush\tb\t1\nN\tImage 1 is a distant market report for Cincinnati. Image 2 and 3 contain the same Gallipolis market data.",
+ "usage": {
+  "prompt_tokens": 1784,
+  "completion_tokens": 1097,
+  "total_tokens": 2881,
+  "cost": 0.000425262,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 768,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000425262,
+   "upstream_inference_prompt_cost": 0.000129072,
+   "upstream_inference_completions_cost": 0.00029619
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 3.02,
+ "cost": 0.000425262,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_sn85038121_18750826e1",
+ "extra": {}
+}

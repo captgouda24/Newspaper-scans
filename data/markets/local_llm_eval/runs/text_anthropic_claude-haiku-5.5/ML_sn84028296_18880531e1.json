@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3 4\nR\t2\t0.17 0.40 0.36 0.68\tL\tTHE MARKETS.\tNapoleon, O.\tNapoleon, O., May 30, 1888\tProvision Market corrected weekly by A. Gradtej (OCR doubtful); Flour, Feed and Grain corrected weekly by J. Koller; Meat Market corrected by John Diamar (OCR doubtful)\tLocal report. Heading and collector names are garbled in OCR; the report runs across images 2 and 4 (same page 5 column). Bbox estimated from the lower part of the column.\n\tProvision Market\tApples, green\t\t1 00\t\t\tu\t0\n\tProvision Market\tApples, dried\t?\t18\tper lb\tu\t0\n\tProvision Market\tEggs\t\t12\tper doz\tu\t1\n\tProvision Market\tOnions\t\t75 ? 1 00\tper bu\tu\t0\n\tProvision Market\tBeans\t\t1 ?\tper bu\tu\t0\n\tMeat Market\tSmoked Bacon\t\t10\tper lb\tu\t1\n\tMeat Market\tChickens, live\t\t6?8\tper lb\tu\t0\n\tMeat Market\tSheep/lamb\t\t1??\tper head\tu\t0\n\tFlour, Feed and Grain\tWheat\tNo. 1 red\t84\tper bu\tu\t1\n\tFlour, Feed and Grain\tRye\t\tfill\t\tu\t0\n\tFlour, Feed and Grain\tCorn\tnew\t30 75\tper cwt\tu\t0\n\tFlour, Feed and Grain\tFlour\tRoller's No. 1\t1 20 30\tper sack\tu\t0\n\tFlour, Feed and Grain\tFlour\tRoller's No. 2\t75\tper sack\tu\t1\n\tFlour, Feed and Grain\tFlour\tGraham (?)\t1 00\tper sack\tu\t0\n\tFlour, Feed and Grain\tCorn and oats chop\t\t1 10\tper cwt\tu\t1\n\tFlour, Feed and Grain\tBran\t\t80\tper cwt\tu\t1\n\tFlour, Feed and Grain\tSalt\t\t90@?1 00\tper bbl\tu\t0\n\tFlour, Feed and Grain\tWater lime\t\t1 35\t\tu\t1\n\tFlour, Feed and Grain\tKalsene plaster\t\t2 50\t\tu\t1\n\tFlour, Feed and Grain\tPlaster hair\t\t?30\tper bu\tu\t0\n\tFlour, Feed and Grain\tRye and oats\t\t60 30\t\tu\t0\n\tFlour, Feed and Grain\tNapoleon Mills Gem flour\t\t1 80\t\tu\t1\n\tFlour, Feed and Grain\tNapoleon Mills (graham?) flour\t\t1 20\t\tu\t0\n\tFlour, Feed and Grain\tBolted meal\tper sack\t40\t\tu\t1\n\tFlour, Feed and Grain\tMichigan salt\tper bbl\t90\t\tu\t1\n\tFlour, Feed and Grain\tCement\tper bbl\t1 85\t\tu\t1\n\tFlour, Feed and Grain\tPlaster\tper ton\t2 70\t\tu\t1\nN\tImage 1 (page 3) is a retail ad and image 3 (page 10) is a Chicago Inter Ocean editorial; neither is a market report. Market prices in the report are heavily garbled, and many rows are marked illegible (legible 0) rather than guessed. Per-unit words are often lost in OCR, so per_text is left empty where not legible.",
+ "usage": {
+  "prompt_tokens": 4477,
+  "completion_tokens": 5511,
+  "total_tokens": 9988,
+  "cost": 0.0032032,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0032032,
+   "upstream_inference_prompt_cost": 0.0004477,
+   "upstream_inference_completions_cost": 0.0027555
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 4385,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 23.52,
+ "cost": 0.0032032,
+ "error": null,
+ "model": "anthropic/claude-haiku-5.5",
+ "id": "ML_sn84028296_18880531e1",
+ "extra": {},
+ "input": "ocr_text"
+}

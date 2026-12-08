@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.488 0.33 0.668 0.58\tL\tMEDINA MARKETS\tMedina\tCorrected every Thursday noon\t\tHeading and bbox estimated from the OCR position; OCR misreads of $ as S noted in the rows\n\t\tPrime Cattle\t\t$14.00\t\tu\t1\n\t\tCows\t\t$8.00 to $9.00\t\tu\t1\n\t\tBulls\t\t$6.00 to $9.00\t\tu\t1\n\t\tVeal Calves\t\t$14.00\t\tu\t1\n\t\tHogs\theavy\t$19.00\t\tu\t1\n\t\tHogs\theavy 1 oncers\t$?9.00\tlegible 0 (OCR \"$iy.uu\"; grade text unclear)\tu\t0\n\t\tPigs\t\t$18.00\t\tu\t1\n\t\tChoice Ewes\t\t$10.00\t\tu\t1\n\t\tLambs\t\t$12.00 to $14.00\t\tu\t1\n\t\tSpringers\t\t32\t\tu\t0\n\t\tFowls\t\t32\t\tu\t1\n\t\tButter\t\t30c to 45c\t\tb\t1\n\t\tEggs\t\t45c\t\tb\t1\n\t\tPotatoes\t\t$1.25\t\tb\t1\n\t\tBeans\tbushel\t26.00\t\tb\t0\n\t\tLard\tbest\t35c\tper pound\tb\t1\n\t\tWheat\t\t$2.50\t\tb\t1\n\t\tTimothy seed\t\t$5.50\t\ts\t1\n\t\tFlour\t\t$13.60\tper barrel\ts\t1\n\t\tFlour\t\tSUM\tper 1/4 barrel\ts\t0\n\t\tBran\t\t$2.65\tcwt\ts\t1\n\t\tMiddlings\t\t$2.80 to $3.20\tcwt\ts\t1\n\t\tChop\t\t$3.40\t\ts\t1\n\t\tScratch Grains\t\t$4.50\t\ts\t1\n\t\tChick Feed\t\t$5.50\tcwt\ts\t1\n\t\tBeef Scrap\t\t$6.00\tcwt\ts\t1\n\t\tCorn meal\t\t50c\tper 10 pounds\ts\t1\n\t\tGraham\t\t75c\tper 10 pounds\ts\t1\n\t\tCorn\t\t$2.00 to $2.10\tbushel\ts\t1\nN\tMedina report has section headings \"Grocers are buying\" (side b), \"Dealers are buying\" (side b) and \"Dealers are selling\" (side s). Garbled line \"(lata nn I\" between wheat and selling list is unreadable and omitted. Springers and Fowls prices printed without $ or unit. Hog grade \"neavy 1 oncers\" is OCR garble, probably a grade name, and its price is unreadable. Bbox is estimated from the region box.",
+ "usage": {
+  "prompt_tokens": 2358,
+  "completion_tokens": 2637,
+  "total_tokens": 4995,
+  "cost": 0.0015543,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0015543,
+   "upstream_inference_prompt_cost": 0.0002358,
+   "upstream_inference_completions_cost": 0.0013185
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1833,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 11.82,
+ "cost": 0.0015543,
+ "error": null,
+ "model": "anthropic/claude-haiku-5.5",
+ "id": "ML_sn84028262_19190530e1",
+ "extra": {},
+ "input": "ocr_text"
+}

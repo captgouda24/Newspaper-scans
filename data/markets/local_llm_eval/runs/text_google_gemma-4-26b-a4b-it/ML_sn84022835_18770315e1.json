@@ -1,22 +1,22 @@
 {
  "ok": true,
- "text": "P\t3 4\nR\t3\t0.56 0.79 0.40 0.79\tL\tWOLBACH'S\tHastings, Neb\t\t\n\t\tCorn\t \t20\t \tu\t1\n\t\tPotatoes\t \t40\t \tu\t1\n\t\tOats\t \t20\t \tu\t1\n\t\tBarley\t \t \tu\t1\n\t\tEggs\tper dozen\t08\t \tu\t1\n\t\tButter\tper pound\t15\t \tu\t1\n\t\tLard\t \t10\t \tu\t1\n\t\tOnions\tnet bushel\t75\t \tu\t1\n\t\tPrunes\t \t10\t \tu\t1\n\t\tApples\t \t1.00\t \tu\t1\n\t\tPeach\t \t1.00\t \tu\t1\n\t\tSugar\t \t1.00\t \tu\t1\n\t\tCoffee\t \t1.00\t \tu\t1\n\t\tRice\t \t1.00\t \tu\t1\n\t\tPrunes\t \t1.00\t \tu\t1\n\t\tBlackberries\t \t1.00\t \tu\t1\n\t\tCurrants\t \t1.00\t \tu\t1\n\t\tFlour\t \t1.00\t \tu\t1\n\t\tPrints\t \t9\tper yard\tu\t1\nR\t3\t0.56 0.79 0.40 0.79\tL\tCORRECTED WEEKLY BY G. GABUER.\tHastings, Neb\t\t\n\t\tWheat\tper bushel\t.80\t \tu\t1\nR\t4\t0.34 0.0 0.43 0.16\tD\tTHE MARKETS.\tChicago\t\t\t\nN\tImage 1 contains a dealer's buying list for Wolbach's in Hastings, Neb. Image 2-6 contain noisy OCR of distant markets (Chicago/Omaha) and are mostly unreadable.",
+ "text": "P\t1\nR\t1\t0.56 0.66 0.79 0.79\tL\tCORRECTED WEEKLY BY GABUER.\t\tHastings, Neb.\t\t\n\t\tWheat\tper bushel\t.80\tper bu\ts\t1\n\t\tCorn\t\"\t.20\tper bu\ts\t1\n\t\tPotatoes\t\"\t.40\tper bu\ts\t1\n\t\tOats\t\"\t.20\tper bu\ts\t1\n\t\tBarley\t\"\t.20\tper bu\ts\t1\n\t\tEggs\tper dozen\t.08\tper doz\ts\t1\n\t\tButter\tper pound\t.15\tper lb\ts\t1\n\t\tLard\t\"\t.10\tper lb\ts\t1\n\t\tOnions\tnet bushel\t.75\tper bu\ts\t1\n\t\tPrunes & apples\t10 for\t1.00\tper 10\ts\t1\n\t\tAsh Lake peaches\t5 lbs for\t1.00\tper 5 lb\ts\t1\n\t\tSugar, A\t1 lb for\t1.00\tper lb\ts\t1\n\t\tSugar, C\t1 lb for\t1.00\tper lb\ts\t1\n\t\tNew Orleans coffee\t3 lbs for\t1.00\tper 3 lb\ts\t1\n\t\tBeat Rio Coffee\t3 lbs for\t1.00\tper 3 lb\ts\t1\n\t\tRice\t1 lb for\t1.00\tper lb\ts\t1\n\t\tPrunes\t9 ft for\t1.00\tper 9 ft\ts\t1\n\t\tBlackberries\t6 ft for\t1.00\tper 6 ft\ts\t1\n\t\tCurrants\t8 ft for\t1.00\tper 8 ft\ts\t1\n\t\tTeas\tfrom 40 cts. to $ per lb.\tper lb\tu\t1\n\t\tMuslins\t10 to 15 per yard\tper yd\tu\t1\n\t\tDucks\tfrom 17 to 25 cts. per yard\tper yd\tu\t1\n\t\tPrints\t9 cents per yard\tper yd\tu\t1\nN\tOCR text is very noisy; prices for commodities like Wheat, Corn, etc. are estimated from noisy characters.",
  "usage": {
   "prompt_tokens": 3040,
-  "completion_tokens": 479,
-  "total_tokens": 3519,
-  "cost": 0.0003997,
+  "completion_tokens": 528,
+  "total_tokens": 3568,
+  "cost": 0.0002216808,
   "is_byok": false,
   "prompt_tokens_details": {
-   "cached_tokens": 960,
+   "cached_tokens": 0,
    "cache_write_tokens": 0,
    "audio_tokens": 0,
    "video_tokens": 0
   },
   "cost_details": {
-   "upstream_inference_cost": 0.0003997,
-   "upstream_inference_prompt_cost": 0.000256,
-   "upstream_inference_completions_cost": 0.0001437
+   "upstream_inference_cost": 0.0002216808,
+   "upstream_inference_prompt_cost": 0.000135432,
+   "upstream_inference_completions_cost": 8.62488e-05
   },
   "completion_tokens_details": {
    "reasoning_tokens": 0,
@@ -24,10 +24,10 @@
    "audio_tokens": 0
   }
  },
- "provider": "CoreWeave",
+ "provider": "Darkbloom",
  "finish": "stop",
- "seconds": 3.89,
- "cost": 0.0003997,
+ "seconds": 5.27,
+ "cost": 0.0002216808,
  "error": null,
  "model": "google/gemma-4-26b-a4b-it",
  "id": "ML_sn84022835_18770315e1",

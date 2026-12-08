@@ -1,11 +1,11 @@
 {
  "ok": true,
- "text": "P\t2 2\nN\tNo local market report appears in either region. Both are classified ads, legal notices, and strays. The fragments \"Produce, Bacon, Salt\" and \"Country Produce\" come from store advertisements, not price reports.",
+ "text": "P\t1 2\nN\tImage 1 is store and implement ads and legal notices. Image 2 has a grocery ad (\"Country Produce Bought and Sold\") and a sale notice. Neither is a market price report, so no local market rows were transcribed.",
  "usage": {
   "prompt_tokens": 2880,
-  "completion_tokens": 476,
-  "total_tokens": 3356,
-  "cost": 0.000526,
+  "completion_tokens": 344,
+  "total_tokens": 3224,
+  "cost": 0.00046,
   "is_byok": false,
   "prompt_tokens_details": {
    "cached_tokens": 0,
@@ -14,20 +14,20 @@
    "video_tokens": 0
   },
   "cost_details": {
-   "upstream_inference_cost": 0.000526,
+   "upstream_inference_cost": 0.00046,
    "upstream_inference_prompt_cost": 0.000288,
-   "upstream_inference_completions_cost": 0.000238
+   "upstream_inference_completions_cost": 0.000172
   },
   "completion_tokens_details": {
-   "reasoning_tokens": 400,
+   "reasoning_tokens": 261,
    "image_tokens": 0,
    "audio_tokens": 0
   }
  },
  "provider": "Claude Platform on AWS",
  "finish": "stop",
- "seconds": 3.16,
- "cost": 0.000526,
+ "seconds": 2.58,
+ "cost": 0.00046,
  "error": null,
  "model": "anthropic/claude-haiku-5.5",
  "id": "ML_sn82016419_18750611e1",

@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.352 0.637 0.135 0.323\tL\tTO DRAIN FARM WITH TILING.\tLeavenworth\tOctober 19, 1907\tTo Drain Farm With Tiling. Sam Ward, who lives near Tonganoxie, just across the county line in Leavenworth county, has undertaken to lay tile in such a way as to drain every part of his 200-acre farm, and ordered ten car loads of tiling. He expects to use all of this and possible to have to order two car lop.ds more. There will be 33,500 feet of the tiling when laid and the cost will be approximately f 2,800. Live Stock Prices Higher. Live stock prices are getting higher and higher all the time in Western Kansas, especially for horses and mules. Ivan Fisher who has a big sales stable at Fort Collins, Col., shipped a car of mares from Norton which cost 1 im an average of $195 per head. They are heavy animals weighing from 1,400 to 1,800 pounds each. Good mules are selling around the S2OO marl:. Anthony Favors Primary. Congressman D. R. Anthony of Leavenworth Las written to each state officer a personal letter in an attempt to learn whether or not the present state officials, who will undoubtedly be candidates for re-election, favor the nomination of the next republican state ticket by a direct primary. An thony is in favor of this plan and has so announced himself. Militia of 1864 to Meet. F. M. Gable of Lansing has issued a call for a meeting of the members of the Kansas State Militia of 18G4 at the National hotel in Leavenworth to consider action to be taken in se curiz* pensions for the members of the state militia who took in the tents forth the here the of town were kind. ties are in aster were and be of and 000, ed. W. dead\nN\tOCR is extremely noisy and fragmented; the text contains garbled words (\"1 im\", \"lop.ds\", \"S2OO marl:\", \"se curiz*\", \"tents forth the here the of town were kind\"). The only clear price data is for tiling ($2,800 total, approx $0.083/foot implied but not explicitly stated as a unit price) and mares ($195/head) and mules ($200/marl likely $200/mule). The \"Live Stock Prices Higher\" section is a news item, not a formal market report table, but contains specific local prices. No formal market table found.\nR\t1\t0.352 0.637 0.135 0.323\tL\tLEAVENWORTH LIVE STOCK REPORT\tLeavenworth\tOctober 19, 1907\tLive stock prices are getting higher and higher all the time in Western Kansas, especially for horses and mules. Ivan Fisher who has a big sales stable at Fort Collins, Col., shipped a car of mares from Norton which cost 1 im an average of $195 per head. They are heavy animals weighing from 1,400 to 1,800 pounds each. Good mules are selling around the S2OO marl:.\n\t\tMares\theavy\t195\tper head\tb\t1\n\t\tMules\tgood\t200\tper head\tb\t1",
+ "usage": {
+  "prompt_tokens": 1644,
+  "completion_tokens": 767,
+  "total_tokens": 2411,
+  "cost": 0.000235615,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000235615,
+   "upstream_inference_prompt_cost": 0.00013974,
+   "upstream_inference_completions_cost": 9.5875e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 4.95,
+ "cost": 0.000235615,
+ "error": null,
+ "model": "qwen/qwen3.5-9b",
+ "id": "ML_sn85032585_19071019e1",
+ "extra": {},
+ "input": "ocr_text"
+}

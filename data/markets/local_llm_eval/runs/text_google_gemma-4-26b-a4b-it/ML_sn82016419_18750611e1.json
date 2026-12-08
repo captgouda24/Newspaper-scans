@@ -1,11 +1,11 @@
 {
  "ok": true,
- "text": "P\t2\nN\tNo market reports found. The text contains advertisements for a grocer, a general merchant, and a legal notice of sale, but no specific local market price lists or distant market reports.",
+ "text": "P\t2\nN\tImage 1 contains a retail ad for glasses/lamps and a business notice for a milling company. Image 2 contains a legal notice for an estate sale, a grocery ad, and a notice for a buyer of country produce, but no specific market price reports.",
  "usage": {
   "prompt_tokens": 2160,
-  "completion_tokens": 44,
-  "total_tokens": 2204,
-  "cost": 0.000175338,
+  "completion_tokens": 60,
+  "total_tokens": 2220,
+  "cost": 0.0001491504,
   "is_byok": false,
   "prompt_tokens_details": {
    "cached_tokens": 0,
@@ -14,9 +14,9 @@
    "video_tokens": 0
   },
   "cost_details": {
-   "upstream_inference_cost": 0.000175338,
-   "upstream_inference_prompt_cost": 0.00016524,
-   "upstream_inference_completions_cost": 1.0098e-05
+   "upstream_inference_cost": 0.0001491504,
+   "upstream_inference_prompt_cost": 0.0001331424,
+   "upstream_inference_completions_cost": 1.6008e-05
   },
   "completion_tokens_details": {
    "reasoning_tokens": 0,
@@ -24,10 +24,10 @@
    "audio_tokens": 0
   }
  },
- "provider": "NextBit",
+ "provider": "Io Net",
  "finish": "stop",
- "seconds": 0.81,
- "cost": 0.000175338,
+ "seconds": 1.13,
+ "cost": 0.0001491504,
  "error": null,
  "model": "google/gemma-4-26b-a4b-it",
  "id": "ML_sn82016419_18750611e1",

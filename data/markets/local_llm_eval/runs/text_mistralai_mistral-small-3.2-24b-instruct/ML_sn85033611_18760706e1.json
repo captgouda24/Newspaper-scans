@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.531 0.735 0.69 1.0\tL\tDOWAGIAC PRICES CURKE1ST.\tDowagiac\tJune 28, '76\tCorrected weekly by Cooper & Mobhbb. Current price paid by dealers and shippers for the articles named when brought to market in good order.\n\t\tWheat White\t\t60@65\tper bushel\tb\t1\n\t\tWheat Red\t\t50@55\tper bushel\tb\t1\n\t\tOats\t\t28@31\tper bushel\tb\t1\n\t\tBeans\t\t50@75\tper bushel\tb\t1\n\t\tCorn Shelled\t\t35\tper bushel\tb\t1\n\t\tPotatoes new\t\t15\tper basket\tb\t1\n\t\tClover Seed\t\t80@85\tper bushel\tb\t1\n\t\tTimothy Seed\t\t76@200\tper bushel\tb\t1\n\t\tHides tire cn\t\t4\tper pound\tb\t1\n\t\tHides Dry\t\t10@12\tper pound\tb\t1\n\t\tSheep Pelts\t\t60@50\tper each\tb\t1\n\t\tApples Dried\t\t6\tper pound\tb\t1\n\t\tApples Green\t\t50\tper bushel\tb\t1\n\t\tButter\t\t12@14\tper pound\tb\t1\n\t\tLard\t\t12\tper pound\tb\t1\n\t\tTallow\t\t7\tper pound\tb\t1\n\t\tHams\t\t12\tper pound\tb\t1\n\t\tShoulders\t\t9\tper pound\tb\t1\n\t\tEggs\t\t10\tper dozen\tb\t1\n\t\tWood\t\t50\tper cord\tb\t1\n\t\tHay Extra\t\t50@100\tper ton\tb\t1\n\t\tCattle\t\t250@350\tper hundred lbs\tb\t1\n\t\tLive Hogs\t\t50@55\tper hundred\tb\t1\n\t\tHogs, per hundred\t60@90\tper hundred\tb\t1\nN\t\"Curke1st\" appears to be a typo for \"Current\" in the heading. \"Hides tire cn\" is unclear but likely \"Hides, tire, c/n\" (possibly \"Hides, tire, cured/natural\"). \"Hogs\" is repeated with a different price, possibly a separate grade.",
+ "usage": {
+  "prompt_tokens": 1669,
+  "completion_tokens": 575,
+  "total_tokens": 2244,
+  "cost": 0.0003602625,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0003602625,
+   "upstream_inference_prompt_cost": 0.0001877625,
+   "upstream_inference_completions_cost": 0.0001725
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 8.39,
+ "cost": 0.0003602625,
+ "error": null,
+ "model": "mistralai/mistral-small-3.2-24b-instruct",
+ "id": "ML_sn85033611_18760706e1",
+ "extra": {},
+ "input": "ocr_text"
+}

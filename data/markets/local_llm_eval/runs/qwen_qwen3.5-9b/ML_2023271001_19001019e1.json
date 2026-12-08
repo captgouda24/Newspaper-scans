@@ -1,11 +1,11 @@
 {
- "ok": false,
- "text": "",
+ "ok": true,
+ "text": "P\t7\nN\tNo market report found. The image contains a political article discussing the Republican party, Idaho's industries (lead mines, sheep, cattle), and the Spanish-American War. It mentions specific prices for sheep ($1.15 to $2.50) and cattle ($15 per head) within the text, but these are not formatted as a market report.",
  "usage": {
-  "prompt_tokens": 1689,
-  "completion_tokens": 16000,
-  "total_tokens": 17689,
-  "cost": 0.0041689,
+  "prompt_tokens": 1691,
+  "completion_tokens": 80,
+  "total_tokens": 1771,
+  "cost": 0.000153735,
   "is_byok": false,
   "prompt_tokens_details": {
    "cached_tokens": 0,
@@ -14,21 +14,21 @@
    "video_tokens": 0
   },
   "cost_details": {
-   "upstream_inference_cost": 0.0041689,
-   "upstream_inference_prompt_cost": 0.0001689,
-   "upstream_inference_completions_cost": 0.004
+   "upstream_inference_cost": 0.000153735,
+   "upstream_inference_prompt_cost": 0.000143735,
+   "upstream_inference_completions_cost": 1e-05
   },
   "completion_tokens_details": {
-   "reasoning_tokens": 16000,
+   "reasoning_tokens": 0,
    "image_tokens": 0,
    "audio_tokens": 0
   }
  },
- "provider": "Parasail",
- "finish": "length",
- "seconds": 153.46,
- "cost": 0.0041689,
- "error": "empty reply",
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 1.66,
+ "cost": 0.000153735,
+ "error": null,
  "model": "qwen/qwen3.5-9b",
  "id": "ML_2023271001_19001019e1",
  "extra": {}

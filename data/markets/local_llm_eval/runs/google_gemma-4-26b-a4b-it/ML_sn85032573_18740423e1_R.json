@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t2 3\nN\tImages contain news articles and advertisements, but no local or distant market reports for commodities.",
+ "usage": {
+  "prompt_tokens": 1481,
+  "completion_tokens": 26,
+  "total_tokens": 1507,
+  "cost": 9.47835e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 640,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 9.47835e-05,
+   "upstream_inference_prompt_cost": 8.88165e-05,
+   "upstream_inference_completions_cost": 5.967e-06
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "NextBit",
+ "finish": "stop",
+ "seconds": 0.99,
+ "cost": 9.47835e-05,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_sn85032573_18740423e1_R",
+ "extra": {}
+}

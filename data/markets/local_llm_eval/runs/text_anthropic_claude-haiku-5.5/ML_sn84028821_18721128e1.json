@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.53 0.02 0.68 0.20\tL\tMillersburg Market.\tMillersburg\tNov. 21, 1872 (OCR: \"Nov. Millersburg 21. Market. 1872.\")\t\tHeading and date are garbled in OCR; the market is local to the paper's town. Prices are heavily garbled, so most are marked illegible.\n\t\tFlour\t\t?.00a9\tper bbl\tu\t0\n\t\tWheat\tWhite\t?0a?.?\tper bu\tu\t0\n\t\tWheat\tRed\t?\tper bu\tu\t0\n\t\tCorn\tnew\t35a?\tper bu\tu\t0\n\t\tBarley\t\t?00\t\tu\t0\n\t\tOats\t\t50\t\tu\t1\n\t\tClover seed\t\t?\tper bu\tu\t0\n\t\tTimothy seed\t\t?.00a5\tper bu\tu\t0\n\t\tWhite flax seed\t\t1\t\tu\t0\n\t\tHay\t\t10.?0\tper ton\tu\t0\n\t\tDried peaches (pared)\t\t15\tper lb\tu\t1\n\t\tSalt\tbbl retail\t2.?0\tper bbl\tu\t0\n\t\tWood\t\t3?.00\tper cord\tu\t0\nR\t3\t0.53 0.24 0.68 0.36\tD\tCleveland Market.\tCleveland\tNov. 27, 1872\t\tBig city report; not transcribed. Same report also appears in the region of image 2.\nR\t3\t0.53 0.36 0.68 0.46\tD\tPittsburg Market.\tPittsburg\tNov. 27, 1872\t\tBig city report; not transcribed.\nR\t3\t0.53 0.46 0.68 0.57\tD\tNew York Market.\tNew York\tNov. 27, 1872\t\tBig city report; not transcribed.\nN\tThe Cleveland Market report appears in both image 2 and image 3 (duplicate region). The Cleveland Money Market report is a financial report and was skipped. Millersburg report is local and was transcribed with garbled prices marked illegible.",
+ "usage": {
+  "prompt_tokens": 4902,
+  "completion_tokens": 4346,
+  "total_tokens": 9248,
+  "cost": 0.0026632,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0026632,
+   "upstream_inference_prompt_cost": 0.0004902,
+   "upstream_inference_completions_cost": 0.002173
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3711,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 19.66,
+ "cost": 0.0026632,
+ "error": null,
+ "model": "anthropic/claude-haiku-5.5",
+ "id": "ML_sn84028821_18721128e1",
+ "extra": {},
+ "input": "ocr_text"
+}

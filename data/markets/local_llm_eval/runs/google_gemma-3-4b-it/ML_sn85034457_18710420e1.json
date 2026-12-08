@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.64 0.22 0.775 0.445\tL\tEATON P.O. OF MAIN & BEECH st.\tEaton\tCorrected Wednesday\t\t\n\t\tLocal Markets\t\n\t\tSugars, Bacon, Fish, Potatoes, Teas, and such articles as are found in a grocery and Provision Store\tN/A\tN/A\tN/A\tN/A\tu\t0\n\t\tButter, Eggs, etc., &c.\tN/A\tN/A\tN/A\tN/A\tu\t0\nN",
+ "usage": {
+  "prompt_tokens": 1143,
+  "completion_tokens": 139,
+  "total_tokens": 1282,
+  "cost": 7.105e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 7.105e-05,
+   "upstream_inference_prompt_cost": 5.715e-05,
+   "upstream_inference_completions_cost": 1.39e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 3.08,
+ "cost": 7.105e-05,
+ "error": null,
+ "model": "google/gemma-3-4b-it",
+ "id": "ML_sn85034457_18710420e1",
+ "extra": {}
+}

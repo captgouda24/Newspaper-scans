@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3 3\nR\t3\t0.47 0.64 0.60 0.79\tL\tMARKETS.\tChase\tAug. 28th, 1873\t\t\n\t\tFlour\t\t\t$9 50\t\tu\t1\n\t\tWheat\t\t\t1 75\t\tu\t1\n\t\tCorn\t\t\t70\t\tu\t1\n\t\tBarley\t\t\t80@90\t\tu\t1\n\t\tRye\t\t\t80\t\tu\t1\n\t\tOats\t\t\t40\t\tu\t1\n\t\tPotatoes\t\t\t62½\t\tu\t1\n\t\tClover Seed\t\t\t$6@6 25\t\tu\t1\n\t\tTimothy Seed\t\t\t4 50\t\tu\t1\n\t\tApples\tGreen\t1 00\t\tu\t1\n\t\tApples\tDried\t10c\t\tu\t1\n\t\tPork\t\t\t$19 ?bbl\t\tu\t1\n\t\tButter\t\t\t20\t\tu\t1\n\t\tEggs\t\t\t18\t\tu\t1\n\t\tShoulders\t\t\t12½\t\tu\t1\n\t\tMaple Sugar\t\t\t12½\t\tu\t1\n\t\tLard\t\t\t14\t\tu\t1\n\t\tTallow\t\t\t10\t\tu\t1\n\t\tFeathers\t\t\t1 25\t\tu\t1\n\t\tFeed\t\t\t1 60\t\tu\t1\n\t\tHay\t\t\t$20\t\tu\t1\n\t\tHides\t\t\t5@6½\t\tu\t1\n\t\tBeans\t\t\t$2 75\t\tu\t1\n\t\tCranberries\t\t\t12¼c ? quart\t\tu\t1\n\t\tOnions\t\t\t1 50\t\tu\t1\n\t\tShingles\t\t\t2 25@4 00\t\tu\t1\nN\tBoth images are overlapping crops of the same page-3 report; treated as local (Chase, Mich. is a small town, not a listed distant city). The per-unit glyph after the Pork and Cranberries prices is illegible and shown as ?.",
+ "usage": {
+  "prompt_tokens": 3234,
+  "completion_tokens": 3511,
+  "total_tokens": 6745,
+  "cost": 0.001458,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.001458,
+   "upstream_inference_prompt_cost": 0.00019404,
+   "upstream_inference_completions_cost": 0.00126396
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3030,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 18.26,
+ "cost": 0.001458,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn85026421_18730828e1",
+ "extra": {}
+}

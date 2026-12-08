@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.442 0.551 0.677 0.845\tL\tIndependence Markets.\tIndependence\t\t\n\t\tProduce\tWheat\tNo. 1\t44\tper bu\tu\t1\n\t\tProduce\tWheat\tSeed\t$1.10\tper bu\tu\t1\n\t\tProduce\tWheat\tMichigan White\t1.15\tper bu\tu\t1\n\t\tProduce\tCorn\t\t75\tper bu\tu\t1\n\t\tProduce\tOats\t\t18@25\tper bu\tu\t0\n\t\tProduce\tBarley\t\t75\tper bu\tu\t0\n\t\tProduce\tTimothy Seed\t\t$2.50\tper bu\tu\t0\n\t\tProduce\tPotatoes\t\t?\tper bu\tu\t0\n\t\tProduce\tBeans\t\t.75@1.00\tper bu\tu\t1\n\t\tProduce\tTallow\t\t.07\tlb\tu\t1\n\t\tProduce\tChickens\t\t?\teach\tu\t0\n\t\tProduce\tButter\t\t?\tlb\tu\t0\n\t\tProduce\tEggs\t\t?\tdoz\tu\t0\n\t\tProduce\tHides\tGreen\t.07\tlb\tu\t1\n\t\tProduce\tHides\tPelts\t.10\tlb\tu\t0\n\t\tProduce\tHides\tFlint\t?\tlb\tu\t0\n\t\tProduce\tHides\tSalted\t?\tlb\tu\t0\n\t\tProduce\tHides\tDeacon Skins\t?\tlb\tu\t0\nR\t1\t0.442 0.65 0.677 0.845\tL\tINDEPENDENCE LUMBER MARKET.\tIndependence\tCorrected by J. Kenton & Co.\t\t\n\t\tLumber\t1st Clear Dressed\t$30.00\tper M\tu\t0\n\t\tLumber\t2d Clear Dressed\t$13.00\tper M\tu\t1\n\t\tLumber\t1st Common Dressed\t$42.00\tper M\tu\t1\n\t\tLumber\tStock Board Dressed\t$38.00\tper M\tu\t1\n\t\tLumber\t2d Common Boards, rough\t$25.00\tper M\tu\t1\n\t\tLumber\tFencing, in feet\t$23.00\tper M\tu\t1\n\t\tLumber\tAll other lengths\t$22.00\tper M\tu\t1\n\t\tLumber\tFencing and Brush\t$20.00\tper M\tu\t1\n\t\tLumber\tScantling and Joist, 12, 14 and 16 feet\t$22.00\tper M\tu\t1\n\t\tLumber\tScantling 8 and 16 feet\t$24.00\tper M\tu\t0\n\t\tLumber\tNo. 1 Flooring\t$45.00\tper M\tu\t1\n\t\tLumber\tNo. 2 Flooring\t$37.00\tper M\tu\t0\n\t\tLumber\tNo. 1 Siding\t$28.00\tper M\tu\t1\n\t\tLumber\tNo. 2 Siding\t$25.00\tper M\tu\t1\n\t\tLumber\tNo. 1 Ceiling\t$35.00\tper M\tu\t0\n\t\tLumber\tNo. 2 Ceiling\t$30.00\tper M\tu\t0\n\t\tLumber\tStaves and Shingles\t$5.25\tper M\tu\t1\n\t\tLumber\tA No. 1 Shingles\t$6.00\tper M\tu\t0\n\t\tLumber\tPickets, flat\t$23.00\tper M\tu\t1\n\t\tLumber\tSquare\t$25.00\tper M\tu\t1\n\t\tLumber\tLath\t$4.00\tper M\tu\t1\nN\tIndependence, Iowa market report. Many prices in the produce section are illegible due to OCR noise. The lumber market is corrected by J. Kenton & Co.",
+ "usage": {
+  "prompt_tokens": 2341,
+  "completion_tokens": 950,
+  "total_tokens": 3291,
+  "cost": 0.00048246,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00048246,
+   "upstream_inference_prompt_cost": 0.00014046,
+   "upstream_inference_completions_cost": 0.000342
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "AkashML",
+ "finish": "stop",
+ "seconds": 5.09,
+ "cost": 0.00048246,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn84027186_18730418e1_R",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ },
+ "input": "ocr_text"
+}

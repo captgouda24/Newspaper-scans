@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\nR\t1\t0.846 0.547 0.990 0.600\tD\tST. LOUIS.\tSt. Louis\tApril 17\t\t\nR\t1\t0.846 0.600 0.990 0.626\tD\tNEW YORK MARKET.\tNew York\tApril 17\t\t\nR\t1\t0.846 0.626 0.990 0.657\tD\tCHICAGO MARKET.\tChicago\tApril 17\t\t\nR\t1\t0.846 0.657 0.990 0.673\tD\tCHICAGO LIVE STOCK MARKET.\tChicago\tApril 17\t\t\nR\t1\t0.846 0.673 0.990 0.709\tD\tNEW YORK MONEY MARKET.\tNew York\tApril 17\t\t\nR\t2\t0.854 0.737 0.981 0.794\tD\tNEW YORK STOCK MARKET.\tNew York\tApril 17\t\t\nR\t3\t0.854 0.835 0.978 0.989\tL\tCorrected by L. R. Yocbo & Co., Grocers.\tOttumwa\tApril 17, 1872\t\tDealer's weekly price list; place name in OCR reads \"OttvMWA\", taken as Ottumwa; figures almost wholly illegible in the OCR, so no prices copied.\n\t\tHides\tDry flint\t\t\tu\t0\n\t\tHides\tSalted\t\t\tu\t0\n\t\tHides\tGreen\t\t\tu\t0\n\t\tHides\tSalted\t\t\tu\t0\n\t\tHides\tPickled\t\t\tu\t0\n\t\tCalf skins\tGreen\t\t\tu\t0\n\t\tPelts\t\t\t\tu\t0\n\t\tBeeswax\t\t\t\tu\t0\n\t\tGrease\tRendered\t\t\tu\t0\n\t\tButter\t\t\t\tu\t0\n\t\tEggs\t\t\t\tu\t0\n\t\tLard\t\t\t\tu\t0\n\t\tTallow\t\t\t\tu\t0\n\t\tPotatoes\t\t\t\tu\t0\n\t\tHams\tSmoke cured\t\t\tu\t0\n\t\tHams\tCountry cured\t\t\tu\t0\n\t\tCheese\t\t\t\tu\t0\n\t\tPoultry\tLarge turkeys\t\t\tu\t0\n\t\tWheat\tWinter\t\t\tu\t0\n\t\tWheat\tSpring\t\t\tu\t0\n\t\tBuckwheat\t\t\t\tu\t0\n\t\tFlour\t\t\t\tu\t0\n\t\tCorn meal\t\t\t\tu\t0\n\t\tRye\t\t\t\tu\t0\n\t\tCorn\tIn the ear\t\t\tu\t0\n\t\tCorn\tShelled\t\t\tu\t0\n\t\tBarley\t\t\t\tu\t0\n\t\tOats\t\t\t\tu\t0\n\t\tTimothy seed\t\t\t\tu\t0\n\t\tClover\tCommon red\t\t\tu\t0\n\t\tClover\tMammoth\t\t\tu\t0\nN\tLocal list is credited \"Corrected by L. R. Yocbo & Co., Grocers.\" with dateline \"OTTUMWA, April 17, 1872\" (place name badly garbled in OCR); treated as local because it is a dealer's weekly buying/pricing list for the paper's own town.\nN\tNearly every figure in that list is destroyed by the OCR (e.g. \"CLOVER common red .... 5,80\", \"do pickled .... 10\"); no digit could be trusted, so all rows carry legible 0 and no price_text.\nN\tFirst line of the list reads only as \"M^OR-»nae*\" (possibly \"MESS Pork\") and two later lines read \"aHOG iJIKlia-Countj / Sugar cured\" and \"AT\"FIJBP—areen |l bbl\"; all three were too corrupt to identify and were omitted.\nN\tThe same list also carried grocery and spirit lines (tea, sugar, coffee, syrups, gherkins, rum, brandy) which are not farm produce and were not transcribed.\nN\tDistant reports in the same column: St. Louis (flour, wheat, corn, oats, rye, barley, provisions, whisky, pork, bacon, lead; hogs $3.50@4.60), New York market, Chicago grain, Chicago live stock (cattle receipts 2555; hogs receipts 9220, 10c lower, range $4.20@5.50), New York money market (government coupons) and New York stock market by telegraph — all noted only, no rows.",
+ "usage": {
+  "prompt_tokens": 2946,
+  "completion_tokens": 13424,
+  "total_tokens": 16370,
+  "cost": 0.0050094,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0050094,
+   "upstream_inference_prompt_cost": 0.00017676,
+   "upstream_inference_completions_cost": 0.00483264
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 12386,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 65.31,
+ "cost": 0.0050094,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn84027352_18720418e1",
+ "extra": {},
+ "input": "ocr_text"
+}

@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t2\nR\t2\t0.657 0.75 0.784 0.85\tL\tOskaloosa Market..\tOskaloosa\tWednesday, Dec. 1880\t\t\n\t\tGrain\tWheat—milling\t75\tper bu\tu\t1\n\t\tGrain\tWheat—Shippers\t70@80\tper bu\tu\t1\n\t\tGrain\tOats—White\t25\tper bu\tu\t1\n\t\tGrain\tOats—Black\t25\tper bu\tu\t1\n\t\tGrain\tBuckwheat\t75\tper bu\tu\t1\n\t\tGrain\tTimothy Hay\t?\tper bu\tu\t0\n\t\tGrain\tClover Hay\t?\tper bu\tu\t0\n\t\tProduce, Vegetables, and Fruit\tEggs\t?\tper doz\tu\t0\n\t\tProduce, Vegetables, and Fruit\tBeans\t?\tper bu\tu\t0\n\t\tProduce, Vegetables, and Fruit\tCheese\t?\tper lb\tu\t0\n\t\tProduce, Vegetables, and Fruit\tPotatoes\t30@40\tper bu\tu\t1\n\t\tProduce, Vegetables, and Fruit\tOnions\t?\tper bu\tu\t0\n\t\tProduce, Vegetables, and Fruit\tApples\t?\tper bu\tu\t0\n\t\tFlour, Feed, Etc.\tBest Kansas brands\t?\tper bu\tu\t0\n\t\tFlour, Feed, Etc.\tMahaska new wheat\t4.00@4.80\tper bu\tu\t1\n\t\tFlour, Feed, Etc.\tGraham Flour\t8.00\tper bu\tu\t1\n\t\tFlour, Feed, Etc.\tCorn Meal\t70@80\tper bu\tu\t1\n\t\tFlour, Feed, Etc.\tCrushed Feed\t7.50\tper bu\tu\t1\nR\t2\t0.85 0.85 0.95 0.95\tL\tOskaloosa Live Stock Market\tOskaloosa\t\tCorrected weekly by Johnson & Hawkins.\n\t\tLIVE STOCK\tCattle—Steers\t20@24.00\tper cwt\tu\t1\n\t\tLIVE STOCK\tCattle—Cows\t20@22.75\tper cwt\tu\t1\n\t\tLIVE STOCK\tHogs\t3.50@4.00\tper cwt\tu\t1\nR\t2\t0.85 0.85 0.95 0.95\tD\tChicago Markets\tChicago\tWednesday, December 1880\t\t\nN\tThe Chicago report is distant. The Oskaloosa market is local.",
+ "usage": {
+  "prompt_tokens": 2305,
+  "completion_tokens": 611,
+  "total_tokens": 2916,
+  "cost": 0.0004138,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0004138,
+   "upstream_inference_prompt_cost": 0.0002305,
+   "upstream_inference_completions_cost": 0.0001833
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "CoreWeave",
+ "finish": "stop",
+ "seconds": 3.47,
+ "cost": 0.0004138,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_sn84027329_18801230e1",
+ "extra": {},
+ "input": "ocr_text"
+}

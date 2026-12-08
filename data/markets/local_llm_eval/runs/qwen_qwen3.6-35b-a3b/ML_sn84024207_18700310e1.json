@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "\n\nP\t3 3 4\nR\t3\t0.50 0.75 0.60 0.87\tD\tCincinnati Market.\tCincinnati\tMarch 7.\nR\t3\t0.49 0.38 0.60 0.50\tL\tLancaster Markets.\tLancaster\t\t\n\t\tFlour\t\tbbl.\t$6 00@6 40\t\tu\t1\n\t\tWheat\t\tbu.\t95@1 00\t\tu\t1\n\t\tCorn\t\t\"\t55@60\t\tu\t1\n\t\tRye\t\t\"\t65@70\t\tu\t1\n\t\tBarley\t\t\"\t100@110\t\tu\t1\n\t\tOats\t\t\"\t40\t\tu\t1\n\t\tPotatoes\tnew\t\"\t50@60\t\tu\t1\n\t\tOnions\t\t\"\t60a80\t\tu\t1\n\t\tButter\t\tlb.\t28@30\t\tu\t1\n\t\tLard\t\t\"\t16@18\t\tu\t1\n\t\tHams\t\t\"\t18@20\t\tu\t1\n\t\tSides\t\t\"\t16@12\t\tu\t1\n\t\tShoulders\t\t\"\t15@10\t\tu\t1\n\t\tTallow\t\t\"\t8 1/2 @ 9\t\tu\t1\n\t\tEggs\t\tdoz.\t15\t\tu\t1\n\t\tHay\t\tton\t10\t\tu\t1\n\t\tDried Apples\tlb.\t-\t\tu\t1\n\t\tPeaches\t\t\"\t10\t\tu\t1\nR\t3\t0.49 0.52 0.60 0.56\tD\tNew York Cattle Market.\tNew York\tMarch 7.\nN\tSides and Shoulders prices appear reversed (High@Low).",
+ "usage": {
+  "prompt_tokens": 3349,
+  "completion_tokens": 14589,
+  "total_tokens": 17938,
+  "cost": 0.013200975,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.013200975,
+   "upstream_inference_prompt_cost": 0.000391833,
+   "upstream_inference_completions_cost": 0.012809142
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 14140,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 46.33,
+ "cost": 0.013200975,
+ "error": null,
+ "model": "qwen/qwen3.6-35b-a3b",
+ "id": "ML_sn84024207_18700310e1",
+ "extra": {}
+}

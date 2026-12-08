@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t2\nR\t2\t0.68 0.32 0.98 0.46\tL\tTHURSDAY MARKETS\tBeatrice\t\t\tDealer buying list; town taken from Beatrice ad naming Claussen Produce Co.\n\tBlack Bros.\tWheat\tnew\t82c\t\tu\t1\n\tBlack Bros.\tWheat\told\t86c\t\tu\t1\n\tBlack Bros.\tCorn\tyellow\t43c\t\tu\t1\n\tBlack Bros.\tCorn\twhite and mixed\t40c\t\tu\t1\n\tBlack Bros.\tOats\t\t35c\t\tu\t1\n\tClaussen Produce Co.\tRoosters\told\t6c\t\tu\t1\n\tClaussen Produce Co.\tCream\t\t28c\t\tu\t1\n\tClaussen Produce Co.\tEggs\t\t15c\t\tu\t1\n\tClaussen Produce Co.\tHens\t\t15c\t\tu\t1\n\tClaussen Produce Co.\tSprings\t\t16c\t\tu\t1\n\tClaussen Produce Co.\tDucks\t\t10c\t\tu\t1\n\tClaussen Produce Co.\tGeese\t\t6c\t\tu\t1\n\tClaussen Produce Co.\tTurkeys\t\t26c\t\tu\t1\n\tCentral Co-Op. Creamery Co.\tDucks\t\t10c\t\tu\t1\n\tCentral Co-Op. Creamery Co.\tTurkeys\t\t26c\t\tu\t1\n\tCentral Co-Op. Creamery Co.\tHens\t\t15c\t\tu\t1\n\tCentral Co-Op. Creamery Co.\tBroilers\t\t16c\t\tu\t1\n\tCentral Co-Op. Creamery Co.\tCream\t\t28c\t\tu\t1\n\tCentral Co-Op. Creamery Co.\tEggs\t\t19c\t\tu\t1\n\tFurnished by Swift & Co.\tHens\t\t15c\t\tu\t1\n\tFurnished by Swift & Co.\tSprings\t\t16c\t\tu\t1\n\tFurnished by Swift & Co.\tEggs\t\t19c\t\tu\t1\n\tFurnished by Swift & Co.\tCream\t\t28c\t\tu\t1\n\tFurnished by Swift & Co.\tRoosters\told\t6c\t\tu\t1\n\tFurnished by Swift & Co.\tDucks\t\t10c\t\tu\t1\n\tFurnished by Swift & Co.\tRoosters\told\t6c\t\tu\t1\n\tFurnished by Swift & Co.\tGeese\t\t6c\t\tu\t1\n\tFurnished by Swift & Co.\tTurkeys\t\t26c\t\tu\t1\n\tBeiifrko OfeaioL'efy Co. (heading garbled)\tCream\tsweet\t38c\t\tu\t1\n\tBeiifrko OfeaioL'efy Co. (heading garbled)\tCream\tchurning\t28c\t\tu\t1\nR\t2\t0.68 0.44 0.98 0.48\tD\tOMAHA GRAIN (wheat, corn, oats)\tOmaha, Nebr.\tAug. 31\t\t\nR\t2\t0.68 0.48 0.98 0.51\tD\tOMAHA LIVE STOCK\tOmaha, Neb.\tAug. 31\t\t\nR\t2\t0.68 0.51 0.98 0.54\tD\tKANSAS CITY LIVE STOCK\tKansas City, Mo.\tAug. 31\t\t\nR\t2\t0.68 0.54 0.98 0.55\tD\tST. JOSEPH LIVE STOCK\tSt. Joseph, Mo.\tAug. 31\t\t\nR\t2\t0.68 0.55 0.98 0.59\tD\tCHICAGO (dateline only, no heading)\tChicago, Ill.\tAug. 31, 1922\t\nR\t2\t0.68 0.59 0.98 0.61\tD\tKANSAS CITY FUTURES\tKansas City\t\t\t\nR\t2\t0.68 0.62 0.98 0.63\tD\tKANSAS CITY CASH\tKansas City\t\t\t\nN\tImage 1 (same page) holds only news fragments and store/bank ads (incl. a Beatrice ad for Claussen Produce Co.) — no market report. Local list is headed \"THURSDAY MARKETS / LOCAL\"; no date or units printed. Claussen eggs read \"15c\" though other dealers print 19c; Claussen ducks price partly garbled in OCR (\"1®®\"), read as 10c. After the Swift & Co. list a second \"Old roosters 6c\" line appears with Geese and Turkeys — a dealer heading may have been lost in OCR. Last dealer heading is illegible in OCR (\"Beiifrko OfeaioL'efy Co.\").",
+ "usage": {
+  "prompt_tokens": 3585,
+  "completion_tokens": 9286,
+  "total_tokens": 12871,
+  "cost": 0.00355806,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00355806,
+   "upstream_inference_prompt_cost": 0.0002151,
+   "upstream_inference_completions_cost": 0.00334296
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 8167,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 41.7,
+ "cost": 0.00355806,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn84020107_19220831e1",
+ "extra": {},
+ "input": "ocr_text"
+}

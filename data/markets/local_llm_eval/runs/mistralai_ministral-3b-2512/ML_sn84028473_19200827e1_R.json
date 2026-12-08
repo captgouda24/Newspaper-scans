@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.549 0.000 0.703 0.310\tD\tCANFIELD MARKET REPORT\tCanfield\tAugust 27, 1920\tPaying Prices\tLocal (distant hint: \"Canfield\" is a small town, but the image shows a distant city hint; likely local market report)\n\n\t\tEggs\t\t52c.\tb\t1\n\t\tButter\t\t55c.\tb\t1\n\t\tEggs\t\t60c.\ts\t1\n\t\tButter\t\t65c.\ts\t1\n\t\tButter, Elgin creamery\t75c.\ts\t1\n\t\tLemons\t\t40c dozen\ts\t1\n\t\tOranges\t\t50c and 80c dozen\ts\t1\n\t\tBananas\t\t15c lb.\ts\t1\n\t\tGrapefruit\t15c\ts\t1\n\t\tLard\t\t27c lb.\ts\t1\n\t\tHam\t\t45c\ts\t1\n\t\tBacon\t\t48c\ts\t1\n\t\tCheese; Swiss\t53c; cream\t45c\ts\t1\n\t\tEnglish walnuts\t50c lb.\ts\t1\n\t\tHoney\t\t35c and 40c box\ts\t1\n\t\tNavy beans\t13c\ts\t1\n\t\tChipped dried beef in bulk\t80c lb.\ts\t1\n\t\tCabbage\t2c lb.\ts\t1\n\t\tHoney, extracted\t25c lb.\ts\t1\n\t\tPotatoes\t50c and 65c peck\ts\t1\n\t\tCantaloupes\t4 for 25c\ts\t1\n\t\tTomatoes\t7c lb.\ts\t1\n\t\tWax beans\t15c lb.\ts\t1\n\t\tPeas (green)\t15c lb.\ts\t1\n\t\tApples\t10c lb.\ts\t1\n\t\tPeaches\t7c lb.\ts\t1\n\t\tCelery\t3 bunches for 10c\ts\t1\n\t\tOnion\t10c lb.\ts\t1\n\t\tSweet corn\t25c dozen\ts\t1\n\nN\tThe image shows a distant city hint in the bounding box but the content is clearly a local market report for Canfield, Ohio. The prices are local market prices for Canfield.",
+ "usage": {
+  "prompt_tokens": 2066,
+  "completion_tokens": 570,
+  "total_tokens": 2636,
+  "cost": 0.000206,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 640,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000206,
+   "upstream_inference_prompt_cost": 0.000149,
+   "upstream_inference_completions_cost": 5.7e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Mistral",
+ "finish": "stop",
+ "seconds": 2.51,
+ "cost": 0.000206,
+ "error": null,
+ "model": "mistralai/ministral-3b-2512",
+ "id": "ML_sn84028473_19200827e1_R",
+ "extra": {}
+}

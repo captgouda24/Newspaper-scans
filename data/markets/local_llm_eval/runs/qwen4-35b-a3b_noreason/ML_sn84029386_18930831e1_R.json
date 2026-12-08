@@ -1,0 +1,39 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.10 0.46 0.95 0.92\tL\tABILENE MARKETS.\tAbilene, Kas.\tAugust 31, 1893\t\t\n\t\tButter\tgood\t15 @ 20\tlb\tu\t1\n\t\tEggs\tper doz.\t10\tdoz\tu\t1\n\t\tYoung chickens\tper\t117c\tea\tu\t0\n\t\tTurkeys\tper lb\tsive...\t9\tlb\tu\t0\n\t\t?atoes\t\t?\t?\tu\t0\n\t\tFlour\tper\t1 80 @ 2 50\t?\tu\t1\n\t\tHogs\tper 100 lbs\t4 25 @ 4 50\t100 lbs\tu\t1\n\t\tCows\tper 100 lbs\t1 50 @ 2 30\t100 lbs\tu\t1\n\t\t?thers\tper 100 lbs\t2 50 @ 3 25\t100 lbs\tu\t0\n\t\tWheat\tNo. 2, soft\t46\tbu\tu\t1\n\t\tWheat\tNo. 3, soft\t42\tbu\tu\t1\n\t\tWheat\tNo. 2, hard\t45\tbu\tu\t1\n\t\tWheat\tNo. 3\t40\tbu\tu\t1\n\t\tCorn\t\t25\tbu\tu\t1\n\t\tRye\t\t30\tbu\tu\t1\n\t\tOats\t\t25\tbu\tu\t1\nN\tSeveral rows are partially illegible due to print quality or damage; specifically 'Young chickens', 'Turkeys', and the row starting with '?atoes' (possibly Potatoes) are marked illegible. The row 'Flour per' has a price but the unit is unclear. The row 'Oats' is partially cut off at the bottom but the price 25 is visible.",
+ "usage": {
+  "prompt_tokens": 1253,
+  "completion_tokens": 446,
+  "total_tokens": 1699,
+  "cost": 0.00023574,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00023574,
+   "upstream_inference_prompt_cost": 7.518e-05,
+   "upstream_inference_completions_cost": 0.00016056
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 4.5,
+ "cost": 0.00023574,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn84029386_18930831e1_R",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\nR\t2\t0.034 0.498 0.172 0.711\tL\tLOCAL MARKETS\tEmporia\t\t\"Corn 20 to 28 cts; wheat 45 to 60; oats 15 cts. only, to-day; butter 10 to 12, and eggs the same; new potatoes plenty at 40 cents per peck; green peas 80 cts per peck; strawberries nearly gone, not being sold below 30 cts, per quart.\"\t\n\tCorn\t\t20@28\tper bushel\tu\t1\n\tWheat\t\t45@60\tper bushel\tu\t1\n\tOats\t\t15\tper bushel\tu\t1\n\tButter\t\t10@12\tper pound\tu\t1\n\tEggs\t\t10@12\tper dozen\tu\t1\n\tNew potatoes\t\t40\tper peck\tu\t1\n\tGreen peas\t\t80\tper peck\tu\t1\n\tStrawberries\t\t30\tper quart\tu\t1\nN\tOCR is noisy on several prices: wheat range read as \"W to 00\" (interpreted as 45 to 60), butter as \"10 to 12jj\" (interpreted as 10 to 12 cents), strawberries as \"SActs\" (interpreted as 30 cents). Image 1 (page 1) is general news/editorial content with no market report. Image 3 (page 3) is a grocery store advertisement (Thomas & Jones), not a market report.",
+ "usage": {
+  "prompt_tokens": 2682,
+  "completion_tokens": 371,
+  "total_tokens": 3053,
+  "cost": 0.00029448,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00029448,
+   "upstream_inference_prompt_cost": 0.00016092,
+   "upstream_inference_completions_cost": 0.00013356
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 2.92,
+ "cost": 0.00029448,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn82016419_18760616e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ },
+ "input": "ocr_text"
+}

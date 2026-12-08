@@ -1,11 +1,11 @@
 {
  "ok": true,
- "text": "P\t5 8 8 8\nR\t8\t0.678 0.63 0.84 0.87\tL\tKnoxville Markets.\tKnoxville\tCorrected weekly\tCORRECTED WEEKLY BY RO KAFEL / LOW OKKKNLKK, OBOCKKS (OCR)\tHeading partly garbled (\"Knoxville Markft.\"); prices are OCR-damaged, many illegible. Same report appears in images 2 and 3. Location inferred from the Knoxville heading.\n\t\tApples\tdried\t11?\tper lb\tu\t0\n\t\tBeans\tNo. 1?\t$2 00@3 0?\tper bu\tu\t1\n\t\tButter\t\t?6\tper lb\tu\t0\n\t\tChickens\t\t?\tper doz\tu\t0\n\t\tCoffee\t\t?\tper lb\tu\t0\n\t\tFlour\t\t??\tper cwt\tu\t0\n\t\tHogs\t\t?\tper cwt\tu\t0\n\t\tMackerel\t\t8@?\tper lb\tu\t0\n\t\tMolasses\tSorghum\t50\tper gal\tu\t0\n\t\tPotatoes\tWhite\t?\tper bu\tu\t0\n\t\tTea\t\t?40\tper lb\tu\t0\nR\t8\t0.678 0.83 0.85 0.945\tD\tChicago Markets. Chicago grain report (WHEAT, CORN)\tChicago\t\tAug ?\t\tDistant city market (Chicago); grain report, no rows transcribed.\nN\tHeading \"Knoxville Markets\" and the price table are heavily garbled; the date of the Knoxville report is not legible. The Chicago heading date reads \"Aug. ?\" in OCR. Page 5 image is a store advertisement and was skipped.",
+ "text": "P\t5 8 8 8\nR\t8\t0.678 0.629 0.839 0.874\tL\tKnoxville Market.\tKnoxville\tCorrected weekly\tCorrected weekly by RO KAfEL, LOW OKKKNLKK, Grocers\tOCR is heavily garbled. Image 3 duplicates the same Knoxville list from image 2. Prices unreadable in many rows are marked legible 0.\n\t\tApples, dried\t\t11?\tper lb\tu\t0\n\t\tBeans\t\t2 00@3 ?0\tper bu\tu\t1\n\t\tBeeswax\t\t\tper lb\tu\t0\n\t\tButter\t\t16?\tper lb\tu\t0\n\t\tCheese\t\t\tper lb\tu\t0\n\t\tChickens\t\t?\tper doz\tu\t0\n\t\tCoffee\t\t\tper lb\tu\t0\n\t\tCoal oil\t\t\tper gal\tu\t0\n\t\tCoal\t\t\tper bu\tu\t0\n\t\tCement\t\t\tper bbl\tu\t0\n\t\tFish, Cod\t\t10?\tper lb\tu\t0\n\t\tMackerel\t\t8@1?\tper lb\tu\t0\n\t\tFish, White\t\t\tper lb\tu\t0\n\t\tFlour\t\t?\tper cwt\tu\t0\n\t\tFeathers\t\t\tper lb\tu\t0\n\t\tHides, Dry\t\t12\tper lb\tu\t1\n\t\tHay\t\t\tper ton\tu\t0\n\t\tHogs\t\t6?\tper cwt\tu\t0\n\t\tLard\t\t14?\tper lb\tu\t0\n\t\tMolasses, Sorghum\t\t50\tper gal\tu\t1\n\t\tSyrup\t\t\tper gal\tu\t0\n\t\tOnions\t\t\tper bu\tu\t0\n\t\tOats\t\t4?\tper bu\tu\t0\n\t\tPotatoes, White\t\t\tper bu\tu\t0\n\t\tRaisins\t\t8?\tper lb\tu\t0\nR\t8\t0.678 0.837 0.85 0.943\tD\tChicago Markets.\tChicago\tAug. ?\t\t\t\nN\tImage 1 (page 5) is an advertisement, not a market report. The Chicago report (image 4) is a grain market for a distant city, so only the heading is noted. Knoxville prices are mostly illegible OCR and several values are guesses marked with ?.",
  "usage": {
   "prompt_tokens": 4153,
-  "completion_tokens": 2656,
-  "total_tokens": 6809,
-  "cost": 0.0017433,
+  "completion_tokens": 2672,
+  "total_tokens": 6825,
+  "cost": 0.0017513,
   "is_byok": false,
   "prompt_tokens_details": {
    "cached_tokens": 0,
@@ -14,20 +14,20 @@
    "video_tokens": 0
   },
   "cost_details": {
-   "upstream_inference_cost": 0.0017433,
+   "upstream_inference_cost": 0.0017513,
    "upstream_inference_prompt_cost": 0.0004153,
-   "upstream_inference_completions_cost": 0.001328
+   "upstream_inference_completions_cost": 0.001336
   },
   "completion_tokens_details": {
-   "reasoning_tokens": 2112,
+   "reasoning_tokens": 1991,
    "image_tokens": 0,
    "audio_tokens": 0
   }
  },
  "provider": "Claude Platform on AWS",
  "finish": "stop",
- "seconds": 13.08,
- "cost": 0.0017433,
+ "seconds": 12.22,
+ "cost": 0.0017513,
  "error": null,
  "model": "anthropic/claude-haiku-5.5",
  "id": "ML_sn82015854_18750812e1",

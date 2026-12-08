@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3\nN\tImage 1 is a store advertisement (Hiram Shank & Son, Eaton, Ohio) that lists country produce bought at \"the highest market price\" but gives no prices. Not a market report.",
+ "usage": {
+  "prompt_tokens": 2156,
+  "completion_tokens": 246,
+  "total_tokens": 2402,
+  "cost": 0.0003386,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0003386,
+   "upstream_inference_prompt_cost": 0.0002156,
+   "upstream_inference_completions_cost": 0.000123
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 175,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 1.94,
+ "cost": 0.0003386,
+ "error": null,
+ "model": "anthropic/claude-haiku-5.5",
+ "id": "ML_sn85034457_18710420e1",
+ "extra": {}
+}

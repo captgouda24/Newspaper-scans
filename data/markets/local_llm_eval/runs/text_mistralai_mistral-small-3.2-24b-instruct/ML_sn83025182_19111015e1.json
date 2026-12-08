@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\n\nR\t1\t0.412 0.615 0.545 0.84\tD\tTHE MARKETS\tChicago\tOct. 14\tThe Grain Market.\tnote: distant market report (Chicago)\nR\t2\t0.657 0.647 0.96 1.0\tD\tCHICAGO LIVE STOCK.\tChicago\tOct. 14\tChicago Live Stock.\tnote: distant market report (Chicago)\nR\t2\t0.657 0.647 0.96 1.0\tD\tST. LOUIS HAY MARKET.\tSt. Louis\tOct. 14\tSt. Louis Hay Market.\tnote: distant market report (St. Louis)\nR\t2\t0.657 0.647 0.96 1.0\tL\tLOCAL GRAIN MARKET.\tKeokuk\tOct. 10\tLocal Grain Market.\tnote: local market (Keokuk)\n\t\tWheat\tNo. 2, red\t.83\tper bu\tb\t1\n\t\tWheat\tNo. 3, red\t.81\tper bu\tb\t1\n\t\tWheat\tNo. 2, hard\t.94\tper bu\tb\t1\n\t\tOats\twhite\t.42\tper bu\tb\t1\n\t\tOats\tmixed\t.40\tper bu\tb\t1\n\t\tCorn\t\t.61\tper bu\tb\t1\nR\t2\t0.657 0.647 0.96 1.0\tL\tLOCAL LIVE STOCK.\tKeokuk\tOct. 10\tLocal Live Stock.\tnote: local market (Keokuk)\n\t\tHogs\tgood butchers\t5.75\tper lb\tb\t1\n\t\tSheep\tbutchers\t3.50@4.00\tper lb\tb\t1\n\t\tLambs\t\t6.00@6.50\tper lb\tb\t1\n\t\tCalves\t\t5.00@6.00\tper lb\tb\t1\n\nN\tText of image 3 contains a distant market report (New York) but it is not transcribed as it is not a local or distant market report for commodities listed in the rules.",
+ "usage": {
+  "prompt_tokens": 3055,
+  "completion_tokens": 542,
+  "total_tokens": 3597,
+  "cost": 0.0005062875,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0005062875,
+   "upstream_inference_prompt_cost": 0.0003436875,
+   "upstream_inference_completions_cost": 0.0001626
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 7.97,
+ "cost": 0.0005062875,
+ "error": null,
+ "model": "mistralai/mistral-small-3.2-24b-instruct",
+ "id": "ML_sn83025182_19111015e1",
+ "extra": {},
+ "input": "ocr_text"
+}

@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.044 0.612 0.2 0.884\tD\tMARKETS.\tWhite Cloud, St. Joseph, St. Louis\t\t\t\nN\tOnly one image; the \"MARKETS.\" report lists three towns (White Cloud, St. Joseph, St. Louis) with no local-town designation, so recorded as distant. OCR is heavily garbled throughout the price table.",
+ "usage": {
+  "prompt_tokens": 1865,
+  "completion_tokens": 95,
+  "total_tokens": 1960,
+  "cost": 0.0001031,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0001031,
+   "upstream_inference_prompt_cost": 7.46e-05,
+   "upstream_inference_completions_cost": 2.85e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Venice",
+ "finish": "stop",
+ "seconds": 1.08,
+ "cost": 0.0001031,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn82015486_18700113e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ },
+ "input": "ocr_text"
+}

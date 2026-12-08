@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.815 0.163 0.937 0.217\tL\tWICHITA GRAIN\tWichita\tOpen, High, Low, Close, Today, Y'day\t\tWichita is taken as the paper's own town. Price-to-price fraction reading is uncertain; the Nov and Dec columns are read from the Today close and cash lines.\n\t\tWheat\tNov\t77?\tper bu\tu\t0\n\t\tWheat\tDec\t77?\tper bu\tu\t0\n\t\tWheat\tCash, December\t78⅛\tper bu\tu\t1\n\t\tWheat\tCash, puts\t77\tper bu\tu\t1\n\t\tCorn\tNov\t87?\tper bu\tu\t0\n\t\tCorn\tDec\t34?\tper bu\tu\t0\n\t\tCorn\tCash, December\t38⅜\tper bu\tu\t1\n\t\tOats\tNov\t22?\tper bu\tu\t0\n\t\tOats\tDec\t24?\tper bu\tu\t0\nR\t1\t0.815 0.218 0.937 0.232\tL\tWICHITA LIVE STOCK\tWichita\t(undated)\t\tWichita is taken as the paper's own town; a stock-yard report.\n\t\tHogs\t123 head sold\t4.65@5.02½\t\tu\t1\nR\t1\t0.815 0.060 0.940 0.106\tD\tKANSAS CITY\tKansas City\t\t\t\nR\t1\t0.815 0.109 0.937 0.123\tD\tCHICAGO GRAIN\tChicago\t\t\t\nR\t1\t0.815 0.127 0.937 0.141\tD\tST. LOUIS LIVE STOCK\tSt. Louis\t\t\t\nR\t1\t0.815 0.233 0.937 0.255\tD\tCHICAGO LIVE STOCK\tChicago\t\t\t\nN\tLiverpool, New York and Galveston cotton quotations (Cotton section, about y 0.144-0.161) are not transcribed; they are not local markets. Wichita Grain figures are partly illegible and marked legible 0.",
+ "usage": {
+  "prompt_tokens": 2376,
+  "completion_tokens": 4119,
+  "total_tokens": 6495,
+  "cost": 0.0022971,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0022971,
+   "upstream_inference_prompt_cost": 0.0002376,
+   "upstream_inference_completions_cost": 0.0020595
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3468,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 19.41,
+ "cost": 0.0022971,
+ "error": null,
+ "model": "anthropic/claude-haiku-5.5",
+ "id": "ML_sn84029696_19001013e1",
+ "extra": {}
+}

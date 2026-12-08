@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t5\nR\t5\t0.33 0.76 0.46 0.98\tL\tABILINE MARKETS.\tAbilene\tAugust 31, 1893\t\n\t\tButter\tgood\t15\t20\tper lb\tb\t1\n\t\tHogs\tper doz.\t10\t\tunspecified\t0\n\t\tYoung chickens per lb silver\t9\t\tunspecified\t0\n\t\tTurkeys per lb silver\t8\t\tunspecified\t0\n\t\tPork, per lb\t1.80\t2.50\tper lb\tb\t1\n\t\tEggs per 100 lbs\t4\t25\tper dozen\tunspecified\t0\n\t\tWheat, No. 2, soft\t46\t\tper bu\tb\t1\n\t\tWheat No. 3, soft\t45\t\tper bu\tb\t1\n\t\tWheat, No. 2, hard\t40\t\tper bu\tb\t1\n\t\tWheat, No. 3\t40\t\tper bu\tb\t1\n\t\tCorn\t25\t\tper bu\tb\t1\n\t\tHay\t\t2.05\tper cwt\tb\t1\nN\tPartial legibility in some price columns; some prices appear incomplete or unclear (e.g., \"per doz.\" for Hogs, \"per lb silver\" for chickens/turkeys).",
+ "usage": {
+  "prompt_tokens": 1453,
+  "completion_tokens": 327,
+  "total_tokens": 1780,
+  "cost": 0.0001204,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 640,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0001204,
+   "upstream_inference_prompt_cost": 8.77e-05,
+   "upstream_inference_completions_cost": 3.27e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Mistral",
+ "finish": "stop",
+ "seconds": 1.8,
+ "cost": 0.0001204,
+ "error": null,
+ "model": "mistralai/ministral-3b-2512",
+ "id": "ML_sn84029386_18930831e1_R",
+ "extra": {}
+}

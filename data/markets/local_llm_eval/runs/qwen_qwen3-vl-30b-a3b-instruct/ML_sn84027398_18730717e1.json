@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1\nN\tNo market report found in the provided image.",
+ "usage": {
+  "prompt_tokens": 1788,
+  "completion_tokens": 16,
+  "total_tokens": 1804,
+  "cost": 0.0002778,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0002778,
+   "upstream_inference_prompt_cost": 0.0002682,
+   "upstream_inference_completions_cost": 9.6e-06
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 0.97,
+ "cost": 0.0002778,
+ "error": null,
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "id": "ML_sn84027398_18730717e1",
+ "extra": {}
+}

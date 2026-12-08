@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.436 0.0 0.579 0.254\tD\tCleveland Market.\tCleveland\tJune 21\nR\t3\t0.436 0.0 0.579 0.254\tD\tNew York Market.\tNew York\tJune 21\nN\tPage 3 contains distant market reports for Cleveland and New York. No local market reports found.",
+ "usage": {
+  "prompt_tokens": 2336,
+  "completion_tokens": 104,
+  "total_tokens": 2440,
+  "cost": 0.000196,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000196,
+   "upstream_inference_prompt_cost": 0.0001752,
+   "upstream_inference_completions_cost": 2.08e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 1.56,
+ "cost": 0.000196,
+ "error": null,
+ "model": "mistralai/mistral-small-3.2-24b-instruct",
+ "id": "ML_sn84028490_18710622e1",
+ "extra": {}
+}

@@ -1,0 +1,46 @@
+{
+ "ok": true,
+ "text": "\n\n{\"market_report\": \"distant\", \"local_quarters\": [\"r1c2\"], \"confidence\": \"high\"}",
+ "usage": {
+  "prompt_tokens": 11075,
+  "completion_tokens": 5185,
+  "total_tokens": 16260,
+  "cost": 0.00240375,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00240375,
+   "upstream_inference_prompt_cost": 0.0011075,
+   "upstream_inference_completions_cost": 0.00129625
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 5157,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 58.68,
+ "cost": 0.00240375,
+ "error": null,
+ "verdict": {
+  "market_report": "distant",
+  "local_quarters": [
+   "r1c2"
+  ],
+  "confidence": "high"
+ },
+ "reasoning_tokens": 5157,
+ "model": "qwen/qwen3.5-9b",
+ "issue": "ML_sn85032490_18870308e1",
+ "page_seq": 1,
+ "page_id": "sn85032490_18870308_e1_s01",
+ "images": 5,
+ "extra": {}
+}

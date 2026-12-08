@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t3 4\nR\t3\t0.126 0.668 0.366 0.927\tL\tINDEPENDENCE MARKETS.\tIndependence\t\t\t\n\t\t3\t0.13 0.72 0.26 0.98\tL\tINDEPENDENCE MARKETS.\tIndependence\t\t\t\n\t\tWheat\t\t90@\tper bu\tb\t0\n\t\tCorn\t\t50\tper 100 lbs\tb\t0\n\t\tOats\t\t50\tper bu\tb\t0\n\t\tHay\t\t50@.75\tper ton\tb\t0\n\t\tRye\t\t.55\tper bu\tb\t0\n\t\tTimothy Seed\t\t2.00\tper bu\tb\t0\n\t\tClover Seed\t\t.00@.75\tper bu\tb\t0\n\t\tWool—Fleece Washed\t\t.30@.40\tper lb\tb\t0\n\t\tWool—Unwashed\t\t.25\tper lb\tb\t0\n\t\tLive Cattle\t\t4.50@5.00\tper cwt\tb\t0\n\t\tLive Hogs\t\t5.75@6.00\tper cwt\tb\t0\n\t\tHides—Green Pelts\t\t.07@.10\tper lb\tb\t0\n\t\tHides—Flint\t\t.12@.15\tper lb\tb\t0\n\t\tHides—Salted\t\t.07@.10\tper lb\tb\t0\n\t\tHides—Deacon Skins\t\t.30@.50\tper lb\tb\t0\n\t\tHides—Grubby and damaged\t\t2/3 price of good\tper cwt\tb\t0\nR\t4\t0.736 0.822 0.95 1.0\tD\tNEW ROUTE TO DES MOINES.\tDes Moines\t\t\t\nN\t3\tThe OCR text for the market report on page 3 is extremely noisy, with many prices appearing as garbled characters (e.g., \"90®\", \"SOcts\", \".SO\", \"50®. 75\", \"RVK (»55\", \"«.00f.7.50\", \"hM\"\", \"07?M.r()\", \"12' j^ .1-1\", \"074M*\", \"FLO UK V wt\", \"JtEANS\", \"FIRKIN JJUTTKR..•.\", \"BUGS\", \"Stock Board44\", \"Common Bourd.. rough\"). The transcription above represents the most likely intended values based on context and standard formatting of the era, but the original print is illegible in many spots.\nN\t4\tNo local market prices found on page 4; contains ads for a grocery house, railroad, and horse sale.",
+ "usage": {
+  "prompt_tokens": 4037,
+  "completion_tokens": 641,
+  "total_tokens": 4678,
+  "cost": 0.00042327,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00042327,
+   "upstream_inference_prompt_cost": 0.000343145,
+   "upstream_inference_completions_cost": 8.0125e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 4.52,
+ "cost": 0.00042327,
+ "error": null,
+ "model": "qwen/qwen3.5-9b",
+ "id": "ML_sn84027186_18750820e1",
+ "extra": {},
+ "input": "ocr_text"
+}

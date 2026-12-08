@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3 4 4 4 4 4\nR\t3\t0.27 0.62 0.40 0.97\tL\tRED CLOUD CURRENT MARKET REPORT.\tRed Cloud\tCorrected weekly by S. Garber.\t\t\n\t\tWheat\t\t.80\tper bushel\tu\t1\n\t\tCorn\t\t25\tper bushel\tu\t1\n\t\tPotatoes\t\t25\tper bushel\tu\t1\n\t\tOats\t\t20\tper bushel\tu\t1\n\t\tBarley\t\t25\tper bushel\tu\t1\n\t\tEggs\t\t05\tper dozen\tu\t1\n\t\tButter\t\t15\tper pound\tu\t1\n\t\tLard\t\t10\tper pound\tu\t1\n\t\tOnions\t\t75\tper bushel\tu\t1\n\t\tDried apples\t\t1 00\t10 lbs for\tu\t1\n\t\tSalt Lake peaches\t\t1 00\t5½ lbs for\tu\t1\n\t\tA Sugar\t\t1 00\t6½ lbs for\tu\t1\n\t\tC Sugar\t\t1 00\t7 lbs for\tu\t1\n\t\tNew Orleans sugar\t\t1 00\t8 lbs for\tu\t1\n\t\tBest Rio Coffee\t\t1 00\t3¼ lbs for\tu\t1\n\t\tRice\t\t1 00\t9 lbs for\tu\t1\n\t\tPrunes\t\t1 00\t9 lbs for\tu\t1\n\t\tBlackberries\t\t1 00\t6 lbs for\tu\t1\n\t\tCurrants\t\t1 00\t8 lbs for\tu\t1\n\t\tTeas\t\t40 cts. to $1.00\tper lb\tu\t1\n\t\tMuslins\t\t10 to 12\tper yard\tu\t1\n\t\tDucks\t\t17 to 25 cts.\tper yard\tu\t1\n\t\tPrints\t\t9 cents\tper yard\tu\t1\nR\t4\t0.315 0.04 0.458 0.085\tD\tTHE MARKETS.\tNew York\t\t\t\nR\t4\t0.315 0.085 0.458 0.13\tD\tTHE MARKETS.\tChicago\t\t\t\nR\t4\t0.315 0.13 0.458 0.17\tD\tTHE MARKETS.\tSt. Louis\t\t\t\nR\t4\t0.315 0.17 0.458 0.21\tD\tTHE MARKETS.\tCincinnati\t\t\t\nR\t4\t0.315 0.20 0.458 0.225\tD\tTHE MARKETS.\tMilwaukee\t\t\t\nR\t4\t0.315 0.22 0.458 0.245\tD\tTHE MARKETS.\tDes Moines\t\t\t\nN\tPage 3 local Red Cloud report is a general market table that also lists groceries and dry goods (sugar, coffee, tea, muslins, ducks, prints); transcribed as printed. Page 4 \"THE MARKETS.\" gives distant city quotations (New York, Chicago, St. Louis, Cincinnati, Milwaukee, Des Moines); noted only, no rows.",
+ "usage": {
+  "prompt_tokens": 5117,
+  "completion_tokens": 3572,
+  "total_tokens": 8689,
+  "cost": 0.00159294,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00159294,
+   "upstream_inference_prompt_cost": 0.00030702,
+   "upstream_inference_completions_cost": 0.00128592
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2820,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 14.41,
+ "cost": 0.00159294,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn84022835_18770315e1",
+ "extra": {}
+}

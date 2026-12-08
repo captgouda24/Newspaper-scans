@@ -1,0 +1,39 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\nR\t1\t0.29 0.37 0.99 0.80\tD\tLive Stock Markets.\tCincinnati\tAug. 21\t\t\nR\t2 3\t0.72 0.10 0.86 0.37\tL\tGallipolis Prices Current.\tGallipolis\tweek ending Aug. 25, 1875\tCorrected weekly by D. S. FORD.\t\n\tBuying\tWheat\tred\t1 40@0 00\tper bush.\tb\t1\n\tBuying\tWheat\twhite\t1 50@0 00\tper bush.\tb\t1\n\tBuying\tCorn\t\t70@80\t\tb\t1\n\tBuying\tRye\t\t1 30@0 00\t\tb\t1\n\tBuying\tBarley\t\t1 15@0 00\t\tb\t1\n\tBuying\tSugar Cane Seed\t\t25\tper bush.\tb\t1\n\tBuying\tOats\t\t45@50\t\tb\t1\n\tBuying\tFlaxseed\t\t1 75\t\tb\t1\n\tBuying\tFlour\t\t3 75@4 25\tcwt\tb\t1\n\tBuying\tBuckwheat flour\t\t....\tcwt\tb\t1\n\tBuying\tCorn Meal\t\t80\tbush\tb\t1\n\tBuying\tPotatoes\t\t40@50\tbush\tb\t1\n\tBuying\tWhite Beans\t\t1 50@1 75\t\tb\t1\n\tBuying\tDried Apples\t\t1 00@1 50\tbush\tb\t1\n\tBuying\tPeaches\t\t2 00@2 50\tbush\tb\t1\n\tBuying\tFeathers\t\t50\tlb\tb\t1\n\tBuying\tButter\t\t18 to 20\t\tb\t1\n\tBuying\tEggs\t\t10@12½\tdoz\tb\t1\n\tBuying\tBacon Hams\t\t14@00\t\tb\t1\n\tBuying\tBacon Sides\t\t14@00\t\tb\t1\n\tBuying\tBacon Shoulders\t\t12@15\t\tb\t1\n\tBuying\tHay\t\t14 00@16 00\tton\tb\t1\n\tBuying\tSorghum Molasses\t\t45@50\tgal\tb\t1\n\tBuying\tGreen Hides\t\t5 to 6\tlb\tb\t1\nN\tImage 1: Cincinnati live-stock market report (distant city) is narrative prose with price ranges embedded in text, not a tabular list; rows left empty per rules. Image 3 overlaps Image 2 (same Gallipolis Prices Current table); rows transcribed once. Retail Prices section in Images 2–3 is store retail pricing, skipped per rules.",
+ "usage": {
+  "prompt_tokens": 3469,
+  "completion_tokens": 672,
+  "total_tokens": 4141,
+  "cost": 0.00045006,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00045006,
+   "upstream_inference_prompt_cost": 0.00020814,
+   "upstream_inference_completions_cost": 0.00024192
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Io Net",
+ "finish": "stop",
+ "seconds": 4.31,
+ "cost": 0.00045006,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn85038121_18750826e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ }
+}

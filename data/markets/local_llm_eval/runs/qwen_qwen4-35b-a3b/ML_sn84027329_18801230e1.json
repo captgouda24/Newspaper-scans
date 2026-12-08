@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t2\nR\t2\t0.15 0.07 0.86 0.47\tL\tOskaloosa Market.\tOskaloosa\tWednesday, Dec. 29, 1880.\tCorrected weekly by James McCulloch, proprietor Rock Island Elevator, Oskaloosa, Iowa.\tGrain, Produce and Flour/Feed sections in one column.\n\tGrain\tWheat\tmilling\t75\tper bu\tu\t1\n\tGrain\tWheat\tshipping\t70@80\tper bu\tu\t1\n\tGrain\tOats\tWhite\t25\tper bu\tu\t1\n\tGrain\tCorn\t\t25\tper bu\tu\t1\n\tGrain\tRye\t\t50\tper bu\tu\t1\n\tGrain\tBarley\t\t75\tper bu\tu\t1\n\tGrain\tTimothy Seed\t\t1 65\tper bu\tu\t1\n\tGrain\tClover Seed\t\t8 50\tper bu\tu\t1\n\tProduce\tEggs\t\t18@20\tper dos\tu\t1\n\tProduce\tButter\t\t18@20\t\tu\t1\n\tProduce\tCheese\t\t12@16\t\tu\t1\n\tProduce\tPotatoes\t\t30@40\tper bu\tu\t1\n\tProduce\tOnions\t\t60@1 20\t\tu\t1\n\tProduce\tApples\t\t30@50\t\tu\t1\n\tFlour, Feed, Etc.\tBest Kansas brands\t\t2 80@3 50\t\tu\t1\n\tFlour, Feed, Etc.\tMahaska co. new wheat\t\t2 00@2 80\t\tu\t1\n\tFlour, Feed, Etc.\tGraham Flour\t\t2 00\t\tu\t1\n\tFlour, Feed, Etc.\tCorn Meal\t\t70@80\tper bu\tu\t1\n\tFlour, Feed, Etc.\tChopped Feed\t\t75@85\t\tu\t1\nR\t2\t0.15 0.47 0.86 0.56\tL\tLIVE STOCK.\tOskaloosa\t\tOskaloosa Live Stock Market, corrected weekly by Johnson & Hawkins.\t\n\t\tCattle\tSteers\t3 20@4 00\t\tu\t1\n\t\tCattle\tCows\t2 00@2 75\t\tu\t1\n\t\tHogs\t\t3 50@4 00\t\tu\t1\nR\t2\t0.15 0.57 0.86 0.75\tD\tChicago Markets.\tChicago\tWednesday, December 29th 1880.\t\t\nN\tFirst Produce line unit 'per dos' suggests eggs; commodity partly unclear. Chicago report noted only as distant.",
+ "usage": {
+  "prompt_tokens": 1768,
+  "completion_tokens": 8916,
+  "total_tokens": 10684,
+  "cost": 0.00331584,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00331584,
+   "upstream_inference_prompt_cost": 0.00010608,
+   "upstream_inference_completions_cost": 0.00320976
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 8254,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Morph",
+ "finish": "stop",
+ "seconds": 90.0,
+ "cost": 0.00331584,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn84027329_18801230e1",
+ "extra": {}
+}

@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.792 0.033 0.936 0.282\tL\tThe Markets.\tMiami\tCorrected weekly by...\t\t\n\t\tBarley\t\t?\tper\tu\t1\n\t\tOats\t\t?\tper\tu\t1\n\t\tCorn shelled\t\t?\tper\tu\t1\n\t\tWheat\t\t?\tper\tu\t1\n\t\tWheat (white)\t\t1.15\tper\tu\t1\n\t\tWheat (red)\t\t1.15\tper\tu\t1\n\t\tWool\t\t?\tper\tu\t1\n\t\tPeaches (dried)\t\t?\tper\tu\t1\n\t\tApples (dried)\t\t?\tper\tu\t1\n\t\tBean\t\t1.50&4.00\tper\tu\t1\n\t\tOnions\t\t?\tper\tu\t1\n\t\tButter\t\t?\tper\tu\t1\n\t\tBrooms\t\t?\tper\tu\t1\n\t\tBeeswax\t\t?\tper\tu\t1\n\t\tCheese\t\t?\tper\tu\t1\n\t\tFlour (superfine)\t\t5.00\tper\tu\t1\n\t\tFlour (extra family)\t\t6.00\tper\tu\t1\n\t\tFish (mackerel)\t\t?\tper\tu\t1\n\t\tDried beef\t\t?\tper\tu\t1\n\t\tFlax Seed\t\t1.90\tper bu\t1\n\t\tTimothy\t\t4.00\tper bu\t1\n\t\tClover\t\t?\tper bu\t1\n\t\tWood\t\t4.00\tper Cord\t1\n\t\tCoal\t\t4.50\tper bu\t1\n\t\tHams\t\t?\tper\tu\t1\n\t\tShoulders\t\t?\tper\tu\t1\n\t\tLard\t\t?\tper\tu\t1\n\t\tHay\t\t?\tper\tu\t1\n\t\tSugar (refined)\t\t?\tper\tu\t1\n\t\tSugar (brown)\t\t?\tper\tu\t1\n\t\tMolasses\t\t?\tper\tu\t1\n\t\tCoffee\t\t?\tper\tu\t1\n\t\tTea\t\t?\tper\tu\t1\n\t\tSalt\t\t?\tper\tu\t1\n\t\tBran\t\t?\tper\tu\t1\n\t\tMiddlings\t\t?\tper\tu\t1\n\t\tBeef\t\t?\tper\tu\t1\n\t\tTallow\t\t?\tper\tu\t1\n\t\tPotatoes\t\t?\tper\tu\t1\n\t\tMeal\t\t1.10\tper\tu\t1\n\t\tChicken\t\t?\tper\tu\t1\n\t\tRice\t\t?\tper\tu\t1\n\t\tCoal Oil\t\t?\tper gal\t1\n\t\tWhiskey\t\t?\tper\tu\t1\n\t\tBourbon\t\t?\tper\tu\t1\n\t\tFeathers\t\t?\tper lb\t1\nN\tOCR is very noisy; many prices are illegible or contain symbols like '?' due to poor scan quality. Prices for commodities like Barley, Oats, and Corn are mostly unreadable.",
+ "usage": {
+  "prompt_tokens": 1853,
+  "completion_tokens": 678,
+  "total_tokens": 2531,
+  "cost": 0.00027532564,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 768,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00027532564,
+   "upstream_inference_prompt_cost": 9.443524e-05,
+   "upstream_inference_completions_cost": 0.0001808904
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Io Net",
+ "finish": "stop",
+ "seconds": 3.9,
+ "cost": 0.00027532564,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_sn85026309_18700713e1",
+ "extra": {},
+ "input": "ocr_text"
+}

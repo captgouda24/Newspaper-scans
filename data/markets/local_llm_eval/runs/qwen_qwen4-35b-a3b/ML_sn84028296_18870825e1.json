@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t2 4 5 5\nR\t5\t0.32 0.60 0.50 0.97\tL\tTHE MARKETS.\tNapoleon\tAug. 24, 1887.\tCorrected weekly by A. Bradley.\tMultiple correctors: Provision Mkt by A. Bradley, Meat Mkt by John Diemer, Flour/Feed/Grain by J. Koller, then H. Vock & Bro. Some prices cut at image edge.\n\tProvision Market\tApples\tgreen\t40@50\tper bu\tu\t1\n\tProvision Market\tApples\tdried\t3½\tper lb\tu\t1\n\tProvision Market\tBeeswax\t\t20\t\tu\t1\n\tProvision Market\tButter\t\t14@17\t\tu\t1\n\tProvision Market\tEggs\t\t12\tper dozen\tu\t1\n\tProvision Market\tHoney\t\t@12\t\tu\t1\n\tProvision Market\tLard\t\t7\t\tu\t1\n\tProvision Market\tOnions\t\t75@1 00\tper bunew\tu\t1\n\tProvision Market\tPotatoes\tNew\t50\t\tu\t1\n\tProvision Market\tBeans\t\t1 00@1 50\tper bu\tu\t1\n\tProvision Market\tSalt, Coarse Rock\t\t2 15\tper bbl\tu\t1\n\tProvision Market\tSalt, Common\t\t(per bbl)\tper bbl\tu\t0\n\tProvision Market\tSalt, Fine Table\t\t(per ack)\tper ack\tu\t0\n\tMeat Market\tPickled Pork\t\t8@10\t\tu\t0\n\tMeat Market\tSmoked Bacon\t\t10@12\t\tu\t1\n\tMeat Market\tSmoked Shoulders\t\t9\t\tu\t1\n\tMeat Market\tSmoked Hams\t\t11\t\tu\t1\n\tMeat Market\tBeef, front quarter\t\t@5\t\tu\t1\n\tMeat Market\tBeef, hind quarter\t\t@6\t\tu\t1\n\tMeat Market\tChickens, live\t4@5½ dressed\t\t\tu\t0\n\tMeat Market\tTurkeys, live\t6@7 dressed\t\t\tu\t0\n\tMeat Market\tDucks\t\t@5\tper lb\tu\t1\n\tMeat Market\tGeese\t\t50@60\teach\tu\t1\n\tMeat Market\tVeal calves\t\t3.50@8.00\t\tu\t1\n\tMeat Market\tSheep\t\t1.50@3.00\tper head\tu\t1\n\tMeat Market\tSpring lambs\t\t5@8\tper head\tu\t0\n\tMeat Market\tHides\tgreen\t\t\tu\t0\n\tMeat Market\tSheep pelts\t\t60@100\t\tu\t1\n\tMeat Market\tCorn beef\t\t8\tper lb\tu\t1\n\tFlour, Feed and Grain\tWheat\tNo. 2, Red\t68\t\tu\t0\n\tFlour, Feed and Grain\tRye\t\t41\t\tu\t0\n\tFlour, Feed and Grain\tCorn\t\t52\tper cwt new\tu\t0\nN\tPage 2 dealer ad \"Paid for Country Produce\" lists no prices; page 4 table is state livestock statistics (1886/1887), not market prices. Several prices in Meat/Grain sections are cut at the image edge and left blank.",
+ "usage": {
+  "prompt_tokens": 3346,
+  "completion_tokens": 6829,
+  "total_tokens": 10175,
+  "cost": 0.0026592,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0026592,
+   "upstream_inference_prompt_cost": 0.00020076,
+   "upstream_inference_completions_cost": 0.00245844
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 6045,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Morph",
+ "finish": "stop",
+ "seconds": 75.49,
+ "cost": 0.0026592,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn84028296_18870825e1",
+ "extra": {}
+}

@@ -1,11 +1,11 @@
 {
  "ok": true,
- "text": "P\t1\nR\t1\t0.496 0.729 0.674 0.961\tL\tBought and highest market prices paid\tDr. J. S. Twine, Nurse Brown, Mrs. Bl Hall, C. H. Walters\tMemorials Hospital, Special Attention Given to Gynecology Obstetrics and Children s Diseases.\nN\t1\tNot a market report; contains advertisements for physicians, nurses, and a hospital. No prices for farm produce, livestock, grain, hay, wood, hides, wool, poultry, or dairy are listed.",
+ "text": "P\t1\nR\t1\t0.496 0.729 0.674 0.961\tL\tHogs Bought and highest market prices paid\t\t\tNote: Ad for Dr. J. S. Twine and C. H. Walters regarding livestock buying; no specific commodity grades or table rows found in OCR text.\nN\t1\tOCR text is fragmented and contains no legible market table rows or specific price data for farm produce, livestock, or grain. The mention of \"Hogs\" is part of an advertisement header without associated price rows.",
  "usage": {
   "prompt_tokens": 1442,
-  "completion_tokens": 128,
-  "total_tokens": 1570,
-  "cost": 0.00013857,
+  "completion_tokens": 126,
+  "total_tokens": 1568,
+  "cost": 0.00013832,
   "is_byok": false,
   "prompt_tokens_details": {
    "cached_tokens": 0,
@@ -14,9 +14,9 @@
    "video_tokens": 0
   },
   "cost_details": {
-   "upstream_inference_cost": 0.00013857,
+   "upstream_inference_cost": 0.00013832,
    "upstream_inference_prompt_cost": 0.00012257,
-   "upstream_inference_completions_cost": 1.6e-05
+   "upstream_inference_completions_cost": 1.575e-05
   },
   "completion_tokens_details": {
    "reasoning_tokens": 0,
@@ -26,8 +26,8 @@
  },
  "provider": "PrimeIntellect",
  "finish": "stop",
- "seconds": 1.74,
- "cost": 0.00013857,
+ "seconds": 2.11,
+ "cost": 0.00013832,
  "error": null,
  "model": "qwen/qwen3.5-9b",
  "id": "ML_2010270504_19150528e1_R",

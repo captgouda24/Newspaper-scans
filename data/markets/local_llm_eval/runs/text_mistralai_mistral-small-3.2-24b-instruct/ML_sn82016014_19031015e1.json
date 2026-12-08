@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\nR\t1\t0.0 0.0 0.444 0.627\tD\tCHICAGO GRAIN\tChicago\tOct. 13\t\tnote: distant market report\nR\t1\t0.0 0.0 0.444 0.627\tD\tCHICAGO LIVE STOCK TRADE\tChicago\tOct. 15\t\tnote: distant market report\nR\t1\t0.0 0.0 0.444 0.627\tD\tCHICAGO LIVESTOCK MARKET\tChicago\tOct. 15\t\tnote: distant market report\nR\t1\t0.0 0.0 0.444 0.627\tD\tKANSAS CITY LIVESTOCK MARKET\tKansas City, Mo.\tOct. 15\t\tnote: distant market report\nR\t1\t0.0 0.0 0.444 0.627\tD\tKANSAS CITY PRODUCE MARKET\tKansas City\tOct. 15\t\tnote: distant market report\nR\t1\t0.0 0.0 0.444 0.627\tD\tST. LOUIS LIVESTOCK MARKET\tSt. Louis\tOct. 15\t\tnote: distant market report\nR\t1\t0.0 0.0 0.444 0.627\tD\tCHICAGO PRODUCE MARKET\tChicago\tOct. 15\t\tnote: distant market report\nR\t1\t0.0 0.0 0.444 0.627\tD\tNEW YORK BUTTER MARKET\tNew York\tOct. 15\t\tnote: distant market report\nR\t1\t0.0 0.0 0.444 0.627\tD\tNEW YORK COTTON MARKET\tNew York\tOct. 15\t\tnote: distant market report\nR\t1\t0.0 0.0 0.444 0.627\tD\tST. LOUIS WOOL MARKET\tSt. Louis, Mo.\tOct. 15\t\tnote: distant market report\nR\t2\t0.0 0.0 0.167 1.0\tD\tTOPEKA MARKET\tTopeka\tOct. 15\t\tnote: distant market report\nR\t3\t0.0 0.0 0.3 0.98\tD\tCHICAGO GRAIN\tChicago\tOct. 15\t\tnote: distant market report\nR\t3\t0.0 0.0 0.3 0.98\tD\tCHICAGO LIVESTOCK MARKET\tChicago\tOct. 15\t\tnote: distant market report\nR\t3\t0.0 0.0 0.3 0.98\tD\tKANSAS CITY LIVESTOCK MARKET\tKansas City, Mo.\tOct. 15\t\tnote: distant market report\nR\t3\t0.0 0.0 0.3 0.98\tD\tKANSAS CITY PRODUCE MARKET\tKansas City\tOct. 15\t\tnote: distant market report\nR\t3\t0.0 0.0 0.3 0.98\tD\tST. LOUIS LIVESTOCK MARKET\tSt. Louis\tOct. 15\t\tnote: distant market report\nR\t3\t0.0 0.0 0.3 0.98\tD\tCHICAGO PRODUCE MARKET\tChicago\tOct. 15\t\tnote: distant market report\nR\t3\t0.0 0.0 0.3 0.98\tD\tNEW YORK BUTTER MARKET\tNew York\tOct. 15\t\tnote: distant market report\nR\t3\t0.0 0.0 0.3 0.98\tD\tNEW YORK COTTON MARKET\tNew York\tOct. 15\t\tnote: distant market report\nR\t3\t0.0 0.0 0.3 0.98\tD\tST. LOUIS WOOL MARKET\tSt. Louis, Mo.\tOct. 15\t\tnote: distant market report\nR\t3\t0.0 0.0 0.3 0.98\tD\tTOPEKA MARKET\tTopeka\tOct. 15\t\tnote: distant market report\nN\tNo local market reports found in the provided OCR text. All market reports appear to be distant (Chicago, Kansas City, St. Louis, New York, Topeka).",
+ "usage": {
+  "prompt_tokens": 13390,
+  "completion_tokens": 1091,
+  "total_tokens": 14481,
+  "cost": 0.001494,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 960,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.001494,
+   "upstream_inference_prompt_cost": 0.0011667,
+   "upstream_inference_completions_cost": 0.0003273
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 44.65,
+ "cost": 0.001494,
+ "error": null,
+ "model": "mistralai/mistral-small-3.2-24b-instruct",
+ "id": "ML_sn82016014_19031015e1",
+ "extra": {},
+ "input": "ocr_text"
+}

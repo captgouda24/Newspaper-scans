@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nR\t2\t0.762 0.347 0.836 0.549\tL\tPAINESVILLE MARKET\tPainesville, Ohio\tJournal Office, Oct. 20, P. M.\t\tHeading \"COMMERCIAL. PAINESVILLE MARKET.\" with buying/selling columns; local market report for Painesville\n\t\tXX Spring Wheat Flour\t\t\t6 50\tper bbl\tu\t1\n\t\tXX Red Winter Flour\t\t\t7 00\tper bbl\tu\t1\n\t\tXXX Amber Flour\t\t\t8 00\tper bbl\tu\t1\n\t\tXXX White Flour\t\t\t9 00\tper bbl\tu\t1\n\t\tFive do Flour\t\t\t5 00\tper bbl\tu\t1\n\t\tGraham Flour\t\t\t4 00\tper cwt\tu\t1\n\t\tBuckwheat Flour\t\t\t5 00\tper cwt\tu\t1\n\t\tCorn Meal\t\t\t1 60\tper cwt\tu\t1\n\t\tChop Feed\t\t\t1 60\tper cwt\tu\t1\n\t\tSalt\t\t\t2 60\tper bbl\tu\t1\n\t\tNo. 1 Mackerel\t\t\t18 00\tper bbl\tu\t1\n\t\tNo. 1 White Fish\t\t\t6 50\tper bbl\tu\t1\n\t\tNo. 1 Trout\t\t\t8 40\tper ?\tu\t1\n\t\tPotatoes\t\t\t45?60\tper ?\tu\t1\n\t\tWhite Wheat, new\t\t\t1 40@1 50\tper bu\tu\t1\n\t\tRed Wheat\t\t\t1 30@1 40\tper bu\tu\t1\n\t\tRye\t\t\t?\tper bu\tu\t0\n\t\tCorn, shelled\t\t\t65?74\tper bu\tu\t1\n\t\tCorn, ear\t\t\t2 70\tper ?\tu\t1\n\t\tBuckwheat\t\t\t75?\tper ?\tu\t1\n\t\tOats\t\t\t37?43\tper ?\tu\t1\n\t\tButter\t\t\t22\tper lb\tu\t1\n\t\tLard\t\t\t10?14\tper lb\tu\t1\n\t\tCheese\t\t\t13?15\tper lb\tu\t1\n\t\tTallow\t\t\t6\tper lb\tu\t1\n\t\tChickens\t\t\t14?19\tper lb\tu\t1\n\t\tHams\t\t\t16\tper lb\tu\t1\n\t\tShoulders\t\t\t13\tper lb\tu\t1\n\t\tDressed Hogs\t\t\t5 00\tper ?\tu\t1\n\t\tBeef\t\t\t6 00?7 00\tper ?\tu\t1\n\t\tEggs\t\t\t20?\tper ?\tu\t1\n\t\tBeans\t\t\t1 20?2 00@2 25\tper ?\tu\t1\n\t\tDried Apples\t\t\t?\tper ?\tu\t0\n\t\tGreen Apples\t\t\t0 60?0 75\tper ?\tu\t1\n\t\tHay\t\t\t12 00\tper ?\tu\t1\n\t\tQuinces\t\t\t1 00?1 50@1 25?1 75\tper cwt\tu\t1\nR\t2\t0.726 0.252 0.864 0.764\tD\tCleveland\tCleveland\tOct. 20\t\t\t\nR\t2\t0.726 0.252 0.864 0.764\tD\tCincinnati\tCincinnati\tOct. 20\t\t\t\nR\t2\t0.726 0.252 0.864 0.764\tD\tToledo\tToledo\tOct. 20\t\t\t\nN\tOCR is heavily garbled throughout; many prices have uncertain digits marked with ?; some rows (Rye, Dried Apples) are too illegible to transcribe. The Painesville report has buying/selling columns but the OCR collapsed them into single values for most items. Cleveland, Cincinnati, and Toledo reports are distant market reports.",
+ "usage": {
+  "prompt_tokens": 3710,
+  "completion_tokens": 962,
+  "total_tokens": 4672,
+  "cost": 0.00056892,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00056892,
+   "upstream_inference_prompt_cost": 0.0002226,
+   "upstream_inference_completions_cost": 0.00034632
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Morph",
+ "finish": "stop",
+ "seconds": 11.06,
+ "cost": 0.00056892,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn84028193_18711021e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ },
+ "input": "ocr_text"
+}

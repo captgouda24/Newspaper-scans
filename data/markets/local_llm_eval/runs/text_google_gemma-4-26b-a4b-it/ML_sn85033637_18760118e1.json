@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t3 3\nR\t3\t0.74 0.75 0.93 0.87\tL\tMILWAUKEE MARKETS.\tMilwaukee\tJanuary 17\tFUH'ltr white wheat S) V SS... [truncated]\t\n\t\tWheat\twhite\t? ?\tper bu\tu\t1\n\t\tWheat\tred\t? ?\tper bu\tu\t1\n\t\tWheat\tNo. 1\t? ?\tper bu\tu\t1\n\t\tWheat\tNo. 1\t? ?\tper bu\tu\t1\n\t\tWheat\tRed\t? ?\tper bu\tu\t1\n\t\tOats\t? ?\t? ?\tper bu\tu\t1\n\t\tCorn\tshelled\t? ?\tper bu\tu\t1\n\t\tCorn\tears\t? ?\tper bu\tu\t1\n\t\tRye\t? ?\t? ?\tper bu\tu\t1\n\t\tTimothy\t? ?\t? ?\tper bu\tu\t1\n\t\tClover\t? ?\t? ?\tper bu\tu\t1\n\t\tHay\t? ?\t? ?\tper bu\tu\t1\n\t\tHay\t? ?\t? ?\tper bu\tu\t1\n\t\tButter\t? ?\t? ?\tper lb\tu\t1\n\t\tLard\t? ?\t? ?\tper lb\tu\t1\n\t\tEggs\t? ?\t? ?\tper doz\tu\t1\nR\t3\t0.75 0.19 0.87 0.26\tD\tTOLEDO BASKET.\tToledo\tJanuary 17\t' TOLEDO SIASKET. ... Corn selivs and highes st 4de.\t\n\t\tWheat\tHeady; amber\t? ?\tper bu\tu\t1\n\t\tWheat\tWhite-w beau scdve\t? ?\tper bu\tu\t1\n\t\tCorn\tnew mixed\t65c\tper bu\tu\t1\n\t\tCorn\tno grade\t57c\tper bu\tu\t1\n\t\tOats\t? ?\t47(347X6\tper bu\tu\t1\n\t\tHog\tdressed\t150\tper cwt\tu\t1\nN\tImage 1 contains a list of prices for Milwaukee (likely distant/major market) and Image 2 contains Toledo (distant). OCR is extremely noisy.",
+ "usage": {
+  "prompt_tokens": 2378,
+  "completion_tokens": 535,
+  "total_tokens": 2913,
+  "cost": 0.0002704275,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 896,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0002704275,
+   "upstream_inference_prompt_cost": 0.000147645,
+   "upstream_inference_completions_cost": 0.0001227825
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "NextBit",
+ "finish": "stop",
+ "seconds": 3.41,
+ "cost": 0.0002704275,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_sn85033637_18760118e1",
+ "extra": {},
+ "input": "ocr_text"
+}

@@ -1,11 +1,11 @@
 {
  "ok": true,
- "text": "P\t3\nN\tPage 3 text has no market price report. Near-misses: an item that Epstein & Co. paid out $1,100 for hides last Thursday (total only, no per-unit price), an item on farmers selling castor beans (no price), and an item on Mardin bringing two wagon loads of hides from Eureka (no price). Also the OCR is badly broken in this region, so the text may hide other items.",
+ "text": "P\t1\nN\tPage 3 region has only local news items and store ads. \"Epateln A Co. paid out eleven hundred dollars for hides last Thursday\" gives no per-unit price, and \"sell castor beans for a good cash price\" gives no price, so neither is transcribed.",
  "usage": {
   "prompt_tokens": 2299,
-  "completion_tokens": 384,
-  "total_tokens": 2683,
-  "cost": 0.0004219,
+  "completion_tokens": 299,
+  "total_tokens": 2598,
+  "cost": 0.0003794,
   "is_byok": false,
   "prompt_tokens_details": {
    "cached_tokens": 0,
@@ -14,20 +14,20 @@
    "video_tokens": 0
   },
   "cost_details": {
-   "upstream_inference_cost": 0.0004219,
+   "upstream_inference_cost": 0.0003794,
    "upstream_inference_prompt_cost": 0.0002299,
-   "upstream_inference_completions_cost": 0.000192
+   "upstream_inference_completions_cost": 0.0001495
   },
   "completion_tokens_details": {
-   "reasoning_tokens": 251,
+   "reasoning_tokens": 207,
    "image_tokens": 0,
    "audio_tokens": 0
   }
  },
  "provider": "Claude Platform on AWS",
  "finish": "stop",
- "seconds": 2.7,
- "cost": 0.0004219,
+ "seconds": 1.87,
+ "cost": 0.0003794,
  "error": null,
  "model": "anthropic/claude-haiku-5.5",
  "id": "ML_sn82016419_18740417e1_R",

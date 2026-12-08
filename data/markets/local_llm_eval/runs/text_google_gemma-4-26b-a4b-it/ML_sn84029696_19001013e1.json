@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t2\nR\t2\t0.794 0.10 0.956 0.344\tD\tCOMPLETE MARKET REPORTS\tChicago\t\tChicago. WHEAT Nr. J bard .. 75 e 75 CORN NT a. 2.. 41 a 41V OATS No. i. -St Treats Live Stock. BEEVES 4 0 4 5 PTOCKKRSAFKDEUS.... 4 IS SOUTHERN STEERS Cotton. Cpi!n4. Quit Liverpool .... 6 ll-UH New YorK.... .... 11a lte GslTdeton...., too WlcUlt Grain. Open. Hlgk. Low . TTKEAT ow TTi 76- DO OOKN \" Nov.... S74 3TVJ.' ST V4 34 OATS Nov , J2' 2'S' -u Deo an, 2 Calls, re \"asat: December.... TH'i, J7 Corn: December....... .3\tChicago\t\n\t\tWHEAT\tNo. J bard\t75\t75\tu\t1\n\t\tCORN\tNo. 2\t41\t41\tu\t1\n\t\tBEEVES\t-\t40\t45\tu\t1\n\t\tSTOCKYARDS\t-\t41\t5\tu\t1\n\t\tCotton\tLiverpool\t6 11-1/2\t-\tu\t1\n\t\tCotton\tNew York\t11a\t11a\tu\t1\n\t\tCotton\tGalveston\ttoo\t-\tu\t1\n\t\tWHEAT\tOpen\t76\t-\tu\t1\n\t\tOATS\tNov\t2'S'\t-\tu\t1\nR\t2\t0.794 0.10 0.956 0.344\tD\tCOMPLETE MARKET REPORTS\tWichita\t\tWichita Live Stock. HOGS. 123 fcwid eoIJ 4 65 4 s tair CATTLE ....\tWichita\t\n\t\tHOGS\t-\t4 65\t4 5\tu\t1\nR\t2\t0.794 0.10 0.956 0.344\tD\tCOMPLETE MARKET REPORTS\tClea...\t\tClea... Live Stock. BEES 14 5 COWS AND HEIFKUS o 34 4 e s STOCXEI?S & KEKDSRS..... i 4 50 TEXAS I; ED UEEVES 4 10 HOQS 5 18\tClea...\t\n\t\tBEEVES\t-\t14\t15\tu\t1\n\t\tCOWS AND HEIFERS\t-\t34\t45\tu\t1\n\t\tSTEERS & HEIFERS\t-\t4\t50\tu\t1\n\t\tTEXAS FEED BEEVES\t-\t4\t10\tu\t1\n\t\tHOGS\t-\t5\t18\tu\t1\nN\tOCR is very noisy; many commodity names and prices are garbled (e.g., \"PTOCKKRSAFKDEUS\", \"Cpi!n4\", \"eoIJ\"). Distant markets identified as Chicago, Wichita, and Clea... (likely Cleburne).",
+ "usage": {
+  "prompt_tokens": 1776,
+  "completion_tokens": 739,
+  "total_tokens": 2515,
+  "cost": 0.000322634,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 896,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000322634,
+   "upstream_inference_prompt_cost": 0.000123104,
+   "upstream_inference_completions_cost": 0.00019953
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 1.7,
+ "cost": 0.000322634,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_sn84029696_19001013e1",
+ "extra": {},
+ "input": "ocr_text"
+}

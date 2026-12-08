@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1\nN\tNo local market prices found in the provided OCR text. The text describes a clothing store (\"Goddards Handel\") and mentions items like \"Cloaks\", \"Newmarkets\", \"short wraps\", \"plush\", \"Aotrachan\", \"Overfrakke\" (coats), and \"Pelts\" (furs) with some price mentions (e.g., \"3, 50\", \"2.50\"), but these are retail prices for finished garments in a specific store, not a \"Local Market\" report for farm produce, livestock, grain, hay, wood, hides, wool, poultry, or dairy as defined by the rules. The text appears to be a translation or transcription of a Danish-language article about a department store.\nN\tNo market report found. Text is a retail store description.",
+ "usage": {
+  "prompt_tokens": 1650,
+  "completion_tokens": 176,
+  "total_tokens": 1826,
+  "cost": 0.00016225,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00016225,
+   "upstream_inference_prompt_cost": 0.00014025,
+   "upstream_inference_completions_cost": 2.2e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 1.66,
+ "cost": 0.00016225,
+ "error": null,
+ "model": "qwen/qwen3.5-9b",
+ "id": "ML_sn84024501_18861124e1",
+ "extra": {},
+ "input": "ocr_text"
+}

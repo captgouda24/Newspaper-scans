@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1\nN\tNo local market prices found in the provided OCR text. The text describes the \"Big Free Fair\" in Topeka, Kansas, listing various contests and exhibits (livestock, farm crops, etc.) but does not contain a table or list of current market prices for produce, livestock, grain, hay, wood, hides, wool, poultry, or dairy.\nN",
+ "usage": {
+  "prompt_tokens": 1524,
+  "completion_tokens": 83,
+  "total_tokens": 1607,
+  "cost": 0.000139915,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000139915,
+   "upstream_inference_prompt_cost": 0.00012954,
+   "upstream_inference_completions_cost": 1.0375e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 1.08,
+ "cost": 0.000139915,
+ "error": null,
+ "model": "qwen/qwen3.5-9b",
+ "id": "ML_sn84029690_19220831e1",
+ "extra": {},
+ "input": "ocr_text"
+}

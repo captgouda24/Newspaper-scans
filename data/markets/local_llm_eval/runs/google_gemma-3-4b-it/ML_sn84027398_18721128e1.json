@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.167 0.511 0.253 0.716\tL\tOSKALOOSA MARKETS.\tOskaloosa\tCorrected Wednesday\t\t\n\t\tMeat Markets\tNo information\tOskaloosa\t1872\tLocal\tnote\nR\t3\t0.475 0.694 0.686 0.93\tD\tCHICAGO GRAIN\tChicago\t\t\t\n\t\tWheat\tNo. 2\t85@95\tper bu\tb\t1\n\t\tOats\tNo. 2\t40@64\tper bu\tb\t1\n\t\tBarley\tNo. 2\t60@64\tper bu\tb\t1\n\t\tHog, Live\tNo. 1\t85@50\tper lb\tb\t1\n\t\tPotatoes\tNo. 1\t40@70\tper bu\tb\t1\nR\t3\t0.48 0.885 0.61 0.982\tL\tSTANWOOD, IOWA.\tStanwood\tNovember 27, 1872\t\t\n\t\tSpring wheat, No. 1\t$1.15\tper bu\tb\t1\n\t\tdo\tdo\t85@95\tper bu\tb\t1\n\t\tCorn in ear\t18 cts\tper bu\tb\t1\n\t\tShelled corn\t20 cts\tper bu\tb\t1\n\t\tOats\t12 cts\tper bu\tb\t1\n\t\tRye\t40 cts\tper bu\tb\t1\n\t\tBarley, No. 2\t35 cts\tper bu\tb\t1\n\t\tPotatoes\t83@50\tper bu\tb\t1\nN\tThe newspaper contains advertisements for pianos, tailors, meat markets, and various other goods and services.",
+ "usage": {
+  "prompt_tokens": 1788,
+  "completion_tokens": 432,
+  "total_tokens": 2220,
+  "cost": 0.0001326,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0001326,
+   "upstream_inference_prompt_cost": 8.94e-05,
+   "upstream_inference_completions_cost": 4.32e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 7.67,
+ "cost": 0.0001326,
+ "error": null,
+ "model": "google/gemma-3-4b-it",
+ "id": "ML_sn84027398_18721128e1",
+ "extra": {}
+}

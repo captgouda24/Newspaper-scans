@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3 4 5\nR\t1\t0.806 0.024 0.953 0.432\tL\tWICHITA MARKETS.\tWichita\t\tNUMBER 10.\t\tNote: \"Wichita Markets\" is a local market report for the town of Wichita.\n\t\tLive Stock\t\t$5 00@5 50\tper\t\tb\t1\n\t\tLive Stock\t\t$3 25@3 00\tper\t\tb\t1\n\t\tLive Stock\t\t$3 25@3 00\tper\t\tb\t1\n\t\tLive Stock\t\t$4 00@4 55\tper\t\tb\t1\n\t\tLive Stock\t\t$4 00@4 40\tper\t\tb\t1\n\t\tLive Stock\t\t$3 00@3 50\tper\t\tb\t1\n\t\tProduce\t\t80\tper bu\t\twholesale\t1\n\t\tProduce\t\t75\tper peck\t\twholesale\t1\n\t\tProduce\t\t12½\tper\t\twholesale\t1\n\t\tProduce\t\t13@18\tper\t\twholesale\t1\n\t\tProduce\t\t17\tper\t\twholesale\t1\n\t\tProduce\t\t10\tper\t\twholesale\t1\n\t\tProduce\t\t6\tper\t\twholesale\t1\n\t\tProduce\t\t3.50\tper lb\t\twholesale\t1\n\t\tProduce\t\t10\tper dozen\t\twholesale\t1\n\t\tProduce\t\t8\tper\t\twholesale\t1\n\t\tProduce\t\t14\tper\t\twholesale\t1\n\t\tProduce\t\t1 00\tper\t\twholesale\t1\n\t\tProduce\t\t1 20\tper\t\twholesale\t1\n\t\tProduce\t\t3 50\tper\t\twholesale\t1\n\t\tProduce\t\t2 65@2 90\tper\t\twholesale\t1\n\t\tProduce\t\t2 45@2 65\tper\t\twholesale\t1\n\t\tProduce\t\t2 00\tper\t\twholesale\t1\n\t\tProduce\t\t20@1\tper\t\twholesale\t1\n\t\tProduce\t\t86\tper\t\twholesale\t1\n\t\tProduce\t\t90\tper\t\twholesale\t1\n\t\tGrain\t\t90@95\tper\t\twholesale\t1\n\t\tGrain\t\t50@75\tper\t\twholesale\t1\n\t\tGrain\t\t21@32\tper\t\twholesale\t1\n\t\tGrain\t\t25@30\tper\t\twholesale\t1\n\t\tGrain\t\t35@40\tper\t\twholesale\t1\nR\t2\t0.81 0.415 0.95 0.58\tD\tST. LOUIS GRAIN AND PRODUCE.\tSt. Louis\tMay 29, 1884.\t\tNote: \"St. Louis\" is a distant market.\nR\t3\t0.81 0.54 0.95 0.62\tD\tST. LOUIS LIVE STOCK.\tSt. Louis\tMay 29, 1884.\t\tNote: \"St. Louis\" is a distant market.\nR\t4\t0.81 0.58 0.95 0.82\tD\tCHICAGO GRAIN AND PRODUCE.\tChicago\tMay 29, 1884.\t\tNote: \"Chicago\" is a distant market.\nR\t5\t0.81 0.78 0.95 0.88\tD\tCHICAGO LIVE STOCK.\tChicago\tMay 29, 1884.\t\tNote: \"Chicago\" is a distant market.\nN\tNote: The \"Wichita Markets\" section is a local market report for Wichita, Kansas. The other sections are distant market reports for St. Louis, Chicago, and other cities. The \"Markets by Telegraph\" section contains financial market data, not farm produce prices. The \"Receipts\" and \"Shipments\" sections are not market price reports. The \"Base Ball\" section is unrelated.",
+ "usage": {
+  "prompt_tokens": 4754,
+  "completion_tokens": 1018,
+  "total_tokens": 5772,
+  "cost": 0.0013239,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0013239,
+   "upstream_inference_prompt_cost": 0.0007131,
+   "upstream_inference_completions_cost": 0.0006108
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 32.91,
+ "cost": 0.0013239,
+ "error": null,
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "id": "ML_sn83045705_18840530e1",
+ "extra": {}
+}

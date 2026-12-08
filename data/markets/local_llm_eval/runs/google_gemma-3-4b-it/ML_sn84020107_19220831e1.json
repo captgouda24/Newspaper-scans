@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.03 0.763 0.192 0.97\tL\tOSKALOOSA MARKETS.\tOskaloosa\tCorrected Wednesday\t\t\n\t\tnote\tThis page contains advertisements and financial information, no market reports.\nN\nR\t2\t0.674 0.0 0.984 0.649\tD\tCHICAGO GRAIN\tChicago\t\t\t\n\t\tnote\tdistant hint: \"Chicago\" is a big city.\n",
+ "usage": {
+  "prompt_tokens": 1469,
+  "completion_tokens": 119,
+  "total_tokens": 1588,
+  "cost": 6.471e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 6.471e-05,
+   "upstream_inference_prompt_cost": 5.876e-05,
+   "upstream_inference_completions_cost": 5.95e-06
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 2.37,
+ "cost": 6.471e-05,
+ "error": null,
+ "model": "google/gemma-3-4b-it",
+ "id": "ML_sn84020107_19220831e1",
+ "extra": {}
+}

@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.602 0.433 0.898 0.768\tL\tLocal Market Report.\t\tCorrected every Thursday morning\tNa. 2 Wheat per bushel 90\nCorn per bushel ; 60\n1st grade flour per cwt 2 70\n2nd grade flour per cwt 2 60\nCorn meal per cwt , 1 70\nCorn chop per cwt 1 40\nBran per cwt 1 00\nShort per cwt 1 10\nLard per pound 15\nButter per pound 50\nEggs per dozen 14\nHens per pound 08\nRoosters, each 15\nHides per pound tf\nCattlf butchered 3'c\nHogs 8c\nSpring Chickens ... 10c\n\t\tWheat\tNo. 2\t90\tper bushel\tb\t1\n\t\tCorn\t\t60\tper bushel\tb\t1\n\t\tFlour\t1st grade\t2 70\tper cwt\tb\t1\n\t\tFlour\t2nd grade\t2 60\tper cwt\tb\t1\n\t\tCorn meal\t\t1 70\tper cwt\tb\t1\n\t\tCorn chop\t\t1 40\tper cwt\tb\t1\n\t\tBran\t\t1 00\tper cwt\tb\t1\n\t\tShort\t\t1 10\tper cwt\tb\t1\n\t\tLard\t\t15\tper pound\tb\t1\n\t\tButter\t\t50\tper pound\tb\t1\n\t\tEggs\t\t14\tper dozen\tb\t1\n\t\tHens\t\t8\tper pound\tb\t1\n\t\tRoosters\t\t15\teach\tb\t1\n\t\tHides\t\t?f\tper pound\tb\t0\n\t\tCattlf butchered\t3'c\t\t?\t0\n\t\tHogs\t\t8c\t\t?\t0\n\t\tSpring Chickens\t\t10c\t\t?\t0\nN\t\"tf\" and \"c\" in prices may be misread; \"Cattlf\" likely \"Cattle\"; \"Hogs 8c\" unclear if per pound or other unit; \"Spring Chickens ... 10c\" has ellipsis",
+ "usage": {
+  "prompt_tokens": 1795,
+  "completion_tokens": 546,
+  "total_tokens": 2341,
+  "cost": 0.0003657375,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0003657375,
+   "upstream_inference_prompt_cost": 0.0002019375,
+   "upstream_inference_completions_cost": 0.0001638
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 6.5,
+ "cost": 0.0003657375,
+ "error": null,
+ "model": "mistralai/mistral-small-3.2-24b-instruct",
+ "id": "ML_sn83040198_19100826e1",
+ "extra": {},
+ "input": "ocr_text"
+}

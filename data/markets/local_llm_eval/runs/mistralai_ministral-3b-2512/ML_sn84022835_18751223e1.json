@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3 4\nR\t3\t0.246 0.638 0.396 0.907\tL\tLINCOLN MARKET.\tLincoln\tNov 12th 1875\tThe following are the quotations on the street to-day:\n\t\tWheat\t\t75 cents\tper bu\tb\t1\n\t\tCorn\tinactive and dull\t15(20)\tper bu\tb\t1\n\t\tOats\tdull and heavy\t20(23)\tper bu\tb\t1\n\t\tBarley\tactive; No. 2\t45(50)\tper bu\tb\t1\n\t\tRye\tno offerings and prices nominal\t10@15\tper bu\tb\t1\n\t\tBeef cattle\tper cwt.\t2@3\tper cwt\tb\t1\n\t\tHogs\tper cwt.\t5@6\tper cwt\tb\t1\n\t\tSheep\tper head\t2.50@4.00\tper head\tb\t1\n\t\tTurnips\tper bu.\t10@20\tper bu\tb\t1\n\t\tChickens, spring\tper doz.\t1.75@2.25\tper doz\tb\t1\n\t\tButter\t15@20\tper lb\ts\t1\n\t\tEggs\tdull and lower\t10@12.5\tper doz\ts\t1\n\t\tHides, green salt\t5@6\tper hide\ts\t1\n\t\tHides, green\t4.125@5\tper hide\ts\t1\n\t\tHides, green calf\t8@10\tper hide\ts\t1\n\t\tHay, per ton\t3.50@4.00\tper ton\ts\t1\nR\t4\t0.425 0.243 0.648 0.519\tD\tTHE MARKETS.\tNew York\t(partial distant hint)\t\nN\tPartial distant market listing with Chicago and St. Louis entries visible but not fully legible for full transcription.\nR\t4\t0.425 0.079 0.579 0.299\tD\tTHE MARKETS.\tNew York\t(partial distant)\t\nN\tNew York distant market prices visible but incomplete.\n\nR\t4\t0.500 0.835 0.600 0.950\tL\tRed Cloud Retail Market.\tRed Cloud\tCorrected weekly by B. Baum.\t\n\t\tButter\tper lb\t15\tper lb\ts\t1\nN\tPartial and unclear details for other items in this section.\n\nN\tNo other clear market reports found in the provided images.",
+ "usage": {
+  "prompt_tokens": 6835,
+  "completion_tokens": 629,
+  "total_tokens": 7464,
+  "cost": 0.0006888,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 640,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0006888,
+   "upstream_inference_prompt_cost": 0.0006259,
+   "upstream_inference_completions_cost": 6.29e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Mistral",
+ "finish": "stop",
+ "seconds": 3.86,
+ "cost": 0.0006888,
+ "error": null,
+ "model": "mistralai/ministral-3b-2512",
+ "id": "ML_sn84022835_18751223e1",
+ "extra": {}
+}

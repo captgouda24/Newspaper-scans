@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t2 2 3 4 2\nR\t2\t0.442 0.043 0.58 0.367\tL\tMARKET REPORT.\tSomerset\tCorrected weekly by A. R. Yost\t\n\t\tButter\t\t18\tlb\tu\t1\n\t\tEggs\t\t90\t\tu\t1\n\t\tPotatoes\t\t10\tbush\tu\t1\n\t\tOnions\t\t1 00\tbush\tu\t1\n\t\tLard\t\t60\t\tu\t1\n\t\tFeathers\t\t5@6\t\tu\t1\n\t\tRags\t\t1\t\tu\t1\n\t\tCountry Soap\t\t1 75\t\tu\t1\n\t\tWhite Beans\t\t25\tbush\tu\t1\n\t\tHogs\t\t12\t\tu\t1\n\t\tHams\t\t9\t\tu\t1\n\t\tShoulders\t\t9\t\tu\t1\n\t\tSides\t\t\t\tu\t1\nR\t2\t0.442 0.043 0.58 0.367\tL\tSomerset Grain Market.\tSomerset\tCorrected by Arnold & Helser\t\n\t\tWheat\t\t1 40\tbush\tu\t1\n\t\tCorn\t\t60\tbush\tu\t1\n\t\tRye\t\t60\tbush\tu\t1\n\t\tOats\t\t35\tbush\tu\t1\n\t\tTimothy Seed\t\t3 00\t\tu\t1\n\t\tFlax Seed\t\t1 20\t\tu\t1\n\t\tClover Seed\t\t5 00\t\tu\t1\nR\t2\t0.442 0.043 0.58 0.367\tD\tBoston Wool Market.\tBoston\t\t\t\nR\t2\t0.443 0.436 0.58 0.703\tD\tStock Markets.\tPittsburg\t\t\t\nN\tPage 4 contains a retail ad for \"Country Produce\" which is not a market report.",
+ "usage": {
+  "prompt_tokens": 2453,
+  "completion_tokens": 477,
+  "total_tokens": 2930,
+  "cost": 0.000430405,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 768,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000430405,
+   "upstream_inference_prompt_cost": 0.000268225,
+   "upstream_inference_completions_cost": 0.00016218
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "ModelRun",
+ "finish": "stop",
+ "seconds": 3.87,
+ "cost": 0.000430405,
+ "error": null,
+ "model": "google/gemma-4-31b-it",
+ "id": "ML_sn85038088_18740529e1",
+ "extra": {}
+}

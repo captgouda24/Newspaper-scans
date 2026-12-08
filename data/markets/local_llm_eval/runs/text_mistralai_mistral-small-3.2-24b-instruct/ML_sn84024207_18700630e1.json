@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3 4 5 6\n\nR\t1\t0.287 0.473 0.434 0.687\tL\tTHE MARKETS\t\tCorrected weekly by HiTLrn, Ho. A Co., (JriH'CM and Produce lH-alern, onediair l-rlek's. West of Kcbcr, Kut & L\t\tnote: \"Lnnciister ltctnil Alaiket\" likely means Lancaster National Market (local to Lancaster, OH)\n\t\tFamily Flour\t\t6.00-10.00\tper bbl\tb\t1\n\t\tFamily Flour\t\t6.00-10.00\tper bbl\ts\t1\n\t\tExtra Flour\t\t6.00-10.00\tper bbl\tb\t1\n\t\tExtra Flour\t\t6.00-10.00\tper bbl\ts\t1\n\t\tWheat\t\t1.10\tper bu\tb\t1\n\t\tOats\t\t60\tper bu\tb\t1\n\t\tOats\t\t60\tper bu\ts\t1\n\t\tCorn\t\t75\tper bu\tb\t1\n\t\tCorn\t\t75\tper bu\ts\t1\n\t\tMeal\t\t1.00\tper bu\tb\t1\n\t\tMeal\t\t1.00\tper bu\ts\t1\n\t\tButter\t\t10\tper lb\tb\t1\n\t\tButter\t\t10\tper lb\ts\t1\n\t\tLard\t\t10\tper lb\tb\t1\n\t\tLard\t\t10\tper lb\ts\t1\n\t\tEggs\t\t1.10\tper duz\tb\t1\n\t\tEggs\t\t1.10\tper duz\ts\t1\n\t\tMay\t\t10\tper lb\tb\t1\n\t\tMay\t\t10\tper lb\ts\t1\n\t\tColico\t\t2.50\tper lb\tb\t1\n\t\tColico\t\t2.50\tper lb\ts\t1\n\t\tTomatoes\t\t10\tper lb\tb\t1\n\t\tTomatoes\t\t10\tper lb\ts\t1\n\t\tGreen Apples\t\t1.00\tper bu\tb\t1\n\t\tGreen Apples\t\t1.00\tper bu\ts\t1\n\t\tOnions\t\t75\tper bu\tb\t1\n\t\tOnions\t\t75\tper bu\ts\t1\n\t\tTea\t\t1.10\tper lb\tb\t1\n\t\tTea\t\t1.10\tper lb\ts\t1\n\t\tSugar\t\t10\tper lb\tb\t1\n\t\tSugar\t\t10\tper lb\ts\t1\n\t\tCoffee\t\t15\tper lb\tb\t1\n\t\tCoffee\t\t15\tper lb\ts\t1\n\t\tCrushed\t\t?\tper lb\tb\t0\n\t\tCrushed\t\t?\tper lb\ts\t0\n\t\tPowdered\t\t?\tper lb\tb\t0\n\t\tPowdered\t\t?\tper lb\ts\t0\n\t\tGranulated\t\t?\tper lb\tb\t0\n\t\tGranulated\t\t?\tper lb\ts\t0\n\t\tHump\t\t15\tper lb\tb\t1\n\t\tHump\t\t15\tper lb\ts\t1\n\t\tSide\t\t15\tper lb\tb\t1\n\t\tSide\t\t15\tper lb\ts\t1\n\t\tChickens\t\tdressed\t10\tper lb\tb\t1\n\t\tChickens\t\tdressed\t10\tper lb\ts\t1\n\t\tChickens\t\tdressed\t12\tper lb\tb\t1\n\t\tChickens\t\tdressed\t12\tper lb\ts\t1\n\t\tWool\t\t15\tper lb\tb\t1\n\t\tWool\t\t15\tper lb\ts\t1\n\t\tCoal\t\t15\tper ton\tb\t1\n\t\tCoal\t\t15\tper ton\ts\t1\n\t\tPlaster\t\t25\tper ton\tb\t1\n\t\tPlaster\t\t25\tper ton\ts\t1\n\t\tCabined Winter\t\t1.15\tper bu\tb\t1\n\t\tCabined Winter\t\t1.15\tper bu\ts\t1\n\nR\t2\t0.393 0.032 0.538 0.275\tD\tBaltimore Market.\tBaltimore\tJune 37\t\tnote: distant market (Baltimore)\nR\t2\t0.393 0.032 0.538 0.275\tD\tColumbus Market.\tColumbus\tJune 27\t\tnote: distant market (Columbus)\nR\t2\t0.393 0.032 0.538 0.275\tD\tCincinnati Market.\tCincinnati\tJune 27\t\tnote: distant market (Cincinnati)\nR\t5\t0.29 0.7 0.43 0.892\tD\tNew York Market.\tNew York\tJune 27\t\tnote: distant market (New York)\n\nN\tImage 3 appears to be a grocery ad, not a market report. Image 4 contains a local market report (Lancaster) but is partially obscured by other text. Image 6 contains distant market reports (New York).",
+ "usage": {
+  "prompt_tokens": 5074,
+  "completion_tokens": 1276,
+  "total_tokens": 6350,
+  "cost": 0.000953625,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000953625,
+   "upstream_inference_prompt_cost": 0.000570825,
+   "upstream_inference_completions_cost": 0.0003828
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 14.88,
+ "cost": 0.000953625,
+ "error": null,
+ "model": "mistralai/mistral-small-3.2-24b-instruct",
+ "id": "ML_sn84024207_18700630e1",
+ "extra": {},
+ "input": "ocr_text"
+}

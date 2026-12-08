@@ -1,0 +1,97 @@
+{
+ "issue": "ML_sn98066406_19160525e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 7
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn98066406_19160525_e1_s06",
+   "page_seq": 6,
+   "box": [
+    0.677,
+    0.774,
+    0.895,
+    0.988
+   ],
+   "ocr_hint": "and 90c 0$1 per doz.\nTomatoes Hothouse, 20022c pei\nlb; Florida, $4.25 per crate.\nMaple Sugar New, 1501Cc per lb;\nsyrup, $1.2501.30 per gal.\nLettuce Hothouse, 15",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 6,
+    "box": [
+     0.676,
+     0.125,
+     0.818,
+     0.74
+    ],
+    "ocr_hint": "Calves Receipts, 1.G53. Best bring,\ning 12 a hundred with a few extra\nfancy at $12.50 and Dulk of good\n$11.50tf;i2; common and heavy, $8ip\n9.50.\nSheep and Lamb ",
+    "distant_cities": [
+     "detroit"
+    ]
+   },
+   {
+    "page_seq": 6,
+    "box": [
+     0.676,
+     0.015,
+     0.817,
+     0.179
+    ],
+    "ocr_hint": "MARKET QUOTATIONS\nDETROIT Cattle: Receipts, 2.026.\nBest heavy steers, D9.40; best han han-dywfclgnt -\nmixed steeri and heifers, $7.758.50;\nhandyIigLt \"butchers,",
+    "distant_cities": [
+     "detroit"
+    ]
+   }
+  ]
+ }
+}

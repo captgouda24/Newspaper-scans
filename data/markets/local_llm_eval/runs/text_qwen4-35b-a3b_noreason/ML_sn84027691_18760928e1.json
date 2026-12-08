@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3 4 5 6 7\nR\t1\t0.154 0.063 0.291 0.276\tL\t(local market notes)\tLeavenworth\tSeptember 1876\t\tShort item in local news column; town inferred from Platte County and Delaware street references\n\tCorn\tNew\t20@25\tper bushel\tu\t1\n\tCorn\tOld\t29\tper bushel\tu\t1\n\tOats\tNo grade\t18@20\tper bushel\tu\t1\n\tHay\tNo grade\t$3.00 to $4.00\tper ton\tu\t1\nR\t2\t0.561 0.137 0.791 0.392\tD\tSt. Louis Produce Market\tSt. Louis\tSeptember 21\t\t\t\nR\t3\t0.56 0.31 0.68 0.44\tD\tSt. Louis Live Stock Market\tSt. Louis\tSeptember 20\t\t\t\nR\t4\t0.56 0.4 0.68 0.48\tD\tNew York Produce Market\tNew York\tSeptember 16\t\t\t\nR\t5\t0.56 0.44 0.68 0.56\tD\tChicago Produce Market\tChicago\tSeptember 18\t\t\t\nR\t6\t0.56 0.52 0.68 0.63\tD\tChicago Live Stock Market\tChicago\tSeptember 18\t\t\t\nR\t7\t0.56 0.59 0.68 0.67\tD\tChicago Live Stock Market (cont.)\tChicago\tSeptember 18\t\t\t\nN\tImages 2-7 are overlapping OCR regions of the same column on page 3; the St. Louis, New York, and Chicago market reports are distant city telegraph dispatches. The local prices in image 1 appear as a brief item in a local news column rather than a formal market heading; Leavenworth, Kansas inferred from Platte County and local street references.",
+ "usage": {
+  "prompt_tokens": 6911,
+  "completion_tokens": 471,
+  "total_tokens": 7382,
+  "cost": 0.00058422,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00058422,
+   "upstream_inference_prompt_cost": 0.00041466,
+   "upstream_inference_completions_cost": 0.00016956
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Io Net",
+ "finish": "stop",
+ "seconds": 4.83,
+ "cost": 0.00058422,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn84027691_18760928e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ },
+ "input": "ocr_text"
+}

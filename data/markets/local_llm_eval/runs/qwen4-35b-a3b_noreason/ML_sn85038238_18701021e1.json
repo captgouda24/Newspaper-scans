@@ -1,0 +1,39 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.13 0.28 0.88 0.77\tL\tMarkets.\t\tCorrected weekly by PURVIANCE BARTLET\t\t\n\tFLOUR\tExtra\t$6 00\tper lb\tu\t1\n\tFlour\t\t.35a45c\tper lb\tu\t1\n\tHAY\t( per tun )\t$7 00 to $8 00\tper tun\tu\t1\n\tPOTATOES,\t\t5c to 60c\tper lb\tu\t1\n\tONIONS\t( per bushel )\t50\tper bushel\tu\t1\n\tBUTTER,\t\t25\tper lb\tu\t1\n\tEggs.\t\t22c\tper lb\tu\t1\n\tBACON,\t\t15\tper lb\tu\t1\n\tTALLOW,\t\t8\tper lb\tu\t1\n\tLARD\t\t14\tper lb\tu\t1\n\tCHEESE,\t\t18 a 20\tper lb\tu\t1\n\tRAGS,\t\t2½\tper lb\tu\t1\n\tBEANS,\t\t1 50\tper bu\tu\t1\n\tSALT\t( per barrel ),\t2 80\tper barrel\tu\t1\n\tCarbon Oil,\t\t50\tper gal\tu\t1\n\tCorn\t\t40\tper bu\tu\t1\n\tOats\t\t30\tper bu\tu\t1\n\tWheat\t\t100\tper bu\tu\t1\n\tRye\t\t50\tper bu\tu\t1\n\tSYRUP.\t\t85\tper gal\tu\t1\n\tDRIED APPLES,\t\t.04 per lb\tper lb\tu\t1\n\tGREEN APPLES,\t\t40\tper lb\tu\t1\n\tMOLASSES,\t\t$1 00\tper gal\tu\t1\nN\tFlour listed twice: first as \"FLOUR(Extra)\" at $6 00, then as \"Flour\" at .35a45c; both transcribed as printed. Per units for some items (butter, eggs, bacon, tallow, lard, cheese, rags, carbon oil, syrup, molasses) not explicitly printed but inferred from context; marked as u (unspecified) since not printed.",
+ "usage": {
+  "prompt_tokens": 1821,
+  "completion_tokens": 522,
+  "total_tokens": 2343,
+  "cost": 0.00029718,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00029718,
+   "upstream_inference_prompt_cost": 0.00010926,
+   "upstream_inference_completions_cost": 0.00018792
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 5.66,
+ "cost": 0.00029718,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn85038238_18701021e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nR\t1 2\t0.10 0.22 0.80 0.30\tL\tDenison Local Markets.\tDenison\t\t\t\n\t\tUnspecified\tWheat\tNo. 2\t55c\tper bu\tu\t1\n\t\tUnspecified\tCorn\tNo. 2\t34\tper bu\tu\t1\n\t\tUnspecified\tOats\tNo. 2\t27c\tper bu\tu\t1\n\t\tUnspecified\tHogs\tNo. 2\t6.00\tper head\tu\t1\n\t\tUnspecified\tEggs\tNo. 2\t13\tper doz\tu\t1\n\t\tUnspecified\tButter\tNo. 2\t11\tper lb\tu\t1\nR\t1 2\t0.10 0.30 0.80 0.99\tD\tLatest Chicago Markets.\tChicago\tMay 15, 1903\tWEARE COMMISSION CO., Through R. E. GRASON, Mgr. Denison Office.\t\nN\tButter price in local market is unclear (printed as \"11\", possibly 11c or 11 1/2).\nN\tChicago market report includes narrative text (\"Hogs 5 to 10 cents eigher\") and receipt estimates which are not transcribed as price rows.",
+ "usage": {
+  "prompt_tokens": 2437,
+  "completion_tokens": 308,
+  "total_tokens": 2745,
+  "cost": 0.0002571,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0002571,
+   "upstream_inference_prompt_cost": 0.00014622,
+   "upstream_inference_completions_cost": 0.00011088
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 2.77,
+ "cost": 0.0002571,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn84038095_19030516e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ }
+}

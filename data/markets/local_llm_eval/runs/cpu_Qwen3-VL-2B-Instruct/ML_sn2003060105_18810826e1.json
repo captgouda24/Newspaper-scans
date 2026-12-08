@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t3 6\nR\t3\t0.412 0.0 0.568 0.216\tL\tOwosso City Markets.\tOwosso\tCorrected weekly by...\t\n\t\tPatent Flour per bbl,\t\t$ 7 50\n\t\tFlour per bbl,\t\t\t6 50\n\t\tMeal, fine bolted, per 100 lb,\t1 50\n\t\tMeal, coarse,\t\t\t1 25\n\t\tBran per 100 lb,\t\t\t75\n\t\tFeed per 100 lb,\t\t\t1 25\n\t\tWheat No. 1,\t\t\t1 00 to 1 09\n\t\tCorn,\t\t\t\t\t50\n\t\tCorn in ear,\t\t\t20 to 25\n\t\tOats,\t\t\t\t\tto 30\n\t\tBarley per 100 lb,\t\t1 25 to 1 40\n\t\tPotatoes,\t\t\t\t40\n\t\tWhite Beans,\t\t\t2 00\n\t\tApples, Green, per bbl,\t1 00\n\t\tOnions,\t\t\t\t1 00\n\t\tButter,\t\t\t\t18\n\t\tCheese, diary,\t\t\t10\n\t\tLard,\t\t\t\t\t11\n\t\tHoney,\t\t\t\t\t14\n\t\tEggs, fresh,\t\t\t10\n\t\tBees wax,\t\t\t\t15\n\t\tTallow,\t\t\t\t4\n\t\tHay per ton,\t\t\t8 00 to 10 00\n\t\tDressed Hogs,\t\t\t6 25 to 6 75\n\t\tHides, green.\t\t\t5 to 6\n\t\tHides, dry,\t\t\t17 to 18\n\t\tClover Seed Prime.\t\t4 00 to 5 00\nR\t4\t0.311 0.661 0.464 0.967\tD\tDetroit Markets.\tDetroit\t\t\n\t\tAPPLES—pe o bl.\t\t$2 01\t$2 25\n\t\t—fine table varieties,\t\t2 50\t@ 3 00\n\t\tBEES WAX—Best grades,\t\t20\t@ 22\n\t\tBUTTER—Best grades,\t\t17\t@ 19\n\t\tCHOCO—Ohio and Michigan, per lb\t6 25\t@ 10\n\t\tCORN—Eggs, per bu.\t\t6 00\n\t\tDRIED FRUIT—Apples, per lb.\t5\t@ 6\n\t\t—evaporated\t\t10\t@ 11\n\t\tPEACHES—per bu.\t\t16\t@ 13\n\t\tFEED—Bran, car lots, per ton,\t13 00\t@ 14 00\n\t\t—Fine middlings\t\t13 00\t@ 14 00\n\t\tFLOUR—White Wheat brands.\t5 75\t@ 6 25\n\t\tHAY—Choice timothy, new crop.\t12 00\t@ 14 00\n\t\t—Clover, new crop.\t\t10 00\t@ 12 00\n\t\tHIDES—Green.\t\t\t6\t@ 7\n\t\tHIDES—Cured.\t\t\t8\t@ 9\n\t\tHOPS—State.\t\t\t15\t@ 20\n\t\tOATS—White.\t\t\t40\t@ 42\n\t\tMIXED.\t\t\t\t36 4%\n\t\tONIONS—per bbl.\t\t4 50\t@ 5 00\n\t\tPOTATOES—per bu.\t\t50\t@ 55\n\t\tSALT—Onondaga.\t\t\t1 30\n\t\tSAGINAW—per lb.\t\t1 25\t@ 5%\n\t\tWHEAT—No. 1 white.\t\t1 23\t@ 1 25\n\t\tWHEAT—No. 2 white.\t\t1 19\t@ 1 22\n\t\tWHEAT—No. 2 red.\t\t1 24\t@ 1 26\n\t\tWOOD—per cord.\t\t4 00\t@ 6 50\nN\tNo market report in this issue.",
+ "error": null,
+ "usage": {
+  "prompt_tokens": 2824,
+  "completion_tokens": 1025
+ },
+ "finish": "stop",
+ "seconds": 196.2,
+ "ttft_s": 16.1,
+ "prefill_tok_s": 175.1,
+ "decode_tok_s": 5.69,
+ "cost": 0,
+ "model": "Qwen/Qwen3-VL-2B-Instruct",
+ "id": "ML_sn2003060105_18810826e1",
+ "provider": "cpu-transformers",
+ "image_sizes": [
+  [
+   781,
+   1408
+  ],
+  [
+   562,
+   1500
+  ]
+ ],
+ "rss_peak_gb": 6.13,
+ "settings": {
+  "dtype": "bf16",
+  "threads": 4,
+  "max_pixels": 1100000,
+  "max_new_tokens": 2000,
+  "gemma_budget": null,
+  "cache": "dynamic",
+  "decoding": "greedy",
+  "torch": "2.15.0+cu132",
+  "load_s": 2.0
+ }
+}

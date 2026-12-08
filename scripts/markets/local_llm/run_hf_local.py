@@ -26,7 +26,7 @@ ap.add_argument("--nneg", type=int)
 ap.add_argument("--max-pixels", type=int, default=1_100_000)
 ap.add_argument("--dtype", default="bf16", choices=["bf16", "fp32"]); ap.add_argument("--threads", type=int, default=4)
 ap.add_argument("--max-new-tokens", type=int, default=2000); ap.add_argument("--gemma-budget", type=int)
-ap.add_argument("--redo", action="store_true")
+ap.add_argument("--redo", action="store_true"); ap.add_argument("--cache", default="dynamic", choices=["dynamic", "static"])
 a = ap.parse_args()
 
 import torch  # noqa: E402
@@ -120,7 +120,7 @@ model = AutoModelForImageTextToText.from_pretrained(a.model, dtype=DT, trust_rem
 load_s = time.time() - t0
 print(f"loaded {a.model} in {load_s:.0f}s, rss peak {rss_peak_gb():.1f} GB, threads {torch.get_num_threads()}", flush=True)
 settings = {"dtype": a.dtype, "threads": a.threads, "max_pixels": a.max_pixels, "max_new_tokens": a.max_new_tokens,
-            "gemma_budget": a.gemma_budget, "decoding": "greedy", "torch": torch.__version__,
+            "gemma_budget": a.gemma_budget, "cache": a.cache, "decoding": "greedy", "torch": torch.__version__,
             "load_s": round(load_s, 1)}
 
 for tid in ids:
@@ -137,7 +137,8 @@ for tid in ids:
         w = Watch(n0)
         with torch.inference_mode():
             gen = model.generate(**inp, max_new_tokens=a.max_new_tokens, do_sample=False,
-                                 stopping_criteria=StoppingCriteriaList([w]))
+                                 stopping_criteria=StoppingCriteriaList([w]),
+                                 **({"cache_implementation": "static"} if a.cache == "static" else {}))
         t2 = time.time()
         new = gen[0, n0:]
         text = proc.decode(new, skip_special_tokens=True)

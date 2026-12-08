@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t10\nR\t10\t0.51 0.27 0.65 0.50\tL\tMEDINA MARKETS.\tMedina\tMarket prices are corrected every Thursday noon\t\tMedina is near Mallet Creek, Ohio, so treated as local. Bbox is estimated from the crop.\n\t\tPrime Cattle\t\t$14.00\t\tu\t1\n\t\tCows\t\t$8.00 to $9.00\t\tu\t1\n\t\tBulls\t\t$6.00 to $9.00\t\tu\t1\n\t\tVeal Calves\t\t$14.00\t\tu\t1\n\t\tHogs\theavy\t$19.00\t\tu\t1\n\t\tHogs\tHeavy Yorkers\t$19.00\t\tu\t1\n\t\tPigs\t\t$18.00\t\tu\t1\n\t\tEwes\tChoice\t$10.00\t\tu\t1\n\t\tLambs\t\t$12.00 to $14.00\t\tu\t1\n\t\tSpringers\t\t32\t\tu\t1\n\t\tFowls\t\t32\t\tu\t1\nGENERAL PRODUCE\tButter\t\t30c to 45c\t\tb\t1\nGENERAL PRODUCE\tEggs\t\t45c\t\tb\t1\nGENERAL PRODUCE\tPotatoes\t\t$1.25\t\tb\t1\nGENERAL PRODUCE\tBeans\t\t$6.00\tbushel\tb\t1\nGENERAL PRODUCE\tLard\tbest\t35c\tper pound\tb\t1\nGRAIN, FLOUR and SEEDS\tWheat\t\t$2.50\t\tb\t1\nGRAIN, FLOUR and SEEDS\tOats\t\t.70\t\tb\t1\nGRAIN, FLOUR and SEEDS\tTimothy seed\t\t$5.50\t\ts\t1\nGRAIN, FLOUR and SEEDS\tFlour\tper barrel, blended\t$13.60\t\ts\t1\nGRAIN, FLOUR and SEEDS\tFlour\tper 1-4 barrel\t$3.40\t\ts\t1\nGRAIN, FLOUR and SEEDS\tBran\t\t$2.65\tcwt.\ts\t1\nGRAIN, FLOUR and SEEDS\tMiddlings\t\t$2.80-$3.20\tcwt.\ts\t1\nGRAIN, FLOUR and SEEDS\tChop\t\t$3.40\t\ts\t1\nGRAIN, FLOUR and SEEDS\tScratch Grains\t\t$4.50\t\ts\t1\nGRAIN, FLOUR and SEEDS\tChick Feed\t\t$5.50\tcwt.\ts\t1\nGRAIN, FLOUR and SEEDS\tBeef Scrap\t\t$6.00\tcwt.\ts\t1\nGRAIN, FLOUR and SEEDS\tCorn meal\t\t50c\tper 10 pounds\ts\t1\nGRAIN, FLOUR and SEEDS\tGraham\t\t.75\tper 10 pounds\ts\t1\nGRAIN, FLOUR and SEEDS\tCorn\t\t$2.00 to $2.10\tbushel\ts\t1\nN\tLive stock section has no printed heading and its per-unit is not printed; sides for livestock and the Grain selling list are as printed under \"Dealers are selling\". Section names are the printed subheads.",
+ "usage": {
+  "prompt_tokens": 2052,
+  "completion_tokens": 3204,
+  "total_tokens": 5256,
+  "cost": 0.0018072,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0018072,
+   "upstream_inference_prompt_cost": 0.0002052,
+   "upstream_inference_completions_cost": 0.001602
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2194,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 13.37,
+ "cost": 0.0018072,
+ "error": null,
+ "model": "anthropic/claude-haiku-5.5",
+ "id": "ML_sn84028262_19190530e1",
+ "extra": {}
+}

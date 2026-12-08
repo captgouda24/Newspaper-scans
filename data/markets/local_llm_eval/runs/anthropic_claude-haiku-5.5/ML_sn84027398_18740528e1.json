@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t2\nR\t2\t0.39 0.535 0.51 0.605\tL\tTipton Market.\tTipton\tTIPTON, May 20th, 1874.\tWEEKLY MARKET REVIEW.\tTipton is the paper's own town. Retail flour and corn meal lines were skipped as not produce prices.\n\t\tWheat\t\t\t@ $100\t\tu\t1\n\t\tOats\t\t\t35 @ 40\t\tu\t1\n\t\tCorn\t\t\t40 @ 45\t\tu\t1\n\t\tBarley\t\t\t80 @ 100\t\tu\t1\n\t\tRye\t\t\t80\t\tu\t1\n\t\tTimothy Seed\t\t\t2 00 @ 2 25\t\tu\t1\n\t\tClover\t\t\t@ 7 00\t\tu\t1\n\t\tBlue Grass\t\t\t1 75@2 00\t\tu\t1\n\t\tCattle\t\t\t5 00 @ 5 50\t\tu\t1\n\t\tHogs\t\t\t4 0?@ 4 50\t\tu\t0\n\t\tButter\t\t\t15 @\t\tu\t1\n\t\tEggs\t\t\t8 @\t\tu\t1\nR\t2\t0.39 0.605 0.51 0.65\tL\tMuscatine Market.\tMuscatine\tMUSCATINE, May 10th, 1874.\tWEEKLY MARKET REVIEW.\tMuscatine is a nearby town. Its date is earlier than the Tipton and Davenport dates.\n\t\tWheat\tnew\t\t$1 10 @112\t\tu\t1\n\t\tCorn\t\t\t50 @ 55\t\tu\t1\n\t\tRye\t\t\t75 @ 80\t\tu\t1\n\t\tOats\t\t\t47@48\t\tu\t1\n\t\tBarley\t\t\t100 @ $125\t\tu\t1\n\t\tLard\t\t\t9@11\t\tu\t1\n\t\tPotatoes\tnew\t\t@ 1 50\t\tu\t1\n\t\tHogs\tlive\t\t4 75@\t\tu\t1\nR\t2\t0.39 0.65 0.51 0.69\tL\tDavenport Market.\tDavenport\tDAVENPORT, May 20 1874.\tWEEKLY MARKET REVIEW.\tDavenport is not on the big-city list and is treated as a nearby town.\n\t\tWheat\tnew\t\t1 06@ $1 08\t\tu\t1\n\t\tCorn\t\t\t50@ 55\t\tu\t1\n\t\tOats\t\t\t50@ 52\t\tu\t1\n\t\tBarley\t\t\t70 @ 80\t\tu\t1\n\t\tRye\t\t\t60 @ 70\t\tu\t1\n\t\tPotatoes\t\t\t1 30@1 60\t\tu\t1\nR\t2\t0.39 0.69 0.51 0.74\tD\tChicago Market.\tChicago\tCHICAGO, May 20, 1874.\tWEEKLY MARKET REVIEW.\t\t\nN\tTipton's flour and corn meal lines are retail prices and were skipped. The Tipton Hogs price reads \"4 0C\", which was transcribed as \"4 0?\".",
+ "usage": {
+  "prompt_tokens": 2592,
+  "completion_tokens": 3450,
+  "total_tokens": 6042,
+  "cost": 0.0019842,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0019842,
+   "upstream_inference_prompt_cost": 0.0002592,
+   "upstream_inference_completions_cost": 0.001725
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2578,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 14.84,
+ "cost": 0.0019842,
+ "error": null,
+ "model": "anthropic/claude-haiku-5.5",
+ "id": "ML_sn84027398_18740528e1",
+ "extra": {}
+}

@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nR\t1\t0.11 0.645 0.21 0.68\tD\tNEW YORK\tNew York\nR\t1\t0.11 0.705 0.21 0.745\tD\tCHICAGO\tChicago\nR\t1\t0.11 0.775 0.21 0.80\tD\tEAST LIBERTY\tEast Liberty\t \t \tPennsylvania stock yard, not in the paper's town; distant\nR\t1\t0.11 0.80 0.21 0.83\tD\tCINCINNATI\tCincinnati\nR\t1\t0.11 0.85 0.21 0.875\tD\tST. LOUIS\tSt. Louis\nR\t1\t0.11 0.88 0.21 0.91\tD\tMILWAUKEE\tMilwaukee\nR\t1\t0.11 0.90 0.21 0.92\tD\tTOLEDO\tToledo, Ohio\t \t \tOhio city, distant\nR\t1\t0.11 0.92 0.21 0.935\tD\tCLEVELAND\tCleveland\nR\t1\t0.11 0.935 0.21 0.945\tD\tDETROIT\tDetroit\nR\t1\t0.11 0.945 0.21 0.96\tD\tBUFFALO\tBuffalo\nR\t2\t0.445 0.775 0.53 0.85\tL\tToledo Market\t\t \t \tLocal: Iowa Toledo (Tama County deeds nearby), not the Ohio city; table of buying prices\n\t\tFlour\t\t2.30@\tper cwt\t\tu\t1\n\t\tHogs, Live\t\t5.80@6.00\tper cwt\t\tu\t1\n\t\tWheat\tNo. 1\t68@\t\tu\t1\n\t\tWheat\tNo. 2\t65@\t\tu\t1\n\t\tWheat\tNo. 3\t60@\t\tu\t1\n\t\tWheat\tRejected\t57@\t\tu\t1\n\t\tBarley\tNo. 2\t1.05@\t\tu\t1\n\t\tBarley\tNo. 3\t95@\t\tu\t1\n\t\tBarley\tRejected\t85@\t\tu\t1\n\t\tOats\t\t35@40\t\tu\t1\n\t\tFlax Seed\t\t1.40@1.50\t\tu\t1\n\t\tCorn\tShelled\t45@\t\tu\t1\n\t\tCorn\tIn the ear\t42@\t\tu\t1\n\t\tOnions\t\t1.00@\t\tu\t1\n\t\tPotatoes\t\t40@50\t\tu\t1\n\t\tButter\t\t18@25\tper lb\tu\t1\n\t\tLard\t\t15@\tper lb\tu\t1\n\t\tEggs\t\t15@\tper doz\tu\t1\n\t\tTurkey\tLive\t6@\t\tu\t1\n\t\tChickens\tLive\t3@\t\tu\t1\n\t\tApples\tIllinois, retail\t3.25\tper bbl\tu\t1\n\t\tApples\tMichigan, retail\t4.25\tper bbl\tu\t1\nN\tPage 1 \"THE MARKETS\" box has many city reports, all distant; bboxes for them are approximate. Toledo, Iowa is inferred as the paper's town from local deed records, so its table is recorded as local. Some Chickens and Turkey figures are OCR-uncertain.",
+ "usage": {
+  "prompt_tokens": 4262,
+  "completion_tokens": 5744,
+  "total_tokens": 10006,
+  "cost": 0.0032982,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0032982,
+   "upstream_inference_prompt_cost": 0.0004262,
+   "upstream_inference_completions_cost": 0.002872
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 4770,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 26.52,
+ "cost": 0.0032982,
+ "error": null,
+ "model": "anthropic/claude-haiku-5.5",
+ "id": "ML_sn84038485_18741224e1",
+ "extra": {}
+}

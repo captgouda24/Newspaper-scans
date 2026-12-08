@@ -1,11 +1,11 @@
 {
  "ok": true,
- "text": "P\t1\nN\tImage 1 is a political campaign article (Republican party record in Idaho) that mentions sheep, wool and cattle price increases; it is not a market report, so nothing transcribed.",
+ "text": "P\t1\nN\tImage 1 (page 7) is a Republican campaign/political article about Idaho's industries (lead mines, sheep, wool clip, cattle values); it contains no market price report, local or distant.",
  "usage": {
   "prompt_tokens": 1879,
-  "completion_tokens": 136,
-  "total_tokens": 2015,
-  "cost": 0.0001617,
+  "completion_tokens": 127,
+  "total_tokens": 2006,
+  "cost": 0.00015846,
   "is_byok": false,
   "prompt_tokens_details": {
    "cached_tokens": 0,
@@ -14,20 +14,20 @@
    "video_tokens": 0
   },
   "cost_details": {
-   "upstream_inference_cost": 0.0001617,
+   "upstream_inference_cost": 0.00015846,
    "upstream_inference_prompt_cost": 0.00011274,
-   "upstream_inference_completions_cost": 4.896e-05
+   "upstream_inference_completions_cost": 4.572e-05
   },
   "completion_tokens_details": {
-   "reasoning_tokens": 93,
+   "reasoning_tokens": 79,
    "image_tokens": 0,
    "audio_tokens": 0
   }
  },
  "provider": "Featherless",
  "finish": "stop",
- "seconds": 1.99,
- "cost": 0.0001617,
+ "seconds": 1.63,
+ "cost": 0.00015846,
  "error": null,
  "model": "qwen/qwen4-35b-a3b",
  "id": "ML_2023271001_19001019e1",

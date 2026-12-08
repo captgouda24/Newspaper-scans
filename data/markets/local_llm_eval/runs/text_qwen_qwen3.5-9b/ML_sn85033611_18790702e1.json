@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.412 0.695 0.57 0.97\tL\tDOWAGIAC PRICES CURRENT.\tDowagiac\tCorrected Wednesday July 2, 1879\tCommercial. Dowagiac Prices Current. Corrected weekly by F. J. Mosher & Co. Wednesday Morning, July 2, 1879. Current price paid by dealers and shippers for the articles named when brought to market in good order.\n\t\tWheat\tWhite\t9@10.2\tper bu\tb\t1\n\t\tWheat\tRed\t4@9.5\tper bu\tb\t1\n\t\tOats\t\t2@2.5\tper bu\tb\t1\n\t\tBeans\t\t5@12\tper bu\tb\t1\n\t\tCorn\tShelled\t3.3\tper bu\tb\t1\n\t\tPotatoes\tnew\t7.5@8\tper bu\tb\t1\n\t\tClover Seed\t\t1@3.5\tper bu\tb\t1\n\t\tTimothy Seed\t\t1@1.25\tper bu\tb\t1\n\t\tHides\tGreen\t0.05\tper lb\tb\t1\n\t\tHides\tDry\t0.5@1\tper lb\tb\t1\n\t\tSheep Pelts\t\t2@10\tper ea\tb\t1\n\t\tApples\tDried\t0.08\tper lb\tb\t1\n\t\tApples\tGreen\t2.5@3\tper bu\tb\t1\n\t\tButter\t\t0.06\tper lb\tb\t1\n\t\tLard\t\t0.45\tper lb\tb\t1\n\t\tTallow\t\t0.05\tper lb\tb\t1\n\t\tHams\t\t0.07\tper lb\tb\t1\n\t\tShoulders\t\t0.05\tper lb\tb\t1\n\t\tEggs\t\t0.08\tper dz\tb\t1\n\t\tCattle\t\t2.5@3\tper 100 lb\tb\t1\nN\t1\tOCR is very noisy; many prices have missing or ambiguous digits (e.g., '9 lOOalO'2' likely 9@10.2, '4a9S' likely 4@9.5, '33' likely 3.3, '75fiS0' likely 7.5@8, '05' likely 0.05, 'SalO' likely 0.5@1, '2oal()0' likely 2@10, 'US' likely 0.08, '25u3U' likely 2.5@3, '4.i5' likely 0.45, '07' likely 0.07, '5' likely 0.05, '8' likely 0.08, 'V.V.V.V.V.V.' likely 2.5@3). Commodity names corrected from OCR errors (e.g., 'Wheat White', 'Oats', 'Beans', 'Corn Shelled', 'Potatoes new', 'Clover Seed', 'Timothy Seed', 'Hides Green', 'Hides Dry', 'Sheep Pelts', 'Apples Dried', 'Apples Green', 'Butter', 'Lard', 'Tallow', 'Hams', 'Shoulders', 'Eggs', 'Cattle').",
+ "usage": {
+  "prompt_tokens": 1919,
+  "completion_tokens": 762,
+  "total_tokens": 2681,
+  "cost": 0.000258365,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000258365,
+   "upstream_inference_prompt_cost": 0.000163115,
+   "upstream_inference_completions_cost": 9.525e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 4.85,
+ "cost": 0.000258365,
+ "error": null,
+ "model": "qwen/qwen3.5-9b",
+ "id": "ML_sn85033611_18790702e1",
+ "extra": {},
+ "input": "ocr_text"
+}

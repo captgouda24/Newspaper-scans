@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nR\t1 2\t0.646 0.091 0.785 0.442\tD\tWHOLESALE MARKET ETC.\tWichita\t\t\t\nN\tBoth images are from page 2 and contain the same Wichita wholesale market report (tea, coffee, sugar, flour, tobacco, cattle wholesale, grain, soap, fish, syrup, country produce/meats/fowl/fresh fish, dried fruits, nuts, candles, wines and liquors, spices, preserved fruits, hides/furs, boots and shoes, oils, building paper, building materials, lumber, etc.). The heading is partially legible as \"Wichita Wholesale and Retail Prices Current.\" The OCR is extremely noisy with many misread characters; prices are largely illegible. No local market reports found in this issue.",
+ "usage": {
+  "prompt_tokens": 6808,
+  "completion_tokens": 179,
+  "total_tokens": 6987,
+  "cost": 0.00047292,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00047292,
+   "upstream_inference_prompt_cost": 0.00040848,
+   "upstream_inference_completions_cost": 6.444e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "AkashML",
+ "finish": "stop",
+ "seconds": 2.32,
+ "cost": 0.00047292,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn85032573_18750311e1_R",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ },
+ "input": "ocr_text"
+}

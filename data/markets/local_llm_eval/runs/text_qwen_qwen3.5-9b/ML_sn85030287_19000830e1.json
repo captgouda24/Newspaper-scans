@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.0 0.348 0.419 0.582\tL\tCOMPLETE MARKET REPORTS.\t\tAugust\t\tNote: OCR noise in commodity names (e.g., \"CATTUB\", \"Choioe\", \"BOOS\") and prices; \"Chicago\" and \"St. LonJa\" headers indicate local/nearby markets for the first block, distant for the second block but treated as local per rule \"If unsure... record it as local\". The text contains fragmented columns.\n\t\tWheat\tNo. 2 hard\t65@65\tper bu\tu\t1\n\t\tCorn\tNo. 3\t36\tper bu\tu\t1\n\t\tOats\tNo. 2\t24\tper bu\tu\t1\n\t\tHay\tChoice timothy\t9.50\tper ton\tu\t1\n\t\tHay\tChoice prairie\t6.50\tper ton\tu\t1\n\t\tButter\t\t18\tper lb\tu\t1\n\t\tEggs\t\t13\tper doz\tu\t1\nR\t1\t0.0 0.348 0.419 0.582\tL\tChicago\tChicago\tAugust\t\tNote: Distant market (Chicago) but recorded as local due to rule ambiguity and proximity to \"St. Louis\" and \"Wichita\" in same block.\n\t\tWheat\tNo. 1 hard\t70@75\tper bu\tu\t1\n\t\tCorn\tNo. 2\t39@40\tper bu\tu\t1\n\t\tOats\tNo. 2\t24\tper bu\tu\t1\nR\t1\t0.0 0.348 0.419 0.582\tL\tSt. Louis Stock\tSt. Louis\tAugust\t\tNote: Distant market (St. Louis) but recorded as local per rule.\n\t\tBeeves\t\t4.60@6.00\tper 100 lb\tu\t1\n\t\tStockers & Feeders\t\t4.85@4.75\tper 100 lb\tu\t1\n\t\tSouthern Steers\t\t4.15@6.00\tper 100 lb\tu\t1\nR\t1\t0.0 0.348 0.419 0.582\tL\tWichita Grain\tWichita\tAugust\t\tNote: Distant market (Wichita) but recorded as local per rule.\n\t\tWheat\tAugust\t73@74\tper bu\tu\t1\n\t\tWheat\tSept\t73@73.5\tper bu\tu\t1\n\t\tCorn\tAugust\t39@39.5\tper bu\tu\t1\n\t\tCorn\tSept\t38@38.5\tper bu\tu\t1\n\t\tOats\tAugust\t21@21\tper bu\tu\t1\n\t\tOats\tSept\t21@21\tper bu\tu\t1\nR\t1\t0.0 0.348 0.419 0.582\tL\tWichita Live Stock\tWichita\tAugust\t\tNote: Distant market (Wichita) but recorded as local per rule.\n\t\tHogs\t\t4.53@5.90\tper 100 lb\tu\t1\n\t\tCattle\t\t\tper 100 lb\tu\t0\nR\t1\t0.0 0.348 0.419 0.582\tL\tChicago Live Stock\tChicago\tAugust\t\tNote: Distant market (Chicago) but recorded as local per rule.\n\t\tBeeves\t\t4.63@6.00\tper 100 lb\tu\t1\n\t\tCows and Heifers\t\t2.65@6.4\tper 100 lb\tu\t1\n\t\tStockers & Feeders\t\t4.25@4.73\tper 100 lb\tu\t1\n\t\tTexas Fed Beeves\t\t4.15@5.00\tper 100 lb\tu\t1\n\t\tHogs\t\t4.15@5.87\tper 100 lb\tu\t1\nN\t1\tOCR text is extremely noisy with missing characters, split words, and misread digits (e.g., 'S' for '$', 'l' for '1', 'O' for '0'). Many prices are estimated based on context or marked as unreadable (?). Commodity names are garbled (e.g., \"CATTUB\", \"Choioe\", \"BOOS\"). The distinction between local and distant markets is ambiguous due to the rule \"If unsure... record it as local\", so Chicago, St. Louis, and Wichita are included as local despite being major cities.",
+ "usage": {
+  "prompt_tokens": 1884,
+  "completion_tokens": 1090,
+  "total_tokens": 2974,
+  "cost": 0.00059278,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00059278,
+   "upstream_inference_prompt_cost": 0.00032028,
+   "upstream_inference_completions_cost": 0.0002725
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 2.22,
+ "cost": 0.00059278,
+ "error": null,
+ "model": "qwen/qwen3.5-9b",
+ "id": "ML_sn85030287_19000830e1",
+ "extra": {},
+ "input": "ocr_text"
+}

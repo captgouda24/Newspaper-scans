@@ -1,0 +1,39 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.09 0.32 0.92 0.70\tL\tThe following is the market report\t\t\n\t\tFLOUR\tper bbl\t8 25\tper bbl\tu\t1\n\t\tWheat\tper bush\t1 40\tper bush\tu\t1\n\t\tCorn\t\"\t50@55\t\"\tu\t1\n\t\tOats\t\"\t35\t\"\tu\t1\n\t\tPotatoes\t\"\t1 00\t\"\tu\t1\n\t\tBran\t\"\t10\t\"\tu\t1\n\t\tShip Stuff\t\t25\t\tu\t1\n\t\tBUTTER\tper lb\t15\tper lb\tu\t1\n\t\tEggs\tper doz\t8\tper doz\tu\t1\n\t\tFlax Seed\tper bush\t1 00\tper bush\tu\t1\n\t\tDried Apples\tper bush\t1 00\tper bush\tu\t1\n\t\tTimothy Seed\tper bush\t3 25\tper bush\tu\t1\n\t\tDried Peaches\tper bush\t1 50\tper bush\tu\t1\n\t\tBeans\tper bush\t75@1 00\tper bush\tu\t1\nN\tNo town name or heading printed; the list follows a local article about county officers, so it is treated as a local market report.",
+ "usage": {
+  "prompt_tokens": 1695,
+  "completion_tokens": 312,
+  "total_tokens": 2007,
+  "cost": 0.000184836,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 512,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000184836,
+   "upstream_inference_prompt_cost": 7.2516e-05,
+   "upstream_inference_completions_cost": 0.00011232
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Alibaba",
+ "finish": "stop",
+ "seconds": 3.76,
+ "cost": 0.000184836,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn87075147_18740917e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ }
+}

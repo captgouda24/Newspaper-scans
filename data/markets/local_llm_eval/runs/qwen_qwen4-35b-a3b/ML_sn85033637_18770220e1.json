@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\nR\t1 2\t0.64 0.10 0.77 0.24\tL\tMARKETS.\tHillsdale\tFeb. 19 1877.\tCorrected every Monday by E. A. Norris.\t\n\t\tFLOUR\twhite wheat\t$7 00@ 7 50\t\tu\t1\n\t\tFLOUR\tred wheat\t6 50@ 7 00\t\tu\t1\n\t\tWHEAT\tExtra White\t1 40@ 1 45\t\tu\t1\n\t\tWHEAT\tNo. 1 White\t1 35@ 1 40\t\tu\t1\n\t\tWHEAT\tNo. 2 White\t1 30@ ?\t\tu\t0\n\t\tWHEAT\tAmber\t1 30@ ?\t\tu\t0\n\t\tWHEAT\tAmber No. 2\t1 30@ ?\t\tu\t0\n\t\tWOOL\t\t30@ 40\t\tu\t1\n\t\tBUCKWHEAT\t\t60\t\tu\t0\n\t\tBUCKWHEAT Flour\t\t6 00\t\tu\t1\n\t\tOATS\t\t40@ ?\t\tu\t0\n\t\tCORN\tShelled\t50@ ?\t\tu\t0\n\t\tCORN\tEar\t25@ ?\t\tu\t0\n\t\tRYE\t\t65\t\tu\t0\n\t\tTIMOTHY SEED\t\t2\t\tu\t0\n\t\tCLOVER SEED\t\t8 00@ ?\t\tu\t0\n\t\tBEANS\t\t1 00@ 2 00\t\tu\t1\n\t\tPOTATOES\tHillsdale Co.\t1 00@ 1 15\t\tu\t1\n\t\tPOTATOES\tfrom abroad\t80@ ?\t\tu\t0\n\t\tPORK\tDressed\t5 00@ 6 00\t\tu\t0\n\t\tPORK\tLive\t4 00@ 5\t\tu\t0\n\t\tBUTTER\t\t12@ 15\t\tu\t0\n\t\tLARD\t\t?\t\tu\t0\n\t\tTALLOW\t\t7@ ?\t\tu\t0\n\t\tCHEESE\t\t6@ 12\t\tu\t0\n\t\tEGGS\t\t12@ 14\t\tu\t0\n\t\tGREEN APPLES\t\t2@ ?\t\tu\t0\n\t\tDRIED APPLES\t\t4@ 4½\t\tu\t0\n\t\tDRIED PEACHES\t\t8@ 10\t\tu\t0\n\t\tTURKEYS\t\t8\t\tu\t0\n\t\tCHICKENS\t\t5@ 8\t\tu\t0\n\t\tGREEN HIDES\t\t5@ 5½\t\tu\t0\n\t\tCALF HIDES\t\t5@ 10\t\tu\t0\nR\t1 2\t0.64 0.24 0.77 0.47\tD\tDETROIT, Feb. 17, 1877.\tDetroit\tFeb. 17, 1877.\t\t\nR\t2 3\t0.64 0.46 0.77 0.53\tD\tNEW YORK, Feb. 17.\tNew York\tFeb. 17.\t\t\nR\t3\t0.64 0.53 0.77 0.55\tD\tLIVERPOOL, Feb. 17.\tLiverpool\tFeb. 17.\t\t\nN\tHillsdale \"MARKETS\" list is the paper's own town (Hillsdale, Mich.) dealer's buying list, recorded as local; Detroit, New York and Liverpool are distant city/foreign market reports, noted only. Many price figures in the Hillsdale table are faint; ? marks unclear digits.",
+ "usage": {
+  "prompt_tokens": 3364,
+  "completion_tokens": 13692,
+  "total_tokens": 17056,
+  "cost": 0.00513096,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00513096,
+   "upstream_inference_prompt_cost": 0.00020184,
+   "upstream_inference_completions_cost": 0.00492912
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 12817,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "AkashML",
+ "finish": "stop",
+ "seconds": 69.79,
+ "cost": 0.00513096,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn85033637_18770220e1",
+ "extra": {}
+}

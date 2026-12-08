@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t3 3 3\nR\t3\t0.42 0.10 0.56 0.36\tL\tIOLA MARKET.\tIola\t(no date printed)\t\tImage 1 and image 3 are the same report; one record is given. Groceries and retail provisions (flour, meal, coffee, tea, sugar, molasses, misc.) are retail store prices and are omitted. Cattle and hog grades, and the cows and fat cattle prices, are partly illegible.\n\tCATTLE AND HOGS\tHogs\tlive\t6.50\t\tu\t1\n\tCATTLE AND HOGS\tHogs\tdressed\t8 00\t\tu\t1\n\tCATTLE AND HOGS\tCows\t?\tS0K30 0u\t\tu\t0\n\tCATTLE AND HOGS\tFat cattle\t\tUO&2 SO\t\tu\t0\n\tGRAIN\tWheat\tbest\t$1 20\t\tu\t1\n\tGRAIN\tWheat\t2nd best\t1 00\t\tu\t1\n\tGRAIN\tCorn\t\t?\t \tu\t0\n\tGRAIN\tOats\t\t20c\t\tu\t1\n\tPRODUCE\tGreen apples\t\t$1.00@1.50\t\tu\t0\n\tPRODUCE\tBeans\tdried\t1.50?? UO\t\tu\t0\n\tPRODUCE\tBeets\t\t1?c\t\tu\t0\n\tPRODUCE\tTurnips\t\t1?c\t\tu\t0\n\tPRODUCE\tButter\t1st quality\t13c\t\tu\t1\n\tPRODUCE\tButter\t2nd quality\t?c\t\tu\t0\n\tPRODUCE\tIrish potatoes\t\t2?\t\tu\t0\n\tPRODUCE\tEggs (?)\t\t14?c\t\tu\t0\n\tPRODUCE\tChickens\tlive, per dozen\t?\t\tu\t0\n\tHIDES\tGreen hides\t\t?c\t\tu\t0\n\tHIDES\tDry flint hides\t\t10c\t\tu\t1\n\tWOOD\tHickory\t\t$1.00@1.50 (?)\t\tu\t0\n\tSALT\tOhio River\t\t2 ?0\t\tu\t0\n\tSALT\tSaginaw\t\t2 70\t\tu\t1\nN\tRetail provisions and grocery sections (flour, meal, bacon/hams, coffee, tea, sugar, molasses, misc.) omitted as retail store prices. Image 2 is tax/ad/notice material, not a market report.",
+ "usage": {
+  "prompt_tokens": 4060,
+  "completion_tokens": 4784,
+  "total_tokens": 8844,
+  "cost": 0.002798,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.002798,
+   "upstream_inference_prompt_cost": 0.000406,
+   "upstream_inference_completions_cost": 0.002392
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 4024,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 22.06,
+ "cost": 0.002798,
+ "error": null,
+ "model": "anthropic/claude-haiku-5.5",
+ "id": "ML_sn83040340_18751113e1",
+ "extra": {},
+ "input": "ocr_text"
+}

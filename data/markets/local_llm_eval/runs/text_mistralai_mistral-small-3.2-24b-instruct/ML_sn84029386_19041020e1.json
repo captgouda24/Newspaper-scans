@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3 4 5\n\nR\t1\t0.501 0.727 0.665 0.938\tL\tLocal Markets.\t\tCorrected Wednesday\t\tnote: heading only, no market place specified\n\t\tButter\tgood\tM\tper lb\tb\t1\n\t\tHens\t\tpe\tper doe\tr\t0\n\t\tHens\t\t85\tper doe\tb\t1\n\t\tDucks and geese\t\t1\tper 100 lbs\tb\t1\n\t\tHogs\t\t4\tper 100 lbs\tb\t1\n\t\tHogs\t\tOlio\tper 100 lbs\tb\t0\n\t\tCows\t\t1\tper 100 lbs\tb\t1\n\t\tCows\t\t00\tper 100 lbs\tb\t0\n\t\tSheep\t\tper foot\tsv\tper foot\tb\t0\n\t\tSheep\t\tS\tper foot\tb\t1\n\t\tSheep\t\tat\tper foot\tb\t0\n\t\tPotatoes\t\tSO\tper\t\tb\t1\n\t\tWheat\tNo. 2\tM\tper bu\tb\t0\n\t\tWheat\tNo. 1\tSO\tper bu\tb\t1\n\t\tWheat\tNo. 1\tO\tper bu\tb\t0\n\t\tWheat\tNo. 4\tso\tper bu\tb\t0\n\t\tWheat\tNo. 4\trejected\tas\tper bu\tb\t0\n\nR\t2\t0.488 0.586 0.755 0.856\tD\tMARKETS BY TELEGRAPH.\tLira Stock.\t\tKansas City, Oct. It\t\tnote: distant market report\nR\t2\t0.488 0.586 0.755 0.856\tD\tMARKETS BY TELEGRAPH.\tSt Louis\t\tOct It\t\tnote: distant market report\nR\t2\t0.488 0.586 0.755 0.856\tD\tMARKETS BY TELEGRAPH.\tChicago\t\tOct. IS\t\tnote: distant market report\n\nR\t5\t0.496 0.88 0.67 1.0\tL\t\tKaneas City\tOct It\t\tnote: heading missing, assumed local as Kansas City is nearby\n\t\tEggs\t\tle\tper dos\tb\t0\n\t\tPoultry\tHene\tte\tper dos\tb\t0\n\t\tPoultry\tSpring\tWol\tper dos\tb\t0\n\t\tPoultry\tRoosters\tire\tper dos\tb\t0\n\t\tPoultry\tTurkeys\tMH4MJHO\tper dos\tb\t0\n\t\tPoultry\tDueaa\tHe\tper dos\tb\t0\n\t\tPoultry\tPigeons\ttoe\tper dos\tb\t0\n\t\tButter\tCreamery\textra\tlntOlM\tper\tb\t0\n\t\tButter\tCreamery\tfirsts\t17e\tper\tb\t0\n\t\tButter\tPacklBf\tstack\tUe\tper\tb\t0\n\t\tPotatoes\tnew\tSKrteo\tper\tb\t0\n\t\tSweet Corn\t\tMtfwe\tper dos\tb\t0\n\t\tOnions\t\tTto\tper bo\tb\t0\n\t\tCauliflower\t\t7-tftJ\tper don\tb\t0\n\t\tTomatoes\t\tHk1\tper be\tb\t0\n\t\tCabbage\t\ttl.beyi.S\tper cet\tb\t0\n\t\tCucumbers\t\tHcOSLSI\tper aw\tb\t0\n\t\tBeans\t\tMete\tper b\tb\t0\n\t\tBeets\t\tMlle\tper doa\tb\t0\n\t\tSpinach\t\tOreo\tper basket\tb\t0\n\t\tApples\tnew\tSUM?LS\tper barrel\tb\t0\n\t\tPeaches\t\tSerc\tper pet\tb\t0\n\t\tPeaches\t\ttermnloca\txjtltf\tper doa\tb\t0\n\nN\tOCR errors in prices and commodity names; some prices unreadable or unclear",
+ "usage": {
+  "prompt_tokens": 3367,
+  "completion_tokens": 985,
+  "total_tokens": 4352,
+  "cost": 0.0006742875,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0006742875,
+   "upstream_inference_prompt_cost": 0.0003787875,
+   "upstream_inference_completions_cost": 0.0002955
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 14.93,
+ "cost": 0.0006742875,
+ "error": null,
+ "model": "mistralai/mistral-small-3.2-24b-instruct",
+ "id": "ML_sn84029386_19041020e1",
+ "extra": {},
+ "input": "ocr_text"
+}

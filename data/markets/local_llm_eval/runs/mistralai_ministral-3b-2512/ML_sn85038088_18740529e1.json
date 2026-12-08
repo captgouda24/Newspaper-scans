@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t2 3 5\nR\t2\t0.442 0.043 0.58 0.367\tL\tMARKET REPORT. CORRECTED WEEKLY BY A. R. YOST.\nR\t2\t0.443 0.436 0.58 0.703\tL\tPRODUCE\n\t\tButter\t\t$\t18\n\t\tEggs\t\t$\t10\n\t\tPotatoes\tper bush\t90\n\t\tOnions\tper bush\t1\n\t\tLard\tper lb\t100\n\t\tFeathers\tper lb\t60\n\t\tRags\tper lb\t2\n\t\tWhite Beans\tper bush\t175\n\t\tBeeswax\tper lb\t25\n\t\tHogs Round\t\t$\t9\n\t\tHams\t\t$\t12\n\t\tShoulders\t\t$\t9\n\t\tSides\t\t$\t9\nN\tNote: Somerset Market prices listed under \"PRODUCE\" section.\n\nR\t2\t0.438 0.215 0.582 0.498\tL\tSOMERSET GRAIN MARKET. CORRECTED BY ARNOLD & HELSER.\n\t\tWheat\tper bush\t140\n\t\tCorn\tper bush\t60\n\t\tRye\tper bush\t60\n\t\tOats\tper bush\t35\n\t\tTimothy Seed\tper bu\t3.00\n\t\tFlax Seed\tper bu\t1.25\n\t\tClover Seed\tper bu\t5.00\nN\tNote: Grain prices are for Somerset Market.\n\nR\t2\t0.5 0.1 0.7 0.3\tD\tWOOL MARKET PRICES (Boston)\nR\t3\t0.136 0.134 0.272 0.451\tN\tTownship valuation data (not market prices)\n\nR\t5\t0.148 0.359 0.267 0.566\tN\tAdvertisement for \"Country Produce\" and Lumber listing (not market prices)\n\nN\tNotes: Image 5 contains partial text of the Boston Wool Market report but no specific price rows are fully legible or distinct enough to transcribe as separate entries. The full wool market details are not fully captured in the provided image boxes.",
+ "usage": {
+  "prompt_tokens": 6999,
+  "completion_tokens": 566,
+  "total_tokens": 7565,
+  "cost": 0.00068738,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 768,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00068738,
+   "upstream_inference_prompt_cost": 0.00063078,
+   "upstream_inference_completions_cost": 5.66e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Mistral",
+ "finish": "stop",
+ "seconds": 3.46,
+ "cost": 0.00068738,
+ "error": null,
+ "model": "mistralai/ministral-3b-2512",
+ "id": "ML_sn85038088_18740529e1",
+ "extra": {}
+}

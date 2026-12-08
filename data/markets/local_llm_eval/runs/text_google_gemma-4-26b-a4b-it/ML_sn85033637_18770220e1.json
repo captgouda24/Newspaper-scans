@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.632 0.002 0.769 0.27\tL\tMARKETS.\tHillsdale\tFeb. 20th 1877\t\t\n\t\tWHEAT, Extra Winter\t \t1 4 1/2\tper bu\tb\t1\n\t\tWHEAT, No. 1 White\t \t1 BA 1 0\tper bu\tb\t1\n\t\tWHEAT, No. 1 Amber\t \t?\tper bu\tb\t1\n\t\tWHEAT, Amber\t \t?\tper bu\tb\t1\n\t\tWHEAT, Amber No. 2\t \t?\tper bu\tb\t1\n\t\tCORN, fruited\t \t?\tper bu\tb\t1\n\t\tOATS, Ears\t \t?\tper bu\tb\t1\n\t\tHAY\t \t?\tper bu\tb\t1\n\t\tBEANS\t \t?\tper bu\tb\t1\n\t\tPOTATOES, Hillsdale Co.\t \t?\tper bu\tb\t1\n\t\tPOTATOES from abroad\t \t?\tper bu\tb\t1\n\t\tPORK, hams\t \t?\tper bu\tb\t1\n\t\tPORK, sides\t \t?\tper bu\tb\t1\n\t\tBUTTER\t \t?\tper bu\tb\t1\n\t\tLARD\t \t?\tper bu\tb\t1\n\t\tTALLOW\t \t?\tper bu\tb\t1\n\t\tEGGS\t \t?\tper doz\tb\t1\n\t\tAPPLES, ripe\t \t?\tper bu\tb\t1\n\t\tAPPLES, dried\t \t?\tper bu\tb\t1\n\t\tCHICKEN\t \t?\tper bu\tb\t1\n\t\tHENS\t \t?\tper bu\tb\t1\n\t\tOAKUM\t \t?\tper bu\tb\t1\n\t\tHIDES\t \t?\tper bu\tb\t1\nR\t3\t0.64 0.22 0.76 0.5\tD\tNEW YORK\tNew York\tFeb. 17\t\n\t\tSTOCK\t \t?\tper bu\tu\t1\n\t\tHOGS, heavy\t \t45.75@58.89\tper cwt\ts\t1\n\t\tHOGS, light\t \t?\tper cwt\ts\t1\n\t\tPORK\t \t?\tper cwt\ts\t1\n\t\tMEAT PORK\t \t?\tper cwt\ts\t1\n\t\tSMOKED HAMS\t \t12@13\tper cwt\ts\t1\n\t\tWHEAT, white, Mich.\t \t4 5/8@5 1/2 0 5\tper bu\ts\t1\n\t\tCORN\t \t30c\tper bu\ts\t1\n\t\tOATS\t \t?\tper bu\ts\t1\n\t\tBARLEY, No. 3\t \t3 40\tper bu\ts\t1\n\t\tOATS, rolled\t \t1 40@1 51\tper bu\ts\t1\n\t\tBEANS, unpacked\t \t1 75@1 5\tper bu\ts\t1\n\t\tBUTTER, fresh\t \t30c\tper lb\ts\t1\n\t\tDRIED APPLES\t \t5c\tper lb\ts\t1\n\t\tEGGS\t \t17c\tper doz\ts\t1\n\t\tHONEY\t \t?\tper lb\ts\t1\n\t\tONIONS\t \t3 1/2@3 3/4\tper bu\ts\t1\n\t\tPOTATOES\t \t2 50\tper bu\ts\t1\n\t\tCLOVER SEED\t \t?\tper bu\ts\t1\n\t\tTALLOW\t \t7 3/4 c\tper lb\ts\t1\nR\t3\t0.64 0.46 0.76 0.55\tD\tNEW YORK\tNew York\tFeb. 17\t\n\t\tONIONS\t \t3 1/2@3 3/4\tper bu\ts\t1\n\t\tPOTATOES\t \t2 50\tper bu\ts\t1\n\t\tCLOVER SEED\t \t?\tper bu\ts\t1\n\t\tBUTTER, fresh\t \t3 1/2@3 3/4\tper lb\ts\t1\n\t\tTALLOW\t \t7 3/4 c\tper lb\ts\t1\n\t\tWHEAT\t \t?\tper bu\ts\t1\n\t\tCORN\t \t30c\tper bu\ts\t1\n\t\tOATS\t \t?\tper bu\ts\t1\nN\tImage 1 contains a list of uncalled for items in the Hillsdale Post Office. Image 2 and 3 contain New York market reports.",
+ "usage": {
+  "prompt_tokens": 3532,
+  "completion_tokens": 1130,
+  "total_tokens": 4662,
+  "cost": 0.0006442,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 960,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0006442,
+   "upstream_inference_prompt_cost": 0.0003052,
+   "upstream_inference_completions_cost": 0.000339
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "CoreWeave",
+ "finish": "stop",
+ "seconds": 6.52,
+ "cost": 0.0006442,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_sn85033637_18770220e1",
+ "extra": {},
+ "input": "ocr_text"
+}

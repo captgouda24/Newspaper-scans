@@ -1,0 +1,39 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\nR\t1\t0.14 0.28 0.86 0.55\tL\tPERRYSBURG MARKET.\tPerrysburg\tJune 15, 1871.\tCorrected weekly by Gilbert Beach and James P. Averill.\t\n\t\tWheat\t\t1 30@1 38\tper bu\tu\t1\n\t\tCorn\t\t65\tper 100 lbs\tu\t1\n\t\tCorn\tshelled\t50@52\tper do\tu\t1\n\t\tBuckwheat Flour\t\t6 00\tper bu\tu\t1\n\t\tPork\t\t$20@$22\tper bbl\tu\t1\n\t\tHogs\t\t6 00@7 00\tper cwt\tu\t1\n\t\tPotatoes\t\t70@75\tper bu\tu\t1\n\t\tDried Apples\t\t7\tc\tu\t1\n\t\tButter\t\t12½\tper lb\tu\t1\n\t\tEggs\t\t12½\tper dz\tu\t1\n\t\tBee-wax\t\t25@30\tper lb\tu\t1\n\t\tHides and Skins\tGreen hides\t7@8\tc\tlb\tu\t1\n\t\tHides and Skins\tdry calf\t14\tc\tlb\tu\t1\n\t\tHides and Skins\tdressed cured\t14@15\tc\tlb\tu\t1\n\t\tHides and Skins\tdry\t20@25\tc\tlb\tu\t1\n\t\tFlour\t\tb1.6 00@7 50\tper bbl\tu\t1\n\t\tOats\t\t48@50\tc\tper bu\tu\t1\n\t\tRye\t\t70\tc\tper bu\tu\t1\n\t\tClover Seed\t\tper bu\tu\t0\n\t\tChickens\t\t10\tc\tper lb\tu\t1\n\t\tTurkeys\t\t12½\tper lb\tu\t1\n\t\tBeans, Navy\t\t$2 50\tper bu\tu\t1\n\t\tBeans\tcommon\t1 50\tper bu\tu\t1\n\t\tLard\t\t12½@15\tc\tper lb\tu\t1\n\t\tFeathers\t\t60\tc\tper lb\tu\t1\n\t\tFlax Seed\t\tper lb\tu\t0\nR\t1\t0.14 0.55 0.86 0.70\tL\tTOLEDO MARKET.\tToledo\tJune 15, 1871.\t\t\n\t\tWheat\t\t135@145\tper bu\tu\t1\n\t\tCorn\t\t60\tc\tper 100 lbs\tu\t1\n\t\tPork\tmess\t$18 00\tper bbl\tu\t1\n\t\tPotatoes\t\t65@85\tc\tper bu\tu\t1\n\t\tDried Apples\t\t6@7\tc\tper lb\tu\t1\n\t\tButter\t\t16@18\tc\tper lb\tu\t1\n\t\tEggs\t\t14\tc\tper dz\tu\t1\n\t\tFlour\t\t5.50@7.50\tper bbl\tu\t1\n\t\tOats\t\t55\tc\tper bu\tu\t1\n\t\tClover Seed\t\t5 50\tper bu\tu\t1\n\t\tChickens\t\t15\tc\tper lb\tu\t1\n\t\tTurkeys\t\t16@18\tc\tper lb\tu\t1\n\t\tBeans\t\t1 25@1.50\tper bu\tu\t1\n\t\tLard\t\t12¼\tc\tper lb\tu\t1\nR\t2\t0.16 0.32 0.86 0.56\tD\tTHE MARKETS.\tNew York\tJune 10, 1871.\t\t\nR\t2\t0.16 0.52 0.86 0.78\tD\tTHE MARKETS.\tChicago\t\t\t\nR\t2\t0.16 0.78 0.86 0.94\tD\tTHE MARKETS.\tCincinnati\t\t\t\nR\t2\t0.16 0.92 0.86 1.00\tD\tTHE MARKETS.\tSt. Louis\t\t\t\nR\t3\t0.06 0.00 0.94 0.22\tD\tTHE MARKETS.\tSt. Louis\t\t\t\nR\t3\t0.06 0.24 0.94 0.70\tD\tTHE MARKETS.\tMilwaukee\t\t\t\nR\t3\t0.06 0.74 0.94 0.94\tD\tTHE MARKETS.\tCleveland\t\t\t\nN\tToledo is treated as local as it is a nearby stock-yard town. The price for Clover Seed in Perrysburg is missing in the print. Detroit heading is visible at the bottom of Image 3 but no prices are shown.",
+ "usage": {
+  "prompt_tokens": 3315,
+  "completion_tokens": 1133,
+  "total_tokens": 4448,
+  "cost": 0.00060678,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00060678,
+   "upstream_inference_prompt_cost": 0.0001989,
+   "upstream_inference_completions_cost": 0.00040788
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "AkashML",
+ "finish": "stop",
+ "seconds": 5.8,
+ "cost": 0.00060678,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn87076843_18710616e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ }
+}

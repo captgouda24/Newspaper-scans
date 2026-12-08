@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.32 0.49 0.43 0.52\tL\tOttumwa Live Stock Market.\tOttumwa\tOttumwa, March 15.\t\tLocal item: no town named as a stock-yard report, but it is a short local Ottumwa item on live stock prices.\n\t\tLive stock\t\tBullocks\t\t\tb\t1\n\t\tLive stock\t\tCows and heifers\t\t4c\tb\t1\nR\t3\t0.31 0.585 0.42 0.78\tL\tPROVISIONS, GROCERIES, GRAIN, HIDES, &c.\tOttumwa\tOttumwa Courier, March 16 1870\t\tLocal price list under the Ottumwa Courier heading. Dry goods retail section and grocery items (coffee, tea, sugar, syrup, crackers, coal oil) omitted.\n\t\tProvisions\tFlour\t\t$2,40@4,50\t\tu\t1\n\t\tProvisions\tBuckwheat Flour\t\t$5,00\t\tu\t1\n\t\tGrain\tWheat\tWinter (old)\t$1.00a1.10\t\tu\t1\n\t\tGrain\tWheat\tSpring (old)\t$1.00a1.10\t\tu\t1\n\t\tGrain\tWheat\tNew Spring\t20a60\t\tu\t1\n\t\tGrain\tWheat\tFall\t20a60\t\tu\t1\n\t\tGrain\tRye\t\t45\t\tu\t1\n\t\tGrain\tCorn\t\t50\t\tu\t1\n\t\tGrain\tOats\t\t38\t\tu\t1\n\t\tSeeds\tTimothy\t\t$3.00a3.50\t\tu\t1\n\t\tSeeds\tClover\t\t$10.50a$12.50\t\tu\t1\n\t\tSeeds\tFlax\t\t$1.25a2.00\t\tu\t1\n\t\tSeeds\tBroom-Corn Seed\t\t1.50\t\tu\t1\n\t\tHides\tDry Flint Hides\t\t16\t\tu\t1\n\t\tHides\tDry Salted Hides\t\t14\t\tu\t1\n\t\tHides\tGreen Hides\t\t7\t\tu\t1\n\t\tHides\tGreen Salted Hides\t\t7¼@8\t\tu\t1\n\t\tHides\tGreen Kip\t\t6¼a7\t\tu\t1\n\t\tHides\tGreen Calf\t\t9a12\t\tu\t1\n\t\tHides\tPelts\t\t10a100\t\tu\t1\n\t\tProvisions\tBeeswax\t\t25\t\tu\t1\n\t\tProvisions\tPotatoes\t\t40\t\tu\t1\n\t\tProvisions\tButter\t\t30\t\tu\t1\n\t\tProvisions\tEggs\t\t15\t\tu\t1\n\t\tProvisions\tLard\t\t25\t\tu\t1\n\t\tProvisions\tTallow\t\t10\t\tu\t1\n\t\tProvisions\tFeathers\t\t60@65\t\tu\t1\n\t\tProvisions\tSugar cured Hams\t\t25\t\tu\t1\n\t\tProvisions\tCountry cured\t\t20\t\tu\t1\n\t\tProvisions\tCheese\t\t30\t\tu\t1\n\t\tProvisions\tCorn Meal\t\t85a1,10\t\tu\t1\n\t\tProvisions\tSorghum\t\t75\t\tu\t1\n\t\tStock Market\tCattle\t\t4¼a5¼\t\tu\t1\n\t\tStock Market\tHogs\t\t7¼a8½\t\tu\t1\nR\t3\t0.34 0.77 0.42 0.80\tD\tNew York Markets.\tNew York\tNew York, March 12.\t\t\nN\tThe Ottumwa Live Stock Market item says no hog operations and gives no hog price. The Stock Market rows under the provisions list have no town named and are recorded as local by assumption. Some OCR digits, such as the commas in flour and corn meal prices, are uncertain.",
+ "usage": {
+  "prompt_tokens": 5113,
+  "completion_tokens": 5168,
+  "total_tokens": 10281,
+  "cost": 0.0030953,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0030953,
+   "upstream_inference_prompt_cost": 0.0005113,
+   "upstream_inference_completions_cost": 0.002584
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 4063,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 22.97,
+ "cost": 0.0030953,
+ "error": null,
+ "model": "anthropic/claude-haiku-5.5",
+ "id": "ML_sn84027352_18700317e1",
+ "extra": {}
+}

@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t2 3 4\nR\t2\t0.431 0.387 0.566 0.715\tL\tMARKET REPORT.\tSomerset\tCorrected weekly by A. R. Yost\t\n\tPRODUCE\tButter\tLb.\t25\t\tb\t1\n\tPRODUCE\tEggs\t\t\t20\t\tb\t1\n\tPRODUCE\tPotatoes\tbush\t\t\tb\t1\n\tPRODUCE\tOnions\tbush\t\t\tb\t1\n\tPRODUCE\tLard\tLb.\t1 65\t\tb\t1\n\tPRODUCE\tFeathers\tLb.\t\t\tb\t1\n\tPRODUCE\tRags\t\t\t5@6\t\tb\t1\n\tPRODUCE\tCountry Soap\tLb.\t2 00\t\tb\t1\n\tPRODUCE\tWhite Beans\tbush\t2 00\t\tb\t1\n\tPRODUCE\tBeeswax\tLb.\t\t\tb\t1\n\tBACON\tHogs\tRound\t8 1/2\t\tb\t1\n\tBACON\tHogs\tShoulders\t\t13\t\tb\t1\n\tBACON\tHogs\tSides\t\t6 1/4 @ 7\t\tb\t1\nR\t2\t0.566 0.387 0.715 0.715\tL\tSomerset Grain Market.\tSomerset\tCorrected by Arnold & Helser\t\n\tGrain\tWheat\tbush\t1 25\t\tb\t1\n\tGrain\tNew Wheat\tbush\t\t\tb\t1\n\tGrain\tCorn\tbush\tnew 35\t\tb\t1\n\tGrain\tOats\tbush\t50\t\tb\t1\n\tGrain\tRye\tbush\t25\t\tb\t1\n\tGrain\tTimothy Seed\t\t\t3.00\t\tb\t1\n\tGrain\tFlax Seed\t\t\t1.25\t\tb\t1\nR\t2\t0.715 0.387 0.863 0.715\tD\tPittsburg\tPittsburg\tNovember 26\t\t\nN\tImage 2 and 3 contain retail advertisements for a produce store and dry goods, not market reports.",
+ "usage": {
+  "prompt_tokens": 1793,
+  "completion_tokens": 536,
+  "total_tokens": 2329,
+  "cost": 0.000367965,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 768,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000367965,
+   "upstream_inference_prompt_cost": 0.000185725,
+   "upstream_inference_completions_cost": 0.00018224
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "ModelRun",
+ "finish": "stop",
+ "seconds": 3.35,
+ "cost": 0.000367965,
+ "error": null,
+ "model": "google/gemma-4-31b-it",
+ "id": "ML_sn85038088_18731128e1",
+ "extra": {}
+}

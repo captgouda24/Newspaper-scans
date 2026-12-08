@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nR\t2\t0.34 0.69 0.50 0.76\tD\tTHE MARKETS.\tChicago\t\t\nR\t2\t0.34 0.76 0.50 0.79\tD\tTHE MARKETS.\tMilwaukee\t\t\nR\t2\t0.34 0.79 0.50 0.82\tD\tTHE MARKETS.\tDetroit\t\t\nR\t2\t0.34 0.82 0.50 0.84\tD\tTHE MARKETS.\tToledo\t\t\nR\t2\t0.34 0.84 0.50 0.88\tD\tTHE MARKETS.\tNew York\t\t\nR\t2\t0.34 0.88 0.50 0.91\tD\tTHE MARKETS.\tSt. Louis\t\t\nR\t2\t0.34 0.91 0.50 0.93\tD\tTHE MARKETS.\tIndianapolis\t\t\nR\t2\t0.34 0.93 0.50 0.96\tD\tTHE MARKETS.\tCincinnati\t\t\nR\t2\t0.34 0.96 0.50 0.99\tD\tTHE MARKETS.\tKansas City\t\t\nN\tThe only market report is \"THE MARKETS.\" on page 2, which lists distant big-city markets (Chicago, Milwaukee, Detroit, Toledo, New York, St. Louis, Indianapolis, Cincinnati, Kansas City); no local prices to transcribe. Page 1 is masthead and a dry-goods advertisement only.",
+ "usage": {
+  "prompt_tokens": 3239,
+  "completion_tokens": 14334,
+  "total_tokens": 17573,
+  "cost": 0.00535458,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00535458,
+   "upstream_inference_prompt_cost": 0.00019434,
+   "upstream_inference_completions_cost": 0.00516024
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 13965,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 61.81,
+ "cost": 0.00535458,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn85033781_18881017e1",
+ "extra": {}
+}

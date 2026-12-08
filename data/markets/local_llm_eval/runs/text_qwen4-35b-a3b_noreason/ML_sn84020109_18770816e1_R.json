@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1\nN\tImage 1 is a store advertisement (groceries, produce, dry goods) in Breaville, Nebraska — not a market report. No market reports found in this issue.",
+ "usage": {
+  "prompt_tokens": 1214,
+  "completion_tokens": 42,
+  "total_tokens": 1256,
+  "cost": 8.796e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 8.796e-05,
+   "upstream_inference_prompt_cost": 7.284e-05,
+   "upstream_inference_completions_cost": 1.512e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 1.33,
+ "cost": 8.796e-05,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn84020109_18770816e1_R",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ },
+ "input": "ocr_text"
+}

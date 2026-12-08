@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.356 0.81 0.761 0.965\tL\tBELLEFONTAINE MARKETS.\tBellefontaine\tCorrected by Carter Brothers\t\t\n\t\tBacon\tunsmoked\t6c\tper lb\tb\t1\n\t\tBeeswax\t\t12@14c\tper lb\tb\t1\n\t\tButter\tchose yellow\tper lb\tper lb\tb\t1\n\t\tYoung chickens\tlive\tper lb\tper lb\tb\t1\n\t\tEggs\t\t20c\tper doz\tb\t1\n\t\tHony\t\t15c\tper lb\tb\t1\n\t\tPotatoes\t\t4c\tper bu\tb\t1\n\t\tLard\tleaf\t7c\tper lb\tb\t1\n\t\tTallow\t\t3c\tper lb\tb\t1\n\t\tBeans\twhite\tper pd 5c 81/2c\tper lb\ts\t1\n\t\tBrooms\t\t15c@40c\tper ea\ts\t1\n\t\tCoffee\tgreen\tper lb 10@25c\tper lb\ts\t1\n\t\tOats\troasted\tper lb 12@35c\tper lb\ts\t1\n\t\tCorn meal\t6-lb sack\tnew 10c\tper sack\ts\t1\n\t\tFlour\t4 lb\t8c\tper lb\ts\t1\n\t\tHominy\tper lb\t3c\tper lb\ts\t1\n\t\tMolasses\tgood\tper gal 25@40c\tper gal\ts\t1\n\t\tStarch\tper lb\t5@10c\tper lb\ts\t1\n\t\tPeaches\tper can\t15c\tper can\ts\t1\nR\t3\t0.356 0.81 0.761 0.965\tL\tBUFFALO STOCK MARKETS.\tBuffalo\tDec. 27\t\t\n\t\tCalves\textra\t$7.00@$7.50\tper head\tu\t1\n\t\tLambs\textra\t$3.50@$5.00\tper head\tu\t1\n\t\tSheep\textra\t$3.00@$5.00\tper head\tu\t1\n\t\tHogs\tHeavy\t$5.10@$5.12\tper cwt\tu\t1\n\t\tpigs\t\t$2.00@$5.00\tper head\tu\t1\nR\t3\t0.356 0.81 0.761 0.965\tD\tGRAIN MARKETS.\tChicago\t\t\t\nN\tThe \"BELLEFONTAINE MARKETS\" section contains some missing price values for Butter and Young chickens.",
+ "usage": {
+  "prompt_tokens": 1483,
+  "completion_tokens": 638,
+  "total_tokens": 2121,
+  "cost": 0.000363895,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 768,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000363895,
+   "upstream_inference_prompt_cost": 0.000146975,
+   "upstream_inference_completions_cost": 0.00021692
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "ModelRun",
+ "finish": "stop",
+ "seconds": 4.28,
+ "cost": 0.000363895,
+ "error": null,
+ "model": "google/gemma-4-31b-it",
+ "id": "ML_sn85038153_19001228e1",
+ "extra": {}
+}

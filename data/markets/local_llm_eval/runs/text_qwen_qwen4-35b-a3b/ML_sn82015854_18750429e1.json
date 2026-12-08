@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\nR\t1 2 3\t0.50 0.315 0.67 0.505\tL\tKnoxville Market.\tKnoxville\t\tCORRECTED WEEKLY BY J. O. BOCKAS, FELLOW, GROCER\tTown market list corrected weekly by a local grocer; treated as local.\n\t\tApples\tGreen\t2 50\tbu\tu\t1\n\t\tApples\tDried\t12?\tlb\tu\t1\n\t\tBeans\t\t1 50@3 00\tbu\tu\t1\n\t\tBeeswax\t\t26\tlb\tu\t1\n\t\tButter\t\t15\tlb\tu\t1\n\t\tCheese\t\t26\tlb\tu\t1\n\t\tChickens\t\t1 75\tdz\tu\t1\n\t\tCoffee\t\t25\tlb\tu\t1\n\t\tCoil oil\t\t25\tgal\tu\t1\n\t\tCorn\t\t85\tbu\tu\t1\n\t\tCoal\t\tbu\tu\t0\n\t\tCement\t\t4 10\tbbl\tu\t1\n\t\tEggs\t\t10\tdz\tu\t1\n\t\tFish\tCod\t10\tlb\tu\t1\n\t\tFish\tMackerel\tlb\tu\t0\n\t\tFish\tWhite\t10\tlb\tu\t1\n\t\tFlour\t\t2 75\tcwt\tu\t1\n\t\tBuckwheat flour\t\t4 60@5 00\t\tu\t1\n\t\tFeathers\t\t55\tlb\tu\t1\n\t\tHides\tDry\t12\t\tu\t1\n\t\tHides\tGreen\t\tu\t0\n\t\tHay\t\t6 00@? 00\tton\tu\t1\n\t\tHogs\t\t6 00@6 ?0\tper cwt\tu\t1\n\t\tLard\t\t15\tper lb\tu\t1\n\t\tMolasses\t\t60\tgal\tu\t1\n\t\tSyrup\t\t100\tgal\tu\t1\n\t\tOnions\t\t1 10\tbu\tu\t1\n\t\tOats\t\t40\tbu\tu\t1\n\t\tPotatoes\tWhite\t60@? 00\tbu\tu\t1\n\t\tPotatoes\tSweet\t1 05\tbu\tu\t1\n\t\tRaisins\t\t2?\tlb\tu\t1\n\t\t\t13\tper lb\tu\t1\n\t\tHams\t\t1?\tper lb\tu\t0\n\t\tSpring Wheat\t\t80\tper bu\tu\t1\n\t\tSugar\t\t10@15\tper lb\tu\t1\n\t\tSalt\t\t2 70\tper bbl\tu\t1\n\t\tTurkeys\t\t8\tper lb\tu\t1\n\t\tTea\t\t60@1 42\tper lb\tu\t1\n\t\tTallow\t\t5\tper lb\tu\t1\n\t\tTimothy seed\t\t2 00@2 50\tper bu\tu\t1\n\t\tClover seed\t\t7 00@? 00\tper bu\tu\t1\nR\t1\t0.50 0.575 0.67 0.62\tD\tChicago Market.\tChicago\tApril 27\t\t\nN\tImages 1, 2 and 3 are overlapping crops of the same page-4 column and all contain the same 'Knoxville Market' list; image 1 begins partway down the list (at 'Mackerel') and also carries the Chicago market report, which is recorded as distant with no rows.\nN\tSeveral prices are damaged in the OCR: Apples dried ('I2i'), Hay ('6 OOfSHO 0O'), Hogs per cwt ('6 00£6 :5'), Potatoes white ('60@ 00'), Raisins ('2«'), Clover seed ('$7 00(0,8'); the second figure after 'Cement, bbl 4 10' and after 'Flour ... cwt 2 75' is unread.\nN\t'Coal, bu', 'Hides—Green' and 'Fish—Mackerel, lb' print no legible price; the line '«e, per lb 13' has an illegible commodity word, and 'Hags, per lb 1' is read as Hams with the last figure lost.\nN\tDealer's name in the 'Corrected weekly by' line is partly illegible (J. O. BOCKA*/FELLOW, GROCER).",
+ "usage": {
+  "prompt_tokens": 2900,
+  "completion_tokens": 10964,
+  "total_tokens": 13864,
+  "cost": 0.0034052,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0034052,
+   "upstream_inference_prompt_cost": 0.000116,
+   "upstream_inference_completions_cost": 0.0032892
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 9925,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Venice",
+ "finish": "stop",
+ "seconds": 29.81,
+ "cost": 0.0034052,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn82015854_18750429e1",
+ "extra": {},
+ "input": "ocr_text"
+}

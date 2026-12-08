@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nR\t1 2\t0.82 0.47 0.967 0.691\tL\tASHLAND PRICE CURRENT\tAshland, O.\tCorrected weekly by Stofer & Kagey\t\t\n\t\tFlour\t\tbarrel\t7.00\tper barrel\tu\t1\n\t\tWheat\t\tbushel\t1.35\tper bushel\tu\t1\n\t\tCorn\t\tbushel\t40\tper bushel\tu\t1\n\t\tOats\t\tbushel\t35\tper bushel\tu\t1\n\t\tRye\t\tbushel\t80\tper bushel\tu\t1\n\t\tBarley\t\tbushel\t75 to 85\tper bushel\tu\t1\n\t\tButter\t\tpound\t18\tper pound\tu\t1\n\t\tEggs\t\tdozon\t16\tper dozen\tu\t1\n\t\tCheese\t\tpound\t?\tper pound\tu\t0\n\t\tLard\t\tin bbls\t?\tper unit\tu\t0\n\t\tTallow\t\tpound\t7\tper pound\tu\t1\n\t\tBeans\t\tbushel\t1.50\tper bushel\tu\t1\n\t\tDried apples\t\tpound\t?\tper pound\tu\t0\n\t\tDried peaches\t\tpound\t7\tper pound\tu\t1\n\t\tDried peaches peeled\t\t?\t?\tper unit\tu\t0\n\t\tClover seed\t\tbushel\t?\tper bushel\tu\t0\n\t\tSalt\t\tbarrel\t2.50\tper barrel\tu\t1\n\t\tTimothy seed\t\tbushel\t4.00\tper bushel\tu\t1\n\t\tHam\t\tpound\t12\tper pound\tu\t1\n\t\tShoulder\t\tpound\t?\tper pound\tu\t0\n\t\tBacon\t\tpound\t?\tper pound\tu\t0\n\t\tNo. 1 white-fish\t\tbarrel\t8.50\tper barrel\tu\t1\n\t\tNo. 1 pickerel\t\thalf barrel\t7.00\tper half barrel\tu\t1\n\t\tWhite bass\t\thalf barrel\t6.00\tper half barrel\tu\t1\n\t\tHerring\t\thalf barrel\t6.50\tper half barrel\tu\t1\n\t\t?\t\tton\t4.00\tper ton\tu\t0\n\t\tFlaxseed\t\tbushel\t1.00\tper bushel\tu\t1\n\t\tPotatoes\t\tbushel\t35\tper bushel\tu\t1\n\t\tOnions\t\tbushel\t50 to 65\tper bushel\tu\t1\n\t\tGreen Apples\t\tbushel\t?\tper bushel\tu\t0\nR\t2\t0.821 0.612 0.967 0.72\tD\tCLEVELAND MARKET\tCleveland\t\t\t\nR\t2\t0.821 0.72 0.967 0.82\tD\tPITTSBURGH MARKET\tPittsburgh\t\t\t\nN\tOCR very noisy; several prices illegible. Ham OCR reads \"nam Pi\" (likely \"Ham lb\"); bacon OCR reads \"13 aeon m\" (likely \"Bacon lb\"). Lard unit unclear (\"V Jnds\" possibly \"in bbls\"). \"? ton\" commodity unreadable.",
+ "usage": {
+  "prompt_tokens": 2335,
+  "completion_tokens": 757,
+  "total_tokens": 3092,
+  "cost": 0.00041262,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00041262,
+   "upstream_inference_prompt_cost": 0.0001401,
+   "upstream_inference_completions_cost": 0.00027252
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Io Net",
+ "finish": "stop",
+ "seconds": 8.76,
+ "cost": 0.00041262,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn83035174_18711018e1_R",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ },
+ "input": "ocr_text"
+}

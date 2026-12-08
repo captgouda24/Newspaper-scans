@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.15 0.16 0.29 0.18\tL\t\t\tShort local price item printed in the news column; town not named in the excerpt.\n\tCorn\tnew\t20@25c\tper bushel\ts\t1\n\tCorn\told\t29c\t\tu\t1\n\tOats\t\t18@20c\t\tu\t1\n\tHay\t\t$3 50@4\tper ton\tu\t0\nR\t3\t0.56 0.28 0.79 0.32\tD\tNew York Money Market\tNew York\tSeptember 26\t\t\nR\t3\t0.56 0.33 0.79 0.44\tD\tSt. Louis Produce Market\tSt. Louis\tSeptember 25\t\t\nR\t3\t0.56 0.41 0.68 0.46\tD\tSt. Louis Live Stock Market\tSt. Louis\tSeptember 26\t\t\nR\t3\t0.56 0.46 0.68 0.54\tD\tNew York Produce Market\tNew York\tSeptember 26\t\t\nR\t3\t0.56 0.54 0.68 0.61\tD\tChicago Produce Market\tChicago\tSeptember 26\t\t\nR\t3\t0.56 0.61 0.68 0.66\tD\tChicago Live Stock Market\tChicago\tSeptember 26\t\t\nN\tThe only local prices are a short news item (corn, oats, hay); all other market reports are telegraph reports from New York, St. Louis and Chicago (distant). Hay price printed ambiguously as \"$350 to $4\".",
+ "usage": {
+  "prompt_tokens": 6857,
+  "completion_tokens": 4178,
+  "total_tokens": 11035,
+  "cost": 0.0019155,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0019155,
+   "upstream_inference_prompt_cost": 0.00041142,
+   "upstream_inference_completions_cost": 0.00150408
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3783,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 22.84,
+ "cost": 0.0019155,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn84027691_18760928e1",
+ "extra": {}
+}

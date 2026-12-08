@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3 4\nR\t1\t0.611 0.344 0.756 0.608\tD\tDetroit Markets\tDetroit\t\t\t\nR\t3\t0.38 0.035 0.51 0.23\tL\tMarket. (Corrected, weekly.)\tBaldwin, Mich.\tNov. 27, 1879\t\t\n\t\tFlour\t\t6 00 @ 7 00\tper bbl\t\tu\t1\n\t\tWheat\t\t85 @ 1 00\tper bushel\t\tu\t1\n\t\tPotatoes, new\t\t40 to 50\tper\t\tu\t1\n\t\tPork\t\t6 to 8c\tper lb\t\tu\t1\n\t\tApples, Dried\t\t6 to 8c\tper lb\t\tu\t1\n\t\tBeans\t\t1 25 to 1 75\tper bush\t\tu\t1\n\t\tOnions\t\t1 00 to 1 25\tper\t\tu\t1\n\t\tTurnips\t\t25 to 30c\tper\t\tu\t1\n\t\tRye\t\t60 to 75c\tper\t\tu\t1\n\t\tTimothy\t\t2 50 to 3 00\tper\t\tu\t1\n\t\tClover\t\t6 00\tper\t\tu\t1\n\t\tBuckwheat\t\t50 to 60c\tper\t\tu\t1\n\t\tShingles\t\t1 00 to 2 00\tper M\t\tu\t1\n\t\tLumber, common\t\t6 00\tper\t\tu\t1\n\t\tCorn\t\t60 to 70\tper bush\t\tu\t1\n\t\tMeal\t\t1 40 @ 1 50\tper cwt\t\tu\t1\n\t\tChickens dressed\t\t8c to 10c\tper\t\tu\t1\n\t\tFresh Beef\t\t7 00 @ 8 00\tper cwt\t\tu\t1\n\t\tEggs\t\t12½ to 15c\tper doz\t\tu\t1\n\t\tPlaster\t\t1 5c\tper bbl\t\tu\t1\n\t\tButter\t\t18 to 22\tper lb\t\tu\t1\n\t\tCheese\t\t12½ to 15c\tper\t\tu\t1\n\t\tWood, cord stove length\t\t75 @1 00\tper\t\tu\t1\n\t\tFeed\t\t1 25 to 1 50\tper cwt\t\tu\t1\n\t\tBrick\t\t11 00\tper M\t\tu\t1\n\t\tLime\t\t1 50\tper bbl\t\tu\t1\n\t\tOats\t\t45 @ 55c\tper bush\t\tu\t1\n\t\tHay\t\t16 00 to 20 00\tper ton\t\tu\t1\n\t\tSalt\t\t1 00\tper bbl\t\tu\t1\n\t\tOat meal\t\t5c\tper lb\t\tu\t1",
+ "usage": {
+  "prompt_tokens": 6673,
+  "completion_tokens": 742,
+  "total_tokens": 7415,
+  "cost": 0.000648875,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000648875,
+   "upstream_inference_prompt_cost": 0.000500475,
+   "upstream_inference_completions_cost": 0.0001484
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 8.49,
+ "cost": 0.000648875,
+ "error": null,
+ "model": "mistralai/mistral-small-3.2-24b-instruct",
+ "id": "ML_sn85026421_18791127e1",
+ "extra": {}
+}

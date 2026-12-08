@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.013 0.956 0.013 0.344\tL\tCOMPLETE MARKET REPORTS.\tEanm City\tCorrected Wednesday\t\t\n\t\tWheat\tNo. 1 Shrd\t75@75\tper bu\tb\t1\n\t\tCorn\tNo. 2\t41@41\tper bu\tb\t1\n\t\tOats\tNo. 2\t\tper bu\tb\t0\n\t\tHay\tChoice timothy\t\tper ton\tb\t0\n\t\tButter\t\t19@2\tper lb\tb\t1\n\t\tEggs\t\t\tper doz\tb\t0\nR\t1\t0.013 0.956 0.013 0.344\tL\tSt. Treats Live Stock.\tChicago\tCorrected Wednesday\t\t\n\t\tBeeves\t\t4@5\tper cwt\tb\t1\n\t\tStockers & Feeders\t\t4@5\tper cwt\tb\t1\n\t\tSouthern Steers\t\t\tper cwt\tb\t0\nR\t1\t0.013 0.956 0.013 0.344\tL\tWichita Grain.\tWichita\tCorrected Wednesday\t\t\n\t\tWheat\t\t76\tper bu\tb\t1\n\t\tCorn\t\t\tper bu\tb\t0\n\t\tOats\t\t\tper bu\tb\t0\nR\t1\t0.013 0.956 0.013 0.344\tL\tWichita Live Stock.\tWichita\tCorrected Wednesday\t\t\n\t\tHogs\t\t4.65@4.85\tper cwt\tb\t1\n\t\tCattle\t\t\tper cwt\tb\t0\nR\t1\t0.013 0.956 0.013 0.344\tL\tChicago Live Stock.\tChicago\tCorrected Wednesday\t\t\n\t\tBees\t\t14.5\tper cwt\tb\t1\n\t\tCows and Heifers\t\t3.4@4.5\tper cwt\tb\t1\n\t\tStockers & Feeders\t\t4.50\tper cwt\tb\t1\n\t\tTexas Fed Beeves\t\t4.10\tper cwt\tb\t1\n\t\tHogs\t\t5.18\tper cwt\tb\t1\nN\t1\tThe OCR text contains significant noise and misreadings (e.g., \"Eanm City\" instead of a clear city name, \"Beeves\" instead of \"Beef\", \"St. Treats\" instead of \"Stockers\", \"Beeves\" again for \"Beef\", \"Cpi!n4\" for \"Cotton\", \"GslTdeton\" for \"Cincinnati\", \"WicUlt\" for \"Wichita\", \"HOQS\" for \"HOGS\", \"TEXAS I; ED UEEVES\" for \"TEXAS FED BEEVES\"). Many price lines are fragmented or unreadable (legible 0). The \"Chicago\" section appears to be a mix of grain and livestock reports with poor OCR quality. The \"Eanm City\" heading is likely a corruption of a local town name.\nN\t1\tThe text includes an advertisement for the Singer Manufacturing Company at the Paris International Exposition, which is not a market report.",
+ "usage": {
+  "prompt_tokens": 1777,
+  "completion_tokens": 750,
+  "total_tokens": 2527,
+  "cost": 0.000244795,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000244795,
+   "upstream_inference_prompt_cost": 0.000151045,
+   "upstream_inference_completions_cost": 9.375e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 4.93,
+ "cost": 0.000244795,
+ "error": null,
+ "model": "qwen/qwen3.5-9b",
+ "id": "ML_sn84029696_19001013e1",
+ "extra": {},
+ "input": "ocr_text"
+}

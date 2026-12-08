@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3 4 5 6 7 8\nR\t1\t0.292 0.441 0.579 0.703\tL\tWICHITA MARKETS.\tWichita\tOct. 15\tHog market Steady.\tnote: local market for hogs\n\t\tHogs\tunspecified\t4.50\tper lb\tb\t1\n\t\tHogs\tunspecified\t4.50\tper lb\tb\t1\n\t\tHogs\tunspecified\t4.50\tper lb\tb\t1\n\t\tHogs\tunspecified\t4.50\tper lb\tb\t1\n\t\tHogs\tunspecified\t4.65\tper lb\tb\t1\n\t\tHogs\tunspecified\t4.63\tper lb\tb\t1\nR\t1\t0.292 0.441 0.579 0.703\tL\tCattle market Steady.\tWichita\tOct. 15\tThe following are the representative sales of cattle at the yards to-lav-\tnote: local cattle market\n\t\tCattle\tsteers\t2.15\tper lb\tb\t1\n\t\tCattle\tcows\t2.05\tper lb\tb\t1\n\t\tCattle\tstockers\t2.70\tper lb\tb\t1\n\t\tCattle\tstockers\t2.75\tper lb\tb\t1\n\t\tCattle\tcows\t1.70\tper lb\tb\t1\n\t\tCattle\tbulls\t1.00\tper lb\tb\t1\n\t\tCattle\tstockers\t2.75\tper lb\tb\t1\n\t\tCattle\tcows\t1.75\tper lb\tb\t1\n\t\tCattle\theifers\t2.75\tper lb\tb\t1\n\t\tCattle\theifers\t2.10\tper lb\tb\t1\nR\t4\t0.447 0.752 0.55 0.956\tL\tBUTTER. EGGS and POULTRY\tZephyr Mills\tOct. 15\tLive Turkey. per pound.\tnote: local market for poultry\n\t\tTurkeys\tunspecified\t5 to 5.50\tper lb\tb\t0\n\t\tTurkeys\tunspecified\t4 to 4.50\tper lb\tb\t0\n\t\tChickens\tunspecified\t4 to 4.50\tper lb\tb\t0\n\t\tChickens\tunspecified\t4 to 4.50\tper lb\tb\t0\n\t\tChickens\tunspecified\t1.30\tper dozen\tb\t0\n\t\tButter\tunspecified\t10 to 12\tper lb\tb\t0\nR\t2\t0.292 0.611 0.453 0.861\tD\tCHICAGO MARKET.\tChicago\tOct. 15\tThe market to-lay experienced the following range of prices.\tnote: distant market report\nR\t3\t0.42 0.0 0.58 0.22\tD\tKANSAS CITY GRAIN.\tKansas City\tOct. 15\tWheat Dull; lower; Kansas City quotations:\tnote: distant market report\nR\t5\t0.29 0.03 0.46 0.63\tD\tCHICAGO MARKET.\tChicago\tOct. 15\tWheat made a low price record today at 52 cents for December.\tnote: distant market report\nR\t6\t0.43 0.16 0.57 0.48\tD\tBIG RECEIPTS-LOWER HOGS.\tChicago\tOct. 15\tVery good cattle were seeu among today's offerings.\tnote: distant market report\nR\t7\t0.43 0.6 0.57 0.76\tD\tOMAHA MARKET.\tOmaha\tOct. 15\tCattle Receipts, 15,000; best beef steers sold at r&ht cloe to steady prices,\tnote: distant market report\nR\t8\t0.43 0.72 0.57 0.87\tD\tBUTTER. EGGS and POULTRY\tZephyr Mills\tOct. 15\tLive Turkey. per pound.\tnote: local market for poultry (duplicate of R4)\nN\tThe text contains multiple distant market reports from Chicago, Kansas City, Omaha, and New Orleans. The local market reports are from Wichita and Zephyr Mills.",
+ "usage": {
+  "prompt_tokens": 10108,
+  "completion_tokens": 1063,
+  "total_tokens": 11171,
+  "cost": 0.00119022,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 960,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00119022,
+   "upstream_inference_prompt_cost": 0.00087132,
+   "upstream_inference_completions_cost": 0.0003189
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 49.67,
+ "cost": 0.00119022,
+ "error": null,
+ "model": "mistralai/mistral-small-3.2-24b-instruct",
+ "id": "ML_sn82014635_18941016e1",
+ "extra": {},
+ "input": "ocr_text"
+}

@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.48 0.20 0.63 0.33\tD\tPittsburgh Markets\tPittsburgh\tMonday\tFrom the Commercial of Monday\tBig-city market (Pittsburgh) reprinted from a Pittsburgh paper; not transcribed.\nR\t3\t0.48 0.33 0.63 0.46\tL\tSt. Clairsville Retail Market.\tSt. Clairsville\t\t\tLocal retail market in the paper's own town (St. Clairsville, Ohio). Prices are retail, so side is unspecified.\n\t\tFlour\t \t8.00@8.50\tper bbl\tu\t1\n\t\tCorn\t \t75c\tper bush\tu\t1\n\t\tOats\t \t51?\tper bush\tu\t0\n\t\tHay\t \t?@20.00\tper ton\tu\t0\n\t\tPotatoes\t \t15?@1.20\tper bush\tu\t0\n\t\tDried Apples\t \t?\tper lb\tu\t0\n\t\tDried Peaches\t \t?\tper lb\tu\t0\n\t\tHams\t \t15c\tper lb\tu\t1\n\t\tSides\t \t?c\tper lb\tu\t0\n\t\tShoulders\t \t9c\tper lb\tu\t1\n\t\tMackerel\tNo. 1\t?\tper half bbl\tu\t0\n\t\tMackerel\tNo. 2\t4.50@4.75\tper half bbl\tu\t1\n\t\tButter\t \t?\tper lb\tu\t0\n\t\tEggs\t \t?\tper doz\tu\t0\n\t\tCheese\t \t20c\tper lb\tu\t1\n\t\tTallow\t \t?\tper lb\tu\t0\n\t\tCoffee\t \t?5c\tper lb\tu\t0\n\t\tSugar\tN. O.\t11@12c\tper lb\tu\t1\n\t\tSugar\tWhite\t12@14c\tper lb\tu\t1\n\t\tTea\t \t1.00@1.50\tper lb\tu\t1\n\t\tRice\t \t10?\tper lb\tu\t0\n\t\tMolasses\tN. O.\t90c@1.??\tper gallon\tu\t0\n\t\tSyrup\t \t75c@1.00\tper gallon\tu\t1\n\t\tTimothy seed\t \t4.00\tper bush\tu\t1\n\t\tClover seed\t \t6.00\tper bush\tu\t1\nR\t3\t0.48 0.46 0.63 0.51\tD\tPittsburgh Cattle Market\tPittsburgh\tMarch 3\t\t\tBig-city stock market (Pittsburgh); not transcribed.\nN\tOCR of the St. Clairsville retail list is heavily garbled; several prices (hay, potatoes, dried fruit, butter, eggs, tallow, rice, molasses) are illegible or partly guessed and marked legible 0 or with ?. The Pittsburgh reports are treated as distant. Page 3 region text is the only one supplied.",
+ "usage": {
+  "prompt_tokens": 4203,
+  "completion_tokens": 4150,
+  "total_tokens": 8353,
+  "cost": 0.0024953,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0024953,
+   "upstream_inference_prompt_cost": 0.0004203,
+   "upstream_inference_completions_cost": 0.002075
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3250,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 18.75,
+ "cost": 0.0024953,
+ "error": null,
+ "model": "anthropic/claude-haiku-5.5",
+ "id": "ML_sn85026241_18740326e1",
+ "extra": {},
+ "input": "ocr_text"
+}

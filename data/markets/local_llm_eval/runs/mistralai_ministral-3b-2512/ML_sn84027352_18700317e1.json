@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3\n\nR\t3\t0.31 0.503 0.44 0.795\tL\tOttumwa Live Stock Market.\tOttumwa\tMarch 15\tOffice of Ottumwa Courier, March 16 1870\n\t\tHogs\t\tunspecified\tb\t0\n\t\tBullocks\t\t50 cents\tbu\t1\n\t\tCows and heifers\t4 cents\tbu\t1\nN\tNote: Live stock prices are local to Ottumwa, as explicitly stated in the market report.",
+ "usage": {
+  "prompt_tokens": 4946,
+  "completion_tokens": 132,
+  "total_tokens": 5078,
+  "cost": 0.0004502,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 640,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0004502,
+   "upstream_inference_prompt_cost": 0.000437,
+   "upstream_inference_completions_cost": 1.32e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Mistral",
+ "finish": "stop",
+ "seconds": 1.74,
+ "cost": 0.0004502,
+ "error": null,
+ "model": "mistralai/ministral-3b-2512",
+ "id": "ML_sn84027352_18700317e1",
+ "extra": {}
+}

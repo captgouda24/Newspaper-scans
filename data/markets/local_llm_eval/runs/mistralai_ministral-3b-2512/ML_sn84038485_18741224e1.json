@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 2\n\nR\t2\t0.431 0.692 0.571 0.929\tL\tToledo Market.\n\t\tFlour, per cwt\tFlour\tLive\t2.30@5.80@6.00\tb\t1\n\t\tHogs, Live, per cwt\tHogs\tLive\t5.80@6.00\tb\t1\n\t\tWheat, No. 1\tWheat\tNo. 1\t68@\t1\n\t\tWheat, No. 2\tWheat\tNo. 2\t65@\t1\n\t\tBarley, No. 2\tBarley\tNo. 2\t1.05@\t1\n\t\tOats\tOats\tRejected\t35@40\t1\n\t\tFlax Seed\tFlax Seed\tShelled\t1.40@1.50\t1\n\t\tCorn-In the ear\tCorn\tIn the ear\t45@\t1\n\t\tOnions\tOnions\tLive\t1.00@\t1\n\t\tPotatoes\tPotatoes\tLive\t40@50\t1\n\t\tButter, per lb\tButter\tLive\t18@25\tb\t1\n\t\tLard\t\tLard\tLive\t15@\t1\n\t\tEggs, Doz\tEggs\tLive\t15@\t1\n\t\tTurkey, Live\tTurkey\tLive\t6@\t1\n\t\tChickens, Live\tChickens\tLive\t3@\t1\n\t\tIlinois Apples, 9 bbl\tApples\tLive\t3.25\tRetail\t1\n\t\tMichigan Apples, 9 bbl\tApples\tLive\t4.25\tRetail\t1\n\nN\tNo other market prices visible in this image; all listed items are local to Toledo.",
+ "usage": {
+  "prompt_tokens": 4066,
+  "completion_tokens": 445,
+  "total_tokens": 4511,
+  "cost": 0.00038198,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 768,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00038198,
+   "upstream_inference_prompt_cost": 0.00033748,
+   "upstream_inference_completions_cost": 4.45e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Mistral",
+ "finish": "stop",
+ "seconds": 2.66,
+ "cost": 0.00038198,
+ "error": null,
+ "model": "mistralai/ministral-3b-2512",
+ "id": "ML_sn84038485_18741224e1",
+ "extra": {}
+}

@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.059 0.415 0.241 0.724\tL\tLOCAL MARKET QUOTATIONS\tRussell\tSeptember 28th\t\t\n\tWheat\t\t$1.15\tper bu\tu\t1\n\tCorn\t\t35c to 50c\tper bu\tu\t1\n\tOats\t\t35c to 50c\tper bu\tu\t1\n\tBarley\t\t35c to 50c\tper bu\tu\t1\n\tEggs\t\t\t28c\tper dz\tu\t1\n\tCream\t\t\t34c\tper lb\tu\t1\n\tHens\t\t\t12c to 17c\tper lb\tu\t1\n\tSprings\t\t\t16c\tper lb\tu\t1\n\tOld roosters\t\t\t6c\tper lb\tu\t1\n\tTurkeys\t\t\t32c\tper lb\tu\t1\n\tBran\t\t\t75c\tper lb\tu\t1\n\tShorts\t\t\t$1.00\tper lb\tu\t1\n\tCoal\t\t\t$14.50\tper ton\tu\t1\nN\tMarket is in Russell, Kansas (the paper's town, confirmed by reference to the Russell Record). \"September 2Sth\" is OCR for \"September 28th\". \"Springs\" likely means spring chickens. \"Eggs c 28c\" — the \"c\" before 28c is unclear, possibly a stray character. Coal is included as a local commodity price.",
+ "usage": {
+  "prompt_tokens": 1534,
+  "completion_tokens": 351,
+  "total_tokens": 1885,
+  "cost": 0.00016666,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00016666,
+   "upstream_inference_prompt_cost": 6.136e-05,
+   "upstream_inference_completions_cost": 0.0001053
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Venice",
+ "finish": "stop",
+ "seconds": 1.72,
+ "cost": 0.00016666,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn82015485_19210929e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ },
+ "input": "ocr_text"
+}

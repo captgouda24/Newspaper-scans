@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "\n\nP\t2\nR\t2\t0.49 0.757 0.699 0.997\tL\tRAVENNA MARKET.\tRavenna\t\t\n\t\tWheat\t\t1.10\t\tb\t1\n\t\tRye\t\t1.10\t\tb\t1\n\t\tCorn\t\t2.15\t\tb\t1\n\t\tOats\t\t1.00\t\tb\t1\n\t\tBarley\t\t1.00\t\tb\t1\n\t\tFlour\t\t7.40\t\tb\t1\n\t\tPotatoes\t\t30@35\t\tb\t1\n\t\tWhite Nuts\t\t1.60\t\tb\t1\n\t\tGreen Apples\t\t75@100\t\tb\t1\n\t\tDried Apples\t\t10\t\tb\t1\n\t\tBass\t\t8\t\tb\t1\n\t\tHay\t\t12.00@15.00\t\tb\t1\n\t\tButter\t\t5@8\t\tb\t1\n\t\tCheese\t\t14\t\tb\t1\n\t\tBeef\t\t18\t\tb\t1\n\t\tPork\t\t15@18\t\tb\t1\n\t\tHams\t\t18\t\tb\t1\n\t\tShoulders\t\t14\t\tb\t1\n\t\tSides\t\t18\t\tb\t1\n\t\tLard\t\t18\t\tb\t1\n\t\tHoney\t\t80\t\tb\t1\n\t\tTallow\t\t1.00\t\tb\t1\n\t\tHideswax\t\t25@30\t\tb\t1\nR\t2\t0.49 0.757 0.699 0.997\tD\tMARKETS. , Cleveland, Jan. 10, 1870.\tCleveland\tJan. 10, 1870\tMARKETS. , Cleveland, Jan. 10, 1870.\t\t\nR\t2\t0.49 0.757 0.699 0.997\tD\tNew Yobk, Jan. 11, 1870.\tNew York\tJan. 11, 1870\tNew Yobk, Jan. 11, 1870.\t\t\nN\tOCR text is noisy; Ravenna market prices are transcribed from fragmented OCR; Cleveland and New York reports are distant markets with no price rows transcribed.",
+ "usage": {
+  "prompt_tokens": 3301,
+  "completion_tokens": 12066,
+  "total_tokens": 15367,
+  "cost": 0.0033466,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 576,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0033466,
+   "upstream_inference_prompt_cost": 0.0003301,
+   "upstream_inference_completions_cost": 0.0030165
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 11501,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 109.66,
+ "cost": 0.0033466,
+ "error": null,
+ "model": "qwen/qwen3.5-9b",
+ "id": "ML_sn83035083_18700113e1",
+ "extra": {},
+ "input": "ocr_text"
+}

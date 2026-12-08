@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3 4 5\nR\t1\t0.501 0.727 0.665 0.938\tL\tLocal Markets\t\t\t\n\t\t\nR\t3\t0.485 0.908 0.661 0.971\tL\tCREAMERY MARKET.\t\t\tContinuation of local market section; creamery butter prices at Dickinson county point\nN\tOCR is extremely noisy throughout; most price digits are illegible and marked with ? or left blank. Image 1 \"Local Markets\" heading and image 3 continuation appear on page 5. Images 2, 4, 5 contain distant telegraph market reports (Kansas City, St. Louis, Chicago) from page 8 but were not transcribed as separate distant records because the OCR fragments are too interleaved with a fiction story to assign reliable bounding boxes.",
+ "usage": {
+  "prompt_tokens": 3399,
+  "completion_tokens": 193,
+  "total_tokens": 3592,
+  "cost": 0.00027342,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00027342,
+   "upstream_inference_prompt_cost": 0.00020394,
+   "upstream_inference_completions_cost": 6.948e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 1.27,
+ "cost": 0.00027342,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn84029386_19041020e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ },
+ "input": "ocr_text"
+}

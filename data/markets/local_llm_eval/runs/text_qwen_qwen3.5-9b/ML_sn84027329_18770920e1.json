@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nR\t1\t0.0 0.0 0.0 0.0\tL\tPRODUCE DEALERS.\tNew Sharon, Searsboro, Beacon and Oskaloosa\t\t\t\nR\t2\t0.0 0.0 0.0 0.0\tL\tCountry Produce\tNew Sharon, Searsboro, Beacon and Oskaloosa\t\t\t\nN\t1\tAd for Wilson & Toms (St. Louis) and J.F. Rogers (Oskaloosa) offering loans on improved farms. Ad for Johnson & Collins (Oskaloosa) Novelty Iron Works.\nN\t2\tFragment of legal text regarding county court sales and dates in various counties (Marion, Jasper, etc.). No market data.",
+ "usage": {
+  "prompt_tokens": 1822,
+  "completion_tokens": 162,
+  "total_tokens": 1984,
+  "cost": 0.00017512,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00017512,
+   "upstream_inference_prompt_cost": 0.00015487,
+   "upstream_inference_completions_cost": 2.025e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 0.8,
+ "cost": 0.00017512,
+ "error": null,
+ "model": "qwen/qwen3.5-9b",
+ "id": "ML_sn84027329_18770920e1",
+ "extra": {},
+ "input": "ocr_text"
+}

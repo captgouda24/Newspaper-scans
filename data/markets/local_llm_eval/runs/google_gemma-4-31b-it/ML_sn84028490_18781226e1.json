@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t8\nN\tCanton Retail Market is a retail price list, not a market report for produce/livestock.",
+ "usage": {
+  "prompt_tokens": 1161,
+  "completion_tokens": 27,
+  "total_tokens": 1188,
+  "cost": 0.00011826,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 672,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00011826,
+   "upstream_inference_prompt_cost": 0.00010908,
+   "upstream_inference_completions_cost": 9.18e-06
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 0.92,
+ "cost": 0.00011826,
+ "error": null,
+ "model": "google/gemma-4-31b-it",
+ "id": "ML_sn84028490_18781226e1",
+ "extra": {}
+}

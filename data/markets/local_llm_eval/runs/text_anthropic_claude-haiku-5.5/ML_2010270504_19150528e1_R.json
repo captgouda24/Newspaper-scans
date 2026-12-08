@@ -1,11 +1,11 @@
 {
  "ok": true,
- "text": "P\t8\nN\tImage 1 (page 8) contains only physician/hospital advertisements, legal notices and fragments. \"Bought and highest market prices paid\" is a line in a doctor's advertisement, not a market report. No market report transcribed.",
+ "text": "P\t1\nN\tImage 1 is mostly doctor, hospital and legal notice text. The fragment \"Hogs an / Bought and highest market prices paid\" looks like a buyer's ad with no printed prices, so no market report was transcribed.",
  "usage": {
   "prompt_tokens": 1945,
-  "completion_tokens": 204,
-  "total_tokens": 2149,
-  "cost": 0.0002965,
+  "completion_tokens": 225,
+  "total_tokens": 2170,
+  "cost": 0.000307,
   "is_byok": false,
   "prompt_tokens_details": {
    "cached_tokens": 0,
@@ -14,20 +14,20 @@
    "video_tokens": 0
   },
   "cost_details": {
-   "upstream_inference_cost": 0.0002965,
+   "upstream_inference_cost": 0.000307,
    "upstream_inference_prompt_cost": 0.0001945,
-   "upstream_inference_completions_cost": 0.000102
+   "upstream_inference_completions_cost": 0.0001125
   },
   "completion_tokens_details": {
-   "reasoning_tokens": 123,
+   "reasoning_tokens": 144,
    "image_tokens": 0,
    "audio_tokens": 0
   }
  },
  "provider": "Claude Platform on AWS",
  "finish": "stop",
- "seconds": 1.71,
- "cost": 0.0002965,
+ "seconds": 2.35,
+ "cost": 0.000307,
  "error": null,
  "model": "anthropic/claude-haiku-5.5",
  "id": "ML_2010270504_19150528e1_R",

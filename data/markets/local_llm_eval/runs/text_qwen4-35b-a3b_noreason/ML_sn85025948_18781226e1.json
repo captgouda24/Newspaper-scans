@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\nR\t3\t0.84 0.565 0.98 0.665\tL\tCOLUMBUS MARKETS\tColumbus\t24. Dez. 1878\t\t\n\tMehl\t\t$5.00—6.00\t\tper barrel\tu\t1\n\tWetzen\t\t80—83\t\tCts.\tu\t1\n\tKorn\t\t27—30\t\tCts.\tu\t1\n\tRoggen\t\t60—65\t\tCts.\tu\t1\n\tHafer\t\t23—25\t\tCts.\tu\t1\n\tWhisky\t\t$1.50—3.00\t\t\tu\t1\n\tSalz\t\tpr. Faß\t1.25—1.35\t\t\tu\t1\n\tKartoffeln\t\t60—70\t\t$\tu\t1\n\tEier\t\t20—22\t\tCts.\tu\t1\n\tButter\t\t15—20\t\tCts.\tu\t1\n\tSchinken\t\t9—10\t\tCts.\tu\t1\n\tSchultern\t\t6—8\t\tCts.\tu\t1\n\tSchmalz\t\t6—8\t\tCts.\tu\t1\n\tHeu\t\t$5.00—7.00\t\t\tper ton\tu\t1\nR\t3\t0.69 0.0 0.985 1.0\tD\tCINCINNATI MARKTBERICHT\tCincinnati\t23. Dez. 1878\t\t\nR\t3\t0.69 0.0 0.985 1.0\tD\tPITTSBURGER VIEHMARKT\tPittsburg\t23. Dez. 1878\t\t\nR\t3\t0.69 0.0 0.985 1.0\tD\tNEW YORKER GELDMARKT\tNew York\t23. Dezember 1878\t\t\nN\tImages 1 and 3 are duplicate OCR of the same column; image 1 is a partial fragment of the Cincinnati market report. The newspaper is a German-language paper (likely Columbus, Ohio). The Columbus market report is treated as local; Cincinnati, Pittsburg, and New York are treated as distant. The Heu price in the Columbus report is OCR-garbled (\"746\") and read as $7.00.",
+ "usage": {
+  "prompt_tokens": 10290,
+  "completion_tokens": 547,
+  "total_tokens": 10837,
+  "cost": 0.00081432,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00081432,
+   "upstream_inference_prompt_cost": 0.0006174,
+   "upstream_inference_completions_cost": 0.00019692
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 5.68,
+ "cost": 0.00081432,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn85025948_18781226e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ },
+ "input": "ocr_text"
+}

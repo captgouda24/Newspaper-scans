@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.35 0.86 0.45 0.96\tL\tABILENE MARKETS.\tAbilene, Kas.\tAugust 31, 1893\tAbilene Kas., August 31, 1893\tLocal market by the note: the paper's own town. Prices are dealers' quotations; the buying/selling side is not stated, so it is recorded as unspecified.\n\t\tButter\tgood\t15 @ 20\t\tu\t1\n\t\tEggs\t\t10\tper doz\tu\t1\n\t\tYoung chickens\t\t8\tper lb\tu\t0\n\t\tTurkeys\t\t9\tper lb\tu\t1\n\t\tPotatoes\t\t6?\t\tu\t0\n\t\tFlour\t\t1 80 @ 2 50\tper bbl\tu\t0\n\t\tHogs\t\t4 25 @ 4 5?\t\tu\t0\n\t\tCows\t\t1 5? @ 2 3?\tper 100 lbs\tu\t0\n\t\tSteers\t\t2 50 @ 3 85\tper 100 lbs\tu\t1\n\t\tWheat\tNo. 2 soft\t46\t\tu\t1\n\t\tWheat\tNo. 3 soft\t42\t\tu\t1\n\t\tWheat\tNo. 2 hard\t45\t\tu\t1\n\t\tWheat\tNo. 3\t40\t\tu\t1\n\t\tCorn\t\t25\t\tu\t1\n\t\tRye\t\t35\t\tu\t1\n\t\tOats\t\t\t \tu\t0\nN\tSeveral quotations are smudged or cut by the fold: potatoes, flour, hogs, cows, and oats are illegible or partly legible. The per-unit words for butter, flour, and young chickens are not clearly printed. Wheat and corn units are not printed.",
+ "usage": {
+  "prompt_tokens": 1734,
+  "completion_tokens": 2228,
+  "total_tokens": 3962,
+  "cost": 0.0012874,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0012874,
+   "upstream_inference_prompt_cost": 0.0001734,
+   "upstream_inference_completions_cost": 0.001114
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1721,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 10.79,
+ "cost": 0.0012874,
+ "error": null,
+ "model": "anthropic/claude-haiku-5.5",
+ "id": "ML_sn84029386_18930831e1_R",
+ "extra": {}
+}

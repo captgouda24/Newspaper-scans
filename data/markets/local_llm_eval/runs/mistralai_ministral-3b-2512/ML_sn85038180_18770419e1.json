@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t2\n\nN\tNo market prices found in this image; it contains personal letters, agricultural production details, and unrelated articles.",
+ "usage": {
+  "prompt_tokens": 2926,
+  "completion_tokens": 28,
+  "total_tokens": 2954,
+  "cost": 0.00022628,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 768,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00022628,
+   "upstream_inference_prompt_cost": 0.00022348,
+   "upstream_inference_completions_cost": 2.8e-06
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Mistral",
+ "finish": "stop",
+ "seconds": 0.99,
+ "cost": 0.00022628,
+ "error": null,
+ "model": "mistralai/ministral-3b-2512",
+ "id": "ML_sn85038180_18770419e1",
+ "extra": {}
+}

@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.00 0.00 0.25 0.25\tL\tCleveland Market.\tCleveland\tJune 31\t\t\n\t\tWheat\tdul\tclosed 34c lower\tper bu\tu\t1\n\t\tWheat\tred western\tCorn\thigh mixed held at 62c\tper bu\tu\t1\n\t\tWheat\tlow mixed\t61c\tper bu\tu\t1\n\t\tOats\tfirm\t58c\tper bu\tu\t1\n\t\tOats\tsome taking\t59c\tper bu\tu\t1\n\t\tRefined petroleum\tactive\t23 3/4c\tper gal\tu\t1\n\t\tRefined petroleum\tactive\t24c\tper gal\tu\t1\nR\t3\t0.00 0.25 0.25 0.50\tD\tNew York Market.\tNew York\t\t\t\nN\tDate in Cleveland market \"June 31\" is likely a typo in original text.",
+ "usage": {
+  "prompt_tokens": 1159,
+  "completion_tokens": 234,
+  "total_tokens": 1393,
+  "cost": 0.00019546,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 768,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00019546,
+   "upstream_inference_prompt_cost": 0.0001159,
+   "upstream_inference_completions_cost": 7.956e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "CoreWeave",
+ "finish": "stop",
+ "seconds": 2.74,
+ "cost": 0.00019546,
+ "error": null,
+ "model": "google/gemma-4-31b-it",
+ "id": "ML_sn84028490_18710622e1",
+ "extra": {}
+}

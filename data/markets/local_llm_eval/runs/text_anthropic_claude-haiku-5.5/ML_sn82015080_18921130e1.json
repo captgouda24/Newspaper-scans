@@ -1,11 +1,11 @@
 {
  "ok": true,
- "text": "P\t1 1 1\nR\t1\t0.80 0.05 0.95 0.30\tD\tKANSAS CITY LIVE STOCK\tKansas City\tNov. 19\tKansas City Live Stock\tdistant: true; heading and bbox estimated from region box; rows omitted\nR\t2\t0.80 0.45 0.95 0.55\tD\tCHICAGO LIVE STOCK\tChicago\tNov. 19\tChicago Live Stock\tdistant: true; bbox estimated; rows omitted\nR\t2\t0.80 0.58 0.95 0.70\tD\tCHICAGO GRAIN AND PROVISIONS\tChicago\tNov. 19\tChicago Grain and Provisions\tdistant: true; bbox estimated; rows omitted\nR\t2\t0.80 0.70 0.95 0.80\tD\tKANSAS CITY GRAIN (WHEAT BY SAMPLE, CORN, OATS, HAY)\tKansas City\tNov. 19\tKansas City grain report\tdistant: true; bbox estimated; rows omitted\nR\t2\t0.80 0.80 0.95 0.86\tD\tKANSAS CITY PRODUCE (EGGS, BUTTER, POULTRY)\tKansas City\tNov. 19\tKansas City produce report\tdistant: true; bbox estimated; rows omitted\nR\t2\t0.80 0.86 0.95 0.92\tD\tST. LOUIS GRAIN\tSt. Louis\tNov. 19\tSt. Louis grain report\tdistant: true; bbox estimated; rows omitted\nN\tNo local market report is visible in these three regions. The paper's home town is not named in the text. All market reports shown are for distant cities (Kansas City, Chicago, St. Louis, New York). Images 1 and 3 overlap and repeat the same Kansas City live stock text. Bboxes are estimates from region boxes, not measured.",
+ "text": "P\t1 2 3\nR\t1\t0.80 0.044 0.948 0.295\tD\tKANSAS CITY LIVE STOCK\tKansas City\tNov. 19\t\t\t\nR\t2\t0.80 0.50 0.95 0.58\tD\tCHICAGO LIVE STOCK\tChicago\tNov. 19\t\t\t\nR\t2\t0.80 0.58 0.95 0.64\tD\tST. LOUIS LIVE STOCK\tSt. Louis\tNov. 19\t\t\t\nR\t2\t0.80 0.64 0.95 0.76\tD\tKANSAS CITY GRAIN MARKET\tKansas City\tNov. 19\t\t\t\nR\t2\t0.80 0.76 0.95 0.84\tD\tCHICAGO GRAIN AND PROVISIONS\tChicago\tNov. 19\t\t\t\nR\t2\t0.80 0.84 0.95 0.87\tD\tST. LOUIS GRAIN\tSt. Louis\tNov. 19\t\t\t\nR\t2\t0.80 0.87 0.95 0.92\tD\tKANSAS CITY PRODUCE\tKansas City\tNov. 19\t\t\t\nN\tNo local market report found; all market reports are from big cities (Kansas City, Chicago, St. Louis) and recorded as distant. Image 3 repeats the Kansas City live stock report. Report positions in image 2 are rough estimates.",
  "usage": {
   "prompt_tokens": 8795,
-  "completion_tokens": 2468,
-  "total_tokens": 11263,
-  "cost": 0.0021135,
+  "completion_tokens": 2824,
+  "total_tokens": 11619,
+  "cost": 0.0022915,
   "is_byok": false,
   "prompt_tokens_details": {
    "cached_tokens": 0,
@@ -14,20 +14,20 @@
    "video_tokens": 0
   },
   "cost_details": {
-   "upstream_inference_cost": 0.0021135,
+   "upstream_inference_cost": 0.0022915,
    "upstream_inference_prompt_cost": 0.0008795,
-   "upstream_inference_completions_cost": 0.001234
+   "upstream_inference_completions_cost": 0.001412
   },
   "completion_tokens_details": {
-   "reasoning_tokens": 1826,
+   "reasoning_tokens": 2369,
    "image_tokens": 0,
    "audio_tokens": 0
   }
  },
  "provider": "Claude Platform on AWS",
  "finish": "stop",
- "seconds": 10.87,
- "cost": 0.0021135,
+ "seconds": 12.08,
+ "cost": 0.0022915,
  "error": null,
  "model": "anthropic/claude-haiku-5.5",
  "id": "ML_sn82015080_18921130e1",

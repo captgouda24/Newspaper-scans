@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t2\nN\tThe text contains crop yields (\"Production of grain and vegetables per acre\") and a list of livestock classes/prices that appear to be a dealer's buying list or a standard price list, but no specific market place or date is associated with the livestock list. Recording the livestock list as local based on the context of the surrounding letter describing local soil and production.\nR\t2\t0.60 0.01 0.99 0.99\tL\t\t\t\t\tBuying list for livestock\n\t\tBull\t4 years and over\t0.15\t\tb\t1\n\t\tBull\t3 years and under\t\t\tb\t1\n\t\tBull\t2 years and under\t\t\tb\t1\n\t\tBull\t1 year and under\t\t\tb\t1\n\t\tBull\t1 year spring\t\t\tb\t1\n\t\tFine cow\t\t\t\t\tb\t1\n\t\tMilch cow\t\t\t\t\tb\t1\n\t\tHeifer\t3 years and under\t\t\tb\t1\n\t\tHeifer\t2 years and under\t\t\tb\t1\n\t\tHeifer\t1 year and under\t\t\tb\t1\n\t\tHeifer calf\tspring\t\t\tb\t1\n\t\tYoke oxen\t4 years and over\t\t\tb\t1\n\t\tYoke oxen\t3 years and under\t\t\tb\t1\n\t\tYoke oxen\t2 years and under\t\t\tb\t1\n\t\tYoke oxen\t1 year and under\t0.10\t\tb\t1\n\t\tSheep\tLong wool buck, 2 years and over\t\t\t\tb\t1\n\t\tSheep\tLong wool buck, 1 year and under\t\t\t\tb\t1\n\t\tSheep\tFine wool buck, 2 years and over\t\t\t\tb\t1\n\t\tSheep\tFine wool buck, 1 year and under\t\t\t\tb\t1\n\t\tSheep\tFine wool lamb\tunder 1 year\t\t\tb\t1\n\t\tSheep\tLong wool ewe, 1 year and over\t\t\t\tb\t1\n\t\tSheep\tLong wool ewe lamb under 1 year\t\t\t\tb\t1\n\t\tSheep\tFine wool ewe, 2 years and over\t\t\t\tb\t1\n\t\tSheep\tFine wool ewe lamb, 1 year and under\t0.05\t\tb\t1\n\t\tSwine\tBoar, 2 years old and over\t\t\t\tb\t1\n\t\tSwine\tBoar, 1 year and under\t\t\t\tb\t1\n\t\tSwine\tSow and pig, under one year\t\t\t\tb\t1\n\t\tSwine\tSow and pig, over two years\t\t\t\tb\t1\n\t\tSwine\tS pig, under one year\t\t\t\tb\t1\n\t\tSwine\tS pig, under 4 months\t\t\t\tb\t1\n\t\tPoultry\tPair turkeys\t\t\t\tb\t1\n\t\tPoultry\tPair Pounds chickens\t0.20\t\tb\t1\n\t\tPoultry\tPair Bantam chickens\t\t\t\tb\t1\n\t\tPoultry\tPair Game chickens\t\t\t\tb\t1\n\t\tPoultry\tPair Black Spanish chickens\t\t\t\tb\t1\n\t\tPoultry\tPair ducks\t\t\t\tb\t1\n\t\tPoultry\tPair sucks\t\t\t\tb\t1\n\t\tHay\tHalf rye\t0.50\t\tb\t1",
+ "usage": {
+  "prompt_tokens": 1150,
+  "completion_tokens": 764,
+  "total_tokens": 1914,
+  "cost": 0.00036752,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 672,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00036752,
+   "upstream_inference_prompt_cost": 0.00010776,
+   "upstream_inference_completions_cost": 0.00025976
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 10.25,
+ "cost": 0.00036752,
+ "error": null,
+ "model": "google/gemma-4-31b-it",
+ "id": "ML_sn85038180_18770419e1",
+ "extra": {}
+}

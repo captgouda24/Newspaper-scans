@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 1 2 2\nR\t1\t0.225 0.740 0.325 0.772\tD\t\tSt. Louis\t\t\tParagraph \"The latest reports from St. Louis\" with no heading; distant city market.\nR\t1\t0.87 0.83 0.95 0.97\tD\tTHE MARKETS.\tNew York; Chicago; East Liberty\t\t\tNew York and Chicago are distant. East Liberty stock yards are not in the paper's town, so this is not local. Rows not transcribed.\nN\tIssue is from Dubuque. Both market reports are distant (St. Louis, New York, Chicago, East Liberty). No local market prices are printed. Issue date not printed in the market sections.",
+ "usage": {
+  "prompt_tokens": 7764,
+  "completion_tokens": 2413,
+  "total_tokens": 10177,
+  "cost": 0.0019829,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0019829,
+   "upstream_inference_prompt_cost": 0.0007764,
+   "upstream_inference_completions_cost": 0.0012065
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2190,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 11.95,
+ "cost": 0.0019829,
+ "error": null,
+ "model": "anthropic/claude-haiku-5.5",
+ "id": "ML_sn84038485_18760928e1",
+ "extra": {}
+}

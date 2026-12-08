@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.305 0.523 0.533 0.745\tL\tPROVISIONS, GROCERIES, GRAIN, HIDES, Ac.\t\tMarch 16 1870\t\t\n\t\tFLOUR\t \t?@4.50\tper\tu\t1\n\t\tBuoswboot Flour\t \t15.00\tper\tu\t1\n\t\tWHEAT\tWinter\t?1.00@?1.10\tper\tu\t1\n\t\tWHEAT\tSpring\t \t \tper\tu\t1\n\t\tWHEAT\tNew Crop\t20@60\tper\tu\t1\n\t\tWHEAT\tFall\t20@00\tper\tu\t1\n\t\tCORN\t \t \tper\tu\t1\n\t\tOATS\t \t13.00@3.70\tper\tu\t1\n\t\tHAY\tTimothy\t?10.60@?2.50\tper\tu\t1\n\t\tHAY\tClover\t?25@?2.00\tper\tu\t1\n\t\tHAY\tFlax\t \tper\tu\t1\n\t\tBroom-Corn Seed\t \t \t \tper\tu\t1\n\t\tHides\t \t \t \tper\tu\t1\n\t\tHides\tDry Half\t \t14\tper\tu\t1\n\t\tHides\tGreen\t \t \tper\tu\t1\n\t\tHides\tGreen Salted\t \t \tper\tu\t1\n\t\tHides\tOreeo Kip\t \tBal2\tper\tu\t1\n\t\tHides\tOpen Calf\t \t \tper\tu\t1\n\t\tHides\tBelts\t19*100\t26\tper\tu\t1\n\t\tBeeswax\t \t \t40\tper\tu\t1\n\t\tButter\t \t \t15\tper\tu\t1\n\t\tTallow\t \t \t10\tper\tu\t1\n\t\tFeathers\t \t \t?0W\tper\tu\t1\n\t\tHams\tSugar cured\t \t26 10\tper\tu\t1\n\t\tHams\tCountry cured\t \t \t30\tper\tu\t1\n\t\tCorn Meal\t \t \t \tper\tu\t1\n\t\tCoffee\t \t \t \tper\tu\t1\n\t\tCoffee\tJava\t \t \t40\tper\tu\t1\n\t\tCoffee\tRio\t \t35@38\tper\tu\t1\n\t\tCoffee\tLaguira\t \t \t30\tper\tu\t1\nR\t3\t0.31 0.468 0.44 0.539\tL\tOttumwa Live Stock Market\tOttumwa\tMarch 15\t\t\n\t\tbullocks\t \t50\tper\tb\t1\n\t\tcows and heifers\t \t4c\tper\tb\t1\nR\t3\t0.31 0.503 0.44 0.795\tD\tNew York Markets\tNew York\tMarch 12\t\t\nR\t3\t0.31 0.503 0.44 0.795\tL\tSTOCK MARKET.\t\tOttumwa\t\t\n\t\tCattle\t \t4*a6i\tper\tu\t1\nN\tImage 1 and 3 contain a list of retail goods (Dry Goods, Provisions, etc.) which are not market reports. Image 2 and 3 contain the same Ottumwa Live Stock Market report.",
+ "usage": {
+  "prompt_tokens": 2948,
+  "completion_tokens": 841,
+  "total_tokens": 3789,
+  "cost": 0.000455654,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 896,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000455654,
+   "upstream_inference_prompt_cost": 0.000228584,
+   "upstream_inference_completions_cost": 0.00022707
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 3.28,
+ "cost": 0.000455654,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_sn84027352_18700317e1",
+ "extra": {},
+ "input": "ocr_text"
+}

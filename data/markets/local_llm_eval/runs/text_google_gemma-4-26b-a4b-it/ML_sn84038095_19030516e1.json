@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t10\nR\t10\t0.5 0.1 0.7 0.3\tL\tDenison Local Markets.\tDenison\t\t\n\t\tWheat\t\t55c\t\tu\t1\n\t\tCorn\t\t34?\t\tu\t1\n\t\tOats\t\t27c\t\tu\t1\n\t\tHogs\t\t6.00\t\tu\t1\n\t\tEggs\t\t1 3\t\tu\t1\n\t\tButter\t\t1 1\t\tu\t1\nR\t10\t0.5 0.1 0.7 0.3\tD\tLatest Chicago Markets.\tChicago\tMay 15, 1903\t\t\n\t\tWheat\tNo. 2. N. S\t88-82\t\tu\t1\n\t\tWheat\t3, Spr\t73-70\t\tu\t1\n\t\tCorn\tNo. 2\t45\t\tu\t1\n\t\tCorn\t2-W\t46|\t\tu\t1\n\t\tCorn\t\t47i_48\t\tu\t1\n\t\tCorn\t8. W\t44S-45*\t\tu\t1\n\t\tCorn\t\t47-47*\t\tu\t1\n\t\tOats\tNo. 2\t32A\t\tu\t1\n\t\tOats\t2. W\t37-38\t\tu\t1\n\t\tOats\t3-\t3U-32\t\tu\t1\n\t\tOats\t3. W\t35-30\t\tu\t1\n\t\tOats\t4. VV\t33-34-.'.\t\tu\t1\n\t\tOats\tStandard\t36-3\"\t\tu\t1\n\t\tCattle\tBeeves\t400-565\t\tu\t1\n\t\tCattle\tCows and\t160-450\t\tu\t1\n\t\tCattle\tStockers and Feeders\t300-490\t\tu\t1\n\t\tHogs\tLight\t615 650\t\tu\t1\n\t\tHogs\tMixed\t635-680\t\tu\t1\n\t\tHogs\tHeavy\t675-605\t\tu\t1\n\t\tHogs\tRough\t635-665\t\tu\t1\n\t\tSheep\tNatives\t625-600\t\tu\t1\n\t\tSheep\tLambs\t450-760\t\tu\t1\nN\tCorn price \"34?\" likely 34c; Oats \"32A\" likely 32; Hogs \"615 650\" likely 6.15-6.50; Sheep \"625-600\" likely 6.25-6.00.",
+ "usage": {
+  "prompt_tokens": 2191,
+  "completion_tokens": 611,
+  "total_tokens": 2802,
+  "cost": 0.0003544,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 960,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0003544,
+   "upstream_inference_prompt_cost": 0.0001711,
+   "upstream_inference_completions_cost": 0.0001833
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "CoreWeave",
+ "finish": "stop",
+ "seconds": 3.39,
+ "cost": 0.0003544,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_sn84038095_19030516e1",
+ "extra": {},
+ "input": "ocr_text"
+}

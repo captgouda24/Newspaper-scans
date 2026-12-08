@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t8\nR\t8\t0.52 0.13 0.63 0.25\tL\tMANCHESTER MARKETS.\tManchester\t\t\tNo date or source printed; local as the paper's own town. Hog price printed as \"8 to 8 15\" with no decimal point.\n\t\tButter\t\t$ 32\t\tu\t1\n\t\tEggs\t\t25\t\tu\t1\n\t\tOats\t\t28\t\tu\t1\n\t\tPotatoes\t\t35 to 40\t\tu\t1\n\t\tCorn\t\t70\t\tu\t1\n\t\tTame Hay\tloose\t13 00\t\tu\t1\n\t\tTame Hay\tbaled\t15 00\t\tu\t1\n\t\tWild Hay\tloose\t10 00\t\tu\t1\n\t\tWild Hay\tbaled\t12 00\t\tu\t1\n\t\tSpring Chicks\t\t12\t\tu\t1\n\t\tHens\t\t11\t\tu\t1\n\t\tTurkeys\t\t09\t\tu\t1\n\t\tGeese\t\t05\t\tu\t1\n\t\tDucks\t\t10\t\tu\t1\n\t\tOld Roosters\t\t06\t\tu\t1\n\t\tVeal Calves\t\t7 to 8\t\tu\t1\n\t\tHogs\t\t8 to 8 15\t\tu\t1\n\t\tWheat\tNo. 1 Spring\t85\t\tu\t1\n\t\tWheat\tNo. 2 Spring\t75 to 80\t\tu\t1\n\t\tWheat\tNo. 1 Winter\t82\t\tu\t1\n\t\tWheat\tNo. 2 Winter\t70 to 78\t\tu\t1\nN\tOnly one image was supplied (page 8). The issue's other pages were not provided, so any other market reports in the issue could not be checked.",
+ "usage": {
+  "prompt_tokens": 2322,
+  "completion_tokens": 2859,
+  "total_tokens": 5181,
+  "cost": 0.0016617,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0016617,
+   "upstream_inference_prompt_cost": 0.0002322,
+   "upstream_inference_completions_cost": 0.0014295
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2384,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 13.05,
+ "cost": 0.0016617,
+ "error": null,
+ "model": "anthropic/claude-haiku-5.5",
+ "id": "ML_sn84038306_19121023e1",
+ "extra": {}
+}

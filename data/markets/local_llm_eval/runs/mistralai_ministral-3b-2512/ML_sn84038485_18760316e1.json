@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nR\t1\t0.088 0.709 0.228 1.000\tD\tTHE MARKETS.\tNew York\t\t1876\n\t\tLive Stock—Beef Cattle\t\t$9.60@12.50\n\t\tHogs—Live, $8.50@8.75\n\t\tSheep—$5.75@8.50\n\t\tBREADSTUFFS—Flour—Good to choice, $5.30@7.75\n\t\twhite wheat extra, $5.80@7.75\n\t\tWheat—No. 2 Chicago, $1.24@1.26; No. 2 Milwaukee spring, $1.24@1.27\n\t\tRye—Western, 80¢/c.\n\t\tBarley—70¢/c.\n\t\tCorn—Mixed Western, 62½¢@63¢\n\t\tOats—Mixed Western, 43¢/c.\n\t\tProvisions—Pork—Mess, $22.90@22.95\n\t\tLard—Prime Steam, 13½¢@13¾¢\n\t\tCheese—6@12¢/c.\n\t\tWool—Domestic fleece, 45¢@65¢\nR\t1\t0.192 0.428 0.331 0.674\tL\tST. LOUIS reports.\tSt. Louis\t1876\n\t\tFlour—XXX. Fall, $5.00@5.50\n\t\tWheat—No. 2 Red Winter, $1.48@1.48½\n\t\tNo. 3 Red Winter, $1.33@1.34\n\t\tCorn—No. 2 Mixed, 39½¢@39¾¢\n\t\tOats—No. 2, 32¢@32½¢\n\t\tRye—No. 2, 63¢@64¢\n\t\tBarley—No. 2, 70¢/c.\n\t\tPork—$22.50@22.75\n\t\tShoulders—8¢@8½¢\n\t\tLard—$13.12½@13.25\n\t\tHogs—Shipping, $7.50@7.80\n\t\tPacking, $7.90@8.25\n\t\tExtra, $8.60@8.75\n\t\tCattle—Shipping, $4.75@5.35\n\t\tPony Steers, $3.75@4.25\n\t\tFeeders, $4.00@4.25\nR\t2\t0.094 0.802 0.337 1.000\tD\tToledo Market.\tToledo\t\t1876\n\t\tCattle, Live, per cwt\t3.00@4.00\n\t\tHogs, Live, per cwt\t6.50@7.30\n\t\tWheat, No. 1\t75¢\n\t\tWheat, No. 2\t70¢\n\t\tBarley, No. 2\t\"Rejected\"\n\t\tOats\t40¢\n\t\tFlax Seed\t1.15¢\n\t\tNew Corn\t20¢\n\t\tCorn—Shelled\t25¢\n\t\tOnions\t15¢\n\t\tPotatoes\t75¢\n\t\tButter, per lb\t15¢\n\t\tLard, per lb\t20¢\n\t\tEggs, Doz.\t10¢½\nN\tNotes: Toledo prices are local but appear in a distant city context; included as local per rule for proximity to a market town context.",
+ "usage": {
+  "prompt_tokens": 5107,
+  "completion_tokens": 936,
+  "total_tokens": 6043,
+  "cost": 0.0005467,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 640,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0005467,
+   "upstream_inference_prompt_cost": 0.0004531,
+   "upstream_inference_completions_cost": 9.36e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Mistral",
+ "finish": "stop",
+ "seconds": 4.5,
+ "cost": 0.0005467,
+ "error": null,
+ "model": "mistralai/ministral-3b-2512",
+ "id": "ML_sn84038485_18760316e1",
+ "extra": {}
+}

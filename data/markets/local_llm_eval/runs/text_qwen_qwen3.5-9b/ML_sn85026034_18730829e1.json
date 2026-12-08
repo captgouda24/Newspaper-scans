@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\nR\t1\t0.56 0.516 0.692 0.823\tL\tFINDLAY MARKETS.\tFindlay\tAugust 28, 1873\t\t\n\t\tWheat\tNo. 2\t60@65\tper bu\tb\t1\n\t\tCorn\tNo. 2\t36@38\tper bu\tb\t1\n\t\tOats\tNo. 2\t20@22\tper bu\tb\t1\n\t\tButter\t\t12@14\tper lb\tb\t1\n\t\tEggs\t\t14\tper doz\tb\t1\n\t\tHay\t\t12@14\tper ton\tb\t1\n\t\tBeeswax\t\t25\tper lb\tb\t1\n\t\tTallow\t\t7\tper lb\tb\t1\n\t\tSalt\t\t2\tper barrel\tb\t1\nR\t2\t0.566 0.686 0.678 0.91\tD\tLIVE STOCK MARKETS.\tBuffalo\tAugust 27, 1873\t\t\nR\t3\t0.566 0.87 0.678 0.97\tD\tLIVE STOCK MARKETS.\tChicago\tAugust 27, 1873\t\t\nN\t1\tOCR text is extremely noisy; many words are garbled (e.g., \"ol appears in he\", \"Tallow -Hiok -Hells\"). The market report section is legible enough to transcribe prices but the surrounding text is unintelligible.\nN\t2\tSame as above.\nN\t3\tSame as above.",
+ "usage": {
+  "prompt_tokens": 3821,
+  "completion_tokens": 381,
+  "total_tokens": 4202,
+  "cost": 0.00037241,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00037241,
+   "upstream_inference_prompt_cost": 0.000324785,
+   "upstream_inference_completions_cost": 4.7625e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 2.4,
+ "cost": 0.00037241,
+ "error": null,
+ "model": "qwen/qwen3.5-9b",
+ "id": "ML_sn85026034_18730829e1",
+ "extra": {},
+ "input": "ocr_text"
+}

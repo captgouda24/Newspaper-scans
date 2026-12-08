@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t3 4 3\nR\t3\t0.13 0.72 0.27 0.95\tL\tINDEPENDENCE MARKETS.\tIndependence\t\t\tReport also carries a LUMBER MARKET section (building materials); most prices in this region are illegible in the OCR.\n\tGRAIN AND SEEDS\tWheat\t\t90?\t\t\t0\n\tGRAIN AND SEEDS\tCorn\t\t50\tper 70 lbs\tu\t1\n\tGRAIN AND SEEDS\tOats\t\t50\t\t\t1\n\tGRAIN AND SEEDS\tBarley\t\t50@.75\t\t\t1\n\tGRAIN AND SEEDS\tRye\t\t?\t\t\t0\n\tGRAIN AND SEEDS\tTimothy seed\t\t2.00\t\t\t1\n\tGRAIN AND SEEDS\tClover seed\t\t?@7.50\t\t\t0\n\tWOOL, LIVE STOCK, AND HIDES\tWool\tFleece washed\t.30@.40\t\t\t1\n\tWOOL, LIVE STOCK, AND HIDES\tWool\tUnwashed\t25\t\t\t1\n\tWOOL, LIVE STOCK, AND HIDES\tLive cattle\t\t4.50@5.00\t\t\t1\n\tWOOL, LIVE STOCK, AND HIDES\tLive hogs\t\t5.75@?.00\t\t\t0\n\tWOOL, LIVE STOCK, AND HIDES\tHides\tGreen hides\t?\t\t\t0\n\tWOOL, LIVE STOCK, AND HIDES\tHides\tPelts\t?\t\t\t0\n\tWOOL, LIVE STOCK, AND HIDES\tHides\tFlint\t?\t\t\t0\n\tWOOL, LIVE STOCK, AND HIDES\tHides\tSalted\t?\t\t\t0\n\tWOOL, LIVE STOCK, AND HIDES\tHides\tDeacon skins\t30@.50\t\t\t1\n\tWOOL, LIVE STOCK, AND HIDES\tHides\tGrubby and damaged\ttwo-thirds price of good\t\t\t1\n\tFLOUR AND FEED\tFlour\t\t?\t\t\t0\n\tFLOUR AND FEED\tGraham flour\t\t?\t\t\t0\n\tFLOUR AND FEED\tShorts\t\t?\t\t\t0\n\tFLOUR AND FEED\tBran\t\t?\t\t\t0\n\tFLOUR AND FEED\tGround feed\t\t?\t\t\t0\n\tFLOUR AND FEED\tCorn meal\t\t?\t\t\t0\n\tFLOUR AND FEED\tBreckinridge flour\t\t?\t\t\t0\n\tPROVISIONS\tPotatoes\t\t40?\t\t\t0\n\tPROVISIONS\tBeans\t\t?\t\t\t0\n\tPROVISIONS\tTallow\t\t?\t\t\t0\n\tPROVISIONS\tLard\t\t?\t\t\t0\n\tPROVISIONS\tChickens\t\t?\t\t\t0\n\tPROVISIONS\tFirkin butter\t\t?\t\t\t0\n\tPROVISIONS\tRoll butter\t\t?\t\t\t0\n\tPROVISIONS\tEggs\t\t?\t\t\t0\nN\tIndependence is the paper's own town, so the report is treated as local. The OCR of this region is badly degraded: the FLOUR AND FEED and PROVISIONS columns lost their prices entirely, and several hide, rye, clover seed and hog figures are unreadable, so they are given as ? with legible 0. The report's LUMBER MARKET section (boards, fencing, timber, scantling, flooring, siding, ceiling, shingles, lath, lime, etc.) is building material rather than farm produce and its prices are illegible, so no rows were taken. Image 2 (page 4) holds only store, railroad and horse-sale advertisements — no market report.",
+ "usage": {
+  "prompt_tokens": 4047,
+  "completion_tokens": 9660,
+  "total_tokens": 13707,
+  "cost": 0.00305988,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00305988,
+   "upstream_inference_prompt_cost": 0.00016188,
+   "upstream_inference_completions_cost": 0.002898
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 8846,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Venice",
+ "finish": "stop",
+ "seconds": 25.92,
+ "cost": 0.00305988,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn84027186_18750820e1",
+ "extra": {},
+ "input": "ocr_text"
+}

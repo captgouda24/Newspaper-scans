@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t3 3\nR\t3\t0.82 0.414 0.967 0.665\tL\tASHLAND PRICE CURRENT\tAshland\tCorrected weekly\tSTOFER & KAGEY, West End of Main Street, Ashland, O.\tLocal Ohio town report; prices as printed, OCR noisy in places\n\t\tFlour\tbarrel\t7,100\t\tu\t1\n\t\tWheat\tbushel\t1,35\t\tu\t1\n\t\tCorn\tbushel\t40\t\tu\t1\n\t\tOats\tbushel\t35\t\tu\t1\n\t\tRye\tbushel\t80\t\tu\t1\n\t\tBarley\tbushel\t75 to 85\t\tu\t1\n\t\tButter\tpound\t18\t\tu\t1\n\t\tEggs\tdozen\t16\t\tu\t1\n\t\tCheese\tpound\t?\t\tu\t0\n\t\tLard\tpound\t?\t\tu\t0\n\t\tTallow\tpound\t7\t\tu\t1\n\t\tBeans\tbushel\t1.50\t\tu\t1\n\t\tDried apples\tpound\t\t\tu\t0\n\t\tDried peaches\tpound\t7\t\tu\t1\n\t\tDried peaches pealed\tpound\t\t\tu\t0\n\t\tSalt\tbarrel\t2,50\t\tu\t1\n\t\tTimothy seed\tbushel\t4,00\t\tu\t1\n\t\tHams\tpound\t.812\t\tu\t0\n\t\tShoulder\tpound\tB\t\tu\t0\n\t\tUnclear item (OCR \"13 aeon m\")\tpound\t\t\tu\t0\n\t\tNo. 1 white-fish\tbarrel\t8,50\t\tu\t1\n\t\tNo. 1 pickerel\thalf barrel\t7,00\t\tu\t1\n\t\tWhite bass\thalf barrel\t6,00\t\tu\t1\n\t\tHerring\thalf barrel\t6,50\t\tu\t1\n\t\tHay (OCR \"v'pal\")\tton\t4,00\t\tu\t1\n\t\tFlaxseed\tbushel\t1,00\t\tu\t1\n\t\tPotatoes\tbushel\t35\t\tu\t1\n\t\tOnions\tbushel\t50 to 65\t\tu\t1\nR\t3\t0.82 0.66 0.967 0.80\tD\tCLEVELAND MARKET\tCleveland\t\t\t\nR\t3\t0.82 0.80 0.967 0.86\tD\tPITTSBURGH MARKET\tPittsburgh\t\t\t\nN\tAshland report is the Ashland Price Current, corrected weekly by Stofer & Kagey. Cleveland and Pittsburgh are large-city markets, so they are noted only. Flour price \"7,100\" and the ham and cheese entries are doubtful OCR; Salt \"2,5Q\" read as 2,50. Heading and bbox estimated from overlapping regions.",
+ "usage": {
+  "prompt_tokens": 3068,
+  "completion_tokens": 2946,
+  "total_tokens": 6014,
+  "cost": 0.0017798,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0017798,
+   "upstream_inference_prompt_cost": 0.0003068,
+   "upstream_inference_completions_cost": 0.001473
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2128,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 13.41,
+ "cost": 0.0017798,
+ "error": null,
+ "model": "anthropic/claude-haiku-5.5",
+ "id": "ML_sn83035174_18711018e1_R",
+ "extra": {},
+ "input": "ocr_text"
+}

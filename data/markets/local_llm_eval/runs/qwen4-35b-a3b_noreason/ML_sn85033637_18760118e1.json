@@ -1,0 +1,39 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nR\t1\t0.08 0.27 0.62 0.80\tL\tMARKETS.\tHillsdale\tJanuary 17, 1875.\t\t\n\tFLOUR\twhite wheat\t7 00\tper bu\tu\t1\n\tFLOUR\tred wheat\t6 00\tper bu\tu\t1\n\tWHEAT\textra Dichl\t1 20@1 25\tper bu\tu\t1\n\tWHEAT\tNo. 1 Treadwell\t1 15@1 20\tper bu\tu\t1\n\tWHEAT\tNo. 2 White\t1 00@1 05\tper bu\tu\t1\n\tWHEAT\tRed\t1 10@1 12\tper bu\tu\t1\n\tBUCKWHEAT\t\t50\tper bu\tu\t1\n\tOATS\t\t25@35\tper bu\tu\t1\n\tCORN\tShelled\t40\tper bu\tu\t1\n\tCORN\tEars\t20\tper bu\tu\t1\n\tRYE\t\t75\tper bu\tu\t1\n\tTIMOOTH SEED\t\t2 00\tper bu\tu\t1\n\tCLOVER SEED\t\t7 00\tper bu\tu\t1\n\tBEANS\t\t50@1 00\tper bu\tu\t1\n\tPOTATOES\t\t20\tper bu\tu\t1\n\tPORK\tDressed\t7 00@7 50\tper lb\tu\t1\n\tPORK\tLive\t5 00@5 50\tper lb\tu\t1\n\tBUTTER\t\t15@20\tper lb\tu\t1\n\tLARD\t\t12\tper lb\tu\t1\n\tTALLOW\t\t8\tper lb\tu\t1\n\tCHEESE\t\t15\tper lb\tu\t1\n\tEGGS\t\t20\tper dz\tu\t1\n\tCRANBERRIES\tper bushel\t\t2 25\tper bu\tu\t1\n\tDRIED APPLES\t\t7@8\tper lb\tu\t1\n\tDRIED PEACHES\t\t14@16\tper lb\tu\t1\n\tTURKEYS\t\t12\tper lb\tu\t1\n\tCHICKENS\t\t10\tper lb\tu\t1\n\tWOOD\t, Beach and Maple\t4 00@4 50\tper cord\tu\t1\n\tWOOD\t, Oak\t3 50\tper cord\tu\t1\n\tGREEN HIDES\t\t6@7\tper lb\tu\t1\n\tCALF HIDES\t\t11\tper lb\tu\t1\nR\t1\t0.08 0.82 0.62 0.99\tD\tNEW YORK MARKET.\tNew York\tJan. 17.\t\t\nR\t2\t0.08 0.00 0.62 0.19\tD\tNEW YORK MARKET\tNew York\tJan. 17.\t\t\nR\t2\t0.08 0.22 0.62 0.38\tD\tTOLEDO MARKET.\tToledo\tJan. 15.\t\t\nR\t2\t0.08 0.40 0.62 0.50\tD\tCHICAGO MARKET.\tChicago\tJan. 17.\t\t",
+ "usage": {
+  "prompt_tokens": 3119,
+  "completion_tokens": 765,
+  "total_tokens": 3884,
+  "cost": 0.00046254,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00046254,
+   "upstream_inference_prompt_cost": 0.00018714,
+   "upstream_inference_completions_cost": 0.0002754
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Morph",
+ "finish": "stop",
+ "seconds": 9.64,
+ "cost": 0.00046254,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn85033637_18760118e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ }
+}

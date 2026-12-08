@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t2 3\nR\t2\t0.06 0.70 0.18 0.84\tD\tCHICAGO GRAIN\tChicago\tNOVEMBER 27, 1872\t\nR\t3\t0.475 0.694 0.686 0.93\tL\tDAVENPORT MARKETS.\tDavenport\tNOVEMBER 27, 1872\t\n\t\tWheat, No. 2 spring\t\t1 07@1 00\tper bu\tb\t1\n\t\tWheat, No. 2\t\t37@37\tper bu\tb\t1\n\t\tCorn\t\t22@24\tper bu\tb\t1\n\t\tRye\t\t62@64\tper bu\tb\t1\n\t\tBarley\t\t20@22\tper bu\tb\t1\n\t\tButter\t\t3 00@4 00\tper lb\tb\t1\n\t\tCattle\t\t3 85@4 00\tper lb\tb\t1\n\t\tWheat, new\t\t$ 75@1 00\tper bu\tb\t1\n\t\tCorn\t\t20@25\tper bu\tb\t1\n\t\tOats\t\t18@24\tper bu\tb\t1\n\t\tBarley\t\t25@70\tper bu\tb\t1\n\t\tRye\t\t15@22\tper bu\tb\t1\n\t\tPotatoes, new\t\t30@40\tper bu\tb\t1\n\t\tHogs, live\t\t$ 25@3 50\tper lb\tb\t1\nR\t3\t0.48 0.885 0.61 0.982\tL\tSTANWOOD MARKETS.\tStanwood\tNOVEMBER 27, 1872\t\n\t\tSpring wheat, No. 1\t\t$1,15\tper bu\tb\t1\n\t\tdo\t\tdo 2\t\t95\tper bu\tb\t1\n\t\tdo\t\tdo 3\t\t85@90\tper bu\tb\t1\n\t\tCorn in the ear\t\t18\tper bu\tb\t1\n\t\tShelled corn\t\t20\tper bu\tb\t1\n\t\tOats, No. 2\t\t16\tper bu\tb\t1\n\t\tRejected Oats\t\t12\tper bu\tb\t1\n\t\tRye\t\t40\tper bu\tb\t1\n\t\tBarley, No. 2\t\t45\tper bu\tb\t1\n\t\tdo\t\tdo 3\t\t20\tper bu\tb\t1\n\t\tPotatoes\t\t25\tper bu\tb\t1\n\t\tTimothy seed\t\t$2.50\tper bu\tb\t1\n\t\tLive hogs\t\t$3,25@4,0\tper lb\tb\t1\nN\tNo market report on page 1.",
+ "usage": {
+  "prompt_tokens": 3698,
+  "completion_tokens": 676,
+  "total_tokens": 4374,
+  "cost": 0.00133998,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 704,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00133998,
+   "upstream_inference_prompt_cost": 0.00083298,
+   "upstream_inference_completions_cost": 0.000507
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 16.43,
+ "cost": 0.00133998,
+ "error": null,
+ "model": "qwen/qwen3-vl-8b-instruct",
+ "id": "ML_sn84027398_18721128e1",
+ "extra": {}
+}

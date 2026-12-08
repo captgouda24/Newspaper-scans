@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t2 4 5 5\nR\t5\t0.341 0.524 0.535 0.70\tD\tTHE MARKETS. (Toledo, O., Aug. 24, 1887)\tToledo\tAug. 24, 1887\t\t\t\nR\t4\t0.32 0.70 0.48 0.85\tL\tFlour, Feed and Grain.\tNapoleon\tCorrected weekly\tCorrected weekly by J. Koller\tPrice cells not reliably aligned in OCR; no rows transcribed.\nR\t4\t0.32 0.85 0.48 0.97\tL\tCorrected weekly by H. B. Tuckett Bro. (Wheat, Oats, Napoleon Mills flour, etc.)\tNapoleon\tCorrected weekly\tCorrected weekly by H. B. Tuckett Bro.\tLocal Napoleon dealer list; price cells not reliably aligned in OCR, no rows transcribed.\nN\tImage 3 and image 4 both contain the same \"THE MARKETS\" block (Toledo heading, Provision and Meat Market, corrected weekly by A. Bradley and John Diemer), so it is recorded once as distant. Image 4 also includes Napoleon grain dealer lists (Koller, Tuckett) whose numbers are jumbled in the OCR. Toledo is a big city, so its report has no rows. Township road-tax figures in image 3 are not market reports.",
+ "usage": {
+  "prompt_tokens": 4679,
+  "completion_tokens": 2928,
+  "total_tokens": 7607,
+  "cost": 0.0019319,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0019319,
+   "upstream_inference_prompt_cost": 0.0004679,
+   "upstream_inference_completions_cost": 0.001464
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2461,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 13.45,
+ "cost": 0.0019319,
+ "error": null,
+ "model": "anthropic/claude-haiku-5.5",
+ "id": "ML_sn84028296_18870825e1",
+ "extra": {},
+ "input": "ocr_text"
+}

@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3 4 5 6\nR\t1\t0.257 0.566 0.405 0.793\tL\tRED CLOUD CURRENT MARKET REPORT\tRed Cloud\tCorrected Weekly by S. Garber\t\t\n\t\tWheat\tper bushel\t.80\tper bu\tb\t1\n\t\tCorn\tper bushel\t.25\tper bu\tb\t1\n\t\tPotatoes\tper bushel\t.25\tper bu\tb\t1\n\t\tOats\tper bushel\t.20\tper bu\tb\t1\n\t\tBarley\tper bushel\t.25\tper bu\tb\t1\n\t\tEggs\tper dozen\t.05\tper doz\tb\t1\n\t\tButter\tper pound\t.15\tper lb\tb\t1\n\t\tLard\tper pound\t.10\tper lb\tb\t1\n\t\tOnions\tper bushel\t.75\tper bu\tb\t1\n\t\tFried apples\t10 lbs for\t1.00\tper 10 lbs\tb\t1\n\t\tSalt Lake peaches\t5 1/2 lbs for\t1.00\tper 5 1/2 lbs\tb\t1\n\t\tA Sugar\t6 1/2 lbs for\t1.00\tper 6 1/2 lbs\tb\t1\n\t\tC Sugar\t7 lbs for\t1.00\tper 7 lbs\tb\t1\n\t\tNew Orleans sugar\t8 lbs for\t1.00\tper 8 lbs\tb\t1\n\t\tBeat Rio Coffee\t3 1/2 lbs for\t1.00\tper 3 1/2 lbs\tb\t1\n\t\tRice\t9 lbs for\t1.00\tper 9 lbs\tb\t1\n\t\tPrunes\t9 lbs for\t1.00\tper 9 lbs\tb\t1\n\t\tBlackberries\t6 lbs for\t1.00\tper 6 lbs\tb\t1\n\t\tCurrants\t8 lbs for\t1.00\tper 8 lbs\tb\t1\n\t\tTeas\t40 cts. to $1.00 per lb\tper lb\tb\t1\n\t\tMuslins\t10 to 12 per yard\tper yard\tb\t1\n\t\tDucks\t17 to 25 cts. per yard\tper yard\tb\t1\n\t\tPrints\t9 cents per yard\tper yard\tb\t1\nR\t2\t0.341 0.0 0.436 0.165\tD\tTHE MARKETS. NEW YORK.\tNew York\t\t\t\nR\t3\t0.315 0.035 0.458 0.119\tD\tTHE MARKETS. NEW YORK.\tNew York\t\t\t\nR\t4\t0.315 0.079 0.458 0.164\tD\tTHE MARKETS. NEW YORK.\tNew York\t\t\t\nR\t5\t0.315 0.124 0.458 0.195\tD\tTHE MARKETS. NEW YORK.\tNew York\t\t\t\nR\t6\t0.315 0.182 0.458 0.244\tD\tTHE MARKETS. NEW YORK.\tNew York\t\t\t\nN\t1\tRed Cloud is a small town in Nebraska; the report is local.\nN\t2 3 4 5 6\tThese are distant markets (New York, Chicago, St. Louis, Cincinnati, Milwaukee, Des Moines).",
+ "usage": {
+  "prompt_tokens": 5107,
+  "completion_tokens": 807,
+  "total_tokens": 5914,
+  "cost": 0.00053497,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00053497,
+   "upstream_inference_prompt_cost": 0.000434095,
+   "upstream_inference_completions_cost": 0.000100875
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 4.07,
+ "cost": 0.00053497,
+ "error": null,
+ "model": "qwen/qwen3.5-9b",
+ "id": "ML_sn84022835_18770315e1",
+ "extra": {}
+}

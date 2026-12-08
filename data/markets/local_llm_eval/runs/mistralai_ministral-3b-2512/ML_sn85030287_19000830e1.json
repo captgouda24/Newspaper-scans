@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t2\nR\t2\t0.419 0.000 0.582 0.348\tL\tCOMPLETE MARKET REPORTS.\tKansas City\tCorrected weekly by the paper\n\t\tCATTLE-Heavy\t4 90 @ 5 90\tb\t1\n\t\tHOG-S\tChoice to heavy\t5 05 @ 5 90\tb\t1\n\t\tWHEAT-No. 2 hard\t65 @ 65%\tb\t1\n\t\tCORN-No. 2\t36 @ 36%\tb\t1\n\t\tOATS-No. 2\t9 50 @ 24%\tb\t1\n\t\tHAY-Cholese timothy\t6 25 @ 6 50\tb\t1\n\t\tBUTTER\t16 @ 18%\tb\t1\n\t\tEGGS\t12 @\t\tb\t1\nR\t2\t0.582 0.000 0.840 0.348\tD\tCHICAGO GRAIN\tChicago\tCorrected weekly by the paper\n\t\tWHEAT-No. 2 hard\t70¾ @ 72½\tb\t1\n\t\tCORN-No. 2\t39½ @ 40\tb\t1\n\t\tOATS-No. 2\t21½ @ 22\tb\t1\nR\t2\t0.419 0.652 0.582 0.840\tL\tWichita Grain\tWichita\tCorrected weekly by the paper\n\t\tWHEAT\tOpen, High, Low, Close, Today, Y'day\tAugust\tWheat: September\n\t\tWHEAT\t73¾ 74 73½ 73½ 74%\t74½\tb\t0\n\t\tCORN\t74% 74% 73% 73½% 74%\t39½%\tb\t0\n\t\tOATS\t38% 39 38% 38% 38% 39\tb\t0\n\t\tWHEAT\tCall: 74½% Puts: 73%\tb\t0\n\t\tCORN\tSeptember\t38½%\tb\t0\nR\t2\t0.419 0.700 0.582 0.840\tL\tWichita Live Stock\tWichita\tCorrected weekly by the paper\n\t\tHOG-S\t47 head sold\t4 50 @ 5 90\tb\t1\n\t\tCATTLE\t4 50 @ 5 90\tb\t1\nR\t2\t0.582 0.652 0.840 0.840\tL\tChicago Live Stock\tChicago\tCorrected weekly by the paper\n\t\tBEES\t84 60 @ 6 00\tb\t1\n\t\tCOWS AND HEIFERS\t2 65 @ 5 00\tb\t1\n\t\tSTOCKERS & FEEDERS\t3 25 @ 4 75\tb\t1\n\t\tTEXAS FED BEEVES\t4 15 @ 5 00\tb\t1\n\t\tHOG-S\t5 15 @ 5 37½\tb\t1\nN\tSome distant market prices (Chicago) included but not fully local; distant marked as Chicago.",
+ "usage": {
+  "prompt_tokens": 2007,
+  "completion_tokens": 814,
+  "total_tokens": 2821,
+  "cost": 0.0002245,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 640,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0002245,
+   "upstream_inference_prompt_cost": 0.0001431,
+   "upstream_inference_completions_cost": 8.14e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Mistral",
+ "finish": "stop",
+ "seconds": 3.53,
+ "cost": 0.0002245,
+ "error": null,
+ "model": "mistralai/ministral-3b-2512",
+ "id": "ML_sn85030287_19000830e1",
+ "extra": {}
+}

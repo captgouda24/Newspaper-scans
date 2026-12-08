@@ -1,0 +1,39 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.12 0.14 0.88 0.29\tD\tCOMPLETE MARKET REPORTS\tKansas City\t\t\t\nR\t1\t0.12 0.29 0.88 0.35\tD\tCOMPLETE MARKET REPORTS\tChicago\t\t\t\nR\t1\t0.12 0.35 0.88 0.40\tD\tCOMPLETE MARKET REPORTS\tSt. Louis\t\t\t\nR\t1\t0.12 0.40 0.88 0.45\tD\tCOMPLETE MARKET REPORTS\tLiverpool, New York, Galveston\t\t\t\nR\t1\t0.12 0.45 0.88 0.58\tD\tCOMPLETE MARKET REPORTS\tWichita\t\t\t\nR\t1\t0.12 0.58 0.88 0.66\tD\tCOMPLETE MARKET REPORTS\tWichita\t\t\t\nR\t1\t0.12 0.66 0.88 0.74\tD\tCOMPLETE MARKET REPORTS\tChicago\t\t\t\nN\tNo local market reports found in this issue.",
+ "usage": {
+  "prompt_tokens": 1722,
+  "completion_tokens": 260,
+  "total_tokens": 1982,
+  "cost": 0.00019692,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00019692,
+   "upstream_inference_prompt_cost": 0.00010332,
+   "upstream_inference_completions_cost": 9.36e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 1.35,
+ "cost": 0.00019692,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn84029696_19001013e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3 4 5\nR\t1\t0.24 0.47 0.66 0.94\tL\tLocal Markets.\t\t\t\n\t\t\n\t\tButter\tgood\t14\tper lb\tu\t1\n\t\tEggs\tpe. doz.\t15\tper doz\tu\t1\n\t\tChickens\t\t3\teach\tu\t1\n\t\tDucks and geese\t\t8\teach\tu\t1\n\t\tFlour\tper 100 lbs.\t1 30 @ 1 40\tper 100 lbs\tu\t1\n\t\tHogs\tper 100 lbs.\t4 75@5 10\tper 100 lbs\tu\t1\n\t\tCows\tper 100 lbs.\t2 00@3 00\tper 100 lbs\tu\t1\n\t\tSteers\tper 100 lbs.\t2 00@3 50\tper 100 lbs\tu\t1\n\t\tSheep\ton foot\t? 00@4 00\tper head\tu\t0\n\t\tPotatoes\t\t60\tbushel\tu\t1\n\t\tWheat\tNo. 2\t94\tbushel\tu\t1\n\t\tWheat\tNo. 3\t90@92\tbushel\tu\t1\n\t\tWheat\tNo. 4\t80@87\tbushel\tu\t1\n\t\tWheat\trejected\t62@75\tbushel\tu\t1\n\t\tCorn\t\t\t38\tbushel\tu\t1\n\t\tRye\t\t\t55\tbushel\tu\t1\n\t\tOats\t\t\t30\tbushel\tu\t1\nR\t3\t0.0 0.28 0.66 0.97\tL\tBUTTER MARKET.\tKansas City / Chicago\tweek ending today\tPrices for creamery butter at points named for week ending today. Dickinson county price 1¼ cents less than New York 2¼ cents less than Chicago.\n\t\t\n\t\tButter\tfancy separator\t19\tc per lb\tu\t1\n\t\tButter\tdairy fancy\t17\tc per lb\tu\t1\n\t\tButter\tcreamery (Kansas City)\t14 @ 20¼\tc per lb\tu\t1\n\t\tButter\tdairy (Kansas City)\t13 @ 17\tc per lb\tu\t1\nR\t2\t0.0 0.42 0.75 0.98\tD\tMARKETS BY TELEGRAPH — Live Stock\tKansas City; St. Louis; Chicago\tOct. 18\t\t\nR\t4\t0.0 0.0 1.0 0.30\tD\tMARKETS BY TELEGRAPH — Grain\tChicago; St. Louis\tOct. 18\t\t\nR\t5\t0.0 0.38 1.0 0.82\tD\tMARKETS BY TELEGRAPH — Produce\tKansas City\tOct. 18\t\t\nN\tPage 5 Local Markets: left edge of image cuts off first letters of some commodity names; Sheep price on foot illegible. Butter Market note says Dickinson county prices are 1¼c less than New York and 2¼c less than Chicago, suggesting a local Iowa market reporting against distant benchmarks.",
+ "usage": {
+  "prompt_tokens": 3859,
+  "completion_tokens": 742,
+  "total_tokens": 4601,
+  "cost": 0.00049866,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00049866,
+   "upstream_inference_prompt_cost": 0.00023154,
+   "upstream_inference_completions_cost": 0.00026712
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 4.48,
+ "cost": 0.00049866,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn84029386_19041020e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ }
+}

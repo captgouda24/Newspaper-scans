@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "R\t2 3\t0.74 0.43 0.96 0.54\tD\tTHE MARKETS.\tKansas City\tDecember 26, 1892\t\t\nN\tImage 1 is a narrative article on the cattle/hog market (weekly receipts and price changes of 25-50c) with no printed price list, so it is skipped. The only market report is the Kansas City cable, treated as distant per the big-city rule.\nP\t1 2 3",
+ "usage": {
+  "prompt_tokens": 2864,
+  "completion_tokens": 7065,
+  "total_tokens": 9929,
+  "cost": 0.002686056,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 512,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.002686056,
+   "upstream_inference_prompt_cost": 0.000142656,
+   "upstream_inference_completions_cost": 0.0025434
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 6950,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Alibaba",
+ "finish": "stop",
+ "seconds": 50.66,
+ "cost": 0.002686056,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn85031982_18921228e1",
+ "extra": {}
+}

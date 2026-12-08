@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.549 0.0 0.703 0.31\tL\tCANFIELD MARKET REPORT\tCanfield\t\t\n\tNearby-town produce market report (Canfield, Ohio); heading \"CANFIELD MARKET REPORT\" with \"Paying Prices\" and \"Selling Prices\" sections. Region also contains unrelated OCR fragments above the heading and a bond-sale notice below it.\n\t\tPaying Prices\tEggs\t\t\t52c\t\tlb?\tu\t1\n\t\tPaying Prices\tButter\t\t\t55c\t\tlb\tu\t1\n\t\tSelling Prices\tEggs\t\t\t60c\t\tlb?\ts\t1\n\t\tSelling Prices\tButter\t\t\t65c\t\tlb\ts\t1\n\t\tSelling Prices\tButter\tElgin creamery\t75c\t\tlb\ts\t1\n\t\tSelling Prices\tOleo\t\t\t38c and 48c\t\t\ts\t1\n\t\tSelling Prices\tLemons\t\t\t40c\tdozen\ts\t1\n\t\tSelling Prices\tOranges\t\t\t50 and 80c\tdozen\ts\t1\n\t\tSelling Prices\tBananas\t\t\t15c\tlb\ts\t1\n\t\tSelling Prices\tGrapefruit\t\t\t15c\t\t\ts\t1\n\t\tSelling Prices\tLard\t\t\t27c\tlb\ts\t1\n\t\tSelling Prices\tHam\t\t\t45c\t\t\ts\t1\n\t\tSelling Prices\tBacon\t\t\t48c\t\t\ts\t1\n\t\tSelling Prices\tCheese\tSwiss\t53c\t\tlb\ts\t1\n\t\tSelling Prices\tCheese\tcream\t45c\t\tlb\ts\t1\n\t\tSelling Prices\tEnglish walnuts\t\t\t50c\tlb\ts\t1\n\t\tSelling Prices\tHoney\t\t\t35c and 40c\tbox\ts\t1\n\t\tSelling Prices\tNavy beans\t\t\t13c\t\t\ts\t1\n\t\tSelling Prices\tChipped dried beets\tin bulk\t80c\tlb\ts\t1\n\t\tSelling Prices\tCabbage\t\t\t2c\tlb\ts\t1\n\t\tSelling Prices\tHoney\textracted\t25c\tlb\ts\t1\n\t\tSelling Prices\tPotatoes\t\t\t50c and 65c\tpeck\ts\t1\n\t\tSelling Prices\tCantaloupes\t\t\t4 for 25c\t\t\ts\t1\n\t\tSelling Prices\tTomatoes\t\t\t7c\tlb\ts\t1\n\t\tSelling Prices\tWax beans\t\t\t15c\tlb\ts\t1\n\t\tSelling Prices\tPeas\tgreen\t15c\tlb\ts\t1\n\t\tSelling Prices\tApples\t\t\t10c\tlb\ts\t1\n\t\tSelling Prices\tPeaches\t\t\t7c\tlb\ts\t1\n\t\tSelling Prices\tCelery\t\t\t3 bunches for 10c\t\tbunch?\ts\t1\n\t\tSelling Prices\tOnion\t\t\t10c\tlb\ts\t1\n\t\tSelling Prices\tSweet corn\t\t\t25c\tdoz\ts\t1\nN\tPer-unit fields marked \"lb?\" are inferred from context (eggs commonly sold by the lb/dozen) but not explicitly printed; left as uncertain. The region's upper portion is garbled OCR of adjacent column text, not part of the market report.",
+ "usage": {
+  "prompt_tokens": 1622,
+  "completion_tokens": 736,
+  "total_tokens": 2358,
+  "cost": 0.00072456,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00072456,
+   "upstream_inference_prompt_cost": 0.00019464,
+   "upstream_inference_completions_cost": 0.00052992
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 4.82,
+ "cost": 0.00072456,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn84028473_19200827e1_R",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ },
+ "input": "ocr_text"
+}

@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t5 8\nR\t5\t0.50 0.58 0.66 0.90\tL\tLocal Markets.\t\t\n\t\tButter good\t \t14\t \t \t1\n\t\tHogs pe. doz.\t \t15\t \t \t1\n\t\tEggs\t \t3\t \t \t1\n\t\tducks and geese\t \t8\t \t \t1\n\t\tflour per 100 lbs.\t \t1 30@1 40\tper 100 lbs.\tu\t1\n\t\tHogs per 100 lbs.\t \t4 75@5 10\tper 100 lbs.\tu\t1\n\t\tcows per 100 lbs.\t \t2 00@3 00\tper 100 lbs.\tu\t1\n\t\tsteers per 100 lbs.\t \t2 00@3 50\tper 100 lbs.\tu\t1\n\t\tsheep on foot.\t \t? @ 4 00\t \tu\t1\n\t\tpotatoes\t \t \t \t \t \t1\n\t\tWheat No. 2.\t \t \t \t \t \t1\n\t\tWheat No. 3.\t \t90@ \t \t \t \t1\n\t\tWheat No. 4.\t \t80@ \t \t \t \t1\n\t\tWheat rejected\t \t62@ \t \t \t \t1\n\t\tcorn\t \t \t \t \t \t1\n\t\trye\t \t \t \t \t \t1\n\t\toats\t \t \t \t \t \t1\nR\t8\t0.49 0.59 0.67 0.75\tD\tMARKETS BY TELEGRAPH.\tKansas City\t\t\t\nR\t8\t0.49 0.75 0.67 0.85\tD\tMARKETS BY TELEGRAPH.\tSt. Louis\t\t\t\nR\t8\t0.49 0.85 0.67 0.95\tD\tMARKETS BY TELEGRAPH.\tChicago\t\t\t\nR\t8\t0.49 0.95 0.67 1.00\tD\tMARKETS BY TELEGRAPH.\tKansas City\t\t\t\nN\tImage 1 contains a local market list for unspecified town (likely Dickinson county based on Image 3 context).",
+ "usage": {
+  "prompt_tokens": 2467,
+  "completion_tokens": 583,
+  "total_tokens": 3050,
+  "cost": 0.000347952,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 768,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000347952,
+   "upstream_inference_prompt_cost": 0.000190542,
+   "upstream_inference_completions_cost": 0.00015741
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 1.88,
+ "cost": 0.000347952,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_sn84029386_19041020e1",
+ "extra": {}
+}

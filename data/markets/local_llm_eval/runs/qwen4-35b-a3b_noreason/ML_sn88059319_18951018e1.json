@@ -1,0 +1,39 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.52 0.37 0.99 0.82\tL\tCRESCO MARKETS\tCresco\tCorrected each issue.\t\t\n\tGRAIN\tWheat\t\t55\tper bu\tu\t1\n\tGRAIN\tBarley\t\t60\tper bu\tu\t1\n\tGRAIN\tOats\t\t30\tper bu\tu\t1\n\tGRAIN\tCorn\t\t40\tper bu\tu\t1\n\tGRAIN\tTimothy Seed\t\t$1.20@$1.30\tper bushel\tu\t1\n\tGRAIN\tFlax seed\t\t80@\tper bu\tu\t1\n\tGRAIN\tClover\t\t7.00\tper cwt\tu\t1\n\tLIVE STOCK\tLive Hogs\t\t3.25\tper lb\tu\t1\n\tLIVE STOCK\tBeef on foot\t\t2@2½\tper cwt\tu\t1\n\tLIVE STOCK\tSteers\t\t2½@4\tper cwt\tu\t1\n\tDAIRY\tChoice Dairy Butter\t\t13\tper lb\tu\t1\n\tDAIRY\tChoice Creamery Butter\t\t15\tper lb\tu\t1\n\tDAIRY\tUnsalted Butter\t\t11\tper lb\tu\t1\n\tDAIRY\tCream\t\t11\tper inch\tu\t1\n\tDAIRY\tMilk\t\t60\tper cwt\tu\t1\n\tMISCELLANEOUS\tEggs\t\t12\tper dozen\tu\t1\n\tMISCELLANEOUS\tPotatoes\t\t15\tper bu\tu\t1\n\tMISCELLANEOUS\tOnions\t\t50\tper bu\tu\t1\n\tMISCELLANEOUS\tBeans\t\t1.00\tper bu\tu\t1\n\tMISCELLANEOUS\tHay\t\ttame\t7.50\tper ton\tu\t1\n\tMISCELLANEOUS\tHay\t\twild\t6.00\tper ton\tu\t1\n\tMISCELLANEOUS\tWood\t\thard, dry\t4.50\tper cord\tu\t1\n\tMISCELLANEOUS\tWood\t\tsoft, dry\t3.50\tper cord\tu\t1",
+ "usage": {
+  "prompt_tokens": 2451,
+  "completion_tokens": 497,
+  "total_tokens": 2948,
+  "cost": 0.00032598,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00032598,
+   "upstream_inference_prompt_cost": 0.00014706,
+   "upstream_inference_completions_cost": 0.00017892
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 2.41,
+ "cost": 0.00032598,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn88059319_18951018e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ }
+}

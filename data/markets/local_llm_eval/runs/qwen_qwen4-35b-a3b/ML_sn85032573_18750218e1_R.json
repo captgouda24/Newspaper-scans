@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t2 2\nN\tPage 2 carries a \"Wholesale and Retail Prices Current\" table (coffee, sugar, flour, rope, tobacco, cattle-wholesale, grain, soap, fish, syrup, country produce, dried fruit, boots/shoes, crockery, hardware, dry goods, etc.)—a merchant's wholesale/retail price list, i.e. a store retail ad, so skipped; no separate local or distant market report on the page.",
+ "usage": {
+  "prompt_tokens": 2251,
+  "completion_tokens": 6429,
+  "total_tokens": 8680,
+  "cost": 0.0024495,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0024495,
+   "upstream_inference_prompt_cost": 0.00013506,
+   "upstream_inference_completions_cost": 0.00231444
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 6329,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 34.68,
+ "cost": 0.0024495,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn85032573_18750218e1_R",
+ "extra": {}
+}

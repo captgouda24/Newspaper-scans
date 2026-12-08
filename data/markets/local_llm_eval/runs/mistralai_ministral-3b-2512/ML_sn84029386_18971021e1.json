@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1\t7\t9\n\nR\t7\t0.64 0.535 0.832 0.838\tL\tABILENE MARKETS.\tAbilene, Kas.\tOct. 21, 1897\t\n\t\tButter good\t\t10 @ 15\tper lb\tb\t1\n\t\tEggs, per doz.\t\t11\tper doz\tb\t1\n\t\tHens\t\t\t4/4\tper bird\tb\t1\n\t\tSpring Chickens\t\t4\tper bird\tb\t1\n\t\tDucks and geese\t\t4\tper bird\tb\t1\n\t\tTurkeys per lb alive\t5\tper lb\tb\t1\n\t\tNew Potatoes per bu.\t60 @ 75\tper bu\tb\t1\n\t\tFlour per 100 lbs.\t2.20 @ 2.40\tper 100 lbs\tb\t1\n\t\tHogs per 100 lbs.\t3.10 @ 3.20\tper 100 lbs\tb\t1\n\t\tCows per 100 lbs.\t2.75 @ 3.00\tper 100 lbs\tb\t1\n\t\tSteers per 100 lbs.\t3.50 @ 4.00\tper 100 lbs\tb\t1\n\t\tSheep on foot\t\t2.00 @ 3.00\tper sheep\tb\t1\n\t\tNew wheat No. 2\t74\tper bu\tb\t1\n\t\tNew wheat No. 3\t70\tper bu\tb\t1\n\t\tCorn\t\t\t20 @ 18\tper bu\tb\t1\n\t\tRye\t\t\t20 @ 25\tper bu\tb\t1\n\t\tOats\t\t\t15 @ 17\tper bu\tb\t1\n\nR\t7\t0.64 0.634 0.827 0.938\tN\tButter Market prices are distant (Chicago/New York references) but the local market section is clearly Abilene.\n\nN\tNo local market prices found in Image 1 or Image 3. Image 2 contains the Abilene market data but is partially cropped; the distant butter market prices are noted but not transcribed as local.",
+ "usage": {
+  "prompt_tokens": 3371,
+  "completion_tokens": 538,
+  "total_tokens": 3909,
+  "cost": 0.0003333,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 640,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0003333,
+   "upstream_inference_prompt_cost": 0.0002795,
+   "upstream_inference_completions_cost": 5.38e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Mistral",
+ "finish": "stop",
+ "seconds": 2.9,
+ "cost": 0.0003333,
+ "error": null,
+ "model": "mistralai/ministral-3b-2512",
+ "id": "ML_sn84029386_18971021e1",
+ "extra": {}
+}

@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\nR\t1\t0.50 0.82 0.65 0.85\tL\t\t\tOur market is about as follows\t\t\tUndated item; the town is not named in the crop. Recorded as local because it reads as the paper's own market.\n\t\tCorn\t\t85c\t\t\tu\t1\n\t\tOats\t\t22@24c\t\t\tu\t1\n\t\tWool\t\t35@40c\t\t\tu\t1\n\t\tClover seed\t\t$4.00\t\t\tu\t1\n\t\tWheat\t\t85@88c\t\t\tu\t1\n\t\tPotatoes\tearly rose\t20@25c\t\t\tu\t1\n\t\tLive hogs\t\t$3.60@4.90\tper cwt\t\tu\t1\nR\t3\t0.79 0.67 0.93 0.69\tD\tNEW YORK\tNew York\t\t\tThe Markets\nR\t3\t0.79 0.71 0.93 0.78\tD\tCHICAGO\tChicago\t\t\tThe Markets\nR\t3\t0.79 0.78 0.93 0.81\tD\tMILWAUKEE\tMilwaukee\t\t\tThe Markets\nR\t3\t0.79 0.80 0.93 0.83\tD\tST. LOUIS\tSt. Louis\t\t\tThe Markets\nR\t3\t0.79 0.83 0.93 0.86\tD\tCINCINNATI\tCincinnati\t\t\tThe Markets\nR\t3\t0.79 0.85 0.93 0.88\tD\tTOLEDO\tToledo\t\t\tThe Markets\nR\t3\t0.79 0.87 0.93 0.90\tD\tDETROIT\tDetroit\t\t\tThe Markets\nR\t3\t0.79 0.90 0.93 0.92\tD\tINDIANAPOLIS\tIndianapolis\t\t\tThe Markets\nR\t3\t0.79 0.92 0.93 0.94\tD\tEAST LIBERTY, PA.\tEast Liberty, Pa.\t\t\tThe Markets\nN\tImages 2 and 3 show the same \"The Markets\" column; distant reports are taken from image 3, which is the clearer view. The local item is on image 1.",
+ "usage": {
+  "prompt_tokens": 5176,
+  "completion_tokens": 2962,
+  "total_tokens": 8138,
+  "cost": 0.0019986,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0019986,
+   "upstream_inference_prompt_cost": 0.0005176,
+   "upstream_inference_completions_cost": 0.001481
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2343,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 13.44,
+ "cost": 0.0019986,
+ "error": null,
+ "model": "anthropic/claude-haiku-5.5",
+ "id": "ML_sn85033781_18800827e1",
+ "extra": {}
+}

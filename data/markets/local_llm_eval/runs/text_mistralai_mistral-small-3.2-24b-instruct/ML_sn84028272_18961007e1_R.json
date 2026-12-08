@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1\n\nR\t1\t0.212 0.768 0.388 1.0\tL\tTHE MARKETS. CORRECTED EVERY WEDNESDAY.\t\tCorrected Wednesday\t\tnote: \"CORRECTED EVERY WEDNESDAY\" suggests local market report; no specific market place named, assuming local to the paper's town.\n\n\t\tCorn\t\t30\tct\tunspecified\t1\n\t\tWheat\t\t58\tct\tunspecified\t1\n\t\tEggs\t\t14\tct\tunspecified\t1\n\t\tTallow\t\tper 2 lb\tunspecified\t0\n\t\tPotatoes\t\tct\tunspecified\t0",
+ "usage": {
+  "prompt_tokens": 1570,
+  "completion_tokens": 167,
+  "total_tokens": 1737,
+  "cost": 0.000226725,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000226725,
+   "upstream_inference_prompt_cost": 0.000176625,
+   "upstream_inference_completions_cost": 5.01e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 1.94,
+ "cost": 0.000226725,
+ "error": null,
+ "model": "mistralai/mistral-small-3.2-24b-instruct",
+ "id": "ML_sn84028272_18961007e1_R",
+ "extra": {},
+ "input": "ocr_text"
+}

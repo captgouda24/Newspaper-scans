@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nR\t2\t0.674 0.30 0.984 0.52\tL\tTHURSDAY MARKETS\tLOCAL\tAug. 31\t\tFurnished by Swift & Co.\n\t\tNew wheat\t\t\t82c\tbushel\tu\t1\n\t\tOld wheat\t\t\t86c\tbushel\tu\t1\n\t\tYellow corn\t\t\t43c\tbushel\tu\t1\n\t\tWhite and mixed\t\t\t40c\tbushel\tu\t1\n\t\tOats\t\t\t35c\tbushel\tu\t1\n\t\tOld roosters\t\t\t6c\teach\tu\t1\n\t\tCream\t\t\t28c\tpound\tu\t1\n\t\tEggs\t\t\t15c\tdoz\tu\t1\n\t\tHens\t\t\t15c\teach\tu\t1\n\t\tSprings\t\t\t16c\teach\tu\t1\n\t\tDucks\t\t\t10c\teach\tu\t1\n\t\tGeese\t\t\t6c\teach\tu\t1\n\t\tTurkeys\t\t\t26c\teach\tu\t1\nR\t2\t0.674 0.52 0.984 0.649\tD\tOMAHA MARKET\tNebraska, Omaha\tAug. 31\t\t\t\nR\t2\t0.674 0.52 0.984 0.649\tD\tKANSAS CITY LIVE STOCK\tKansas City, Mo.\tAug. 31\t\t\t\nR\t2\t0.674 0.52 0.984 0.649\tD\tST. JOSEPH LIVE STOCK\tSt. Joseph, Mo.\tAug. 31\t\t\t\nR\t2\t0.674 0.52 0.984 0.649\tD\tCHICAGO FUTURES\tChicago, Ill.\tAug. 31\t\t\t\nR\t2\t0.674 0.52 0.984 0.649\tD\tKANSAS CITY FUTURES\tKansas City\tAug. 31\t\t\t\nR\t2\t0.674 0.52 0.984 0.649\tD\tKANSAS CITY CASH\tKansas City\tAug. 31\t\t\t\nN\tBlack Bros., Claussen Produce Co., Central Co-Op Creamery Co., and two additional unnamed dealers (one furnished by Swift & Co.) appear under the THURSDAY MARKETS heading; OCR is too degraded to reliably assign each price block to its correct dealer.",
+ "usage": {
+  "prompt_tokens": 3586,
+  "completion_tokens": 579,
+  "total_tokens": 4165,
+  "cost": 0.0004236,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0004236,
+   "upstream_inference_prompt_cost": 0.00021516,
+   "upstream_inference_completions_cost": 0.00020844
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 2.98,
+ "cost": 0.0004236,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn84020107_19220831e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ },
+ "input": "ocr_text"
+}

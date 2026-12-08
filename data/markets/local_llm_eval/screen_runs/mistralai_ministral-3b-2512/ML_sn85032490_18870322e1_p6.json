@@ -1,0 +1,44 @@
+{
+ "ok": true,
+ "text": "```json\n{\n  \"market_report\": \"none\",\n  \"local_quarters\": [],\n  \"confidence\": \"high\"\n}\n```",
+ "usage": {
+  "prompt_tokens": 11967,
+  "completion_tokens": 30,
+  "total_tokens": 11997,
+  "cost": 0.0011997,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0011997,
+   "upstream_inference_prompt_cost": 0.0011967,
+   "upstream_inference_completions_cost": 3e-06
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Mistral",
+ "finish": "stop",
+ "seconds": 3.32,
+ "cost": 0.0011997,
+ "error": null,
+ "verdict": {
+  "market_report": "none",
+  "local_quarters": [],
+  "confidence": "high"
+ },
+ "reasoning_tokens": 0,
+ "model": "mistralai/ministral-3b-2512",
+ "issue": "ML_sn85032490_18870322e1",
+ "page_seq": 6,
+ "page_id": "sn85032490_18870322_e1_s06",
+ "images": 5,
+ "extra": {}
+}

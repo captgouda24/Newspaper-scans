@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\nR\t1\t0.546 0.461 0.703 0.677\tL\tAshtabula Market\tAshtabula\tSept. 15th, 1871\tDealers pay the following Prices,\t\n\t\tWheat\tNo. 1, White\t?\tper bu\tb\t0\n\t\tWheat\tNo. 1 Red\t?@?\tper bu\tb\t0\n\t\tCorn\tShelled in the ear\t25\tper bu\tb\t1\n\t\tEggs\t\t?\tper dz\tb\t0\n\t\tButter\t\t? to ?\tper lb\tb\t0\n\t\tCheese\t\t7 to ?\tper lb\tb\t0\n\t\tDried Apples\t\t?\tper lb\tb\t0\n\t\tLard\t\t?\tper lb\tb\t0\n\t\tEggs\t\t14\tper dz\tb\t1\n\t\tPotatoes\t\t40\tper bu\tb\t1\n\t\tCorn Meal\t\t?\tper ton\ts\t0\n\t\tChopped Feed\tCorn and oats\t28\tper ?\tu\t0\nR\t1\t0.546 0.56 0.703 0.76\tD\tCleveland Wholesale Market\tCleveland\tWednesday, Sept. 13\t\t\nR\t2\t0.55 0.72 0.7 0.82\tD\tNew York Cattle Market\tNew York\tSept. 12, 1871\t\t\nN\tAshtabula is a nearby lake town; recorded as local. Many prices in that list are illegible due to OCR noise. The \"Eggs\" row with price 14 may be a misread of another commodity (possibly Hops). Cleveland and New York reports noted as distant.",
+ "usage": {
+  "prompt_tokens": 2785,
+  "completion_tokens": 415,
+  "total_tokens": 3200,
+  "cost": 0.0003165,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0003165,
+   "upstream_inference_prompt_cost": 0.0001671,
+   "upstream_inference_completions_cost": 0.0001494
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Alibaba",
+ "finish": "stop",
+ "seconds": 4.26,
+ "cost": 0.0003165,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn83035216_18710916e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ },
+ "input": "ocr_text"
+}

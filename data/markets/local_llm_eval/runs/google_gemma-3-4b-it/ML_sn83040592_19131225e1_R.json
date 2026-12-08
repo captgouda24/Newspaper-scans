@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.003 0.355 0.195 0.605\tL\tStockholders Meeting\tBaxter Springs\tDecember 4th, 1913\tNotice is hereby given that the regular annual meeting of the tribe of stockholders of the Baxter State Bank, of Baxter Springs, Kansas will be held at the rooms of said bank.\tW. W. Wyatt, Cashier.\tNote: No market report.\nN\nP\t2\nR\t2\t0.003 0.705 0.195 0.955\tD\tCHICAGO GRAIN\tChicago\t\t\t\n\t\tNote: OCR saw a city name, but it's a distant hint.\nN\nP\t3\nR\t3\t0.325 0.354 0.505 0.668\tL\tOSKALOOSA MARKETS\tOskaloosa\tCorrected Wednesday\t\t\n\t\tWheat\tNo. 2\t60@65\tper bu\tb\t1\nN",
+ "usage": {
+  "prompt_tokens": 1470,
+  "completion_tokens": 242,
+  "total_tokens": 1712,
+  "cost": 9.77e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 9.77e-05,
+   "upstream_inference_prompt_cost": 7.35e-05,
+   "upstream_inference_completions_cost": 2.42e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 4.98,
+ "cost": 9.77e-05,
+ "error": null,
+ "model": "google/gemma-3-4b-it",
+ "id": "ML_sn83040592_19131225e1_R",
+ "extra": {}
+}

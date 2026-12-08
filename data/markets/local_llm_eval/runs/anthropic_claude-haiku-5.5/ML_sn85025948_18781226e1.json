@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3 3 3\nR\t3\t0.85 0.585 0.965 0.635\tL\tColumbus Marktbericht.\tColumbus\tColumbus, 24. Dez. 1878\t\tColumbus assumed local (Ohio town, no other market named). Ditto marks read as \"Cts.\" where the line above has it.\n\t\tMehl\t\t5.00—6.00\t\t\tu\t1\n\t\tWeizen\t\t80—83\tCts.\t\tu\t1\n\t\tKorn\t\t27—30\tCts.\t\tu\t1\n\t\tRoggen\t\t60—65\tCts.\t\tu\t1\n\t\tHafer\t\t23—25\tCts.\t\tu\t1\n\t\tWhisky\t\t$1.50—3.00\t\t\tu\t1\n\t\tSalzpr.Faß\t\t1.25—1.35\t\t\tu\t1\n\t\tHeu\t\t$5.00—7.00\t\t\tu\t1\n\t\tKartoffeln\t\t60—70\tCts.\t\tu\t1\n\t\tEier\t\t20—22\tCts.\t\tu\t1\n\t\tButter\t\t15—20\tCts.\t\tu\t1\n\t\tSchinken\t\t9—10\tCts.\t\tu\t1\n\t\tSchultern\t\t6—8\tCts.\t\tu\t1\n\t\tSchmalz\t\t6—8\tCts.\t\tu\t1\nR\t3\t0.79 0.67 0.90 0.72\tD\tCincinnati Marktbericht.\tCincinnati\tCincinnati, 24. Dez. 1878\t\t\tDistant city report; box approximate.\nN\tUnheaded wholesale review on image 1 (flour, hides, hay, hops, cheese, lard oil, pork packing, bacon) is not under a local heading. Treated as not a local report and not transcribed. Columbus heading and prices read from image 2 at good legibility. Distant Cincinnati bbox is estimated from the overview.",
+ "usage": {
+  "prompt_tokens": 4114,
+  "completion_tokens": 4725,
+  "total_tokens": 8839,
+  "cost": 0.0027739,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0027739,
+   "upstream_inference_prompt_cost": 0.0004114,
+   "upstream_inference_completions_cost": 0.0023625
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 4164,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 23.68,
+ "cost": 0.0027739,
+ "error": null,
+ "model": "anthropic/claude-haiku-5.5",
+ "id": "ML_sn85025948_18781226e1",
+ "extra": {}
+}

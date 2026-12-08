@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 2\n\nR\t2\t0.334 0.557 0.653 1.000\tL\tTHE MARKETS.\tCHICAGO\t\tChicago\n\t\tCATTLE—Prime Steers\t6.00 @ 6.50\n\t\tCATTLE—Common\t5.25 @ 6.00\n\t\tHOGGS—Shipping Grade\t5.50 @ 6.25\n\t\tSHEEP\t3.00 @ 4.50\n\t\tWHEAT—No. 2 Red\t1.10 @ 1.10\n\t\tCORN—No. 2\t4.44 @ 4.50\n\t\tOATS—No. 2\t2.24 @ 2.25\n\t\tRYE—No. 2\t3.58 @ 3.59\n\t\tBUTTER—Choice Creamery\t2.22 @ 2.23\n\t\tEGGS—Fresh\t1.85 @ 2.00\n\t\tPORK—Messenger\t14.75 @ 15.25\n\nR\t2\t0.500 0.700 0.700 0.800\tL\tTHE MARKETS.\tMILWAUKEE\t\tMilwaukee\n\t\tWHEAT—Cash\t1.01 @ 1.05\n\t\tCORN—No. 3\t.44 @ 1.11\n\t\tOATS—No. 2 White\t28¢ @ 32¢\n\t\tRYE—No. 1\t.59 @ 6¢\n\t\tBARLEY—No. 2\t.76 @ 7¢\n\t\tPORK—Messenger\t14.73 @ 15.18\n\nR\t2\t0.650 0.800 0.750 0.900\tL\tTHE MARKETS.\tDETROIT\t\tDetroit\n\t\tCATTLE\t4.00 @ 5.25\n\t\tHOGGS\t5.50 @ 6.75\n\t\tSHEEP\t2.50 @ 3.75\n\t\tWHEAT—No. 2 Red\t1.16 @ 1.18\n\t\tWHEAT—No. 2 Yellow\t.45 @ 4¢\n\t\tOATS—No. 2 White\t.30 @ 5¢\n\nR\t2\t0.750 0.850 0.850 0.950\tL\tTHE MARKETS.\tTOLEDO\t\tToledo\n\t\tWHEAT—No. 2 Red\t1.10 @ 1.10\n\t\tOATS—No. 2 White\t.25 @ 25¢\n\nR\t2\t0.850 0.900 0.900 1.000\tL\tTHE MARKETS.\tNEW YORK\t\tNew York\n\t\tCATTLE\t5.00 @ 6.00\n\t\tHOGGS\t6.25 @ 7.00\n\t\tSHEEP\t3.50 @ 4.50\n\t\tWHEAT—No. 2 Red\t1.11 @ 1.12\n\t\tCORN—No. 2\t.42 @ .43\n\t\tOATS—No. 2\t.22 @ .23\n\t\tPORK—White\t15.00 @ 15.00\n\nR\t2\t0.900 0.950 0.950 1.000\tL\tTHE MARKETS.\tST. LOUIS\t\tSt. Louis\n\t\tCATTLE\t4.50 @ 5.50\n\t\tHOGGS\t5.50 @ 6.25\n\t\tWHEAT—No. 2\t1.08 @ 1.09\n\t\tOATS—No. 2\t.22 @ .23\n\t\tPORK—New Mess\t15.30 @ 16.00\n\nR\t2\t0.950 1.000 1.000 1.050\tL\tTHE MARKETS.\tINDIANAPOLIS\tIndiana\n\t\tCATTLE\t3.53 @ 5.50\n\t\tHOGGS\t6.00 @ 6.75\n\t\tSHEEP\t2.50 @ 4.00\n\t\tLAMBS\t3.00 @ 5.00\n\nR\t2\t1.000 1.050 1.050 1.100\tL\tTHE MARKETS.\tCINCINNATI\t\tCincinnati\n\t\tHOGGS\t5.00 @ 6.50\n\t\tWHEAT—No. 2 Red\t1.11 @ 1.12\n\t\tOATS—No. 2 Mixed\t.36 @ .37\n\t\tRYE—No. 2\t.61 @ .62\n\t\tPORK—Messenger\t15.30 @ 16.00\n\nR\t2\t1.100 1.150 1.150 1.200\tL\tTHE MARKETS.\tKANSAS CITY\tKansas City\n\t\tCATTLE—Choice\t4.50 @ 5.50\n\t\tCATTLE—Medium\t3.25 @ 4.50\n\t\tHOGGS\t2.50 @ 3.50\n\t\tSHEEP\t4.50 @ 6.00\n\t\tSHEEP\t3.50 @ 4.50\n\nN\tMarket prices are listed for several cities, but only Chicago, Milwaukee, Detroit, Toledo, New York, St. Louis, Indianapolis, Cincinnati, and Kansas City are explicitly labeled as local markets for this region. The rest are distant markets.",
+ "usage": {
+  "prompt_tokens": 4174,
+  "completion_tokens": 1426,
+  "total_tokens": 5600,
+  "cost": 0.0005024,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 640,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0005024,
+   "upstream_inference_prompt_cost": 0.0003598,
+   "upstream_inference_completions_cost": 0.0001426
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Mistral",
+ "finish": "stop",
+ "seconds": 6.37,
+ "cost": 0.0005024,
+ "error": null,
+ "model": "mistralai/ministral-3b-2512",
+ "id": "ML_sn85033781_18881017e1",
+ "extra": {}
+}

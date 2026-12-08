@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\nR\t2\t0.579 0.37 0.725 0.774\tL\tTHE MARKETS.\tWellington\tCorrected weekly by Baldwin, Laun-don & Co.\t\n\t\tCheese\tbuying, (naked)\t10@11c\tper lb\tb\t1\n\t\tCheese\tbilling, (boxed)\t11@12c\tper lb\tb\t1\n\t\tApples, dried\t\t75\tper bu\ts\t1\n\t\tApples, green\t\t75\tper bu\ts\t1\n\t\tGeese\t\t10\tper lb\ts\t1\n\t\tBeef, smoked\t\t18\tper lb\ts\t1\n\t\tBeef, fresh\t\t12\tper lb\ts\t1\n\t\tHams\t\t25\tper lb\ts\t1\n\t\tHides\t\t15\tper lb\ts\t1\n\t\tChickens, dressed\t\t60\tper lb\ts\t1\n\t\tPotatoes\t\t50\tper bu\ts\t1\n\t\tCalf, dressed\t\t10\tper lb\ts\t1\n\t\tSalt, common\t\t1\tper lb\ts\t1\n\t\tButter\t\t25\tper lb\ts\t1\n\t\tEggs\t\t24\tper doz\ts\t1\n\t\tTimothy seed\t\t2\tper bu\ts\t1\n\t\tWool\t\t25\tper lb\ts\t1\n\t\tFlour, White\t\t5\tper sack\ts\t1\n\t\tFlour, Best Red\t\t4\tper sack\ts\t1\n\t\tFlour, Best White\t\t4\tper sack\ts\t1\n\t\tFlour, Buckwheat\t\t2\tper sack\ts\t1\n\t\tMeal, Buckwheat\t\t2\tper cwt\ts\t1\n\t\tMeal, Corn\t\t1\tper cwt\ts\t1\n\t\tOats\t\t40\tper bu\ts\t1\n\t\tRye\t\t60\tper bu\ts\t1\n\t\tWheat\t\t81\tper bu\ts\t1\n\t\tShorts\t\t50\tper cwt\ts\t1\n\t\tMeal, Timothy\t\t2\tper cwt\ts\t1\nN\tImage 1 contains ads and business listings, not market reports. Image 3 contains ads, not market reports.",
+ "usage": {
+  "prompt_tokens": 3653,
+  "completion_tokens": 556,
+  "total_tokens": 4209,
+  "cost": 0.0005777625,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0005777625,
+   "upstream_inference_prompt_cost": 0.0004109625,
+   "upstream_inference_completions_cost": 0.0001668
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 8.05,
+ "cost": 0.0005777625,
+ "error": null,
+ "model": "mistralai/mistral-small-3.2-24b-instruct",
+ "id": "ML_sn84028271_18791127e1",
+ "extra": {}
+}

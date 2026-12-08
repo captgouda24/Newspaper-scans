@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.497 0.031 0.635 0.312\tL\tMANCHESTER MARKETS.\tManchester\t\tButter.., $\tnote: \"Manchester\" is likely the paper's town or nearby; OCR noise in prices\n\t\tButter\t\t$\tper lb\tb\t0\n\t\tEggs\t\t-\tper lb\tb\t0\n\t\tOats\t\t-\tper bu\tb\t0\n\t\tPotatoes\t\t*\tper bu\tb\t0\n\t\tCom\t\t'\tper bu\tb\t0\n\t\tTame Hay, loose\t\t'\tper ton\tb\t0\n\t\tTame Hay, baled\t\t4\tper ton\tb\t0\n\t\tWild Hay, loose\t\t.\tper ton\tb\t0\n\t\tWild Hay, baled\t\t.\tper ton\tb\t0\n\t\tSpring Chick®\t\t.\tper lb\tb\t0\n\t\tHens\t\t.\tper lb\tb\t0\n\t\tTurkeys\t\t.\tper lb\tb\t0\n\t\tDucks\t\t.\tper lb\tb\t0\n\t\t014 Roosters\t\t.\tper lb\tb\t0\n\t\tVeal Calves\t\t:\tper lb\tb\t0\n\t\tHogs\t\t.\tper lb\tb\t0\n\t\tMo. 1, Spring Wheat\t\t.\tper bu\tb\t0\n\t\tNo. 2, Spring Wheat\t\t.\tper bu\tb\t0\n\t\tNo. 1, Winter Wheat\t\t.\tper bu\tb\t0\n\t\tNo. 2, Winter Wheat\t\t.\tper bu\tb\t0\nN\tOCR noise in prices (e.g., '$', '-', '*', \"'\"); commodity names may have errors (e.g., \"Spring Chick®\"); \"per\" units often missing or unclear",
+ "usage": {
+  "prompt_tokens": 1438,
+  "completion_tokens": 429,
+  "total_tokens": 1867,
+  "cost": 0.00019365,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00019365,
+   "upstream_inference_prompt_cost": 0.00010785,
+   "upstream_inference_completions_cost": 8.58e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 5.99,
+ "cost": 0.00019365,
+ "error": null,
+ "model": "mistralai/mistral-small-3.2-24b-instruct",
+ "id": "ML_sn84038306_19121023e1",
+ "extra": {},
+ "input": "ocr_text"
+}

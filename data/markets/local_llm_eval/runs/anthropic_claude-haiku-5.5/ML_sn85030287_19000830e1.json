@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t2\nR\t2\t0.44 0.06 0.57 0.10\tD\tKANSAS CITY\tKansas City\t\t\t\nR\t2\t0.44 0.105 0.57 0.13\tD\tCHICAGO GRAIN\tChicago\t\t\t\nR\t2\t0.44 0.12 0.57 0.16\tD\tST. LOUIS LIVE STOCK\tSt. Louis\t\t\t\nR\t2\t0.44 0.155 0.57 0.21\tL\tWICHITA GRAIN\tWichita\t\tWichita local by assumption: paper's own town market, unsure of exact location\t\n\t\tWichita Grain\tWheat August\tClose today\t73¾\t\ts\t1\n\t\tWichita Grain\tWheat August\tClose Y'day\t74¾\t\ts\t1\n\t\tWichita Grain\tWheat Sept\tOpen\t74¼\t\ts\t1\n\t\tWichita Grain\tWheat Sept\tHigh\t74¼\t\ts\t1\n\t\tWichita Grain\tWheat Sept\tLow\t73⅝\t\ts\t1\n\t\tWichita Grain\tWheat Sept\tClose today\t73?⅞\t\ts\t0\n\t\tWichita Grain\tWheat Sept\tClose Y'day\t74¼\t\ts\t1\n\t\tWichita Grain\tCorn August\tClose today\t39¼\t\ts\t1\n\t\tWichita Grain\tCorn August\tClose Y'day\t39¾\t\ts\t1\n\t\tWichita Grain\tCorn Sept\tOpen\t38⅞\t\ts\t1\n\t\tWichita Grain\tCorn Sept\tHigh\t39\t\ts\t1\n\t\tWichita Grain\tCorn Sept\tLow\t38¼\t\ts\t1\n\t\tWichita Grain\tCorn Sept\tClose today\t38¾\t\ts\t1\n\t\tWichita Grain\tCorn Sept\tClose Y'day\t38?⅞\t\ts\t0\n\t\tWichita Grain\tOats August\tClose today\t21¼\t\ts\t1\n\t\tWichita Grain\tOats August\tClose Y'day\t21½\t\ts\t1\n\t\tWichita Grain\tOats Sept\tOpen\t21½\t\ts\t1\n\t\tWichita Grain\tOats Sept\tHigh\t21½\t\ts\t1\n\t\tWichita Grain\tOats Sept\tLow\t21¼\t\ts\t1\n\t\tWichita Grain\tOats Sept\tClose today\t21¼\t\ts\t1\n\t\tWichita Grain\tOats Sept\tClose Y'day\t21½\t\ts\t1\n\t\tCalls\tWheat September\t\t74¼\t\ts\t1\n\t\tCalls\tCorn September\t\t39¼\t\ts\t1\n\t\tPuts\tWheat September\t\t73¾\t\ts\t1\n\t\tPuts\tCorn September\t\t38½\t\ts\t1\nR\t2\t0.44 0.21 0.57 0.23\tL\tWICHITA LIVE STOCK\tWichita\t\tWichita local by assumption: stock-yard report, unsure of exact location\t\n\t\tWichita Live Stock\tHogs\t47 head sold\t4 50 to 5 90\t\t\tu\t1\n\t\tWichita Live Stock\tCattle\t\t(blank)\t\t\tu\t0\nR\t2\t0.44 0.225 0.57 0.25\tD\tCHICAGO LIVE STOCK\tChicago\t\t\t\nN\tCotton quotations (Liverpool, New York, Galveston) and Latest News items skipped as not local market reports. Wichita Live Stock cattle line price is printed as dashes, not transcribed. Wichita Grain prices for Sept close today and Corn Sept close Y'day are partly illegible and marked ?. Wichita local classification is an assumption.",
+ "usage": {
+  "prompt_tokens": 2268,
+  "completion_tokens": 5424,
+  "total_tokens": 7692,
+  "cost": 0.0029388,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0029388,
+   "upstream_inference_prompt_cost": 0.0002268,
+   "upstream_inference_completions_cost": 0.002712
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 4277,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 24.8,
+ "cost": 0.0029388,
+ "error": null,
+ "model": "anthropic/claude-haiku-5.5",
+ "id": "ML_sn85030287_19000830e1",
+ "extra": {}
+}

@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t2 3 4\n\nR\t2\t0.431 0.387 0.566 0.715\tD\tMARKET REPORT.\tCorrected weekly by A. R. Yost.\tNovember 26, 1873\tPRODUCE\n\t\tButter\t1b\t25\tper lb\tb\t1\n\t\tEggs\t\t22\n\t\tPotatoes\tbush\t70\n\t\tOnions\tbush\t1 60\n\t\tLard\t1b\t4\n\t\tFeathers\t1b\t65\n\t\tKags\t\t3\n\t\tCountry Soap\t1b\t5 46\n\t\tWhite Beans\tbush\t2 00\n\t\tBeeswax\t1b\t25\n\nR\t2\t0.633 0.359 0.768 0.568\tL\tSOMERSET MARKETS (local ad, not a report)\tSomerset, O.\t(No date)\tPRODUCE STORE ADVERTISEMENT\nN\tThis is an advertisement, not a market report.\n\nR\t3\t0.728 0.515 0.863 0.847\tL\tCountry Produce\tSomerset, O.\tApril 17, 1873\tSTORE LISTING\n\t\tWheat\tNo. 2\t$1 25\tper bushel\tb\t1\n\t\tOld Wheat\tNo. 2\t$1 25\n\t\tNew Wheat\tNo. 2\t$1 25\n\t\tCorn\tNo. 2\t$0.45 (new), $0.40 (old)\tper bushel\tb\t1\n\t\tRye\tNo. 2\t$0.50\n\t\tOats\tNo. 2\t$0.25\n\t\tTimothy Seed\t\t$0.33\n\t\tFlax Seed\t\t$1.25\n\nR\t4\t0.650 0.600 0.800 0.840\tL\tAS TO DRY GOODS\tSomerset, O.\t(No date)\tMARKET REPORT (partial)\nN\tPartial and unclear; only a few lines of grain prices are visible but not fully legible. Only transcribed what is clearly readable.\n\nN\tNo additional market reports found in the provided images.",
+ "usage": {
+  "prompt_tokens": 4306,
+  "completion_tokens": 571,
+  "total_tokens": 4877,
+  "cost": 0.0004301,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 640,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0004301,
+   "upstream_inference_prompt_cost": 0.000373,
+   "upstream_inference_completions_cost": 5.71e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Mistral",
+ "finish": "stop",
+ "seconds": 3.48,
+ "cost": 0.0004301,
+ "error": null,
+ "model": "mistralai/ministral-3b-2512",
+ "id": "ML_sn85038088_18731128e1",
+ "extra": {}
+}

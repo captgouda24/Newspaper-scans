@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t2\nR\t2\t0.419 0.0 0.582 0.348\tL\tCOMPLETE MARKET REPORTS.\tMarshall City\tAugust\tCATTUB Hemvy 4 90 M HOGS Choioe to heavy IIK OSS WHEAT No. 2 hard 05 6i CORN No. 36 e OATS No. & a 24 HAY Choioe timothy 9 50 Choioe prairie (25 O 6 50 BUTTER IB 18X BOOS 13 t\tMarshall City\tAugust\t\n\t\tCATTLE\tHemvy\t4 90\tper\tu\t1\n\t\tHOGS\tChoioe to heavy\t11K OSS\tper\tu\t1\n\t\tWHEAT\tNo. 2 hard\t05 6i\tper\tu\t1\n\t\tCORN\tNo. 36\te\tper\tu\t1\n\t\tOATS\tNo. &\ta 24\tper\tu\t1\n\t\tHAY\tChoioe timothy\t9 50\tper\tu\t1\n\t\tHAY\tChoioe prairie\t(25 O 6 50\tper\tu\t1\n\t\tBUTTER\tIB\t18X\tper\tu\t1\n\t\tBOOS\t13 t\tper\tu\t1\nR\t2\t0.419 0.0 0.582 0.348\tD\tChicago\tChicago\t\t\t\nR\t2\t0.419 0.0 0.582 0.348\tD\tSt. Louis Live Stock.\tSt. Louis\t\t\t\nR\t2\t0.419 0.0 0.582 0.348\tD\tCotton.\tNew York\t\t\t\nR\t2\t0.419 0.0 0.582 0.348\tD\tWichita Grain.\tWichita\t\t\t\nR\t2\t0.419 0.0 0.582 0.348\tL\tWichita Live Stock.\tWichita\t\t\t\n\t\tHOGS\t47 head sold\t4 53 5 90\tper\ts\t1\nR\t2\t0.419 0.0 0.582 0.348\tD\tChicago Live Stock.\tChicago\t\t\t\nN\tThe OCR is noisy; \"CATTUB Hemvy\" likely \"CATTLE Heavy\", \"BOOS\" likely \"BEEF\", \"Choioe\" likely \"Choice\". \"Wichita Grain\" and \"Chicago\" reports are distant.",
+ "usage": {
+  "prompt_tokens": 1884,
+  "completion_tokens": 616,
+  "total_tokens": 2500,
+  "cost": 0.000251226,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 896,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000251226,
+   "upstream_inference_prompt_cost": 0.000109854,
+   "upstream_inference_completions_cost": 0.000141372
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "NextBit",
+ "finish": "stop",
+ "seconds": 3.14,
+ "cost": 0.000251226,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_sn85030287_19000830e1",
+ "extra": {},
+ "input": "ocr_text"
+}

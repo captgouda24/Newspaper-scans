@@ -1,0 +1,39 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3 4 5\nR\t1\t0.13 0.28 0.87 0.50\tL\tMARKET REPORT.\t\tSomerset, O.\tCorrected weekly by A. R. Yost.\t\n\t\tPRODUCE.\t\t\t\t\t\t\t\t \n\t\t\tButter\t\tlb\t18\tper lb\tu\t1\n\t\t\tEggs\t\t\t10\tper dozen\tu\t1\n\t\t\tPotatoes\t\tbush\t90\tper bush\tu\t1\n\t\t\tOnions\t\tbush\t1 00\tper bush\tu\t1\n\t\t\tLard\t\t\tlb\t10\tper lb\tu\t1\n\t\t\tFeathers\t\tlb\t60\tper lb\tu\t1\n\t\t\tRags\t\t\t\t2\t\tu\t1\n\t\t\tCountry Soap\t\tlb\t5@6\tper lb\tu\t1\n\t\t\tWhite Beans\t\tbush\t1 75\tper bush\tu\t1\n\t\t\tBeswax\t\tlb\t25\tper lb\tu\t1\n\t\tBACON\t\t\t\t\t\t\t\t \n\t\t\tHogs\tRound.\t\t12\t\tu\t1\n\t\t\tHams\t\t\t12\t\tu\t1\n\t\t\tShoulders\t\t\t9\t\tu\t1\n\t\t\tSides\t\t\t9\t\tu\t1\nR\t1\t0.13 0.50 0.87 0.60\tL\tSomerset Grain Market.\t\tSomerset, O.\tCorrected by Arnold & Helsler.\t\n\t\t\tWheat\t\tbush\t1 40\tper bush\tu\t1\n\t\t\tCorn\t\tbush\t60\tper bush\tu\t1\n\t\t\tRye\t\tbush\t60\tper bush\tu\t1\n\t\t\tOats\t\tbush\t35\tper bush\tu\t1\n\t\t\tTimothy Seed\t\t\t3.00\t\tu\t1\n\t\t\tFlax Seed\t\t\t1.25\t\tu\t1\n\t\t\tClover Seed\t\t\t5 00\t\tu\t1\nR\t1\t0.13 0.60 0.87 0.70\tD\tBoston Wool Market.\tBoston\t\t\t\nN\tImage 3 (page 3) is a tax valuation list, not a market report; skipped. Image 4 (page 4) is a dealer's card for William H. Darst in Somerset, O., dated April 17, 1873, with no prices listed; skipped. Image 2 (page 2 lower) continues the Boston Wool Market article with detailed fleece and sheep-wool sale prices; covered under the distant Boston Wool Market record. Image 5 (page 2 middle) overlaps images 1 and 2 showing the same Somerset Grain Market tail, Boston Wool Market text, and Stock Markets (Pittsburg, May 27) datelined report; the Pittsburg stock report is a distant city market report and was not separately recorded as it is narrative prose rather than a tabular price list.",
+ "usage": {
+  "prompt_tokens": 5288,
+  "completion_tokens": 659,
+  "total_tokens": 5947,
+  "cost": 0.00055452,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00055452,
+   "upstream_inference_prompt_cost": 0.00031728,
+   "upstream_inference_completions_cost": 0.00023724
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 4.51,
+ "cost": 0.00055452,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn85038088_18740529e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ }
+}

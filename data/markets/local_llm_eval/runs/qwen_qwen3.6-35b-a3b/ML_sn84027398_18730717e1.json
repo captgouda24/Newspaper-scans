@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t2\nN\tPage contains a political platform (points 1-7) and fragmented news snippets on the right edge; no market prices found.",
+ "usage": {
+  "prompt_tokens": 1801,
+  "completion_tokens": 1206,
+  "total_tokens": 3007,
+  "cost": 0.00125344,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00125344,
+   "upstream_inference_prompt_cost": 0.0001801,
+   "upstream_inference_completions_cost": 0.00107334
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1173,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "CoreWeave",
+ "finish": "stop",
+ "seconds": 6.77,
+ "cost": 0.00125344,
+ "error": null,
+ "model": "qwen/qwen3.6-35b-a3b",
+ "id": "ML_sn84027398_18730717e1",
+ "extra": {}
+}

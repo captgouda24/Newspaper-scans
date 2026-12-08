@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.033 0.23 0.18 0.472\tL\tLocal Markets\tDes Moines\tCorrected Wednesday\tNone\t\n\t\tNote\tThe text discusses the oppression of the slave, and the republican party, who yet persist in the belief that it shall not be on its part extended to the oppression of the people from all forms of oppression, whether monetary, or political, or religious, or social.\t\nN\n",
+ "usage": {
+  "prompt_tokens": 1143,
+  "completion_tokens": 106,
+  "total_tokens": 1249,
+  "cost": 0.000101625,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000101625,
+   "upstream_inference_prompt_cost": 8.5725e-05,
+   "upstream_inference_completions_cost": 1.59e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 2.25,
+ "cost": 0.000101625,
+ "error": null,
+ "model": "google/gemma-3-4b-it",
+ "id": "ML_sn84027398_18730717e1",
+ "extra": {}
+}

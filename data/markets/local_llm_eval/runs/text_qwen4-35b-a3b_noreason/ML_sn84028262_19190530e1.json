@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t10\nR\t10\t0.488 0.156 0.668 0.58\tL\tMEDINA MARKETS\tM Medina\tMarket prices are corrected every Thursday noon\t\t\n\t\tLive Stock\tPrime Cattle\t$14.00\tper head\tu\t1\n\t\tLive Stock\tCows\t$8.00 to $9.00\tper head\tu\t1\n\t\tLive Stock\tBulls\t$6.00 to $9.00\tper head\tu\t1\n\t\tLive Stock\tVeal Calves\t$14.00\tper head\tu\t1\n\t\tLive Stock\tHogs\theavy\t$19.00\tper head\tu\t1\n\t\tLive Stock\tHogs\theavy 1 oncers\t?\tper head\tu\t0\n\t\tLive Stock\tPies\t\t$18.00\tper head\tu\t1\n\t\tLive Stock\tChoice Ewes\t\t$10.00\tper head\tu\t1\n\t\tLive Stock\tLambs\t\t$12.00 to $14.00\tper head\tu\t1\n\t\tLive Stock\tSpringers\t\t$2\tper head\tu\t0\n\t\tLive Stock\tFowls\t\t$2\tper head\tu\t0\n\t\tGeneral Produce\tButter\t\t30c to 45c\tlb\tb\t1\n\t\tGeneral Produce\tEggs\t\t45c\tdoz\tb\t1\n\t\tGeneral Produce\tPotatoes\t\t\t$1.25\tbushel\tb\t1\n\t\tGeneral Produce\tBeans\t\t\t$6.00\tbushel\tb\t1\n\t\tGeneral Produce\tLard, best\t\t35c\tpound\tb\t1\n\t\tGrain, Flour and Seeds\tWheat\t\t$2.50\tbushel\tb\t1\n\t\tGrain, Flour and Seeds\tCorn\t\t$2.00 to $2.10\tbushel\tb\t1\n\t\tGrain, Flour and Seeds\tTimothy seed\t\t$5.50\t\tb\t1\n\t\tGrain, Flour and Seeds\tFlour\tper barrel, ?\t$13.60\tbarrel\tb\t1\n\t\tGrain, Flour and Seeds\tFlour\tper 1-4 barrel\t?\tbarrel\tb\t0\n\t\tGrain, Flour and Seeds\tBran\t\t$2.65\tcwt\tb\t1\n\t\tGrain, Flour and Seeds\tMiddlings\t\t$2.80-$3.20\tcwt\tb\t1\n\t\tGrain, Flour and Seeds\tChop\t\t$3.40\t\tb\t1\n\t\tGrain, Flour and Seeds\tScratch Grains\t\t$4.50\t\tb\t1\n\t\tGrain, Flour and Seeds\tChick Feed\t\t$5.50\tcwt\tb\t1\n\t\tGrain, Flour and Seeds\tBeef Scrap\t\t$6.00\tcwt\tb\t1\n\t\tGrain, Flour and Seeds\tCorn meal\tper 10 pounds\t50c\t\tb\t1\n\t\tGrain, Flour and Seeds\tGraham\tper 10 pounds\t75c\t\tb\t1\nN\tOCR is very noisy; \"Pies\" likely \"Pigs\"; \"neavy 1 oncers\" likely \"heavy 1 oncers\" (heavier hogs) with unreadable price; \"springers\" and \"Fowls\" prices unclear (OCR shows \"32\" which may be \"$2\"); \"Beans, bushel ' 26.00\" likely \"$6.00\"; \"Bulls S6.00\" likely \"$6.00\"; \"Flour, ner 1-4 harrel . .SUM\" price unreadable; \"Dealers are fcuvlne\" = \"buying\"; \"srices\" = \"prices\"; \"(lata nn I\" likely \"Corn\" line but unreadable; \"riour, per Darrei, mended\" = \"Flour, per barrel, ?\"; \"SUM\" unreadable price.",
+ "usage": {
+  "prompt_tokens": 1800,
+  "completion_tokens": 919,
+  "total_tokens": 2719,
+  "cost": 0.00043884,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00043884,
+   "upstream_inference_prompt_cost": 0.000108,
+   "upstream_inference_completions_cost": 0.00033084
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 6.47,
+ "cost": 0.00043884,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn84028262_19190530e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ },
+ "input": "ocr_text"
+}

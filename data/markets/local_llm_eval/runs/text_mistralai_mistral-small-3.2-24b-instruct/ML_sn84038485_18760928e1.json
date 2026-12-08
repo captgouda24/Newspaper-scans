@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3 4\n\nR\t2\t0.725 0.732 1.0 1.0\tD\tTHE MARKETS.\tNEW YORK\t\tLIVE STOCK—Cattle 18.80  @$1019  8.00\nSheep 4.00\nFLOUR—Good to Choice 6.15  .)•  1.13  r%m\nWITEVr- No. -2 Chicago (New). 1\nCOKN -Western Mixed \"5  I\nOATS—Western Mixed and State .34\nKYK—Wetern W\nPORK-Mesa 16.80  V\nLAHD-Steam 10.40\nCHEESE  yi\nWOOL—Domestic Fleece 35\nCHICAGO\n*5.00\nBEEVES—Choice  $4.75  & MB\nGood  4.40  4.S0\nMe.dlnm  3.80  6.15\nHOGS-Light  6.i 0  5.65  Hi lt.00\nHeavy\nSHEEP—Good  S.50  4.00  3 3.75  4.90\nChoice  .SI\nBUTTER—Choice Yellwr.......\nGood  .»\nEGGS—Fresh\nFLOUR—Choice Winter  6.50  5.2'  T.50  5.75\nChoice Spring  EI 7 JO\nPatent  6.50\nGRATN-Wheat. No. 2 Spring. fl.OH  l.OT\nCorn, No. 2 47  .47*\nOats, No. 2  & .34«\nRye, No. 2 64\nPORK-Meas Jtj.lit)  ltt.65\nLARD— I\".-\"1  01  11.00  10.-12V4\nLUMBER—Common and Fenc'g fl.50  & 3.75\nShingles 2.35  i.so\nLath 1.515\nEAST LIBERTY.\nCATTLE-Beat *5.03  4.W  5.86\nMedium 4.60  k'\n& S.S0\nHOGS—Yorkers «.»  & 6.80\nPhiladelphia!! S.60  5.00\na 4.M\n\nR\t4\t0.729 0.745 0.948 1.0\tD\tTHE MAHICETS.\tNEW YORK\t\tLIVE STOCK—Cattle $8.60\nSheep 4.00\nFLOUB-Oood to Choice 5.15\nWITE^T-No. i Chicago ^ew). 1.16\nC'OHN —Western Mixed\nOVI'S—Western MixedandState .34\nKYK—Western .£!\nPORK— Mess 16.80\nLARD—Steam 10.40\nCHEESK\nWOOL—Domestic Fleece 35\nCHICAGO.\nBEEVES—Choice ft.7»\nGood 4.40\nMedium 8.80  4.30\nHOGS-Light «'0  6.15\nHeavy  6 00\nSHEEP—tiood 3-50  3.75\nChoice 4*°®  4.20\nBUTTER—Choice Yellow\nGood 20\nEGGS—Frenh—\nFLOUR—Choice Winter\nChoice Spring &.2S\nPatent 6-50\nGRAIN—When*. No. 2, Spring. $1.06\nCorn, No. S 47\nOat#, No. 2 -M\nRye, No. 64\nPORK—Mess t».W\nLARD— KM\"\nLUMBER—Common and Fenc'g 0.50\nShingles 2.35\nLath 1.35\nEAST LIBERTY.\nCATTLE—Best $5.0D\nMedium 4.50\nHOGS—Yorkers 6-25\nPhiladelphia*..\nSHEEP-Hest 4.75\nMedium\n\nN\tThe \"THE MARKETS\" and \"THE MAHICETS\" headings in images 2 and 4 appear to be distant market reports, but the OCR is noisy and some prices may be misread. The \"St. Louis\" prices in image 1 are also distant but not transcribed as they are embedded in an article.",
+ "usage": {
+  "prompt_tokens": 5411,
+  "completion_tokens": 1107,
+  "total_tokens": 6518,
+  "cost": 0.000627225,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000627225,
+   "upstream_inference_prompt_cost": 0.000405825,
+   "upstream_inference_completions_cost": 0.0002214
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 16.87,
+ "cost": 0.000627225,
+ "error": null,
+ "model": "mistralai/mistral-small-3.2-24b-instruct",
+ "id": "ML_sn84038485_18760928e1",
+ "extra": {},
+ "input": "ocr_text"
+}

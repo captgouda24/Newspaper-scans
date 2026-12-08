@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3 4\nR\t3\t0.86 0.36 0.97 0.52\tL\tHillsboro Prices Current.\tHillsboro\tFor the Week ending Tuesday, Dec. 2?, 1878\tCorrected weekly by Scott & Roads, Wholesale and Retail Grocers and Produce Dealers\tLocal (Hillsboro home market). Day of month unclear. Printed \"a\" between prices read as @ (range). Retail grocery section skipped.\n\tbuying\tWheat, Red, bushel\t\t80@82\tper bu\tb\t1\n\tbuying\tCorn\t\t25@30\tper bu\tb\t1\n\tbuying\tOats\t\t18@20\tper bu\tb\t1\n\tbuying\tTimothy Seed, bushel\t\t1 15@1 25\tper bu\tb\t1\n\tbuying\tFlax Seed\t\t80@1 00\tper bu\tb\t1\n\tbuying\tFlour\t\t2 00@2 12½\tper cwt\tb\t1\n\tbuying\tCorn Meal, bushel\t\t35@40\tper bu\tb\t1\n\tbuying\tPotatoes\t\t@55\tper bu\tb\t0\n\tbuying\tSweet Potatoes, bush\t\t60@75\tper bu\tb\t1\n\tbuying\tWhite Beans, bushel\t\t1 00@1 15\tper bu\tb\t1\n\tbuying\tDried Apples\t\t2\tper lb\tb\t0\n\tbuying\tPeaches\t\t4\tper lb\tb\t0\n\tbuying\tGreen Apples\t\t10@20\t\tb\t0\n\tbuying\tFeathers\t\t30@33\tper lb\tb\t1\n\tbuying\tButter\t\t8@10\tper lb\tb\t1\n\tbuying\tEggs\t\t@16\tper doz\tb\t0\n\tbuying\tBacon Hams\t\t8\tper lb\tb\t0\n\tbuying\tSides\t\t\tper lb\tb\t0\n\tbuying\tShoulders\t\t@6\tper lb\tb\t0\n\tbuying\tHay\t\t4 00@6 00\tper ton\tb\t1\n\tbuying\tSorghum Molasses\t\t25@30\tper gal\tb\t1\n\tbuying\tWood\t\t2 50@3 00\tper cord\tb\t1\n\tbuying\tTallow\t\t5@6\tper lb\tb\t1\n\tbuying\tWool, fleece\t\t25@30\tper lb\tb\t1\n\tbuying\tWool, tub-washed and picked\t\t3?@33\tper lb\tb\t0\n\tbuying\tWool, unwashed\t\t18@20\tper lb\tb\t1\n\tbuying\tLive chickens\t\t1 50@2 00\tper doz\tb\t1\n\tbuying\tDressed Chickens\t\t1 75 2 00\tper doz\tb\t1\n\tbuying\tTurkeys\t\t7@7½\tper lb\tb\t0\n\tbuying\tLive Turkeys\t\t5\tper lb\tb\t1\n\tbuying\tHoney\t\t12@14\tper lb\tb\t1\n\tlive stock\tBeeves\t\t2 25@2 75\tper cwt gross\tb\t1\n\tlive stock\tBeeves, shipping\t\t3 25@3 50\tper cwt gross\tb\t1\n\tlive stock\tSheep\t\t3 00@3 50\tper cwt\tb\t1\n\tlive stock\tHogs\t\t2 25@2 10\tper cwt gross\tb\t1\n\tlive stock\tStock Hogs\t\t2 00\tper cwt\tb\t1\nR\t3\t0.86 0.63 0.97 0.85\tD\tCincinnati Wholesale Prices.\tCincinnati\tFor the week ending Monday, Dec. 23, 1878\tCarefully corrected from Tuesday's City Dailies\tDistant (Cincinnati city market); no rows transcribed.\nN\tImage 1 and 3 overlap the same Hillsboro table; rows taken from the clearer crop. Several values are cut or blurred (Potatoes, Eggs, Bacon Hams, Sides, Shoulders, Lard, Dried Apples/Peaches placement, Wool tub-washed, Turkeys) and are marked legible 0. Hogs line prints 2 25 to 2 10 (odd, possibly OCR error).",
+ "usage": {
+  "prompt_tokens": 6106,
+  "completion_tokens": 6096,
+  "total_tokens": 12202,
+  "cost": 0.0036586,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0036586,
+   "upstream_inference_prompt_cost": 0.0006106,
+   "upstream_inference_completions_cost": 0.003048
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 4804,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 26.51,
+ "cost": 0.0036586,
+ "error": null,
+ "model": "anthropic/claude-haiku-5.5",
+ "id": "ML_sn85038158_18781226e1",
+ "extra": {}
+}

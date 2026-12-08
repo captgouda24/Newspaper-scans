@@ -1,0 +1,39 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.14 0.44 0.93 0.82\tL\tMARKETS.\t\t\t\n\t\tWheat\tRed\t92\t\tb\t1\n\t\tWheat\twhite\t90\t\tb\t1\n\t\tCorn\told\t1.01\t\tb\t1\n\t\tOats\t\t.37\t\tb\t1\n\t\tCracked corn\t\t1.55\t\tb\t1\n\t\tMeal\t\t1.45\t\tb\t1\n\t\tBarley\t\t.40\t\tb\t1\n\t\tMiddlings\t\t1.40\t\tb\t1\n\t\tBran\t\t1.25\t\tb\t1\n\t\tRye\t\t.53\t\tb\t1\n\t\tClover seed\t\t7 to 8.25\t\tb\t1\n\t\tHogs\t\t7.30\t\tb\t1\n\t\tChickens\t\t.12\t\tb\t1\n\t\tFowls\t\t.12\t\tb\t1\n\t\tButter\t\t.30\t\tb\t1\n\t\tLard\t\t12\t\tb\t1\n\t\tEggs\t\t.28\t\tb\t1\nN\tNo town name, date, or source given for the market report; recorded as local because it is a short produce price list in the paper.",
+ "usage": {
+  "prompt_tokens": 1612,
+  "completion_tokens": 305,
+  "total_tokens": 1917,
+  "cost": 0.00020652,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00020652,
+   "upstream_inference_prompt_cost": 9.672e-05,
+   "upstream_inference_completions_cost": 0.0001098
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "AkashML",
+ "finish": "stop",
+ "seconds": 1.81,
+ "cost": 0.00020652,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn87076552_19131226e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ }
+}

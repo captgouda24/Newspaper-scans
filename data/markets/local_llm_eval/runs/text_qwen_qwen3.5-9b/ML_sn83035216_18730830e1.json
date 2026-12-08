@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nR\t1 2\t0.569 0.834 0.18 0.834\tL\tASHTABULA MARKET.\tAshtabula\tAug. 30, 1873\tDealers pay the following prices.\t\t\n\t\tWheat\tNo. 1 White\t60@65\tper bu\tb\t1\n\t\tWheat\tNo. 1 Red\t60@65\tper bu\tb\t1\n\t\tCorn\tShelled\t33\tper bu\tb\t1\n\t\tCorn\tIn the ear\t33\tper bu\tb\t1\n\t\tOats\told\t40\tper bu\tb\t1\n\t\tButter\t\t10@11\tper lb\tb\t1\n\t\tEggs\t\t10@11\tper doz\tb\t1\n\t\tBeef\tAmos\t3\tper lb\tb\t1\n\t\tBeef\t\t3\tper lb\tb\t1\n\t\tLake\t\t11\tper lb\tb\t1\n\t\tPork\t\t14\tper lb\tb\t1\n\t\tPork\t\t15\tper lb\tb\t1\n\t\tPotatoes\t\t50\tper bu\tb\t1\n\t\tCorn\tMash\t41\tper bu\tb\t1\n\t\tCorn\tMash\t45\tper bu\tb\t1\nR\t1 2\t0.569 0.834 0.18 0.834\tD\tCHICAGO MARKET\tChicago\t\t\t\nN\t1 2\tThe OCR text for the Ashtabula market section is extremely noisy and fragmented, making many price values and commodity names difficult to read with certainty (e.g., \"Dealers pay the ftillo'lnf l'i.c .\", \"Wubat No. t Whlta Slfle\", \"Birrrau.,, istoai\"). The Chicago market section is also heavily garbled but contains readable price trends and specific numbers for grain and livestock. The \"LOCAL NOTICES\" section at the bottom of image 2 appears to be an advertisement for land or real estate rather than a market report.",
+ "usage": {
+  "prompt_tokens": 2957,
+  "completion_tokens": 476,
+  "total_tokens": 3433,
+  "cost": 0.00062169,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00062169,
+   "upstream_inference_prompt_cost": 0.00050269,
+   "upstream_inference_completions_cost": 0.000119
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 1.65,
+ "cost": 0.00062169,
+ "error": null,
+ "model": "qwen/qwen3.5-9b",
+ "id": "ML_sn83035216_18730830e1",
+ "extra": {},
+ "input": "ocr_text"
+}

@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.333 0.766 0.464 0.98\tL\tABILENE MARKETS\tAbilene\t\t\tnote: \"Corrected weekly by...\" not present, but assumed local as per rules\n\t\tButter\t\t20\tper lb\tb\t1\n\t\tTurkeys\t\t18\tper lb\tb\t1\n\t\tFlour\t\t1.81\tper bu\tb\t1\n\t\tEggs\t\t1.18\tper doz\tb\t1\n\t\tWool\t\t3.50\tper lb\tb\t1\n\t\tBeef\t\t11.50\tper cwt\tb\t1\n\t\tWheat\t\tNo. 1\t1.18\tper bu\tb\t1\n\t\tWheat\t\tNo. 2, soft\t1.10\tper bu\tb\t1\n\t\tWheat\t\tNo. 3, hard\t1.11\tper bu\tb\t1\n\t\tWheat\t\tNo. 4\t1.00\tper bu\tb\t1\n\t\tCorn\t\t0.35\tper bu\tb\t1\nN\tOCR noise in some price values (e.g., \"1.81HHH1\" for Flour, \"1180\" for Butter, \"11.50SU\" for Beef) corrected to likely intended values",
+ "usage": {
+  "prompt_tokens": 1499,
+  "completion_tokens": 327,
+  "total_tokens": 1826,
+  "cost": 0.000177825,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000177825,
+   "upstream_inference_prompt_cost": 0.000112425,
+   "upstream_inference_completions_cost": 6.54e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 4.25,
+ "cost": 0.000177825,
+ "error": null,
+ "model": "mistralai/mistral-small-3.2-24b-instruct",
+ "id": "ML_sn84029386_18930831e1_R",
+ "extra": {},
+ "input": "ocr_text"
+}

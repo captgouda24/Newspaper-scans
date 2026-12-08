@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3 3 3 3 3\n\nR\t3\t0.802 0.446 0.984 0.751\tL\tCincinnati Market Report\t\t18 Oct 1879\t\tNone\n\t\tWheat\tNo. 1\t1.20-1.40 per Bushel\tb\t1\n\t\tWheat\tNo. 2\t1.00-1.20 per Bushel\tb\t1\n\t\tWheat\tNo. 3\t9.00-10.00 per Bushel\tb\t1\n\t\tCorn\t\t1.40-1.60 per Bushel\tb\t1\n\t\tRye\t\t1.00-1.20 per Bushel\tb\t1\n\t\tBarley\t\t0.80-1.00 per Bushel\tb\t1\n\t\tOats\t\t0.70-0.90 per Bushel\tb\t1\n\t\tFlour\t\t12-15¢ per Pound\ts\t1\n\t\tRoggen\t\t70-78¢ per Bushel\tb\t1\n\t\tGrocery\tRaffee\t\t12-15¢ per Pound\ts\t1\n\t\tButter\t\t18-20¢ per Pound\ts\t1\n\t\tCheese\t\t$1.00-1.20 per Barrel\ts\t1\n\t\tHides\t\t$14.00-16.00 per 100 Skins\ts\t1\n\t\tHogs\t\t$3.00-4.00 per Head\ts\t1\n\t\tPork\t\t$2.50-3.50 per Pound\ts\t1\n\t\tPoultry\t\t$0.50-0.75 per lb\ts\t1\n\nR\t3\t0.84 0.33 0.98 0.86\tL\tCincinnati Market Report\t\t18 Oct 1879\t\tNone\n\t\tWheat\t\t1.20-1.30 per Bushel (better quality)\tb\t1\n\t\tWheat\t\t1.00-1.20 per Bushel (common)\tb\t1\n\t\tRye\t\t80-90¢ per Bushel\tb\t1\n\t\tBarley\t\t45-50¢ per Bushel\tb\t1\n\t\tOats\t\t1.00-1.10 per Bushel\tb\t1\n\t\tFlour\t\t14-15¢ per Pound\ts\t1\n\t\tRoggen\t\t70-78¢ per Bushel (various grades)\tb\t1\n\t\tGrocery\tRaffee\t\t12-16¢ per Pound\ts\t1\n\t\tSugar\t\t15-18¢ per Pound\ts\t1\n\t\tButter\t\t18-20¢ per Pound\ts\t1\n\t\tCheese\t\t$1.00-1.20 per Barrel\ts\t1\n\t\tHogs (heavy)\t$3.50-4.50 per Head\ts\t1\n\t\tHogs (light)\t$2.50-3.50 per Head\ts\t1\n\t\tPoultry\t\t$0.40-0.60 per lb\ts\t1\n\nR\t3\t0.84 0.82 0.98 0.91\tL\tPittsburg Beef Market\tPittsburgh, 13 Oct 1879\t\tNone\n\t\tPork (Leaner)\t$6.00\t\ts\t1\n\t\tPork (Best)\t$5.00-5.75\t\ts\t1\n\t\tPork (Good-Medium)\t$4.00-5.00\t\ts\t1\n\t\tPork (Ordinary)\t$3.00-4.00\t\ts\t1\n\t\tBulls and Steers\t$2.00-3.00\t\ts\t1\n\t\tSuckle Piglets\t4-5¢ per Pound\ts\t1\n\t\tSheep\t\t3-4½¢ per Pound\ts\t1\n\t\tSpring Lambs\t3½-5¢ per Pound\ts\t1\n\t\tPigs (Swine)\t$3.75-4.25 per Centner\ts\t1\n\nR\t3\t0.84 0.87 0.98 0.95\tD\tNew York Gold Market\tNew York, 13 Oct 1879\t\tdistant: true\n\t\t(No local market prices in this distant report)\n\nR\t3\t0.84 0.92 0.98 1.00\tL\tColumbus Market Report\tColumbus, 14 Oct 1879\t\tNone\n\t\tMehl\t\t$6.00-$6.50\t\ts\t1\n\t\tWeizen\t\t$1.00-$1.05\t\ts\t1\n\t\tKorn\t\t40-45¢ per Bushel\tb\t1\n\t\tRoggen\t\t60-65¢ per Bushel\tb\t1\n\t\tHafer\t\t30-35¢ per Bushel\tb\t1\n\t\tWhisky\t\t$1.50-$3.00\t\ts\t1\n\t\tSalt\t\t1.45-1.35 per Pound\ts\t1\n\t\tPotatoes\t\t60-70¢ per Bushel\tb\t1\n\t\tGrain\t\tGier\t\t15-18¢ per Pound\ts\t1\n\t\tButter\t\t18-20¢ per Pound\ts\t1\n\t\tCheese\t\t10-12¢ per Pound\ts\t1\n\t\tHides\t\t6-8¢ per Pound\ts\t1\n\t\tSheep\t\t$12.00-$14.60 per Head\ts\t1\n\nN\tNotes: Mostly translations of German prices, but all relevant commodities are covered in local markets. Distant market (New York) is not included in local records.",
+ "usage": {
+  "prompt_tokens": 5812,
+  "completion_tokens": 1454,
+  "total_tokens": 7266,
+  "cost": 0.000669,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 640,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000669,
+   "upstream_inference_prompt_cost": 0.0005236,
+   "upstream_inference_completions_cost": 0.0001454
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Mistral",
+ "finish": "stop",
+ "seconds": 6.73,
+ "cost": 0.000669,
+ "error": null,
+ "model": "mistralai/ministral-3b-2512",
+ "id": "ML_sn85025948_18791016e1",
+ "extra": {}
+}

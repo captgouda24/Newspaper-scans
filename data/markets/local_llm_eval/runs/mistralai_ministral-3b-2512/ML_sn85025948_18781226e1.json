@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3 3 3\n\nR\t3\t0.831 0.076 0.982 0.38\tL\tLocal Market Prices (German)\t\t1878\t\tNo source_text (German newspaper)\n\t\tWeizen (Winter)\t\t87-94 Cts.\tper Bu\t\tunspecified\t\t1\n\t\tWeizen (Winter)\t\t92-97 Sts.\tper Bu\t\tunspecified\t\t1\n\t\tWeizen (Winter)\t\t24-26 Cts.\tper Bu\t\tunspecified\t\t1\n\t\tRoggen\t\t51-52 Cts.\tper Bu\t\tunspecified\t\t1\n\t\tRoggen (lower grade)\t46-49 Cts.\tper Bu\t\tunspecified\t\t1\n\t\tKaffee\t\t15-18 Sts.\tper Pfd.\t\tunspecified\t\t1\n\t\tZucker\t\t29-30 Sts.\tper Pfd.\t\tunspecified\t\t1\n\t\tSchweinefleisch (medium)\t$4.25-4.75\tper Barrel\t\tunspecified\t\t1\n\t\tSchweinefleisch (heavy)\t$7.90-$8.00\tper Barrel\t\tunspecified\t\t1\n\t\tBacon (various cuts)\t3-4¾ Cts.\tper Pfd.\t\tunspecified\t\t1\n\t\tSchmalz\t\t6-8 Sts.\tper Pfd.\t\tunspecified\t\t1\n\t\tSchweinefleisch (prime)\t54 Sts.\tper Pfd.\t\tunspecified\t\t1\n\t\tMehl\t\t$5.00-$6.00\tper Tonne\t\tunspecified\t\t1\n\t\tRoggen\t\t27-30 Cts.\tper Bu\t\tunspecified\t\t1\n\t\tRegengut\t\t60-65 Cts.\tper Bu\t\tunspecified\t\t1\n\t\tSafer\t\t23-25 Cts.\tper Bu\t\tunspecified\t\t1\n\t\tWhisky\t\t$1.50-$3.00\tper Gallon\t\tunspecified\t\t1\n\t\tSalzpräf\t\t1.25-1.35 Sts.\tper Pfd.\t\tunspecified\t\t1\n\t\tRübenzucker\t\t12-14 Sts.\tper Tonne\t\tunspecified\t\t1\n\t\tRübenzucker (extra)\t35-60 Cts.\tper Gallon\t\tunspecified\t\t1\n\t\tSchweinefleisch (fattened)\t60-80 Sts. per Tonne (note: unclear if per unit or per ton)\tunspecified\t\t1 (legible mostly unclear)\n\nN\tMost of the first image is non-market content (advertisements, general text). The second boxed area is mostly non-market (letters and unrelated text). The third box is mostly non-market content with a partial market report in German.\n\n---\nR\t3\t0.84 0.565 0.98 0.665\tL\tColumbus Market Report\tColumbus\t24 Dec 1878\n\t\tMehl\t\t$5.00-$6.00\tper Tonne\tb\t1\n\t\tWeizen\t\t80-83 Cts.\tper Bu\tb\t1\n\t\tRoggen\t\t27-30 Cts.\tper Bu\tb\t1\n\t\tRegengut\t\t60-65 Cts.\tper Bu\tb\t1\n\t\tSafer\t\t23-25 Cts.\tper Bu\tb\t1\n\t\tKartoffeln\t\t60-70 Cts.\tper Bu\tb\t1\n\t\tGier\t\t20-22 Cts.\tper Bu\tb\t1\n\t\tButter\t\t15-20 Cts.\tper Bu\tb\t1\n\t\tSchinken\t\t9-10 Cts.\tper Bu\tb\t1\n\t\tSchultern\t\t6-8 Cts.\tper Bu\tb\t1\n\t\tSchmalz\t\t6-8 Cts.\tper Bu\tb\t1\n\t\tSchu\t\t$5.00-$7.00\tper Bu\tb\t1\n\nN\tColumbus market report is clearly local, with prices for grains, dairy, and meat. All prices are in German currency (Cts., Sts., per Bu, per Tonne).",
+ "usage": {
+  "prompt_tokens": 3953,
+  "completion_tokens": 1077,
+  "total_tokens": 5030,
+  "cost": 0.0004454,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 640,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0004454,
+   "upstream_inference_prompt_cost": 0.0003377,
+   "upstream_inference_completions_cost": 0.0001077
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Mistral",
+ "finish": "stop",
+ "seconds": 5.41,
+ "cost": 0.0004454,
+ "error": null,
+ "model": "mistralai/ministral-3b-2512",
+ "id": "ML_sn85025948_18781226e1",
+ "extra": {}
+}
