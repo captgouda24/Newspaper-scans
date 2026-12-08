@@ -1,0 +1,64 @@
+{
+ "issue": "ML_sn85038158_18770621e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18770621_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.54,
+    0.649,
+    0.661,
+    0.802
+   ],
+   "ocr_hint": "Dealersare paying the following prices for the\nvarious articles named:\nWheat, Red, bushel , 1 70a 1 SO\nCorn, 3S 4(1\nOats, 3da 3.\"\nTimothy Seed, buliel\nKlax Seed",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "box": [
+     0.545,
+     0.661,
+     0.667,
+     0.986
+    ],
+    "ocr_hint": "CINCINNATI. Flour Quotations ranse as\nfoUows: Patent, flOitjll; fancy, 9 i59 7S;\nfamily, 18 75(3; spring, 88 40(38 80; eitra, $8i'\n8 65; supertiue, Ji. iug7. Ry",
+    "distant_cities": [
+     "cincinnati"
+    ]
+   }
+  ]
+ }
+}
