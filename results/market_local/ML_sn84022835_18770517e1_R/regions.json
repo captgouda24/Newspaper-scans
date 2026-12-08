@@ -1,0 +1,64 @@
+{
+ "issue": "ML_sn84022835_18770517e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84022835_18770517_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.401,
+    0.656,
+    0.534,
+    0.816
+   ],
+   "ocr_hint": "CORRECTED WEEKLY BY S. UARBEri.\nWheat, per bushel $1 45\nCorn, \" 40\nPotatoes \" \"\nOats \"\nBarley \" \" 25\nEggs per dozen 05\nButter per pound 00\nLard \" JO\nOnions per ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "box": [
+     0.263,
+     0.521,
+     0.398,
+     0.693
+    ],
+    "ocr_hint": "Flour Good to choice 6 oo a 6 90\nWheat No 2 Chicago 1 70 w\nCorn Western mixed 3 a. 64\no&tA n osiorii w ?, o&\nDuilci ' M \"?\nPork Sew Mess 16 2J 1 Si\nL&In 10 3v 9",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ }
+}
