@@ -1,0 +1,176 @@
+{
+ "issue": "ML_sn94055463_19050720e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4028,
+   "ocr_real_words": 0.735,
+   "ocr_clean": 0.944,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.709,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5218,
+   "ocr_real_words": 0.779,
+   "ocr_clean": 0.939,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.747,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6396,
+   "ocr_real_words": 0.774,
+   "ocr_clean": 0.931,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.736,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6051,
+   "ocr_real_words": 0.495,
+   "ocr_clean": 0.861,
+   "ocr_digits": 0.084,
+   "ocr_q": 0.436,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9586,
+   "ocr_real_words": 0.403,
+   "ocr_clean": 0.864,
+   "ocr_digits": 0.083,
+   "ocr_q": 0.356,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5649,
+   "ocr_real_words": 0.692,
+   "ocr_clean": 0.924,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.653,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3848,
+   "ocr_real_words": 0.79,
+   "ocr_clean": 0.923,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.745,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5511,
+   "ocr_real_words": 0.67,
+   "ocr_clean": 0.915,
+   "ocr_digits": 0.055,
+   "ocr_q": 0.626,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn94055463_19050720_e1_s06",
+   "page_seq": 6,
+   "box": [
+    0.789,
+    0.415,
+    0.952,
+    0.524
+   ],
+   "ocr_hint": "barley w1l1 'Ield GO to 76 bushels per\nacre : wheat and rye 30 to 60 b shols\nper acre. Three hundred an four\nhundred-acro fields are a common\nslgbt. Corn and ot",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn94055463_19050720_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.44,
+    0.44,
+    1.0,
+    1.0
+   ],
+   "ocr_hint": "haiku screen: r2c2",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  4
+ ],
+ "page_filter": {
+  "usual_pages": [
+   1,
+   5
+  ],
+  "dropped": 0,
+  "audit": true
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "ocr_regions_dropped": 0,
+  "regions_added": 1,
+  "cost_usd": 0.0138,
+  "audit": true
+ }
+}
