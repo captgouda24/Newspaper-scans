@@ -81,9 +81,9 @@ def main():
     ap.add_argument("--threads", type=int, default=4, help="requests in flight (LoC answers slowly: 3-40 s a file)")
     a = ap.parse_args()
     for spec in a.specs:
-        vol, first, last = spec.split(":")
+        vol, first, last, *step = spec.split(":")     # VOL:FIRST:LAST[:STEP] (STEP: every n-th image, for sampling)
         with ThreadPoolExecutor(a.threads) as ex:
-            res = list(ex.map(lambda i: fetch(vol, i, a.outdir, a.gap), range(int(first), int(last) + 1)))
+            res = list(ex.map(lambda i: fetch(vol, i, a.outdir, a.gap), range(int(first), int(last) + 1, int(step[0]) if step else 1)))
         print(vol, first, last, {k: res.count(k) for k in set(res)}, flush=True)
 
 
