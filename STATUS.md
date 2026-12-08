@@ -10,7 +10,7 @@ Generated 2026-12-08 00:34 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16472 | 0 | 0 | 4 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 281948 | 0 | 0 | 167 | 0 | 7339 |
+| market_local | 281938 | 0 | 0 | 177 | 0 | 7339 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -20,7 +20,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
 | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 03:49 |  | 40 | 4671 | 65386 | 0 min ago |  | 24% | 2026-12-14 02:01 | 0 min ago |
-| Alexander | 2026-12-07 01:03 | dun_refbook_pages: pass | 31 | 661 | 11086 | 1 min ago | 81% | 56% | 2026-12-09 17:00 | 18 min ago |
+| Alexander | 2026-12-07 01:03 | dun_refbook_pages: pass | 41 | 661 | 11086 | 0 min ago | 81% | 56% | 2026-12-09 17:00 | 18 min ago |
 | Krutarth | 2026-12-07 22:31 |  | 27 | 451 | 9708 | 7 min ago |  |  |  |  |
 | davidgringras | 2026-12-08 00:19 | dun_refbook_pages: pass | 4 | 9 | 9561 | 14 min ago |  | 99% | 2026-12-09 20:00 | 40.1 h ago |
 | Ame | 2026-12-07 23:04 | dun_refbook_pages: pass | 2 | 138 | 26643 | 51 min ago | 16% | 64% | 2026-12-08 19:00 | 51 min ago |
@@ -43,7 +43,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | David Gringras | 2026-12-06 05:11 |  | 6 | 67 | 4457 | 41.5 h ago |  |  |  |  |
 | Thadeus | 2026-12-06 05:46 |  | 0 | 6 | 577 | 42.0 h ago |  |  |  |  |
 | Jack Whitcomb | 2026-12-06 04:05 | dun_refbook_pages: pass | 4 | 10 | 12064 | 43.8 h ago |  |  |  |  |
-| Noah Collins | 2026-12-06 03:47 |  | 0 | 9 | 300 | 44.4 h ago |  |  |  |  |
+| Noah Collins | 2026-12-06 03:47 |  | 0 | 9 | 300 | 44.5 h ago |  |  |  |  |
 | Patrick Zhao | 2026-12-06 02:29 | dun_refbook_pages: pass | 0 | 10 | 6167 | 45.4 h ago |  |  |  |  |
 | Claude worker A | 2026-12-05 20:42 | dun_refbook_pages: pass | 0 | 1 | 2859 | 2.2 d ago |  |  |  |  |
 | Claude pilot L |  |  | 0 | 1 | 25 | 2.2 d ago |  |  |  |  |
@@ -63,6 +63,16 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
+| ML_sn84028194_18770616e1_R | market_local | Alexander | 2026-12-08 00:34 | 0 min |
+| ML_sn84027691_18770927e1_R | market_local | Alexander | 2026-12-08 00:34 | 0 min |
+| ML_sn84027398_18770614e1_R | market_local | Alexander | 2026-12-08 00:34 | 0 min |
+| ML_sn84027329_18781017e1_R | market_local | Alexander | 2026-12-08 00:34 | 0 min |
+| ML_sn84027329_18771018e1_R | market_local | Alexander | 2026-12-08 00:34 | 0 min |
+| ML_sn84027186_18770727e1_R | market_local | Alexander | 2026-12-08 00:34 | 0 min |
+| ML_sn84022835_18771018e1_R | market_local | Alexander | 2026-12-08 00:34 | 0 min |
+| ML_sn84022835_18770920e1_R | market_local | Alexander | 2026-12-08 00:34 | 0 min |
+| ML_sn84022835_18770816e1_R | market_local | Alexander | 2026-12-08 00:34 | 0 min |
+| ML_sn83040340_18791017e1_R | market_local | Alexander | 2026-12-08 00:34 | 0 min |
 | ML_sn84022835_18770517e1_R | market_local | Alexander | 2026-12-08 00:33 | 1 min |
 | ML_sn84020109_18770823e1_R | market_local | Alexander | 2026-12-08 00:33 | 1 min |
 | ML_sn84020109_18770816e1_R | market_local | Alexander | 2026-12-08 00:33 | 1 min |
