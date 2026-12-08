@@ -1,0 +1,91 @@
+{
+ "issue": "ML_sn83035083_18880419e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6953,
+   "ocr_real_words": 0.903,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.911,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7223,
+   "ocr_real_words": 0.913,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.922,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6675,
+   "ocr_real_words": 0.879,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.87,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7138,
+   "ocr_real_words": 0.831,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.808,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83035083_18880419_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.156,
+    0.097,
+    0.279,
+    0.229
+   ],
+   "ocr_hint": "WHEAT .. 86e\nCORN, Ears ; 25e\nOATS . ' 35e\nHAY, per ton\nPOTATOES, per bu\nAPPLES 75c81\nBUTTER, per lb... 20c\nLARD 8c\nEGGS, perdoz 12c\nCHICKENS, per lb.,live. 67c",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00325,
+  "audit": false
+ }
+}
