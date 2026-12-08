@@ -13,8 +13,11 @@ without the JSON lookup too.
 
 Output, per batch: market_local/bulk_regions/<batch>.jsonl.gz in the Hugging Face dataset captgouda24/newspaper-ads-data
 (public domain OCR-derived data), one line per issue of our index:
-  {"issue": "ML_<lccn>_<YYYYMMDD>e<ed>", "pages": [{"page_seq", "ocr", "candidates", "iiif_base"}], "regions": [...],
+  {"issue": "ML_<lccn>_<YYYYMMDD>e<ed>", "pages": [{"page_seq", "ocr", "candidates", "iiif_base", "ocr_words",
+   "ocr_real_words", "ocr_clean", "ocr_digits", "ocr_q", "ocr_band", "ocr_langs"}], "regions": [...],
    "pages_without_ocr": [...]}
+The ocr_* page fields (OCR quality, scripts/markets/ocr_quality.py, against the paper's language from
+data/raw/ca_titles.csv) were added 2026-12-08; files made before then lack them.
 Batches already uploaded are skipped. Progress: work/bulk/log.txt. The tar file is deleted after each batch.
 """
 import argparse, collections, csv, gzip, io, json, os, re, subprocess, sys, tarfile, time
@@ -93,7 +96,7 @@ def process(batch, issues):
                 continue
             tmp.write_bytes(tar.extractfile(m).read())
             seq = int(seq)
-            p = {"page_id": f"{lccn}_{y}{mo}{d}_e{int(ed)}_s{seq:02d}", "page_seq": seq}
+            p = {"page_id": f"{lccn}_{y}{mo}{d}_e{int(ed)}_s{seq:02d}", "page_seq": seq, "lccn": lccn}
             try:
                 pg, rs = prelocate.page_regions(str(tmp), p)
                 head = tmp.read_bytes()[:4000].decode("utf-8", "replace")
