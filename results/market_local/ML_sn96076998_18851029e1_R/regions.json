@@ -1,0 +1,64 @@
+{
+ "issue": "ML_sn96076998_18851029e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn96076998_18851029_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.309,
+    0.867,
+    0.445,
+    1
+   ],
+   "ocr_hint": "Wheat No. 1 White .90 1 .91\nCorn No. 2\nOats No. X\nWheat No. 9 Red\nCorn Mixed\nOats No, 9\nCATTLE Best\n. Fair\nHoon... , 8.60 ft 4.00\nHheep , 8.00 ft 4.6V\nWheat No.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "box": [
+     0.309,
+     0.681,
+     0.448,
+     0.854
+    ],
+    "ocr_hint": "Beeves $4.60 ? .2S\nHoos 3.75 r 5.21\nWheat No. 1 White .98 .10\nCobn No. 2. .60 . .02\nOats Whito .34 S .88\nI'okk Mess 10.00 ($1X50\nBeeves Choice to Prime Steers. ",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}
