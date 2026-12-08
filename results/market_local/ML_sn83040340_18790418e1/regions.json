@@ -1,0 +1,87 @@
+{
+ "issue": "ML_sn83040340_18790418e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7427,
+   "ocr_real_words": 0.89,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.892,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8771,
+   "ocr_real_words": 0.662,
+   "ocr_clean": 0.943,
+   "ocr_digits": 0.128,
+   "ocr_q": 0.637,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5327,
+   "ocr_real_words": 0.892,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.895,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 7920,
+   "ocr_real_words": 0.877,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.86,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "box": [
+     0.427,
+     0.716,
+     0.696,
+     0.995
+    ],
+    "ocr_hint": "J til. AL.! 1..5 2 ... . ... SHEEP Common to Choice 2.40 a\nly completely uncoiled themselves and showed WHEAT-Sprlng Xo. 2, Reg. 830\"\nsix Fifty-six snakes were-",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}
