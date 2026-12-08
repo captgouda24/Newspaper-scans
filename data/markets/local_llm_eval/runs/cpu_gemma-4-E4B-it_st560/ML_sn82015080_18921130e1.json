@@ -1,0 +1,44 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\nR\t1\t0.8 0.044 0.948 0.295\tL\tKANSAS CITY LIVE STOCK.\tKansas City\tNov. 12\t\n\t\tCattle\t\t4,453\tcalves, 127\tshipped yesterday, 3,433; calves, 248. The market was strong. The following are representative sales:\t1\t\n\t\tDRESSED BEEF AND SHIPPING STEERS.\t\t\t\t\t\t\n\t\t40 Col.\t1,387\t$5.00\t18.\t1,270\t$4.30\t\t1\t\n\t\t19.\t1,258\t4.25\t36.\t1,443\t4.15\t\t1\t\n\t\t18.\t1,201\t4.10\t18.\t1,116\t4.00\t\t1\t\n\t\t18.\t1,219\t4.00\t10.\t1,322\t3.90\t\t1\t\n\t\t14.\t1,246\t3.85\t21.\t1,184\t3.50\t\t1\t\n\t\t22.\t1,194\t3.7\t81.\t936\t3.00\t\t1\t\n\t\t11.\t1,132\t3.00\t\t\t\t\t1\t\n\t\tCOWS AND HEIFERS.\t\t\t\t\t\t\n\t\t15.\t1,012\t$5.50\t9.\t935\t$4.20\t\t1\t\n\t\t21.\t987\t2.40\t7.\t9.\t1,000\t2.35\t\t1\t\n\t\t10.\t1,028\t2.30\t11.\t1,208\t2.30\t\t1\t\n\t\t10.\t1,028\t2.35\t20.\t883\t2.30\t\t1\t\n\t\t13.\t98J\t2.25\t20.\t933\t2.25\t\t1\t\n\t\t12.\t958\t2.20\t14.\t924\t2.20\t\t1\t\n\t\t8.\t848\t2.15\t10.\t889\t2.15\t\t1\t\n\t\t8.\t830\t2.10\t14.\t88\t2.10\t\t1\t\n\t\t5.\t1,090\t2.00\t3.\t606\t2.00\t\t1\t\n\t\t12.\t880\t2.00\t2.\t1,005\t1.80\t\t1\t\n\t\t12.\t1,005\t1.80\t4.\t820\t1.75\t\t1\t\n\t\t16.\t975\t1.70\t6.\t641\t1.60\t\t1\t\n\t\t59.\t1.55\t5.\t952\t1.50\t\t1\t\n\t\t885\t1.50\t905\t1.50\t\t1\t\n\t\t820\t1.45\t6.\t970\t1.45\t\t1\t\n\t\t951\t1.35\t8.\t810\t1.25\t\t1\t\n\t\t760\t1.25\t13.\t1,100\t1.25\t\t1\t\n\t\t733\t1.00\t\t\t\t\t\t1\t\n\t\tTEXAS AND INDIAN STEERS.\t\t\t\t\t\t\n\t\t19.\t1,077\t$2.30\t19.\t877\t$2.10\t\t1\t\n\t\t21.\t957\t2.10\t24.\t1,019\t2.00\t\t1\t\n\t\t25 culls\t790\t1.90\t25 West.\t1,125\t2.95\t\t1\t\n\t\tTEXAS AND INDIAN COWS.\t\t\t\t\t\t\n\t\t38.\t1,035\t$1.75\t17.\t716\t$1.75\t\t1\t\n\t\t8.\t679\t1.75\t90 Ariz.\t751\t1.45\t\t1\t\n\t\tSTOCKERS AND FEEDERS.\t\t\t\t\t\t\n\t\t16.\t1,113\t$3.50\t12.\t1,134\t$3.25\t\t1\t\n\t\t22.\t967\t2.90\t7.\t960\t2.80\t\t1\t\n\t\t43.\t845\t2.60\t21 West.\t941\t2.35\t\t1\nR\t2\t0.801 0.214 0.95 0.924\tD\tCHICAGO GRAIN\tChicago\t\t\t\nR\t3\t0.81 0.12 0.95 0.42\tL\tKANSAS CITY LIVE STOCK.\tKansas City\tNov. 12\t\n\t\tCattle\t\t4,453\tcalves, 127\tshipped yesterday, 3,43",
+ "error": null,
+ "usage": {
+  "prompt_tokens": 2626,
+  "completion_tokens": 1320
+ },
+ "finish": "loop",
+ "seconds": 453.8,
+ "ttft_s": 26.8,
+ "prefill_tok_s": 98.0,
+ "decode_tok_s": 3.09,
+ "cost": 0,
+ "model": "google/gemma-4-E4B-it",
+ "id": "ML_sn82015080_18921130e1",
+ "provider": "cpu-transformers",
+ "image_sizes": [
+  [
+   697,
+   1500
+  ],
+  [
+   248,
+   1500
+  ],
+  [
+   551,
+   1500
+  ]
+ ],
+ "rss_peak_gb": 11.87,
+ "settings": {
+  "dtype": "bf16",
+  "threads": 4,
+  "max_pixels": 1100000,
+  "max_new_tokens": 2000,
+  "gemma_budget": 560,
+  "cache": "dynamic",
+  "decoding": "greedy",
+  "torch": "2.15.0+cu132",
+  "load_s": 4.7
+ }
+}

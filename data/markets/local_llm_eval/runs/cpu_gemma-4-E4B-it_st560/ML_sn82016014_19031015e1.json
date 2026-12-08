@@ -1,0 +1,44 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3 6\nR\t1\t0.014 0.106 0.444 0.627\tD\t\t\t\nR\t2\t0.147 0.732 0.314 1.0\tD\t\t\t\nR\t3\t0.15 0.04 0.45 0.98\tD\t\t\t\nR\t6\t0.014 0.106 0.444 0.627\tL\tOSKALOOSA MARKETS.\tOskaloosa\tCorrected weekly by...\n\t\tCattle\t\t\t\tu\t1\n\t\tHogs\t\t\t\tu\t1\n\t\tCorn\t\t\t\tu\t1\n\t\tHay\t\t\t\tu\t1\n\t\tWood\t\t\t\tu\t1\n\t\tHides\t\t\t\tu\t1\n\t\tWool\t\t\t\tu\t1\n\t\tPoultry\t\t\t\tu\t1\n\t\tDairy\t\t\t\tu\t1\nR\t6\t0.15 0.04 0.45 0.98\tL\tTOPEKA MARKETS.\tTopeka\tOct. 15.\n\t\tHogs\t\t\t$5.15@5.55\t\tb\t1\n\t\tLight\t\t\t$5.35@5.45\t\tb\t1\n\t\tDry Lot Cattle\t\t\t$5.50@4.25\t\tb\t1\n\t\tSteers\t\t\t$3.00@3.35\t\tb\t1\n\t\tCows and Heifers\t\t\t$2.50@2.75\t\tb\t1\n\t\tGrass Cattle\t\t\t$2.50@3.25\t\tb\t1\n\t\tCalves\t\t\t$2.50@3.25\t\tb\t1\n\t\tGrain\t\t\t\t\tu\t1\n\t\tNo. 2 Wheat\t\t\t65c\t\tb\t1\n\t\tNo. 3 Wheat\t\t\t62@63c\t\tb\t1\n\t\tWhite Corn\t\t\t38c\t\tb\t1\n\t\tYellow and Mixed Corn\t\t\t38c\t\tb\t1\n\t\tNo. 3 Oats\t\t\t30c\t\tb\t1\n\t\tFruits and Vegetables\t\t\t\t\tu\t1\n\t\tColorado peaches\t\t\t$1.10\t\tb\t1\n\t\tCalifornia quinces\t\t\tL.60\t\tb\t1\nN\tImage 1 has a distant hint, but the content appears to be local market reports for Oskaloosa and Topeka.\nN\tImage 2 has a distant hint, but the content appears to be local market reports for Topeka.\nN\tImage 3 has a distant hint, but the content appears to be local market reports for Topeka.",
+ "error": null,
+ "usage": {
+  "prompt_tokens": 2619,
+  "completion_tokens": 668
+ },
+ "finish": "stop",
+ "seconds": 221.5,
+ "ttft_s": 26.2,
+ "prefill_tok_s": 100.0,
+ "decode_tok_s": 3.41,
+ "cost": 0,
+ "model": "google/gemma-4-E4B-it",
+ "id": "ML_sn82016014_19031015e1",
+ "provider": "cpu-transformers",
+ "image_sizes": [
+  [
+   866,
+   1270
+  ],
+  [
+   670,
+   1300
+  ],
+  [
+   395,
+   1500
+  ]
+ ],
+ "rss_peak_gb": 11.32,
+ "settings": {
+  "dtype": "bf16",
+  "threads": 4,
+  "max_pixels": 1100000,
+  "max_new_tokens": 2000,
+  "gemma_budget": 560,
+  "cache": "dynamic",
+  "decoding": "greedy",
+  "torch": "2.15.0+cu132",
+  "load_s": 4.7
+ }
+}

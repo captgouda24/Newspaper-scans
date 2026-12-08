@@ -1,0 +1,41 @@
+{
+ "ok": true,
+ "text": "{\"market_report\": \"none\", \"local_quarters\": [], \"confidence\": \"high\"}",
+ "usage": {
+  "prompt_tokens": 10660,
+  "completion_tokens": 256,
+  "total_tokens": 10916,
+  "cost": 0.00073176,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00073176,
+   "upstream_inference_prompt_cost": 0.0006396,
+   "upstream_inference_completions_cost": 9.216e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 235,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Alibaba",
+ "finish": "stop",
+ "seconds": 5.29,
+ "cost": 0.00073176,
+ "error": null,
+ "verdict": {
+  "market_report": "none",
+  "local_quarters": [],
+  "confidence": "high"
+ },
+ "issue": "ML_sn84028473_19141127e1",
+ "page_seq": 6,
+ "page_id": "sn84028473_19141127_e1_s06",
+ "model": "qwen/qwen4-35b-a3b"
+}

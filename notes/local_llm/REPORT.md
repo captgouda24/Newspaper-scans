@@ -56,7 +56,7 @@ Detailed notes: `screen_results.md`, `ocr_text_results.md`, `blind_check.md`, `c
 | Qwen3-VL-235B-A22B | 24.1 | 80.6 | 3 | 9 | 0.002 |
 | Gemma 4 31B | 23.0 | 66.1 | 0 | 7 | 0.0004 |
 | Nemotron 3.5 Super VL, Mistral Small 3.2, Ministral 3/14B, Llama 4 Scout, Gemma 4 26B, Qwen3-VL 8B/30B, Qwen3.5-9B, Gemma 3 | 1–25 | | | many invent rows | ≤0.004 |
-| small VLMs on CPU (Qwen3-VL-2B, Gemma 4 E2B, MiniCPM-V 4.7 1B) | 0–19 (4–20 issues) | | | | see cpu_results.md |
+| small VLMs on CPU, 20 issues (Gemma 4 E4B best: row recall 22.6% vs the queue reference; Qwen3-VL-4B 8%, Gemma 4 E2B 4%, Qwen3-VL-2B 2%, MiniCPM-V 4.7 1B 0%) | | | | | free; 1–5 min per issue on 4 CPUs, see cpu_results.md |
 
 The full per-model table, including models with fewer issues, comes from
 `python3 -I scripts/markets/local_llm/score_transcribe.py --ref claude_cli_opus`.

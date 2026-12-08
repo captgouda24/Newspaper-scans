@@ -1,0 +1,48 @@
+{
+ "ok": true,
+ "text": "P\t2 2 2 2\nR\t2\t0.349 0.0 0.483 0.178\tL\tEMPORIA MARKETS.\tEmporia\tCorrected up to Noon each Day.\t\t\n\t\tWheat, No. 3\t\t75\tper bushel\tu\t1\n\t\tWheat, No. 4\t\t70\tper bushel\tu\t1\n\t\tWheat, rejected\t\t50to65\tper bushel\tu\t1\n\t\tCorn, white\t\t25\tper bushel\tu\t1\n\t\tCorn, yellow\t\t28to30\tper bushel\tu\t1\n\t\tOats\t\t18to22\tper bushel\tu\t1\n\t\tRye\t\t30to35\tper bushel\tu\t1\n\t\tCastor beans\t\t\tper bushel\tu\t1\n\t\tFlax seed\t\t\tper bushel\tu\t1\n\t\tStock Feed, per 100 lbs.\t\t\tper 100 lbs.\tu\t1\n\t\tGround corn and oats\t\t\tper 100 lbs.\tu\t1\n\t\tGround rye and oats\t\t\tper 100 lbs.\tu\t1\n\t\tCracked corn\t\t\tper 100 lbs.\tu\t1\n\t\tShip stuff\t\t\tper 100 lbs.\tu\t1\n\t\tBran\t\t\tper 100 lbs.\tu\t1\n\t\tFlour & Meal, per 100 lbs.\tHarvest Queen (Col).\t$4 00\tper 100 lbs.\ts\t1\n\t\tFlour & Meal, per 100 lbs.\tWichita White Rose\t$3 50\tper 100 lbs.\ts\t1\n\t\tFlour & Meal, per 100 lbs.\tGolden Grain\t$3 25\tper 100 lbs.\ts\t1\n\t\tFlour & Meal, per 100 lbs.\tSoden's Eagle\t$2 80\tper 100 lbs.\ts\t1\n\t\tWheat\t4-X\t\t2 60\tper bushel\ts\t1\n\t\tWheat\t5-X\t\t2 60\tper bushel\ts\t1\n\t\tSnow Flake\t\t2 60\tper bushel\ts\t1\n\t\tLittle Beauty\t\t2 25\tper bushel\ts\t1\nR\t2\t0.349 0.342 0.582 0.803\tL\tFOREIGN MARKETS.\t\tAugust 27, 1879\t\n\t\tCattle\t\t\tper head\tb\t1\n\t\tHogs\t\t\tper hundred\tb\t1\n\t\tSheep\t\t\tper head\tb\t1\n\t\tCorn\t\t\tper bushel\tb\t1\n\t\tWheat\t\t\tper bushel\tb\t1\n\t\tRye\t\t\tper bushel\tb\t1\n\t\tOats\t\t\tper bushel\tb\t1\n\t\tBarley\t\t\tper bushel\tb\t1\n\t\tFlour\t\t\tper bushel\tb\t1\n\t\tCorn\t\t\tper bushel\tb\t1\n\t\tWheat\t\t\tper bushel\tb\t1\n\t\tRye\t\t\tper bushel\tb\t1\n\t\tOats\t\t\tper bushel\tb",
+ "error": null,
+ "usage": {
+  "prompt_tokens": 3224,
+  "completion_tokens": 768
+ },
+ "finish": "loop",
+ "seconds": 273.0,
+ "ttft_s": 36.1,
+ "prefill_tok_s": 89.3,
+ "decode_tok_s": 3.24,
+ "cost": 0,
+ "model": "google/gemma-4-E4B-it",
+ "id": "ML_sn82016419_18790829e1",
+ "provider": "cpu-transformers",
+ "image_sizes": [
+  [
+   763,
+   1208
+  ],
+  [
+   636,
+   1500
+  ],
+  [
+   763,
+   1418
+  ],
+  [
+   399,
+   1500
+  ]
+ ],
+ "rss_peak_gb": 11.87,
+ "settings": {
+  "dtype": "bf16",
+  "threads": 4,
+  "max_pixels": 1100000,
+  "max_new_tokens": 2000,
+  "gemma_budget": 560,
+  "cache": "dynamic",
+  "decoding": "greedy",
+  "torch": "2.15.0+cu132",
+  "load_s": 4.7
+ }
+}

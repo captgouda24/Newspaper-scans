@@ -1,0 +1,41 @@
+{
+ "ok": true,
+ "text": "{\"market_report\": \"none\", \"local_quarters\": [], \"confidence\": \"high\"}",
+ "usage": {
+  "prompt_tokens": 10928,
+  "completion_tokens": 400,
+  "total_tokens": 11328,
+  "cost": 0.00079968,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00079968,
+   "upstream_inference_prompt_cost": 0.00065568,
+   "upstream_inference_completions_cost": 0.000144
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 380,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Featherless",
+ "finish": "stop",
+ "seconds": 5.91,
+ "cost": 0.00079968,
+ "error": null,
+ "verdict": {
+  "market_report": "none",
+  "local_quarters": [],
+  "confidence": "high"
+ },
+ "issue": "ML_sn85049554_19131015e1",
+ "page_seq": 1,
+ "page_id": "sn85049554_19131015_e1_s01",
+ "model": "qwen/qwen4-35b-a3b"
+}

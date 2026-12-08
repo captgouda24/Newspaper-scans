@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t3\nN\tNo market reports found in the provided image.",
+ "error": null,
+ "usage": {
+  "prompt_tokens": 1407,
+  "completion_tokens": 16
+ },
+ "finish": "stop",
+ "seconds": 12.0,
+ "ttft_s": 7.9,
+ "prefill_tok_s": 177.5,
+ "decode_tok_s": 3.65,
+ "cost": 0,
+ "model": "google/gemma-4-E4B-it",
+ "id": "ML_sn82016419_18740417e1_R",
+ "provider": "cpu-transformers",
+ "image_sizes": [
+  [
+   584,
+   1500
+  ]
+ ],
+ "rss_peak_gb": 11.87,
+ "settings": {
+  "dtype": "bf16",
+  "threads": 4,
+  "max_pixels": 1100000,
+  "max_new_tokens": 2000,
+  "gemma_budget": 560,
+  "cache": "dynamic",
+  "decoding": "greedy",
+  "torch": "2.15.0+cu132",
+  "load_s": 4.7
+ }
+}

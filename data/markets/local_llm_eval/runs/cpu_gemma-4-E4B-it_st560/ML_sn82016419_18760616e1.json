@@ -1,0 +1,44 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\nR\t2\t0.034 0.498 0.172 0.711\tL\t\t\t\t\n\t\tCorn\tNo grade\t20 to 28cts\tper bushel\tb\t1\n\t\twheat\tNo grade\t50 to 90\tper bushel\tb\t1\n\t\toats\tNo grade\t15cts\tper peck\tb\t1\n\t\tbutter\tNo grade\t10 to 12½\tper dozen\tb\t1\n\t\teggs\tNo grade\tnew potatoes plenty at 40 cents per peck\tb\t1\n\t\tgreen peas\tNo grade\t30cts per peck\tb\t1\n\t\tstrawberries\tNo grade\tnearly gone, not being sold below 25cts\tper quart\tb\t1\nR\t3\t0.748 0.682 0.884 0.891\tL\t\t\t\t\nN\tImage 3 contains advertisements, not market reports.",
+ "error": null,
+ "usage": {
+  "prompt_tokens": 2632,
+  "completion_tokens": 233
+ },
+ "finish": "stop",
+ "seconds": 103.5,
+ "ttft_s": 27.4,
+ "prefill_tok_s": 96.0,
+ "decode_tok_s": 3.05,
+ "cost": 0,
+ "model": "google/gemma-4-E4B-it",
+ "id": "ML_sn82016419_18760616e1",
+ "provider": "cpu-transformers",
+ "image_sizes": [
+  [
+   776,
+   1417
+  ],
+  [
+   773,
+   1422
+  ],
+  [
+   774,
+   1418
+  ]
+ ],
+ "rss_peak_gb": 11.81,
+ "settings": {
+  "dtype": "bf16",
+  "threads": 4,
+  "max_pixels": 1100000,
+  "max_new_tokens": 2000,
+  "gemma_budget": 560,
+  "cache": "dynamic",
+  "decoding": "greedy",
+  "torch": "2.15.0+cu132",
+  "load_s": 4.7
+ }
+}
