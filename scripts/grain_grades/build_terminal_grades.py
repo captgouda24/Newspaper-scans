@@ -31,6 +31,8 @@ def parse_label(label):
     m = re.search(r'\bno\.?\s*(\d)\b', l)
     if m:
         grade = m.group(1); rest = l[:m.start()] + ' ' + l[m.end():]
+    elif re.search(r'\bn\.\s*g\b', l):
+        grade = 'no grade'; rest = re.sub(r'\bno\.?\s*|\bn\.\s*g\b\.?', ' ', l)
     elif re.search(r'\bnot graded\b', l):
         grade = 'no grade'; rest = l.replace('not graded', ' ')
     elif re.search(r'\bno grade\b', l):
