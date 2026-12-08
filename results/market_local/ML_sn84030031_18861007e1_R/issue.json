@@ -1,0 +1,15 @@
+{
+ "schema": "market_local/v1",
+ "issue": "ML_sn84030031_18861007e1_R",
+ "pages_checked": [1, 2, 3, 4],
+ "reports": [
+  {"page_seq": 1, "bbox": [0.80, 0.14, 0.96, 0.405], "distant": true, "heading": "Kansas City Grain and Produce Market", "market_place": "Kansas City", "date_text": "Kansas City, September 29, 1886", "source_text": "The Daily Indicator reports", "note": null, "rows": []},
+  {"page_seq": 1, "bbox": [0.80, 0.405, 0.96, 0.49], "distant": true, "heading": "Kansas City Live Stock Market.", "market_place": "Kansas City", "date_text": "Kansas City, September 29, 1886", "source_text": "The Live Stock Indicator reports", "note": null, "rows": []}
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Only flagged region is the 'LATEST MARKETS' column on p1, which has only Kansas City reports (distant). No local market seen. Pages 2-4 had no flagged regions."
+}
