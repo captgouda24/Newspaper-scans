@@ -1,0 +1,51 @@
+{
+ "issue": "ML_sn84030031_18871028e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "box": [
+     0.351,
+     0.677,
+     0.44,
+     0.771
+    ],
+    "ocr_hint": "THE MARKETS.\nCHICAGO.",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ }
+}
