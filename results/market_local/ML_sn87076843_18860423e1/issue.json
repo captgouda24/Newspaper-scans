@@ -8,17 +8,17 @@
   {
    "page_seq": 3,
    "bbox": [
-    0.0,
-    0.885,
-    0.135,
+    0.02,
+    0.89,
+    0.14,
     0.955
    ],
    "distant": false,
    "heading": "[PE]RRYSBURG MARKET",
    "market_place": "Perrysburg",
-   "date_text": "Perrysburg, April 23, 1886.",
-   "source_text": "Corrected by E. L. Kingsbury",
-   "note": "Left edge of scan cuts off start of heading and the commodity names of left column; partial names transcribed as printed.",
+   "date_text": "Perrysburg, April 23, 1886",
+   "source_text": "[C]orrected by E. L. Kingsbury",
+   "note": "left column cut off at page edge; commodity names partly missing",
    "rows": [
     {
      "section": null,
@@ -32,15 +32,15 @@
     {
      "section": null,
      "commodity_text": "?",
-     "grade_text": "per 100 lbs",
+     "grade_text": null,
      "price_text": "40@45",
-     "per_text": null,
+     "per_text": "per 100 lbs",
      "side": "unspecified",
      "legible": true
     },
     {
      "section": null,
-     "commodity_text": "?shelled",
+     "commodity_text": "? shelled",
      "grade_text": null,
      "price_text": "32@3?",
      "per_text": null,
@@ -49,7 +49,7 @@
     },
     {
      "section": null,
-     "commodity_text": "?sed Beef",
+     "commodity_text": "?ssed Beef",
      "grade_text": null,
      "price_text": "5@8c",
      "per_text": null,
@@ -60,8 +60,8 @@
      "section": null,
      "commodity_text": "?k",
      "grade_text": null,
-     "price_text": "$11 @ 15",
-     "per_text": "per bb",
+     "price_text": "$11@15",
+     "per_text": "per bbl",
      "side": "unspecified",
      "legible": true
     },
@@ -69,10 +69,10 @@
      "section": null,
      "commodity_text": "?s",
      "grade_text": null,
-     "price_text": "?c",
+     "price_text": "5c",
      "per_text": null,
      "side": "unspecified",
-     "legible": false
+     "legible": true
     },
     {
      "section": null,
@@ -208,5 +208,5 @@
   "pages_without_ocr": [],
   "source": "bulk OCR"
  },
- "notes": "Left column commodity names truncated by the scan edge (likely Wheat, Corn shelled, Dressed Beef, Pork, Potatoes, Apples, Dried apples, Butter) but not inferred. Flour printed \"$3.75@550\" (no point/dollar)."
+ "notes": "Left-column commodity names truncated by page edge (likely Wheat, Corn shelled, Dressed Beef, Pork, Potatoes, Apples, Dried apples, Butter) but recorded only as printed fragments."
 }
