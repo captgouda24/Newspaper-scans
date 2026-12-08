@@ -1,0 +1,99 @@
+{
+ "issue": "ML_sn95073194_18940627e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2724,
+   "ocr_real_words": 0.884,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.88,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:KHS:NDNP_2011:batch_jones:BAX_19050223-19090603:ocr:1123"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 12010,
+   "ocr_real_words": 0.91,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.91,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data::mnt:lustre01.iarchives.com:lustre01:root:projects:production:newspaper:KHS:NDNP_2009:batch_earhart:LWT_18700707-18741231:ocr:0205"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3268,
+   "ocr_real_words": 0.92,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.927,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:KHS:NDNP_2011:batch_jones:BAX_19050223-19090603:ocr:1130"
+  },
+  {
+   "page_seq": 4,
+   "ocr": false,
+   "note": "OCR unreadable: 'NoneType' object has no attribute 'group'"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn95073194_18940627_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.607,
+    0.58,
+    0.735,
+    0.746
+   ],
+   "ocr_hint": "stock that can be procured in the market. \"\"i-tf\nTuesduy afternoon, ami are correct and reliable\nat tlie time.\nWheat .\nShelled Cm..\nEar Corn 23\nOats 3.)\nMixed o",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn95073194_18940627_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.814,
+    0.632,
+    0.943,
+    0.815
+   ],
+   "ocr_hint": "tefyilighest market prices paid for\nHides aud Tallow.\nTHIRTEENTH ST.,\nCOLUMBUS, - - NEBRASKA.\nD. T. Martyn, M. D. C. D. Evans. M. D.\nK. H.Gr.r.n, M. D.\nDOCTORS\n",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [
+  4
+ ],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}

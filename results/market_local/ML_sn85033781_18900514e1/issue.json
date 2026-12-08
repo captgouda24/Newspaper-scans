@@ -1,0 +1,12 @@
+{
+ "schema": "market_local/v1",
+ "issue": "ML_sn85033781_18900514e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Zoom fetch for page 7 failed (HTTP 404 on IIIF info.json). The pages' iiif_base values in regions.json point to other papers/batches (sn86061216, SHSM SGF, CMU chelsea), so the page mapping for this issue looks broken. The only flagged region's OCR hint is article prose about prices paid to producers and meat costs to consumers, not a market table. No image was seen; the issue may need a re-read once the images are fixed."
+}
