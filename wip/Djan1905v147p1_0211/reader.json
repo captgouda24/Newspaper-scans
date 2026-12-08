@@ -1,0 +1,75 @@
+{
+ "reader": "sonnet-5.5 single-shot + opus fix",
+ "model": "sonnet",
+ "fix_model": "opus",
+ "effort": "low",
+ "served_read": [
+  "claude-sonnet-5-5"
+ ],
+ "served_fix": [],
+ "key_id": "k1905",
+ "edition": "1905-01",
+ "loc_id": "jan1905v147p1",
+ "images": [
+  211,
+  212
+ ],
+ "crops_written": 60,
+ "lines": 0,
+ "flagged": 0,
+ "fixed": 0,
+ "format_repaired": 0,
+ "kept_with_note": 0,
+ "cost_read_usd": 0.3793,
+ "cost_fix_usd": 0.0,
+ "cost_usd": 0.3793,
+ "per_side": {
+  "0211_R": {
+   "lines": 0,
+   "flagged": 0,
+   "fixed": 0,
+   "format_repaired": 0,
+   "kept_with_note": 0,
+   "reasons": {}
+  },
+  "0211_L": {
+   "lines": 0,
+   "flagged": 0,
+   "fixed": 0,
+   "format_repaired": 0,
+   "kept_with_note": 0,
+   "reasons": {}
+  },
+  "0212_L": {
+   "lines": 0,
+   "flagged": 0,
+   "fixed": 0,
+   "format_repaired": 0,
+   "kept_with_note": 0,
+   "reasons": {}
+  },
+  "0212_R": {
+   "lines": 0,
+   "flagged": 0,
+   "fixed": 0,
+   "format_repaired": 0,
+   "kept_with_note": 0,
+   "reasons": {}
+  }
+ },
+ "confidence": {
+  "0211_R": "C|sure",
+  "0211_L": "C|sure",
+  "0212_L": "C|sure",
+  "0212_R": "C|sure"
+ },
+ "missing_first_pass": {},
+ "meter": [
+  {
+   "rateLimitType": "seven_day",
+   "utilization": 0.99,
+   "status": "allowed_warning"
+  }
+ ],
+ "errors": []
+}
