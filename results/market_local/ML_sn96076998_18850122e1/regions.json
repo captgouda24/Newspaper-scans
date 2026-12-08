@@ -1,0 +1,91 @@
+{
+ "issue": "ML_sn96076998_18850122e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5455,
+   "ocr_real_words": 0.782,
+   "ocr_clean": 0.939,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.75,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9447,
+   "ocr_real_words": 0.907,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.907,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8153,
+   "ocr_real_words": 0.887,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.878,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4275,
+   "ocr_real_words": 0.865,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.071,
+   "ocr_q": 0.857,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn96076998_18850122_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.052,
+    0.107,
+    0.187,
+    0.259
+   ],
+   "ocr_hint": "M ty flour, roller mil la, ptr barrel, ft 50.\nO ir Roller Process, pr barrel, 4 75.\nE ; reltor, nw brand, per buri-el, 4.C6\nB i ?kwtaet Flour, per hna1red pound",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00355,
+  "audit": false
+ }
+}
