@@ -3,9 +3,9 @@ Runs no readers. Started and kept alive by scripts/markets/loc_prep_start.sh (su
 
   python3 -I scripts/markets/loc_prep.py [--no-images] [--min-free-gb 6] [--once]
 
-Order: the order the queue hands out market_local issues (scripts/queue.py: index order, which scope_order.py put
-Kansas, Nebraska, Iowa, Ohio, Michigan first). Each LoC batch is ranked by the index position of its first open task
-(month_rank 0 or screen issue, not in queue-state done/). For each batch in that order:
+Order: LoC batches with the most market_local issues the queue would hand out now (not claimed or done, not held
+back by the paper-decade screen: scripts/queue.py _gated on a fresh queue-state checkout) first; recomputed every
+--replan-min minutes, since the open set changes as screens finish. Feeders prefer pre-located batches. For each batch:
  1. pre-locate (bulk_prelocate.process: one bulk OCR download + one bag manifest, paced by loc_rate) unless
     market_local/bulk_regions/<batch>.jsonl.gz is already on Hugging Face or on main. Never rewrites an existing file,
     so it cannot collide with fix_bulk_iiif.py; batches named by a running fix_bulk_iiif.py are deferred.
@@ -74,28 +74,40 @@ def hf_files():
     raise RuntimeError("cannot list the HF dataset")
 
 
+QWT = Path(os.environ.get("LOC_PREP_QUEUE_WT", str(ROOT.parent / "ns-prep-queue")))   # read-only queue-state checkout
+
+
 def plan():
-    """[(batch, first open position, open tasks, all issues)] in claim order, and {batch: {issue: row}}."""
+    """[(batch, open tasks, all issues)], most open tasks first, and {batch: {issue: row}}. Open = what the queue would
+    hand out now: not claimed or done and not held back by the paper-decade screen (scripts/queue.py _gated, run on a
+    fresh queue-state checkout), so batches are pre-located in the order readers can actually use them."""
     for k in range(5):
         try:
             git("fetch", "-q", "origin", "main", "queue-state")
+            if not QWT.exists():
+                git("worktree", "add", "-q", "--detach", str(QWT), "origin/queue-state")
+            git("checkout", "-q", "-f", "--detach", "origin/queue-state", cwd=QWT)
             break
         except subprocess.CalledProcessError as e:
-            log(f"git fetch failed ({e.stderr.strip()[:200]}); retrying")
+            log(f"git fetch/checkout failed ({(e.stderr or '').strip()[:200]}); retrying")
             time.sleep(60 * (k + 1))
-    with open(INDEX, "wb") as f:
-        subprocess.run(["git", "show", "origin/queue-state:tasks/sources/index_markets_local.tsv.gz"], cwd=ROOT,
-                       stdout=f, check=True)
-    done = {Path(p).stem for p in git("ls-tree", "--name-only", "origin/queue-state", "done/").split()}
-    first, n_open, rows = {}, {}, {}
-    for i, r in enumerate(csv.DictReader(gzip.open(INDEX, "rt"), delimiter="\t")):
-        tid = f"ML_{r['lccn']}_{r['dateed'][:8]}e{int(r['edition'])}"
+    shutil.copy(QWT / "tasks" / "sources" / "index_markets_local.tsv.gz", INDEX)
+    os.environ["QUEUE_WORKTREE"] = str(QWT)
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("ns_queue", ROOT / "scripts" / "queue.py")
+    q = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(q)
+    src = next(s for _, s in q.load_sources() if s.get("type") == "market_local")
+    eras = q.era_status(src)
+    taken = {p.stem for d in ("claims", "done") for p in (QWT / d).glob("*.json")}
+    n_open, rows = {}, {}
+    for r in q._source_rows(src):
+        tid = q._source_tid(r, 1, src)
         rows.setdefault(r["batch"], {})[tid] = r
-        if (r.get("month_rank") == "0" or r.get("screen") == "1") and tid not in done:
-            first.setdefault(r["batch"], i)
+        if tid not in taken and not q._gated(r, eras, tid, src):
             n_open[r["batch"]] = n_open.get(r["batch"], 0) + 1
-    order = sorted(first, key=first.get)
-    return [(b, first[b], n_open[b], len(rows[b])) for b in order], rows
+    order = sorted(n_open, key=lambda b: -n_open[b])
+    return [(b, n_open[b], len(rows[b])) for b in order], rows
 
 
 def iiif_busy():
@@ -200,18 +212,18 @@ def main():
         pre = {Path(f).name.removesuffix(".jsonl.gz") for f in on_hf if f.startswith("market_local/bulk_regions/")}
         img = {Path(f).name.removesuffix(".tar") for f in on_hf
                if f.startswith("market_local/page_images/") and f.endswith(".tar") and "_partial" not in f}
-        todo = [(b, p, n, m) for b, p, n, m in order
+        todo = [(b, n, m) for b, n, m in order
                 if (b not in pre or (images and b not in img)) and fails.get(b, 0) < 3]
         n_pre = sum(1 for t in todo if t[0] not in pre)
         log(f"plan: {len(order)} batches with open tasks; {n_pre} to pre-locate "
-            f"({sum(t[2] for t in todo if t[0] not in pre):,} open tasks); images {'on' if images else 'off'}; "
-            f"next: {', '.join(t[0] for t in todo[:5])}")
+            f"({sum(t[1] for t in todo if t[0] not in pre):,} open tasks); images {'on' if images else 'off'}; "
+            f"next: {', '.join(f'{t[0]} ({t[1]})' for t in todo[:8])}")
         if not todo:
             phase("idle: nothing left")
             time.sleep(3600)
             continue
         t_plan = time.time()
-        for b, pos, n_open, n_all in todo:
+        for b, n_open, n_all in todo:
             if time.time() - t_plan > a.replan_min * 60:
                 break
             if b in iiif_busy():
