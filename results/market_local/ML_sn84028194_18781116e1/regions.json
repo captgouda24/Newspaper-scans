@@ -1,0 +1,108 @@
+{
+ "issue": "ML_sn84028194_18781116e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12919,
+   "ocr_real_words": 0.902,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.051,
+   "ocr_q": 0.904,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:OHS:OHS_NDNP_2012:batch_norgay:NOJ_18761104-18800626:ocr:0219"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 11546,
+   "ocr_real_words": 0.861,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.079,
+   "ocr_q": 0.844,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:OHS:OHS_NDNP_2012:batch_norgay:NOJ_18761104-18800626:ocr:0220"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9651,
+   "ocr_real_words": 0.859,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.851,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:OHS:OHS_NDNP_2012:batch_norgay:NOJ_18761104-18800626:ocr:0221"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 13693,
+   "ocr_real_words": 0.902,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.905,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:OHS:OHS_NDNP_2012:batch_norgay:NOJ_18761104-18800626:ocr:0222"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028194_18781116_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.329,
+    0.388,
+    0.445,
+    0.591
+   ],
+   "ocr_hint": "XXX White Wheat 5 50\nRye 3 00\nGraham Flour per bbl 5 50\nBuckwheat Flour 5 50\nCorn Meal, per cwt . . 1 00\nShorts per cwt 80\nChop Feed per cwt 1 00 Red Wheat S5 .",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028194_18781116_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.332,
+    0.858,
+    0.447,
+    0.99
+   ],
+   "ocr_hint": "ASHTABULA MARKET\n(From the News.)\nApples, green, per bushel f I 25\nApples, dried, per lb 03\nBeans white, per bushel 1 00 1 40\nButter, per lb 14 ( 18\nCheese, per",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00396,
+  "audit": false
+ }
+}
