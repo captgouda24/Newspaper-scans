@@ -1,0 +1,87 @@
+{
+ "issue": "ML_sn96076998_18860415e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8691,
+   "ocr_real_words": 0.797,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.777,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5544,
+   "ocr_real_words": 0.748,
+   "ocr_clean": 0.931,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.711,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4327,
+   "ocr_real_words": 0.818,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.095,
+   "ocr_q": 0.798,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7716,
+   "ocr_real_words": 0.79,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.764,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "box": [
+     0.32,
+     0.673,
+     0.461,
+     1
+    ],
+    "ocr_hint": "Beeves 54.50 ft fl.2.1\nHous 4-3 i'i 0-0)\nWheat No. 1 White 93 t .96\nCorm No a y .\nOats White 4) t'\" .44\nPork Mess 10.50 (tf'll.OO\nBeeves Choice to Prime bteers ",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}
