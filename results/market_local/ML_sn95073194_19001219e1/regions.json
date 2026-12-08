@@ -1,0 +1,99 @@
+{
+ "issue": "ML_sn95073194_19001219e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": false,
+   "note": "OCR unreadable: 'NoneType' object has no attribute 'group'"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 1364,
+   "ocr_real_words": 0.902,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.892,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:KHS:NDNP_2011:batch_jones:BAX_19151104-19190725:ocr:0435"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3935,
+   "ocr_real_words": 0.882,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.888,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data::mnt:lustre01.iarchives.com:lustre01:root:projects:production:newspaper:KHS:NDNP_2009:batch_earhart:TCC_18850312-18861028:ocr:0246"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7465,
+   "ocr_real_words": 0.904,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.893,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:KHS:NDNP_2011:batch_jones:BAX_19151104-19190725:ocr:0439"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn95073194_19001219_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.497,
+    0.506,
+    0.625,
+    0.718
+   ],
+   "ocr_hint": "COLUMBUS MARKETS.\nWheat, $ bushel 56\n\" winter 55\nCorn, shelled?? bushel . . . 250\nBarley, bushel 30\nOats, bushel 18\nRye- bushel 35\nHogB-t? cwt 4 200 4 25\nFat ca",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn95073194_19001219_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.614,
+    0.899,
+    0.735,
+    1
+   ],
+   "ocr_hint": "JeVHighest market prices paid for\nTHIRTEENTH ST.,",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [
+  1
+ ],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}
