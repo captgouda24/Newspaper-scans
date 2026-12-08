@@ -1,0 +1,185 @@
+{
+ "issue": "ML_sn88078581_18800723e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7730,
+   "ocr_real_words": 0.757,
+   "ocr_clean": 0.926,
+   "ocr_digits": 0.069,
+   "ocr_q": 0.716,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9150,
+   "ocr_real_words": 0.883,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.879,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8446,
+   "ocr_real_words": 0.906,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.913,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6967,
+   "ocr_real_words": 0.718,
+   "ocr_clean": 0.926,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.679,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6988,
+   "ocr_real_words": 0.869,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.871,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9558,
+   "ocr_real_words": 0.836,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.835,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7355,
+   "ocr_real_words": 0.775,
+   "ocr_clean": 0.93,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.737,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5293,
+   "ocr_real_words": 0.792,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.771,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88078581_18800723_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.426,
+    0.588,
+    0.57,
+    0.724
+   ],
+   "ocr_hint": "ASHTABULA MARKETS.\nTELEGRAPH OFFICE, July 23th, 1880.\nPKALEltH PAY THE FOLLOWING FHICM !\nAmiltiM. drliMl.Dur lb M lo .08\nlluttt-r, per lb ,. .1.1 to .15\nHenna, ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88078581_18800723_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.667,
+    0.826,
+    0.806,
+    0.965
+   ],
+   "ocr_hint": "Corn shelled W4 H04 2!IU15\nOats , ;...'.' 924 924 2C5\nPotatoet , . . . ...... .... 8305\nHa 2111\nEggs.......... . . .J43-51 doz.\nMania Suirar. . ,..23970 His.\nMi",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88078581_18800723_e1_s07",
+   "page_seq": 7,
+   "box": [
+    0.409,
+    0.551,
+    0.557,
+    0.646
+   ],
+   "ocr_hint": "THE MARKETS.\nNEW YORK, July 17. 1880.",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "page_filter": {
+  "usual_pages": [
+   4,
+   5
+  ],
+  "dropped": 0,
+  "audit": true
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.01441,
+  "audit": true
+ }
+}
