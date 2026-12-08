@@ -1,0 +1,14 @@
+{
+ "schema": "market_local/v1",
+ "issue": "ML_sn85033781_18820331e1_R",
+ "pages_checked": [
+  1
+ ],
+ "reports": [],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Only flagged region (p1, box 0.072-0.370 x 0.649-0.768) is a Forsyth & Sage drug/grocery store ad ('Farmers produce exchanged for goods'), no prices: skipped. The params iiif_base for page 1 returned HTTP 404; the zoom was fetched with resolve=true from a scratch copy of params. Faint mirrored bleed-through reading 'THE MARKETS' with columns of figures shows in the p1 zoom (about x 0.15-0.35, y 0.62-0.72), apparently from the reverse side (page 2, which had 3 OCR candidates but no flagged region); not read, per rules."
+}
