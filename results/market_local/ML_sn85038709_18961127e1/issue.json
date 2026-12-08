@@ -1,0 +1,12 @@
+{
+ "schema": "market_local/v1",
+ "issue": "ML_sn85038709_18961127e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "IMAGES UNAVAILABLE: zoom fetch failed with HTTP 404 for both flagged regions (p4 box 0.511 0.277 0.673 0.391, OCR hint looks like a local produce price list: 'Corn, shelled 82 / Potatoes / Buckwheat / Apples per bu 15 / Clover Seed / Butter / Honey'; p5 'PRODUCE'). The iiif_base in regions.json points to a different paper (sn85050913, 1912 batch) than this issue (sn85038709, 1896), so page mapping looks wrong. Likely a local market report exists on p4; needs re-fetch with the correct image ids."
+}
