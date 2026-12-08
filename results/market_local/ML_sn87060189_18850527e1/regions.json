@@ -1,0 +1,129 @@
+{
+ "issue": "ML_sn87060189_18850527e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4260,
+   "ocr_real_words": 0.851,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.856,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:kyu:batch_kyu_fargo_ver01:data:sn87060189:00206533663:1885052701:0498"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 3945,
+   "ocr_real_words": 0.841,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.062,
+   "ocr_q": 0.823,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:kyu:batch_kyu_fargo_ver01:data:sn87060189:00206533663:1885052701:0499"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4050,
+   "ocr_real_words": 0.841,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.057,
+   "ocr_q": 0.839,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:kyu:batch_kyu_fargo_ver01:data:sn87060189:00206533663:1885052701:0500"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1960,
+   "ocr_real_words": 0.828,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.818,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:kyu:batch_kyu_fargo_ver01:data:sn87060189:00206533663:1885052701:0501"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87060189_18850527_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.405,
+    0.02,
+    0.586,
+    0.105
+   ],
+   "ocr_hint": "Quotations of the Stock, rroduco and",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87060189_18850527_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.405,
+    0.223,
+    0.587,
+    0.344
+   ],
+   "ocr_hint": "S2.\"5(fp).oO; spring chickens, frJ.JOijJ.SO ducks,\njj.OOiiji.W; geese, 31.00 per dozen; live turkeys.\nBtraw, $7 lOijs oi; oats straw, 3-S 0j$i h) CHEESE Prime t",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87060189_18850527_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.393,
+    0.867,
+    0.58,
+    0.985
+   ],
+   "ocr_hint": "Juno wheat, 87, 64; corn, VPA, 45; pork,\n10 67i, 10 05; lard, (too.\nJuly wheat, B8, 88; com, W Jg ; pork,\n10 77& 10 75 1 lartf. 060?\nReceipt of hogs 25,009, 6 t",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "box": [
+     0.744,
+     0.352,
+     0.927,
+     0.445
+    ],
+    "ocr_hint": "Chicago Markets received every ten minutes.\nOrders takon for 1.000 bushels and up-\nwarus. umco: cooper's building Second SU",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ }
+}
