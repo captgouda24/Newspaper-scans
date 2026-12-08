@@ -101,3 +101,9 @@ with 4. OCR-text route done (`ocr_text_results.md`): it loses one half to two th
   - Toledo, Iowa, 1872-12-19 p3: the paper's own "Market Reports, Toledo"; the name probably sent it to the
     distant filter as Toledo, Ohio.
 - Best-guess digit rule pushed to main (a860ae5dd) at the owner's request.
+- Correction: the Toledo, Iowa miss was NOT the distant filter (home_cities() already treats a paper's own town as
+  home). Page 3 had OCR but the pre-locator found 0 candidate regions on it. These misses are the pre-locator's,
+  which the page screen catches.
+- Page screen for every machine (branch claude/screen-fallback, ready to merge into main): haiku_screen.backend()
+  chooses claude (Haiku), then OpenRouter Qwen4 (OPENROUTER_API_KEY), then the codex CLI. The feeder prints the
+  backend or warns. OpenRouter was tested end to end; Codex only with a stand-in codex program.
