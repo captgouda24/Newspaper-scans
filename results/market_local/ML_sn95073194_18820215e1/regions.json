@@ -1,0 +1,109 @@
+{
+ "issue": "ML_sn95073194_18820215e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3248,
+   "ocr_real_words": 0.853,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.058,
+   "ocr_q": 0.825,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:KHS:NDNP_2011:batch_jones:BAX_18900104-18930218:ocr:0969"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4069,
+   "ocr_real_words": 0.324,
+   "ocr_clean": 0.924,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.306,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:OHS:OHS_NDNP_2012:batch_magellan:FUL_19150129-19160324:ocr:0162"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 2622,
+   "ocr_real_words": 0.851,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.846,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:OHS:OHS_NDNP_2012:batch_magellan:FUL_19150129-19160324:ocr:0163"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2619,
+   "ocr_real_words": 0.908,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.91,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:KHS:NDNP_2011:batch_jones:BAX_18900104-18930218:ocr:0973"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn95073194_18820215_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.733,
+    0.654,
+    0.864,
+    0.866
+   ],
+   "ocr_hint": "Our quotations of the markets are ol -tained\nTuesday afternoon, and are correct\nand reliable at the time.\nWheat No 1 ip5\nWheat No. 2, 9.-,\n-orn,.. . . . . .....",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn95073194_18820215_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.736,
+    0.436,
+    0.864,
+    0.545
+   ],
+   "ocr_hint": "cows, 21 two year olds, 12 calves, 4\nwork horses. 2 sets double harness,\n2 wagons, 1 Wood's binder, 1 Wood's\nreaper and mower combined, 1 horse\ncorn planter. 1 ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0051,
+  "audit": false
+ }
+}
