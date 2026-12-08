@@ -1,0 +1,15 @@
+{
+ "schema": "market_local/v1",
+ "issue": "ML_sn85038709_19010531e1",
+ "pages_checked": [6],
+ "reports": [
+  {"page_seq": 6, "bbox": [0.619, 0.012, 0.724, 0.111], "distant": true, "heading": "THE MARKETS", "market_place": "New York",
+   "date_text": null, "source_text": null, "note": "Not seen: image fetch failed (HTTP 404); recorded from region OCR hint 'THE MARKETS / NEW YORK, May ...'", "rows": []}
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Zoom fetch for page 6 failed with HTTP 404; the iiif_base in regions.json points to a different paper/batch (sn86061215, 1913), and pages 3, 4, 8 point to SHSM 1872-75 batches, so page metadata for this issue looks mismatched. Region report recorded as distant (New York) from OCR hint only; issue needs re-check with correct images."
+}

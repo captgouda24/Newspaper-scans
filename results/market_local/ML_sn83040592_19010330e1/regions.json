@@ -1,0 +1,114 @@
+{
+ "issue": "ML_sn83040592_19010330e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5731,
+   "ocr_real_words": 0.908,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.906,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_jones_ver01:data::mnt:lustre01.iarchives.com:lustre01:root:projects:production:newspaper:UNL:NDNP_2009:Columbus_Journal:071_C72j-0006:ocr:0002"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5302,
+   "ocr_real_words": 0.9,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.901,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_jones_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:OHS:OHS_NDNP_2012:batch_magellan:FUL_19180802-19191107:ocr:0365"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4353,
+   "ocr_real_words": 0.902,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.905,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_jones_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:OHS:OHS_NDNP_2012:batch_magellan:FUL_19180802-19191107:ocr:0367"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4492,
+   "ocr_real_words": 0.838,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.837,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_jones_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:OHS:OHS_NDNP_2012:batch_magellan:FUL_19180802-19191107:ocr:0368"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83040592_19010330_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.425,
+    0.48,
+    0.687,
+    0.639
+   ],
+   "ocr_hint": "Highest cash prices paid registered.\nfor chickens at Dent's.\nDon't buy a last years bird istered. registered. There are 41 colored female vo voter -\nnest-buy yo",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83040592_19010330_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.569,
+    0.572,
+    0.708,
+    0.77
+   ],
+   "ocr_hint": "CATTLE Native near .... I O I 71\nHOOS Packer g 16 I K\nSHEEP Native muttons .... 4 00 4\nKIAJl'll rulents I 6 1 7\nWHEAT No. 3 red W H THE GENERAL MARKETS.\nNative ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   8
+  ],
+  "dropped": 1
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}
