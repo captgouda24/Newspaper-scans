@@ -1,0 +1,174 @@
+{
+ "issue": "ML_sn84038095_19010115e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4023,
+   "ocr_real_words": 0.93,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.921,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2955,
+   "ocr_real_words": 0.58,
+   "ocr_clean": 0.677,
+   "ocr_digits": 0.133,
+   "ocr_q": 0.401,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2893,
+   "ocr_real_words": 0.658,
+   "ocr_clean": 0.776,
+   "ocr_digits": 0.08,
+   "ocr_q": 0.521,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4937,
+   "ocr_real_words": 0.913,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.096,
+   "ocr_q": 0.901,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3017,
+   "ocr_real_words": 0.939,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.931,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3670,
+   "ocr_real_words": 0.708,
+   "ocr_clean": 0.812,
+   "ocr_digits": 0.053,
+   "ocr_q": 0.587,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3489,
+   "ocr_real_words": 0.721,
+   "ocr_clean": 0.8,
+   "ocr_digits": 0.064,
+   "ocr_q": 0.589,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4492,
+   "ocr_real_words": 0.921,
+   "ocr_clean": 0.943,
+   "ocr_digits": 0.075,
+   "ocr_q": 0.887,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84038095_19010115_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.82,
+    0.047,
+    0.904,
+    0.16
+   ],
+   "ocr_hint": "MARKETS\nHOGS 4.75\nCORN. 27c\nWHEAT 60c\nOATS '\u2022\u2022\u2022\u202220c\nEGGS 18c",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 8,
+    "box": [
+     0.061,
+     0.288,
+     0.238,
+     1.0
+    ],
+    "ocr_hint": "IF* .^tended to protect the farmer\nmU^pm\nsteiS^,' Clay a' shade liiglier. Corn and\nedtslktoAl 'i Shade lower and provisions\n6@20c^Enessed. Closing prices:\nMheat",
+    "distant_cities": [
+     "omaha"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   4,
+   6,
+   7,
+   8
+  ],
+  "failed": [],
+  "local_pages": [
+   1
+  ],
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00875,
+  "audit": false
+ }
+}
