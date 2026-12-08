@@ -1,0 +1,35 @@
+{
+ "schema": "market_local/v1",
+ "issue": "ML_sn84020107_19131017e1",
+ "pages_checked": [3],
+ "reports": [
+  {"page_seq": 3, "bbox": [0.66, 0.42, 0.83, 0.505], "distant": false, "heading": "Local Grain Market.", "market_place": null,
+   "date_text": null, "source_text": null, "note": "Unnamed local market in the Beatrice paper; includes Poultry subsection",
+   "rows": [
+    {"section": null, "commodity_text": "Wheat", "grade_text": null, "price_text": "74c", "per_text": null, "side": "unspecified", "legible": true},
+    {"section": null, "commodity_text": "White oats", "grade_text": null, "price_text": "42c", "per_text": null, "side": "unspecified", "legible": true},
+    {"section": null, "commodity_text": "Mixed oats", "grade_text": null, "price_text": "42c", "per_text": null, "side": "unspecified", "legible": true},
+    {"section": "Poultry.", "commodity_text": "Springs", "grade_text": null, "price_text": "10c", "per_text": "per pound", "side": "unspecified", "legible": true},
+    {"section": "Poultry.", "commodity_text": "Hens", "grade_text": null, "price_text": "10c", "per_text": "per pound", "side": "unspecified", "legible": true},
+    {"section": "Poultry.", "commodity_text": "Ducks", "grade_text": null, "price_text": "10c", "per_text": "per pound", "side": "unspecified", "legible": true},
+    {"section": "Poultry.", "commodity_text": "Geese", "grade_text": null, "price_text": "7c", "per_text": "per pound", "side": "unspecified", "legible": true},
+    {"section": "Poultry.", "commodity_text": "Turkeys", "grade_text": null, "price_text": "10c", "per_text": "per pound", "side": "unspecified", "legible": true},
+    {"section": "Poultry.", "commodity_text": "Butter", "grade_text": null, "price_text": "21c", "per_text": "per pound", "side": "unspecified", "legible": true},
+    {"section": "Poultry.", "commodity_text": "Eggs", "grade_text": null, "price_text": "23c", "per_text": "per dozen", "side": "unspecified", "legible": true}
+   ]},
+  {"page_seq": 3, "bbox": [0.66, 0.505, 0.83, 0.525], "distant": false, "heading": "Cash Produce Market.", "market_place": null,
+   "date_text": null, "source_text": null, "note": "Follows Local Grain Market; assumed local",
+   "rows": [
+    {"section": null, "commodity_text": "Butter", "grade_text": null, "price_text": "27c", "per_text": "per pound", "side": "unspecified", "legible": true},
+    {"section": null, "commodity_text": "Eggs", "grade_text": null, "price_text": "22c", "per_text": "per dozen", "side": "unspecified", "legible": true}
+   ]},
+  {"page_seq": 3, "bbox": [0.66, 0.11, 0.83, 0.17], "distant": true, "heading": "Kansas City Live Stock.", "market_place": "Kansas City", "date_text": null, "source_text": null, "note": null, "rows": []},
+  {"page_seq": 3, "bbox": [0.66, 0.175, 0.83, 0.32], "distant": true, "heading": "Kansas City Cash.", "market_place": "Kansas City", "date_text": null, "source_text": null, "note": "bottom edge estimated", "rows": []},
+  {"page_seq": 3, "bbox": [0.66, 0.32, 0.83, 0.415], "distant": true, "heading": "Chicago Futures.", "market_place": "Chicago", "date_text": null, "source_text": null, "note": null, "rows": []}
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": []
+ },
+ "notes": "Kansas City Cash runs between the two zooms (approx. 0.274-0.32 not seen); distant, so not fetched."
+}
