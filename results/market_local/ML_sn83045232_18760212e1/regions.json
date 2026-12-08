@@ -1,0 +1,107 @@
+{
+ "issue": "ML_sn83045232_18760212e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5570,
+   "ocr_real_words": 0.82,
+   "ocr_clean": 0.948,
+   "ocr_digits": 0.071,
+   "ocr_q": 0.794,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:msar:batch_msar_kingsombra_ver01:data:sn83045232:00415661964:1876021201:0428"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5896,
+   "ocr_real_words": 0.874,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.863,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:msar:batch_msar_kingsombra_ver01:data:sn83045232:00415661964:1876021201:0429"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4430,
+   "ocr_real_words": 0.823,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.068,
+   "ocr_q": 0.799,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:msar:batch_msar_kingsombra_ver01:data:sn83045232:00415661964:1876021201:0430"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7407,
+   "ocr_real_words": 0.884,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.046,
+   "ocr_q": 0.864,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:msar:batch_msar_kingsombra_ver01:data:sn83045232:00415661964:1876021201:0431"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "box": [
+     0.738,
+     0.386,
+     0.909,
+     0.578
+    ],
+    "ocr_hint": "Sr. Louis. Feb, 1J. Flour quiet and firm ;\nmedium fall extras $ 1 50. Wheat inactive ;\nnew red winter $ 52.? .j. Corn Inactive;\nNo. 2 mixed 39((13914'. Oats ina",
+    "distant_cities": [
+     "st louis"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}
