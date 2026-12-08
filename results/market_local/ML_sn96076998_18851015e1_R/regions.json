@@ -1,0 +1,51 @@
+{
+ "issue": "ML_sn96076998_18851015e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "box": [
+     0.322,
+     0.676,
+     0.458,
+     1
+    ],
+    "ocr_hint": "Peeves. $4.oo tf? S.00\nHooa 4.25 (D 6.00\nWheat No. 1 White. 8 9 .99\nCOEN No. 2 62 .64\nOath White. no .40\nl'OKK Mess 9.25 C4 9.78\nBeeves Choice to lTlme Steers. ",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}
