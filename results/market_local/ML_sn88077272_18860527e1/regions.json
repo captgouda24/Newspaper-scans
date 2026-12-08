@@ -1,0 +1,137 @@
+{
+ "issue": "ML_sn88077272_18860527e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11480,
+   "ocr_real_words": 0.89,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.896,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027261:1886052701:0307"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5732,
+   "ocr_real_words": 0.915,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.918,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027261:1886052701:0308"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 6536,
+   "ocr_real_words": 0.888,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.884,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027261:1886052701:0309"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 8949,
+   "ocr_real_words": 0.907,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.907,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027261:1886052701:0310"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88077272_18860527_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.493,
+    0.696,
+    0.733,
+    0.954
+   ],
+   "ocr_hint": "PRODUCE\ntaken In exchange for Groceries Giv\nme a call.\nEaton, Jan. 3,1834.\nPETERS &UNGER.\nO FECIAL ATTENTION siven to tbe\nk3 Buvintr and Selling of Real Estate\n",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88077272_18860527_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.823,
+    0.509,
+    0.953,
+    0.616
+   ],
+   "ocr_hint": "PRODUCE ;\ntaken in exchange for groceries Give\nmo a call, ana try my prices ana gooas. .\nDec. 20, 83-ly",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 1
+ },
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "box": [
+     0.147,
+     0.756,
+     0.288,
+     0.895
+    ],
+    "ocr_hint": "Market Quotations. Pacific, Cootie-1\nco and Merrimac Calicoes at Craik's cel\nebrated Bazaar 6a3. Cincinnati price,\nthe\n7 cents. .\nHe :\n' J. R. MeCord, Esq., the",
+    "distant_cities": [
+     "cincinnati"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   2,
+   3
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}
