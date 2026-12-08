@@ -160,7 +160,11 @@ def main():
                 if not loc.get(u, raw):
                     sys.exit(f"crop fetch failed: {u}")
                 Image.open(raw).convert("L").save(out / name, quality=90); raw.unlink()
-            meta[img].append(dict(file=name, side=side, column=col, segment=s, iiif_full_res=u)); n += 1
+            # the town in effect at the top of this piece: the latest listing that covers it (a strip that starts
+            # mid-listing, e.g. under a city heading centred over other columns, does not show its town)
+            cov = [t for (a0, a1, t) in ss if a0 <= y0 + 2 * box[img]["lh"] and a1 > y0]
+            meta[img].append(dict(file=name, side=side, column=col, segment=s, iiif_full_res=u,
+                                  town_hint=cov[-1] if cov else "")); n += 1
     for img in a.images:
         json.dump(meta.get(img, []), open(out / f"{a.vol}_{img:04d}_crops.json", "w"), indent=1)
     with open(out.parent / "targets.csv", "w", newline="") as fh:
