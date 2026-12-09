@@ -1,0 +1,128 @@
+{
+ "issue": "ML_sn82016419_18760407e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9422,
+   "ocr_real_words": 0.889,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.887,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8906,
+   "ocr_real_words": 0.889,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.89,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 8987,
+   "ocr_real_words": 0.88,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.872,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10049,
+   "ocr_real_words": 0.811,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.471,
+   "ocr_q": 0.802,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn82016419_18760407_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.049,
+    0.427,
+    0.165,
+    0.516
+   ],
+   "ocr_hint": "and 25 cents. Corn 28 cents. Fat cattle\nuu iooi a'y to cents. Potatoes 25 to 30",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn82016419_18760407_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.852,
+    0.378,
+    0.969,
+    0.564
+   ],
+   "ocr_hint": "Country Produce.\nWfl fc APT) & TPPV lertTs atvjV Af\nFamily Groceries, Provisions, Fresh\nFruits and Vecetahlon in th.i.\nand everything pertaining to a first-clas",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn82016419_18760407_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.852,
+    0.131,
+    0.967,
+    0.266
+   ],
+   "ocr_hint": "Country Produce!\nOUR MOTTO\n\"Beat Goods at Bottom 2 rices\nAxd Wabbaktzd to Pliask.\nEMPORIA. - - KANSAS.\n7-tf",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00513,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

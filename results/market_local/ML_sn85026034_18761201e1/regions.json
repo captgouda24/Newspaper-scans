@@ -1,0 +1,116 @@
+{
+ "issue": "ML_sn85026034_18761201e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10424,
+   "ocr_real_words": 0.862,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.852,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9385,
+   "ocr_real_words": 0.878,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.87,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 8211,
+   "ocr_real_words": 0.871,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.86,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7538,
+   "ocr_real_words": 0.789,
+   "ocr_clean": 0.933,
+   "ocr_digits": 0.076,
+   "ocr_q": 0.752,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026034_18761201_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.018,
+    0.351,
+    0.142,
+    0.547
+   ],
+   "ocr_hint": "Local Produce Market. FINDLAY, O., Nov 23, 1876.\nEggs, 1?20 cents.\nButter, 1820 cents.\nHides, green, 58 cents.\nHides, dry, 8 cents. -\nCalf, green, 8 cents.\nCalf",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026034_18761201_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.219,
+    0.316,
+    0.338,
+    0.467
+   ],
+   "ocr_hint": "Corrected Weekly at \"Old White Corner.\"\nBrown Slicctins, 4:.\nl'.rown Sheetings, Cc.\nComfort Calicoes, 5Jc.\nKcntucsy Jeans, 20e.\nSijuare shawls, 2-k:.\naterproofs",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00509,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

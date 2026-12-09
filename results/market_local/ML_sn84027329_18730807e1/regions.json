@@ -1,0 +1,118 @@
+{
+ "issue": "ML_sn84027329_18730807e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8805,
+   "ocr_real_words": 0.923,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.931,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8996,
+   "ocr_real_words": 0.937,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.946,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 11764,
+   "ocr_real_words": 0.94,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.945,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7012,
+   "ocr_real_words": 0.91,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.911,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027329_18730807_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.848,
+    0.499,
+    0.962,
+    0.597
+   ],
+   "ocr_hint": "was taken for shipment. Grain closed as\nfollows: No. 2 spring wheat (l\ncorn 3734 c, No. 2 oats 2 r i%c, No. 2 rye 58c\nNo. 2 barley 65c.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027329_18730807_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.848,
+    0.284,
+    0.962,
+    0.444
+   ],
+   "ocr_hint": "Wheat, 60 80\nCorn is 20\nPotatoes, new, 40 60\nOats is is\nHogs, 3,00 350\nButter, io 12%\nFlour, 300 400\nBeans...- 100 150\nWool\u2014Unwashed 20 to 25\nWool\u2014Tub washed 40",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00517,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

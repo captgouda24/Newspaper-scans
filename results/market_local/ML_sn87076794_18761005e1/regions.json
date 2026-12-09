@@ -1,0 +1,169 @@
+{
+ "issue": "ML_sn87076794_18761005e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 13676,
+   "ocr_real_words": 0.813,
+   "ocr_clean": 0.948,
+   "ocr_digits": 0.057,
+   "ocr_q": 0.787,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 9858,
+   "ocr_real_words": 0.883,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.878,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 10809,
+   "ocr_real_words": 0.856,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.847,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9620,
+   "ocr_real_words": 0.864,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.849,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9855,
+   "ocr_real_words": 0.881,
+   "ocr_clean": 0.931,
+   "ocr_digits": 0.149,
+   "ocr_q": 0.838,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12994,
+   "ocr_real_words": 0.847,
+   "ocr_clean": 0.923,
+   "ocr_digits": 0.141,
+   "ocr_q": 0.798,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076794_18761005_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.574,
+    0.555,
+    0.691,
+    0.683
+   ],
+   "ocr_hint": "TIFFIN MARKETS.\nOOUKgCTKD WEEKLY BT BUSINESS\nRAIN\nWheat-Old choice- 1\n\" New lu\n\" No S -luu\n\" No 3 80\nNo grade 70\nOATS.- U\nCobm Mli..;ud... 40\n\" Kars.. . 5.1\nRts",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076794_18761005_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.311,
+    0.587,
+    0.423,
+    0.737
+   ],
+   "ocr_hint": "Markets. Wheat $10 J to 1.05;\ncorn, 45a. ; oaU, 30 to 31c ; butter, 16 Markets. Wheat $10 J to 1.05;\ncorn, 45a. ; oaU, 30 to 31c ; butter, 16\nLOCAL.\nLOCAL. McCU",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn87076794_18761005_e1_s02",
+    "box": [
+     0.573,
+     0.705,
+     0.691,
+     0.9
+    ],
+    "ocr_hint": "TELEGRAPH MARKETS.\nCHICAGO, Oct. 4, '76.\nWheat-Steadier: 110 Oct,\nCorn Easier : 45!-, Oct. ; 44J Nov.\nOats Unlet : St?, cash.\nWheat Quiet and Arm : Chicago, Mll",
+    "distant_cities": [
+     "chicago",
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2,
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00406,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

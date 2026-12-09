@@ -1,0 +1,151 @@
+{
+ "issue": "ML_sn87076794_18750204e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 12104,
+   "ocr_real_words": 0.88,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.877,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 9281,
+   "ocr_real_words": 0.83,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.807,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 11740,
+   "ocr_real_words": 0.876,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.874,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10378,
+   "ocr_real_words": 0.853,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.065,
+   "ocr_q": 0.827,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076794_18750204_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.376,
+    0.344,
+    0.492,
+    0.58
+   ],
+   "ocr_hint": "Wheat-Steady: 8 cash; 88,'$ March;\nS)K\nApril ; 91 May.\nOats Quiet and Crmer:52)J cash and Feb.\n33\nMarch ; 56'i May.\nCorn Dull : 65 March 72 May.\nNEW YORK, Feb. ",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn87076794_18750204_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.379,
+    0.193,
+    0.492,
+    0.322
+   ],
+   "ocr_hint": "TIFFIN MARKETS.\nCORRECTED WEEKLY BY BUSINESS MEN.\nApples, dried, per ft .\nAPVLES, gron .\nBeeswax\nC0TTEB 1S.0\nCoax Mkau, per lb. 2\nwwj, per qoi . 22\nFkatiiers. l",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076794_18750204_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.833,
+    0.702,
+    0.937,
+    0.796
+   ],
+   "ocr_hint": "Country Produce,\nSalt, Fish, Bacon",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076794_18750204_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.398,
+    0.276,
+    0.513,
+    0.438
+   ],
+   "ocr_hint": "MARKETS.\nButter, 22 cents ; eggs, 22 ; tallow,\nG ; lard, 10 ; dried apples, 6 ; turkeys,\n9 ; chickens, 6 ; ducks, 8 ; geese, 40 to\n50c. each ; wheat, 51.03 ; co",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076794_18750204_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.492,
+    0.598,
+    0.605,
+    0.746
+   ],
+   "ocr_hint": "MARKETS.\nHay, $S to $12 ; straw, $1 load ; corn,\n50 to 55 cts.; oats, 45 to 50 ; flour $5.60;\napp'e, 50 to CO ; butter, 22 ; eggs, 20 ;\nlard, 10 ; potatoes, 70 ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2,
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00506,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
