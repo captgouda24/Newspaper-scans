@@ -1,0 +1,5 @@
+{
+ "_about": "Central reader settings for scripts/lanes.py (read when each lane starts; volunteers' machines pull main and restart on their own, scripts/self_update.py). model/effort: what the readers run unless the volunteer passes --pin. structure: the reader's output (tsv = compact issue.tsv, json = out/issue.json). instructions_version: the market_local instructions these settings go with (logged).",
+ "claude": {"model": "opus", "effort": "medium", "structure": "tsv", "instructions_version": "v1"},
+ "codex": {"model": "gpt-6.1-sol", "effort": "medium", "structure": "json", "instructions_version": "v1"}
+}

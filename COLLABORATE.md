@@ -68,6 +68,8 @@ python3 scripts/lanes.py --who "Your Name" --engine claude --lanes 20
 ```
 This runs 20 headless Claude readers side by side, fed by one feeder, with no permission prompts. It pauses at the usage limit and goes on after the reset. Add `--until 07:30` to stop at a time. One machine can supply about 15 issues a minute (the Library of Congress limit), which keeps about 20-30 Claude readers busy.
 
+**It updates itself.** Every 10 minutes `lanes.py` (and a feeder started on its own) pulls `main`; when the project's scripts or instructions changed, it lets the running readers finish and submit their issue, releases unread ones, and restarts itself with the same command (log: `updated to <commit>`). Nothing to do on your side, but keep the checkout unedited: a machine with local changes to the scripts is not updated (and the queue refuses it work). **Which model and effort the readers use is set centrally** in `scripts/reader_settings.json` and overrides `--model`/`--effort` (the log says so); add `--pin` only if the owner asked you to keep your own.
+
 **A large Codex plan: use the whole week.** For a big OpenAI plan (Pro tier or larger), on your own computer, from the repository folder (after `python3 scripts/doctor.py --who "Your Name (GPT-6.1 Sol, medium)"` says READY, Codex is installed and you are logged in):
 ```
 # Linux / Mac (runs detached: the terminal may be closed). On a Mac write `nohup caffeinate -is python3 ...` to keep it awake.

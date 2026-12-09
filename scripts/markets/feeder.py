@@ -32,6 +32,11 @@ import prefetch_zooms  # noqa: E402  pre-fetched zooms and the compact reader pr
 import compact_tsv  # noqa: E402  compact (TSV) reader output, converted to issue.json by `finish`
 import haiku_screen  # noqa: E402  low-res Haiku page screen (notes/screen_test.md); MARKET_HAIKU_SCREEN=0 turns it off
 import spots  # noqa: E402  pinned spots: where a paper prints its local report (off unless MARKET_PIN_SPOTS=1)
+import importlib.util  # noqa: E402
+# loaded by path: putting scripts/ on sys.path would shadow the stdlib `queue` with scripts/queue.py
+_su_spec = importlib.util.spec_from_file_location("self_update", Path(__file__).resolve().parents[2] / "scripts" / "self_update.py")
+self_update = importlib.util.module_from_spec(_su_spec)  # noqa: E402  a standalone `run` restarts itself on main's new code (lanes.py restarts its own feeder)
+_su_spec.loader.exec_module(self_update)
 import importlib.util as _ilu  # noqa: E402
 _spec = _ilu.spec_from_file_location("disk_guard", Path(__file__).resolve().parent.parent / "disk_guard.py")
 disk_guard = _ilu.module_from_spec(_spec); _spec.loader.exec_module(disk_guard)  # noqa: E702  prunes caches, low-disk stop
@@ -354,6 +359,9 @@ WIDTH_FILE = "lanes_width.txt"
 
 
 # ---------------------------------------------------------------- background loop
+UPDATE_TO = []      # cmd_run: main moved; main() restarts the feeder once cmd_run has stopped cleanly
+
+
 def cmd_run(a):
     d = sdir(a.who)
     s = load(d) or {}
@@ -382,6 +390,8 @@ def cmd_run(a):
     s.pop("idle_stop", None)
     save(d, s)
     log(d, f"feeder started: budget {a.budget}; {s.get('pace_note')}")
+    self_update.announce(lambda m: log(d, m))
+    upd = {"start": self_update.START, "checked": time.time()}
 
     def on_int(sig, frm):
         # Ctrl-C (or lanes.py / timeout signalling the whole process group) arrives mid-batch: dying there would leave
@@ -401,6 +411,14 @@ def cmd_run(a):
     disk_ex, disk_job, last_disk, low_disk = concurrent.futures.ThreadPoolExecutor(1), None, 0.0, False
     while True:
         s = load(d)
+        if not s.get("fixed") and not s.get("stopping") and not UPDATE_TO:
+            # standalone run (lanes.py, --fixed-width, restarts its feeder itself): main has new pipeline code ->
+            # stop as on STOP (unread issues released, readers finish and are submitted), then restart (main())
+            new = self_update.pending(upd)      # claims pull main (queue.update_main): no pull here
+            if new:
+                UPDATE_TO.append(new)
+                log(d, f"main updated to {new[:10]}: stopping after the running readers, then restarting")
+                (d / "STOP").write_text(now().isoformat(), encoding="utf-8")
         if (d / "STOP").exists():
             s["stopping"] = True
         if s.get("submit_pending"):
@@ -1160,6 +1178,8 @@ def main():
                            "command per issue for a lane")
     a = ap.parse_args()
     {"run": cmd_run, "next": cmd_next, "finish": cmd_finish, "stop": cmd_stop, "status": cmd_status, "solo": cmd_solo}[a.cmd](a)
+    if a.cmd == "run" and UPDATE_TO:
+        self_update.reexec(UPDATE_TO[0], lambda m: log(sdir(a.who), m))
 
 
 if __name__ == "__main__":

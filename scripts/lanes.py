@@ -53,6 +53,10 @@ LOGS = Path(os.environ.get("LANES_LOG_DIR", str(ROOT / "work" / "lanes")))   # t
 
 sys.path.insert(0, str(ROOT / "scripts" / "markets"))
 import prefetch_zooms  # noqa: E402  the reader rules, inline (no instruction file to read)
+# loaded by path: putting scripts/ on sys.path would shadow the stdlib `queue` with scripts/queue.py
+_su_spec = importlib.util.spec_from_file_location("self_update", Path(__file__).resolve().parents[1] / "scripts" / "self_update.py")
+self_update = importlib.util.module_from_spec(_su_spec)  # noqa: E402  restart on main's new code; central reader settings (scripts/reader_settings.json)
+_su_spec.loader.exec_module(self_update)
 
 PROMPT = """You are reader lane {lane} of {n} for the Newspaper-scans project, started by scripts/lanes.py for "{who}". \
 Nobody is watching: never ask questions; decide sensibly and put doubts in the issue's `notes`. Work from the \
@@ -110,10 +114,46 @@ def until_dt(s):
     return t if t > dt.datetime.now() else t + dt.timedelta(days=1)
 
 
-def lane_prompt(a, lane):
+DEFAULTS = {"claude": {"model": "opus", "effort": "medium", "structure": "tsv"},
+            "codex": {"model": "gpt-6.1-sol", "effort": "medium", "structure": "json"}}
+
+
+def reader_conf(a):
+    """The model, effort and output structure for the next lane: the central scripts/reader_settings.json (read
+    fresh, so a change pulled from main reaches the next lane), unless --pin keeps the volunteer's --model/--effort.
+    A notice is logged whenever the volunteer's flags are overridden (once per change)."""
+    try:
+        who_model = queue_mod_cached().model_in_who(a.who) if a.engine == "codex" else ""
+    except Exception:
+        who_model = ""
+    c, notes = self_update.effective(a.engine, a.model, a.effort, getattr(a, "pin", False), who_model,
+                                     DEFAULTS.get(a.engine))
+    c = {**DEFAULTS.get(a.engine, {}), **{k: v for k, v in c.items() if v}}
+    key = json.dumps([c, notes], sort_keys=True)
+    if getattr(a, "_conf_key", None) != key:
+        a._conf_key = key
+        for n in notes:
+            log("NOTICE: " + n)
+        log(f"reader settings: {c.get('model')}, effort {c.get('effort')}, {c.get('structure')}"
+            + (f", instructions {c['instructions_version']}" if c.get("instructions_version") else "")
+            + (" (pinned by --pin)" if getattr(a, "pin", False) else " (scripts/reader_settings.json)"))
+    return c
+
+
+_QM = {}
+
+
+def queue_mod_cached():
+    if "q" not in _QM:
+        _QM["q"] = queue_mod()
+    return _QM["q"]
+
+
+def lane_prompt(a, lane, conf=None):
     # Claude lanes write the compact issue.tsv (feeder `--tsv`; `finish` converts it to issue.json): about 35% fewer
-    # output tokens. Codex lanes keep issue.json.
-    tsv = a.engine == "claude"
+    # output tokens. Codex lanes keep issue.json. (reader_settings.json "structure")
+    conf = conf or DEFAULTS.get(a.engine, {})
+    tsv = conf.get("structure", "tsv" if a.engine == "claude" else "json") == "tsv"
     return PROMPT.format(lane=lane, n=a.lanes, who=a.who, k=a.issues_per_run, py="python3" if os.name != "nt" else "py",
                          rules=prefetch_zooms.rules("tsv" if tsv else "json"), flag=" --tsv" if tsv else "",
                          outfile="issue.tsv" if tsv else "out/issue.json")
@@ -130,16 +170,17 @@ def lane_env(a):
 
 
 def lane_cmd(a, lane):
-    p = lane_prompt(a, lane)
+    conf = reader_conf(a)
+    p = lane_prompt(a, lane, conf)
     if a.engine == "claude":
         return [a.cmd or "claude", "-p", p, "--system-prompt", MIN_SYS, "--tools", "Read,Write,Bash",
                 "--setting-sources", "", "--strict-mcp-config", "--disable-slash-commands", "--no-session-persistence",
                 "--permission-mode", "dontAsk", "--settings", str(ROOT / ".claude" / "headless-settings.json"),
-                "--model", a.model or "opus", "--effort", a.effort, "--output-format", "stream-json", "--verbose"]
+                "--model", conf["model"], "--effort", conf["effort"], "--output-format", "stream-json", "--verbose"]
     extra = a.codex_args.split() if a.codex_args else [
         "--sandbox", "workspace-write", "-c", "sandbox_workspace_write.network_access=true",
         "--add-dir", str(Path(os.environ.get("QUEUE_WORKTREE", str(Path.home() / ".newspaper-queue"))))]
-    return [a.cmd or "codex", "exec", "-m", a.model or "gpt-6.1-sol", "-c", f'model_reasoning_effort="{a.effort}"',
+    return [a.cmd or "codex", "exec", "-m", conf["model"], "-c", f'model_reasoning_effort="{conf["effort"]}"',
             "--skip-git-repo-check", "--json", *extra, p]
 
 
@@ -199,6 +240,10 @@ def single_instance(who):
     """Hold an exclusive lock for this --who for the life of the process; exit if another lanes.py holds it (two
     lanes.py runs for one name share one feeder state and each would start its own feeder and lanes)."""
     f = try_lock(who)
+    t_end = time.time() + self_update.lock_retry_seconds()     # restarted after an update: the old process may linger
+    while not f and time.time() < t_end:
+        time.sleep(2)
+        f = try_lock(who)
     if not f:
         sys.exit(f"another scripts/lanes.py is already running for {who!r} ({lock_owner(who)}): stop it first "
                  f'(python3 scripts/lanes.py --who "{who}" --stop), or use another --who')
@@ -390,8 +435,11 @@ def main():
     ap.add_argument("--engine", choices=["claude", "codex"])
     ap.add_argument("--lanes", type=int, default=40, help="readers running at once")
     ap.add_argument("--issues-per-run", type=int, default=6, help="issues a lane reads before restarting fresh")
-    ap.add_argument("--model", default=None, help="default: opus (claude), gpt-6.1-sol (codex)")
-    ap.add_argument("--effort", default="medium")
+    ap.add_argument("--model", default=None, help="default: the central setting in scripts/reader_settings.json "
+                    "(which overrides this flag unless --pin)")
+    ap.add_argument("--effort", default=None, help="default: the central setting (scripts/reader_settings.json)")
+    ap.add_argument("--pin", action="store_true", help="keep your --model/--effort even when the project's central "
+                    "reader settings (scripts/reader_settings.json) say otherwise")
     ap.add_argument("--until", default=None, help="local time to stop, e.g. 07:30")
     ap.add_argument("--stop-at", type=float, default=None, help="optional, Claude only: use each 5-hour window up to "
                     "this percent, then let running readers finish, sleep until the window resets and go on (default: "
@@ -516,9 +564,16 @@ def main():
         while time.time() < t:
             if stop_path(a.who).exists():
                 return False
+            if fd["p"] is None and not any(p.poll() is None for p, _ in lanes.values()):
+                new = self_update.pending(upd, do_pull=True)
+                if new:
+                    self_update.reexec(new, log)     # nothing running: restart on main's new code at once
             time.sleep(min(15, max(1, t - time.time())))
         return True
 
+    upd = {"start": self_update.START, "checked": time.time()}
+    self_update.announce(log)
+    reader_conf(a)
     log(f"lanes started: {a.engine}, " + (f"--auto from {au['cap']} lanes (between {a.min_lanes} and {hi})"
                                          if a.auto else f"{a.lanes} lanes") + f", for {a.who}" + (f", until {stop:%H:%M}" if stop else "") +
         (f"; stops at {a.stop_at:g}% of each 5-hour window, " if a.stop_at is not None else "; ") +
@@ -531,6 +586,13 @@ def main():
             log("reached --until: stopping")
             shutdown()
             break
+        new = self_update.pending(upd, do_pull=True)
+        if new:
+            # main has new pipeline code: finish what is being read (no claim is lost: unread issues are released,
+            # issues being read are submitted), then restart with the same command line on the new code
+            if fd["p"] or lanes:
+                drain(f"main updated to {new[:10]}")
+            self_update.reexec(new, log)
         if stop_path(a.who).exists():
             if fd["p"]:
                 drain("stop requested (--stop)")
