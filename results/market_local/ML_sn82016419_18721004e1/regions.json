@@ -1,0 +1,118 @@
+{
+ "issue": "ML_sn82016419_18721004e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10636,
+   "ocr_real_words": 0.84,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.824,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10399,
+   "ocr_real_words": 0.82,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.055,
+   "ocr_q": 0.809,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 10288,
+   "ocr_real_words": 0.866,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.064,
+   "ocr_q": 0.849,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5955,
+   "ocr_real_words": 0.76,
+   "ocr_clean": 0.927,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.719,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn82016419_18721004_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.495,
+    0.471,
+    0.605,
+    0.564
+   ],
+   "ocr_hint": "J A Newlin, bushel white beans 1\nMSPiper, do do do.: 50\nT N Fisher, barrel flour 2\nThos Iteagn, broom corn 1",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn82016419_18721004_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.604,
+    0.056,
+    0.715,
+    0.245
+   ],
+   "ocr_hint": "Bacon, per lb 18 15\nHam. sugar cured, per S. . . . . .18 .19\nDried beet, per fi 18 22\nShoulder, \" .09 .11\nPalls, 2 hoop, per doz 2.75 .30\nTubs, No. 1, ..120 1.4",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn82016419_18721004_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.791,
+    0.311,
+    0.9,
+    0.441
+   ],
+   "ocr_hint": "COUNTRY PRODUCE,\nNo. 160 Commercial St.,\nEMPORIA. KANbAS.\nGEO. W. FREDERICK,",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
