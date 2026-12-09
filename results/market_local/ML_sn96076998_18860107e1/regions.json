@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn96076998_18860107e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7672,
+   "ocr_real_words": 0.868,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.869,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_douglas_ver01:data:sn96076998:00415669240:1886010701:0241"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5931,
+   "ocr_real_words": 0.888,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.055,
+   "ocr_q": 0.888,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_douglas_ver01:data:sn96076998:00415669240:1886010701:0242"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4772,
+   "ocr_real_words": 0.899,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.896,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_douglas_ver01:data:sn96076998:00415669240:1886010701:0243"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 8050,
+   "ocr_real_words": 0.926,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.104,
+   "ocr_q": 0.931,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_douglas_ver01:data:sn96076998:00415669240:1886010701:0244"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn96076998_18860107_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.19,
+    0.327,
+    0.331,
+    0.452
+   ],
+   "ocr_hint": "Corn. 1.0 : wheat. 327 : oats. 029. The area of\ncorn ia 73,000,000 aerea ; wheat, 34,000.000 ; of oata.\n23,000,000. The value of com averages nearly\nS3 cents pe",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn96076998_18860107_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.319,
+    0.662,
+    0.46,
+    0.989
+   ],
+   "ocr_hint": "Hoos 3.50 9 4.60\nWheat No. 1 White 04 .96\nCorn No. 2 48 i .49\nOats White 37 .43\nPork Mess 0.73 CilO.23\nBeeves Choice to Prime Steers. S.23 ft 5.75\nHoos 3.50 CO ",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

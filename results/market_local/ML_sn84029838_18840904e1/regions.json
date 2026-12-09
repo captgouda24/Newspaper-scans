@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn84029838_18840904e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5544,
+   "ocr_real_words": 0.883,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.87,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_cessna_ver01:data:sn84029838:00237283090:1884090401:0419"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 6855,
+   "ocr_real_words": 0.92,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.057,
+   "ocr_q": 0.916,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_cessna_ver01:data:sn84029838:00237283090:1884090401:0420"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8428,
+   "ocr_real_words": 0.914,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.914,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_cessna_ver01:data:sn84029838:00237283090:1884090401:0421"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5633,
+   "ocr_real_words": 0.914,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.913,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_cessna_ver01:data:sn84029838:00237283090:1884090401:0422"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84029838_18840904_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.561,
+    0.686,
+    0.704,
+    0.894
+   ],
+   "ocr_hint": "Quotations; Family, 1 3031 35- choir. 1 45\n1 6j: rancy 1 75&1 80: patent, 2 202 25; Ry, 1 60.\nCORN MEAL-90C1 03. ' '\nDRY 8ALT MEATS-Sboulders, 7J); clear side,\n",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84029838_18840904_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.563,
+    0.438,
+    0.705,
+    0.632
+   ],
+   "ocr_hint": "The Live Stock indicator reports:\nCATTLE Receipts, 787. The market was\nstronger, and 510c higher for Texans. Native\nshipping steers averaging 1200 to 1500 ttw s",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84029838_18840904_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.428,
+    0.389,
+    0.568,
+    0.478
+   ],
+   "ocr_hint": "where wheat, oats and rye yield from 25\nto 50 bushels per acre, and corn from 40",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

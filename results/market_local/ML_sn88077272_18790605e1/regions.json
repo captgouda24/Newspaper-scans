@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn88077272_18790605e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8007,
+   "ocr_real_words": 0.895,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.887,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027236:1879060501:0318"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9989,
+   "ocr_real_words": 0.774,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.751,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027236:1879060501:0319"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8916,
+   "ocr_real_words": 0.765,
+   "ocr_clean": 0.914,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.714,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027236:1879060501:0320"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 7,
+   "ocr_words": 10157,
+   "ocr_real_words": 0.872,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.857,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027236:1879060501:0321"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88077272_18790605_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.813,
+    0.754,
+    0.937,
+    0.923
+   ],
+   "ocr_hint": "PRODUCE\ntaken in exchange for Groceries Givo\nme a call.. '\nEn ton, Sept. 28,1876.. - :\n. X. 1ST: .WELSH,\nOFFICE on Barron street, East side,\nthree doors north o",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88077272_18790605_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.505,
+    0.637,
+    0.747,
+    0.93
+   ],
+   "ocr_hint": "The Markets.\nCINCINNATI. Floor Winter family, IS wm\n8 86; fancy, to 80,66. patent, 637; spring, S875\nHS; extra, 114095; supernne, S37642-. Rye\nflour, $1 II 3 30",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

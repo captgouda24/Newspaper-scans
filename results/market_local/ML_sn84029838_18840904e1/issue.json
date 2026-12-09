@@ -1,0 +1,68 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84029838_18840904e1",
+ "pages_checked": [
+  2,
+  3
+ ],
+ "reports": [
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.57,
+    0.47,
+    0.7,
+    0.645
+   ],
+   "distant": true,
+   "heading": "Kansas City Live Stock Market.",
+   "market_place": "Kansas City",
+   "date_text": "September 1, 1884",
+   "source_text": "The Live Stock Indicator",
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Kansas City",
+    "state": "KS",
+    "lat": 39.1141708,
+    "lon": -94.627457,
+    "miles": 306.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.57,
+    0.648,
+    0.7,
+    0.944
+   ],
+   "distant": true,
+   "heading": "Kansas City Produce Market.",
+   "market_place": "Kansas City",
+   "date_text": "September 1, 1881",
+   "source_text": "The Daily Indicator",
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Kansas City",
+    "state": "KS",
+    "lat": 39.1141708,
+    "lon": -94.627457,
+    "miles": 306.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 3,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Image 3 has only crop-yield articles, no market reports. The Produce Market item continues with a Comparative Statement and Elevator Reports, which are included in the bbox."
+}

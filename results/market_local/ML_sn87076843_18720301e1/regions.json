@@ -1,0 +1,137 @@
+{
+ "issue": "ML_sn87076843_18720301e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3641,
+   "ocr_real_words": 0.88,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.878,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1872030101:0418"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6303,
+   "ocr_real_words": 0.956,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.007,
+   "ocr_q": 0.97,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1872030101:0419"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9077,
+   "ocr_real_words": 0.825,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.798,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1872030101:0420"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 3752,
+   "ocr_real_words": 0.879,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.878,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1872030101:0421"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18720301_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.387,
+    0.612,
+    0.521,
+    0.753
+   ],
+   "ocr_hint": "CORRECTED WEEKLY BY GILBERT BEACH AND\nJAMES P. AVERILL.\nPERRYSBURG, February 29, 1872.\nWheats bu. 1 30uil Vj flour V bl.O UOrS 8 00\nCom 1UU ths i)(i(,6jo 0 its.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076843_18720301_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.733,
+    0.219,
+    0.861,
+    0.405
+   ],
+   "ocr_hint": "IIUEF CATTLE 8. SO O.M\nUEEF CATTLE Choice $5.00 dtfr,.m\nHOOS Live 4.00 (ft 4 HO\nFLOUR XX O.llfi (Til 7.00\nWHEAT No. 8 Red 1.(10 m 115\nCORN No. 2 .41 (ft ,4'2)i\n",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn87076843_18720301_e1_s04",
+    "box": [
+     0.727,
+     0.044,
+     0.859,
+     0.18
+    ],
+    "ocr_hint": "THE MARKETS.\nNEW YORK, February 22, 1872.\nBFt!' CATTLE (l.S0 918.00\nIJUUS Me 4 Itl 0 in\nBHEKP Live 6 flfl 8.0(1\nCOTTON Mitllllinf 81 .S3'\nFLOUR Good to niolce 7",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,105 @@
+{
+ "issue": "ML_sn95073194_18810706e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3688,
+   "ocr_real_words": 0.887,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.056,
+   "ocr_q": 0.879,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:206539239:1881070601:0635"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 0,
+   "ocr_real_words": 0.0,
+   "ocr_clean": 0.0,
+   "ocr_digits": 0.0,
+   "ocr_q": 0.0,
+   "ocr_band": "no_ocr",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:206539239:1881070601:0636"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 3840,
+   "ocr_real_words": 0.317,
+   "ocr_clean": 0.929,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.301,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:206539239:1881070601:0637"
+  },
+  {
+   "page_seq": 4,
+   "ocr": false,
+   "note": "OCR unreadable: 'NoneType' object has no attribute 'group'",
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:206539239:1881070601:0638"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn95073194_18810706_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.168,
+    0.344,
+    0.296,
+    0.447
+   ],
+   "ocr_hint": "very fair prices, averaglug about aa\nfollows: Calves .$13.50, yearlings\n$20, cows $25 to .$3S, and two year\nold steers $25.50.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn95073194_18810706_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.622,
+    0.505,
+    0.752,
+    0.707
+   ],
+   "ocr_hint": "Meal, 1 20\nEggs, , S10\nPotatoes, 75100\nHams, i12\nShoulders, C(7\nCorned Beef\nSteak. mux\nFat Hogs, 4 25 1 40\nFat Cattle, 2 75w:: 00\nYearlings, .1 2 00Zfcl5 00\nCal",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [
+  4
+ ],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
