@@ -1,0 +1,115 @@
+{
+ "issue": "ML_2023271001_18971119e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6577,
+   "ocr_real_words": 0.902,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.883,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "de",
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4580,
+   "ocr_real_words": 0.917,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.908,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "de",
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3987,
+   "ocr_real_words": 0.939,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.947,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "de",
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7001,
+   "ocr_real_words": 0.919,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.904,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "de",
+    "en"
+   ]
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "page_id": "2023271001_18971119_e1_s01",
+    "box": [
+     0.688,
+     0.748,
+     0.832,
+     1
+    ],
+    "ocr_hint": "Slieep -Western Lambs....- 4 eo 01 t 15\nSlicei> -Native wethers. 3 00 3 25\nWheat\u2014No. 2 spring. *7 & Us\nCorn -perhu. ~ <4\n<hits\u2014per l.iu. 20 20 4\nHarley No. -. \u2022",
+    "distant_cities": [
+     "chicago",
+     "new york"
+    ]
+   }
+  ]
+ },
+ "keyword_screen": {
+  "skipped": "foreign-language paper",
+  "ocr_regions": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00694,
+  "audit": false,
+  "stage": "all pages",
+  "foreign_language": true
+ }
+}
