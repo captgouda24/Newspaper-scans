@@ -1,0 +1,206 @@
+{
+ "issue": "ML_sn98066406_19100121e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3025,
+   "ocr_real_words": 0.904,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.063,
+   "ocr_q": 0.904,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 6690,
+   "ocr_real_words": 0.951,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.958,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4101,
+   "ocr_real_words": 0.959,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.97,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3769,
+   "ocr_real_words": 0.914,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.915,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4647,
+   "ocr_real_words": 0.916,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.916,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5006,
+   "ocr_real_words": 0.942,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.949,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4854,
+   "ocr_real_words": 0.934,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.938,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3083,
+   "ocr_real_words": 0.935,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.941,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn98066406_19100121_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.707,
+    0.561,
+    0.956,
+    0.811
+   ],
+   "ocr_hint": "20 cent bags Diamond Crystal Salt locts 7 A\n10 cent bags Diamond Crystal Salt Sets gjf)\n5 cent bags Diamond Crystal Salt 3cts $\n5 cent ltolled Avena Oats. ... 4",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn98066406_19100121_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.68,
+    0.752,
+    0.942,
+    0.893
+   ],
+   "ocr_hint": "MICH.\n$1.28 and advanced to $1.29; July YALE,\nopened at $1.06, advanced to $1.07 4\nand closed at $1.07; No. 1 white. $1.27.\nCOHN Cash no. 3, 63 c; No. 3 yel yel",
+   "distant_hint": false,
+   "narrowed_from": [
+    0.677,
+    0.503,
+    0.945,
+    0.833
+   ]
+  },
+  {
+   "page_id": "sn98066406_19100121_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.708,
+    0.634,
+    0.926,
+    0.722
+   ],
+   "ocr_hint": "The Highest Market Prices Paid for",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "local_override": [],
+  "narrowed": [
+   {
+    "page_seq": 2,
+    "box": [
+     0.677,
+     0.503,
+     0.945,
+     0.833
+    ],
+    "crops": [
+     [
+      0.68,
+      0.752,
+      0.942,
+      0.893
+     ]
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

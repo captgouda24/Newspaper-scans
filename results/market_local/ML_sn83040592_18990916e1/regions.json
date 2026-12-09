@@ -1,0 +1,99 @@
+{
+ "issue": "ML_sn83040592_18990916e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2234,
+   "ocr_real_words": 0.951,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.962,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_jones_ver01:data:sn83040592:00212473984:1899091601:0465"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2201,
+   "ocr_real_words": 0.931,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.936,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_jones_ver01:data:sn83040592:00212473984:1899091601:0466"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6800,
+   "ocr_real_words": 0.922,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.931,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_jones_ver01:data:sn83040592:00212473984:1899091601:0467"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10456,
+   "ocr_real_words": 0.896,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.898,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_jones_ver01:data:sn83040592:00212473984:1899091601:0468"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83040592_18990916_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.423,
+    0.524,
+    0.906,
+    0.722
+   ],
+   "ocr_hint": "TEE GENERAL MARKETS.\nCATTLE Best beeves 14 TO O 6 10\nBlockers. f so Q 4 S3\nNative cows. t CO AIM\nHOGS-Cholce to heavy I M) ft 4 40\nSHEEP Fair to choice I 01 O 4",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

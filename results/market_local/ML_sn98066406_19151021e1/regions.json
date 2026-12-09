@@ -1,0 +1,191 @@
+{
+ "issue": "ML_sn98066406_19151021e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3072,
+   "ocr_real_words": 0.913,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.912,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 7,
+   "ocr_words": 4701,
+   "ocr_real_words": 0.935,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.078,
+   "ocr_q": 0.935,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3726,
+   "ocr_real_words": 0.933,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.946,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2076,
+   "ocr_real_words": 0.901,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.906,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2186,
+   "ocr_real_words": 0.903,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.055,
+   "ocr_q": 0.889,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5030,
+   "ocr_real_words": 0.919,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.005,
+   "ocr_q": 0.931,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4027,
+   "ocr_real_words": 0.929,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.932,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2521,
+   "ocr_real_words": 0.92,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.929,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn98066406_19151021_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.687,
+    0.586,
+    0.828,
+    0.939
+   ],
+   "ocr_hint": "syrup, $101.10 per gal.\ncomb, 1516c; amber, 10011c; ex extracted, -\nbu and $3.4003.50 per bbl; Virginia,\n$1.25 per bu and $2.5002.63 per bbl.\n13013 l-2c; small ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn98066406_19151021_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.687,
+    0.023,
+    0.826,
+    0.216
+   ],
+   "ocr_hint": "steers, $i.50 0,6.73; mixed steers and\nbeifers, $66.25; handy light butch butchers, -\n5.50; best cows, $5.C0S5.75; butcher\ncows, $4.753; common cows, $4.25\n4.50",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn98066406_19151021_e1_s02",
+    "box": [
+     0.688,
+     0.373,
+     0.828,
+     0.657
+    ],
+    "ocr_hint": "standard timothy, $16017; light\nmixed, $16017; No 2 timothy, $140)\n15; No 2 mixed, $12013; No 3 mixed,\n$10011; No 1 clover, $10011; rye\nstraw, $7.5008; wheat an",
+    "distant_cities": [
+     "detroit"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

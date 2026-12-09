@@ -1,0 +1,191 @@
+{
+ "issue": "ML_sn98066406_19161019e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2578,
+   "ocr_real_words": 0.924,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.934,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5572,
+   "ocr_real_words": 0.894,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.894,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 4498,
+   "ocr_real_words": 0.953,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.055,
+   "ocr_q": 0.964,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4131,
+   "ocr_real_words": 0.88,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.076,
+   "ocr_q": 0.877,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 1703,
+   "ocr_real_words": 0.919,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.93,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4415,
+   "ocr_real_words": 0.871,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.871,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4794,
+   "ocr_real_words": 0.928,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.008,
+   "ocr_q": 0.933,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2569,
+   "ocr_real_words": 0.933,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.946,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn98066406_19161019_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.429,
+    0.86,
+    0.698,
+    0.987
+   ],
+   "ocr_hint": "Sweet Potatoes Virginia, $1.25 per Companion.\nbu. and $2.50 per bbl; Jersey, $1.75\nper hamper and $4.50 per bbl.\nLive Poultry Broilers, 180184c; planting. repla",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn98066406_19161019_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.556,
+    0.574,
+    0.817,
+    0.741
+   ],
+   "ocr_hint": "Quotations and expects to be able\nany day now to give us the classical\nderivation of \"pitiless publicity\" and\n\"strict accountability\" In the original\nBabylonian",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn98066406_19161019_e1_s03",
+    "box": [
+     0.426,
+     0.024,
+     0.697,
+     0.679
+    ],
+    "ocr_hint": "MARKET QUOTATIONS\nDETROIT. Cattle Receipts, 2.77C\nBest heavy steers, $7.75; best handy\nweight butcher steers, $6.757.60;\nmixed steers and heifers, $606.50;\nhand",
+    "distant_cities": [
+     "detroit"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

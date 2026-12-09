@@ -1,0 +1,99 @@
+{
+ "issue": "ML_sn83040592_18990826e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7229,
+   "ocr_real_words": 0.945,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.959,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_jones_ver01:data:sn83040592:00212473984:1899082601:0453"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7065,
+   "ocr_real_words": 0.941,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.951,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_jones_ver01:data:sn83040592:00212473984:1899082601:0454"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 9234,
+   "ocr_real_words": 0.931,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.008,
+   "ocr_q": 0.935,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_jones_ver01:data:sn83040592:00212473984:1899082601:0455"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2377,
+   "ocr_real_words": 0.924,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.934,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_jones_ver01:data:sn83040592:00212473984:1899082601:0456"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83040592_18990826_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.675,
+    0.32,
+    0.818,
+    0.614
+   ],
+   "ocr_hint": "WHEAT No. t red Tlw 71 H\nCOHN-No.1 mixed II KM\nOATS No. 1 mixed 11 O M\nRYE -No. 1 66 O 66\nBUTTER Creamery. IT t 11\nLARO-Westem mess 1 I lilt\nPORK IN tttOJ\nCATTL",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
