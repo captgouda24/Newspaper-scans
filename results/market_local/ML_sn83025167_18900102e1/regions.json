@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn83025167_18900102e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8740,
+   "ocr_real_words": 0.947,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.954,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn83025167:00279528426:1890010201:0221"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7149,
+   "ocr_real_words": 0.883,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.87,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn83025167:00279528426:1890010201:0222"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4617,
+   "ocr_real_words": 0.873,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.855,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn83025167:00279528426:1890010201:0223"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8953,
+   "ocr_real_words": 0.929,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.927,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn83025167:00279528426:1890010201:0224"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83025167_18900102_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.071,
+    0.395,
+    0.193,
+    0.608
+   ],
+   "ocr_hint": "Wheat, No. 2, 80c. Wheat No. $,\nBarley. 30 to 40\nOats, 14c to 16c.\nGore, 20 to\nHay. tame $5.00 Wild $8\nTime thy seed. 91.00\nFlax $1.20\nGlover, $2 50 to 13.10\nHo",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83025167_18900102_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.613,
+    0.661,
+    0.763,
+    0.792
+   ],
+   "ocr_hint": "Highest Prices Paid for Fine Table\nButter and Freshly laid Eggs.\nCome and exumiue our stock, learn\nour prices and try our goods.\nNEW MEAT MARKET It\nThe tindersi",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83025167_18900102_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.388,
+    0.667,
+    0.515,
+    0.804
+   ],
+   "ocr_hint": "11. With butter at 20 cents per pound,\nskimmed milk at 25 cents per cwt., corn\nfodder at $5 per ton, and the cost ol\nwarming water for 40 cows 1*20 days at\n$15,",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
