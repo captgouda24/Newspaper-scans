@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85026241_18820302e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7888,
+   "ocr_real_words": 0.902,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.9,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775265:1882030201:0398"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8895,
+   "ocr_real_words": 0.868,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.86,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775265:1882030201:0399"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9590,
+   "ocr_real_words": 0.891,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.892,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775265:1882030201:0401"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8529,
+   "ocr_real_words": 0.772,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.102,
+   "ocr_q": 0.752,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775265:1882030201:0402"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026241_18820302_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.475,
+    0.824,
+    0.608,
+    0.984
+   ],
+   "ocr_hint": "STOCK MARKETS.\nEAST Liberty Live Stock.\nEast Liberty. Feb. 27. Cattle Re\nceipts 1,810 head. Market active, and\nprice I5a20c higher than last week.\nllogs Receipt",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026241_18820302_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.821,
+    0.889,
+    0.947,
+    0.998
+   ],
+   "ocr_hint": "Uev handle and prices paid.\nIt and 87 Ona esse sv. An burn, M. Tj\nsrWde-,,r; ktufii\n.kJ!. Alalia.....\nUfnAA, nuimmirum, .",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

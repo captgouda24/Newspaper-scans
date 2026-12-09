@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85038119_18850806e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5283,
+   "ocr_real_words": 0.908,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.902,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_echo_ver01:data:sn85038119:00237282656:1885080601:0337"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8208,
+   "ocr_real_words": 0.885,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.87,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_echo_ver01:data:sn85038119:00237282656:1885080601:0338"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 9505,
+   "ocr_real_words": 0.844,
+   "ocr_clean": 0.932,
+   "ocr_digits": 0.058,
+   "ocr_q": 0.803,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_echo_ver01:data:sn85038119:00237282656:1885080601:0339"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6478,
+   "ocr_real_words": 0.801,
+   "ocr_clean": 0.917,
+   "ocr_digits": 0.107,
+   "ocr_q": 0.75,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_echo_ver01:data:sn85038119:00237282656:1885080601:0340"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038119_18850806_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.829,
+    0.873,
+    0.941,
+    0.986
+   ],
+   "ocr_hint": "JBST Highest Prices paid for\nCountry Produce.\nBSiRemeniber Ihe placr (wo\ndoors west of Roller's corner.\nApril 9, 1SS5 3ni",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038119_18850806_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.524,
+    0.505,
+    0.639,
+    0.713
+   ],
+   "ocr_hint": "FLOUR-rFancy, a 5i.LJJ;f niI,5L\"-0 5V.il.\nWHEAT Xo. J ro.i. ssS-jAi; So. i, W j59oo\nCOrtN So. 2 mixed. Mjn9 ,C; 'o. I wliite,\nSO 3($ic.\nOATS No. 3 mlxol. 25(J23",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85026241_18821102e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7007,
+   "ocr_real_words": 0.823,
+   "ocr_clean": 0.94,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.791,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775277:1882110201:0062"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8284,
+   "ocr_real_words": 0.833,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.11,
+   "ocr_q": 0.812,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775277:1882110201:0063"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7705,
+   "ocr_real_words": 0.843,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.829,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775277:1882110201:0064"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6308,
+   "ocr_real_words": 0.645,
+   "ocr_clean": 0.876,
+   "ocr_digits": 0.077,
+   "ocr_q": 0.577,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775277:1882110201:0065"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026241_18821102_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.653,
+    0.682,
+    0.851,
+    0.799
+   ],
+   "ocr_hint": "Feed.. 1 .i :....-......M-,.. .26 001\nOats... flfi D3\nCorn.., Itw Wa\nBeef... \"TT\"' rr.' 392 85\nHogs..\"...' 25 001\nf alaad-m:b cows .. ..r r,.-rry ,JwAJw,H'- . 2",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026241_18821102_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.654,
+    0.491,
+    0.836,
+    0.608
+   ],
+   "ocr_hint": "Coal., . ..;..-.. 630 22\nCorn ....t. -339 97\nOaul ........ 53 34\nApples. 23 40\nPotatoes . 116 31\nFloqr abd feed..... 753 87\nHogs'. .. 367 40\nCattle...... ......",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

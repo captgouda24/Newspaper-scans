@@ -1,0 +1,136 @@
+{
+ "issue": "ML_sn85030221_18820202e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 12886,
+   "ocr_real_words": 0.908,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.911,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030221:00212473005:1882020201:0343"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 14709,
+   "ocr_real_words": 0.916,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.923,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030221:00212473005:1882020201:0344"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 11223,
+   "ocr_real_words": 0.883,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.882,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030221:00212473005:1882020201:0345"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9569,
+   "ocr_real_words": 0.893,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.889,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030221:00212473005:1882020201:0346"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85030221_18820202_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.227,
+    0.204,
+    0.336,
+    0.323
+   ],
+   "ocr_hint": "duced produced iu this slate in 1881.\nLast year 353,249 acres of Kansas land\nwere planted iu millet .and Hungarian,\n53,130 acres iu timothy meadow, 17,500\nin cl",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85030221_18820202_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.874,
+    0.405,
+    0.984,
+    0.612
+   ],
+   "ocr_hint": "light hogs; market Arm cons dcring quality ;\nstrong; 5 cents higher; range from is 50 to\n0 70; bulk of talc, which were mostly liKht\nhog-s, S OOiaO S3. Cattle R",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85030221_18820202_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.693,
+    0.512,
+    0.798,
+    0.603
+   ],
+   "ocr_hint": "Fat hogs, per 100 Ibt. wholesale. 5 S&fe5 M)\nFat steers. 4 Uii'A 00\nFat cows. . . \" .-. 5 OUfcl 75\nFat sheep, \" . . j 3 45",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85030221_18820202_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.771,
+    0.244,
+    0.923,
+    0.425
+   ],
+   "ocr_hint": "COUNTRY PRODUCE\nOUK MOTTO :\nBKST GOODS AT BOTTOM PIUCES\nAND WARRANTED TO\nPLEASE.\nEMPORIA. KANSAS.\nCorner of 4th Avenue and Commercial St.\nA full assortment of\nS",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

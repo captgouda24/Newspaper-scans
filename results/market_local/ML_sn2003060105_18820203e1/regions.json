@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn2003060105_18820203e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7308,
+   "ocr_real_words": 0.951,
+   "ocr_clean": 0.999,
+   "ocr_digits": 0.008,
+   "ocr_q": 0.97,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_detroit_ver02:data:sn2003060105:00296023553:1882020301:0129"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5363,
+   "ocr_real_words": 0.829,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.812,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_detroit_ver02:data:sn2003060105:00296023553:1882020301:0130"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5970,
+   "ocr_real_words": 0.834,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.073,
+   "ocr_q": 0.816,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_detroit_ver02:data:sn2003060105:00296023553:1882020301:0131"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7956,
+   "ocr_real_words": 0.84,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.839,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_detroit_ver02:data:sn2003060105:00296023553:1882020301:0132"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn2003060105_18820203_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.185,
+    0.029,
+    0.356,
+    0.141
+   ],
+   "ocr_hint": "M.Riir.TH. Wheat. $1.27; corn. liOcts. We arc\nper baket ; outs, 40 els. ; barley. $1 50 to horn, tor\n$1.70 per i cut ma ; clover si i d. $4.70 for\nprime; buy. $",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn2003060105_18820203_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.334,
+    0.723,
+    0.464,
+    0.813
+   ],
+   "ocr_hint": "DEPJROIT MARKETS\nBecelpta of wheat during tbe past week",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn2003060105_18820203_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.444,
+    0.026,
+    0.582,
+    0.163
+   ],
+   "ocr_hint": "Sheep were very dull, with prices for common\n4060o lower than last week; good stack 25\n30c lower. Hogs were sold at an advance of\n25c.\nsteeis extra, per cwt $5 ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

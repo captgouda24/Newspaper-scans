@@ -1,0 +1,211 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn2003060105_18820203e1",
+ "pages_checked": [
+  3,
+  4
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.19,
+    0.07,
+    0.32,
+    0.11
+   ],
+   "distant": false,
+   "heading": "MARKETS.",
+   "market_place": "Owosso",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": null,
+     "price_text": "$1.27",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Corn",
+     "grade_text": null,
+     "price_text": "30 cts.",
+     "per_text": "per basket",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Oats",
+     "grade_text": null,
+     "price_text": "40 cts.",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Barley",
+     "grade_text": null,
+     "price_text": "$1.50 to $1.70",
+     "per_text": "per centum",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Clover seed",
+     "grade_text": "prime",
+     "price_text": "$4.70",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Hay",
+     "grade_text": null,
+     "price_text": "$10",
+     "per_text": "per ton",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Pork",
+     "grade_text": null,
+     "price_text": "$7.25 to $7.50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Beef",
+     "grade_text": "by the side",
+     "price_text": "4 to 6 cts.",
+     "per_text": "per lb.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Chickens",
+     "grade_text": null,
+     "price_text": "6 to 8 cts.",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Turkeys",
+     "grade_text": null,
+     "price_text": "9 to 10 cts.",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Owosso",
+    "state": "MI",
+    "lat": 42.998485,
+    "lon": -84.170633,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.45,
+    0.06,
+    0.58,
+    0.13
+   ],
+   "distant": true,
+   "heading": "CATTLE / SHEEP / HOGS (stock report, heading cut off, apparently continuing the Detroit live stock market)",
+   "market_place": "Detroit",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Detroit",
+    "state": "MI",
+    "lat": 42.331427,
+    "lon": -83.0457538,
+    "miles": 73.4,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.33,
+    0.76,
+    0.46,
+    0.92
+   ],
+   "distant": true,
+   "heading": "DETROIT MARKETS.",
+   "market_place": "Detroit",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Detroit",
+    "state": "MI",
+    "lat": 42.331427,
+    "lon": -83.0457538,
+    "miles": 73.4,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.33,
+    0.92,
+    0.46,
+    0.96
+   ],
+   "distant": true,
+   "heading": "Detroit Live Stock Market.",
+   "market_place": "Detroit",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Detroit",
+    "state": "MI",
+    "lat": 42.331427,
+    "lon": -83.0457538,
+    "miles": 73.4,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 3,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Image 2's stock report has no town printed in the visible part; it is assumed to continue the Detroit Live Stock Market from image 3. The ISSUE block lists no near cities, so Detroit is treated as distant."
+}

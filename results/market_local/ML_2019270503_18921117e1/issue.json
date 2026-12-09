@@ -1,0 +1,137 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_2019270503_18921117e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.0,
+    0.4,
+    0.14,
+    0.46
+   ],
+   "distant": true,
+   "heading": "MARKEDS-TIDENDE",
+   "market_place": "Chicago",
+   "date_text": "14. November",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 560.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.0,
+    0.46,
+    0.14,
+    0.53
+   ],
+   "distant": true,
+   "heading": "Omaha",
+   "market_place": "Omaha",
+   "date_text": "14. November",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Omaha",
+    "state": "NE",
+    "lat": 41.2586096,
+    "lon": -95.937792,
+    "miles": 130.6,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.0,
+    0.53,
+    0.14,
+    0.61
+   ],
+   "distant": false,
+   "heading": "Dannebrog",
+   "market_place": "Dannebrog",
+   "date_text": "16. November",
+   "source_text": null,
+   "note": "cut off at left edge; commodities not visible",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Brought/unknown",
+     "grade_text": null,
+     "price_text": "40@48 Cts",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Brought/unknown",
+     "grade_text": null,
+     "price_text": "20@21 Cts",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Brought/unknown",
+     "grade_text": null,
+     "price_text": "4.[5]0@4.65",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Smør",
+     "grade_text": null,
+     "price_text": "18 Cts",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Dannebrog",
+    "state": "NE",
+    "lat": 41.214337,
+    "lon": -98.45145,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Market column on page 1 is cut at the left edge; the printed text is too small in the overview to read reliably. No other market reports found on pages 2-8."
+}
