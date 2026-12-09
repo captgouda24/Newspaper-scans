@@ -1,0 +1,90 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn87076872_18870303e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4
+ ],
+ "reports": [
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.25,
+    0.91,
+    0.43,
+    0.99
+   ],
+   "distant": false,
+   "heading": "Marktbericht.",
+   "market_place": "New Bremen",
+   "date_text": "März 3, 1887",
+   "source_text": null,
+   "note": "Prices too small to read; rows not transcribed",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Weizen",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "New Bremen",
+    "state": "OH",
+    "lat": 40.393023,
+    "lon": -84.37667,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.55,
+    0.91,
+    0.68,
+    0.99
+   ],
+   "distant": false,
+   "heading": "Minster Marktbericht.",
+   "market_place": "Minster",
+   "date_text": "März 3, 1887",
+   "source_text": null,
+   "note": "Prices too small to read; rows not transcribed",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Eier",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "New Bremen",
+    "state": "OH",
+    "lat": 40.393023,
+    "lon": -84.37667,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 4 has two small market tables at the bottom. The resolution is too low to read the commodities and prices reliably, and the bboxes are approximate."
+}

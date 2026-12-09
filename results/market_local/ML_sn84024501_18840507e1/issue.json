@@ -1,0 +1,133 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84024501_18840507e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4
+ ],
+ "reports": [
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.21,
+    0.55,
+    0.29,
+    0.74
+   ],
+   "distant": true,
+   "heading": "Markeds-Berelninger. Chicago, 5te Mai 1884.",
+   "market_place": "Chicago",
+   "date_text": "5te Mai 1884",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 233.2,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.21,
+    0.74,
+    0.29,
+    0.8
+   ],
+   "distant": true,
+   "heading": "Milwaukee, 5te Mai 1884.",
+   "market_place": "Milwaukee",
+   "date_text": "5te Mai 1884",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Milwaukee",
+    "state": "WI",
+    "lat": 43.0389025,
+    "lon": -87.9064736,
+    "miles": 196.4,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.21,
+    0.8,
+    0.29,
+    0.87
+   ],
+   "distant": false,
+   "heading": "St. Paul, 5te Mai, 1884.",
+   "market_place": "St. Paul",
+   "date_text": "5te Mai, 1884",
+   "source_text": null,
+   "note": "Print too small to read the prices",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Hvede",
+     "grade_text": "No. 1 hard",
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Majs",
+     "grade_text": "No. 2",
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Havre",
+     "grade_text": "No. 2",
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Byg",
+     "grade_text": "No. 2",
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Saint Paul",
+    "state": "MN",
+    "lat": 44.9444101,
+    "lon": -93.0932742,
+    "miles": 130.6,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 1 Norwegian-language market column. The St. Paul prices are illegible at this resolution and the rows above are only placeholders. The bboxes are estimates."
+}

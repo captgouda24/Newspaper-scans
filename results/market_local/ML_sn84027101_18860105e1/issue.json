@@ -1,0 +1,48 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84027101_18860105e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.58,
+    0.74,
+    0.76,
+    0.8
+   ],
+   "distant": true,
+   "heading": "Chicago Marktbericht (Per Telegraph)",
+   "market_place": "Chicago",
+   "date_text": "4. Jan. 1886",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 161.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 8 has a Dubuque \"Marktbericht. Preise für den Großverkauf\" dated 4 Jan 1886, but its price figures are too small to read in the scan. It is left out because no row can be given without guessing. The \"Quittungen\" list of subscriber payments is not a market report."
+}

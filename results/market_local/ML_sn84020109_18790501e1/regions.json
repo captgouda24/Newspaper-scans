@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn84020109_18790501e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6264,
+   "ocr_real_words": 0.845,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.822,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237285190:1879050101:0605"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7441,
+   "ocr_real_words": 0.929,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.935,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237285190:1879050101:0606"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 6304,
+   "ocr_real_words": 0.903,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.893,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237285190:1879050101:0607"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7545,
+   "ocr_real_words": 0.767,
+   "ocr_clean": 0.918,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.719,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237285190:1879050101:0608"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020109_18790501_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.133,
+    0.363,
+    0.264,
+    0.517
+   ],
+   "ocr_hint": "Country produce taken in exchange\nfor goods at the Grocery and Provi Provi-ion -\nion Provi-ion store of T. L. Jones.\nGo and see the new Norwegan\nplows, all cast",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020109_18790501_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.815,
+    0.849,
+    0.949,
+    0.968
+   ],
+   "ocr_hint": "Apples, dried.... 31 Peach es........ ..33\nBarley 43 Potatoes, Irish , -80\nBeans, castor.. A6\nBeans, v.-bite.....l\"U potatoes. sw8atr.o\n! UntfcwheaT .52 20 Salt",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020109_18790501_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.817,
+    0.53,
+    0.949,
+    0.702
+   ],
+   "ocr_hint": "THE HKOW2JVII,l4E MARKETS.\nnoon, the timu of going t praws.\nCORRBCTED BY B. 31. 15ATLKY, STOCK OS.VI.im\nSteers, fair to ckoiee. 8 5i tdu\nCows,, fat 2 1\nOJtAiy M",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

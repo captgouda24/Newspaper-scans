@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn96076998_18850305e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3987,
+   "ocr_real_words": 0.832,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.818,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_douglas_ver01:data:sn96076998:00415669240:1885030501:0065"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9601,
+   "ocr_real_words": 0.885,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.887,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_douglas_ver01:data:sn96076998:00415669240:1885030501:0066"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8203,
+   "ocr_real_words": 0.949,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.961,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_douglas_ver01:data:sn96076998:00415669240:1885030501:0067"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4285,
+   "ocr_real_words": 0.865,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.058,
+   "ocr_q": 0.855,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_douglas_ver01:data:sn96076998:00415669240:1885030501:0068"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn96076998_18850305_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.293,
+    0.675,
+    0.437,
+    1
+   ],
+   "ocr_hint": "quired. required. THE MARKET.'.\nBekvxs 10.50 IV 6.75\nHoos 6.00 1 6.2J\nWheat No. 1 White .87 l4 .88'$\nNo. 3 Red Wva S .89\nCobn No. a .61 .63\nOats White 99 at .4t",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn96076998_18850305_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.059,
+    0.141,
+    0.195,
+    0.274
+   ],
+   "ocr_hint": "B lokwheat Flour, par hundred pouud, f3,W.\nt-m beef. per barrel, U 00.\nKttra mj pork, per barrel, 15 00.\nK -ftned lard, per pound, 10 cent.\nH iiu, muar cured, p",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

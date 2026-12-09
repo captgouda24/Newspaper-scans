@@ -1,0 +1,148 @@
+{
+ "issue": "ML_sn88077272_18781205e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10842,
+   "ocr_real_words": 0.608,
+   "ocr_clean": 0.884,
+   "ocr_digits": 0.066,
+   "ocr_q": 0.549,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027236:1878120501:0211"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4823,
+   "ocr_real_words": 0.722,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.704,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027236:1878120501:0212"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5949,
+   "ocr_real_words": 0.455,
+   "ocr_clean": 0.837,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.389,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027236:1878120501:0213"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 8,
+   "ocr_words": 10669,
+   "ocr_real_words": 0.857,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.843,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027236:1878120501:0214"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88077272_18781205_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.039,
+    0.061,
+    0.161,
+    0.179
+   ],
+   "ocr_hint": "Oats 16 cents. . v j\nCorn 22 cents. , k 7\"v , t '\n\"Wheat 80 cents. - T 5\n' Wear thick shoes. . f '\nHen. fruit Is too high, ., ;, ; . j '7\nHogs from $2.25 to $2.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88077272_18781205_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.822,
+    0.552,
+    0.921,
+    0.652
+   ],
+   "ocr_hint": "PRODUCE 7\nW. W. JEFFERSON",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88077272_18781205_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.489,
+    0.533,
+    0.619,
+    0.728
+   ],
+   "ocr_hint": "No. 2, Sue. ; No. g, 46c. Oats, good to prime are\nat 2224c, good to prime white at 2 j2ic.,on\nand ka2c. more from store. Barley, Nb. 2 fall\nheld at $1 051 10. N",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88077272_18781205_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.497,
+    0.659,
+    0.625,
+    0.958
+   ],
+   "ocr_hint": "extra, .15 958 to. Grain Wheat, 70c. 81\nBve, 58c. Barley, SI 10(31 li. corn,\nOats, 273Hc Mess pork, new, 17 ;Sa7\nLard, prime steam, 6.2064c Cotton, 9g!rKc. proc",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn88077272_18781205_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.72,
+    0.804,
+    0.845,
+    0.979
+   ],
+   "ocr_hint": "LEADING MARKETS\nIU IUB\nMade and In tne. New Deniffhs constantly.\nBest work and lowest price.\ntat St, opp. WaUka St. toU.\nBOSTON TRANSCRIPT\nDAILY and WEEKLY, QUA",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
