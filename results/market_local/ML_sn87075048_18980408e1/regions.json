@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn87075048_18980408e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6440,
+   "ocr_real_words": 0.899,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.902,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_delta_ver01:data:sn87075048:00237282565:1898040801:0157"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 5480,
+   "ocr_real_words": 0.808,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.786,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_delta_ver01:data:sn87075048:00237282565:1898040801:0158"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5872,
+   "ocr_real_words": 0.73,
+   "ocr_clean": 0.938,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.7,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_delta_ver01:data:sn87075048:00237282565:1898040801:0159"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6153,
+   "ocr_real_words": 0.742,
+   "ocr_clean": 0.911,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.691,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_delta_ver01:data:sn87075048:00237282565:1898040801:0160"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87075048_18980408_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.814,
+    0.015,
+    0.955,
+    0.167
+   ],
+   "ocr_hint": "LOGAN MARKETS.\nCorrected weoklr by tulco I otiman.\nWMOMmAMJ MAlifciiT,\nTim In?\nVpiili'B, iihw, ocr til , .,. ( to ro\niriiit'usi tiHlvtppi Imix..\nJnuifjtK, Jumnl",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87075048_18980408_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.816,
+    0.348,
+    1,
+    0.602
+   ],
+   "ocr_hint": "Corrected weekly by O. C, VJc'ico.\nCoeonnuts 7aio\nWuln us, Krrennbks.pcrlu .. . ao\nCiuilornlu, p, rib , jg\nIIiiiIIs. lnriro ,,. ,. 10\nMediums, pr lb ., ..5j 2\nr",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

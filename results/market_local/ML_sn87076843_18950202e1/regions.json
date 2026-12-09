@@ -1,0 +1,104 @@
+{
+ "issue": "ML_sn87076843_18950202e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282784:1895020201:0406"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282784:1895020201:0407"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282784:1895020201:0408"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282784:1895020201:0409"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282784:1895020201:0410"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282784:1895020201:0411"
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 5,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282784:1895020201:0412"
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282784:1895020201:0413"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18950202_e1_s07",
+   "page_seq": 7,
+   "box": [
+    0.333,
+    0.678,
+    0.496,
+    0.983
+   ],
+   "ocr_hint": "FLOUR '...!...$ 2 00 J$4 15\nWHEAT No. 2 rod winter 57'f DO\nNo. 1, Northern...., 67H44 08\nCORN Na2,.j ....!.. ., 48 ffj 48S\nOATS No.2 k.... 3J! 34W CHEESE Stato ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076843_18950202_e1_s07",
+   "page_seq": 7,
+   "box": [
+    0.631,
+    0.351,
+    0.793,
+    0.515
+   ],
+   "ocr_hint": "but they produce enormously. Had I\nplanted a few acres more of his oats,\nwheat, corn, potatoes, grass and clover\nseeds, I would havo had to double the\ncapacity ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
