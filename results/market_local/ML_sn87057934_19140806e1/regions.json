@@ -1,0 +1,164 @@
+{
+ "issue": "ML_sn87057934_19140806e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3144,
+   "ocr_real_words": 0.845,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.824,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_kutcher_ver01:data:sn87057934:00415622703:1914080601:0392"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4371,
+   "ocr_real_words": 0.949,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.955,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_kutcher_ver01:data:sn87057934:00415622703:1914080601:0393"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3487,
+   "ocr_real_words": 0.94,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.939,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_kutcher_ver01:data:sn87057934:00415622703:1914080601:0394"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2133,
+   "ocr_real_words": 0.856,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.842,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_kutcher_ver01:data:sn87057934:00415622703:1914080601:0395"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1771,
+   "ocr_real_words": 0.871,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.861,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_kutcher_ver01:data:sn87057934:00415622703:1914080601:0396"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4657,
+   "ocr_real_words": 0.958,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.963,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_kutcher_ver01:data:sn87057934:00415622703:1914080601:0397"
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3022,
+   "ocr_real_words": 0.96,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.003,
+   "ocr_q": 0.971,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_kutcher_ver01:data:sn87057934:00415622703:1914080601:0398"
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 1670,
+   "ocr_real_words": 0.873,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.856,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_kutcher_ver01:data:sn87057934:00415622703:1914080601:0399"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87057934_19140806_e1_s08",
+   "page_seq": 8,
+   "box": [
+    0.667,
+    0.027,
+    0.917,
+    0.125
+   ],
+   "ocr_hint": "Exira Produce Co.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
