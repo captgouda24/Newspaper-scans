@@ -1,0 +1,131 @@
+{
+ "issue": "ML_2010270509_18810602e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10122,
+   "ocr_real_words": 0.931,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.942,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5251,
+   "ocr_real_words": 0.928,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.931,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7068,
+   "ocr_real_words": 0.9,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.056,
+   "ocr_q": 0.879,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 9189,
+   "ocr_real_words": 0.881,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.872,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "2010270509_18810602_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.732,
+    0.215,
+    0.937,
+    0.305
+   ],
+   "ocr_hint": "Country Produce, Hides, Pets and Furs",
+   "distant_hint": false
+  },
+  {
+   "page_id": "2010270509_18810602_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.037,
+    0.485,
+    0.165,
+    0.626
+   ],
+   "ocr_hint": "WEEKLY MARKET REPORT.\nWheat.^.....f 75\nFlour per 100 lbs. 8 OQa 4 00\nMeal per 100 lbs..... 1 *>D\nBarley per 50 11m.. 40\n*kys per 60 lbs...:.. 40\near per 75 lbs.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "2010270509_18810602_e1_s04",
+    "box": [
+     0.73,
+     0.01,
+     0.853,
+     0.194
+    ],
+    "ocr_hint": "THE MARKETS.\nHEW YORK.\nNo. 2 Winter.1 27 I 1 88\nBkktxs\u2014Choice Graded Steers.8 80 A 8 88\n. Cows end Heifers.8 00 ft 4 60\nMedium to Fsir. 6 38 A 8 88\nGood to Choi",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
