@@ -63,8 +63,33 @@ def test_tiers():
     assert r("Cleveland", "sn83035174")["tier"] == "terminal"          # Ashland: 54 mi
     assert r("Toledo", "sn87058333")["tier"] == "home"                 # Toledo, Iowa paper
     assert r("Liverpool", "sn83035174")["tier"] == "terminal"
-    o = r("Orford", "sn87058333")
-    assert o["tier"] == "unknown" and o["place"] == "Orford" and o["miles"] is None
+    o = r("Orford", "sn87058333")                  # Montour, Iowa, "originally called Orford" (GNIS variant)
+    assert (o["place"], o["state"], o["tier"]) == ("Montour", "IA", "nearby")
+    o = r("Adams township", "sn87058308")
+    assert o["tier"] == "unknown" and o["place"] == "Adams township" and o["miles"] is None
+
+
+def test_old_names_and_spellings():
+    r = lambda mp, lccn: mpl.resolve(mp, lccn, L=lk())
+    h = r("New Lexington", "sn85038158")          # Hillsboro, O.: Highland, O. (GNIS variant), not Preble Co. (62 mi)
+    assert (h["place"], h["state"], h["miles"]) == ("Highland", "OH", 9.9)
+    assert r("Lynchburg", "sn85038158")["state"] == "OH"
+    assert r("Mechanicstown", "sn84026688")["place"] == "Thurmont"          # renamed 1894
+    assert r("Brockway Centre", "sn2006060001")["tier"] == "home"           # override: Yale, Mich.
+    assert r("Ste. Genevieve", "sn87052181")["tier"] == "home"
+    assert r("Warren Ohio", "sn84028385")["tier"] == "home"
+    assert r("Washington C. H., Ohio", "sn85038145")["tier"] == "home"
+    assert r("Dickinson county", "sn84029386")["tier"] == "home"             # the paper's own county
+    assert r("Wichita Union Stock Yards", "sn82014635")["tier"] == "home"
+    assert r("Union Stock Yards", "sn82014635")["place"] == "Chicago"
+    assert r("Pittsburg", "sn84028490")["place"] == "Pittsburgh"            # Canton, O.
+    assert r("Pittsburg", "sn83040340")["state"] == "KS"                    # Iola, Kan.: Pittsburg, Kan.
+    assert r("St. Joe", "sn82016014")["place"] == "Saint Joseph"            # Topeka
+    assert r("Calumet", "sn96076998")["state"] == "MI"                      # in-state namesake preferred
+    assert r("London, Madison Co., O.", "sn84028385")["state"] == "OH"
+    assert r("Kansas City, Mo.", "sn83040340")["state"] == "MO"
+    assert r("Western Nebraska", "2023271005")["tier"] == "unknown"
+    assert r("Concord", "sn84022552")["place"] == "Concord"                 # a variant only 2x closer does not win
 
 
 def test_near_wire():

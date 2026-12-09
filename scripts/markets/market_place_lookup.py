@@ -46,6 +46,12 @@ NAMESAKE_MI = 5           # a non-terminal namesake this close beats the termina
                           # a state is printed (then NEARBY_MI); Baltimore, Ohio 9 mi from Lancaster stays Baltimore, Md.
 TERMINAL_NEAR_MI = 30      # a terminal market this close to the paper is its local market (St. Joseph for White Cloud)
 GAZ = "data/national/gazetteer_gnis_us.csv.gz"
+VARIANTS = "data/national/gazetteer_gnis_variants.csv.gz"   # GNIS variant (old) names of those places
+OVERRIDES = "data/ref/market_place_overrides.csv"           # hand-verified places of printed names, per paper or state
+VARIANT_MI = 25           # a place this close known under the printed name as a variant (old) name beats a current
+                          # namesake farther than VARIANT_MI and twice as far: "New Lexington" for Hillsboro, O. is
+                          # Highland, O. (10 mi; GNIS variant), not New Lexington, Preble Co. (62 mi)
+HIST = re.compile(r"\s*\(historical\)\s*$", re.I)
 
 STATES = {"AL": "Alabama", "AZ": "Arizona", "AR": "Arkansas", "CA": "California", "CO": "Colorado",
           "CT": "Connecticut", "DE": "Delaware", "DC": "District of Columbia", "FL": "Florida", "GA": "Georgia",
@@ -67,7 +73,9 @@ OLD = {"ala": "AL", "ark": "AR", "cal": "CA", "colo": "CO", "col": "CO", "conn":
        "penn": "PA", "ri": "RI", "sc": "SC", "sd": "SD", "tenn": "TN", "tex": "TX", "vt": "VT", "va": "VA",
        "wash": "WA", "wva": "WV", "wis": "WI", "wisc": "WI", "wyo": "WY"}
 OWN_WORDS = {"", "home", "local", "thiscity", "city", "ourcity", "thisplace", "thistown", "town", "here", "street",
-             "homemarket", "localmarket", "retail", "wholesale"}
+             "homemarket", "localmarket", "retail", "wholesale", "this", "thislocality", "locality", "thismarket",
+             "thisregion", "vicinity", "townofpublication"}
+OWN_PREFIX = ("notprinted", "papersowntown", "townofpublication")   # reader notes for an unnamed home market
 # terminal markets outside the gazetteer's coverage (name -> label); always terminal
 FOREIGN = {"liverpool": "Liverpool", "london": "London", "glasgow": "Glasgow", "antwerp": "Antwerp",
            "havre": "Havre", "hamburg": "Hamburg", "amsterdam": "Amsterdam", "berlin": "Berlin", "paris": "Paris",
@@ -80,12 +88,25 @@ ALIAS = {"brighton": ("boston", "MA"), "cambridge": ("boston", "MA"), "watertown
          "nationalstockyards": ("saint louis", "MO"), "bourbonstockyards": ("louisville", "KY"),
          "ny": ("new york", "NY"), "newyorkcity": ("new york", "NY"), "phila": ("philadelphia", "PA"),
          "cinti": ("cincinnati", "OH"), "cincinatti": ("cincinnati", "OH"), "balto": ("baltimore", "MD"),
-         "neworleans": ("new orleans", "LA"), "stlouis": ("saint louis", "MO"), "kc": ("kansas city", "MO")}
+         "neworleans": ("new orleans", "LA"), "stlouis": ("saint louis", "MO"), "kc": ("kansas city", "MO"),
+         "southsaintjoseph": ("saint joseph", "MO"), "southsaintjoe": ("saint joseph", "MO")}
+# old or colloquial spellings of a market city, used unless a place of the printed spelling lies within NEARBY_MI
+# or in the paper's own state (Pittsburg, Kan. for an Iola paper): "Pittsburg" (the official spelling 1890-1911) is Pittsburgh, Pa.
+SPELL = {"pittsburg": ("pittsburgh", "PA", True), "saintjoe": ("saint joseph", "MO", False)}   # True: an in-state
+                          # namesake anywhere keeps the printed spelling (Pittsburg, Kan. for Kansas papers)
+IN_STATE_RATIO = 1.5      # no state printed: an in-state namesake at most this many times as far as a distant
+                          # out-of-state nearest one wins (Calumet, Mich. for Grayling, not Calumet, Ill.)
 
 
 def key(s):
     s = (s or "").lower()
+    s = re.sub(r"\bste\b\.?", "sainte ", s)                  # Ste. Genevieve = GNIS Sainte Genevieve
     s = re.sub(r"\bst\b\.?|\bst\.", "saint ", s)
+    s = re.sub(r"\bcentre\b", "center", s)                    # Brockway Centre / Center
+    s = re.sub(r"\bm['\u2019]\s*(?=[a-z])", "mc", s)              # M'Connelsville = McConnelsville
+    s = re.sub(r"\bc\.\s*h\b\.?", "court house", s)             # Washington C. H.
+    s = re.sub(r"^\s*so\.\s*", "south ", s)                     # So. Omaha
+    s = re.sub(r"^\s*up?\.\s*", "upper ", s)                    # U. Sandusky, Up. Sandusky
     s = re.sub(r"\bft\b\.?", "fort ", s)
     s = re.sub(r"\bmt\b\.?", "mount ", s)
     return re.sub(r"[^a-z]", "", s)
@@ -107,13 +128,34 @@ def _read(rel):
 class Lookup:
     def __init__(self):
         self.gaz = collections.defaultdict(list)          # key(name) -> [(state, lat, lon, name, county)]
+        byid = {}
         for r in csv.DictReader(io.TextIOWrapper(gzip.GzipFile(fileobj=io.BytesIO(_read(GAZ))), encoding="utf-8")):
-            self.gaz[key(r["name"])].append((r["state"], float(r["lat"]), float(r["lon"]), r["name"], r["county"]))
+            nm = HIST.sub("", r["name"])                   # "Sicily (historical)": a vanished place, matched by name
+            g = (r["state"], float(r["lat"]), float(r["lon"]), nm, r["county"])
+            self.gaz[key(nm)].append(g)
+            byid[r["gnis_id"]] = g
+        self.var = collections.defaultdict(list)          # key(variant name) -> [gazetteer entry (current name)]
+        try:
+            raw = _read(VARIANTS)
+        except (OSError, subprocess.CalledProcessError):
+            raw = None
+        if raw:
+            for r in csv.DictReader(io.TextIOWrapper(gzip.GzipFile(fileobj=io.BytesIO(raw)), encoding="utf-8")):
+                g = byid.get(r["gnis_id"])
+                k = key(HIST.sub("", r["variant"]))
+                if g and k and k != key(g[3]) and g not in self.var[k]:
+                    self.var[k].append(g)
+        self.overrides = {}                                # (lccn or state, key(printed)) -> (state, lat, lon, name, county)
+        ov = os.path.join(ROOT, OVERRIDES)
+        if os.path.exists(ov):
+            for r in csv.DictReader(open(ov, encoding="utf-8")):
+                self.overrides[(r["lccn_or_state"].strip(), key(r["printed"]))] = (
+                    r["state"], float(r["lat"]), float(r["lon"]), r["place"], r["county"])
         self.papers = {}
         for r in csv.DictReader(open(os.path.join(ROOT, "data/raw/ca_titles.csv"), encoding="utf-8")):
             try:
                 self.papers[r["lccn"]] = dict(town=r["city"], state=ABBR.get(r["state"].lower()),
-                                              ll=(float(r["lat"]), float(r["lon"])))
+                                              ll=(float(r["lat"]), float(r["lon"])), county=r.get("county") or "")
             except ValueError:
                 pass
         fx = os.path.join(ROOT, "data/ref/ca_title_coord_fixes.csv")
@@ -143,12 +185,17 @@ class Lookup:
             code = OLD.get(st) or ABBR.get(m.group(2).strip(" .").lower()) or (st.upper() if st.upper() in STATES else None)
             if code:
                 return m.group(1).strip(" .,"), code
+        m = re.match(r"^(.+?)\s+(%s)$" % "|".join(sorted(map(re.escape, ABBR), key=len, reverse=True)), s, re.I)
+        if m and not re.match(r"(?i)^(west|east|north|south|new|central|middle|upper|lower)", m.group(1)):  # "Warren Ohio",
+                                                                               # not "Western Nebraska"
+            return m.group(1).strip(" .,"), ABBR[m.group(2).lower()]
         return s, None
 
     def classify(self, market_place, lccn, heading=None):
         """one printed market name, or a list of them ("Kansas City; Chicago; St. Louis", as some readers merged
         reports): a list is local if any part is local, else the first part's class"""
         mp = re.sub(r"\([^)]*\)", " ", market_place or "").strip()
+        mp = re.sub(r",\s*[A-Z][\w.' ]*?\s+(Co\.?|County)(?=\s*(,|$))", "", mp)   # "London, Madison Co., O."
         parts = [x.strip() for x in re.split(r";|,| and |&", mp) if x.strip()]
         merged = []                                  # "St. Joseph, Mo." : glue a printed state onto its town
         for x in parts:
@@ -184,7 +231,14 @@ class Lookup:
             k2 = key(self.split_state(heading)[0])
             if k2 in self.terminals or k2 in FOREIGN or k2 in ALIAS:
                 name, k = heading, k2
+        m = re.match(r"^(.+?)(unionstockyards?|stockyards?)$", k)
+        if m and k not in ALIAS:                    # "Wichita Union Stock Yards" -> Wichita
+            k = m.group(1)
         out = dict(market=market_place, name=name, state=st, paper=lccn, paper_town=(p or {}).get("town"))
+        if p and k.endswith("county") and key(p.get("county")) == k[:-6] and (st is None or st == p["state"]):
+            return dict(out, cls="own", miles=0.0)      # "Dickinson County" in the Abilene paper: its county's market
+        if k.startswith(OWN_PREFIX):
+            return dict(out, cls="own", miles=0.0)
         if k in OWN_WORDS or (p and self.own_town(k, p)) and (st is None or st == p["state"]):
             return dict(out, cls="own", miles=0.0)
         if k in FOREIGN and st is None:
@@ -193,20 +247,40 @@ class Lookup:
             k, st = key(ALIAS[k][0]), None       # e.g. Brighton (cattle) -> Boston, unless a Brighton is nearby
         if not p:
             return dict(out, cls="unknown", why="paper not in ca_titles")
+        if k in SPELL and (st is None or st == SPELL[k][1]) and not self._near_same_name(k, p, st, radius=NEARBY_MI) \
+                and not (SPELL[k][2] and st is None and any(g[0] == p["state"] for g in self.gaz.get(k, []))):
+            k, st = key(SPELL[k][0]), SPELL[k][1]
         if k in self.terminals and (st is None or any(t[0] == st for t in self.terminals[k])):
             near = self._near_same_name(k, p, st, nonterminal=True, radius=NEARBY_MI if st else NAMESAKE_MI)
             tdist = min(miles(p["ll"], t[1:3]) for t in self.terminals[k])
             if tdist > TERMINAL_NEAR_MI and near:
                 return self._by_distance(out, near, p)
             return self._terminal(out, k, p)
+        ov = self.overrides.get((lccn, k)) or self.overrides.get((p["state"], k))
+        if ov and (st is None or st == ov[0]):
+            return dict(self._by_distance(out, ov, p), source="override")
         cands = [g for g in self.gaz.get(k, []) if st is None or g[0] == st]
         if not cands and k.endswith("city") and len(k) > 6:      # "Tama City" is GNIS "Tama"
             cands = [g for g in self.gaz.get(k[:-4], []) if st is None or g[0] == st]
+        vc = [g for g in self.var.get(k, []) if st is None or g[0] == st]
+        v = min(vc, key=lambda g: miles(p["ll"], g[1:3])) if vc else None
+        dv = miles(p["ll"], v[1:3]) if v else None
         if not cands:
+            if v and dv <= NEARBY_MI:                    # known only under an old name: a variant close by
+                return dict(self._by_distance(out, v, p), source="variant")
             return dict(out, cls="unknown", miles=None)
         g = min(cands, key=lambda g: miles(p["ll"], g[1:3]))
+        dg = miles(p["ll"], g[1:3])
+        if v and dv <= VARIANT_MI and dg > VARIANT_MI and dg > 2 * dv:
+            return dict(self._by_distance(out, v, p), source="variant")
+        if st is None and p["state"] and g[0] != p["state"] and dg > NEARBY_MI:
+            ins = [c for c in cands if c[0] == p["state"]]
+            if ins:
+                g2 = min(ins, key=lambda c: miles(p["ll"], c[1:3]))
+                if miles(p["ll"], g2[1:3]) <= IN_STATE_RATIO * dg:
+                    return dict(self._by_distance(out, g2, p), source="in-state")
         if st is None and miles(p["ll"], g[1:3]) > FAR_MI:
-            # a small town of that name far away: most likely a local place GNIS lacks (Orford, Iowa)
+            # a small town of that name far away: most likely a local place GNIS lacks
             return dict(out, cls="unknown", match=f"{g[3]}, {g[0]} (nearest)", miles=round(miles(p["ll"], g[1:3]), 1))
         return self._by_distance(out, g, p)
 
@@ -218,7 +292,8 @@ class Lookup:
         return min(c, key=lambda g: miles(p["ll"], g[1:3])) if c else None
 
     def _terminal(self, out, k, p):
-        t = min(self.terminals[k], key=lambda t: miles(p["ll"], t[1:3])) if p else self.terminals[k][0]
+        ts = [t for t in self.terminals[k] if t[0] == out.get("state")] or self.terminals[k]   # Kansas City, Mo.
+        t = min(ts, key=lambda t: miles(p["ll"], t[1:3])) if p else ts[0]
         d = miles(p["ll"], t[1:3]) if p else None
         cls = "terminal_near" if d is not None and d <= TERMINAL_NEAR_MI else "terminal"
         if d is not None and d <= 3:
@@ -228,7 +303,7 @@ class Lookup:
     def _by_distance(self, out, g, p):
         d = miles(p["ll"], g[1:3])
         cls = "own" if d <= 3 else "local" if d <= LOCAL_MI else "nearby" if d <= NEARBY_MI else "distant"
-        return dict(out, cls=cls, match=f"{g[3]}, {g[0]} ({g[4]} Co.)", miles=round(d, 1))
+        return dict(out, cls=cls, match=f"{g[3]}, {g[0]} ({g[4]} Co.)", miles=round(d, 1), ll=(g[1], g[2]))
 
 
 def is_local(cls):
@@ -336,7 +411,7 @@ def resolve(market_place, lccn, heading=None, L=None):
     m = c.get("match") or ""
     name, st, ll = None, None, (None, None)
     mm = re.match(r"^(.*?), ([A-Z]{2})\b", m)
-    if c["cls"] == "unknown":                 # keep the printed name: a place the gazetteer lacks (Orford, Iowa)
+    if c["cls"] == "unknown":                 # keep the printed name: a place the gazetteer lacks ("Adams township")
         name, st = (c.get("name") or "").strip() or None, c.get("state")
     elif c["cls"] == "own":
         p = L.papers.get(lccn) or {}
@@ -344,7 +419,9 @@ def resolve(market_place, lccn, heading=None, L=None):
     elif mm:
         name, st = mm.group(1).strip().title(), mm.group(2)
         cand = [g for g in L.gaz.get(key(mm.group(1)), []) if g[0] == st]
-        if cand:
+        if c.get("ll"):                       # the place classify() chose (a variant name or an override too)
+            ll = c["ll"]
+        elif cand:
             p = L.papers.get(lccn)
             g = min(cand, key=lambda g: miles(p["ll"], g[1:3])) if p else cand[0]
             ll = (g[1], g[2])

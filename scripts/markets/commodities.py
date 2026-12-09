@@ -392,7 +392,7 @@ def place_of(market_place, lccn, heading):
 
 def place_key(pl, market_place, lccn):
     """the series key of a market place: 'Saint Joseph, MO'; a place the lookup could not place keeps its printed
-    name and the paper ('? Orford [sn87058333]'), so unplaced names never merge across papers"""
+    name and the paper ('? Adams township [sn87058308]'), so unplaced names never merge across papers"""
     if pl.get("place") and pl.get("tier") != "unknown":
         return f"{pl['place']}, {pl['state']}" if pl.get("state") else pl["place"]
     return f"? {(market_place or '').strip() or 'home'} [{lccn}]"
