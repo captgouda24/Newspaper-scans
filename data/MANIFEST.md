@@ -174,3 +174,10 @@ GitHub: https://github.com/captgouda24/Newspaper-scans (public since 2026-12-05)
 - **Result (finished 2026-12-08):** 937 issues, 7,279 pages screened, 0 pages failed, $12.67 of Haiku; 67 of 240 decades had a local page (high/medium confidence) and are reopened: foreign-language 21 of 33, ordinary 45 of 150, non-commercial 1 of 57; 11 more issues had only low-confidence local pages (not reopened).
 - **Size / checksum:** `rescreen_issues.jsonl` 1.07 MB, sha256 `1fadd555501ad060`; `reopen.json` 9 KB, sha256 `db88d2bdcb99ce31` (at the commit that finished the run).
 - **Location:** this repository, branch `claude/screen-fixes`.
+
+## Analysis panel of market_local prices (2026-12-09)
+| File | Size | SHA-256 (16) | What | Branch |
+|---|---|---|---|---|
+| `output/analysis_panel/rows.parquet` | 10M | `5235dd6dd017da24` | Every first-reading market_local price row (366,717 rows, 13,311 issues, 435 papers, 1870-1922) from queue-state `d9b77572`: `commodities.py flatten` + `price_repair.py --all-rows` (main `36f0078a`, benchmarks from claude/rail-price-regs `313b4755`), plus `analysis_default` and paper state/city/title (`code/finalize.py`). Our output. | claude/analysis-panel |
+| `output/analysis_panel/panel.csv.gz` | 3.3M | `8edc0227038d288a` | `commodities.py panel`: 329,402 place-date quotes (identical quotes printed by several papers merged), 666 places. | claude/analysis-panel |
+| `output/analysis_panel/rows_summary.json` | 5K | n/a | Counts by schema, product, place tier, decade, state, repair outcome, side. | claude/analysis-panel |
