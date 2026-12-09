@@ -1,0 +1,118 @@
+{
+ "issue": "ML_sn84027398_18750701e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7444,
+   "ocr_real_words": 0.89,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.877,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7402,
+   "ocr_real_words": 0.82,
+   "ocr_clean": 0.922,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.773,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6323,
+   "ocr_real_words": 0.885,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.868,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7660,
+   "ocr_real_words": 0.759,
+   "ocr_clean": 0.914,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.708,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027398_18750701_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.293,
+    0.104,
+    0.359,
+    0.209
+   ],
+   "ocr_hint": "Meat Markets\nKEPT BY",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027398_18750701_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.832,
+    0.395,
+    0.962,
+    0.494
+   ],
+   "ocr_hint": "potatoes to the acre, or 3o bushels\nof corn, or 25 bushels of barley, or\n20 bushels of wheat. And that land\nis worth from $125 to $200 per acre,",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027398_18750701_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.396,
+    0.649,
+    0.589,
+    0.75
+   ],
+   "ocr_hint": "Timothy RyTimothy seed \"J 0\nJ'lcur, at retail, per sack t.\"0\nCom lueal, 50\nButter 15\nKirits w\nPotatoes 80 I. (toiiisiilie |*|t",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
