@@ -1,0 +1,883 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn82016014_19090615e1",
+ "pages_checked": [
+  4,
+  10
+ ],
+ "reports": [
+  {
+   "page_seq": 10,
+   "bbox": [
+    0.695,
+    0.217,
+    0.825,
+    0.319
+   ],
+   "distant": true,
+   "heading": null,
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": null,
+   "note": "Opening lines of report are outside the image; market place inferred from the report.",
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 463.7,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 10,
+   "bbox": [
+    0.695,
+    0.319,
+    0.825,
+    0.384
+   ],
+   "distant": true,
+   "heading": "Kansas City Live Stock Market.",
+   "market_place": "Kansas City, Mo.",
+   "date_text": "June 15",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Kansas City",
+    "state": "KS",
+    "lat": 39.1141708,
+    "lon": -94.627457,
+    "miles": 56.1,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 10,
+   "bbox": [
+    0.695,
+    0.389,
+    0.825,
+    0.558
+   ],
+   "distant": true,
+   "heading": "Kansas City Live Stock Sales.",
+   "market_place": "Kansas City",
+   "date_text": "June 15",
+   "source_text": "Clay Robinson & Co.",
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Kansas City",
+    "state": "KS",
+    "lat": 39.1141708,
+    "lon": -94.627457,
+    "miles": 56.1,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 10,
+   "bbox": [
+    0.415,
+    0.694,
+    0.565,
+    0.897
+   ],
+   "distant": true,
+   "heading": "TODAY'S MARKET REPORTS.",
+   "market_place": "Chicago",
+   "date_text": "June 15",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 463.7,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 10,
+   "bbox": [
+    0.415,
+    0.898,
+    0.565,
+    0.979
+   ],
+   "distant": true,
+   "heading": "Chicago Grain Market.",
+   "market_place": "Chicago",
+   "date_text": "June 15",
+   "source_text": "J. E. Gall",
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 463.7,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 10,
+   "bbox": [
+    0.81,
+    0.52,
+    0.95,
+    0.86
+   ],
+   "distant": false,
+   "heading": "Topeka Market.",
+   "market_place": "Topeka, Kan.",
+   "date_text": "June 15",
+   "source_text": "Chas. Wolff Packing Co.; The Continental Creamery Co.; Cope & Co.; Sam'l E. Lux",
+   "note": null,
+   "rows": [
+    {
+     "section": "HOGS",
+     "commodity_text": "Hogs",
+     "grade_text": "Mixed and butchers",
+     "price_text": "$7.00@7.35",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "HOGS",
+     "commodity_text": "Hogs",
+     "grade_text": "Heavy",
+     "price_text": "7.30@7.40",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "HOGS",
+     "commodity_text": "Hogs",
+     "grade_text": "Light",
+     "price_text": "6.85@7.25",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "CATTLE",
+     "commodity_text": "Cows",
+     "grade_text": "good",
+     "price_text": "$4.00@4.50",
+     "per_text": "per cwt.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "CATTLE",
+     "commodity_text": "Cows",
+     "grade_text": "medium",
+     "price_text": "3.00@3.75",
+     "per_text": "per cwt.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "CATTLE",
+     "commodity_text": "Heifers",
+     "grade_text": "good",
+     "price_text": "4.50@5.00",
+     "per_text": "per cwt.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "CATTLE",
+     "commodity_text": "Heifers",
+     "grade_text": "medium",
+     "price_text": "3.50@4.25",
+     "per_text": "per cwt.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "CATTLE",
+     "commodity_text": "Bulls",
+     "grade_text": "good",
+     "price_text": "3.25@3.75",
+     "per_text": "per cwt.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "CATTLE",
+     "commodity_text": "Bulls",
+     "grade_text": "medium",
+     "price_text": "2.50@3.00",
+     "per_text": "per cwt.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "CATTLE",
+     "commodity_text": "Calves",
+     "grade_text": "100 to 200 lbs.",
+     "price_text": "4.50@5.50",
+     "per_text": "per cwt.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "CATTLE",
+     "commodity_text": "Calves",
+     "grade_text": "over 200 lbs.",
+     "price_text": "3.50@4.50",
+     "per_text": "per cwt.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "BUTTER AND EGGS",
+     "commodity_text": "Chicago eggs",
+     "grade_text": null,
+     "price_text": "20c.",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "BUTTER AND EGGS",
+     "commodity_text": "N. Y. eggs",
+     "grade_text": "Fresh country",
+     "price_text": "21c.",
+     "per_text": "doz.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "BUTTER AND EGGS",
+     "commodity_text": "Creamery butter",
+     "grade_text": "Chicago",
+     "price_text": "26c.",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "BUTTER AND EGGS",
+     "commodity_text": "Creamery butter",
+     "grade_text": "N. Y.",
+     "price_text": "26½c.",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "BUTTER AND EGGS",
+     "commodity_text": "Elgin butter",
+     "grade_text": null,
+     "price_text": "26½c.",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "BUTTER AND EGGS; Wholesale prices",
+     "commodity_text": "Eggs",
+     "grade_text": "Fresh country",
+     "price_text": "17½c.",
+     "per_text": "doz.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "BUTTER AND EGGS; Wholesale prices",
+     "commodity_text": "Poultry",
+     "grade_text": "Hens, live weight",
+     "price_text": "11c.",
+     "per_text": "per lb.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "BUTTER AND EGGS; Wholesale prices",
+     "commodity_text": "Poultry",
+     "grade_text": "spring broilers, 1½ to 2 lbs.",
+     "price_text": "22c.",
+     "per_text": "per lb.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "BUTTER AND EGGS; Wholesale prices",
+     "commodity_text": "Poultry",
+     "grade_text": "course young roosters",
+     "price_text": "4c.",
+     "per_text": "per lb.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "BUTTER AND EGGS; Wholesale prices",
+     "commodity_text": "Butter",
+     "grade_text": "Fresh country roll",
+     "price_text": "18 to 20c",
+     "per_text": "per lb.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "BUTTER AND EGGS; Wholesale prices",
+     "commodity_text": "Butter",
+     "grade_text": "packing stock",
+     "price_text": "15c.",
+     "per_text": "per lb.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "WHOLESALE FRUIT AND PRODUCE",
+     "commodity_text": "Florida pineapples",
+     "grade_text": null,
+     "price_text": "$2.75",
+     "per_text": "per crate",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "WHOLESALE FRUIT AND PRODUCE",
+     "commodity_text": "Strawberries",
+     "grade_text": "Arkansas",
+     "price_text": "$2.50",
+     "per_text": "per crate",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "WHOLESALE FRUIT AND PRODUCE",
+     "commodity_text": "Honey",
+     "grade_text": null,
+     "price_text": "$3.25",
+     "per_text": "per case",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "WHOLESALE FRUIT AND PRODUCE",
+     "commodity_text": "Cabbage",
+     "grade_text": "California",
+     "price_text": "$2.25",
+     "per_text": "per crate",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "WHOLESALE FRUIT AND PRODUCE",
+     "commodity_text": "Crystal wax onions",
+     "grade_text": null,
+     "price_text": "$1.50",
+     "per_text": "per crate",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "WHOLESALE FRUIT AND PRODUCE",
+     "commodity_text": "Lemons",
+     "grade_text": "California",
+     "price_text": "$3.00@3.25",
+     "per_text": "per box",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "WHOLESALE FRUIT AND PRODUCE",
+     "commodity_text": "Oranges",
+     "grade_text": "Redlands Navel",
+     "price_text": "$2.75@3.75",
+     "per_text": "per box",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "WHOLESALE FRUIT AND PRODUCE",
+     "commodity_text": "Oranges",
+     "grade_text": "Redlands Mediterranean sweets",
+     "price_text": "$3.00",
+     "per_text": "per box",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "WHOLESALE FRUIT AND PRODUCE",
+     "commodity_text": "Bananas",
+     "grade_text": "Med. size bchs.",
+     "price_text": "$2.00@2.25",
+     "per_text": "per bch.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "WHOLESALE FRUIT AND PRODUCE",
+     "commodity_text": "Bananas",
+     "grade_text": "large bchs.",
+     "price_text": "$2.50@2.75",
+     "per_text": "per bch.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "WHOLESALE FRUIT AND PRODUCE",
+     "commodity_text": "Bananas",
+     "grade_text": null,
+     "price_text": "4c.",
+     "per_text": "per lb.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "WHOLESALE FRUIT AND PRODUCE",
+     "commodity_text": "Texas new beets",
+     "grade_text": null,
+     "price_text": "25c.",
+     "per_text": "per doz. bunches",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "WHOLESALE FRUIT AND PRODUCE",
+     "commodity_text": "Home grown radishes",
+     "grade_text": null,
+     "price_text": "17½c",
+     "per_text": "per doz. bunches",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "WHOLESALE FRUIT AND PRODUCE",
+     "commodity_text": "Home grown radishes",
+     "grade_text": null,
+     "price_text": "20c.",
+     "per_text": "per doz. bunches",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "WHOLESALE FRUIT AND PRODUCE",
+     "commodity_text": "Lettuce",
+     "grade_text": null,
+     "price_text": "40c.",
+     "per_text": "per basket",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "WHOLESALE FRUIT AND PRODUCE",
+     "commodity_text": "Green onions",
+     "grade_text": null,
+     "price_text": "25c.",
+     "per_text": "per doz.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "WHOLESALE FRUIT AND PRODUCE",
+     "commodity_text": "Spinach",
+     "grade_text": "Home grown",
+     "price_text": "60c.",
+     "per_text": "per bu.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "WHOLESALE FRUIT AND PRODUCE",
+     "commodity_text": "Minnesota rural potatoes",
+     "grade_text": null,
+     "price_text": "$1.20",
+     "per_text": "per bu.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "WHOLESALE FRUIT AND PRODUCE",
+     "commodity_text": "New potatoes",
+     "grade_text": null,
+     "price_text": "$1.50",
+     "per_text": "per bu.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "WHOLESALE FRUIT AND PRODUCE",
+     "commodity_text": "Texas cucumbers",
+     "grade_text": null,
+     "price_text": "$1.75",
+     "per_text": "per large box",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "WHOLESALE FRUIT AND PRODUCE",
+     "commodity_text": "Texas wax beans",
+     "grade_text": null,
+     "price_text": "85c.",
+     "per_text": "1-3 bu. box",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "WHOLESALE FRUIT AND PRODUCE",
+     "commodity_text": "Texas green beans",
+     "grade_text": null,
+     "price_text": "85c.",
+     "per_text": "1-3 bu. box",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "WHOLESALE FRUIT AND PRODUCE",
+     "commodity_text": "Peas",
+     "grade_text": null,
+     "price_text": "90c.",
+     "per_text": "1-3 bu. box",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "WHOLESALE FRUIT AND PRODUCE",
+     "commodity_text": "Asparagus",
+     "grade_text": null,
+     "price_text": "60c.",
+     "per_text": "per doz. bunches",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "WHOLESALE FRUIT AND PRODUCE",
+     "commodity_text": "Cheese",
+     "grade_text": "Wis. Y. A.",
+     "price_text": "16½c.",
+     "per_text": "per lb.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "WHOLESALE FRUIT AND PRODUCE",
+     "commodity_text": "Cheese",
+     "grade_text": "Limberger",
+     "price_text": "16½c.",
+     "per_text": "per lb.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "WHOLESALE FRUIT AND PRODUCE",
+     "commodity_text": "Cheese",
+     "grade_text": "Wis. Yellow",
+     "price_text": "16½c.",
+     "per_text": "per lb.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "WHOLESALE FRUIT AND PRODUCE",
+     "commodity_text": "Cheese",
+     "grade_text": "Block Swiss, domestic style",
+     "price_text": "16½c.",
+     "per_text": "lb.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "WHOLESALE FRUIT AND PRODUCE",
+     "commodity_text": "Cheese",
+     "grade_text": "Fish Bait, average, 20 lbs.",
+     "price_text": "6½c.",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "WHOLESALE FRUIT AND PRODUCE",
+     "commodity_text": "Cheese",
+     "grade_text": "New Wis. Brick",
+     "price_text": "16½c.",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Topeka",
+    "state": "KS",
+    "lat": 39.050976,
+    "lon": -95.670433,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 10,
+   "bbox": [
+    0.81,
+    0.86,
+    0.95,
+    0.93
+   ],
+   "distant": false,
+   "heading": "Topeka Hide Market.",
+   "market_place": "Topeka, Kan.",
+   "date_text": "June 15",
+   "source_text": "James C. Smith & Co.",
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Hides",
+     "grade_text": "No. 1 G. S. hides",
+     "price_text": "11½c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Hides",
+     "grade_text": "No. 2 G. S. hides",
+     "price_text": "10½c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Hides",
+     "grade_text": "side brands",
+     "price_text": "9½c flat",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Hides",
+     "grade_text": "glue hides",
+     "price_text": "5½c flat",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Hides",
+     "grade_text": "No. 1 G. S. bull hides",
+     "price_text": "9c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Hides",
+     "grade_text": "No. 2 G. S. bull hides",
+     "price_text": "8c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Hides",
+     "grade_text": "Deacons",
+     "price_text": "25c to 35c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Hides",
+     "grade_text": "slunks",
+     "price_text": "15c to 25c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Hides",
+     "grade_text": "No. 1 horse hides",
+     "price_text": "$2.50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Hides",
+     "grade_text": "No. 2 horse hides",
+     "price_text": "$1.50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Hides",
+     "grade_text": "No. 3 horse hides",
+     "price_text": "75c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Hides",
+     "grade_text": "dry flint butcher, heavies",
+     "price_text": "17c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Hides",
+     "grade_text": "dry flint fallen",
+     "price_text": "16c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Hides",
+     "grade_text": "dry flint lights",
+     "price_text": "17@18c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Hides",
+     "grade_text": "dry salts",
+     "price_text": "14c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Hides",
+     "grade_text": "dry culls",
+     "price_text": "11c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wool",
+     "grade_text": "Kansas clear medium combing and clothing (according to brightness)",
+     "price_text": "17@23c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wool",
+     "grade_text": "light fine",
+     "price_text": "14@17c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wool",
+     "grade_text": "heavy fine",
+     "price_text": "11@14c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Topeka",
+    "state": "KS",
+    "lat": 39.050976,
+    "lon": -95.670433,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 10,
+   "bbox": [
+    0.81,
+    0.94,
+    0.95,
+    0.97
+   ],
+   "distant": false,
+   "heading": "Grain Market.",
+   "market_place": "Topeka, Kan.",
+   "date_text": "June 15",
+   "source_text": "J. B. Billard",
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": "No. 2",
+     "price_text": "$1.25",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Corn",
+     "grade_text": null,
+     "price_text": "7[0]c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Topeka",
+    "state": "KS",
+    "lat": 39.050976,
+    "lon": -95.670433,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 4,
+  "pages_without_ocr": []
+ },
+ "notes": "Image 1 contains crop commentary rather than a market report. The opening of the livestock report in image 2 is outside the supplied view."
+}
