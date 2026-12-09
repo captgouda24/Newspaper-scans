@@ -1,0 +1,136 @@
+{
+ "issue": "ML_sn88077272_18840605e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9550,
+   "ocr_real_words": 0.914,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.923,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:0029602725A:1884060501:0415"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9278,
+   "ocr_real_words": 0.88,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.868,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:0029602725A:1884060501:0416"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6714,
+   "ocr_real_words": 0.902,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.9,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:0029602725A:1884060501:0417"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 5876,
+   "ocr_real_words": 0.823,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.06,
+   "ocr_q": 0.801,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:0029602725A:1884060501:0418"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88077272_18840605_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.509,
+    0.71,
+    0.633,
+    0.869
+   ],
+   "ocr_hint": "COUNTRY PRODUCE.\nTeachers' Examinations.\nTHE EXAMINERS of Preble Coun County, -\nSchool Building, in Eaton, hereufter,\nto examine teachers, on the 1st and 3d\nSat",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88077272_18840605_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.705,
+    0.882,
+    0.829,
+    0.989
+   ],
+   "ocr_hint": "PRODUCE\ntaken in exchange for groceries. Give\nme a call, and try my prices and goods.\nEaton, Dec. 20, '83-1 j",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88077272_18840605_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.507,
+    0.728,
+    0.739,
+    0.997
+   ],
+   "ocr_hint": "LIVE STOCK Cattle common- M tq, :; ;r,\nChoice butchers., 5 S3 & 6 ()\nHOG iS Common 25 5 00\nGood packers 5 15 o 5 50\nSHEEP jrood to choice 4 50 B 4 85\nn.OU It Fa",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn88077272_18840605_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.607,
+    0.714,
+    0.735,
+    0.808
+   ],
+   "ocr_hint": "LIVE STOCK Cattle common- M tq, :; ;r,\nChoice butchers., 5 S3 & 6 ()\nHOG iS Common 25 5 00\nGood packers 5 15 o 5 50\nSHEEP jrood to choice 4 50 B 4 85\nn.OU It Fa",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
