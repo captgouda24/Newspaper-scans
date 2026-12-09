@@ -1,0 +1,108 @@
+{
+ "issue": "ML_sn84022553_18800228e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6033,
+   "ocr_real_words": 0.886,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.897,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vtu:batch_vtu_kirby_ver02:data:sn84022553:00202197255:1880022801:0029"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7105,
+   "ocr_real_words": 0.872,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.874,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vtu:batch_vtu_kirby_ver02:data:sn84022553:00202197255:1880022801:0030"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6648,
+   "ocr_real_words": 0.9,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.911,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vtu:batch_vtu_kirby_ver02:data:sn84022553:00202197255:1880022801:0031"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5518,
+   "ocr_real_words": 0.879,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.885,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vtu:batch_vtu_kirby_ver02:data:sn84022553:00202197255:1880022801:0032"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84022553_18800228_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.051,
+    0.375,
+    0.171,
+    0.743
+   ],
+   "ocr_hint": "Country Produce,\nAND POULTRY,\n173 SOUTH MARKET STREET, - BOSTON.\nReferences-Edward Sands, President Traders'\nident President Faneuil Hall National Bank, BoBton ",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84022553_18800228_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.61,
+    0.271,
+    0.736,
+    0.426
+   ],
+   "ocr_hint": "Prloo of Market Beef-Cboloo $700 to T50i extra\nPrloo ot Store Cattle Worklnc Oxen, per pair,\n$20, $33, $90 1 Farrow Cowa $10 to $23 1 uney\nSwine Weitern (at, li",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}

@@ -1,0 +1,103 @@
+{
+ "issue": "ML_sn86054033_18990622e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9490,
+   "ocr_real_words": 0.484,
+   "ocr_clean": 0.889,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.439,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mohi:batch_mohi_flash_ver02:data:sn86054033:00294556333:1899062201:0116"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5804,
+   "ocr_real_words": 0.596,
+   "ocr_clean": 0.927,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.565,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mohi:batch_mohi_flash_ver02:data:sn86054033:00294556333:1899062201:0117"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5146,
+   "ocr_real_words": 0.638,
+   "ocr_clean": 0.927,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.604,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mohi:batch_mohi_flash_ver02:data:sn86054033:00294556333:1899062201:0118"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9479,
+   "ocr_real_words": 0.563,
+   "ocr_clean": 0.914,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.526,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mohi:batch_mohi_flash_ver02:data:sn86054033:00294556333:1899062201:0119"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn86054033_18990622_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.454,
+    0.834,
+    0.577,
+    0.963
+   ],
+   "ocr_hint": "Produce jMarket.\ntrtusst K\nOat M\nCom M\nKastr I M. MClvf9 W1M\nBar r toa tarn\ntrtb rvsutoas\nAt tats aosael\nj Itsssn i r tshel .. ..Tttr. -",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "page_filter": {
+  "usual_pages": [
+   3
+  ],
+  "dropped": 0,
+  "audit": true
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true
+ }
+}
