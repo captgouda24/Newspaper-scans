@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn88059319_18980201e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3210,
+   "ocr_real_words": 0.943,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.942,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_frawley_ver01:data:sn88059319:00415622855:1898020101:0036"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5331,
+   "ocr_real_words": 0.902,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.897,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_frawley_ver01:data:sn88059319:00415622855:1898020101:0037"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5672,
+   "ocr_real_words": 0.942,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.947,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_frawley_ver01:data:sn88059319:00415622855:1898020101:0038"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5952,
+   "ocr_real_words": 0.94,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.937,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_frawley_ver01:data:sn88059319:00415622855:1898020101:0039"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88059319_18980201_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.819,
+    0.022,
+    0.964,
+    0.235
+   ],
+   "ocr_hint": "C&ESCO MARKETS\nWheat\nTimothy Seed per bushel 80\u00ae 25\nLive Hogs\nBeef on foot\nChoice Creamery Butter ..17\u00ae\nUnsalted Butter\nMilk perewt\nNew Potatoes\nBeans\nSeveral G",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
