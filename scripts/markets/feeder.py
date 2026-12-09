@@ -25,7 +25,7 @@ How the coordinating Claude session uses it (from the repository root):
   3. To stop early: python3 scripts/markets/feeder.py stop   (stops claiming, releases unread issues, keeps running readers).
 State lives in work/market-feed/<name>/ in the repository (state.json, log.txt; not committed).
 """
-import argparse, collections, concurrent.futures, contextlib, datetime as dt, json, os, re, shutil, subprocess, sys, time
+import argparse, collections, concurrent.futures, contextlib, datetime as dt, json, os, random, re, shutil, subprocess, sys, time
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import prefetch_zooms  # noqa: E402  pre-fetched zooms and the compact reader prompt
@@ -1308,8 +1308,13 @@ def cmd_finish(a):
             save(d, s)
             queued = True
     if not queued:
-        r = q("done", "--who", a.who, "--id", a.id, "--results", entry["results"], "--items", str(rows),
-              "--tokens", str(a.tokens), "--notes", notes)
+        for attempt in range(4):
+            r = q("done", "--who", a.who, "--id", a.id, "--results", entry["results"], "--items", str(rows),
+                  "--tokens", str(a.tokens), "--notes", notes)
+            if r.returncode == 0 or ("Push failed" not in (r.stdout or "") + (r.stderr or "") and r.returncode != 124):
+                break
+            # the queue branch was busy (others kept pushing first): contention, not an error; wait and retry
+            time.sleep(random.uniform(10, 30) * (attempt + 1))
         if r.returncode != 0:
             sys.exit(f"done failed:\n{r.stdout[-500:]}{r.stderr[-500:]}")
         with locked(d):

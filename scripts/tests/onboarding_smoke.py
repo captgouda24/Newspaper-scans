@@ -23,6 +23,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 # this checkout's own versions of these files go into the test "GitHub" copy (so uncommitted fixes are tested)
 OVERLAY = ["scripts/queue.py", "scripts/doctor.py", "scripts/loc_rate.py", "scripts/tests/onboarding_smoke.py",
+           "scripts/markets/feeder.py", "scripts/lanes.py", "scripts/disk_guard.py",
            "README.md", "COLLABORATE.md", "AGENTS.md", "GEMINI.md", "scripts/region/rail_vs_papers.py",
            "scripts/region/shocks.py", "scripts/ads/recall/07_portal_ocr_vs_loc.py",
            "scripts/markets/local_test/fetch_rural.py", "scripts/markets/local_test/evalw.py",
@@ -441,7 +442,7 @@ def t_codex_solo_cycle(sb):
     r = py(c, e, "scripts/doctor.py", "--who", who, "--skip-network")
     expect(r.returncode == 0 and last_line(r) == "READY", "doctor not READY for Codex with the right model", r)
     expect("engine: codex" in r.stdout and f'feeder.py solo --who "{who}"' in r.stdout
-           and "--engine codex --lanes 40" in r.stdout, "doctor did not give the Codex commands", r)
+           and "--engine codex --auto --every-week --lanes 40" in r.stdout, "doctor did not give the Codex commands", r)
     _solo_cycle(sb, c, e, who, url, a, b)
 
 

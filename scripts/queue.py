@@ -81,6 +81,37 @@ TRAILER = ("\n\nCo-Authored-By: Claude <noreply@anthropic.com>")
 PY = "py" if os.name == "nt" else "python3"     # the Python command to show people (Windows: the py launcher)
 PROJECT = "captgouda24/Newspaper-scans"
 LAST_PUSH_ERROR = ""                             # git's message when the last push was refused (see push_refusal_advice)
+LAST_PUSH_KIND = ""                              # why the last push_change failed: "auth", "conflict" or "contention"
+# a push that loses races (someone else pushed first: "non-fast-forward", "fetch first", "remote contains work that
+# you do not have") is retried, with a fresh fetch + rebase and a jittered, growing pause, until at least
+# PUSH_PATIENCE seconds have passed; only a refused login or permission ends it at once
+PUSH_PATIENCE = float(os.environ.get("QUEUE_PUSH_PATIENCE", "120"))
+AUTH_ERR_RE = re.compile(r"\b(403|401)\b|denied|not allowed|authenticat|could not read (Username|Password)|"
+                         r"permission|terminal prompts disabled|no credentials", re.I)
+CONTENTION_RE = re.compile(r"non-fast-forward|fetch first|rejected|remote contains work|updates were rejected|"
+                           r"cannot lock ref|failed to update ref|stale info|incorrect old value", re.I)
+
+
+def push_error_kind(err):
+    """'auth' (no permission or not logged in: retrying won't help), 'contention' (someone pushed first: fetch,
+    rebase and retry) or 'other' (network and the like: also worth retrying)."""
+    e = err or ""
+    if AUTH_ERR_RE.search(e):
+        return "auth"
+    if CONTENTION_RE.search(e):
+        return "contention"
+    return "other"
+
+
+def push_permission(cwd=None):
+    """(True, "") if this machine may push to the queue repository, else (False, git's message). Race-free: a dry-run
+    push of HEAD to a new, unused branch name can't be refused as non-fast-forward, but the server still checks the
+    login and write access (the receive-pack advertisement needs them)."""
+    probe = f"refs/heads/push-probe-{os.getpid()}-{random.randrange(10**6)}"
+    r = subprocess.run(["git", "push", "--dry-run", "--quiet", "origin", f"HEAD:{probe}"], cwd=str(cwd or WT),
+                       capture_output=True, text=True, stdin=subprocess.DEVNULL)
+    err = ((r.stderr or "") + (r.stdout or "")).strip()
+    return (r.returncode == 0, "" if r.returncode == 0 else err)
 
 
 def push_refusal_advice(err, who=None):
@@ -297,10 +328,16 @@ def _rebase_taking_upstream_summaries():
     return False
 
 
-def push_change(paths, message, retries=12):
-    """Commit `paths` and push; on rejection rebase and retry. Returns False if our change conflicts.
+def push_change(paths, message, retries=12, patience=None):
+    """Commit `paths` and push; on rejection rebase and retry. Returns False if our change conflicts, the push is
+    refused for lack of access (LAST_PUSH_KIND says which), or it kept losing races for `retries` tries and
+    `patience` seconds (default PUSH_PATIENCE).
     On a busy queue someone pushes every few seconds, so a retry must be quick: fetch, rebase (taking upstream's
-    summary files), push. After a few lost races a short random pause lets machines in step fall out of step."""
+    summary files), push. After a few lost races a random, growing pause lets machines in step fall out of step."""
+    global LAST_PUSH_KIND
+    LAST_PUSH_KIND = ""
+    t0 = time.time()
+    patience = PUSH_PATIENCE if patience is None else patience
     # a folder emptied by this change (e.g. the last wip/ claim) no longer exists and is not in the
     # index, so git would reject the whole pathspec; pass only paths git can still match
     tracked = set(subprocess.run(["git", "ls-files", "--", *paths], cwd=WT, capture_output=True,
@@ -316,7 +353,8 @@ def push_change(paths, message, retries=12):
     elif sh("git", "rev-list", "--count", f"origin/{BRANCH}..HEAD", check=False).stdout.strip() == "0":
         _mark_clean()
         return True       # nothing changed and nothing of ours unpushed
-    for n in range(retries):
+    n = 0
+    while n < retries or time.time() - t0 < patience:
         if claim_late():
             break       # a claim past its time limit: give up cleanly (sync below) rather than be killed mid-git
         pr = sh("git", "push", "--quiet", "origin", f"HEAD:{BRANCH}", check=False)
@@ -324,24 +362,27 @@ def push_change(paths, message, retries=12):
             _mark_clean()
             return True
         err = (pr.stderr or pr.stdout).strip()
-        if re.search(r"\b(403|401)\b|denied|not allowed|authenticat|could not read Username|permission", err, re.I):
+        if push_error_kind(err) == "auth":
             global LAST_PUSH_ERROR
-            LAST_PUSH_ERROR = err
+            LAST_PUSH_ERROR, LAST_PUSH_KIND = err, "auth"
             sys.stderr.write(f"git push to {BRANCH} was refused:\n{err[-600:]}\n")
             sync()
             return False      # access problem, not a race: retrying will not help
-        if n >= 3:
-            time.sleep(random.uniform(0, 1.5))
+        n += 1
+        if n >= 3:            # lost several races (or a network hiccup): a random, growing pause, at most 10 s
+            time.sleep(random.uniform(0, min(10.0, 0.4 * 2 ** (n - 3))))
         if sh("git", "fetch", "--quiet", "--depth", "50", "origin", BRANCH, check=False).returncode != 0:
             continue
         if not _rebase_taking_upstream_summaries():
             sh("git", "rebase", "--abort", check=False)
             sync()
+            LAST_PUSH_KIND = "conflict"
             return False
         if sh("git", "rev-list", "--count", f"origin/{BRANCH}..HEAD").stdout.strip() == "0":
             _mark_clean()
             return True       # nothing of ours left to push (the change was only summary files)
     sync()
+    LAST_PUSH_KIND = "contention"
     return False
 
 
@@ -1649,6 +1690,11 @@ def cmd_check(a):
     write_status()
     if push_change(["collaborators", "STATUS.md", "status.json", "progress.json"], f"queue: setup check by {a.who}"):
         print("ok      can push to the queue branch")
+    elif LAST_PUSH_KIND != "auth" and push_permission()[0]:
+        # others kept pushing first (or the network hiccuped): that is contention, not a setup problem
+        print("WARN    the queue branch was busy (other people pushing at the same moment), so the setup check's "
+              "record did not land this time. Your login and write access are fine: start working; the queue "
+              "commands retry by themselves.")
     else:
         ok = False
         print("FAILED  could not push to the queue branch.\n  " + push_refusal_advice(LAST_PUSH_ERROR, a.who))
