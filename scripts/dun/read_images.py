@@ -33,7 +33,10 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 READER = "sonnet-5.5 single-shot + opus fix"
-MODEL, FIX_MODEL, EFFORT = "sonnet", "opus", "low"
+MODEL, FIX_MODEL, EFFORT = os.environ.get("DUN_MODEL", "sonnet"), "opus", os.environ.get("DUN_EFFORT", "low")
+CONTEXT = os.environ.get("DUN_CONTEXT") == "1"     # 1: prepend scripts/dun/dun_context.md (purpose, layout, the key)
+SCALE = float(os.environ.get("DUN_SCALE", "1"))    # <1: send crops downscaled (image tokens scale with area)
+KEY_TABLE = ""
 MAXOUT = "64000"
 # the cost test's single-shot system prompt, unchanged
 SINGLE_SYS = ("You are a careful transcriber of historical newspaper and directory scans. Reply with the transcription "
@@ -62,7 +65,10 @@ NO_REALIGN = os.environ.get("DUN_NO_REALIGN") == "1"   # 1: old behaviour (every
 
 def dun_rules():
     t = (ROOT / "scripts" / "dun" / "dun_prompt.md").read_text(encoding="utf-8")
-    return EXTRA_RULES + re.sub(r"^\(Fetched by each task's setup command\. Subagents read only this file\.\)\n\n", "", t.split("\n", 2)[2]
+    ctx = ""
+    if CONTEXT:
+        ctx = (ROOT / "scripts" / "dun" / "dun_context.md").read_text(encoding="utf-8").replace("{KEY_TABLE}", KEY_TABLE)
+    return ctx + EXTRA_RULES + re.sub(r"^\(Fetched by each task's setup command\. Subagents read only this file\.\)\n\n", "", t.split("\n", 2)[2]
                   if t.startswith("# ") else t).strip()
 
 
@@ -92,8 +98,23 @@ def head_text(img, side, names):
 
 
 def image_block(p):
+    data = Path(p).read_bytes()
+    if SCALE < 1:
+        import io
+        from PIL import Image
+        im = Image.open(io.BytesIO(data))
+        im = im.resize((max(1, int(im.width * SCALE)), max(1, int(im.height * SCALE))), Image.LANCZOS)
+        b = io.BytesIO(); im.convert("RGB").save(b, "JPEG", quality=90); data = b.getvalue()
     return {"type": "image", "source": {"type": "base64", "media_type": "image/jpeg",
-                                        "data": base64.b64encode(Path(p).read_bytes()).decode()}}
+                                        "data": base64.b64encode(data).decode()}}
+
+
+def key_table(key):
+    out = []
+    for cap, creds in key.items():
+        cs = " ".join(dict.fromkeys(c for c in creds if c))
+        out.append(f"- {cap}: {cs}" if cap != "(credit only)" else f"- credit only (no capital code): {cs}")
+    return "\n".join(out)
 
 
 def read_content(crops_dir, img, side, names):
@@ -302,6 +323,8 @@ def main():
     C, R = W / "crops", W / "read"
     R.mkdir(parents=True, exist_ok=True)
     key_id, key = load_key(a.edition)
+    global KEY_TABLE
+    KEY_TABLE = key_table(key)
 
     units = []   # (img, side, [crop names])
     for img in a.images:
