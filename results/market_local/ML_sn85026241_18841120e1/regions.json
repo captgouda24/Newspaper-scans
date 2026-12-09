@@ -1,0 +1,99 @@
+{
+ "issue": "ML_sn85026241_18841120e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8290,
+   "ocr_real_words": 0.905,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.906,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775277:1884112001:0510"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7012,
+   "ocr_real_words": 0.879,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.876,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775277:1884112001:0511"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7133,
+   "ocr_real_words": 0.884,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.882,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775277:1884112001:0512"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7516,
+   "ocr_real_words": 0.831,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.141,
+   "ocr_q": 0.815,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775277:1884112001:0513"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026241_18841120_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.38,
+    0.837,
+    0.509,
+    0.986
+   ],
+   "ocr_hint": "Produce Markets,\nThe condition of Money, columns of Miscellan Miscellaneous -\neous Miscellaneous Reading, Poetry, a complete storv every\nI I. .. n n.l A I ... a",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

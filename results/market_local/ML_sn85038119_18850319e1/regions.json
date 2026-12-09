@@ -1,0 +1,111 @@
+{
+ "issue": "ML_sn85038119_18850319e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7688,
+   "ocr_real_words": 0.869,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.852,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_echo_ver01:data:sn85038119:00237282656:1885031901:0259"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 8293,
+   "ocr_real_words": 0.847,
+   "ocr_clean": 0.936,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.81,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_echo_ver01:data:sn85038119:00237282656:1885031901:0260"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6494,
+   "ocr_real_words": 0.88,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.865,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_echo_ver01:data:sn85038119:00237282656:1885031901:0261"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7912,
+   "ocr_real_words": 0.771,
+   "ocr_clean": 0.906,
+   "ocr_digits": 0.077,
+   "ocr_q": 0.714,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_echo_ver01:data:sn85038119:00237282656:1885031901:0262"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038119_18850319_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.626,
+    0.412,
+    0.739,
+    0.726
+   ],
+   "ocr_hint": "40 head of hogs, 260 00\n100 chickens, 20 00\n\" Total live stock, $1,269 50\n10 tons hay SO 00\n100 bushels wheat, -SO 00\n717 bus corn, rye & oats, 3SI 80\n100 bus p",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038119_18850319_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.625,
+    0.368,
+    0.739,
+    0.55
+   ],
+   "ocr_hint": "CwcnOfiTi, March 16. FLOUR Fancy, fi.003\nl.W; laimly, $J 10 1.8J.\nWHE.IT-.Vj. 2 red. s59c; No. 3. 7-1985\nCORN No t naied, 15itfl5,c; No 2 white.\n46 sc.\nRYE No. ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

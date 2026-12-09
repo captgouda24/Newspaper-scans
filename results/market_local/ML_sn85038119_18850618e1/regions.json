@@ -1,0 +1,111 @@
+{
+ "issue": "ML_sn85038119_18850618e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6476,
+   "ocr_real_words": 0.891,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.052,
+   "ocr_q": 0.882,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_echo_ver01:data:sn85038119:00237282656:1885061801:0312"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7113,
+   "ocr_real_words": 0.908,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.908,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_echo_ver01:data:sn85038119:00237282656:1885061801:0313"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 7445,
+   "ocr_real_words": 0.905,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.064,
+   "ocr_q": 0.89,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_echo_ver01:data:sn85038119:00237282656:1885061801:0314"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6013,
+   "ocr_real_words": 0.836,
+   "ocr_clean": 0.933,
+   "ocr_digits": 0.087,
+   "ocr_q": 0.797,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_echo_ver01:data:sn85038119:00237282656:1885061801:0315"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038119_18850618_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.526,
+    0.65,
+    0.64,
+    0.864
+   ],
+   "ocr_hint": "FLOUR -Fancy, ?-,tji0J; family, S4JU?\n.b5.\nWHEAT Xo. Sred. J1.0031.0I: No. 3, 92393c\nCOllN No. 2 mixed, i7isc; No. l wait\nS(S5bC.\nOATS -No. S mixed, SSSSo; No. ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038119_18850618_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.247,
+    0.214,
+    0.359,
+    0.327
+   ],
+   "ocr_hint": "Country Produce.\ndoor west of Roller's corner. jS Highest Prices paid for\nwsLRememher the nlace one\nD. A. MILLER.\nApril 9, 1SS6 3m",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

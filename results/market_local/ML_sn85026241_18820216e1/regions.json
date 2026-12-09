@@ -1,0 +1,111 @@
+{
+ "issue": "ML_sn85026241_18820216e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7982,
+   "ocr_real_words": 0.913,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.919,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775265:1882021601:0390"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 8666,
+   "ocr_real_words": 0.854,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.842,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775265:1882021601:0391"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9898,
+   "ocr_real_words": 0.897,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.9,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775265:1882021601:0392"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7976,
+   "ocr_real_words": 0.76,
+   "ocr_clean": 0.941,
+   "ocr_digits": 0.117,
+   "ocr_q": 0.73,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775265:1882021601:0393"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026241_18820216_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.482,
+    0.768,
+    0.616,
+    0.947
+   ],
+   "ocr_hint": "PRODUCE MARKETS.\nPhiladelphia.\nFeb. 13 Flour dull; Ohio family good\nBye flour quiet; pure $4 75a.\") 00. Wheat\ndull and lower; No. 2 red on track Si 33\nNo. 2 red",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85026241_18820216_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.596,
+    0.208,
+    0.727,
+    0.358
+   ],
+   "ocr_hint": "East Liberty Live Stock.\nFeb. 13 Cattle Recents 2,380 head.\nMarket active and prices 25c higher\nthan last week.\nHogs- Receipts 4.C00 head. Market\nslow; Philadel",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
