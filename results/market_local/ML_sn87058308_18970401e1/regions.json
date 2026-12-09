@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn87058308_18970401e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10152,
+   "ocr_real_words": 0.936,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.938,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_kyogre_ver01:data:sn87058308:00279529078:1897040101:0251"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9533,
+   "ocr_real_words": 0.911,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.915,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_kyogre_ver01:data:sn87058308:00279529078:1897040101:0252"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 11275,
+   "ocr_real_words": 0.908,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.907,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_kyogre_ver01:data:sn87058308:00279529078:1897040101:0253"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9661,
+   "ocr_real_words": 0.931,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.934,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_kyogre_ver01:data:sn87058308:00279529078:1897040101:0254"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87058308_18970401_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.77,
+    0.46,
+    0.938,
+    0.549
+   ],
+   "ocr_hint": "PRODUCE SHIPPERS.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87058308_18970401_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.407,
+    0.163,
+    0.579,
+    0.465
+   ],
+   "ocr_hint": "16V4@18c; No. 8 White, 17%@20c; No. 2, 17%c;\nNo. 2 White, 17%@20c.\nings, Screenings, $8.00@9.00 per ton; feed Barley, 23@\n24c; low grade malting, 25@26c; fair t",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

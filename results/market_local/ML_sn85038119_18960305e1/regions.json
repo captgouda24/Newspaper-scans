@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85038119_18960305e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5734,
+   "ocr_real_words": 0.867,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.851,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_echo_ver01:data:sn85038119:00237286406:1896030501:0151"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5191,
+   "ocr_real_words": 0.797,
+   "ocr_clean": 0.923,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.751,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_echo_ver01:data:sn85038119:00237286406:1896030501:0152"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5481,
+   "ocr_real_words": 0.807,
+   "ocr_clean": 0.935,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.77,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_echo_ver01:data:sn85038119:00237286406:1896030501:0153"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4079,
+   "ocr_real_words": 0.841,
+   "ocr_clean": 0.938,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.806,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_echo_ver01:data:sn85038119:00237286406:1896030501:0154"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038119_18960305_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.398,
+    0.315,
+    0.516,
+    0.432
+   ],
+   "ocr_hint": "Highest prices paid for\ncountry produce. Free de.\nlivery to all parts of the\ncity.\nGive rne a call and be con convinced. -",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038119_18960305_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.591,
+    0.894,
+    0.709,
+    1
+   ],
+   "ocr_hint": "Highest prices paid for\ncountry produce. Free de.\nlivery to all parts of the\ncity.\nGive me a call and be convinced,",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

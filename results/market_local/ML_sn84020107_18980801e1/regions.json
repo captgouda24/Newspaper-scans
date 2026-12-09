@@ -1,0 +1,64 @@
+{
+ "issue": "ML_sn84020107_18980801e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00517014977:1898080101:0456"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00517014977:1898080101:0457"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00517014977:1898080101:0458"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00517014977:1898080101:0459"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_18980801_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.691,
+    0.719,
+    0.827,
+    0.837
+   ],
+   "ocr_hint": "Dec... PorkDec... 9.47 9.57 9.43 9.37\nJuly..\nSept.. 9.35 9.47 9.35 9.47\ncare received at Chicago\u2014Today\u2014Wheat,\nKatlmate tomorrow\u2014Wheat, 335; corn, 760,\nttt, 456.",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

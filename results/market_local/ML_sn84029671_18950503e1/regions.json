@@ -1,0 +1,76 @@
+{
+ "issue": "ML_sn84029671_18950503e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_douglas_ver01:data:sn84029671:00212473285:1895050301:0454"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_douglas_ver01:data:sn84029671:00212473285:1895050301:0455"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_douglas_ver01:data:sn84029671:00212473285:1895050301:0456"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_douglas_ver01:data:sn84029671:00212473285:1895050301:0457"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84029671_18950503_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.669,
+    0.471,
+    0.904,
+    0.734
+   ],
+   "ocr_hint": "OATS No. S mixed 28 & X\nRYE No. 2. l& 6!\nFLOUR Patent, per sack 1 20 1 35\n- Fancy w j l w\nHAY Choice timothy... 60 W\nFancy prairie .... IB O v 00\nBRAN (sacked) ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84029671_18950503_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.695,
+    0.127,
+    0.943,
+    0.221
+   ],
+   "ocr_hint": "Highest Market Price Paid for Produce.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
