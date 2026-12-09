@@ -178,9 +178,9 @@ GitHub: https://github.com/captgouda24/Newspaper-scans (public since 2026-12-05)
 ## Analysis panel of market_local prices (2026-12-09)
 | File | Size | SHA-256 (16) | What | Branch |
 |---|---|---|---|---|
-| `output/analysis_panel/rows.parquet` | 10M | `5235dd6dd017da24` | Every first-reading market_local price row (366,717 rows, 13,311 issues, 435 papers, 1870-1922) from queue-state `d9b77572`: `commodities.py flatten` + `price_repair.py --all-rows` (main `36f0078a`, benchmarks from claude/rail-price-regs `313b4755`), plus `analysis_default` and paper state/city/title (`code/finalize.py`). Our output. | claude/analysis-panel |
-| `output/analysis_panel/panel.csv.gz` | 3.3M | `8edc0227038d288a` | `commodities.py panel`: 329,402 place-date quotes (identical quotes printed by several papers merged), 666 places. | claude/analysis-panel |
-| `output/analysis_panel/rows_summary.json` | 5K | n/a | Counts by schema, product, place tier, decade, state, repair outcome, side. | claude/analysis-panel |
+| `output/analysis_panel/rows.parquet` | 10M | `c2d6962ae368a1bd` | Every first-reading market_local price row (366,717 rows, 13,311 issues, 435 papers, 1870-1922) from queue-state `d9b77572`: `commodities.py flatten` + `price_repair.py --all-rows` (main `36f0078a`, benchmarks from claude/rail-price-regs `313b4755`), plus `analysis_default` and paper state/city/title (`code/finalize.py`). Our output. | claude/analysis-panel |
+| `output/analysis_panel/panel.csv.gz` | 3.3M | `57146c7d780b508f` | `commodities.py panel`: 329,402 place-date quotes (identical quotes printed by several papers merged), 666 places. | claude/analysis-panel |
+| `output/analysis_panel/rows_summary.json` (rebuilt 2026-12-09 with main d1c1f98b53: new analysis_default incl. unlabelled-list butter/eggs/potatoes, `side_labelled`; same queue-state d9b77572 input) | 5K | n/a | Counts by schema, product, place tier, decade, state, repair outcome, side. | claude/analysis-panel |
 | `output/analysis_panel/typos/` | 12M | n/a | Reader- and printer-typo analysis of the panel: first/check reading pairs, spike flags, leading-zero tests, compositor-error tests, cross-paper reprints, scripts in `code/`; see `notes/typos.md`. Our output. | claude/analysis-panel |
 
 ## Population and transport cost for the price panel (2026-12-09)

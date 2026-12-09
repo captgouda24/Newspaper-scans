@@ -31,13 +31,13 @@
   "lard": 6790,
   "sugar": 6747
  },
- "place_keys": 690,
+ "place_keys": 647,
  "rows_by_place_tier": {
-  "home": 334299,
-  "nearby": 11644,
-  "regional": 9267,
-  "unknown": 8605,
-  "terminal": 2902
+  "home": 342594,
+  "nearby": 11768,
+  "regional": 6466,
+  "terminal": 5020,
+  "unknown": 869
  },
  "year_min": 1870,
  "year_max": 1922,
@@ -172,8 +172,34 @@
   "NaN": 15592
  },
  "analysis_default": {
-  "0": 220384,
-  "1": 146333
+  "0": 207464,
+  "1": 159253
+ },
+ "side_labelled": {
+  "False": 226497,
+  "True": 140220
+ },
+ "analysis_default_labelled_only": 146333,
+ "analysis_default_report_goods": 12920,
+ "analysis_default_by_product_bep": {
+  "butter": {
+   "default": 8057,
+   "report_goods": 4937
+  },
+  "eggs": {
+   "default": 7572,
+   "report_goods": 4532
+  },
+  "potatoes": {
+   "default": 5358,
+   "report_goods": 3451
+  }
+ },
+ "default_x_labelled": {
+  "0/False": 115349,
+  "0/True": 92115,
+  "1/False": 111148,
+  "1/True": 48105
  },
  "report_goods_buy_rows": 37127,
  "drop_02_2": 2416,
@@ -262,6 +288,7 @@
   "check_price_text",
   "has_check_issue",
   "analysis_default",
+  "side_labelled",
   "paper_state",
   "paper_city",
   "paper_title"
