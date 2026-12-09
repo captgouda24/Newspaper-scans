@@ -1,0 +1,127 @@
+{
+ "issue": "ML_sn84028821_18710302e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8620,
+   "ocr_real_words": 0.884,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.864,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6751,
+   "ocr_real_words": 0.905,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.906,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 7215,
+   "ocr_real_words": 0.89,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.876,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6967,
+   "ocr_real_words": 0.804,
+   "ocr_clean": 0.942,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.773,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028821_18710302_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.446,
+    0.388,
+    0.564,
+    0.527
+   ],
+   "ocr_hint": "General Produce and Commission Merchante.\nMARCH 1st. 1871.\nFLOUR. V. bbl.. Retail. ... tsoa\nWHEAT, Xo. 1 bush., -, 1 aoal SO\nwheat; no. s, kcci, fi ousu, 1 ioa.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn84028821_18710302_e1_s03",
+    "box": [
+     0.446,
+     0.557,
+     0.564,
+     0.855
+    ],
+    "ocr_hint": "Cleveland Market.\nCLEVELAND. March 1st. 1871\nFLOUR White XX, country brands, J7,lBa8,00\nWHEAT So.1 Red Winter.!.:.-, . 1,33(81,38\nCORX Shelled tile\nOATS No. 1 S",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00435,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
