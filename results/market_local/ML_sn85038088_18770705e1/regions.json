@@ -1,0 +1,134 @@
+{
+ "issue": "ML_sn85038088_18770705e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9294,
+   "ocr_real_words": 0.944,
+   "ocr_clean": 0.996,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.96,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028897:1877070501:0216"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 7119,
+   "ocr_real_words": 0.853,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.172,
+   "ocr_q": 0.837,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028897:1877070501:0217"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7856,
+   "ocr_real_words": 0.754,
+   "ocr_clean": 0.891,
+   "ocr_digits": 0.056,
+   "ocr_q": 0.686,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028897:1877070501:0218"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 10720,
+   "ocr_real_words": 0.876,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.864,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028897:1877070501:0219"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038088_18770705_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.374,
+    0.336,
+    0.612,
+    0.476
+   ],
+   "ocr_hint": "THORNTII.I.E MARKETS.\nI'OKItKCTKI) iiV YOST. CKUVF. ti I\nPotatus ..\nWheat... l the-l tt! . highest market price in cash. All who!\nCri\nOats\nBeans , 7!-! i\nBatter",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn85038088_18770705_e1_s04",
+    "box": [
+     0.621,
+     0.499,
+     0.857,
+     0.809
+    ],
+    "ocr_hint": "CINCINNATI. Flour Patent. 1010 50: fancv.\n89 25(89 75: familr. 88 80(89: surinir. 8 25(38 75: extra.\n7 8oms 3ft; supertine, s out; low grades, SH,5 50.\nRye Flou",
+    "distant_cities": [
+     "cincinnati"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00537,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
