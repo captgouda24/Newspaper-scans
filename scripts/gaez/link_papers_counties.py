@@ -1,4 +1,4 @@
-"""Link newspapers (lccn) -> town -> historical county (AHCB version alive on 1 June of each year 1870-1922).
+"""Link newspapers (lccn) -> town -> historical county (AHCB version alive on 1 June of each year 1870-1925).
 
 Inputs: data/dun_near/paper_towns.csv (branch claude/dun-near-papers; pass its path), data/gaez/counties/*.
 Output: data/gaez/link/lccn_county_year.csv: lccn, town_key, town, town_state, lat, lon, year, county_id,

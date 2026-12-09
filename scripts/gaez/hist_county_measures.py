@@ -4,7 +4,7 @@ Outputs:
   data/gaez/panel/county_soil.csv          id, version, nccpi, nccpi_corn, nccpi_smallgrain, nccpi_soy, nccpi_cover
   data/gaez/panel/county_year_weather.csv.gz  year, id, version, growing-season (Apr-Sep) and annual nClimDiv weather
     gs_pcpn (in, Apr-Sep total), gs_tmax/gs_tmin/gs_tmpc (F, Apr-Sep mean), jja_pdsi (Jun-Aug mean),
-    jul_pdsi, ann_pcpn, gdd_approx (Apr-Sep sum over months of days*max(0, tmpc-50F)), 1895-1920
+    jul_pdsi, ann_pcpn, gdd_approx (Apr-Sep sum over months of days*max(0, tmpc-50F)), 1895-1925
 Usage: python3 scripts/gaez/hist_county_measures.py
 """
 import os
@@ -43,7 +43,7 @@ soil.to_csv("data/gaez/panel/county_soil.csv", index=False, float_format="%.4f")
 print("soil:", len(soil), "versions; low cover:", (soil.nccpi_cover < 0.9).sum())
 
 # --- weather (nClimDiv, 1895-1920)
-w = pd.read_csv("data/gaez/weather/nclimdiv_county_1895_1920.csv.gz", dtype={"fips": str})
+w = pd.read_csv("data/gaez/weather/nclimdiv_county_1895_1925.csv.gz", dtype={"fips": str})
 w = w.rename(columns={"fips": "modern_fips"})
 days = {4: 30, 5: 31, 6: 30, 7: 31, 8: 31, 9: 30}
 gs = w[w.month.between(4, 9)].copy()

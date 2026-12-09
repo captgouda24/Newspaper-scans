@@ -1,8 +1,8 @@
-"""Historical county polygons for KS NE IA OH MI MO, 1870-1922, from the Newberry Atlas of Historical County
+"""Historical county polygons for KS NE IA OH MI MO, 1870-1925, from the Newberry Atlas of Historical County
 Boundaries (AHCB; https://publications.newberry.org/ahcb/, free reuse with citation).
 
 Outputs (data/gaez/counties/):
-  ahcb_versions.gpkg   one polygon per county version (ID, VERSION) alive at any 1 June 1870-1922, EPSG:5070
+  ahcb_versions.gpkg   one polygon per county version (ID, VERSION) alive at any 1 June 1870-1925, EPSG:5070
   county_year.csv      year, state, id, version, name, fips, area_sqkm, cnty_type  (status on 1 June of each year)
 Usage: python3 scripts/gaez/ahcb_county_years.py <dir with {ST}_AtlasHCB.zip unzipped as {ST}/>
 """
@@ -10,7 +10,7 @@ import sys, os, glob
 import geopandas as gpd, pandas as pd
 
 STATES = ["KS", "NE", "IA", "OH", "MI", "MO"]
-YEARS = range(1870, 1923)
+YEARS = range(1870, 1926)
 src = sys.argv[1]
 out = "data/gaez/counties"
 os.makedirs(out, exist_ok=True)

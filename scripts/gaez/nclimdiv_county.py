@@ -1,7 +1,7 @@
-"""NOAA nClimDiv county monthly series (modern counties), 1895-1920, for KS NE IA OH MI MO.
+"""NOAA nClimDiv county monthly series (modern counties), 1895-1925, for KS NE IA OH MI MO.
 
 Source: https://www.ncei.noaa.gov/monitoring-content/data/us/climdiv/monthly/current/ (public domain).
-Writes data/gaez/weather/nclimdiv_county_1895_1920.csv.gz: fips, state, year, month, pcpn (in), tmax, tmin, tmpc (F),
+Writes data/gaez/weather/nclimdiv_county_1895_1925.csv.gz: fips, state, year, month, pcpn (in), tmax, tmin, tmpc (F),
 pdsi, phdi, pmdi, zndx. Usage: python3 scripts/gaez/nclimdiv_county.py <download dir>
 """
 import sys, os, re, gzip, urllib.request
@@ -23,7 +23,7 @@ for v in VARS:
     with open(p) as f:
         for line in f:
             st, cty, yr = line[0:2], line[2:5], int(line[7:11])
-            if st in NCDC and 1895 <= yr <= 1920:
+            if st in NCDC and 1895 <= yr <= 1925:
                 vals = [float(x) for x in line[11:].split()]
                 for m, x in enumerate(vals[:12], 1):
                     recs.append((FIPS[NCDC[st]] + cty, NCDC[st], yr, m, x))
@@ -32,5 +32,5 @@ for v in VARS:
     print(v, name, len(d))
 out = pd.concat(frames, axis=1).reset_index()
 os.makedirs("data/gaez/weather", exist_ok=True)
-out.to_csv("data/gaez/weather/nclimdiv_county_1895_1920.csv.gz", index=False)
+out.to_csv("data/gaez/weather/nclimdiv_county_1895_1925.csv.gz", index=False)
 print(out.shape, out.groupby("state").fips.nunique().to_dict())
