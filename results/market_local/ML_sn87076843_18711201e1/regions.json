@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn87076843_18711201e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9920,
+   "ocr_real_words": 0.904,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.915,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1871120101:0366"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2907,
+   "ocr_real_words": 0.959,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.966,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1871120101:0367"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10800,
+   "ocr_real_words": 0.841,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.821,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1871120101:0368"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 8801,
+   "ocr_real_words": 0.811,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.784,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1871120101:0369"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18711201_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.358,
+    0.665,
+    0.495,
+    0.812
+   ],
+   "ocr_hint": "CORRECTED WEEKLY BY GILBERT BEACH AND\nJAMES P. AVERILL.\nPERRYSBURG, November 30, 1871.\nWheat\",? bu. 1 2.'1 30 Flour \"fl hi .6 Ollfii-7\nCom y 100 lbs A.'xc olio ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn87076843_18711201_e1_s04",
+    "box": [
+     0.588,
+     0.247,
+     0.723,
+     0.631
+    ],
+    "ocr_hint": "THE MARKETS.\nNEW YORK, November 23, 1871.\nBEEF CATTLE. .tW. 00 ffl'J.tK)\nHOUS Live . 4..V) (( 5.1X1\n8HEF.P Live . 4.50 m 0.00\nCOTTON Middling .... .. .lH(d! AH\n",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}
