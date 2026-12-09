@@ -14,7 +14,7 @@ The fresh ChatGPT device sign-in resolved the HTTP 401. The headless probe and f
 | `gpt-5.6-luna_xhigh_single_r1` | 3 | 24/96 | 24/96 | 6 / 66 / 0 / 2 | 0.0 | unresolved | unresolved | unresolved | 240.3 |
 | `gpt-6-astra_high_single_r1` | 3 | 92/96 | 92/96 | 4 / 0 / 0 / 0 | 0.0 | unresolved | unresolved | unresolved | 42.9 |
 | `gpt-6-astra_low_single_r1` | 3 | 93/96 | 93/96 | 3 / 0 / 0 / 0 | 0.0 | unresolved | unresolved | unresolved | 30.8 |
-| `gpt-6-astra_medium_single_r1` | 3 | 92/96 | 92/96 | 4 / 0 / 0 / 0 | 0.0 | unresolved | unresolved | unresolved | 38.6 |
+| `gpt-6-astra_medium_single_r1` | 13 | 211/225 | 227/247 | 9 / 5 / 1 / 0 | 1.0 | unresolved | unresolved | unresolved | 26.0 |
 | `gpt-6-astra_xhigh_single_r1` | 3 | 93/96 | 93/96 | 2 / 1 / 1 / 0 | 0.0 | unresolved | unresolved | unresolved | 100.6 |
 | `gpt-6-luna_high_single_r1` | 3 | 61/96 | 61/96 | 9 / 26 / 0 / 1 | 0.0 | unresolved | unresolved | unresolved | 80.3 |
 | `gpt-6-luna_low_single_r1` | 3 | 85/96 | 85/96 | 11 / 0 / 19 / 0 | 0.0 | unresolved | unresolved | unresolved | 29.2 |
@@ -29,11 +29,11 @@ The fresh ChatGPT device sign-in resolved the HTTP 401. The headless probe and f
 | `gpt-6.1-sol_medium_single_r1` | 3 | 90/96 | 90/96 | 6 / 0 / 0 / 0 | 0.0 | unresolved | unresolved | unresolved | 35.0 |
 | `gpt-6.1-sol_xhigh_single_r1` | 3 | 93/96 | 93/96 | 2 / 1 / 1 / 0 | 0.0 | unresolved | unresolved | unresolved | 110.0 |
 | `gpt-6.1-terra_high_single_r1` | 3 | 93/96 | 93/96 | 3 / 0 / 0 / 0 | 0.0 | unresolved | unresolved | unresolved | 26.8 |
-| `gpt-6.1-terra_low_single_r1` | 3 | 92/96 | 92/96 | 3 / 1 / 1 / 0 | 0.0 | unresolved | unresolved | unresolved | 21.8 |
+| `gpt-6.1-terra_low_single_r1` | 13 | 212/225 | 234/247 | 7 / 6 / 1 / 0 | 0.0 | unresolved | unresolved | unresolved | 16.7 |
 | `gpt-6.1-terra_medium_single_r1` | 3 | 91/96 | 91/96 | 4 / 1 / 0 / 0 | 0.0 | unresolved | unresolved | unresolved | 23.2 |
 | `gpt-6.1-terra_xhigh_single_r1` | 3 | 91/96 | 91/96 | 4 / 1 / 0 / 0 | 0.0 | unresolved | unresolved | unresolved | 33.4 |
 | `gpt-6.2-astra_high_single_r1` | 3 | 94/96 | 94/96 | 1 / 1 / 0 / 0 | 0.0 | unresolved | unresolved | unresolved | 50.3 |
-| `gpt-6.2-astra_low_single_r1` | 3 | 94/96 | 94/96 | 2 / 0 / 0 / 0 | 0.0 | unresolved | unresolved | unresolved | 25.9 |
+| `gpt-6.2-astra_low_single_r1` | 13 | 211/225 | 225/247 | 9 / 5 / 1 / 0 | 0.0 | unresolved | unresolved | unresolved | 26.9 |
 | `gpt-6.2-astra_medium_single_r1` | 3 | 94/96 | 94/96 | 2 / 0 / 0 / 0 | 1.0 | unresolved | unresolved | unresolved | 28.2 |
 | `gpt-6.2-astra_xhigh_single_r1` | 3 | 93/96 | 93/96 | 2 / 1 / 0 / 0 | 0.0 | unresolved | unresolved | unresolved | 79.5 |
 | `gpt-6.2-sol_high_single_r1` | 3 | 93/96 | 93/96 | 2 / 1 / 0 / 0 | 0.0 | unresolved | unresolved | unresolved | 60.5 |
@@ -52,7 +52,7 @@ A separate scanning pipeline ran during the benchmark. If it used the same Codex
 | `gpt-5.6-luna_xhigh_single_r1` | 27848 | 3413 | 12971 | 11136 |
 | `gpt-6-astra_high_single_r1` | 18720 | 12288 | 1887 | 852 |
 | `gpt-6-astra_low_single_r1` | 18327 | 10581 | 1290 | 256 |
-| `gpt-6-astra_medium_single_r1` | 18721 | 13099 | 1411 | 384 |
+| `gpt-6-astra_medium_single_r1` | 18955 | 12849 | 982 | 269 |
 | `gpt-6-astra_xhigh_single_r1` | 18327 | 12288 | 4606 | 3575 |
 | `gpt-6-luna_high_single_r1` | 30888 | 16427 | 4124 | 2326 |
 | `gpt-6-luna_low_single_r1` | 24331 | 7765 | 1273 | 0 |
@@ -67,11 +67,11 @@ A separate scanning pipeline ran during the benchmark. If it used the same Codex
 | `gpt-6.1-sol_medium_single_r1` | 18784 | 12416 | 1521 | 516 |
 | `gpt-6.1-sol_xhigh_single_r1` | 18783 | 12416 | 5279 | 4278 |
 | `gpt-6.1-terra_high_single_r1` | 18720 | 8192 | 1267 | 307 |
-| `gpt-6.1-terra_low_single_r1` | 18326 | 12288 | 997 | 0 |
+| `gpt-6.1-terra_low_single_r1` | 18771 | 13410 | 707 | 8 |
 | `gpt-6.1-terra_medium_single_r1` | 18722 | 12288 | 1078 | 99 |
 | `gpt-6.1-terra_xhigh_single_r1` | 18720 | 13099 | 1642 | 684 |
 | `gpt-6.2-astra_high_single_r1` | 20154 | 11776 | 2157 | 1137 |
-| `gpt-6.2-astra_low_single_r1` | 19758 | 13952 | 1044 | 26 |
+| `gpt-6.2-astra_low_single_r1` | 20296 | 12337 | 715 | 10 |
 | `gpt-6.2-astra_medium_single_r1` | 20154 | 13952 | 1156 | 136 |
 | `gpt-6.2-astra_xhigh_single_r1` | 20152 | 13952 | 3465 | 2443 |
 | `gpt-6.2-sol_high_single_r1` | 19151 | 0 | 2835 | 1832 |

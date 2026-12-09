@@ -6,91 +6,104 @@
       "pixels": 954142,
       "price_like_tokens": 37,
       "price_like_lines": 19,
-      "missing_ocr_pages": []
+      "missing_ocr_pages": [],
+      "reference_rows": 40
     },
     "ML_sn83035083_18700113e1": {
       "crops": 2,
       "pixels": 2144810,
       "price_like_tokens": 46,
       "price_like_lines": 33,
-      "missing_ocr_pages": []
+      "missing_ocr_pages": [],
+      "reference_rows": 24
     },
     "ML_sn83035174_18700413e1": {
       "crops": 3,
       "pixels": 2566089,
       "price_like_tokens": 99,
       "price_like_lines": 85,
-      "missing_ocr_pages": []
+      "missing_ocr_pages": [],
+      "reference_rows": 26
     },
     "ML_sn83035595_18701230e1": {
       "crops": 2,
       "pixels": 3166304,
       "price_like_tokens": 15,
       "price_like_lines": 12,
-      "missing_ocr_pages": []
+      "missing_ocr_pages": [],
+      "reference_rows": 11
     },
     "ML_sn84024207_18700113e1": {
       "crops": 4,
       "pixels": 3161297,
       "price_like_tokens": 35,
       "price_like_lines": 24,
-      "missing_ocr_pages": []
+      "missing_ocr_pages": [],
+      "reference_rows": 18
     },
     "ML_sn84024207_18700526e1": {
       "crops": 3,
       "pixels": 2284603,
       "price_like_tokens": 15,
       "price_like_lines": 12,
-      "missing_ocr_pages": []
+      "missing_ocr_pages": [],
+      "reference_rows": 0
     },
     "ML_sn84027183_18700414e1": {
       "crops": 3,
       "pixels": 2667122,
       "price_like_tokens": 43,
       "price_like_lines": 30,
-      "missing_ocr_pages": []
+      "missing_ocr_pages": [],
+      "reference_rows": 0
     },
     "ML_sn84027239_18700223e1": {
       "crops": 1,
       "pixels": 2091000,
       "price_like_tokens": 34,
       "price_like_lines": 22,
-      "missing_ocr_pages": []
+      "missing_ocr_pages": [],
+      "reference_rows": 46
     },
     "ML_sn84028490_18700713e1": {
       "crops": 1,
       "pixels": 1161472,
       "price_like_tokens": 5,
       "price_like_lines": 5,
-      "missing_ocr_pages": []
+      "missing_ocr_pages": [],
+      "reference_rows": 6
     },
     "ML_sn85038121_18700120e1": {
       "crops": 2,
       "pixels": 1573424,
       "price_like_tokens": 58,
       "price_like_lines": 47,
-      "missing_ocr_pages": []
+      "missing_ocr_pages": [],
+      "reference_rows": 30
     },
     "ML_sn85038121_18700421e1": {
       "crops": 1,
       "pixels": 778376,
       "price_like_tokens": 1,
       "price_like_lines": 1,
-      "missing_ocr_pages": []
+      "missing_ocr_pages": [],
+      "reference_rows": 0
     },
     "ML_sn87058333_18700825e1": {
       "crops": 2,
       "pixels": 1739206,
       "price_like_tokens": 66,
       "price_like_lines": 42,
-      "missing_ocr_pages": []
+      "missing_ocr_pages": [],
+      "reference_rows": 24
     },
     "ML_sn87075001_18700114e1": {
       "crops": 1,
       "pixels": 586800,
       "price_like_tokens": 24,
       "price_like_lines": 16,
-      "missing_ocr_pages": []
+      "missing_ocr_pages": [],
+      "reference_rows": 0
     }
   },
   "effort": [],
@@ -156,14 +169,14 @@
       "reasoning_output_tokens": 767
     },
     "gpt-6-astra_medium_single_r1": {
-      "issues": 3,
-      "matched": 92,
-      "target": 96,
-      "seconds": 115.68554847699988,
-      "input_tokens": 56163,
-      "cached_input_tokens": 39296,
-      "output_tokens": 4233,
-      "reasoning_output_tokens": 1151
+      "issues": 13,
+      "matched": 211,
+      "target": 225,
+      "seconds": 338.4604300940023,
+      "input_tokens": 246411,
+      "cached_input_tokens": 167040,
+      "output_tokens": 12771,
+      "reasoning_output_tokens": 3495
     },
     "gpt-6-astra_xhigh_single_r1": {
       "issues": 3,
@@ -306,14 +319,14 @@
       "reasoning_output_tokens": 922
     },
     "gpt-6.1-terra_low_single_r1": {
-      "issues": 3,
-      "matched": 92,
-      "target": 96,
-      "seconds": 65.26848189999964,
-      "input_tokens": 54978,
-      "cached_input_tokens": 36864,
-      "output_tokens": 2992,
-      "reasoning_output_tokens": 0
+      "issues": 13,
+      "matched": 212,
+      "target": 225,
+      "seconds": 217.1602348669976,
+      "input_tokens": 244025,
+      "cached_input_tokens": 174336,
+      "output_tokens": 9197,
+      "reasoning_output_tokens": 107
     },
     "gpt-6.1-terra_medium_single_r1": {
       "issues": 3,
@@ -346,14 +359,14 @@
       "reasoning_output_tokens": 3412
     },
     "gpt-6.2-astra_low_single_r1": {
-      "issues": 3,
-      "matched": 94,
-      "target": 96,
-      "seconds": 77.64917265400072,
-      "input_tokens": 59275,
-      "cached_input_tokens": 41856,
-      "output_tokens": 3133,
-      "reasoning_output_tokens": 77
+      "issues": 13,
+      "matched": 211,
+      "target": 225,
+      "seconds": 349.5785998650026,
+      "input_tokens": 263845,
+      "cached_input_tokens": 160384,
+      "output_tokens": 9299,
+      "reasoning_output_tokens": 132
     },
     "gpt-6.2-astra_medium_single_r1": {
       "issues": 3,
