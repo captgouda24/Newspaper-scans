@@ -1,0 +1,14 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84022835_19041007e1",
+ "pages_checked": [
+  4
+ ],
+ "reports": [],
+ "screen": {
+  "regions": 3,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "INCOMPLETE: only one zoom was pre-fetched (page 4, box 0.774,0.028,0.937,0.363); it is a clothing ad (R & W Superior Sweaters, Storey the Clothier), not a market report. The other two regions (page 4 box 0.338,0.757,0.5,0.89, OCR mentions cattle receipts/top price - likely a live stock market item; and page 7 box 0.328,0.288,0.498,0.512, OCR mentions 'Top prices paid') could not be read: the fetch_page_tiles.py zoom command was denied by the sandbox, so no image was available. These two regions still need reading."
+}

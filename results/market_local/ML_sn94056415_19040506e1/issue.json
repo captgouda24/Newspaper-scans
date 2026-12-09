@@ -1,0 +1,115 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn94056415_19040506e1",
+ "pages_checked": [
+  1,
+  3
+ ],
+ "reports": [
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.805,
+    0.173,
+    0.935,
+    0.227
+   ],
+   "distant": false,
+   "heading": "McCook Market Quotations.",
+   "market_place": "McCook",
+   "date_text": "(Corrected Friday morning.)",
+   "source_text": null,
+   "note": "Zoom cuts the column slightly at left and right edges; commodity names read from partial words, prices read at the right edge.",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Corn",
+     "grade_text": null,
+     "price_text": "$ 38",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": null,
+     "price_text": "75",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Oats",
+     "grade_text": null,
+     "price_text": "35",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Rye",
+     "grade_text": null,
+     "price_text": "50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Barley",
+     "grade_text": null,
+     "price_text": "35",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Hogs",
+     "grade_text": null,
+     "price_text": "4 00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Eggs",
+     "grade_text": null,
+     "price_text": "12",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Good Butter",
+     "grade_text": null,
+     "price_text": "17",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Mccook",
+    "state": "NE",
+    "lat": 40.198518,
+    "lon": -100.620443,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 1 region: McCook Market Quotations, transcribed. Page 3 region is a Western Canada immigration advertisement, not a market report. Only the page 1 zoom was pre-fetched; further zooms could not be fetched (Bash denied), so the left ends of commodity names and the right ends of the price column were partly outside the zoom; prices may carry a trailing fraction mark not visible."
+}

@@ -1,0 +1,121 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn83040592_19040505e1",
+ "pages_checked": [
+  3
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.359,
+    0.709,
+    0.494,
+    0.808
+   ],
+   "distant": true,
+   "heading": "THE GENERAL MARKETS.",
+   "market_place": "Kansas City",
+   "date_text": "Kansas City, May 3.",
+   "source_text": null,
+   "note": "Wire report of a big exchange (rule 5 exception): heading, place and box only.",
+   "rows": [],
+   "place": {
+    "place": "Kansas City",
+    "state": "MO",
+    "lat": 39.0997266,
+    "lon": -94.5785667,
+    "miles": 143.7,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.359,
+    0.809,
+    0.494,
+    0.868
+   ],
+   "distant": true,
+   "heading": "ST. LOUIS.",
+   "market_place": "St. Louis",
+   "date_text": null,
+   "source_text": null,
+   "note": "Wire report of a big exchange (rule 5 exception); part of THE GENERAL MARKETS block.",
+   "rows": [],
+   "place": {
+    "place": "Saint Louis",
+    "state": "MO",
+    "lat": 38.6272733,
+    "lon": -90.1978889,
+    "miles": 271.3,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.359,
+    0.869,
+    0.494,
+    0.911
+   ],
+   "distant": true,
+   "heading": "CHICAGO.",
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": null,
+   "note": "Wire report of a big exchange (rule 5 exception); part of THE GENERAL MARKETS block.",
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 503.8,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.359,
+    0.912,
+    0.494,
+    0.955
+   ],
+   "distant": true,
+   "heading": "NEW YORK.",
+   "market_place": "New York",
+   "date_text": null,
+   "source_text": null,
+   "note": "Wire report of a big exchange (rule 5 exception); part of THE GENERAL MARKETS block.",
+   "rows": [],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 1141.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [
+   5
+  ],
+  "source": "bulk OCR"
+ },
+ "notes": "INCOMPLETE - tooling blocked. Only the page 3 zoom was pre-fetched; the Bash tool was denied in this session, so fetch_page_tiles.py could not be run. Two items are therefore UNREAD and this issue should be re-queued: (1) region page 8, box [0.622, 0.612, 0.786, 0.799] - its OCR hint ('Best Prices at all times for the following: Hens, per pound ...; Spring chickens, per pound ...; Broilers, 1 1/2 to 2 lbs., per lb ...; Roosters, old, each ...') looks like a genuine poultry buying list, i.e. a likely local market report with price rows, but no rows are recorded here because the image could not be opened and rule 6 forbids transcribing from OCR; (2) page 5 is in pages_without_ocr and its overview could not be fetched, so it was not checked. Page 3 was read in full: it holds only THE GENERAL MARKETS wire block (Kansas City, St. Louis, Chicago, New York), all distant, no rows; Baxter Springs, Kan. is not within ~50 miles of any of them and no non-exempt town shares the table."
+}

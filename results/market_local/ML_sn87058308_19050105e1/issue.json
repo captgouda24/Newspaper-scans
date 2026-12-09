@@ -1,0 +1,67 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn87058308_19050105e1",
+ "pages_checked": [
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.635,
+    0.513,
+    0.785,
+    0.768
+   ],
+   "distant": true,
+   "heading": "WEDNESDAY MARKETS / GRAIN MARKET.",
+   "market_place": "Chicago",
+   "date_text": "Chicago, Jan. 4, 1905.",
+   "source_text": null,
+   "note": "Wire report of the Chicago grain exchange (futures, open/high/low/close); not transcribed per rule 5.",
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 261.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.635,
+    0.775,
+    0.785,
+    0.972
+   ],
+   "distant": true,
+   "heading": "LIVE STOCK MARKET.",
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": null,
+   "note": "Chicago stock yards wire report (opening, second and closing reports); not transcribed per rule 5.",
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 261.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Both flagged regions on page 8 are parts of one \"WEDNESDAY MARKETS\" column carrying only Chicago wire reports (grain futures, then the Chicago live stock market). No local or other-town market report in the issue. The pre-fetched zoom covered only the upper region; one extra zoom (0.617,0.488-0.796,1.0) was fetched to read the rest of the column to the page foot."
+}

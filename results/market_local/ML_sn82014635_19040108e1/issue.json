@@ -1,0 +1,157 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn82014635_19040108e1",
+ "pages_checked": [
+  3
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.313,
+    0.05,
+    0.439,
+    0.097
+   ],
+   "distant": true,
+   "heading": null,
+   "market_place": null,
+   "date_text": null,
+   "source_text": null,
+   "note": "Live stock report whose heading is cut off above the top of the fetched zoom; precedes the St. Louis and St. Joseph reports, so almost certainly Kansas City. Marked distant, no rows.",
+   "rows": [],
+   "place": {
+    "place": "Wichita",
+    "state": "KS",
+    "lat": 37.6860234,
+    "lon": -97.335571,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.313,
+    0.097,
+    0.439,
+    0.146
+   ],
+   "distant": true,
+   "heading": "St. Louis.",
+   "market_place": "St. Louis",
+   "date_text": "St. Louis, Mo., Jan. 7.",
+   "source_text": null,
+   "note": "Wire live stock report of a big market city; no rows per rule 5.",
+   "rows": [],
+   "place": {
+    "place": "Saint Louis",
+    "state": "MO",
+    "lat": 38.6272733,
+    "lon": -90.1978889,
+    "miles": 393.1,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.313,
+    0.146,
+    0.439,
+    0.189
+   ],
+   "distant": false,
+   "heading": "St. Joseph.",
+   "market_place": "St. Joseph",
+   "date_text": "St. Joseph, Mo., Jan. 7.",
+   "source_text": null,
+   "note": "Live stock market report; St. Joseph is not on the rule 5 exception list, so transcribed in full.",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Cattle",
+     "grade_text": "Natives",
+     "price_text": "$3.35@5.25",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Cattle",
+     "grade_text": "cows and heifers",
+     "price_text": "$1.75@4.35",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Cattle",
+     "grade_text": "stockers and feeders",
+     "price_text": "$2.50@4.25",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Hogs",
+     "grade_text": "Light",
+     "price_text": "$4.57½@4.72½c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Hogs",
+     "grade_text": "medium and heavy",
+     "price_text": "$4.65@4.85",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Sheep",
+     "grade_text": "Lambs",
+     "price_text": "$5.75",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Sheep",
+     "grade_text": "wethers",
+     "price_text": "$4.75",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Saint Joseph",
+    "state": "MO",
+    "lat": 39.7686055,
+    "lon": -94.8466322,
+    "miles": 196.7,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 4,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "INCOMPLETE: only one zoom (pages/sn82014635_19040108_e1_s03/zoom1.jpg, box 0.163,0.0,0.457,0.279) was pre-fetched, and the Bash tool is denied in this session, so the fetch_page_tiles.py --zoom command in worker rule 1 could not be run. Three flagged regions were therefore never seen: (a) page 3, box 0.036,0.792,0.316,0.98, OCR hint 'Local Grain and Produce Market ... Wheat-No. 2 hard, 70' - this is the paper's own Wichita local market report and is the most important item in the issue; (b) page 3, box 0.173,0.01,0.447,0.428 below y=0.279 (hay/butter/produce quotations continuing under the part transcribed here); (c) page 3, box 0.297,0.47,0.571,0.847, OCR hint 'Cash quotations ... No. 2 spring' - looks like the Chicago wire grain report (would be distant, no rows); (d) page 6, box 0.575,0.792,0.723,0.942, which reads as local-news prose, probably not a market report. The three reports above are only what is visible in the single zoom. A 'STOCKS AND BONDS' item (New York stock market, page 3 right column from about y=0.20) was seen but not recorded: securities, not a produce market. Rerun with Bash enabled to complete this issue."
+}
