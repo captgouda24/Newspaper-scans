@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn2003060105_18810805e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6848,
+   "ocr_real_words": 0.949,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.961,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_detroit_ver02:data:sn2003060105:00296023553:1881080501:0025"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3313,
+   "ocr_real_words": 0.924,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.933,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_detroit_ver02:data:sn2003060105:00296023553:1881080501:0026"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 5303,
+   "ocr_real_words": 0.823,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.809,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_detroit_ver02:data:sn2003060105:00296023553:1881080501:0027"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7991,
+   "ocr_real_words": 0.843,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.827,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_detroit_ver02:data:sn2003060105:00296023553:1881080501:0028"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn2003060105_18810805_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.337,
+    0.649,
+    0.473,
+    0.837
+   ],
+   "ocr_hint": "OWOSSO CITY MARKET\nI 'at nut Floirr per bbl, - $ 7 no\nFlour per bhl. 0 no\nMeal, fW bolted, per 100 lb, 1 BO\nMeal, coarse, ... 1 25\nBran per 100 lb, -Feed\nper 10",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn2003060105_18810805_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.691,
+    0.806,
+    0.82,
+    0.908
+   ],
+   "ocr_hint": "WILL PRODUCE A\nof Trick Stallions !",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn2003060105_18810805_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.328,
+    0.657,
+    0.467,
+    0.903
+   ],
+   "ocr_hint": "Apples per bbl $4 60 $\nbaulky v b\" 1 25 9 1 76\nBeans Good unassorl'd.bu 2 00\nBeeswax S lb 20 22\nChekse Ohio aud Mich., TO lt 10\nCoal Stove and chestnut. . . 6 2",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

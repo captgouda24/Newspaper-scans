@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn84022835_18751104e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6073,
+   "ocr_real_words": 0.877,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.869,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dunning_ver01:data:sn84022835:00237285001:1875110401:0227"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4886,
+   "ocr_real_words": 0.771,
+   "ocr_clean": 0.924,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.728,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dunning_ver01:data:sn84022835:00237285001:1875110401:0228"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4226,
+   "ocr_real_words": 0.756,
+   "ocr_clean": 0.904,
+   "ocr_digits": 0.058,
+   "ocr_q": 0.698,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dunning_ver01:data:sn84022835:00237285001:1875110401:0229"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6011,
+   "ocr_real_words": 0.795,
+   "ocr_clean": 0.928,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.754,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dunning_ver01:data:sn84022835:00237285001:1875110401:0230"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84022835_18751104_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.295,
+    0.788,
+    0.419,
+    0.975
+   ],
+   "ocr_hint": "The following are the quotations on\nWheat, active at\" ....7o cents.\nCorn, inactive and dull 15(2;20\nOats, dull and heavy. 2023; qual quality -\nity quality poor ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84022835_18751104_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.5,
+    0.843,
+    0.635,
+    0.983
+   ],
+   "ocr_hint": "CORRECTED WEEKLY BY L. BACM,\nC. Coffee ugar Foril, .....M.. 7ft\nYellow Coiee 8car-. -..- S\nChoice Rio Coffee. ...3!b. for $1.00\nluce 8 uba...... .- .........I.u",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
