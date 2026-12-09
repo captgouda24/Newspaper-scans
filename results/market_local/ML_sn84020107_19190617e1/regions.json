@@ -1,0 +1,148 @@
+{
+ "issue": "ML_sn84020107_19190617e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2710,
+   "ocr_real_words": 0.936,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.939,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014849:1919061701:1162"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4131,
+   "ocr_real_words": 0.895,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.893,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014849:1919061701:1163"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 3302,
+   "ocr_real_words": 0.904,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.072,
+   "ocr_q": 0.881,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014849:1919061701:1164"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4297,
+   "ocr_real_words": 0.919,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.051,
+   "ocr_q": 0.915,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014849:1919061701:1165"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3075,
+   "ocr_real_words": 0.891,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.89,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014849:1919061701:1166"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3093,
+   "ocr_real_words": 0.886,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.878,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014849:1919061701:1167"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19190617_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.506,
+    0.662,
+    0.674,
+    0.786
+   ],
+   "ocr_hint": "Old roosters .....4.\u201e.12c\nEggs . 32c\nSpring chickens, 1% lbs., each....35c\nDucks . 15c\nOeeso ..,*. Ill,\nTurkeys ___... ?-$<*\nCream . 50t",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "box": [
+     0.507,
+     0.369,
+     0.672,
+     0.514
+    ],
+    "ocr_hint": "South Omaha, J.une 17.\u2014Cattle\nReceipts 4,500; market 10c to jv\nlower; steers 10.50(o>15.25; rows\nheifers 5.50(5' 13.25; stockers & feed\ners 8.00(o'12.50; Calves",
+    "distant_cities": [
+     "omaha"
+    ]
+   },
+   {
+    "page_seq": 6,
+    "box": [
+     0.051,
+     0.384,
+     0.217,
+     0.551
+    ],
+    "ocr_hint": "the Denver and New York markets,i\nThese eggs are uniform in size ami\naverage 57 pounds ,a cusc agafnst\n55 pounds, for ordinary eggs. The\n<*iny County Poultry as",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}
