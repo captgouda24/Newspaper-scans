@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn85032801_18920603e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5087,
+   "ocr_real_words": 0.853,
+   "ocr_clean": 0.944,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.822,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_goodnow_ver01:data:sn85032801:00212473649:1892060301:0076"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7515,
+   "ocr_real_words": 0.895,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.007,
+   "ocr_q": 0.902,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_goodnow_ver01:data:sn85032801:00212473649:1892060301:0077"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5282,
+   "ocr_real_words": 0.858,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.849,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_goodnow_ver01:data:sn85032801:00212473649:1892060301:0078"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4065,
+   "ocr_real_words": 0.946,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.052,
+   "ocr_q": 0.952,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_goodnow_ver01:data:sn85032801:00212473649:1892060301:0079"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85032801_18920603_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.061,
+    0.671,
+    0.221,
+    0.987
+   ],
+   "ocr_hint": "MARKET REPORTS.\nCATTLE Best beeves 3 6J 4 3\nHOGS Good to choice heavy .. 4 55 5 4 85\nWHEAT-XaSred 79 80 FLOUR-Pa tents, per sack.... 2 00 2 2J\nHAY-Choice timoth",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

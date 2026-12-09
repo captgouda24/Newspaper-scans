@@ -1,0 +1,117 @@
+{
+ "issue": "ML_sn95073194_18940502e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3127,
+   "ocr_real_words": 0.948,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.956,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539276:1894050201:0489"
+  },
+  {
+   "page_seq": 2,
+   "ocr": false,
+   "note": "OCR unreadable: 'NoneType' object has no attribute 'group'",
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539276:1894050201:0490"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5700,
+   "ocr_real_words": 0.908,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.902,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539276:1894050201:0491"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 1379,
+   "ocr_real_words": 0.934,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.943,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539276:1894050201:0492"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn95073194_18940502_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.819,
+    0.666,
+    0.948,
+    0.867
+   ],
+   "ocr_hint": "ife2?\"Eighest market prices paid for\nHides and Tallow.\nTHIRTEENTH ST.,\nCOLUMBUS. - - NEBRASKA.\nD. T. Marttx. M. D. i . D. Etvxh, M. D.\nMARTYN, EVANS ft GEER,\nPh",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn95073194_18940502_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.819,
+    0.002,
+    0.949,
+    0.147
+   ],
+   "ocr_hint": "COLUMBUS MARKETS.\nyOurt;notationsof the market arvobtaiaod\nTuesday afternoon, and are correct aad raUabla\nat the time.\nWheat..\nShelled Cora Cora-Ear - 'as\nEar C",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn95073194_18940502_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.044,
+    0.819,
+    0.169,
+    0.944
+   ],
+   "ocr_hint": "Ccrrcioudeuce solicited. Market quotations tree!\nWall Paper 4c Roll\nOnly SI.09 required to paper walls of\nroom 1315. including lordcr. fend 10c\nj-ostaze and pet",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [
+  2
+ ],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

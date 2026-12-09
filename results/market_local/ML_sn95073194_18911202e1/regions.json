@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn95073194_18911202e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 3226,
+   "ocr_real_words": 0.833,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.833,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539264:1891120201:0691"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5343,
+   "ocr_real_words": 0.954,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.968,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539264:1891120201:0692"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5754,
+   "ocr_real_words": 0.862,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.841,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539264:1891120201:0693"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4089,
+   "ocr_real_words": 0.898,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.008,
+   "ocr_q": 0.904,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539264:1891120201:0694"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn95073194_18911202_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.274,
+    0.81,
+    0.4,
+    0.994
+   ],
+   "ocr_hint": "Barley Mb .05\nFlax 85l\nButter Western dairy....... .20 .15\nEggs Western. '3 .34\nCattle Fat steers 5LC0 LCO\nCattle Feeaers t 3.3)\nHOGS i ... 3.35 aso Cattle Comm",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn95073194_18911202_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.295,
+    0.298,
+    0.4,
+    0.394
+   ],
+   "ocr_hint": "Markets.\natively comparatively recent growth. Is yearly becoming",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn95073194_18911202_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.587,
+    0.748,
+    0.713,
+    0.914
+   ],
+   "ocr_hint": "COLUMBUS MARKETS.\nIVOarqaotationeoftheinarketsareobtnincd\nTneeday afternoon, and are correct and reliable\nat the time.\nWheat\nOld Com\nOats !\nRye\nFlonr v isaogs 1",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

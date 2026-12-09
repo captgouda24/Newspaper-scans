@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85038119_18910702e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 8042,
+   "ocr_real_words": 0.871,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.864,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_echo_ver01:data:sn85038119:00237282681:1891070201:0109"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5430,
+   "ocr_real_words": 0.859,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.838,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_echo_ver01:data:sn85038119:00237282681:1891070201:0110"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4893,
+   "ocr_real_words": 0.907,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.91,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_echo_ver01:data:sn85038119:00237282681:1891070201:0111"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9014,
+   "ocr_real_words": 0.788,
+   "ocr_clean": 0.925,
+   "ocr_digits": 0.098,
+   "ocr_q": 0.745,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_echo_ver01:data:sn85038119:00237282681:1891070201:0112"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038119_18910702_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.658,
+    0.109,
+    0.954,
+    0.295
+   ],
+   "ocr_hint": "Tlilrty-flve yenrs constant practice. Ofllco Butter 12 l-2e.\nn DOLLISON BLOCK east of Court Hoiu\nan, Oli'o.\nRio SrandG College, Lard - 8c.\nEio Grande- Gallia Go",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038119_18910702_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.847,
+    0.327,
+    0.959,
+    0.505
+   ],
+   "ocr_hint": "corrected by artificial aid\nnlioseriousillnensnrebrouzhl on by\nro more of the above defects.\nT ha\nyears, and uurinjr thai time I\nhave used niHiiy dTfieretit rem",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
