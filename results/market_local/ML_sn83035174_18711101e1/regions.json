@@ -1,0 +1,111 @@
+{
+ "issue": "ML_sn83035174_18711101e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7556,
+   "ocr_real_words": 0.887,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.884,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn83035174:00296027327:1871110101:0161"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6137,
+   "ocr_real_words": 0.948,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.054,
+   "ocr_q": 0.96,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn83035174:00296027327:1871110101:0162"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 5142,
+   "ocr_real_words": 0.904,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.077,
+   "ocr_q": 0.896,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn83035174:00296027327:1871110101:0163"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7878,
+   "ocr_real_words": 0.859,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.054,
+   "ocr_q": 0.85,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn83035174:00296027327:1871110101:0164"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83035174_18711101_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.177,
+    0.132,
+    0.308,
+    0.295
+   ],
+   "ocr_hint": "MEAT MARKETS.\n\" O.&J.SAAL,\nButchers,!akd dealers in fresh Beef, Pork,\nVeaU Mutton; Bologna. Meat market tp tp-nmiui -\nnmiui tp-nmiui Fiint Xattonal Bank. Main S",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83035174_18711101_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.836,
+    0.473,
+    0.963,
+    0.84
+   ],
+   "ocr_hint": "Flour 3& barrel , 7,00\nWheat bushel, ...... 1,35\nCom f bushel 40\nOats bushel,..,..... 35\nRye m bushel, 80\nBarley m bushel).. 75 to 85\nButter pound, . J8\nEgg? $ ",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

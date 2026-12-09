@@ -1,0 +1,111 @@
+{
+ "issue": "ML_sn84020109_18731106e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7726,
+   "ocr_real_words": 0.898,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.878,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237280532:1873110601:0089"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6975,
+   "ocr_real_words": 0.881,
+   "ocr_clean": 0.951,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.856,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237280532:1873110601:0090"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 6445,
+   "ocr_real_words": 0.875,
+   "ocr_clean": 0.943,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.843,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237280532:1873110601:0091"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5006,
+   "ocr_real_words": 0.919,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.912,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237280532:1873110601:0092"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020109_18731106_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.009,
+    0.294,
+    0.122,
+    0.426
+   ],
+   "ocr_hint": "Oats, 20 cts.\nBarley, 70S0.\nRye, 8510 cts. .\nFlour, best quality Fall, Si.50.\nFlour. Spring, S2.50&2.75.\nChickens, live, Sl,592 per doruti.\nEggs, ptrdor.cn, 20 ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020109_18731106_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.704,
+    0.138,
+    0.927,
+    0.335
+   ],
+   "ocr_hint": "Produce and vegetables wanted by\nStevenson & Cross.\nH. S. Carter'sspatent bed lounges at\nJ. L. Roy's.\nLarge stock at Stevenson. & Cross'.\nCall and see Pat Kline",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

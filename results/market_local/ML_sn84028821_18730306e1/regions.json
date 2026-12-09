@@ -1,0 +1,130 @@
+{
+ "issue": "ML_sn84028821_18730306e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9172,
+   "ocr_real_words": 0.847,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.831,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7359,
+   "ocr_real_words": 0.84,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.814,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9710,
+   "ocr_real_words": 0.823,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.801,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8042,
+   "ocr_real_words": 0.756,
+   "ocr_clean": 0.94,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.726,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028821_18730306_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.142,
+    0.474,
+    0.254,
+    0.579
+   ],
+   "ocr_hint": "Produce, Fur A Sheep Pelt.\nFeb.. lan. -tr j.p.larimer.'\nGEORGE SCHNORR,",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028821_18730306_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.237,
+    0.361,
+    0.354,
+    0.48
+   ],
+   "ocr_hint": "there will be produced, as will be\nshown by the census of 18S0 of the\nfive great staples, an amount as fol\nlows:\nU Wheat... ...(bushels) 500.000,000\nJ. Corn .. ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028821_18730306_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.539,
+    0.372,
+    0.655,
+    0.469
+   ],
+   "ocr_hint": "OATS, new, B bush. -CLOVER 33\nSEED. W bush.. S 00\nriMOTHY SEED. 3 00a3,35\nFLAX SEEK. . 1 50\nWHITE BE ASS, I 75\nPOTATOES, 60",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028821_18730306_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.446,
+    0.374,
+    0.562,
+    0.458
+   ],
+   "ocr_hint": "Produce and Commission Merchants,",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
