@@ -1,0 +1,104 @@
+{
+ "issue": "ML_sn87058333_18700303e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6481,
+   "ocr_real_words": 0.933,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.93,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5677,
+   "ocr_real_words": 0.891,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.871,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7643,
+   "ocr_real_words": 0.878,
+   "ocr_clean": 0.948,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.85,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5395,
+   "ocr_real_words": 0.883,
+   "ocr_clean": 0.951,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.858,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87058333_18700303_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.618,
+    0.486,
+    0.837,
+    0.611
+   ],
+   "ocr_hint": "Flour, per 100 pounds, 2 00\nMiddliugs, i.oo\nBran, \"...I ?5c\nwheal per 100....... 4,00\nCcrn Meal, .1 50 Iowa Divisions.\nOats, per oushel, ... 30:o\"5\nCorn, in ear",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00533,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

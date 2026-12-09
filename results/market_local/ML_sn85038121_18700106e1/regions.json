@@ -1,0 +1,114 @@
+{
+ "issue": "ML_sn85038121_18700106e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5624,
+   "ocr_real_words": 0.907,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.905,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6902,
+   "ocr_real_words": 0.853,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.127,
+   "ocr_q": 0.834,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6042,
+   "ocr_real_words": 0.834,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.82,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6860,
+   "ocr_real_words": 0.819,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.06,
+   "ocr_q": 0.804,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038121_18700106_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.382,
+    0.786,
+    0.52,
+    0.938
+   ],
+   "ocr_hint": "Corrected Weekly by HENNING, ALLEMONG & Co\nWTaaat, per bushel, Red $ 1 00 to 1 05\nWheat, \" \" White 1 05 to 1 10\nFloor, trrel, S 00 to 700\nApples, - Green 9 00 t",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038121_18700106_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.71,
+    0.469,
+    0.858,
+    0.615
+   ],
+   "ocr_hint": "I Wanted Live Stock.\nriHE subscriber will buy Vnt Cattle. Hogs i\n11 5:\nJ and Sheep, for whieh h will pay lull\nmarket pnevs.\n-4 -so\nK-rr's Hardware store.\n17\n4\n4",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00405,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
