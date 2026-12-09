@@ -1,0 +1,94 @@
+{
+ "issue": "ML_sn85038158_18740101e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8547,
+   "ocr_real_words": 0.917,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.008,
+   "ocr_q": 0.921,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9454,
+   "ocr_real_words": 0.829,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.812,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 10516,
+   "ocr_real_words": 0.764,
+   "ocr_clean": 0.933,
+   "ocr_digits": 0.088,
+   "ocr_q": 0.728,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8267,
+   "ocr_real_words": 0.822,
+   "ocr_clean": 0.948,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.796,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18740101_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.64,
+    0.491,
+    0.757,
+    0.845
+   ],
+   "ocr_hint": "Flour, cwt I , a 3 60\nBuckwheat Flour, et -J... a 4 BO\ntorn Meal, bushels v - a 45\nPotatoes. \" ...ix. r... . C0a 73\npwen rotaroes, oust. iV\nWhite Beans, bushel.",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

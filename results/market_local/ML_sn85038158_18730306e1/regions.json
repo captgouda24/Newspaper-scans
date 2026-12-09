@@ -1,0 +1,118 @@
+{
+ "issue": "ML_sn85038158_18730306e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8289,
+   "ocr_real_words": 0.911,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.912,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9741,
+   "ocr_real_words": 0.877,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.053,
+   "ocr_q": 0.867,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 10698,
+   "ocr_real_words": 0.877,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.054,
+   "ocr_q": 0.87,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10763,
+   "ocr_real_words": 0.812,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.799,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18730306_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.646,
+    0.474,
+    0.763,
+    0.558
+   ],
+   "ocr_hint": "PRODUCE!",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038158_18730306_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.623,
+    0.493,
+    0.751,
+    0.76
+   ],
+   "ocr_hint": "Dealers are ravine the following prices for the\nfor\nvarious articles named :\nRemarks. The cold weather makes business\nrattier dull, snd there is little change t",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038158_18730306_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.635,
+    0.789,
+    0.75,
+    0.935
+   ],
+   "ocr_hint": "Oats .. 31 (4 33\nBarlev, fall (4 85\n. Hay, haled, ton.. ...17 00 (S4 0\nClover Beed, Hi....\nTimothy seed..... .- .. s so m 4 00\nFlax seed W 1 60\nFlour; superfine",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

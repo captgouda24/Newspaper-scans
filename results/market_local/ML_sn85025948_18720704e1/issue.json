@@ -1,0 +1,97 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85025948_18720704e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.86,
+    0.24,
+    1.0,
+    0.57
+   ],
+   "distant": true,
+   "heading": "Cincinnatier Marktbericht",
+   "market_place": "Cincinnati",
+   "date_text": "1. Juli 1872",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Cincinnati",
+    "state": "OH",
+    "lat": 39.1034569,
+    "lon": -84.5152726,
+    "miles": 100.4,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.86,
+    0.585,
+    1.0,
+    0.65
+   ],
+   "distant": false,
+   "heading": "Pittsburger Viehmarkt",
+   "market_place": "Pittsburg",
+   "date_text": "1. Juli 1872",
+   "source_text": null,
+   "note": "Text too small to read; prices not legible",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Rindvieh",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Schweine",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Schafe",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Pittsburgh",
+    "state": "PA",
+    "lat": 40.4406248,
+    "lon": -79.9958864,
+    "miles": 161.7,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": []
+ },
+ "notes": "Page 3 also has \"New Yorker Geldmarkt\" (money market, skipped). Pages 1, 2 and 4 have no market reports."
+}

@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn84038485_18740806e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 9971,
+   "ocr_real_words": 0.937,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.934,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8571,
+   "ocr_real_words": 0.912,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.911,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7733,
+   "ocr_real_words": 0.895,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.879,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11517,
+   "ocr_real_words": 0.912,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.899,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84038485_18740806_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.013,
+    0.629,
+    0.237,
+    0.988
+   ],
+   "ocr_hint": "gerous dangerous invasion of the conservative Corn\u201469@70c. Oats\u2014 70(J473C.\nprinciples of a free government, BBKACUTUFrs\u2014Wheat\u2014Amber\nand palpably a violation of ",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84038485_18740806_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.418,
+    0.83,
+    0.61,
+    0.986
+   ],
+   "ocr_hint": "Tided* Market.\nFlour, per ewt $3.25@3.50\nHogs, Live, per cwt.....\nWheat, No. 1.... 85@ 87 I V_ TFE Oats 40@\nCorn\u2014In the ear.. 50@\nRye\nApples 1.50(31.75\nPotatoes",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

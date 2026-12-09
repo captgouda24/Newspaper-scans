@@ -1,0 +1,123 @@
+{
+ "issue": "ML_sn85038229_18710707e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 5238,
+   "ocr_real_words": 0.893,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.899,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775800:1871070701:0112"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6220,
+   "ocr_real_words": 0.897,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.896,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775800:1871070701:0113"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9006,
+   "ocr_real_words": 0.834,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.811,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775800:1871070701:0114"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9907,
+   "ocr_real_words": 0.801,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.046,
+   "ocr_q": 0.78,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775800:1871070701:0115"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038229_18710707_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.74,
+    0.819,
+    0.861,
+    1
+   ],
+   "ocr_hint": "CLASS 21\u2014POULTRY.\nBeat pair bramahs, china fowls, game,\ndorkings, poianos, spauum, iuxkujs,\ngeese, ducks, bantams, each 2 00\nr .rirsst exhibition of birds not l",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038229_18710707_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.841,
+    0.193,
+    0.979,
+    0.517
+   ],
+   "ocr_hint": "Best five acres of wheat ' $10 00\nBest five acres of. corn 10 00\nBest one acre of wheat 6 00\nBest one acre of corn f 00\nBest five acres of oats 5 00\nBest one-ha",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038229_18710707_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.549,
+    0.708,
+    0.668,
+    0.871
+   ],
+   "ocr_hint": "FREMONT RETAIL MARKET.\nJoubnalOffice,!Fbemost, O.July, 6 1871.\nPORK Per bll \"0.oo\nBEEP-rerlb 6ca6o\nPRODUCE.\nCheese 13c 1 Potatoes new 41.25c\nSutter. vnionsper D",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

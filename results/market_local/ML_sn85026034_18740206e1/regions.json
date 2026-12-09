@@ -1,0 +1,94 @@
+{
+ "issue": "ML_sn85026034_18740206e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10782,
+   "ocr_real_words": 0.78,
+   "ocr_clean": 0.936,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.746,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8212,
+   "ocr_real_words": 0.777,
+   "ocr_clean": 0.917,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.728,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 13317,
+   "ocr_real_words": 0.597,
+   "ocr_clean": 0.841,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.513,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 10515,
+   "ocr_real_words": 0.731,
+   "ocr_clean": 0.884,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.66,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026034_18740206_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.789,
+    0.16,
+    0.902,
+    0.39
+   ],
+   "ocr_hint": "FINDLAY MARKETS.\nJEFFERSONIAN OFFICE,\nFindlay, Feb, 5, 1874.\nWeathir MiliL\nTkadb Fair.\nWheat In good demand at 1 J\"Vr?l.ibu.\nOats Wanted at 30c \"c4 bo.\nt'oBS Qu",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

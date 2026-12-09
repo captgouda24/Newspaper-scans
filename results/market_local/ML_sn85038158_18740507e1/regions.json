@@ -1,0 +1,142 @@
+{
+ "issue": "ML_sn85038158_18740507e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8592,
+   "ocr_real_words": 0.903,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.9,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 13466,
+   "ocr_real_words": 0.935,
+   "ocr_clean": 0.996,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.951,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 12439,
+   "ocr_real_words": 0.905,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.905,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 6,
+   "ocr_words": 9708,
+   "ocr_real_words": 0.879,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.07,
+   "ocr_q": 0.866,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18740507_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.747,
+    0.496,
+    0.865,
+    0.629
+   ],
+   "ocr_hint": "Wheat ... $1 &t $160 $ i .a\nCorn . . . ... 47.V 38 64\nOats 40 38 5t\nBarley 78 87 160\nMess Pork ... l-'75 16 5M 17 !'\nLive hogs ... 4 20 5 75 5 40\nCattle ... 4 7",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038158_18740507_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.021,
+    0.431,
+    0.137,
+    0.528
+   ],
+   "ocr_hint": "souri Missouri returns 67. The average prices of lead\ning articles are as follows : Wheat, (1.17\ncorn, 65c ; oats, 42c ; hay, 9.27 ; swine, 4,66\npotatoes, (1.12",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038158_18740507_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.551,
+    0.159,
+    0.672,
+    0.538
+   ],
+   "ocr_hint": "The Markets\nNEW YORK.\nBeeveb.'. 8JS 13\nEoos Dressed 7i 7J\nCotton 17J\nFlouk Superfine Western S 85 (3 6 25\nWheat No. 2 Chicago 1 50 1 53\nBye 1 10 1 15\nCorn -New ",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85038158_18740507_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.432,
+    0.475,
+    0.552,
+    0.863
+   ],
+   "ocr_hint": "Flax Seed a 1 40\nFlonr, cwt a 3 SO\nBuckwheat Flour, cwt.. a\nCorn Meal, bushel a 60\nPotatoes, 90a 85\nSweet i'otatoes, bush... a\nWhite Beans, bushel.... 1 00a 1 S",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85038158_18740507_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.435,
+    0.434,
+    0.552,
+    0.57
+   ],
+   "ocr_hint": "Flax Seed a 1 40\nFlonr, cwt a 3 SO\nBuckwheat Flour, cwt.. a\nCorn Meal, bushel a 60\nPotatoes, 90a 85\nSweet i'otatoes, bush... a\nWhite Beans, bushel.... 1 00a 1 S",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

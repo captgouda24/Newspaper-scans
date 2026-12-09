@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn82016419_18750101e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11565,
+   "ocr_real_words": 0.873,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.872,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 11014,
+   "ocr_real_words": 0.859,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.849,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9563,
+   "ocr_real_words": 0.887,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.886,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6431,
+   "ocr_real_words": 0.751,
+   "ocr_clean": 0.926,
+   "ocr_digits": 0.072,
+   "ocr_q": 0.71,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn82016419_18750101_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.58,
+    0.646,
+    0.689,
+    0.786
+   ],
+   "ocr_hint": "MARKETS by TELEGRAPH\nMoney, Stork aad Bonds.\nMoney Money loaned at 3 par cent, at\nopening, and closed atSJai per rent.\nCustom Receipts tiSTUiii.\noisnuiMiMnu- As",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn82016419_18750101_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.403,
+    0.446,
+    0.587,
+    0.574
+   ],
+   "ocr_hint": "Country Produce\nWe keep a very large stock of the best\nf amily urocenes, i-rovisions, rresn\nFruits and Vegetables iu their seanon.\nand everything pertaining to ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

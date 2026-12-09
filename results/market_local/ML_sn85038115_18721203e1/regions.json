@@ -1,0 +1,94 @@
+{
+ "issue": "ML_sn85038115_18721203e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7670,
+   "ocr_real_words": 0.86,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.842,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8763,
+   "ocr_real_words": 0.871,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.854,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7210,
+   "ocr_real_words": 0.788,
+   "ocr_clean": 0.936,
+   "ocr_digits": 0.06,
+   "ocr_q": 0.753,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5971,
+   "ocr_real_words": 0.785,
+   "ocr_clean": 0.938,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.752,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18721203_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.71,
+    0.302,
+    0.839,
+    0.533
+   ],
+   "ocr_hint": "WOODSFIELD PRODUCE MARKET\n-ODRRgCTKO WKKKLT BT KgTTKBBE it- KORRIS,\nv . Saturday?, Nov. 30,. V872.\nTobacco, per 100 lbsM $4006 00\nWheat per budhel. .A 75\nFlour ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

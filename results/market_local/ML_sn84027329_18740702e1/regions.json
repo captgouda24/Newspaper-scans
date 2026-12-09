@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn84027329_18740702e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7930,
+   "ocr_real_words": 0.905,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.905,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 11559,
+   "ocr_real_words": 0.941,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.943,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6092,
+   "ocr_real_words": 0.917,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.922,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6128,
+   "ocr_real_words": 0.919,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.065,
+   "ocr_q": 0.928,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027329_18740702_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.835,
+    0.031,
+    0.949,
+    0.373
+   ],
+   "ocr_hint": "in quotations. Closi 75@90.\nCORN.\u2014Steady at 45(250 \u2022.\nOATS. \u2014Steady and unchanged 30(285\nif YE.\u20146O *5\nBARLEY. \u201475(290.\nCATTLE.\u2014Steady >. J/f\u2019<\u00a7s 00.\nBEESWAX.\u20142O",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027329_18740702_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.547,
+    0.848,
+    0.739,
+    0.993
+   ],
+   "ocr_hint": "heavy produce into more valuable\nand less bulky substances. A groat\nviotory over transportation is achiev achieved -\ned achieved by tho farmer who converts fift",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

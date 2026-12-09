@@ -1,0 +1,146 @@
+{
+ "issue": "ML_sn92056106_18730501e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10062,
+   "ocr_real_words": 0.935,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.942,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9697,
+   "ocr_real_words": 0.893,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.879,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8856,
+   "ocr_real_words": 0.793,
+   "ocr_clean": 0.94,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.761,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9531,
+   "ocr_real_words": 0.757,
+   "ocr_clean": 0.924,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.714,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn92056106_18730501_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.841,
+    0.423,
+    0.976,
+    0.479
+   ],
+   "ocr_hint": "for'iUy\" ml'V l*e^ular 30\nK\u2014Quiet at\nBARLEY\u2014Quiet at 71 ^@3 for rasts.\n30.\nI oril Firm at 18.70 bbl. Juljl,\nLARD\u2014Better at cwt. UR,\nWHISKV\u2014Firm at 87. w-u\nVkti'",
+   "distant_hint": false,
+   "narrowed_from": [
+    0.856,
+    0.427,
+    0.977,
+    0.602
+   ]
+  },
+  {
+   "page_id": "sn92056106_18730501_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.858,
+    0.467,
+    0.975,
+    0.512
+   ],
+   "ocr_hint": "yoos\u2014Roceipt heavy, market dull\nand fivo cent lower: fair to good 5.20\u00ae\no.oO few ehoice sold at 5.60.\nnumber in puns unsold. bnt lar8e",
+   "distant_hint": false,
+   "narrowed_from": [
+    0.856,
+    0.427,
+    0.977,
+    0.602
+   ]
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "local_override": [],
+  "narrowed": [
+   {
+    "page_seq": 2,
+    "box": [
+     0.856,
+     0.427,
+     0.977,
+     0.602
+    ],
+    "crops": [
+     [
+      0.841,
+      0.423,
+      0.976,
+      0.479
+     ],
+     [
+      0.858,
+      0.467,
+      0.975,
+      0.512
+     ]
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

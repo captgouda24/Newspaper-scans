@@ -1,0 +1,130 @@
+{
+ "issue": "ML_sn85038121_18740709e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6112,
+   "ocr_real_words": 0.933,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.945,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7395,
+   "ocr_real_words": 0.885,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.881,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6107,
+   "ocr_real_words": 0.891,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.888,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5480,
+   "ocr_real_words": 0.897,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.9,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038121_18740709_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.272,
+    0.179,
+    0.4,
+    0.266
+   ],
+   "ocr_hint": "Produce, Provisions,",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038121_18740709_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.493,
+    0.485,
+    0.627,
+    0.704
+   ],
+   "ocr_hint": "Corrected weekly by D. S. FORD.\nFor the week ending July 8, 1874.\nDealers are paying the following pri\nces for the various articles named :\nWheat, red, new, per",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038121_18740709_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.706,
+    0.896,
+    0.938,
+    1
+   ],
+   "ocr_hint": "COUNTRY PRODUCE of all kinds Of\nin exchange for goods.\nshall aim to do a straightforward busi\nI\nselling to my customers to-uay in\na way that I can sell to them ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038121_18740709_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.395,
+    0.904,
+    0.522,
+    0.997
+   ],
+   "ocr_hint": "Country Produce taken in\nexchange for Goods.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

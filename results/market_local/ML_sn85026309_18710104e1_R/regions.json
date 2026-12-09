@@ -1,0 +1,94 @@
+{
+ "issue": "ML_sn85026309_18710104e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9750,
+   "ocr_real_words": 0.874,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.864,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10706,
+   "ocr_real_words": 0.776,
+   "ocr_clean": 0.938,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.744,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8110,
+   "ocr_real_words": 0.831,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.806,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6707,
+   "ocr_real_words": 0.792,
+   "ocr_clean": 0.946,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.765,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026309_18710104_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.788,
+    0.365,
+    0.912,
+    0.492
+   ],
+   "ocr_hint": "Barley!...'..'.. I'. 85M Hams .... . 17ls\nOats 303.-j Sides ; .'Jl:aai4\nCqr4;sbeiibo ,Ji;til SO ShonMers.j ; l-ir$v.l\n\" . .ear,.-,-. .,;K..,. ,. 45.Ijird..i..i.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
