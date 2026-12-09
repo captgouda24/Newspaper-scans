@@ -1,0 +1,132 @@
+{
+ "issue": "ML_sn85032585_19080201e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2815,
+   "ocr_real_words": 0.955,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.964,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_bouie_ver01:data:sn85032585:00211664101:1908020101:0485"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3434,
+   "ocr_real_words": 0.952,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.962,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_bouie_ver01:data:sn85032585:00211664101:1908020101:0486"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2657,
+   "ocr_real_words": 0.934,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.945,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_bouie_ver01:data:sn85032585:00211664101:1908020101:0489"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4012,
+   "ocr_real_words": 0.95,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.067,
+   "ocr_q": 0.964,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_bouie_ver01:data:sn85032585:00211664101:1908020101:0490"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4468,
+   "ocr_real_words": 0.961,
+   "ocr_clean": 0.995,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.977,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_bouie_ver01:data:sn85032585:00211664101:1908020101:0487"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4144,
+   "ocr_real_words": 0.949,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.956,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_bouie_ver01:data:sn85032585:00211664101:1908020101:0488"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85032585_19080201_e1_s06",
+   "page_seq": 6,
+   "box": [
+    0.055,
+    0.813,
+    0.221,
+    0.986
+   ],
+   "ocr_hint": "160 Acre* Grain-Growing Land FREE.\n20 to 40 Bushels Wheat to the Acre.\n40 to 90 Bushels Oats to the Acre.\n35 to 50 Bushe's Barley to the Acre. Satisfactory Mark",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
