@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn95073194_19020205e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3699,
+   "ocr_real_words": 0.887,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.869,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539306:1902020501:0065"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 0,
+   "ocr_real_words": 0.0,
+   "ocr_clean": 0.0,
+   "ocr_digits": 0.0,
+   "ocr_q": 0.0,
+   "ocr_band": "no_ocr",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539306:1902020501:0066"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4057,
+   "ocr_real_words": 0.922,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.931,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539306:1902020501:0067"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3261,
+   "ocr_real_words": 0.948,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.953,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539306:1902020501:0068"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn95073194_19020205_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.732,
+    0.372,
+    0.861,
+    0.53
+   ],
+   "ocr_hint": "COLUMBUS MARKETS.\nWheat, old 65\nCorn, shelled $ bnsbel . . . 02\nOats, baaael. 40\nRye-V bushel r0\nHogs-t? cwt 5 OOQ 5 GO\nFat cattle V cwt 2 MQ 4 00\nPotatoes-? bu",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn95073194_19020205_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.838,
+    0.839,
+    0.965,
+    0.928
+   ],
+   "ocr_hint": "inTHigaeat market prices paid fat\nHides aad Tallow.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
