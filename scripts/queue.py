@@ -1871,10 +1871,61 @@ def _claim_pool(a, n, wide):
     return pool
 
 
+# Batch claims pick at random from a wide window of the queue's front, weighted toward the front. Every volunteer
+# picks from the same front, so a narrow window (4n+40, 136 for 24 picks) made most claims collide before pushing:
+# replaying 90 min of real claims (2026-12-08), 23% of 24-pick attempts were clean at 136 and 68% at 2,000 (uniform).
+# A re-run on 30 of those claims: old rule 18% clean; this rule (W 2,000, decay 1) 50% against the real claims and
+# 42% with every claimer on it, picks' median rank 590 (old: 68).
+# Weight of the r-th candidate (0-based) in a window of W: (1 - r/W)**CLAIM_DECAY, so reading stays roughly in queue
+# order (median pick at about 0.29 W for decay 1). Preferred issues (--prefer, the same list for every feeder) are
+# drawn the same way from the preferred candidates, at most CLAIM_PREFER_SHARE of the picks and, in expectation, at
+# most CLAIM_PREFER_TAKE of the preferred candidates in view: taking all of them first gave every claimer the same few
+# (5 left at the front were all taken by others within 60 s, and every replayed attempt collided).
+CLAIM_WINDOW = max(1, int(os.environ.get("QUEUE_CLAIM_WINDOW", "2000")))
+CLAIM_DECAY = float(os.environ.get("QUEUE_CLAIM_DECAY", "1"))
+CLAIM_PREFER_SHARE = min(1.0, max(0.0, float(os.environ.get("QUEUE_CLAIM_PREFER_SHARE", "0.5"))))
+CLAIM_PREFER_TAKE = min(1.0, max(0.0, float(os.environ.get("QUEUE_CLAIM_PREFER_TAKE", "0.25"))))
+
+
+def _front_sample(xs, k, decay=None):
+    """k items of xs (in queue order) at random without replacement, the r-th weighted (1 - r/len)**decay
+    (Efraimidis-Spirakis: the k largest u**(1/w))."""
+    k = min(k, len(xs))
+    if k <= 0:
+        return []
+    if k == len(xs):
+        return list(xs)
+    d, m = CLAIM_DECAY if decay is None else decay, len(xs)
+    keys = [(random.random() ** (1.0 / max((1.0 - r / m) ** d, 1e-9)), r) for r in range(m)]
+    return [xs[r] for _, r in sorted(keys, reverse=True)[:k]]
+
+
+def _claim_picks(pool, n, window=None, share=None, take=None):
+    """The picks of one batch claim from the sorted pool: re-reads (`first`) first, then up to `share` of the rest
+    from preferred candidates (and about `take` of those in view at most) and the others from the window, each drawn
+    by _front_sample."""
+    W = CLAIM_WINDOW if window is None else window
+    share = CLAIM_PREFER_SHARE if share is None else share
+    take = CLAIM_PREFER_TAKE if take is None else take
+    first = [x for x in pool if x[0][0] <= -2][:n]       # Claude re-reads of non-Claude readings go first
+    after = [x for x in pool if x[0][0] > -2]
+    if not after:
+        return first
+    top = after[0][0][0]
+    pw = [x for x in after if x[0][3] < 0 and x[0][0] == top][:W]      # preferred, at the front's priority
+    rest = [x for x in after if not (x[0][3] < 0 and x[0][0] == top)][:W]
+    m = n - len(first)
+    cap = len(pw) * take                # e.g. 0.25 of 5 preferred: 1 a quarter of the time (rounded at random)
+    kp = min(len(pw), int(round(m * share)), int(cap) + (random.random() < cap - int(cap)))
+    kr = min(len(rest), m - kp)
+    kp = min(len(pw), m - kr)          # too few others: fill up with preferred ones
+    return sorted(first + _front_sample(pw, kp) + _front_sample(rest, kr), key=lambda x: x[0])
+
+
 def claim_many(a, n):
     """Claim up to n tasks in ONE commit and push (claiming one at a time costs a push, about 5 s, per task).
     Returns the claimed task dicts, possibly fewer than n; [] when nothing is open."""
-    pool, wide = None, 4 * n + 40      # candidates per source and the window picked from (was n + 20 for both)
+    pool, wide = None, max(CLAIM_WINDOW, 4 * n + 40)   # candidates per source (and preferred ones) in the pool
     for attempt in range(6):
         if claim_late():
             return []
@@ -1891,13 +1942,7 @@ def claim_many(a, n):
             pool = _claim_pool(a, n, wide)
         if not pool:
             return []
-        first = [x for x in pool if x[0][0] <= -2][:n]       # Claude re-reads of non-Claude readings go first
-        window = [x for x in pool if x[0][0] > -2][:wide]   # wide: simultaneous claimers rarely pick the same issue
-        pw = [x for x in window if x[0][3] < 0 and x[0][0] == window[0][0][0]]   # preferred: before the rest
-        k = min(n - len(first), len(pw))
-        rest = [x for x in window if x not in pw]
-        pick = sorted(first + random.sample(pw, k) + random.sample(rest, min(n - len(first) - k, len(rest))),
-                      key=lambda x: x[0])  # spread simultaneous claimers
+        pick = _claim_picks(pool, n)       # spread simultaneous claimers over a wide, front-weighted window
         (WT / "claims").mkdir(exist_ok=True)
         recs = []
         for _, t, cand in pick:
