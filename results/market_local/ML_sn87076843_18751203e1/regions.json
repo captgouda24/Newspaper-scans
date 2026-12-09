@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn87076843_18751203e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4109,
+   "ocr_real_words": 0.674,
+   "ocr_clean": 0.89,
+   "ocr_digits": 0.053,
+   "ocr_q": 0.612,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1875120301:0174"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2931,
+   "ocr_real_words": 0.896,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.903,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1875120301:0175"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2691,
+   "ocr_real_words": 0.953,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.961,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1875120301:0176"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2888,
+   "ocr_real_words": 0.832,
+   "ocr_clean": 0.937,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.796,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1875120301:0177"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18751203_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.009,
+    0.311,
+    0.15,
+    0.412
+   ],
+   "ocr_hint": "RUNNING TIME. PERRYSBURG MARKETS.\nBY GILBERT BEACH AND\nCORRECTED WEEKLY BY GILBERT BEACH AND JAMES F. AVERILL.\nCORRECTED WEEKLY BY GILBERT BEACH AND JAMES F. AV",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "page_id": "sn87076843_18751203_e1_s01",
+    "box": [
+     0.261,
+     0.851,
+     0.395,
+     0.995
+    ],
+    "ocr_hint": "THE MARKETS.\nNOVEMBER 30, 1875.\nNEW YORK.\nLiva STOca.-Buur Catlla tlO.0Ojt).T5 Uot\nUvo. 7. 50(47.75. Shtfop Live, $l.a0O.li'.\nBus MT''ft'-jria)nr Good to ckoii;",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}
