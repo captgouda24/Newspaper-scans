@@ -3,7 +3,7 @@ where county yields and weather overlap, and predicted for every historical coun
 
 log(yield_ct) = soil_c'b + gaez_c'g + f(weather_ct) + state FE + year FE + e,  weighted by acres
   soil:  NCCPI crop submodel (corn: nccpi_corn; wheat/oats: nccpi_smallgrain) and overall NCCPI
-  gaez:  GAEZ v4 rain-fed low-input suitability index for the crop
+  (GAEZ v4 is NOT used: modern cultivars. It is kept in county_gaez_v4.csv only as a modern comparison.)
   weather (harvest-year growing season): see WEATHER below; quadratic terms
 Predictions: (1) yhat_weather: county-year potential yield (year FE set to the sample mean, i.e. no aggregate shock)
              (2) yhat_suit: time-invariant suitability = prediction at the county's mean weather over WEATHER_YEARS
@@ -54,7 +54,7 @@ for crop in ["corn", "wheat", "oats"]:
     d = d.dropna(subset=[sv, gv] + WEATHER + WEATHER_EXTRA)
     d["ly"] = np.log(d.yield_bu_ac)
     d["gz"] = d[gv] / 1000
-    rhs = [sv, "nccpi", "gz"] + WEATHER + [v + "_sq" for v in WEATHER] + WEATHER_EXTRA
+    rhs = [sv, "nccpi"] + WEATHER + [v + "_sq" for v in WEATHER] + WEATHER_EXTRA
     f = "ly ~ " + " + ".join(rhs) + " + C(state) + C(year)"
     m = smf.wls(f, data=d, weights=d.acres).fit(cov_type="cluster", cov_kwds={"groups": d.id})
     # leave-one-year-out (prediction without that year's FE: use mean of other year FEs)

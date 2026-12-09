@@ -289,3 +289,9 @@ changes); fine for year-to-year shocks.
   - Raw weather (`edd29`, `gs_pcpn`, `lbda_pdsi`) is better as instruments, because it carries no model error.
 - **Michigan** has no county yields before 1920 in our sources. Its `yhat`/`suit` use the mean state effect
   (`in_est_states` = False); treat them as extrapolations.
+
+## Decision 2026-12-09 (owner): no GAEZ in the model
+GAEZ v4 assumes modern cultivars, so the land-quality model is built only from historical (1870-1920) yields, NCCPI soils
+and 1870-1920 weather. GAEZ stays in `county_gaez_v4.csv` as a modern comparison only. Dropping it barely changes fit:
+county-CV R2 is corn 0.73, wheat 0.55, oats 0.61. Corr(county mean yield, suitability) is corn 0.89, wheat 0.65, oats 0.75.
+Needs list for the owner: https://claude.ai/artifact/RJ7MTpm1VDhfJc9Wa8P6Wc
