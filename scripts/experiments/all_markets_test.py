@@ -23,7 +23,7 @@ the new padding. Reference: output/cost_tests/adjudicated_reference.json (export
 rows + 22 Tama City lumber rows) and output/market_local_model_test_reference/ (report boxes and places).
 Raw outputs: work/cost_tests/allmk/runs/ (gitignored); texts are kept in the results JSON.
 """
-import argparse, base64, collections, concurrent.futures as cf, json, shutil, sys
+import argparse, base64, collections, concurrent.futures as cf, json, re, shutil, sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -219,6 +219,46 @@ def wire_name(mp):
     return None
 
 
+def canon(v):
+    """digits, fractions and '?' only (scripts/experiments/two_readers.py on claude/adjudicate-cheap): 2.75 = 2 75;
+    30@35 = 30 to 35 = 30-35; a [bracketed] best-reading digit counts as that digit"""
+    return re.sub(r"[^0-9/?]", "", v or "")
+
+
+def score_rows(target, rows):
+    """no_local_call.score_rows (strict: same price text after norm, label splits forgiven), then a canonical pass:
+    the same digits under another separator or spacing ('1 05@1 10' for '1 05 to 1 10') count as matched_canonical"""
+    T = [dict(t) for t in target]
+    M = [dict(w) for w in rows if w["bucket"] == "local"]
+    used_t, used_m = set(), set()
+
+    def pair(cond):
+        n = 0
+        for i, m in enumerate(M):
+            if i in used_m:
+                continue
+            for j, t in enumerate(T):
+                if j not in used_t and cond(t, m):
+                    used_t.add(j); used_m.add(i); n += 1
+                    break
+        return n
+    exact = pair(lambda t, m: t["key"] == m["key"] and t["val"] == m["val"])
+    lab = pair(lambda t, m: t["val"] == m["val"] and nl.label_same(t["key"], m["key"]))
+    can = pair(lambda t, m: canon(t["val"]) == canon(m["val"]) and nl.label_same(t["key"], m["key"]))
+    dif = []
+    for i, m in enumerate(M):
+        if i in used_m:
+            continue
+        for j, t in enumerate(T):
+            if j not in used_t and nl.label_same(t["key"], m["key"]):
+                used_t.add(j); used_m.add(i); dif.append((t["key"], t["val"], m["val"]))
+                break
+    missed = [(T[j]["key"], T[j]["val"]) for j in range(len(T)) if j not in used_t]
+    extra = [(M[i]["key"], M[i]["val"]) for i in range(len(M)) if i not in used_m]
+    return dict(matched=exact + lab, matched_canonical=exact + lab + can, differ=len(dif), differ_rows=dif,
+                missed=len(missed), extra=len(extra), missed_rows=missed, extra_rows=extra)
+
+
 def score_issue(text, tid, lumber):
     target = nl.target_of(tid, lumber)
     errs, got = check(text, tid) if text else (["empty"], None)
@@ -228,11 +268,11 @@ def score_issue(text, tid, lumber):
     reps = got["reports"]
     lccn = mpl.lccn_of(tid)
     rows = nl.reader_rows(reps, tid, lumber, "oracle")
-    s = nl.score_rows(target, rows)
+    s = score_rows(target, rows)
     # target rows by the tier of their reference report's place (home vs other places)
     ref = json.load(open(nl.mlt.REF / f"{tid}.json"))["reports"]
     grp = collections.Counter()
-    miss = collections.Counter(s["missed_rows"])
+    miss = collections.Counter([tuple(x) for x in s["missed_rows"]] + [(k, v) for k, v, _ in s["differ_rows"]])
     tgt_tier = {}
     for t in target:
         tr = "home" if t["rep"] == "lumber" else mpl.resolve(ref[t["rep"]].get("market_place"), lccn, L=L)["tier"]
@@ -272,15 +312,16 @@ def score_issue(text, tid, lumber):
             m = nl.map_report(r, refs)
             if m and m["kind"] == "local":
                 lost_local.append(r.get("market_place") or r.get("heading"))
-    return dict(res, matched=s["matched"], differ=s["differ"], missed=s["missed"], extra=s["extra"],
-                missed_rows=s["missed_rows"], extra_rows=s["extra_rows"], invalid=False,
+    return dict(res, matched=s["matched"], matched_canonical=s["matched_canonical"], differ=s["differ"],
+                missed=s["missed"], extra=s["extra"], missed_rows=s["missed_rows"], extra_rows=s["extra_rows"],
+                differ_rows=s["differ_rows"], invalid=False,
                 by_target_tier={k: list(v) for k, v in grp.items()}, other_rows=dict(new), other_places=dict(places),
                 wire_rows_transcribed=dict(wire_leak), wire_reports_noted=wire_noted,
                 reference_local_reports_flagged_wire=lost_local, reports=len(reps))
 
 
 def tot(per):
-    t = {k: sum(p.get(k, 0) for p in per.values()) for k in ("target", "matched", "differ", "missed", "extra")}
+    t = {k: sum(p.get(k, 0) for p in per.values()) for k in ("target", "matched", "matched_canonical", "differ", "missed", "extra")}
     t["invalid_files"] = sum(1 for p in per.values() if p.get("invalid"))
     bt = collections.defaultdict(lambda: [0, 0])
     oth, wl = collections.Counter(), collections.Counter()
@@ -321,7 +362,7 @@ def score(a):
             arm["lumber_in" if lumber else "lumber_out"] = dict(totals=tot(per), per_issue=per)
         out["arms"][A.name] = arm
         t = arm["lumber_out"]["totals"]
-        print(f"{A.name:22} {t['matched']}/{t['target']} (lumber in {arm['lumber_in']['totals']['matched']}/"
+        print(f"{A.name:22} strict {t['matched']} canonical {t['matched_canonical']}/{t['target']} (lumber in {arm['lumber_in']['totals']['matched']}/"
               f"{arm['lumber_in']['totals']['target']}) differ {t['differ']} missed {t['missed']} extra {t['extra']} "
               f"invalid {t['invalid_files']} by tier {t['by_target_tier']} other {t['other_rows']} "
               f"wire-rows {t['wire_rows_transcribed']} wire-noted {t['wire_reports_noted']} "
