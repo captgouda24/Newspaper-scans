@@ -1,0 +1,171 @@
+{
+ "issue": "ML_sn88056018_18880929e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4351,
+   "ocr_real_words": 0.774,
+   "ocr_clean": 0.925,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.732,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:idhi:batch_idhi_hillerman_ver01:data:sn88056018:0041566669A:1888092901:0451"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6197,
+   "ocr_real_words": 0.88,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.868,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:idhi:batch_idhi_hillerman_ver01:data:sn88056018:0041566669A:1888092901:0452"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6896,
+   "ocr_real_words": 0.853,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.839,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:idhi:batch_idhi_hillerman_ver01:data:sn88056018:0041566669A:1888092901:0453"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2042,
+   "ocr_real_words": 0.942,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.946,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:idhi:batch_idhi_hillerman_ver01:data:sn88056018:0041566669A:1888092901:0454"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2248,
+   "ocr_real_words": 0.759,
+   "ocr_clean": 0.935,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.725,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:idhi:batch_idhi_hillerman_ver01:data:sn88056018:0041566669A:1888092901:0455"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6828,
+   "ocr_real_words": 0.811,
+   "ocr_clean": 0.945,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.782,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:idhi:batch_idhi_hillerman_ver01:data:sn88056018:0041566669A:1888092901:0456"
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5582,
+   "ocr_real_words": 0.747,
+   "ocr_clean": 0.927,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.707,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:idhi:batch_idhi_hillerman_ver01:data:sn88056018:0041566669A:1888092901:0457"
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4047,
+   "ocr_real_words": 0.826,
+   "ocr_clean": 0.933,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.787,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:idhi:batch_idhi_hillerman_ver01:data:sn88056018:0041566669A:1888092901:0458"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "box": [
+     0.877,
+     0.636,
+     0.972,
+     0.73
+    ],
+    "ocr_hint": "THIS MARKETS.\nOMAHA.",
+    "distant_cities": [
+     "omaha"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}
