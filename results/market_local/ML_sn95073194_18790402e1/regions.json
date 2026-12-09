@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn95073194_18790402e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6778,
+   "ocr_real_words": 0.946,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.007,
+   "ocr_q": 0.957,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:206539239:1879040201:0130"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 3792,
+   "ocr_real_words": 0.795,
+   "ocr_clean": 0.943,
+   "ocr_digits": 0.072,
+   "ocr_q": 0.766,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:206539239:1879040201:0131"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5128,
+   "ocr_real_words": 0.902,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.135,
+   "ocr_q": 0.904,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:206539239:1879040201:0132"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4383,
+   "ocr_real_words": 0.946,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.959,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:206539239:1879040201:0133"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn95073194_18790402_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.242,
+    0.158,
+    0.37,
+    0.332
+   ],
+   "ocr_hint": "the live stock. About six mouths\nago he built a large and convenient\nframe barn and granary, which was\nall swept away in a few minutes,\ntogether with over two h",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn95073194_18790402_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.469,
+    0.022,
+    0.665,
+    0.286
+   ],
+   "ocr_hint": "Corn, : 17\nBarley 20,340\nRye 1\"\nFlour ?22.-273\nGraham 250SOO\nRuckwnent Flour, per lb 05\nileal, 8C1 00 THE\nButter, 10J.2\"\nEffirs ?'V\nPotatoes 2.$.50\nBcanfUlm 1M2",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

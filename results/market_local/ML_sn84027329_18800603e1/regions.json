@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn84027329_18800603e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9516,
+   "ocr_real_words": 0.883,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.879,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528992:1880060301:0625"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9963,
+   "ocr_real_words": 0.691,
+   "ocr_clean": 0.868,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.613,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528992:1880060301:0626"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 3619,
+   "ocr_real_words": 0.891,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.062,
+   "ocr_q": 0.875,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528992:1880060301:0627"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8552,
+   "ocr_real_words": 0.896,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.89,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528992:1880060301:0628"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027329_18800603_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.29,
+    0.175,
+    0.416,
+    0.407
+   ],
+   "ocr_hint": "Produce Veeetables and Fruit-\nEggs- per do* ixS,*\nO\nButter\u2014 \u2022 \u201c 2> 15\nCheese\u2014 \u201c 3> 3 \u2022'>\u00a9 18\nPotatoes\u2014 per bu 25a35\nOnions\u2014 \u201c \u201c l ooal 60\nArPLES\u2014 ** **!so@9to\nF",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84027329_18800603_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.4,
+    0.565,
+    0.55,
+    0.662
+   ],
+   "ocr_hint": "colts, J 1 yearling mule, 2 8 year old steers. 8 head\nof cows. 4 head of yearling heifers, 1 two year\nold bull, 1 one year old bull, fi stands of bees, 1\nstirri",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

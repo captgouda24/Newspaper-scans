@@ -1,0 +1,93 @@
+{
+ "issue": "ML_sn85026421_18850604e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": false,
+   "note": "OCR unreadable: 'NoneType' object has no attribute 'group'",
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669227:1885060401:0646"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3602,
+   "ocr_real_words": 0.399,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.391,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669227:1885060401:0647"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3241,
+   "ocr_real_words": 0.361,
+   "ocr_clean": 0.837,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.309,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669227:1885060401:0648"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6936,
+   "ocr_real_words": 0.67,
+   "ocr_clean": 0.904,
+   "ocr_digits": 0.057,
+   "ocr_q": 0.618,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669227:1885060401:0649"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026421_18850604_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.503,
+    0.745,
+    0.626,
+    0.948
+   ],
+   "ocr_hint": "Wheat-No. 1 white. $1 01 Ql\nWheat-No. S red 1 01 1 OI\nFlour. 5 00 5 25\nCorn 48 49\nOats , 40t 41\nBarley.. 1 M 1 50\nRye per 100 4 00 4 25\nCorn meal per 100...... ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [
+  1
+ ],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
