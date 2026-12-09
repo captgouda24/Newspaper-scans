@@ -1,0 +1,150 @@
+{
+ "issue": "ML_sn84028490_18900515e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7829,
+   "ocr_real_words": 0.678,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.666,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8868,
+   "ocr_real_words": 0.433,
+   "ocr_clean": 0.85,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.376,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6031,
+   "ocr_real_words": 0.643,
+   "ocr_clean": 0.933,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.613,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7265,
+   "ocr_real_words": 0.687,
+   "ocr_clean": 0.936,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.657,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": false,
+   "note": "issue has 8 pages on loc.gov"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6151,
+   "ocr_real_words": 0.686,
+   "ocr_clean": 0.935,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.655,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5653,
+   "ocr_real_words": 0.638,
+   "ocr_clean": 0.926,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.604,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4572,
+   "ocr_real_words": 0.572,
+   "ocr_clean": 0.897,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.524,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028490_18900515_e1_s08",
+   "page_seq": 8,
+   "box": [
+    0.429,
+    0.728,
+    0.574,
+    0.861
+   ],
+   "ocr_hint": "Pittsburg Markets.\nPITTSBURG, May 13.\nIII'TTEIl -Troamery, Klnlii,llia3.'o Ohio do,\nlliu.ii'1 e.iuntrv mIId, UtMUe.\nC'llKKsK O'.lis el'li lleinew Ohio cbne,\nIKi",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [
+  5
+ ],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 8,
+    "page_id": "sn84028490_18900515_e1_s08",
+    "box": [
+     0.429,
+     0.5,
+     0.574,
+     0.633
+    ],
+    "ocr_hint": "THE MARKETS.\nNew York Money Market.\nNEW YORK, May 13.\nMnni'T r',\"r I l 10 mir cent.; hluliKt rale, II\nHM' Ct-lll.l lllll'4t, fl'v.\nB-U..t I u, I...\nftl.rti I i.",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}
