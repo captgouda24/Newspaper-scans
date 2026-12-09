@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85038119_19041201e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9162,
+   "ocr_real_words": 0.82,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.192,
+   "ocr_q": 0.804,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_delta_ver01:data:sn85038119:00237286431:1904120101:0369"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9013,
+   "ocr_real_words": 0.95,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.959,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_delta_ver01:data:sn85038119:00237286431:1904120101:0370"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7070,
+   "ocr_real_words": 0.921,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.92,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_delta_ver01:data:sn85038119:00237286431:1904120101:0371"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7385,
+   "ocr_real_words": 0.885,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.182,
+   "ocr_q": 0.876,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_delta_ver01:data:sn85038119:00237286431:1904120101:0372"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038119_19041201_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.589,
+    0.706,
+    0.718,
+    0.996
+   ],
+   "ocr_hint": "53.00 to ?G.OO: hogs, shipping grades,\n$4.00 to $4.72; sheep, fair to choice, ?3.00\nto 54.75; wheat, No. 2, 1.10 to 1.13:\ncom. No. 2, 51c to 5.'!c: oats, standa",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038119_19041201_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.831,
+    0.592,
+    0.997,
+    0.755
+   ],
+   "ocr_hint": "PRODUCE!\njk made a specialty. I -will t i\n5 pay the highest price for AM\n5 butter, eggs, farm pro-\nducts and vegetables.\nTHE BEST,\nTHE PUREST,\nI -will furnish m",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
