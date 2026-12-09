@@ -77,8 +77,9 @@ Transcribed fields are never changed. The first rule that applies decides:
    Prices." "Butter, prints, 24c", and the first butter is not retail. Mill products (flour, meal, bran, chop) never
    inherit a buying label: Brandywine Mills pays for wheat and sells flour.
 6. **report_goods** (low confidence): a dual good in a list with no label at all whose other rows include at least 2
-   raw farm goods and no store good. This is the classic dealer's list. Nothing printed says buy, so these rows are
-   kept out of the default sample (see 3).
+   raw farm goods and no store good. This is the classic dealer's list. Nothing printed says buy. Butter, eggs and
+   potatoes from these lists are in the default sample (owner's decision, 2026-12-09; see "Default sample" below);
+   the other dual goods of these lists are not.
 7. **commodity_default**:
    - store goods → sell, high confidence: coffee, tea, sugar, molasses, salt, rice, spices, soap, candles, tobacco,
      liquor, vinegar, canned goods, imported fruit, kerosene, coal, lumber, lime, paint, hardware, dry goods;
@@ -206,12 +207,10 @@ By class of good (`side_summary.json`):
 - `commodities.py flatten`: every row carries `good_class` and the six `price_side*` columns (computed per report
   in `iter_rows`). The old `side_std` / `side_source` stay.
 - `commodities.py panel`:
-  - quotes carry `good_class`, `price_side`, `price_side_source`, `price_side_conf`, `price_side_level` and
-    **`analysis_default`**: 1 for a farm or dual good on the buy side at high or medium confidence;
+  - quotes carry `good_class`, `price_side`, `price_side_source`, `price_side_conf`, `price_side_level`,
+    **`side_labelled`** and **`analysis_default`** (see "Default sample" below);
   - the panel keys on `price_side`, not `side_std`.
-  - All quotes from these results: 320,596. Default sample: 134,447 (farm 107,697; dual 26,750).
   - Store markups: filter `price_side == "sell"` (83,638 quotes of farm, dual and store goods).
-  - The low-confidence dual rows (34,637 quotes) are there for anyone who wants them.
 - **Reader rule** (Claude and Codex prompts share `prefetch_zooms.RULES_BASE`; also `work/types/market_local.md`
   worker rule 8): "If a report, part or column is labelled as buying or selling prices ("Prices paid", "We pay",
   "Buying", "Selling", "Retail", "Wholesale"), keep that label in the section field of each of its rows, as printed
@@ -219,20 +218,47 @@ By class of good (`side_summary.json`):
   - The output format, schema `market_local/v2` and `RULES_VERSION` are unchanged. The rule adds words to an
     existing field and changes no row or price, so readings stay comparable.
   - The row `side` instruction was already there.
-- Tests: `scripts/tests/test_price_side.py` (27 cases from real headings, plus the prompt rule). All of
-  `scripts/tests` pass. `onboarding_smoke.py` fails here only when run from a worktree whose local `main` branch is
+- Tests: `scripts/tests/test_price_side.py` (cases from real headings, the default sample and its labelled-only
+  split, plus the prompt rule). All of `scripts/tests` pass. `onboarding_smoke.py` fails here only when run from a worktree whose local `main` branch is
   stale (it clones local `main`); it passes on a clone of this branch.
+
+## Default sample (owner's decision, 2026-12-09)
+
+The owner accepted "an unlabelled list of farm goods is a buying list" for butter, eggs and potatoes: their
+unlabelled-list prices sit where labelled buying prices sit relative to Chicago / New York (section 2), and no hand
+check contradicted them. They now join the default sample; a labelled-only sample stays one filter away.
+
+- **`analysis_default`** = 1 for a farm or dual good on the buy side at high or medium confidence, **plus** butter,
+  eggs and potatoes on the buy side by `report_goods` (an unlabelled farm list, confidence low).
+  `price_side.LIST_DEFAULT` holds the three products.
+- **`side_labelled`** = 1 when the side comes from something printed (`price_side_source` column, row_text, section,
+  heading or report), 0 when it comes from a rule (`report_goods`, `commodity_default`) or is unknown.
+- Panel built from the same results (queue-state f59dd5850c, 2026-12-09 02:45 UTC): 320,590 quotes.
+
+| sample | filter | quotes |
+|---|---|---|
+| default | `analysis_default == 1` | **146,759** (farm 107,694; dual 39,065) |
+| of which unlabelled-list butter / eggs / potatoes | `analysis_default == 1 and side_labelled == 0 and good_class == "dual"` | 12,315 (butter 4,691; eggs 4,309; potatoes 3,315) |
+| labelled-only robustness (the old default) | `analysis_default == 1 and (side_labelled == 1 or good_class == "farm")` | 134,444 (farm 107,694; dual 26,750) |
+
+The labelled-only filter is the same as `analysis_default == 1 and price_side_source != "report_goods"`. Farm goods
+keep their commodity default (side_labelled 0) in both samples: grain and live stock in a country list are bought,
+and the Chicago ratios confirm it.
+
+Still out of the default: the other dual goods of unlabelled farm lists (chickens 3,965, field seed 3,641, turkeys
+1,774, beans, ducks, lard, beef, apples...: 21,954 quotes of `report_goods`), and the 368 dual buy rows that are low
+for other reasons (label_conflict, weak_cue, store_good_buy). To add a product, add it to `LIST_DEFAULT`; check its
+Chicago ratio first.
 
 ## Recommendation
 
 1. **Pass-through and trade-cost work**: use `analysis_default == 1`. Farm goods are buy by label or default (91%;
-   the default is confirmed by the Chicago ratios). Butter, eggs, potatoes and poultry are included only where the
-   print labels them (high or medium).
-2. **Coverage of dual goods**: adding `report_goods` (low) roughly doubles butter and eggs. Its Chicago ratios match
-   labelled buying prices exactly (butter 0.71, eggs 0.63 against 0.66, potatoes 0.99 against 1.04), and no hand
-   check contradicted it. I would use it as a robustness sample. It could join the default if the owner accepts
-   "an unlabelled list of farm goods is a buying list". That is a judgement on the period's conventions, not
-   something the print shows.
+   the default is confirmed by the Chicago ratios). Butter, eggs and potatoes are included where the print labels
+   them and where they sit in an unlabelled farm list; poultry and other dual goods only where labelled.
+2. **Robustness**: rerun on the labelled-only sample, `analysis_default == 1 and (side_labelled == 1 or
+   good_class == "farm")`. The unlabelled lists roughly double butter and eggs; their Chicago ratios match labelled
+   buying prices (butter 0.71, eggs 0.63 against 0.66, potatoes 0.99 against 1.04). Including them is a judgement on
+   the period's conventions (the owner's, 2026-12-09), not something the print shows.
 3. **Markups**: compare same-report buy and sell rows of the same commodity: about 1,870 reports (11.2%) print both sides. Do not
    compare a retail list with another town's buying list.
 4. **Wholesale-labelled farm goods** (10,177 rows) stay unknown. If they matter, split them by place: city wholesale

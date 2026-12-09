@@ -28,8 +28,10 @@ Usage:
   python3 scripts/markets/commodities.py panel   [--results DIR] [--out output/market_local/panel.csv.gz]
       one row per quote of a market PLACE (place_key from market_place_lookup.resolve), identical quotes of the same
       place and date across papers merged (n_papers); every row of flatten carries place_key, tier, miles, lat/lon.
-      Panel rows carry price_side and analysis_default (1 = the default sample: farm and dual goods on the BUY side
-      at high or medium confidence; store goods are left to markup analyses, filter on price_side == sell)
+      Panel rows carry price_side, side_labelled and analysis_default (1 = the default sample: farm and dual goods on
+      the BUY side at high or medium confidence, plus butter, eggs and potatoes of unlabelled farm lists; labelled-only
+      robustness: analysis_default == 1 and (side_labelled == 1 or good_class == farm); store goods are left to markup
+      analyses, filter on price_side == sell)
 DIR defaults to the queue worktree's results/market_local (~/.newspaper-queue, or $QUEUE_WORKTREE).
 """
 import argparse, collections, csv, gzip, json, math, os, re, statistics, sys
@@ -573,7 +575,7 @@ def cmd_flatten(a):
 
 PANEL_COLS = ["place_key", "place_tier", "place_lat", "place_lon", "place_terminal", "date", "product", "family", "group",
               "commodity_text", "grade_text", "side_std", "good_class", "price_side", "price_side_source",
-              "price_side_conf", "price_side_level", "analysis_default", "unit", "unit_qty", "usd_lo", "usd_hi", "usd",
+              "price_side_conf", "price_side_level", "side_labelled", "analysis_default", "unit", "unit_qty", "usd_lo", "usd_hi", "usd",
               "price_flag",
               "price_text", "n_papers", "papers", "issues", "min_miles"]
 
@@ -593,7 +595,7 @@ def panel_rows(rows):
         if o is None:
             out[k] = o = {c: r.get(c) for c in PANEL_COLS if c in r}
             o.update(papers=set(), issues=set(), min_miles=r.get("place_miles"),
-                     analysis_default=price_side.analysis_default(r))
+                     analysis_default=price_side.analysis_default(r), side_labelled=price_side.side_labelled(r))
         o["papers"].add(r["lccn"])
         o["issues"].add(r["issue"])
         if r.get("place_miles") is not None and (o["min_miles"] is None or r["place_miles"] < o["min_miles"]):

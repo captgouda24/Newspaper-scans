@@ -196,6 +196,29 @@ def test_analysis_default():
     assert S.analysis_default({"good_class": "farm", "price_side": "buy", "price_side_conf": "medium"}) == 1
     assert S.analysis_default({"good_class": "dual", "price_side": "buy", "price_side_conf": "low"}) == 0
     assert S.analysis_default({"good_class": "store", "price_side": "sell", "price_side_conf": "high"}) == 0
+    # butter, eggs and potatoes of an unlabelled farm list join the default sample (owner, 2026-12-09); other dual
+    # goods of such lists, and weak-cue rows, do not
+    lst = {"good_class": "dual", "price_side": "buy", "price_side_conf": "low", "price_side_source": "report_goods"}
+    for p in ("butter", "eggs", "potatoes"):
+        assert S.analysis_default({**lst, "product": p}) == 1
+        assert S.side_labelled({**lst, "product": p}) == 0
+    assert S.analysis_default({**lst, "product": "chickens"}) == 0
+    assert S.analysis_default({**lst, "product": "butter", "price_side_source": "section"}) == 0
+    assert S.side_labelled({"price_side_source": "column"}) == 1
+    assert S.side_labelled({"price_side_source": "commodity_default"}) == 0
+
+
+def test_labelled_only_recipe_is_the_old_default():
+    """analysis_default == 1 and (side_labelled == 1 or good_class == farm) is exactly the old (high/medium) rule"""
+    import itertools
+    for g, s, src, c, p in itertools.product(("farm", "dual", "store", ""), ("buy", "sell", "unknown"),
+                                             ("column", "row_text", "section", "heading", "report", "report_goods",
+                                              "commodity_default", ""), ("high", "medium", "low", ""),
+                                             ("butter", "eggs", "potatoes", "wheat", "lard")):
+        r = {"good_class": g, "price_side": s, "price_side_source": src, "price_side_conf": c, "product": p}
+        old = int(g in ("farm", "dual") and s == "buy" and c in ("high", "medium"))
+        new = int(S.analysis_default(r) == 1 and (S.side_labelled(r) == 1 or g == "farm"))
+        assert old == new or (g == "dual" and src not in S.LABELLED and c in ("high", "medium")), r
 
 
 # ---- the flattened rows and the panel carry the side
