@@ -1,0 +1,132 @@
+{
+ "issue": "ML_sn85050913_19170904e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3733,
+   "ocr_real_words": 0.962,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.973,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_imogene_ver01:data:sn85050913:00295875641:1917090401:0403"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4562,
+   "ocr_real_words": 0.959,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.969,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_imogene_ver01:data:sn85050913:00295875641:1917090401:0404"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4131,
+   "ocr_real_words": 0.948,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.952,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_imogene_ver01:data:sn85050913:00295875641:1917090401:0405"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4696,
+   "ocr_real_words": 0.91,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.076,
+   "ocr_q": 0.919,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_imogene_ver01:data:sn85050913:00295875641:1917090401:0406"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5888,
+   "ocr_real_words": 0.958,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.969,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_imogene_ver01:data:sn85050913:00295875641:1917090401:0407"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4514,
+   "ocr_real_words": 0.953,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.964,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_imogene_ver01:data:sn85050913:00295875641:1917090401:0408"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85050913_19170904_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.046,
+    0.864,
+    0.189,
+    0.991
+   ],
+   "ocr_hint": "market steady.\nOats .50\nCorn l.5\nWheat ... |1.90 to $2.00\nButter 35",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
