@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn88077272_18860204e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5566,
+   "ocr_real_words": 0.416,
+   "ocr_clean": 0.798,
+   "ocr_digits": 0.056,
+   "ocr_q": 0.339,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027261:1886020401:0243"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8825,
+   "ocr_real_words": 0.93,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.008,
+   "ocr_q": 0.938,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027261:1886020401:0244"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7908,
+   "ocr_real_words": 0.899,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.898,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027261:1886020401:0245"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 7291,
+   "ocr_real_words": 0.834,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.821,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027261:1886020401:0246"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88077272_18860204_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.59,
+    0.231,
+    0.719,
+    0.425
+   ],
+   "ocr_hint": "PRODUCE\ntaken in exchange for groceries. Give\nmo a call, and try my prices aud goods.\nEaton, Dec. 20, '83-ly\nTAKE THE\nCincinnati, Hamilton & Dayton\nCincinnati, ",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn88077272_18860204_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.81,
+    0.514,
+    0.936,
+    0.677
+   ],
+   "ocr_hint": "COUNTRY PRODUCE\nTVo. 124\nWest JTSain Street,\nWEST END GROCERY\nis located, where you ill always find\nCOOD GOODS\nsold at low prices, for cash or country\nproduce. ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88077272_18860204_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.701,
+    0.211,
+    0.832,
+    0.487
+   ],
+   "ocr_hint": "Corn No-2. mixed 37.\nOats No. 2 mixed., siva\nBye no. z : a. as\nRAY Timothy No. 1 12 50 13 oo\nTOBACCO Common Lugs....... 8 00 & 90\nPROVISIONS Pork Mess... .11 00",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

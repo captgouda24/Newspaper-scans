@@ -1,0 +1,128 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84027101_18881002e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.66,
+    0.21,
+    0.8,
+    0.26
+   ],
+   "distant": true,
+   "heading": "Chicago Marktbericht.",
+   "market_place": "Chicago",
+   "date_text": "1. Oct. 1888",
+   "source_text": "(Per Telegraph.)",
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 161.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.66,
+    0.27,
+    0.8,
+    0.32
+   ],
+   "distant": true,
+   "heading": "New-York Marktbericht.",
+   "market_place": "New York",
+   "date_text": "1. Oct. 1888",
+   "source_text": "(Per Telegraph.)",
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 868.1,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.37,
+    0.69,
+    0.65,
+    0.97
+   ],
+   "distant": false,
+   "heading": "Marktbericht. Preise für den Großverkauf.",
+   "market_place": "Dubuque, Iowa",
+   "date_text": "Dubuque, den 1. October 1888",
+   "source_text": null,
+   "note": "Overview resolution only; small print mostly unreadable, so only a few rows are transcribed.",
+   "rows": [
+    {
+     "section": "Preise für den Großverkauf",
+     "commodity_text": "Eichenholz",
+     "grade_text": "per Korde",
+     "price_text": "3.50-4.00",
+     "per_text": "per Korde",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": "Preise für den Großverkauf",
+     "commodity_text": "Zuckerahorn",
+     "grade_text": "per Korde",
+     "price_text": "5.25-5.75",
+     "per_text": "per Korde",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": "Preise für den Großverkauf",
+     "commodity_text": "Bohnen",
+     "grade_text": "per Bushel",
+     "price_text": "2.20-2.75",
+     "per_text": "per Bushel",
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Dubuque",
+    "state": "IA",
+    "lat": 42.505512,
+    "lon": -90.667314,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 8 market sections are very small and blurry; the Dubuque list (Landesprodukte, Getreide und Mehl, Vieh, Fleisch, Mineral) has many more rows that could not be read."
+}
