@@ -1,0 +1,94 @@
+{
+ "issue": "ML_sn84027670_18811201e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7684,
+   "ocr_real_words": 0.875,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.866,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6168,
+   "ocr_real_words": 0.857,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.847,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8137,
+   "ocr_real_words": 0.899,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.897,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8483,
+   "ocr_real_words": 0.769,
+   "ocr_clean": 0.916,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.719,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027670_18811201_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.611,
+    0.049,
+    0.735,
+    0.158
+   ],
+   "ocr_hint": "8PRING CHICKENS (live)-per\nTURKEYS (llTe-lfc.(dreBB-ed)\n7c to 8c.\nHIDES Greta butcher, fie. ; Dry\nHAY Good, per tea, Hw9.QfS.ee",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
