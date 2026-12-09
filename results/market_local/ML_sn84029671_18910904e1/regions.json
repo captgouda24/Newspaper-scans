@@ -1,0 +1,88 @@
+{
+ "issue": "ML_sn84029671_18910904e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_douglas_ver01:data:sn84029671:00212473273:1891090401:0324"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_douglas_ver01:data:sn84029671:00212473273:1891090401:0325"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_douglas_ver01:data:sn84029671:00212473273:1891090401:0326"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_douglas_ver01:data:sn84029671:00212473273:1891090401:0327"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84029671_18910904_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.167,
+    0.605,
+    0.292,
+    0.716
+   ],
+   "ocr_hint": "Wheat total product Knss 1CU. . . fc,t ,'-'4\nD. ducting for seed and bread. l.v00,(Hl\nCorn lot it prodm-t lS-tl 157,io.Q 0\nDvductinjf amount fed on f.tnn ior, n",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84029671_18910904_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.497,
+    0.354,
+    0.622,
+    0.494
+   ],
+   "ocr_hint": "THE GENERAL MARKETS.\nCATTLE Phlpplmr biecrs 4 4 u 1 74\nIt u tellers steers. . . 6 - a 4 0\nNative cows 201 m 2 m\nHOC 3ood to chice heavy 4 1) & ITi\nWiiKAT No. 2.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84029671_18910904_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.497,
+    0.53,
+    0.62,
+    0.631
+   ],
+   "ocr_hint": "CATTLE Common to prune- 4 00 O 5 91\nHOilH Good to choice 5 10 m 6 oo\n1'I.oUlt iood to choice 1 m at 6 7.\nWHEAT-No. 1 rod 1 U U 1 oyi\nColiN No. 2 74 75\nOATS West",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
