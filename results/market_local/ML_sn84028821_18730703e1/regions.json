@@ -1,0 +1,111 @@
+{
+ "issue": "ML_sn84028821_18730703e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9500,
+   "ocr_real_words": 0.863,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.091,
+   "ocr_q": 0.851,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7511,
+   "ocr_real_words": 0.832,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.813,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9888,
+   "ocr_real_words": 0.795,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.053,
+   "ocr_q": 0.775,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8548,
+   "ocr_real_words": 0.75,
+   "ocr_clean": 0.946,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.725,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028821_18730703_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.535,
+    0.356,
+    0.654,
+    0.475
+   ],
+   "ocr_hint": "Best half bnsbel white corn, (in ear,)l 00\n2nd best, do . .60\nBest half bushel yellow corn, do 1 00\n2nd best, do , . 50\nBest half bn. sweet corn, do 100\n2nd bes",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028821_18730703_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.44,
+    0.0,
+    1.0,
+    0.56
+   ],
+   "ocr_hint": "haiku screen: r1c2",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  2
+ ],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 1,
+  "cost_usd": 0.00693,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
