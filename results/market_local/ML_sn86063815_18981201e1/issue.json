@@ -1,0 +1,84 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn86063815_18981201e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.35,
+    0.67,
+    0.53,
+    0.78
+   ],
+   "distant": false,
+   "heading": "Marktbericht. New Philadelphia Produkten Markt.",
+   "market_place": "New Philadelphia",
+   "date_text": "Corrigirt vom 1. Dez. 1898",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Mehl",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": "Sack",
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "New Philadelphia",
+    "state": "OH",
+    "lat": 40.489626,
+    "lon": -81.445585,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.35,
+    0.88,
+    0.53,
+    0.98
+   ],
+   "distant": true,
+   "heading": "Chicago Getreidemarkt",
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 336.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 8 has a New Philadelphia produce list, a Pittsburg list below it and a Chicago grain report. The print is too small and blurred to read, so only one row is given for the New Philadelphia list, with its price unreadable. The Pittsburg list is left out because no prices could be read. The bboxes are approximate."
+}

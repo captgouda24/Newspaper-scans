@@ -1,0 +1,83 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_2018270203_18980204e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 6,
+   "bbox": [
+    0.66,
+    0.48,
+    0.81,
+    0.67
+   ],
+   "distant": true,
+   "heading": "THE WHEAT MARKET.",
+   "market_place": "Chicago",
+   "date_text": "Jan. 31",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 586.4,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 7,
+   "bbox": [
+    0.34,
+    0.68,
+    0.49,
+    0.93
+   ],
+   "distant": true,
+   "heading": "LIVE STOCK AND PRODUCE MARKET",
+   "market_place": "Omaha",
+   "date_text": null,
+   "source_text": "Quotations From New York, Chicago, St. Louis, Omaha and Elsewhere.",
+   "note": "Omaha produce and South Omaha stock, Chicago, New York and Kansas City sections, all big-exchange quotations",
+   "rows": [],
+   "place": {
+    "place": "Omaha",
+    "state": "NE",
+    "lat": 41.2586096,
+    "lon": -95.937792,
+    "miles": 157.7,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 7 live stock and produce block has sections for Omaha, South Omaha stock, Chicago, New York and Kansas City, all on the big-exchange list. They are noted as one W entry; the print is too small to split by city."
+}

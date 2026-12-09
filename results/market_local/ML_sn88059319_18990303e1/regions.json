@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn88059319_18990303e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3523,
+   "ocr_real_words": 0.924,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.919,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_frawley_ver01:data:sn88059319:00415622855:1899030301:0474"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6304,
+   "ocr_real_words": 0.891,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.877,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_frawley_ver01:data:sn88059319:00415622855:1899030301:0475"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9314,
+   "ocr_real_words": 0.913,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.922,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_frawley_ver01:data:sn88059319:00415622855:1899030301:0476"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 6245,
+   "ocr_real_words": 0.938,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.937,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_frawley_ver01:data:sn88059319:00415622855:1899030301:0477"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88059319_18990303_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.171,
+    0.647,
+    0.42,
+    0.943
+   ],
+   "ocr_hint": "WHEAT\u2014Higher. May, 7S*i@74c July,\nCORN\u2014Higher. Cash quoted at 85%@36c,\nMay sold at S6&c, and 37@37Hc, July at 37V4\n@37V4c, September, at 37%c.\nOATS\u2014Strong. No. ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88059319_18990303_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.561,
+    0.473,
+    0.707,
+    0.619
+   ],
+   "ocr_hint": "p5Jj. (Corrected eaoh issue. &\nmm\nJfi WKAIJi.\nWheat\nBarley\nOati\nOom\nTimothy Seed per busliol\nFlax seed\nClover per cwt\nLive Hogs\nBeef on toot.\nSteers\nChoice Dair",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

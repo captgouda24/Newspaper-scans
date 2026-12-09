@@ -1,0 +1,116 @@
+{
+ "issue": "ML_sn87076843_18990506e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282772:1899050601:0959"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282772:1899050601:0960"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282772:1899050601:0961"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282772:1899050601:0962"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282772:1899050601:0963"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282772:1899050601:0964"
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 3,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282772:1899050601:0965"
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282772:1899050601:0966"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18990506_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.368,
+    0.72,
+    0.53,
+    0.827
+   ],
+   "ocr_hint": "Cows ...... ...,02Hto 03Jc\nCalves (dressed) ......., .- 0 to 7io\nlUIVCSlllVOJ\nPork, per bbi .\"..\"'.'.\"..'.\"\"i9 00\nPorxlltvo) .. . S3 .40 to 3 60\nPork (dressed).",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076843_18990506_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.65,
+    0.08,
+    0.813,
+    0.253
+   ],
+   "ocr_hint": "Country Produce,\nGIVE THEM A CALL.\nS. J. Jolly of Paulding Center was\nIn town recently.\nMiss Celin Harbauer of Pembor\nvillo was tho guest of Perrysburg rela rel",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076843_18990506_e1_s07",
+   "page_seq": 7,
+   "box": [
+    0.5,
+    0.672,
+    0.665,
+    0.965
+   ],
+   "ocr_hint": "EGGS Western 12U3 X\nWOOL Domestic Heece 17 4 SI\nTexas 11 (3 II\nCATTLE-bteers. 4 7i 5 SJ\nSHEEP Clipped 4 00 to 5 00\nHOCIS 4 10 to 4 20\nFLOUR Winter wheat vat's..",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
