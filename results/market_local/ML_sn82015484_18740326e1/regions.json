@@ -1,0 +1,111 @@
+{
+ "issue": "ML_sn82015484_18740326e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10045,
+   "ocr_real_words": 0.829,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.829,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_allen_ver02:data:sn82015484:00294555651:1874032601:0139"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9175,
+   "ocr_real_words": 0.752,
+   "ocr_clean": 0.94,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.722,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_allen_ver02:data:sn82015484:00294555651:1874032601:0140"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7764,
+   "ocr_real_words": 0.744,
+   "ocr_clean": 0.92,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.699,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_allen_ver02:data:sn82015484:00294555651:1874032601:0141"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9105,
+   "ocr_real_words": 0.8,
+   "ocr_clean": 0.946,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.773,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_allen_ver02:data:sn82015484:00294555651:1874032601:0142"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn82015484_18740326_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.401,
+    0.098,
+    0.546,
+    0.228
+   ],
+   "ocr_hint": "Wheat anarltl'd and weak. Xo. 1 spring tl 231; Xe.2\nsincuy iresui, si ivwa. s \"f\". ...1 a..\nCorn Drm-nd active and advanced. Xo. 2 mixed fresh,\ndie caab. 62 Apr",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn82015484_18740326_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.446,
+    0.581,
+    0.592,
+    0.675
+   ],
+   "ocr_hint": "ready market for it in onr fnmiw it i..n-.i\nsoda cake: One ponnd flour, ponud butter, 4\npound browu sugar, 1 ponnd currants, 2 eggs, 1",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

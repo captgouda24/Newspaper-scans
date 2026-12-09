@@ -1,0 +1,99 @@
+{
+ "issue": "ML_sn84022835_18810929e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4742,
+   "ocr_real_words": 0.719,
+   "ocr_clean": 0.845,
+   "ocr_digits": 0.095,
+   "ocr_q": 0.62,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dunning_ver01:data:sn84022835:00237285013:1881092901:0624"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10177,
+   "ocr_real_words": 0.844,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.818,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dunning_ver01:data:sn84022835:00237285013:1881092901:0625"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10038,
+   "ocr_real_words": 0.79,
+   "ocr_clean": 0.931,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.751,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dunning_ver01:data:sn84022835:00237285013:1881092901:0626"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7394,
+   "ocr_real_words": 0.763,
+   "ocr_clean": 0.919,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.716,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dunning_ver01:data:sn84022835:00237285013:1881092901:0627"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84022835_18810929_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.391,
+    0.779,
+    0.518,
+    0.876
+   ],
+   "ocr_hint": "Poor hay ...... ..0 74 Good any 1 1 13\nHungarian nnj 1 Ol.liye loaucr\nVeas cut in bloom 1 2i;Ecst clover nay.. 139\nBye so 35 Wheat fO 57",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
