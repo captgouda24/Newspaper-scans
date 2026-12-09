@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn95073194_18960805e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4891,
+   "ocr_real_words": 0.949,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.96,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539288:1896080501:0240"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2709,
+   "ocr_real_words": 0.941,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.954,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539288:1896080501:0241"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 13058,
+   "ocr_real_words": 0.885,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.882,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539288:1896080501:0242"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3533,
+   "ocr_real_words": 0.928,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.938,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539288:1896080501:0243"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn95073194_18960805_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.37,
+    0.083,
+    0.577,
+    0.187
+   ],
+   "ocr_hint": "at Madison Square Garden on next Cotton, lb. 8.8U 7.60 0411,110,000\nTuesday. Governor Stone received a Potatoes.\ntelegram from Senator Stephen White bu 67.1 36.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn95073194_18960805_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.818,
+    0.524,
+    0.948,
+    0.677
+   ],
+   "ocr_hint": "COLUMBUS MARKETS.\ntrOoraaotatioBs of I\nTaeaday afternoon, and are correct and reliable1\natthetim.\nOld Wheat\nW VST 4 .- S3\nShelled Cora U\nOats....' Sgli\nRye n\nFl",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
