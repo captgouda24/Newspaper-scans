@@ -1,0 +1,108 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_2017270205_19000906e1",
+ "pages_checked": [
+  8,
+  9,
+  10
+ ],
+ "reports": [
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.7,
+    0.581,
+    0.84,
+    0.785
+   ],
+   "distant": true,
+   "heading": "Representative sales (cattle, hogs, sheep)",
+   "market_place": null,
+   "date_text": null,
+   "source_text": null,
+   "note": "Stock yards report, no town printed (likely South Omaha)",
+   "rows": [],
+   "place": {
+    "place": "Lincoln",
+    "state": "NE",
+    "lat": 40.813599,
+    "lon": -96.70261,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 9,
+   "bbox": [
+    0.18,
+    0.655,
+    0.31,
+    0.668
+   ],
+   "distant": false,
+   "heading": "Market report",
+   "market_place": "University Place",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Eggs",
+     "grade_text": null,
+     "price_text": "15c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Butter",
+     "grade_text": "country",
+     "price_text": "20c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Potatoes",
+     "grade_text": null,
+     "price_text": "40c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Apples",
+     "grade_text": null,
+     "price_text": "30c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "University Place",
+    "state": "NE",
+    "lat": 40.8408342,
+    "lon": -96.6552923,
+    "miles": 3.1,
+    "tier": "nearby",
+    "terminal": false,
+    "cls": "local"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 3,
+  "pages_without_ocr": [
+   10
+  ],
+  "source": "bulk OCR"
+ },
+ "notes": "Image 1 shows a stock-yards report with no town printed; it was treated as a distant wire report. Page 10 has no market report."
+}

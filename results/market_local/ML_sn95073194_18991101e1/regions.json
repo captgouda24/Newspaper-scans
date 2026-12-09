@@ -1,0 +1,105 @@
+{
+ "issue": "ML_sn95073194_18991101e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5290,
+   "ocr_real_words": 0.937,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.007,
+   "ocr_q": 0.947,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:0020653929A:1899110101:0271"
+  },
+  {
+   "page_seq": 2,
+   "ocr": false,
+   "note": "OCR unreadable: 'NoneType' object has no attribute 'group'",
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:0020653929A:1899110101:0272"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5721,
+   "ocr_real_words": 0.947,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.954,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:0020653929A:1899110101:0273"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2389,
+   "ocr_real_words": 0.907,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.909,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:0020653929A:1899110101:0274"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn95073194_18991101_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.73,
+    0.814,
+    0.853,
+    1
+   ],
+   "ocr_hint": "Calves 3.30 fi.73\nCows 2.73 g I.O)\nShe-p Lambs I.W fl4.10\nOats Per bushel ft 231\nTimothy see. per bushel 2..T) i2.23\nPork per cwt .rjt ?i7.53\nLard Per 10) pound",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn95073194_18991101_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.052,
+    0.409,
+    0.178,
+    0.569
+   ],
+   "ocr_hint": "COLUMBUS MARKETS.\nWhtat, olil y bushel f5\nWhat, now y bushel 55\nCom, shelled y bushel . . . 21\nCorn, oar y bushel 20fe\nOats, fl lmshol ir.417\nlive y bushel 41\nU",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [
+  2
+ ],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

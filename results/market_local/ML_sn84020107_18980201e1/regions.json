@@ -1,0 +1,88 @@
+{
+ "issue": "ML_sn84020107_18980201e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00517014965:1898020101:0504"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00517014965:1898020101:0505"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00517014965:1898020101:0506"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00517014965:1898020101:0507"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_18980201_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.028,
+    0.728,
+    0.175,
+    0.849
+   ],
+   "ocr_hint": "v' A. as follows: Corn. 80,095,101 acres,\n/, 809,967,983 bushels, $501,072,952 value;\n.wheat, 89,405,000 acres, 580,149,108\n/bushels, $420,547,121 ; oats, 25,78",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_18980201_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.411,
+    0.653,
+    0.551,
+    0.963
+   ],
+   "ocr_hint": "prices:\nWheat\u2014.Jan., $1.04; May, 94%c; July, 8554c.\nCohn - May, 28-%c; July, 29%c.\nOats\u2014May, 23>gc; July, 225 \u00a3c.\nPork\u2014Jan., $9.80; May, $9.9J.\nLard\u2014Jan., $4.75",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_18980201_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.422,
+    0.382,
+    0.564,
+    0.484
+   ],
+   "ocr_hint": "mated estimated at $161,524,454.56 which estimate\nis based upon 300,000,000 bushels corn,\n34,000,000 bushels wheat,70,000,000 bush bushels -\nels bushels oats, 1",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
