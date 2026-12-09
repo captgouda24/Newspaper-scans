@@ -1,0 +1,113 @@
+{
+ "issue": "ML_sn85032573_18720503e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2763,
+   "ocr_real_words": 0.935,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.944,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn85032573:0023728186A:1872050301:0013"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6415,
+   "ocr_real_words": 0.838,
+   "ocr_clean": 0.972,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.832,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn85032573:0023728186A:1872050301:0014"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4270,
+   "ocr_real_words": 0.917,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.928,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn85032573:0023728186A:1872050301:0015"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5629,
+   "ocr_real_words": 0.77,
+   "ocr_clean": 0.879,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.692,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn85032573:0023728186A:1872050301:0016"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85032573_18720503_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.494,
+    0.186,
+    0.618,
+    0.292
+   ],
+   "ocr_hint": "Flour, XXX 5 00 65 70\nFlour, XX-spring Wheat t 00 &4 35\"\nCorn Steal..., 3 00\nBuckwheat .\". .-..8 00 s\nSMALL GRAIN.\nFall Wheat 150\nSpring Wheat 100 &\nCorn 60 &",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85032573_18720503_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.375,
+    0.093,
+    0.502,
+    0.199
+   ],
+   "ocr_hint": "Country Produce and Agricultural Implements,\n2\"\n:NO.! 34 MAIN STREET, .",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00693,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

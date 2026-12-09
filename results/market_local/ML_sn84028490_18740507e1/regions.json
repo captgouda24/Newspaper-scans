@@ -1,0 +1,161 @@
+{
+ "issue": "ML_sn84028490_18740507e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9768,
+   "ocr_real_words": 0.855,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.842,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11202,
+   "ocr_real_words": 0.836,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.816,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 12298,
+   "ocr_real_words": 0.83,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.808,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8986,
+   "ocr_real_words": 0.676,
+   "ocr_clean": 0.864,
+   "ocr_digits": 0.059,
+   "ocr_q": 0.597,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028490_18740507_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.535,
+    0.637,
+    0.653,
+    0.756
+   ],
+   "ocr_hint": "Hams, sugar cured f tb. . loal7c\n\" country 12a\nShoulders \" 10c\nHreakfaJtt Bacon 10c\nSalt Pork \" 8llc\nDucks per lb..- 14C\nTurkeys ISalSe\nChickens u ..- .-.-....-",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028490_18740507_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.535,
+    0.74,
+    0.654,
+    0.846
+   ],
+   "ocr_hint": "CANTON WHOLESALE MARKET\nOram Buyers on the streets are ottering the\nfollowing prices :\nWheat $1 5tial CO.\nOats loaooc.\nCorn Cora 75a80c per bushel .\nRye No 1 7i",
+   "distant_hint": false,
+   "source": "local_override"
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn84028490_18740507_e1_s03",
+    "box": [
+     0.533,
+     0.719,
+     0.656,
+     0.967
+    ],
+    "ocr_hint": "following prices :\nWheat $1 5tial CO.\nOats loaooc.\nCorn Cora 75a80c per bushel .\nRye No 1 7im76 per bnahel.\nHariey In demand at f I 4ual fiu.\nButter Choice roll",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ],
+  "local_override": [
+   {
+    "page_seq": 3,
+    "box": [
+     0.535,
+     0.74,
+     0.654,
+     0.846
+    ],
+    "ocr_hint": "CANTON WHOLESALE MARKET\nOram Buyers on the streets are ottering the\nfollowing prices :\nWheat $1 5tial CO.\nOats loaooc.\nCorn Cora 75a80c per bushel .\nRye No 1 7i"
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00667,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   13
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
