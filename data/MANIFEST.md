@@ -98,3 +98,10 @@ GitHub: https://github.com/captgouda24/Newspaper-scans (public since 2026-12-05)
   - Page-level scores: `data/markets/screen_test_scores.csv`. Write-up: `notes/screen_test.md`. Scorer: `scripts/markets/screen_test/score.py`.
 - **Size:** 1.2 MB, our own outputs (public-domain newspapers).
 - **Location:** this repository, branch `claude/commodity-lookup`.
+
+## Codex local-market reader benchmark inputs (2026-12-08, US Eastern)
+
+- Library of Congress Chronicling America page scans, via the project’s Hugging Face staged public-domain copies when available and the repository’s shared rate-limited LoC helpers otherwise.
+- 1870 benchmark: 13 issues, 26 JPEG crops, 6,327,742 bytes. Rebuild with `scripts/models/market_local_test.py prepare --compact --tsv --dir work/model_tests/market_local/combined_prod`.
+- Held-out benchmark: 25 issues, 44 JPEG crops, 12,089,037 bytes. Rebuild with `scripts/experiments/openai_validation.py prepare` and the pinned `queue-state` revision in `output/cost_tests/openai_validation_cohort.json`.
+- Images are local ignored working files, not uploaded. Per-image checksums, size, page ID and crop coordinates are in `output/cost_tests/openai_inputs.json` on `codex/openai-reader-test`.

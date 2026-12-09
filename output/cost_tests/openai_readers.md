@@ -8,13 +8,22 @@ The fresh ChatGPT device sign-in resolved the HTTP 401. The headless probe and f
 
 | Arm | Issues | Matched excluding lumber | Matched including lumber | Differ / missed / extra / invalid | Weekly points observed | Weekly %/issue | Issues/week | Matched rows/week | Seconds/issue |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| `gpt-5.6-luna_high_single_r1` | 3 | 47/96 | 47/96 | 9 / 40 / 0 / 1 | 0.0 | unresolved | unresolved | unresolved | 143.5 |
 | `gpt-5.6-luna_low_single_r1` | 3 | 38/96 | 38/96 | 1 / 57 / 0 / 2 | 0.0 | unresolved | unresolved | unresolved | 62.5 |
+| `gpt-5.6-luna_medium_single_r1` | 3 | 46/96 | 46/96 | 9 / 41 / 1 / 1 | 0.0 | unresolved | unresolved | unresolved | 72.1 |
+| `gpt-5.6-luna_xhigh_single_r1` | 3 | 24/96 | 24/96 | 6 / 66 / 0 / 2 | 0.0 | unresolved | unresolved | unresolved | 240.3 |
 | `gpt-6-astra_high_single_r1` | 3 | 92/96 | 92/96 | 4 / 0 / 0 / 0 | 0.0 | unresolved | unresolved | unresolved | 42.9 |
 | `gpt-6-astra_low_single_r1` | 3 | 93/96 | 93/96 | 3 / 0 / 0 / 0 | 0.0 | unresolved | unresolved | unresolved | 30.8 |
 | `gpt-6-astra_medium_single_r1` | 3 | 92/96 | 92/96 | 4 / 0 / 0 / 0 | 0.0 | unresolved | unresolved | unresolved | 38.6 |
 | `gpt-6-astra_xhigh_single_r1` | 3 | 93/96 | 93/96 | 2 / 1 / 1 / 0 | 0.0 | unresolved | unresolved | unresolved | 100.6 |
+| `gpt-6-luna_high_single_r1` | 3 | 61/96 | 61/96 | 9 / 26 / 0 / 1 | 0.0 | unresolved | unresolved | unresolved | 80.3 |
 | `gpt-6-luna_low_single_r1` | 3 | 85/96 | 85/96 | 11 / 0 / 19 / 0 | 0.0 | unresolved | unresolved | unresolved | 29.2 |
+| `gpt-6-luna_medium_single_r1` | 3 | 84/96 | 84/96 | 11 / 1 / 21 / 0 | 0.0 | unresolved | unresolved | unresolved | 27.6 |
+| `gpt-6-luna_xhigh_single_r1` | 3 | 84/96 | 84/96 | 11 / 1 / 1 / 0 | 0.0 | unresolved | unresolved | unresolved | 171.3 |
+| `gpt-6-sol_high_single_r1` | 3 | 88/96 | 88/96 | 7 / 1 / 0 / 0 | 1.0 | unresolved | unresolved | unresolved | 52.3 |
 | `gpt-6-sol_low_single_r1` | 3 | 90/96 | 90/96 | 5 / 1 / 0 / 0 | 0.0 | unresolved | unresolved | unresolved | 30.6 |
+| `gpt-6-sol_medium_single_r1` | 3 | 89/96 | 89/96 | 5 / 2 / 0 / 0 | 0.0 | unresolved | unresolved | unresolved | 44.4 |
+| `gpt-6-sol_xhigh_single_r1` | 3 | 89/96 | 89/96 | 6 / 1 / 0 / 0 | 0.0 | unresolved | unresolved | unresolved | 62.0 |
 | `gpt-6.1-sol_high_single_r1` | 3 | 92/96 | 92/96 | 3 / 1 / 1 / 0 | 0.0 | unresolved | unresolved | unresolved | 54.2 |
 | `gpt-6.1-sol_low_single_r1` | 3 | 91/96 | 91/96 | 5 / 0 / 0 / 0 | 0.0 | unresolved | unresolved | unresolved | 36.7 |
 | `gpt-6.1-sol_medium_single_r1` | 3 | 90/96 | 90/96 | 6 / 0 / 0 / 0 | 0.0 | unresolved | unresolved | unresolved | 35.0 |
@@ -37,13 +46,22 @@ A separate scanning pipeline ran during the benchmark. If it used the same Codex
 
 | Arm | Total input tokens/issue | Cached input tokens/issue | Output tokens/issue | Reasoning tokens/issue |
 |---|---:|---:|---:|---:|
+| `gpt-5.6-luna_high_single_r1` | 27649 | 13653 | 7620 | 5882 |
 | `gpt-5.6-luna_low_single_r1` | 34063 | 21333 | 3076 | 879 |
+| `gpt-5.6-luna_medium_single_r1` | 28262 | 17067 | 3697 | 1700 |
+| `gpt-5.6-luna_xhigh_single_r1` | 27848 | 3413 | 12971 | 11136 |
 | `gpt-6-astra_high_single_r1` | 18720 | 12288 | 1887 | 852 |
 | `gpt-6-astra_low_single_r1` | 18327 | 10581 | 1290 | 256 |
 | `gpt-6-astra_medium_single_r1` | 18721 | 13099 | 1411 | 384 |
 | `gpt-6-astra_xhigh_single_r1` | 18327 | 12288 | 4606 | 3575 |
+| `gpt-6-luna_high_single_r1` | 30888 | 16427 | 4124 | 2326 |
 | `gpt-6-luna_low_single_r1` | 24331 | 7765 | 1273 | 0 |
+| `gpt-6-luna_medium_single_r1` | 24320 | 11648 | 1217 | 0 |
+| `gpt-6-luna_xhigh_single_r1` | 25126 | 2389 | 9220 | 7796 |
+| `gpt-6-sol_high_single_r1` | 18274 | 12672 | 2683 | 1716 |
 | `gpt-6-sol_low_single_r1` | 17879 | 2389 | 1483 | 502 |
+| `gpt-6-sol_medium_single_r1` | 18271 | 12672 | 2272 | 1316 |
+| `gpt-6-sol_xhigh_single_r1` | 17878 | 4736 | 3226 | 2255 |
 | `gpt-6.1-sol_high_single_r1` | 17878 | 12288 | 2499 | 1496 |
 | `gpt-6.1-sol_low_single_r1` | 18782 | 12416 | 1310 | 307 |
 | `gpt-6.1-sol_medium_single_r1` | 18784 | 12416 | 1521 | 516 |

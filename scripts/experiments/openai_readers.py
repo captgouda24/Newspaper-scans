@@ -248,14 +248,19 @@ def align(target, rows):
                     label_split += bool(good and fuzzy)
                     r.remove(row)
                     break
+    def doubtful(row):
+        text = row.get("raw") or row["val"]
+        return "?" in text or bool(re.search(r"\[[^\]]*\d[^\]]*\]", text))
+
     return dict(target=len(target), matched=len(matched), exact=len(matched) - label_split,
                 label_split=label_split, differ=len(differ), missed=len(t), extra=len(r),
                 out_of_scope_rows=sum(w["bucket"] == "out" for w in rows),
                 reader_flag_distant_rows=sum(w.get("flag") == "D" for w in rows),
                 differ_rows=differ, missed_rows=t, extra_rows=r,
                 nonlocal_rows=sum(w["bucket"] == "nonlocal" for w in rows),
-                doubtful_filled=sum("?" in x["reference"]["val"] and "?" not in x["reader"]["val"]
-                                    for x in differ))
+                reader_marked_doubtful=sum(doubtful(w) for w in rows),
+                doubtful_filled=sum(doubtful(x["reference"]) and not doubtful(x["reader"])
+                                    for x in matched + differ))
 
 
 def targets():
@@ -336,7 +341,7 @@ def score():
                                 for tid, r in per.items()}) for scope in ("lumber_out", "lumber_in")}
         accuracy = totals["lumber_out"]["matched"] / max(totals["lumber_out"]["target"], 1)
         for scope, total in totals.items():
-            for key in ("input_gap_misses", "doubtful_filled"):
+            for key in ("input_gap_misses", "doubtful_filled", "reader_marked_doubtful"):
                 total[key] = sum(r["scores"][scope][key] for r in per.values())
         summaries[name] = dict(issues=len(per), totals=totals, weekly_points=points, weekly_pct_per_issue=rate,
                                issues_per_week=100 / rate if rate else None,
