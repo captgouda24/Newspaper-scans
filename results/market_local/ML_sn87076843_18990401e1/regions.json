@@ -1,0 +1,104 @@
+{
+ "issue": "ML_sn87076843_18990401e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282772:1899040101:0919"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282772:1899040101:0920"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282772:1899040101:0921"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282772:1899040101:0922"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282772:1899040101:0923"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282772:1899040101:0924"
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282772:1899040101:0925"
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282772:1899040101:0926"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18990401_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.616,
+    0.085,
+    0.778,
+    0.236
+   ],
+   "ocr_hint": "Country Produce.\nGIVE THEM A CALL.\nLawrence TooIp, aged thrco years\nand six months, only child of Mrs.\nJulia Toolo of Hull Prairie, died on\nSaturday Inst. Tho f",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076843_18990401_e1_s07",
+   "page_seq": 7,
+   "box": [
+    0.491,
+    0.68,
+    0.734,
+    0.968
+   ],
+   "ocr_hint": "THE MARKETS.\nFLOUR. K2 50 4 20\nWHEAT No. 2red 84 & 84H\nCOKN-No.l! 4JJ4 i UH\nOATS No. 3 33 33K\nItvr: No. 2 western Kiyi'ta 64\nUKEF Extra, niebs 8 75 8 00\nl'OKK F",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
