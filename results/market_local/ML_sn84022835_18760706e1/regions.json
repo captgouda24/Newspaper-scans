@@ -1,0 +1,115 @@
+{
+ "issue": "ML_sn84022835_18760706e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7187,
+   "ocr_real_words": 0.856,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.841,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dunning_ver01:data:sn84022835:00237285001:1876070601:0367"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4641,
+   "ocr_real_words": 0.808,
+   "ocr_clean": 0.923,
+   "ocr_digits": 0.105,
+   "ocr_q": 0.761,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dunning_ver01:data:sn84022835:00237285001:1876070601:0368"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4631,
+   "ocr_real_words": 0.639,
+   "ocr_clean": 0.857,
+   "ocr_digits": 0.051,
+   "ocr_q": 0.56,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dunning_ver01:data:sn84022835:00237285001:1876070601:0369"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7502,
+   "ocr_real_words": 0.706,
+   "ocr_clean": 0.89,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.642,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dunning_ver01:data:sn84022835:00237285001:1876070601:0370"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84022835_18760706_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.324,
+    0.563,
+    0.464,
+    0.764
+   ],
+   "ocr_hint": "Peer Cattle 9 0 Gift W\nSheep Uve 4 2J $ i 7a\nFlour (iood to choice. 3 Ti J .'\nWheat Xo. -J Chicago 1 it 1 lSJj-\nCorn Western mixed 5 ( .MK\nOats Western new a c ",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00654,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
