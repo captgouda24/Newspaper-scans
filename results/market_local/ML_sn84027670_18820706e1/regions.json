@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn84027670_18820706e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7213,
+   "ocr_real_words": 0.834,
+   "ocr_clean": 0.94,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.801,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6924,
+   "ocr_real_words": 0.883,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.874,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7533,
+   "ocr_real_words": 0.84,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.817,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7632,
+   "ocr_real_words": 0.721,
+   "ocr_clean": 0.924,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.68,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027670_18820706_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.209,
+    0.731,
+    0.35,
+    0.825
+   ],
+   "ocr_hint": "Country Produce And pay\nthe highest market prices.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027670_18820706_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.491,
+    0.722,
+    0.619,
+    0.87
+   ],
+   "ocr_hint": "Salina Markets.\nWINTER WHEAT Xo. l.S3c(3)85o\nXo2. S0c(?,S3c ; No. 3, 75c. Rejected,\nMILLET-ft.:ij3,--.0U\nCORN 70c80c.\nOATS-COc.\nRYE Me(370c,\nPOTATOES fiOO per b",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
