@@ -1,0 +1,203 @@
+## A
+pairs 37351; keyed 34882; fuzzy 2469; first rows 40044; check rows 45655
+match
+1_place_comm_grade    33771
+4_fuzzy                2469
+3_label_joined          708
+2_comm_grade            403
+| all | pairs | identical | format | qmark | fraction | one_digit_sub | two_digit_sub | one_char_indel | range_partial | more | digit_disagree(1-2 digit sub+indel) | implied_e_one_digit(%) |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| all | 34882 | 84.27 | 9.51 | 3.17 | 0.39 | 1.71 | 0.24 | 0.09 | 0.29 | 0.34 | 2.04 | 0.85 |
+| all | pairs | identical | format | qmark | fraction | one_digit_sub | two_digit_sub | one_char_indel | range_partial | more | digit_disagree(1-2 digit sub+indel) | implied_e_one_digit(%) |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| all incl fuzzy | 37351 | 83.83 | 9.49 | 3.21 | 0.41 | 1.82 | 0.32 | 0.09 | 0.3 | 0.52 | 2.23 | 0.91 |
+| decade | pairs | identical | format | qmark | fraction | one_digit_sub | two_digit_sub | one_char_indel | range_partial | more | digit_disagree(1-2 digit sub+indel) | implied_e_one_digit(%) |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 1870 | 15957 | 83.64 | 8.46 | 4.47 | 0.31 | 1.97 | 0.31 | 0.13 | 0.28 | 0.43 | 2.41 | 0.98 |
+| 1880 | 5596 | 83.31 | 11.47 | 2.38 | 0.45 | 1.52 | 0.14 | 0.13 | 0.3 | 0.3 | 1.79 | 0.76 |
+| 1890 | 4046 | 81.66 | 12.06 | 2.99 | 0.59 | 1.71 | 0.15 | 0.02 | 0.49 | 0.32 | 1.88 | 0.85 |
+| 1900 | 4949 | 84.4 | 10.43 | 2.16 | 0.46 | 1.92 | 0.24 | 0.02 | 0.16 | 0.2 | 2.18 | 0.96 |
+| 1910 | 3874 | 90.06 | 7.36 | 0.77 | 0.36 | 0.77 | 0.18 | 0.05 | 0.18 | 0.26 | 1.01 | 0.39 |
+| 1920 | 460 | 90.87 | 7.83 | 0.22 | 0.0 | 0.43 | 0.0 | 0.0 | 0.65 | 0.0 | 0.43 | 0.22 |
+| group_f | pairs | identical | format | qmark | fraction | one_digit_sub | two_digit_sub | one_char_indel | range_partial | more | digit_disagree(1-2 digit sub+indel) | implied_e_one_digit(%) |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| dairy | 3405 | 84.9 | 10.4 | 2.47 | 0.21 | 1.47 | 0.15 | 0.06 | 0.18 | 0.18 | 1.67 | 0.73 |
+| feed | 1659 | 87.1 | 7.05 | 2.59 | 0.0 | 1.57 | 0.24 | 0.3 | 0.36 | 0.78 | 2.11 | 0.78 |
+| fuel_building | 1111 | 85.33 | 8.28 | 3.78 | 0.09 | 1.26 | 0.36 | 0.09 | 0.54 | 0.27 | 1.71 | 0.63 |
+| grain | 5722 | 84.55 | 9.33 | 3.15 | 0.14 | 1.94 | 0.4 | 0.02 | 0.24 | 0.23 | 2.36 | 0.97 |
+| groceries | 3514 | 82.95 | 10.44 | 3.33 | 0.63 | 1.57 | 0.17 | 0.11 | 0.37 | 0.43 | 1.85 | 0.78 |
+| hides_wool | 2334 | 80.21 | 10.63 | 5.06 | 0.94 | 1.8 | 0.26 | 0.13 | 0.6 | 0.39 | 2.19 | 0.9 |
+| livestock | 2497 | 79.5 | 11.93 | 4.25 | 0.96 | 2.32 | 0.24 | 0.08 | 0.2 | 0.52 | 2.64 | 1.16 |
+| meat | 3350 | 85.28 | 9.52 | 2.48 | 0.75 | 1.46 | 0.09 | 0.09 | 0.21 | 0.12 | 1.64 | 0.73 |
+| mill_products | 2110 | 84.79 | 7.96 | 3.89 | 0.14 | 2.23 | 0.19 | 0.14 | 0.14 | 0.52 | 2.56 | 1.11 |
+| other | 234 | 81.62 | 7.26 | 2.56 | 4.7 | 2.56 | 0.0 | 0.43 | 0.0 | 0.85 | 2.99 | 1.28 |
+| poultry | 2761 | 87.9 | 7.82 | 1.92 | 0.18 | 1.52 | 0.14 | 0.0 | 0.18 | 0.33 | 1.67 | 0.76 |
+| produce | 4596 | 85.01 | 9.33 | 2.94 | 0.11 | 1.46 | 0.26 | 0.13 | 0.37 | 0.39 | 1.85 | 0.73 |
+| seeds | 1067 | 84.82 | 8.9 | 3.84 | 0.09 | 1.87 | 0.09 | 0.0 | 0.19 | 0.19 | 1.97 | 0.94 |
+| first_model | pairs | identical | format | qmark | fraction | one_digit_sub | two_digit_sub | one_char_indel | range_partial | more | digit_disagree(1-2 digit sub+indel) | implied_e_one_digit(%) |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Claude | 8408 | 86.92 | 10.37 | 1.18 | 0.39 | 0.69 | 0.08 | 0.06 | 0.14 | 0.17 | 0.83 | 0.34 |
+| GPT-6.1 Sol, medium | 24538 | 83.17 | 9.23 | 3.92 | 0.37 | 2.15 | 0.31 | 0.11 | 0.35 | 0.39 | 2.56 | 1.07 |
+| GPT-6.1 Terra, xhigh | 600 | 89.67 | 7.17 | 0.0 | 0.83 | 1.0 | 0.0 | 0.17 | 0.33 | 0.83 | 1.17 | 0.5 |
+| GPT-6.2 Astra ultra | 123 | 88.62 | 9.76 | 0.81 | 0.0 | 0.81 | 0.0 | 0.0 | 0.0 | 0.0 | 0.81 | 0.41 |
+| Gemini 4 Neon, medium | 1213 | 85.16 | 10.22 | 3.46 | 0.41 | 0.25 | 0.0 | 0.0 | 0.08 | 0.41 | 0.25 | 0.12 |
+| check_kind | pairs | identical | format | qmark | fraction | one_digit_sub | two_digit_sub | one_char_indel | range_partial | more | digit_disagree(1-2 digit sub+indel) | implied_e_one_digit(%) |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| model check | 34882 | 84.27 | 9.51 | 3.17 | 0.39 | 1.71 | 0.24 | 0.09 | 0.29 | 0.34 | 2.04 | 0.85 |
+| band | pairs | identical | format | qmark | fraction | one_digit_sub | two_digit_sub | one_char_indel | range_partial | more | digit_disagree(1-2 digit sub+indel) | implied_e_one_digit(%) |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| in band | 29494 | 85.27 | 9.56 | 2.54 | 0.39 | 1.6 | 0.21 | 0.06 | 0.15 | 0.22 | 1.87 | 0.8 |
+| out of band | 5388 | 78.8 | 9.24 | 6.59 | 0.39 | 2.3 | 0.39 | 0.26 | 1.04 | 0.98 | 2.95 | 1.15 |
+Claude-first only:
+| all | pairs | identical | format | qmark | fraction | one_digit_sub | two_digit_sub | one_char_indel | range_partial | more | digit_disagree(1-2 digit sub+indel) | implied_e_one_digit(%) |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| all | 8408 | 86.92 | 10.37 | 1.18 | 0.39 | 0.69 | 0.08 | 0.06 | 0.14 | 0.17 | 0.83 | 0.34 |
+disagreements with both values: 942 median |dlog| 0.118 >10% 0.565 >25% 0.301 quantiles {0.25: 0.053, 0.5: 0.118, 0.75: 0.288, 0.9: 0.733}
+one_digit_sub 557 median 0.118 >10% 0.575 >25% 0.266 >factor 2 0.048
+fraction 129 median 0.032 >10% 0.085 >25% 0.023 >factor 2 0.008
+more 88 median 0.405 >10% 0.886 >25% 0.636 >factor 2 0.375
+two_digit_sub 77 median 0.147 >10% 0.714 >25% 0.338 >factor 2 0.013
+range_partial 70 median 0.19 >10% 0.729 >25% 0.486 >factor 2 0.286
+one-digit subs where one side bracketed [ ]: 0.143 in band (first): {True: 471, False: 124}
+one-digit subs with first in band, |dlog|>10%: 258 of 471
+in-band keyed pairs: 29494 one-digit sub share 1.6 any digit-level disagreement (sub/indel/2sub/more) with |dlog|>10%: 1.39
+## B
+quotes with value 301702 eligible 158788 spike20 1372 0.86 % ; spike10 2720 1.71 %
+| decade | eligible | spike20_pct | spike10_pct |
+|---|---|---|---|
+| 1870 | 52503 | 0.98 | 1.76 |
+| 1880 | 32547 | 0.7 | 1.4 |
+| 1890 | 22124 | 0.82 | 1.73 |
+| 1900 | 28969 | 0.89 | 1.86 |
+| 1910 | 20827 | 0.83 | 1.78 |
+| 1920 | 1818 | 1.05 | 2.37 |
+| product | eligible | spike20_pct | spike10_pct |
+|---|---|---|---|
+| wheat | 9475 | 0.28 | 1.29 |
+| butter | 8345 | 1.11 | 2.8 |
+| corn | 8333 | 0.65 | 1.76 |
+| eggs | 7160 | 1.56 | 3.2 |
+| oats | 7021 | 0.64 | 1.89 |
+| chickens | 6438 | 0.9 | 2.24 |
+| hogs_live | 5853 | 0.24 | 1.16 |
+| flour_wheat | 5582 | 0.63 | 1.25 |
+| potatoes | 5213 | 1.61 | 2.69 |
+| cattle | 5034 | 2.56 | 3.26 |
+| field_seed | 4217 | 0.38 | 0.83 |
+| lard | 3910 | 0.43 | 1.2 |
+| hides | 3727 | 0.64 | 1.69 |
+| hay | 3327 | 0.81 | 1.47 |
+| rye | 3294 | 0.52 | 1.24 |
+| sugar | 2952 | 0.34 | 0.78 |
+| millfeed | 2875 | 1.01 | 1.63 |
+| bacon_sides | 2852 | 0.6 | 1.33 |
+| beans_dry | 2744 | 1.46 | 1.86 |
+| beef_fresh | 2694 | 1.11 | 1.86 |
+| agree | n | spike20 | spike10 | spike20_pct | spike10_pct |
+|---|---|---|---|---|---|
+| check agrees | 16542 | 110 | 250 | 0.66 | 1.51 |
+| check disagrees on digits | 412 | 39 | 78 | 9.47 | 18.93 |
+| one has ? | 404 | 11 | 21 | 2.72 | 5.2 |
+| cls | n | spike20 | pct |
+|---|---|---|---|
+| format | 1652 | 16 | 0.97 |
+| fraction | 58 | 1 | 1.72 |
+| identical | 14890 | 94 | 0.63 |
+| more | 41 | 7 | 17.07 |
+| one_char_indel | 6 | 1 | 16.67 |
+| one_digit_sub | 250 | 23 | 9.2 |
+| qmark | 404 | 11 | 2.72 |
+| range_partial | 24 | 3 | 12.5 |
+| two_digit_sub | 33 | 4 | 12.12 |
+spikes in double-read rows 160 of which check disagrees on digits 39
+## D1
+tokens 3785 rows 3331 papers 89
+verdict
+print         2806
+neither        527
+untestable     423
+both            16
+swap            13
+| decade | both | neither | print | swap | untestable |
+|---|---|---|---|---|---|
+| 1870 | 6 | 139 | 425 | 1 | 41 |
+| 1880 | 0 | 74 | 484 | 1 | 63 |
+| 1890 | 6 | 106 | 865 | 0 | 71 |
+| 1900 | 3 | 174 | 912 | 9 | 245 |
+| 1910 | 1 | 31 | 119 | 2 | 1 |
+| 1920 | 0 | 3 | 1 | 0 | 2 |
+| product | both | neither | print | swap | untestable | n |
+|---|---|---|---|---|---|---|
+| chickens | 2 | 100 | 522 | 0 | 1 | 625 |
+| hides | 4 | 50 | 424 | 0 | 64 | 542 |
+| cattle | 4 | 36 | 372 | 0 | 2 | 414 |
+| turkeys | 0 | 29 | 168 | 0 | 0 | 197 |
+| tallow | 0 | 11 | 177 | 0 | 2 | 190 |
+| vegetables_other | 0 | 14 | 4 | 5 | 146 | 169 |
+| ducks | 0 | 11 | 132 | 0 | 0 | 143 |
+| geese | 0 | 17 | 110 | 0 | 0 | 127 |
+| apples_dried | 0 | 16 | 93 | 0 | 0 | 109 |
+| beef_fresh | 1 | 4 | 93 | 0 | 2 | 100 |
+| eggs | 0 | 21 | 76 | 0 | 0 | 97 |
+| shoulder | 0 | 0 | 76 | 0 | 0 | 76 |
+| lard | 0 | 4 | 64 | 0 | 1 | 69 |
+| cornmeal | 0 | 59 | 4 | 3 | 0 | 66 |
+| bacon_sides | 0 | 6 | 59 | 0 | 0 | 65 |
+nb 2760 printed fits 90.6 swap fits 0.5 swap fits & printed not 5
+issue 1737 printed fits 65.4 swap fits 0.9 swap fits & printed not 12
+band 2735 printed fits 92.3 swap fits 1.7 swap fits & printed not 11
+share of tokens in top 10 papers 0.617
+## D2/D3
+| kind | spikes_explained | pct_of_spikes | alternatives_tried | hits_per_100_alternatives |
+|---|---|---|---|---|
+| transposition | 46 | 3.0 | 1382 | 3.33 |
+| sub_69 | 17 | 1.1 | 260 | 6.54 |
+| sub_38 | 89 | 5.8 | 569 | 15.64 |
+| sub_17 | 12 | 0.8 | 808 | 1.49 |
+| doubled_digit | 45 | 2.9 | 4378 | 1.03 |
+| dropped_digit | 58 | 3.8 | 3422 | 1.69 |
+| any_one_digit | 896 | 58.2 | 39402 | 2.27 |
+spikes 1539 in band 1226
+explained by a named compositor error: 203 13.2 %
+B spikes 1372 transposition explains 39 2.8 %; any named 163
+## D4
+same-date cells 315
+cls
+more             118
+fraction          62
+qmark             37
+identical         34
+format            32
+one_digit_sub     29
+range_partial      3
+tight reprints (<=3 days, >=80% same): 374 rows 28 issue pairs
+cls
+identical        235
+format           119
+fraction           8
+one_digit_sub      7
+more               2
+qmark              2
+range_partial      1
+| index | place | date_a | date_b | paper_a | paper_b | commodity | grade | text_a | text_b | check_a | check_b | cls |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 151 | Wichita, KS | 1884-07-15 | 1884-07-18 | Wichita Daily Eagle (Wichita, Kan.) 1884-1886 | Wichita Eagle (Wichita, Kan.) 1883-1888 | S. C. Bk. Bacon |  | 13 | 12 |  |  | one_digit_sub |
+| 164 | Wichita, KS | 1884-07-15 | 1884-07-18 | Wichita Daily Eagle (Wichita, Kan.) 1884-1886 | Wichita Eagle (Wichita, Kan.) 1883-1888 | Bran |  | 65 | 86 |  |  | more |
+| 168 | Wichita, KS | 1884-07-15 | 1884-07-18 | Wichita Daily Eagle (Wichita, Kan.) 1884-1886 | Wichita Eagle (Wichita, Kan.) 1883-1888 | Corn |  | 28@ | 25@ |  |  | one_digit_sub |
+| 207 | Wichita, KS | 1884-10-15 | 1884-10-17 | Wichita Daily Eagle (Wichita, Kan.) 1884-1886 | Wichita Eagle (Wichita, Kan.) 1883-1888 | Corn |  | @40 | @30 |  |  | one_digit_sub |
+| 208 | Wichita, KS | 1884-10-15 | 1884-10-17 | Wichita Daily Eagle (Wichita, Kan.) 1884-1886 | Wichita Eagle (Wichita, Kan.) 1883-1888 | Oats |  | 17@20 | 15@20 |  |  | one_digit_sub |
+| 283 | Wichita, KS | 1885-05-29 | 1885-05-30 | Wichita Eagle (Wichita, Kan.) 1883-1888 | Wichita Daily Eagle (Wichita, Kan.) 1884-1886 | Mules | 15 to 16 hands, 4 to 7 years old | 1[5]0@170 | 130@170 |  |  | one_digit_sub |
+| 289 | Wichita, KS | 1885-05-29 | 1885-05-30 | Wichita Eagle (Wichita, Kan.) 1883-1888 | Wichita Daily Eagle (Wichita, Kan.) 1884-1886 | Cheese |  | 20 | 2? |  |  | qmark |
+| 325 | Wichita, KS | 1885-06-16 | 1885-06-19 | Wichita Daily Eagle (Wichita, Kan.) 1884-1886 | Wichita Eagle (Wichita, Kan.) 1883-1888 | Irish Potatoes |  | 1.00@1.25 | 1 00@1.20 |  |  | one_digit_sub |
+| 345 | Wichita, KS | 1885-06-16 | 1885-06-19 | Wichita Daily Eagle (Wichita, Kan.) 1884-1886 | Wichita Eagle (Wichita, Kan.) 1883-1888 | Chop feed |  | 90@1 00 | 80@1 00 |  |  | one_digit_sub |
+| 530 | Wichita, KS | 1899-12-15 | 1899-12-16 | The Chanute Times (Chanute, Kan.) 1897-1913 | Free Press (Hays, Kan.) 1888-1908 | Wheat | July, close today | 70[⅝]?70[¾] | 70⅝ |  |  | qmark |
+| 531 | Wichita, KS | 1899-12-15 | 1899-12-16 | The Chanute Times (Chanute, Kan.) 1897-1913 | Free Press (Hays, Kan.) 1888-1908 | Wheat | July, close y'day | [¾] | 70¾@⅞ |  |  | range_partial |
+| 535 | Wichita, KS | 1899-12-15 | 1899-12-16 | The Chanute Times (Chanute, Kan.) 1897-1913 | Free Press (Hays, Kan.) 1888-1908 | Corn | May, close today | 32[⅞]33 | 32[¼]@33 |  |  | fraction |
+| 542 | Wichita, KS | 1899-12-15 | 1899-12-16 | The Chanute Times (Chanute, Kan.) 1897-1913 | Free Press (Hays, Kan.) 1888-1908 | Wheat | May, calls | 70[⅝] | 70⅜ |  |  | fraction |
+| 560 | Wichita, KS | 1900-05-17 | 1900-05-19 | The Globe-Republican (Dodge City, Kan.) 1889-1910 | Free Press (Hays, Kan.) 1888-1908 | Corn | May, High | 36¼ | 36½ |  |  | fraction |
+| 563 | Wichita, KS | 1900-05-17 | 1900-05-19 | The Globe-Republican (Dodge City, Kan.) 1889-1910 | Free Press (Hays, Kan.) 1888-1908 | Corn | May, Close Y'day | 36[⅜] | 36¼ |  |  | fraction |
+| 565 | Wichita, KS | 1900-05-17 | 1900-05-19 | The Globe-Republican (Dodge City, Kan.) 1889-1910 | Free Press (Hays, Kan.) 1888-1908 | Corn | July, High | 37[⅜] | 37½ |  |  | fraction |
+| 571 | Wichita, KS | 1900-05-17 | 1900-05-19 | The Globe-Republican (Dodge City, Kan.) 1889-1910 | Free Press (Hays, Kan.) 1888-1908 | Oats | May, Low | 21⅛ | 21½ |  |  | fraction |
+| 638 | Wichita, KS | 1905-05-18 | 1905-05-18 | The Globe-Republican (Dodge City, Kan.) 1889-1910 | Meade County News (Meade, Kan.) 1900-1918 | Hogs |  | $5 05 @ $5 1[0] | $5 1[0]@$5 17½ |  |  | more |
+| 745 | Wichita, KS | 1906-05-17 | 1906-05-17 | The Globe-Republican (Dodge City, Kan.) 1889-1910 | Meade County News (Meade, Kan.) 1900-1918 | Hogs |  | $5 95@$6 07¼ | $ 5 95 @ $ 6 07½ |  |  | fraction |
+| 751 | Wichita, KS | 1906-05-17 | 1906-05-18 | The Globe-Republican (Dodge City, Kan.) 1889-1910 | The Chanute Times (Chanute, Kan.) 1897-1913 | Hogs |  | $5 95@$6 07¼ | $5 95 @ $6 07½ |  |  | fraction |
