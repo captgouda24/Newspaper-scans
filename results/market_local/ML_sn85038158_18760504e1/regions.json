@@ -1,0 +1,127 @@
+{
+ "issue": "ML_sn85038158_18760504e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": false,
+   "note": "issue lookup on loc.gov failed, so the page image could not be identified; wait a few minutes and fetch again (do not guess the image address)"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11068,
+   "ocr_real_words": 0.91,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.918,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 6,
+   "ocr_words": 14216,
+   "ocr_real_words": 0.902,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.893,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 8216,
+   "ocr_real_words": 0.904,
+   "ocr_clean": 0.972,
+   "ocr_digits": 0.063,
+   "ocr_q": 0.897,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18760504_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.429,
+    0.641,
+    0.558,
+    0.857
+   ],
+   "ocr_hint": "Dealers are paying the following prices for the\nvarious articles namea ;\nWheat, Red, bushel,old,..., .... 1 25a 1 40\nWheat, Red, new, .... WalW\nCom, , 60a as\nOa",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn85038158_18760504_e1_s03",
+    "box": [
+     0.658,
+     0.424,
+     0.78,
+     0.838
+    ],
+    "ocr_hint": "The Markets.\nCINCINNATI. Flour Patent, $8 003 50; fancy,\n$6 507 75 ; family, 5 10(85 tO J spring. So 90S 24 J\nextra, S4 2.54 75; snpcmne, S 504 09, and low\nfrra",
+    "distant_cities": [
+     "buffalo",
+     "chicago",
+     "cincinnati",
+     "toledo"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00733,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
