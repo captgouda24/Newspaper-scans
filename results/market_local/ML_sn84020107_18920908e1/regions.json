@@ -1,0 +1,64 @@
+{
+ "issue": "ML_sn84020107_18920908e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_crane_ver01:data:sn84020107:00517014060:1892090801:0728"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_crane_ver01:data:sn84020107:00517014060:1892090801:0729"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_crane_ver01:data:sn84020107:00517014060:1892090801:0730"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_crane_ver01:data:sn84020107:00517014060:1892090801:0731"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_18920908_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.691,
+    0.392,
+    0.817,
+    0.552
+   ],
+   "ocr_hint": "BOAUIJ or TRADE CLOSING PRICES*.\nWHEAT\u2014September, 73*>ic; October, 74%c;\nDecemlier, ?6%c; May, &\u00a3%c.\nCOHN\u2014 September, 4\"Hc; October, 48J4c;\nMay, 51 %c.\nOATS\u2014Sep",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

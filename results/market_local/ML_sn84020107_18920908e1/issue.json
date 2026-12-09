@@ -1,0 +1,112 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84020107_18920908e1",
+ "pages_checked": [
+  1
+ ],
+ "reports": [
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.7,
+    0.321,
+    0.81,
+    0.468
+   ],
+   "distant": true,
+   "heading": "BOARD OF TRADE CLOSING PRICES",
+   "market_place": "Chicago",
+   "date_text": "Sept. 7",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 486.1,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.7,
+    0.47,
+    0.81,
+    0.495
+   ],
+   "distant": true,
+   "heading": "St. Louis",
+   "market_place": "St. Louis",
+   "date_text": "Sept. 7",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Saint Louis",
+    "state": "MO",
+    "lat": 38.6272733,
+    "lon": -90.1978889,
+    "miles": 367.2,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.7,
+    0.498,
+    0.81,
+    0.521
+   ],
+   "distant": false,
+   "heading": "Sioux City",
+   "market_place": "Sioux City",
+   "date_text": "Sept. 7",
+   "source_text": null,
+   "note": "commodity not named, likely hogs",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Market sales",
+     "grade_text": null,
+     "price_text": "4.90@5.00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Market bulk",
+     "grade_text": null,
+     "price_text": "4.95",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Sioux City",
+    "state": "IA",
+    "lat": 42.4999942,
+    "lon": -96.4003069,
+    "miles": 155.3,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": null
+}
