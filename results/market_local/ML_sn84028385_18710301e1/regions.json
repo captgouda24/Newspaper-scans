@@ -1,0 +1,114 @@
+{
+ "issue": "ML_sn84028385_18710301e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12133,
+   "ocr_real_words": 0.852,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.828,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9881,
+   "ocr_real_words": 0.841,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.82,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 8683,
+   "ocr_real_words": 0.826,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.799,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10703,
+   "ocr_real_words": 0.737,
+   "ocr_clean": 0.928,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.699,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028385_18710301_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.641,
+    0.594,
+    0.815,
+    0.742
+   ],
+   "ocr_hint": "The market dosed week, with\nfeeling that next week's prosnecu\nnot very good. The following are\n$6 50 to $7 00 ; good to prime, 1,100\ndium. medium. 1.000 to L100",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84028385_18710301_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.748,
+    0.009,
+    0.864,
+    0.163
+   ],
+   "ocr_hint": "EeU'il Price Current. Corrected Weekly. '\nWabbst, Ohio. rebmarvB, 18T1.\nWheat. WhlU -1.2Sdl JO\ndo Amber.... l.i\ndo No. l ad. l.!\ndo Sen 1 uo .\nRye, Ko. i w\nao\nC",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00386,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
