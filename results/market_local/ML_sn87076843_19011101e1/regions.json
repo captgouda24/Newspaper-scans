@@ -1,0 +1,104 @@
+{
+ "issue": "ML_sn87076843_19011101e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282760:1901110101:0777"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282760:1901110101:0778"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282760:1901110101:0779"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282760:1901110101:0780"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282760:1901110101:0781"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282760:1901110101:0782"
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282760:1901110101:0783"
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282760:1901110101:0784"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_19011101_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.78,
+    0.376,
+    0.945,
+    0.64
+   ],
+   "ocr_hint": "Highest Prices paid lor Butter\nF. JEZZAED & SOW.\nGROCERIES\nOf every description. Good\nassortment of\nCrockery, prices paid. Call and sue mo.\nPhone No. 10.\nli. i.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076843_19011101_e1_s07",
+   "page_seq": 7,
+   "box": [
+    0.492,
+    0.676,
+    0.647,
+    0.977
+   ],
+   "ocr_hint": "THE MARKETS.\nFlourBarely steady.\nWheat Xo. 2 red 70c.\nCorn No. 2 at 03c.\nOats Xo. 2 white 44c.\nBeeves Xo sales reported. Veals\nSheep Common sold at $2.00, lambs",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
