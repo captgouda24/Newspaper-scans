@@ -1,0 +1,104 @@
+{
+ "issue": "ML_sn87076843_18900906e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282735:1890090601:1021"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282735:1890090601:1022"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282735:1890090601:1023"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282735:1890090601:1024"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282735:1890090601:1025"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282735:1890090601:1026"
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 3,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282735:1890090601:1027"
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282735:1890090601:1028"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18900906_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.48,
+    0.841,
+    0.636,
+    0.975
+   ],
+   "ocr_hint": "The following are the local quotations\nat tho ProductNExchango to-day :\nWheat Cash No. 3 97c; .No 3 do\n931 to 95c, L H 95ic; No 2, do 08c; No 1,\nwhite, fl7c: De",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076843_18900906_e1_s07",
+   "page_seq": 7,
+   "box": [
+    0.334,
+    0.661,
+    0.49,
+    0.978
+   ],
+   "ocr_hint": "HOGS 4 L\"i 4 CO\nFLOUK-Countrv XX white .8 ! 15 i$ 5 05\nMiuncbota patents. (I L\" a uw\nAmber 4 GO 5 00\nWHEAT No. a DO 1 00\nCOItN Mi 57\nOATS No. 1 41 41\nCHEESE-Cho",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

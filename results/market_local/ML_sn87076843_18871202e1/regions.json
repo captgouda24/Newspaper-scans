@@ -1,0 +1,76 @@
+{
+ "issue": "ML_sn87076843_18871202e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282735:1887120201:0341"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282735:1887120201:0342"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282735:1887120201:0343"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282735:1887120201:0344"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18871202_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.012,
+    0.85,
+    0.144,
+    0.989
+   ],
+   "ocr_hint": "PBattgSBffflG MARKLTS.\nooaaiOTiPiY a.t-jtiNonnaT\nI'arrrtburK, Decembar 2. 1887\nWheat 8Uo En He\nO.rn 0 lOOIbaJOfflSJc Flour V bblJJ.UOOS 00\ndolballaJ't- 35c Oala",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076843_18871202_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.504,
+    0.607,
+    0.633,
+    0.808
+   ],
+   "ocr_hint": "HIiUDS Timothy 2U (i !SI\nClover 4 00 (i 4 15\nHAY Haled , 11 50 (fj 15 OO\nHulk, on market 11 ft) it 10 M\nCATTI.U 4 10 J 4 40\nHOGS 4 60 irj 3 10\nrc.OT.TIl Family ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85033549_18850318e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5635,
+   "ocr_real_words": 0.845,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.828,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_flint_ver01:data:sn85033549:00296023978:1885031801:0881"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5529,
+   "ocr_real_words": 0.866,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.052,
+   "ocr_q": 0.858,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_flint_ver01:data:sn85033549:00296023978:1885031801:0882"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 5624,
+   "ocr_real_words": 0.839,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.081,
+   "ocr_q": 0.831,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_flint_ver01:data:sn85033549:00296023978:1885031801:0883"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7157,
+   "ocr_real_words": 0.885,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.889,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_flint_ver01:data:sn85033549:00296023978:1885031801:0884"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85033549_18850318_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.589,
+    0.389,
+    0.718,
+    0.476
+   ],
+   "ocr_hint": "FARM PRODUCE.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85033549_18850318_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.613,
+    0.315,
+    0.744,
+    0.565
+   ],
+   "ocr_hint": "The following market quotations\nare copied from tho Detroit Free\nPress of Morch 15th :\nWheat, 88 to 88J per bushel.\nOats per bushel, S2r to 31.\nFlour per barrel",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

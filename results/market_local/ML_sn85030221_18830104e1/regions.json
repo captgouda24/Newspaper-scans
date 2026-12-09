@@ -1,0 +1,156 @@
+{
+ "issue": "ML_sn85030221_18830104e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 12137,
+   "ocr_real_words": 0.778,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.758,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030221:00212473005:1883010401:0546"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 12000,
+   "ocr_real_words": 0.857,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.853,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030221:00212473005:1883010401:0547"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12615,
+   "ocr_real_words": 0.81,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.796,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030221:00212473005:1883010401:0548"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10514,
+   "ocr_real_words": 0.826,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.059,
+   "ocr_q": 0.81,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030221:00212473005:1883010401:0549"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7928,
+   "ocr_real_words": 0.921,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.931,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030221:00212473005:1883010401:0550"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8025,
+   "ocr_real_words": 0.898,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.903,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030221:00212473005:1883010401:0551"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85030221_18830104_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.887,
+    0.754,
+    0.997,
+    0.876
+   ],
+   "ocr_hint": "The hirhw-t prices paid torSrhool.Townsht\n- , - - . - C IIOvJIi. V ice l'reiuii!\n' DiaaoTuKS 1 ft. rUimb. W.T. So.it,\nHerltsse. Itvis t.titx.C Uim). Iani-I Bit\n",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85030221_18830104_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.692,
+    0.577,
+    0.804,
+    0.754
+   ],
+   "ocr_hint": "EMPORIA MARKETS.\nEatroaia. -ana.. January S.\nPatent floor $s SO\nxxxX t to\nxxx a so\nUorn wholesale, &37e retail... SS\nBran .. 80\nanxeu leeu 7i\nCora-chop 1 It\nOat",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85030221_18830104_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.873,
+    0.192,
+    0.984,
+    0.299
+   ],
+   "ocr_hint": "COUNTRY PRODUCE\nBEST GOODS AT BOTTOM PKICEH\nAND WARIIANTED TO",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

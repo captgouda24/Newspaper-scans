@@ -1,0 +1,137 @@
+{
+ "issue": "ML_sn88077272_18861202e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4954,
+   "ocr_real_words": 0.581,
+   "ocr_clean": 0.862,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.511,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027261:1886120201:0421"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4908,
+   "ocr_real_words": 0.739,
+   "ocr_clean": 0.936,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.707,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027261:1886120201:0422"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 5116,
+   "ocr_real_words": 0.732,
+   "ocr_clean": 0.928,
+   "ocr_digits": 0.07,
+   "ocr_q": 0.694,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027261:1886120201:0423"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 5975,
+   "ocr_real_words": 0.457,
+   "ocr_clean": 0.851,
+   "ocr_digits": 0.06,
+   "ocr_q": 0.397,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027261:1886120201:0424"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88077272_18861202_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.501,
+    0.001,
+    0.629,
+    0.198
+   ],
+   "ocr_hint": "EATON MARKETS.\nWheat, per bushel 70\nCorn, per bushel , J830\nOats, per bushel ... . . 27\nRye, per bushel 45\nTimothy Seed, per bushel 2 00\nClover Seed, per ft\nBar",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88077272_18861202_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.832,
+    0.545,
+    0.96,
+    0.746
+   ],
+   "ocr_hint": "PRODUCE .\ntaken 'n exchange for groceries. Giro\nme. a call, and try my prices ana goous.\nEaton, Dec. 20, '83-ly\nCome and See the JSe-w\nJEWELRY STORE!\nW-A.IfiI 3",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn88077272_18861202_e1_s04",
+    "box": [
+     0.599,
+     0.601,
+     0.73,
+     0.886
+    ],
+    "ocr_hint": "THE MARKETS.\nCINCINNATI, Nov. 29.\nLIVE STOCK Cattle Common! 25 fi 2 00\nHOGS Common 25 & 3 70\nl Good Packers 3 95 & i 15\nSHEEP Good to choice 3 25 4 00\nINTUITU K",
+    "distant_cities": [
+     "cincinnati"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
