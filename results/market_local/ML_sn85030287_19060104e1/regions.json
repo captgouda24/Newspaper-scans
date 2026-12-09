@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn85030287_19060104e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3298,
+   "ocr_real_words": 0.917,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.052,
+   "ocr_q": 0.922,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_eisenhower_ver01:data:sn85030287:00212473406:1906010401:0525"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7850,
+   "ocr_real_words": 0.964,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.978,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_eisenhower_ver01:data:sn85030287:00212473406:1906010401:0526"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6244,
+   "ocr_real_words": 0.943,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.952,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_eisenhower_ver01:data:sn85030287:00212473406:1906010401:0527"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3603,
+   "ocr_real_words": 0.845,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.825,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_eisenhower_ver01:data:sn85030287:00212473406:1906010401:0528"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85030287_19060104_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.728,
+    0.039,
+    0.857,
+    0.135
+   ],
+   "ocr_hint": "OATS No. Mixel 81 81 H\nHAY Choice Timothv 12 25 12 V\nBUTTER 19 22\nEGGS. 22",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85030287_19060104_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.729,
+    0.176,
+    0.853,
+    0.276
+   ],
+   "ocr_hint": "HOGS I 15\ncows :.. i, 11 li\nfTOCRERS 4 11\nHEIFERS 3 51\nSTEERS \" a ) 3 -' 41\nCALVES S7i 3",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85030287_19060104_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.301,
+    0.198,
+    0.526,
+    0.286
+   ],
+   "ocr_hint": "Market Price For Produce",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
