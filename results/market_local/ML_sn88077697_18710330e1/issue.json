@@ -1,0 +1,79 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn88077697_18710330e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.71,
+    0.03,
+    0.85,
+    0.29
+   ],
+   "distant": true,
+   "heading": "Cincinnater Marktbericht.",
+   "market_place": "Cincinnati",
+   "date_text": "Cincinnati, 27. März 1871",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Cincinnati",
+    "state": "OH",
+    "lat": 39.1034569,
+    "lon": -84.5152726,
+    "miles": 100.4,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.71,
+    0.5,
+    0.85,
+    0.55
+   ],
+   "distant": false,
+   "heading": "Columbus-Marktbericht.",
+   "market_place": "Columbus",
+   "date_text": "Columbus, 28. März 1871",
+   "source_text": null,
+   "note": "rows not readable at overview resolution",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "?",
+     "grade_text": "?",
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Columbus",
+    "state": "OH",
+    "lat": 39.962762,
+    "lon": -82.996291,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": []
+ },
+ "notes": "The Columbus-Marktbericht on page 3 is too small to read at overview resolution, so one placeholder row with an illegible price is given. An enlarged image would allow a full transcription. Pages 1, 2 and 4 contain no market reports."
+}
