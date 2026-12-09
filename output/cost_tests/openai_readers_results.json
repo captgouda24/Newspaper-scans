@@ -86,6 +86,49 @@
       "matched_rows_per_week": null,
       "seconds_per_issue": 29.16763377366662
     },
+    "gpt-6.1-sol_low_single_r1": {
+      "issues": 3,
+      "totals": {
+        "lumber_out": {
+          "target": 96,
+          "matched": 91,
+          "exact": 89,
+          "label_split": 2,
+          "differ": 5,
+          "missed": 0,
+          "extra": 0,
+          "nonlocal_rows": 76,
+          "out_of_scope_rows": 0,
+          "reader_flag_distant_rows": 0,
+          "map_rescue": 0,
+          "invalid_files": 0,
+          "input_gap_misses": 0,
+          "doubtful_filled": 2
+        },
+        "lumber_in": {
+          "target": 96,
+          "matched": 91,
+          "exact": 89,
+          "label_split": 2,
+          "differ": 5,
+          "missed": 0,
+          "extra": 0,
+          "nonlocal_rows": 76,
+          "out_of_scope_rows": 0,
+          "reader_flag_distant_rows": 0,
+          "map_rescue": 0,
+          "invalid_files": 0,
+          "input_gap_misses": 0,
+          "doubtful_filled": 2
+        }
+      },
+      "weekly_points": 0.0,
+      "weekly_pct_per_issue": null,
+      "issues_per_week": null,
+      "accuracy_weighted_issues_per_week": null,
+      "matched_rows_per_week": null,
+      "seconds_per_issue": 36.74504845000016
+    },
     "gpt-6.1-sol_medium_single_r1": {
       "issues": 3,
       "totals": {
@@ -128,6 +171,178 @@
       "accuracy_weighted_issues_per_week": null,
       "matched_rows_per_week": null,
       "seconds_per_issue": 35.02315979866663
+    },
+    "gpt-6.1-terra_high_single_r1": {
+      "issues": 3,
+      "totals": {
+        "lumber_out": {
+          "target": 96,
+          "matched": 93,
+          "exact": 89,
+          "label_split": 4,
+          "differ": 3,
+          "missed": 0,
+          "extra": 0,
+          "nonlocal_rows": 76,
+          "out_of_scope_rows": 0,
+          "reader_flag_distant_rows": 0,
+          "map_rescue": 0,
+          "invalid_files": 0,
+          "input_gap_misses": 0,
+          "doubtful_filled": 2
+        },
+        "lumber_in": {
+          "target": 96,
+          "matched": 93,
+          "exact": 89,
+          "label_split": 4,
+          "differ": 3,
+          "missed": 0,
+          "extra": 0,
+          "nonlocal_rows": 76,
+          "out_of_scope_rows": 0,
+          "reader_flag_distant_rows": 0,
+          "map_rescue": 0,
+          "invalid_files": 0,
+          "input_gap_misses": 0,
+          "doubtful_filled": 2
+        }
+      },
+      "weekly_points": 0.0,
+      "weekly_pct_per_issue": null,
+      "issues_per_week": null,
+      "accuracy_weighted_issues_per_week": null,
+      "matched_rows_per_week": null,
+      "seconds_per_issue": 26.837264715333276
+    },
+    "gpt-6.1-terra_low_single_r1": {
+      "issues": 3,
+      "totals": {
+        "lumber_out": {
+          "target": 96,
+          "matched": 92,
+          "exact": 85,
+          "label_split": 7,
+          "differ": 3,
+          "missed": 1,
+          "extra": 1,
+          "nonlocal_rows": 76,
+          "out_of_scope_rows": 0,
+          "reader_flag_distant_rows": 0,
+          "map_rescue": 0,
+          "invalid_files": 0,
+          "input_gap_misses": 0,
+          "doubtful_filled": 2
+        },
+        "lumber_in": {
+          "target": 96,
+          "matched": 92,
+          "exact": 85,
+          "label_split": 7,
+          "differ": 3,
+          "missed": 1,
+          "extra": 1,
+          "nonlocal_rows": 76,
+          "out_of_scope_rows": 0,
+          "reader_flag_distant_rows": 0,
+          "map_rescue": 0,
+          "invalid_files": 0,
+          "input_gap_misses": 0,
+          "doubtful_filled": 2
+        }
+      },
+      "weekly_points": 0.0,
+      "weekly_pct_per_issue": null,
+      "issues_per_week": null,
+      "accuracy_weighted_issues_per_week": null,
+      "matched_rows_per_week": null,
+      "seconds_per_issue": 21.756160633333213
+    },
+    "gpt-6.1-terra_medium_single_r1": {
+      "issues": 3,
+      "totals": {
+        "lumber_out": {
+          "target": 96,
+          "matched": 91,
+          "exact": 85,
+          "label_split": 6,
+          "differ": 4,
+          "missed": 1,
+          "extra": 0,
+          "nonlocal_rows": 76,
+          "out_of_scope_rows": 0,
+          "reader_flag_distant_rows": 0,
+          "map_rescue": 0,
+          "invalid_files": 0,
+          "input_gap_misses": 0,
+          "doubtful_filled": 3
+        },
+        "lumber_in": {
+          "target": 96,
+          "matched": 91,
+          "exact": 85,
+          "label_split": 6,
+          "differ": 4,
+          "missed": 1,
+          "extra": 0,
+          "nonlocal_rows": 76,
+          "out_of_scope_rows": 0,
+          "reader_flag_distant_rows": 0,
+          "map_rescue": 0,
+          "invalid_files": 0,
+          "input_gap_misses": 0,
+          "doubtful_filled": 3
+        }
+      },
+      "weekly_points": 0.0,
+      "weekly_pct_per_issue": null,
+      "issues_per_week": null,
+      "accuracy_weighted_issues_per_week": null,
+      "matched_rows_per_week": null,
+      "seconds_per_issue": 23.187224467000153
+    },
+    "gpt-6.1-terra_xhigh_single_r1": {
+      "issues": 3,
+      "totals": {
+        "lumber_out": {
+          "target": 96,
+          "matched": 91,
+          "exact": 90,
+          "label_split": 1,
+          "differ": 4,
+          "missed": 1,
+          "extra": 0,
+          "nonlocal_rows": 76,
+          "out_of_scope_rows": 0,
+          "reader_flag_distant_rows": 0,
+          "map_rescue": 0,
+          "invalid_files": 0,
+          "input_gap_misses": 0,
+          "doubtful_filled": 2
+        },
+        "lumber_in": {
+          "target": 96,
+          "matched": 91,
+          "exact": 90,
+          "label_split": 1,
+          "differ": 4,
+          "missed": 1,
+          "extra": 0,
+          "nonlocal_rows": 76,
+          "out_of_scope_rows": 0,
+          "reader_flag_distant_rows": 0,
+          "map_rescue": 0,
+          "invalid_files": 0,
+          "input_gap_misses": 0,
+          "doubtful_filled": 2
+        }
+      },
+      "weekly_points": 0.0,
+      "weekly_pct_per_issue": null,
+      "issues_per_week": null,
+      "accuracy_weighted_issues_per_week": null,
+      "matched_rows_per_week": null,
+      "seconds_per_issue": 33.4305576993335
     },
     "gpt-6.2-astra_high_single_r1": {
       "issues": 3,
@@ -2881,6 +3096,498 @@
         }
       }
     },
+    "gpt-6.1-sol_low_single_r1": {
+      "ML_sn82015486_18700113e1": {
+        "id": "ML_sn82015486_18700113e1",
+        "model": "gpt-6.1-sol",
+        "effort": "low",
+        "structure": "single",
+        "rep": 1,
+        "attempts": [
+          {
+            "session_id": "01a2585c-006a-7dd1-8759-59919451d005",
+            "tokens": {
+              "input_tokens": 17791,
+              "cached_input_tokens": 12416,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 1304,
+              "reasoning_output_tokens": 284,
+              "total_tokens": 19095
+            },
+            "returncode": 0,
+            "before": {
+              "at": "2026-12-09T01:12:34.083059+00:00",
+              "source": "codex",
+              "tokens_total": 21995,
+              "seven_day": {
+                "used_pct": 53.0,
+                "resets_at": "2026-12-14T02:01:41+00:00"
+              }
+            },
+            "after": {
+              "at": "2026-12-09T01:13:04.972051+00:00",
+              "source": "codex",
+              "tokens_total": 19095,
+              "seven_day": {
+                "used_pct": 53.0,
+                "resets_at": "2026-12-14T02:01:41+00:00"
+              }
+            },
+            "seconds": 30.893817110000327,
+            "command": [
+              "codex",
+              "-a",
+              "never",
+              "exec",
+              "-m",
+              "gpt-6.1-sol",
+              "-c",
+              "model_reasoning_effort=\"low\"",
+              "--skip-git-repo-check",
+              "--json",
+              "--sandbox",
+              "read-only",
+              "--output-last-message",
+              "/workspace/openai-reader-test/work/cost_tests/openai/gpt-6.1-sol_low_single_r1/ML_sn82015486_18700113e1/reply-1.txt",
+              "-i",
+              "/workspace/openai-reader-test/work/model_tests/market_local/combined_prod/ML_sn82015486_18700113e1/pages/sn82015486_18700113_e1_s03/zoom1.jpg",
+              "--",
+              "-"
+            ]
+          }
+        ],
+        "errors": [],
+        "invalid": false,
+        "done": true,
+        "meter_batch": "1796778754076615682",
+        "scores": {
+          "lumber_out": {
+            "target": 40,
+            "matched": 40,
+            "exact": 40,
+            "label_split": 0,
+            "differ": 0,
+            "missed": 0,
+            "extra": 0,
+            "out_of_scope_rows": 0,
+            "reader_flag_distant_rows": 0,
+            "differ_rows": [],
+            "missed_rows": [],
+            "extra_rows": [],
+            "nonlocal_rows": 20,
+            "doubtful_filled": 0,
+            "input_gap_misses": 0
+          },
+          "lumber_in": {
+            "target": 40,
+            "matched": 40,
+            "exact": 40,
+            "label_split": 0,
+            "differ": 0,
+            "missed": 0,
+            "extra": 0,
+            "out_of_scope_rows": 0,
+            "reader_flag_distant_rows": 0,
+            "differ_rows": [],
+            "missed_rows": [],
+            "extra_rows": [],
+            "nonlocal_rows": 20,
+            "doubtful_filled": 0,
+            "input_gap_misses": 0
+          }
+        }
+      },
+      "ML_sn83035174_18700413e1": {
+        "id": "ML_sn83035174_18700413e1",
+        "model": "gpt-6.1-sol",
+        "effort": "low",
+        "structure": "single",
+        "rep": 1,
+        "attempts": [
+          {
+            "session_id": "01a2585c-006c-70a0-85a1-4e95e44a7219",
+            "tokens": {
+              "input_tokens": 19934,
+              "cached_input_tokens": 12416,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 1656,
+              "reasoning_output_tokens": 292,
+              "total_tokens": 21590
+            },
+            "returncode": 0,
+            "before": {
+              "at": "2026-12-09T01:12:34.087501+00:00",
+              "source": "codex",
+              "tokens_total": 21995,
+              "seven_day": {
+                "used_pct": 53.0,
+                "resets_at": "2026-12-14T02:01:41+00:00"
+              }
+            },
+            "after": {
+              "at": "2026-12-09T01:13:11.060747+00:00",
+              "source": "codex",
+              "tokens_total": 21590,
+              "seven_day": {
+                "used_pct": 53.0,
+                "resets_at": "2026-12-14T02:01:41+00:00"
+              }
+            },
+            "seconds": 36.982145586000115,
+            "command": [
+              "codex",
+              "-a",
+              "never",
+              "exec",
+              "-m",
+              "gpt-6.1-sol",
+              "-c",
+              "model_reasoning_effort=\"low\"",
+              "--skip-git-repo-check",
+              "--json",
+              "--sandbox",
+              "read-only",
+              "--output-last-message",
+              "/workspace/openai-reader-test/work/cost_tests/openai/gpt-6.1-sol_low_single_r1/ML_sn83035174_18700413e1/reply-1.txt",
+              "-i",
+              "/workspace/openai-reader-test/work/model_tests/market_local/combined_prod/ML_sn83035174_18700413e1/pages/sn83035174_18700413_e1_s01/zoom1.jpg",
+              "-i",
+              "/workspace/openai-reader-test/work/model_tests/market_local/combined_prod/ML_sn83035174_18700413e1/pages/sn83035174_18700413_e1_s03/zoom1.jpg",
+              "-i",
+              "/workspace/openai-reader-test/work/model_tests/market_local/combined_prod/ML_sn83035174_18700413e1/pages/sn83035174_18700413_e1_s03/zoom2.jpg",
+              "--",
+              "-"
+            ]
+          }
+        ],
+        "errors": [],
+        "invalid": false,
+        "done": true,
+        "meter_batch": "1796778754076615682",
+        "scores": {
+          "lumber_out": {
+            "target": 26,
+            "matched": 24,
+            "exact": 22,
+            "label_split": 2,
+            "differ": 2,
+            "missed": 0,
+            "extra": 0,
+            "out_of_scope_rows": 0,
+            "reader_flag_distant_rows": 0,
+            "differ_rows": [
+              {
+                "reference": {
+                  "key": "oats|",
+                  "val": "48",
+                  "raw": "48",
+                  "rep": 0
+                },
+                "reader": {
+                  "key": "oats|",
+                  "val": "43",
+                  "bucket": "local",
+                  "place": "Ashland",
+                  "flag": "L",
+                  "raw": "43",
+                  "label": "Oats (bushel)",
+                  "page": 3
+                }
+              },
+              {
+                "reference": {
+                  "key": "no1pickeral|",
+                  "val": "60?",
+                  "raw": "6,0?",
+                  "rep": 0
+                },
+                "reader": {
+                  "key": "pickeral|no1",
+                  "val": "600",
+                  "bucket": "local",
+                  "place": "Ashland",
+                  "flag": "L",
+                  "raw": "6,00",
+                  "label": "pickeral, No. 1 (half barrel)",
+                  "page": 3
+                }
+              }
+            ],
+            "missed_rows": [],
+            "extra_rows": [],
+            "nonlocal_rows": 56,
+            "doubtful_filled": 1,
+            "input_gap_misses": 0
+          },
+          "lumber_in": {
+            "target": 26,
+            "matched": 24,
+            "exact": 22,
+            "label_split": 2,
+            "differ": 2,
+            "missed": 0,
+            "extra": 0,
+            "out_of_scope_rows": 0,
+            "reader_flag_distant_rows": 0,
+            "differ_rows": [
+              {
+                "reference": {
+                  "key": "oats|",
+                  "val": "48",
+                  "raw": "48",
+                  "rep": 0
+                },
+                "reader": {
+                  "key": "oats|",
+                  "val": "43",
+                  "bucket": "local",
+                  "place": "Ashland",
+                  "flag": "L",
+                  "raw": "43",
+                  "label": "Oats (bushel)",
+                  "page": 3
+                }
+              },
+              {
+                "reference": {
+                  "key": "no1pickeral|",
+                  "val": "60?",
+                  "raw": "6,0?",
+                  "rep": 0
+                },
+                "reader": {
+                  "key": "pickeral|no1",
+                  "val": "600",
+                  "bucket": "local",
+                  "place": "Ashland",
+                  "flag": "L",
+                  "raw": "6,00",
+                  "label": "pickeral, No. 1 (half barrel)",
+                  "page": 3
+                }
+              }
+            ],
+            "missed_rows": [],
+            "extra_rows": [],
+            "nonlocal_rows": 56,
+            "doubtful_filled": 1,
+            "input_gap_misses": 0
+          }
+        }
+      },
+      "ML_sn85038121_18700120e1": {
+        "id": "ML_sn85038121_18700120e1",
+        "model": "gpt-6.1-sol",
+        "effort": "low",
+        "structure": "single",
+        "rep": 1,
+        "attempts": [
+          {
+            "session_id": "01a2585c-007b-7aa3-b1fd-f7daf583d1d4",
+            "tokens": {
+              "input_tokens": 18622,
+              "cached_input_tokens": 12416,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 971,
+              "reasoning_output_tokens": 346,
+              "total_tokens": 19593
+            },
+            "returncode": 0,
+            "before": {
+              "at": "2026-12-09T01:12:34.085299+00:00",
+              "source": "codex",
+              "tokens_total": 21995,
+              "seven_day": {
+                "used_pct": 53.0,
+                "resets_at": "2026-12-14T02:01:41+00:00"
+              }
+            },
+            "after": {
+              "at": "2026-12-09T01:13:16.437519+00:00",
+              "source": "codex",
+              "tokens_total": 19593,
+              "seven_day": {
+                "used_pct": 53.0,
+                "resets_at": "2026-12-14T02:01:41+00:00"
+              }
+            },
+            "seconds": 42.35918265400005,
+            "command": [
+              "codex",
+              "-a",
+              "never",
+              "exec",
+              "-m",
+              "gpt-6.1-sol",
+              "-c",
+              "model_reasoning_effort=\"low\"",
+              "--skip-git-repo-check",
+              "--json",
+              "--sandbox",
+              "read-only",
+              "--output-last-message",
+              "/workspace/openai-reader-test/work/cost_tests/openai/gpt-6.1-sol_low_single_r1/ML_sn85038121_18700120e1/reply-1.txt",
+              "-i",
+              "/workspace/openai-reader-test/work/model_tests/market_local/combined_prod/ML_sn85038121_18700120e1/pages/sn85038121_18700120_e1_s01/zoom1.jpg",
+              "-i",
+              "/workspace/openai-reader-test/work/model_tests/market_local/combined_prod/ML_sn85038121_18700120e1/pages/sn85038121_18700120_e1_s02/zoom1.jpg",
+              "--",
+              "-"
+            ]
+          }
+        ],
+        "errors": [],
+        "invalid": false,
+        "done": true,
+        "meter_batch": "1796778754076615682",
+        "scores": {
+          "lumber_out": {
+            "target": 30,
+            "matched": 27,
+            "exact": 27,
+            "label_split": 0,
+            "differ": 3,
+            "missed": 0,
+            "extra": 0,
+            "out_of_scope_rows": 0,
+            "reader_flag_distant_rows": 0,
+            "differ_rows": [
+              {
+                "reference": {
+                  "key": "apples|green",
+                  "val": "2?0to300",
+                  "raw": "2 ?0 to 3 00",
+                  "rep": 0
+                },
+                "reader": {
+                  "key": "apples|green",
+                  "val": "200to300",
+                  "bucket": "local",
+                  "place": null,
+                  "flag": "L",
+                  "raw": "2 00 to 3 00",
+                  "label": "Apples, Green (per barrel)",
+                  "page": 2
+                }
+              },
+              {
+                "reference": {
+                  "key": "cloverseed|",
+                  "val": "950to000",
+                  "raw": "9 50 to 0 00",
+                  "rep": 0
+                },
+                "reader": {
+                  "key": "cloverseed|",
+                  "val": "950to1000",
+                  "bucket": "local",
+                  "place": null,
+                  "flag": "L",
+                  "raw": "9 50 to 10 00",
+                  "label": "Clover Seed (per bushel)",
+                  "page": 2
+                }
+              },
+              {
+                "reference": {
+                  "key": "molasses|nochoice",
+                  "val": "80to0?",
+                  "raw": "80 to 0?",
+                  "rep": 0
+                },
+                "reader": {
+                  "key": "molasses|nochoice",
+                  "val": "80to?0",
+                  "bucket": "local",
+                  "place": null,
+                  "flag": "L",
+                  "raw": "80 to ?0",
+                  "label": "Molasses, N. O. choice (per gal)",
+                  "page": 2
+                }
+              }
+            ],
+            "missed_rows": [],
+            "extra_rows": [],
+            "nonlocal_rows": 0,
+            "doubtful_filled": 1,
+            "input_gap_misses": 0
+          },
+          "lumber_in": {
+            "target": 30,
+            "matched": 27,
+            "exact": 27,
+            "label_split": 0,
+            "differ": 3,
+            "missed": 0,
+            "extra": 0,
+            "out_of_scope_rows": 0,
+            "reader_flag_distant_rows": 0,
+            "differ_rows": [
+              {
+                "reference": {
+                  "key": "apples|green",
+                  "val": "2?0to300",
+                  "raw": "2 ?0 to 3 00",
+                  "rep": 0
+                },
+                "reader": {
+                  "key": "apples|green",
+                  "val": "200to300",
+                  "bucket": "local",
+                  "place": null,
+                  "flag": "L",
+                  "raw": "2 00 to 3 00",
+                  "label": "Apples, Green (per barrel)",
+                  "page": 2
+                }
+              },
+              {
+                "reference": {
+                  "key": "cloverseed|",
+                  "val": "950to000",
+                  "raw": "9 50 to 0 00",
+                  "rep": 0
+                },
+                "reader": {
+                  "key": "cloverseed|",
+                  "val": "950to1000",
+                  "bucket": "local",
+                  "place": null,
+                  "flag": "L",
+                  "raw": "9 50 to 10 00",
+                  "label": "Clover Seed (per bushel)",
+                  "page": 2
+                }
+              },
+              {
+                "reference": {
+                  "key": "molasses|nochoice",
+                  "val": "80to0?",
+                  "raw": "80 to 0?",
+                  "rep": 0
+                },
+                "reader": {
+                  "key": "molasses|nochoice",
+                  "val": "80to?0",
+                  "bucket": "local",
+                  "place": null,
+                  "flag": "L",
+                  "raw": "80 to ?0",
+                  "label": "Molasses, N. O. choice (per gal)",
+                  "page": 2
+                }
+              }
+            ],
+            "missed_rows": [],
+            "extra_rows": [],
+            "nonlocal_rows": 0,
+            "doubtful_filled": 1,
+            "input_gap_misses": 0
+          }
+        }
+      }
+    },
     "gpt-6.1-sol_medium_single_r1": {
       "ML_sn82015486_18700113e1": {
         "id": "ML_sn82015486_18700113e1",
@@ -3401,6 +4108,1822 @@
             "extra_rows": [],
             "nonlocal_rows": 0,
             "doubtful_filled": 2,
+            "input_gap_misses": 0
+          }
+        }
+      }
+    },
+    "gpt-6.1-terra_high_single_r1": {
+      "ML_sn82015486_18700113e1": {
+        "id": "ML_sn82015486_18700113e1",
+        "model": "gpt-6.1-terra",
+        "effort": "high",
+        "structure": "single",
+        "rep": 1,
+        "attempts": [
+          {
+            "session_id": "01a2585a-e0bd-74b0-a523-8faf80a67087",
+            "tokens": {
+              "input_tokens": 17731,
+              "cached_input_tokens": 12288,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 1357,
+              "reasoning_output_tokens": 406,
+              "total_tokens": 19088
+            },
+            "returncode": 0,
+            "before": {
+              "at": "2026-12-09T01:11:20.424032+00:00",
+              "source": "codex",
+              "tokens_total": 21197,
+              "seven_day": {
+                "used_pct": 53.0,
+                "resets_at": "2026-12-14T02:01:41+00:00"
+              }
+            },
+            "after": {
+              "at": "2026-12-09T01:11:49.360600+00:00",
+              "source": "codex",
+              "tokens_total": 19088,
+              "seven_day": {
+                "used_pct": 53.0,
+                "resets_at": "2026-12-14T02:01:41+00:00"
+              }
+            },
+            "seconds": 28.943346647999988,
+            "command": [
+              "codex",
+              "-a",
+              "never",
+              "exec",
+              "-m",
+              "gpt-6.1-terra",
+              "-c",
+              "model_reasoning_effort=\"high\"",
+              "--skip-git-repo-check",
+              "--json",
+              "--sandbox",
+              "read-only",
+              "--output-last-message",
+              "/workspace/openai-reader-test/work/cost_tests/openai/gpt-6.1-terra_high_single_r1/ML_sn82015486_18700113e1/reply-1.txt",
+              "-i",
+              "/workspace/openai-reader-test/work/model_tests/market_local/combined_prod/ML_sn82015486_18700113e1/pages/sn82015486_18700113_e1_s03/zoom1.jpg",
+              "--",
+              "-"
+            ]
+          }
+        ],
+        "errors": [],
+        "invalid": false,
+        "done": true,
+        "meter_batch": "1796778680416009463",
+        "scores": {
+          "lumber_out": {
+            "target": 40,
+            "matched": 40,
+            "exact": 40,
+            "label_split": 0,
+            "differ": 0,
+            "missed": 0,
+            "extra": 0,
+            "out_of_scope_rows": 0,
+            "reader_flag_distant_rows": 0,
+            "differ_rows": [],
+            "missed_rows": [],
+            "extra_rows": [],
+            "nonlocal_rows": 20,
+            "doubtful_filled": 0,
+            "input_gap_misses": 0
+          },
+          "lumber_in": {
+            "target": 40,
+            "matched": 40,
+            "exact": 40,
+            "label_split": 0,
+            "differ": 0,
+            "missed": 0,
+            "extra": 0,
+            "out_of_scope_rows": 0,
+            "reader_flag_distant_rows": 0,
+            "differ_rows": [],
+            "missed_rows": [],
+            "extra_rows": [],
+            "nonlocal_rows": 20,
+            "doubtful_filled": 0,
+            "input_gap_misses": 0
+          }
+        }
+      },
+      "ML_sn83035174_18700413e1": {
+        "id": "ML_sn83035174_18700413e1",
+        "model": "gpt-6.1-terra",
+        "effort": "high",
+        "structure": "single",
+        "rep": 1,
+        "attempts": [
+          {
+            "session_id": "01a2585a-e0b4-74f3-87c8-31e4362ee91b",
+            "tokens": {
+              "input_tokens": 19870,
+              "cached_input_tokens": 12288,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 1496,
+              "reasoning_output_tokens": 171,
+              "total_tokens": 21366
+            },
+            "returncode": 0,
+            "before": {
+              "at": "2026-12-09T01:11:20.426209+00:00",
+              "source": "codex",
+              "tokens_total": 21197,
+              "seven_day": {
+                "used_pct": 53.0,
+                "resets_at": "2026-12-14T02:01:41+00:00"
+              }
+            },
+            "after": {
+              "at": "2026-12-09T01:11:51.529424+00:00",
+              "source": "codex",
+              "tokens_total": 21366,
+              "seven_day": {
+                "used_pct": 53.0,
+                "resets_at": "2026-12-14T02:01:41+00:00"
+              }
+            },
+            "seconds": 31.11171601399974,
+            "command": [
+              "codex",
+              "-a",
+              "never",
+              "exec",
+              "-m",
+              "gpt-6.1-terra",
+              "-c",
+              "model_reasoning_effort=\"high\"",
+              "--skip-git-repo-check",
+              "--json",
+              "--sandbox",
+              "read-only",
+              "--output-last-message",
+              "/workspace/openai-reader-test/work/cost_tests/openai/gpt-6.1-terra_high_single_r1/ML_sn83035174_18700413e1/reply-1.txt",
+              "-i",
+              "/workspace/openai-reader-test/work/model_tests/market_local/combined_prod/ML_sn83035174_18700413e1/pages/sn83035174_18700413_e1_s01/zoom1.jpg",
+              "-i",
+              "/workspace/openai-reader-test/work/model_tests/market_local/combined_prod/ML_sn83035174_18700413e1/pages/sn83035174_18700413_e1_s03/zoom1.jpg",
+              "-i",
+              "/workspace/openai-reader-test/work/model_tests/market_local/combined_prod/ML_sn83035174_18700413e1/pages/sn83035174_18700413_e1_s03/zoom2.jpg",
+              "--",
+              "-"
+            ]
+          }
+        ],
+        "errors": [],
+        "invalid": false,
+        "done": true,
+        "meter_batch": "1796778680416009463",
+        "scores": {
+          "lumber_out": {
+            "target": 26,
+            "matched": 25,
+            "exact": 22,
+            "label_split": 3,
+            "differ": 1,
+            "missed": 0,
+            "extra": 0,
+            "out_of_scope_rows": 0,
+            "reader_flag_distant_rows": 0,
+            "differ_rows": [
+              {
+                "reference": {
+                  "key": "oats|",
+                  "val": "48",
+                  "raw": "48",
+                  "rep": 0
+                },
+                "reader": {
+                  "key": "oats|",
+                  "val": "45",
+                  "bucket": "local",
+                  "place": "Ashland",
+                  "flag": "L",
+                  "raw": "45",
+                  "label": "Oats (bushel)",
+                  "page": 3
+                }
+              }
+            ],
+            "missed_rows": [],
+            "extra_rows": [],
+            "nonlocal_rows": 56,
+            "doubtful_filled": 0,
+            "input_gap_misses": 0
+          },
+          "lumber_in": {
+            "target": 26,
+            "matched": 25,
+            "exact": 22,
+            "label_split": 3,
+            "differ": 1,
+            "missed": 0,
+            "extra": 0,
+            "out_of_scope_rows": 0,
+            "reader_flag_distant_rows": 0,
+            "differ_rows": [
+              {
+                "reference": {
+                  "key": "oats|",
+                  "val": "48",
+                  "raw": "48",
+                  "rep": 0
+                },
+                "reader": {
+                  "key": "oats|",
+                  "val": "45",
+                  "bucket": "local",
+                  "place": "Ashland",
+                  "flag": "L",
+                  "raw": "45",
+                  "label": "Oats (bushel)",
+                  "page": 3
+                }
+              }
+            ],
+            "missed_rows": [],
+            "extra_rows": [],
+            "nonlocal_rows": 56,
+            "doubtful_filled": 0,
+            "input_gap_misses": 0
+          }
+        }
+      },
+      "ML_sn85038121_18700120e1": {
+        "id": "ML_sn85038121_18700120e1",
+        "model": "gpt-6.1-terra",
+        "effort": "high",
+        "structure": "single",
+        "rep": 1,
+        "attempts": [
+          {
+            "session_id": "01a2585a-e0c4-7901-aa6e-5a6d24fa6725",
+            "tokens": {
+              "input_tokens": 18558,
+              "cached_input_tokens": 0,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 948,
+              "reasoning_output_tokens": 345,
+              "total_tokens": 19506
+            },
+            "returncode": 0,
+            "before": {
+              "at": "2026-12-09T01:11:20.421966+00:00",
+              "source": "codex",
+              "tokens_total": 21197,
+              "seven_day": {
+                "used_pct": 53.0,
+                "resets_at": "2026-12-14T02:01:41+00:00"
+              }
+            },
+            "after": {
+              "at": "2026-12-09T01:11:40.874593+00:00",
+              "source": "codex",
+              "tokens_total": 19506,
+              "seven_day": {
+                "used_pct": 53.0,
+                "resets_at": "2026-12-14T02:01:41+00:00"
+              }
+            },
+            "seconds": 20.4567314840001,
+            "command": [
+              "codex",
+              "-a",
+              "never",
+              "exec",
+              "-m",
+              "gpt-6.1-terra",
+              "-c",
+              "model_reasoning_effort=\"high\"",
+              "--skip-git-repo-check",
+              "--json",
+              "--sandbox",
+              "read-only",
+              "--output-last-message",
+              "/workspace/openai-reader-test/work/cost_tests/openai/gpt-6.1-terra_high_single_r1/ML_sn85038121_18700120e1/reply-1.txt",
+              "-i",
+              "/workspace/openai-reader-test/work/model_tests/market_local/combined_prod/ML_sn85038121_18700120e1/pages/sn85038121_18700120_e1_s01/zoom1.jpg",
+              "-i",
+              "/workspace/openai-reader-test/work/model_tests/market_local/combined_prod/ML_sn85038121_18700120e1/pages/sn85038121_18700120_e1_s02/zoom1.jpg",
+              "--",
+              "-"
+            ]
+          }
+        ],
+        "errors": [],
+        "invalid": false,
+        "done": true,
+        "meter_batch": "1796778680416009463",
+        "scores": {
+          "lumber_out": {
+            "target": 30,
+            "matched": 28,
+            "exact": 27,
+            "label_split": 1,
+            "differ": 2,
+            "missed": 0,
+            "extra": 0,
+            "out_of_scope_rows": 0,
+            "reader_flag_distant_rows": 0,
+            "differ_rows": [
+              {
+                "reference": {
+                  "key": "apples|green",
+                  "val": "2?0to300",
+                  "raw": "2 ?0 to 3 00",
+                  "rep": 0
+                },
+                "reader": {
+                  "key": "apples|green",
+                  "val": "200to300",
+                  "bucket": "local",
+                  "place": null,
+                  "flag": "L",
+                  "raw": "2 00 to 3 00",
+                  "label": "Apples, Green",
+                  "page": 2
+                }
+              },
+              {
+                "reference": {
+                  "key": "molasses|nochoice",
+                  "val": "80to0?",
+                  "raw": "80 to 0?",
+                  "rep": 0
+                },
+                "reader": {
+                  "key": "molasses|nochoice",
+                  "val": "80to90",
+                  "bucket": "local",
+                  "place": null,
+                  "flag": "L",
+                  "raw": "80 to 90",
+                  "label": "Molasses, N. O. choice (per gal)",
+                  "page": 2
+                }
+              }
+            ],
+            "missed_rows": [],
+            "extra_rows": [],
+            "nonlocal_rows": 0,
+            "doubtful_filled": 2,
+            "input_gap_misses": 0
+          },
+          "lumber_in": {
+            "target": 30,
+            "matched": 28,
+            "exact": 27,
+            "label_split": 1,
+            "differ": 2,
+            "missed": 0,
+            "extra": 0,
+            "out_of_scope_rows": 0,
+            "reader_flag_distant_rows": 0,
+            "differ_rows": [
+              {
+                "reference": {
+                  "key": "apples|green",
+                  "val": "2?0to300",
+                  "raw": "2 ?0 to 3 00",
+                  "rep": 0
+                },
+                "reader": {
+                  "key": "apples|green",
+                  "val": "200to300",
+                  "bucket": "local",
+                  "place": null,
+                  "flag": "L",
+                  "raw": "2 00 to 3 00",
+                  "label": "Apples, Green",
+                  "page": 2
+                }
+              },
+              {
+                "reference": {
+                  "key": "molasses|nochoice",
+                  "val": "80to0?",
+                  "raw": "80 to 0?",
+                  "rep": 0
+                },
+                "reader": {
+                  "key": "molasses|nochoice",
+                  "val": "80to90",
+                  "bucket": "local",
+                  "place": null,
+                  "flag": "L",
+                  "raw": "80 to 90",
+                  "label": "Molasses, N. O. choice (per gal)",
+                  "page": 2
+                }
+              }
+            ],
+            "missed_rows": [],
+            "extra_rows": [],
+            "nonlocal_rows": 0,
+            "doubtful_filled": 2,
+            "input_gap_misses": 0
+          }
+        }
+      }
+    },
+    "gpt-6.1-terra_low_single_r1": {
+      "ML_sn82015486_18700113e1": {
+        "id": "ML_sn82015486_18700113e1",
+        "model": "gpt-6.1-terra",
+        "effort": "low",
+        "structure": "single",
+        "rep": 1,
+        "attempts": [
+          {
+            "session_id": "01a25859-ffb5-7fb3-b688-608f0a190916",
+            "tokens": {
+              "input_tokens": 16546,
+              "cached_input_tokens": 12288,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 966,
+              "reasoning_output_tokens": 0,
+              "total_tokens": 17512
+            },
+            "returncode": 0,
+            "before": {
+              "at": "2026-12-09T01:10:22.804748+00:00",
+              "source": "codex",
+              "tokens_total": 27325,
+              "seven_day": {
+                "used_pct": 53.0,
+                "resets_at": "2026-12-14T02:01:41+00:00"
+              }
+            },
+            "after": {
+              "at": "2026-12-09T01:10:44.399779+00:00",
+              "source": "codex",
+              "tokens_total": 17512,
+              "seven_day": {
+                "used_pct": 53.0,
+                "resets_at": "2026-12-14T02:01:41+00:00"
+              }
+            },
+            "seconds": 21.600532611999824,
+            "command": [
+              "codex",
+              "-a",
+              "never",
+              "exec",
+              "-m",
+              "gpt-6.1-terra",
+              "-c",
+              "model_reasoning_effort=\"low\"",
+              "--skip-git-repo-check",
+              "--json",
+              "--sandbox",
+              "read-only",
+              "--output-last-message",
+              "/workspace/openai-reader-test/work/cost_tests/openai/gpt-6.1-terra_low_single_r1/ML_sn82015486_18700113e1/reply-1.txt",
+              "-i",
+              "/workspace/openai-reader-test/work/model_tests/market_local/combined_prod/ML_sn82015486_18700113e1/pages/sn82015486_18700113_e1_s03/zoom1.jpg",
+              "--",
+              "-"
+            ]
+          }
+        ],
+        "errors": [],
+        "invalid": false,
+        "done": true,
+        "meter_batch": "1796778622797642665",
+        "scores": {
+          "lumber_out": {
+            "target": 40,
+            "matched": 40,
+            "exact": 36,
+            "label_split": 4,
+            "differ": 0,
+            "missed": 0,
+            "extra": 0,
+            "out_of_scope_rows": 0,
+            "reader_flag_distant_rows": 0,
+            "differ_rows": [],
+            "missed_rows": [],
+            "extra_rows": [],
+            "nonlocal_rows": 20,
+            "doubtful_filled": 0,
+            "input_gap_misses": 0
+          },
+          "lumber_in": {
+            "target": 40,
+            "matched": 40,
+            "exact": 36,
+            "label_split": 4,
+            "differ": 0,
+            "missed": 0,
+            "extra": 0,
+            "out_of_scope_rows": 0,
+            "reader_flag_distant_rows": 0,
+            "differ_rows": [],
+            "missed_rows": [],
+            "extra_rows": [],
+            "nonlocal_rows": 20,
+            "doubtful_filled": 0,
+            "input_gap_misses": 0
+          }
+        }
+      },
+      "ML_sn83035174_18700413e1": {
+        "id": "ML_sn83035174_18700413e1",
+        "model": "gpt-6.1-terra",
+        "effort": "low",
+        "structure": "single",
+        "rep": 1,
+        "attempts": [
+          {
+            "session_id": "01a25859-ff9c-7ca2-b789-5694d3f4a3fa",
+            "tokens": {
+              "input_tokens": 19872,
+              "cached_input_tokens": 12288,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 1425,
+              "reasoning_output_tokens": 0,
+              "total_tokens": 21297
+            },
+            "returncode": 0,
+            "before": {
+              "at": "2026-12-09T01:10:22.810536+00:00",
+              "source": "codex",
+              "tokens_total": 27325,
+              "seven_day": {
+                "used_pct": 53.0,
+                "resets_at": "2026-12-14T02:01:41+00:00"
+              }
+            },
+            "after": {
+              "at": "2026-12-09T01:10:52.141626+00:00",
+              "source": "codex",
+              "tokens_total": 21297,
+              "seven_day": {
+                "used_pct": 53.0,
+                "resets_at": "2026-12-14T02:01:41+00:00"
+              }
+            },
+            "seconds": 29.341750795999815,
+            "command": [
+              "codex",
+              "-a",
+              "never",
+              "exec",
+              "-m",
+              "gpt-6.1-terra",
+              "-c",
+              "model_reasoning_effort=\"low\"",
+              "--skip-git-repo-check",
+              "--json",
+              "--sandbox",
+              "read-only",
+              "--output-last-message",
+              "/workspace/openai-reader-test/work/cost_tests/openai/gpt-6.1-terra_low_single_r1/ML_sn83035174_18700413e1/reply-1.txt",
+              "-i",
+              "/workspace/openai-reader-test/work/model_tests/market_local/combined_prod/ML_sn83035174_18700413e1/pages/sn83035174_18700413_e1_s01/zoom1.jpg",
+              "-i",
+              "/workspace/openai-reader-test/work/model_tests/market_local/combined_prod/ML_sn83035174_18700413e1/pages/sn83035174_18700413_e1_s03/zoom1.jpg",
+              "-i",
+              "/workspace/openai-reader-test/work/model_tests/market_local/combined_prod/ML_sn83035174_18700413e1/pages/sn83035174_18700413_e1_s03/zoom2.jpg",
+              "--",
+              "-"
+            ]
+          }
+        ],
+        "errors": [],
+        "invalid": false,
+        "done": true,
+        "meter_batch": "1796778622797642665",
+        "scores": {
+          "lumber_out": {
+            "target": 26,
+            "matched": 24,
+            "exact": 22,
+            "label_split": 2,
+            "differ": 1,
+            "missed": 1,
+            "extra": 1,
+            "out_of_scope_rows": 0,
+            "reader_flag_distant_rows": 0,
+            "differ_rows": [
+              {
+                "reference": {
+                  "key": "oats|",
+                  "val": "48",
+                  "raw": "48",
+                  "rep": 0
+                },
+                "reader": {
+                  "key": "oats|",
+                  "val": "45",
+                  "bucket": "local",
+                  "place": "Ashland",
+                  "flag": "L",
+                  "raw": "45",
+                  "label": "Oats (Ⓟ bushel)",
+                  "page": 3
+                }
+              }
+            ],
+            "missed_rows": [
+              {
+                "key": "no1pickeral|",
+                "val": "60?",
+                "raw": "6,0?",
+                "rep": 0
+              }
+            ],
+            "extra_rows": [
+              {
+                "key": "pickerel|no1",
+                "val": "60?",
+                "bucket": "local",
+                "place": "Ashland",
+                "flag": "L",
+                "raw": "6,0?",
+                "label": "pickerel, No. 1 (Ⓟ half barrel)",
+                "page": 3
+              }
+            ],
+            "nonlocal_rows": 56,
+            "doubtful_filled": 0,
+            "input_gap_misses": 0
+          },
+          "lumber_in": {
+            "target": 26,
+            "matched": 24,
+            "exact": 22,
+            "label_split": 2,
+            "differ": 1,
+            "missed": 1,
+            "extra": 1,
+            "out_of_scope_rows": 0,
+            "reader_flag_distant_rows": 0,
+            "differ_rows": [
+              {
+                "reference": {
+                  "key": "oats|",
+                  "val": "48",
+                  "raw": "48",
+                  "rep": 0
+                },
+                "reader": {
+                  "key": "oats|",
+                  "val": "45",
+                  "bucket": "local",
+                  "place": "Ashland",
+                  "flag": "L",
+                  "raw": "45",
+                  "label": "Oats (Ⓟ bushel)",
+                  "page": 3
+                }
+              }
+            ],
+            "missed_rows": [
+              {
+                "key": "no1pickeral|",
+                "val": "60?",
+                "raw": "6,0?",
+                "rep": 0
+              }
+            ],
+            "extra_rows": [
+              {
+                "key": "pickerel|no1",
+                "val": "60?",
+                "bucket": "local",
+                "place": "Ashland",
+                "flag": "L",
+                "raw": "6,0?",
+                "label": "pickerel, No. 1 (Ⓟ half barrel)",
+                "page": 3
+              }
+            ],
+            "nonlocal_rows": 56,
+            "doubtful_filled": 0,
+            "input_gap_misses": 0
+          }
+        }
+      },
+      "ML_sn85038121_18700120e1": {
+        "id": "ML_sn85038121_18700120e1",
+        "model": "gpt-6.1-terra",
+        "effort": "low",
+        "structure": "single",
+        "rep": 1,
+        "attempts": [
+          {
+            "session_id": "01a25859-ff92-7eb2-80b1-ec479e3306f3",
+            "tokens": {
+              "input_tokens": 18560,
+              "cached_input_tokens": 12288,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 601,
+              "reasoning_output_tokens": 0,
+              "total_tokens": 19161
+            },
+            "returncode": 0,
+            "before": {
+              "at": "2026-12-09T01:10:22.808265+00:00",
+              "source": "codex",
+              "tokens_total": 27325,
+              "seven_day": {
+                "used_pct": 53.0,
+                "resets_at": "2026-12-14T02:01:41+00:00"
+              }
+            },
+            "after": {
+              "at": "2026-12-09T01:10:37.125760+00:00",
+              "source": "codex",
+              "tokens_total": 19161,
+              "seven_day": {
+                "used_pct": 53.0,
+                "resets_at": "2026-12-14T02:01:41+00:00"
+              }
+            },
+            "seconds": 14.326198492000003,
+            "command": [
+              "codex",
+              "-a",
+              "never",
+              "exec",
+              "-m",
+              "gpt-6.1-terra",
+              "-c",
+              "model_reasoning_effort=\"low\"",
+              "--skip-git-repo-check",
+              "--json",
+              "--sandbox",
+              "read-only",
+              "--output-last-message",
+              "/workspace/openai-reader-test/work/cost_tests/openai/gpt-6.1-terra_low_single_r1/ML_sn85038121_18700120e1/reply-1.txt",
+              "-i",
+              "/workspace/openai-reader-test/work/model_tests/market_local/combined_prod/ML_sn85038121_18700120e1/pages/sn85038121_18700120_e1_s01/zoom1.jpg",
+              "-i",
+              "/workspace/openai-reader-test/work/model_tests/market_local/combined_prod/ML_sn85038121_18700120e1/pages/sn85038121_18700120_e1_s02/zoom1.jpg",
+              "--",
+              "-"
+            ]
+          }
+        ],
+        "errors": [],
+        "invalid": false,
+        "done": true,
+        "meter_batch": "1796778622797642665",
+        "scores": {
+          "lumber_out": {
+            "target": 30,
+            "matched": 28,
+            "exact": 27,
+            "label_split": 1,
+            "differ": 2,
+            "missed": 0,
+            "extra": 0,
+            "out_of_scope_rows": 0,
+            "reader_flag_distant_rows": 0,
+            "differ_rows": [
+              {
+                "reference": {
+                  "key": "apples|green",
+                  "val": "2?0to300",
+                  "raw": "2 ?0 to 3 00",
+                  "rep": 0
+                },
+                "reader": {
+                  "key": "apples|green",
+                  "val": "200to300",
+                  "bucket": "local",
+                  "place": null,
+                  "flag": "L",
+                  "raw": "2 00 to 3 00",
+                  "label": "Apples, Green",
+                  "page": 2
+                }
+              },
+              {
+                "reference": {
+                  "key": "molasses|nochoice",
+                  "val": "80to0?",
+                  "raw": "80 to 0?",
+                  "rep": 0
+                },
+                "reader": {
+                  "key": "molasses|nochoice",
+                  "val": "80to90",
+                  "bucket": "local",
+                  "place": null,
+                  "flag": "L",
+                  "raw": "80 to 90",
+                  "label": "Molasses, N. O. choice (per gal)",
+                  "page": 2
+                }
+              }
+            ],
+            "missed_rows": [],
+            "extra_rows": [],
+            "nonlocal_rows": 0,
+            "doubtful_filled": 2,
+            "input_gap_misses": 0
+          },
+          "lumber_in": {
+            "target": 30,
+            "matched": 28,
+            "exact": 27,
+            "label_split": 1,
+            "differ": 2,
+            "missed": 0,
+            "extra": 0,
+            "out_of_scope_rows": 0,
+            "reader_flag_distant_rows": 0,
+            "differ_rows": [
+              {
+                "reference": {
+                  "key": "apples|green",
+                  "val": "2?0to300",
+                  "raw": "2 ?0 to 3 00",
+                  "rep": 0
+                },
+                "reader": {
+                  "key": "apples|green",
+                  "val": "200to300",
+                  "bucket": "local",
+                  "place": null,
+                  "flag": "L",
+                  "raw": "2 00 to 3 00",
+                  "label": "Apples, Green",
+                  "page": 2
+                }
+              },
+              {
+                "reference": {
+                  "key": "molasses|nochoice",
+                  "val": "80to0?",
+                  "raw": "80 to 0?",
+                  "rep": 0
+                },
+                "reader": {
+                  "key": "molasses|nochoice",
+                  "val": "80to90",
+                  "bucket": "local",
+                  "place": null,
+                  "flag": "L",
+                  "raw": "80 to 90",
+                  "label": "Molasses, N. O. choice (per gal)",
+                  "page": 2
+                }
+              }
+            ],
+            "missed_rows": [],
+            "extra_rows": [],
+            "nonlocal_rows": 0,
+            "doubtful_filled": 2,
+            "input_gap_misses": 0
+          }
+        }
+      }
+    },
+    "gpt-6.1-terra_medium_single_r1": {
+      "ML_sn82015486_18700113e1": {
+        "id": "ML_sn82015486_18700113e1",
+        "model": "gpt-6.1-terra",
+        "effort": "medium",
+        "structure": "single",
+        "rep": 1,
+        "attempts": [
+          {
+            "session_id": "01a2585a-733d-7be3-a641-00236f20bded",
+            "tokens": {
+              "input_tokens": 17729,
+              "cached_input_tokens": 12288,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 1213,
+              "reasoning_output_tokens": 198,
+              "total_tokens": 18942
+            },
+            "returncode": 0,
+            "before": {
+              "at": "2026-12-09T01:10:52.363333+00:00",
+              "source": "codex",
+              "tokens_total": 21297,
+              "seven_day": {
+                "used_pct": 53.0,
+                "resets_at": "2026-12-14T02:01:41+00:00"
+              }
+            },
+            "after": {
+              "at": "2026-12-09T01:11:17.840018+00:00",
+              "source": "codex",
+              "tokens_total": 18942,
+              "seven_day": {
+                "used_pct": 53.0,
+                "resets_at": "2026-12-14T02:01:41+00:00"
+              }
+            },
+            "seconds": 25.48210265300031,
+            "command": [
+              "codex",
+              "-a",
+              "never",
+              "exec",
+              "-m",
+              "gpt-6.1-terra",
+              "-c",
+              "model_reasoning_effort=\"medium\"",
+              "--skip-git-repo-check",
+              "--json",
+              "--sandbox",
+              "read-only",
+              "--output-last-message",
+              "/workspace/openai-reader-test/work/cost_tests/openai/gpt-6.1-terra_medium_single_r1/ML_sn82015486_18700113e1/reply-1.txt",
+              "-i",
+              "/workspace/openai-reader-test/work/model_tests/market_local/combined_prod/ML_sn82015486_18700113e1/pages/sn82015486_18700113_e1_s03/zoom1.jpg",
+              "--",
+              "-"
+            ]
+          }
+        ],
+        "errors": [],
+        "invalid": false,
+        "done": true,
+        "meter_batch": "1796778652356775046",
+        "scores": {
+          "lumber_out": {
+            "target": 40,
+            "matched": 40,
+            "exact": 36,
+            "label_split": 4,
+            "differ": 0,
+            "missed": 0,
+            "extra": 0,
+            "out_of_scope_rows": 0,
+            "reader_flag_distant_rows": 0,
+            "differ_rows": [],
+            "missed_rows": [],
+            "extra_rows": [],
+            "nonlocal_rows": 20,
+            "doubtful_filled": 0,
+            "input_gap_misses": 0
+          },
+          "lumber_in": {
+            "target": 40,
+            "matched": 40,
+            "exact": 36,
+            "label_split": 4,
+            "differ": 0,
+            "missed": 0,
+            "extra": 0,
+            "out_of_scope_rows": 0,
+            "reader_flag_distant_rows": 0,
+            "differ_rows": [],
+            "missed_rows": [],
+            "extra_rows": [],
+            "nonlocal_rows": 20,
+            "doubtful_filled": 0,
+            "input_gap_misses": 0
+          }
+        }
+      },
+      "ML_sn83035174_18700413e1": {
+        "id": "ML_sn83035174_18700413e1",
+        "model": "gpt-6.1-terra",
+        "effort": "medium",
+        "structure": "single",
+        "rep": 1,
+        "attempts": [
+          {
+            "session_id": "01a2585a-732b-7e93-92ec-59a6a54b5cde",
+            "tokens": {
+              "input_tokens": 19874,
+              "cached_input_tokens": 12288,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 1323,
+              "reasoning_output_tokens": 0,
+              "total_tokens": 21197
+            },
+            "returncode": 0,
+            "before": {
+              "at": "2026-12-09T01:10:52.365646+00:00",
+              "source": "codex",
+              "tokens_total": 21297,
+              "seven_day": {
+                "used_pct": 53.0,
+                "resets_at": "2026-12-14T02:01:41+00:00"
+              }
+            },
+            "after": {
+              "at": "2026-12-09T01:11:20.204424+00:00",
+              "source": "codex",
+              "tokens_total": 21197,
+              "seven_day": {
+                "used_pct": 53.0,
+                "resets_at": "2026-12-14T02:01:41+00:00"
+              }
+            },
+            "seconds": 27.845808353000393,
+            "command": [
+              "codex",
+              "-a",
+              "never",
+              "exec",
+              "-m",
+              "gpt-6.1-terra",
+              "-c",
+              "model_reasoning_effort=\"medium\"",
+              "--skip-git-repo-check",
+              "--json",
+              "--sandbox",
+              "read-only",
+              "--output-last-message",
+              "/workspace/openai-reader-test/work/cost_tests/openai/gpt-6.1-terra_medium_single_r1/ML_sn83035174_18700413e1/reply-1.txt",
+              "-i",
+              "/workspace/openai-reader-test/work/model_tests/market_local/combined_prod/ML_sn83035174_18700413e1/pages/sn83035174_18700413_e1_s01/zoom1.jpg",
+              "-i",
+              "/workspace/openai-reader-test/work/model_tests/market_local/combined_prod/ML_sn83035174_18700413e1/pages/sn83035174_18700413_e1_s03/zoom1.jpg",
+              "-i",
+              "/workspace/openai-reader-test/work/model_tests/market_local/combined_prod/ML_sn83035174_18700413e1/pages/sn83035174_18700413_e1_s03/zoom2.jpg",
+              "--",
+              "-"
+            ]
+          }
+        ],
+        "errors": [],
+        "invalid": false,
+        "done": true,
+        "meter_batch": "1796778652356775046",
+        "scores": {
+          "lumber_out": {
+            "target": 26,
+            "matched": 23,
+            "exact": 22,
+            "label_split": 1,
+            "differ": 2,
+            "missed": 1,
+            "extra": 0,
+            "out_of_scope_rows": 0,
+            "reader_flag_distant_rows": 0,
+            "differ_rows": [
+              {
+                "reference": {
+                  "key": "oats|",
+                  "val": "48",
+                  "raw": "48",
+                  "rep": 0
+                },
+                "reader": {
+                  "key": "oats|",
+                  "val": "45",
+                  "bucket": "local",
+                  "place": "Ashland",
+                  "flag": "L",
+                  "raw": "45",
+                  "label": "Oats (bushel)",
+                  "page": 3
+                }
+              },
+              {
+                "reference": {
+                  "key": "no1pickeral|",
+                  "val": "60?",
+                  "raw": "6,0?",
+                  "rep": 0
+                },
+                "reader": {
+                  "key": "no1pickerel|",
+                  "val": "600",
+                  "bucket": "local",
+                  "place": "Ashland",
+                  "flag": "L",
+                  "raw": "6,00",
+                  "label": "No. 1 pickerel (half barrel)",
+                  "page": 3
+                }
+              }
+            ],
+            "missed_rows": [
+              {
+                "key": "bacon|",
+                "val": "",
+                "raw": "—",
+                "rep": 0
+              }
+            ],
+            "extra_rows": [],
+            "nonlocal_rows": 56,
+            "doubtful_filled": 1,
+            "input_gap_misses": 0
+          },
+          "lumber_in": {
+            "target": 26,
+            "matched": 23,
+            "exact": 22,
+            "label_split": 1,
+            "differ": 2,
+            "missed": 1,
+            "extra": 0,
+            "out_of_scope_rows": 0,
+            "reader_flag_distant_rows": 0,
+            "differ_rows": [
+              {
+                "reference": {
+                  "key": "oats|",
+                  "val": "48",
+                  "raw": "48",
+                  "rep": 0
+                },
+                "reader": {
+                  "key": "oats|",
+                  "val": "45",
+                  "bucket": "local",
+                  "place": "Ashland",
+                  "flag": "L",
+                  "raw": "45",
+                  "label": "Oats (bushel)",
+                  "page": 3
+                }
+              },
+              {
+                "reference": {
+                  "key": "no1pickeral|",
+                  "val": "60?",
+                  "raw": "6,0?",
+                  "rep": 0
+                },
+                "reader": {
+                  "key": "no1pickerel|",
+                  "val": "600",
+                  "bucket": "local",
+                  "place": "Ashland",
+                  "flag": "L",
+                  "raw": "6,00",
+                  "label": "No. 1 pickerel (half barrel)",
+                  "page": 3
+                }
+              }
+            ],
+            "missed_rows": [
+              {
+                "key": "bacon|",
+                "val": "",
+                "raw": "—",
+                "rep": 0
+              }
+            ],
+            "extra_rows": [],
+            "nonlocal_rows": 56,
+            "doubtful_filled": 1,
+            "input_gap_misses": 0
+          }
+        }
+      },
+      "ML_sn85038121_18700120e1": {
+        "id": "ML_sn85038121_18700120e1",
+        "model": "gpt-6.1-terra",
+        "effort": "medium",
+        "structure": "single",
+        "rep": 1,
+        "attempts": [
+          {
+            "session_id": "01a2585a-7301-7661-8a50-45e53accb45d",
+            "tokens": {
+              "input_tokens": 18564,
+              "cached_input_tokens": 12288,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 697,
+              "reasoning_output_tokens": 98,
+              "total_tokens": 19261
+            },
+            "returncode": 0,
+            "before": {
+              "at": "2026-12-09T01:10:52.367865+00:00",
+              "source": "codex",
+              "tokens_total": 21297,
+              "seven_day": {
+                "used_pct": 53.0,
+                "resets_at": "2026-12-14T02:01:41+00:00"
+              }
+            },
+            "after": {
+              "at": "2026-12-09T01:11:08.592703+00:00",
+              "source": "codex",
+              "tokens_total": 19261,
+              "seven_day": {
+                "used_pct": 53.0,
+                "resets_at": "2026-12-14T02:01:41+00:00"
+              }
+            },
+            "seconds": 16.233762394999758,
+            "command": [
+              "codex",
+              "-a",
+              "never",
+              "exec",
+              "-m",
+              "gpt-6.1-terra",
+              "-c",
+              "model_reasoning_effort=\"medium\"",
+              "--skip-git-repo-check",
+              "--json",
+              "--sandbox",
+              "read-only",
+              "--output-last-message",
+              "/workspace/openai-reader-test/work/cost_tests/openai/gpt-6.1-terra_medium_single_r1/ML_sn85038121_18700120e1/reply-1.txt",
+              "-i",
+              "/workspace/openai-reader-test/work/model_tests/market_local/combined_prod/ML_sn85038121_18700120e1/pages/sn85038121_18700120_e1_s01/zoom1.jpg",
+              "-i",
+              "/workspace/openai-reader-test/work/model_tests/market_local/combined_prod/ML_sn85038121_18700120e1/pages/sn85038121_18700120_e1_s02/zoom1.jpg",
+              "--",
+              "-"
+            ]
+          }
+        ],
+        "errors": [],
+        "invalid": false,
+        "done": true,
+        "meter_batch": "1796778652356775046",
+        "scores": {
+          "lumber_out": {
+            "target": 30,
+            "matched": 28,
+            "exact": 27,
+            "label_split": 1,
+            "differ": 2,
+            "missed": 0,
+            "extra": 0,
+            "out_of_scope_rows": 0,
+            "reader_flag_distant_rows": 0,
+            "differ_rows": [
+              {
+                "reference": {
+                  "key": "apples|green",
+                  "val": "2?0to300",
+                  "raw": "2 ?0 to 3 00",
+                  "rep": 0
+                },
+                "reader": {
+                  "key": "apples|green",
+                  "val": "200to300",
+                  "bucket": "local",
+                  "place": null,
+                  "flag": "L",
+                  "raw": "2 00 to 3 00",
+                  "label": "Apples, Green",
+                  "page": 2
+                }
+              },
+              {
+                "reference": {
+                  "key": "molasses|nochoice",
+                  "val": "80to0?",
+                  "raw": "80 to 0?",
+                  "rep": 0
+                },
+                "reader": {
+                  "key": "molasses|nochoice",
+                  "val": "80to90",
+                  "bucket": "local",
+                  "place": null,
+                  "flag": "L",
+                  "raw": "80 to 90",
+                  "label": "Molasses, N. O. choice (per gal)",
+                  "page": 2
+                }
+              }
+            ],
+            "missed_rows": [],
+            "extra_rows": [],
+            "nonlocal_rows": 0,
+            "doubtful_filled": 2,
+            "input_gap_misses": 0
+          },
+          "lumber_in": {
+            "target": 30,
+            "matched": 28,
+            "exact": 27,
+            "label_split": 1,
+            "differ": 2,
+            "missed": 0,
+            "extra": 0,
+            "out_of_scope_rows": 0,
+            "reader_flag_distant_rows": 0,
+            "differ_rows": [
+              {
+                "reference": {
+                  "key": "apples|green",
+                  "val": "2?0to300",
+                  "raw": "2 ?0 to 3 00",
+                  "rep": 0
+                },
+                "reader": {
+                  "key": "apples|green",
+                  "val": "200to300",
+                  "bucket": "local",
+                  "place": null,
+                  "flag": "L",
+                  "raw": "2 00 to 3 00",
+                  "label": "Apples, Green",
+                  "page": 2
+                }
+              },
+              {
+                "reference": {
+                  "key": "molasses|nochoice",
+                  "val": "80to0?",
+                  "raw": "80 to 0?",
+                  "rep": 0
+                },
+                "reader": {
+                  "key": "molasses|nochoice",
+                  "val": "80to90",
+                  "bucket": "local",
+                  "place": null,
+                  "flag": "L",
+                  "raw": "80 to 90",
+                  "label": "Molasses, N. O. choice (per gal)",
+                  "page": 2
+                }
+              }
+            ],
+            "missed_rows": [],
+            "extra_rows": [],
+            "nonlocal_rows": 0,
+            "doubtful_filled": 2,
+            "input_gap_misses": 0
+          }
+        }
+      }
+    },
+    "gpt-6.1-terra_xhigh_single_r1": {
+      "ML_sn82015486_18700113e1": {
+        "id": "ML_sn82015486_18700113e1",
+        "model": "gpt-6.1-terra",
+        "effort": "xhigh",
+        "structure": "single",
+        "rep": 1,
+        "attempts": [
+          {
+            "session_id": "01a2585b-5b29-7912-baa3-07617c514c08",
+            "tokens": {
+              "input_tokens": 17729,
+              "cached_input_tokens": 12288,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 1695,
+              "reasoning_output_tokens": 744,
+              "total_tokens": 19424
+            },
+            "returncode": 0,
+            "before": {
+              "at": "2026-12-09T01:11:51.780155+00:00",
+              "source": "codex",
+              "tokens_total": 21366,
+              "seven_day": {
+                "used_pct": 53.0,
+                "resets_at": "2026-12-14T02:01:41+00:00"
+              }
+            },
+            "after": {
+              "at": "2026-12-09T01:12:26.643211+00:00",
+              "source": "codex",
+              "tokens_total": 19424,
+              "seven_day": {
+                "used_pct": 53.0,
+                "resets_at": "2026-12-14T02:01:41+00:00"
+              }
+            },
+            "seconds": 34.8728460100001,
+            "command": [
+              "codex",
+              "-a",
+              "never",
+              "exec",
+              "-m",
+              "gpt-6.1-terra",
+              "-c",
+              "model_reasoning_effort=\"xhigh\"",
+              "--skip-git-repo-check",
+              "--json",
+              "--sandbox",
+              "read-only",
+              "--output-last-message",
+              "/workspace/openai-reader-test/work/cost_tests/openai/gpt-6.1-terra_xhigh_single_r1/ML_sn82015486_18700113e1/reply-1.txt",
+              "-i",
+              "/workspace/openai-reader-test/work/model_tests/market_local/combined_prod/ML_sn82015486_18700113e1/pages/sn82015486_18700113_e1_s03/zoom1.jpg",
+              "--",
+              "-"
+            ]
+          }
+        ],
+        "errors": [],
+        "invalid": false,
+        "done": true,
+        "meter_batch": "1796778711768975307",
+        "scores": {
+          "lumber_out": {
+            "target": 40,
+            "matched": 40,
+            "exact": 40,
+            "label_split": 0,
+            "differ": 0,
+            "missed": 0,
+            "extra": 0,
+            "out_of_scope_rows": 0,
+            "reader_flag_distant_rows": 0,
+            "differ_rows": [],
+            "missed_rows": [],
+            "extra_rows": [],
+            "nonlocal_rows": 20,
+            "doubtful_filled": 0,
+            "input_gap_misses": 0
+          },
+          "lumber_in": {
+            "target": 40,
+            "matched": 40,
+            "exact": 40,
+            "label_split": 0,
+            "differ": 0,
+            "missed": 0,
+            "extra": 0,
+            "out_of_scope_rows": 0,
+            "reader_flag_distant_rows": 0,
+            "differ_rows": [],
+            "missed_rows": [],
+            "extra_rows": [],
+            "nonlocal_rows": 20,
+            "doubtful_filled": 0,
+            "input_gap_misses": 0
+          }
+        }
+      },
+      "ML_sn83035174_18700413e1": {
+        "id": "ML_sn83035174_18700413e1",
+        "model": "gpt-6.1-terra",
+        "effort": "xhigh",
+        "structure": "single",
+        "rep": 1,
+        "attempts": [
+          {
+            "session_id": "01a2585b-5b2c-7fd3-a682-f6413c55779f",
+            "tokens": {
+              "input_tokens": 19870,
+              "cached_input_tokens": 14720,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 2125,
+              "reasoning_output_tokens": 805,
+              "total_tokens": 21995
+            },
+            "returncode": 0,
+            "before": {
+              "at": "2026-12-09T01:11:51.777861+00:00",
+              "source": "codex",
+              "tokens_total": 21366,
+              "seven_day": {
+                "used_pct": 53.0,
+                "resets_at": "2026-12-14T02:01:41+00:00"
+              }
+            },
+            "after": {
+              "at": "2026-12-09T01:12:33.834646+00:00",
+              "source": "codex",
+              "tokens_total": 21995,
+              "seven_day": {
+                "used_pct": 53.0,
+                "resets_at": "2026-12-14T02:01:41+00:00"
+              }
+            },
+            "seconds": 42.06343009400007,
+            "command": [
+              "codex",
+              "-a",
+              "never",
+              "exec",
+              "-m",
+              "gpt-6.1-terra",
+              "-c",
+              "model_reasoning_effort=\"xhigh\"",
+              "--skip-git-repo-check",
+              "--json",
+              "--sandbox",
+              "read-only",
+              "--output-last-message",
+              "/workspace/openai-reader-test/work/cost_tests/openai/gpt-6.1-terra_xhigh_single_r1/ML_sn83035174_18700413e1/reply-1.txt",
+              "-i",
+              "/workspace/openai-reader-test/work/model_tests/market_local/combined_prod/ML_sn83035174_18700413e1/pages/sn83035174_18700413_e1_s01/zoom1.jpg",
+              "-i",
+              "/workspace/openai-reader-test/work/model_tests/market_local/combined_prod/ML_sn83035174_18700413e1/pages/sn83035174_18700413_e1_s03/zoom1.jpg",
+              "-i",
+              "/workspace/openai-reader-test/work/model_tests/market_local/combined_prod/ML_sn83035174_18700413e1/pages/sn83035174_18700413_e1_s03/zoom2.jpg",
+              "--",
+              "-"
+            ]
+          }
+        ],
+        "errors": [],
+        "invalid": false,
+        "done": true,
+        "meter_batch": "1796778711768975307",
+        "scores": {
+          "lumber_out": {
+            "target": 26,
+            "matched": 23,
+            "exact": 22,
+            "label_split": 1,
+            "differ": 2,
+            "missed": 1,
+            "extra": 0,
+            "out_of_scope_rows": 0,
+            "reader_flag_distant_rows": 0,
+            "differ_rows": [
+              {
+                "reference": {
+                  "key": "oats|",
+                  "val": "48",
+                  "raw": "48",
+                  "rep": 0
+                },
+                "reader": {
+                  "key": "oats|",
+                  "val": "45",
+                  "bucket": "local",
+                  "place": "Ashland",
+                  "flag": "L",
+                  "raw": "45",
+                  "label": "Oats (per bushel)",
+                  "page": 3
+                }
+              },
+              {
+                "reference": {
+                  "key": "no1pickeral|",
+                  "val": "60?",
+                  "raw": "6,0?",
+                  "rep": 0
+                },
+                "reader": {
+                  "key": "no1pickerel|",
+                  "val": "600",
+                  "bucket": "local",
+                  "place": "Ashland",
+                  "flag": "L",
+                  "raw": "6,00",
+                  "label": "No. 1 pickerel (per half barrel)",
+                  "page": 3
+                }
+              }
+            ],
+            "missed_rows": [
+              {
+                "key": "bacon|",
+                "val": "",
+                "raw": "—",
+                "rep": 0
+              }
+            ],
+            "extra_rows": [],
+            "nonlocal_rows": 56,
+            "doubtful_filled": 1,
+            "input_gap_misses": 0
+          },
+          "lumber_in": {
+            "target": 26,
+            "matched": 23,
+            "exact": 22,
+            "label_split": 1,
+            "differ": 2,
+            "missed": 1,
+            "extra": 0,
+            "out_of_scope_rows": 0,
+            "reader_flag_distant_rows": 0,
+            "differ_rows": [
+              {
+                "reference": {
+                  "key": "oats|",
+                  "val": "48",
+                  "raw": "48",
+                  "rep": 0
+                },
+                "reader": {
+                  "key": "oats|",
+                  "val": "45",
+                  "bucket": "local",
+                  "place": "Ashland",
+                  "flag": "L",
+                  "raw": "45",
+                  "label": "Oats (per bushel)",
+                  "page": 3
+                }
+              },
+              {
+                "reference": {
+                  "key": "no1pickeral|",
+                  "val": "60?",
+                  "raw": "6,0?",
+                  "rep": 0
+                },
+                "reader": {
+                  "key": "no1pickerel|",
+                  "val": "600",
+                  "bucket": "local",
+                  "place": "Ashland",
+                  "flag": "L",
+                  "raw": "6,00",
+                  "label": "No. 1 pickerel (per half barrel)",
+                  "page": 3
+                }
+              }
+            ],
+            "missed_rows": [
+              {
+                "key": "bacon|",
+                "val": "",
+                "raw": "—",
+                "rep": 0
+              }
+            ],
+            "extra_rows": [],
+            "nonlocal_rows": 56,
+            "doubtful_filled": 1,
+            "input_gap_misses": 0
+          }
+        }
+      },
+      "ML_sn85038121_18700120e1": {
+        "id": "ML_sn85038121_18700120e1",
+        "model": "gpt-6.1-terra",
+        "effort": "xhigh",
+        "structure": "single",
+        "rep": 1,
+        "attempts": [
+          {
+            "session_id": "01a2585b-5b1f-7191-a1f3-9723808c6497",
+            "tokens": {
+              "input_tokens": 18560,
+              "cached_input_tokens": 12288,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 1107,
+              "reasoning_output_tokens": 503,
+              "total_tokens": 19667
+            },
+            "returncode": 0,
+            "before": {
+              "at": "2026-12-09T01:11:51.775636+00:00",
+              "source": "codex",
+              "tokens_total": 21366,
+              "seven_day": {
+                "used_pct": 53.0,
+                "resets_at": "2026-12-14T02:01:41+00:00"
+              }
+            },
+            "after": {
+              "at": "2026-12-09T01:12:15.126366+00:00",
+              "source": "codex",
+              "tokens_total": 19667,
+              "seven_day": {
+                "used_pct": 53.0,
+                "resets_at": "2026-12-14T02:01:41+00:00"
+              }
+            },
+            "seconds": 23.35539699400033,
+            "command": [
+              "codex",
+              "-a",
+              "never",
+              "exec",
+              "-m",
+              "gpt-6.1-terra",
+              "-c",
+              "model_reasoning_effort=\"xhigh\"",
+              "--skip-git-repo-check",
+              "--json",
+              "--sandbox",
+              "read-only",
+              "--output-last-message",
+              "/workspace/openai-reader-test/work/cost_tests/openai/gpt-6.1-terra_xhigh_single_r1/ML_sn85038121_18700120e1/reply-1.txt",
+              "-i",
+              "/workspace/openai-reader-test/work/model_tests/market_local/combined_prod/ML_sn85038121_18700120e1/pages/sn85038121_18700120_e1_s01/zoom1.jpg",
+              "-i",
+              "/workspace/openai-reader-test/work/model_tests/market_local/combined_prod/ML_sn85038121_18700120e1/pages/sn85038121_18700120_e1_s02/zoom1.jpg",
+              "--",
+              "-"
+            ]
+          }
+        ],
+        "errors": [],
+        "invalid": false,
+        "done": true,
+        "meter_batch": "1796778711768975307",
+        "scores": {
+          "lumber_out": {
+            "target": 30,
+            "matched": 28,
+            "exact": 28,
+            "label_split": 0,
+            "differ": 2,
+            "missed": 0,
+            "extra": 0,
+            "out_of_scope_rows": 0,
+            "reader_flag_distant_rows": 0,
+            "differ_rows": [
+              {
+                "reference": {
+                  "key": "apples|green",
+                  "val": "2?0to300",
+                  "raw": "2 ?0 to 3 00",
+                  "rep": 0
+                },
+                "reader": {
+                  "key": "apples|green",
+                  "val": "260to300",
+                  "bucket": "local",
+                  "place": null,
+                  "flag": "L",
+                  "raw": "2 60 to 3 00",
+                  "label": "Apples, Green",
+                  "page": 2
+                }
+              },
+              {
+                "reference": {
+                  "key": "molasses|nochoice",
+                  "val": "80to0?",
+                  "raw": "80 to 0?",
+                  "rep": 0
+                },
+                "reader": {
+                  "key": "molasses|nochoice",
+                  "val": "80to?0",
+                  "bucket": "local",
+                  "place": null,
+                  "flag": "L",
+                  "raw": "80 to ?0",
+                  "label": "Molasses, N. O. choice (per gal)",
+                  "page": 2
+                }
+              }
+            ],
+            "missed_rows": [],
+            "extra_rows": [],
+            "nonlocal_rows": 0,
+            "doubtful_filled": 1,
+            "input_gap_misses": 0
+          },
+          "lumber_in": {
+            "target": 30,
+            "matched": 28,
+            "exact": 28,
+            "label_split": 0,
+            "differ": 2,
+            "missed": 0,
+            "extra": 0,
+            "out_of_scope_rows": 0,
+            "reader_flag_distant_rows": 0,
+            "differ_rows": [
+              {
+                "reference": {
+                  "key": "apples|green",
+                  "val": "2?0to300",
+                  "raw": "2 ?0 to 3 00",
+                  "rep": 0
+                },
+                "reader": {
+                  "key": "apples|green",
+                  "val": "260to300",
+                  "bucket": "local",
+                  "place": null,
+                  "flag": "L",
+                  "raw": "2 60 to 3 00",
+                  "label": "Apples, Green",
+                  "page": 2
+                }
+              },
+              {
+                "reference": {
+                  "key": "molasses|nochoice",
+                  "val": "80to0?",
+                  "raw": "80 to 0?",
+                  "rep": 0
+                },
+                "reader": {
+                  "key": "molasses|nochoice",
+                  "val": "80to?0",
+                  "bucket": "local",
+                  "place": null,
+                  "flag": "L",
+                  "raw": "80 to ?0",
+                  "label": "Molasses, N. O. choice (per gal)",
+                  "page": 2
+                }
+              }
+            ],
+            "missed_rows": [],
+            "extra_rows": [],
+            "nonlocal_rows": 0,
+            "doubtful_filled": 1,
             "input_gap_misses": 0
           }
         }

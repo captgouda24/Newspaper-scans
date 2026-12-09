@@ -10,7 +10,12 @@ The fresh ChatGPT device sign-in resolved the HTTP 401. The headless probe and f
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | `gpt-5.6-luna_low_single_r1` | 3 | 38/96 | 38/96 | 1 / 57 / 0 / 2 | 0.0 | unresolved | unresolved | unresolved | 62.5 |
 | `gpt-6-luna_low_single_r1` | 3 | 85/96 | 85/96 | 11 / 0 / 19 / 0 | 0.0 | unresolved | unresolved | unresolved | 29.2 |
+| `gpt-6.1-sol_low_single_r1` | 3 | 91/96 | 91/96 | 5 / 0 / 0 / 0 | 0.0 | unresolved | unresolved | unresolved | 36.7 |
 | `gpt-6.1-sol_medium_single_r1` | 3 | 90/96 | 90/96 | 6 / 0 / 0 / 0 | 0.0 | unresolved | unresolved | unresolved | 35.0 |
+| `gpt-6.1-terra_high_single_r1` | 3 | 93/96 | 93/96 | 3 / 0 / 0 / 0 | 0.0 | unresolved | unresolved | unresolved | 26.8 |
+| `gpt-6.1-terra_low_single_r1` | 3 | 92/96 | 92/96 | 3 / 1 / 1 / 0 | 0.0 | unresolved | unresolved | unresolved | 21.8 |
+| `gpt-6.1-terra_medium_single_r1` | 3 | 91/96 | 91/96 | 4 / 1 / 0 / 0 | 0.0 | unresolved | unresolved | unresolved | 23.2 |
+| `gpt-6.1-terra_xhigh_single_r1` | 3 | 91/96 | 91/96 | 4 / 1 / 0 / 0 | 0.0 | unresolved | unresolved | unresolved | 33.4 |
 | `gpt-6.2-astra_high_single_r1` | 3 | 94/96 | 94/96 | 1 / 1 / 0 / 0 | 0.0 | unresolved | unresolved | unresolved | 50.3 |
 | `gpt-6.2-astra_low_single_r1` | 3 | 94/96 | 94/96 | 2 / 0 / 0 / 0 | 0.0 | unresolved | unresolved | unresolved | 25.9 |
 | `gpt-6.2-astra_medium_single_r1` | 3 | 94/96 | 94/96 | 2 / 0 / 0 / 0 | 1.0 | unresolved | unresolved | unresolved | 28.2 |
