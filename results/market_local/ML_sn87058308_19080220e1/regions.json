@@ -1,0 +1,183 @@
+{
+ "issue": "ML_sn87058308_19080220e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3945,
+   "ocr_real_words": 0.955,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.964,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 7,
+   "ocr_words": 5215,
+   "ocr_real_words": 0.937,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.939,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3533,
+   "ocr_real_words": 0.945,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.319,
+   "ocr_q": 0.959,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4875,
+   "ocr_real_words": 0.952,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.961,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4949,
+   "ocr_real_words": 0.922,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.93,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5596,
+   "ocr_real_words": 0.942,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.955,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5392,
+   "ocr_real_words": 0.945,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.959,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4985,
+   "ocr_real_words": 0.932,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.942,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87058308_19080220_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.794,
+    0.161,
+    0.931,
+    0.255
+   ],
+   "ocr_hint": "WEDNESDAY MARKETS",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87058308_19080220_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.795,
+    0.301,
+    0.937,
+    0.98
+   ],
+   "ocr_hint": "Cash wheat: No. 2 red, 91@93e;\nNo. 3 red, 89091 c; No. 2 hard, 91@970\nNo. 3 hard, 89@95c; No. 2 northern.\n$1.0401.06; No. 3 spring, 95@51.04.\nCorn \u2014No. 3,54055 ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 4,
+  "regions_added": 0,
+  "cost_usd": 0.01314,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

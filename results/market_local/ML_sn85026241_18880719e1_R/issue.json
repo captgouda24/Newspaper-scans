@@ -1,0 +1,148 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85026241_18880719e1_R",
+ "pages_checked": [
+  3
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.39,
+    0.775,
+    0.5,
+    0.792
+   ],
+   "distant": false,
+   "heading": null,
+   "market_place": "Wheeling",
+   "date_text": null,
+   "source_text": null,
+   "note": "short item",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": "new",
+     "price_text": "80c",
+     "per_text": null,
+     "side": "buying",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": "old",
+     "price_text": "85c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Wheeling",
+    "state": "WV",
+    "lat": 40.0639616,
+    "lon": -80.7209149,
+    "miles": 9.6,
+    "tier": "nearby",
+    "terminal": false,
+    "cls": "local"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.39,
+    0.88,
+    0.5,
+    0.91
+   ],
+   "distant": false,
+   "heading": "WOOL.",
+   "market_place": "Wheeling",
+   "date_text": "Tuesday July 17",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wool",
+     "grade_text": "fine fleece washed",
+     "price_text": "25 to 26c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Wheeling",
+    "state": "WV",
+    "lat": 40.0639616,
+    "lon": -80.7209149,
+    "miles": 9.6,
+    "tier": "nearby",
+    "terminal": false,
+    "cls": "local"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.39,
+    0.91,
+    0.5,
+    0.923
+   ],
+   "distant": true,
+   "heading": "WOOL.",
+   "market_place": "Philadelphia",
+   "date_text": "July 17",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Philadelphia",
+    "state": "PA",
+    "lat": 39.952335,
+    "lon": -75.163789,
+    "miles": 303.7,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.39,
+    0.923,
+    0.5,
+    0.937
+   ],
+   "distant": true,
+   "heading": "WOOL.",
+   "market_place": "Boston",
+   "date_text": "July 17",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Boston",
+    "state": "MA",
+    "lat": 42.3584308,
+    "lon": -71.0597732,
+    "miles": 534.8,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": null
+}

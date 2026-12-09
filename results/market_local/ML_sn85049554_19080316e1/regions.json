@@ -1,0 +1,193 @@
+{
+ "issue": "ML_sn85049554_19080316e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5980,
+   "ocr_real_words": 0.942,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.939,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5522,
+   "ocr_real_words": 0.927,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.926,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5109,
+   "ocr_real_words": 0.937,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.941,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5676,
+   "ocr_real_words": 0.965,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.974,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6128,
+   "ocr_real_words": 0.958,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.008,
+   "ocr_q": 0.968,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3341,
+   "ocr_real_words": 0.929,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.921,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4816,
+   "ocr_real_words": 0.955,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.957,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 10,
+   "ocr_words": 5920,
+   "ocr_real_words": 0.92,
+   "ocr_clean": 0.945,
+   "ocr_digits": 0.099,
+   "ocr_q": 0.888,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85049554_19080316_e1_s08",
+   "page_seq": 8,
+   "box": [
+    0.029,
+    0.187,
+    0.5,
+    0.529
+   ],
+   "ocr_hint": "Pork\u2014May. 12.271,4 tg'12.30.\nO'liard\u2014May, 7.95.\nRibs\u2014May, 6.80.\nBarley\u2014Cash, 7-5 @8E.\nRye\u2014S2Vi- r, 5 -,-\nClover\u2014'March, 4.75.\n\u2022Clover\u201420.75.\nButter\u2014Steady cream",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 8,
+    "page_id": "sn85049554_19080316_e1_s08",
+    "box": [
+     0.028,
+     0.552,
+     0.385,
+     0.862
+    ],
+    "ocr_hint": "Pork\u2014 1 1 1 1\nMjay. il 2.30|12.32112 22|12.27)12.30\nJuly .jl2.70|12.0jl2 60112.67jl2.67\nLard\u2014 1 1 1 1 1\nMay .1 7.90| 7.95| 7 0 .90j 7-951 7.90\nJuly 0 12| 8.17j ",
+    "distant_cities": [
+     "chicago",
+     "new york",
+     "st louis"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   6,
+   7,
+   8
+  ],
+  "failed": [],
+  "local_pages": [
+   8
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0071,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
