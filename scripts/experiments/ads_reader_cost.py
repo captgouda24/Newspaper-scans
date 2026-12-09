@@ -22,8 +22,13 @@ BASE = ROOT / "work" / "cost_tests" / "ads"
 PRE = BASE / "prefetch"
 QRES = Path.home() / ".newspaper-queue" / "results" / "ads_page"
 NEUTRAL_CWD = Path("/tmp/ads_reader_minimal_cwd")
-PARAMS = json.load(open(PRE / "params.json"))
-REFT = json.load(open(PRE / "ref_tasks.json"))
+def optional_json(path, default):
+    # Local-market experiments import this module without staging ads inputs.
+    return json.loads(path.read_text()) if path.exists() else default
+
+
+PARAMS = optional_json(PRE / "params.json", {"pages": []})
+REFT = optional_json(PRE / "ref_tasks.json", {})
 IDS = [p["page_id"] for p in PARAMS["pages"]]
 
 
@@ -483,6 +488,8 @@ def main():
     c = sp.add_parser("score"); c.add_argument("dir")
     p = sp.add_parser("prompt"); p.add_argument("name"); p.add_argument("--mode", default="opt"); p.add_argument("--batch", type=int, default=1)
     a = ap.parse_args()
+    if not IDS and a.cmd != "score":
+        ap.error(f"stage the ads input manifest at {PRE / 'params.json'} first")
     if a.cmd == "prompt":
         D = BASE / a.name
         print(base_prompt(D / IDS[0], IDS[0]) if a.mode == "base" else opt_prompt(D, IDS[:a.batch], a.mode == "opt"))
