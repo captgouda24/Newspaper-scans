@@ -1296,21 +1296,39 @@ def person_units(done, tasks):
 
 
 def dun_progress(tasks, states):
-    """Dun Reference Book scan images (each a two-page spread, 1900-1924) in the queue and finished."""
-    allimg, doneimg, eds = set(), set(), set()
+    """Dun Reference Books: the whole Library of Congress set (data/dun/loc_refbook_items.csv: every volume, 1859-1924)
+    against what is transcribed. Counted in printed pages: a pre-1900 scan image is one page, a 1900-24 image a
+    two-page spread. Done = images of finished dun_refbook_pages tasks, plus page sides read outside the queue for the
+    all-firms panel (data/dun/panel_done.csv: vol,image,side), each printed page counted once."""
+    vols = {}
+    try:
+        for r in csv.DictReader(open(ROOT / "data" / "dun" / "loc_refbook_items.csv", encoding="utf-8")):
+            v = r["id"].rstrip("/").split("/")[-1].replace("stbdandb.", "")
+            v = v.split("-")[-1] if "-" in v else v
+            vols[v] = (int(float(r["pages"] or 0)), int((r["date"] or "0")[:4] or 0))
+    except Exception:
+        pass
+    total = sum(n * (2 if y >= 1900 else 1) for n, y in vols.values())
+    done, eds = set(), set()     # (vol, image, side); side "" = the whole pre-1900 image
     for t in tasks:
-        if t["type"] != "dun_refbook_pages":
+        if t["type"] != "dun_refbook_pages" or states.get(t["task_id"]) != "done":
             continue
         try:
             p = json.loads(t.get("params") or "{}")
         except Exception:
             continue
-        eds.add((p.get("edition_date") or "")[:4])   # one edition a year; an edition is bound in 2-3 LoC volumes
         for i in p.get("images") or []:
-            allimg.add((p.get("loc_id"), i))
-            if states.get(t["task_id"]) == "done":
-                doneimg.add((p.get("loc_id"), i))
-    return {"images_total": len(allimg), "images_done": len(doneimg), "editions": len(eds), "volumes": len({v for v, _ in allimg}), "printed_pages_per_image": 2}
+            for sd in ("L", "R"):
+                done.add((p.get("loc_id"), int(i), sd))
+    try:
+        for r in csv.DictReader(open(ROOT / "data" / "dun" / "panel_done.csv", encoding="utf-8")):
+            done.add((r["vol"], int(r["image"]), r["side"] if vols.get(r["vol"], (0, 1900))[1] >= 1900 else ""))
+    except Exception:
+        pass
+    years = {y for _, y in vols.values() if y}
+    return {"pages_total": total, "pages_done": len(done), "volumes": len(vols), "years": len(years),
+            "from": min(years) if years else None, "to": max(years) if years else None,
+            "states_first": "Kansas, Nebraska, Iowa, Ohio and Michigan"}
 
 
 def local_market_progress(done):

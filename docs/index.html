@@ -129,12 +129,12 @@ async function loadTarget() {
   catch (e) { try { target = await (await fetch(TGT_RAW + "?t=" + Date.now())).json(); } catch (e2) { target = null; } }
 }
 function dunBar(u) {
-  if (!u || !u.images_total) return "";
-  const pct = 100 * u.images_done / u.images_total, k = u.printed_pages_per_image || 2;
-  return `<div class="k" style="margin-top:16px">Dun Reference Books in the queue (one edition a year, ${u.editions} editions, 1900&ndash;1924)</div>
-    <div class="v">${(u.images_done * k).toLocaleString()} of ${(u.images_total * k).toLocaleString()} printed pages transcribed</div>
+  if (!u || !u.pages_total) return "";
+  const pct = 100 * u.pages_done / u.pages_total;
+  return `<div class="k" style="margin-top:16px">Dun Reference Books: the whole set the Library of Congress holds, ${u.volumes} volumes, ${u.from}&ndash;${u.to} (every edition, about four a year; every rated business in the country). ${esc(u.states_first)} first</div>
+    <div class="v">${u.pages_done.toLocaleString()} of ${u.pages_total.toLocaleString()} printed pages transcribed</div>
     <div class="bar"><i style="width:${Math.min(pct, 100).toFixed(3)}%"></i></div>
-    <div class="k">${u.images_done.toLocaleString()} of ${u.images_total.toLocaleString()} scan images (each is a two-page spread) &middot; ${pct.toFixed(2)}%. Pages done twice for accuracy checks count once.</div>`;
+    <div class="k">${pct < 0.01 && u.pages_done ? "&lt;0.01" : pct.toFixed(2)}% &middot; counted in printed pages (a scan before 1900 is one page, from 1900 a two-page spread), each page once, whether read in the queue or for the all-firms panel. The total includes front matter and bank lists, which are not transcribed.</div>`;
 }
 function localBar(m) {
   if (!m || !m.issues_total) return "";
