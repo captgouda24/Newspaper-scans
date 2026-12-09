@@ -1,0 +1,69 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn82015484_18770419e1_R",
+ "pages_checked": [
+  3
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.32,
+    0.04,
+    0.46,
+    0.1
+   ],
+   "distant": false,
+   "heading": "Severance Items.",
+   "market_place": "Severance",
+   "date_text": null,
+   "source_text": null,
+   "note": "Prices in running text of a local news column",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "wheat",
+     "grade_text": null,
+     "price_text": "$1.35 to $1.40",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "corn",
+     "grade_text": null,
+     "price_text": "28 to 30 cents",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "potatoes",
+     "grade_text": null,
+     "price_text": "75 cents",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Severance",
+    "state": "KS",
+    "lat": 39.7672208,
+    "lon": -95.2499751,
+    "miles": 8.7,
+    "tier": "nearby",
+    "terminal": false,
+    "cls": "local"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Only image is a crop of page 3; the prices come from a paragraph in the \"Severance Items\" news column, not a formal market table."
+}

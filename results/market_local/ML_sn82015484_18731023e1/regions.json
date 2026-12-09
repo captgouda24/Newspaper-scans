@@ -1,0 +1,99 @@
+{
+ "issue": "ML_sn82015484_18731023e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10136,
+   "ocr_real_words": 0.879,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.878,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_allen_ver02:data:sn82015484:00294555651:1873102301:0047"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9300,
+   "ocr_real_words": 0.831,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.816,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_allen_ver02:data:sn82015484:00294555651:1873102301:0048"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8515,
+   "ocr_real_words": 0.749,
+   "ocr_clean": 0.926,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.708,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_allen_ver02:data:sn82015484:00294555651:1873102301:0049"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7531,
+   "ocr_real_words": 0.849,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.844,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_allen_ver02:data:sn82015484:00294555651:1873102301:0050"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn82015484_18731023_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.294,
+    0.657,
+    0.439,
+    0.777
+   ],
+   "ocr_hint": "Corn Steady; No. 3 mixed 373 37r.\nOats Steady; 32c cash. 32je seller November.\nRye Dull and a ahade lower; No. 3 G2dC3e.\nBarley-Demand fair and firm. No. 3 fsU ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

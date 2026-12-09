@@ -1,0 +1,111 @@
+{
+ "issue": "ML_sn85038145_18750513e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8444,
+   "ocr_real_words": 0.893,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.89,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_odoric_ver01:data:sn85038145:00415665817:1875051301:0045"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6430,
+   "ocr_real_words": 0.923,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.931,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_odoric_ver01:data:sn85038145:00415665817:1875051301:0046"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 8353,
+   "ocr_real_words": 0.879,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.051,
+   "ocr_q": 0.868,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_odoric_ver01:data:sn85038145:00415665817:1875051301:0047"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5102,
+   "ocr_real_words": 0.873,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.863,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_odoric_ver01:data:sn85038145:00415665817:1875051301:0048"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038145_18750513_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.079,
+    0.759,
+    0.186,
+    0.869
+   ],
+   "ocr_hint": "Markets, where I have bought -a\nDRY\" GOODS,",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038145_18750513_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.383,
+    0.299,
+    0.512,
+    0.479
+   ],
+   "ocr_hint": "fit tsburs Live Stock 7Is.rke!.\nEast Liberty, Pa., May 10, 1S75.\nCattle Receipts since Friday were 3723\nhead, 3434 of which were through stock, leay leay-ing -\n",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
