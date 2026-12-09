@@ -1,0 +1,90 @@
+{
+ "issue": "ML_sn84020107_18931208e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_crane_ver01:data:sn84020107:00517014084:1893120801:0691"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_crane_ver01:data:sn84020107:00517014084:1893120801:0692"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_crane_ver01:data:sn84020107:00517014084:1893120801:0693"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_crane_ver01:data:sn84020107:00517014084:1893120801:0694"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn84020107_18931208_e1_s03",
+    "box": [
+     0.545,
+     0.788,
+     0.693,
+     0.912
+    ],
+    "ocr_hint": "H.UUU; sheep, 15.UU0.\n\u2018 j Booth Omaha Live \u25a0ash\ni j. Sooth Omaha, Dec. 7.\u2014CATTLE\u2014RaoalpM;\n, 2.8(0 head; l$JU to 1MJ lbs., I4JUI06.16. 1101 to\nI3UU Hm., 04.UO1.7",
+    "distant_cities": [
+     "omaha"
+    ]
+   },
+   {
+    "page_seq": 3,
+    "page_id": "sn84020107_18931208_e1_s03",
+    "box": [
+     0.55,
+     0.596,
+     0.692,
+     0.741
+    ],
+    "ocr_hint": "MARKETS BY TELEGRAPH.\nChicago Oralo and Prnriilou,\nChicago. Dec. 7.-With strung cables, light\nnorthwestern reports and reports of light re reserves -\nserves res",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
