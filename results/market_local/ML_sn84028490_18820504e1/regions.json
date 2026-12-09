@@ -1,0 +1,204 @@
+{
+ "issue": "ML_sn84028490_18820504e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6536,
+   "ocr_real_words": 0.933,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.941,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4635,
+   "ocr_real_words": 0.859,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.85,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4339,
+   "ocr_real_words": 0.915,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.918,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4295,
+   "ocr_real_words": 0.932,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.945,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7050,
+   "ocr_real_words": 0.948,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.962,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4586,
+   "ocr_real_words": 0.897,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.888,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8670,
+   "ocr_real_words": 0.835,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.167,
+   "ocr_q": 0.815,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 5605,
+   "ocr_real_words": 0.889,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.054,
+   "ocr_q": 0.874,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028490_18820504_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.338,
+    0.355,
+    0.494,
+    0.463
+   ],
+   "ocr_hint": "Produce received daily.\nTobacco & Cigars,",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028490_18820504_e1_s08",
+   "page_seq": 8,
+   "box": [
+    0.505,
+    0.422,
+    0.689,
+    0.856
+   ],
+   "ocr_hint": "CANTON RETAIL MARKET.\nDEMOCRAT OFFICE.\nCANTON, OHIO. May 4.\nThe fnllnwlnu will be found correct quotations this clay\nOf the retail price to consumers of the art",
+   "distant_hint": false,
+   "source": "local_override"
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 8,
+    "page_id": "sn84028490_18820504_e1_s08",
+    "box": [
+     0.503,
+     0.262,
+     0.665,
+     0.548
+    ],
+    "ocr_hint": "COMMERCIAL MARKETS.\nNEW YORK, May 3. 1882.\n71-Ol'R DILL. No. 2 OS04o\nSirperWeatern.tU !rr? I 25 Stwimiir 8 mo\nCommon 4HOr?5 0O No. a uao\nChoice 5 108 50 OATS AC",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ],
+  "local_override": [
+   {
+    "page_seq": 8,
+    "box": [
+     0.505,
+     0.422,
+     0.689,
+     0.856
+    ],
+    "ocr_hint": "CANTON RETAIL MARKET.\nDEMOCRAT OFFICE.\nCANTON, OHIO. May 4.\nThe fnllnwlnu will be found correct quotations this clay\nOf the retail price to consumers of the art"
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
