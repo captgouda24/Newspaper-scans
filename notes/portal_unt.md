@@ -39,7 +39,16 @@ Branch `claude/nebraska-sources`; script `scripts/portal/unt_scrape.py`, runner 
    (bulk_regions schema), `portal/<site>/done/<shard>.txt` (resume list). Shards of 200 issues; local files are
    deleted after each upload. Restarting the runner resumes from the `done/` lists on HF.
 
-## Where it runs: GitHub Actions
+## Where it runs: GitHub Actions (everything, since 2026-12-09 11:05 UTC)
+The cloud session's container sleeps between turns (it restarted twice in the morning and local jobs froze), so the
+OAI inventories and the UNL pilot also moved to Actions. Inventory progress is checkpointed on HF
+(`portal/<site>/_inventory/state.json` + `partial.tsv.gz`, every 50 OAI pages); when it completes, the job builds the
+sample and commits `data/portal/<site>/{inventory,sample}.tsv.gz` to the branch, then fetches. The UNL pilot runs one
+title per run (`scripts/nebraska/unl_gha.sh`). Each run serves one site (run-level concurrency group
+`scrape-<site>`), and dispatches that site's next run when it ends (keepalive; after a refusal it waits 55 min
+first, so a refusing site is retried about hourly). The hourly schedule only restarts chains when no run is active.
+Sites: `tx`, `ok`, `adv`, `unl`; stop one with the repository variable `SCRAPE_TX=0` etc.
+
 Workflow `.github/workflows/scrape_portals.yml` on `main` (only that file is on main; it checks out
 `claude/nebraska-sources` for the code and samples, so no pipeline path changes and no volunteer restarts). Hourly
 schedule; a matrix job per site (`tx`, `ok`, `adv`), each in its own concurrency group, so one client per host at a
