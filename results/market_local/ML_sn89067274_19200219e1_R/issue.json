@@ -1,0 +1,165 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn89067274_19200219e1_R",
+ "pages_checked": [
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.07,
+    0.1,
+    0.21,
+    0.13
+   ],
+   "distant": false,
+   "heading": "LOCAL MARKET",
+   "market_place": null,
+   "date_text": null,
+   "source_text": null,
+   "note": "Under STOCK NEWS",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "New Corn",
+     "grade_text": null,
+     "price_text": "$1.42",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "New Corn",
+     "grade_text": null,
+     "price_text": "$1.50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Oats",
+     "grade_text": null,
+     "price_text": "84c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Oats",
+     "grade_text": null,
+     "price_text": "85c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": null,
+     "price_text": "$2.50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Mexico",
+    "state": "MO",
+    "lat": 39.170285,
+    "lon": -91.87336,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.07,
+    0.13,
+    0.21,
+    0.16
+   ],
+   "distant": true,
+   "heading": "Chicago",
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": null,
+   "note": "futures May/July",
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 288.9,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.07,
+    0.15,
+    0.21,
+    0.18
+   ],
+   "distant": true,
+   "heading": "St. Louis Cash:—",
+   "market_place": "St. Louis",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Saint Louis",
+    "state": "MO",
+    "lat": 38.6272733,
+    "lon": -90.1978889,
+    "miles": 97.6,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.07,
+    0.17,
+    0.21,
+    0.21
+   ],
+   "distant": true,
+   "heading": "E. St. Louis Stock Yards:",
+   "market_place": "E. St. Louis",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "E. St. Louis",
+    "state": null,
+    "lat": null,
+    "lon": null,
+    "miles": null,
+    "tier": "unknown",
+    "terminal": false,
+    "cls": "unknown"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Local market shows two prices per item without saying buying/selling; transcribed as two unspecified rows."
+}
