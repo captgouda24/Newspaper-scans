@@ -1,0 +1,82 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_2019270503_18880201e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6
+ ],
+ "reports": [
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.0,
+    0.115,
+    0.17,
+    0.265
+   ],
+   "distant": true,
+   "heading": "Chicago Markedet",
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 560.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.0,
+    0.285,
+    0.17,
+    0.36
+   ],
+   "distant": false,
+   "heading": "St. Paul Markedet",
+   "market_place": "St. Paul",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Hvede",
+     "grade_text": null,
+     "price_text": "57@60",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Dannebrog",
+    "state": "NE",
+    "lat": 41.214337,
+    "lon": -98.45145,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "St. Paul list on page 1 is set very small in the left column; only the first row's price is readable and the remaining rows are illegible at this resolution. No other market reports found on pages 2-6."
+}

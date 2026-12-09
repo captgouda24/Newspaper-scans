@@ -1,0 +1,76 @@
+{
+ "issue": "ML_sn87076843_18881102e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282735:1888110201:0539"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282735:1888110201:0540"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282735:1888110201:0541"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282735:1888110201:0542"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18881102_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.019,
+    0.837,
+    0.214,
+    0.988
+   ],
+   "ocr_hint": "EREYSBURG MARKETS.\nOORUICTSPBT I.L.CIMIKSnnT.\nPerrsburg, Noremler 2, 1888,\nFliBat... 80 Eggs .. 18c\nOornt) lOOIbsCWJMc Flour V lib) J6.M\ndoihelled 35o lists...,",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076843_18881102_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.62,
+    0.336,
+    0.805,
+    0.469
+   ],
+   "ocr_hint": "THE MARKETS. i Ti!(T3? t Y\nri.oun s s no at 7 to tf Jv rvjjp it\nWIIUAT-No. Sited Winter... Ill (4 I Ull sKftl. EWJ.P\nNo. 1 Wh to Ill n II!\nOOIIN No.8 win 0U\nOAT",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,145 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84024501_18890403e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.03,
+    0.44,
+    0.19,
+    0.61
+   ],
+   "distant": true,
+   "heading": "Chicago, den April, 1889",
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 233.2,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.03,
+    0.61,
+    0.19,
+    0.78
+   ],
+   "distant": true,
+   "heading": "Minneapolis",
+   "market_place": "Minneapolis",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Minneapolis",
+    "state": "MN",
+    "lat": 44.9799654,
+    "lon": -93.2638361,
+    "miles": 137.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.03,
+    0.78,
+    0.19,
+    0.83
+   ],
+   "distant": true,
+   "heading": "Milwaukee, den April",
+   "market_place": "Milwaukee",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Milwaukee",
+    "state": "WI",
+    "lat": 43.0389025,
+    "lon": -87.9064736,
+    "miles": 196.4,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.03,
+    0.83,
+    0.19,
+    0.92
+   ],
+   "distant": false,
+   "heading": "Decorah Marked.",
+   "market_place": "Decorah",
+   "date_text": null,
+   "source_text": null,
+   "note": "Prices too small to read in the overview",
+   "rows": [
+    {
+     "section": "Decorah Marked",
+     "commodity_text": "Hvede",
+     "grade_text": "No. 1",
+     "price_text": "?",
+     "per_text": "pr. Bushel",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": "Decorah Marked",
+     "commodity_text": "Hvede",
+     "grade_text": "No. 2",
+     "price_text": "?",
+     "per_text": "pr. Bushel",
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Decorah",
+    "state": "IA",
+    "lat": 43.3032932,
+    "lon": -91.7883408,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 1 left column has the market section \"Markedsberetninger\". The Decorah rows are too small to read in the overview, so only the two wheat lines are listed, with prices marked illegible."
+}

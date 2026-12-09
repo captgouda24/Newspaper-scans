@@ -1,0 +1,105 @@
+{
+ "issue": "ML_sn2006060001_18891107e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8759,
+   "ocr_real_words": 0.93,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.934,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_alpena_ver01:data:sn2006060001:00296023309:1889110701:1078"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2967,
+   "ocr_real_words": 0.955,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.967,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_alpena_ver01:data:sn2006060001:00296023309:1889110701:1079"
+  },
+  {
+   "page_seq": 3,
+   "ocr": false,
+   "note": "OCR unreadable: 'NoneType' object has no attribute 'group'",
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_alpena_ver01:data:sn2006060001:00296023309:1889110701:1080"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6239,
+   "ocr_real_words": 0.869,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.074,
+   "ocr_q": 0.862,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_alpena_ver01:data:sn2006060001:00296023309:1889110701:1081"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn2006060001_18891107_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.712,
+    0.229,
+    0.91,
+    0.327
+   ],
+   "ocr_hint": "NEWMARKETS, and\nMISSES' COATS,",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn2006060001_18891107_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.343,
+    0.529,
+    0.504,
+    0.66
+   ],
+   "ocr_hint": "No 1 mixed Oats lto 20\nClover Seed 3 00 to 3 50\nbuckwheat, to\nPeas, 30 to r.0\nPressed Hogs 4 DO to 5 00 and shipper of Grain and Produce.\nNo 1 White Wheat $ 73 ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [
+  3
+ ],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
