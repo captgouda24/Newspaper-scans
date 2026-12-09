@@ -1,6 +1,6 @@
 # Working on the Newspaper-scans queue
 
-> **Start here.** Clone the repository, then from its folder run `python3 scripts/doctor.py --who "Your Name"` (Windows: `py scripts\doctor.py --who "Your Name"`). Fix each `FAILED` line as it says and run it again until its last line is `READY`; it then prints the command to start with. The work right now is local market prices (`market_local`). **Best place to run it: a Claude Code cloud session** (see "Run it in a cloud session" below). Claude users: `python3 scripts/lanes.py --who "Your Name" --engine claude --lanes 20` from a terminal, or the feeder loop in "What the session does" below inside one Claude Code chat. Codex and Gemini users: follow `AGENTS.md`. Don't pick Dun or ads tasks unless the owner asks.
+> **Start here.** Clone the repository, then from its folder run `python3 scripts/doctor.py --who "Your Name"` (Windows: `py scripts\doctor.py --who "Your Name"`). Fix each `FAILED` line as it says and run it again until its last line is `READY`; it then prints the command to start with. The work right now is local market prices (`market_local`). **Best place to run it: a Claude Code cloud session** (see "Run it in a cloud session" below). Claude users: `python3 scripts/lanes.py --who "Your Name" --engine claude --auto --every-week --lanes 20` from a terminal (recommended: it reads with the project's central reader settings, Sonnet single-shot, and scales the lane count to use your whole week), or the feeder loop in "What the session does" below inside one Claude Code chat (that loop reads with the chat's own model, not the central Sonnet single-shot reader). Codex and Gemini users: follow `AGENTS.md`. Don't pick Dun or ads tasks unless the owner asks.
 
 ## Run it in a cloud session (recommended)
 
@@ -19,7 +19,7 @@ laptops on the dashboard ran 40–130.
 **Then each time, open a new session on that environment and send one prompt:**
 
 > Run `python3 scripts/doctor.py --who "Your Name"` and fix anything it reports until it prints READY. Then start
-> `python3 scripts/lanes.py --who "Your Name" --engine claude --lanes 32` in the background, detached (setsid nohup),
+> `python3 scripts/lanes.py --who "Your Name" --engine claude --auto --every-week --lanes 32` in the background, detached (setsid nohup),
 > and keep checking it every 20 minutes: report issues per hour, restart it if it stopped, and tell me if anything fails.
 
 32 lanes fit a cloud machine's 16 GB (each Claude reader uses about 200 MB); don't run other heavy jobs (bulk
@@ -36,11 +36,13 @@ This guide is for collaborators who give some of their weekly Claude usage to th
 
 ## What is open now
 The owner sets the order: **local market prices first, then Dun Reference Books, then newspaper ads.** `claim` and the feeder follow it automatically. The owner's latest notice is printed on every claim and finish (`notice_for_claude.md` on the queue branch); it overrides anything older.
-1. **Local market prices (`market_local`)**: the work now. One task is one issue of a small-town paper (Kansas, Nebraska, Iowa, Ohio, Michigan; 1870–1922; one issue per paper per month): find the local market report, if any ("Local Markets", "Corrected weekly by...") and transcribe its prices. Distant city markets (Chicago and the like) are noted, not transcribed. Follow `work/types/market_local.md`. No calibration test needed. Use the feeder (or `lanes.py`, or `feeder.py solo` for non-Claude agents), never `claim` by hand: it claims, pre-locates and finishes empty issues for you.
+1. **Local market prices (`market_local`)**: the work now. One task is one issue of a small-town paper (Kansas, Nebraska, Iowa, Ohio, Michigan; 1870–1922; one issue per paper per month): find its market reports, if any ("Local Markets", "Corrected weekly by...", a nearby or regional town's market) and transcribe their prices, each tagged with its market place as printed. Wire reports from the big terminal markets (Chicago, New York, St. Louis and the like, unless the paper is within 50 miles of them) are noted, not transcribed. Follow `work/types/market_local.md`. No calibration test needed. Use the feeder (or `lanes.py`, or `feeder.py solo` for non-Claude agents), never `claim` by hand: it claims, pre-locates and finishes empty issues for you.
 2. **Dun Reference Books (`dun_refbook_pages`)** and **newspaper ads (`ads_page`)**: only when the owner asks. Each needs the calibration test ("Testing" below) before the first task; each task's params include a `setup` command to run first.
 The old all-markets type (`market_tables`) is held.
 
 ## What the session does (for Claude)
+*This in-chat feeder loop reads with the chat's own model and effort, not the project's central reader settings (Sonnet single-shot, `scripts/reader_settings.json`). The recommended path is `scripts/lanes.py` from a terminal ("Keep it running while you're away" below); use this loop only where lanes.py cannot run.*
+
 0. **First, before anything else, ask the human how much of their usage to spend**, and wait for the answer. Ask in one short message, with these choices:
    - **A little:** one task, then stop (good for a first try).
    - **A set amount:** a share of their usage meter (for example "10% of my allowance"), or until a time they name. Count budgets in usage, not tasks: task types differ in cost a hundredfold (a local-market issue often costs nothing; a Dun task costs much more), so "3 tasks" may use no measurable usage at all.
@@ -64,20 +66,20 @@ The old all-markets type (`market_tables`) is held.
 ## Keep it running while you're away (overnight, weekends)
 **Fastest: many readers at once, on your own computer.** From the repository folder, in a terminal:
 ```
-python3 scripts/lanes.py --who "Your Name" --engine claude --lanes 20
+python3 scripts/lanes.py --who "Your Name" --engine claude --auto --every-week --lanes 20
 ```
-This runs 20 headless Claude readers side by side, fed by one feeder, with no permission prompts. It pauses at the usage limit and goes on after the reset. Add `--until 07:30` to stop at a time. One machine can supply about 15 issues a minute (the Library of Congress limit), which keeps about 20-30 Claude readers busy.
+This is the recommended way to read: it runs headless Claude readers side by side (starting at 20; `--auto --every-week` moves the count so your weekly allowance is used by its reset, and goes on after each weekly reset), with the project's central reader settings, fed by one feeder, with no permission prompts. It pauses at the usage limit and goes on after the reset. Add `--until 07:30` to stop at a time. One machine can supply about 15 issues a minute (the Library of Congress limit), which keeps about 20-30 Claude readers busy.
 
 **It updates itself.** Every 10 minutes `lanes.py` (and a feeder started on its own) pulls `main`; when the project's scripts or instructions changed, it lets the running readers finish and submit their issue, releases unread ones, and restarts itself with the same command (log: `updated to <commit>`). Nothing to do on your side, but keep the checkout unedited: a machine with local changes to the scripts is not updated (and the queue refuses it work). **Which model and effort the readers use is set centrally** in `scripts/reader_settings.json` and overrides `--model`/`--effort` (the log says so); add `--pin` only if the owner asked you to keep your own.
 
-**A large Codex plan: use the whole week.** For a big OpenAI plan (Pro tier or larger), on your own computer, from the repository folder (after `python3 scripts/doctor.py --who "Your Name (GPT-6.1 Sol, medium)"` says READY, Codex is installed and you are logged in):
+**A large Codex plan: use the whole week.** For a big OpenAI plan (Pro tier or larger), on your own computer, from the repository folder (after `python3 scripts/doctor.py --who "Your Name" --engine codex` says READY, Codex is installed and you are logged in). Put only your name in `--who`: `lanes.py` reads with the project's central Codex model and setting (`scripts/reader_settings.json`, now GPT-6.1 Terra at xhigh, single-shot) and records your issues in the queue under your name with that model, e.g. `Your Name (GPT-6.1 Terra, xhigh)`:
 ```
 # Linux / Mac (runs detached: the terminal may be closed). On a Mac write `nohup caffeinate -is python3 ...` to keep it awake.
-nohup python3 scripts/lanes.py --who "Your Name (GPT-6.1 Sol, medium)" --engine codex --auto --every-week --lanes 40 > /dev/null 2>&1 &
+nohup python3 scripts/lanes.py --who "Your Name" --engine codex --auto --every-week --lanes 40 > /dev/null 2>&1 &
 # Windows (Command Prompt; leave the window open, minimized; set Power & sleep to "never" while plugged in)
-start "lanes" /b py scripts\lanes.py --who "Your Name (GPT-6.1 Sol, medium)" --engine codex --auto --every-week --lanes 40
+start "lanes" /b py scripts\lanes.py --who "Your Name" --engine codex --auto --every-week --lanes 40
 # to stop it gently, from any terminal (Windows: py scripts\lanes.py ...)
-python3 scripts/lanes.py --who "Your Name (GPT-6.1 Sol, medium)" --stop
+python3 scripts/lanes.py --who "Your Name" --stop
 ```
 What it does, with nobody watching:
 - **Lane count, `--auto`:** starts at 40 lanes. Every 30 minutes it compares the weekly meter's burn rate with the pace that would reach 97% (`--week-stop-at`) exactly at the weekly reset (percent left / hours left), and moves the count towards it: at most x1.5 or x2/3 a step. It never goes above `--max-lanes` (default: what the computer's memory and cores allow, about 250 MB a lane: about 50 lanes on a 16 GB laptop, 120 on 32 GB, 250 on 64 GB) and starts no lane while memory is short. It raises the count only while the lanes are the limit; when the feed of ready issues is the limit, more lanes would only wait. On repeated errors it drops by a third.
@@ -123,7 +125,7 @@ Use only frontier models, from any provider: the most capable model available. N
 ## If you are not Claude (OpenAI, Google or another model)
 **How to work: follow `AGENTS.md`** (Codex and Gemini CLI read it automatically). **For local market prices, that is all you need: skip the rest of this section.** Your tool can't start Claude subagents, so use the feeder's single-agent mode (`feeder.py solo`). For local market prices there is no test to run first: work real issues, and Claude sessions re-read a share of them blind to check the model (`scripts/models/compare_checks.py`). The rules below apply to the other task types.
 
-The rest of this section is for the other task types. Output from other models must be tested for accuracy and comparability before it is used. Put the exact model and setting in `--who` (e.g. `"Jane Doe (Gemini 3 Pro, high)"` or `"Jane Doe (GPT-6.1 Sol, medium)"`). Use only a frontier model at its highest setting, except for OpenAI models on local market prices: use **GPT-6.1 Sol at medium** (not GPT-6.2 Astra or ultra; they cost far more usage), which the queue enforces.
+The rest of this section is for the other task types. Output from other models must be tested for accuracy and comparability before it is used. Put the exact model and setting in `--who` (e.g. `"Jane Doe (Gemini 3 Pro, high)"` or `"Jane Doe (GPT-6.1 Terra, xhigh)"`). Use only a frontier model at its highest setting, except for OpenAI models on local market prices: use **GPT-6.1 Terra at xhigh** (GPT-6.1 Sol at medium is still accepted; not GPT-6.2 Astra or ultra), which the queue enforces.
 
 **Check `models_tested.md` on the `queue-state` branch first** (in your queue worktree, `~/.newspaper-queue/models_tested.md`, after `git -C ~/.newspaper-queue pull`; or [on GitHub](https://github.com/captgouda24/Newspaper-scans/blob/queue-state/models_tested.md)). It lists every non-Claude model that has been tested or is being tested, and what it is cleared for.
 - **If your model is not listed, you are its first user, and your job is to test it.** Add a row for it with status `testing`, your name and today's date, then commit and push it from the queue worktree (`git -C ~/.newspaper-queue commit -am "models: testing <model>" && git -C ~/.newspaper-queue push origin HEAD:queue-state`; pull with rebase and retry if the push is rejected). Never push to `main`. Then run the accuracy test below and nothing else. Report the printed results to the human and stop.

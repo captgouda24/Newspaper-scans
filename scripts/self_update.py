@@ -133,6 +133,30 @@ def reader_settings(engine):
     return dict(v) if isinstance(v, dict) else {}
 
 
+def split_who(who_model):
+    """("gpt-6.1-sol", "medium") from the bracket of a Codex --who ("GPT-6.1 Sol, medium"); "" where not given"""
+    m = norm_model((who_model or "").split(",")[0])
+    e = (who_model.split(",")[1].strip().lower().split() or [""])[0] if "," in (who_model or "") else ""
+    return m, e
+
+
+def pretty_model(m):
+    """gpt-6.1-terra -> GPT-6.1 Terra (the form --who labels use); other names as given"""
+    p = (m or "").split("-")
+    if len(p) >= 2 and p[0].lower() == "gpt":
+        return "GPT-" + p[1] + "".join(" " + x.title() for x in p[2:])
+    return m or ""
+
+
+def who_label(who, model, effort):
+    """the queue's --who for a Codex lanes.py run: the person's name and the model and setting actually run
+    ("Jane" or "Jane (GPT-6.1 Sol, medium)" with gpt-6.1-terra, xhigh -> "Jane (GPT-6.1 Terra, xhigh)"), so the queue's
+    records and the dashboard's per-model stats say what really read each issue"""
+    import re
+    name = re.sub(r"\s*\(.*$", "", who or "").strip() or "anon"
+    return f"{name} ({pretty_model(model)}, {effort})"
+
+
 def norm_model(s):
     return "-".join((s or "").lower().replace(",", " ").split()[:3]) if s else ""
 
@@ -146,10 +170,14 @@ def effective(engine, cli, pin, who_model="", defaults=None):
     cli: the volunteer's flags {"structure", "model", "effort"} (None = not given). defaults(structure) -> the built-in
     {"model", "effort", "lean_model"} of a reader structure. The central settings (reader_settings.json) win unless
     pin; with --pin the volunteer's flags win, and a structure other than the central one takes that structure's own
-    default model. A Codex --who names its model (the queue records it): if the central model differs from it, the
-    --who's model is kept and a notice says to change --who."""
+    default model. A model and setting named in a Codex --who count as the volunteer's --model/--effort: kept with
+    --pin, else overridden by the central setting (with a notice); lanes.py then records the model actually run in the
+    queue's --who label (who_label)."""
     defaults = defaults or (lambda st: {})
     c = reader_settings(engine)
+    if engine == "codex" and pin and who_model:
+        wm, we = split_who(who_model)
+        cli = dict(cli, model=cli.get("model") or wm or None, effort=cli.get("effort") or we or None)
     notes = []
     out = dict(c)
     if pin:
@@ -166,9 +194,11 @@ def effective(engine, cli, pin, who_model="", defaults=None):
                 notes.append(f"{FLAG[k]} {cli[k]} overridden by the central setting {c[k]} "
                              "(scripts/reader_settings.json); add --pin to keep yours")
     if engine == "codex" and who_model:
-        wm = norm_model(who_model.split(",")[0])
-        if out.get("model") and wm and norm_model(out["model"]) != wm:
-            notes.append(f"central Codex model {out['model']} differs from the model in --who ({who_model}): keeping "
-                         f"{cli.get('model') or wm}; restart with the new model in --who to switch")
-            out["model"] = cli.get("model") or wm
+        # the central setting wins over a model named in --who (unless --pin: then the --who's model and setting are the
+        # volunteer's flags, see split_who); lanes.py records the model actually run in the queue's --who label
+        wm, we = split_who(who_model)
+        if not pin and ((wm and out.get("model") and norm_model(out["model"]) != wm) or
+                        (we and out.get("effort") and out["effort"].lower() != we)):
+            notes.append(f"--who names {who_model}; the central setting {out.get('model')}, {out.get('effort')} "
+                         "(scripts/reader_settings.json) is used and recorded in the queue; add --pin to keep yours")
     return out, notes
