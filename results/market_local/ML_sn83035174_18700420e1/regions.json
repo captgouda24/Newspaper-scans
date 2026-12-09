@@ -1,0 +1,117 @@
+{
+ "issue": "ML_sn83035174_18700420e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8713,
+   "ocr_real_words": 0.496,
+   "ocr_clean": 0.873,
+   "ocr_digits": 0.06,
+   "ocr_q": 0.443,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn83035174:00296027315:1870042001:0355"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7543,
+   "ocr_real_words": 0.397,
+   "ocr_clean": 0.848,
+   "ocr_digits": 0.113,
+   "ocr_q": 0.344,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn83035174:00296027315:1870042001:0356"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 9743,
+   "ocr_real_words": 0.916,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.923,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn83035174:00296027315:1870042001:0357"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7145,
+   "ocr_real_words": 0.646,
+   "ocr_clean": 0.857,
+   "ocr_digits": 0.059,
+   "ocr_q": 0.566,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn83035174:00296027315:1870042001:0358"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83035174_18700420_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.702,
+    0.328,
+    0.881,
+    0.592
+   ],
+   "ocr_hint": "Corn ; - \"! ' . ' 7\nOats i:.v -n . - ' ow . ' 43\nRve ' ! - - . 95\nBarley : - 1 00\nPork, mess brl. 23 01\nLard ; -' .- - 15\nButter prime , 1 28'\nCheeso : \" \" - - ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83035174_18700420_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.704,
+    0.035,
+    0.832,
+    0.305
+   ],
+   "ocr_hint": "Flour barrtl-- ... 6,00\nWheat bushel, 1,00\nCorn. bushel. 70\nOats bushel,--,- . . . r . . , .43\nRyo bushel,..;\nBaricy bushel,--. ..75 to 1,00 Coal ton... . . 4,5",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00165,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

@@ -1,0 +1,71 @@
+{
+ "issue": "ML_sn84029696_19020201e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_douglas_ver01:data:sn84029696:00212473157:1902020101:0643"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_douglas_ver01:data:sn84029696:00212473157:1902020101:0644"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_douglas_ver01:data:sn84029696:00212473157:1902020101:0645"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_douglas_ver01:data:sn84029696:00212473157:1902020101:0646"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84029696_19020201_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.556,
+    0.006,
+    0.696,
+    0.164
+   ],
+   "ocr_hint": "MARKETS CORRECTED DAILY.\nCATTTVE 4 8 60\nHOGS Choice to heavy. . ... 5 65 6\nWHEAT No. 2 hard 75\nCORN No. a Mixed.. fil:4\nHAY Choice timothy 11 5a 3\nBUTTER IS 22\n",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00335,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
