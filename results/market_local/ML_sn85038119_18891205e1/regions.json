@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn85038119_18891205e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5168,
+   "ocr_real_words": 0.876,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.871,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_delta_ver01:data:sn85038119:0023728267A:1889120501:0295"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6390,
+   "ocr_real_words": 0.871,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.052,
+   "ocr_q": 0.857,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_delta_ver01:data:sn85038119:0023728267A:1889120501:0296"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3449,
+   "ocr_real_words": 0.841,
+   "ocr_clean": 0.945,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.812,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_delta_ver01:data:sn85038119:0023728267A:1889120501:0297"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7442,
+   "ocr_real_words": 0.738,
+   "ocr_clean": 0.905,
+   "ocr_digits": 0.111,
+   "ocr_q": 0.682,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_delta_ver01:data:sn85038119:0023728267A:1889120501:0298"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038119_18891205_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.213,
+    0.144,
+    0.357,
+    0.293
+   ],
+   "ocr_hint": "Produce Markets,\nthe conditions of Money, columns of\nMisctll ncous Reading. Poetry, a com\nplete story every wpek, Jokc3 and\nAnecdotes, Sporting New.\",\nthe doinc",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

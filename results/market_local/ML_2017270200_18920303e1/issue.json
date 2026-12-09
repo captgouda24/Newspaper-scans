@@ -1,0 +1,152 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_2017270200_18920303e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6
+ ],
+ "reports": [
+  {
+   "page_seq": 6,
+   "bbox": [
+    0.85,
+    0.72,
+    0.99,
+    0.82
+   ],
+   "distant": false,
+   "heading": "Lincoln Marktbericht",
+   "market_place": "Lincoln",
+   "date_text": null,
+   "source_text": null,
+   "note": "Digits too small to read at overview scale",
+   "rows": [
+    {
+     "section": "Butter und Geflügel",
+     "commodity_text": "Hühner",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": "Produkten",
+     "commodity_text": "Schmalz",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": "Getreide und Mehl",
+     "commodity_text": "Weizen",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Lincoln",
+    "state": "NE",
+    "lat": 40.813599,
+    "lon": -96.70261,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 6,
+   "bbox": [
+    0.85,
+    0.81,
+    0.99,
+    0.88
+   ],
+   "distant": true,
+   "heading": "Chicago Produkten-Markt",
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 474.9,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 6,
+   "bbox": [
+    0.85,
+    0.88,
+    0.99,
+    0.93
+   ],
+   "distant": true,
+   "heading": "Chicago Vieh-Markt",
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 474.9,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 6,
+   "bbox": [
+    0.85,
+    0.93,
+    0.99,
+    0.98
+   ],
+   "distant": true,
+   "heading": "Omaha Vieh-Markt",
+   "market_place": "Omaha",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Omaha",
+    "state": "NE",
+    "lat": 41.2586096,
+    "lon": -95.937792,
+    "miles": 50.3,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "The Lincoln report sits in the right-hand column of page 6. Its bbox is estimated from the overview. The three Lincoln rows are placeholders with unreadable prices, and their commodity names are tentative."
+}
