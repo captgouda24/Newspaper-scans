@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn87075213_18971101e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4554,
+   "ocr_real_words": 0.902,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.906,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_charlie_ver01:data:sn87075213:0023728382A:1897110101:0118"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3520,
+   "ocr_real_words": 0.924,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.93,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_charlie_ver01:data:sn87075213:0023728382A:1897110101:0119"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3131,
+   "ocr_real_words": 0.885,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.883,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_charlie_ver01:data:sn87075213:0023728382A:1897110101:0120"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 3814,
+   "ocr_real_words": 0.883,
+   "ocr_clean": 0.945,
+   "ocr_digits": 0.059,
+   "ocr_q": 0.852,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_charlie_ver01:data:sn87075213:0023728382A:1897110101:0121"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87075213_18971101_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.514,
+    0.024,
+    0.726,
+    0.288
+   ],
+   "ocr_hint": "lly, fum-lly, $1 104 33, Bpilng patent, $5.223 4J winter\npatent, ?1 7JS5.li), fancy, foutiMiM family,\n3 0033.80: extra, !3 003.1.80! low grade, fiOrt\nS.8JJ rje,",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

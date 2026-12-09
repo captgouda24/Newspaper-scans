@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn84028140_18991003e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4482,
+   "ocr_real_words": 0.935,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.943,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_bravo_ver01:data:sn84028140:00237283685:1899100301:0143"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4472,
+   "ocr_real_words": 0.933,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.933,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_bravo_ver01:data:sn84028140:00237283685:1899100301:0144"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 5581,
+   "ocr_real_words": 0.887,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.061,
+   "ocr_q": 0.871,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_bravo_ver01:data:sn84028140:00237283685:1899100301:0145"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3227,
+   "ocr_real_words": 0.905,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.054,
+   "ocr_q": 0.894,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_bravo_ver01:data:sn84028140:00237283685:1899100301:0146"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028140_18991003_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.131,
+    0.499,
+    0.37,
+    0.831
+   ],
+   "ocr_hint": "LOCAL MARKETS.\nWHEAT 70 CENTS.\nRetail Prices.\nOct. 8, 3 p. m. Butter, creamery\n28c, country 25c, lard 10c; eggs 20 to\n22c; cmcKens, 15c per id. dressed,\nspring ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
