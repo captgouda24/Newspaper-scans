@@ -719,6 +719,9 @@ def fill(who, notes, d, pre_times, chunk=CLAIM_CHUNK):
     # its own 420 s start; killing it at 600 s cut queued claims off mid-git (2026-12-08 report)
     r = q("claim", "--who", who, "--type", "market_local", "--batch", str(chunk), *(("--prefer", str(pf)) if pf else ()),
           timeout=CLAIM_TIMEOUT)
+    for line in (r.stderr or "").splitlines():
+        if line.startswith("SKIP-SCREEN WARNING"):      # queue.py: too many skip-screen reads find no local prices
+            log(d, line.strip())
     try:
         txt = r.stdout
         tasks = json.loads(txt[txt.index("{"):]).get("tasks") or []

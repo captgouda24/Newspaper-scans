@@ -479,6 +479,71 @@ def defer_noncommercial(rows):
     yield from later
 
 
+# ---- Prepared issues skip the screen; nothing is ever skipped on sample evidence (owner, 2026-12-08) ----
+# 1. An issue pre-located from bulk OCR (data/markets/bulk_regions/, bulk_prelocate.py) whose non-distant market
+#    region scores at least SKIP_SCREEN_MIN (scripts/markets/bulk_score.py: chance the region holds local prices) is
+#    claimable whatever its paper-decade's screen state. Fitted on 13,700 read pre-located issues: at 0.55, 21% of
+#    them had no local prices (25% among screen-sample issues, which carry no screen bias). Prepared issues with no
+#    region found (or a lower score) stay behind the screen. MARKET_SKIP_SCREEN_MIN=2 turns this off.
+# 2. "I'm not convinced that any newspaper worth a lick would fail to print market reports": a paper-decade whose
+#    sample and extra runs came back empty ("closed", or "extend" with every allowed run read) is no longer skipped.
+#    Its issues are DEPRIORITISED: claimable, ordered after all open work (screen_state "later"). The screen still
+#    sets the order; only decades with no evidence yet (pending, or reading their next run) hold their rest back.
+# 3. The share of skip-screen reads with no local prices is in status.json (local_markets.skip_screen); queue
+#    commands that rebuild the status warn on stderr above SKIP_SCREEN_FA_WARN.
+SKIP_SCREEN_MIN = float(os.environ.get("MARKET_SKIP_SCREEN_MIN", "0.55"))
+SKIP_SCREEN_FA_WARN = float(os.environ.get("MARKET_SKIP_SCREEN_FA_WARN", "0.35"))
+SKIP_SCREEN_FA_MIN_READS = 30      # no warning before this many skip-screen reads
+BULK_REGIONS = ROOT / "data" / "markets" / "bulk_regions"
+BULK_SCORE_CACHE = Path(os.environ.get("QUEUE_BULK_SCORE_CACHE") or ROOT / "work" / "bulk" / "queue_scores.json")
+_BULK_SCORES = {}
+_SKIP_SCREEN = {}     # task id -> bulk score, for candidates let past the screen only by their score (materialize)
+_LATER = set()        # task ids of deprioritised candidates (source_candidates), sorted after all open work
+
+
+def bulk_scores():
+    """{issue id: score} for the bulk pre-located issues with a non-distant region (bulk_score.py), from every
+    data/markets/bulk_regions/*.jsonl.gz. Scored once per file version (cached in BULK_SCORE_CACHE: scoring all
+    files takes ~4 s, the cache well under 1 s), once per process."""
+    if "s" in _BULK_SCORES:
+        return _BULK_SCORES["s"]
+    files = sorted(BULK_REGIONS.glob("*.jsonl.gz")) if BULK_REGIONS.is_dir() else []
+    cache = read_json(BULK_SCORE_CACHE) or {}
+    out, fresh, changed = {}, {}, False
+    for p in files:
+        st = p.stat()
+        key = f"{st.st_size}:{st.st_mtime_ns}"
+        c = cache.get(p.name)
+        if not c or c.get("key") != key:
+            if str(ROOT / "scripts" / "markets") not in sys.path:
+                sys.path.insert(0, str(ROOT / "scripts" / "markets"))
+            import bulk_score
+            try:
+                c = {"key": key, "scores": bulk_score.file_scores(p)}
+            except Exception:       # a file being written: skip it this time
+                continue
+            changed = True
+        fresh[p.name] = c
+        out.update(c["scores"])
+    if changed or set(fresh) != set(cache):
+        try:
+            BULK_SCORE_CACHE.parent.mkdir(parents=True, exist_ok=True)
+            tmp = BULK_SCORE_CACHE.with_suffix(f".{os.getpid()}.tmp")
+            tmp.write_text(json.dumps(fresh))
+            tmp.replace(BULK_SCORE_CACHE)
+        except OSError:
+            pass
+    _BULK_SCORES["s"] = out
+    return out
+
+
+def prepared_ok(src, tid):
+    """True if this market_local issue was pre-located with a local region scoring at least SKIP_SCREEN_MIN."""
+    if (src or {}).get("type") != "market_local":
+        return False
+    return bulk_scores().get(tid.removesuffix("_R"), -1.0) >= SKIP_SCREEN_MIN
+
+
 def _has_distant(type_, tid):
     d = read_json(WT / "results" / type_ / tid / "issue.json") or {}
     return any(r.get("distant") for r in d.get("reports", []))
@@ -489,7 +554,8 @@ def era_status(src):
     Returns {era: "open" | "closed" | "extend" | "pending"}: open as soon as one read issue has a local market report;
     pending while sample issues are unread; once the sample is read without one, "extend" until its next EXTRA_RUNS runs
     (EXTRA_RUNS_DISTANT if any read issue printed distant markets) are read without one, then closed. An extended era
-    lets those runs' issues through (extension_ids)."""
+    lets those runs' issues through (extension_ids). "closed" no longer skips anything: a closed era's issues are
+    deprioritised, read after all open work (screen_state); so is an "extend" era with every allowed run read (_STUCK)."""
     st, left = {}, collections.Counter()
     _ERA_SAMPLE.clear()
     for r in _screen_rows(src):
@@ -523,6 +589,7 @@ def era_status(src):
                     distant.add(e)
     out = {}
     _EXT_NEED.clear()
+    _STUCK.clear()
     reopen = rescreen_data()["reopen"] if src.get("type") == "market_local" else {}
     for e, v in st.items():
         if v == "open" or e in reopen:      # reopen: the all-page re-screen found a local market in the decade
@@ -541,6 +608,8 @@ def era_status(src):
                 if close_ok(haiku[e]):
                     out[e] = "closed"
                     break
+            else:
+                _STUCK.add(e)           # every allowed run read, still too few Haiku-screened: deprioritised too
     for e in [e for e, v in out.items() if v != "extend"]:
         _EXT_NEED.pop(e, None)
     return out
@@ -552,6 +621,7 @@ def close_ok(n_haiku):
     return n_haiku >= HAIKU_CLOSE_MIN
 
 
+_STUCK = set()     # "extend" eras with every allowed run read and no close (set by era_status): deprioritised
 _EXT_NEED = {}     # era -> extra runs to read before closing it (set by era_status)
 _ERA_SAMPLE = {}   # era -> sample issue dates (set by era_status)
 _EXT_IDS = {}      # (era, runs) -> extension_ids
@@ -581,7 +651,8 @@ def extension_ids(src, era):
     return _EXT_IDS[key]
 
 
-AUDIT_EVERY = 50   # read 1 in 50 issues of skipped (closed) paper-decades anyway, to measure what the screen misses
+AUDIT_EVERY = 50   # 1 in 50 issues of deprioritised (closed) paper-decades keeps its place in the order, to measure what
+# the screen misses before the rest of those decades comes up
 
 
 def screen_audit(tid):
@@ -652,26 +723,40 @@ def _done_with_prefix(pfx):
     return out
 
 
-def _gated(r, eras, tid, src=None):
-    """True if the screen holds this row back: a non-sample issue outside the monthly sample (other than a due
-    fall-back), or whose era is pending, or closed and not an audit."""
+def screen_state(r, eras, tid, src=None):
+    """What the paper-decade screen does with this row now: None (read in the source's order), "later"
+    (deprioritised: the decade's sample and extra runs showed no local market; read after all open work) or "gate"
+    (held back: a non-sample issue of a decade still being sampled, or outside the monthly sample, other than a due
+    fall-back). A prepared issue (prepared_ok) is never held or deprioritised by its decade's state."""
     if r.get("screen") != "0":
-        return False
+        return None
     era = r.get("era") or ""
     if src is not None and eras.get(era.removeprefix("m:")) == "extend" and tid in extension_ids(src, era.removeprefix("m:")):
-        return False                  # a closing era's next run (in the monthly sample or not): read before skipping it
-    if era.startswith("m:"):          # not the month's issue (monthly sample)
+        return None                   # a closing era's next run (in the monthly sample or not): read before skipping it
+    if era.startswith("m:"):          # not the month's issue (monthly sample: scope, not the screen)
         if r.get("month_rank") not in ("1", "2") or not (src and _fallback_due(src, tid)):
-            return True
+            return "gate"
         era = era[2:]
     st = eras.get(era)
-    return st != "open" and not (st == "closed" and screen_audit(tid))
+    if st == "open":
+        return None
+    if src is not None and prepared_ok(src, tid):
+        _SKIP_SCREEN[tid] = bulk_scores().get(tid.removesuffix("_R"))
+        return None                   # pre-located with a good local region: past the screen
+    if st == "closed" or era in _STUCK:
+        return None if screen_audit(tid) else "later"
+    return "gate"
 
 
-def screen_blocked(tids):
-    """Of the given task ids, those the paper-decade screen holds back now (non-sample issues of eras not open;
-    closed eras let 1 in AUDIT_EVERY through). Works from the ids alone: <PREFIX>_<lccn>_<YYYYMMDD>e<ed>."""
-    out = set()
+def _gated(r, eras, tid, src=None):
+    """True if the screen holds this row back now (screen_state "gate"; deprioritised rows are not held)."""
+    return screen_state(r, eras, tid, src) == "gate"
+
+
+def screen_split(tids):
+    """Of the given task ids: (those the paper-decade screen holds back now, those it deprioritises). Works from the
+    ids alone: <PREFIX>_<lccn>_<YYYYMMDD>e<ed>."""
+    out, later = set(), set()
     for _, src in load_sources():
         if not src.get("screen"):
             continue
@@ -691,18 +776,25 @@ def screen_blocked(tids):
                 continue
             era = f"{parts[1]}:{int(parts[2][:4]) // 10 * 10}"
             row = {"screen": "0", "era": era}
-            if eras.get(era) == "extend" and base in extension_ids(src, era):
-                continue        # a closing era's next run is read, in the monthly sample or not
             plan = _month_plan(src)
             if plan["tid"]:
                 if base not in plan["tid"]:
-                    out.add(t)          # outside the monthly sample: never read
+                    if not (eras.get(era) == "extend" and base in extension_ids(src, era)):
+                        out.add(t)      # outside the monthly sample: never read (unless a closing era's next run)
                     continue
                 rk = plan["tid"][base][1]
                 row = {"screen": "0", "era": era if rk == 0 else "m:" + era, "month_rank": str(rk)}
-            if _gated(row, eras, base, src):
+            st = screen_state(row, eras, base, src)
+            if st == "gate":
                 out.add(t)
-    return out
+            elif st == "later":
+                later.add(t)
+    return out, later
+
+
+def screen_blocked(tids):
+    """Of the given task ids, those the paper-decade screen holds back now (screen_split)."""
+    return screen_split(tids)[0]
 
 
 def _own_first_reading(tid, who):
@@ -721,32 +813,52 @@ def source_candidates(src, taken, done_ids, k, checks=frozenset(), allow_r=True,
     """The first k tasks in the source's order that nobody has claimed or finished. A replicate (<id>_R, a second
     reading for accuracy checks) is offered for every Nth finished task, and for every issue in checks/ (read by a
     non-Claude model and picked for checking) to Claude sessions only (allow_r). rows: only these index rows
-    (default: the whole index)."""
+    (default: the whole index). Rows the screen deprioritises (screen_state "later") come after every other row;
+    their task ids are added to _LATER."""
     out, n, every = [], int(src.get("pages_per_task", 2)), int(src.get("replicate_every", 0))
     eras = era_status(src) if src.get("screen") else None
     rows = _source_rows(src) if rows is None else rows
     if src.get("type") == "market_local":
         rows = defer_noncommercial(rows)     # non-commercial papers last (noncommercial_lccns)
+    later = []
     for r in rows:
-        if eras is not None and _gated(r, eras, _source_tid(r, 1, src), src):
-            continue   # this paper-era's sample has not shown a local market (yet, or ever): don't read the rest
-        npg = int(r["n_pages"])
-        step = n if n > 0 else max(npg, 1)   # pages_per_task 0 = the whole issue in one task
-        for first in range(1, npg + 1, step):
-            tid = _source_tid(r, first, src)
-            cand = None
-            if tid not in taken:
-                cand = tid
-            elif allow_r and tid in done_ids and tid + "_R" not in taken and (tid in checks or (
-                    every and int(__import__("hashlib").md5(tid.encode()).hexdigest(), 16) % every == 0)):
-                cand = tid + "_R"
-                if who and slug((read_json(WT / "done" / f"{tid}.json") or {}).get("who", "")) == slug(who):
-                    cand = None     # a second reading must be by someone else, not by whoever read it first
-            if cand:
-                out.append((cand, r, list(range(first, min(first + step, npg + 1)))))
-                if len(out) >= k:
-                    return out
+        if eras is not None:
+            st = screen_state(r, eras, _source_tid(r, 1, src), src)
+            if st == "gate":
+                continue   # this paper-era's sample has not shown a local market yet: don't read the rest yet
+            if st == "later":
+                later.append(r)     # the decade's sample and runs were empty: read after all open work
+                continue
+        if _row_cands(src, r, taken, done_ids, checks, allow_r, who, n, every, out, k):
+            return out
+    for r in later:
+        m = len(out)
+        done_ = _row_cands(src, r, taken, done_ids, checks, allow_r, who, n, every, out, k)
+        _LATER.update(c[0] for c in out[m:])
+        if done_:
+            break
     return out
+
+
+def _row_cands(src, r, taken, done_ids, checks, allow_r, who, n, every, out, k):
+    """Append the open tasks of one index row to out (source_candidates); True once out holds k."""
+    npg = int(r["n_pages"])
+    step = n if n > 0 else max(npg, 1)   # pages_per_task 0 = the whole issue in one task
+    for first in range(1, npg + 1, step):
+        tid = _source_tid(r, first, src)
+        cand = None
+        if tid not in taken:
+            cand = tid
+        elif allow_r and tid in done_ids and tid + "_R" not in taken and (tid in checks or (
+                every and int(__import__("hashlib").md5(tid.encode()).hexdigest(), 16) % every == 0)):
+            cand = tid + "_R"
+            if who and slug((read_json(WT / "done" / f"{tid}.json") or {}).get("who", "")) == slug(who):
+                cand = None     # a second reading must be by someone else, not by whoever read it first
+        if cand:
+            out.append((cand, r, list(range(first, min(first + step, npg + 1)))))
+            if len(out) >= k:
+                return True
+    return False
 
 
 def prefer_batches(a):
@@ -790,6 +902,8 @@ def materialize(name, src, cand):
     row = {"task_id": tid, "type": src["type"], "status": "ready", "priority": str(src.get("priority", 5)),
            "est_minutes": str(int(src.get("est_minutes_per_page", 45)) * len(pages)), "params": json.dumps({"file": pf}),
            "source": name}
+    if tid in _SKIP_SCREEN and not tid.endswith("_R"):
+        row["skip_screen"] = _SKIP_SCREEN[tid]   # claimable only by its bulk score: counted in status (skip_screen)
     (WT / "tasks" / "virtual" / f"{tid}.json").write_text(json.dumps(row, indent=1))
     return row
 
@@ -1051,6 +1165,12 @@ def local_market_progress(done):
     src = next((s for _, s in load_sources() if s.get("type") == "market_local"), {}) or {}
     n_done = with_local = rows = 0
     papers, papers_local = set(), set()
+    good = {}
+    try:
+        good = {t for t, v in bulk_scores().items() if v >= SKIP_SCREEN_MIN} if src.get("screen") else set()
+    except Exception:
+        good = set()
+    pre_reads = pre_empty = skip_reads = skip_empty = 0
     for d in done:
         tid = d.get("task_id") or ""
         if d.get("type") != "market_local" or tid.endswith("_R"):
@@ -1063,6 +1183,10 @@ def local_market_progress(done):
         if loc:
             with_local += 1; papers_local.add(tid.split("_")[1] if tid.count("_") >= 2 else tid)
         rows += k
+        if tid in good:     # read issues the bulk score would let past the screen (any decade); and those it did
+            pre_reads += 1; pre_empty += not k
+            if "skip_screen" in (read_json(WT / "tasks" / "virtual" / f"{tid}.json") or {}):
+                skip_reads += 1; skip_empty += not k
     scr = {}
     if src.get("screen"):
         try:
@@ -1074,7 +1198,10 @@ def local_market_progress(done):
                 n_scr += 1
                 n_scr_done += (WT / "done" / f"{_source_tid(r, 1, src)}.json").exists()
                 rest[r["era"]] = int(r.get("era_rest") or 0)
-            skipped = round(sum(n for e, n in rest.items() if eras.get(e) == "closed") * (1 - 1 / AUDIT_EVERY))
+            # nothing is skipped any more (2026-12-08): decades whose sample and runs were empty are deprioritised,
+            # read after all open work
+            depri = round(sum(n for e, n in rest.items() if eras.get(e) == "closed" or e in _STUCK)
+                          * (1 - 1 / AUDIT_EVERY))
             # estimate the share of paper-decades that print local markets only from decades whose WHOLE sample is
             # read: an open verdict can come after one issue, a closed one only after all of them, so counting
             # verdicts as they arrive overstates the share early on
@@ -1089,15 +1216,29 @@ def local_market_progress(done):
                 frac, how = n_open / (n_open + n_closed), f"{n_open} of {n_open + n_closed} fully sampled paper-decades print local markets"
             else:
                 frac, how = 0.35, "assumes 35% of paper-decades print local markets until 20 are fully sampled"
-            exp_rest = sum(n * (1 if eras.get(e) == "open" else frac if eras.get(e) == "pending" else 1 / AUDIT_EVERY)
-                           for e, n in rest.items())
+            exp_rest = sum(rest.values())       # every decade's rest is read: open ones first, deprioritised last
             n_done_all = sum(1 for d in done if d.get("type") == "market_local" and not (d.get("task_id") or "").endswith("_R"))
             scr["expected_left"] = max(0, round((n_scr - n_scr_done) + exp_rest - max(0, n_done_all - n_scr_done)))
-            scr["expected_note"] = f"sample left plus expected reads after the screen; {how}"
+            scr["expected_note"] = ("sample left plus every decade's rest: nothing is skipped, decades with an empty "
+                                    f"sample are read last; {how}")
+            scr["est_share_printing_local"] = round(frac, 3)
             scr.update({"screen_total": n_scr, "screen_done": n_scr_done, "eras_total": len(eras), "eras_open": st["open"],
-                        "eras_closed": st["closed"], "issues_skipped": skipped})
+                        "eras_closed": st["closed"], "eras_deprioritised": st["closed"] + len(_STUCK),
+                        "issues_skipped": 0, "issues_deprioritised": depri})
         except Exception as e:  # progress must never break claim/done
             scr = {"screen_error": str(e)[:200]}
+        fa = round(skip_empty / skip_reads, 3) if skip_reads else None
+        scr["skip_screen"] = {
+            "min_score": SKIP_SCREEN_MIN, "issues_prepared_good": len(good),
+            "reads": skip_reads, "reads_without_local": skip_empty, "false_alarm_rate": fa,
+            "reads_any_decade": pre_reads, "reads_any_decade_without_local": pre_empty,
+            "false_alarm_rate_any_decade": round(pre_empty / pre_reads, 3) if pre_reads else None,
+            "warn_above": SKIP_SCREEN_FA_WARN,
+            "warning": (f"skip-screen false alarms {fa:.0%} of {skip_reads} reads > {SKIP_SCREEN_FA_WARN:.0%}: raise "
+                        "MARKET_SKIP_SCREEN_MIN" if fa is not None and skip_reads >= SKIP_SCREEN_FA_MIN_READS
+                        and fa > SKIP_SCREEN_FA_WARN else None),
+            "note": "reads: issues claimable only through their bulk score (task row skip_screen); without local = no "
+                    "local price rows. any_decade: every read issue scoring >= min_score, whatever its decade"}
     return {**scr, "issues_total": int(src.get("n_tasks", 0)), "issues_quarterly": int(src.get("n_quarterly", 0)),
             "issues_done": n_done, "issues_with_local": with_local, "price_rows": rows,
             "papers_total": int(src.get("n_papers", 0)), "papers_seen": len(papers), "papers_with_local": len(papers_local)}
@@ -1354,6 +1495,10 @@ def write_status(force=False, max_age=None):
                               usage=_usage(d.get("notes")), notes=(d.get("notes") or "")[:400])
                          for d in sorted(done, key=lambda d: d.get("done_at", ""), reverse=True)[:50]],
          "released": [dict(at=r[0], task_id=r[1], who=r[2], why=(r[3] if len(r) > 3 else "")[:400]) for r in reversed(rel_rows)]}
+    w = ((J["local_markets"] or {}).get("skip_screen") or {}).get("warning")
+    if w:
+        print(f"SKIP-SCREEN WARNING: {w}", file=sys.stderr)
+        L[4:4] = [f"**Warning:** {w}.", ""]
     (WT / "status.json").write_text(json.dumps(J, indent=1))
     # names-free summary for public pages (volunteers' names stay out of it)
     P = {"generated": J["generated"], "issues": J["issues"], "dun": J["dun"], "local_markets": J["local_markets"],
@@ -1682,12 +1827,20 @@ def claim_late():
     return time.time() > CLAIM_DEADLINE[0]
 
 
+LATER_PRIORITY = 1000   # deprioritised tasks (screen_state "later") sort after every open task of every priority
+
+
+def _later_key(key, later):
+    """A pool sort key; a deprioritised task's goes after all open work: (LATER_PRIORITY + priority, 2, ...)."""
+    return (LATER_PRIORITY + key[0], 2, key[2], max(key[3], 0)) if later else key
+
+
 def _claim_pool(a, n, wide):
     """Every candidate a batch claim may pick from, sorted: open tasks, then each source's first `wide` candidates."""
     tasks = [t for t in load_tasks() if (not a.type or t["type"] == a.type)]
     open_ = [t for t in tasks if t["status"] == "ready" and task_state(t) in ("ready", "stale")
              and calibrated(a.who, t["type"])]
-    blocked = screen_blocked([t["task_id"] for t in open_])
+    blocked, later = screen_split([t["task_id"] for t in open_])
     open_ = [t for t in open_ if t["task_id"] not in blocked]
     if non_claude(a.who):
         open_ = [t for t in open_ if not t["task_id"].endswith("_R")]
@@ -1704,11 +1857,17 @@ def _claim_pool(a, n, wide):
             cands += [(name, src, c, True) for c in pc]
             cands += [(name, src, c, False) for c in source_candidates(src, taken, done_ids, wide, chk, not nc, a.who)
                       if c[0] not in seen]
-    pool = [((int(t.get("priority") or 9), 0, t["task_id"], 0), t, None) for t in open_]
+    pool = [(_later_key((int(t.get("priority") or 9), 0, t["task_id"], 0), t["task_id"] in later), t, None)
+            for t in open_]
     # --prefer: within its priority, an issue of a preferred batch sorts before the source's own order
-    pool += [((int(src.get("priority", 5)), 1, "", i - (len(cands) if p else 0)), None, (name, src, c))
+    pool += [(_later_key((int(src.get("priority", 5)), 1, "", i - (len(cands) if p and c[0] not in _LATER else 0)),
+                         c[0] in _LATER), None, (name, src, c))
              for i, (name, src, c, p) in enumerate(cands)]
     pool.sort(key=lambda x: x[0])
+    # deprioritised tasks (a decade whose sample and runs showed no local market) only once fewer than n open ones
+    # are left: the batch picks spread over a window of the pool, which must not reach them while open work remains
+    if sum(1 for x in pool if x[0][0] < LATER_PRIORITY - 100) >= n:
+        pool = [x for x in pool if x[0][0] < LATER_PRIORITY - 100]
     return pool
 
 
@@ -1771,8 +1930,9 @@ def claim_one(a, quiet_empty=False):
         tasks = [t for t in load_tasks() if (not a.type or t["type"] == a.type)]
         want = ("pilot",) if a.pilot else ("ready",)
         open_ = [t for t in tasks if t["status"] in want and task_state(t) in (t["status"], "stale")]
+        sl = set()
         if not a.pilot:
-            sb = screen_blocked([t["task_id"] for t in open_])
+            sb, sl = screen_split([t["task_id"] for t in open_])
             open_ = [t for t in open_ if t["task_id"] not in sb]
             if non_claude(a.who):
                 open_ = [t for t in open_ if not t["task_id"].endswith("_R")]
@@ -1801,11 +1961,14 @@ def claim_one(a, quiet_empty=False):
             held = sum(1 for t in tasks if t["status"] == "held")
             print("NO WORK OPEN" + (f" ({held} tasks are held until the pilot is validated)" if held else ""))
             sys.exit(3)
-        pool = [((int(t.get("priority") or 9), 0, t["task_id"], 0), t, None) for t in open_]
-        pool += [((int(src.get("priority", 5)), 1, "", i), None, (name, src, c)) for i, (name, src, c) in enumerate(cands)]
+        pool = [(_later_key((int(t.get("priority") or 9), 0, t["task_id"], 0), t["task_id"] in sl), t, None)
+                for t in open_]
+        pool += [(_later_key((int(src.get("priority", 5)), 1, "", i), c[0] in _LATER), None, (name, src, c))
+                 for i, (name, src, c) in enumerate(cands)]
         pool.sort(key=lambda x: x[0])
         top = [x for x in pool if x[0][0] <= -2]
-        _, t, cand = top[0] if top else random.choice(pool[:20])  # spread simultaneous claimers over different tasks
+        now_ = [x for x in pool if x[0][0] < LATER_PRIORITY - 100] or pool   # deprioritised only when nothing else
+        _, t, cand = top[0] if top else random.choice(now_[:20])  # spread simultaneous claimers over different tasks
         if cand:
             t = materialize(*cand)
         tid = t["task_id"]
