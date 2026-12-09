@@ -1,0 +1,104 @@
+{
+ "issue": "ML_sn87076843_18901101e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282735:1890110101:1087"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282735:1890110101:1088"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282735:1890110101:1089"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282735:1890110101:1090"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282735:1890110101:1091"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282735:1890110101:1092"
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 3,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282735:1890110101:1093"
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282735:1890110101:1094"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18901101_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.488,
+    0.782,
+    0.65,
+    0.984
+   ],
+   "ocr_hint": "Chickens, per lb. (IIa)(ipriiii;) 1170\nChk'Kens \" \" (rire.!.eil) We\nTurkeys (ilres-seil) per lb , III!\nTurkeys (lUu) ' \" 00\nDuels (lrccu) 7undfic\nPotatoes . 75c",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076843_18901101_e1_s07",
+   "page_seq": 7,
+   "box": [
+    0.181,
+    0.572,
+    0.481,
+    0.881
+   ],
+   "ocr_hint": "EGGS Western ZlWth 2.1\nCATTLE 300 & BIO\nshei:p , 4 oo n -ia nnojfciuTiscoiTcii, ce.u, ok\nHOGS 4 20 44 4 'JO\nFLOUK Country XX white. .3 5 01 ft$ 5 50\nCORN.\nOATS ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,104 @@
+{
+ "issue": "ML_sn84029671_18910501e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_douglas_ver01:data:sn84029671:00212473273:1891050101:0192"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_douglas_ver01:data:sn84029671:00212473273:1891050101:0193"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_douglas_ver01:data:sn84029671:00212473273:1891050101:0194"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_douglas_ver01:data:sn84029671:00212473273:1891050101:0195"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_douglas_ver01:data:sn84029671:00212473273:1891050101:0196"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_douglas_ver01:data:sn84029671:00212473273:1891050101:0197"
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 3,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_douglas_ver01:data:sn84029671:00212473273:1891050101:0198"
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_douglas_ver01:data:sn84029671:00212473273:1891050101:0199"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84029671_18910501_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.432,
+    0.185,
+    0.771,
+    0.364
+   ],
+   "ocr_hint": "Produce I)eal-r. Tbe following- prices are\npaid ty the dealers:\nw heat hr bo, SO to eo\nHve 6(1 to 55\nOats \" to 5n\nCorn \" \" to 75\nMillet Seed \" 76 to r 0\n(Ir.Uma",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84029671_18910501_e1_s07",
+   "page_seq": 7,
+   "box": [
+    0.229,
+    0.642,
+    0.411,
+    0.971
+   ],
+   "ocr_hint": "CATTLE Shipping steer.... 4 50 0 5 ia\nHOGS Packing and shipping 4 00 0 4 J\nfHttP Fair to choice .. 4 75 0 6 50\nFI-OL'K Winter wheat. - 40 0 6 15\nWHKAT No. 2 red",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

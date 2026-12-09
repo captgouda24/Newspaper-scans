@@ -1,0 +1,113 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84027101_18950507e1",
+ "pages_checked": [
+  9
+ ],
+ "reports": [
+  {
+   "page_seq": 9,
+   "bbox": [
+    0.8,
+    0.66,
+    0.94,
+    0.79
+   ],
+   "distant": false,
+   "heading": "Marktbericht.",
+   "market_place": "Dubuque",
+   "date_text": "4. Mai 1895",
+   "source_text": "Preise für den Großverkauf",
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Welschkorn",
+     "grade_text": "per Bushel",
+     "price_text": ".4[8]@.[50]",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Hafer",
+     "grade_text": null,
+     "price_text": ".[28]@.[31]",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Kleie",
+     "grade_text": "per Tonne",
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Schweine",
+     "grade_text": null,
+     "price_text": "4.55@4.60",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Blei, in St. Louis",
+     "grade_text": null,
+     "price_text": "2.87[½]",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Dubuque",
+    "state": "IA",
+    "lat": 42.505512,
+    "lon": -90.667314,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 9,
+   "bbox": [
+    0.8,
+    0.76,
+    0.94,
+    0.79
+   ],
+   "distant": true,
+   "heading": "Chicago, 4. Mai 1895",
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 161.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 9 only. The Dubuque Marktbericht is small and blurry, so the bbox is approximate and most prices are uncertain. Chicago is noted only (wire)."
+}
