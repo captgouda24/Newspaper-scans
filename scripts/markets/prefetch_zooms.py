@@ -247,6 +247,9 @@ for a digit you cannot read at all, and legible: false only if the row is mostly
 - One row per printed price. "Wheat ... 60@65" is one row with a range; buying and selling columns are two rows \
 (side buying / selling; unspecified if not said). Repeat the commodity on every grade line ("Hogs", grade "heavy"; \
 "Hogs", grade "light").
+- If a report, part or column is labelled as buying or selling prices ("Prices paid", "We pay", "Buying", "Selling", \
+"Retail", "Wholesale"), keep that label in the section field of each of its rows, as printed ("Retail prices", \
+"Buying prices for country produce"), with any other section words.
 - bbox: page fractions (0-1, origin top left) read from the image's edge ticks to about 0.01, x0 < x1 and y0 < y1; \
 it encloses the heading and every line. Images are labelled with their page box; an overview shows the whole page."""
 

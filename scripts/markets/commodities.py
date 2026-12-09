@@ -10,7 +10,9 @@ changing any transcribed field:
                             and are given per 100 lb (unit cwt, unit_source cents_lb)
   usd_lo, usd_hi, usd       the price in dollars (cents and dollars resolved), price_flag (how it was read) and
                             price_check (ok / high / low: within 8x of the product's typical price in that unit)
-  side_std                  buying / selling, from the row, else from the section or heading
+  side_std                  buying / selling, from the row, else from the section or heading (old, kept)
+  price_side, price_side_source, price_side_conf, price_side_level, price_side_cue, price_side_flag, good_class
+                            buy (paid to farmers) / sell (store prices) / unknown, and why (price_side.py)
 
 Rules are data, not code:
   data/ref/commodity_rules.csv        ordered regexes on the commodity name (then on the section): first match wins
@@ -25,11 +27,16 @@ Usage:
   python3 scripts/markets/commodities.py flatten [--results DIR] [--out output/market_local/prices.csv.gz]
   python3 scripts/markets/commodities.py panel   [--results DIR] [--out output/market_local/panel.csv.gz]
       one row per quote of a market PLACE (place_key from market_place_lookup.resolve), identical quotes of the same
-      place and date across papers merged (n_papers); every row of flatten carries place_key, tier, miles, lat/lon
+      place and date across papers merged (n_papers); every row of flatten carries place_key, tier, miles, lat/lon.
+      Panel rows carry price_side and analysis_default (1 = the default sample: farm and dual goods on the BUY side
+      at high or medium confidence; store goods are left to markup analyses, filter on price_side == sell)
 DIR defaults to the queue worktree's results/market_local (~/.newspaper-queue, or $QUEUE_WORKTREE).
 """
 import argparse, collections, csv, gzip, json, math, os, re, statistics, sys
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import price_side  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[2]
 REF = ROOT / "data" / "ref"
@@ -410,18 +417,21 @@ def iter_rows(results):
                      "place_tier": pl.get("tier", ""), "place_miles": pl.get("miles"),
                      "place_lat": pl.get("lat"), "place_lon": pl.get("lon"), "place_terminal": pl.get("terminal")}
             prev = None
+            out = []
             for k, w in enumerate(rep.get("rows") or []):
                 c = classify_name(w.get("commodity_text"), w.get("section"))
                 if c["matched_by"] == "ditto" and prev:
                     c = {**{f: prev[f] for f in FIELDS}, "matched_by": "ditto"}
                 if c["product"]:
                     prev = c
-                yield {"task_id": tid, "issue": base, "reading": "check" if tid.endswith("_R") else "first",
+                out.append({"task_id": tid, "issue": base, "reading": "check" if tid.endswith("_R") else "first",
                        "lccn": lccn, "date": f"{date[:4]}-{date[4:6]}-{date[6:]}", "page_seq": rep.get("page_seq"),
                        "report": ri, "row": k, "heading": rep.get("heading"), "market_place": rep.get("market_place"),
                        "section": w.get("section"), "commodity_text": w.get("commodity_text"),
                        "grade_text": w.get("grade_text"), "price_text": w.get("price_text"), "per_text": w.get("per_text"),
-                       "side": w.get("side"), "legible": w.get("legible"), **where, **c}
+                       "side": w.get("side"), "legible": w.get("legible"), **where, **c})
+            price_side.assign_report(rep, out)     # buy (paid to farmers) / sell (store prices) / unknown
+            yield from out
             ri += 1
 
 
@@ -540,7 +550,7 @@ COLS = ["task_id", "issue", "reading", "schema", "lccn", "date", "page_seq", "re
         "place_key", "place_tier", "place_miles", "place_lat", "place_lon", "place_terminal", "section",
         "commodity_text", "grade_text", "price_text", "per_text", "side", "legible", "product", "family", "group",
         "matched_by", "variety", "form", "grade", "crop", "channel", "unit", "unit_qty", "unit_source", "usd_lo",
-        "usd_hi", "usd", "price_flag", "price_check", "side_std", "side_source"]
+        "usd_hi", "usd", "price_flag", "price_check", "side_std", "side_source", *price_side.SIDE_COLS]
 
 
 def cmd_flatten(a):
@@ -562,7 +572,9 @@ def cmd_flatten(a):
 
 
 PANEL_COLS = ["place_key", "place_tier", "place_lat", "place_lon", "place_terminal", "date", "product", "family", "group",
-              "commodity_text", "grade_text", "side_std", "unit", "unit_qty", "usd_lo", "usd_hi", "usd", "price_flag",
+              "commodity_text", "grade_text", "side_std", "good_class", "price_side", "price_side_source",
+              "price_side_conf", "price_side_level", "analysis_default", "unit", "unit_qty", "usd_lo", "usd_hi", "usd",
+              "price_flag",
               "price_text", "n_papers", "papers", "issues", "min_miles"]
 
 
@@ -575,12 +587,13 @@ def panel_rows(rows):
     for r in rows:
         if r["reading"] != "first" or not r.get("product") or r.get("usd") is None:
             continue
-        k = (r["place_key"], r["date"], r["product"], norm_name(r.get("grade_text")), r.get("side_std"),
+        k = (r["place_key"], r["date"], r["product"], norm_name(r.get("grade_text")), r.get("price_side"),
              r.get("unit"), r.get("unit_qty"), r["usd_lo"], r["usd_hi"])
         o = out.get(k)
         if o is None:
             out[k] = o = {c: r.get(c) for c in PANEL_COLS if c in r}
-            o.update(papers=set(), issues=set(), min_miles=r.get("place_miles"))
+            o.update(papers=set(), issues=set(), min_miles=r.get("place_miles"),
+                     analysis_default=price_side.analysis_default(r))
         o["papers"].add(r["lccn"])
         o["issues"].add(r["issue"])
         if r.get("place_miles") is not None and (o["min_miles"] is None or r["place_miles"] < o["min_miles"]):

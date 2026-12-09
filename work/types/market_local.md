@@ -47,6 +47,7 @@ If a zoom could not be pre-fetched, `next` says "no images pre-fetched" and prin
    Not market reports: store retail ads (skip), tax valuation lists, prize lists, crop yields, feed-value tables.
 6. **Transcribe exactly what is printed; never invent rows or prices.** Write your best reading of every digit. A faint, smudged or broken digit goes in square brackets with your reading: `4[0]`, `1.[0]0`, `12[½]`. Use `?` only for a digit you cannot read at all (no reasonable reading). A bracketed guess keeps the price and flags the doubt; a `?` loses the price.
 7. One row per printed price, prices in running text included (a paragraph of flour brands with their prices). "Wheat ... 60@65" is one row with a range; buying and selling columns are two rows. Repeat the commodity on every grade line ("Hogs — heavy", "Hogs — light").
+8. If a report, part or column is labelled as buying or selling prices ("Prices paid", "We pay", "Buying", "Selling", "Retail", "Wholesale"), keep that label in the `section` of each of its rows, as printed ("Retail prices", "Buying prices for country produce"), with any other section words. (The panel uses it to separate prices paid to farmers from store prices: `scripts/markets/price_side.py`, notes/price_side.md.)
 
 ## Output (`out/issue.json`)
 ```
