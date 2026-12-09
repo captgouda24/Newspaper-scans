@@ -1,0 +1,118 @@
+{
+ "issue": "ML_sn87076843_18790411e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2844,
+   "ocr_real_words": 0.895,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.906,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1879041101:0678"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4880,
+   "ocr_real_words": 0.888,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.886,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1879041101:0679"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2836,
+   "ocr_real_words": 0.915,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.921,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1879041101:0680"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 2369,
+   "ocr_real_words": 0.918,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.922,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1879041101:0681"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18790411_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.82,
+    0.185,
+    0.958,
+    0.331
+   ],
+   "ocr_hint": "Market quotations do not affect tho\nprico of liberty, which always remain '\nat, eternal vigilance. New Orleans\nPicayune.\nSolotnan was tho first man to sug sugge",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076843_18790411_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.61,
+    0.463,
+    0.739,
+    0.616
+   ],
+   "ocr_hint": "dependent on his local markets\nto ship at all, ho must pay a higher\nrate\nhas two sides. The advantages are not\nall in favor of the more Extensive\ndealer. Very o",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn87076843_18790411_e1_s04",
+    "box": [
+     0.717,
+     0.238,
+     0.852,
+     0.374
+    ],
+    "ocr_hint": "THE MARKETS.\nNEW YORK, April 8. 1879.\nFLOCB-Extra Ohio 3 70 a 5 10\nWHEAT I tod Winter, no. '4\nOOHN-No. 8 4f 441\nOATS-Mixed Western\nKYK-Wctorn ,..\nI'OHK-Mcn S in",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}
