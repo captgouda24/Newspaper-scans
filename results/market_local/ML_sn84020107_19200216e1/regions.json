@@ -1,0 +1,135 @@
+{
+ "issue": "ML_sn84020107_19200216e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3403,
+   "ocr_real_words": 0.905,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.902,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014655:1920021601:1068"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4252,
+   "ocr_real_words": 0.892,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.896,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014655:1920021601:1069"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3243,
+   "ocr_real_words": 0.881,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.865,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014655:1920021601:1070"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3190,
+   "ocr_real_words": 0.872,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.852,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014655:1920021601:1071"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3559,
+   "ocr_real_words": 0.858,
+   "ocr_clean": 0.94,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.823,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014655:1920021601:1072"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 4171,
+   "ocr_real_words": 0.915,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.093,
+   "ocr_q": 0.896,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014655:1920021601:1073"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 6,
+    "box": [
+     0.182,
+     0.29,
+     0.356,
+     0.436
+    ],
+    "ocr_hint": "South Omaha, Feb. 16.\u2014Cattle\u2014\nReceipts, 6,.r)00; market, 10 (a) !5r\nhigher; steers, $8.00 @ 13.00; cow cowami -\nami cowami heifers, $5.25 (a) 11.25; stock un\nan",
+    "distant_cities": [
+     "omaha"
+    ]
+   },
+   {
+    "page_seq": 6,
+    "box": [
+     0.184,
+     0.513,
+     0.356,
+     0.813
+    ],
+    "ocr_hint": "Chicago\u2014Receipts, 46,000; market,\nweak to 5c off; bulk of sales, $14.40\non 15.25; top, $15.50.\nSt. Joseph\u2014Receipts, 10,000; mar market, -\nket, market, 25c off. ",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ }
+}
