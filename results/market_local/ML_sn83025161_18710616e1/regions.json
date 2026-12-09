@@ -1,0 +1,94 @@
+{
+ "issue": "ML_sn83025161_18710616e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8647,
+   "ocr_real_words": 0.844,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.821,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7200,
+   "ocr_real_words": 0.816,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.791,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9382,
+   "ocr_real_words": 0.834,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.807,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2138,
+   "ocr_real_words": 0.652,
+   "ocr_clean": 0.853,
+   "ocr_digits": 0.055,
+   "ocr_q": 0.568,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83025161_18710616_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.719,
+    0.455,
+    0.912,
+    0.602
+   ],
+   "ocr_hint": "Louis markets are within our grasp,\nSM well as the coal fields of Maloiska\ncounty. Then striking the Missis\nsippi river at Winona we will gain\nrailroad connecti",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
