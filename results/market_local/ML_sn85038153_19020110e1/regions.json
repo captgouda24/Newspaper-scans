@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn85038153_19020110e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5697,
+   "ocr_real_words": 0.915,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.117,
+   "ocr_q": 0.916,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_odoric_ver01:data:sn85038153:00415665854:1902011001:0335"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 6217,
+   "ocr_real_words": 0.927,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.934,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_odoric_ver01:data:sn85038153:00415665854:1902011001:0336"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5433,
+   "ocr_real_words": 0.928,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.939,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_odoric_ver01:data:sn85038153:00415665854:1902011001:0337"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4797,
+   "ocr_real_words": 0.913,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.918,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_odoric_ver01:data:sn85038153:00415665854:1902011001:0338"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038153_19020110_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.611,
+    0.031,
+    0.92,
+    0.378
+   ],
+   "ocr_hint": "Corrected by Carter Brothers.\nRETAIL Bunao pricks.\nBacon, smoked, 10c\nBeeswax 20c\nBatter, cnolce yellow 18316c April.\nYoung chickens, live, per , 6c\nEggs, per d",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

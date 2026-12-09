@@ -1,0 +1,41 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn87058308_18990504e1",
+ "pages_checked": [
+  3
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.685,
+    0.587,
+    0.772,
+    0.905
+   ],
+   "distant": true,
+   "heading": "Wednesday's Markets. Reports Furnished by Wire from Chicago.",
+   "market_place": "Chicago",
+   "date_text": "Chicago, May 3",
+   "source_text": "furnished by W. H. Howard & Co., Commission Company, of Chicago; B. J. Snyder, Manager",
+   "note": "Wire report of the Chicago Board of Trade and stock yards (grain futures Open/High/Low/Close, receipts, live stock); not transcribed per rule 5.",
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 261.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "The one flagged region (page 3) is the Chicago Board of Trade wire report, headed \"Wednesday's Markets / Reports Furnished by Wire from Chicago\" — noted as distant with no rows. Oskaloosa, Iowa is far from Chicago and the report has no column for any other town, so the rule 5 exception does not apply. No Oskaloosa or other local/regional market report appears in the flagged regions; pages 1, 2 and 4 had no candidate regions and none are in pages_without_ocr. Nearby on the same column is an \"ATTENTION, FARMERS!\" advertisement (American Farmers' Directory), not a market report."
+}

@@ -1,0 +1,41 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn87058308_19030205e1",
+ "pages_checked": [
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.77,
+    0.145,
+    0.935,
+    0.473
+   ],
+   "distant": true,
+   "heading": "CHICAGO, Feb. 4, 1903.",
+   "market_place": "Chicago",
+   "date_text": "Feb. 4, 1903",
+   "source_text": "Branch office, Rooms 11, 12 Evans Blk. Private wires to all the principal exchanges of the country. F. H. Williams local manager.",
+   "note": "Wire report of the Chicago exchange (grain futures Open/Close/High/Low, LIVE STOCK, CASH GRAIN MARKET); no rows per rule 5.",
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 261.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Only flagged region (p8) is a Chicago board-of-trade/stock-yards wire report carried by a broker's branch office; marked distant with no rows. No local Oskaloosa market report in the flagged regions. Fetched one extra zoom upward to capture the cut-off heading."
+}
