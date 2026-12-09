@@ -1,0 +1,139 @@
+{
+ "issue": "ML_sn92073908_18980317e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4798,
+   "ocr_real_words": 0.923,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.933,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ncu:batch_ncu_mitchell_ver01:data:sn92073908:00416156761:1898031701:0257"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 4895,
+   "ocr_real_words": 0.915,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.919,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ncu:batch_ncu_mitchell_ver01:data:sn92073908:00416156761:1898031701:0258"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4472,
+   "ocr_real_words": 0.901,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.055,
+   "ocr_q": 0.898,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ncu:batch_ncu_mitchell_ver01:data:sn92073908:00416156761:1898031701:0259"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4958,
+   "ocr_real_words": 0.934,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.063,
+   "ocr_q": 0.937,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ncu:batch_ncu_mitchell_ver01:data:sn92073908:00416156761:1898031701:0260"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn92073908_18980317_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.602,
+    0.558,
+    0.749,
+    0.705
+   ],
+   "ocr_hint": "COUNTRY PRODUCE AND SOUTH\nQuick Sales. Trial Ship-\nPromptiReturns. men ts Solicited\nNORFOLK, - VIRGINIA.\nReference : City JN ational Bank, Nor\nfolk ; First Nati",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn92073908_18980317_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.8,
+    0.281,
+    0.949,
+    0.366
+   ],
+   "ocr_hint": "Country Produce and Southern Fruits.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn92073908_18980317_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.908,
+    0.903,
+    0.975,
+    0.99
+   ],
+   "ocr_hint": "Produce.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn92073908_18980317_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.819,
+    0.516,
+    0.967,
+    0.749
+   ],
+   "ocr_hint": "Scotland Neck Market.\nCotton 5\nSpanish Peanuts 50\nVirginias, bright 25 to 45\nFARM PRODUCTS.\nCorn 50\nFodder 75\nHay 80\nOats 50\nField peas 50\nPotatoes, sweet 40\nHa",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "page_filter": {
+  "usual_pages": [
+   3
+  ],
+  "dropped": 0,
+  "audit": true
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true
+ }
+}
