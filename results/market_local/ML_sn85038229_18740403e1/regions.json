@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85038229_18740403e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8643,
+   "ocr_real_words": 0.963,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.007,
+   "ocr_q": 0.977,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775794:1874040301:0165"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 0,
+   "ocr_real_words": 0.0,
+   "ocr_clean": 0.0,
+   "ocr_digits": 0.0,
+   "ocr_q": 0.0,
+   "ocr_band": "no_ocr",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775794:1874040301:0166"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 6480,
+   "ocr_real_words": 0.95,
+   "ocr_clean": 0.996,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.966,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775794:1874040301:0167"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7609,
+   "ocr_real_words": 0.919,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.921,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775794:1874040301:0168"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038229_18740403_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.444,
+    0.137,
+    0.561,
+    0.243
+   ],
+   "ocr_hint": "market from last week. Butter remains at\n24c. to 25c; and eggs are only worth 10c. per\ndozen ; there being a fair supply. The re receipts -\npound is the top pri",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038229_18740403_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.555,
+    0.686,
+    0.674,
+    0.932
+   ],
+   "ocr_hint": "PRODUCE.\n20c\nButter SO.Ijc Onions $1.35 ( l.rti\nEggs-... 12'c;Oreen Apple 4ti\"i'50c\nLaru nytneneg.. .isc inen Apples per in\nretail 101 Dried Peachea. ,.20e\nTall",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85025948_18740903e1_R",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.84,
+    0.66,
+    0.99,
+    0.86
+   ],
+   "distant": true,
+   "heading": "Cincinnatier Marktbericht",
+   "market_place": "Cincinnati",
+   "date_text": "Cincinnati, 31. Aug.",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Cincinnati",
+    "state": "OH",
+    "lat": 39.1034569,
+    "lon": -84.5152726,
+    "miles": 100.4,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 3 is too small to read the prices. The Pittsburger Viehmarkt (x 0.84-0.99, y 0.355-0.405) and Columbus Marktbericht (x 0.84-0.96, y 0.41-0.50) are market reports but have no readable rows, so I left them out and need an enlarged right edge of image 3 to transcribe them. The block at the top right of page 3 (y 0.03-0.30) may hold more market quotations. The New Yorker Geldmarkt is a money market and was skipped."
+}

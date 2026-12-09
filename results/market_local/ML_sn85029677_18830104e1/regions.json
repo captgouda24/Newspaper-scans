@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn85029677_18830104e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6459,
+   "ocr_real_words": 0.88,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.858,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_curry_ver01:data:sn85029677:00212473030:1883010401:0075"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3852,
+   "ocr_real_words": 0.882,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.873,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_curry_ver01:data:sn85029677:00212473030:1883010401:0076"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6041,
+   "ocr_real_words": 0.889,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.886,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_curry_ver01:data:sn85029677:00212473030:1883010401:0077"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8268,
+   "ocr_real_words": 0.885,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.873,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_curry_ver01:data:sn85029677:00212473030:1883010401:0078"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85029677_18830104_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.426,
+    0.69,
+    0.568,
+    0.982
+   ],
+   "ocr_hint": "CATTLE Exports ? 6 20 ? 7 50\nCOTTON Middling.. 10X\nFLOUR Good to Clioice 4 40 ft 7 00\nWHEAT So. 2 Ked 1(B 1 09\nCOHN No. 2. 66 & 7i\nOATS Western Mixed 44 a 47\nPU",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

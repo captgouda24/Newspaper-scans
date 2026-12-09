@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn83025167_18821102e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8451,
+   "ocr_real_words": 0.744,
+   "ocr_clean": 0.903,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.686,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn83025167:00279528402:1882110201:0412"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5876,
+   "ocr_real_words": 0.724,
+   "ocr_clean": 0.872,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.645,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn83025167:00279528402:1882110201:0413"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4417,
+   "ocr_real_words": 0.696,
+   "ocr_clean": 0.869,
+   "ocr_digits": 0.055,
+   "ocr_q": 0.618,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn83025167:00279528402:1882110201:0414"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7755,
+   "ocr_real_words": 0.765,
+   "ocr_clean": 0.917,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.716,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn83025167:00279528402:1882110201:0415"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83025167_18821102_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.502,
+    0.764,
+    0.741,
+    0.868
+   ],
+   "ocr_hint": "Produce Exehango, ttouth Hide|\nMarket Street.\nNo More Eye-Glasses .LVDJJh'.j! /.V IXSTfTUTE,",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83025167_18821102_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.379,
+    0.69,
+    0.591,
+    0.829
+   ],
+   "ocr_hint": "THE MARKETS, McGregor\u2014Furat Matloual Bank.\nHons C.'JO (r \".$\nCOTTON .11 1\" .111\nFi-ocn\u2014Superfine., 3.25 4.0$\nWMEAT\u2014No. 1 While........ Lett v i.lt\nNo a Red.....",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
