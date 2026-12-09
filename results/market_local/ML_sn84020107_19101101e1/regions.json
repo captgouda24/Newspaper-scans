@@ -1,0 +1,90 @@
+{
+ "issue": "ML_sn84020107_19101101e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014928:1910110101:0706"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 6,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014928:1910110101:0707"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014928:1910110101:0708"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014928:1910110101:0709"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014928:1910110101:0710"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014928:1910110101:0711"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19101101_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.195,
+    0.191,
+    0.506,
+    0.479
+   ],
+   "ocr_hint": "Quotations cn native catle; Good\nto choice beef steers $6.75 to 7.75;\nfair to good beef steers, $5.75 to\n6.75; common to fair beef steers,\n$5.On to 5.75: eoori ",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84020107_19101101_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.197,
+    0.554,
+    0.509,
+    1
+   ],
+   "ocr_hint": "ers packers started out to hammer prices,\nand light hogs are selling 5 to 10c\nlower than Saturday\u2019s close and\nheavy hogs 10 to 15c lower. Top to today -\nday tod",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
