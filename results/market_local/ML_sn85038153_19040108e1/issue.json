@@ -1,0 +1,113 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85038153_19040108e1",
+ "pages_checked": [
+  2
+ ],
+ "reports": [
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.841,
+    0.095,
+    0.938,
+    0.127
+   ],
+   "distant": true,
+   "heading": "Stock Markets.",
+   "market_place": "Toledo, O.",
+   "date_text": "January 6",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Toledo",
+    "state": "OH",
+    "lat": 41.6639383,
+    "lon": -83.555212,
+    "miles": 90.7,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.841,
+    0.133,
+    0.938,
+    0.156
+   ],
+   "distant": false,
+   "heading": "GRAIN MARKETS, KELLAR & DOWELL",
+   "market_place": null,
+   "date_text": null,
+   "source_text": "KELLAR & DOWELL",
+   "note": "left side cut off; commodity names mostly cut off",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wheat (partly cut off)",
+     "grade_text": null,
+     "price_text": "86c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "(cut off)",
+     "grade_text": null,
+     "price_text": "45@50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "(cut off)",
+     "grade_text": null,
+     "price_text": "3c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "(cut off)",
+     "grade_text": null,
+     "price_text": "50c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "(…)erseed",
+     "grade_text": null,
+     "price_text": "$5.9[0]@6.00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Bellefontaine",
+    "state": "OH",
+    "lat": 40.3597,
+    "lon": -83.759876,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Image is cropped at the left edge, so the first part of every line is missing. The Toledo wire report is noted only, as Toledo is on the exchange list."
+}
