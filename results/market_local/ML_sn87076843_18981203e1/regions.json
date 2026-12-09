@@ -1,0 +1,140 @@
+{
+ "issue": "ML_sn87076843_18981203e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282772:1898120301:0778"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282772:1898120301:0779"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282772:1898120301:0780"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282772:1898120301:0781"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282772:1898120301:0782"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282772:1898120301:0783"
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 4,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282772:1898120301:0784"
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282772:1898120301:0785"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18981203_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.63,
+    0.324,
+    0.935,
+    0.498
+   ],
+   "ocr_hint": "Quotations. ..School.\nRec, The Surprise...Ethol McKenzIe. Last year the university uttthroitics,\nRec, Thanksgiving... Adaline Bruco. at a meeting, determined to",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076843_18981203_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.787,
+    0.523,
+    0.947,
+    0.619
+   ],
+   "ocr_hint": "PRODUCE\nHIGHEST CASH PRICE-",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076843_18981203_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.031,
+    0.366,
+    0.261,
+    0.482
+   ],
+   "ocr_hint": "lard oer 100 Its - 6;sc\nBall. - - 01'A to sc\nSteers (live) t t\" 'Az\nCows . 02Vito Oije\nCalves (dressed) G to so\nCnlvcsdlvcl Sc\nPork, per uui - ' 0\nPori(llve) - ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076843_18981203_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.616,
+    0.084,
+    0.778,
+    0.252
+   ],
+   "ocr_hint": "Country Produce.\nGIVE THEM A CALL.\nD. K. Hollcnhcclc nnd family enter entertained -\ntained entertained H. H. Sarccnt nnd family on\nThanksgiving day.\nInstcnd of ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076843_18981203_e1_s07",
+   "page_seq": 7,
+   "box": [
+    0.497,
+    0.656,
+    0.68,
+    0.94
+   ],
+   "ocr_hint": "WHEAT No. 2 red 77 lift 77H\nCOUN-No. 2 il)A 0H\nOATS No. 1! , SOX'ii 30i,\nRYE No. S Western 50 60)1\nHE13P Extra mesa 8 60 a 9 00\nPORK Family 11 00 11 51\nLAUD Wes",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

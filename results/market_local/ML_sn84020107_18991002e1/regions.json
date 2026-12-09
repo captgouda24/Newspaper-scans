@@ -1,0 +1,64 @@
+{
+ "issue": "ML_sn84020107_18991002e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00517014990:1899100201:0584"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00517014990:1899100201:0585"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00517014990:1899100201:0586"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00517014990:1899100201:0587"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_18991002_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.668,
+    0.626,
+    0.812,
+    0.808
+   ],
+   "ocr_hint": "Jan... 9.80 9.85 9.80 9.85\nOct... 8.12 8.25 8.12 8.20\nDec... 8.27 8.40 8.27 8.40\nOars received at Chicago\u2014Today\u2014Wheat,\n196; corn, 988: oats, 317.\nEstimate tomor",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

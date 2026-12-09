@@ -1,0 +1,161 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_2018270203_18960103e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.64,
+    0.62,
+    0.8,
+    0.74
+   ],
+   "distant": true,
+   "heading": "LIVE STOCK AND PRODUCE MARKETS (Omaha)",
+   "market_place": "Omaha",
+   "date_text": "Quotations from New York, Chicago, St. Louis, Omaha and elsewhere",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Omaha",
+    "state": "NE",
+    "lat": 41.2586096,
+    "lon": -95.937792,
+    "miles": 157.7,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.64,
+    0.74,
+    0.8,
+    0.79
+   ],
+   "distant": true,
+   "heading": "LIVE STOCK AND PRODUCE MARKETS (Chicago)",
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 586.4,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.64,
+    0.79,
+    0.8,
+    0.83
+   ],
+   "distant": true,
+   "heading": "LIVE STOCK AND PRODUCE MARKETS (New York)",
+   "market_place": "New York",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 1298.2,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.64,
+    0.83,
+    0.8,
+    0.88
+   ],
+   "distant": true,
+   "heading": "LIVE STOCK AND PRODUCE MARKETS (St. Louis)",
+   "market_place": "St. Louis",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Saint Louis",
+    "state": "MO",
+    "lat": 38.6272733,
+    "lon": -90.1978889,
+    "miles": 499.3,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.64,
+    0.89,
+    0.8,
+    0.94
+   ],
+   "distant": true,
+   "heading": "LIVE STOCK AND PRODUCE MARKETS (Kansas City)",
+   "market_place": "Kansas City",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Kansas City",
+    "state": "KS",
+    "lat": 39.1141708,
+    "lon": -94.627457,
+    "miles": 273.7,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 3 has a wire-style table of market quotations for Omaha, Chicago, New York, St. Louis and Kansas City, all big exchanges, so noted only. The bboxes are rough. Page 8 local news has no price list."
+}

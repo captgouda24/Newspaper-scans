@@ -1,0 +1,144 @@
+{
+ "issue": "ML_sn85030821_18980805e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6990,
+   "ocr_real_words": 0.924,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.908,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030821:0021247289A:1898080501:0150"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11815,
+   "ocr_real_words": 0.858,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.462,
+   "ocr_q": 0.848,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030821:0021247289A:1898080501:0151"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6607,
+   "ocr_real_words": 0.928,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.939,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030821:0021247289A:1898080501:0152"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5966,
+   "ocr_real_words": 0.934,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.933,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030821:0021247289A:1898080501:0153"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3713,
+   "ocr_real_words": 0.926,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.046,
+   "ocr_q": 0.923,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030821:0021247289A:1898080501:0154"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 3608,
+   "ocr_real_words": 0.871,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.062,
+   "ocr_q": 0.849,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030821:0021247289A:1898080501:0155"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85030821_18980805_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.795,
+    0.072,
+    0.919,
+    0.183
+   ],
+   "ocr_hint": "Will pay the highest market\nprice for Wheat, 30 cents per\nbushel for Coru in trade, and\nwill give from 24 to 32 pounds\nof Flour for 1 bushel ot wheat wheat-Corn",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85030821_18980805_e1_s06",
+   "page_seq": 6,
+   "box": [
+    0.307,
+    0.234,
+    0.547,
+    0.539
+   ],
+   "ocr_hint": "THE GENERAL MARKETS. American Sk.UL.\nCATTLE Best beeves 8 4 0 Ci 5 10\nStackers 3 15 y 10\nN-itive cows 2 50 Q 3 90 OATS Ka 2 mixed 34 21\nRYE Na 2 4o'4 43\nFLOUR P",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

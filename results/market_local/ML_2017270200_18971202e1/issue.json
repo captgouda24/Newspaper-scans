@@ -1,0 +1,216 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_2017270200_18971202e1",
+ "pages_checked": [
+  4
+ ],
+ "reports": [
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.82,
+    0.06,
+    0.99,
+    0.19
+   ],
+   "distant": false,
+   "heading": "Wöchentlicher Marktbericht.",
+   "market_place": "Lincoln",
+   "date_text": "2. December",
+   "source_text": "Cashpreise für folgende Artikel",
+   "note": "Most rows too small to read; only the legible ones are transcribed",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Weizen",
+     "grade_text": "No. 3",
+     "price_text": "36-40",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Mehl",
+     "grade_text": "zweite Qualität",
+     "price_text": "1 60",
+     "per_text": "per 100 Pfd.",
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Lincoln",
+    "state": "NE",
+    "lat": 40.813599,
+    "lon": -96.70261,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.82,
+    0.33,
+    0.99,
+    0.49
+   ],
+   "distant": true,
+   "heading": "Süd Omaha Viehmarkt",
+   "market_place": "South Omaha",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "South Omaha",
+    "state": "NE",
+    "lat": 41.2105544,
+    "lon": -95.9625144,
+    "miles": 47.3,
+    "tier": "nearby",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.82,
+    0.54,
+    0.99,
+    0.6
+   ],
+   "distant": true,
+   "heading": "Andere Märkte: Chicago Cashpreise",
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 474.9,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.82,
+    0.61,
+    0.99,
+    0.69
+   ],
+   "distant": true,
+   "heading": "Chicagoer Schlachtvieh",
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 474.9,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.82,
+    0.69,
+    0.99,
+    0.73
+   ],
+   "distant": true,
+   "heading": "Fruchtbörse",
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 474.9,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.82,
+    0.74,
+    0.99,
+    0.83
+   ],
+   "distant": true,
+   "heading": "Kansas City",
+   "market_place": "Kansas City",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Kansas City",
+    "state": "KS",
+    "lat": 39.1141708,
+    "lon": -94.627457,
+    "miles": 160.8,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.82,
+    0.84,
+    0.99,
+    0.88
+   ],
+   "distant": true,
+   "heading": "St. Louis Schlussfurse",
+   "market_place": "St. Louis",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Saint Louis",
+    "state": "MO",
+    "lat": 38.6272733,
+    "lon": -90.1978889,
+    "miles": 377.1,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "On page 4, the sections \"Preise im Kleinhandel\", \"Lincoln Kleinhandel-Viehpreise\" and \"Häute\" are too small to read at overview resolution, so they were left out. Only a few Lincoln rows could be transcribed."
+}
