@@ -1,0 +1,197 @@
+{
+ "issue": "ML_sn88077573_19100315e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5378,
+   "ocr_real_words": 0.826,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.825,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5127,
+   "ocr_real_words": 0.871,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.875,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2858,
+   "ocr_real_words": 0.729,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.707,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3462,
+   "ocr_real_words": 0.849,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.853,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3954,
+   "ocr_real_words": 0.839,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.843,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3949,
+   "ocr_real_words": 0.768,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.757,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 4737,
+   "ocr_real_words": 0.841,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.084,
+   "ocr_q": 0.83,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3567,
+   "ocr_real_words": 0.802,
+   "ocr_clean": 0.972,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.796,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88077573_19100315_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.011,
+    0.818,
+    0.184,
+    0.942
+   ],
+   "ocr_hint": "Special Prices\n.\nFresh Country Butter lb, 28c\nBresh Country Eggs doz. 22c\n3 Cans Corn 25c",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88077573_19100315_e1_s07",
+   "page_seq": 7,
+   "box": [
+    0.43,
+    0.621,
+    0.703,
+    0.858
+   ],
+   "ocr_hint": "Toledo, ci., March 15. .wheat\nCash, 1.1'j 1-4. May,, 1.20 1-4; July,\n1.08 5-8.\nCorn Cash. 01 1-4; July GS 1-4,\nSeptcmboi, 0s n-s i\n. Oats Cash, 17 1-S; 'May, 47",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn88077573_19100315_e1_s07",
+   "page_seq": 7,
+   "box": [
+    0.431,
+    0.909,
+    0.573,
+    1
+   ],
+   "ocr_hint": "LOCAL PRODUCE MAHKRT8.\nCorroctod Dally by Chas. Turner & Co.\nBtftter, 25o per lb.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88077573_19100315_e1_s07",
+   "page_seq": 7,
+   "box": [
+    0.454,
+    0.428,
+    0.574,
+    0.545
+   ],
+   "ocr_hint": "THE MARKETS\nv\nCliEVELAXD.\ndiums, Mediums, mixed nndyorkers 11; pigs",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   7
+  ],
+  "dropped": 0,
+  "audit": true
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true
+ }
+}

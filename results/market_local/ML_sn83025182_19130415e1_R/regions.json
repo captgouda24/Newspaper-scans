@@ -1,0 +1,179 @@
+{
+ "issue": "ML_sn83025182_19130415e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3540,
+   "ocr_real_words": 0.952,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.955,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 4318,
+   "ocr_real_words": 0.932,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.074,
+   "ocr_q": 0.906,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3713,
+   "ocr_real_words": 0.942,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.939,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4158,
+   "ocr_real_words": 0.936,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.925,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2529,
+   "ocr_real_words": 0.928,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.918,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2032,
+   "ocr_real_words": 0.442,
+   "ocr_clean": 0.696,
+   "ocr_digits": 0.137,
+   "ocr_q": 0.314,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4020,
+   "ocr_real_words": 0.941,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.94,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2058,
+   "ocr_real_words": 0.933,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.078,
+   "ocr_q": 0.923,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83025182_19130415_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.716,
+    0.259,
+    0.973,
+    0.356
+   ],
+   "ocr_hint": "LATEST MARKET QUOTATIONS",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   7,
+   13
+  ],
+  "dropped": 1
+ },
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "box": [
+     0.711,
+     0.307,
+     0.987,
+     0.996
+    ],
+    "ocr_hint": "May 19.60 19.67 19.55 19.57\nJuly 19.85 19.85 19.67 19.75\nJuly 10.80 10.85 10.80 10.82\nRIBS\u2014\nJuly ... 11.02 11.02 10.95 11.00\nCHICAGO, April 15\u2014Wheat\u2014No. 2\nred, ",
+    "distant_cities": [
+     "omaha"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   2,
+   3,
+   7
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}

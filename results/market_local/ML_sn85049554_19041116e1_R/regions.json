@@ -1,0 +1,184 @@
+{
+ "issue": "ML_sn85049554_19041116e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6070,
+   "ocr_real_words": 0.943,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.946,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5832,
+   "ocr_real_words": 0.949,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.953,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5925,
+   "ocr_real_words": 0.933,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.934,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6409,
+   "ocr_real_words": 0.951,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.956,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5903,
+   "ocr_real_words": 0.941,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.945,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4792,
+   "ocr_real_words": 0.921,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.92,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5638,
+   "ocr_real_words": 0.934,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.938,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 7,
+   "ocr_words": 5494,
+   "ocr_real_words": 0.944,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.171,
+   "ocr_q": 0.924,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85049554_19041116_e1_s08",
+   "page_seq": 8,
+   "box": [
+    0.368,
+    0.578,
+    0.726,
+    0.902
+   ],
+   "ocr_hint": "26000 market steady for best, others\nlower good to prime steers 6.80@6.85\npoor to medium 3.40 @5.60 stockers\nind feeders 2.00@4.00 oows 1.25@4.40\nheifers 1.75@5",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 8,
+    "box": [
+     0.139,
+     0.44,
+     0.269,
+     0.597
+    ],
+    "ocr_hint": "\u2022'.'-'l- Chicago Produce.\nPork\u2014January 12.70 May 12.75.\nLard\u2014January 7.07% May 7.22%.\nRibs\u2014January 6.55@6.57% May\n6.67% @6.70.\nRye--November 79%, -5\nTimothy\u20142.6",
+    "distant_cities": [
+     "chicago"
+    ]
+   },
+   {
+    "page_seq": 8,
+    "box": [
+     0.254,
+     0.046,
+     0.384,
+     0.293
+    ],
+    "ocr_hint": "Corn\u2014No. 3 new 6 (rr 4 7 !A\nCorn\u2014December 45%.\nKansas City Grain.\nWheat December 1.04% May\n1.04%.\nCorn\u2014December 43% May 42%.\nWheat\u2014December 1.19%.\nCorn\u2014December",
+    "distant_cities": [
+     "kansas city"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   6,
+   7,
+   8
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}

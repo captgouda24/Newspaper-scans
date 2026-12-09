@@ -1,0 +1,41 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn86063147_19050125e1",
+ "pages_checked": [
+  3
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.56,
+    0.02,
+    0.67,
+    0.68
+   ],
+   "distant": true,
+   "heading": "DENVER MARKETS",
+   "market_place": "Denver",
+   "date_text": null,
+   "source_text": null,
+   "note": "Denver, ~200 mi from Lamar; big-city stock-yard report. Continues past image bottom (Eggs).",
+   "rows": [],
+   "place": {
+    "place": "Denver",
+    "state": "CO",
+    "lat": 39.7391536,
+    "lon": -104.9847034,
+    "miles": 170.9,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Only Denver Markets (distant) found; report continues below 0.674, not fetched since distant."
+}
