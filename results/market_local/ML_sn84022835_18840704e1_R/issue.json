@@ -1,0 +1,192 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84022835_18840704e1_R",
+ "pages_checked": [
+  6,
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 6,
+   "bbox": [
+    0.48,
+    0.35,
+    0.63,
+    0.38
+   ],
+   "distant": false,
+   "heading": null,
+   "market_place": "Red Cloud",
+   "date_text": null,
+   "source_text": null,
+   "note": "In Red Cloud the grain market for the week is as follows",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Oats",
+     "grade_text": null,
+     "price_text": "20c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "rye",
+     "grade_text": null,
+     "price_text": "35c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "wheat",
+     "grade_text": null,
+     "price_text": "60 c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "corn",
+     "grade_text": "in ear",
+     "price_text": "28c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "corn",
+     "grade_text": "shelled",
+     "price_text": "30c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Red Cloud",
+    "state": "NE",
+    "lat": 40.087769,
+    "lon": -98.520665,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.48,
+    0.69,
+    0.63,
+    0.8
+   ],
+   "distant": true,
+   "heading": "THE GENERAL MARKETS. KANSAS CITY.",
+   "market_place": "Kansas City",
+   "date_text": "July 1, 1884",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Kansas City",
+    "state": "KS",
+    "lat": 39.1141708,
+    "lon": -94.627457,
+    "miles": 217.9,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.48,
+    0.79,
+    0.63,
+    0.86
+   ],
+   "distant": true,
+   "heading": "ST. LOUIS.",
+   "market_place": "St. Louis",
+   "date_text": "July 1, 1884",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Saint Louis",
+    "state": "MO",
+    "lat": 38.6272733,
+    "lon": -90.1978889,
+    "miles": 455.8,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.48,
+    0.85,
+    0.63,
+    0.9
+   ],
+   "distant": true,
+   "heading": "CHICAGO.",
+   "market_place": "Chicago",
+   "date_text": "July 1, 1884",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 579.6,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.48,
+    0.89,
+    0.63,
+    0.94
+   ],
+   "distant": true,
+   "heading": "NEW YORK.",
+   "market_place": "New York",
+   "date_text": "July 1, 1884",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 1286.4,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Both original zoom images were missing, so I re-fetched them for the same page boxes with fetch_page_tiles.py."
+}
