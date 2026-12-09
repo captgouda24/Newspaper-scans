@@ -1,0 +1,173 @@
+{
+ "issue": "ML_sn88077573_19110501e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5050,
+   "ocr_real_words": 0.819,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.807,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4551,
+   "ocr_real_words": 0.767,
+   "ocr_clean": 0.938,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.734,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3956,
+   "ocr_real_words": 0.543,
+   "ocr_clean": 0.887,
+   "ocr_digits": 0.077,
+   "ocr_q": 0.492,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3020,
+   "ocr_real_words": 0.453,
+   "ocr_clean": 0.857,
+   "ocr_digits": 0.059,
+   "ocr_q": 0.397,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3509,
+   "ocr_real_words": 0.793,
+   "ocr_clean": 0.94,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.761,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4688,
+   "ocr_real_words": 0.773,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.764,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5179,
+   "ocr_real_words": 0.732,
+   "ocr_clean": 0.919,
+   "ocr_digits": 0.098,
+   "ocr_q": 0.687,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4561,
+   "ocr_real_words": 0.805,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.792,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88077573_19110501_e1_s07",
+   "page_seq": 7,
+   "box": [
+    0.596,
+    0.761,
+    0.737,
+    0.894
+   ],
+   "ocr_hint": "Coffee Bio No. 7, on tlio spot 11\n3-4(Till 7-8.\nTallow Quiet G 3-4ffB 1-8;.\nHoy Fhm prime 135; No, 3 93\nffl-05; -WvX'r 1tl 10;\nDiessed poultry Dull tuiltcn 14fn",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88077573_19110501_e1_s07",
+   "page_seq": 7,
+   "box": [
+    0.616,
+    0.366,
+    0.713,
+    0.456
+   ],
+   "ocr_hint": "THE MARKETS.\n!.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   7
+  ],
+  "failed": [],
+  "local_pages": [
+   7
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00482,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   7
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
