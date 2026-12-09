@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85038180_18810707e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4521,
+   "ocr_real_words": 0.861,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.84,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_konscak_ver01:data:sn85038180:0029602904A:1881070701:0201"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3268,
+   "ocr_real_words": 0.868,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.861,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_konscak_ver01:data:sn85038180:0029602904A:1881070701:0202"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3134,
+   "ocr_real_words": 0.906,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.909,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_konscak_ver01:data:sn85038180:0029602904A:1881070701:0203"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5250,
+   "ocr_real_words": 0.932,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.929,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_konscak_ver01:data:sn85038180:0029602904A:1881070701:0204"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038180_18810707_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.385,
+    0.448,
+    0.513,
+    0.623
+   ],
+   "ocr_hint": "Horses, 4,166; $168,758. Cattle,\n15,431; $206,958. Mules, 626; $36, $36,-681. -\n681. $36,-681. Sheep, 13, 486; $26,248. Hogs,\n8,907; $17,965. Carriages, 1,583; ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038180_18810707_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.164,
+    0.606,
+    0.233,
+    0.702
+   ],
+   "ocr_hint": "COUNTRY PRODUCE.\nCOUNTRY PRODUCE.\nCOUNTRY PRODUCE.-",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
