@@ -1,0 +1,14 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn87057928_19041201e1",
+ "pages_checked": [
+  4
+ ],
+ "reports": [],
+ "screen": {
+  "regions": 5,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "INCOMPLETE - needs rerun. Only one zoom was pre-fetched (page 4, zoom1.jpg): it covers the two page-4 auction-sale regions (G. R. Spencer farm sale, Hamlin Station/Audubon), which are advertisements, not market reports - correctly skipped. The remaining three regions could not be read because fetching their zooms with scripts/ads/fetch_page_tiles.py was denied (Bash permission denied in don't-ask mode), and no image for them exists in the work dir. Unread: page 4 box [0.705,0.297,0.944,0.39] (\"Highest Prices Paid for ...\", likely a produce-buying ad or price list); page 5 box [0.037,0.247,0.178,0.427], almost certainly the Audubon local market table (OCR hint: \"Corrected every Thursday. Wheat / Corn 75 lb / Oats / Barley / Butter / Eggs / Hogs\") - this is a real local market report and its rows are missing; page 7 box [0.795,0.033,0.935,0.228], distant_hint true, a potatoes/hay quotation list, probably a wire market report needing a distant check. No rows were invented from OCR text. Re-run this task with permission to fetch zooms."
+}
