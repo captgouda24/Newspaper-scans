@@ -1,0 +1,136 @@
+{
+ "issue": "ML_sn85038115_18820704e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7645,
+   "ocr_real_words": 0.925,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.933,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602739A:1882070401:0155"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5741,
+   "ocr_real_words": 0.875,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.873,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602739A:1882070401:0156"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 7,
+   "ocr_words": 6456,
+   "ocr_real_words": 0.886,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.882,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602739A:1882070401:0157"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6594,
+   "ocr_real_words": 0.889,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.063,
+   "ocr_q": 0.89,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602739A:1882070401:0158"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18820704_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.596,
+    0.267,
+    0.724,
+    0.357
+   ],
+   "ocr_hint": "PRODUCE.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18820704_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.034,
+    0.108,
+    0.161,
+    0.287
+   ],
+   "ocr_hint": "Produce 8tor, Amoi k Morris Bros.\nAppointment, I. D Moose\nL-cai, Ford Bros\nAccounts, B K. Walton\nFor Salt, A. F. Hamilton\nTeachers' examination on the 89th\ntost",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18820704_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.697,
+    0.691,
+    0.825,
+    0.959
+   ],
+   "ocr_hint": "July 3 Cattle 4a6o per pound\nSheep 3a4i- pet pcun.l. Hogs 4a5 pe:\npound gross. ,J ,v\nJune 30, Flour 3 50a8 00 ; Wheat\n3bl 32; Corn' 7681c; Oats67a68c;\nRye76o; B",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85038115_18820704_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.697,
+    0.483,
+    0.823,
+    0.648
+   ],
+   "ocr_hint": "CORRECTED WBSKT.T BY T. SCHrMflRR JR.\nFlour, per barrel 877 50\nFlonr per hundred 3 503 75\nWheat, per bushel 1 10(ai 30\nCorn. iM 1 OOal 10\nCorn meal (I 1 25\nBarl",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
