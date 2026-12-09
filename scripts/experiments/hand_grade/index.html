@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hand-grade reader errors</title>
+<meta name="claude:search" content="A grading tool for checking disagreements between a newspaper price reader and its gold transcription. Each item shows the scanned market report crop with the row highlighted, the gold and reader values, and buttons to mark who was wrong. A running tally gives the share of real errors and the corrected accuracy; grades save and export as CSV.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a proofreader's desk: quiet, exact, fast to work through hundreds of items.
+   IDEA: the galley proof beside the copy: the scanned column on one side, the transcribed figures on the other.
+   PICTURE: the page crop itself, large, with the suspect line marked like a proofreader's highlight.
+   COLOUR and TYPE: white paper, black ink, one proof-mark yellow; verdict colours only on the buttons. Libre Franklin.
+   LAYOUT: thin tally strip on top; crop left (wide), the item card and verdict buttons right; stacks under 900px. */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#141516);--ink:light-dark(#141414,#ececea);--mut:light-dark(#62656a,#a3a6ab);--line:light-dark(#dcdde0,#34373b);--card:light-dark(#f5f5f3,#1d1f21);--mark:#ffd400;--r:#d0312d;--g:#2a62c9;--b:#7b3fb5;--a:#6f747a;--c:#b8860b}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 "Libre Franklin",system-ui,sans-serif;overflow-x:clip}
+header{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:baseline;padding:12px max(2vw,12px);border-bottom:1px solid var(--line)}
+h1{font-size:22px;line-height:1.1;margin:0;font-weight:800}
+.stat{font-variant-numeric:tabular-nums;white-space:nowrap}.stat b{font-size:18px}
+.mut{color:var(--mut)}
+main{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(300px,1fr);gap:16px;padding:12px max(2vw,12px)}
+#imgs{height:calc(100vh - 150px);min-height:420px;overflow:auto;border:1px solid var(--line);background:#888;position:relative}
+#imgs .z{position:relative;margin:0 auto 6px;width:100%}
+#imgs.big .z{width:180%}
+#imgs img{display:block;width:100%;height:auto}
+.box{position:absolute;border:2px dashed #e5007e;pointer-events:none}
+.ln{position:absolute;background:rgba(255,212,0,.38);outline:3px solid var(--mark);pointer-events:none}
+.card{background:var(--card);border-radius:8px;padding:14px}
+.kv{display:grid;grid-template-columns:7.5em 1fr;gap:3px 10px;margin:10px 0}
+.kv dt{color:var(--mut)}.kv dd{margin:0;overflow-wrap:anywhere}
+.vals{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:10px 0}
+.vals div{border:1px solid var(--line);border-radius:6px;padding:8px;background:var(--bg)}
+.vals small{display:block;color:var(--mut)}
+.vals strong{font-size:22px;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.tag{display:inline-block;padding:2px 8px;border-radius:99px;font-weight:600;font-size:13px;background:var(--ink);color:var(--bg)}
+.btns{display:grid;gap:6px;margin-top:10px}
+.btns button{min-height:44px;text-align:left;padding:8px 12px;border-radius:6px;border:2px solid var(--line);background:var(--bg);color:var(--ink);font:inherit;cursor:pointer;display:flex;gap:10px;align-items:center}
+.btns button kbd{font:600 13px system-ui;border:1px solid var(--line);border-radius:4px;padding:1px 6px}
+.btns button.on{color:#fff}
+.btns button[data-g=reader].on{background:var(--r);border-color:var(--r)}.btns button[data-g=gold].on{background:var(--g);border-color:var(--g)}
+.btns button[data-g=both].on{background:var(--b);border-color:var(--b)}.btns button[data-g=ok].on{background:var(--a);border-color:var(--a)}
+.btns button[data-g=cant].on{background:var(--c);border-color:var(--c)}
+button:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid var(--mark);outline-offset:1px}
+textarea{width:100%;font:16px/1.4 inherit;min-height:56px;margin-top:8px;padding:8px;border-radius:6px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+.nav{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px;align-items:center}
+.nav button,.nav select{min-height:40px;padding:6px 12px;border-radius:6px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:inherit;cursor:pointer}
+.bar{height:6px;background:var(--line);border-radius:3px;overflow:hidden;margin-top:4px}.bar i{display:block;height:100%;background:var(--ink)}
+#tally{font-size:13px;margin-top:12px}
+#tally table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+#tally td,#tally th{padding:3px 4px;border-bottom:1px solid var(--line);text-align:right}#tally td:first-child,#tally th:first-child{text-align:left}
+#msg{font-size:13px;color:var(--mut);min-height:1.2em}
+@media(max-width:900px){main{grid-template-columns:1fr}#imgs{height:60vh}}
+</style></head><body>
+<header><h1>Hand-grade reader errors</h1>
+<span class="stat">Graded <b id="done">0</b> of <b id="tot">…</b></span>
+<span class="stat">Real errors <b id="real">–</b></span>
+<span class="stat">Accuracy as scored <b id="acc0">–</b> · corrected <b id="acc1">–</b></span>
+<span id="msg">Loading items…</span></header>
+<main>
+<section><div id="imgs" aria-label="Page crop"></div>
+<p class="mut" style="font-size:13px;margin:6px 0 0">Pink dashed: the report's box. Yellow: the OCR line most like this row (approximate; absent when the OCR could not place it). Z toggles enlarged view.</p></section>
+<aside><div class="card" id="card"></div>
+<div class="card" id="tally" style="margin-top:12px"></div></aside>
+</main>
+<script>
+{
+const G=[["reader","Reader wrong (real error)"],["gold","Gold wrong (reader right)"],["both","Both wrong"],["ok","Both acceptable / ambiguous"],["cant","Can't read"]];
+const TYPE={digit:"Digits wrong",missed:"Row missed",extra:"Extra row (reader only)"};
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const $=id=>document.getElementById(id);
+let items=[],meta={},grades={},pos=0,filt="all",db=null,dl=null;
+const LS="hand-grade-v1";
+try{grades=JSON.parse(localStorage.getItem(LS)||"{}")}catch(e){}
+function saveLocal(){try{localStorage.setItem(LS,JSON.stringify(grades))}catch(e){}}
+function view(){return items.filter(it=>filt==="all"||(filt==="todo"?!grades[it.id]?.grade:it.type===filt))}
+function pct(x){return (100*x).toFixed(1)+"%"}
+function render(){
+  const V=view();if(!V.length){$("card").innerHTML="<p>No items in this view.</p>";$("imgs").innerHTML="";return}
+  pos=Math.max(0,Math.min(pos,V.length-1));const it=V[pos],g=grades[it.id]||{};
+  const im=$("imgs");
+  im.innerHTML=it.imgs.map(z=>{const[b0,b1,b2,b3]=z.box,w=b2-b0,h=b3-b1;
+    const r=(b,c)=>{if(!b)return"";const x0=Math.max(b[0],b0),y0=Math.max(b[1],b1),x1=Math.min(b[2],b2),y1=Math.min(b[3],b3);
+      if(x1<=x0||y1<=y0)return"";return`<div class="${c}" style="left:${(x0-b0)/w*100}%;top:${(y0-b1)/h*100}%;width:${(x1-x0)/w*100}%;height:${(y1-y0)/h*100}%"></div>`};
+    return`<div class="z"><img src="${esc(z.src)}" alt="Page ${esc(it.page)} crop">${r(it.bbox,"box")}${r(it.line&&[it.line[0]-.004,it.line[1]-.003,it.line[2]+.004,it.line[3]+.003],"ln")}</div>`}).join("");
+  const sc=()=>{const l=im.querySelector(".ln");if(l)im.scrollTop=Math.max(0,l.offsetTop+l.parentElement.offsetTop-im.clientHeight/2);else im.scrollTop=0};
+  im.querySelectorAll("img").forEach(i=>i.complete?sc():i.addEventListener("load",sc));sc();
+  const rv=it.type==="missed"?"(not read)":it.reader;
+  $("card").innerHTML=`<div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap"><span class="tag">${esc(TYPE[it.type])}</span><span class="mut">${esc(it.id)} · item ${pos+1} of ${V.length}</span></div>
+  <div class="vals"><div><small>Gold (both stored readings)</small><strong>${esc(it.type==="extra"?"(no gold row)":it.gold)}</strong></div><div><small>Reader</small><strong>${esc(rv)}</strong></div></div>
+  <dl class="kv"><dt>Product</dt><dd><b>${esc(it.commodity||it.reader_commodity)}</b> <span class="mut">(${esc(it.product)})</span></dd>
+  ${it.reader_commodity&&it.reader_commodity!==it.commodity?`<dt>Reader label</dt><dd>${esc(it.reader_commodity)}</dd>`:""}
+  <dt>Unit</dt><dd>${esc(it.unit||"–")}</dd><dt>Section</dt><dd>${esc(it.section||"–")}</dd>
+  <dt>Paper</dt><dd>${esc(it.paper)}</dd><dt>Date, page</dt><dd>${esc(it.date)}, page ${esc(it.page)} · ${esc(it.market)}</dd>
+  <dt>Runs</dt><dd>${esc(it.run_count)} of 5 production runs (${esc(it.runs)})${it.weight>1?` · sample weight ${esc(it.weight)}`:""}</dd>
+  <dt>Stored readings</dt><dd>first: ${esc(it.first_vals||"–")}<br>check: ${esc(it.check_vals||"–")}</dd></dl>
+  <div class="btns">${G.map(([k,l],i)=>`<button data-g="${k}" class="${g.grade===k?"on":""}"><kbd>${i+1}</kbd>${esc(l)}</button>`).join("")}</div>
+  <textarea id="note" placeholder="Note (optional)">${esc(g.note||"")}</textarea>
+  <div class="nav"><button id="prev">← Prev</button><button id="next">Next →</button><button id="skip">Next ungraded</button>
+  <select id="filt" aria-label="Show">${[["all","All items"],["todo","Ungraded"],["digit","Digits wrong"],["missed","Rows missed"],["extra","Extra rows"]].map(([k,l])=>`<option value="${k}"${k===filt?" selected":""}>${l}</option>`).join("")}</select>
+  <button id="csv">Export CSV</button></div>`;
+  $("card").querySelectorAll(".btns button").forEach(b=>b.onclick=()=>grade(b.dataset.g));
+  $("note").onchange=e=>setNote(e.target.value);
+  $("prev").onclick=()=>{pos--;render()};$("next").onclick=()=>{pos++;render()};$("skip").onclick=nextTodo;
+  $("filt").onchange=e=>{filt=e.target.value;pos=0;render()};$("csv").onclick=exportCsv;
+  tally();
+}
+function nextTodo(){const V=view();for(let k=1;k<=V.length;k++){const j=(pos+k)%V.length;if(!grades[V[j].id]?.grade){pos=j;return render()}}$("msg").textContent="Every item in this view is graded."}
+async function put(id){const g=grades[id];saveLocal();if(!db)return;const it=items.find(x=>x.id===id);
+  try{await db.collection("grades").doc(id).set({grade:g.grade||"",note:g.note||"",type:it.type,issue:it.issue,run_count:it.run_count,weight:it.weight,at:new Date().toISOString()});$("msg").textContent="Saved "+id}
+  catch(e){$("msg").textContent="Not saved to the database ("+(e.code||e.message||e)+"); kept in this browser."}}
+function grade(k){const it=view()[pos];grades[it.id]={...(grades[it.id]||{}),grade:k};put(it.id);if(filt!=="todo")pos++;render()}
+function setNote(v){const it=view()[pos];if((grades[it.id]?.note||"")===v)return;grades[it.id]={...(grades[it.id]||{}),note:v};put(it.id)}
+function tally(){
+  const T=meta.target_rows||1986,pr=meta.per_run||{};let done=0;
+  const rows=["digit","missed","extra"].map(t=>{let n=0,c={reader:0,gold:0,both:0,ok:0,cant:0},m=0;
+    for(const it of items)if(it.type===t){const g=grades[it.id]?.grade;if(!g)continue;done++;n++;c[g]++;if(g!=="cant")m+=it.weight*it.run_count}
+    const wt=k=>{let s=0;for(const it of items)if(it.type===t&&grades[it.id]?.grade===k)s+=it.weight*it.run_count;return m?s/m:null};
+    return{t,n,c,real:m?wt("reader")+wt("both"):null,gold:wt("gold")}});
+  $("done").textContent=done;$("tot").textContent=items.length;
+  const acc0=1-((pr.digit||0)+(pr.missed||0))/T;
+  const d=rows[0],ms=rows[1];const rd=d.real??1,rm=ms.real??1;
+  const acc1=1-((pr.digit||0)*rd+(pr.missed||0)*rm)/(T-(pr.missed||0)*(ms.gold||0));
+  const scored=rows.slice(0,2).reduce((s,r)=>s+(pr[r.t]||0)*(r.real??1),0),all=(pr.digit||0)+(pr.missed||0);
+  $("real").textContent=d.n+ms.n?pct(scored/all):"–";$("acc0").textContent=pct(acc0);$("acc1").textContent=d.n+ms.n?pct(acc1):"–";
+  $("tally").innerHTML=`<b>Tally</b> <span class="mut">(shares weighted by runs × sample weight; can't-read left out)</span>
+  <table><tr><th>Type</th><th>Items</th><th>Graded</th><th>Per run</th><th>Reader</th><th>Gold</th><th>Both</th><th>OK</th><th>?</th><th>Real</th></tr>
+  ${rows.map(r=>`<tr><td>${TYPE[r.t]}</td><td>${items.filter(i=>i.type===r.t).length}</td><td>${r.n}</td><td>${(pr[r.t]||0).toFixed(1)}</td>${["reader","gold","both","ok","cant"].map(k=>`<td>${r.c[k]}</td>`).join("")}<td>${r.real==null?"–":pct(r.real)}</td></tr>`).join("")}</table>
+  <div class="bar" title="graded"><i style="width:${items.length?100*done/items.length:0}%"></i></div>
+  <p class="mut" style="margin:6px 0 0">Corrected accuracy = 1 − (digit errors per run × real share + missed rows per run × real share) ÷ (${T} gold rows − missed rows the gold invented). Types not yet graded count as all real. Extra rows are not in the accuracy.</p>`;
+}
+function csvText(){const cols=["id","issue","type","run_count","runs","weight","paper","date","page","market","product","commodity","reader_commodity","unit","gold","reader","first_vals","check_vals","grade","note"];
+  const q=v=>{v=String(v??"");return/[",\n]/.test(v)?'"'+v.replace(/"/g,'""')+'"':v};
+  return[cols.join(",")].concat(items.map(it=>cols.map(c=>q(c==="grade"||c==="note"?grades[it.id]?.[c]:it[c])).join(","))).join("\n")}
+async function exportCsv(){const t=csvText();
+  if(dl){try{await dl.save({filename:"hand_grades.csv",data:t});$("msg").textContent="CSV saved.";return}catch(e){}}
+  try{await navigator.clipboard.writeText(t);$("msg").textContent="CSV copied to the clipboard ("+items.length+" rows)."}catch(e){$("msg").textContent="Could not save or copy the CSV here."}}
+document.addEventListener("keydown",e=>{if(e.target.tagName==="TEXTAREA"||e.target.tagName==="SELECT"||e.metaKey||e.ctrlKey||e.altKey)return;
+  if(/^[1-5]$/.test(e.key)){grade(G[+e.key-1][0]);e.preventDefault()}
+  else if(e.key==="ArrowRight"){pos++;render();e.preventDefault()}else if(e.key==="ArrowLeft"){pos--;render();e.preventDefault()}
+  else if(e.key==="z"||e.key==="Z"){$("imgs").classList.toggle("big");e.preventDefault()}
+  else if(e.key==="n"){$("note")?.focus();e.preventDefault()}});
+fetch("items.json").then(r=>r.json()).then(d=>{items=d.items;meta=d.meta;$("msg").textContent="Keys: 1–5 grade and advance, ← → move, N note, Z enlarge.";
+  const i=items.findIndex(it=>!grades[it.id]?.grade);pos=i<0?0:i;render()}).catch(e=>{$("msg").textContent="Could not load items.json"});
+(async()=>{try{dl=await window.claude?.use?.("downloads")}catch(e){}
+  try{db=await window.claude?.use?.("db")}catch(e){db=null}
+  if(!db){$("msg").textContent="Database unavailable: grades are kept in this browser only.";return}
+  const tm=setTimeout(()=>{$("msg").textContent="The database is slow to answer; grades still save."},10000);
+  try{const s=await db.collection("grades").get();clearTimeout(tm);
+    const loc={...grades};s.docs.forEach(x=>{const v=x.data();grades[x.id]={grade:v.grade,note:v.note}});
+    for(const[id,g]of Object.entries(loc))if(g.grade&&!grades[id]?.grade){grades[id]=g;put(id)}
+    saveLocal();if(items.length){const i=items.findIndex(it=>!grades[it.id]?.grade);pos=i<0?0:i;render()}
+    $("msg").textContent="Grades load from and save to the artifact's database."}
+  catch(e){clearTimeout(tm);$("msg").textContent="Database read failed; grades are kept in this browser."}})();
+}
+</script></body></html>
