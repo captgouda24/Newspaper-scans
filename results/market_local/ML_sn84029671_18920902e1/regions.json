@@ -1,0 +1,64 @@
+{
+ "issue": "ML_sn84029671_18920902e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_douglas_ver01:data:sn84029671:00212473273:1892090201:0550"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_douglas_ver01:data:sn84029671:00212473273:1892090201:0551"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_douglas_ver01:data:sn84029671:00212473273:1892090201:0554"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_douglas_ver01:data:sn84029671:00212473273:1892090201:0555"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84029671_18920902_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.593,
+    0.446,
+    0.714,
+    0.569
+   ],
+   "ocr_hint": "CATTLE J ' t I'.-v..-, t J \") 1 , 1 I!\nHOfiS-flo-'ii n. tl.o-e i.v'avy.. 4 f J 5 iti\nWlliiAT-No l' iv. 1 C 67\nCOnS\" No. tn-vL.,i 4,-,if Tt 4\nOATS Nu - m;-vt;.l ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

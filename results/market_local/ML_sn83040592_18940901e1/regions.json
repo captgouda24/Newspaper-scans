@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn83040592_18940901e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 3729,
+   "ocr_real_words": 0.398,
+   "ocr_clean": 0.915,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.372,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_jones_ver01:data:sn83040592:00212473972:1894090101:0530"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3673,
+   "ocr_real_words": 0.376,
+   "ocr_clean": 0.84,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.323,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_jones_ver01:data:sn83040592:00212473972:1894090101:0531"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6135,
+   "ocr_real_words": 0.828,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.819,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_jones_ver01:data:sn83040592:00212473972:1894090101:0532"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3679,
+   "ocr_real_words": 0.775,
+   "ocr_clean": 0.946,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.749,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_jones_ver01:data:sn83040592:00212473972:1894090101:0533"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83040592_18940901_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.301,
+    0.088,
+    0.55,
+    0.35
+   ],
+   "ocr_hint": "PRODUCE Highest Prices Paid for\nall Kinds of Produce.\nAll Goods Delivered.\n. FEED FOR SALE\n. OHHE GROUNDS.\nI. N. LYNCH.\nBAXTER MINERAL SPRINGS 5ANIT0RIUM.\nThe b",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
