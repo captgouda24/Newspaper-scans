@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85026241_18790703e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7194,
+   "ocr_real_words": 0.904,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.91,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775253:1879070301:0336"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 8938,
+   "ocr_real_words": 0.918,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.921,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775253:1879070301:0337"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8534,
+   "ocr_real_words": 0.912,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.077,
+   "ocr_q": 0.913,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775253:1879070301:0338"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6798,
+   "ocr_real_words": 0.83,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.058,
+   "ocr_q": 0.807,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775253:1879070301:0339"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026241_18790703_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.726,
+    0.019,
+    0.86,
+    0.423
+   ],
+   "ocr_hint": "GENERAL MARKETS.\nPhiladelphia.\nlow grades entirely nominal; Minnesota\nextra family, medium, 4 50; good to\nfancy 5 20; do high grades 3 37 J;\nOhio family, good, ",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85026241_18790703_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.385,
+    0.695,
+    0.514,
+    0.847
+   ],
+   "ocr_hint": "justify prices paid by local buyers.\nCadiz Republican.\nThe Wool Market.\nNew York Bulletin of Saturday.\nLess urgent necessities to secure stock\namong consumers, ",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
