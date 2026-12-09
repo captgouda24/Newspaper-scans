@@ -101,8 +101,9 @@ BRIDGE_GAP = 0.08     # two zooms of one page, one above the other and sharing m
 MERGE_MAX_H = 0.5     # ... by one zoom covering both when the union is no taller than this, else by a zoom of the gap
 BRIDGE = True         # (tests of main's old zooms turn it off)
 TILE_MAX = 0.5        # (= MERGE_MAX_H) a zoom longer than this (fraction of the page) is cut into overlapping
-# tiles: a zoom is saved at most MAX_PX (1500 staged) on its long side, so a large region (Lincoln 1895: 0.57 x 0.66 of the page) came out at a
-# third of the resolution of a column zoom, and a single-shot reader, which cannot fetch a closer zoom, misread digits
+# tiles: a zoom is saved at most MAX_PX (1500 staged) on its long side, so a large region (Lincoln 1895: 0.57 x 0.66
+# of the page) came out at a third of the resolution of a column zoom, and a single-shot reader, which cannot fetch
+# a closer zoom, misread digits
 TILE_OVERLAP = 0.03   # tiles overlap this much, so a row cut by one tile's edge is whole in the next
 
 
