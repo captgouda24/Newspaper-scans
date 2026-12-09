@@ -1,0 +1,148 @@
+{
+ "issue": "ML_sn85032575_18850206e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6485,
+   "ocr_real_words": 0.786,
+   "ocr_clean": 0.936,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.752,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn85032575:00237281901:1885020601:0251"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 8,
+   "ocr_words": 7419,
+   "ocr_real_words": 0.812,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.79,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn85032575:00237281901:1885020601:0252"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2391,
+   "ocr_real_words": 0.935,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.948,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn85032575:00237281901:1885020601:0253"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5350,
+   "ocr_real_words": 0.66,
+   "ocr_clean": 0.853,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.575,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn85032575:00237281901:1885020601:0254"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85032575_18850206_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.86,
+    0.353,
+    0.989,
+    0.94
+   ],
+   "ocr_hint": "Bran Market quiet; Me. at mill.\nriaxseed-Uuiet: $1.43.\nWhisky- Steady; SI. II.\nProvisionsFirm but slow.\nPork-I.'.W.\nLard i.75J.S.\nBalk Meats Long clear, $4.30; ",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85032575_18850206_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.862,
+    0.181,
+    0.969,
+    0.328
+   ],
+   "ocr_hint": "WICHITA MARKETS.\nWichita Uve Stock Market.\n(Revised diilrbrtheWlcmtaSttck Yard Co.\nMilling wheat 3&3G0\nShipping wheat UfS!\nCorn .............................. m",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn85032575_18850206_e1_s02",
+    "box": [
+     0.861,
+     0.548,
+     0.969,
+     0.672
+    ],
+    "ocr_hint": "St. Louis Live Stock.\nCattle Receipts, 3,u00; shipments. Sou; sup\nply more liberal and prices easier; uxportcra,\n.7MS Ou; good to choice shipping. ..uu&\n& S3; c",
+    "distant_cities": [
+     "st louis"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00683,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
