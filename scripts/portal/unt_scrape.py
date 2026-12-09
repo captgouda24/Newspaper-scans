@@ -416,7 +416,11 @@ def main():
     ap.add_argument("--max-issues", type=int, default=0)
     a = ap.parse_args()
     if a.cmd == "inventory":
-        sys.exit(0 if inventory(a.site, a.hours) else 3)
+        try:
+            sys.exit(0 if inventory(a.site, a.hours) else 3)
+        except Blocked as e:
+            log(a.site, f"inventory STOPPED: {e}")
+            sys.exit(75)
     elif a.cmd == "sample":
         sample(a.site)
     else:
