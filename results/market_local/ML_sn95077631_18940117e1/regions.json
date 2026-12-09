@@ -1,0 +1,118 @@
+{
+ "issue": "ML_sn95077631_18940117e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4353,
+   "ocr_real_words": 0.899,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.895,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_flint_ver01:data:sn95077631:00296023991:1894011701:0747"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 3843,
+   "ocr_real_words": 0.947,
+   "ocr_clean": 0.995,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.962,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_flint_ver01:data:sn95077631:00296023991:1894011701:0748"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6491,
+   "ocr_real_words": 0.907,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.054,
+   "ocr_q": 0.915,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_flint_ver01:data:sn95077631:00296023991:1894011701:0749"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6120,
+   "ocr_real_words": 0.869,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.86,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_flint_ver01:data:sn95077631:00296023991:1894011701:0750"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn95077631_18940117_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.493,
+    0.356,
+    0.617,
+    0.468
+   ],
+   "ocr_hint": "The loss on wheat is 11 cents;\non corn 4 cents; and on oats 3 cents\nper bushel.\nThe decline on fat cattle is 11\ncents; fat hogs, 88 cents; and dress dressed -\ne",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn95077631_18940117_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.493,
+    0.127,
+    0.617,
+    0.244
+   ],
+   "ocr_hint": "marketing by farmers was 55 cents\nper bushel, of corn 43 cents, and of\noats 31 cents, and the average price\nof hay was $8.34 per ton.\nThe average price of fat c",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn95077631_18940117_e1_s02",
+    "box": [
+     0.819,
+     0.042,
+     0.944,
+     0.326
+    ],
+    "ocr_hint": "The following quotations are eoplsd\nfrom the Detroit Free Press i\nApples, $4.50 to 15.00 per barrel.\nButter, 17c to 24c per pound.\nFowls, ftc to 9c per pound.\nT",
+    "distant_cities": [
+     "detroit"
+    ]
+   }
+  ]
+ }
+}
