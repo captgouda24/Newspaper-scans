@@ -7,7 +7,7 @@ import sys, gzip, csv, os
 STATES = {"KS", "NE", "IA", "OH", "MI", "MO"}
 CROPS = {"CORN", "WHEAT", "OATS"}
 os.makedirs("data/gaez/crops", exist_ok=True)
-with gzip.open(sys.argv[1], "rt", encoding="latin-1") as f, open("data/gaez/crops/nass_1866_1925.csv.gz", "w", newline="") as o:
+with gzip.open(sys.argv[1], "rt", encoding="latin-1") as f, gzip.open("data/gaez/crops/nass_1866_1925.csv.gz", "wt", newline="") as o:
     r = csv.reader(f, delimiter="\t"); h = next(r); ix = {c: i for i, c in enumerate(h)}
     keep = ["SOURCE_DESC", "COMMODITY_DESC", "SHORT_DESC", "STATISTICCAT_DESC", "UNIT_DESC", "AGG_LEVEL_DESC",
             "STATE_ALPHA", "STATE_FIPS_CODE", "COUNTY_CODE", "COUNTY_NAME", "ASD_DESC", "YEAR", "REFERENCE_PERIOD_DESC", "VALUE"]
