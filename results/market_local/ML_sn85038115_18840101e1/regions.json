@@ -1,0 +1,119 @@
+{
+ "issue": "ML_sn85038115_18840101e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7268,
+   "ocr_real_words": 0.888,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.886,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602739A:1884010101:0433"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6257,
+   "ocr_real_words": 0.788,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.222,
+   "ocr_q": 0.777,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602739A:1884010101:0434"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 7134,
+   "ocr_real_words": 0.807,
+   "ocr_clean": 0.946,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.78,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602739A:1884010101:0435"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6747,
+   "ocr_real_words": 0.751,
+   "ocr_clean": 0.929,
+   "ocr_digits": 0.071,
+   "ocr_q": 0.713,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602739A:1884010101:0436"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18840101_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.716,
+    0.473,
+    0.842,
+    0.597
+   ],
+   "ocr_hint": "Woodsfielil Produce Harket.\nCOKBECTVil) WEKKl.r ST V. ftCBrAn\"\"B JB\nKlour, per barrel... .s....-.85 00a5 oO\nFlour pd hundred 3 50a2 75\nWheat,\" per bushel.new...",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18840101_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.719,
+    0.731,
+    0.846,
+    0.902
+   ],
+   "ocr_hint": "9Rj; Corn W 60c : Oats 33c; Rye 59\nDeo 2 Flour Z 506 25; VPheut\n1 Hal -12; Corn 64t6Sj Oats 40a4lc.\nDec 28. Flour 3 00n.') U Wl-a' CATTLE MARKETS.\nDecember 24, ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00332,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

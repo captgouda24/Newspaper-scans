@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn85026421_18830705e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2788,
+   "ocr_real_words": 0.932,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.943,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669227:1883070501:0272"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 3342,
+   "ocr_real_words": 0.92,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.918,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669227:1883070501:0273"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4651,
+   "ocr_real_words": 0.365,
+   "ocr_clean": 0.9,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.336,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669227:1883070501:0274"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 4159,
+   "ocr_real_words": 0.661,
+   "ocr_clean": 0.919,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.62,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669227:1883070501:0275"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026421_18830705_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.133,
+    0.568,
+    0.264,
+    0.737
+   ],
+   "ocr_hint": "week is good. Quotations for to-day are at\nfollows: No. 1 White, $1.053$1.05W; No. 2\nWhite, 0405c No 8 White, 8081; Bed wheat\n$1.221.12&.\nH Flock The local trad",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85026421_18830705_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.249,
+    0.343,
+    0.379,
+    0.566
+   ],
+   "ocr_hint": "Timothy \" 2 ft) to .1 IT\nClover 44 44 8 00 to 8 ft\nShiliKlenper M il Ml to 2 V\nCorn 44 bush 70 to 8.\nChickens itrcxxeil lOe to 12i\nCheese 44 \" 1C\nFeed per cwt ;",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00667,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
