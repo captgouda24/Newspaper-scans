@@ -1,0 +1,119 @@
+{
+ "issue": "ML_sn85038115_18831023e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7186,
+   "ocr_real_words": 0.854,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.848,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602739A:1883102301:0395"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6223,
+   "ocr_real_words": 0.787,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.763,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602739A:1883102301:0396"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7376,
+   "ocr_real_words": 0.798,
+   "ocr_clean": 0.943,
+   "ocr_digits": 0.055,
+   "ocr_q": 0.769,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602739A:1883102301:0397"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5412,
+   "ocr_real_words": 0.845,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.127,
+   "ocr_q": 0.825,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602739A:1883102301:0398"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18831023_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.725,
+    0.716,
+    0.853,
+    0.898
+   ],
+   "ocr_hint": "Sheep 3a4o-per pound. Hogs 4a5 per\npound gross.\n90; Corn 45 46 j Osts ilo: five 5-.\nI 06 I Cfll; Coin 55ii56c Cats 2-35c;\nRye 76c; Ftarley t 10\n1 05s I 0&; Corn",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18831023_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.729,
+    0.468,
+    0.856,
+    0.656
+   ],
+   "ocr_hint": "COMMERCIAL\"\nWoodsfiohl Prodfrce Harket.\nKlonr, per barrel... $5 0(15 50\nFlour iter hunraffe.l 2 50 a 2 75\nWheat.\" Der busbel.baw....: 90\nCorn. it 50s75\nCorn mea",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0033,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
