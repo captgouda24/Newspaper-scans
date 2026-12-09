@@ -1,0 +1,107 @@
+{
+ "issue": "ML_sn94050506_19000512e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3012,
+   "ocr_real_words": 0.874,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.864,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:az:batch_az_falcon_ver01:data:sn94050506:00211106281:1900051201:0198"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4977,
+   "ocr_real_words": 0.817,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.796,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:az:batch_az_falcon_ver01:data:sn94050506:00211106281:1900051201:0199"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2662,
+   "ocr_real_words": 0.825,
+   "ocr_clean": 0.934,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.787,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:az:batch_az_falcon_ver01:data:sn94050506:00211106281:1900051201:0200"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 3283,
+   "ocr_real_words": 0.828,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.803,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:az:batch_az_falcon_ver01:data:sn94050506:00211106281:1900051201:0201"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "box": [
+     0.495,
+     0.031,
+     0.649,
+     0.226
+    ],
+    "ocr_hint": "Kansas City Stock Market. I\nKansas City, Mo., May 12. Cattle\n2,811, steady to strong; Native, steers\n.50ri.2o; Western $4.00(a).,S.lu';,Texus\nand Indian $3.60(d",
+    "distant_cities": [
+     "kansas city"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00681,
+  "audit": false
+ }
+}
