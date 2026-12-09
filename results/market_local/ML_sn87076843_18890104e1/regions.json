@@ -1,0 +1,88 @@
+{
+ "issue": "ML_sn87076843_18890104e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282735:1889010401:0575"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282735:1889010401:0576"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282735:1889010401:0577"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282735:1889010401:0578"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18890104_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0,
+    0.836,
+    0.13,
+    0.952
+   ],
+   "ocr_hint": "ERRYSBURG MARKETS\niTIinat 80odec 3UC\nI'irii V lOOtbHiWuiuoc flour V bblf 5.00,0 25\nilnihelled i3Si Oats 30o\n)rotied llnef. S'SBo Rye 58c",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076843_18890104_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.651,
+    0.543,
+    0.723,
+    0.626
+   ],
+   "ocr_hint": "THE MARKETS.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076843_18890104_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.909,
+    0.46,
+    0.983,
+    0.598
+   ],
+   "ocr_hint": "Cash Prices Paid.\nHONEST ASSORTMENT.\nVe wWh a fw oea t\nall (rnr rl f ?\nto in w&la.l) aad t\nUlluaJ Lr(t(tt .-\nfrsta tir tlae. KmIiki\nPROCUtlEn AlaO\nTKADC MAHK9, ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
