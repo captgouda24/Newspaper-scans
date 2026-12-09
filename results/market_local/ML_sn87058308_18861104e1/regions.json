@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn87058308_18861104e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11635,
+   "ocr_real_words": 0.916,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.918,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_ditto_ver02:data:sn87058308:00279529029:1886110401:0311"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 11257,
+   "ocr_real_words": 0.954,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.963,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_ditto_ver02:data:sn87058308:00279529029:1886110401:0312"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9825,
+   "ocr_real_words": 0.942,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.063,
+   "ocr_q": 0.949,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_ditto_ver02:data:sn87058308:00279529029:1886110401:0313"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9250,
+   "ocr_real_words": 0.935,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.94,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_ditto_ver02:data:sn87058308:00279529029:1886110401:0314"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87058308_18861104_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.234,
+    0.648,
+    0.338,
+    0.738
+   ],
+   "ocr_hint": "Horses, 92.43 per head; mules, 92 75\nper head; milch cows, 92.30; oxen and\nother cattle, 91.85; sheep 23 and swine",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87058308_18861104_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.483,
+    0.222,
+    0.644,
+    0.326
+   ],
+   "ocr_hint": "POTATOES 40<a 66\nCORN 40@ 50 Indianapolis.\nCORN (new) 3.5\u00ae 40\nOATS \u00ae 26\nBUTTER. .. 12*\u00ae 15\nEGGS @ 15\nCHICKENS, live, per doz 1.50\u00a92.00\nHOGB, per 100 lbs 3.00@3.",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

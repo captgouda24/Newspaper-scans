@@ -1,0 +1,93 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84027101_18800907e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.64,
+    0.32,
+    0.78,
+    0.48
+   ],
+   "distant": false,
+   "heading": "Dubuque Wholesale Marktpreise",
+   "market_place": "Dubuque",
+   "date_text": "Dubuque, den 6. Sept. 1880",
+   "source_text": null,
+   "note": "Table too small to read reliably; only a few rows are given",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Mehl, XXX",
+     "grade_text": null,
+     "price_text": "5.[5]0",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Mehl, hopped extra",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Dubuque",
+    "state": "IA",
+    "lat": 42.505512,
+    "lon": -90.667314,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.64,
+    0.48,
+    0.78,
+    0.52
+   ],
+   "distant": true,
+   "heading": "Chicago Marktbericht",
+   "market_place": "Chicago",
+   "date_text": "6. Sept. 1880",
+   "source_text": "per Telegraph",
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 161.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 8 only. The Dubuque table is blurry, so most rows could not be read and are omitted rather than guessed."
+}

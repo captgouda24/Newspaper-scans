@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn83025167_18881004e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9703,
+   "ocr_real_words": 0.919,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.918,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn83025167:00279528414:1888100401:0830"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6646,
+   "ocr_real_words": 0.764,
+   "ocr_clean": 0.882,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.688,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn83025167:00279528414:1888100401:0831"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5108,
+   "ocr_real_words": 0.853,
+   "ocr_clean": 0.933,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.813,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn83025167:00279528414:1888100401:0832"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7381,
+   "ocr_real_words": 0.885,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.873,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn83025167:00279528414:1888100401:0833"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83025167_18881004_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.382,
+    0.65,
+    0.597,
+    0.787
+   ],
+   "ocr_hint": "Produce Exchange gratuity fund found\nanother forged mortgage amounting to\n$25,000, which makes Foster's defalcation\naggregate $193,000. It is believed that uc\nf",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83025167_18881004_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.071,
+    0.261,
+    0.305,
+    0.506
+   ],
+   "ocr_hint": "for it j,mi get prices also for plaster-1 and other property at auction\nirifr hair, eetuetit and stucco. I ., i .\u2022 v* i:\n30tf N. WllKKLML |1,1 l!u yard adjoinin",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
