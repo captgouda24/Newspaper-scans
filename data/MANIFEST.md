@@ -148,6 +148,11 @@ GitHub: https://github.com/captgouda24/Newspaper-scans (public since 2026-12-05)
 | `maps/nber/HR2024.rar` | 90M | `b29d62859ba78557` | Hornbeck & Rotemberg, NetworkDatabase_HR_2021 (decadal 1830-1920 network components; Component_6 rail identical in length to DH 1911/1920, adds `railroad` field). Cite Hornbeck & Rotemberg (2024, JPE) | 2026-12-05 |
 | `maps/scans/clason1926/` (44 JPGs) | 448M total | per file in `work/maps/clason1926_sheets.csv` | Clason's Touring Atlas of the United States (1926), every state sheet + Ontario/Quebec, David Rumsey Map Collection pub list 13359.000 (CC BY-NC-SA), stitched from Rumsey IIIF by `scripts/maps/24_fetch_clason_national.py` | 2026-12-05 |
 
+## Local override re-queue list (branch `claude/local-override`, 2026-12-09)
+| File | Size | SHA-256 (prefix) | Source / how produced | Branch |
+|---|---|---|---|---|
+| `output/cost_tests/local_override_requeue.tsv` | 80K | `7dadd59c478dc8f4` | Finished market_local issues with a distant-filter drop and no local read (queue-state d15335a02b), status reopen / no_change / unchecked under `distant_filter.override`; `scripts/markets/local_override_requeue.py` (page ALTO from tile.loc.gov / chroniclingamerica.loc.gov, public domain); see notes/local_override.md | claude/local-override |
+
 ## Railroad arrival by town (branch `claude/rail-arrival`, 2026-12-08)
 | File | Size | SHA-256 (prefix) | Source / how produced | Branch |
 |---|---|---|---|---|
