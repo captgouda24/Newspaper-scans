@@ -1,0 +1,69 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_2010270508_19051006e1",
+ "pages_checked": [
+  1
+ ],
+ "reports": [
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.24,
+    0.6,
+    0.41,
+    0.65
+   ],
+   "distant": false,
+   "heading": "(price of chickens item)",
+   "market_place": null,
+   "date_text": null,
+   "source_text": null,
+   "note": "Short item in running text, no heading",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Chickens",
+     "grade_text": "last week, buyers paid",
+     "price_text": "8 cents",
+     "per_text": "per pound",
+     "side": "buying",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Chickens",
+     "grade_text": "this week",
+     "price_text": "7 cents",
+     "per_text": "per pound",
+     "side": "buying",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Chickens",
+     "grade_text": "next week, probable",
+     "price_text": "6 cents",
+     "per_text": "per pound",
+     "side": "buying",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Nemaha",
+    "state": "NE",
+    "lat": 40.33833,
+    "lon": -95.67305,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Only market item found is the chicken price paragraph; the rest is local news and ads."
+}
