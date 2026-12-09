@@ -1,0 +1,15 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84038095_19070103e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   10,
+   11
+  ],
+  "source": "bulk OCR"
+ },
+ "notes": "No flagged regions. Pages 10 and 11 have no OCR (no iiif_base in params, resolve: true; haiku screen also failed to fetch them). Their overviews (rule 4) could not be fetched: Bash permission denied in this session. Pages 10-11 remain unchecked; page 13 OCR is nearly empty (48 words, band no_ocr) and was not flagged either. Needs a re-read of pages 10, 11 (and possibly 13)."
+}
