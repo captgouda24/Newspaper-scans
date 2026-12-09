@@ -1,0 +1,135 @@
+{
+ "issue": "ML_sn92072977_18901017e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5408,
+   "ocr_real_words": 0.903,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.893,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ncu:batch_ncu_jefferson_ver02:data:sn92072977:00416156803:1890101701:0431"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4411,
+   "ocr_real_words": 0.845,
+   "ocr_clean": 0.939,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.81,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ncu:batch_ncu_jefferson_ver02:data:sn92072977:00416156803:1890101701:0432"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3004,
+   "ocr_real_words": 0.862,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.838,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ncu:batch_ncu_jefferson_ver02:data:sn92072977:00416156803:1890101701:0433"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 6,
+   "ocr_words": 5061,
+   "ocr_real_words": 0.893,
+   "ocr_clean": 0.972,
+   "ocr_digits": 0.058,
+   "ocr_q": 0.886,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ncu:batch_ncu_jefferson_ver02:data:sn92072977:00416156803:1890101701:0434"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn92072977_18901017_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.693,
+    0.389,
+    0.857,
+    0.488
+   ],
+   "ocr_hint": "Baltimore Produce Market.\n-Closed quiet. Middling up-\nianda COTTON-ianda 10).\nFLOUR Quiet, bteady : Howard Street",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "box": [
+     0.692,
+     0.68,
+     0.994,
+     1
+    ],
+    "ocr_hint": "Chicago Produce Market.\nChicago. 111., October 16. Wheat opened\nClosings:\nyyhjuat October 1.00; December 1.03;\ni ORN-\n-October 50K; December 50; May\nOATS -Octob",
+    "distant_cities": [
+     "chicago"
+    ]
+   },
+   {
+    "page_seq": 4,
+    "box": [
+     0.694,
+     0.593,
+     0.859,
+     0.739
+    ],
+    "ocr_hint": "New York Produce Market.\nFLOUR Closed about steady; fine grades\nWUUjAI1 Closed weak; spot sales, No. 2\nCORN Closed firm; spot sales, No.\nOAlS Uiosed higher; spo",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00797,
+  "audit": false
+ }
+}
