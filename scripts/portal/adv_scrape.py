@@ -296,11 +296,6 @@ def fetch(hours, shard_size, max_units):
     import prelocate  # noqa
     W.mkdir(parents=True, exist_ok=True)
     t_end = time.time() + hours * 3600 if hours else None
-    bu = U.block_until("adv")
-    if bu > time.time():
-        log(f"backing off after a refusal until {time.strftime('%Y-%m-%d %H:%M', time.gmtime(bu))} UTC; not fetching")
-        return
-    blocked_before = bu > 0
     done, n_shards = hf_done()
     pend = W / "units.jsonl"
     if pend.exists():
@@ -321,8 +316,7 @@ def fetch(hours, shard_size, max_units):
         try:
             rec = fetch_unit(u, prelocate)
         except U.Blocked as e:
-            h = U.set_block("adv", str(e))
-            log(f"STOPPED: {e}; backing off {h:g} h"); ship(n_shards); sys.exit(75)
+            log(f"STOPPED: {e}"); ship(n_shards); sys.exit(75)
         with open(pend, "a") as f:
             f.write(json.dumps(rec) + "\n")
         done[u["unit"]] = "empty" if rec.get("empty") else rec["issue"]
@@ -332,8 +326,6 @@ def fetch(hours, shard_size, max_units):
         if sum(1 for _ in open(pend)) >= shard_size:
             n_shards = ship(n_shards)
     ship(n_shards)
-    if blocked_before and n:
-        U.clear_block("adv")
     log(f"fetch: stopped after {n} units this run")
 
 

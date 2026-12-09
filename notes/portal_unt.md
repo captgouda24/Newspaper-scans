@@ -46,10 +46,7 @@ schedule; a matrix job per site (`tx`, `ok`, `adv`), each in its own concurrency
 time; ~5.3 h per job, then the next queued run resumes from the HF `done/` lists. Stop all: repository variable
 `SCRAPE_PORTALS=0`; one site: `SCRAPE_TX=0` / `SCRAPE_OK=0` / `SCRAPE_ADV=0`; or disable the workflow.
 Caveats: runners share ~20 concurrent slots with `loc_prep` (which uses up to 16-19), so these may queue; GitHub's
-runner IPs are datacenter addresses. On a refusal (403/429/challenge page) the job stops, writes
-`portal/<site>/block.json` on HF with a back-off time, and every run (Actions or local) skips that site until then:
-3 h after the first refusal, doubling while refusals continue (6, 12, at most 24 h); the first run that fetches again
-resets it. So a blocked site is retried every few hours without hammering it.
+runner IPs are datacenter addresses, and a site that refuses them makes the job stop politely (exit 75 -> warning).
 
 ## Status
 STATUS_PLACEHOLDER
