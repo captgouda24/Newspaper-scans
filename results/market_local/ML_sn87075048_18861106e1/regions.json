@@ -1,0 +1,144 @@
+{
+ "issue": "ML_sn87075048_18861106e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4119,
+   "ocr_real_words": 0.869,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.853,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_delta_ver01:data:sn87075048:0023728950A:1886110601:0144"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8148,
+   "ocr_real_words": 0.811,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.808,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_delta_ver01:data:sn87075048:0023728950A:1886110601:0145"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9623,
+   "ocr_real_words": 0.733,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.744,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_delta_ver01:data:sn87075048:0023728950A:1886110601:0146"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3511,
+   "ocr_real_words": 0.881,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.884,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_delta_ver01:data:sn87075048:0023728950A:1886110601:0147"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 3936,
+   "ocr_real_words": 0.893,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.9,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_delta_ver01:data:sn87075048:0023728950A:1886110601:0148"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8421,
+   "ocr_real_words": 0.773,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.777,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_delta_ver01:data:sn87075048:0023728950A:1886110601:0149"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87075048_18861106_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.565,
+    0.708,
+    0.702,
+    0.818
+   ],
+   "ocr_hint": "Flour. Patent 5.00 per bbl.\nCom Meal Doited .M i bu\nWheat Old .R0 \" \"\nWheat Now .70\nCorn .45 \" ' LOfiAN MARKETS, RETAIL.\n\" Purity 6.00 '\ni .fiO '\" \"",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87075048_18861106_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.574,
+    0.177,
+    0.702,
+    0.276
+   ],
+   "ocr_hint": "Produce bought and sold at\nGeorgo Ileln 'furnishes dally",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
