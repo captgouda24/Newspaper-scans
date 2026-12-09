@@ -1,0 +1,155 @@
+{
+ "issue": "ML_sn84027691_18780905e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11798,
+   "ocr_real_words": 0.916,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.915,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 13316,
+   "ocr_real_words": 0.856,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.838,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12118,
+   "ocr_real_words": 0.881,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.877,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10874,
+   "ocr_real_words": 0.814,
+   "ocr_clean": 0.925,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.769,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 11356,
+   "ocr_real_words": 0.793,
+   "ocr_clean": 0.927,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.751,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9970,
+   "ocr_real_words": 0.862,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.839,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027691_18780905_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.438,
+    0.186,
+    0.554,
+    0.322
+   ],
+   "ocr_hint": "Markets bjTelejri'aph.\nMEVT YORK MONEY M4RKE\nJIOXBV 1J(2 percent\nJ'ltlMB Mt.I.CATII.Kl,P 3)11 i-\nCustoms--Ileiitpl-, J- fwi, Asslst-ntTreas-\nurer disbursed S1TI",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027691_18780905_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.441,
+    0.006,
+    0.557,
+    0.139
+   ],
+   "ocr_hint": "HOME MARKETS.\nHAY-SI 50.\nBi:Ais SI 50 per bn.\nKYE Nominal, little offered.\nAPPLK-l Wicr barrel.\nKOUsi oc per dozen,\nI.ikd To per pound.\nCHKE-E Kansas. 10c\nKUiUU",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 5,
+    "page_id": "sn84027691_18780905_e1_s05",
+    "box": [
+     0.436,
+     0.575,
+     0.552,
+     0.709
+    ],
+    "ocr_hint": "ST. LOUIS LIVE STOCK MARKET\nCattle Good demand, but supply light,\nand business restricted; prices firmer; fair to\ngood native grsss steeis, fa 23&1 71; fair to\n",
+    "distant_cities": [
+     "st louis"
+    ]
+   },
+   {
+    "page_seq": 5,
+    "page_id": "sn84027691_18780905_e1_s05",
+    "box": [
+     0.436,
+     0.382,
+     0.553,
+     0.515
+    ],
+    "ocr_hint": "CHICAGO PRODUCE MARKET\nFlouie Dull nnd unchanged.\niWeat Quiet, Ilrm and generally strong stronger; -\ner; stronger; No. 1 red winter, lower, 91'Jc; No. 2, do,\nMc",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ }
+}

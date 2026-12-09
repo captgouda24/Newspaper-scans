@@ -1,0 +1,116 @@
+{
+ "issue": "ML_sn87076794_18730807e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11234,
+   "ocr_real_words": 0.807,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.788,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 10114,
+   "ocr_real_words": 0.856,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.843,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9936,
+   "ocr_real_words": 0.882,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.882,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6821,
+   "ocr_real_words": 0.713,
+   "ocr_clean": 0.904,
+   "ocr_digits": 0.055,
+   "ocr_q": 0.658,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076794_18730807_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.397,
+    0.749,
+    0.513,
+    0.914
+   ],
+   "ocr_hint": "TIFFIN MARKETS\nCORRECTED WEEKLY BY BUSINESS MEN.\nIrnM, dried, w a -\nBkkswax\nPfrm LOW\nos, per aos . --.12\nrurnKfl. live cee-a. , & to 75\nuu\nOXIONS\nMusuNt . 1 u\nS",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn87076794_18730807_e1_s02",
+    "box": [
+     0.493,
+     0,
+     0.605,
+     0.214
+    ],
+    "ocr_hint": "Cincinnati Market.\nButter-Ohio, 14 to 20c.\nCheese 121 to 13ic.\nEggs-12 to 12lc.\"\nApples $l..rjO to 2..T0 per barrel.\nPeaches $2.50 to 3.50 per b-islu-l in\nboxes",
+    "distant_cities": [
+     "chicago",
+     "cincinnati"
+    ]
+   },
+   {
+    "page_seq": 2,
+    "page_id": "sn87076794_18730807_e1_s02",
+    "box": [
+     0.493,
+     0.314,
+     0.605,
+     0.509
+    ],
+    "ocr_hint": "demand was fair at prices about tbe\nsame as Friday. Trade was fairly ac active. -\ntive. active. Native steers ranged at 10 to\n12Jc per lb, with a few select tha",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}

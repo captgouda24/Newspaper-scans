@@ -1,0 +1,117 @@
+{
+ "issue": "ML_sn85038158_18770705e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8220,
+   "ocr_real_words": 0.875,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.858,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10976,
+   "ocr_real_words": 0.919,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.923,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 13929,
+   "ocr_real_words": 0.891,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.864,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9688,
+   "ocr_real_words": 0.893,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.883,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18770705_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.537,
+    0.651,
+    0.66,
+    0.799
+   ],
+   "ocr_hint": "THE MARKETS.\nHillsboro Prices Cnrrenl.\nCorrected Weekly by Scott & Roads, Wholesale\nand Kutal! Orocersnnrt Trodnce Dealers.\nFor the Week ending Tukspa Y, July -",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn85038158_18770705_e1_s03",
+    "box": [
+     0.653,
+     0.68,
+     0.777,
+     0.825
+    ],
+    "ocr_hint": "The Markets.\nCINCINNATI. Flour Patent, $HVai0 50; fancv.\n99 lioy fv; lamiiy, f mo,'J; biu-.uk, 98 :\nextra, 97 8T\"ft-S ;i5; snrtine, f yj7 ; low ratJea,\n94 95 w.",
+    "distant_cities": [
+     "cincinnati"
+    ]
+   },
+   {
+    "page_seq": 3,
+    "page_id": "sn85038158_18770705_e1_s03",
+    "box": [
+     0.653,
+     0.838,
+     0.777,
+     0.978
+    ],
+    "ocr_hint": "BUFFALO. 'sheep Kair to L'\"d clip;ed 94 50J\n5 25. Hoes lorkers, 94 S(.i; heovie, 9-(0\"\nNEW YORK. Cee! Cattle a.e were made of 4\nmrlondsof Texas and Cherokie cat",
+    "distant_cities": [
+     "buffalo",
+     "cincinnati",
+     "new york"
+    ]
+   }
+  ]
+ }
+}

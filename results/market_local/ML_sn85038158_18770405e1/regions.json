@@ -1,0 +1,103 @@
+{
+ "issue": "ML_sn85038158_18770405e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8432,
+   "ocr_real_words": 0.854,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.053,
+   "ocr_q": 0.826,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12361,
+   "ocr_real_words": 0.945,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.956,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 6,
+   "ocr_words": 13466,
+   "ocr_real_words": 0.873,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.85,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 6,
+   "ocr_words": 9183,
+   "ocr_real_words": 0.882,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.066,
+   "ocr_q": 0.874,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18770405_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.444,
+    0.629,
+    0.564,
+    0.99
+   ],
+   "ocr_hint": "Dealers are paying the following prices for the\nvarious articles named :\nWheat, Red, bushel, 1 35a 1 50\nCorn a '\nOats, 3' 4i\nTimothy Seed, bushel 1 75a 1 So\nFla",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn85038158_18770405_e1_s03",
+    "box": [
+     0.538,
+     0.661,
+     0.661,
+     0.976
+    ],
+    "ocr_hint": "superfine, 84 4(14 65. Bye Sour, H 4U J4 65. Grain\nWheat, prime to cnoice white Is quotaole at 81 65\n1 70 j prime to choice red is held at 81 5dil 65 ;\namber. $",
+    "distant_cities": [
+     "cincinnati",
+     "new york",
+     "st louis"
+    ]
+   }
+  ]
+ }
+}

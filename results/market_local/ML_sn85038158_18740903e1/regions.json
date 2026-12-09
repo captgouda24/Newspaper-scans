@@ -1,0 +1,113 @@
+{
+ "issue": "ML_sn85038158_18740903e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7049,
+   "ocr_real_words": 0.908,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.051,
+   "ocr_q": 0.907,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 13228,
+   "ocr_real_words": 0.934,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.93,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 13086,
+   "ocr_real_words": 0.93,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.937,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 8649,
+   "ocr_real_words": 0.9,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.088,
+   "ocr_q": 0.894,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18740903_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.435,
+    0.336,
+    0.553,
+    0.634
+   ],
+   "ocr_hint": "Dealers are paying the following prices for the\nvarious articles named :\nWheat, Red, bushel, new &a SS\n\" \" \" old\nCorn, a 85\nOats, 40a 45\nTimothy Seed, bushel\nFl",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038158_18740903_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.438,
+    0.752,
+    0.548,
+    0.86
+   ],
+   "ocr_hint": "Potatoes, hbl 2 00 (4 2 7 5\nWhiskv, gal --- 4 97\nSalt bbl, Kanawha and Ohio river. 1 0'm 1 65\nMackerel, No. 1., bbl 17 0O 23 80\nWhite Fish, Xbbl 7 01) ($ 7 60\nB",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn85038158_18740903_e1_s03",
+    "box": [
+     0.751,
+     0.423,
+     0.87,
+     0.806
+    ],
+    "ocr_hint": "RYE 8\nCou.N Western Mix'd, ...... Si (\"J 81 )i\nYellow Western, 82J4(u\nOATS New Mi ed Western.. 48\nNew White 50 55X\nPORK New Mess 22 87!i(a\nLard Prime Steam\nBCTT",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}
