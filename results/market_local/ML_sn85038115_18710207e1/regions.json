@@ -1,0 +1,101 @@
+{
+ "issue": "ML_sn85038115_18710207e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8406,
+   "ocr_real_words": 0.875,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.867,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9024,
+   "ocr_real_words": 0.865,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.848,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 6,
+   "ocr_words": 8345,
+   "ocr_real_words": 0.769,
+   "ocr_clean": 0.924,
+   "ocr_digits": 0.075,
+   "ocr_q": 0.725,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6703,
+   "ocr_real_words": 0.772,
+   "ocr_clean": 0.938,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.74,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18710207_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.491,
+    0.101,
+    0.733,
+    0.575
+   ],
+   "ocr_hint": "WOODSFIELD PRODUCK MARKET\nCORBBOTXn WSIKLT\nSaturday. February 4, 1871.\nWheat per buihei' .1 20al 25\nFlour per barrel............'., 6,507,00\nFlonr per hundred .",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn85038115_18710207_e1_s03",
+    "box": [
+     0.492,
+     0.577,
+     0.622,
+     0.838
+    ],
+    "ocr_hint": "--i:'. -. Chicago Market, j ; v , r .\nj.,.' February 2.\nFLOUR Firmer. \" '.' ' . 1\nGRAIN Wheat, No. 2 ppring Chiea-\ngo steady ; lo higher; closed, at 1 .26\ncaih;",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ }
+}
