@@ -1,0 +1,138 @@
+{
+ "issue": "ML_sn84028821_18740402e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8915,
+   "ocr_real_words": 0.9,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.886,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 7859,
+   "ocr_real_words": 0.859,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.846,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8743,
+   "ocr_real_words": 0.871,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.859,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5536,
+   "ocr_real_words": 0.832,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.812,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028821_18740402_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.539,
+    0.003,
+    0.661,
+    0.149
+   ],
+   "ocr_hint": "MARKETS.\nMillersburg Market.\nApril 1, 1874.\nFLOUi:. Mil. Itctall, -W1IKAT, fsoa\nWhite's bush, - - -WHEAT, I3U\nKed. Irtish, - - -CORN,\nper bush -BYE,\nHAKLEV.\" - ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028821_18740402_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.248,
+    0.646,
+    0.365,
+    0.758
+   ],
+   "ocr_hint": "Produce and Commission 'Merchants,\nFlour, Crain and Mill Stuffs,\nSALT, FISH,",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028821_18740402_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.541,
+    0.283,
+    0.659,
+    0.379
+   ],
+   "ocr_hint": "Pittsburg Market.\nPittsburg Market. PITTSBURG, March 31, 1874.\nWheat White tl C5\nBed 1 55\n\" Amber 1 60\nCorn 78c\nOats. 51\nItTE.. 100\nFloor WhitoXXX 10 CO\n\" White",
+   "distant_hint": false,
+   "source": "local_override"
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn84028821_18740402_e1_s02",
+    "box": [
+     0.539,
+     0.248,
+     0.661,
+     0.456
+    ],
+    "ocr_hint": "Potatoes per bu 1.20\nPittsburg Market.\nPittsburg Market. PITTSBURG, March 31, 1874.\nWheat White tl C5\nBed 1 55\n\" Amber 1 60\nCorn 78c\nOats. 51 Lard 10c\nDried Pka",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ],
+  "local_override": [
+   {
+    "page_seq": 2,
+    "box": [
+     0.541,
+     0.283,
+     0.659,
+     0.379
+    ],
+    "ocr_hint": "Pittsburg Market.\nPittsburg Market. PITTSBURG, March 31, 1874.\nWheat White tl C5\nBed 1 55\n\" Amber 1 60\nCorn 78c\nOats. 51\nItTE.. 100\nFloor WhitoXXX 10 CO\n\" White"
+   }
+  ]
+ }
+}

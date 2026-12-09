@@ -1,0 +1,120 @@
+{
+ "issue": "ML_sn87076843_18750305e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 6056,
+   "ocr_real_words": 0.954,
+   "ocr_clean": 0.995,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.969,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1875030501:0012"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3340,
+   "ocr_real_words": 0.948,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.956,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1875030501:0013"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4903,
+   "ocr_real_words": 0.896,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.888,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1875030501:0014"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3530,
+   "ocr_real_words": 0.937,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.944,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1875030501:0015"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18750305_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.015,
+    0.64,
+    0.161,
+    0.799
+   ],
+   "ocr_hint": "PERRYSBURG MARKETS.\nPERRYSBURG MARKETS. CORRECTED WEEKLY BY GILBERT BEACH AND\nJAMES P. AVERILL.\nJAMES P. AVERILL. PERRYSBURG, March 5, 1873.\nv i . nai h ri.,.Vk",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "page_id": "sn87076843_18750305_e1_s01",
+    "box": [
+     0.14,
+     0.776,
+     0.396,
+     0.982
+    ],
+    "ocr_hint": "THE MARKETS.\nMARCH 2, 1875.\nNEW YORK.\nCoi ton. Middling upland, 16lfi9e.\nLrva Stock. Beef Cattle $10.0mail2.b0. Hoes-\nDressed, Western, (8.258.75; Live. $6.b7',",
+    "distant_cities": [
+     "new york"
+    ]
+   },
+   {
+    "page_seq": 1,
+    "page_id": "sn87076843_18750305_e1_s01",
+    "box": [
+     0.258,
+     0.118,
+     0.398,
+     0.368
+    ],
+    "ocr_hint": "I3.00O3.2R; Lath, $2.nia.5.\nCINCINNATI.\nBasiDsi-nrrs.-Flonr 4.OTQ5.10. Wheat Red,\n$1.0T1.10. Corn-eMtfttc. Bye ft. 131.15.\nOats 593B!. BarleyNo. , 1.2!Q1.30.\nPr",
+    "distant_cities": [
+     "cincinnati"
+    ]
+   }
+  ]
+ }
+}
