@@ -1,0 +1,97 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84038095_19090106e1",
+ "pages_checked": [
+  3,
+  11
+ ],
+ "reports": [
+  {
+   "page_seq": 11,
+   "bbox": [
+    0.51,
+    0.46,
+    0.65,
+    0.49
+   ],
+   "distant": false,
+   "heading": "The markets on Tuesday were:",
+   "market_place": null,
+   "date_text": "Tuesday",
+   "source_text": null,
+   "note": "Item within a column of local news",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Hogs",
+     "grade_text": null,
+     "price_text": "$5.00-5.50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "wheat",
+     "grade_text": null,
+     "price_text": "90",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "oats",
+     "grade_text": null,
+     "price_text": "40-43",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "corn",
+     "grade_text": "on cob",
+     "price_text": "47",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "corn",
+     "grade_text": "shelled",
+     "price_text": "48",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "barley",
+     "grade_text": null,
+     "price_text": "47-50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Denison",
+    "state": "IA",
+    "lat": 41.931363,
+    "lon": -95.492233,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "The page 11 price item sits in a town correspondence column whose heading is above the images shown, so market_place is left empty. The text mentions Woodbine, Overton and Deloit, but none is stated as the market. The Nicholson Produce Company incorporation notice on page 3 is not a market report."
+}
