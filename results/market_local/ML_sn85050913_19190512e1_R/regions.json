@@ -1,0 +1,181 @@
+{
+ "issue": "ML_sn85050913_19190512e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3380,
+   "ocr_real_words": 0.898,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.876,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_imogene_ver01:data:sn85050913:00295875641:1919051201:0941"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5391,
+   "ocr_real_words": 0.903,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.886,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_imogene_ver01:data:sn85050913:00295875641:1919051201:0942"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 4127,
+   "ocr_real_words": 0.9,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.885,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_imogene_ver01:data:sn85050913:00295875641:1919051201:0943"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5103,
+   "ocr_real_words": 0.884,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.862,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_imogene_ver01:data:sn85050913:00295875641:1919051201:0944"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4242,
+   "ocr_real_words": 0.872,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.854,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_imogene_ver01:data:sn85050913:00295875641:1919051201:0945"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3895,
+   "ocr_real_words": 0.923,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.916,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_imogene_ver01:data:sn85050913:00295875641:1919051201:0946"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85050913_19190512_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.299,
+    0.885,
+    0.438,
+    0.974
+   ],
+   "ocr_hint": "LOCAL MARKET.\nCorti $1.55\nOats s0c\nBarley 80c\nWheat $2.00\ngs 38c\nBatter 40c\n1C. \"%sf*\n&\n\u2022fy.",
+   "distant_hint": false,
+   "source": "local_override"
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn85050913_19190512_e1_s03",
+    "box": [
+     0.297,
+     0.593,
+     0.441,
+     0.97
+    ],
+    "ocr_hint": "CHICAGO LIVESTOCK MARKET.\nHogs 85,000. Market 20 to 30 higher.\n*p\nCattle 17.00Q. Market steadly.\nSheep 10,000. Market steady.\nHogs left over 8,423.\nRANGE IN PRI",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ],
+  "local_override": [
+   {
+    "page_seq": 3,
+    "box": [
+     0.299,
+     0.885,
+     0.438,
+     0.974
+    ],
+    "ocr_hint": "LOCAL MARKET.\nCorti $1.55\nOats s0c\nBarley 80c\nWheat $2.00\ngs 38c\nBatter 40c\n1C. \"%sf*\n&\n\u2022fy."
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3,
+   4,
+   5,
+   6
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00714,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
