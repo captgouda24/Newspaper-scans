@@ -1,0 +1,102 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84027101_19000102e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.54,
+    0.37,
+    0.67,
+    0.59
+   ],
+   "distant": false,
+   "heading": "Marktberichte. Für den Großverkauf.",
+   "market_place": "Dubuque",
+   "date_text": "Dubuque, den 30. Dec.",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Hafer",
+     "grade_text": null,
+     "price_text": "24@27c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Korn",
+     "grade_text": "Altes",
+     "price_text": "30@32c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Korn",
+     "grade_text": "neues",
+     "price_text": "30c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Dubuque",
+    "state": "IA",
+    "lat": 42.505512,
+    "lon": -90.667314,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.54,
+    0.59,
+    0.67,
+    0.8
+   ],
+   "distant": true,
+   "heading": "Chicago, den 30. Dec. (Getreide, Provisionen, Viehmarkt)",
+   "market_place": "Chicago",
+   "date_text": "Chicago, den 30. Dec.",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 161.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 8 print is too small to read most Dubuque rows (flour, hay, butter, eggs, meats, poultry, produce); only the first rows are transcribed. The Chicago report is noted only as a wire report."
+}
