@@ -1,0 +1,44 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85025948_18920602e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.9,
+    0.645,
+    0.995,
+    0.715
+   ],
+   "distant": true,
+   "heading": "Cincinnati Marktbericht",
+   "market_place": "Cincinnati",
+   "date_text": "Cincinnati, 31. Mai 1892",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Cincinnati",
+    "state": "OH",
+    "lat": 39.1034569,
+    "lon": -84.5152726,
+    "miles": 100.4,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 3 has a Columbus Marktbericht (right-hand column, roughly x 0.90-0.995, y 0.455-0.645; sections Früchte, Zucker, Kaffee, Geflügel, Mehl, Wolle) whose prices are too small to read in the overview, so it is left out. Pages 1, 2 and 4 show no market reports."
+}
