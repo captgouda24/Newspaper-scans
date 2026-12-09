@@ -1,0 +1,149 @@
+{
+ "issue": "ML_sn84027352_18720905e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 15293,
+   "ocr_real_words": 0.621,
+   "ocr_clean": 0.93,
+   "ocr_digits": 0.536,
+   "ocr_q": 0.59,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 9407,
+   "ocr_real_words": 0.902,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.882,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4910,
+   "ocr_real_words": 0.916,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.912,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5171,
+   "ocr_real_words": 0.923,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.921,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9215,
+   "ocr_real_words": 0.722,
+   "ocr_clean": 0.886,
+   "ocr_digits": 0.076,
+   "ocr_q": 0.653,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7750,
+   "ocr_real_words": 0.762,
+   "ocr_clean": 0.927,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.721,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027352_18720905_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.854,
+    0.675,
+    0.993,
+    0.889
+   ],
+   "ocr_hint": "Corrected by Qray A Smith, Produce\nSubject to dally fluctuations.\nGRAIN AND GENERAL MARKET.\nHprlng 16*1 ,S5\nBARLKY \u2022_$*....40#M) SO\nHAY\u2014Timothy ... ... 10.00\nPr",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn84027352_18720905_e1_s02",
+    "box": [
+     0.752,
+     0.221,
+     0.974,
+     0.535
+    ],
+    "ocr_hint": "as delegates, and for the very small ex extent - bid Milwaukee nominally $1.4\ntent extent ot whisky driuking as\" compared Corn\u2014Active, 64@65.\nwith such conventi",
+    "distant_cities": [
+     "milwaukee"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

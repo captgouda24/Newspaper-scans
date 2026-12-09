@@ -1,0 +1,94 @@
+{
+ "issue": "ML_sn86079037_18720103e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4346,
+   "ocr_real_words": 0.72,
+   "ocr_clean": 0.899,
+   "ocr_digits": 0.063,
+   "ocr_q": 0.661,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5616,
+   "ocr_real_words": 0.617,
+   "ocr_clean": 0.893,
+   "ocr_digits": 0.174,
+   "ocr_q": 0.563,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6098,
+   "ocr_real_words": 0.668,
+   "ocr_clean": 0.91,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.621,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4868,
+   "ocr_real_words": 0.484,
+   "ocr_clean": 0.819,
+   "ocr_digits": 0.056,
+   "ocr_q": 0.405,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn86079037_18720103_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.29,
+    0.83,
+    0.429,
+    0.992
+   ],
+   "ocr_hint": "Pepper, grain. 40\nAllspice '..V. 40\nPotatoes7 75\nBeof, (fried .v 25\nHams, couutry cured 12\n\" sugar cured' 18\nShoulders......\nBacon, side .v 10\nBoeawax ...... ,'",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

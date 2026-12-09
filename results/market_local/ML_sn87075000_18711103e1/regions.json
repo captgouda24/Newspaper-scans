@@ -1,0 +1,94 @@
+{
+ "issue": "ML_sn87075000_18711103e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9862,
+   "ocr_real_words": 0.876,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.869,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5043,
+   "ocr_real_words": 0.849,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.828,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5994,
+   "ocr_real_words": 0.804,
+   "ocr_clean": 0.951,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.781,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10499,
+   "ocr_real_words": 0.867,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.863,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87075000_18711103_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.707,
+    0.2,
+    0.835,
+    0.34
+   ],
+   "ocr_hint": "The Markets.\nNEW YORK\nBrer Cattle Prime to Extra f .11 a .njj\nMilch Cowa. 35.04 .\nliooe Live 07 a .V!H\nDrenaed 09 a .10i\nBbekv ftt a 01 ,\nCotto Middling .18t .5",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

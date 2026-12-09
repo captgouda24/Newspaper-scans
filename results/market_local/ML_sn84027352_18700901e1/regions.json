@@ -1,0 +1,161 @@
+{
+ "issue": "ML_sn84027352_18700901e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7837,
+   "ocr_real_words": 0.862,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.856,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9128,
+   "ocr_real_words": 0.823,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.817,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10472,
+   "ocr_real_words": 0.831,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.818,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8394,
+   "ocr_real_words": 0.827,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.81,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6296,
+   "ocr_real_words": 0.576,
+   "ocr_clean": 0.89,
+   "ocr_digits": 0.239,
+   "ocr_q": 0.523,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8713,
+   "ocr_real_words": 0.699,
+   "ocr_clean": 0.893,
+   "ocr_digits": 0.132,
+   "ocr_q": 0.638,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027352_18700901_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.252,
+    0.631,
+    0.358,
+    0.729
+   ],
+   "ocr_hint": "Ottumwa Markets.\nOttumwa, Aug. 31.\nDRY GOODS AT RETAIL.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027352_18700901_e1_s06",
+   "page_seq": 6,
+   "box": [
+    0.453,
+    0.386,
+    0.639,
+    0.484
+   ],
+   "ocr_hint": "PRODUCE DEALER, EVERY Apr80, ^-ddwy\nDAIRYMAN, EVERY FAR FARMER, -\nMER, FARMER, EVEliY MANUFAC MANUFACTUJtRH, - MANNING'S\nTUJtRH, MANUFACTUJtRH, KVKP.Y BODY. YOI",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn84027352_18700901_e1_s02",
+    "box": [
+     0.876,
+     0.56,
+     0.992,
+     0.677
+    ],
+    "ocr_hint": "Chicago Provision Market\nFlour\u2014Dull and unchanged.\nWheat\u2014Irregular at SI 09} fo\nnow No. 2 1 10@1 10\u00a7, now No. 1\nCorn\u2014Dull at 62a65.\nOats\u2014Quiet and steady at 371",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

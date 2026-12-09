@@ -1,0 +1,121 @@
+{
+ "issue": "ML_sn84027329_18721003e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10219,
+   "ocr_real_words": 0.925,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.932,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 9214,
+   "ocr_real_words": 0.936,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.942,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5826,
+   "ocr_real_words": 0.918,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.918,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5843,
+   "ocr_real_words": 0.918,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.917,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7475,
+   "ocr_real_words": 0.917,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.924,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027329_18721003_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.258,
+    0.452,
+    0.373,
+    0.616
+   ],
+   "ocr_hint": "Butter, Eggs, Lard and other produce.\nGIVE US A CALL.\nn 9 North of Siebel\u2019s Mill.\nNURSERIES.\nA. 8. NICHOLS. H. SNOWDEN, W. 8. EDOAR.\nOSKALOOSA NURSERY.\nOskaloos",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027329_18721003_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.464,
+    0.522,
+    0.637,
+    0.803
+   ],
+   "ocr_hint": "OSKALOOSA PRODUCE MARKET.\nWednesday, October, 2, 5 o\u2019clock p. m\nWheat, 75 100\nCorn, 15 20\nPotatoes, 20 30\nOats, 15 18\nHogs, 3,00 315\nButter, 15 20\nEggs, 15 20\nF",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

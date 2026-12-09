@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn84027329_18720801e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8886,
+   "ocr_real_words": 0.921,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.928,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 11549,
+   "ocr_real_words": 0.94,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.946,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8874,
+   "ocr_real_words": 0.938,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.952,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7520,
+   "ocr_real_words": 0.9,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.902,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027329_18720801_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.644,
+    0.447,
+    0.758,
+    0.584
+   ],
+   "ocr_hint": "OSKALOOSA PRODUCE MARKET.\nWednesday, August Ist, 5 o\u2019clock p. m.\nWheat, 80 90\nCorn 20 25\nPotatoes, 30 40\nOats 15 18\nHogs, 8,00 315\nButter 10 12\nEggs, 7\nFlour, 3",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027329_18720801_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.644,
+    0.637,
+    0.759,
+    0.813
+   ],
+   "ocr_hint": "ces prices ; extreme range 2 50a7 00, closing firm\nand steady.\nHOGS\u2014Receipts 7,183 ; most sales at\n4 55a4 80.\nSHEEP\u2014Receipts 514 ; moderate de demand -\nmand dem",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

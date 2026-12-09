@@ -1,0 +1,111 @@
+{
+ "issue": "ML_sn85038088_18740206e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9769,
+   "ocr_real_words": 0.925,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.925,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028903:1874020601:0077"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 9190,
+   "ocr_real_words": 0.886,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.883,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028903:1874020601:0078"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6938,
+   "ocr_real_words": 0.868,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.855,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028903:1874020601:0079"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6581,
+   "ocr_real_words": 0.856,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.838,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028903:1874020601:0080"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038088_18740206_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.342,
+    0.418,
+    0.557,
+    0.554
+   ],
+   "ocr_hint": "market $1 25; corn, 50 cents; oats 35\ncents; hay $10 per ton and we have Wheat bush 1 -40\nCork bush 50\nRye bush 60\nOats bush 86\nTimothy Seed - 3.00\nFlax Seed .,",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038088_18740206_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.142,
+    0.437,
+    0.253,
+    0.554
+   ],
+   "ocr_hint": "Country Produce.\naWStore near Public Square,\nWEST MAIN ST., SOMERSET, O.\nApril 17, 1873. vlnl",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

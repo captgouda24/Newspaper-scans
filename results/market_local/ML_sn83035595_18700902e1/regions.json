@@ -1,0 +1,94 @@
+{
+ "issue": "ML_sn83035595_18700902e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11246,
+   "ocr_real_words": 0.878,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.877,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10091,
+   "ocr_real_words": 0.803,
+   "ocr_clean": 0.944,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.774,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 9173,
+   "ocr_real_words": 0.778,
+   "ocr_clean": 0.94,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.747,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7559,
+   "ocr_real_words": 0.795,
+   "ocr_clean": 0.946,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.768,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83035595_18700902_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.341,
+    0.652,
+    0.46,
+    0.837
+   ],
+   "ocr_hint": "Country Produce.\nFlour, best brands, W bbl S7 50\n\" Extra Family 6 00\nRuekwheat FlrmrVcwt. ..\nCorn Meal If) cwt 200\nHard-refined 8ugar S 18\nI 'offee A Sugar- !8 ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

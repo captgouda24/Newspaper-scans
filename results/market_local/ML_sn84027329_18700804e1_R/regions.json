@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn84027329_18700804e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9344,
+   "ocr_real_words": 0.919,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.919,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 9771,
+   "ocr_real_words": 0.914,
+   "ocr_clean": 0.972,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.908,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8415,
+   "ocr_real_words": 0.827,
+   "ocr_clean": 0.946,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.799,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6843,
+   "ocr_real_words": 0.896,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.896,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027329_18700804_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.755,
+    0.014,
+    0.868,
+    0.279
+   ],
+   "ocr_hint": "Grocers and Produce Dealers, South-west corner\nof the Square, Oskaloosa, lowa.\nWheat per hu-hei, old $ 05fJ75\n\u201c \u201c \u201c new 75@.3j\n\u201c \u2022* \u201c Fall 9\u201c\u00ael U 0\nFlour, perew",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027329_18700804_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.628,
+    0.148,
+    0.741,
+    0.289
+   ],
+   "ocr_hint": "Total value of livestock, $536,900.\nProduct of bis farm in 1869 :\nCorn, 277,500 bu diels.\nWheat, 7000 bushels.\nOats, 8,000 bushels.\nRye, 2 000 bushels.\nPotatoes",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

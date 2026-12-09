@@ -1,0 +1,121 @@
+{
+ "issue": "ML_sn84027329_18710302e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8727,
+   "ocr_real_words": 0.919,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.919,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 12113,
+   "ocr_real_words": 0.937,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.945,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8526,
+   "ocr_real_words": 0.902,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.051,
+   "ocr_q": 0.902,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5929,
+   "ocr_real_words": 0.912,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.911,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5896,
+   "ocr_real_words": 0.917,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.915,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027329_18710302_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.45,
+    0.559,
+    0.565,
+    0.665
+   ],
+   "ocr_hint": "is limited ; grain is high; wheat 3*l\ncents per pound, barley 2.1, corn ; i\nall farm products are in proportion ; I\nbay $2.50 per ton, eggs 50 cents per\ndozen, ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027329_18710302_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.749,
+    0.3,
+    0.861,
+    0.455
+   ],
+   "ocr_hint": "OSKALOOSA PRODUCE MARKET.\nWE'>xn:-<n vv, 3 p ui Mtrc'i 11.\nWheat, 1.00\nCorn, 20(s:35\nOats, 33 35\nHogs, 5%. 6.\nButter, 20\nEggs, 15\nFlour, 3,00\nWHEAT\u2014# 2S}4 cash ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

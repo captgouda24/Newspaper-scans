@@ -1,0 +1,111 @@
+{
+ "issue": "ML_sn85026421_18750506e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9711,
+   "ocr_real_words": 0.929,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.006,
+   "ocr_q": 0.943,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669203:1875050601:0427"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6211,
+   "ocr_real_words": 0.777,
+   "ocr_clean": 0.932,
+   "ocr_digits": 0.096,
+   "ocr_q": 0.74,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669203:1875050601:0428"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6309,
+   "ocr_real_words": 0.839,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.814,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669203:1875050601:0429"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 11175,
+   "ocr_real_words": 0.85,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.058,
+   "ocr_q": 0.842,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669203:1875050601:0430"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026421_18750506_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.384,
+    0.478,
+    0.511,
+    0.673
+   ],
+   "ocr_hint": "Flour per Ml 7\"if 7o\nWheat ikt iiusnei i w\nPotatoen \" \" 75c ft 1 00\nPork per lb 14e\nApiilcH (ireen per imsn 1 ou\nDried Hi lih-\nBeans per hush 2 oOtoK ( 0 Corn \"",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026421_18750506_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.277,
+    0.36,
+    0.407,
+    0.992
+   ],
+   "ocr_hint": "Barley Canada West 1 80 (!4\nCorn Mixed Western 92 CI 03\nOats Mixed, Western . 73 c m\nMess Pork New - .21 00 C$21 25\nIard Prime Steam- 18\nButter Western 12 ti 13",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

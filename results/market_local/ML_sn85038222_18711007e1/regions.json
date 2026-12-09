@@ -1,0 +1,94 @@
+{
+ "issue": "ML_sn85038222_18711007e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4614,
+   "ocr_real_words": 0.743,
+   "ocr_clean": 0.927,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.704,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5002,
+   "ocr_real_words": 0.728,
+   "ocr_clean": 0.93,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.692,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5559,
+   "ocr_real_words": 0.746,
+   "ocr_clean": 0.926,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.706,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6191,
+   "ocr_real_words": 0.669,
+   "ocr_clean": 0.908,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.62,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038222_18711007_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.559,
+    0.501,
+    0.699,
+    0.658
+   ],
+   "ocr_hint": "Country Produce in Ex\nchange for any of. their\nGoods.\nHARDWARE,\nmm mmm goods\nAgi'ieultural . Implements,",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

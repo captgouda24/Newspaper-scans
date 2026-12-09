@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn84027186_18710602e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8172,
+   "ocr_real_words": 0.938,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.939,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7645,
+   "ocr_real_words": 0.923,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.918,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10233,
+   "ocr_real_words": 0.847,
+   "ocr_clean": 0.936,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.81,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6065,
+   "ocr_real_words": 0.904,
+   "ocr_clean": 0.972,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.897,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027186_18710602_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.024,
+    0.52,
+    0.236,
+    0.665
+   ],
+   "ocr_hint": "Cftuntrv Produce.\npyx Wa^on always in attendance to Deliver O E I E S\nOood.-i Froe of Charge.\nIndependence, .Tunc 51-tf\nRANSIER & FLANIGANt\nCarriage & Wagon Mak",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027186_18710602_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.756,
+    0.918,
+    0.87,
+    1
+   ],
+   "ocr_hint": "Farm Produce Wnn(\u2022!.\nMay It, 4li-lv",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

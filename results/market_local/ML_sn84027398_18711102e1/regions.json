@@ -1,0 +1,148 @@
+{
+ "issue": "ML_sn84027398_18711102e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7069,
+   "ocr_real_words": 0.899,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.885,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6549,
+   "ocr_real_words": 0.707,
+   "ocr_clean": 0.89,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.643,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6790,
+   "ocr_real_words": 0.894,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.879,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6115,
+   "ocr_real_words": 0.887,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.875,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6066,
+   "ocr_real_words": 0.9,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.89,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8308,
+   "ocr_real_words": 0.719,
+   "ocr_clean": 0.884,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.649,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027398_18711102_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.062,
+    0.791,
+    0.128,
+    0.877
+   ],
+   "ocr_hint": "Meat Markets.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027398_18711102_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.499,
+    0.579,
+    0.714,
+    0.728
+   ],
+   "ocr_hint": "Spi ing wheat, No. 1 98 cts.\ndo do 2 95 do\ndo do 3 90 do\nNew Corn 20 do\nOld do 2-5 do\nOats, No. 2 20 do\nRejected Oata 17 do\nRye 40 do\nBarley, No. 2 40 do\ndo do ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027398_18711102_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.497,
+    0.623,
+    0.724,
+    0.796
+   ],
+   "ocr_hint": "Potatoes 25 do\nTimothy seed $2.00\nWheat, No. 2 spring $1 IKJfTi p.$j\nWheat. No. 3 1 13\nCorn 4$J(/,4t\nOats 30(s) 32\u00a3\nItye (a) 60J Opened In Tipton, by\nBarley 44(",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

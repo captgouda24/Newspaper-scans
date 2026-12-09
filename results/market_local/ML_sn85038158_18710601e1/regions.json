@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn85038158_18710601e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7561,
+   "ocr_real_words": 0.872,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.863,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7374,
+   "ocr_real_words": 0.867,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.854,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 8565,
+   "ocr_real_words": 0.882,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.059,
+   "ocr_q": 0.864,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7033,
+   "ocr_real_words": 0.836,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.813,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18710601_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.741,
+    0.174,
+    0.861,
+    0.321
+   ],
+   "ocr_hint": "Hillsboro Prices Current.\nCorrected Weekly by Scott A Roam, Wholesale and\nneiaii urocera and Produce Dealers.\nFor tbe Week ending Wednetday, May 31, 1 STL\nThere",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038158_18710601_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.741,
+    0.482,
+    0.861,
+    0.613
+   ],
+   "ocr_hint": "Carefully Corrected from the City Dailies of Tuesday,\nMay 30.\nWheat White, winter, biinb. . 1 48:al 1\n\" lied, winter, 1 4'i1 I,\nCorn, 544\nOats, new aud ntil 5.1",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
