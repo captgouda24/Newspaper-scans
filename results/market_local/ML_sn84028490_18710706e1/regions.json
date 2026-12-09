@@ -1,0 +1,111 @@
+{
+ "issue": "ML_sn84028490_18710706e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9829,
+   "ocr_real_words": 0.778,
+   "ocr_clean": 0.945,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.751,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 11627,
+   "ocr_real_words": 0.896,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.897,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 12346,
+   "ocr_real_words": 0.802,
+   "ocr_clean": 0.945,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.774,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9551,
+   "ocr_real_words": 0.753,
+   "ocr_clean": 0.939,
+   "ocr_digits": 0.073,
+   "ocr_q": 0.722,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028490_18710706_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.537,
+    0.165,
+    0.658,
+    0.264
+   ],
+   "ocr_hint": "Street Market.\nr.ed Wheat $1,25(1,28 ; White 1 ,35;\nCorn shelled 60c ; Corn in ear 65c ; Kyfe\n80c ;Oat3-r50(o.D5c; Barley C5e; Hay",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.0065,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   13
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

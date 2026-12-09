@@ -1,0 +1,102 @@
+{
+ "issue": "ML_sn86079037_18720403e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5578,
+   "ocr_real_words": 0.784,
+   "ocr_clean": 0.944,
+   "ocr_digits": 0.076,
+   "ocr_q": 0.756,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4956,
+   "ocr_real_words": 0.796,
+   "ocr_clean": 0.945,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.768,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5855,
+   "ocr_real_words": 0.736,
+   "ocr_clean": 0.926,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.696,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4862,
+   "ocr_real_words": 0.726,
+   "ocr_clean": 0.92,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.683,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn86079037_18720403_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.79,
+    0.233,
+    0.93,
+    0.351
+   ],
+   "ocr_hint": "Tallow.. 09\nFeathers 65\nWheat fl,10l 50\nCorn 4550\nRye 80\nOats 35\nWool :4550",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00365,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
