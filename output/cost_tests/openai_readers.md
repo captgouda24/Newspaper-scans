@@ -8,6 +8,8 @@ The fresh ChatGPT device sign-in resolved the HTTP 401. The headless probe and f
 
 | Arm | Issues | Matched excluding lumber | Matched including lumber | Differ / missed / extra / invalid | Weekly points observed | Weekly %/issue | Issues/week | Matched rows/week | Seconds/issue |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| `completeness_gpt-6.1-terra_low_single_r1` | 2 | 28/30 | 28/30 | 2 / 0 / 0 / 0 | 0.0 | unresolved | unresolved | unresolved | 10.2 |
+| `completeness_gpt-6.1-terra_xhigh_single_r1` | 2 | 28/30 | 28/30 | 2 / 0 / 0 / 0 | 0.0 | unresolved | unresolved | unresolved | 17.6 |
 | `gpt-5.6-luna_high_single_r1` | 3 | 47/96 | 47/96 | 9 / 40 / 0 / 1 | 0.0 | unresolved | unresolved | unresolved | 143.5 |
 | `gpt-5.6-luna_low_single_r1` | 3 | 38/96 | 38/96 | 1 / 57 / 0 / 2 | 0.0 | unresolved | unresolved | unresolved | 62.5 |
 | `gpt-5.6-luna_medium_single_r1` | 3 | 46/96 | 46/96 | 9 / 41 / 1 / 1 | 0.0 | unresolved | unresolved | unresolved | 72.1 |
@@ -26,15 +28,19 @@ The fresh ChatGPT device sign-in resolved the HTTP 401. The headless probe and f
 | `gpt-6-sol_xhigh_single_r1` | 3 | 89/96 | 89/96 | 6 / 1 / 0 / 0 | 0.0 | unresolved | unresolved | unresolved | 62.0 |
 | `gpt-6.1-sol_high_single_r1` | 3 | 92/96 | 92/96 | 3 / 1 / 1 / 0 | 0.0 | unresolved | unresolved | unresolved | 54.2 |
 | `gpt-6.1-sol_low_single_r1` | 3 | 91/96 | 91/96 | 5 / 0 / 0 / 0 | 0.0 | unresolved | unresolved | unresolved | 36.7 |
-| `gpt-6.1-sol_medium_single_r1` | 3 | 90/96 | 90/96 | 6 / 0 / 0 / 0 | 0.0 | unresolved | unresolved | unresolved | 35.0 |
+| `gpt-6.1-sol_medium_single_r1` | 13 | 207/225 | 223/247 | 13 / 5 / 1 / 0 | 0.0 | unresolved | unresolved | unresolved | 27.9 |
 | `gpt-6.1-sol_xhigh_single_r1` | 3 | 93/96 | 93/96 | 2 / 1 / 1 / 0 | 0.0 | unresolved | unresolved | unresolved | 110.0 |
 | `gpt-6.1-terra_high_single_r1` | 3 | 93/96 | 93/96 | 3 / 0 / 0 / 0 | 0.0 | unresolved | unresolved | unresolved | 26.8 |
 | `gpt-6.1-terra_low_single_r1` | 13 | 212/225 | 234/247 | 7 / 6 / 1 / 0 | 0.0 | unresolved | unresolved | unresolved | 16.7 |
+| `gpt-6.1-terra_low_single_r2` | 13 | 213/225 | 231/247 | 6 / 6 / 0 / 0 | 0.0 | unresolved | unresolved | unresolved | 16.8 |
+| `gpt-6.1-terra_low_single_r3` | 13 | 195/225 | 212/247 | 5 / 25 / 0 / 0 | 0.0 | unresolved | unresolved | unresolved | 16.4 |
 | `gpt-6.1-terra_medium_single_r1` | 3 | 91/96 | 91/96 | 4 / 1 / 0 / 0 | 0.0 | unresolved | unresolved | unresolved | 23.2 |
-| `gpt-6.1-terra_xhigh_single_r1` | 3 | 91/96 | 91/96 | 4 / 1 / 0 / 0 | 0.0 | unresolved | unresolved | unresolved | 33.4 |
+| `gpt-6.1-terra_xhigh_single_r1` | 13 | 213/225 | 229/247 | 6 / 6 / 0 / 0 | 0.0 | unresolved | unresolved | unresolved | 24.7 |
+| `gpt-6.1-terra_xhigh_single_r2` | 13 | 213/225 | 228/247 | 6 / 6 / 0 / 0 | 0.0 | unresolved | unresolved | unresolved | 25.8 |
+| `gpt-6.1-terra_xhigh_single_r3` | 13 | 214/225 | 228/247 | 5 / 6 / 0 / 0 | 0.0 | unresolved | unresolved | unresolved | 25.2 |
 | `gpt-6.2-astra_high_single_r1` | 3 | 94/96 | 94/96 | 1 / 1 / 0 / 0 | 0.0 | unresolved | unresolved | unresolved | 50.3 |
 | `gpt-6.2-astra_low_single_r1` | 13 | 211/225 | 225/247 | 9 / 5 / 1 / 0 | 0.0 | unresolved | unresolved | unresolved | 26.9 |
-| `gpt-6.2-astra_medium_single_r1` | 3 | 94/96 | 94/96 | 2 / 0 / 0 / 0 | 1.0 | unresolved | unresolved | unresolved | 28.2 |
+| `gpt-6.2-astra_medium_single_r1` | 13 | 214/225 | 231/247 | 6 / 5 / 1 / 0 | 1.0 | unresolved | unresolved | unresolved | 39.0 |
 | `gpt-6.2-astra_xhigh_single_r1` | 3 | 93/96 | 93/96 | 2 / 1 / 0 / 0 | 0.0 | unresolved | unresolved | unresolved | 79.5 |
 | `gpt-6.2-sol_high_single_r1` | 3 | 93/96 | 93/96 | 2 / 1 / 0 / 0 | 0.0 | unresolved | unresolved | unresolved | 60.5 |
 | `gpt-6.2-sol_low_single_r1` | 3 | 92/96 | 92/96 | 4 / 0 / 0 / 0 | 0.0 | unresolved | unresolved | unresolved | 28.8 |
@@ -43,9 +49,13 @@ The fresh ChatGPT device sign-in resolved the HTTP 401. The headless probe and f
 
 A displayed zero is below the meter's resolution, not zero billed usage. See the JSON for per-issue attempts, cached and uncached input, reasoning, differ rows, and input-gap misses.
 A separate scanning pipeline ran during the benchmark. If it used the same Codex account, the observed meter points include its activity. Per-arm token and accuracy results are still valid.
+- `gpt-6.1-terra_low_single` full-run matches /225: 212, 213, 195. Mean 206.7, sample standard deviation 10.1.
+- `gpt-6.1-terra_xhigh_single` full-run matches /225: 213, 213, 214. Mean 213.3, sample standard deviation 0.6.
 
 | Arm | Total input tokens/issue | Cached input tokens/issue | Output tokens/issue | Reasoning tokens/issue |
 |---|---:|---:|---:|---:|
+| `completeness_gpt-6.1-terra_low_single_r1` | 19066 | 14720 | 367 | 30 |
+| `completeness_gpt-6.1-terra_xhigh_single_r1` | 19065 | 14720 | 748 | 418 |
 | `gpt-5.6-luna_high_single_r1` | 27649 | 13653 | 7620 | 5882 |
 | `gpt-5.6-luna_low_single_r1` | 34063 | 21333 | 3076 | 879 |
 | `gpt-5.6-luna_medium_single_r1` | 28262 | 17067 | 3697 | 1700 |
@@ -64,15 +74,19 @@ A separate scanning pipeline ran during the benchmark. If it used the same Codex
 | `gpt-6-sol_xhigh_single_r1` | 17878 | 4736 | 3226 | 2255 |
 | `gpt-6.1-sol_high_single_r1` | 17878 | 12288 | 2499 | 1496 |
 | `gpt-6.1-sol_low_single_r1` | 18782 | 12416 | 1310 | 307 |
-| `gpt-6.1-sol_medium_single_r1` | 18784 | 12416 | 1521 | 516 |
+| `gpt-6.1-sol_medium_single_r1` | 19018 | 12948 | 1175 | 467 |
 | `gpt-6.1-sol_xhigh_single_r1` | 18783 | 12416 | 5279 | 4278 |
 | `gpt-6.1-terra_high_single_r1` | 18720 | 8192 | 1267 | 307 |
 | `gpt-6.1-terra_low_single_r1` | 18771 | 13410 | 707 | 8 |
+| `gpt-6.1-terra_low_single_r2` | 18954 | 14720 | 696 | 5 |
+| `gpt-6.1-terra_low_single_r3` | 18954 | 13214 | 680 | 0 |
 | `gpt-6.1-terra_medium_single_r1` | 18722 | 12288 | 1078 | 99 |
-| `gpt-6.1-terra_xhigh_single_r1` | 18720 | 13099 | 1642 | 684 |
+| `gpt-6.1-terra_xhigh_single_r1` | 18681 | 13036 | 1124 | 442 |
+| `gpt-6.1-terra_xhigh_single_r2` | 18954 | 13588 | 1203 | 515 |
+| `gpt-6.1-terra_xhigh_single_r3` | 18953 | 13588 | 1178 | 486 |
 | `gpt-6.2-astra_high_single_r1` | 20154 | 11776 | 2157 | 1137 |
 | `gpt-6.2-astra_low_single_r1` | 20296 | 12337 | 715 | 10 |
-| `gpt-6.2-astra_medium_single_r1` | 20154 | 13952 | 1156 | 136 |
+| `gpt-6.2-astra_medium_single_r1` | 21874 | 15025 | 906 | 120 |
 | `gpt-6.2-astra_xhigh_single_r1` | 20152 | 13952 | 3465 | 2443 |
 | `gpt-6.2-sol_high_single_r1` | 19151 | 0 | 2835 | 1832 |
 | `gpt-6.2-sol_low_single_r1` | 19150 | 11051 | 1249 | 229 |
@@ -86,9 +100,13 @@ Cached input is a subset of input, and reasoning is a subset of output. Totals i
 - Sonnet single, no local call, run 3 under matching report alignment and digit rules: 93/96 on the screen, 195/225 overall. API cost $0.016/issue, not a ChatGPT meter equivalent.
 - Opus lean (re-run) under matching report alignment and digit rules: 93/96 on the screen, 218/225 overall. API cost $0.081/issue, not a ChatGPT meter equivalent.
 
+Held-out validation for `validation_gpt-6.1-terra_low_single_r1` completed 25 of 25 issues with 0 invalid files.
+- Stored reading 1: 438/453 price rows matched, 2 local reports with no mapped rows.
+- Stored reading 2: 437/454 price rows matched, 2 local reports with no mapped rows.
+
 <!-- measured-results:end -->
 
-The GPT-6.1 Sol medium and all tested GPT-6.2 Sol screens passed format validation on their first attempts. The weekly meter displayed 52% both before and after these arms. This does not establish a zero usage cost. No 5-hour window was returned for this account and request, so the runner checks the weekly budget and treats a CLI rate-limit response as a stop. The full screen, full-set runs, tuning, and later-year validation were not complete at this checkpoint. No model recommendation yet.
+The GPT-6.1 Sol medium and all tested GPT-6.2 Sol screens passed format validation on their first attempts. The weekly meter displayed 52% both before and after these arms. This does not establish a zero usage cost. No 5-hour window was returned for this account and request, so the runner checks the weekly budget and treats a CLI rate-limit response as a stop. The single-shot screen, six full-set comparisons, four variance repeats, OCR-triggered rereads, and 25-issue held-out validation are complete.
 
 The lean preflight fails before inference on this managed executor. Nested Codex's sandbox sees its app-server socket directory masked with permissions `000`. A real lean attempt could not write TSV through either shell or file tools. Those attempts are kept locally as infrastructure diagnostics, not scored as reader errors. Single-shot uses attached crops and does not need nested tools. The sweep tests only one arm at a time, with up to three issues from that arm in flight and a single before/after meter measurement for the batch.
 
@@ -127,3 +145,9 @@ Screen the supported model × effort × structure combinations before selecting 
 The comparison targets are Opus lean at 218–219/225 and Claude Sonnet single at 202–214/225. These existing Claude figures use the earlier strict price scorer and API list prices. Re-score the stored readings with the same canonical price comparison before making direct accuracy claims. API dollars per issue do not establish a ChatGPT plan usage rate.
 
 Offline checks cover the budget gate, normalization and alignment, and the retry/resume path. The scoring-stage reconstruction from the committed adjudication CSV verifies both denominators and the four price corrections.
+
+## Recommendation
+
+Use GPT-6.1 Terra low single-shot as the speed-first pilot, with output validation and explicit monitoring for missing reports. It led the held-out pilot at 438/453 and 437/454 matched rows against the two stored readings, with two local reports receiving no mapped rows. It averaged 16.7 seconds per issue on its first full run, using about 18,771 input tokens, 13,410 cached input tokens, 707 output tokens and 8 reasoning tokens per issue. It was less consistent on the 1870 set (212, 213, 195 out of 225) than Terra xhigh (213, 213, 214), so favor xhigh if stability matters more than speed. This is a single-shot recommendation, not a production lean result or a demonstrated weekly-cost optimum.
+
+The OCR-triggered completeness reread did not recover additional matches for either tested setting (28/30 before and after in each). The two stored held-out readings are agreement references, not independently adjudicated ground truth. No image-detail trial was possible with the tested CLI flags.
