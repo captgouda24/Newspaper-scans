@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85038119_19041110e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5718,
+   "ocr_real_words": 0.92,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.082,
+   "ocr_q": 0.918,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_delta_ver01:data:sn85038119:00237286431:1904111001:0357"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8099,
+   "ocr_real_words": 0.933,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.933,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_delta_ver01:data:sn85038119:00237286431:1904111001:0358"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7160,
+   "ocr_real_words": 0.929,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.932,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_delta_ver01:data:sn85038119:00237286431:1904111001:0359"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4175,
+   "ocr_real_words": 0.898,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.137,
+   "ocr_q": 0.881,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_delta_ver01:data:sn85038119:00237286431:1904111001:0360"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038119_19041110_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.189,
+    0.226,
+    0.304,
+    0.463
+   ],
+   "ocr_hint": "PRODUCE!\nmade a siecialtv. I will\npay the highest price for\nmiller, eggs, farm pro products -\nTHE BEST,\nTHE PUREST.\nTwill furnish my custom customers -\ners cust",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038119_19041110_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.597,
+    0.661,
+    0.728,
+    0.97
+   ],
+   "ocr_hint": "J3.00 to $0.10; hogs, shipping grades,\nS4.50 to .?5.25; sheep, fair to choice. S2.7o\nto $4.23; wheat, Xo. 2. $1.15 to $1.10;\nccrn, Xo. 2. 53c to 54e; oats, stan",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
