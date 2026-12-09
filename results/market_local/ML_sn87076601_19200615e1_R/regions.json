@@ -1,0 +1,198 @@
+{
+ "issue": "ML_sn87076601_19200615e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4065,
+   "ocr_real_words": 0.938,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.944,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 15,
+   "ocr_words": 3883,
+   "ocr_real_words": 0.899,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.112,
+   "ocr_q": 0.891,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3773,
+   "ocr_real_words": 0.909,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.911,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3344,
+   "ocr_real_words": 0.948,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.954,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2729,
+   "ocr_real_words": 0.922,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.927,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3997,
+   "ocr_real_words": 0.836,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.057,
+   "ocr_q": 0.836,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3855,
+   "ocr_real_words": 0.924,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.066,
+   "ocr_q": 0.917,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2993,
+   "ocr_real_words": 0.925,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.935,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076601_19200615_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.415,
+    0.816,
+    0.561,
+    0.968
+   ],
+   "ocr_hint": "Ronghs, 11.00 \u00a911.35.\nStags. 7.75 @8.00.\nTop calves, 14.00@15.00.\nTop lambs. 14.00 015.00.\nCLEVKIAND LIVE STOCK.\nCattle--Receipts, 200.\nMarket, slow, 50c lower.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn87076601_19200615_e1_s02",
+    "box": [
+     0.415,
+     0.237,
+     0.944,
+     1
+    ],
+    "ocr_hint": "emICAGO GRAIN CLBIRG.\nCorn \u2014July, 1.77* d 1.77%;\nSept., 1.68.\nOats\u2014July, 103% a 1.04; Sept.,\n.83% @ .85%.\nPork\u2014July, 34.55; Sept., 35.90.\nLard\u2014July, 20.72; Sept",
+    "distant_cities": [
+     "toledo"
+    ]
+   },
+   {
+    "page_seq": 2,
+    "page_id": "sn87076601_19200615_e1_s02",
+    "box": [
+     0.416,
+     0.06,
+     0.562,
+     0.284
+    ],
+    "ocr_hint": "CHICAGO GRAIN OPENING.\nChicago, June 15.\u2014Corn opened\nI\njsteady to % cent lower; oats opened\n| 14 cent lower to 4 cent higher,\ni Provisions opened steady for por",
+    "distant_cities": [
+     "chicago",
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   7
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00356,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   7
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
