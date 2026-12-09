@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn84027329_18820907e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10487,
+   "ocr_real_words": 0.927,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.931,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279529005:1882090701:0567"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 14339,
+   "ocr_real_words": 0.948,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.956,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279529005:1882090701:0568"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 13122,
+   "ocr_real_words": 0.865,
+   "ocr_clean": 0.951,
+   "ocr_digits": 0.351,
+   "ocr_q": 0.841,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279529005:1882090701:0569"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7238,
+   "ocr_real_words": 0.933,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.932,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279529005:1882090701:0570"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027329_18820907_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.605,
+    0.91,
+    0.712,
+    1
+   ],
+   "ocr_hint": "CORN \u2014He pt ember 71*\nOATS\u2014September. 84\nHOGS\u2014light *7.8008.68",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

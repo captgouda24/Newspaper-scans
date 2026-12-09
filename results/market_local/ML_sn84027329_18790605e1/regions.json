@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn84027329_18790605e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 11486,
+   "ocr_real_words": 0.871,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.106,
+   "ocr_q": 0.861,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528992:1879060501:0352"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10832,
+   "ocr_real_words": 0.946,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.956,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528992:1879060501:0353"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 8039,
+   "ocr_real_words": 0.915,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.913,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528992:1879060501:0354"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7271,
+   "ocr_real_words": 0.88,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.868,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528992:1879060501:0355"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027329_18790605_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.84,
+    0.638,
+    0.945,
+    0.798
+   ],
+   "ocr_hint": "Country Produce\nwanted at the market price. Remember the\nOskaloosa, lowa 2 IS, 1879. ni'.tt\nW. 11. Shaw. F. 11. Lorixo.\nCorner Grocery\nSHAW & LORING.\nGROCERIES",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027329_18790605_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.842,
+    0.842,
+    0.948,
+    0.99
+   ],
+   "ocr_hint": "Country Produce\nOr all kinds wanted, for which we always\nCASH BASIS.\nCome in and see us. Goods delivered\nfree within the city. Satisfaction\nShaw & Loring.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027329_18790605_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.398,
+    0.5,
+    0.505,
+    0.75
+   ],
+   "ocr_hint": "... ... Grain-\nWheat-milling per bu 75@'0\n\u201c Shippers \u2022\u2022 75<&so\nOats\u2014White *\u2022 44 23<&25\n** \u2014Mixed \u201c \u201c 25@28\nCorn\u2014 \u2022\u2022 \u2022 20 to 25\nRve- \u2022\u2022 *\u2022 35\nBarley\u2014 ..... *\u2022 \u2022*",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

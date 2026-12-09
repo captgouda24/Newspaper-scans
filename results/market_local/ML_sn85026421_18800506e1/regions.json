@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85026421_18800506e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2974,
+   "ocr_real_words": 0.925,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.008,
+   "ocr_q": 0.934,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1880050601:0640"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4180,
+   "ocr_real_words": 0.364,
+   "ocr_clean": 0.865,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.322,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1880050601:0641"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5321,
+   "ocr_real_words": 0.413,
+   "ocr_clean": 0.945,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.399,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1880050601:0642"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3213,
+   "ocr_real_words": 0.346,
+   "ocr_clean": 0.875,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.309,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1880050601:0643"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026421_18800506_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.615,
+    0.247,
+    0.702,
+    0.339
+   ],
+   "ocr_hint": "READY MARKETS!\nGOOD SCHOOLS!",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026421_18800506_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.375,
+    0.045,
+    0.503,
+    0.222
+   ],
+   "ocr_hint": "Wheat per bushel. ,........ 1 00 1 U5\nTotatots, '. . 40 to GO\nl'ork per lb........... 7c\nApples, Dried per lb ...... . 10 to 12c\nlieuusper bufcb... ...1 25to2 0",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

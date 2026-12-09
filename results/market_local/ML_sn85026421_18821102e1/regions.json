@@ -1,0 +1,156 @@
+{
+ "issue": "ML_sn85026421_18821102e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2488,
+   "ocr_real_words": 0.895,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.07,
+   "ocr_q": 0.9,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669227:1882110201:0128"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3297,
+   "ocr_real_words": 0.901,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.898,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669227:1882110201:0129"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5936,
+   "ocr_real_words": 0.338,
+   "ocr_clean": 0.879,
+   "ocr_digits": 0.058,
+   "ocr_q": 0.303,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669227:1882110201:0132"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3855,
+   "ocr_real_words": 0.374,
+   "ocr_clean": 0.86,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.329,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669227:1882110201:0133"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 0,
+   "ocr_real_words": 0.0,
+   "ocr_clean": 0.0,
+   "ocr_digits": 0.0,
+   "ocr_q": 0.0,
+   "ocr_band": "no_ocr",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669227:1882110201:0130"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4539,
+   "ocr_real_words": 0.96,
+   "ocr_clean": 0.998,
+   "ocr_digits": 0.005,
+   "ocr_q": 0.979,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669227:1882110201:0131"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026421_18821102_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.488,
+    0.187,
+    0.787,
+    0.332
+   ],
+   "ocr_hint": "Corn bush... 7\" lo I 00\nMeal \" crl. 2lto2 30\nChickens drefcsed.. r Hhi t V2o\nFresh Beef per twt 0 (hi(.i,7 ihi\nEggs per doz 20 h22e\nPlaster per bbl 1 40\nButter ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026421_18821102_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.279,
+    0.782,
+    0.401,
+    0.888
+   ],
+   "ocr_hint": "Wheat-No. 1, white tl WX 1 01\nFlour 4 75 (M oo\nCorn 71 78\nOate\nBarley pr eeatal 2 00 2 50\nApples flbbl ' 2 00 2 50\nPeaches ltm 50 2 00",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026421_18821102_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.777,
+    0.582,
+    0.937,
+    0.728
+   ],
+   "ocr_hint": "American markets. ,\n6. We believe that the time has\ncome when the publlo debt and rate of\nInterest' upon public securities have\nbeen so far reduced that our nat",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
