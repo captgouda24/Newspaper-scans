@@ -1,0 +1,111 @@
+{
+ "issue": "ML_sn85038119_18841009e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10446,
+   "ocr_real_words": 0.631,
+   "ocr_clean": 0.843,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.544,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_echo_ver01:data:sn85038119:00237282656:1884100901:0173"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4837,
+   "ocr_real_words": 0.868,
+   "ocr_clean": 0.944,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.837,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_echo_ver01:data:sn85038119:00237282656:1884100901:0174"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5548,
+   "ocr_real_words": 0.869,
+   "ocr_clean": 0.945,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.839,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_echo_ver01:data:sn85038119:00237282656:1884100901:0175"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6918,
+   "ocr_real_words": 0.582,
+   "ocr_clean": 0.811,
+   "ocr_digits": 0.097,
+   "ocr_q": 0.482,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_echo_ver01:data:sn85038119:00237282656:1884100901:0176"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038119_18841009_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.451,
+    0.447,
+    0.559,
+    0.554
+   ],
+   "ocr_hint": "The latest quotations from the\nBarmisox & Co.\nOeo. T. Fnsch invites his custom",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038119_18841009_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.541,
+    0.757,
+    0.662,
+    0.911
+   ],
+   "ocr_hint": "highest prices paid for Count :y\nProduce. Call at the store dur\ning the Fair, and see the attrac attractions. -\ntions. attractions. Geo. Fox leads in the Butch\n",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
