@@ -1,0 +1,95 @@
+{
+ "schema": "market_local/v1",
+ "issue": "ML_sn84026897_19041214e1_R",
+ "pages_checked": [
+  1,
+  4,
+  5
+ ],
+ "reports": [
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.02,
+    0.61,
+    0.15,
+    0.74
+   ],
+   "distant": true,
+   "heading": "General Cotton Market.",
+   "market_place": null,
+   "date_text": null,
+   "source_text": null,
+   "note": "Cotton futures (exchange, likely New York); no city named.",
+   "rows": []
+  },
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.02,
+    0.74,
+    0.15,
+    0.78
+   ],
+   "distant": false,
+   "heading": "Charlotte Cotton Market.",
+   "market_place": "Charlotte",
+   "date_text": null,
+   "source_text": "These figures represent prices paid to wagons",
+   "note": "Wagon prices in Charlotte; paper appears to be in the Charlotte area (NC/SC), so recorded as local.",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Cotton",
+     "grade_text": "Good middling",
+     "price_text": "7½",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Cotton",
+     "grade_text": "Strict middling",
+     "price_text": "7½",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Cotton",
+     "grade_text": "Middling",
+     "price_text": "7⅜",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Cotton",
+     "grade_text": "Tinges",
+     "price_text": "7 to 7⅜",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Cotton",
+     "grade_text": "Stains",
+     "price_text": "6 ½ to 7",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ]
+  }
+ ],
+ "screen": {
+  "regions": 3,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 5 region shows the identical column (General Cotton Market + Charlotte Cotton Market, same text and prices) as page 4 — apparently a duplicate scan; transcribed once on page 4 only. Page 1 region is \"Oriental Markets\" in the President's message, not a market report."
+}

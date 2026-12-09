@@ -1,0 +1,144 @@
+{
+ "issue": "ML_sn91068084_18950104e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8582,
+   "ocr_real_words": 0.908,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.904,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ncu:batch_ncu_elk_ver01:data:sn91068084:00296023231:1895010401:0005"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5424,
+   "ocr_real_words": 0.904,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.081,
+   "ocr_q": 0.902,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ncu:batch_ncu_elk_ver01:data:sn91068084:00296023231:1895010401:0006"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5166,
+   "ocr_real_words": 0.883,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.876,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ncu:batch_ncu_elk_ver01:data:sn91068084:00296023231:1895010401:0007"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 7962,
+   "ocr_real_words": 0.921,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.923,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ncu:batch_ncu_elk_ver01:data:sn91068084:00296023231:1895010401:0008"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn91068084_18950104_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.153,
+    0.507,
+    0.404,
+    0.653
+   ],
+   "ocr_hint": "markets.\nThe chemical analysis of roots has Welhouse, in Leavenworth County,\nproven satisfactory, they are relished Kansas, yielded 47,371 bushels of ap apples ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn91068084_18950104_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.514,
+    0.677,
+    0.89,
+    0.812
+   ],
+   "ocr_hint": "Hay Primp, 1? 100 tb 70 S 75\nClover mixed 50 6)\nStraw Long rye 40 65\nOat 3 J 33\nFowls. 1? lb 8\nChickens, lb 7 7'\nRoosters, old, tb . 5\nTarkeys, i tb 8 9\nDucks, ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn91068084_18950104_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.514,
+    0.852,
+    0.649,
+    0.993
+   ],
+   "ocr_hint": "Corn No. 2 53 V\nOats No. 2 White 39\nTrack White 33 42\nRye State\nBarley Ungraded Western . . 6J 66\nSeeds Timothy, 100 5 90 6 4)\nClover 9 00 9 75\nLard City Steam ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "box": [
+     0.513,
+     0.409,
+     0.647,
+     0.565
+    ],
+    "ocr_hint": "Produce Quoted in New York.\n52 milk and cream.\nAt the various milk receiving stations, 'lur 'luring -\ning 'luring th past week, the platform surplus\nold at an a",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}
