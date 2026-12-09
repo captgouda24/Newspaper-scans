@@ -1,0 +1,111 @@
+{
+ "issue": "ML_sn2006060001_18860318e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4919,
+   "ocr_real_words": 0.869,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.878,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_alpena_ver01:data:sn2006060001:00202198077:1886031801:0832"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7349,
+   "ocr_real_words": 0.758,
+   "ocr_clean": 0.919,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.711,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_alpena_ver01:data:sn2006060001:00202198077:1886031801:0833"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1306,
+   "ocr_real_words": 0.806,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.792,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_alpena_ver01:data:sn2006060001:00202198077:1886031801:0834"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4010,
+   "ocr_real_words": 0.393,
+   "ocr_clean": 0.82,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.329,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_alpena_ver01:data:sn2006060001:00202198077:1886031801:0835"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn2006060001_18860318_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.297,
+    0.364,
+    0.44,
+    0.503
+   ],
+   "ocr_hint": "gradt's, winter wheat, 3 5) 43 75; Buckwheat,\n2 UXitil X; per hundred for eastern; state,\n22 25. v,\nMaple sugar Per lb. 910e; dull.\nroj)corn Per lb. l2c, as to ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn2006060001_18860318_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.297,
+    0.645,
+    0.44,
+    0.787
+   ],
+   "ocr_hint": "LIVE STOCK MARKET.\nHogs Market fa'rly active and 5c higher;\nlleht, H.K(3 . 5; ro igh packing, $3.(0 rt4.2o;\nheavy 1 ae ng aiiu sh pping, ,. 5 fl.tO.\nCattle Mar ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
