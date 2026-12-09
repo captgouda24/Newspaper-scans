@@ -34,18 +34,41 @@ permissions:
   contents: write
   actions: write
 
+# One queue per site: a run serves exactly one site (inputs.sites = tx | ok | adv | unl), so each host sees one client.
+# Scheduled runs and multi-site dispatches only fan out single-site runs (the schedule only when none is running).
+concurrency:
+  group: scrape-${{ (github.event_name == 'workflow_dispatch' && !contains(inputs.sites, ',')) && inputs.sites || format('fanout-{0}', github.run_id) }}
+  cancel-in-progress: false
+
 jobs:
+  fanout:
+    if: github.event_name == 'schedule' || contains(inputs.sites || 'tx,ok,adv,unl', ',')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GH_TOKEN: ${{ github.token }}
+      SITES: ${{ inputs.sites || 'tx,ok,adv,unl' }}
+    steps:
+      - run: |
+          if [ "${{ github.event_name }}" = schedule ]; then
+            n=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/scrape_portals.yml/runs?per_page=50" \
+                --jq "[.workflow_runs[] | select(.id != ${{ github.run_id }}) | select(.status==\"in_progress\" or .status==\"queued\" or .status==\"pending\" or .status==\"waiting\")] | length")
+            if [ "$n" != 0 ]; then echo "$n runs active: chains alive, nothing to do"; exit 0; fi
+            if [ "${{ vars.SCRAPE_PORTALS }}" = 0 ]; then echo "SCRAPE_PORTALS=0"; exit 0; fi
+          fi
+          for s in ${SITES//,/ }; do
+            gh api -X POST "repos/$GITHUB_REPOSITORY/actions/workflows/scrape_portals.yml/dispatches" \
+              -f ref=main -f "inputs[sites]=$s" -f "inputs[hours]=${{ inputs.hours || '5.3' }}" && echo "dispatched $s"
+            sleep 2
+          done
   scrape:
     strategy:
       fail-fast: false
       matrix:
         site: [tx, ok, adv, unl]
-    if: format('{0}', vars.SCRAPE_PORTALS) != '0'
+    if: format('{0}', vars.SCRAPE_PORTALS) != '0' && github.event_name == 'workflow_dispatch' && !contains(inputs.sites, ',')
     runs-on: ubuntu-latest
     timeout-minutes: 345
-    concurrency:
-      group: scrape-${{ matrix.site }}
-      cancel-in-progress: false
     env:
       HF_TOKEN: ${{ secrets.HF_TOKEN }}
       HF_HUB_DISABLE_PROGRESS_BARS: "1"
