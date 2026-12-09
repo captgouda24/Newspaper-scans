@@ -18,6 +18,20 @@ public repository gets about 20 of them at once.
   LoC paces image requests per client (the code keeps to 120 a minute); running this on several runners would
   multiply that across addresses, which we do not do. Readers fetch any page that is not staged themselves, so images
   lagging behind pre-locating costs little.
+- **Weekly fill (2026-12-09).** The images job also stages the focus states' weekly-fill issues
+  (`scope_order.py --weekly`, index layers 4 and 5; `notes/weekly_thickening.md`) as shards
+  `market_local/page_images/<batch>.fill4` / `.fill5` (`bulk_images.py --ranks 4|5 --issues <ids>`): only the fill
+  issues the queue will still hand out (unread, in open paper-decades), for batches with at least `LOC_PREP_FILL_MIN`
+  (10) of them. Shards are never rewritten, so fill issues of decades that open later are fetched live by readers.
+  All image steps (rank 0, fill 4, fill 5) go in claim order: by the median queue position of the shard's open
+  issues, which gives the focus states' monthly issues, then twice-a-month fill, then the other weeks, then the other
+  states' monthly issues. `staged_images.py` reads all four shard kinds and looks a batch up again every 30 minutes.
+  Cost of the ~61k open fill issues (1.06 market pages an issue measured on 17,600 fill issues in 30 focus batches;
+  4.5 MB a staged page, 5.6 MB a source jp2): about 65,000 pages, **about 290 GB more on Hugging Face** (page_images held
+  61 GB on 2026-12-09), about 65,000 jp2 requests to tile.loc.gov (~365 GB) plus up to one METS request an issue where
+  file names are not sequential, at the same pace rules. At the measured 1,400-1,600 pages an hour of the single images
+  job, about 43 hours (~2,600 runner minutes; free on a public repository) during which the other states' rank-0 images
+  wait.
 
 Both start every hour (cron `17 * * * *`) and on demand. Every shard (`loc-prep-prelocate-<I>`) and the images job
 (`loc-prep-images`) has its own concurrency group with `cancel-in-progress: false`: a shard's next run waits until its

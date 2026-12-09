@@ -3,8 +3,8 @@ thick data from the five focus states before anything national), on a small fake
 
   python3 scripts/tests/test_weekly_fill.py
 
-1. Without --weekly, scope_order.py writes the same index as the version on origin/main, and queue.py gives the same
-   candidates in the same order as origin/main's queue.py: nothing changes until --weekly is run.
+1. Without --weekly, scope_order.py writes the same index as the version before the weekly fill (OLD_REF), and queue.py
+   gives the same candidates in the same order as OLD_REF's queue.py: nothing changes until --weekly is run.
 2. With --weekly: one fill issue per focus paper-week with no monthly issue; layer 4 (nearest the 1st of the month)
    before layer 5; none outside the focus state.
 3. Claim order: a fill issue is held while its paper-decade is pending (source_candidates, screen_blocked); once the
@@ -20,8 +20,12 @@ os.environ["QUEUE_NO_LIMITS"] = "1"
 from test_screen_runs import make_wt, read, index_rows  # noqa: E402
 
 
+OLD_REF = os.environ.get("WEEKLY_OLD_REF", "d9ef941940^")   # main just before the weekly fill was merged (it was
+#                                                            origin/main while the change was on its branch)
+
+
 def git_show(path, dest):
-    dest.write_bytes(subprocess.run(["git", "-C", str(ROOT), "show", f"origin/main:{path}"], check=True,
+    dest.write_bytes(subprocess.run(["git", "-C", str(ROOT), "show", f"{OLD_REF}:{path}"], check=True,
                                     capture_output=True).stdout)
     return dest
 
@@ -70,7 +74,7 @@ def test_unchanged_without_weekly():
         new_idx = unzip(wt / src["index"])
         wt2 = make_wt(Path(t) / "b")
         scope(old_scope, wt2)
-        assert unzip(wt2 / src["index"]) == new_idx, "scope_order.py without --weekly must match origin/main"
+        assert unzip(wt2 / src["index"]) == new_idx, "scope_order.py without --weekly must match OLD_REF"
         rows = index_rows(wt)
         assert not any(r["layer"] in ("4", "5") for r in rows)
         qn, qo = load(wt, ROOT / "scripts/queue.py", "q_new_a"), load(wt, old_queue, "q_old_a")

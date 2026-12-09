@@ -1,16 +1,21 @@
-"""Stage the market pages of the local-market monthly sample as JPEGs on Hugging Face, one shard per LoC batch.
+"""Stage the market pages of the local-market monthly sample (and of the focus states' weekly fill) as JPEGs on Hugging
+Face, one shard per LoC batch and group.
 Resumable and unattended: run it for hours, days or weeks on any machine (laptop, cluster, GitHub Actions).
 
   python3 -I scripts/markets/bulk_images.py                         # every batch, rank-0 issues, until done
   python3 -I scripts/markets/bulk_images.py --hours 5.5              # stop cleanly before 5.5 hours (CI jobs)
   python3 -I scripts/markets/bulk_images.py --batches khi_douglas_ver01 --ranks 0 1 2
   python3 -I scripts/markets/bulk_images.py --max-batches 3 --workers 12
+  python3 -I scripts/markets/bulk_images.py --batches khi_douglas_ver01 --ranks 4 --issues open_ids.txt   # weekly fill
 
 What it does, per batch (batches with the most sample issues first):
  1. Picks the batch's sample issues from the market_local index (queue-state:tasks/sources/index_markets_local.tsv.gz,
     see data/MANIFEST.md). Rank 0 = the paper-month's sample issue (month_rank 0, or a paper-decade screen issue: the
     288,419-issue scope of month_sample.py). Ranks 1-2 = fall-backs (--ranks 0 1 2); a fall-back is taken only if the
-    month's earlier issues in this batch have no market page (--all-fallbacks takes them all).
+    month's earlier issues in this batch have no market page (--all-fallbacks takes them all). Ranks 4 and 5 = the
+    weekly-fill issues of index layer 4 (twice a month) and layer 5 (the other weeks), scripts/markets/scope_order.py
+    --weekly (focus states only); with --issues FILE (one issue id per line) only those fill issues are taken
+    (scripts/markets/loc_prep.py passes the ones the queue will still hand out: unread, in open paper-decades).
  2. Finds each issue's market page(s) in market_local/bulk_regions/<batch>.jsonl.gz on HF (pages with at least one
     candidate region; if an issue has none but has pages without OCR, those pages). If that file is missing it runs
     bulk_prelocate.process() first (downloads the batch's bulk OCR, uploads bulk_regions).
@@ -20,7 +25,9 @@ What it does, per batch (batches with the most sample issues first):
     size (--scale), quality 85 (--quality).
  4. Packs the JPEGs into market_local/page_images/<shard>.tar and writes market_local/page_images/<shard>.manifest.jsonl
     (also inside the tar as manifest.jsonl), in one HF commit; then deletes the local files.
-    <shard> is <batch> for rank 0 and <batch>.fallback for ranks 1-2. Manifest: one line per selected issue:
+    <shard> is <batch> for rank 0, <batch>.fallback for ranks 1-2, <batch>.fill4 / <batch>.fill5 for the weekly
+    fill (rank 4 / 5; a fall-back that scope_order moved to a fill layer can be in both its .fallback and its .fill
+    shard). staged_images.py reads all four. Manifest: one line per selected issue:
       {"issue", "rank", "lccn", "date", "edition", "n_pages", "note",
        "pages": [{"page_seq", "file", "width", "height", "bytes", "src_url", "src_bytes", "regions": [[x0,y0,x1,y1]...]}]}
     Box coordinates are fractions of the page, so they apply to the JPEG as they do to the jp2.
@@ -164,17 +171,30 @@ def load_index(path):
     return gzip.open(cache, "rt")
 
 
-def sample_by_batch(index, ranks):
-    """batch -> {issue id: row with 'rank'}; rank 0 = month_rank 0 or screen issue, 1-2 = fall-backs."""
-    out = collections.defaultdict(dict)
+FILL = {"4": 4, "5": 5}     # index column "layer" (scope_order.py --weekly) -> rank of the weekly-fill shards
+
+
+def read_index(index, ranks):
+    """(sample, fill): sample = batch -> {issue id: row with 'rank'} (rank 0 = month_rank 0 or screen issue, 1-2 =
+    fall-backs); fill = rank (4 or 5) -> batch -> {issue id: row with 'rank' 4/5} for the index's weekly-fill layers.
+    A row is in both when scope_order moved a fall-back to a fill layer (copies: each keeps its own rank)."""
+    sample, fill = collections.defaultdict(dict), {4: collections.defaultdict(dict), 5: collections.defaultdict(dict)}
     for r in csv.DictReader(load_index(index), delimiter="\t"):
+        tid = f"ML_{r['lccn']}_{r['dateed'][:8]}e{int(r['edition'])}"
+        fr = FILL.get(r.get("layer") or "")
+        if fr in ranks:
+            fill[fr][r["batch"]][tid] = dict(r, rank=fr)
         mr = r.get("month_rank", "")
         rank = 0 if (mr == "0" or r.get("screen") == "1") else (int(mr) if mr in ("1", "2") else None)
         if rank is None or rank not in ranks:
             continue
-        r["rank"] = rank
-        out[r["batch"]][f"ML_{r['lccn']}_{r['dateed'][:8]}e{int(r['edition'])}"] = r
-    return out
+        sample[r["batch"]][tid] = dict(r, rank=rank)
+    return sample, fill
+
+
+def sample_by_batch(index, ranks):
+    """batch -> {issue id: row with 'rank'}; rank 0 = month_rank 0 or screen issue, 1-2 = fall-backs."""
+    return read_index(index, ranks)[0]
 
 
 def hf_files(prefix):
@@ -213,7 +233,7 @@ def choose(issues, regions, all_fallbacks, no_ocr_pages, emit):
     picked, has_market = [], collections.defaultdict(bool)
     for tid, r in sorted(issues.items(), key=lambda kv: (kv[1]["rank"], kv[0])):
         key = (r["lccn"], r["dateed"][:6])
-        if r["rank"] > 0 and not all_fallbacks:
+        if r["rank"] in (1, 2) and not all_fallbacks:
             if has_market[key]:      # an earlier issue of the month in this batch has a market page
                 continue
         d = regions.get(tid)
@@ -491,8 +511,11 @@ def main():
     ap.add_argument("--hours", type=float, help="stop cleanly before this many hours (uploads partial work)")
     ap.add_argument("--reserve-min", type=float, default=20,
                     help="minutes kept in hand under --hours for the last pages, packing and upload (default 20)")
-    ap.add_argument("--ranks", nargs="*", type=int, default=[0], choices=[0, 1, 2],
-                    help="month ranks to include (default 0; all rank-0 shards are done before any fall-back shard)")
+    ap.add_argument("--ranks", nargs="*", type=int, default=[0], choices=[0, 1, 2, 4, 5],
+                    help="month ranks to include (default 0; all rank-0 shards are done before any fall-back shard); "
+                         "4 / 5: the weekly-fill layers 4 / 5 (shards <batch>.fill4 / .fill5, after the others)")
+    ap.add_argument("--issues", help="file with one issue id per line: the weekly-fill shards (ranks 4, 5) take only "
+                                     "these issues (loc_prep.py: the fill issues the queue will still hand out)")
     ap.add_argument("--all-fallbacks", action="store_true", help="take ranks 1-2 even where the month has a market page")
     ap.add_argument("--skip-no-ocr-pages", action="store_true",
                     help="do not download pages without OCR when an issue has no market region")
@@ -516,11 +539,14 @@ def main():
     signal.signal(signal.SIGTERM, on_signal)
     signal.signal(signal.SIGINT, on_signal)
 
-    want = sample_by_batch(a.index, {0, 1, 2})
+    want, fill = read_index(a.index, {0, 1, 2} | ({4, 5} & set(a.ranks)))
+    if a.issues:
+        keep = set(Path(a.issues).read_text().split())
+        fill = {k: {b: {t: r for t, r in v.items() if t in keep} for b, v in fb.items()} for k, fb in fill.items()}
     on_hf = hf_files(PREFIX)
     partial = None if a.no_partial_upload else {f for f in on_hf if f.startswith(PARTIAL)}
     n0 = collections.Counter({b: sum(1 for r in v.values() if r["rank"] == 0) for b, v in want.items()})
-    order = a.batches or sorted(want, key=lambda b: (-n0[b], b))
+    order = a.batches or sorted(set(want) | {b for fb in fill.values() for b in fb}, key=lambda b: (-n0[b], b))
     jobs = []
     for group, shard_of in ((0, lambda b: b), (1, lambda b: b + ".fallback")):
         if group == 0 and 0 not in a.ranks or group == 1 and not ({1, 2} & set(a.ranks)):
@@ -529,7 +555,14 @@ def main():
             emit = {0} if group == 0 else {1, 2} & set(a.ranks)
             n = sum(1 for r in want.get(b, {}).values() if r["rank"] in emit)
             if n and PREFIX + shard_of(b) + ".tar" not in on_hf:
-                jobs.append((b, shard_of(b), emit, n))
+                jobs.append((b, shard_of(b), emit, n, want[b]))
+    for fr in (4, 5):                       # weekly fill, after the monthly sample's shards
+        if fr not in a.ranks:
+            continue
+        for b in order:
+            issues = fill[fr].get(b) or {}
+            if issues and PREFIX + f"{b}.fill{fr}.tar" not in on_hf:
+                jobs.append((b, f"{b}.fill{fr}", {fr}, len(issues), issues))
     fails_f = WORK / "images_failed.json"      # shard -> runs that failed it; given up after --max-failures
     fails = json.loads(fails_f.read_text()) if fails_f.exists() else {}
     given_up = [j for j in jobs if fails.get(j[1], 0) >= a.max_failures]
@@ -538,13 +571,13 @@ def main():
         f"{sum(1 for f in on_hf if f.endswith('.tar') and not f.startswith(PARTIAL))} shards already on HF; "
         f"{len(given_up)} given up after {a.max_failures} failed runs (see {fails_f.name})")
     uploaded, left = 0, len(jobs)
-    for b, shard, emit, _ in jobs:
+    for b, shard, emit, _, issues in jobs:
         if STOP.is_set() or time.time() > deadline:
             break
         if a.max_batches and uploaded >= a.max_batches:
             break
         try:
-            res = do_shard(b, shard, want[b], emit, a, deadline, partial)
+            res = do_shard(b, shard, issues, emit, a, deadline, partial)
         except Exception as e:
             log(f"{shard}: error {type(e).__name__}: {e}; moving on")
             res = "failed"

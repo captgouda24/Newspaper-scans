@@ -122,8 +122,10 @@ states, plus Missouri at 23%, have more than 10% of their monthly sample read.
 
 ## Caveats
 
-- Staged page images (`bulk_images.py`) cover month_rank 0-2 only. Fill issues outside those ranks need their zooms
-  from loc.gov, so the feed and not the readers may set the pace (about 15 lookups a minute per machine for issues not
-  pre-located). Bulk regions (`bulk_prelocate.py`) cover every issue of a batch.
+- Staged page images: since 2026-12-09 the GitHub Actions images job (`loc_prep.py`) also stages the open fill issues
+  as `<batch>.fill4` / `.fill5` shards, in claim order after the focus states' monthly images
+  (`notes/loc_prep_actions.md`: about 290 GB on HF and ~43 hours of the images job for the ~61k issues). Until a shard
+  is up, and for fill issues of decades that open later, readers fetch zooms from loc.gov. Bulk regions
+  (`bulk_prelocate.py`) cover every issue of a batch, fill included.
 - `status.json` scope counts (`issues_total`, `expected_left`) do not yet count fill issues.
 - Era status in the five-state table is an approximation of `queue.py era_status` (see the script's docstring).

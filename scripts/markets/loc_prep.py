@@ -17,6 +17,15 @@ back by the paper-decade screen: scripts/queue.py _gated on a fresh queue-state 
  3. with images on (default; LOC_PREP_IMAGES=0 or --no-images turns it off): stages the batch's rank-0 market pages with
     bulk_images.py --batches <batch> (readers use them through staged_images.py / prefetch_zooms.py); skipped when
     market_local/page_images/<batch>.tar is already on HF.
+Weekly fill (scope_order.py --weekly, index layers 4 and 5 of the focus states; notes/weekly_thickening.md): the images
+step also stages the fill issues the queue will still hand out (unread, not held back by the screen, i.e. in open
+paper-decades), as shards <batch>.fill4 / <batch>.fill5 (bulk_images.py --ranks 4|5 --issues <ids>), for a batch with at
+least LOC_PREP_FILL_MIN (10) such issues. A shard is never rewritten, so fill issues whose decade opens later are not
+staged (readers fetch those from LoC). Image steps go in claim order: each shard (rank 0, fill 4, fill 5 of a batch)
+sorts by the median queue position of its open issues (index order, non-commercial papers last, deprioritised decades
+after everything), which puts the focus states' monthly issues first, then twice-a-month fill, then the other weeks,
+then the other states (rank-0 shards of batches with no open rank-0 issue last). Pre-locating keeps the most-open-tasks-first order (bulk_regions cover every issue of a batch,
+fill included).
 Modes (--mode, or LOC_PREP_MODE): both (default: the cloud chain), prelocate (step 1-2 only: the GitHub Actions
 matrix, many jobs at once; pre-locating is mostly CPU), images (step 3 only, for batches already pre-located on HF:
 one job at a time, since image staging is paced per client and must not be multiplied across addresses).
@@ -298,12 +307,39 @@ def hf_files():
 
 
 QWT = Path(os.environ.get("LOC_PREP_QUEUE_WT", str(ROOT.parent / "ns-prep-queue")))   # read-only queue-state checkout
+FILL_MIN = int(os.environ.get("LOC_PREP_FILL_MIN", "10"))   # open fill issues a batch needs for a .fill4/.fill5 shard
+FILL_GROUPS = ("4", "5")        # index layers of the weekly fill (scope_order.py --weekly) -> shards <batch>.fill4/.fill5
+LATER_POS = 10 ** 9             # queue position offset of deprioritised rows (screen_state "later": after all open work)
+
+
+def shard_name(batch, group):
+    """page_images shard of a batch's image group: "0" (monthly sample, rank 0) -> <batch>; "4"/"5" -> <batch>.fill4/5."""
+    return batch if group in ("0", None) else f"{batch}.fill{group}"
+
+
+def image_groups(positions, fill_ids, fill_min=None):
+    """{(batch, group): (sort key, [fill issue ids])} for the image steps, from positions {(batch, g): [queue position of
+    each open issue]} (g "0" rank 0, "4"/"5" weekly fill, "*" every open issue) and fill_ids {(batch, g): [ids]}.
+    Rank 0: every batch with open issues, keyed by its open rank-0 issues (a batch with none, whose rank-0 images no
+    reader needs any more, goes after everything); fill: batches with at least fill_min open fill issues of the layer.
+    Key: (median position, batch, group); smaller = handed out sooner."""
+    fill_min = FILL_MIN if fill_min is None else fill_min
+    med = lambda v: sorted(v)[len(v) // 2]
+    out = {}
+    for (b, g), v in positions.items():
+        if g == "*":
+            r0 = positions.get((b, "0"))
+            out[(b, "0")] = ((med(r0) if r0 else 2 * LATER_POS + med(v), b, "0"), [])
+        elif g in FILL_GROUPS and len(fill_ids.get((b, g), ())) >= fill_min:
+            out[(b, g)] = ((med(v), b, g), list(fill_ids[(b, g)]))
+    return out
 
 
 def plan():
-    """[(batch, open tasks, all issues)], most open tasks first, and {batch: {issue: row}}. Open = what the queue would
-    hand out now: not claimed or done and not held back by the paper-decade screen (scripts/queue.py _gated, run on a
-    fresh queue-state checkout), so batches are pre-located in the order readers can actually use them."""
+    """[(batch, open tasks, all issues)], most open tasks first, {batch: {issue: row}}, and the image groups
+    (image_groups). Open = what the queue would hand out now: not claimed or done and not held back by the paper-decade
+    screen (scripts/queue.py screen_state "gate", run on a fresh queue-state checkout), so batches are pre-located in the
+    order readers can actually use them."""
     for k in range(5):
         try:
             fetch("main", "queue-state")
@@ -320,17 +356,34 @@ def plan():
     spec = importlib.util.spec_from_file_location("ns_queue", ROOT / "scripts" / "queue.py")
     q = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(q)
+    return open_plan(q, QWT)
+
+
+def open_plan(q, wt):
+    """plan() on a loaded scripts/queue.py module q whose worktree is wt."""
     src = next(s for _, s in q.load_sources() if s.get("type") == "market_local")
     eras = q.era_status(src)
-    taken = {p.stem for d in ("claims", "done") for p in (QWT / d).glob("*.json")}
-    n_open, rows = {}, {}
-    for r in q._source_rows(src):
+    taken = {p.stem for d in ("claims", "done") for p in (wt / d).glob("*.json")}
+    n_open, rows, pos, fill = {}, {}, {}, {}
+    for i, r in enumerate(q.defer_noncommercial(q._source_rows(src))):     # the queue's order (source_candidates)
         tid = q._source_tid(r, 1, src)
-        rows.setdefault(r["batch"], {})[tid] = r
-        if tid not in taken and not q._gated(r, eras, tid, src):
-            n_open[r["batch"]] = n_open.get(r["batch"], 0) + 1
+        b = r["batch"]
+        rows.setdefault(b, {})[tid] = r
+        if tid in taken:
+            continue
+        st = q.screen_state(r, eras, tid, src)
+        if st == "gate":
+            continue
+        n_open[b] = n_open.get(b, 0) + 1
+        p = i + (LATER_POS if st == "later" else 0)
+        pos.setdefault((b, "*"), []).append(p)
+        if r.get("month_rank") == "0" or r.get("screen") == "1":
+            pos.setdefault((b, "0"), []).append(p)
+        elif r.get("layer") in FILL_GROUPS:
+            pos.setdefault((b, r["layer"]), []).append(p)
+            fill.setdefault((b, r["layer"]), []).append(tid)
     order = sorted(n_open, key=lambda b: -n_open[b])
-    return [(b, n_open[b], len(rows[b])) for b in order], rows
+    return [(b, n_open[b], len(rows[b])) for b in order], rows, image_groups(pos, fill)
 
 
 def iiif_busy():
@@ -492,9 +545,10 @@ def main():
         return False
 
     n_done, probed = 0, False
+    tried = set()          # image shards this run already ran bulk_images for: not again (e.g. it found nothing to do)
     while True:
         phase("planning")
-        order, rows = plan()
+        order, rows, groups = plan()
         if a.batches:
             n_of = {b: (n, m) for b, n, m in order}
             order = [(b, *n_of.get(b, (0, len(rows.get(b, {}))))) for b in a.batches if b in rows]
@@ -509,22 +563,35 @@ def main():
         def needs_pre(b):
             return do_pre and b not in pre and b not in main_has and fails.get(b, 0) < 3 and not held(claims, "prelocate", b)
 
-        def needs_img(b):      # bulk_images reads bulk_regions from HF (it would pre-locate itself otherwise)
-            return do_img and b not in img and (b in pre or a.mode == "both") and not held(claims, "images", b)
-        todo = shard_order([t for t in order if needs_pre(t[0]) or needs_img(t[0])], shard)
+        def needs_img(b, g="0"):   # bulk_images reads bulk_regions from HF (rank 0 would pre-locate itself otherwise)
+            s = shard_name(b, g)
+            return (do_img and s not in img and s not in tried and (b in pre or (a.mode == "both" and g == "0"))
+                    and not held(claims, "images", s))
+        n_of = {b: (n, m) for b, n, m in order}
+        img_items = [(b, g, len(ids) if g != "0" else n_of[b][0], n_of[b][1])          # claim order (image_groups)
+                     for (b, g), (_, ids) in sorted(groups.items(), key=lambda kv: kv[1][0]) if b in n_of]
+        if a.mode == "images":         # every image step, in claim order
+            todo = [t for t in img_items if needs_img(t[0], t[1])]
+        else:                          # whole batches (pre-locate, then rank-0 images); then (both) the fill shards
+            todo = shard_order([(b, None, n, m) for b, n, m in order if needs_pre(b) or needs_img(b)], shard)
+            todo += [t for t in img_items if t[1] != "0" and needs_img(t[0], t[1])]
         n_pre = sum(1 for b, _, _ in order if b not in pre and b not in main_has)
         n_img = sum(1 for b, _, _ in order if b in pre and b not in img)
+        n_fill = sum(1 for b, g, _, _ in img_items if g != "0" and b in pre and shard_name(b, g) not in img)
+        nxt = ", ".join(f"{shard_name(b, g)} ({n})" for b, g, n, _ in todo[:8])
         n_held = sum(1 for b, _, _ in order if any(held(claims, k, b) for k in KINDS))
         log(f"plan: {len(order)} batches with open tasks; {n_pre} not pre-located "
             f"({sum(t[1] for t in order if t[0] not in pre and t[0] not in main_has):,} open tasks), {n_img} pre-located "
-            f"without images; mode {a.mode} (images {'on' if do_img else 'off'}); "
+            f"without images, {n_fill} weekly-fill image shards to stage; mode {a.mode} (images {'on' if do_img else 'off'}); "
             f"{sum(len(v) for v in claims.values())} claims on {CLAIMS_BRANCH}, {n_held} of these batches held elsewhere "
-            f"or given up; {len(todo)} to do here; next: {', '.join(f'{t[0]} ({t[1]})' for t in todo[:8])}")
+            f"or given up; {len(todo)} to do here; next: {nxt}")
         if a.status:            # work left, whatever --mode says, that no live claim holds and was not given up
             st = {"batches_open": len(order), "not_prelocated": n_pre, "prelocated_without_images": n_img,
                   "prelocate": sum(1 for b, _, _ in order if b not in pre and b not in main_has
                                    and not held(claims, "prelocate", b)),
-                  "images": sum(1 for b, _, _ in order if b in pre and b not in img and not held(claims, "images", b)),
+                  "images": sum(1 for b, g, _, _ in img_items if b in pre and shard_name(b, g) not in img
+                                and not held(claims, "images", shard_name(b, g))),
+                  "fill_images": n_fill,
                   "held": n_held, "block_left_s": round(block_left(block)), "block": block}
             Path(a.status).write_text(json.dumps(st) + "\n")
             log(f"status: {json.dumps(st)}")
@@ -555,13 +622,17 @@ def main():
                 log("LoC UNREACHABLE on the first request; exiting 0 (nothing was claimed).")
                 return 0
         if a.dry_run:
-            for b, n_open, n_all in todo[:20]:
+            for b, g, n_open, n_all in todo[:20]:
+                if g not in (None, "0"):
+                    log(f"dry run: would stage weekly-fill shard {shard_name(b, g)}: {n_open} open fill issues "
+                        f"(batch: {n_all} issues); claims {claims['images'].get(shard_name(b, g))}")
+                    continue
                 log(f"dry run: would do {b}: {n_open} open of {n_all} issues; pre-locate "
                     f"{'yes' if needs_pre(b) else 'skip (on HF)' if b in pre else 'skip (on main)' if b in main_has else 'skip'}; "
                     f"images {'yes' if needs_img(b) else 'skip'}; "
                     f"claims {[claims[k].get(b) for k in (*KINDS, 'legacy') if claims[k].get(b)]}")
-            b = todo[0][0]
-            kind = "prelocate" if needs_pre(b) else "images"
+            b = shard_name(todo[0][0], todo[0][1])
+            kind = "prelocate" if todo[0][1] is None and needs_pre(b) else "images"
             ok = claim(kind, b)
             log(f"dry run: claim {kind} {b}: {'won' if ok else 'not won'}; second claim by the same owner: "
                 f"{'won (renewed)' if ok and claim(kind, b) else 'n/a'}")
@@ -601,18 +672,26 @@ def main():
             log(f"{b}: pre-located {n_all} issues ({n_open} open tasks) in {dt:.0f} s")
             return "done", note
 
-        def run_images(b, n_open, n_all):
+        def run_images(s, b, g, n_open, n_all):
+            """Stage shard s (batch b, group g: "0" rank 0, "4"/"5" the weekly fill issues still open)."""
             t0 = time.time()
             cmd = [sys.executable, "-I", str(ROOT / "scripts/markets/bulk_images.py"), "--batches", b,
-                   "--ranks", "0", "--workers", "4", "--index", str(INDEX)]
+                   "--ranks", g, "--workers", "4", "--index", str(INDEX)]
+            if g != "0":
+                ids = W / f"issues_{s}.txt"
+                ids.write_text("\n".join(groups[(b, g)][1]) + "\n")
+                cmd += ["--issues", str(ids)]
             if a.max_minutes:
                 cmd += ["--hours", f"{max(0.2, (left_min() - 3) / 60):.2f}", "--reserve-min", "10"]
             r = subprocess.run(cmd, cwd=ROOT, env=dict(os.environ, LOC_BLOCK_EXIT="1") if one_shot else None)
+            if g != "0":
+                (W / f"issues_{s}.txt").unlink(missing_ok=True)
             if r.returncode == 0:
-                shutil.rmtree(bulk_prelocate.WORK / "images" / b, ignore_errors=True)
-            img.add(b)
-            step_log("images", b, n_all, n_open, round(time.time() - t0), r.returncode)
-            log(f"{b}: images step ended (exit {r.returncode}) in {time.time() - t0:.0f} s")
+                shutil.rmtree(bulk_prelocate.WORK / "images" / s, ignore_errors=True)
+            img.add(s)
+            tried.add(s)
+            step_log("images", s, n_all, n_open, round(time.time() - t0), r.returncode)
+            log(f"{s}: images step ended (exit {r.returncode}) in {time.time() - t0:.0f} s")
             if r.returncode == 75:
                 raise bulk_prelocate.LocBlocked("bulk_images: repeated 429/CAPTCHA from LoC")
             return ("done", "") if r.returncode == 0 else ("failed", f"images exit {r.returncode}")
@@ -647,7 +726,7 @@ def main():
                 release(kind, b, status, note)
 
         t_plan = time.time()
-        for b, n_open, n_all in todo:
+        for b, g, n_open, n_all in todo:
             if time.time() - t_plan > a.replan_min * 60:
                 break
             if left_min() < a.reserve_min:
@@ -670,15 +749,16 @@ def main():
                 break
             did = None
             try:
-                if needs_pre(b):
+                if g is None and needs_pre(b):
                     did = step("prelocate", b, run_prelocate, n_open, n_all)
                     if did == "failed":
                         time.sleep(120)
                         continue
-                if needs_img(b) and b in pre:     # pre-located on HF (now, or by the step above)
+                g = g or "0"
+                if needs_img(b, g) and b in pre:     # pre-located on HF (now, or by the step above)
                     if did and blocked():
                         break
-                    did = step("images", b, run_images, n_open, n_all) or did
+                    did = step("images", shard_name(b, g), run_images, b, g, n_open, n_all) or did
             except bulk_prelocate.LocBlocked as e:
                 block_set(f"{e} ({OWNER}, {b})")
                 if back_off(BLOCK_MIN * 60, str(e)):

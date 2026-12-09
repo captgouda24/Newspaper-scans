@@ -1,14 +1,16 @@
 """Market page images staged on Hugging Face (scripts/markets/bulk_images.py), used instead of live LoC requests.
 
-bulk_images.py writes market_local/page_images/<shard>.tar + <shard>.manifest.jsonl, one shard per LoC batch (<batch>,
-and <batch>.fallback for fall-back issues): the issue's market pages as JPEGs at 75% of full linear size (SCALE).
+bulk_images.py writes market_local/page_images/<shard>.tar + <shard>.manifest.jsonl, one shard per LoC batch and group
+(<batch>; <batch>.fallback for fall-back issues; <batch>.fill4 / <batch>.fill5 for the focus states' weekly fill,
+scope_order.py --weekly layers 4 / 5): the issue's market pages as JPEGs at 75% of full linear size (SCALE).
 
   page_image(page) -> PIL image of the staged page (a params page: lccn, pub_date, edition, page_seq, batch), or None
 
 None whenever the page is not staged (only market pages are), the shard is not (yet) on this machine, or Hugging Face
-cannot be reached: the caller then fetches the page from LoC as before. The manifests (small) are looked up once per
-batch, waited for at most TIMEOUT seconds (Hugging Face downloads need host us.aws.cdn.hf.co, which some machines block;
-pattern of feeder.py _bulk_download); a batch with no manifest is looked up again after RETRY. The tar (0.1-2.5 GB) then
+cannot be reached: the caller then fetches the page from LoC as before. The manifests (small) are looked up per batch,
+waited for at most TIMEOUT seconds (Hugging Face downloads need host us.aws.cdn.hf.co, which some machines block;
+pattern of feeder.py _bulk_download), and looked up again after RETRY (shards keep being added; a failed lookup keeps
+what was found before). The tar (0.1-2.5 GB) then
 downloads in a background thread into the Hugging Face cache; until it is complete pages come from LoC. Pages are read
 straight out of the tar (an index of member offsets per shard), nothing is extracted. MARKET_STAGED_IMAGES=0 turns it off.
 """
@@ -18,6 +20,7 @@ REPO = "captgouda24/newspaper-ads-data"
 PREFIX = "market_local/page_images/"
 SCALE = 0.75            # bulk_images.py --scale: staged JPEG size / LoC full size
 TIMEOUT = float(os.environ.get("MARKET_STAGED_TIMEOUT", "20"))     # seconds to wait for a batch's manifests
+SHARDS = ("", ".fallback", ".fill4", ".fill5")   # a batch's shard names: <batch><suffix> (bulk_images.py)
 RETRY = 1800            # seconds before a batch with no manifest is looked up again (bulk_images.py keeps adding shards)
 ON = os.environ.get("MARKET_STAGED_IMAGES", "1") != "0"
 _LOCK = threading.Lock()
@@ -37,7 +40,7 @@ def _manifests(batch):
 
     def get():
         pages = {}
-        for shard in (batch, batch + ".fallback"):
+        for shard in (batch + sfx for sfx in SHARDS):
             try:
                 f = _dl(shard + ".manifest.jsonl")
             except Exception:
@@ -75,8 +78,8 @@ def page_image(page):
         lock = _LOCKS.setdefault(batch, threading.Lock())
     with lock:
         at, pages = _BATCH.get(batch, (0, None))
-        if pages is None and time.time() - at > RETRY:
-            pages = _manifests(batch)
+        if time.time() - at > RETRY:    # looked up again even when found: a batch's fill shards come later
+            pages = _manifests(batch) or pages
             _BATCH[batch] = (time.time(), pages)
         hit = (pages or {}).get((page["lccn"], page["pub_date"], int(page.get("edition") or 1), int(page["page_seq"])))
         if not hit:
