@@ -1,0 +1,118 @@
+{
+ "issue": "ML_sn85038229_18741204e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3270,
+   "ocr_real_words": 0.921,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.922,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775794:1874120401:0312"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6743,
+   "ocr_real_words": 0.885,
+   "ocr_clean": 0.945,
+   "ocr_digits": 0.085,
+   "ocr_q": 0.854,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775794:1874120401:0313"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 2853,
+   "ocr_real_words": 0.92,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.934,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775794:1874120401:0314"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3104,
+   "ocr_real_words": 0.875,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.056,
+   "ocr_q": 0.881,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775794:1874120401:0315"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038229_18741204_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.146,
+    0.693,
+    0.263,
+    0.838
+   ],
+   "ocr_hint": "Chicago. At the latest prices paid\nfor honest and economical construc\ntion this work could be done for $25,\n000,000. The united capital of the\ntwo roads amounts",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85038229_18741204_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.147,
+    0.333,
+    0.256,
+    0.421
+   ],
+   "ocr_hint": "wood great-wood sells at (2 per cord, flour $1 70 per bar barrel, -\nrel, barrel, wheat 60c, corn 75c, oats 60c, potatoes 60c,",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn85038229_18741204_e1_s03",
+    "box": [
+     0.848,
+     0.304,
+     0.979,
+     0.401
+    ],
+    "ocr_hint": "MARKETS.\nNew York, Dec. 2, '74.",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}
