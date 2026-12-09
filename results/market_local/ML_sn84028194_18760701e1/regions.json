@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn84028194_18760701e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12910,
+   "ocr_real_words": 0.935,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.949,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:0029602899A:1876070101:0430"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9726,
+   "ocr_real_words": 0.907,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.907,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:0029602899A:1876070101:0431"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 10352,
+   "ocr_real_words": 0.882,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.065,
+   "ocr_q": 0.872,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:0029602899A:1876070101:0432"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 13128,
+   "ocr_real_words": 0.938,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.947,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:0029602899A:1876070101:0433"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028194_18760701_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.647,
+    0.026,
+    0.86,
+    0.199
+   ],
+   "ocr_hint": "XX spring Wheat Flour do 6 uo\nXX Bed Winter 6 so\nXXI Amber. . . . 7 00\nXXX Pastry Flour 7 60\nXXXX White Wheat... , . 8 00\nRve 8 00\nGraham Flour ner 1,1,1 8 00\nC",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn84028194_18760701_e1_s04",
+    "box": [
+     0.851,
+     0.603,
+     0.965,
+     0.794
+    ],
+    "ocr_hint": "THE MARKETS.\nNEW YORK, June i. 1878.\nFLOTJR Extra Ohio $4 75 f700\nWHEAT No. 1 Spring ,1 a 1 SO\nNo. 8 Milwaukee.. 1 17 1\nCORN Western Mixed 60 & 61\nOATS Mixed We",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}
