@@ -1,0 +1,160 @@
+{
+ "issue": "ML_sn87058308_18970506e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10015,
+   "ocr_real_words": 0.924,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.932,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_kyogre_ver01:data:sn87058308:00279529078:1897050601:0272"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10264,
+   "ocr_real_words": 0.637,
+   "ocr_clean": 0.885,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.576,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_kyogre_ver01:data:sn87058308:00279529078:1897050601:0273"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 11390,
+   "ocr_real_words": 0.907,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.913,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_kyogre_ver01:data:sn87058308:00279529078:1897050601:0274"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9979,
+   "ocr_real_words": 0.928,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.936,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_kyogre_ver01:data:sn87058308:00279529078:1897050601:0275"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 11146,
+   "ocr_real_words": 0.904,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.903,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_kyogre_ver01:data:sn87058308:00279529078:1897050601:0276"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9923,
+   "ocr_real_words": 0.912,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.915,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_kyogre_ver01:data:sn87058308:00279529078:1897050601:0277"
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9449,
+   "ocr_real_words": 0.918,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.921,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_kyogre_ver01:data:sn87058308:00279529078:1897050601:0278"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87058308_18970506_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.583,
+    0.288,
+    0.686,
+    0.39
+   ],
+   "ocr_hint": "IV4 cents; rice flour, one-fourth Instead of\none-half cent per pound.\nBeans are reduced from 50 to 40 cents per\nbushel; hay from four dollars to s\u00a3.6o per\nton; ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87058308_18970506_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.776,
+    0.29,
+    0.955,
+    0.415
+   ],
+   "ocr_hint": "PRODUCE SHIPPERS^\u2019\nYOU WANT TO MAKE HONEY >\nOo business with a reliable Firm:\nJ. A. M\u00b0CUTCHEON & CO.\n223 South Water Street, CHICAGO, ILLINIOS.",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

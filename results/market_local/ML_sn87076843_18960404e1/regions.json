@@ -1,0 +1,116 @@
+{
+ "issue": "ML_sn87076843_18960404e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282784:1896040401:0907"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282784:1896040401:0908"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282784:1896040401:0909"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282784:1896040401:0910"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282784:1896040401:0911"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282784:1896040401:0912"
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 4,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282784:1896040401:0913"
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282784:1896040401:0914"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18960404_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.035,
+    0.738,
+    0.203,
+    0.87
+   ],
+   "ocr_hint": "Prices Orchestra, 81, 7ou; balcony,\n75o, 60c. Mutiueo Orchestra, 76c;\nbalcony. 60c; gallery. 25\nrGKUVHUUIKI l'UICEM 'AII ro\nWheat nod 0t\nWheat White , Mr\nCom Ye",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076843_18960404_e1_s06",
+   "page_seq": 6,
+   "box": [
+    0.646,
+    0.224,
+    0.808,
+    0.325
+   ],
+   "ocr_hint": "range cattle shipments, nbout$2,500,000\nfor wool and sheep shipped east, about\n$1,000,000 for coal mined, and then esti estimate -",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076843_18960404_e1_s07",
+   "page_seq": 7,
+   "box": [
+    0.332,
+    0.657,
+    0.496,
+    0.973
+   ],
+   "ocr_hint": "THE MARKETS.\nFLOUR. S2 70 65\nWHEAT No. 2 red 70 'Oil\nl No. 1 nurd. 747,1(5 75\nCOIJN No. 2 37HO 37?\nOATS No. 2 -ZiHdh 25 CHEESE State lirtfo 0 T& lu'f\nEGGS Stato",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

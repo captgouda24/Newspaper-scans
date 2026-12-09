@@ -1,0 +1,80 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn95073194_18950403e1",
+ "pages_checked": [
+  2
+ ],
+ "reports": [
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.74,
+    0.63,
+    0.87,
+    0.76
+   ],
+   "distant": false,
+   "heading": "COLUMBUS MARKETS.",
+   "market_place": "Columbus",
+   "date_text": null,
+   "source_text": null,
+   "note": "Overview resolution too low to read prices",
+   "rows": [
+    {
+     "section": "GRAIN, ETC.",
+     "commodity_text": "Wheat",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": "GRAIN, ETC.",
+     "commodity_text": "Shelled corn",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": "GRAIN, ETC.",
+     "commodity_text": "Oats",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": "GRAIN, ETC.",
+     "commodity_text": "Flour in 50 lb. sacks",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Columbus",
+    "state": "NE",
+    "lat": 41.430265,
+    "lon": -97.359439,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   2
+  ],
+  "source": "bulk OCR"
+ },
+ "notes": "The Columbus Markets table is on page 2, right column, with grain and livestock sections. The overview is too low-resolution to read the prices, so they are marked illegible. Only the commodity names I could make out are listed, and the livestock rows are omitted."
+}
