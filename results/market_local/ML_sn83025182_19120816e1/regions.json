@@ -1,0 +1,157 @@
+{
+ "issue": "ML_sn83025182_19120816e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4406,
+   "ocr_real_words": 0.922,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.919,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4290,
+   "ocr_real_words": 0.931,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.059,
+   "ocr_q": 0.922,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4316,
+   "ocr_real_words": 0.924,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.921,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4835,
+   "ocr_real_words": 0.917,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.914,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3655,
+   "ocr_real_words": 0.932,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.93,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3604,
+   "ocr_real_words": 0.908,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.094,
+   "ocr_q": 0.899,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 4074,
+   "ocr_real_words": 0.928,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.086,
+   "ocr_q": 0.909,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2076,
+   "ocr_real_words": 0.929,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.927,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83025182_19120816_e1_s07",
+   "page_seq": 7,
+   "box": [
+    0.687,
+    0.434,
+    0.837,
+    0.66
+   ],
+   "ocr_hint": "butchers, $7.70@8,70 good heavy,\n$7.80@8.55 rough, ?7.56@7.80 light,\n$8.10@8.72% pigs, $6.00@8.25.\nand weak. Beeves, $5.76@10.40 cows\nand hiefers, $2.ft5@8.1B s",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 7,
+    "page_id": "sn83025182_19120816_e1_s07",
+    "box": [
+     0.555,
+     0.776,
+     0.943,
+     0.996
+    ],
+    "ocr_hint": "EAST ST. LOUIS, Aug. 16.\u2014Cattle\nreceipts 3,000 market steady. Texas\nreceipts 1,500 native beef steers,\n$5.50@10.15 Toxas steers, $4.75\u00ae\n8.00 cows and haifers, $",
+    "distant_cities": [
+     "st louis"
+    ]
+   }
+  ]
+ }
+}
