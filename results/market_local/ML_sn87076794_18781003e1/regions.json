@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn87076794_18781003e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 13290,
+   "ocr_real_words": 0.763,
+   "ocr_clean": 0.935,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.728,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775149:1878100301:0538"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 9614,
+   "ocr_real_words": 0.803,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.782,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775149:1878100301:0539"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11448,
+   "ocr_real_words": 0.848,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.849,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775149:1878100301:0540"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8506,
+   "ocr_real_words": 0.836,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.828,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775149:1878100301:0541"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076794_18781003_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.496,
+    0.368,
+    0.611,
+    0.498
+   ],
+   "ocr_hint": "TIFFIN MARKETS.\nOCBHrCTED WIIILT BY BTJ8IBSSS BW.\nGRAIN\nWheat-Old choice.\n- -New \"\n\" No a m\n\" No S\n\" No grade\nHATS..\nCo mi Knelled.-\nEars-\nClover Mbrd 4 00\nKlax",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn87076794_18781003_e1_s02",
+    "box": [
+     0.494,
+     0.52,
+     0.611,
+     0.644
+    ],
+    "ocr_hint": "LIVE STOCK MARKETS.\nNbw York, Sept. SOL Beeves Receipts\nhave been 5,)U0 head, making 1X800\nto-day\nhead for the last 7 days, against 3,900 bead\nfor\ntbe same time",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}
