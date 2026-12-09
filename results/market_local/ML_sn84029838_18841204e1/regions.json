@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn84029838_18841204e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4600,
+   "ocr_real_words": 0.91,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.907,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_cessna_ver01:data:sn84029838:00237283090:1884120401:0471"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 6628,
+   "ocr_real_words": 0.905,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.09,
+   "ocr_q": 0.891,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_cessna_ver01:data:sn84029838:00237283090:1884120401:0472"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7777,
+   "ocr_real_words": 0.83,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.808,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_cessna_ver01:data:sn84029838:00237283090:1884120401:0473"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5178,
+   "ocr_real_words": 0.911,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.908,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_cessna_ver01:data:sn84029838:00237283090:1884120401:0474"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84029838_18841204_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.426,
+    0.636,
+    0.566,
+    0.875
+   ],
+   "ocr_hint": "Quotations Prairie i hickens, 3 to, teal ducks.\n75tl 00 mallard, 1 25; plovers, EOc; dressed\nwild ducts, il0c.\nPOULTRY Dressed, overstocked and weak.\nQuotations",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84029838_18841204_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.427,
+    0.286,
+    0.567,
+    0.508
+   ],
+   "ocr_hint": "SHEEP Receipt. 2t!9 The carket was quiet\nFair to good muttons, 2 753 40.\nNo. Av. Price\n10 native butchers' steers- .1073 4 60\n10 native feeding steers.. 9 2 4 6",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

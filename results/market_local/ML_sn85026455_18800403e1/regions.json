@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85026455_18800403e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3633,
+   "ocr_real_words": 0.92,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.054,
+   "ocr_q": 0.919,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_alpena_ver01:data:sn85026455:0020219803A:1880040301:0315"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6082,
+   "ocr_real_words": 0.941,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.949,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_alpena_ver01:data:sn85026455:0020219803A:1880040301:0316"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3932,
+   "ocr_real_words": 0.946,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.956,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_alpena_ver01:data:sn85026455:0020219803A:1880040301:0317"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7432,
+   "ocr_real_words": 0.934,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.938,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_alpena_ver01:data:sn85026455:0020219803A:1880040301:0318"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026455_18800403_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.17,
+    0.46,
+    0.337,
+    0.586
+   ],
+   "ocr_hint": "Farm Produce\nynK'Buildingsofankinds Che-ynK'Buildingsofankinds furnished\nThis firm has in transit a large and extensive\nstock, and will be prepared to show thei",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026455_18800403_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.337,
+    0.512,
+    0.466,
+    0.683
+   ],
+   "ocr_hint": "Soft \" .$4 75 to 5\nSlab wood.................. ...... ...... - 50c\n4 Foot hard wood................... - $2 50\n\" soft .\" 1\nStove lenarth hard wood 1 50\nAlden ap",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

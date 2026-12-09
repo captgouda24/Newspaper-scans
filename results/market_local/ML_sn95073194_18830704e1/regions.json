@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn95073194_18830704e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2550,
+   "ocr_real_words": 0.927,
+   "ocr_clean": 0.995,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.942,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539240:1883070401:0318"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3493,
+   "ocr_real_words": 0.939,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.948,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539240:1883070401:0319"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4001,
+   "ocr_real_words": 0.957,
+   "ocr_clean": 0.997,
+   "ocr_digits": 0.002,
+   "ocr_q": 0.975,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539240:1883070401:0320"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1578,
+   "ocr_real_words": 0.908,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.916,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539240:1883070401:0321"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn95073194_18830704_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.497,
+    0.685,
+    0.624,
+    0.866
+   ],
+   "ocr_hint": "Our quotations of the markets are on on-tainedTuesday -\nand reliable at the time.\nWheat : . 72\nCorn, 28\nOats new, 28\nFlour :$fi084 50\nButter, 1012M\nEgg i2Kir\nPo",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn95073194_18830704_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.818,
+    0.321,
+    0.946,
+    0.443
+   ],
+   "ocr_hint": "years old, 3 milch cows, fresh, 1 steer,\nyearling, 3 calve, 2 pig9, 1 Keystone\ncorn planter, new this spring\", 1 walk walking -\ning walking cultivator, new, I r",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn95073194_18830704_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.819,
+    0.536,
+    0.947,
+    0.658
+   ],
+   "ocr_hint": "erty property : 35 milch cows. 4 fat cows, 13\nI wo ear old steers. 21 yearlings 14\nof them steers, 33 fine calves suitable\nfor veal, 1 thoroughbred Durham bull,",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

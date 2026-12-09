@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn83025167_18870303e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 9029,
+   "ocr_real_words": 0.923,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.927,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn83025167:00279528414:1887030301:0493"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6680,
+   "ocr_real_words": 0.842,
+   "ocr_clean": 0.94,
+   "ocr_digits": 0.124,
+   "ocr_q": 0.808,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn83025167:00279528414:1887030301:0494"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4898,
+   "ocr_real_words": 0.828,
+   "ocr_clean": 0.932,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.788,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn83025167:00279528414:1887030301:0495"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6890,
+   "ocr_real_words": 0.881,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.868,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn83025167:00279528414:1887030301:0496"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83025167_18870303_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.367,
+    0.703,
+    0.596,
+    0.846
+   ],
+   "ocr_hint": "the construction of a drawbridge over the Wheat. No. 2 Northern....\nRed River of tbe North between Minnesota Corn, No. 2\nand Dakota.\nthe longest in that trade t",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83025167_18870303_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.478,
+    0.872,
+    0.602,
+    0.986
+   ],
+   "ocr_hint": "GRAIN\u2014\nWheat, cash 72\u00ae\u00a3f\u00ae 75'\nCorn* cash 8.i\u00b04 .$ 35\nOats, cash 33 (tg 23j\nFlax Seed.cash 1 00 (S$ 1 05^\nMESS PORK 10 05 oiM 10\nLIVE STOCK\u2014\nCattle IS 15 3 50\nHo",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83025167_18870303_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.266,
+    0.738,
+    0.483,
+    0.884
+   ],
+   "ocr_hint": "markets as two to cue.\nif cultivators could be made to under understand -\nstand understand that, if they would fertilize with He Was Caught Napping.\nthe phospha",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

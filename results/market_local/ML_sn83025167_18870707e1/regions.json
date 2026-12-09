@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn83025167_18870707e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 9042,
+   "ocr_real_words": 0.933,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.936,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn83025167:00279528414:1887070701:0566"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7162,
+   "ocr_real_words": 0.88,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.866,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn83025167:00279528414:1887070701:0567"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4710,
+   "ocr_real_words": 0.847,
+   "ocr_clean": 0.946,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.818,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn83025167:00279528414:1887070701:0568"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6625,
+   "ocr_real_words": 0.89,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.88,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn83025167:00279528414:1887070701:0569"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83025167_18870707_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.37,
+    0.693,
+    0.617,
+    0.893
+   ],
+   "ocr_hint": "at Durand, Pepin Co., June 30, there were THE MARKET*.\n2,000 visitors at Camp Logan. City Attorney Ht. Paul July 2,\nJohn Frazer made tbe address of welcome tlKA",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83025167_18870707_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.064,
+    0.251,
+    0.189,
+    0.481
+   ],
+   "ocr_hint": "CRESCO MARKET.\nfO*IAY9 QUOTATIOXft.\nWheat No. 2, 60c. Wheat No. t, 57.\nBarley, 45c to 40c.\nOats, to 25c.\nCorn, 35c.\nHay. tame, $ 7 00 Wild $5.00\nTimothy seed, $",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

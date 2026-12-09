@@ -1,0 +1,148 @@
+{
+ "issue": "ML_sn85034457_18710302e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4359,
+   "ocr_real_words": 0.48,
+   "ocr_clean": 0.872,
+   "ocr_digits": 0.061,
+   "ocr_q": 0.427,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn85034457:00280774820:1871030201:0201"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7063,
+   "ocr_real_words": 0.703,
+   "ocr_clean": 0.937,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.673,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn85034457:00280774820:1871030201:0202"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 6084,
+   "ocr_real_words": 0.81,
+   "ocr_clean": 0.942,
+   "ocr_digits": 0.055,
+   "ocr_q": 0.779,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn85034457:00280774820:1871030201:0203"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 10389,
+   "ocr_real_words": 0.903,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.905,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn85034457:00280774820:1871030201:0204"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85034457_18710302_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.022,
+    0.746,
+    0.167,
+    0.954
+   ],
+   "ocr_hint": "EATON MARKET.\nBeef pr 100 lbs. s)6 0'l 1 15,00\nForte rr 6,75\nVenison pr lb i5\nFlour pr obi. f6,00\nCorn Meal pr lb, 2\nButter pr'lb. 20\nLard pr lb. 10 Corn pr bas",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85034457_18710302_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.594,
+    0.066,
+    0.724,
+    0.194
+   ],
+   "ocr_hint": "Country Produce.\nIn conneetioi' with tfieir .- t i nf tiro\neerie they keepn i lioice lot of\nOld Rye and Bop.r'oo:i\nI\nat Lowest ltate-1 One d r Silh\nEax'e Hotel.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85034457_18710302_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.707,
+    0.527,
+    0.835,
+    0.695
+   ],
+   "ocr_hint": "COUNTRY PRODUCE,\nof\nall kinds such as,\nBacon,\nButter,\nbought at the highest market price, for\nGroceries or Cash.\nThey flatter themselves by atlention\nbusiness, ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85034457_18710302_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.378,
+    0.78,
+    0.505,
+    0.878
+   ],
+   "ocr_hint": "13,440 pounds of rice or barley, 70 oxen\nor 13,440 pounds of bacon, 2,016 pounds\nof salt, 3,360 pounds of coffee, 1,344\npounds of oats, 336 pounds of hay, 3,500",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85034457_18710302_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.489,
+    0,
+    0.624,
+    0.317
+   ],
+   "ocr_hint": "Prime 5.75 a 6.00\nFair Grades 5.00 a 6.00\nStock Cattle Cnmm 4.50 i 4.75\nInferior 2.75 a 3.54\nHogs Live 7.20 a 7.40\nSiiKKP--Livo Good to Choice 3.50 a 4.50\nButte",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

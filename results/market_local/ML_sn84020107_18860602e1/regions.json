@@ -1,0 +1,88 @@
+{
+ "issue": "ML_sn84020107_18860602e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_crane_ver01:data:sn84020107:00517013997:1886060201:0316"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_crane_ver01:data:sn84020107:00517013997:1886060201:0317"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_crane_ver01:data:sn84020107:00517013997:1886060201:0318"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_crane_ver01:data:sn84020107:00517013997:1886060201:0319"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_18860602_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.434,
+    0.28,
+    0.577,
+    0.49
+   ],
+   "ocr_hint": "Oats\u2014Steady; cash 28c; June 2Tt(s\n23te; July 27!c.\nHye\u2014flOc\nBarley\u2014Dull; 55c.\nCattle \u2014 Receipts 6,000. Strong:\nSlippiing steers. $4 3Fa5 60; Stockers\nand feeder",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84020107_18860602_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.314,
+    0.145,
+    0.444,
+    0.41
+   ],
+   "ocr_hint": "Ham\u201413c.\nShoulders\u201410c.\nBreakfast Bacon\u201413e.\nSide Bacon\u201410c.\nSausage\u2014Bolivia. 15c.\nLard\u201410c; bucket. 12ic.\nDried Beef\u201420c.\nHIDES. WOOL AND TALLOW.\nHides\u2014Green. ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_18860602_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.34,
+    0.018,
+    0.415,
+    0.109
+   ],
+   "ocr_hint": "CITY MARKETS.\nGROCERIES.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
