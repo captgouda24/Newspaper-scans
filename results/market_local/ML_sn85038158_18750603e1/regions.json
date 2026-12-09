@@ -1,0 +1,113 @@
+{
+ "issue": "ML_sn85038158_18750603e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7561,
+   "ocr_real_words": 0.894,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.883,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12543,
+   "ocr_real_words": 0.948,
+   "ocr_clean": 0.996,
+   "ocr_digits": 0.007,
+   "ocr_q": 0.964,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 12771,
+   "ocr_real_words": 0.897,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.899,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 9517,
+   "ocr_real_words": 0.912,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.067,
+   "ocr_q": 0.91,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18750603_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.556,
+    0.873,
+    0.679,
+    1
+   ],
+   "ocr_hint": "Flour 4 50 9 7 25\nWheat . 1 25 O 1 80 .\nCorn. . 73 9 75\nOats ... 79 9\nRye ... 1 20 9\nPork J1 00 9\nLard Prinio Steam 15 9 Corn .. . 67 68\nBarley.. ......... ....",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85038158_18750603_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.436,
+    0.119,
+    0.557,
+    0.533
+   ],
+   "ocr_hint": "Dealers are paying the following prices for the\nvarious articles named :\nWheat, Red, bushel, new a 1 15\nCorn, CO\nOats, a 50\nTimothy Seed, bushel a 2 75\nFlax See",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn85038158_18750603_e1_s03",
+    "box": [
+     0.556,
+     0.552,
+     0.679,
+     0.936
+    ],
+    "ocr_hint": "The Markets.\nNEW YORK.\nCattle..\nSpring Jamba. .. 7 a\nnogs. ..\nCotton ... 16\nFlonr . , 4 70 9 25\nWheal . 1 14 (4 1 35\nRye . . 1 tin & 1 10\nBarley .. I 20 &\nCorn.",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}

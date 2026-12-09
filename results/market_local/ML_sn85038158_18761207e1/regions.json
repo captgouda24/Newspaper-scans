@@ -1,0 +1,114 @@
+{
+ "issue": "ML_sn85038158_18761207e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8405,
+   "ocr_real_words": 0.892,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.153,
+   "ocr_q": 0.878,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12814,
+   "ocr_real_words": 0.955,
+   "ocr_clean": 0.995,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.97,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 7,
+   "ocr_words": 13816,
+   "ocr_real_words": 0.887,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.877,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 8990,
+   "ocr_real_words": 0.899,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.066,
+   "ocr_q": 0.895,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18761207_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.339,
+    0.556,
+    0.457,
+    0.876
+   ],
+   "ocr_hint": "Dealers are paying the following prices for the\nAanuu. arucies nsmea\nWheat, Red, bushel , 1 ISa 1 M\nCorn, 25a 3u\nOats, K2a, S3\nTimothy Seed, bushel 1 9\"a 1 00\nF",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038158_18761207_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.34,
+    0.512,
+    0.459,
+    0.663
+   ],
+   "ocr_hint": "Dealers are paying the following prices for the\nAanuu. arucies nsmea\nWheat, Red, bushel , 1 ISa 1 M\nCorn, 25a 3u\nOats, K2a, S3\nTimothy Seed, bushel 1 9\"a 1 00\nF",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn85038158_18761207_e1_s03",
+    "box": [
+     0.658,
+     0.537,
+     0.781,
+     0.941
+    ],
+    "ocr_hint": "CINCINNATI Hour Quotations range aa fol-\nlows: Patent, t77 75; fancy. 16(97 25 : family.\ntfi\n60S 75; spring, 5 56; exm,.l53 25; su\nperfine, 4(44 so. J&ye flour ",
+    "distant_cities": [
+     "cincinnati",
+     "st louis"
+    ]
+   }
+  ]
+ }
+}
