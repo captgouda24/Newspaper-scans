@@ -1,0 +1,111 @@
+{
+ "issue": "ML_sn85038088_18740306e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10005,
+   "ocr_real_words": 0.944,
+   "ocr_clean": 0.996,
+   "ocr_digits": 0.003,
+   "ocr_q": 0.96,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028903:1874030601:0093"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9513,
+   "ocr_real_words": 0.787,
+   "ocr_clean": 0.901,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.724,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028903:1874030601:0094"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8691,
+   "ocr_real_words": 0.848,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.833,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028903:1874030601:0095"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6605,
+   "ocr_real_words": 0.809,
+   "ocr_clean": 0.94,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.776,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028903:1874030601:0096"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038088_18740306_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.346,
+    0.616,
+    0.461,
+    0.753
+   ],
+   "ocr_hint": "Timothy Seei 3.00\nFlax Seei 1.25\nClover seed '.\nCincinnati, March-4. Low and com common -\nmon common cattle 2Qi cents, medium to fair\n4JC.5 cents, good 5,(Wfi c",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85038088_18740306_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.153,
+    0.423,
+    0.273,
+    0.509
+   ],
+   "ocr_hint": "Country Produce. Klan 1",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

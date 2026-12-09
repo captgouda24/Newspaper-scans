@@ -1,0 +1,160 @@
+{
+ "issue": "ML_sn85038229_18720405e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3523,
+   "ocr_real_words": 0.929,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.938,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775800:1872040501:0273"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 3556,
+   "ocr_real_words": 0.923,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.931,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775800:1872040501:0274"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4518,
+   "ocr_real_words": 0.951,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.962,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775800:1872040501:0275"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5755,
+   "ocr_real_words": 0.964,
+   "ocr_clean": 0.995,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.98,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775800:1872040501:0276"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038229_18720405_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.547,
+    0.496,
+    0.663,
+    0.688
+   ],
+   "ocr_hint": "WICHITA MARKETS.\nWichita Live Stock Market.\neu-milling wheat. No. 1 SfKS-A\nSew sili-plncr wheat, liwer grades 3-u$\nd milling No. 1 - \"X315\nMixed Corn . . .. . .",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038229_18720405_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.652,
+    0.081,
+    0.766,
+    0.303
+   ],
+   "ocr_hint": "St. Loala Oram and Produce.\nFlour Pall and lower aal weak; XXX. 1(M\nwheal Lower. sr,eun 'erjistenlar; No\nWa9JV. elon KS'l ctuber u\nttuS'; year. UVS.\nOats Firm; ",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85038229_18720405_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.548,
+    0.733,
+    0.672,
+    0.866
+   ],
+   "ocr_hint": "PRODUCE.\nCheese, l:ic Potatoes M\nnutter me Onionsper bush 75\nBggs lot UreeuAppies\nLard,by the keg 6c Dried Applesperlb.... 6c\n\" at retail Sc Dried Peaches 1m\nTa",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038229_18720405_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.548,
+    0.888,
+    0.672,
+    0.985
+   ],
+   "ocr_hint": "Turkeys perlb .... ..10c Geese perlb 6c\nDressed Chickens. .12 I \" Geeseperlb...6c\nSMOKED MEATS.\nHamsperlb,- ....12c Bacon 10c",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn85038229_18720405_e1_s02",
+    "box": [
+     0.547,
+     0.683,
+     0.664,
+     0.827
+    ],
+    "ocr_hint": "MARKETS KV TELEGRAPH.\nChicago Oram and Produce.\nThe \"beat rnirke isver fev.rsS 1o-l'\nnl rie re snlje t-dt-rldS ctostion\ni he tone w etreii.el. wes In ih eri\nlel",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
