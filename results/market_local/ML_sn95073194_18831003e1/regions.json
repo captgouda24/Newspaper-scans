@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn95073194_18831003e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6525,
+   "ocr_real_words": 0.934,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.942,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539240:1883100301:0370"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2647,
+   "ocr_real_words": 0.877,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.883,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539240:1883100301:0371"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 4789,
+   "ocr_real_words": 0.896,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.903,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539240:1883100301:0372"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4555,
+   "ocr_real_words": 0.915,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.917,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539240:1883100301:0373"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn95073194_18831003_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.139,
+    0.294,
+    0.267,
+    0.396
+   ],
+   "ocr_hint": "steers brought $50 cash ; two-year-olds\nsold for $36 cash ; yearlings $25.\nAt Price & Hulst's sale, cows averag averaged -\ned averaged $36, and spring calves $1",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn95073194_18831003_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.815,
+    0.503,
+    0.943,
+    0.698
+   ],
+   "ocr_hint": "Our quotations of the markets arc ob ob-tainedTuesday -\nand reliable at the time.\nWheat 70\nCorn 23\nOats new, 10\nRye :w\nFlour 300&15Q\nButter 10(312\nEggs, Ii(rtl7",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85026241_18770405e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7722,
+   "ocr_real_words": 0.849,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.101,
+   "ocr_q": 0.835,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775447:1877040501:0396"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 9617,
+   "ocr_real_words": 0.821,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.815,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775447:1877040501:0397"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9793,
+   "ocr_real_words": 0.752,
+   "ocr_clean": 0.94,
+   "ocr_digits": 0.054,
+   "ocr_q": 0.722,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775447:1877040501:0398"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6779,
+   "ocr_real_words": 0.796,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.779,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775447:1877040501:0399"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026241_18770405_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.606,
+    0.19,
+    0.745,
+    0.356
+   ],
+   "ocr_hint": "THE MARKETS.\nWOOL.\nBoston.\ndciDg in wool, and prices are still\nweaK. with tenaencv in lavor of ruy\nera: Medium anu A. unio, oirntzc ; aa\nOhio and Pennsylvania, ",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85026241_18770405_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.606,
+    0.479,
+    0.745,
+    0.686
+   ],
+   "ocr_hint": "PRODUCE.\nPhiladelphia.\nfamily $7 25a765; high grades $8 00a\n10 00. Wheat Si-arce; cho.ee in de demand; -\n$1 60al 70; white $1 70. O ro Quiet;\nyellow and aail 54",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

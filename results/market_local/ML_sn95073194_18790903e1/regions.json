@@ -1,0 +1,138 @@
+{
+ "issue": "ML_sn95073194_18790903e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3660,
+   "ocr_real_words": 0.88,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.881,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:206539239:1879090301:0219"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 2880,
+   "ocr_real_words": 0.789,
+   "ocr_clean": 0.932,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.751,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:206539239:1879090301:0220"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3159,
+   "ocr_real_words": 0.932,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.942,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:206539239:1879090301:0221"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2798,
+   "ocr_real_words": 0.931,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.942,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:206539239:1879090301:0222"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn95073194_18790903_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.018,
+    0.56,
+    0.146,
+    0.712
+   ],
+   "ocr_hint": "the prices paid were satisfactory.\nThere were a thousand persons in\nattendance.\nThe academy of sciences at Vi Vienna -\nenna Vienna announces the discovery by\nPo",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn95073194_18790903_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.474,
+    0.007,
+    0.604,
+    0.24
+   ],
+   "ocr_hint": "Corn, 15\nOats 14\nBarley 25(340\nRve 25\nFlour, $250(33 25\nGraham .-. 1 50025(1\nMeal, 1 00t 25\nlluttcr, 57\nEggs, 910\nPotatoes, 15(sS20\nOnions ? bu 5('75\nFat Hogs, ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn95073194_18790903_e1_s02",
+    "box": [
+     0.13,
+     0.846,
+     0.256,
+     0.96
+    ],
+    "ocr_hint": "ha, Omaha, released, $20, to Chicago, $75,\npectively. respectively. The stock rates are the\nIsland. Wheat, 9 cts. a hundred or\nley barley and rve, 8 cts. a hund",
+    "distant_cities": [
+     "chicago",
+     "omaha"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

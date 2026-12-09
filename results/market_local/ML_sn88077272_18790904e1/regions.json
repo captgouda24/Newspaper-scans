@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn88077272_18790904e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9225,
+   "ocr_real_words": 0.837,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.819,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027236:1879090401:0375"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6036,
+   "ocr_real_words": 0.678,
+   "ocr_clean": 0.906,
+   "ocr_digits": 0.046,
+   "ocr_q": 0.628,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027236:1879090401:0376"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8794,
+   "ocr_real_words": 0.791,
+   "ocr_clean": 0.935,
+   "ocr_digits": 0.058,
+   "ocr_q": 0.755,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027236:1879090401:0377"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 6,
+   "ocr_words": 5710,
+   "ocr_real_words": 0.435,
+   "ocr_clean": 0.84,
+   "ocr_digits": 0.071,
+   "ocr_q": 0.373,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027236:1879090401:0378"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88077272_18790904_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.492,
+    0.501,
+    0.626,
+    0.787
+   ],
+   "ocr_hint": "Wheat, 8c.($l 11.. Hye, No. z Western end .State,\nS4(G4-. Barlev, uimmon western, mc. tirn, mtj\nsiiVsC. Oats, -2li31c- Lard, prime steam, 5.90f35.93c. extra fam",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn88077272_18790904_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.712,
+    0.74,
+    0.85,
+    0.861
+   ],
+   "ocr_hint": "LEADING MARKETS OF THE WORLD\nade mad la Vaa. Haw Sesii\ntlsa Bast work and Lowest r neas.\nrsraa.\nM 8nd for a Cataloca. ; ,-\nTremont Strcct.oppositeWaltliam Stree",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
