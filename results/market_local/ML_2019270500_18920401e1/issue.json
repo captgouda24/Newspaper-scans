@@ -1,0 +1,78 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_2019270500_18920401e1",
+ "pages_checked": [
+  3,
+  5
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.34,
+    0.76,
+    0.5,
+    0.99
+   ],
+   "distant": true,
+   "heading": "Marktberichte. Chicago.",
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 558.1,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 5,
+   "bbox": [
+    0.81,
+    0.78,
+    0.96,
+    0.87
+   ],
+   "distant": false,
+   "heading": "Marktbericht",
+   "market_place": "Grand Island",
+   "date_text": "Regelmäßig in jeder Nummer korrigirt",
+   "source_text": null,
+   "note": "in Grand Island Grocer Co. advertisement",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Weizen",
+     "grade_text": null,
+     "price_text": "0.50-0.60",
+     "per_text": "per Bushel",
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Grand Island",
+    "state": "NE",
+    "lat": 40.920027,
+    "lon": -98.351412,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 5 market list (inside Grand Island Grocer Co. ad) is too small to read reliably; only the first row is a rough reading and the remaining rows (Korn, Roggen, Hafer, Kartoffeln, Butter, Eier etc.) are omitted. Page 3 Chicago report noted as wire (distant)."
+}

@@ -1,0 +1,216 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_2019270503_18890904e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.01,
+    0.41,
+    0.16,
+    0.5
+   ],
+   "distant": false,
+   "heading": "MARKEDS-TIDENDE. Kornmarkedet.",
+   "market_place": "Dannebrog",
+   "date_text": "Den 3. September",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Hvede",
+     "grade_text": null,
+     "price_text": "60c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Majs",
+     "grade_text": null,
+     "price_text": "19c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Havre",
+     "grade_text": null,
+     "price_text": "15c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Dannebrog",
+    "state": "NE",
+    "lat": 41.214337,
+    "lon": -98.45145,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.01,
+    0.43,
+    0.16,
+    0.47
+   ],
+   "distant": true,
+   "heading": "Kornmarkedet. CHICAGO",
+   "market_place": "Chicago",
+   "date_text": "Den 3. September",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 560.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.01,
+    0.5,
+    0.16,
+    0.57
+   ],
+   "distant": true,
+   "heading": "Kvæg og Svin. CHICAGO",
+   "market_place": "Chicago",
+   "date_text": "Den 3. September",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 560.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.01,
+    0.57,
+    0.16,
+    0.6
+   ],
+   "distant": true,
+   "heading": "Kvæg og Svin. OMAHA",
+   "market_place": "Omaha",
+   "date_text": "Den 3. September",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Omaha",
+    "state": "NE",
+    "lat": 41.2586096,
+    "lon": -95.937792,
+    "miles": 130.6,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.01,
+    0.6,
+    0.16,
+    0.62
+   ],
+   "distant": false,
+   "heading": "Kvæg og Svin. DANNEBROG",
+   "market_place": "Dannebrog",
+   "date_text": "Den 3. September",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Svin",
+     "grade_text": null,
+     "price_text": "3.00@3.20",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Dannebrog",
+    "state": "NE",
+    "lat": 41.214337,
+    "lon": -98.45145,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.01,
+    0.63,
+    0.16,
+    0.66
+   ],
+   "distant": true,
+   "heading": "Produkt-Markedet. OMAHA",
+   "market_place": "Omaha",
+   "date_text": "Den 3. September",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Omaha",
+    "state": "NE",
+    "lat": 41.2586096,
+    "lon": -95.937792,
+    "miles": 130.6,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 1 market column is very small and faint; Dannebrog values and all bboxes are rough estimates. The Dannebrog produce (butter, eggs) line was unreadable and is left out. Page 8 O. D. Rasmussen and T. J. Taylor \"Prisliste paa Groceries for Kontant\" are store retail price ads and were skipped."
+}
