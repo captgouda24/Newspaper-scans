@@ -1,0 +1,88 @@
+{
+ "issue": "ML_sn83025161_18710811e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9659,
+   "ocr_real_words": 0.83,
+   "ocr_clean": 0.943,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.8,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7176,
+   "ocr_real_words": 0.883,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.875,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9615,
+   "ocr_real_words": 0.857,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.836,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4567,
+   "ocr_real_words": 0.881,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.869,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn83025161_18710811_e1_s03",
+    "box": [
+     0.633,
+     0.604,
+     0.825,
+     0.766
+    ],
+    "ocr_hint": "Chicago Produce market.\nWlHMT, Regular, No. ii fl\nOATH\nOf ma Ckdab Falls Uacctts,Aof 11,1ST1\nWHOLESALE UKAHKBT.\nKl.ot lt, m-r bbl\nM1DIMJNUS, per ton .,.i $6 00\n",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ }
+}
