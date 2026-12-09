@@ -1,0 +1,104 @@
+{
+ "issue": "ML_sn84027352_18700106e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7738,
+   "ocr_real_words": 0.813,
+   "ocr_clean": 0.936,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.777,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8925,
+   "ocr_real_words": 0.828,
+   "ocr_clean": 0.94,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.795,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9410,
+   "ocr_real_words": 0.73,
+   "ocr_clean": 0.899,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.671,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5572,
+   "ocr_real_words": 0.8,
+   "ocr_clean": 0.925,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.756,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027352_18700106_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.672,
+    0.032,
+    0.863,
+    0.245
+   ],
+   "ocr_hint": "Wheat\u2014Steady at 76t@77.\nCorn\u2014Firm at 70$.\nOats\u2014Dull at 40i\nRye\u2014Firm at 70@71. j^k OMnmn n. Iowa, Dec. 28th 1W.\nProvisions\u2014Opened dull.\nPork\u2014Closed at t28.M eaah",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00554,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
