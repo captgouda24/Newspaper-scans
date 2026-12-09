@@ -1,0 +1,67 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_2018270203_19130403e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 5,
+   "bbox": [
+    0.3,
+    0.75,
+    0.43,
+    0.78
+   ],
+   "distant": false,
+   "heading": "LOCAL NEWS.",
+   "market_place": null,
+   "date_text": null,
+   "source_text": "RAVENNA CREAMERY CO.",
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Cream",
+     "grade_text": "delivered at the creamery",
+     "price_text": "32 cents",
+     "per_text": null,
+     "side": "buying",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Loup City",
+    "state": "NE",
+    "lat": 41.274608,
+    "lon": -98.974561,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "source": "bulk OCR"
+ },
+ "notes": "The only market item found is the Ravenna Creamery Co. cream-buying notice in the local news column (p5). No town is printed for the market apart from the company name, so market_place is left empty. Seed potato, millet seed and sugar sale prices are advertisements and were skipped."
+}
