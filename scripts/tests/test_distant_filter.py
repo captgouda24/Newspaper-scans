@@ -305,6 +305,26 @@ def test_hand_checked_false_positives_stay_dropped():
     assert len(crops) == 1 and "Butter" in crops[0][1], crops
 
 
+def test_regional_markets_survive():
+    """Owner, 2026-12-09: only wire reports from the big terminal markets are skipped; a regional market near the
+    paper is read (St. Joseph for White Cloud, Kan.; Wichita for Dodge City, Kan.)."""
+    for place, head in [("white cloud", "St. Joseph Live Stock."), ("dodge city", "Wichita Markets.")]:
+        kept, dropped = DF.filter_regions([{"page_seq": 1, "box": [0.1, 0.1, 0.3, 0.3],
+                                            "ocr_hint": head + "\nHogs\u2014Receipts 3,000; steady; $8.40 to 8.65."}],
+                                          place, "Kansas")
+        assert kept and not dropped, (place, dropped)
+        texts = ["Chicago Grain.", "Wheat\u2014May 93; July 88.", "Corn\u2014May 66 1/2; July 67.", head,
+                 "Hogs\u2014Receipts 3,000; $8.40 to 8.65", "Cattle\u2014Receipts 1,200; steers $7.50 to 8.25",
+                 "Wheat, No. 2 hard 86c; corn 64c"]
+        rows = column(texts, centre={"Chicago Grain.", head})
+        crops, nd = DF.local_subblocks(as_lines(rows), [0.02, 0.09, 0.19, 0.12], place, "Kansas")
+        assert nd == 1 and len(crops) == 1 and crops[0][2] == "regional" and head in crops[0][1] \
+            and "Chicago" not in crops[0][1], (place, crops)
+    for head in ["Kansas City Live Stock.", "South Omaha Live Stock.", "Elgin Butter Market.", "Duluth Grain.",
+                 "Cattle Markets.", "Potato Market.", "Horse and Mule Market."]:
+        assert not DF.regional_head(head), head
+
+
 def test_narrow_kept_mixed_column():
     texts = ["Chicago Grain.", "Wheat\u2014May 93; July 88.", "Corn\u2014May 66 1/2; July 67.", "Oats\u2014May 39; July 39.",
              "Kansas City Live Stock.", "Cattle\u2014Receipts 4,000; steady.", "Hogs\u2014Receipts 7,000; 10c lower.",

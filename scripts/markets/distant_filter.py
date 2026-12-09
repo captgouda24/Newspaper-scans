@@ -364,6 +364,28 @@ def split_subblocks(col):
     return out
 
 
+# Wire reports from the big terminal markets are what the filter skips (owner, 2026-12-09; notes/all_markets.md);
+# a regional market's report printed in a paper near it (St. Joseph for White Cloud, Wichita for Dodge City) is read.
+TERMINAL = set(CORE) | {"duluth", "philadelphia", "baltimore", "boston", "elgin", "london", "new orleans",
+                        "san francisco", "pittsburg", "cleveland", "st paul"}
+REGIONAL_HEAD = re.compile(r"^\W{0,4}([A-Z][A-Za-z.' ]{2,30}?)[,.]?\s+(?:(?:produce|grain|live\s*stock|cattle|hog|poultry)\s+)?"
+                           r"(?:m\W?[a-z]?\W?rk\W?[a-z]?\W?ts?|quotations|prices|live\s*stock|grain)\b", re.I)
+NOT_PLACE = GENERIC | set("""and or for at on from with potato potatoes vegetable vegetables horse mule mules apple apples fish
+hay straw dairy creamery stock exchange board trade closing opening noon cash futures spot range world general
+current wire telegraphic""".split())
+
+
+def regional_head(line):
+    """A heading naming a market town that is not a big wire terminal: "St. Joseph Live Stock.", "Wichita Markets."."""
+    m = REGIONAL_HEAD.search(line or "")
+    if not m:
+        return False
+    words = _norm(m.group(1)).split()
+    if not words or any(w in NOT_PLACE for w in words) or not any(len(w) >= 4 for w in words):
+        return False
+    return not (cities_in(m.group(1), cities="extended") & TERMINAL)
+
+
 def classify_subblock(sb, place=None, state=None):
     """"local", "distant" or None (no cue either way: it goes with the sub-block above it). Cues count only in the
     sub-block's first CUE_LINES lines (its heading and attribution): further down they are news or ads. A weak cue or
@@ -382,6 +404,8 @@ def classify_subblock(sb, place=None, state=None):
     near = "\n".join(l for l in ls[:CUE_LINES + 2] if not PRICE_ROW.search(l))
     if cities_in(near) - home_cities(place, state) or BROKER.search(near) or ABBR_CITY.search(near):
         return None            # "Furnished by A. J. Clark, broker, member Chicago board of trade": futures
+    if any(regional_head(l) for l in top[:2]):
+        return "regional"
     marketish = any(SUBHEAD.search(l) and len(l.split()) <= 8 or DEALER.search(l) for l in top[:2])
     if marketish and (WEAK_CUE.search("\n".join(top)) or _town_fuzzy("\n".join(top), place)):
         return "local"
@@ -408,10 +432,11 @@ def local_subblocks(lines, box, place=None, state=None, keep_neutral=False):
     for sb in sbs:
         c = classify_subblock(sb, place, state)
         if c is None:     # no cue: a headless continuation goes with the block above; a new heading after a local
-            c = "local" if prev == "local" else "distant" if prev == "distant" and sb["head"] is None else "other"
+            c = ("local" if prev == "local" else "regional" if prev == "regional" and sb["head"] is None else
+                 "distant" if prev == "distant" and sb["head"] is None else "other")
         cls.append(c)
         prev = c
-    want = {"local", "other"} if keep_neutral else {"local"}
+    want = {"local", "regional", "other"} if keep_neutral else {"local", "regional"}
     crops, cur = [], None
     for sb, c in zip(sbs, cls):
         if c in want:
