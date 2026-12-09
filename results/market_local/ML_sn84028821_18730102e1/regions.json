@@ -1,0 +1,152 @@
+{
+ "issue": "ML_sn84028821_18730102e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8562,
+   "ocr_real_words": 0.866,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.845,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7095,
+   "ocr_real_words": 0.907,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.908,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 7881,
+   "ocr_real_words": 0.872,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.863,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7921,
+   "ocr_real_words": 0.763,
+   "ocr_clean": 0.941,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.733,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028821_18730102_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.447,
+    0.2,
+    0.569,
+    0.301
+   ],
+   "ocr_hint": "Millersburg Market.\nDec. 31, 1872.\nFLOUR, y bbl, Retail. -WHEAT, 8 S0a9 00\nWHEAT. Red. V bu.h. lASal.60",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028821_18730102_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.449,
+    0.496,
+    0.567,
+    0.602
+   ],
+   "ocr_hint": "Pittsburg Market.\nPITTSBURG, Dec. 24, 1872.\nWHEAT Amber: I,T5aI.8\nBed Winter l,5al.W\nCORN In ear ...... 4ba5U\nOATS ' 4Ua44c\nRYE ....... 85c\nBARLEY 85aUUc\nFLOUR ",
+   "distant_hint": false,
+   "source": "local_override"
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn84028821_18730102_e1_s03",
+    "box": [
+     0.447,
+     0.404,
+     0.569,
+     0.685
+    ],
+    "ocr_hint": "BARLEY 80,-ftta6\nPORK So. 1 Mess 15.0U\nLARD oity rendered, in kegs, ttc\nSMOKED MEATS Hams 1 14c\nDRESSED HOGS Extra nice MO\nBUTTER-Choice roll ..5...i 18craJ8c\nC",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ],
+  "local_override": [
+   {
+    "page_seq": 3,
+    "box": [
+     0.449,
+     0.496,
+     0.567,
+     0.602
+    ],
+    "ocr_hint": "Pittsburg Market.\nPITTSBURG, Dec. 24, 1872.\nWHEAT Amber: I,T5aI.8\nBed Winter l,5al.W\nCORN In ear ...... 4ba5U\nOATS ' 4Ua44c\nRYE ....... 85c\nBARLEY 85aUUc\nFLOUR "
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00335,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
