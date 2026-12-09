@@ -1,0 +1,119 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84027101_18991107e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.56,
+    0.08,
+    0.68,
+    0.27
+   ],
+   "distant": false,
+   "heading": "Marktberichte.",
+   "market_place": "Dubuque",
+   "date_text": "Dubuque, den 4. Nov.",
+   "source_text": null,
+   "note": "Für den Großverkauf",
+   "rows": [
+    {
+     "section": "Für den Großverkauf",
+     "commodity_text": "Hafer",
+     "grade_text": "Alter Hafer",
+     "price_text": "24@26",
+     "per_text": "c",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Für den Großverkauf",
+     "commodity_text": "Butter",
+     "grade_text": "Creamery",
+     "price_text": "24@25",
+     "per_text": "c per Pfund",
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Dubuque",
+    "state": "IA",
+    "lat": 42.505512,
+    "lon": -90.667314,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.56,
+    0.27,
+    0.68,
+    0.38
+   ],
+   "distant": true,
+   "heading": "Chicago, den 4. Nov. Getreide",
+   "market_place": "Chicago",
+   "date_text": "Chicago, den 4. Nov.",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 161.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.56,
+    0.38,
+    0.68,
+    0.55
+   ],
+   "distant": true,
+   "heading": "Viehmarkt",
+   "market_place": "Chicago",
+   "date_text": "Chicago, den 4. Nov.",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 161.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 8 scan is low resolution; the Dubuque rows are partial and uncertain, and the Chicago sections are noted only. Other pages carry no market reports."
+}
