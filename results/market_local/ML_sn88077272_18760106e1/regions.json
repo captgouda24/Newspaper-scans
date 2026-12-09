@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn88077272_18760106e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8133,
+   "ocr_real_words": 0.898,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.052,
+   "ocr_q": 0.889,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00280774844:1876010601:0164"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10175,
+   "ocr_real_words": 0.887,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.874,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00280774844:1876010601:0165"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7416,
+   "ocr_real_words": 0.875,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.051,
+   "ocr_q": 0.871,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00280774844:1876010601:0166"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 7,
+   "ocr_words": 9871,
+   "ocr_real_words": 0.853,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.834,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00280774844:1876010601:0167"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88077272_18760106_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.573,
+    0.387,
+    0.734,
+    0.664
+   ],
+   "ocr_hint": "Cotton 9J 14H\nFlTiir S 00 8 00\nBye Floor 4 50 4 65\nBuckwheat Flour 00 S 50\nWheat 1 00 1 50\nCorn. 47 48\nOats 85 45\nRtc ; 70 - (3 80\nBarley . 75 1 50 Cattle 1 (0 ",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn88077272_18760106_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.602,
+    0.118,
+    0.734,
+    0.525
+   ],
+   "ocr_hint": "wheat l \" 0 1 42\nBye, zziz:1!1\nIMXIVJ- f?1\nMess Pork.. ...... JM65 M 70\nLard\nCattle-. . S 75 (318 00\nSbeepM, . 4 60 a 7 60\nLambs-, . 7 00 7 75\nST. LOUIS.\nCotton",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

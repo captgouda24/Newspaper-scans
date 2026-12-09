@@ -1,0 +1,17 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_2010270509_18860729e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "source": "bulk OCR"
+ },
+ "notes": "NOT READ: all 4 pages lack OCR (no regions) and no page images were available (pages/index.json: s01 fetch_failed, s02-s04 never fetched; haiku screen failed: no PIL). The overview fetch of rule 4 was blocked (Bash permission denied in this session). Empty reports mean the pages were not checked, not that the issue has no market report; it needs re-reading."
+}

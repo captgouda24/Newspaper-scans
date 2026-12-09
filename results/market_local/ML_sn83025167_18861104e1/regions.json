@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn83025167_18861104e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7702,
+   "ocr_real_words": 0.876,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.861,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn83025167:00279528414:1886110401:0422"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5714,
+   "ocr_real_words": 0.748,
+   "ocr_clean": 0.915,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.699,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn83025167:00279528414:1886110401:0423"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6061,
+   "ocr_real_words": 0.785,
+   "ocr_clean": 0.914,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.733,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn83025167:00279528414:1886110401:0424"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8131,
+   "ocr_real_words": 0.842,
+   "ocr_clean": 0.94,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.808,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn83025167:00279528414:1886110401:0425"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83025167_18861104_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.589,
+    0.767,
+    0.716,
+    0.959
+   ],
+   "ocr_hint": "rye, $310^j3 50.\nCorn No. 2, 35c asked, October, 37c bid\nOats No. '2 mixtrfl 25c. bid,\nasitfcd Nc. Z white :.0'^c. bid.\nBarley No. 43c(u43c. bid.\nKye .No. 2,45 ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83025167_18861104_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.612,
+    0.279,
+    0.736,
+    0.49
+   ],
+   "ocr_hint": "TO-DAYS QUOTATIONS.\nWfe*at No. 2,55c. Wfaeat Ko. 9, 50.\nJHailey, 00c to 42c.\nOats, 18c to 20c.\nHay. tame, $3 50 to $5 Wild, $3.50\nTimothy seed, fl.40,\nFlax, 82c",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

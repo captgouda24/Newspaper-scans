@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn88077272_18840703e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10208,
+   "ocr_real_words": 0.947,
+   "ocr_clean": 0.996,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.963,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:0029602725A:1884070301:0431"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5717,
+   "ocr_real_words": 0.896,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.888,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:0029602725A:1884070301:0432"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6870,
+   "ocr_real_words": 0.825,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.803,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:0029602725A:1884070301:0433"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8957,
+   "ocr_real_words": 0.876,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.864,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:0029602725A:1884070301:0434"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88077272_18840703_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.511,
+    0.527,
+    0.634,
+    0.745
+   ],
+   "ocr_hint": "COUNTRY PRODUCE.\nSTEVEN B. COOVER,\nS. W. Cornor of Main and Barron Sts PRODUCE\ntaken in exchange for groceries. Give\nme a call, anil try my priees and goods.\nEa",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88077272_18840703_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.83,
+    0.888,
+    0.956,
+    0.993
+   ],
+   "ocr_hint": "PRODUCE\ntaken in exchange for Groceries. Give\nme a call.\nEaton, Jan. a, 18S4.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88077272_18840703_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.607,
+    0.708,
+    0.744,
+    0.993
+   ],
+   "ocr_hint": "LIVE STOCK Cattle CommontS 50 3 SO\nChoice butchers 75 5 T5\nHOGS Common 4 85 4 75\nGood packers 4 85 5 25\nSHEEP Good to choioe 4 00 4 75\nFLOUK Family 4 50 5 00\nGK",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
