@@ -1,0 +1,103 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn86063815_18950102e1",
+ "pages_checked": [
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.03,
+    0.505,
+    0.17,
+    0.665
+   ],
+   "distant": false,
+   "heading": "Marktbericht. New Philadelphia Produkten-Markt.",
+   "market_place": "New Philadelphia",
+   "date_text": "Corrigirt am 2 Januar 1895",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Weizen",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "New Philadelphia",
+    "state": "OH",
+    "lat": 40.489626,
+    "lon": -81.445585,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.03,
+    0.665,
+    0.17,
+    0.745
+   ],
+   "distant": true,
+   "heading": "Chicago.",
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 336.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.03,
+    0.815,
+    0.17,
+    0.885
+   ],
+   "distant": true,
+   "heading": "New York.",
+   "market_place": "New York",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 390.5,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 8 has a small German-language Marktbericht at bottom left, too small to read at overview scale. Only the first New Philadelphia commodity is guessed, and its price is unreadable. A Pittsburg report sits between the Chicago and New York blocks (about 0.745-0.815) but has no readable prices, so it is left out. Pages 1-7 have no market reports. The other page 8 tables are tax-delinquent land lists."
+}
