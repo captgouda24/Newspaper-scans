@@ -1,0 +1,116 @@
+{
+ "issue": "ML_sn87076843_18980903e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282772:1898090301:0674"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282772:1898090301:0675"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282772:1898090301:0676"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282772:1898090301:0677"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282772:1898090301:0678"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282772:1898090301:0679"
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282772:1898090301:0680"
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282772:1898090301:0681"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18980903_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.647,
+    0.292,
+    0.808,
+    0.602
+   ],
+   "ocr_hint": "FLOUR 2 73 I 4 70\nWHEAT No. 2 red IZMds 74\nCORN\" No. 2 3 ( 36',4\nOATS No. 2 2G\".r.t 27\nBEEF Kxtra mess 8 SO (it 9 00 CHEESE Large white \"'.4a \"U\nEGGS Western 15",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn87076843_18980903_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.016,
+    0.608,
+    0.18,
+    0.711
+   ],
+   "ocr_hint": "Potatoes (new) -.... - E0u\nApples, per bu- -\"0c\nbutter - - . He\nEggs .... . - 1JH.\nmour, per bbl I CO\nBeans... .J2 00",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076843_18980903_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.629,
+    0.08,
+    0.73,
+    0.167
+   ],
+   "ocr_hint": "Country Produce.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,89 @@
+{
+ "issue": "ML_sn84020107_18970601e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00517014953:1897060101:0344"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00517014953:1897060101:0345"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00517014953:1897060101:0346"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00517014953:1897060101:0347"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_18970601_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.548,
+    0.592,
+    0.69,
+    0.724
+   ],
+   "ocr_hint": "Wheat\u2014July. 67* 68* 66* 87\n\u2014Sept. 64!* 64* 63* 64\nCorn\u2014July_ 23* 23* 23* 23*\nSept 24* 25 24* 2s\nOats\u2014J uly ... 1714 17* 17* 17*\nSept_ 17* 17* 17* 17*\nPork\u2014July.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "page_id": "sn84020107_18970601_e1_s01",
+    "box": [
+     0.42,
+     0.783,
+     0.563,
+     0.965
+    ],
+    "ocr_hint": "LIVE STOCK MARKETS.\nChicago, May 81.\u2014Hogs\u2014Receipts, 42.0C0;\nactive and steady to stronger; light, $3.45\u00ae\n3.8 >4; mixed, $3.45@3.60; heavy, $&25(gMMS0;\nrough, $3",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
