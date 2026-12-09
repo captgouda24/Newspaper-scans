@@ -1,0 +1,121 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84024501_18940703e1",
+ "pages_checked": [
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.0,
+    0.18,
+    0.19,
+    0.4
+   ],
+   "distant": true,
+   "heading": "Markedsberetninger.",
+   "market_place": "Chicago, Minneapolis",
+   "date_text": "Den 3die Juli",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 233.2,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.0,
+    0.4,
+    0.19,
+    0.43
+   ],
+   "distant": true,
+   "heading": "Duluths Hvedepriser.",
+   "market_place": "Duluth",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Duluth",
+    "state": "MN",
+    "lat": 46.7832731,
+    "lon": -92.1065787,
+    "miles": 240.9,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.0,
+    0.43,
+    0.19,
+    0.52
+   ],
+   "distant": false,
+   "heading": "Decorah-Markted.",
+   "market_place": "Decorah",
+   "date_text": "Decorah, 3die Juli, 1894",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Hvede",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": "pr. Bushel",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Havre",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Smør",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Decorah",
+    "state": "IA",
+    "lat": 43.3032932,
+    "lon": -91.7883408,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Only page 8 has market reports. The Decorah-Markted list at the left edge is too small to read in the overview; the commodity names and prices are guesses and are marked illegible. The bboxes are approximate."
+}

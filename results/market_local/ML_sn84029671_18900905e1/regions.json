@@ -1,0 +1,76 @@
+{
+ "issue": "ML_sn84029671_18900905e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_douglas_ver01:data:sn84029671:00212473261:1890090501:0061"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_douglas_ver01:data:sn84029671:00212473261:1890090501:0062"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_douglas_ver01:data:sn84029671:00212473261:1890090501:0063"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_douglas_ver01:data:sn84029671:00212473261:1890090501:0064"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84029671_18900905_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.603,
+    0.699,
+    0.73,
+    0.849
+   ],
+   "ocr_hint": "CATTLE Shipping steers S 81 m 4 50\nHOG ft racking. 181 4 25\nSHEEP Fair to choice Ill) a 5 30\nFIXUB Choice. s&o a 50\nWHEAT No. 1 red W a VJ'4 CATTLE (.hipping st",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84029671_18900905_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.504,
+    0.672,
+    0.633,
+    0.811
+   ],
+   "ocr_hint": "Produce Deabr. The follow ins; prices are\npaia or tne ocaiera:\nWheat .PER BIT, 73 to Aft\nKve. 45 to 50\nOats \" an to 33\nCorn . \" to SO\nMillet Seed M to 36\nOnions",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

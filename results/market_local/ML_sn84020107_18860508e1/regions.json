@@ -1,0 +1,88 @@
+{
+ "issue": "ML_sn84020107_18860508e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_crane_ver01:data:sn84020107:00517013997:1886050801:0236"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_crane_ver01:data:sn84020107:00517013997:1886050801:0237"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_crane_ver01:data:sn84020107:00517013997:1886050801:0238"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_crane_ver01:data:sn84020107:00517013997:1886050801:0239"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_18860508_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.693,
+    0.016,
+    0.838,
+    0.175
+   ],
+   "ocr_hint": "CITY MARKETS.\nSyrups\u2014Com, 60c; pure sugar, 75\nnew sorghum, 50c.\nSugars \u2014Cut loaf, 12c; powdered,\n12c; granulated. 8c; A, He; extra. 7c;\ni Canary, 7c.\nCoffees\u2014Ri",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_18860508_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.701,
+    0.229,
+    0.829,
+    0.413
+   ],
+   "ocr_hint": "Tallow\u20144c.\nFat Hogs\u2014:; ]5f,/3 40.\nFat Ciras-,\u2019! 00(eS75.\nSheep\u20142.5015 a on.\nHutchers\u2019 Steers\u2014,3 75(s4 25.\nStock Steers\u20143 50{s4 oo.\nChickens- 1 75(s2 25 per doze",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_18860508_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.158,
+    0.536,
+    0.299,
+    0.702
+   ],
+   "ocr_hint": "the local markets to-day.\n\u2014It. will rain to-morrow, nr we will lie\nfearfully mistaken in the indications.\n\u2014Fair weather, stationary tempera temperature, -\nture,",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
