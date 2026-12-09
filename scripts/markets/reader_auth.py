@@ -104,7 +104,7 @@ def clear_marker():
 
 # ---------------------------------------------------------------- the live probe
 def cache_file():
-    return Path(os.environ.get("READER_AUTH_CACHE", str(ROOT / "work" / "doctor" / "auth-probe.json")))
+    return Path(os.environ.get("READER_AUTH_CACHE", str(ROOT / "work" / "lanes" / "doctor-auth-probe.json")))
 
 
 def _cache_key(engine, exe, model):
