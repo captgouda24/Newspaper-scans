@@ -1,0 +1,83 @@
+{
+ "issue": "ML_sn84020107_19071109e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014862:1907110901:0476"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014862:1907110901:0477"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014862:1907110901:0478"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014862:1907110901:0479"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19071109_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.43,
+    0.695,
+    0.568,
+    0.758
+   ],
+   "ocr_hint": "Local Market*.\nWheat.\u2022.80\nWhite corn .*.46\nYellow corn .J.45\nMixed corn ..46\nWhite oats. 88\nMixed oats...\u2018.87\nNew ccrn .40",
+   "distant_hint": false,
+   "source": "local_override"
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn84020107_19071109_e1_s04",
+    "box": [
+     0.428,
+     0.624,
+     0.57,
+     0.781
+    ],
+    "ocr_hint": "Kansas City Cash Market.\nNo. 2 hard wheat.89% @9014\nNo. 3 hard wheat ..88% @89\nNo. 4 hard wheat.85@87\nNo. 3 mixed corn ?.50 @54%\nNo. 4 mixed corn .,. >.49\nNo. 2",
+    "distant_cities": [
+     "kansas city"
+    ]
+   }
+  ],
+  "local_override": [
+   {
+    "page_seq": 4,
+    "box": [
+     0.43,
+     0.695,
+     0.568,
+     0.758
+    ],
+    "ocr_hint": "Local Market*.\nWheat.\u2022.80\nWhite corn .*.46\nYellow corn .J.45\nMixed corn ..46\nWhite oats. 88\nMixed oats...\u2018.87\nNew ccrn .40"
+   }
+  ]
+ }
+}
