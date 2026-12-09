@@ -1,0 +1,102 @@
+{
+ "issue": "ML_sn87076794_18760106e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 12439,
+   "ocr_real_words": 0.857,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.847,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 11036,
+   "ocr_real_words": 0.864,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.086,
+   "ocr_q": 0.836,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9946,
+   "ocr_real_words": 0.901,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.046,
+   "ocr_q": 0.903,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10884,
+   "ocr_real_words": 0.841,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.813,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076794_18760106_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.474,
+    0.124,
+    0.588,
+    0.525
+   ],
+   "ocr_hint": "Clover Sscn.per bush bush-Cors - i6U7 00\nCors bush-Cors Shelled S3\np'lax Seed ,,,, 1 30\nKv .65\nTimothy Seed 2 0uS2 25\nWheat, red old 1 lid, I 25\nWh EAT.tred new",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00535,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

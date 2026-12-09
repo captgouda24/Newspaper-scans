@@ -1,0 +1,129 @@
+{
+ "issue": "ML_sn85026034_18741106e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10660,
+   "ocr_real_words": 0.88,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.87,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7969,
+   "ocr_real_words": 0.845,
+   "ocr_clean": 0.941,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.812,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 9032,
+   "ocr_real_words": 0.861,
+   "ocr_clean": 0.939,
+   "ocr_digits": 0.056,
+   "ocr_q": 0.825,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6399,
+   "ocr_real_words": 0.874,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.09,
+   "ocr_q": 0.848,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026034_18741106_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.325,
+    0.017,
+    0.401,
+    0.183
+   ],
+   "ocr_hint": "Clover. 3.2j.\nCom 50 cents.\nEggs ' cents.\nOats 43 cents.\nThe lid holder.\nTallow 6 cents.\nFlax seed ?1.60.\nButter 2S cents.\nCoal oil 20 cents.\nShoulders 7 cents.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn85026034_18741106_e1_s03",
+    "box": [
+     0.512,
+     0.312,
+     0.627,
+     0.448
+    ],
+    "ocr_hint": "Live Stock Markets.\nCINCINNATI, O., Nov. 3.\nCattle-Receipts, l.UdO. The demand ex\nceeds the snpply. Prices Arm at ZHS'-'e r\ncommon : xy.'i'ie for medium to fair",
+    "distant_cities": [
+     "cincinnati"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00605,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
