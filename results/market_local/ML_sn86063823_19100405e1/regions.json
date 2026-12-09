@@ -1,0 +1,108 @@
+{
+ "issue": "ML_sn86063823_19100405e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3548,
+   "ocr_real_words": 0.92,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.926,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nmu:batch_nmu_graywolf_ver02:data:sn86063823:00296025537:1910040501:0320"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3419,
+   "ocr_real_words": 0.853,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.861,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nmu:batch_nmu_graywolf_ver02:data:sn86063823:00296025537:1910040501:0321"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2736,
+   "ocr_real_words": 0.919,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.051,
+   "ocr_q": 0.916,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nmu:batch_nmu_graywolf_ver02:data:sn86063823:00296025537:1910040501:0322"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3037,
+   "ocr_real_words": 0.942,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.954,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nmu:batch_nmu_graywolf_ver02:data:sn86063823:00296025537:1910040501:0323"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn86063823_19100405_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.64,
+    0.481,
+    0.803,
+    0.653
+   ],
+   "ocr_hint": "Chicago, April 5. Cattle 3,900 weak\nbeeves $5.B5 (f? $S.C0, Texas steers,\n?5.40 Jfi.40; Western steers $5.00 (ft\nSfi.90; Stickers and feeders $.1.90 ?r\nJtJ.fiO;",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn86063823_19100405_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.354,
+    0.666,
+    0.519,
+    0.85
+   ],
+   "ocr_hint": "Kansas City April 5. Cattle .320\nincluding 200 southerns, steady; na native -\n5.30 & 8: Southern cows, 6.50 6.50;\nnative cows and heifers, 3.00 & 7;\nstockers an",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true
+ }
+}
