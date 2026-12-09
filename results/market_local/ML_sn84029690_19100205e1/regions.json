@@ -1,0 +1,76 @@
+{
+ "issue": "ML_sn84029690_19100205e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_douglas_ver01:data:sn84029690:00212473182:1910020501:0463"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_douglas_ver01:data:sn84029690:00212473182:1910020501:0464"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_douglas_ver01:data:sn84029690:00212473182:1910020501:0465"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_douglas_ver01:data:sn84029690:00212473182:1910020501:0466"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84029690_19100205_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.58,
+    0.228,
+    0.79,
+    0.35
+   ],
+   "ocr_hint": "threshed out 50,000 bushels of wheat,\nof which he\" sold 34,000 bushels, one\ntrain load, at a price varying from 84\nto 87 cents per bushel. He has on LOUISVILLE,",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84029690_19100205_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.303,
+    0.282,
+    0.447,
+    0.479
+   ],
+   "ocr_hint": "table ebowirg tbe prices paid in 1906,\nfour ears aero at this time, and to-day\nBeef, round, lb $0.14 $0.15\nBeef, sirfoin, lb 20 \" .18\nBeet, shoulder, lb 12 .10\n",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,193 @@
+{
+ "issue": "ML_sn88077573_19100608e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4305,
+   "ocr_real_words": 0.824,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.827,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4393,
+   "ocr_real_words": 0.821,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.81,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4467,
+   "ocr_real_words": 0.861,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.868,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4400,
+   "ocr_real_words": 0.882,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.883,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3697,
+   "ocr_real_words": 0.816,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.801,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4422,
+   "ocr_real_words": 0.769,
+   "ocr_clean": 0.948,
+   "ocr_digits": 0.105,
+   "ocr_q": 0.744,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 4077,
+   "ocr_real_words": 0.791,
+   "ocr_clean": 0.928,
+   "ocr_digits": 0.09,
+   "ocr_q": 0.75,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3404,
+   "ocr_real_words": 0.848,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.852,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88077573_19100608_e1_s07",
+   "page_seq": 7,
+   "box": [
+    0.421,
+    0.412,
+    0.564,
+    0.537
+   ],
+   "ocr_hint": "Coffee Itln No. 7 on the spot 8 1-8\nss 8 1-1.\nTallow Dull. City rt 7-8 7,\ncountry fi 3-8(fi(p 7-8.\nHay Quiet. Prime 1.12 t-2; No,\n1 82 l-ij?'l.t0; clover and cl",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88077573_19100608_e1_s07",
+   "page_seq": 7,
+   "box": [
+    0.422,
+    0.029,
+    0.565,
+    0.192
+   ],
+   "ocr_hint": "THE MARKETS -\nA\nimsnimo Mvr.s'rooic.\nPittsburg, I'a., Juno 8 Cattle\nMarket steady. .\nH(fgs Itccolpts 10 doilbledccksj\nmarket active. IfCavles 9 00; med mediums ",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 7,
+    "page_id": "sn88077573_19100608_e1_s07",
+    "box": [
+     0.548,
+     0.586,
+     0.692,
+     0.823
+    ],
+    "ocr_hint": "Chicago, June 8. Cattle 10,000,\nstrong. Beeves G.80(?i8.70;. Tomiiir\nG.3G (in 7.3(1, western !i.fi0fa7 80; stock -crs\nand feeders Urn; GO; cows ami\nheifers 2.90",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
