@@ -1,0 +1,119 @@
+{
+ "issue": "ML_sn85038115_18821003e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6663,
+   "ocr_real_words": 0.892,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.896,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602739A:1882100301:0207"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 7,
+   "ocr_words": 6381,
+   "ocr_real_words": 0.872,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.072,
+   "ocr_q": 0.857,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602739A:1882100301:0208"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5066,
+   "ocr_real_words": 0.781,
+   "ocr_clean": 0.944,
+   "ocr_digits": 0.107,
+   "ocr_q": 0.753,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602739A:1882100301:0209"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5981,
+   "ocr_real_words": 0.856,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.079,
+   "ocr_q": 0.848,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602739A:1882100301:0210"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18821003_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.496,
+    0.478,
+    0.624,
+    0.96
+   ],
+   "ocr_hint": "CORRECTED WEBKI.T BY P. 8CHmc.1UB,. JR\nMonday, October 3, 1882.\nKlour, per barrel ?6 00\nFlour pel hundred 3 00\nWheat, per bushel 85\nCorn. ti 90\nCom meal ii ....",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85038115_18821003_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.61,
+    0.303,
+    0.731,
+    0.43
+   ],
+   "ocr_hint": "Apple Butter 5c per pound\nOils Lard oil, cx ra western strained,\nBeeswax No. I, 2528c\nSalt Per barrel $1 00.\nHoney Scarce at 20a25 per pound.\nTallow Market stea",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00345,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
