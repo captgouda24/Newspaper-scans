@@ -1,0 +1,175 @@
+{
+ "issue": "ML_sn96077385_18830406e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3293,
+   "ocr_real_words": 0.868,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.855,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_detroit_ver02:data:sn96077385:00296023553:1883040601:0610"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5507,
+   "ocr_real_words": 0.947,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.959,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_detroit_ver02:data:sn96077385:00296023553:1883040601:0611"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4422,
+   "ocr_real_words": 0.887,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.879,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_detroit_ver02:data:sn96077385:00296023553:1883040601:0612"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2817,
+   "ocr_real_words": 0.93,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.94,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_detroit_ver02:data:sn96077385:00296023553:1883040601:0613"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 2636,
+   "ocr_real_words": 0.915,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.076,
+   "ocr_q": 0.896,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_detroit_ver02:data:sn96077385:00296023553:1883040601:0614"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5877,
+   "ocr_real_words": 0.904,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.899,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_detroit_ver02:data:sn96077385:00296023553:1883040601:0615"
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4679,
+   "ocr_real_words": 0.834,
+   "ocr_clean": 0.944,
+   "ocr_digits": 0.066,
+   "ocr_q": 0.804,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_detroit_ver02:data:sn96077385:00296023553:1883040601:0616"
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4710,
+   "ocr_real_words": 0.937,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.054,
+   "ocr_q": 0.949,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_detroit_ver02:data:sn96077385:00296023553:1883040601:0617"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 5,
+    "page_id": "sn96077385_18830406_e1_s05",
+    "box": [
+     0.381,
+     0.567,
+     0.481,
+     0.659
+    ],
+    "ocr_hint": "GENERAL MARKETS .\nCHICAGO.",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 2,
+  "regions_added": 0,
+  "cost_usd": 0.01337,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
