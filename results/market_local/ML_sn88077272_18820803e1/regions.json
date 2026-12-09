@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn88077272_18820803e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9016,
+   "ocr_real_words": 0.904,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.909,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:0029602725A:1882080301:0028"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6173,
+   "ocr_real_words": 0.929,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.941,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:0029602725A:1882080301:0029"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8111,
+   "ocr_real_words": 0.9,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.878,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:0029602725A:1882080301:0030"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 10493,
+   "ocr_real_words": 0.93,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.936,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:0029602725A:1882080301:0031"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88077272_18820803_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.575,
+    0.438,
+    0.701,
+    0.579
+   ],
+   "ocr_hint": "Countiv Produce.\nany kind ennsed by mtllfsry service areenlltlpd\nrhNSHLV , Widows, minor children, depend\nfrit n. nt li its or T;' neri i f l( i pr- who riled r",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88077272_18820803_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.697,
+    0.282,
+    0.802,
+    0.408
+   ],
+   "ocr_hint": "PRODUCE\nW. W. JEFFERSON\nMoney to Loan.\nterms, on first mortgage or good",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88077272_18820803_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.608,
+    0.698,
+    0.735,
+    0.977
+   ],
+   "ocr_hint": "LIVE STOCK. Cattle Coinuion...J2 50 t3 50\nChoice butchers 4 DO 5 25\nFair to good shippers 5 75 0 7 75\nHOGS Common , 6 75 1 7 40\nGood packers 7 80 Q 8 40\nSHEEP (",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

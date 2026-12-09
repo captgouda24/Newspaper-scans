@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn84020109_18800101e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6197,
+   "ocr_real_words": 0.863,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.84,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237285189:1880010101:0103"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7120,
+   "ocr_real_words": 0.87,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.845,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237285189:1880010101:0104"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6088,
+   "ocr_real_words": 0.913,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.914,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237285189:1880010101:0105"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7996,
+   "ocr_real_words": 0.803,
+   "ocr_clean": 0.937,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.768,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237285189:1880010101:0106"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020109_18800101_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.709,
+    0.628,
+    0.948,
+    0.839
+   ],
+   "ocr_hint": "all attacks. The remedy to use i-Kidney-Wort. CORRECTED BY It. JI. RAILKV. STOCK DEALER\nyou can take. See large advertise advertisement. - Cows, fat 2 002 50\nme",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

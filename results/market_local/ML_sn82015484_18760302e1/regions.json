@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn82015484_18760302e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9965,
+   "ocr_real_words": 0.884,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.008,
+   "ocr_q": 0.889,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_allen_ver02:data:sn82015484:00294555651:1876030201:0568"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10947,
+   "ocr_real_words": 0.888,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.887,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_allen_ver02:data:sn82015484:00294555651:1876030201:0569"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7637,
+   "ocr_real_words": 0.803,
+   "ocr_clean": 0.933,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.765,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_allen_ver02:data:sn82015484:00294555651:1876030201:0570"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7851,
+   "ocr_real_words": 0.839,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.818,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_allen_ver02:data:sn82015484:00294555651:1876030201:0571"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn82015484_18760302_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.301,
+    0.65,
+    0.448,
+    0.839
+   ],
+   "ocr_hint": "Wheat Quiet. No 4 ree tlWJaiOl, No3 fl3IJrl33;\nNo 3 saleable at f I 4-.\nCom Firmer; No 2 nilxed 3j2339o cash ami March,\n40 a 40c April.\n(hits -Dull and lower to",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

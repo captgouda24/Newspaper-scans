@@ -1,0 +1,80 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84024501_18830606e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4
+ ],
+ "reports": [
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.04,
+    0.37,
+    0.17,
+    0.52
+   ],
+   "distant": false,
+   "heading": "Markedet.",
+   "market_place": "Decorah",
+   "date_text": "Decorah, 5. Juni 1883",
+   "source_text": null,
+   "note": "Only the first commodity line is readable at this resolution",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Hvede",
+     "grade_text": "No. 1",
+     "price_text": "?",
+     "per_text": "pr. Bush.",
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Decorah",
+    "state": "IA",
+    "lat": 43.3032932,
+    "lon": -91.7883408,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.04,
+    0.52,
+    0.17,
+    0.6
+   ],
+   "distant": true,
+   "heading": "Markedet.",
+   "market_place": "Milwaukee",
+   "date_text": "Milwaukee, 5. Juni 1883",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Milwaukee",
+    "state": "WI",
+    "lat": 43.0389025,
+    "lon": -87.9064736,
+    "miles": 196.4,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 4 \"Markedet\" holds the Decorah report and a Milwaukee report. Decorah prices are too small to read in the overview. No other market reports on pages 1-3."
+}

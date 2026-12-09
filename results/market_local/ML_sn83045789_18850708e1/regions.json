@@ -1,0 +1,130 @@
+{
+ "issue": "ML_sn83045789_18850708e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 7522,
+   "ocr_real_words": 0.824,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.808,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn83045789:00237281925:1885070801:0693"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4507,
+   "ocr_real_words": 0.859,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.839,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn83045789:00237281925:1885070801:0694"
+  },
+  {
+   "page_seq": 3,
+   "ocr": false,
+   "note": "OCR unreadable: 'NoneType' object has no attribute 'group'",
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn83045789:00237281925:1885070801:0695"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4353,
+   "ocr_real_words": 0.746,
+   "ocr_clean": 0.901,
+   "ocr_digits": 0.096,
+   "ocr_q": 0.687,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn83045789:00237281925:1885070801:0696"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83045789_18850708_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.583,
+    0.706,
+    0.668,
+    0.815
+   ],
+   "ocr_hint": "WICHITA MARKETS.\nWichita. Live Stock Market.\nGrain.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83045789_18850708_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.667,
+    0.279,
+    0.784,
+    0.452
+   ],
+   "ocr_hint": "ket market q let; No. S ca-h. V bid; 37 asked;\nAunuct. J-V; September. S-.V, o. t. while,\ncash. I-V.\nO its No. : cash -SV bid, asked\nRye No. 3 ca-h. IS bid. 13 ",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [
+  3
+ ],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "page_id": "sn83045789_18850708_e1_s01",
+    "box": [
+     0.669,
+     0.067,
+     0.786,
+     0.226
+    ],
+    "ocr_hint": "MARKETS BY TELEGRAPH.\nReader, or the Eaglx will Had oar market\nreport this moraine little meagrt, there be-\nln of the Chicago market nothlnj; bat the\nafternoon ",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

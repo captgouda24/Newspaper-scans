@@ -1,0 +1,140 @@
+{
+ "issue": "ML_sn83045789_18850509e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 6818,
+   "ocr_real_words": 0.803,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.788,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn83045789:00237281925:1885050901:0491"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4034,
+   "ocr_real_words": 0.925,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.936,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn83045789:00237281925:1885050901:0492"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6291,
+   "ocr_real_words": 0.745,
+   "ocr_clean": 0.921,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.701,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn83045789:00237281925:1885050901:0493"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6803,
+   "ocr_real_words": 0.866,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.848,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn83045789:00237281925:1885050901:0494"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83045789_18850509_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.645,
+    0.296,
+    0.763,
+    0.418
+   ],
+   "ocr_hint": "Cattle KecelpU, t-00; shipments. l.tiO;\nactive and Armor; exporters, S3 i.)i u;\nshipping steers ori.COOto I.ttvi pounds, SI 73\nfei Sel; good butchers steers S4 ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "page_id": "sn83045789_18850509_e1_s01",
+    "box": [
+     0.34,
+     0.232,
+     0.459,
+     0.369
+    ],
+    "ocr_hint": "Telegraph Markets, Etc.\nCrop Ststlstics.\nChicago, Mbv 8. A telegram from Mil Milwaukee -\nwaukee Milwaukee says; s?. V. Talmadge, crop statis statistician, -\ntic",
+    "distant_cities": [
+     "chicago",
+     "milwaukee"
+    ]
+   },
+   {
+    "page_seq": 1,
+    "page_id": "sn83045789_18850509_e1_s01",
+    "box": [
+     0.54,
+     0.662,
+     0.66,
+     0.791
+    ],
+    "ocr_hint": "Kansas City Oraia an Produce.\nKlonr-Qaiet.XT.fr-,; X.A, 1 KM IS.bnvIlr,\nSI jucsi i'i choice, il 'ai 70; fancy. 11 7\n1 r.v, patent. $.! V2 11. rye, SI .'-al 75, ",
+    "distant_cities": [
+     "kansas city"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

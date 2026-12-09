@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn2006060001_18860204e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4024,
+   "ocr_real_words": 0.891,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.888,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_alpena_ver01:data:sn2006060001:00202198077:1886020401:0807"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5330,
+   "ocr_real_words": 0.807,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.8,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_alpena_ver01:data:sn2006060001:00202198077:1886020401:0808"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7630,
+   "ocr_real_words": 0.841,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.822,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_alpena_ver01:data:sn2006060001:00202198077:1886020401:0809"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3374,
+   "ocr_real_words": 0.787,
+   "ocr_clean": 0.937,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.753,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_alpena_ver01:data:sn2006060001:00202198077:1886020401:0810"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn2006060001_18860204_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.55,
+    0.522,
+    0.684,
+    0.648
+   ],
+   "ocr_hint": "kaceoon from 35 to 75 cts.\nMink from 20 to f0.\nM link rat whiter 10 cts.\nRed, Gray and Cross Fox from SO cts to $3.00\nWild Cat from 25 to 50.\nRadgnr from ') to ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn2006060001_18860204_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.435,
+    0.634,
+    0.575,
+    0.794
+   ],
+   "ocr_hint": "Wheat-No. 1 white $ 00 0 C0\nWheat No. 2 red 80\nFlour, roller process 5 25 (.0 5 50\nFlour, stone process 4 75 4 00\nBuckw heat per bbl 'J 50 (id 2 (5\nCorn - \"3 (3",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
