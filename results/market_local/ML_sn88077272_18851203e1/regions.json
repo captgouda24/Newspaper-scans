@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn88077272_18851203e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7783,
+   "ocr_real_words": 0.459,
+   "ocr_clean": 0.84,
+   "ocr_digits": 0.059,
+   "ocr_q": 0.394,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027261:1885120301:0205"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6281,
+   "ocr_real_words": 0.917,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.92,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027261:1885120301:0206"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 7045,
+   "ocr_real_words": 0.864,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.849,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027261:1885120301:0207"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 7329,
+   "ocr_real_words": 0.832,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.816,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027261:1885120301:0208"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88077272_18851203_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.265,
+    0.172,
+    0.392,
+    0.298
+   ],
+   "ocr_hint": "Star Tobacco. .. .46 \"\nGood Smoking Tobacco .20 \"\nChoice Prunes . 5 \"\n25 lbs. Best Roller Flour .65 cts.\n5 \" Best Butter Crackers.\nBest Iried Peaches, new, 25\n4",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88077272_18851203_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.596,
+    0.654,
+    0.726,
+    0.936
+   ],
+   "ocr_hint": "PRODUCE\nfMken in exclmnge for groceries. Give\nmi: a call, ami try my prices and got us.\nEaton, Dec. 20, '83-ly\nJOHN LANDEH,\n133 Si 195 Commercial Block, Eaton, ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88077272_18851203_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.607,
+    0.696,
+    0.743,
+    0.978
+   ],
+   "ocr_hint": "LIVE STOCK Cattle-Comnioufl 50 S 50\nChoice Butchers S To 4 85\nHOGS Com in on 8 00 & 3 35\nGood packers 8 65 3 Ho\nSHEEP Good to choice 8 00 3 65\nFIX) U K rami ly ",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
