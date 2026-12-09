@@ -1,0 +1,93 @@
+{
+ "issue": "ML_sn88077272_18780103e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6329,
+   "ocr_real_words": 0.681,
+   "ocr_clean": 0.917,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.638,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027236:1878010301:0012"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6511,
+   "ocr_real_words": 0.856,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.844,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027236:1878010301:0013"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7691,
+   "ocr_real_words": 0.843,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.189,
+   "ocr_q": 0.82,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027236:1878010301:0014"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 10636,
+   "ocr_real_words": 0.877,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.867,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027236:1878010301:0015"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn88077272_18780103_e1_s04",
+    "box": [
+     0.502,
+     0.527,
+     0.63,
+     0.827
+    ],
+    "ocr_hint": "The Markets.\nCINCINNATI. Flour Fancy, 18 1B7; sprlne,\n152506: o'.tent. 17 25u8 25: (airily. 5 5c6 76;\nsuperfine, $4 25114 59 . low grade, t-1 258 75. Bye\nflour,",
+    "distant_cities": [
+     "cincinnati"
+    ]
+   }
+  ]
+ }
+}

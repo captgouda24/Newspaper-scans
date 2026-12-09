@@ -1,0 +1,90 @@
+{
+ "issue": "ML_sn92056106_18760705e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11872,
+   "ocr_real_words": 0.938,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.943,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 14132,
+   "ocr_real_words": 0.828,
+   "ocr_clean": 0.938,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.794,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8551,
+   "ocr_real_words": 0.804,
+   "ocr_clean": 0.916,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.752,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10800,
+   "ocr_real_words": 0.867,
+   "ocr_clean": 0.951,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.843,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn92056106_18760705_e1_s03",
+    "box": [
+     0.052,
+     0.276,
+     0.163,
+     0.43
+    ],
+    "ocr_hint": "No markets to-day. No Boards of\nTrade in session at Chicago, St. Louis\nor New York.\nOne of the employees of Howe's\nshow was severely bitten by one of\ntile anima",
+    "distant_cities": [
+     "chicago",
+     "new york",
+     "st louis"
+    ]
+   }
+  ]
+ }
+}
