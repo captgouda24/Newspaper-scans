@@ -1,0 +1,73 @@
+{
+ "issue": "ML_sn85026034_18760602e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7221,
+   "ocr_real_words": 0.904,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.898,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8101,
+   "ocr_real_words": 0.806,
+   "ocr_clean": 0.941,
+   "ocr_digits": 0.062,
+   "ocr_q": 0.774,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026034_18760602_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.164,
+    0.128,
+    0.276,
+    0.289
+   ],
+   "ocr_hint": "anything, that would produce paying\ncrops of rye if it was sowed. South Southeast -\nthat will produce no paying crop of any\nof tbe other grains.\nRye is one of t",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "page_id": "sn85026034_18760602_e1_s01",
+    "box": [
+     0.13,
+     0.801,
+     0.241,
+     0.934
+    ],
+    "ocr_hint": "trade, and yesterday's prices could not be\nrealized by 25C?iA'ic.\nChicago, May 30 Cattle Receipts 4500\nhead Shipments 800U head. The market\nwas dull. Sales of c",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ }
+}
