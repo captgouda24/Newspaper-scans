@@ -1,0 +1,117 @@
+{
+ "issue": "ML_2023271001_18960131e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7246,
+   "ocr_real_words": 0.948,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.948,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "de",
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4169,
+   "ocr_real_words": 0.913,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.911,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "de",
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3544,
+   "ocr_real_words": 0.939,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.944,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "de",
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5517,
+   "ocr_real_words": 0.931,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.922,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "de",
+    "en"
+   ]
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "page_id": "2023271001_18960131_e1_s01",
+    "box": [
+     0.575,
+     0.603,
+     0.725,
+     0.935
+    ],
+    "ocr_hint": "LIVE STOCK AND I\u2019KODUCK MAKKKTS\nQuotation* From New\u2019 York, Chicago, St.\nl.oui<, Omaha anil hlsew hero.\nButter\u2014 Creamery separator.. IS 2)\nButter\u2014Fair to pood co",
+    "distant_cities": [
+     "chicago",
+     "new york",
+     "omaha",
+     "st louis"
+    ]
+   }
+  ]
+ },
+ "keyword_screen": {
+  "skipped": "foreign-language paper",
+  "ocr_regions": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00697,
+  "audit": false,
+  "stage": "all pages",
+  "foreign_language": true
+ }
+}
