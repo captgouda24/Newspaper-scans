@@ -1,0 +1,92 @@
+{
+ "issue": "ML_sn88085350_18920517e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5479,
+   "ocr_real_words": 0.925,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.925,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wa:batch_wa_bittern_ver01:data:sn88085350:no_reel:1892051701:0693"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3800,
+   "ocr_real_words": 0.922,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.053,
+   "ocr_q": 0.918,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wa:batch_wa_bittern_ver01:data:sn88085350:no_reel:1892051701:0694"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3762,
+   "ocr_real_words": 0.913,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.068,
+   "ocr_q": 0.894,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wa:batch_wa_bittern_ver01:data:sn88085350:no_reel:1892051701:0695"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5630,
+   "ocr_real_words": 0.926,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.924,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wa:batch_wa_bittern_ver01:data:sn88085350:no_reel:1892051701:0696"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "box": [
+     0.652,
+     0.488,
+     0.783,
+     0.633
+    ],
+    "ocr_hint": "Chicago Produce Market.\nCHICAGO. May 17. - Close Wheat-\nSteady; cash, 81%(2; July, 80%0.\nCom \u2014\u2014 Higher; cash, 44@50%c; July,\n43%0.\nOats\u2014Steady cash. 300' July 2",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ }
+}
