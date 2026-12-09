@@ -1,0 +1,191 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84024501_19020325e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.76,
+    0.19,
+    0.95,
+    0.33
+   ],
+   "distant": false,
+   "heading": "Markedsberetning.",
+   "market_place": "Decorah",
+   "date_text": "Den 24de Marts 1902",
+   "source_text": "Decorah Noteringer",
+   "note": "Prices too small to read at this resolution",
+   "rows": [
+    {
+     "section": "Decorah Noteringer",
+     "commodity_text": "Levende Svin",
+     "grade_text": "Heavy",
+     "price_text": "?",
+     "per_text": "pr. 100 Pund",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": "Decorah Noteringer",
+     "commodity_text": "Levende Svin",
+     "grade_text": "Light",
+     "price_text": "?",
+     "per_text": "pr. 100 Pund",
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Decorah",
+    "state": "IA",
+    "lat": 43.3032932,
+    "lon": -91.7883408,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.76,
+    0.33,
+    0.95,
+    0.66
+   ],
+   "distant": true,
+   "heading": "Grain and provision quotations (New York, Chicago, Minneapolis, Duluth)",
+   "market_place": "Chicago",
+   "date_text": "Den 24de Marts",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 233.2,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.76,
+    0.66,
+    0.95,
+    0.86
+   ],
+   "distant": true,
+   "heading": "Livestock markets (Chicago, Omaha, Kansas City, St. Louis)",
+   "market_place": "Chicago",
+   "date_text": "Den 24de Marts",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 233.2,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.76,
+    0.86,
+    0.95,
+    0.91
+   ],
+   "distant": false,
+   "heading": "Sioux City Kvægmarked",
+   "market_place": "Sioux City",
+   "date_text": null,
+   "source_text": null,
+   "note": "Rows not legible at this resolution",
+   "rows": [
+    {
+     "section": "Sioux City Kvægmarked",
+     "commodity_text": "Livestock",
+     "grade_text": "?",
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Sioux City",
+    "state": "IA",
+    "lat": 42.4999942,
+    "lon": -96.4003069,
+    "miles": 239.9,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.76,
+    0.92,
+    0.99,
+    1.0
+   ],
+   "distant": false,
+   "heading": "Wisconsins Tobaksmarked",
+   "market_place": "Edgerton, Wis.",
+   "date_text": "Edgerton, Wis., 21de Marts 1902",
+   "source_text": null,
+   "note": "Tobacco purchase list; rows not legible at this resolution",
+   "rows": [
+    {
+     "section": "Wisconsins Tobaksmarked",
+     "commodity_text": "Tobacco",
+     "grade_text": "?",
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Edgerton",
+    "state": "WI",
+    "lat": 42.8352836,
+    "lon": -89.0676125,
+    "miles": 141.1,
+    "tier": "regional",
+    "terminal": false,
+    "cls": "distant"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Only page 8 has market reports. Price digits are too small at this resolution, so rows are given with ? and legible 0; the Chicago, Omaha, Kansas City, St. Louis, Minneapolis and Duluth reports are treated as distant wire reports. Bboxes are rough estimates."
+}
