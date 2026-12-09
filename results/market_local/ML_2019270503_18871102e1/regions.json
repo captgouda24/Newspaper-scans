@@ -1,0 +1,142 @@
+{
+ "issue": "ML_2019270503_18871102e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3298,
+   "ocr_real_words": 0.534,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.544,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "da",
+    "nb",
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_greatauk_ver01:data:2019270503:00332899429:1887110201:0396"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4217,
+   "ocr_real_words": 0.578,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.578,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "da",
+    "nb",
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_greatauk_ver01:data:2019270503:00332899429:1887110201:0397"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1146,
+   "ocr_real_words": 0.508,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.519,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "da",
+    "nb",
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_greatauk_ver01:data:2019270503:00332899429:1887110201:0398"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3154,
+   "ocr_real_words": 0.58,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.003,
+   "ocr_q": 0.598,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "da",
+    "nb",
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_greatauk_ver01:data:2019270503:00332899429:1887110201:0399"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3264,
+   "ocr_real_words": 0.547,
+   "ocr_clean": 0.935,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.554,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "da",
+    "nb",
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_greatauk_ver01:data:2019270503:00332899429:1887110201:0400"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2887,
+   "ocr_real_words": 0.487,
+   "ocr_clean": 0.933,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.48,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "da",
+    "nb",
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_greatauk_ver01:data:2019270503:00332899429:1887110201:0401"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6
+ ],
+ "source": "bulk OCR",
+ "keyword_screen": {
+  "skipped": "foreign-language paper",
+  "ocr_regions": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "all pages",
+  "foreign_language": true
+ }
+}
