@@ -1,0 +1,175 @@
+{
+ "issue": "ML_sn94055463_18991116e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2636,
+   "ocr_real_words": 0.828,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.823,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gering_ver01:data:sn94055463:0020653851A:1899111601:0283"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4322,
+   "ocr_real_words": 0.856,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.836,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gering_ver01:data:sn94055463:0020653851A:1899111601:0284"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4870,
+   "ocr_real_words": 0.85,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.838,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gering_ver01:data:sn94055463:0020653851A:1899111601:0285"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4475,
+   "ocr_real_words": 0.9,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.901,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gering_ver01:data:sn94055463:0020653851A:1899111601:0286"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7100,
+   "ocr_real_words": 0.91,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.913,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gering_ver01:data:sn94055463:0020653851A:1899111601:0287"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6462,
+   "ocr_real_words": 0.875,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.046,
+   "ocr_q": 0.871,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gering_ver01:data:sn94055463:0020653851A:1899111601:0288"
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 5420,
+   "ocr_real_words": 0.918,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.923,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gering_ver01:data:sn94055463:0020653851A:1899111601:0289"
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1307,
+   "ocr_real_words": 0.806,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.789,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gering_ver01:data:sn94055463:0020653851A:1899111601:0290"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 7,
+    "page_id": "sn94055463_18991116_e1_s07",
+    "box": [
+     0.792,
+     0.632,
+     0.954,
+     0.978
+    ],
+    "ocr_hint": "Oinuliu , Chicago ttllt | Vork Market\nMutter Creamery , separator. * 23 < &r 2t\nHutter Cliolce fancy country 17 Kt 18\nKggH Fresh , per doz 15 fy 16\nChickens , l",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

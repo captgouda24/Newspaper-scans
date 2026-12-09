@@ -1,0 +1,166 @@
+{
+ "issue": "ML_sn84028490_18901225e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7065,
+   "ocr_real_words": 0.803,
+   "ocr_clean": 0.951,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.78,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8838,
+   "ocr_real_words": 0.484,
+   "ocr_clean": 0.905,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.447,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8480,
+   "ocr_real_words": 0.419,
+   "ocr_clean": 0.903,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.386,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4785,
+   "ocr_real_words": 0.696,
+   "ocr_clean": 0.935,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.665,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8186,
+   "ocr_real_words": 0.566,
+   "ocr_clean": 0.919,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.531,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5588,
+   "ocr_real_words": 0.61,
+   "ocr_clean": 0.916,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.571,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6557,
+   "ocr_real_words": 0.687,
+   "ocr_clean": 0.907,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.637,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3379,
+   "ocr_real_words": 0.447,
+   "ocr_clean": 0.899,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.411,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 5,
+    "page_id": "sn84028490_18901225_e1_s05",
+    "box": [
+     0.809,
+     0.479,
+     0.972,
+     0.577
+    ],
+    "ocr_hint": "THE MARKETS.\nNew York Money Market.\nNEW YORK. Dec. 23.",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
