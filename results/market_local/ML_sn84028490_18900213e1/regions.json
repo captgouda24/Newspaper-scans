@@ -1,0 +1,169 @@
+{
+ "issue": "ML_sn84028490_18900213e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7073,
+   "ocr_real_words": 0.813,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.81,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9858,
+   "ocr_real_words": 0.414,
+   "ocr_clean": 0.837,
+   "ocr_digits": 0.056,
+   "ocr_q": 0.354,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6256,
+   "ocr_real_words": 0.514,
+   "ocr_clean": 0.854,
+   "ocr_digits": 0.067,
+   "ocr_q": 0.448,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6264,
+   "ocr_real_words": 0.794,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.77,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7584,
+   "ocr_real_words": 0.586,
+   "ocr_clean": 0.904,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.541,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6727,
+   "ocr_real_words": 0.48,
+   "ocr_clean": 0.886,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.434,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7295,
+   "ocr_real_words": 0.432,
+   "ocr_clean": 0.9,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.397,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 4744,
+   "ocr_real_words": 0.595,
+   "ocr_clean": 0.905,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.55,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028490_18900213_e1_s08",
+   "page_seq": 8,
+   "box": [
+    0.042,
+    0.348,
+    0.18,
+    0.441
+   ],
+   "ocr_hint": "Rye Flour, per 100 pound 1.76\nHelMUbdng; HuekwhnuL par lb. .6\nYork Btato Hunk wheat, \" ... ,4",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028490_18900213_e1_s08",
+   "page_seq": 8,
+   "box": [
+    0.291,
+    0.744,
+    0.435,
+    0.88
+   ],
+   "ocr_hint": "Pittsburg Markets.\nHt'TTK.It-Crnnninry. fimcy hranila of Kl,\nKin, UlWUei Ohloiln, ai'WHel ilnlry uaeknl, III\nU-1i.il (uncy mlla, IWavakii gund rulla, Hy.ltKi\nvo",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 8,
+    "page_id": "sn84028490_18900213_e1_s08",
+    "box": [
+     0.291,
+     0.555,
+     0.435,
+     0.693
+    ],
+    "ocr_hint": "THE MARKETS.\nNew York Money Market.\nNEW YORK, Feb. 11.\nMnimy cIimmI t I par oelll., tbaluwsat rata)\nblglieat, 4 per rant.\nKii lianxneliaHKl ataailyi nealnl ratm",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}
