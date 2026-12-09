@@ -1,0 +1,116 @@
+{
+ "issue": "ML_sn87076843_18930805e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282796:1893080501:1037"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282796:1893080501:1038"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282796:1893080501:1039"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282796:1893080501:1040"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282796:1893080501:1041"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282796:1893080501:1042"
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 3,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282796:1893080501:1043"
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282796:1893080501:1044"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18930805_e1_s07",
+   "page_seq": 7,
+   "box": [
+    0.462,
+    0,
+    0.623,
+    0.159
+   ],
+   "ocr_hint": "FEEDING LIVE STOCK.\nExperience, There Is No Doubt, Bents\nA correspondent wants us to tell him\nhow to feed ground linseed cake, and\nalso wants to know why it is ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076843_18930805_e1_s07",
+   "page_seq": 7,
+   "box": [
+    0.617,
+    0.498,
+    0.773,
+    0.596
+   ],
+   "ocr_hint": "RYE-No-2\nHOGS\nWHBATNo i Red Winter . . cay (14\nCORN No 2",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076843_18930805_e1_s07",
+   "page_seq": 7,
+   "box": [
+    0.653,
+    0.344,
+    0.771,
+    0.436
+   ],
+   "ocr_hint": "THE MARKETS,\nNew Yomc, Aug. 2.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "issue": "ML_sn84020107_18960508e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_crane_ver01:data:sn84020107:00517014114:1896050801:0596"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_crane_ver01:data:sn84020107:00517014114:1896050801:0597"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_crane_ver01:data:sn84020107:00517014114:1896050801:0598"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_crane_ver01:data:sn84020107:00517014114:1896050801:0599"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_18960508_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.731,
+    0.304,
+    0.958,
+    0.404
+   ],
+   "ocr_hint": "Produce.\nKLEIN\u2019S N. Y. RACKET CO.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_18960508_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.424,
+    0.687,
+    0.568,
+    0.92
+   ],
+   "ocr_hint": "at a slight decline. Closing prices:\nWHJCAT\u2014July, 04c; Heptember,\nCORN\u2014July, 84iW %<r, Keptember, 31)4.\nOATH\u2014July. September,\nPORK\u2014July, %7.Wl/1: Hcptember. 98 ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn87058308_18970902e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10567,
+   "ocr_real_words": 0.918,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.055,
+   "ocr_q": 0.922,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_kyogre_ver01:data:sn87058308:00279529078:1897090201:0349"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10192,
+   "ocr_real_words": 0.899,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.906,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_kyogre_ver01:data:sn87058308:00279529078:1897090201:0350"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8801,
+   "ocr_real_words": 0.892,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.896,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_kyogre_ver01:data:sn87058308:00279529078:1897090201:0351"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9608,
+   "ocr_real_words": 0.903,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.903,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_kyogre_ver01:data:sn87058308:00279529078:1897090201:0352"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87058308_18970902_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.671,
+    0.271,
+    0.776,
+    0.406
+   ],
+   "ocr_hint": "Will Produce fT0,000,000.\nOne of the returning\u2019 miners saye that\nthe remarkably rich claime on Eldorado\ncreek will number 140. He estimates\nthat at the rate the",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87058308_18970902_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.657,
+    0.541,
+    0.762,
+    0.649
+   ],
+   "ocr_hint": "The haymarket la easier on large receipts\nand ouly moderate demand. Timothy.choice,\nis bringing from 99 to 90.60. Choice prairie\n97.80 to 98 per ton. No use shi",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87058308_18970902_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.756,
+    0.149,
+    0.861,
+    0.266
+   ],
+   "ocr_hint": "Rough 98.90Q\u00a74 00\nHog receipts. 82,000; left oyer, 1,500;\nweak to shade lower.\nCattle receipts. 18,500. including 2,000\nTezsns and 5,000 Westerns ; Steady to 10",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

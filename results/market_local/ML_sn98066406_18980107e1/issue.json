@@ -1,0 +1,176 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn98066406_18980107e1",
+ "pages_checked": [
+  2
+ ],
+ "reports": [
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.784,
+    0.73,
+    0.89,
+    0.83
+   ],
+   "distant": false,
+   "heading": "THE MARKETS. LIVE STOCK.",
+   "market_place": "New York, Chicago, Detroit, Buffalo, Cleveland, Cincinnati, Pittsburg",
+   "date_text": null,
+   "source_text": null,
+   "note": "left edge cut off; column of one table per city",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Cattle",
+     "grade_text": "grades",
+     "price_text": "$4 50@4 85",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Sheep",
+     "grade_text": "grades",
+     "price_text": "$4 50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Lambs",
+     "grade_text": "grades",
+     "price_text": "$5 40",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Cattle",
+     "grade_text": "r grades",
+     "price_text": "2 75@4 25",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Sheep",
+     "grade_text": "r grades",
+     "price_text": "3 00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Lambs",
+     "grade_text": "r grades",
+     "price_text": "5 50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 481.5,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.784,
+    0.83,
+    0.89,
+    0.89
+   ],
+   "distant": false,
+   "heading": "GRAIN, ETC.",
+   "market_place": "Pittsburg",
+   "date_text": null,
+   "source_text": null,
+   "note": "left edge cut off; table with one row per city",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": "No 2 red",
+     "price_text": "96@96¼",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Corn",
+     "grade_text": "No 2 mix",
+     "price_text": "29@29",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Oats",
+     "grade_text": "No 2",
+     "price_text": "26",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Pittsburg",
+    "state": "MI",
+    "lat": 42.8925296,
+    "lon": -84.2219136,
+    "miles": 73.8,
+    "tier": "regional",
+    "terminal": false,
+    "cls": "distant"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.784,
+    0.89,
+    0.89,
+    0.915
+   ],
+   "distant": true,
+   "heading": "Detroit—Hay, No. 1 timothy, potatoes, live poultry, eggs, butter",
+   "market_place": "Detroit",
+   "date_text": null,
+   "source_text": null,
+   "note": "text cut off at left and right",
+   "rows": [],
+   "place": {
+    "place": "Detroit",
+    "state": "MI",
+    "lat": 42.331427,
+    "lon": -83.0457538,
+    "miles": 56.6,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "The live stock table has one row per city (New York, Chicago, Detroit, Buffalo, Cleveland, Cincinnati, Pittsburg). The rows above are New York only, and the other cities' rows were not written out in the correct per-city R format. Because Pittsburg is not on the exchange list, each city would need its own M record."
+}
