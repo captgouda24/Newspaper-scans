@@ -1,0 +1,130 @@
+{
+ "issue": "ML_sn85026421_18790807e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3928,
+   "ocr_real_words": 0.319,
+   "ocr_clean": 0.891,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.29,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1879080701:0482"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3431,
+   "ocr_real_words": 0.306,
+   "ocr_clean": 0.872,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.273,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1879080701:0483"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3941,
+   "ocr_real_words": 0.661,
+   "ocr_clean": 0.927,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.626,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1879080701:0484"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4484,
+   "ocr_real_words": 0.74,
+   "ocr_clean": 0.941,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.711,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1879080701:0485"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026421_18790807_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.381,
+    0.593,
+    0.508,
+    0.687
+   ],
+   "ocr_hint": "improved. Keeps 2 oxen, 2 cows, 6\nhogs, poultry; and in 1878, ntised 4 acres\nwheat, 2 acrci oat, 1 acre potatoes (200",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026421_18790807_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.268,
+    0.185,
+    0.395,
+    0.395
+   ],
+   "ocr_hint": "Flour per bbl 55 0, (, 6 00\nWheat per bushel 80 00c\nPotutocs, new 80 to 1 00\nTorkper lb...... 0 to 8c\nApples, Dried per lb 5 to Cc\nBeans per bush 1 25 to 1 75\nO",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026421_18790807_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.378,
+    0.511,
+    0.505,
+    0.673
+   ],
+   "ocr_hint": "READY MARKETS!\nGOOD SCHOOLS!\nMichigan Offers Greater Advan\ntages lo Intelligent Farmers of Small\nMeans than either the Went or South!\nTITLE PERFECT.\nSend for Pa",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn85026421_18790807_e1_s03",
+    "box": [
+     0.617,
+     0.799,
+     0.745,
+     0.945
+    ],
+    "ocr_hint": "Wool. New York quotations; domesua fleeoe\n82 0 4301 polled. 80t40ei aawashed\n' et 82c Boston Quotations Ohio and\nPennsylvania; 87WQ40oi medium and\nNo 1. WMBtOoi",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}
