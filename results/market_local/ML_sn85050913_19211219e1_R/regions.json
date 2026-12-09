@@ -1,0 +1,168 @@
+{
+ "issue": "ML_sn85050913_19211219e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3331,
+   "ocr_real_words": 0.902,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.892,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_imogene_ver01:data:sn85050913:00295875653:1921121901:0847"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2681,
+   "ocr_real_words": 0.91,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.887,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_imogene_ver01:data:sn85050913:00295875653:1921121901:0848"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2622,
+   "ocr_real_words": 0.928,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.92,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_imogene_ver01:data:sn85050913:00295875653:1921121901:0849"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3743,
+   "ocr_real_words": 0.898,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.898,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_imogene_ver01:data:sn85050913:00295875653:1921121901:0850"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2479,
+   "ocr_real_words": 0.901,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.893,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_imogene_ver01:data:sn85050913:00295875653:1921121901:0851"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 3152,
+   "ocr_real_words": 0.931,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.06,
+   "ocr_q": 0.928,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_imogene_ver01:data:sn85050913:00295875653:1921121901:0852"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85050913_19211219_e1_s06",
+   "page_seq": 6,
+   "box": [
+    0.05,
+    0.821,
+    0.176,
+    0.986
+   ],
+   "ocr_hint": "live stock receipts.\n48,000 hogs. 17.10.\n23.000 cattle.\n21.000 sheep.\n5.000 hogs over. live stock receipts.\n48,000 hogs. 17.10.\n23.000 cattle.\n21.000 sheep.\n5.0",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 6,
+    "page_id": "sn85050913_19211219_e1_s06",
+    "box": [
+     0.049,
+     0.563,
+     0.192,
+     0.654
+    ],
+    "ocr_hint": "CHICAGO MARKETS",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3,
+   4,
+   5,
+   6
+  ],
+  "failed": [],
+  "local_pages": [
+   6
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00641,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
