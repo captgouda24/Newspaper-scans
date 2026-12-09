@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85038119_19010207e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4990,
+   "ocr_real_words": 0.877,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.862,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_delta_ver01:data:sn85038119:0023728642A:1901020701:0212"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 9254,
+   "ocr_real_words": 0.923,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.926,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_delta_ver01:data:sn85038119:0023728642A:1901020701:0213"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6809,
+   "ocr_real_words": 0.851,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.832,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_delta_ver01:data:sn85038119:0023728642A:1901020701:0214"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5103,
+   "ocr_real_words": 0.839,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.816,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_delta_ver01:data:sn85038119:0023728642A:1901020701:0215"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038119_19010207_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.272,
+    0.677,
+    0.4,
+    0.978
+   ],
+   "ocr_hint": "$3.00 to $5.S5; hogs, shipping grades,\n$3.00 to $5.40; sheep, fair to choice. $3.00\nto $4.50; wheat. No. 2 red, 74c to 75c;\ncorn. No. 2, 30c to 37c: oats. No. 2",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85038119_19010207_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.571,
+    0.844,
+    0.631,
+    0.929
+   ],
+   "ocr_hint": "Prices paid,",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
