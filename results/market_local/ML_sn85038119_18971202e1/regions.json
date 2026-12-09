@@ -1,0 +1,108 @@
+{
+ "issue": "ML_sn85038119_18971202e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4321,
+   "ocr_real_words": 0.926,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.924,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_delta_ver01:data:sn85038119:00237286418:1897120201:0018"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 9100,
+   "ocr_real_words": 0.954,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.963,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_delta_ver01:data:sn85038119:00237286418:1897120201:0019"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4380,
+   "ocr_real_words": 0.888,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.881,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_delta_ver01:data:sn85038119:00237286418:1897120201:0020"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038119_18971202_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.261,
+    0.707,
+    0.389,
+    1
+   ],
+   "ocr_hint": "?3.00 to ?5.50; hogs, shipping grades,\n$3.00 to $3.75; sheep, fair to choice, f 2.00\nto $4.75; wheat, No. 2 red, 94c to 5)(c;\ncorn, No. 2, 20c to 27c; oats, No.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038119_18971202_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.716,
+    0.589,
+    0.843,
+    0.713
+   ],
+   "ocr_hint": "llecf cattle, 30-1,170 head ?2S,401,19S\nSbeep, 143,518 fiend 1.055.C04\nDrewjed beef. U10,703,0S0 pounds. 1B.53D.4S7\nSaltBd beef. 13,374,419 pounds ... 718,492\nB",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038119_18971202_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.174,
+    0.144,
+    0.355,
+    0.268
+   ],
+   "ocr_hint": "and Flour. Read the prices: bailed\ntimothy hay SQc per hundred; clover\n43c per ewt.j nhreaded clover, the\ngreatest milk-producing food kuown\n35c; bran 60c, and ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

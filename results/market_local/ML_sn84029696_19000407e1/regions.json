@@ -1,0 +1,64 @@
+{
+ "issue": "ML_sn84029696_19000407e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_douglas_ver01:data:sn84029696:00212473157:1900040701:0258"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_douglas_ver01:data:sn84029696:00212473157:1900040701:0259"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_douglas_ver01:data:sn84029696:00212473157:1900040701:0260"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_douglas_ver01:data:sn84029696:00212473157:1900040701:0261"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84029696_19000407_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.306,
+    0.018,
+    0.452,
+    0.3
+   ],
+   "ocr_hint": "(COMPLETE MARKET REPORTS\n- ''t''K5inrai City, - '....\nCATTLE sCommon to fceaTy.. 3 OS 4 5 25\nHOGS Choice to heavy ... 5 00.5 15\nyy nfiAi in o. 2 rea ......... T",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

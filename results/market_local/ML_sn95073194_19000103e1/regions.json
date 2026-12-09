@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn95073194_19000103e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4292,
+   "ocr_real_words": 0.95,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.96,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:0020653929A:1900010301:0308"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 2622,
+   "ocr_real_words": 0.901,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.903,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:0020653929A:1900010301:0309"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 3259,
+   "ocr_real_words": 0.953,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.962,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:0020653929A:1900010301:0310"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6487,
+   "ocr_real_words": 0.94,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.008,
+   "ocr_q": 0.943,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:0020653929A:1900010301:0311"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn95073194_19000103_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.392,
+    0.511,
+    0.523,
+    0.682
+   ],
+   "ocr_hint": "Columbus markets June, 13, 1877,\nwheat 91.30, corn 4060c, oats 3545c,\nbutter 10llc, eggs 810c, potatoes\nS1.00S1.25, fst hogs a00$a25, fat\ncattle Sa50f4.00. Colu",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn95073194_19000103_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.844,
+    0.789,
+    0.971,
+    0.879
+   ],
+   "ocr_hint": "SwTHigheet market prices paid foi\nHide aad Tallow.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn95073194_19000103_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.144,
+    0.291,
+    0.274,
+    0.525
+   ],
+   "ocr_hint": "Wheat, old bushel 52\nCorn, ehelled bnshel... 204\nCorn, ear bushel 20\nOats, $ bushel. 18\nBye bushel 35\nBarley, ty bushel 25\nHogs owt, 3 70 3 85\nPat cattle--cwt 2",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
