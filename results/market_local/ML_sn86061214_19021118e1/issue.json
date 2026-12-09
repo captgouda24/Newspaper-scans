@@ -1,0 +1,847 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn86061214_19021118e1",
+ "pages_checked": [
+  2
+ ],
+ "reports": [
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.836,
+    0.163,
+    0.964,
+    0.185
+   ],
+   "distant": true,
+   "heading": "Chicago Butter and Egg Market.",
+   "market_place": "Chicago",
+   "date_text": "Nov. 17",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 253.2,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.836,
+    0.189,
+    0.964,
+    0.205
+   ],
+   "distant": true,
+   "heading": "Chicago Poultry Market.",
+   "market_place": "Chicago",
+   "date_text": "Nov. 17",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 253.2,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.836,
+    0.209,
+    0.964,
+    0.23
+   ],
+   "distant": false,
+   "heading": "Peoria Produce Market.",
+   "market_place": "Pearia",
+   "date_text": "Nov. 17",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Corn",
+     "grade_text": "No. 3",
+     "price_text": "52",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Oats",
+     "grade_text": "No. 3, white",
+     "price_text": "31",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Pearia",
+    "state": null,
+    "lat": null,
+    "lon": null,
+    "miles": null,
+    "tier": "unknown",
+    "terminal": false,
+    "cls": "unknown"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.836,
+    0.234,
+    0.964,
+    0.26
+   ],
+   "distant": true,
+   "heading": "New York Poultry Market.",
+   "market_place": "New York",
+   "date_text": "Nov. 17",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 960.2,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.836,
+    0.264,
+    0.964,
+    0.3
+   ],
+   "distant": true,
+   "heading": "New York Butter and Egg Market.",
+   "market_place": "New York",
+   "date_text": "Nov. 17",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 960.2,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.836,
+    0.306,
+    0.97,
+    0.819
+   ],
+   "distant": false,
+   "heading": "LOCAL MARKETS.",
+   "market_place": null,
+   "date_text": null,
+   "source_text": null,
+   "note": "Wholesale and retail prices",
+   "rows": [
+    {
+     "section": "Live Stock",
+     "commodity_text": "Choice hogs",
+     "grade_text": "over 200 lbs",
+     "price_text": "6.00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Live Stock",
+     "commodity_text": "Choice hogs",
+     "grade_text": "120 to 200 lbs",
+     "price_text": "5.90",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Live Stock",
+     "commodity_text": "Choice heavy sows",
+     "grade_text": null,
+     "price_text": "5.45@5.70",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Live Stock",
+     "commodity_text": "Calves",
+     "grade_text": null,
+     "price_text": "4.00@5.00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Live Stock",
+     "commodity_text": "Cows",
+     "grade_text": null,
+     "price_text": "2.00@3.00",
+     "per_text": "per cwt",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Live Stock",
+     "commodity_text": "Heifers",
+     "grade_text": null,
+     "price_text": "3.00@3.50",
+     "per_text": "per cwt",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Live Stock",
+     "commodity_text": "Sheep",
+     "grade_text": null,
+     "price_text": "2.00@3.00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Live Stock",
+     "commodity_text": "Lambs",
+     "grade_text": null,
+     "price_text": "3.50@4.00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Poultry",
+     "commodity_text": "Poultry, fowls",
+     "grade_text": null,
+     "price_text": "7½",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Poultry",
+     "commodity_text": "Spring chickens",
+     "grade_text": null,
+     "price_text": "08",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Poultry",
+     "commodity_text": "Cocks",
+     "grade_text": null,
+     "price_text": "3",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Poultry",
+     "commodity_text": "Young hen turkeys",
+     "grade_text": null,
+     "price_text": "08",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Poultry",
+     "commodity_text": "Young gobblers",
+     "grade_text": null,
+     "price_text": "07",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Poultry",
+     "commodity_text": "Cull turkeys",
+     "grade_text": null,
+     "price_text": "04",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Poultry",
+     "commodity_text": "Old gobblers",
+     "grade_text": null,
+     "price_text": "05",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Poultry",
+     "commodity_text": "Geese, full featered",
+     "grade_text": null,
+     "price_text": "04",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Poultry",
+     "commodity_text": "Ducks, full feathered",
+     "grade_text": null,
+     "price_text": "05½",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Grains and Hay",
+     "commodity_text": "Wheat, fall",
+     "grade_text": null,
+     "price_text": "35@50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Grains and Hay",
+     "commodity_text": "Oats",
+     "grade_text": null,
+     "price_text": "16@27",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Grains and Hay",
+     "commodity_text": "Rye",
+     "grade_text": null,
+     "price_text": "28@37",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Grains and Hay",
+     "commodity_text": "Corn",
+     "grade_text": null,
+     "price_text": "50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Grains and Hay",
+     "commodity_text": "New corn 75 lbs",
+     "grade_text": null,
+     "price_text": "32",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Grains and Hay",
+     "commodity_text": "Hay",
+     "grade_text": null,
+     "price_text": "6.00@9.00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Grains and Hay",
+     "commodity_text": "Oats straw",
+     "grade_text": null,
+     "price_text": "4.00@5.00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Grains and Hay",
+     "commodity_text": "Clover seed",
+     "grade_text": null,
+     "price_text": "3.50@4.50",
+     "per_text": "per bu",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Grains and Hay",
+     "commodity_text": "Timothy seed",
+     "grade_text": null,
+     "price_text": "1.15",
+     "per_text": "per bushel",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Butter and Eggs",
+     "commodity_text": "Butter, packers pay",
+     "grade_text": null,
+     "price_text": "16",
+     "per_text": null,
+     "side": "buying",
+     "legible": true
+    },
+    {
+     "section": "Butter and Eggs",
+     "commodity_text": "Eggs, packers pay",
+     "grade_text": null,
+     "price_text": "20",
+     "per_text": null,
+     "side": "buying",
+     "legible": true
+    },
+    {
+     "section": "Butter and Eggs",
+     "commodity_text": "Separator butter",
+     "grade_text": null,
+     "price_text": "25",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Butter and Eggs",
+     "commodity_text": "Renovated butter",
+     "grade_text": null,
+     "price_text": "21",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Butter and Eggs",
+     "commodity_text": "Gathered cream",
+     "grade_text": null,
+     "price_text": "22",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Hides, Wool and Feathers",
+     "commodity_text": "Hides, cured",
+     "grade_text": "No. 1",
+     "price_text": "7½",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Hides, Wool and Feathers",
+     "commodity_text": "Hides, cured",
+     "grade_text": "No. 2",
+     "price_text": "6½",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Hides, Wool and Feathers",
+     "commodity_text": "Hides, green",
+     "grade_text": "No. 1",
+     "price_text": "6½",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Hides, Wool and Feathers",
+     "commodity_text": "Hides, green",
+     "grade_text": "No. 2",
+     "price_text": "5½",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Hides, Wool and Feathers",
+     "commodity_text": "Wool",
+     "grade_text": "tubwashed",
+     "price_text": "24@25",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Hides, Wool and Feathers",
+     "commodity_text": "Wool",
+     "grade_text": "Medium, washed",
+     "price_text": "17@17½",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Hides, Wool and Feathers",
+     "commodity_text": "Wool",
+     "grade_text": "Coarse, unwashed",
+     "price_text": "16½@17",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Hides, Wool and Feathers",
+     "commodity_text": "Wool",
+     "grade_text": "Fine unwashed",
+     "price_text": "15½@16",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Hides, Wool and Feathers",
+     "commodity_text": "Beeeswax",
+     "grade_text": null,
+     "price_text": "20@21",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Hides, Wool and Feathers",
+     "commodity_text": "Feathers, prime live geese",
+     "grade_text": null,
+     "price_text": "30@35",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Hides, Wool and Feathers",
+     "commodity_text": "Tallow",
+     "grade_text": "No. 1",
+     "price_text": "06",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Hides, Wool and Feathers",
+     "commodity_text": "Tallow",
+     "grade_text": "No. 2",
+     "price_text": "05",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Coal and Wood",
+     "commodity_text": "Soft coal",
+     "grade_text": "nut",
+     "price_text": "2.50",
+     "per_text": "per ton",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Coal and Wood",
+     "commodity_text": "Soft coal",
+     "grade_text": "lump",
+     "price_text": "3.00",
+     "per_text": "per ton",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Coal and Wood",
+     "commodity_text": "Wood",
+     "grade_text": null,
+     "price_text": "4.00",
+     "per_text": "per cord",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Flour and Feed",
+     "commodity_text": "Flour",
+     "grade_text": null,
+     "price_text": "75@1.30",
+     "per_text": "per sack",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Flour and Feed",
+     "commodity_text": "Corn meal",
+     "grade_text": null,
+     "price_text": "20",
+     "per_text": "10 lb sack",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Flour and Feed",
+     "commodity_text": "Graham flour",
+     "grade_text": null,
+     "price_text": "25",
+     "per_text": "10 lb sack",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Flour and Feed",
+     "commodity_text": "Corn chop",
+     "grade_text": null,
+     "price_text": "1.30",
+     "per_text": "per cwt",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Flour and Feed",
+     "commodity_text": "Shorts",
+     "grade_text": null,
+     "price_text": "1.10",
+     "per_text": "per cwt",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Flour and Feed",
+     "commodity_text": "Oats",
+     "grade_text": null,
+     "price_text": "1.30",
+     "per_text": "per cwt",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Flour and Feed",
+     "commodity_text": "Bran",
+     "grade_text": null,
+     "price_text": "[1].[1]0",
+     "per_text": "per cwt",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Tea, Coffee and Sugar",
+     "commodity_text": "Tea",
+     "grade_text": "Imperial",
+     "price_text": "50@75",
+     "per_text": "per lb",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Tea, Coffee and Sugar",
+     "commodity_text": "Tea",
+     "grade_text": "Gunpowder",
+     "price_text": "50@70",
+     "per_text": null,
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Tea, Coffee and Sugar",
+     "commodity_text": "Tea",
+     "grade_text": "Japan",
+     "price_text": "40@60",
+     "per_text": null,
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Tea, Coffee and Sugar",
+     "commodity_text": "Tea",
+     "grade_text": "English breakfast",
+     "price_text": "50@75",
+     "per_text": null,
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Tea, Coffee and Sugar",
+     "commodity_text": "Oolong",
+     "grade_text": null,
+     "price_text": "50@75",
+     "per_text": null,
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Tea, Coffee and Sugar",
+     "commodity_text": "Ceylon",
+     "grade_text": null,
+     "price_text": "75",
+     "per_text": null,
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Tea, Coffee and Sugar",
+     "commodity_text": "Uncolored Japan",
+     "grade_text": null,
+     "price_text": "40@60",
+     "per_text": null,
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Tea, Coffee and Sugar",
+     "commodity_text": "Coffee",
+     "grade_text": "Mocha and Java",
+     "price_text": "30@35",
+     "per_text": null,
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Tea, Coffee and Sugar",
+     "commodity_text": "Coffee",
+     "grade_text": "Rio roasted",
+     "price_text": "12½@25",
+     "per_text": null,
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Tea, Coffee and Sugar",
+     "commodity_text": "Coffee",
+     "grade_text": "Golden Rio, green",
+     "price_text": "25",
+     "per_text": null,
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Tea, Coffee and Sugar",
+     "commodity_text": "Sugar",
+     "grade_text": "cut loaf, 13@14 lbs",
+     "price_text": "1.00",
+     "per_text": null,
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Tea, Coffee and Sugar",
+     "commodity_text": "Sugar",
+     "grade_text": "Pulverized, 13 lbs for",
+     "price_text": "1.00",
+     "per_text": null,
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Tea, Coffee and Sugar",
+     "commodity_text": "Sugar",
+     "grade_text": "Granulated, 20 lbs for",
+     "price_text": "1.0[0]",
+     "per_text": null,
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Tea, Coffee and Sugar",
+     "commodity_text": "Sugar",
+     "grade_text": "Extra C, 20 pounds for",
+     "price_text": "1.00",
+     "per_text": null,
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Tea, Coffee and Sugar",
+     "commodity_text": "Sugar",
+     "grade_text": "Dark C, 22 pounds for",
+     "price_text": "1.00",
+     "per_text": null,
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Butter and Eggs",
+     "commodity_text": "Creamery butter, separator",
+     "grade_text": null,
+     "price_text": "27½",
+     "per_text": null,
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Butter and Eggs",
+     "commodity_text": "Dairy butter in prints",
+     "grade_text": null,
+     "price_text": "22½@25",
+     "per_text": null,
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Butter and Eggs",
+     "commodity_text": "Country butter",
+     "grade_text": null,
+     "price_text": "20@22½",
+     "per_text": "per pound",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Butter and Eggs",
+     "commodity_text": "Eggs",
+     "grade_text": null,
+     "price_text": "22½",
+     "per_text": "per dozen",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Vegetables and Fruits",
+     "commodity_text": "New potatoes",
+     "grade_text": null,
+     "price_text": "10",
+     "per_text": "per peck",
+     "side": "selling",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Ottumwa",
+    "state": "IA",
+    "lat": 41.0232527,
+    "lon": -92.4132637,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 3,
+  "pages_without_ocr": []
+ },
+ "notes": null
+}
