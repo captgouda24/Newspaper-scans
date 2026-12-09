@@ -1,0 +1,179 @@
+{
+ "issue": "ML_sn85038158_18830905e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5109,
+   "ocr_real_words": 0.739,
+   "ocr_clean": 0.91,
+   "ocr_digits": 0.078,
+   "ocr_q": 0.687,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8178,
+   "ocr_real_words": 0.918,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.925,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8480,
+   "ocr_real_words": 0.922,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.007,
+   "ocr_q": 0.933,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4071,
+   "ocr_real_words": 0.835,
+   "ocr_clean": 0.944,
+   "ocr_digits": 0.103,
+   "ocr_q": 0.805,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8405,
+   "ocr_real_words": 0.79,
+   "ocr_clean": 0.942,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.76,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8573,
+   "ocr_real_words": 0.935,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.008,
+   "ocr_q": 0.947,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 9151,
+   "ocr_real_words": 0.794,
+   "ocr_clean": 0.948,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.769,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6926,
+   "ocr_real_words": 0.713,
+   "ocr_clean": 0.924,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.673,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18830905_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.557,
+    0.616,
+    0.697,
+    0.741
+   ],
+   "ocr_hint": "Hay peiton. ( .. tl :-,i.v7 0.1\nHogs,, per ewt . . 4 O'J,,- ;\", 0:i\nCattle, shippers . . 7i 00,',\nSheep .. 2 oo,, :t 00\nLamb .. ;i oos ;l 5:1\nPoultry, per do, .",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038158_18830905_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.803,
+    0.22,
+    0.963,
+    0.367
+   ],
+   "ocr_hint": "New Lexington Market.\nWhr-iit, irr bushel $ 1 UOfl 1 05\nCorn .oooiHO\nHay, por T 5 Oitti 00\nOwn 3.(rri()\nFlour, cw-t 2 S03 40\nPotiitooM, Irish, per bufihel.... 2",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038158_18830905_e1_s07",
+   "page_seq": 7,
+   "box": [
+    0.545,
+    0.508,
+    0.691,
+    0.816
+   ],
+   "ocr_hint": "Corn-No. 2 fil ( 51 '\nOats No.2 . lisvo\nRye . . M on\nPO UK Mess ..V. IB '.-If li 10\nLARD SI earn .. fr-CPa-d, H-45\nFLOUR Family .to 25 m n\nGRAIN Wheat-No. 2rud ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
