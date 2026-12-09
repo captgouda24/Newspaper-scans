@@ -1,0 +1,204 @@
+{
+ "issue": "ML_sn86061215_19070516e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4702,
+   "ocr_real_words": 0.957,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.953,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5105,
+   "ocr_real_words": 0.951,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.956,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5596,
+   "ocr_real_words": 0.94,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.946,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4834,
+   "ocr_real_words": 0.946,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.945,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 6,
+   "ocr_words": 3393,
+   "ocr_real_words": 0.902,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.089,
+   "ocr_q": 0.886,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5222,
+   "ocr_real_words": 0.954,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.959,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4987,
+   "ocr_real_words": 0.945,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.942,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4683,
+   "ocr_real_words": 0.9,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.902,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn86061215_19070516_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.279,
+    0.04,
+    0.425,
+    0.176
+   ],
+   "ocr_hint": "Flour, per sack 1.15\u00ae 1.40\nCorn meal, 10-lb sack 12%\u00ae 15\nGrahani flour, per nac!: .... 18\nCorn chops, per cwt ........ 1.25\nShorts, per cwt :r, 1-25\nOat chops, ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn86061215_19070516_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.088,
+    0.667,
+    0.428,
+    0.993
+   ],
+   "ocr_hint": "Grain and Hsy\u2014Strest Prices.\nYOU'LL FIND SO MANY PATTERNS\n(Furnished by W. B. Jones tt Co.)\nOats 38040\nRye 50\nHERE THAT YOU WON'T FIND IN\nCron, per bushel\nWheat",
+   "distant_hint": false,
+   "source": "local_override"
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 5,
+    "page_id": "sn86061215_19070516_e1_s05",
+    "box": [
+     0.151,
+     0.318,
+     0.362,
+     0.8
+    ],
+    "ocr_hint": "Chicago Live 8tock Market.\nChicago, May 15.\u2014Cattle\u2014Receipts,\n21,000 steady to a shade lower.\nBeeves, $4.25@6.45 cows and heifers.\n$1.80@5.40 stockers and feeder",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ],
+  "local_override": [
+   {
+    "page_seq": 5,
+    "box": [
+     0.088,
+     0.667,
+     0.428,
+     0.993
+    ],
+    "ocr_hint": "Grain and Hsy\u2014Strest Prices.\nYOU'LL FIND SO MANY PATTERNS\n(Furnished by W. B. Jones tt Co.)\nOats 38040\nRye 50\nHERE THAT YOU WON'T FIND IN\nCron, per bushel\nWheat"
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
