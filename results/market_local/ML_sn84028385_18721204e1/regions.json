@@ -1,0 +1,102 @@
+{
+ "issue": "ML_sn84028385_18721204e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11401,
+   "ocr_real_words": 0.848,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.841,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12275,
+   "ocr_real_words": 0.888,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.893,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 9578,
+   "ocr_real_words": 0.825,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.8,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6618,
+   "ocr_real_words": 0.735,
+   "ocr_clean": 0.927,
+   "ocr_digits": 0.102,
+   "ocr_q": 0.696,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028385_18721204_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.759,
+    0.24,
+    0.876,
+    0.43
+   ],
+   "ocr_hint": "THE MARKET REPORT.\nOmn Wwrms nanincnoirfcial\nWOOL 55\niiF.AN sri.uo per bushel.\nFLOUR ss.75 to xtUi\nHAY stasis\nOAT3 evta\nCORN (old) Kar J5e: Shelled tic.\nDRI Kl ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00437,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

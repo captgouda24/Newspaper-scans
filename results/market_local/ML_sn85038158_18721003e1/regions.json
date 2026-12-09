@@ -1,0 +1,132 @@
+{
+ "issue": "ML_sn85038158_18721003e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7816,
+   "ocr_real_words": 0.897,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.897,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8178,
+   "ocr_real_words": 0.789,
+   "ocr_clean": 0.936,
+   "ocr_digits": 0.057,
+   "ocr_q": 0.754,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 8428,
+   "ocr_real_words": 0.905,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.117,
+   "ocr_q": 0.894,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7085,
+   "ocr_real_words": 0.835,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.821,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18721003_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.635,
+    0.731,
+    0.751,
+    0.882
+   ],
+   "ocr_hint": "CLASS K No 22 Corn, Wheat, 4c.\nD K Ridgeway great var corn. 2\nC B Edwards Esq red wheat 1\nR L Jolly Mich amber wheat 1\nThos Medsker white wheat 1\nF B Ervin yell",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038158_18721003_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.637,
+    0.033,
+    0.967,
+    0.335
+   ],
+   "ocr_hint": "same, white holland turkeys 2\nKnbt Shields, bronze turkeys- 2\nW H Upp, brazilian ducks, pair 1\nCLASS G No 14- Mechanical Pro\nSuml Hiesland, wheat drill $2 Same,",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038158_18721003_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.834,
+    0.638,
+    0.951,
+    0.894
+   ],
+   "ocr_hint": "Grain and Produce Markets.\nFlour Sup. West'n A Stale..8 15a 6 60\nWheat Winter Red Wet'n...l 68 at 70\nCorn Western mix'd ...... 64a66\nOats Ohio and Western... 43",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00674,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
