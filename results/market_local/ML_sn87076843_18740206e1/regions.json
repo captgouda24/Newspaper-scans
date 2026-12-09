@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn87076843_18740206e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4517,
+   "ocr_real_words": 0.865,
+   "ocr_clean": 0.938,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.829,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1874020601:0831"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3676,
+   "ocr_real_words": 0.976,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.991,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1874020601:0832"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3995,
+   "ocr_real_words": 0.957,
+   "ocr_clean": 0.996,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.974,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1874020601:0833"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8553,
+   "ocr_real_words": 0.903,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.9,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1874020601:0834"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18740206_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.019,
+    0.758,
+    0.172,
+    0.91
+   ],
+   "ocr_hint": "CORRECTED WEEKLY BY GILBERT BEACH AND\nJAMES P. AVERILL.\nPERRYSBURG, February 6, 1873.\nWheat C130.91 40 Flour Vbbl $8 44\npom V lOOIba Bio O.la i314o\ndo ghetled 6",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "page_id": "sn87076843_18740206_e1_s01",
+    "box": [
+     0.277,
+     0.561,
+     0.408,
+     0.92
+    ],
+    "ocr_hint": "THE MARKETS.\nNEW YORK\nFEBRUARY 3, 1874.\nCottoh. Middling upland, 15Hlb\"iC\nLivs Stock. Beef Cattle 19 . Sftjl:!.M. Hogs Hogs-Live, -\n-Livo, ftH.0038.OJ.\nBaaacsTU",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}
