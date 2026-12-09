@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn83025167_18890704e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9553,
+   "ocr_real_words": 0.91,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.905,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn83025167:00279528426:1889070401:0116"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7082,
+   "ocr_real_words": 0.889,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.882,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn83025167:00279528426:1889070401:0117"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5676,
+   "ocr_real_words": 0.821,
+   "ocr_clean": 0.936,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.785,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn83025167:00279528426:1889070401:0118"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8624,
+   "ocr_real_words": 0.902,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.894,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn83025167:00279528426:1889070401:0119"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83025167_18890704_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.047,
+    0.461,
+    0.262,
+    0.671
+   ],
+   "ocr_hint": "Wheat No. 2, 90c. Wheat No. 3,80.\nBarley, 20c to 25\nOats, 14c to 10c.\nCorn, 20 to 25\nHay, tame $5.00 Wild *3 Deafness Can't Be Cured\nTime thy seed. $1.05\nFlax $",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83025167_18890704_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.056,
+    0.828,
+    0.18,
+    0.931
+   ],
+   "ocr_hint": "Highest Prices Paid for Fine Table\nButter and Freshly laid Eggs.\nCome and ex'.unine our stock, learn\nour prices and try our goods.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

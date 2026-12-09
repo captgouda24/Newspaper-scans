@@ -1,0 +1,76 @@
+{
+ "issue": "ML_sn87076843_18881207e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282735:1888120701:0559"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282735:1888120701:0560"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282735:1888120701:0561"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282735:1888120701:0562"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18881207_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.014,
+    0.832,
+    0.149,
+    0.984
+   ],
+   "ocr_hint": "ERRYSBURG MARKETS,\nooHOTrnT E.i.itriaeiinBV.\n1'errjsburg, December 1, 1888,\nWheal. SOo 180\nCornel l001bsSe81c bbl\".- $5.60\ndoihelled 35c Oats J\nOreased lleef . ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076843_18881207_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.661,
+    0.204,
+    0.76,
+    0.305
+   ],
+   "ocr_hint": "THE MARKETS.\nNo. lWhlto 1 oi(a 101",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

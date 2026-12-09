@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn83025167_18890103e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9511,
+   "ocr_real_words": 0.9,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.897,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn83025167:00279528426:1889010301:0012"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5669,
+   "ocr_real_words": 0.874,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.856,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn83025167:00279528426:1889010301:0013"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5607,
+   "ocr_real_words": 0.88,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.866,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn83025167:00279528426:1889010301:0014"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7476,
+   "ocr_real_words": 0.866,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.85,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn83025167:00279528426:1889010301:0015"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83025167_18890103_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.061,
+    0.46,
+    0.188,
+    0.686
+   ],
+   "ocr_hint": "TO-DAYS QUOTATIONS.\nWheat No. 2, 90c. Wheat No. 8,80.\nBarley, 35c to AO\nOats, 16c to 20c.\nCorn, 20 to 25\nHay. tame *5.00 Wild f8\nTime thy seed. $1.15\nFlax $1.40",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83025167_18890103_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.383,
+    0.527,
+    0.509,
+    0.651
+   ],
+   "ocr_hint": "afford. At Its usual market value oi\n$2.50 to $3 per ton it is largely used\nby thousands of farmers. But it can\nbe made for much less than this price.\nMilking c",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
