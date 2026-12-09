@@ -318,6 +318,8 @@ def fetch(hours, shard_size, max_units):
     # a title-year already has its yearly issue if any of its units produced an issue
     have_year = {u.rsplit("_", 1)[0] + "_" + u.rsplit("_", 1)[1][:4] for u, w in done.items() if w != "empty"}
     log(f"fetch: {len(done)} units done, {len(units) - len(done)} to go, {n_shards} shards on HF")
+    if all(u["unit"] in done for u in units):
+        (W / "ALL_DONE").touch()
     n = 0
     for u in units:
         if u["unit"] in done:

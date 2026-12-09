@@ -109,11 +109,44 @@ FIELDS = ["ark", "date", "serial", "lccn", "state", "county", "town", "pub_place
           "access", "partner"]
 
 
-def inventory(site):
+def _inv_save(site, st, part):
+    """Checkpoint the inventory on HF (portal/<site>/_inventory/), so any machine can resume it."""
+    from huggingface_hub import HfApi, CommitOperationAdd
+    pre = f"portal/{site}/_inventory/"
+    ops = [CommitOperationAdd(pre + "partial.tsv.gz", gzip.compress(part.read_bytes())),
+           CommitOperationAdd(pre + "state.json", json.dumps(st).encode())]
+    for k in range(4):
+        try:
+            HfApi().create_commit(REPO, repo_type="dataset", operations=ops,
+                                  commit_message=f"portal/{site}: inventory checkpoint ({st['rows']} issues)")
+            return
+        except Exception as e:
+            log(site, f"inventory checkpoint failed ({e}); retry"); time.sleep(30 * 2 ** k)
+
+
+def _inv_load(site, st_f, part):
+    from huggingface_hub import hf_hub_download
+    try:
+        sp = hf_hub_download(REPO, f"portal/{site}/_inventory/state.json", repo_type="dataset", force_download=True)
+        pp = hf_hub_download(REPO, f"portal/{site}/_inventory/partial.tsv.gz", repo_type="dataset", force_download=True)
+    except Exception:
+        return False
+    part.write_bytes(gzip.decompress(Path(pp).read_bytes()))
+    st_f.write_text(Path(sp).read_text())
+    return True
+
+
+def inventory(site, hours=0):
+    """OAI harvest, resumable from the local state or the HF checkpoint. Returns True when complete."""
     base, oset = SITES[site]
+    t_end = time.time() + hours * 3600 if hours else None
     w = ROOT / "work" / "portal" / site
     w.mkdir(parents=True, exist_ok=True)
     st_f, part = w / "oai_state.json", w / "inventory.partial.tsv"
+    hf_st = None
+    if not st_f.exists() or not part.exists():
+        if _inv_load(site, st_f, part):
+            log(site, "inventory resumed from the HF checkpoint")
     st = json.loads(st_f.read_text()) if st_f.exists() else {"token": None, "pages": 0, "rows": 0, "done": False}
     if st["done"]:
         log(site, "inventory already complete")
@@ -122,11 +155,17 @@ def inventory(site):
             part.unlink()
         if not part.exists():
             part.write_text("\t".join(FIELDS) + "\n")
+        since = 0
         while True:
+            if t_end and time.time() > t_end:
+                _inv_save(site, st, part)
+                log(site, f"inventory: time budget used at {st['rows']} issues; checkpoint on HF")
+                return False
             url = (f"{base}/oai/?verb=ListRecords&resumptionToken={st['token']}" if st["token"] else
                    f"{base}/oai/?verb=ListRecords&metadataPrefix=untl&set={oset}")
             body = get(url, max_time=600)
             if body is None:
+                _inv_save(site, st, part)
                 raise SystemExit(f"OAI request failed: {url}")
             xml = body.decode("utf-8", "replace")
             rows = parse_records(xml)
@@ -138,8 +177,11 @@ def inventory(site):
             st["token"] = tok.group(1) if tok and tok.group(1) else None
             st["done"] = st["token"] is None
             st_f.write_text(json.dumps(st))
+            since += 1
             if st["pages"] % 20 == 0 or st["done"]:
                 log(site, f"inventory: {st['pages']} OAI pages, {st['rows']} newspaper issues")
+            if since >= 50 or st["done"]:
+                _inv_save(site, st, part); since = 0
             if st["done"]:
                 break
     out = ROOT / "data" / "portal" / site / "inventory.tsv.gz"
@@ -147,6 +189,7 @@ def inventory(site):
     with open(part, "rb") as f, gzip.open(out, "wb") as g:
         g.write(f.read())
     log(site, f"inventory written: {out}")
+    return True
 
 
 # ---------------------------------------------------------------- sample
@@ -242,6 +285,8 @@ def fetch(site, hours, shard_size, max_issues):
     with gzip.open(ROOT / "data" / "portal" / site / "sample.tsv.gz", "rt") as f:
         todo = [r for r in csv.DictReader(f, delimiter="\t") if r["issue"] not in done]
     log(site, f"fetch: {len(done)} issues done, {len(todo)} to go, {n_shards} shards on HF")
+    if not todo:
+        (w.parent / "ALL_DONE").touch()
     n = 0
     for r in todo:
         if (t_end and time.time() > t_end) or (max_issues and n >= max_issues):
@@ -371,7 +416,7 @@ def main():
     ap.add_argument("--max-issues", type=int, default=0)
     a = ap.parse_args()
     if a.cmd == "inventory":
-        inventory(a.site)
+        sys.exit(0 if inventory(a.site, a.hours) else 3)
     elif a.cmd == "sample":
         sample(a.site)
     else:
