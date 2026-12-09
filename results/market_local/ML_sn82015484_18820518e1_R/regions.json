@@ -1,0 +1,99 @@
+{
+ "issue": "ML_sn82015484_18820518e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 14091,
+   "ocr_real_words": 0.891,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.008,
+   "ocr_q": 0.895,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_allen_ver02:data:sn82015484:00294555675:1882051801:0473"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 11086,
+   "ocr_real_words": 0.75,
+   "ocr_clean": 0.93,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.712,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_allen_ver02:data:sn82015484:00294555675:1882051801:0474"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12286,
+   "ocr_real_words": 0.832,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.825,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_allen_ver02:data:sn82015484:00294555675:1882051801:0475"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11387,
+   "ocr_real_words": 0.8,
+   "ocr_clean": 0.946,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.773,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_allen_ver02:data:sn82015484:00294555675:1882051801:0476"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn82015484_18820518_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.61,
+    0.202,
+    0.728,
+    0.298
+   ],
+   "ocr_hint": "NEAR MARKETS.\nstead homestead laws, and all of them fair sale at low prices. A psm",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

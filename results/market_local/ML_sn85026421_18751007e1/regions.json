@@ -1,0 +1,111 @@
+{
+ "issue": "ML_sn85026421_18751007e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9772,
+   "ocr_real_words": 0.921,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.933,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669203:1875100701:0515"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8122,
+   "ocr_real_words": 0.717,
+   "ocr_clean": 0.918,
+   "ocr_digits": 0.068,
+   "ocr_q": 0.672,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669203:1875100701:0516"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5713,
+   "ocr_real_words": 0.707,
+   "ocr_clean": 0.916,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.661,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669203:1875100701:0517"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 10468,
+   "ocr_real_words": 0.762,
+   "ocr_clean": 0.924,
+   "ocr_digits": 0.053,
+   "ocr_q": 0.719,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669203:1875100701:0518"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026421_18751007_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.389,
+    0.423,
+    0.511,
+    0.605
+   ],
+   "ocr_hint": "Cotton Vhldk 14\nRye Flour 4 SO ( 5 CO\nWheat..... .......... . 1 12 ( 1 40 The Markets.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026421_18751007_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.836,
+    0.048,
+    0.963,
+    0.186
+   ],
+   "ocr_hint": "Produce and rrovlslon Merchants,\n3E I Su 3NT 0 SJ\nWe will cloae out a numlier of good second-hand\nrianos at very low prices for cash, or on easy pay.\nmeats. Seu",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

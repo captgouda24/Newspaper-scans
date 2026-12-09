@@ -1,0 +1,111 @@
+{
+ "issue": "ML_sn84027186_18720503e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8843,
+   "ocr_real_words": 0.904,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.893,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84027186:0027952889A:1872050301:0491"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8764,
+   "ocr_real_words": 0.936,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.942,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84027186:0027952889A:1872050301:0492"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7055,
+   "ocr_real_words": 0.848,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.828,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84027186:0027952889A:1872050301:0493"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7101,
+   "ocr_real_words": 0.868,
+   "ocr_clean": 0.934,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.828,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84027186:0027952889A:1872050301:0494"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027186_18720503_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.87,
+    0.208,
+    0.976,
+    0.309
+   ],
+   "ocr_hint": "FOR PRODUCE.\nCrwds Sold Cheap for Cask*",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027186_18720503_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.332,
+    0.866,
+    0.527,
+    1
+   ],
+   "ocr_hint": "and hides since our best quotations.\u2014\nThe prices to-day arc: Wheat, 1.10@\nmilling do., $1.18(S$i. 15 Corn,\n21c. Oats, 28c. Hides, green, 7c.@7i\u00a3c.\ndry, 10c.(%16",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

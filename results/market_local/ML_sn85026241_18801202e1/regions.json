@@ -1,0 +1,111 @@
+{
+ "issue": "ML_sn85026241_18801202e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7689,
+   "ocr_real_words": 0.923,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.93,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775265:1880120201:0130"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7489,
+   "ocr_real_words": 0.861,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.063,
+   "ocr_q": 0.849,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775265:1880120201:0131"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9067,
+   "ocr_real_words": 0.879,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.876,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775265:1880120201:0132"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6243,
+   "ocr_real_words": 0.828,
+   "ocr_clean": 0.939,
+   "ocr_digits": 0.06,
+   "ocr_q": 0.794,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775265:1880120201:0133"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026241_18801202_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.37,
+    0.785,
+    0.51,
+    0.959
+   ],
+   "ocr_hint": "LIVE STOCK MARKETS\nEast Liberty.\nNov. 20 Cattle Receipts since Fri Friday -\nday Friday 1,428 head through, 808 head yard.\nweek.\nHogs Receipts 10,090 head ; tota",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026241_18801202_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.26,
+    0.256,
+    0.388,
+    0.393
+   ],
+   "ocr_hint": "Weekly Prices Current, Market Keports,\nCattle .Market. Dry Goods Quotations, r low\ners and Farming, and Insurance. In its re religious -\nligious religious depar",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

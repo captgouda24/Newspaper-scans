@@ -1,0 +1,111 @@
+{
+ "issue": "ML_sn82016419_18810204e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 13635,
+   "ocr_real_words": 0.897,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.906,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212473005:1881020401:0107"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 12531,
+   "ocr_real_words": 0.855,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.853,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212473005:1881020401:0108"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11835,
+   "ocr_real_words": 0.892,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.893,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212473005:1881020401:0109"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8613,
+   "ocr_real_words": 0.83,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.82,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212473005:1881020401:0110"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn82016419_18810204_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.579,
+    0.218,
+    0.87,
+    0.568
+   ],
+   "ocr_hint": "ket market steady; fair to fancy, S4d SO.\nfiraia aad Proa ace abu-teta.\nWheat Receipts 6.491 ii-he1t-; tii.inoot tii.inoot-2.300 -\n2.300 tii.inoot-2.300 MusbeU:",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn82016419_18810204_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.576,
+    0.78,
+    0.686,
+    0.867
+   ],
+   "ocr_hint": "COUNTRY PRODUCE",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,135 @@
+{
+ "issue": "ML_sn85038121_18750401e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6041,
+   "ocr_real_words": 0.889,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.891,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn85038121:00280775356:1875040101:0461"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7121,
+   "ocr_real_words": 0.916,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.923,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn85038121:00280775356:1875040101:0462"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6615,
+   "ocr_real_words": 0.829,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.809,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn85038121:00280775356:1875040101:0463"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 4079,
+   "ocr_real_words": 0.86,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.069,
+   "ocr_q": 0.846,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn85038121:00280775356:1875040101:0464"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038121_18750401_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.26,
+    0.179,
+    0.39,
+    0.308
+   ],
+   "ocr_hint": "Produce, Provisions.\nand Liquors.\nGALLIPOLIS, - - OHIO.\nManufacturer's Agents",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038121_18750401_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.156,
+    0.545,
+    0.286,
+    0.647
+   ],
+   "ocr_hint": "Country Produce taken in\nexchange tor Goods\nApril 23,1874",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038121_18750401_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.497,
+    0.452,
+    0.631,
+    0.572
+   ],
+   "ocr_hint": "Cash or Produce.\nGalliiMlis prices paid for wheat.\ndefy competition.\nDee. 31, 1S74. .hn\nPLANING MILL.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038121_18750401_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.724,
+    0.691,
+    0.852,
+    0.795
+   ],
+   "ocr_hint": "Produce, Provisions, Fancy Groceries\nCotton, Hemp ami Gam Packing",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,111 @@
+{
+ "issue": "ML_sn85026241_18800304e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7678,
+   "ocr_real_words": 0.916,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.92,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775253:1880030401:0475"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 9168,
+   "ocr_real_words": 0.873,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.055,
+   "ocr_q": 0.861,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775253:1880030401:0476"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 9498,
+   "ocr_real_words": 0.845,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.059,
+   "ocr_q": 0.836,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775253:1880030401:0477"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6797,
+   "ocr_real_words": 0.724,
+   "ocr_clean": 0.926,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.685,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775253:1880030401:0478"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026241_18800304_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.483,
+    0.743,
+    0.617,
+    0.955
+   ],
+   "ocr_hint": "dull with little change in the prices from\ntolay a week ago. The general run is\nin common and medium with only a few\nreally good cattle on sale. The trade is\nal",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026241_18800304_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.04,
+    0.7,
+    0.169,
+    0.854
+   ],
+   "ocr_hint": "Wheeling wholesale market on Tuesday:\n' Wheal, -$l 801 55r- corn, 4550c;\noats, firm at 60c ; hay, demand active at\nei5l6 per ton; timothy seed, 3 10\n3 25; clove",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

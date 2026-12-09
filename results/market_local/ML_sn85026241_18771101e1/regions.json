@@ -1,0 +1,99 @@
+{
+ "issue": "ML_sn85026241_18771101e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8288,
+   "ocr_real_words": 0.885,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.882,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775447:1877110101:0516"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10191,
+   "ocr_real_words": 0.726,
+   "ocr_clean": 0.924,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.686,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775447:1877110101:0517"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8067,
+   "ocr_real_words": 0.762,
+   "ocr_clean": 0.932,
+   "ocr_digits": 0.058,
+   "ocr_q": 0.725,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775447:1877110101:0518"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7235,
+   "ocr_real_words": 0.798,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.069,
+   "ocr_q": 0.786,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775447:1877110101:0519"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026241_18771101_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.494,
+    0.822,
+    0.625,
+    0.924
+   ],
+   "ocr_hint": "Philadklphia; October 80 Flour\nQuiet; superilne $4 00j -exira $ 50,\nPen nsv 1 van la f.i m 1 1 y ?ii oo i 00, n h- h\ncrades and patent 7 00..9 On- Wheat\n-Dull a",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

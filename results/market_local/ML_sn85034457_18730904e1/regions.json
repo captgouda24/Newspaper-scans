@@ -1,0 +1,148 @@
+{
+ "issue": "ML_sn85034457_18730904e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8885,
+   "ocr_real_words": 0.874,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.867,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn85034457:00280774832:1873090401:0487"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2729,
+   "ocr_real_words": 0.728,
+   "ocr_clean": 0.918,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.683,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn85034457:00280774832:1873090401:0488"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8268,
+   "ocr_real_words": 0.945,
+   "ocr_clean": 0.996,
+   "ocr_digits": 0.003,
+   "ocr_q": 0.961,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn85034457:00280774832:1873090401:0489"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 9124,
+   "ocr_real_words": 0.924,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.929,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn85034457:00280774832:1873090401:0490"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85034457_18730904_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.69,
+    0.72,
+    0.83,
+    0.894
+   ],
+   "ocr_hint": "Country Produce.\nEaton, Nov. il.Sf 8-Croos\nP. COOK. J. D. MILLER.\nGook d miller.\nGRAIN DEALERS.\nEAST M A IN. STREET, , '\nEaton, Preble County. O.\nSheriff's Sale",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85034457_18730904_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.542,
+    0.718,
+    0.675,
+    0.828
+   ],
+   "ocr_hint": "do do do do Fall Barley .1',00\ndo do do do ?rr!n.r do . 1,00\ndo do do \"do White Oats 1.00 -\ndo do do do Rlsck do . -. 6-\ndo do do do Rye' do ...\ndo do do do Boc",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85034457_18730904_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.676,
+    0.532,
+    0.82,
+    0.658
+   ],
+   "ocr_hint": "Flour 6 50 & 6 75\nWhiat 1 28 1 S3\nCorn 46 48\nBtb 72 73\nOats 33 41\nPobk Mess 16 50 17 00\nLard . 8 8\nMILWAUKEE.\nWhkat No. 1 1 28J\nCorn No. 3 82J\nOats No. 3 27",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn85034457_18730904_e1_s04",
+    "box": [
+     0.676,
+     0.364,
+     0.82,
+     0.56
+    ],
+    "ocr_hint": "The Markets.\nNEW YORK.\nHoos Dressed. 61(S- 7J\nCotton Middling Upland. ..... 19'\nFloor Bnperfine Western 5 00 5 60\nWheat No. 3 Milwaukee 1 50 1 52\nCorn Mixed Wes",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

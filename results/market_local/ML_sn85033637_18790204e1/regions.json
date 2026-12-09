@@ -1,0 +1,111 @@
+{
+ "issue": "ML_sn85033637_18790204e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2214,
+   "ocr_real_words": 0.866,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.852,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85033637:00415669197:1879020401:0333"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4747,
+   "ocr_real_words": 0.398,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.387,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85033637:00415669197:1879020401:0334"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5524,
+   "ocr_real_words": 0.636,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.629,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85033637:00415669197:1879020401:0335"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4110,
+   "ocr_real_words": 0.572,
+   "ocr_clean": 0.944,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.551,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85033637:00415669197:1879020401:0336"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85033637_18790204_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.639,
+    0.335,
+    0.75,
+    0.465
+   ],
+   "ocr_hint": "COWS, milch 20 Oil (4 Vi 00\nT F.ERS, iiieiimm, V Tb... SV4\nSHEEP, stre 3 M i4 I 00\nnix;s, store, y it' 3 k; i4\nFLOUn, white wheat, V M.I.... 14 S-) 14 B 00\nCORN",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85033637_18790204_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.661,
+    0.157,
+    0.768,
+    0.242
+   ],
+   "ocr_hint": "MARKETS. a",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

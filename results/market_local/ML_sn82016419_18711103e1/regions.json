@@ -1,0 +1,148 @@
+{
+ "issue": "ML_sn82016419_18711103e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 10869,
+   "ocr_real_words": 0.872,
+   "ocr_clean": 0.972,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.866,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472967:1871110301:0312"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 8564,
+   "ocr_real_words": 0.894,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.885,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472967:1871110301:0313"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12026,
+   "ocr_real_words": 0.818,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.805,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472967:1871110301:0314"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5038,
+   "ocr_real_words": 0.757,
+   "ocr_clean": 0.938,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.725,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472967:1871110301:0315"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn82016419_18711103_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.77,
+    0.494,
+    0.888,
+    0.634
+   ],
+   "ocr_hint": "Country produce bought and sold.\nw9-tf\nGEO. W. FREDERICK,\nPEA-IK IV\nGROCERIES.\nPROTIHION. FLOCK,",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn82016419_18711103_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.78,
+    0.341,
+    0.876,
+    0.426
+   ],
+   "ocr_hint": "Produce, Fruits, Etc.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn82016419_18711103_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.636,
+    0.079,
+    0.773,
+    0.279
+   ],
+   "ocr_hint": "Corrected by the Emporia Bank.\nEXCH A.NGK Sew York and St. Loufc. par buy buying -\ning buying ;l-8 premium telling; lA-avenworat, Kan Kan-&aC'it, -\nForeign gove",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn82016419_18711103_e1_s02",
+    "box": [
+     0.543,
+     0.789,
+     0.742,
+     0.934
+    ],
+    "ocr_hint": "MARKETS BY TELEOBAPIL\nNew Tork Master Market: '\n- - KnrTou.Sw.1.\nGOLD Opened at 1153,\", Arm all day and closed Carter's.\ntnu\nCLEAKIXGS-t91.O0O.OeO.\nGOVEKXSIEKTb",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

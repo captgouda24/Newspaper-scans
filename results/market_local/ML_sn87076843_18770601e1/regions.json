@@ -1,0 +1,111 @@
+{
+ "issue": "ML_sn87076843_18770601e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4548,
+   "ocr_real_words": 0.959,
+   "ocr_clean": 0.995,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.975,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1877060101:0498"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3303,
+   "ocr_real_words": 0.923,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.926,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1877060101:0499"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4473,
+   "ocr_real_words": 0.96,
+   "ocr_clean": 0.999,
+   "ocr_digits": 0.001,
+   "ocr_q": 0.98,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1877060101:0500"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4085,
+   "ocr_real_words": 0.925,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.21,
+   "ocr_q": 0.936,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1877060101:0501"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18770601_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.011,
+    0.432,
+    0.156,
+    0.578
+   ],
+   "ocr_hint": "PERRYSBURG MARKETS.\nPERRYSBURG MARKETS. CORRECTED WEEKLY BY F. R. MILLER & CO.\nPERRYSBURG, June 1, 1877.\n1,m .$1 U3.aS3 01 Plnnr V hi $10m10\nCnrn V 100 b.--\"70.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076843_18770601_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.719,
+    0.298,
+    0.842,
+    0.457
+   ],
+   "ocr_hint": "CATTLE.....' 10 SO 12 (0\nPHEKP (Shorn) SO 8 50\nWOOL Domestic Klece. ... SO to\nFLOUR-XX White I0 7S (t fit 00\nWHEAT-No. 1 Rod 1 7R 1 HO\nCORN ts f7\nOATS No. 1 4S ",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

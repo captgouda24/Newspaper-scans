@@ -1,0 +1,136 @@
+{
+ "issue": "ML_sn88077272_18751007e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8348,
+   "ocr_real_words": 0.854,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.065,
+   "ocr_q": 0.845,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00280774844:1875100701:0108"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6353,
+   "ocr_real_words": 0.933,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.945,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00280774844:1875100701:0109"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7001,
+   "ocr_real_words": 0.872,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.857,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00280774844:1875100701:0110"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 10500,
+   "ocr_real_words": 0.866,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.849,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00280774844:1875100701:0111"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88077272_18751007_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.482,
+    0.115,
+    0.612,
+    0.344
+   ],
+   "ocr_hint": "No. 3 sp'jr wheat, cash I 91.00 ai.07 i.oiX\nno. J seuerBepiemoer ai.i)6'4\nKo. 3 seller Oetober. . sl.07' ii\nHB. i seller November (S1.09JJ Ci.05\nNo. 3 oofn. cas",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88077272_18751007_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.485,
+    0.439,
+    0.609,
+    0.534
+   ],
+   "ocr_hint": "demand, and prices ranged as follows: 12i\n12;4'c per lb for turkeys, f 3.0(13.50 for old\nchickens, and $2.00(2.75 for spring, accord\ning to quality. Potatoes so",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn88077272_18751007_e1_s04",
+    "box": [
+     0.484,
+     0.556,
+     0.612,
+     0.81
+    ],
+    "ocr_hint": "Telegraphic Market Reports.\nNEW YORK.\nBeeves B Q 13\nHogs Dressed 9 11\nCotton 13 9 11\nFloub flupcrflne Western 4 50 B0O\nWheat No. 3 hicago 1 'i0 3 1 24\nCor... ' ",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
