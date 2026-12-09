@@ -1,0 +1,116 @@
+{
+ "issue": "ML_sn87058308_18860401e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11656,
+   "ocr_real_words": 0.936,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.945,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_ditto_ver02:data:sn87058308:00279529029:1886040101:0169"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9824,
+   "ocr_real_words": 0.946,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.954,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_ditto_ver02:data:sn87058308:00279529029:1886040101:0170"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12682,
+   "ocr_real_words": 0.941,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.946,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_ditto_ver02:data:sn87058308:00279529029:1886040101:0171"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 11925,
+   "ocr_real_words": 0.938,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.14,
+   "ocr_q": 0.945,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_ditto_ver02:data:sn87058308:00279529029:1886040101:0172"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87058308_18860401_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.463,
+    0.52,
+    0.586,
+    0.672
+   ],
+   "ocr_hint": "APPLES 50\u00ae 70\nPOTATOES 40\u00ae 65\nCORN, \u00ae 30\nOATS 30\u00ae 32\nBUTTER, \u00ae 18\nEGGS. 8@ 9\nCHICKENS, live, per doz \u00ae2.00\nCHICKENS, dressed, V lb 05\u00ae 06\nO. L.\nTURKEYS, dressed",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 2,
+  "regions_added": 0,
+  "cost_usd": 0.00675,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
