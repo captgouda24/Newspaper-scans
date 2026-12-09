@@ -1,0 +1,118 @@
+{
+ "issue": "ML_sn87076843_18721206e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3717,
+   "ocr_real_words": 0.941,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.943,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1872120601:0583"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10358,
+   "ocr_real_words": 0.78,
+   "ocr_clean": 0.944,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.752,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1872120601:0584"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8774,
+   "ocr_real_words": 0.87,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.871,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1872120601:0585"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 5106,
+   "ocr_real_words": 0.915,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.925,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1872120601:0586"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18721206_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.368,
+    0.386,
+    0.5,
+    0.545
+   ],
+   "ocr_hint": "CORRECTED WEEKLY BY GILBERT REACH AND\nJAMES P. AVERILL.\nPENNYORURG, Dec 6, 1872.\nWbesCpbn. 1 251 30 Flour V bl $8 00\nCorn f 100 lbs .... 4ic'0ts 2330e\nDressed B",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076843_18721206_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.614,
+    0.669,
+    0.744,
+    0.833
+   ],
+   "ocr_hint": "FLOUR Family, Now 7.95 O f7.50\nWHEAT Red 1.4S (l 1-S5\nCORN .40 fl .41\nOATS .S7 a m\nRYE ,i8 It .70 WHEAT No. Red Winter i.7s a 1.K3\nCORN No. a Mixed. ...t .10 ft",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn87076843_18721206_e1_s04",
+    "box": [
+     0.614,
+     0.491,
+     0.743,
+     0.721
+    ],
+    "ocr_hint": "THE MARKETS.\nNEW YORK, Nov. 29, 1872.\nBEKFCATTLB. t \" etit.oo\nUOGS Live 4:.0 4 7i\nSll KEP Live 5.W 5.75\nCOTTON Middling .18\nr I.OI It Good to t'holco 1.10 T.5\nW",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,130 @@
+{
+ "issue": "ML_sn85026034_18740605e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10627,
+   "ocr_real_words": 0.859,
+   "ocr_clean": 0.945,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.829,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774984:1874060501:0358"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8363,
+   "ocr_real_words": 0.779,
+   "ocr_clean": 0.902,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.718,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774984:1874060501:0359"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 8524,
+   "ocr_real_words": 0.823,
+   "ocr_clean": 0.932,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.784,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774984:1874060501:0360"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6666,
+   "ocr_real_words": 0.788,
+   "ocr_clean": 0.893,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.719,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774984:1874060501:0361"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026034_18740605_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.322,
+    0.046,
+    0.406,
+    0.187
+   ],
+   "ocr_hint": "Wheat 1.2o.\nLard C cents.\nOats 5 cents.\nEggs 13 cent-:.\nTallow C cents.\nCoal oil 2'J cents.\nShoulders 7 cents.\nCorn 50 to TT cents.\nWjoI 3\" to 40 cents.\nPutter ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026034_18740605_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.712,
+    0.865,
+    0.825,
+    0.973
+   ],
+   "ocr_hint": "COUNTRY PRODUCE, and sell\nCHEAP FOR CASH.\nRemember the place, Booth end Main HI ret L\nBICKELHATJPT & SONS.\nMay l,li7.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026034_18740605_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.392,
+    0.86,
+    0.459,
+    0.944
+   ],
+   "ocr_hint": "OF PRODUCE.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn85026034_18740605_e1_s03",
+    "box": [
+     0.611,
+     0.214,
+     0.73,
+     0.349
+    ],
+    "ocr_hint": "Live Stock Markets.\nCHICAGO, June 3.\nCattle Receipts to-day 4IU0 head. The\nmarket was dull and prices drooping. Sales\nof good to fully choice native steers at $",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ }
+}

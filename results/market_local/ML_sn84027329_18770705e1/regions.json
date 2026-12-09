@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn84027329_18770705e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9788,
+   "ocr_real_words": 0.918,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.922,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528888:1877070501:0528"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 9412,
+   "ocr_real_words": 0.941,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.053,
+   "ocr_q": 0.946,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528888:1877070501:0529"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5066,
+   "ocr_real_words": 0.872,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.864,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528888:1877070501:0530"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6585,
+   "ocr_real_words": 0.909,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.046,
+   "ocr_q": 0.904,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528888:1877070501:0531"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027329_18770705_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.056,
+    0.626,
+    0.169,
+    0.785
+   ],
+   "ocr_hint": "PRODUCE DEALERS.\nE. E. Tucker.\nGrain Live Stock and\nOskaloosa and New Sharon.\nABSTRACTS.\nC. P. SEARLE,\nAbstractor of Titles,\nHas the onlv complete set of abstra",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn84027329_18770705_e1_s02",
+    "box": [
+     0.541,
+     0.021,
+     0.655,
+     0.297
+    ],
+    "ocr_hint": "Chicago Produce Market*.\nWheat.\u2014ln active demand, firm and\nhigher; No. 2, 144*@1 45 cash; 1 36@1 41,\nclosed 1 39 July, 1 21|@1 23*, closed 1 22*\nAugust; 1 15*@1",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ }
+}
