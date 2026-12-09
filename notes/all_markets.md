@@ -71,11 +71,16 @@ Branch `claude/all-markets`. Two owner decisions, implemented together because t
     `issues`, `min_miles`).
   - Check readings (_R) are left out; the first reading stands for the issue.
 
-### The two fixes from the adjudication tests
-- **Zoom padding above a region: 0.06 → 0.10** (`prefetch_zooms.PAD_UP`; `spots.py` follows).
+### Format and zoom fixes (adjudication tests + effort-routing findings)
+- **Zoom padding 0.06 -> 0.10 above AND below a region** (`prefetch_zooms.PAD_UP`, `PAD_Y`; `spots.py` follows).
   - Ravenna's region started at y = 0.817 and its report at 0.740. With 0.06 the zoom began at 0.757 and cut 5 rows
     off for every single-shot reader. With 0.10 it begins at 0.717.
-  - Padding below stays 0.06. In the 13 issues, image area grows about 10%.
+  - Below: in the gate, New Lexington's last 7 rows lay under the 0.06 margin (Hillsboro's table top is the same
+    miss above).
+- **Small gaps between zooms on a page are bridged** (`prefetch_zooms.plan`, the Canton gap from effort-routing):
+  - two zooms of a page whose padded boxes are less than 0.08 apart (and overlap horizontally) are merged when the
+    union is at most 0.5 of the page tall;
+  - otherwise one extra zoom covers the gap.
 - **bbox repair before the validator** (`compact_tsv.parse` / `compact_tsv.repair`, also applied to JSON readings in
   `feeder.py finish`). It handles:
   - a bbox written as four TAB fields (Sonnet's Delaware failure), which are joined;
@@ -84,6 +89,15 @@ Branch `claude/all-markets`. Two owner decisions, implemented together because t
   - numbers as strings;
   - values a hair outside 0-1.
   Anything else still goes to the validator, which asks for a fix.
+- **TAB realignment** (`compact_tsv.fix_row`, ported from effort-routing's `local_tsv_fix`): a price row with a
+  missing or extra TAB is realigned when the fields can be told apart (price-looking field, unit, side).
+- **The page must be one of the pages shown** (`compact_tsv.repair_pages`, and a rule in `single_reader.check`).
+  - Sonnet writes the IMAGE number as `page_seq` in 17-46% of reports (effort-routing; 8-16 of 30 here).
+  - The repair maps the report to the page whose zoom box holds its bbox centre.
+  - A page that still is not shown is sent back with the retry.
+- **Keying does not depend on tight boxes.** The panel keys rows by place, date, product, grade, side, unit and
+  price. The bbox is kept only for checking and finding the report again. Page repair uses the box centre only, and
+  the padded zoom boxes are wide enough for a loose box.
 
 ### Sonnet single-shot lanes
 - `scripts/markets/single_reader.py`, started by `lanes.py` for `--engine claude` (new `--reader single`, the
@@ -92,8 +106,8 @@ Branch `claude/all-markets`. Two owner decisions, implemented together because t
   2. makes ONE `claude -p` call: Sonnet, effort medium, no tools, a neutral working directory, every pre-fetched
      image in one message, with the v2 rules, the compact output format and the ISSUE block (paper, near cities,
      image list);
-  3. checks the reply as `finish` would: parse + repair + `validate_local.py`'s checks. An invalid reply is sent back
-     once with the list of problems;
+  3. checks the reply as `finish` would (parse + bbox/TAB/page repair + `validate_local.py`'s checks), plus
+     "every report's page is one of the pages shown". An invalid reply is sent back once with the list of problems;
   4. writes `issue.tsv` and runs `feeder.py finish --tokens N`.
 - **Where Opus stays** (the Opus lean agent reader, the flags of the old Claude lane):
   - **check readings** (`_R`, the Claude re-reads that clear other models). Production read them with Opus lanes
@@ -132,13 +146,17 @@ become, once local-override is merged:
   the same digits under another separator or spacing (`1 05@1 10` for `1 05 to 1 10`; `[4]` for 4). Rows of places
   outside the reference's local reports are counted separately and not penalised.
 
-| reader (v2 rules, new zooms) | matched /225, canonical | strict | lumber in /247 (canonical) | differ / missed / extra | invalid | retries | St. Joseph rows (20, nearby) | new rows outside the reference | wire reports noted | $/issue |
+| reader (v2 rules; runs 1-3: padding 0.10 above / 0.06 below; run 4: final zooms) | matched /225, canonical | strict | lumber in /247 (canonical) | differ / missed / extra | invalid | retries | St. Joseph rows (20, nearby) | new rows outside the reference | wire reports noted | $/issue |
 |---|---|---|---|---|---|---|---|---|---|---|
 | Opus lean (production lane flags) | **219** | 218 | 219 | 6 / 0 / 0 | 0 | - | 20/20 | 40: St. Louis table column 20, Cleveland for Ravenna 20 | 21 | 0.078 |
 | Sonnet single, run 1 | **219** | 190 | 239 | 5 / 1 / 1 | 0 | 0 | 20/20 | 41 | 16 | 0.021 |
 | Sonnet single, run 2 | **218** | 216 | 240 | 7 / 0 / 0 | 0 | 1 | 20/20 | 41 | 16 | 0.012 |
 | Sonnet single, run 3 (production code path: single_reader.read_single) | **219** | 217 | 239 | 6 / 0 / 0 | 0 | 0 | 20/20 | 40 | 16 | 0.023 |
+| Sonnet single, run 4 (final code: padding 0.10/0.10, bridging, page rule) | **216** | 213 | 233 | 7 / 2 / 1 | 0 | 0 | 20/20 | 40 | 19 | 0.023 |
 
+- **Gate 1 (>= 213/225, valid files): passed by every Sonnet run** (216-219 canonical, all files valid). Run 4's 9
+  misses are single readings (`60?` for `600`, `25@80` for `25@30`, `13¼` for `13½`, `95@1 00` as Opus, Tama `7½`)
+  and one label split ("No. sugar"); no report lost.
 - **Strict vs canonical.** Run 1's strict 190 is one issue: it wrote Gallipolis's 30 ranges as `1 05@1 10` where
   the paper prints `1 05 to 1 10`. Same digits; the panel parses both.
 - **Before these changes:**
