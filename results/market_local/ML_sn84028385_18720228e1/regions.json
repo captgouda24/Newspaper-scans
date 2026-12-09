@@ -1,0 +1,118 @@
+{
+ "issue": "ML_sn84028385_18720228e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12012,
+   "ocr_real_words": 0.88,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.876,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn84028385:00237286856:1872022801:0135"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12213,
+   "ocr_real_words": 0.872,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.862,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn84028385:00237286856:1872022801:0136"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 10513,
+   "ocr_real_words": 0.871,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.847,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn84028385:00237286856:1872022801:0137"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7477,
+   "ocr_real_words": 0.747,
+   "ocr_clean": 0.935,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.713,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn84028385:00237286856:1872022801:0138"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028385_18720228_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.652,
+    0,
+    0.866,
+    0.177
+   ],
+   "ocr_hint": "THE MARKET REPORT.\nOrncxWxsT Resirvb Ciibosi ricL.l\nWARza ohio, rei. 1'.. U;2.f J\nBEANS f3.no per bnshel.\nLOUR 7,S0 to tit.au\nHAY-i:tli\nOATS 40C.\nCORN (oldJ-Ear",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028385_18720228_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.836,
+    0.194,
+    0.95,
+    0.312
+   ],
+   "ocr_hint": "COUNTRY PRODUCE.\nAT TUK WARS FX DRY GOODS STORS\nNov. s, in.\nC. S. FIELD",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn84028385_18720228_e1_s03",
+    "box": [
+     0.65,
+     0.457,
+     0.77,
+     0.595
+    ],
+    "ocr_hint": "New York Live Stock Market.\nNEW YORK, Feb. 26.\nBeeves The fresh offerings yester yesterday -\nday yesterday and to-day were 240 cars, or 3,987\nhead, making tj,50",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}
