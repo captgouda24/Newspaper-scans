@@ -1,0 +1,148 @@
+{
+ "issue": "ML_sn85038115_18840205e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7454,
+   "ocr_real_words": 0.892,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.893,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602739A:1884020501:0450"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7405,
+   "ocr_real_words": 0.832,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.819,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602739A:1884020501:0451"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 7,
+   "ocr_words": 7587,
+   "ocr_real_words": 0.852,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.053,
+   "ocr_q": 0.834,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602739A:1884020501:0452"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6887,
+   "ocr_real_words": 0.825,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.071,
+   "ocr_q": 0.8,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602739A:1884020501:0453"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18840205_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.723,
+    0.635,
+    0.965,
+    0.851
+   ],
+   "ocr_hint": "Salt, per barrel. .1 50\nSoap, country .5\n' Wood, per cord 2 50\nSofghum molasses, fiy the barrel 40\nApples, dried, per lb... 5\nPeaches, dried 1\nSheep 3a4c per po",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18840205_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.725,
+    0.86,
+    0.854,
+    0.969
+   ],
+   "ocr_hint": "price) 9Y Seek cattle at the uakkbt\nVery best on sale this week, 6-6-That\nMedium or good fair quality, 4a54c\nO dinary thin steers, oxen k cows,3a3c",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18840205_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.726,
+    0.469,
+    0.854,
+    0.627
+   ],
+   "ocr_hint": "Woodafietd Produce Tlarket-\nFlour, per barrel ..-.$5 00a5 50\nFlour per hundred 2 50a2 75\nWheat,\" per bushel,new.;;;.. 9095\nCorn. ii 5Jab0\nCorn meal ' it 75\nBarl",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18840205_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.266,
+    0.276,
+    0.395,
+    0.434
+   ],
+   "ocr_hint": "To produce real genuine sleep and\nchild-like repose all night, take a little\nbop Hitters on retiring\nThat indigestion or stomach gas at\nnight, preventing rest a",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18840205_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.604,
+    0.388,
+    0.731,
+    0.485
+   ],
+   "ocr_hint": "Market Price for Produce we\nGive us a trial.\nnoT20,'S3.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
