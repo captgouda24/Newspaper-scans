@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn84028385_18710503e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11801,
+   "ocr_real_words": 0.859,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.847,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7439,
+   "ocr_real_words": 0.822,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.809,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 10279,
+   "ocr_real_words": 0.84,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.825,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9670,
+   "ocr_real_words": 0.74,
+   "ocr_clean": 0.924,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.699,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028385_18710503_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.639,
+    0.634,
+    0.765,
+    0.815
+   ],
+   "ocr_hint": "Pittsburgh Live Stock Market.\nPITTSBURGH, April 29.\nCattle The arrivaIsof cattle to-day\nbave been light. None are selling to today, -\nappearance. The market for",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84028385_18710503_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.642,
+    0.003,
+    0.862,
+    0.16
+   ],
+   "ocr_hint": "THE MARKET REPORT.\nBEANS 12, 00 per bushel.\nFLOL'R sW.00 to SS.UU\nhaY-u.ii.\nOATS tic\nCORN Ear c ; Shelled 2c.\nDRIED APPLES 5 to 1c.\nBUTTER Fresh Roll TB to Jjc\n",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

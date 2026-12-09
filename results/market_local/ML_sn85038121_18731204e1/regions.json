@@ -1,0 +1,130 @@
+{
+ "issue": "ML_sn85038121_18731204e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5910,
+   "ocr_real_words": 0.892,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.892,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 7422,
+   "ocr_real_words": 0.867,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.852,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6303,
+   "ocr_real_words": 0.845,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.835,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5267,
+   "ocr_real_words": 0.867,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.859,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038121_18731204_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.267,
+    0.177,
+    0.397,
+    0.305
+   ],
+   "ocr_hint": "Produce, Provisions.\nand Liquors.\nGALLIPOLIS, nnm\nManufacturer's Agents",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038121_18731204_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.601,
+    0.661,
+    0.737,
+    0.843
+   ],
+   "ocr_hint": "BUYING PRICES FOR COUNTRY PRODUCE.\nDealers are paying the following pri-\nces for the various articles named\nWheat, red, ner bushel. 20&0 oo\nCorn, old 'SKalJO\nRv",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038121_18731204_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.496,
+    0.169,
+    0.631,
+    0.286
+   ],
+   "ocr_hint": "Country Produce taken in\nexchange for Goods.\nApril 17,1873\nWATCHES & JEWELRY.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038121_18731204_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.731,
+    0.543,
+    0.854,
+    0.658
+   ],
+   "ocr_hint": "COUNTRY PRODUCE WANTED.\nAlso, Agents for the Wheeler A Wil Wilson -\nson Wilson Sewing Machine.\nFehru.iry P.. 187:1.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

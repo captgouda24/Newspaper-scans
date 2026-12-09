@@ -1,0 +1,118 @@
+{
+ "issue": "ML_sn85038115_18740804e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7252,
+   "ocr_real_words": 0.886,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.868,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 8714,
+   "ocr_real_words": 0.934,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.062,
+   "ocr_q": 0.934,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7317,
+   "ocr_real_words": 0.882,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.874,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4022,
+   "ocr_real_words": 0.868,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.848,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18740804_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.782,
+    0.073,
+    0.848,
+    0.164
+   ],
+   "ocr_hint": "Markets,",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18740804_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.734,
+    0.419,
+    0.863,
+    0.671
+   ],
+   "ocr_hint": "WOODSFIELD PRODUCE MARKET\nCOBHBCTBT) WB8KLT BT KBTTIBFB & HOHRIS\nMonday. August 3, 1874.\nWheat per bushel ..1 20\nFlour per barrel... 8.00\nFlour per hundred 4,00",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18740804_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.608,
+    0.545,
+    0.735,
+    0.63
+   ],
+   "ocr_hint": "Produce takeu in Exchange",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
