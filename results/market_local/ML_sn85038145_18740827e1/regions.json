@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn85038145_18740827e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9391,
+   "ocr_real_words": 0.924,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.935,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_odoric_ver01:data:sn85038145:00415665805:1874082701:0475"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8055,
+   "ocr_real_words": 0.921,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.928,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_odoric_ver01:data:sn85038145:00415665805:1874082701:0476"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7379,
+   "ocr_real_words": 0.927,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.93,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_odoric_ver01:data:sn85038145:00415665805:1874082701:0477"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3880,
+   "ocr_real_words": 0.822,
+   "ocr_clean": 0.941,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.79,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_odoric_ver01:data:sn85038145:00415665805:1874082701:0478"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038145_18740827_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.479,
+    0.186,
+    0.606,
+    0.363
+   ],
+   "ocr_hint": "Produce Company, Washington C. II., O.\"\nOn motion of Wm. Burnett, Amos Thorn Thornton, -\nton, Thornton, J. T. Cox, J. F. Cook and B. F. Coff Coffman -\ngovern th",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn85038145_18740827_e1_s03",
+    "box": [
+     0.597,
+     0.68,
+     0.725,
+     0.82
+    ],
+    "ocr_hint": "New York Live stock market.\nCattle The receipts to-day were 5,520\nhead, making 10,880 head lor the week,\nagainst 10,020 head for the same time last\nweek. Uood c",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}
