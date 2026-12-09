@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn85038088_18770809e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9618,
+   "ocr_real_words": 0.951,
+   "ocr_clean": 0.998,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.969,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028897:1877080901:0237"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8579,
+   "ocr_real_words": 0.939,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.95,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028897:1877080901:0238"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7530,
+   "ocr_real_words": 0.885,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.089,
+   "ocr_q": 0.885,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028897:1877080901:0239"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 6,
+   "ocr_words": 10707,
+   "ocr_real_words": 0.899,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.895,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028897:1877080901:0240"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038088_18770809_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.376,
+    0.392,
+    0.483,
+    0.537
+   ],
+   "ocr_hint": "CORRECTED BY A. P. ASHBROOK. THORNVILLE MARKETS.\nCORRECTED BY YOST, GROVE & CO.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn85038088_18770809_e1_s04",
+    "box": [
+     0.619,
+     0.627,
+     0.856,
+     0.953
+    ],
+    "ocr_hint": "New York Commercial Advertiser : A\ndaily chicken train has been started on t\" easily earned in these time,\nthe Pennsylvania Eailroad. They have Oil I K any one ",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}

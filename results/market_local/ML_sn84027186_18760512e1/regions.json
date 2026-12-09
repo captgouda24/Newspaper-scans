@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn84027186_18760512e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9002,
+   "ocr_real_words": 0.946,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.946,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84027186:00279528918:1876051201:0076"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6657,
+   "ocr_real_words": 0.921,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.912,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84027186:00279528918:1876051201:0077"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8425,
+   "ocr_real_words": 0.904,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.083,
+   "ocr_q": 0.891,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84027186:00279528918:1876051201:0078"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9233,
+   "ocr_real_words": 0.933,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.931,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84027186:00279528918:1876051201:0079"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027186_18760512_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.029,
+    0.313,
+    0.243,
+    0.432
+   ],
+   "ocr_hint": "t'LOYER SEED 12.CIO IV12 lo 11 15 10 17 1011 12 13 14 15\nFLAX 70\u00a9 .s5 U'lS 20 CI 22 2$ 2J 17 11! 19 20121122\nWOOL, LIVE STOCK, AND HIDES. 25/20 27 2. 2D 33: 1 3",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn84027186_18760512_e1_s04",
+    "box": [
+     0.532,
+     0.064,
+     0.742,
+     0.21
+    ],
+    "ocr_hint": "Chicago markets varying in price\nfrom two to four and a-lialf cents per TO MAN AND BEAST\npound 011 gross weight, and this up upon - IK the rnnd Old\non upon thou",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ }
+}
