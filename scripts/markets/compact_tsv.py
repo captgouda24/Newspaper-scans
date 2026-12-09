@@ -22,6 +22,7 @@ R<TAB>page_seq<TAB>x0 y0 x1 y1<TAB>M or W (market report transcribed / wire repo
 (the bbox is ONE field: its four numbers separated by spaces)
 then, under each M line, one line per price row (none under a W line):
 <TAB>section<TAB>commodity_text<TAB>grade_text<TAB>price_text<TAB>per_text<TAB>side b/s/u (buying/selling/unspecified)<TAB>legible 1/0
+(a line printed with no price, its price space blank or "a", is left out; an illegible price is written "?")
 N<TAB>notes (anything odd; omit the line if none)
 Example:
 P\t3 6
@@ -67,16 +68,30 @@ def repair_bbox(b):
 
 def repair(d, zooms=None):
     """Deterministic fixes of a parsed or JSON reading before validation (feeder.py finish): each report's bbox
-    (repair_bbox), then, given the images shown (zooms.json), each report's page (repair_pages). Returns the number
-    of reports changed."""
+    (repair_bbox), rows printed without a price dropped (PRICELESS), then, given the images shown (zooms.json),
+    each report's page (repair_pages). Returns the number of reports changed."""
     n = 0
     for r in d.get("reports") or []:
+        rows = r.get("rows") or []
+        keep = [w for w in rows if not _priceless(w)]
+        if len(keep) != len(rows):
+            r["rows"] = keep
+            n += 1
         if "bbox" in r:
             b = repair_bbox(r["bbox"])
             if b != r["bbox"]:
                 r["bbox"] = b
                 n += 1
     return n + repair_pages(d, zooms)
+
+
+PRICE_MARK = re.compile(r"[0-9?½¼¾⅓⅔⅛⅜⅝⅞]")
+
+
+def _priceless(w):
+    """a row with a commodity and no price: a line the paper prints with its price space blank or "a" """
+    return (isinstance(w, dict) and bool((w.get("commodity_text") or "").strip())
+            and not PRICE_MARK.search(str(w.get("price_text") or "")))
 
 
 def _row_ok(g):
@@ -181,6 +196,8 @@ def parse(text, tid, screen=None):
                     raise ValueError("a price row before any R line")
                 f = fix_row(f)
                 f += [""] * (8 - len(f))
+                if f[2].strip() and not PRICE_MARK.search(f[4]):
+                    continue        # a line the paper prints without a price ("White Beans ... a ... bushel")
                 out["reports"][-1]["rows"].append({
                     "section": _nul(f[1]), "commodity_text": _nul(f[2]), "grade_text": _nul(f[3]),
                     "price_text": _nul(f[4]), "per_text": _nul(f[5]),

@@ -288,6 +288,43 @@ def test_large_regions_are_tiled():
     assert "tiles overlap" in head
 
 
+def test_priceless_rows_dropped():
+    t = ("P\t1\nR\t1\t0.1 0.1 0.2 0.2\tM\tH\tX\t\t\t\n\t\tWhite Beans\t\ta\tbushel\tb\t0\n"
+         "\t\tCorn\t\t65\t\tb\t1\n\t\tEggs\t\t?\t\tb\t0\n\t\tLard\t\t½\t\tb\t1\n")
+    d = compact_tsv.parse(t, "ML_x_19130717e1")
+    assert [w["commodity_text"] for w in d["reports"][0]["rows"]] == ["Corn", "Eggs", "Lard"]
+    d = {"reports": [{"rows": [{"commodity_text": "Beans", "price_text": None},
+                               {"commodity_text": "Corn", "price_text": "65"}]}]}
+    compact_tsv.repair(d)
+    assert [w["commodity_text"] for w in d["reports"][0]["rows"]] == ["Corn"]
+
+
+def test_more_requests_and_enlarge():
+    zs = [dict(path="a.jpg", page_seq=5, page_id="p5", box=[0.162, 0.0, 0.397, 0.365], kind="zoom"),
+          dict(path="b.jpg", page_seq=6, page_id="p6", box=[0.3, 0.7, 0.46, 1.0], kind="zoom")]
+    t = ("P\t5 6\nR\t5\t0.18 0.347 0.31 0.365\tM\tVocke\tNapoleon\t\t\tcut off at bottom of image\n"
+         "\t\tWheat\t\t85\t\tu\t1\nR\t6\t0.33 0.84 0.46 0.95\tM\tYale\tYale\t\t\t\n\t\tOats\t\t27\t\tu\t1\n")
+    assert sr.more_requests(t, "ML_x_18840717e1", zs) == {0: {"bottom"}, 1: {"right"}}
+    assert sr.more_requests(t.replace("cut off at bottom of image", ""), "ML_x_18840717e1", zs) == {}
+    assert sr.more_requests(t.replace("cut off at bottom of image", "") + "MORE\t2\tleft\n", "ML_x_18840717e1",
+                            zs) == {1: {"left"}}
+    got = []
+    old = pz.fetch_box
+    pz.fetch_box = lambda page, pid, box, P, pages: got.append(box) or f"/x/{len(got)}.jpg"
+    try:
+        with tempfile.TemporaryDirectory() as W:
+            P = os.path.join(W, "params.json")
+            json.dump({"pages": [{"page_id": "p5"}, {"page_id": "p6"}]}, open(P, "w"))
+            z2 = sr.enlarge(zs, {0: {"bottom"}}, P, W)
+            assert json.load(open(os.path.join(W, "zooms.json"))) == z2
+    finally:
+        pz.fetch_box = old
+    assert len(z2) == 3 and z2[2] == zs[1]                  # 0.515 tall: two tiles
+    assert z2[0]["region"] == [0.162, 0.0, 0.397, 0.515] and z2[0]["enlarged"] and z2[0]["path"] == "/x/1.jpg"
+    assert z2[0]["box"][1] == 0.0 and z2[1]["box"][3] == 0.515
+    assert "MORE" in sr.SPEC_REPLY and "MORE" not in sr.clean("MORE\t1\tbottom\nP\t1\n")
+
+
 if __name__ == "__main__":
     fails = 0
     for n, f in list(globals().items()):

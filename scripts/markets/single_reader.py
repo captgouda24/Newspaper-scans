@@ -29,6 +29,9 @@ SYS = ("You are a careful transcriber of historical newspaper scans. Reply with 
        "format the user gives. Never ask questions.")
 SPEC_REPLY = compact_tsv.SPEC.replace("OUTPUT: write issue.tsv (path below), plain text,",
                                       "OUTPUT: reply with ONLY these lines (no code fences, no commentary), plain text,")
+SPEC_REPLY += ("\nIf a market report runs past an edge of an image, so that rows or a price column are cut off, add "
+               "a line MORE<TAB><image number><TAB>top, bottom, left or right, and write what you can read: the issue "
+               "is then shown again with that image enlarged.")
 TAIL = "Look at every image, then reply with the compact lines for this issue and nothing else."
 RETRY = ("Your reply above failed the format check:\n{errs}\nReply again with the COMPLETE corrected lines for this "
          "issue, in the same format, and nothing else.")
@@ -171,12 +174,92 @@ def single_call(c, model=MODEL, effort=EFFORT, cmd="claude", timeout=900):
     return r
 
 
+EXT = {"top": 0.15, "bottom": 0.15, "left": 0.08, "right": 0.08}   # how far a zoom grows on a MORE request
+CUT = re.compile(r"cut off|cut-off|cuts off|crop|truncat|continues (below|above|beyond|past|off|on)|runs? (off|past|"
+                 r"beyond)|beyond the (image|edge|bottom|top)|past the (image|edge|bottom|top)|(bottom|top|right|left) "
+                 r"edge", re.I)
+
+
+def more_requests(text, tid, zooms):
+    """{image index: sides} a reply asks to enlarge: its MORE lines, and, when it says a report is cut off (in a
+    note), each side of a zoom that such a report's box reaches (not the page's edge)"""
+    want = {}
+    for l in (text or "").splitlines():
+        m = re.match(r"^MORE\t\s*(?:image\s*)?(\d+)\s*\t\s*(top|bottom|left|right)", l, re.I)
+        if m and 1 <= int(m.group(1)) <= len(zooms) and zooms[int(m.group(1)) - 1]["kind"] == "zoom":
+            want.setdefault(int(m.group(1)) - 1, set()).add(m.group(2).lower())
+    if not CUT.search(text or ""):
+        return want
+    try:
+        d = compact_tsv.parse(clean(text), tid)
+    except Exception:
+        return want
+    for r in d.get("reports") or []:
+        b = r.get("bbox")
+        if not (isinstance(b, list) and len(b) == 4):
+            continue
+        for k, z in enumerate(zooms):
+            zb = z["box"]
+            if z["kind"] != "zoom" or z["page_seq"] != r.get("page_seq") or not compact_tsv._holds(z, ((b[0] + b[2]) / 2,
+                                                                                                    (b[1] + b[3]) / 2)):
+                continue
+            for side, hit, edge in (("bottom", b[3] >= zb[3] - 0.015, zb[3] < 1), ("top", b[1] <= zb[1] + 0.015,
+                                    zb[1] > 0), ("right", b[2] >= zb[2] - 0.01, zb[2] < 1),
+                                    ("left", b[0] <= zb[0] + 0.01, zb[0] > 0)):
+                if hit and edge:
+                    want.setdefault(k, set()).add(side)
+    return want
+
+
+def enlarge(zooms, want, P, W):
+    """the image list with each wanted zoom replaced by a larger one (tiled if long), fetched into W/pages; None if
+    a fetch failed. W/zooms.json is rewritten (feeder.py finish checks pages against it)."""
+    try:
+        prm = json.load(open(P, encoding="utf-8"))
+    except Exception:
+        return None
+    by_id = {p["page_id"]: p for p in prm.get("pages") or []}
+    out = []
+    for k, z in enumerate(zooms):
+        if k not in want:
+            out.append(z)
+            continue
+        x0, y0, x1, y1 = z["box"]
+        s = want[k]
+        box = [round(max(0.0, x0 - EXT["left"] * ("left" in s)), 3), round(max(0.0, y0 - EXT["top"] * ("top" in s)), 3),
+               round(min(1.0, x1 + EXT["right"] * ("right" in s)), 3),
+               round(min(1.0, y1 + EXT["bottom"] * ("bottom" in s)), 3)]
+        for t in pz._tiles_of(dict(z, box=box)):
+            t = {key: v for key, v in t.items() if key != "path"}
+            path = pz.fetch_box(by_id.get(t["page_id"]), t["page_id"], t["box"], P, os.path.join(W, "pages"))
+            if not path:
+                return None
+            out.append(dict(t, path=path, kind="zoom", enlarged=True))
+    try:
+        json.dump(out, open(os.path.join(W, "zooms.json"), "w", encoding="utf-8"), indent=1)
+    except Exception:
+        pass
+    return out
+
+
 def read_single(tid, P, W, zooms, model=MODEL, effort=EFFORT, cmd="claude"):
-    """read one issue single-shot (one retry on an invalid reply). On success writes W/issue.tsv. Returns a record."""
+    """read one issue single-shot. A reply that asks for more of an image (MORE, or a report it says is cut off at a
+    zoom's edge) is read again once with that zoom enlarged; then one retry on an invalid reply. On success writes
+    W/issue.tsv. Returns a record (with "zooms": the images finally shown)."""
     c = content(tid, P, zooms)
     r = single_call(c, model, effort, cmd)
+    enlarged = 0
+    want = more_requests(r["text"], tid, zooms) if r["ok"] and W else {}
+    if want:
+        z2 = enlarge(zooms, want, P, W)
+        if z2:
+            cost, tokens = r["cost"], r["tokens"]
+            zooms, enlarged = z2, len(want)
+            c = content(tid, P, zooms)
+            r = single_call(c, model, effort, cmd)
+            r = {**r, "cost": r["cost"] + cost, "tokens": r["tokens"] + tokens}
     errs = check(r["text"], tid, P, zooms)[0] if r["ok"] else [r.get("error") or "no reply"]
-    rec = dict(cost=r["cost"], tokens=r["tokens"], retried=False, first_errors=errs)
+    rec = dict(cost=r["cost"], tokens=r["tokens"], retried=False, first_errors=errs, enlarged=enlarged, zooms=zooms)
     if errs and r["ok"]:
         c2 = c + [{"type": "text", "text": "Your earlier reply:\n----\n" + (r["text"] or "").strip() + "\n----\n" +
                    RETRY.format(errs="\n".join("- " + e for e in errs[:20]))}]

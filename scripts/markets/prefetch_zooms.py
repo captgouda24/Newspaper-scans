@@ -161,6 +161,19 @@ def _tiles_of(z):
     return [dict(z, box=[a, c, b, d], region=z["box"]) for (c, d) in ys for (a, b) in xs]
 
 
+def fetch_box(page, page_id, box, P, pages):
+    """one zoom of a page (staged on Hugging Face, else from LoC), shrunk to SCALE; its path or None"""
+    zp = _staged(page, box, pages) if page else None
+    if not zp:
+        line = _run(["--zoom", page_id, *map(str, box), str(P), pages])
+        m = re.match(r"(\S+\.jpg)\s+\(scale", line)
+        zp = m.group(1) if m else None
+    if not zp or not os.path.exists(zp):
+        return None
+    _shrink(zp)
+    return os.path.abspath(zp)
+
+
 def prefetch(P, W):
     """Fetch the zooms (and overviews of pages without OCR) for one issue. Returns the list
     [{"path", "page_seq", "page_id", "box", "kind"}] (also saved to W/zooms.json), or None if a fetch failed."""
@@ -183,14 +196,9 @@ def prefetch(P, W):
     by_id = {p["page_id"]: p for p in prm["pages"]}
     for r in plan(reg.get("regions") or []):
         box = r["box"]
-        zp = _staged(by_id[r["page_id"]], box, pages) if r["page_id"] in by_id else None
+        zp = fetch_box(by_id.get(r["page_id"]), r["page_id"], box, P, pages)
         if not zp:
-            line = _run(["--zoom", r["page_id"], *map(str, box), str(P), pages])
-            m = re.match(r"(\S+\.jpg)\s+\(scale", line)
-            zp = m.group(1) if m else None
-        if not zp or not os.path.exists(zp):
             return None
-        _shrink(zp)
         out.append(dict({"path": os.path.abspath(zp), "page_seq": r["page_seq"], "page_id": r["page_id"],
                          "box": box, "kind": "zoom"}, **({"region": r["region"]} if "region" in r else {})))
     by_seq = {p["page_seq"]: p["page_id"] for p in prm["pages"]}

@@ -118,7 +118,7 @@ def canon(v):
 def lab(w):
     """commodity + grade as a sorted word list: 'Wheat | Old' = 'Old Wheat'; the field split does not matter"""
     t = re.sub(r"[^a-z ]", " ", ((w.get("commodity_text") or "") + " " + (w.get("grade_text") or "")).lower())
-    return " ".join(sorted(t.split()))
+    return " ".join(sorted(re.sub(r"(?<=[a-z]{3})s$", "", x) for x in t.split()))   # 'lambs' = 'lamb'
 
 
 def lab_near(a, b):
