@@ -10,7 +10,7 @@ with out="tsv" (Claude lanes) for the compact WORKDIR/issue.tsv (scripts/markets
 threads) and scripts/models/market_local_test.py. If any fetch fails, prefetch() returns None and the issue is read
 the old way (the reader fetches its own zooms).
 """
-import importlib.util, io, json, os, re, shutil, subprocess, sys
+import math, importlib.util, io, json, os, re, shutil, subprocess, sys
 from pathlib import Path
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import compact_tsv  # noqa: E402  the compact (TSV) output Claude readers write
@@ -100,6 +100,10 @@ BRIDGE_GAP = 0.08     # two zooms of one page, one above the other and sharing m
 # this between them: the gap is read too (effort_routing.md: Canton's "Retail Prices" head sat in such a gap)
 MERGE_MAX_H = 0.5     # ... by one zoom covering both when the union is no taller than this, else by a zoom of the gap
 BRIDGE = True         # (tests of main's old zooms turn it off)
+TILE_MAX = 0.5        # (= MERGE_MAX_H) a zoom longer than this (fraction of the page) is cut into overlapping
+# tiles: a zoom is saved at most MAX_PX (1500 staged) on its long side, so a large region (Lincoln 1895: 0.57 x 0.66 of the page) came out at a
+# third of the resolution of a column zoom, and a single-shot reader, which cannot fetch a closer zoom, misread digits
+TILE_OVERLAP = 0.03   # tiles overlap this much, so a row cut by one tile's edge is whole in the next
 
 
 def _pad(b):
@@ -136,7 +140,24 @@ def plan(regions):
     for top, bot, u in list(gap_pairs()):      # then a zoom of each remaining gap, overlapping both a little
         zs.append(dict(top, box=[u[0], round(max(0.0, top["box"][3] - 0.03), 3), u[2],
                                  round(min(1.0, bot["box"][1] + 0.03), 3)]))
-    return sorted(zs, key=lambda z: (z["page_seq"], z["box"][1], z["box"][0]))
+    return sorted([t for z in zs for t in _tiles_of(z)], key=lambda z: (z["page_seq"], z["box"][1], z["box"][0]))
+
+
+def _cuts(a, b):
+    """[a, b] cut into equal overlapping pieces no longer than TILE_MAX (one piece if it already fits)"""
+    n = max(1, math.ceil((b - a - TILE_OVERLAP) / (TILE_MAX - TILE_OVERLAP) - 1e-9))
+    step = (b - a - TILE_OVERLAP) / n
+    return [(round(a + k * step, 3), round(a + (k + 1) * step + TILE_OVERLAP, 3)) for k in range(n)] if n > 1 \
+        else [(a, b)]
+
+
+def _tiles_of(z):
+    """a zoom, or its tiles (each with "region": the zoom's box) when it is longer than TILE_MAX either way"""
+    x0, y0, x1, y1 = z["box"]
+    xs, ys = _cuts(x0, x1), _cuts(y0, y1)
+    if len(xs) == 1 and len(ys) == 1:
+        return [z]
+    return [dict(z, box=[a, c, b, d], region=z["box"]) for (c, d) in ys for (a, b) in xs]
 
 
 def prefetch(P, W):
@@ -169,8 +190,8 @@ def prefetch(P, W):
         if not zp or not os.path.exists(zp):
             return None
         _shrink(zp)
-        out.append({"path": os.path.abspath(zp), "page_seq": r["page_seq"], "page_id": r["page_id"],
-                    "box": box, "kind": "zoom"})
+        out.append(dict({"path": os.path.abspath(zp), "page_seq": r["page_seq"], "page_id": r["page_id"],
+                         "box": box, "kind": "zoom"}, **({"region": r["region"]} if "region" in r else {})))
     by_seq = {p["page_seq"]: p["page_id"] for p in prm["pages"]}
     for seq in reg.get("pages_without_ocr") or []:
         pid = by_seq.get(seq)
@@ -268,9 +289,11 @@ def issue_block(tid, P, W, zooms, out="json"):
     lines = [f"ISSUE {tid}"] + paper_lines(P) + ["IMAGES (page_seq, page_id, page box shown):"]
     for z in zooms:
         h = " (distant hint)" if z["kind"] == "zoom" and any(v and k[0] == z["page_seq"] for k, v in hints.items()
-                                                               if _inside(k[1], z["box"])) else ""
+                                                               if _inside(k[1], z.get("region", z["box"]))) else ""
         what = "overview of a page without OCR" if z["kind"] == "overview" else f"box {z['box']}"
-        if z["kind"] == "zoom" and any(sq == z["page_seq"] and _inside(b, z["box"]) for sq, b in located):
+        if "region" in z:
+            what += " (a tile of a large region; tiles overlap: write a row seen in two tiles once)"
+        elif z["kind"] == "zoom" and any(sq == z["page_seq"] and _inside(b, z["box"]) for sq, b in located):
             what += (" (LOCATOR ONLY: a quarter page where a screen saw a local market report; too small to read "
                      "prices from: find the report here or on the overview and fetch a zoom of it, step 2)")
         lines.append(f"- {z['path']}  page {z['page_seq']}, {z['page_id']}, {what}{h}")

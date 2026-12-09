@@ -49,6 +49,8 @@ def head(tid, P, zooms):
     lines.append("IMAGES (attached below in this order; page_seq, page_id, page box shown):")
     for k, z in enumerate(zooms, 1):
         what = "overview of a page without OCR" if z["kind"] == "overview" else f"box {z['box']}"
+        if "region" in z:
+            what += " (a tile of a large region; tiles overlap: write a row seen in two tiles once)"
         lines.append(f"- image {k}: page {z['page_seq']}, {z['page_id']}, {what}")
     return "\n".join(lines)
 

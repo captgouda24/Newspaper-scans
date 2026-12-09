@@ -151,19 +151,22 @@ def score_one(text, tid, L):
     zs = json.load(open(G / "kit_v2" / tid / "zooms.json"))
     errs, got = sr.check(text, tid, P, zs) if text else (["empty"], None)
     if errs:
-        return dict(target=len(T), matched=0, invalid=True, errors=errs)
+        return dict(target=len(T), matched=0, target_sure=sum("?" not in y for _, y, _ in T), matched_sure=0, invalid=True, errors=errs)
     rows = [(lab(w), canon(w.get("price_text")), r) for r in got["reports"] if not r["distant"] for w in r["rows"]]
     left = collections.Counter((x, y) for x, y, _ in rows)
     labs = collections.Counter(x for x, _, _ in rows)
     matched, differ, missed = 0, [], []
     per_rep = collections.defaultdict(lambda: [0, 0])
     rest = []
+    sure = sum("?" not in y for _, y, _ in T)       # target rows both readers could read
+    matched_sure = 0
     for x, y, i in T:                       # 1. same words, same digits
         per_rep[i][1] += 1
         if left[(x, y)] > 0:
             left[(x, y)] -= 1
             labs[x] -= 1
             matched += 1
+            matched_sure += "?" not in y
             per_rep[i][0] += 1
         else:
             rest.append((x, y, i))
@@ -174,6 +177,7 @@ def score_one(text, tid, L):
             left[k] -= 1
             labs[k[0]] -= 1
             matched += 1
+            matched_sure += "?" not in y
             per_rep[i][0] += 1
         else:
             rest2.append((x, y, i))
@@ -190,7 +194,7 @@ def score_one(text, tid, L):
             other[mpl.resolve(r.get("market_place"), lccn, r.get("heading"), L)["tier"]] += len(r["rows"])
     lost_reports = [(first["reports"][i].get("market_place") or first["reports"][i].get("heading"), m, n)
                     for i, (m, n) in per_rep.items() if n >= 3 and m / n < 0.5]
-    return dict(target=len(T), matched=matched, differ=len(differ), missed=len(missed), differ_rows=differ,
+    return dict(target=len(T), matched=matched, target_sure=sure, matched_sure=matched_sure, differ=len(differ), missed=len(missed), differ_rows=differ,
                 missed_rows=missed, rows_read=len(rows), rows_by_tier=dict(other), lost_reports=lost_reports,
                 wire_noted=sum(1 for r in got["reports"] if r["distant"]), invalid=False)
 
@@ -204,7 +208,7 @@ def score(a):
             print("incomplete", A.name, len(recs))
             continue
         per = {t: score_one(r["text"] if r.get("ok") or "opus" in A.name else "", t, L) for t, r in recs.items()}
-        tt = {k: sum(p.get(k, 0) for p in per.values()) for k in ("target", "matched", "differ", "missed", "rows_read")}
+        tt = {k: sum(p.get(k, 0) for p in per.values()) for k in ("target", "matched", "target_sure", "matched_sure", "differ", "missed", "rows_read")}
         tiers = collections.Counter()
         for p in per.values():
             tiers.update(p.get("rows_by_tier") or {})
@@ -214,7 +218,8 @@ def score(a):
                   retries=sum(bool(r.get("retried")) for r in recs.values()),
                   extra_zooms=sum(r.get("extra_zooms") or 0 for r in recs.values()))
         res["arms"][A.name] = dict(totals=tt, per_issue=per, texts={t: r["text"] for t, r in recs.items()})
-        print(f"{A.name:16} {tt['matched']}/{tt['target']} ({tt['matched'] / tt['target']:.1%}) differ {tt['differ']} "
+        print(f"{A.name:16} {tt['matched']}/{tt['target']} ({tt['matched'] / tt['target']:.1%}; without '?' rows {tt['matched_sure']}/{tt['target_sure']} "
+              f"{tt['matched_sure'] / max(1, tt['target_sure']):.1%}) differ {tt['differ']} "
               f"missed {tt['missed']} invalid {tt['invalid']} rows read {tt['rows_read']} {tt['rows_by_tier']} "
               f"lost reports {tt['lost_reports']} retries {tt['retries']} ${tt['cost_per_issue']:.4f}")
     json.dump(res, open(OUT, "w"), indent=1, ensure_ascii=False)

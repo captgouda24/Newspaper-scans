@@ -270,6 +270,24 @@ def test_gap_bridging():
         pz.BRIDGE = old
 
 
+def test_large_regions_are_tiled():
+    """a zoom longer than TILE_MAX is cut into overlapping tiles that cover it, each naming its region"""
+    zs = pz.plan([dict(page_seq=5, page_id="p", box=[0.01, 0.48, 0.56, 0.9])])      # padded: 0.57 x 0.62
+    assert len(zs) == 4, zs
+    reg = zs[0]["region"]
+    assert reg == [0.0, 0.38, 0.57, 1.0] and all(z["region"] == reg for z in zs)
+    assert min(z["box"][0] for z in zs) == 0.0 and max(z["box"][2] for z in zs) == 0.57
+    assert min(z["box"][1] for z in zs) == 0.38 and max(z["box"][3] for z in zs) == 1.0
+    for z in zs:
+        assert z["box"][2] - z["box"][0] <= pz.TILE_MAX and z["box"][3] - z["box"][1] <= pz.TILE_MAX
+    xs = sorted({tuple(z["box"][0::2]) for z in zs})
+    assert xs[0][1] - xs[1][0] >= pz.TILE_OVERLAP - 1e-9           # neighbours overlap
+    one = pz.plan([dict(page_seq=5, page_id="p", box=[0.1, 0.2, 0.25, 0.45])])
+    assert len(one) == 1 and "region" not in one[0]
+    head = sr.head("ML_x_18950418e1", "/nonexistent", [dict(zs[0], kind="zoom", path="a.jpg")])
+    assert "tiles overlap" in head
+
+
 if __name__ == "__main__":
     fails = 0
     for n, f in list(globals().items()):
