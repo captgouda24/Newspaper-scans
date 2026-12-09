@@ -1,0 +1,181 @@
+{
+ "issue": "ML_sn86061215_19090316e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3987,
+   "ocr_real_words": 0.95,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.952,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5814,
+   "ocr_real_words": 0.954,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.961,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6173,
+   "ocr_real_words": 0.936,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.928,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4000,
+   "ocr_real_words": 0.956,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.971,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3028,
+   "ocr_real_words": 0.943,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.95,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1759,
+   "ocr_real_words": 0.918,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.914,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 15,
+   "ocr_words": 5282,
+   "ocr_real_words": 0.924,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.069,
+   "ocr_q": 0.908,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 645,
+   "ocr_real_words": 0.94,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.16,
+   "ocr_q": 0.591,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn86061215_19090316_e1_s07",
+   "page_seq": 7,
+   "box": [
+    0.028,
+    0.071,
+    0.302,
+    0.617
+   ],
+   "ocr_hint": "These prices are paid on delivery ot\nproducts to headquarters.\nHogs, 120 @150 5.50 May .. 68%\nHogs, 150@150 5.90 July .. 67%\nHogs, 180@210 ....... 6.05 Sept 67%",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn86061215_19090316_e1_s07",
+   "page_seq": 7,
+   "box": [
+    0.545,
+    0.36,
+    0.689,
+    0.456
+   ],
+   "ocr_hint": "Seed Barley, 85c Spring Wheat,\n$1.30 Oats, 65c Clover, Timothy,",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn86061215_19090316_e1_s07",
+   "page_seq": 7,
+   "box": [
+    0.805,
+    0.709,
+    0.95,
+    0.801
+   ],
+   "ocr_hint": "Wheat has averaged 20 to 40, oats $i0\nto 80, barley 40 to 50, potatoes 80 tu",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 7,
+    "page_id": "sn86061215_19090316_e1_s07",
+    "box": [
+     0.027,
+     0.657,
+     0.175,
+     0.852
+    ],
+    "ocr_hint": "Eggs\u2014Market easy.\nFirsts\u201417%c.\n.Prime firsts\u201418%c.\n.Chicago, March 15.\u2014Poultry\u2014Mar 15.\u2014Poultry\u2014Market -\nket 15.\u2014Poultry\u2014Market steady.\nTurkeys\u201417c.\nChickens\u201414%",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,157 @@
+{
+ "issue": "ML_sn86061215_19090615e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4855,
+   "ocr_real_words": 0.958,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.969,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6217,
+   "ocr_real_words": 0.934,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.945,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5621,
+   "ocr_real_words": 0.953,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.951,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4457,
+   "ocr_real_words": 0.956,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.003,
+   "ocr_q": 0.969,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5305,
+   "ocr_real_words": 0.94,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.946,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1063,
+   "ocr_real_words": 0.942,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.93,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 9,
+   "ocr_words": 5527,
+   "ocr_real_words": 0.904,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.075,
+   "ocr_q": 0.88,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2753,
+   "ocr_real_words": 0.938,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.94,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn86061215_19090615_e1_s07",
+   "page_seq": 7,
+   "box": [
+    0.011,
+    0.078,
+    0.303,
+    0.761
+   ],
+   "ocr_hint": "Stags .. 6.8S@6.95 Chieaao Grain Market.\nSows ... 3.50(g) 4.0ti\nChoice fat cows, cwt.\nFair to good cows\nGood to choice fat heifers per\nFair to good hPlfers ,3.0",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 7,
+    "page_id": "sn86061215_19090615_e1_s07",
+    "box": [
+     0.027,
+     0.805,
+     0.176,
+     0.987
+    ],
+    "ocr_hint": "Cattle\u2014Market steady to ten higher.\nReceipts\u201420,000.\nBeeves\u2014$5.30@7.30.\nTexans\u2014$4.65@6.25.\nWesterners\u2014$4.75 6.30.\nStockers feeders\u2014$3.60@5.50.\nCows helfers-r$2.",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ }
+}
