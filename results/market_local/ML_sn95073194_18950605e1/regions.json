@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn95073194_18950605e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1502,
+   "ocr_real_words": 0.958,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.956,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539276:1895060501:0700"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 1626,
+   "ocr_real_words": 0.92,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.059,
+   "ocr_q": 0.923,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539276:1895060501:0701"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3110,
+   "ocr_real_words": 0.89,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.893,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539276:1895060501:0702"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2882,
+   "ocr_real_words": 0.867,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.857,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539276:1895060501:0703"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn95073194_18950605_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.712,
+    0.51,
+    0.839,
+    0.664
+   ],
+   "ocr_hint": "Wheat 70\nShelled Corn.... y\nOats 25\nFlour in 300 lb. lots $7 OOgll 50\nButter 8?10\nEbj?b 8ftl0\nPotatoes SO&90\nFat hogs 3 504 00\nFatoowa St 5062 50\nFataheep $1508",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn95073194_18950605_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.15,
+    0.492,
+    0.275,
+    0.602
+   ],
+   "ocr_hint": "cattle\" in 1884 include all ages, horses\nhave increased in the ten years 217,156,\nmules and asses 512, cattle, other than\nmilch cows Jfcd working oxen, 69,402,\n",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

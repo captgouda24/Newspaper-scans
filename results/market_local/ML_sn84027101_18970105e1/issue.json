@@ -1,0 +1,104 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84027101_18970105e1",
+ "pages_checked": [
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.69,
+    0.68,
+    0.81,
+    0.93
+   ],
+   "distant": false,
+   "heading": "Marktbericht. Preise für den Großverkauf.",
+   "market_place": "Dubuque",
+   "date_text": "Dubuque, den 2. Januar 1897",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Weizenmehl, per Sack",
+     "grade_text": "?",
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Butter, per Pfund",
+     "grade_text": "?",
+     "price_text": ".17 - .23",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Eier, per Dutzend",
+     "grade_text": "?",
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Schweine",
+     "grade_text": "?",
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Dubuque",
+    "state": "IA",
+    "lat": 42.505512,
+    "lon": -90.667314,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.69,
+    0.88,
+    0.81,
+    0.93
+   ],
+   "distant": true,
+   "heading": "Chicago, 2. Jan. 1897",
+   "market_place": "Chicago",
+   "date_text": "2. Jan. 1897",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 161.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "The Dubuque market report at the bottom right of page 8 is too small to read accurately at this resolution, so most prices are marked ? and need the enlarged image."
+}

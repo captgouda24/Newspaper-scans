@@ -1,0 +1,155 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_2019270503_18921201e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.0,
+    0.41,
+    0.15,
+    0.5
+   ],
+   "distant": true,
+   "heading": "Chicago, 28 November",
+   "market_place": "Chicago",
+   "date_text": "28 November",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 560.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.0,
+    0.5,
+    0.15,
+    0.67
+   ],
+   "distant": true,
+   "heading": "Omaha, 28 November",
+   "market_place": "Omaha",
+   "date_text": "28 November",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Omaha",
+    "state": "NE",
+    "lat": 41.2586096,
+    "lon": -95.937792,
+    "miles": 130.6,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.0,
+    0.67,
+    0.15,
+    0.78
+   ],
+   "distant": false,
+   "heading": "Dannebrog, 30 November",
+   "market_place": "Dannebrog",
+   "date_text": "30 November",
+   "source_text": null,
+   "note": "text mostly illegible at this scale",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Smør",
+     "grade_text": "Prima",
+     "price_text": "18 Cts",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Dannebrog",
+    "state": "NE",
+    "lat": 41.214337,
+    "lon": -98.45145,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.73,
+    0.37,
+    1.0,
+    0.4
+   ],
+   "distant": false,
+   "heading": "Hald & Winchester ad: prices paid for produce",
+   "market_place": "Dannebrog",
+   "date_text": null,
+   "source_text": null,
+   "note": "Hald & Winchester buying prices in an advertisement",
+   "rows": [
+    {
+     "section": "Prices paid",
+     "commodity_text": "Æg",
+     "grade_text": null,
+     "price_text": "22 Cts",
+     "per_text": null,
+     "side": "buying",
+     "legible": true
+    },
+    {
+     "section": "Prices paid",
+     "commodity_text": "Smør",
+     "grade_text": "i Punds-Ruller",
+     "price_text": "20 Cts",
+     "per_text": null,
+     "side": "buying",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Dannebrog",
+    "state": "NE",
+    "lat": 41.214337,
+    "lon": -98.45145,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 1 left column also has \"Handels-Tidende\" article text, not transcribed. Page 8 C. C. Hansen price list is a retail store ad, skipped."
+}

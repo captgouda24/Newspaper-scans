@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn85033549_18870406e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5579,
+   "ocr_real_words": 0.826,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.067,
+   "ocr_q": 0.802,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_flint_ver01:data:sn85033549:0029602398A:1887040601:0342"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 4900,
+   "ocr_real_words": 0.796,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.123,
+   "ocr_q": 0.774,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_flint_ver01:data:sn85033549:0029602398A:1887040601:0343"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5031,
+   "ocr_real_words": 0.922,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.099,
+   "ocr_q": 0.923,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_flint_ver01:data:sn85033549:0029602398A:1887040601:0344"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7291,
+   "ocr_real_words": 0.889,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.892,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_flint_ver01:data:sn85033549:0029602398A:1887040601:0345"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85033549_18870406_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.376,
+    0.277,
+    0.604,
+    0.453
+   ],
+   "ocr_hint": "The following market quotations\nare copied from the Detroit Free\nApples, $3.00 to SIM per barrel.\nButter, 1? to 30 per pound. .\nFlour per barrel, f 4.00 to f 5.",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

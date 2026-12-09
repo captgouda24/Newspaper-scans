@@ -1,0 +1,116 @@
+{
+ "issue": "ML_sn87076843_18910801e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282796:1891080101:0194"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282796:1891080101:0195"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282796:1891080101:0196"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282796:1891080101:0197"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282796:1891080101:0198"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282796:1891080101:0199"
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 4,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282796:1891080101:0200"
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282796:1891080101:0201"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18910801_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.761,
+    0.313,
+    0.924,
+    0.492
+   ],
+   "ocr_hint": "Produce Exchaugu Ui-dny:\nV heat Cash No. 2 sofj, red 0ienffl'\nat SUi, Jo above vesterdny nnd clow,\ndecline to 111 ami cloxed at 911; No. 3,\ndo 70. No. 2 white D",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076843_18910801_e1_s07",
+   "page_seq": 7,
+   "box": [
+    0.045,
+    0.709,
+    0.204,
+    0.889
+   ],
+   "ocr_hint": "to visiting tho largo markets knows\nnothing of the enormous amount of in inferior -\nlargely affects tho prices; yot there is\nalways a demand for that which is\ng",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076843_18910801_e1_s07",
+   "page_seq": 7,
+   "box": [
+    0.484,
+    0.669,
+    0.644,
+    0.929
+   ],
+   "ocr_hint": "EGGS-Weatcrn 17 IfW\nflATTM?.... 3.\"tt 0 40\nSHEEP -I 00 it liSi\nHOGS oau 6 10\nFLOUn-Country XX White- .J 4 85 (ft r35\nWHEAT'-No. 2 SS 80\nCORN 07 US\nOATS No. 2 4!",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

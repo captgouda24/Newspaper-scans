@@ -1,0 +1,146 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84024501_18940501e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.04,
+    0.2,
+    0.19,
+    0.44
+   ],
+   "distant": true,
+   "heading": "Markedsberetninger.",
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": null,
+   "note": "Chicago and Minneapolis columns, wool etc.",
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 233.2,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.04,
+    0.445,
+    0.19,
+    0.475
+   ],
+   "distant": true,
+   "heading": "Duluths Hvedepriser.",
+   "market_place": "Duluth",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Duluth",
+    "state": "MN",
+    "lat": 46.7832731,
+    "lon": -92.1065787,
+    "miles": 240.9,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.04,
+    0.477,
+    0.19,
+    0.54
+   ],
+   "distant": false,
+   "heading": "Decorah-Marked.",
+   "market_place": "Decorah",
+   "date_text": "Decorah, 30te April, 1894",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Hvede",
+     "grade_text": "No. 1",
+     "price_text": "?",
+     "per_text": "pr. Bushel",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Hvede",
+     "grade_text": "No. 2",
+     "price_text": "?",
+     "per_text": "pr. Bushel",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Havre",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Byg",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Smør",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Decorah",
+    "state": "IA",
+    "lat": 43.3032932,
+    "lon": -91.7883408,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 8 market tables are very small in the scan and prices could not be read. The Decorah-Marked rows are guesses at labels with illegible prices."
+}

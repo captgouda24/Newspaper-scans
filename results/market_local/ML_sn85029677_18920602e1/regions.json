@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn85029677_18920602e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6928,
+   "ocr_real_words": 0.72,
+   "ocr_clean": 0.938,
+   "ocr_digits": 0.064,
+   "ocr_q": 0.689,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_curry_ver01:data:sn85029677:00212473078:1892060201:0437"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 10399,
+   "ocr_real_words": 0.911,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.914,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_curry_ver01:data:sn85029677:00212473078:1892060201:0438"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9152,
+   "ocr_real_words": 0.921,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.925,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_curry_ver01:data:sn85029677:00212473078:1892060201:0439"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7326,
+   "ocr_real_words": 0.806,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.796,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_curry_ver01:data:sn85029677:00212473078:1892060201:0440"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85029677_18920602_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.721,
+    0.858,
+    0.848,
+    0.959
+   ],
+   "ocr_hint": "Tame hay cut in iJ. tons. 246 '01. 918\nPrairie \" , ... 14 7M '91, 28 5-.-7\nProducts of garden sold .. . .. ' 25 714 85 412\nPoultry and esxa sold. 18 0J 9601\nPou",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85029677_18920602_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.05,
+    0.885,
+    0.174,
+    0.988
+   ],
+   "ocr_hint": "HOGS Fair to prim 4 85\nMixed..' \"\"!\nWHT5AT C aali .7.7.7 7\nCORN No. a 44\nOATS No.3\nRYE-No.J \"\" SL4",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85029677_18920602_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.83,
+    0.79,
+    0.949,
+    0.929
+   ],
+   "ocr_hint": "Markets). - - - - -\nWrite to EDWARD KAR\nEN, Special Immigration\nAsrent, SANTA FE ROUTE\niobo union Ave.. Kan Kan-City, -\nCity, Kan-City, Mo-, for latest Free\nPam",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

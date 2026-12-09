@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn83040198_18930907e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7314,
+   "ocr_real_words": 0.951,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.068,
+   "ocr_q": 0.954,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_finney_ver02:data:sn83040198:00212473480:1893090701:0602"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5061,
+   "ocr_real_words": 0.889,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.881,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_finney_ver02:data:sn83040198:00212473480:1893090701:0603"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3980,
+   "ocr_real_words": 0.892,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.886,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_finney_ver02:data:sn83040198:00212473480:1893090701:0604"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3913,
+   "ocr_real_words": 0.902,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.897,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_finney_ver02:data:sn83040198:00212473480:1893090701:0605"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83040198_18930907_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.675,
+    0.445,
+    0.816,
+    0.651
+   ],
+   "ocr_hint": "ped Saturdar, 1,853 The general market was\nquiet and about steady. The lolloping are\nrepresentative sales:\n90. ..181 $5.6741 49.. .197 $5.60 70. ..179 $60\n102. ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83040198_18930907_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.678,
+    0.826,
+    0.818,
+    0.982
+   ],
+   "ocr_hint": "12-, c Poultry Heavy recaiots. active,\nroosters, 15c each: hens. 6c: sprinsrs. steady,\n7c per ltx Turkeys Light receipt' steady,\n7 ',4c per lb. Ducks Weak, flc;",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83040198_18930907_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.054,
+    0.264,
+    0.193,
+    0.489
+   ],
+   "ocr_hint": "PRODUCE\nBouiglVL Sc Sold-\nM. C. Beye,\nFourth Door West of First National Bank.\nGREAT BEND, KANSAS\nFresh Fish\n3HMES 7t\n-A.\n-vat uinitr\nKeenan's Restaurant.\n1 Mea",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

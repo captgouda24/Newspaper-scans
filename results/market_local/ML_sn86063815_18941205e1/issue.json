@@ -1,0 +1,146 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn86063815_18941205e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.58,
+    0.33,
+    0.68,
+    0.52
+   ],
+   "distant": false,
+   "heading": "Marktbericht. New Philadelphia Produkten-Markt.",
+   "market_place": "New Philadelphia",
+   "date_text": "Corrected Dec. 5, 1894",
+   "source_text": null,
+   "note": "Price column too small to read",
+   "rows": [
+    {
+     "section": "Produce",
+     "commodity_text": "?",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "New Philadelphia",
+    "state": "OH",
+    "lat": 40.489626,
+    "lon": -81.445585,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.58,
+    0.52,
+    0.68,
+    0.58
+   ],
+   "distant": true,
+   "heading": "Chicago",
+   "market_place": "Chicago",
+   "date_text": "5 Dec 1894",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 336.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.58,
+    0.58,
+    0.68,
+    0.7
+   ],
+   "distant": false,
+   "heading": "Pittsburg",
+   "market_place": "Pittsburg",
+   "date_text": null,
+   "source_text": null,
+   "note": "Price column too small to read",
+   "rows": [
+    {
+     "section": "Produce",
+     "commodity_text": "?",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Pittsburgh",
+    "state": "PA",
+    "lat": 40.4406248,
+    "lon": -79.9958864,
+    "miles": 76.3,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.58,
+    0.7,
+    0.68,
+    0.76
+   ],
+   "distant": true,
+   "heading": "New York",
+   "market_place": "New York",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 390.5,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 8 market tables are in very small type on an overview image; prices were not legible, so rows are marked \"?\" rather than guessed. Bboxes are approximate. No other market reports in the issue."
+}

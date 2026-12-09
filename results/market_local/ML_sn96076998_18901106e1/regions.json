@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn96076998_18901106e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4380,
+   "ocr_real_words": 0.904,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.898,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_douglas_ver01:data:sn96076998:00415669252:1890110601:0174"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4203,
+   "ocr_real_words": 0.936,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.946,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_douglas_ver01:data:sn96076998:00415669252:1890110601:0175"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3410,
+   "ocr_real_words": 0.797,
+   "ocr_clean": 0.936,
+   "ocr_digits": 0.052,
+   "ocr_q": 0.762,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_douglas_ver01:data:sn96076998:00415669252:1890110601:0176"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7096,
+   "ocr_real_words": 0.825,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.801,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_douglas_ver01:data:sn96076998:00415669252:1890110601:0177"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn96076998_18901106_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.298,
+    0.323,
+    0.443,
+    0.487
+   ],
+   "ocr_hint": "of Northern Michigan will not produce\nshould paste the following locals, clip\nped from the Tawas Herald, in their\nhats: . '\nJohn Dil worth, of Baldwin, baa\n'hre",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn96076998_18901106_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.302,
+    0.818,
+    0.445,
+    0.958
+   ],
+   "ocr_hint": "Oats-No. 9 White .47 f\nBaklkt No. a M rt .79\nBib-No. 1 .9 .70\nCattle. ,. , 3.01 ? 4.91\nHons , 800 4 Ol\nShief 8.00 r 4.73\nWheat No. 9 Knd , 1.0.1 tri 1.03\nCon No",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn96076998_18901106_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.339,
+    0.684,
+    0.409,
+    0.776
+   ],
+   "ocr_hint": "TUB MARKETS.\ncniCAOo.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
