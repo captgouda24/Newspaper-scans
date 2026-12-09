@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn84029838_18860318e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6607,
+   "ocr_real_words": 0.894,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.882,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_cessna_ver01:data:sn84029838:00237283107:1886031801:0039"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5283,
+   "ocr_real_words": 0.929,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.927,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_cessna_ver01:data:sn84029838:00237283107:1886031801:0040"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8120,
+   "ocr_real_words": 0.891,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.884,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_cessna_ver01:data:sn84029838:00237283107:1886031801:0041"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6547,
+   "ocr_real_words": 0.839,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.818,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_cessna_ver01:data:sn84029838:00237283107:1886031801:0042"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84029838_18860318_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.422,
+    0.697,
+    0.564,
+    0.992
+   ],
+   "ocr_hint": "toral. Pectoral. THE GENERAL MARKETS.\nCATTLE Shipping steers....!. 20 O 6 00\nIIOGS Good to choice heavy 3 75 4 25\nWHEAT No. 2 red 73X 74\nOORN-No.2 27H !i\nOATS-N",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
