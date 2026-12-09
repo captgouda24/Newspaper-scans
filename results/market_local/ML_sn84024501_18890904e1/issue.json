@@ -1,0 +1,100 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84024501_18890904e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.06,
+    0.48,
+    0.22,
+    0.71
+   ],
+   "distant": true,
+   "heading": "Chicago, 3de Sept., 1889",
+   "market_place": "Chicago",
+   "date_text": "3de Sept., 1889",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 233.2,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.06,
+    0.71,
+    0.22,
+    0.78
+   ],
+   "distant": true,
+   "heading": "Minneapolis, 3de Sept.",
+   "market_place": "Minneapolis",
+   "date_text": "3de Sept.",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Minneapolis",
+    "state": "MN",
+    "lat": 44.9799654,
+    "lon": -93.2638361,
+    "miles": 137.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.06,
+    0.78,
+    0.22,
+    0.86
+   ],
+   "distant": true,
+   "heading": "Milwaukee, 3de Sept.",
+   "market_place": "Milwaukee",
+   "date_text": "3de Sept.",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Milwaukee",
+    "state": "WI",
+    "lat": 43.0389025,
+    "lon": -87.9064736,
+    "miles": 196.4,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "The Decorah Markd. table at the bottom left of page 1 (about y 0.86-0.95) is too small to read at overview resolution, so it is left out until image 1 is shown enlarged. The bboxes of the other three reports are approximate."
+}
