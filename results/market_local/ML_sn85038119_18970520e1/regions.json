@@ -1,0 +1,136 @@
+{
+ "issue": "ML_sn85038119_18970520e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5377,
+   "ocr_real_words": 0.924,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.923,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_echo_ver01:data:sn85038119:00237286406:1897052001:0408"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 9190,
+   "ocr_real_words": 0.956,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.969,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_echo_ver01:data:sn85038119:00237286406:1897052001:0409"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7890,
+   "ocr_real_words": 0.935,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.937,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_echo_ver01:data:sn85038119:00237286406:1897052001:0410"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4381,
+   "ocr_real_words": 0.891,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.061,
+   "ocr_q": 0.876,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_echo_ver01:data:sn85038119:00237286406:1897052001:0411"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038119_18970520_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.732,
+    0.293,
+    0.859,
+    0.472
+   ],
+   "ocr_hint": "highest prices paid for stock\nof all kinds. March in. 'os.-tf.\nJ. H. DYE,\nPhysician & Surgeon,\nLOGAN. OHIO.\nC. V. WRIGHT,\nAttorney - at - Law,\nLOGAN, OHIO.\nJffi",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038119_18970520_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.381,
+    0.429,
+    0.615,
+    0.556
+   ],
+   "ocr_hint": "all advertised panaceas, it's a quack tho farmer is subjected and what pro protection -\nremedy. Besides, I've tried it and fonud regards as indispensable:\nit ab",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn85038119_18970520_e1_s02",
+    "box": [
+     0.266,
+     0.685,
+     0.394,
+     0.996
+    ],
+    "ocr_hint": "MARKET REPORTS.\nChicago Cattle, common to prime,\n$3.50 to $5.50; hogs, shipping grades,\n$3.00 to $4.00; sheep, fair to choice, 2.00\nto $5.00; wheat, No. 2 red, ",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
