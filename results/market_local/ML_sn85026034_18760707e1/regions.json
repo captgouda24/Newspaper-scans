@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn85026034_18760707e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9886,
+   "ocr_real_words": 0.879,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.859,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9264,
+   "ocr_real_words": 0.868,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.851,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 8958,
+   "ocr_real_words": 0.871,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.849,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8041,
+   "ocr_real_words": 0.774,
+   "ocr_clean": 0.917,
+   "ocr_digits": 0.067,
+   "ocr_q": 0.725,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026034_18760707_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.12,
+    0.591,
+    0.239,
+    0.766
+   ],
+   "ocr_hint": "Local Produce Market.\nFINDLAY, O., July 6, 1876.\nEggs, 1 1 cents.\nButter, 12 cents.\nHides, green, 3i4 cents. To-day's Grain Market. FINDLAY, Ohio, July 6, 1876.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026034_18760707_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.546,
+    0.865,
+    0.658,
+    0.991
+   ],
+   "ocr_hint": "Country Produce\nIlavihe unrivaleil facilities for handling\nnnl ahiiipini; prislure, it will be to the in\nterest of country mercbantg,hucksters,and\nall others, t",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

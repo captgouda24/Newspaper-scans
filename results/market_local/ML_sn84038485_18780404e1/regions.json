@@ -1,0 +1,118 @@
+{
+ "issue": "ML_sn84038485_18780404e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 11608,
+   "ocr_real_words": 0.937,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.937,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7163,
+   "ocr_real_words": 0.832,
+   "ocr_clean": 0.942,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.801,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8713,
+   "ocr_real_words": 0.783,
+   "ocr_clean": 0.897,
+   "ocr_digits": 0.056,
+   "ocr_q": 0.718,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10934,
+   "ocr_real_words": 0.896,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.888,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84038485_18780404_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.232,
+    0.358,
+    0.35,
+    0.465
+   ],
+   "ocr_hint": "foliowing as the current prices for le.vliug\nstaples: Flour\u2014XXX, Fall, f5.'4Vsr.40.\nWheat\u2014No. 3 Red. Fall, Ml}-^ (dl. ll 5 No. 2\nSpring, $1.07\\,@l.07%' Corn\u2014No.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84038485_18780404_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.011,
+    0.326,
+    0.128,
+    0.478
+   ],
+   "ocr_hint": "duce produce in Toledo, Thursday morning:\u2014\nWheat, 83(S90c Corn, 18@c22 Oats\n16se'l8c Barley, 15@80e Hogs, $2.75\u00ae\n|3 00 Cattle, |3.00@4.00. duce produce in Toled",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84038485_18780404_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.354,
+    0.81,
+    0.475,
+    0.953
+   ],
+   "ocr_hint": "much produce.\nOn every farm there will always be\n\u2022ome manure from work-houses, from\nfowls, and from the cows needed to sup supply -\nply supply butter, or at lea",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

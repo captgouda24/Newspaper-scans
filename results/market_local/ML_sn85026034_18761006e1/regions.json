@@ -1,0 +1,118 @@
+{
+ "issue": "ML_sn85026034_18761006e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9803,
+   "ocr_real_words": 0.847,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.827,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7229,
+   "ocr_real_words": 0.917,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.924,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 9076,
+   "ocr_real_words": 0.822,
+   "ocr_clean": 0.945,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.794,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8752,
+   "ocr_real_words": 0.786,
+   "ocr_clean": 0.924,
+   "ocr_digits": 0.084,
+   "ocr_q": 0.742,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026034_18761006_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.101,
+    0.165,
+    0.205,
+    0.258
+   ],
+   "ocr_hint": "Markets.\nHUME & HALL.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026034_18761006_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.015,
+    0.364,
+    0.143,
+    0.568
+   ],
+   "ocr_hint": "Sheep Pelts, 20c00c\nTallow 7 cent.\n- Lard 1011 cents.\nFlag seed, fl 00.\nSmoked sides, 10 cents.\nShoulders, 810 cents.\nHams, 12U cents.\nRags, H cents.\nBeeswax, 2",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026034_18761006_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.573,
+    0.608,
+    0.683,
+    0.703
+   ],
+   "ocr_hint": "Country Produce",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

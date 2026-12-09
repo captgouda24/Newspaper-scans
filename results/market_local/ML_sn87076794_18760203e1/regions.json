@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn87076794_18760203e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 13736,
+   "ocr_real_words": 0.863,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.056,
+   "ocr_q": 0.846,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 11104,
+   "ocr_real_words": 0.892,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.89,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9591,
+   "ocr_real_words": 0.877,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.875,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10247,
+   "ocr_real_words": 0.854,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.847,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076794_18760203_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.573,
+    0.57,
+    0.686,
+    0.873
+   ],
+   "ocr_hint": "Wheat, red new. ol 10\n- w nite H0O.il 15\nHogs, live. .. 00-J6 50\n\" dressed , 7S,\nTIFFIN WOOL MARKET.\nFlsbcb Wool, to Blood. 40 TIFFIN MARKETS.\nCORRECTED WEEKLY ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076794_18760203_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.503,
+    0.182,
+    0.588,
+    0.269
+   ],
+   "ocr_hint": "Farm Produce.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
