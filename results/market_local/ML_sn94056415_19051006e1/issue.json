@@ -1,0 +1,141 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn94056415_19051006e1",
+ "pages_checked": [
+  3,
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.641,
+    0.517,
+    0.787,
+    0.908
+   ],
+   "distant": true,
+   "heading": "KANSAS CITY / THE WEEK'S TRADE REPORTED BY CLAY, ROBINSON & COMPANY, LIVE STOCK COMMISSION MERCHANTS.",
+   "market_place": "Kansas City",
+   "date_text": "Kansas City, Oct. 4, 1905.",
+   "source_text": "Clay, Robinson & Company, Live Stock Commission Merchants. Offices at Chicago, Kansas City, Omaha, Sioux City, St. Joseph and Denver",
+   "note": "Wire stock-yard report of a big market city; rows not transcribed per rule 5.",
+   "rows": [],
+   "place": {
+    "place": "Kansas City",
+    "state": "KS",
+    "lat": 39.1141708,
+    "lon": -94.627457,
+    "miles": 327.4,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.073,
+    0.025,
+    0.219,
+    0.086
+   ],
+   "distant": false,
+   "heading": "McCook Market Quotations.",
+   "market_place": "McCook",
+   "date_text": "(Corrected Friday morning.)",
+   "source_text": null,
+   "note": "Printed directly above a W. F. Wilson second-hand goods advertisement, but the quotation block itself carries no dealer credit.",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Corn",
+     "grade_text": null,
+     "price_text": "$.36",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": null,
+     "price_text": ".61",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Oats",
+     "grade_text": null,
+     "price_text": ".25",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Rye",
+     "grade_text": null,
+     "price_text": ".38",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Barley",
+     "grade_text": null,
+     "price_text": ".20",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Hogs",
+     "grade_text": null,
+     "price_text": "4.75",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Eggs",
+     "grade_text": null,
+     "price_text": ".15",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Good Butter",
+     "grade_text": null,
+     "price_text": ".20",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Mccook",
+    "state": "NE",
+    "lat": 40.198518,
+    "lon": -100.620443,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Two flagged regions, both market reports. Page 3 is the Clay, Robinson & Co. Kansas City stock-yard wire report (distant, no rows); its heading ran above the flagged region, so one extra zoom was fetched. Page 8 'McCook Market Quotations' is the local report; the dollar sign is printed only on the Corn line, prices below are cents."
+}

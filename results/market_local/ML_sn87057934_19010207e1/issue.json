@@ -1,0 +1,114 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn87057934_19010207e1",
+ "pages_checked": [
+  7,
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 7,
+   "bbox": [
+    0.629,
+    0.13,
+    0.788,
+    0.148
+   ],
+   "distant": false,
+   "heading": "ROSS",
+   "market_place": "Ross",
+   "date_text": "Markets for Tuesday",
+   "source_text": null,
+   "note": "Price item inside the ROSS local-news column.",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Corn",
+     "grade_text": null,
+     "price_text": "27",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Oats",
+     "grade_text": null,
+     "price_text": "20",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": null,
+     "price_text": "55",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Barley",
+     "grade_text": null,
+     "price_text": "37",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Hogs",
+     "grade_text": null,
+     "price_text": "495",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Ross",
+    "state": "IA",
+    "lat": 41.7741529,
+    "lon": -94.9188756,
+    "miles": 12.8,
+    "tier": "nearby",
+    "terminal": false,
+    "cls": "local"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.365,
+    0.226,
+    0.526,
+    0.575
+   ],
+   "distant": true,
+   "heading": null,
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": null,
+   "note": "Wire closing prices (No. 2 spring wheat, No. 2 cash corn, No. 2 cash oats); not transcribed. Zoom could not be fetched; identified from the region OCR text.",
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 373.5,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 3,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Only one zoom (page 7, box 0.619-0.798 x 0.0-0.372) was pre-fetched and the fetch command was not permitted in this session, so the other two regions were judged from their OCR text alone: page 7 box [0.233,0.824,0.478,0.984] is a retail ad (\"Highest market prices paid for Poultry in cash or trade — Bilharz & Son\"), skipped; page 8 box [0.365,0.226,0.526,0.575] is a big-exchange wire report, recorded as distant with no rows. Page 7's ROSS column market item was read from the zoom; its bbox is estimated from the zoom scale."
+}

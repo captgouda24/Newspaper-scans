@@ -1,0 +1,41 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85038709_19040506e1",
+ "pages_checked": [
+  7
+ ],
+ "reports": [
+  {
+   "page_seq": 7,
+   "bbox": [
+    0.47,
+    0.36,
+    0.65,
+    0.68
+   ],
+   "distant": true,
+   "heading": "GENERAL MARKETS.",
+   "market_place": "Detroit",
+   "date_text": "Tuesday, May 3.",
+   "source_text": null,
+   "note": "Wire report: Detroit and Chicago grain, then 'Live Stock Markets' with Detroit, Chicago (partly), and East Buffalo. All big-exchange markets; Alma, Mich. is well over 50 miles from Detroit, so no rows transcribed.",
+   "rows": [],
+   "place": {
+    "place": "Detroit",
+    "state": "MI",
+    "lat": 42.331427,
+    "lon": -83.0457538,
+    "miles": 109.1,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Only one flagged region (page 7), which is the syndicated 'GENERAL MARKETS' / 'Live Stock Markets' wire column (Detroit, Chicago, East Buffalo). Fetched extra zooms below the region to find its end (report ends about y=0.68, followed by a patent-medicine item). No local Alma market report found in the flagged regions."
+}
