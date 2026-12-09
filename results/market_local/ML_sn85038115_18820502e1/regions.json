@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85038115_18820502e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7443,
+   "ocr_real_words": 0.898,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.902,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602739A:1882050201:0116"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 6980,
+   "ocr_real_words": 0.8,
+   "ocr_clean": 0.948,
+   "ocr_digits": 0.052,
+   "ocr_q": 0.775,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602739A:1882050201:0117"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6524,
+   "ocr_real_words": 0.709,
+   "ocr_clean": 0.916,
+   "ocr_digits": 0.054,
+   "ocr_q": 0.663,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602739A:1882050201:0118"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6383,
+   "ocr_real_words": 0.842,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.077,
+   "ocr_q": 0.825,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602739A:1882050201:0119"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18820502_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.499,
+    0.593,
+    0.63,
+    0.868
+   ],
+   "ocr_hint": "Barley 1 10\nApril 28. Flour 4 23af5 25 Wheat 1\n40; Corn 71 c. Oats 53c; Rye 85it.\nBarley 1 10. OAT ILK MARKETS.\nnhecliii; Live \"lock tfarHet.\nAl ihe Wh-elfrtaf ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18820502_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.499,
+    0.335,
+    0.627,
+    0.508
+   ],
+   "ocr_hint": "CORRECTED WEEKLY BV P. CHrM1l,BB IK\nFlour, per barrel 8b' SO\nFloor per hundred 3 25\nWheat, per bushel ....... 1 lOf&l 15\nCorn. 75a90\nCorn meal ... 1 20\nBarley, ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
