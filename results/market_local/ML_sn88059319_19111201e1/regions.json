@@ -1,0 +1,113 @@
+{
+ "issue": "ML_sn88059319_19111201e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 3593,
+   "ocr_real_words": 0.936,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.058,
+   "ocr_q": 0.933,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_clinton_ver01:data:sn88059319:00295875057:1911120101:0754"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5709,
+   "ocr_real_words": 0.941,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.945,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_clinton_ver01:data:sn88059319:00295875057:1911120101:0755"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5136,
+   "ocr_real_words": 0.908,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.912,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_clinton_ver01:data:sn88059319:00295875057:1911120101:0756"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5758,
+   "ocr_real_words": 0.909,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.913,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_clinton_ver01:data:sn88059319:00295875057:1911120101:0757"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88059319_19111201_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.165,
+    0.314,
+    0.309,
+    0.426
+   ],
+   "ocr_hint": "Wheat 80@85\nOats 40@42\nI Timothy seed per cwt 12.00\u00ae 1?. 00 CRESCO MARKETS\n(Corrected twice week.)",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88059319_19111201_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.417,
+    0.739,
+    0.551,
+    0.861
+   ],
+   "ocr_hint": "500 bushels oats. 500 bushels corn\n10 bushels Seed corn\n8 acres of Corn in shock.\n10 tons Timothy Hay in barn.\nSingle Harness. Fly Nets.\nFREE LUNCH AT NOON.\nTER",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   1
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00643,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
