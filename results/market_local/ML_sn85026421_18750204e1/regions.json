@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn85026421_18750204e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9856,
+   "ocr_real_words": 0.93,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.007,
+   "ocr_q": 0.943,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669203:1875020401:0374"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8053,
+   "ocr_real_words": 0.63,
+   "ocr_clean": 0.883,
+   "ocr_digits": 0.075,
+   "ocr_q": 0.569,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669203:1875020401:0375"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4536,
+   "ocr_real_words": 0.707,
+   "ocr_clean": 0.908,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.656,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669203:1875020401:0376"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11079,
+   "ocr_real_words": 0.859,
+   "ocr_clean": 0.972,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.852,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669203:1875020401:0377"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026421_18750204_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.293,
+    0.114,
+    0.496,
+    0.232
+   ],
+   "ocr_hint": "Shingles, \" M 1.75 to 8 60\nCorn, \" bush 80c\nKchI, ewt 2.35\nChickens, dressed 1 2 jo\nFreeh Bee I, per out 7.00 Q 8.00\nClfge, per dus '23c\nButter, per lb 23o40o\nW",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
