@@ -222,6 +222,10 @@ d.mkdir(parents=True, exist_ok=True)
 ev = open(os.environ["EVENTS"], "a")
 if cmd == "stop":
     (d / "STOP").write_text("x"); ev.write("feeder-stop\n"); sys.exit(0)
+if cmd == "release-left":
+    st = json.loads((d / "state.json").read_text()) if (d / "state.json").exists() else {}
+    st.update(ready=[], handed={}, stopping=True); (d / "state.json").write_text(json.dumps(st))
+    (d / "STOP").write_text("x"); ev.write("feeder-release-left\n"); print("RELEASED"); sys.exit(0)
 (d / "STOP").unlink(missing_ok=True)
 ev.write("feeder-run " + " ".join(sys.argv[3:]).replace(" ", "|") + " keep=" + os.environ.get("MARKET_KEEP_CACHE", "")
          + "\n"); ev.flush()
