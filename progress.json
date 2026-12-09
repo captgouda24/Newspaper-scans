@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T06:41:43.965603+00:00",
+ "generated": "2026-12-09T06:47:12.431579+00:00",
  "issues": {
   "issues": 135,
   "pages": 586,
@@ -16,7 +16,7 @@
   "printed_pages_per_image": 2
  },
  "local_markets": {
-  "expected_left": 243558,
+  "expected_left": 243319,
   "expected_note": "sample left plus every decade's rest: nothing is skipped, decades with an empty sample are read last; 630 of 682 fully sampled paper-decades print local markets",
   "est_share_printing_local": 0.924,
   "screen_total": 24513,
@@ -29,22 +29,22 @@
   "issues_deprioritised": 1004,
   "skip_screen": {
    "min_score": 0.55,
-   "issues_prepared_good": 64867,
+   "issues_prepared_good": 64786,
    "reads": 93,
    "reads_without_local": 63,
    "false_alarm_rate": 0.677,
-   "reads_any_decade": 6311,
-   "reads_any_decade_without_local": 1519,
-   "false_alarm_rate_any_decade": 0.241,
+   "reads_any_decade": 6327,
+   "reads_any_decade_without_local": 1520,
+   "false_alarm_rate_any_decade": 0.24,
    "warn_above": 0.35,
    "warning": "skip-screen false alarms 68% of 93 reads > 35%: raise MARKET_SKIP_SCREEN_MIN",
    "note": "reads: issues claimable only through their bulk score (task row skip_screen); without local = no local price rows. any_decade: every read issue scoring >= min_score, whatever its decade"
   },
   "issues_total": 300501,
   "issues_quarterly": 0,
-  "issues_done": 56943,
-  "issues_with_local": 15059,
-  "price_rows": 429350,
+  "issues_done": 57182,
+  "issues_with_local": 15181,
+  "price_rows": 433971,
   "papers_total": 2872,
   "papers_seen": 1256,
   "papers_with_local": 436
@@ -71,9 +71,9 @@
    "done": 30
   },
   "market_local": {
-   "open": 239777,
-   "in_progress": 4253,
-   "done": 61612
+   "open": 239621,
+   "in_progress": 4172,
+   "done": 61870
   },
   "market_tables": {
    "open": 0,
@@ -81,6 +81,6 @@
    "done": 119
   }
  },
- "tasks_done_24h": 49648,
+ "tasks_done_24h": 49788,
  "people_active_24h": 19
 }
