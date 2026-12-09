@@ -1,0 +1,118 @@
+{
+ "issue": "ML_sn88077272_18841204e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10377,
+   "ocr_real_words": 0.926,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.936,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:0029602725A:1884120401:0520"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7390,
+   "ocr_real_words": 0.685,
+   "ocr_clean": 0.894,
+   "ocr_digits": 0.096,
+   "ocr_q": 0.626,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:0029602725A:1884120401:0521"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7830,
+   "ocr_real_words": 0.872,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.854,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:0029602725A:1884120401:0522"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7864,
+   "ocr_real_words": 0.909,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.052,
+   "ocr_q": 0.908,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:0029602725A:1884120401:0523"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88077272_18841204_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.176,
+    0.916,
+    0.3,
+    1
+   ],
+   "ocr_hint": "COUNTRY PRODUCE,",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88077272_18841204_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.816,
+    0.482,
+    0.915,
+    0.567
+   ],
+   "ocr_hint": "PRODUCE",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn88077272_18841204_e1_s04",
+    "box": [
+     0.378,
+     0.722,
+     0.51,
+     0.999
+    ],
+    "ocr_hint": "THE MARKETS.\nCINCINNATI, December 1, 1884.\nLIVE STOCK Cattle-CommonSl 50 & S 50\nChoice Butchers 4 20 4 70\nHOGS Common. 3 SO 4 00\nGood Backers i ai m 1 in\n8HEEP ",
+    "distant_cities": [
+     "cincinnati"
+    ]
+   }
+  ]
+ }
+}
