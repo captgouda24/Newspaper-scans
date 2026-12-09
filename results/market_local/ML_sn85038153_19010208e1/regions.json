@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn85038153_19010208e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7226,
+   "ocr_real_words": 0.933,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.943,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_odoric_ver01:data:sn85038153:00415665842:1901020801:0441"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 6366,
+   "ocr_real_words": 0.902,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.901,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_odoric_ver01:data:sn85038153:00415665842:1901020801:0442"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5555,
+   "ocr_real_words": 0.917,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.928,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_odoric_ver01:data:sn85038153:00415665842:1901020801:0443"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4276,
+   "ocr_real_words": 0.901,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.902,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_odoric_ver01:data:sn85038153:00415665842:1901020801:0444"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038153_19010208_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.635,
+    0.819,
+    0.73,
+    0.907
+   ],
+   "ocr_hint": "GRAIN MARKETS.\nWheat ' Cora Oat",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038153_19010208_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.705,
+    0.043,
+    0.833,
+    0.273
+   ],
+   "ocr_hint": "prices.\nSheep and Lambs Lambs; choice t extra\n$5.3\"i0: sheep, choice to extra S4.50&4.75.\nHogs Market heavy; pigs S5.60.\nReceipts Cattle. 92 cars; sheen and lam",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038153_19010208_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.441,
+    0.281,
+    0.573,
+    0.369
+   ],
+   "ocr_hint": "Markets Twice-a-Weekl",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

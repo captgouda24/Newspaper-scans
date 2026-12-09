@@ -1,0 +1,67 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85029677_19000906e1",
+ "pages_checked": [
+  7
+ ],
+ "reports": [
+  {
+   "page_seq": 7,
+   "bbox": [
+    0.49,
+    0.385,
+    0.665,
+    0.495
+   ],
+   "distant": true,
+   "heading": "THE GENERAL MARKETS.",
+   "market_place": "Kansas City, Mo.",
+   "date_text": "Kansas City, Mo., Sept. 1.",
+   "source_text": null,
+   "note": "Wire report of a big exchange (Kansas City); no rows per rule 5.",
+   "rows": [],
+   "place": {
+    "place": "Kansas City",
+    "state": "MO",
+    "lat": 39.0997266,
+    "lon": -94.5785667,
+    "miles": 257.1,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 7,
+   "bbox": [
+    0.49,
+    0.493,
+    0.665,
+    0.667
+   ],
+   "distant": true,
+   "heading": "ST. LOUIS.",
+   "market_place": "St. Louis",
+   "date_text": null,
+   "source_text": null,
+   "note": "Second part of THE GENERAL MARKETS; wire report of a big exchange, no rows.",
+   "rows": [],
+   "place": {
+    "place": "Saint Louis",
+    "state": "MO",
+    "lat": 38.6272733,
+    "lon": -90.1978889,
+    "miles": 494.5,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 7 region is 'THE GENERAL MARKETS' = Kansas City, Mo. (Sept. 1) followed by a ST. LOUIS section; both are wire reports of big exchanges, so noted without rows. No local Phillipsburg market report found in the flagged regions. The page 8 region (OCR hint 'Produce, either in ... will do our best to please you') reads as a merchant's retail advertisement, not a price table; its zoom was not pre-fetched and I could not fetch one (the fetch command was not permitted in this session), so it was not seen as an image."
+}
