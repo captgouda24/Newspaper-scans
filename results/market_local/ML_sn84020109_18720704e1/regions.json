@@ -1,0 +1,110 @@
+{
+ "issue": "ML_sn84020109_18720704e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7536,
+   "ocr_real_words": 0.857,
+   "ocr_clean": 0.931,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.815,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237280544:1872070401:0467"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 9174,
+   "ocr_real_words": 0.87,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.845,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237280544:1872070401:0468"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7424,
+   "ocr_real_words": 0.863,
+   "ocr_clean": 0.945,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.833,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237280544:1872070401:0469"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4372,
+   "ocr_real_words": 0.706,
+   "ocr_clean": 0.88,
+   "ocr_digits": 0.108,
+   "ocr_q": 0.634,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237280544:1872070401:0470"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020109_18720704_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.626,
+    0.564,
+    0.731,
+    0.712
+   ],
+   "ocr_hint": "Flour, Siirlng,.Sl,'-0g;.i,7J5.\nChickens, live, $2 pes dozon.\nEggs per dozen, S cts.\nButter, choice, &12' cts.\nPotatoes, new,\nHams, country, 7,cts.\nSUoult1er.s6",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00536,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4,
+   8
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
