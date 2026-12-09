@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn84028194_18781102e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12287,
+   "ocr_real_words": 0.857,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.839,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:00296029002:1878110201:0210"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 10550,
+   "ocr_real_words": 0.876,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.087,
+   "ocr_q": 0.859,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:00296029002:1878110201:0211"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10676,
+   "ocr_real_words": 0.867,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.867,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:00296029002:1878110201:0213"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12921,
+   "ocr_real_words": 0.809,
+   "ocr_clean": 0.942,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.778,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:00296029002:1878110201:0214"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028194_18781102_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.335,
+    0.288,
+    0.447,
+    0.452
+   ],
+   "ocr_hint": "XX White Wheat 5 50\nRye . 3 00\nGraham Flour per bbl 5 50\nCorn Meal, per cwt i 00\nShorts per cwt 90\nChop Feed per cwt l 00\nSalt, per bbl l 15 White Wheat. 90 .. ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028194_18781102_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.338,
+    0.742,
+    0.453,
+    0.873
+   ],
+   "ocr_hint": "ASHTABULA MARKET\n(From the News.).\nAnoles- S 25\nreen, per busuei.\njvppies, oneu, per id m 03\nBeans white, per bushel 1 00 1 40\nButter, per lb 14 16\nCheese, per ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

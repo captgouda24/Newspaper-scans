@@ -1,0 +1,181 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84027101_18850901e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.63,
+    0.09,
+    0.77,
+    0.46
+   ],
+   "distant": false,
+   "heading": "Marktbericht.",
+   "market_place": "Dubuque",
+   "date_text": "Dubuque, den 31. Aug. 1885",
+   "source_text": "Preise für den Großverkauf",
+   "note": "Dubuque, Iowa; lower rows too small to read reliably",
+   "rows": [
+    {
+     "section": "Brennmaterial",
+     "commodity_text": "Eichenholz",
+     "grade_text": "per Kord",
+     "price_text": "4.50-5.00",
+     "per_text": "per Kord",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Brennmaterial",
+     "commodity_text": "Ahornholz (Maple)",
+     "grade_text": "per Kord",
+     "price_text": "5.50-6.00",
+     "per_text": "per Kord",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Brennmaterial",
+     "commodity_text": "Steinkohle, Lehigh",
+     "grade_text": null,
+     "price_text": "9.00-9.50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": "Brennmaterial",
+     "commodity_text": "Steinkohle, Lackawanna",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": "Farmprodukte",
+     "commodity_text": "Butter",
+     "grade_text": "per Pfund",
+     "price_text": ".15",
+     "per_text": "per Pfund",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": "Farmprodukte",
+     "commodity_text": "Eier",
+     "grade_text": "per Dutzend",
+     "price_text": ".11-.1[4]",
+     "per_text": "per Dutzend",
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Dubuque",
+    "state": "IA",
+    "lat": 42.505512,
+    "lon": -90.667314,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.63,
+    0.46,
+    0.77,
+    0.52
+   ],
+   "distant": true,
+   "heading": "Chicago Marktbericht",
+   "market_place": "Chicago",
+   "date_text": "31. Aug. 1885",
+   "source_text": "Per Telegraph",
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 161.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.63,
+    0.52,
+    0.77,
+    0.56
+   ],
+   "distant": true,
+   "heading": "New-York Marktbericht",
+   "market_place": "New York",
+   "date_text": "31. Aug. 1885",
+   "source_text": "Per Telegraph",
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 868.1,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.63,
+    0.56,
+    0.77,
+    0.6
+   ],
+   "distant": true,
+   "heading": "St. Louis Marktbericht",
+   "market_place": "St. Louis",
+   "date_text": "31. Aug. 1885",
+   "source_text": "Per Telegraph",
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Saint Louis",
+    "state": "MO",
+    "lat": 38.6272733,
+    "lon": -90.1978889,
+    "miles": 269.1,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 8 market list too small to read most rows; only the clearer rows are given, and the rest of the Dubuque list (grain, meat, groceries) was not transcribed."
+}

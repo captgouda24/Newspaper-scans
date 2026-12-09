@@ -1,0 +1,180 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84027101_18851103e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.63,
+    0.58,
+    0.8,
+    0.96
+   ],
+   "distant": false,
+   "heading": "Marktbericht. Preise für den Großverkauf.",
+   "market_place": "Dubuque",
+   "date_text": "Dubuque, den 2. November 1885",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": "Getreide und Mehl",
+     "commodity_text": "Hafer",
+     "grade_text": "per Bushel",
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": "Getreide und Mehl",
+     "commodity_text": "Gerste",
+     "grade_text": "per Bushel",
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": "Getreide und Mehl",
+     "commodity_text": "Roggen",
+     "grade_text": "per Bushel",
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Dubuque",
+    "state": "IA",
+    "lat": 42.505512,
+    "lon": -90.667314,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.8,
+    0.115,
+    0.92,
+    0.19
+   ],
+   "distant": true,
+   "heading": "Chicago Marktbericht",
+   "market_place": "Chicago",
+   "date_text": "2. Nov. 1885",
+   "source_text": "Per Telegraph",
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 161.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.8,
+    0.2,
+    0.92,
+    0.25
+   ],
+   "distant": true,
+   "heading": "St. Louis Marktbericht",
+   "market_place": "St. Louis",
+   "date_text": "2. Nov. 1885",
+   "source_text": "Per Telegraph",
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Saint Louis",
+    "state": "MO",
+    "lat": 38.6272733,
+    "lon": -90.1978889,
+    "miles": 269.1,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.8,
+    0.255,
+    0.92,
+    0.3
+   ],
+   "distant": true,
+   "heading": "New-Yorker Marktbericht",
+   "market_place": "New York",
+   "date_text": "2. Nov. 1885",
+   "source_text": "Per Telegraph",
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 868.1,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.07,
+    0.955,
+    0.22,
+    0.99
+   ],
+   "distant": true,
+   "heading": "Milwaukee Marktbericht",
+   "market_place": "Milwaukee",
+   "date_text": "2. Nov. 1885",
+   "source_text": "Per Telegraph",
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Milwaukee",
+    "state": "WI",
+    "lat": 43.0389025,
+    "lon": -87.9064736,
+    "miles": 144.8,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Dubuque market table on page 8 (Brennmaterial, Farmprodukte, Getreide und Mehl, Fleisch etc., Colonial-Waaren) is printed too small to read in the overview; only a few commodity names are guessed, with prices unread. Bboxes are estimates."
+}

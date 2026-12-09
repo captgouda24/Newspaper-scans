@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn85038115_18810503e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8303,
+   "ocr_real_words": 0.84,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.814,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027406:1881050301:0461"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 8264,
+   "ocr_real_words": 0.827,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.814,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027406:1881050301:0462"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6965,
+   "ocr_real_words": 0.773,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.748,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027406:1881050301:0463"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6633,
+   "ocr_real_words": 0.722,
+   "ocr_clean": 0.894,
+   "ocr_digits": 0.072,
+   "ocr_q": 0.659,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027406:1881050301:0464"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18810503_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.502,
+    0.774,
+    0.629,
+    0.984
+   ],
+   "ocr_hint": "salt, tier barrel..... . 1 &0\nSoap, country..........:...'.. ' 5\nWood, per cord 3 00\n. 1 i i m i i i ii ii -\nfrtAitOeld siock market-\nMay 2 Cattle 3a4Ao per ' p",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18810503_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.503,
+    0.583,
+    0.629,
+    0.735
+   ],
+   "ocr_hint": "Wood afield Produce TJarket.\ncoaaacTiB wiucly bt v. scaTHAC'ia. .\nFlour, per barrel 15 508 00\nFlour per hundred 2 753 00\nWheat, per bushel .........95al 00\nCorn",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18810503_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.38,
+    0.185,
+    0.508,
+    0.445
+   ],
+   "ocr_hint": "Gloss 8 00. Jobbing quotations are as\noilows:. White wheat family 575a6 25c\nrye flour 5 50\nGrain We quote prime red winter,\nshipping and milling new wheat 1 051",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
