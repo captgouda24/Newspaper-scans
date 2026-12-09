@@ -1,0 +1,113 @@
+{
+ "issue": "ML_sn95073194_19020604e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3752,
+   "ocr_real_words": 0.885,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.88,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539306:1902060401:0134"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 630,
+   "ocr_real_words": 0.866,
+   "ocr_clean": 0.935,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.521,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539306:1902060401:0135"
+  },
+  {
+   "page_seq": 3,
+   "ocr": false,
+   "note": "OCR unreadable: 'NoneType' object has no attribute 'group'",
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539306:1902060401:0136"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5342,
+   "ocr_real_words": 0.902,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.06,
+   "ocr_q": 0.892,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539306:1902060401:0137"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn95073194_19020604_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.614,
+    0.389,
+    0.764,
+    0.608
+   ],
+   "ocr_hint": "COLUMBUS MARKETS.\nWheat, old G0\nCorn, shelled-V bnshel . . . 50\nOate, y buafael. 35\nBye-? buahel 43\nHogs y cwt 6 25 6 70\nPat steers V cwt 2 50$ 4 00\nFat cows- c",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn95073194_19020604_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.784,
+    0.631,
+    0.955,
+    0.769
+   ],
+   "ocr_hint": "prices paid for\nthe shortest liae between the two citiee\nTraias via thia popalar road depart\nfrom the Union depot, Omaha, daily.\nconnecting with traine from the",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0048,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
