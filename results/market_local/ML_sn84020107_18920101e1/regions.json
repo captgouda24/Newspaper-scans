@@ -1,0 +1,76 @@
+{
+ "issue": "ML_sn84020107_18920101e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_crane_ver01:data:sn84020107:00517014060:1892010101:0096"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_crane_ver01:data:sn84020107:00517014060:1892010101:0097"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_crane_ver01:data:sn84020107:00517014060:1892010101:0098"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_crane_ver01:data:sn84020107:00517014060:1892010101:0099"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_18920101_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.835,
+    0.751,
+    0.976,
+    0.895
+   ],
+   "ocr_hint": "WHEAT- PRICESWHEAT- January. HO^e; May. mfOtm\nCORN -- December. 3Vc; January. 38%c; Mat\nHHC\nOATS-December. 31%c; January, 3U%; May\n**I^ORK\u2014January. fl*$.47^; Ma",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_18920101_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.837,
+    0.473,
+    0.979,
+    0.678
+   ],
+   "ocr_hint": "CATTLE \u2014 Estimated receipt*. 1,$*) head,\n1,31*/ to 1,50b lb*. 5 50; I 1*0 to lbn..\n$2 76*4.110: (Mi to !.*$'s\u2022 H$h . #2.5*#&3 50; chotyfl\ncows. $1.7<s&J 00: >in",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
