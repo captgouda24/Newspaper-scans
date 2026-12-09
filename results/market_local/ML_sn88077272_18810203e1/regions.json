@@ -1,0 +1,118 @@
+{
+ "issue": "ML_sn88077272_18810203e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7649,
+   "ocr_real_words": 0.801,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.781,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027248:1881020301:0252"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6529,
+   "ocr_real_words": 0.912,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.911,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027248:1881020301:0253"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 9875,
+   "ocr_real_words": 0.793,
+   "ocr_clean": 0.926,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.75,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027248:1881020301:0254"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5563,
+   "ocr_real_words": 0.541,
+   "ocr_clean": 0.863,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.477,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027248:1881020301:0255"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88077272_18810203_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.469,
+    0.131,
+    0.599,
+    0.365
+   ],
+   "ocr_hint": "DAIRY AND COUNTRY PRODUCE.\nButter per fi. .V . 1518\nEggs per doz .'.-' . ' - 25\nPotatoes per bu . 4050\nSweet Potatoes per bu. :' ' 751 00\nDried Apples per tt ..",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88077272_18810203_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.487,
+    0.684,
+    0.618,
+    0.785
+   ],
+   "ocr_hint": "The Markets.\nat",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn88077272_18810203_e1_s04",
+    "box": [
+     0.499,
+     0.868,
+     0.623,
+     0.982
+    ],
+    "ocr_hint": "common, $4 15(54 85; nock hogs, $3 75(34 IS. Shisf\nCommon, 34c stock sheep, 8U(J 4c.\nNEW YORK Cattle Fat steets, lOfflllHc.\nSheep Poor to prime, $4 50(36 35 per",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}
