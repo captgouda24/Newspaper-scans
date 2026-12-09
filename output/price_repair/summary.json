@@ -1,0 +1,33 @@
+{
+ "rows_first_reading": 337828,
+ "rows_with_reference": 323826,
+ "rows_with_value": 319261,
+ "rows_in_band_as_parsed": 273937,
+ "rows_out_of_band_or_unparsed": 49889,
+ "rows_repaired": 9197,
+ "repaired_by_confidence": {
+  "high": 4392,
+  "low": 2535,
+  "inferred": 1166,
+  "medium": 1104
+ },
+ "out_of_band_by_outcome": {
+  "out_of_scope": 22490,
+  "no_candidate": 10635,
+  "unit_mismatch": 5581,
+  "ambiguous": 4873,
+  "illegible": 2347,
+  "illegible_digit": 1166,
+  "decimal_shift": 815,
+  "range": 707,
+  "cents_dollars": 597,
+  "fraction": 312,
+  "missing_print": 188,
+  "conflict": 159,
+  "unparsed": 19
+ },
+ "benchmark_rows": 77669,
+ "dropped_by_0.2_2x_filter": 5140,
+ "rescued_of_dropped": 3624,
+ "rescued_of_dropped_high": 2634
+}

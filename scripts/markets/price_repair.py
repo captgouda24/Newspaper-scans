@@ -21,7 +21,11 @@ Rows out of band (or not parsed at all) get candidate readings:
   scale x10 / /10     decimal_shift
   other units         unit_<from>_<to>: lb, cwt, ton, bu, bbl, each (head), case (30 doz), doz
   text re-reads       range ("18 22" read as 18.22 -> 18@22c), fraction ("4 1/2c", "3 77 1/2", "11/2" -> 1 1/2),
-                      illegible_digit ("3?c": all ten digits tried; kept only if the in-band ones agree within 25%),
+                      illegible_digit ("3?c": only a '?' in the LAST digit is filled, with a round digit: 5 after
+                      2 or 7 (25/75), else 0; confidence 'inferred'. Leading/middle '?' -> flagged 'illegible'),
+  a printed lone 0 (a digit that failed to print, e.g. Dried Apples "0") -> flagged 'missing_print', never repaired.
+  Every candidate is fixed by the text (a factor 10/100, a unit conversion, or a deterministic re-parse); nothing is
+  ever adjusted toward the reference: the reference only chooses among these discrete readings.
                       unparsed (a bare number the parser could not place: cents or dollars by the reference)
 A candidate is taken only when it is the single in-band reading (readings within 10% of each other count as one),
 the next reading is at least MARGIN log10 further away, and neither ref_town nor ref_issue contradicts it. Then
@@ -130,6 +134,11 @@ def range_reads(t):
         a, b = int(m.group(1)), int(m.group(2))
         if 0 < a < b <= a * 1.6:
             return [("range", f"{a}@{b}{m.group(3) or ''}")]
+    m = re.fullmatch(r"\$?(\d{1,2})[ ,.](\d\d)\s+\$?(\d{1,2})[ ,.](\d\d)", s)     # '1 50 1 60' (no 'to')
+    if m:
+        a, b = int(m.group(1)) + int(m.group(2)) / 100, int(m.group(3)) + int(m.group(4)) / 100
+        if 0 < a < b <= a * 1.6:
+            return [("range", f"${a:.2f}@{b:.2f}")]
     m = re.fullmatch(r"(\d{2})(\d{2})", s)
     if m:
         a, b = int(m.group(1)), int(m.group(2))
@@ -138,15 +147,45 @@ def range_reads(t):
     return []
 
 
-def qmark_reads(t, cap=100):
+def qmark_fill(t):
+    """A '?' that is the LAST digit of its number is filled with a round digit (after 2 or 7: 5, giving 25/75;
+    otherwise 0, giving 00/50/x0). Any other '?' (a leading or middle digit, or a lone '?') -> None: flag it, since
+    choosing that digit would only be fitting the value to the reference."""
     s = str(t)
-    k = s.count("?")
-    if not k or k > 2:
-        return []
-    alts = [s]
-    for _ in range(k):
-        alts = [a.replace("?", d, 1) for a in alts for d in "0123456789"]
-    return alts[:cap]
+    if "?" not in s:
+        return None
+    if re.search(r"(?<!\d)\?|\?(?=\s*[\d½¼¾⅛⅜⅝⅞/])", s):
+        return None
+    # after a run of 2+ digits that is a whole number (not cents after '$1 ' or '.'), the doubtful place is a
+    # fraction ('12?c' is 12½c, not 125c); otherwise a round last digit
+    def fill(m):
+        run, pre = m.group(2), m.group(1)
+        if len(run) >= 2 and not re.search(r"[.,]$|\d\s$", pre):
+            return pre + run + "½"
+        return pre + run + ("5" if run[-1] in "27" else "0")
+    f = re.sub(r"(^|.*?[^\d])(\d+)\?", fill, s) if re.match(r"\d", s) is None else re.sub(
+        r"(^|[^\d]*?)(\d+)\?", fill, s)
+    if missing_print(f):
+        return None
+    # the filled range must still be a range (low <= high <= 1.6 x low): '7to7?' is 7 to 7 3/4, not 7 to 75
+    sides = [x for x in re.split(r"@|to|\ba\b|-|—|–", f.replace("$", "")) if x.strip()]
+    if len(sides) == 2:
+        try:
+            lo, hi = (float(x.strip().replace(" ", ".").replace(",", ".").rstrip("c.")) for x in sides)
+        except ValueError:
+            return f
+        if not (lo <= hi <= 1.6 * lo):
+            return None
+    return f
+
+
+MISSING = re.compile(r"(?:^|[@\-—–]|\bto\b|\ba\b)\s*\$?\s*\.?0+\s*c?\.?\s*(?=$|[@\-—–]|\bto\b|\ba\b)")
+
+
+def missing_print(t):
+    """A lone '0' (or '00', '.0', '$0') standing for a price or one side of a range: a digit that failed to print
+    (e.g. Dried Apples '0'). Flagged as missing, never repaired."""
+    return bool(MISSING.search(str(t).strip().lower())) if isinstance(t, str) else False
 
 
 # ------------------------------------------------------------------ references
@@ -285,16 +324,10 @@ def candidates(r):
             if lo is not None:
                 out.append((ty, (lo + hi) / 2 * fk))
         if "?" in txt:
-            vals = []
-            for alt in qmark_reads(txt):
-                lo, hi, fl = C.parse_price(alt, ref_row)
-                if lo is not None:
-                    vals.append((lo + hi) / 2 * fk)
-            vals = [x for x in vals if abs(math.log10(x / r["ref_ext"])) <= r["tol"]]
-            if vals and max(vals) / min(vals) <= 1.25:
-                out.append(("illegible_digit", float(np.median(vals))))
-            elif vals:
-                out.append(("illegible_digit_wide", float(np.median(vals))))
+            alt = qmark_fill(txt)
+            lo, hi, fl = C.parse_price(alt, ref_row) if alt else (None, None, None)
+            if lo is not None:
+                out.append(("illegible_digit", (lo + hi) / 2 * fk))
         if not (v > 0) and r["price_flag"] == "unparsed":
             lo, hi, fl = C.parse_price(txt, ref_row)
             if lo is not None:
@@ -323,7 +356,7 @@ def decide(r, cands):
     if not inb:
         return "no_candidate", None, "", note
     best = inb[0]
-    types = [t for t in best["types"] if t != "illegible_digit_wide"]
+    types = list(best["types"])
     if len(inb) > 1 or (len(groups) > 1 and groups[1]["s"] - best["s"] < MARGIN) or (
             best["s"] - best["d"] >= PRIOR["decimal_shift"] - 1e-9 and not any(
                 x > 0 and abs(math.log10(best["c"] / x)) <= T for x in (r["ref_town"], r["ref_issue"]))):
@@ -381,7 +414,14 @@ def run(a):
             cols["repair_type"].append(ty); cols["repaired_std"].append(np.nan)
             cols["repair_confidence"].append(""); cols["repair_note"].append("")
             continue
-        ty, val, conf, note = decide(r, candidates(r))
+        if missing_print(r["price_text"]):
+            ty, val, conf, note = "missing_print", None, "", "a printed 0 (digit failed to print): not repaired"
+        elif "?" in str(r["price_text"]) and not qmark_fill(r["price_text"]):
+            ty, val, conf, note = "illegible", None, "", "'?' in a leading or middle digit: not repaired"
+        else:
+            ty, val, conf, note = decide(r, candidates(r))
+            if ty == "illegible_digit" and val is not None:
+                conf = "inferred"
         if ty == "as_parsed":        # cannot happen (out of band) but keep it safe
             ty, val, conf = "ambiguous", None, ""
         cols["repair_type"].append(ty); cols["repaired_std"].append(val if val is not None else np.nan)
@@ -404,6 +444,10 @@ def run(a):
     rep = p[p.repaired_std.notna()].groupby(["issue", "report", "repair_type"]).size().rename("n_same")
     p = p.join(rep, on=["issue", "report", "repair_type"])
     p.loc[(p.n_same >= 3) & (p.repair_confidence == "medium"), "repair_confidence"] = "high"
+    # a printed 0 standing for a price is flagged even when the other side of the range is in band
+    mp = p.price_text.map(missing_print)
+    p.loc[mp, ["repair_type", "repair_note"]] = ["missing_print", "a printed 0 (digit failed to print)"]
+    p.loc[mp, ["repaired_std", "repair_confidence"]] = [np.nan, ""]
     p["repair_family"] = p.repair_type.map(lambda t: family(t) if isinstance(t, str) else "")
     # the current analysis filter: town price outside 0.2-2x Chicago (benchmark products, standard unit)
     raw = p.v / p.chi
