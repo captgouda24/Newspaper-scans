@@ -1,0 +1,111 @@
+{
+ "issue": "ML_sn92056106_18760906e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11322,
+   "ocr_real_words": 0.842,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.331,
+   "ocr_q": 0.82,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 14648,
+   "ocr_real_words": 0.83,
+   "ocr_clean": 0.94,
+   "ocr_digits": 0.147,
+   "ocr_q": 0.797,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9634,
+   "ocr_real_words": 0.841,
+   "ocr_clean": 0.927,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.796,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9306,
+   "ocr_real_words": 0.913,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.912,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn92056106_18760906_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.241,
+    0.562,
+    0.414,
+    0.675
+   ],
+   "ocr_hint": "Clear sides, best quality per lb .15\nBolted white corn meal, per s'k .35\nChoice winter wheat flour,per s'k 1.50 SCHOOL WORK.\nChoice white wheat flour, per s'k 1",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn92056106_18760906_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.44,
+    0.44,
+    1.0,
+    1.0
+   ],
+   "ocr_hint": "haiku screen: r2c2",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  2
+ ],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 1,
+  "cost_usd": 0.00661,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
