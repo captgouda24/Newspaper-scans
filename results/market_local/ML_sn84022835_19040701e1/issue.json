@@ -1,0 +1,87 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84022835_19040701e1",
+ "pages_checked": [
+  4
+ ],
+ "reports": [
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.364,
+    0.437,
+    0.508,
+    0.452
+   ],
+   "distant": false,
+   "heading": null,
+   "market_place": null,
+   "date_text": null,
+   "source_text": null,
+   "note": "One-sentence grain price item in the Red Cloud local news column; no heading or town printed.",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Oats",
+     "grade_text": null,
+     "price_text": "20c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Rye",
+     "grade_text": null,
+     "price_text": "35c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": null,
+     "price_text": "60c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Ear corn",
+     "grade_text": null,
+     "price_text": "[2]8c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Shelled corn",
+     "grade_text": null,
+     "price_text": "30c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Red Cloud",
+    "state": "NE",
+    "lat": 40.087769,
+    "lon": -98.520665,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Only flagged region (p.4) read. The grain prices appear as a run-in local item: \"Oats, 20c; rye, 35c; wheat, 60c; ear corn, [2]8c; shelled corn, 30c.\" First digit of ear corn is blotted; bulk OCR read 18c, the scan looks like 28c. No market heading, no table, no wire reports in the flagged region."
+}

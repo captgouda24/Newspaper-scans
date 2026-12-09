@@ -1,0 +1,41 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85030821_19040506e1",
+ "pages_checked": [
+  1
+ ],
+ "reports": [
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.306,
+    0.123,
+    0.431,
+    0.45
+   ],
+   "distant": true,
+   "heading": "BEEF STEER AVERAGE IS $4.75.",
+   "market_place": "Kansas City, Mo.",
+   "date_text": "Kansas City, Mo., May 3.",
+   "source_text": null,
+   "note": "Wire live stock market report (Kansas City stock yards), prose; sub-head \"Biggest Shipment of Hogs This Year Affects Prices.\" Continues below the bottom of the fetched zoom.",
+   "rows": [],
+   "place": {
+    "place": "Kansas City",
+    "state": "MO",
+    "lat": 39.0997266,
+    "lon": -94.5785667,
+    "miles": 382.1,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Only flagged region (page 1) is a Kansas City, Mo. live stock wire report - a big-market-city exception, so noted with heading/place/box and no rows. Goodland, Kan. is far from Kansas City and the report has no column for another town. No local Goodland market report in the flagged regions. The report runs past the bottom edge of the pre-fetched zoom; no additional zoom was fetched (no further commands permitted), so the lower bbox edge is approximate."
+}
