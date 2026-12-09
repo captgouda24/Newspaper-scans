@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn84028821_18731225e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9023,
+   "ocr_real_words": 0.897,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.886,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn84028821:00280775496:1873122501:0222"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7408,
+   "ocr_real_words": 0.885,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.881,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn84028821:00280775496:1873122501:0223"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 9346,
+   "ocr_real_words": 0.857,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.849,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn84028821:00280775496:1873122501:0224"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6312,
+   "ocr_real_words": 0.818,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.801,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn84028821:00280775496:1873122501:0225"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028821_18731225_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.548,
+    0.01,
+    0.674,
+    0.165
+   ],
+   "ocr_hint": "Millersburg Market.\nDecember 24, 1873.\nWHEAT, White W bus In; - - i\nWHEAT, Red. V. trash, - - - 1\nCORS, per bush - -BYE,\nUbnsh. - -CLOVER\nFLAX SEED, \" 1\nWHITE E",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028821_18731225_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.751,
+    0.14,
+    0.869,
+    0.251
+   ],
+   "ocr_hint": "Produce Taken in Ex Exchange -\nMay 1,1871 \"f\n11 E M O V A L.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
