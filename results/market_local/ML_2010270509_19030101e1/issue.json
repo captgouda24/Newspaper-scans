@@ -1,0 +1,94 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_2010270509_19030101e1",
+ "pages_checked": [
+  7,
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 7,
+   "bbox": [
+    0.83,
+    0.19,
+    0.98,
+    0.53
+   ],
+   "distant": true,
+   "heading": null,
+   "market_place": null,
+   "date_text": null,
+   "source_text": "Report begins above the image; heading and town not visible; apparently a livestock yard report",
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "O'Neill",
+    "state": "NE",
+    "lat": 42.457652,
+    "lon": -98.647789,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 7,
+   "bbox": [
+    0.83,
+    0.53,
+    0.98,
+    0.62
+   ],
+   "distant": true,
+   "heading": "KANSAS CITY.",
+   "market_place": "Kansas City",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Kansas City",
+    "state": "KS",
+    "lat": 39.1141708,
+    "lon": -94.627457,
+    "miles": 312.3,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.51,
+    0.19,
+    0.67,
+    0.37
+   ],
+   "distant": true,
+   "heading": "The Market.",
+   "market_place": "South Omaha",
+   "date_text": "Dec. 31",
+   "source_text": "Nye & Buchanan Co.",
+   "note": "Special market letter from Nye & Buchanan Co., Live Stock Commission Merchants",
+   "rows": [],
+   "place": {
+    "place": "South Omaha",
+    "state": "NE",
+    "lat": 41.2105544,
+    "lon": -95.9625144,
+    "miles": 162.9,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 3,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "The first page 7 report is cut off at the top of image 1, so its heading and market town could not be read. It is provisionally treated as a wire report."
+}
