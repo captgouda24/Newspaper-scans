@@ -1,0 +1,183 @@
+{
+ "issue": "ML_sn86061215_19090916e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4751,
+   "ocr_real_words": 0.96,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.97,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3871,
+   "ocr_real_words": 0.931,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.937,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5235,
+   "ocr_real_words": 0.942,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.947,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2146,
+   "ocr_real_words": 0.928,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.935,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 2199,
+   "ocr_real_words": 0.915,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.093,
+   "ocr_q": 0.901,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4041,
+   "ocr_real_words": 0.947,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.957,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 6,
+   "ocr_words": 4079,
+   "ocr_real_words": 0.937,
+   "ocr_clean": 0.948,
+   "ocr_digits": 0.129,
+   "ocr_q": 0.907,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1975,
+   "ocr_real_words": 0.93,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.933,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn86061215_19090916_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.428,
+    0.496,
+    0.703,
+    0.919
+   ],
+   "ocr_hint": "markets remain the same. Brighton Friday and took the train\nI-Iogs, 120 Co) 150 7.00 Mrs. Minnie Smith is In Missouri\nIlogs, 150@190 7.85 visiting friends.\nKogs",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn86061215_19090916_e1_s07",
+   "page_seq": 7,
+   "box": [
+    0.278,
+    0.512,
+    0.497,
+    0.809
+   ],
+   "ocr_hint": "CORN\u2014Dec. opened, 60 highest,\n60%: lowest,\"59% closed, 60% Sept..\n67%.\nOATS\u2014Dec. opened, 39% highest,\n40: lowest, 39% closed, 39%@39%\nSept.. 40.\nPORK\u2014Sept., $23",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 7,
+    "page_id": "sn86061215_19090916_e1_s07",
+    "box": [
+     0.133,
+     0.846,
+     0.374,
+     0.967
+    ],
+    "ocr_hint": "Chicago, Sept. 15.\u2014The grain market B. and O\nfollows:\nWHEAT\u2014No. 2 red. $1.08@1.09%: Southern Pacific\n23.85\nNo. 3 red, $1.01 @1.07%: No. 2 hard. Atchison\n$1.03@1",
+    "distant_cities": [
+     "chicago"
+    ]
+   },
+   {
+    "page_seq": 7,
+    "page_id": "sn86061215_19090916_e1_s07",
+    "box": [
+     0.541,
+     0.81,
+     0.816,
+     0.947
+    ],
+    "ocr_hint": "CHICAGO MARKET NOTES.\nStockyards, Chicago, Sept. 15.\u2014Qual\nity of bogs poor yesterday.\nHogs over from Monday, 3.S31.\nOnly 23,897 hogs arrived Monday.\nActual catt",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ }
+}
