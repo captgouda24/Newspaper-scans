@@ -1,0 +1,119 @@
+{
+ "issue": "ML_sn95073194_18830207e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4614,
+   "ocr_real_words": 0.943,
+   "ocr_clean": 0.995,
+   "ocr_digits": 0.004,
+   "ocr_q": 0.958,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539240:1883020701:0233"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3274,
+   "ocr_real_words": 0.338,
+   "ocr_clean": 0.902,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.311,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539240:1883020701:0234"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 2577,
+   "ocr_real_words": 0.933,
+   "ocr_clean": 0.997,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.95,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539240:1883020701:0235"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4614,
+   "ocr_real_words": 0.943,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.953,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539240:1883020701:0236"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn95073194_18830207_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.453,
+    0.655,
+    0.61,
+    0.834
+   ],
+   "ocr_hint": "in exchange for produce butter, eggs,\ncorn, oats, potatoes, etc. 34-3\nThe public is cautioned against ne negotiating -\n3d, 1883, payable to Bernard Delsman,\nor ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn95073194_18830207_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.71,
+    0.098,
+    0.839,
+    0.241
+   ],
+   "ocr_hint": "Oats new. 232S\nriar, .\nBye . .. 35\nFlour 3 00(24 50\nButter, 14315\nEgga, . .. 25430\nPotato, .\nHams, 15\nShoulders, 10\nSides, 12\nFat Hogs ..\nFat Cattle 3 0O33K\nShe",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn95073194_18830207_e1_s02",
+    "box": [
+     0.05,
+     0.06,
+     0.177,
+     0.244
+    ],
+    "ocr_hint": "The produce exported from New\nYork the paBt week was valued at\nA C95 pound hog raised in Buffalo\ncounty, wasj shipped from Kearney\nthe other day.\nA Fbench aeron",
+    "distant_cities": [
+     "buffalo",
+     "new york"
+    ]
+   }
+  ]
+ }
+}
