@@ -1,0 +1,104 @@
+{
+ "issue": "ML_sn87076843_18910905e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282796:1891090501:0234"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282796:1891090501:0235"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282796:1891090501:0236"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282796:1891090501:0237"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282796:1891090501:0238"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282796:1891090501:0239"
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282796:1891090501:0240"
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282796:1891090501:0241"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18910905_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.773,
+    0.571,
+    0.928,
+    0.748
+   ],
+   "ocr_hint": "Following are local quotations at tho\nWheat. Cash, No. Ii bort red 0.9Sc\nRye Cash No. 2, $0.90 $0.i)01c.\nCorn. Cash No. .'3, 04c.\nOats. Cash No. white, 29c. Fol",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn87076843_18910905_e1_s07",
+   "page_seq": 7,
+   "box": [
+    0.18,
+    0.691,
+    0.34,
+    0.898
+   ],
+   "ocr_hint": "CORN No ' 71 44 78\nOATS Mixed Western 33 Hi 37\n1'OItK Moss 10 00 12 00\nLARD l'rlmo \"VVestorn 6 W7W5S 7 00 CATTLE 3 40 44 5 KO\nSHi:EI 3 75 44 5 40\nHOGS 4 90 44 a",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
