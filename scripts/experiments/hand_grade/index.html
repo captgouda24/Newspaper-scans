@@ -2,7 +2,7 @@
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Hand-grade reader errors</title>
-<meta name="claude:search" content="A grading tool for checking disagreements between a newspaper price reader and its gold transcription. Each item shows the scanned market report crop with the row highlighted, the gold and reader values, and buttons to mark who was wrong. A running tally gives the share of real errors and the corrected accuracy; grades save and export as CSV.">
+<meta name="claude:search" content="A blind grading tool for disagreements between two transcriptions of newspaper market prices. Each item shows the scanned report crop with the row highlighted and two unlabelled values, A and B, with buttons to say which is right. Results stay hidden until asked for; grades save and export as CSV.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
@@ -38,7 +38,7 @@ main{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(300px,1fr);gap:16
 .btns button{min-height:44px;text-align:left;padding:8px 12px;border-radius:6px;border:2px solid var(--line);background:var(--bg);color:var(--ink);font:inherit;cursor:pointer;display:flex;gap:10px;align-items:center}
 .btns button kbd{font:600 13px system-ui;border:1px solid var(--line);border-radius:4px;padding:1px 6px}
 .btns button.on{color:#fff}
-.btns button[data-g=reader].on{background:var(--r);border-color:var(--r)}.btns button[data-g=gold].on{background:var(--g);border-color:var(--g)}
+.btns button[data-g=A].on,.btns button[data-g=B].on{background:var(--ink);border-color:var(--ink);color:var(--bg)}
 .btns button[data-g=both].on{background:var(--b);border-color:var(--b)}.btns button[data-g=ok].on{background:var(--a);border-color:var(--a)}
 .btns button[data-g=cant].on{background:var(--c);border-color:var(--c)}
 button:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid var(--mark);outline-offset:1px}
@@ -49,23 +49,34 @@ textarea{width:100%;font:16px/1.4 inherit;min-height:56px;margin-top:8px;padding
 #tally{font-size:13px;margin-top:12px}
 #tally table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
 #tally td,#tally th{padding:3px 4px;border-bottom:1px solid var(--line);text-align:right}#tally td:first-child,#tally th:first-child{text-align:left}
+.hb{min-height:36px;padding:4px 12px;border-radius:6px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:inherit;cursor:pointer}
+#dlg{position:fixed;inset:0;background:rgba(0,0,0,.45);display:grid;place-items:center;padding:16px;z-index:5}#dlg[hidden]{display:none}#dlg .card{max-width:420px;background:var(--bg)}
+.vals div.pick{border-color:var(--ink);border-width:2px}
 #msg{font-size:13px;color:var(--mut);min-height:1.2em}
 @media(max-width:900px){main{grid-template-columns:1fr}#imgs{height:60vh}}
 </style></head><body>
 <header><h1>Hand-grade reader errors</h1>
 <span class="stat">Graded <b id="done">0</b> of <b id="tot">…</b></span>
-<span class="stat">Real errors <b id="real">–</b></span>
-<span class="stat">Accuracy as scored <b id="acc0">–</b> · corrected <b id="acc1">–</b></span>
+<button id="showres" class="hb">Show results</button>
 <span id="msg">Loading items…</span></header>
 <main>
 <section><div id="imgs" aria-label="Page crop"></div>
 <p class="mut" style="font-size:13px;margin:6px 0 0">Pink dashed: the report's box. Yellow: the OCR line most like this row (approximate; absent when the OCR could not place it). Z toggles enlarged view.</p></section>
 <aside><div class="card" id="card"></div>
-<div class="card" id="tally" style="margin-top:12px"></div></aside>
+<div class="card" id="tally" style="margin-top:12px" hidden></div></aside>
+<div id="dlg" hidden><div class="card"><p><b>Show the results?</b></p><p>Seeing the running tally while grading can bias the grades. It stays visible until you hide it.</p>
+<div class="nav"><button id="dlgyes">Show results</button><button id="dlgno">Keep hidden</button></div></div></div>
 </main>
 <script>
 {
-const G=[["reader","Reader wrong (real error)"],["gold","Gold wrong (reader right)"],["both","Both wrong"],["ok","Both acceptable / ambiguous"],["cant","Can't read"]];
+const G=[["A","A is right"],["B","B is right"],["both","Both wrong"],["ok","Both acceptable"],["cant","Can't read"]];
+// blinding: which side shows the gold value is a fixed pseudo-random bit of the item id (FNV-1a), so it stays put on reload
+const fnv=s=>{let h=2166136261;for(const c of s){h^=c.charCodeAt(0);h=Math.imul(h,16777619)>>>0}return h};
+const aIs=it=>fnv("side:"+it.id)&1?"gold":"reader";
+const toStored=(it,k)=>k==="A"||k==="B"?(((k==="A")===(aIs(it)==="gold"))?"reader":"gold"):k;   // "gold is right" = reader wrong
+const toShown=(it,g)=>g==="reader"?(aIs(it)==="gold"?"A":"B"):g==="gold"?(aIs(it)==="gold"?"B":"A"):g;
+const readerVal=it=>it.type==="missed"?"":String(it.reader||"").split(" / ")[0];
+const goldVal=it=>it.type==="extra"?"":it.gold;
 const TYPE={digit:"Digits wrong",missed:"Row missed",extra:"Extra row (reader only)"};
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const $=id=>document.getElementById(id);
@@ -73,7 +84,7 @@ let items=[],meta={},grades={},pos=0,filt="all",db=null,dl=null;
 const LS="hand-grade-v1";
 try{grades=JSON.parse(localStorage.getItem(LS)||"{}")}catch(e){}
 function saveLocal(){try{localStorage.setItem(LS,JSON.stringify(grades))}catch(e){}}
-function view(){return items.filter(it=>filt==="all"||(filt==="todo"?!grades[it.id]?.grade:it.type===filt))}
+function view(){return items.filter(it=>filt==="all"||!grades[it.id]?.grade)}
 function pct(x){return (100*x).toFixed(1)+"%"}
 function render(){
   const V=view();if(!V.length){$("card").innerHTML="<p>No items in this view.</p>";$("imgs").innerHTML="";return}
@@ -85,19 +96,18 @@ function render(){
     return`<div class="z"><img src="${esc(z.src)}" alt="Page ${esc(it.page)} crop">${r(it.bbox,"box")}${r(it.line&&[it.line[0]-.004,it.line[1]-.003,it.line[2]+.004,it.line[3]+.003],"ln")}</div>`}).join("");
   const sc=()=>{const l=im.querySelector(".ln");if(l)im.scrollTop=Math.max(0,l.offsetTop+l.parentElement.offsetTop-im.clientHeight/2);else im.scrollTop=0};
   im.querySelectorAll("img").forEach(i=>i.complete?sc():i.addEventListener("load",sc));sc();
-  const rv=it.type==="missed"?"(not read)":it.reader;
-  $("card").innerHTML=`<div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap"><span class="tag">${esc(TYPE[it.type])}</span><span class="mut">${esc(it.id)} · item ${pos+1} of ${V.length}</span></div>
-  <div class="vals"><div><small>Gold (both stored readings)</small><strong>${esc(it.type==="extra"?"(no gold row)":it.gold)}</strong></div><div><small>Reader</small><strong>${esc(rv)}</strong></div></div>
+  const sv=toShown(it,g.grade),va=aIs(it)==="gold"?goldVal(it):readerVal(it),vb=aIs(it)==="gold"?readerVal(it):goldVal(it);
+  const show=v=>v?esc(v):'<span class="mut">(nothing)</span>';
+  $("card").innerHTML=`<div style="display:flex;justify-content:flex-end;gap:8px;flex-wrap:wrap"><span class="mut">item ${pos+1} of ${V.length}</span></div>
+  <div class="vals"><div class="${sv==="A"?"pick":""}"><small>A</small><strong>${show(va)}</strong></div><div class="${sv==="B"?"pick":""}"><small>B</small><strong>${show(vb)}</strong></div></div>
   <dl class="kv"><dt>Product</dt><dd><b>${esc(it.commodity||it.reader_commodity)}</b> <span class="mut">(${esc(it.product)})</span></dd>
-  ${it.reader_commodity&&it.reader_commodity!==it.commodity?`<dt>Reader label</dt><dd>${esc(it.reader_commodity)}</dd>`:""}
   <dt>Unit</dt><dd>${esc(it.unit||"–")}</dd><dt>Section</dt><dd>${esc(it.section||"–")}</dd>
-  <dt>Paper</dt><dd>${esc(it.paper)}</dd><dt>Date, page</dt><dd>${esc(it.date)}, page ${esc(it.page)} · ${esc(it.market)}</dd>
-  <dt>Runs</dt><dd>${esc(it.run_count)} of 5 production runs (${esc(it.runs)})${it.weight>1?` · sample weight ${esc(it.weight)}`:""}</dd>
-  <dt>Stored readings</dt><dd>first: ${esc(it.first_vals||"–")}<br>check: ${esc(it.check_vals||"–")}</dd></dl>
-  <div class="btns">${G.map(([k,l],i)=>`<button data-g="${k}" class="${g.grade===k?"on":""}"><kbd>${i+1}</kbd>${esc(l)}</button>`).join("")}</div>
+  <dt>Paper</dt><dd>${esc(it.paper)}</dd><dt>Date, page</dt><dd>${esc(it.date)}, page ${esc(it.page)} · ${esc(it.market)}</dd></dl>
+  <p class="mut" style="font-size:13px;margin:0">"(nothing)": that side has no such row in this report.</p>
+  <div class="btns">${G.map(([k,l],i)=>`<button data-g="${k}" class="${sv===k?"on":""}"><kbd>${i+1}</kbd>${esc(l)}</button>`).join("")}</div>
   <textarea id="note" placeholder="Note (optional)">${esc(g.note||"")}</textarea>
   <div class="nav"><button id="prev">← Prev</button><button id="next">Next →</button><button id="skip">Next ungraded</button>
-  <select id="filt" aria-label="Show">${[["all","All items"],["todo","Ungraded"],["digit","Digits wrong"],["missed","Rows missed"],["extra","Extra rows"]].map(([k,l])=>`<option value="${k}"${k===filt?" selected":""}>${l}</option>`).join("")}</select>
+  <select id="filt" aria-label="Show">${[["all","All items"],["todo","Ungraded"]].map(([k,l])=>`<option value="${k}"${k===filt?" selected":""}>${l}</option>`).join("")}</select>
   <button id="csv">Export CSV</button></div>`;
   $("card").querySelectorAll(".btns button").forEach(b=>b.onclick=()=>grade(b.dataset.g));
   $("note").onchange=e=>setNote(e.target.value);
@@ -107,9 +117,9 @@ function render(){
 }
 function nextTodo(){const V=view();for(let k=1;k<=V.length;k++){const j=(pos+k)%V.length;if(!grades[V[j].id]?.grade){pos=j;return render()}}$("msg").textContent="Every item in this view is graded."}
 async function put(id){const g=grades[id];saveLocal();if(!db)return;const it=items.find(x=>x.id===id);
-  try{await db.collection("grades").doc(id).set({grade:g.grade||"",note:g.note||"",type:it.type,issue:it.issue,run_count:it.run_count,weight:it.weight,at:new Date().toISOString()});$("msg").textContent="Saved "+id}
+  try{await db.collection("grades").doc(id).set({grade:g.grade||"",note:g.note||"",type:it.type,issue:it.issue,run_count:it.run_count,weight:it.weight,blind:true,a_is:aIs(it),at:new Date().toISOString()});$("msg").textContent="Saved "+id}
   catch(e){$("msg").textContent="Not saved to the database ("+(e.code||e.message||e)+"); kept in this browser."}}
-function grade(k){const it=view()[pos];grades[it.id]={...(grades[it.id]||{}),grade:k};put(it.id);if(filt!=="todo")pos++;render()}
+function grade(k){const it=view()[pos];grades[it.id]={...(grades[it.id]||{}),grade:toStored(it,k)};put(it.id);if(filt!=="todo")pos++;render()}
 function setNote(v){const it=view()[pos];if((grades[it.id]?.note||"")===v)return;grades[it.id]={...(grades[it.id]||{}),note:v};put(it.id)}
 function tally(){
   const T=meta.target_rows||1986,pr=meta.per_run||{};let done=0;
@@ -122,25 +132,27 @@ function tally(){
   const d=rows[0],ms=rows[1];const rd=d.real??1,rm=ms.real??1;
   const acc1=1-((pr.digit||0)*rd+(pr.missed||0)*rm)/(T-(pr.missed||0)*(ms.gold||0));
   const scored=rows.slice(0,2).reduce((s,r)=>s+(pr[r.t]||0)*(r.real??1),0),all=(pr.digit||0)+(pr.missed||0);
-  $("real").textContent=d.n+ms.n?pct(scored/all):"–";$("acc0").textContent=pct(acc0);$("acc1").textContent=d.n+ms.n?pct(acc1):"–";
-  $("tally").innerHTML=`<b>Tally</b> <span class="mut">(shares weighted by runs × sample weight; can't-read left out)</span>
-  <table><tr><th>Type</th><th>Items</th><th>Graded</th><th>Per run</th><th>Reader</th><th>Gold</th><th>Both</th><th>OK</th><th>?</th><th>Real</th></tr>
+  $("tally").innerHTML=`<b>Results</b> <button class="hb" id="hideres">Hide</button><p style="margin:6px 0">Real errors among digit and missed rows: <b>${d.n+ms.n?pct(scored/all):"–"}</b> · accuracy as scored <b>${pct(acc0)}</b> · corrected <b>${d.n+ms.n?pct(acc1):"–"}</b></p> <span class="mut">(shares weighted by runs × sample weight; can't-read left out)</span>
+  <table><tr><th>Type</th><th>Items</th><th>Graded</th><th>Per run</th><th>Reader wrong</th><th>Gold wrong</th><th>Both</th><th>OK</th><th>?</th><th>Real</th></tr>
   ${rows.map(r=>`<tr><td>${TYPE[r.t]}</td><td>${items.filter(i=>i.type===r.t).length}</td><td>${r.n}</td><td>${(pr[r.t]||0).toFixed(1)}</td>${["reader","gold","both","ok","cant"].map(k=>`<td>${r.c[k]}</td>`).join("")}<td>${r.real==null?"–":pct(r.real)}</td></tr>`).join("")}</table>
   <div class="bar" title="graded"><i style="width:${items.length?100*done/items.length:0}%"></i></div>
   <p class="mut" style="margin:6px 0 0">Corrected accuracy = 1 − (digit errors per run × real share + missed rows per run × real share) ÷ (${T} gold rows − missed rows the gold invented). Types not yet graded count as all real. Extra rows are not in the accuracy.</p>`;
+  $("hideres").onclick=()=>{$("tally").hidden=true};
 }
-function csvText(){const cols=["id","issue","type","run_count","runs","weight","paper","date","page","market","product","commodity","reader_commodity","unit","gold","reader","first_vals","check_vals","grade","note"];
+function csvText(){const cols=["id","issue","type","run_count","runs","weight","paper","date","page","market","product","commodity","reader_commodity","unit","gold","reader","first_vals","check_vals","a_is","grade","note"];
   const q=v=>{v=String(v??"");return/[",\n]/.test(v)?'"'+v.replace(/"/g,'""')+'"':v};
-  return[cols.join(",")].concat(items.map(it=>cols.map(c=>q(c==="grade"||c==="note"?grades[it.id]?.[c]:it[c])).join(","))).join("\n")}
+  return[cols.join(",")].concat(items.map(it=>cols.map(c=>q(c==="grade"||c==="note"?grades[it.id]?.[c]:c==="a_is"?aIs(it):it[c])).join(","))).join("\n")}
 async function exportCsv(){const t=csvText();
   if(dl){try{await dl.save({filename:"hand_grades.csv",data:t});$("msg").textContent="CSV saved.";return}catch(e){}}
   try{await navigator.clipboard.writeText(t);$("msg").textContent="CSV copied to the clipboard ("+items.length+" rows)."}catch(e){$("msg").textContent="Could not save or copy the CSV here."}}
-document.addEventListener("keydown",e=>{if(e.target.tagName==="TEXTAREA"||e.target.tagName==="SELECT"||e.metaKey||e.ctrlKey||e.altKey)return;
+$("showres").onclick=()=>{$("dlg").hidden=false;$("dlgyes").focus()};
+$("dlgno").onclick=()=>{$("dlg").hidden=true};$("dlgyes").onclick=()=>{$("dlg").hidden=true;$("tally").hidden=false;tally()};
+document.addEventListener("keydown",e=>{if(!$("dlg").hidden){if(e.key==="Escape")$("dlg").hidden=true;return}if(e.target.tagName==="TEXTAREA"||e.target.tagName==="SELECT"||e.metaKey||e.ctrlKey||e.altKey)return;
   if(/^[1-5]$/.test(e.key)){grade(G[+e.key-1][0]);e.preventDefault()}
   else if(e.key==="ArrowRight"){pos++;render();e.preventDefault()}else if(e.key==="ArrowLeft"){pos--;render();e.preventDefault()}
   else if(e.key==="z"||e.key==="Z"){$("imgs").classList.toggle("big");e.preventDefault()}
   else if(e.key==="n"){$("note")?.focus();e.preventDefault()}});
-fetch("items.json").then(r=>r.json()).then(d=>{items=d.items;meta=d.meta;$("msg").textContent="Keys: 1–5 grade and advance, ← → move, N note, Z enlarge.";
+fetch("items.json").then(r=>r.json()).then(d=>{items=d.items.slice().sort((x,y)=>fnv("order:"+x.id)-fnv("order:"+y.id));meta=d.meta;$("msg").textContent="Keys: 1–5 grade and advance, ← → move, N note, Z enlarge.";
   const i=items.findIndex(it=>!grades[it.id]?.grade);pos=i<0?0:i;render()}).catch(e=>{$("msg").textContent="Could not load items.json"});
 (async()=>{try{dl=await window.claude?.use?.("downloads")}catch(e){}
   try{db=await window.claude?.use?.("db")}catch(e){db=null}
