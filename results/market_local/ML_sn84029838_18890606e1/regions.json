@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn84029838_18890606e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8921,
+   "ocr_real_words": 0.885,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.883,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_cessna_ver01:data:sn84029838:00237283119:1889060601:0174"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7933,
+   "ocr_real_words": 0.766,
+   "ocr_clean": 0.935,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.731,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_cessna_ver01:data:sn84029838:00237283119:1889060601:0175"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6292,
+   "ocr_real_words": 0.827,
+   "ocr_clean": 0.94,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.794,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_cessna_ver01:data:sn84029838:00237283119:1889060601:0176"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 10423,
+   "ocr_real_words": 0.893,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.892,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_cessna_ver01:data:sn84029838:00237283119:1889060601:0177"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84029838_18890606_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.488,
+    0.786,
+    0.617,
+    1
+   ],
+   "ocr_hint": "CORN-No. 2 o bids\nOAT-No. 1 no \"ids\nRYE No. 2 no '\"\"\nFLOOR-Patents, per sack 2p0 2 10\nHAY-Bahd SCO 3\nBUTTER Choice creamery..... 13 (S IB POULTRY-Hens 3 00 ft S",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,95 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85033637_18771204e1",
+ "pages_checked": [
+  3
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.61,
+    0.8,
+    0.74,
+    0.84
+   ],
+   "distant": true,
+   "heading": "Toledo Market.",
+   "market_place": "Toledo, Ohio",
+   "date_text": "Dec. 3",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Toledo",
+    "state": "OH",
+    "lat": 41.6639383,
+    "lon": -83.555212,
+    "miles": 58.2,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.61,
+    0.84,
+    0.74,
+    0.89
+   ],
+   "distant": true,
+   "heading": "New York Market.",
+   "market_place": "New York",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 557.2,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.61,
+    0.9,
+    0.74,
+    0.94
+   ],
+   "distant": true,
+   "heading": "Chicago Cattle Market.",
+   "market_place": "Chicago",
+   "date_text": "December 3",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 155.4,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   3
+  ],
+  "source": "bulk OCR"
+ },
+ "notes": "The Hillsdale Markets table (corrected every Monday afternoon, prices on the street), its Live Stock section and its Retail Prices section are on this page at about x 0.61-0.74, y 0.53-0.78. The overview is too small to read any price digit, so those three reports are left out rather than invented. The bboxes for the W reports are approximate."
+}
