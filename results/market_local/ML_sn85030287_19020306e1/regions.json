@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85030287_19020306e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3515,
+   "ocr_real_words": 0.946,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.052,
+   "ocr_q": 0.957,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_eisenhower_ver01:data:sn85030287:0021247339A:1902030601:0460"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8255,
+   "ocr_real_words": 0.962,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.977,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_eisenhower_ver01:data:sn85030287:0021247339A:1902030601:0461"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6748,
+   "ocr_real_words": 0.91,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.91,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_eisenhower_ver01:data:sn85030287:0021247339A:1902030601:0462"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5416,
+   "ocr_real_words": 0.904,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.908,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_eisenhower_ver01:data:sn85030287:0021247339A:1902030601:0463"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85030287_19020306_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.59,
+    0.833,
+    0.716,
+    0.934
+   ],
+   "ocr_hint": "Barley, o.ts and rye 30 cts per bu.\nWheat 4cts \"\nOn motion it was decided to value the land\nat from $1 to $5 per acre, except alfalfa land",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85030287_19020306_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.489,
+    0,
+    0.615,
+    0.134
+   ],
+   "ocr_hint": "MARKETS CORRECTED DAILY.\nCATTLIS 00 4 $ ST.\nHOQ Choice to heavy.. ... a wi aw\nWHEAT\" No. t hard H'H 14\nCORS No. 1 Mixed t SIX\nHAY Choloe timothy is oa m .1.1 su",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

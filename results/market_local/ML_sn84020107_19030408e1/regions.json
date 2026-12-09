@@ -1,0 +1,102 @@
+{
+ "issue": "ML_sn84020107_19030408e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00542866287:1903040801:0462"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00542866287:1903040801:0463"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00542866287:1903040801:0464"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00542866287:1903040801:0465"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19030408_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.198,
+    0.861,
+    0.333,
+    0.932
+   ],
+   "ocr_hint": "St. Joseph Live Stock.\n8t. Joseph, April 7.\u2014Cattle\u2014Receipts, 1, 1,B.33: -\nB.33: 1,B.33: steady to 10c lower; cows and lielfcrs\nsteady to 10c higher; natives, $4",
+   "distant_hint": false,
+   "source": "local_override"
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn84020107_19030408_e1_s03",
+    "box": [
+     0.196,
+     0.597,
+     0.336,
+     0.96
+    ],
+    "ocr_hint": "Receipts of Cattle Light and Prices\nChicago. April 7\u2014Cattle\u2014Receipts. 4,000;\nsteatly; good to prime steers, $4.9005.60;\npoor to medium. $3.9004.13: Stockers and",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ],
+  "local_override": [
+   {
+    "page_seq": 3,
+    "box": [
+     0.198,
+     0.861,
+     0.333,
+     0.932
+    ],
+    "ocr_hint": "St. Joseph Live Stock.\n8t. Joseph, April 7.\u2014Cattle\u2014Receipts, 1, 1,B.33: -\nB.33: 1,B.33: steady to 10c lower; cows and lielfcrs\nsteady to 10c higher; natives, $4"
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

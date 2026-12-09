@@ -1,0 +1,14 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85038119_19030702e1",
+ "pages_checked": [
+  1
+ ],
+ "reports": [],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "INCOMPLETE: only the page 1 region could be read (zoom1.jpg was pre-fetched); it is an optician testimonial article plus Castoria and Wolf & Gro... junk-dealer ads, no market report. The page 2 region (box 0.808,0.507,0.947,0.904; distant_hint true; OCR shows live stock and grain quotations: hogs shipping grades $3.00 to $5.83, corn No. 2 49c to 51c, oats No. 2 35c to 37c, rye No. 2 51c to 52c, most likely a Chicago/wire market report) had no pre-fetched zoom, and every attempt to run the fetch_page_tiles.py zoom command was denied by the sandbox (Bash permission denied in don't-ask mode), so it was never seen and is NOT transcribed. Re-run this task with the zoom pre-fetched or with Bash permission."
+}
