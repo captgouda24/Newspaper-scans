@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn96076998_18831206e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3225,
+   "ocr_real_words": 0.902,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.9,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn96076998:00415669239:1883120601:0667"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2702,
+   "ocr_real_words": 0.356,
+   "ocr_clean": 0.859,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.313,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn96076998:00415669239:1883120601:0668"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4864,
+   "ocr_real_words": 0.376,
+   "ocr_clean": 0.88,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.338,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn96076998:00415669239:1883120601:0669"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3639,
+   "ocr_real_words": 0.748,
+   "ocr_clean": 0.908,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.694,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn96076998:00415669239:1883120601:0670"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn96076998_18831206_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.295,
+    0.706,
+    0.437,
+    0.99
+   ],
+   "ocr_hint": "Pohk Mess 12.25 c 13.00\nLard .08 & .os! 1\nBeeves Good to Fancv Steers.. e.io f'l 7.00\nCommon to Fair 4.40 ( 6.40\nMedium to Fair 5.45 0.00\nHoin 4.15 (\") 626\nFutf",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
