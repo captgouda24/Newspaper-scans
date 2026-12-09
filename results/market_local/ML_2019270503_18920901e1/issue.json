@@ -1,0 +1,110 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_2019270503_18920901e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.0,
+    0.4,
+    0.13,
+    0.46
+   ],
+   "distant": true,
+   "heading": "MARKEDS-TIDENDE (Chicago)",
+   "market_place": "Chicago",
+   "date_text": "d. 29. August",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 560.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.0,
+    0.47,
+    0.13,
+    0.59
+   ],
+   "distant": true,
+   "heading": "Omaha",
+   "market_place": "Omaha",
+   "date_text": "d. 29. August",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Omaha",
+    "state": "NE",
+    "lat": 41.2586096,
+    "lon": -95.937792,
+    "miles": 130.6,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.0,
+    0.59,
+    0.13,
+    0.69
+   ],
+   "distant": false,
+   "heading": "Dannebrog",
+   "market_place": "Dannebrog",
+   "date_text": "d. 24. August",
+   "source_text": null,
+   "note": "Column cut off at the left page edge; most rows unreadable",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Smør",
+     "grade_text": null,
+     "price_text": "14 Cts.",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Dannebrog",
+    "state": "NE",
+    "lat": 41.214337,
+    "lon": -98.45145,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "The market column on page 1 is cut off at the left edge of the page and the type is tiny. Only the Dannebrog butter price could be read. Pages 2-8 hold no market reports."
+}

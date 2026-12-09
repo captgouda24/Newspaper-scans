@@ -1,0 +1,173 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn83040340_18960306e1",
+ "pages_checked": [
+  2,
+  5,
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.796,
+    0.227,
+    0.947,
+    0.543
+   ],
+   "distant": true,
+   "heading": "Live stock sales (heading above tile; cattle, hogs, sheep, horses)",
+   "market_place": "Kansas City",
+   "date_text": null,
+   "source_text": null,
+   "note": "Heading cut off, place inferred from stock yards report",
+   "rows": [],
+   "place": {
+    "place": "Kansas City",
+    "state": "KS",
+    "lat": 39.1141708,
+    "lon": -94.627457,
+    "miles": 92.5,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.796,
+    0.548,
+    0.947,
+    0.601
+   ],
+   "distant": true,
+   "heading": "Chicago Live Stock",
+   "market_place": "Chicago",
+   "date_text": "March 3",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 492.3,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.796,
+    0.607,
+    0.947,
+    0.641
+   ],
+   "distant": true,
+   "heading": "St. Louis Live Stock",
+   "market_place": "St. Louis",
+   "date_text": "March 3",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Saint Louis",
+    "state": "MO",
+    "lat": 38.6272733,
+    "lon": -90.1978889,
+    "miles": 286.6,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.796,
+    0.646,
+    0.947,
+    0.731
+   ],
+   "distant": true,
+   "heading": "Chicago Grain and Provision",
+   "market_place": "Chicago",
+   "date_text": "March 3",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 492.3,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.796,
+    0.736,
+    0.947,
+    0.915
+   ],
+   "distant": true,
+   "heading": "Kansas City Grain",
+   "market_place": "Kansas City",
+   "date_text": "March 3",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Kansas City",
+    "state": "KS",
+    "lat": 39.1141708,
+    "lon": -94.627457,
+    "miles": 92.5,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.796,
+    0.918,
+    0.947,
+    0.932
+   ],
+   "distant": true,
+   "heading": "St. Louis Grain",
+   "market_place": "St. Louis",
+   "date_text": "March 3",
+   "source_text": null,
+   "note": "Begins at bottom of tile, cut off",
+   "rows": [],
+   "place": {
+    "place": "Saint Louis",
+    "state": "MO",
+    "lat": 38.6272733,
+    "lon": -90.1978889,
+    "miles": 286.6,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 5,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "The Kansas City live stock report heading is above the tile; the St. Louis Grain report is cut off at the bottom of image 2 and no rows were read. Page 5 holds only a poultry-buyer ad with no prices. Page 8 is the Allen County assessment basis, not a market report."
+}
