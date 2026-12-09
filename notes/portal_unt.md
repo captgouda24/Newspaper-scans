@@ -49,4 +49,8 @@ Caveats: runners share ~20 concurrent slots with `loc_prep` (which uses up to 16
 runner IPs are datacenter addresses, and a site that refuses them makes the job stop politely (exit 75 -> warning).
 
 ## Status
-STATUS_PLACEHOLDER
+- 2026-12-09 08:00 UTC: Texas and Oklahoma OAI inventories running locally (~390,000 issues each so far, not done);
+  samples are built and committed automatically when each finishes, then the hourly Actions runs fetch them.
+- Advantage (`adv`) on Actions since 07:19: runner IPs accepted. First Actions shard (100 title-months): 37 empty
+  months, 63 issues, 20 with a candidate market region (e.g. Osceola 1877 "Wheat No. 2 ... 1 58", Crete 1883
+  "THE MARKETS. / OMAHA."), 18 MB of page PDFs; ~18 s per title-month, so the 19,284 take ~4 days.
