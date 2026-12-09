@@ -1,0 +1,121 @@
+{
+ "issue": "ML_sn85038153_19021010e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6195,
+   "ocr_real_words": 0.887,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.888,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_odoric_ver01:data:sn85038153:00415665866:1902101001:0124"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5657,
+   "ocr_real_words": 0.911,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.912,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_odoric_ver01:data:sn85038153:00415665866:1902101001:0125"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4904,
+   "ocr_real_words": 0.92,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.929,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_odoric_ver01:data:sn85038153:00415665866:1902101001:0126"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4304,
+   "ocr_real_words": 0.856,
+   "ocr_clean": 0.905,
+   "ocr_digits": 0.11,
+   "ocr_q": 0.791,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_odoric_ver01:data:sn85038153:00415665866:1902101001:0127"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038153_19021010_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.592,
+    0.308,
+    0.858,
+    0.426
+   ],
+   "ocr_hint": "Sheep and lambs Keceipta 2.000 head. Best Corn Knives\nMarket wa steady. Top lambs i Snvia 75:\nculls to good S-l.i'n.ti.50. yearling iH at).\newe $t.;hl ft), shee",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038153_19021010_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.814,
+    0.122,
+    0.924,
+    0.21
+   ],
+   "ocr_hint": "BELLEFONTAINE MARKETS.\nCorrected Weekly by Keller UowelL",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00511,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
