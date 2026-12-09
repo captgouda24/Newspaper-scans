@@ -1,0 +1,93 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84027101_19001218e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.55,
+    0.07,
+    0.68,
+    0.35
+   ],
+   "distant": false,
+   "heading": "Marktberichte. Für den Großverkauf.",
+   "market_place": "Dubuque",
+   "date_text": "Dubuque, den 15. Dec.",
+   "source_text": null,
+   "note": "Small print, hard to read at this size; only a few rows are given",
+   "rows": [
+    {
+     "section": "Getreide, Heu, Mehl, etc.",
+     "commodity_text": "Hafer",
+     "grade_text": null,
+     "price_text": "2[4]@2[5]",
+     "per_text": "per bu",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": "Getreide, Heu, Mehl, etc.",
+     "commodity_text": "Roggen",
+     "grade_text": null,
+     "price_text": "4[5]@[5]0",
+     "per_text": "per bu",
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Dubuque",
+    "state": "IA",
+    "lat": 42.505512,
+    "lon": -90.667314,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.55,
+    0.41,
+    0.68,
+    0.5
+   ],
+   "distant": true,
+   "heading": "Chicago, den 15. Dez.",
+   "market_place": "Chicago",
+   "date_text": "Chicago, den 15. Dez.",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 161.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 8 market column (Marktberichte) is set in very small type and is mostly unreadable in the overview. It covers Dubuque grain, hay and flour, butter, eggs and cheese, groceries, fruits and vegetables, and live stock, then a Chicago wire report. No other page has a market report."
+}

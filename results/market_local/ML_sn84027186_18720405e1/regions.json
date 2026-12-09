@@ -1,0 +1,118 @@
+{
+ "issue": "ML_sn84027186_18720405e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7976,
+   "ocr_real_words": 0.923,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.918,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9894,
+   "ocr_real_words": 0.924,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.924,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 8168,
+   "ocr_real_words": 0.839,
+   "ocr_clean": 0.944,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.809,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7890,
+   "ocr_real_words": 0.902,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.882,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027186_18720405_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.33,
+    0.3,
+    0.538,
+    0.572
+   ],
+   "ocr_hint": "Wc quote to-day: Wheat, $t.00@$1.02 SIIEKIFTS SALE.\n\u2022Com, 20c. Oats, 20c. Green Hides, 7c.@\n\"7^c. Dried, 10c.@15c. Clover Seed,\n47.00 per bushel, retail Timothy",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027186_18720405_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.571,
+    0.432,
+    0.639,
+    0.517
+   ],
+   "ocr_hint": "FOR PRODUCE.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027186_18720405_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.899,
+    0.882,
+    0.946,
+    0.968
+   ],
+   "ocr_hint": "Produce.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,94 @@
+{
+ "issue": "ML_sn84027352_18720201e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8616,
+   "ocr_real_words": 0.88,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.879,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8260,
+   "ocr_real_words": 0.91,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.91,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8000,
+   "ocr_real_words": 0.764,
+   "ocr_clean": 0.908,
+   "ocr_digits": 0.051,
+   "ocr_q": 0.708,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7937,
+   "ocr_real_words": 0.802,
+   "ocr_clean": 0.939,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.769,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027352_18720201_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.237,
+    0.654,
+    0.431,
+    0.783
+   ],
+   "ocr_hint": "Corrected by J. It.YWSC.A r(, Grocers.\nKLOUB\u2014V aaek tl,25$2,3i\nWHEAT\u2014Winter 1.3oSu5\nBUCKWHEAT-% bushel .75#i:ot\nCORN MEAL. Hour,$ hundred....#,!))\u00ae.!,00 SHERIFF",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

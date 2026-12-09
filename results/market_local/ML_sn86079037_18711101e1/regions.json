@@ -1,0 +1,94 @@
+{
+ "issue": "ML_sn86079037_18711101e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5130,
+   "ocr_real_words": 0.735,
+   "ocr_clean": 0.919,
+   "ocr_digits": 0.099,
+   "ocr_q": 0.69,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5773,
+   "ocr_real_words": 0.693,
+   "ocr_clean": 0.902,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.639,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5107,
+   "ocr_real_words": 0.668,
+   "ocr_clean": 0.893,
+   "ocr_digits": 0.081,
+   "ocr_q": 0.609,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4673,
+   "ocr_real_words": 0.607,
+   "ocr_clean": 0.886,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.549,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn86079037_18711101_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.533,
+    0.193,
+    0.672,
+    0.371
+   ],
+   "ocr_hint": "Tartar, cream 60\nSalt, per bbl 22,25\nPepper, grain 40\nAllspice. 40\nPotatoes 75\nBeef, dried ... . . 25\nHams; country enrod 15\n\" tmgar cured 18\nShoulders 10\nBacon",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

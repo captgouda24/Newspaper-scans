@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn84027398_18720606e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8053,
+   "ocr_real_words": 0.854,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.83,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6328,
+   "ocr_real_words": 0.824,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.803,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7943,
+   "ocr_real_words": 0.904,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.899,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10122,
+   "ocr_real_words": 0.752,
+   "ocr_clean": 0.884,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.679,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027398_18720606_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.065,
+    0.827,
+    0.125,
+    0.912
+   ],
+   "ocr_hint": "Meat Markets",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027398_18720606_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.548,
+    0.048,
+    0.781,
+    0.268
+   ],
+   "ocr_hint": "tion. execution. Ml*s Holmes has good system and Springs wheat, No. 1\nmethod and nemos at home In her work. do do S 2~\ndistrict No.$, Iowa Township IS pupils en",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

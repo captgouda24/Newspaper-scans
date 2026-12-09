@@ -1,0 +1,111 @@
+{
+ "issue": "ML_sn85038180_18730807e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4503,
+   "ocr_real_words": 0.834,
+   "ocr_clean": 0.951,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.81,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_konscak_ver01:data:sn85038180:00296029014:1873080701:0027"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3443,
+   "ocr_real_words": 0.928,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.932,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_konscak_ver01:data:sn85038180:00296029014:1873080701:0028"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7080,
+   "ocr_real_words": 0.883,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.007,
+   "ocr_q": 0.882,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_konscak_ver01:data:sn85038180:00296029014:1873080701:0029"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5558,
+   "ocr_real_words": 0.912,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.922,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_konscak_ver01:data:sn85038180:00296029014:1873080701:0030"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038180_18730807_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.5,
+    0.351,
+    0.63,
+    0.483
+   ],
+   "ocr_hint": "JACKSON MARKETS.\nDealers are paying the foHowins prices for the\narticles named :\nWheat. f bu. Si Ka 1 80\nCorn 50a\nOats, 30a\nf lax KeeUy. a\nPotatoes, 1 00a\nWhite",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038180_18730807_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.366,
+    0.811,
+    0.493,
+    0.898
+   ],
+   "ocr_hint": "COUNTRY PRODUCE,",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

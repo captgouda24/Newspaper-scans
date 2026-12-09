@@ -1,0 +1,94 @@
+{
+ "issue": "ML_sn85038222_18730102e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4116,
+   "ocr_real_words": 0.821,
+   "ocr_clean": 0.948,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.795,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5369,
+   "ocr_real_words": 0.815,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.798,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4367,
+   "ocr_real_words": 0.713,
+   "ocr_clean": 0.931,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.678,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6222,
+   "ocr_real_words": 0.772,
+   "ocr_clean": 0.938,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.74,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038222_18730102_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.801,
+    0.136,
+    0.942,
+    0.272
+   ],
+   "ocr_hint": "Country Produce, \" in large .or\nI will also pat Tint Hionisi\nHOOP-POLES, STA VES,TA.\nISmir WM. BAVeHHAsT.\nManhood) How Lost, How Beitorad f",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,94 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn82016014_19171215e1",
+ "pages_checked": [
+  2,
+  12
+ ],
+ "reports": [
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.723,
+    0.052,
+    0.836,
+    0.119
+   ],
+   "distant": true,
+   "heading": null,
+   "market_place": "Kansas City",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Kansas City",
+    "state": "KS",
+    "lat": 39.1141708,
+    "lon": -94.627457,
+    "miles": 56.1,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.723,
+    0.122,
+    0.836,
+    0.165
+   ],
+   "distant": true,
+   "heading": "New York Produce Market",
+   "market_place": "New York",
+   "date_text": "Dec. 15",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 1151.4,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.723,
+    0.168,
+    0.836,
+    0.181
+   ],
+   "distant": true,
+   "heading": "New Orleans Cotton Market",
+   "market_place": "New Orleans",
+   "date_text": "Dec. 15",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "New Orleans",
+    "state": "LA",
+    "lat": 29.9546482,
+    "lon": -90.075072,
+    "miles": 704.3,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 3,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Image 1 first block is the tail of a grain/produce report whose heading is cut off at the top; market_place not printed, probably Kansas City. New York Money Market is not a produce market, so skipped. Image 2 is court opinions only."
+}

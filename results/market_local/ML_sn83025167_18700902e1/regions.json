@@ -1,0 +1,94 @@
+{
+ "issue": "ML_sn83025167_18700902e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10882,
+   "ocr_real_words": 0.609,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.513,
+   "ocr_q": 0.589,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4822,
+   "ocr_real_words": 0.685,
+   "ocr_clean": 0.934,
+   "ocr_digits": 0.322,
+   "ocr_q": 0.654,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5209,
+   "ocr_real_words": 0.836,
+   "ocr_clean": 0.939,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.802,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11076,
+   "ocr_real_words": 0.595,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.511,
+   "ocr_q": 0.584,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83025167_18700902_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.258,
+    0,
+    0.472,
+    0.154
+   ],
+   "ocr_hint": "Corn ......... .. G0fs,0 10\nBarley .. 40(^0 60\nOuts ............. .. 25(s 0 00\nBeans.*. ~IM%1 25 Dr. J. J.\nFlour per Cwt S 00(0,0 00\nfork per Cwt 7 00(s,0 00\nBe",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

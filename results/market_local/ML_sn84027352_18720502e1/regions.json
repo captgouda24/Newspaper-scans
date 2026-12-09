@@ -1,0 +1,94 @@
+{
+ "issue": "ML_sn84027352_18720502e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9121,
+   "ocr_real_words": 0.853,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.83,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10149,
+   "ocr_real_words": 0.89,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.879,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8474,
+   "ocr_real_words": 0.637,
+   "ocr_clean": 0.869,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.566,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7083,
+   "ocr_real_words": 0.712,
+   "ocr_clean": 0.898,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.653,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027352_18720502_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.87,
+    0.501,
+    0.979,
+    0.645
+   ],
+   "ocr_hint": "Wheat\u2014Higher,but dull, |130 n\n$1.35 ij.\nCorn-Steady, 43|4 cash fresh 4H(\nregular.\nOats\u2014Steady, 35g% cash.\nRye\u2014Firm, quiet carlota 78.\nBarley\u2014Steady car lots 57J",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

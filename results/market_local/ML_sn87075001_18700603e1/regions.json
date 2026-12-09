@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn87075001_18700603e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11574,
+   "ocr_real_words": 0.934,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.946,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6663,
+   "ocr_real_words": 0.853,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.84,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4957,
+   "ocr_real_words": 0.87,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.054,
+   "ocr_q": 0.85,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11715,
+   "ocr_real_words": 0.866,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.859,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87075001_18700603_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.264,
+    0.756,
+    0.394,
+    0.912
+   ],
+   "ocr_hint": "M'CONNELSVILLE MARKET.\nMcCONNELSVILLE, June 3, 1870.\nFLOUR Best family 550;\nWIIKAT-81,00 per bushel.\nCORN MEAL $0,80 per bushel.\nCORN' 65 per bushel, wholesale.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87075001_18700603_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.713,
+    0.73,
+    0.838,
+    0.82
+   ],
+   "ocr_hint": "Country Produce",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

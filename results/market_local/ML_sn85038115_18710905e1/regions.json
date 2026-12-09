@@ -1,0 +1,94 @@
+{
+ "issue": "ML_sn85038115_18710905e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7770,
+   "ocr_real_words": 0.912,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.909,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8414,
+   "ocr_real_words": 0.919,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.909,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8564,
+   "ocr_real_words": 0.823,
+   "ocr_clean": 0.946,
+   "ocr_digits": 0.085,
+   "ocr_q": 0.796,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6646,
+   "ocr_real_words": 0.885,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.871,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18710905_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.611,
+    0.017,
+    0.736,
+    0.211
+   ],
+   "ocr_hint": "do . - rye;- : - : 1\ndo patf; 5Co\n,:. . do . , cpriiij barley, . 7.\n1 do fall barley, 1\ndo , luiliau corn, 1 do corn (hill) . ' ; -10 5\nd. ' oats, 10 5\ndo hay, ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

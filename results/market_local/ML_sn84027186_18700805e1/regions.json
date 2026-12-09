@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn84027186_18700805e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9246,
+   "ocr_real_words": 0.859,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.841,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9463,
+   "ocr_real_words": 0.874,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.859,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7523,
+   "ocr_real_words": 0.889,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.877,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5498,
+   "ocr_real_words": 0.82,
+   "ocr_clean": 0.932,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.781,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027186_18700805_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.781,
+    0.903,
+    0.87,
+    1
+   ],
+   "ocr_hint": "Produce.\n1Sf9. 5t-tf",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027186_18700805_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.437,
+    0.498,
+    0.588,
+    0.63
+   ],
+   "ocr_hint": "Wheat fiO (a,9fl\nCorn 50@07 Apples, 11@14\nCheese, county, 13 Prunes, BYunder\nHides, dry fiint, 15 Peai lies, pared,\nHides, green, 6@B Fetiches, unpared,\nMeal. C",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

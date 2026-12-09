@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn85026034_18720607e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 13142,
+   "ocr_real_words": 0.804,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.777,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7926,
+   "ocr_real_words": 0.881,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.874,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9675,
+   "ocr_real_words": 0.83,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.81,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6920,
+   "ocr_real_words": 0.82,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.8,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026034_18720607_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.564,
+    0.25,
+    0.676,
+    0.376
+   ],
+   "ocr_hint": "FINDLAY MARKETS.\nFINDLAY MARKETS. JEFFERSONIAN OFFICE.\nThursday, May 30, 1872.\nEoca. 12 eta.\nTrade doll\nGrain. Wheat lower at tl.CO; Oats\nButter Dnll at 11 eta ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026034_18720607_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.422,
+    0.656,
+    0.528,
+    0.796
+   ],
+   "ocr_hint": "Produce of all kinds. .\nCash paid for Hides and Pelt.\nMay 13,1870-tf.\nElgin Watches.\nI MARE a Specialty of tbe Elgin Waleh Waleh-tlie -\ntlie Waleh-tlie liext In",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

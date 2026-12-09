@@ -1,0 +1,94 @@
+{
+ "issue": "ML_sn84027398_18710907e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7045,
+   "ocr_real_words": 0.916,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.908,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7180,
+   "ocr_real_words": 0.836,
+   "ocr_clean": 0.935,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.798,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6201,
+   "ocr_real_words": 0.874,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.848,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7774,
+   "ocr_real_words": 0.76,
+   "ocr_clean": 0.889,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.69,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027398_18710907_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.492,
+    0.159,
+    0.625,
+    0.282
+   ],
+   "ocr_hint": "Wheat, No. 1 spring $ 1 14(^.1 15\nWheat, Winter 1 18\nCorn 44j (\", 45\nOats SB$Ks SB$KsBye -\nBye SB$KsBye 68(ss 5M\nBarley 60\u00a3($ 0 0Butter -\nButter 0Butter '22\nCat",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

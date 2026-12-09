@@ -1,0 +1,94 @@
+{
+ "issue": "ML_sn84027398_18720404e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8172,
+   "ocr_real_words": 0.77,
+   "ocr_clean": 0.927,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.73,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6652,
+   "ocr_real_words": 0.826,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.81,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4653,
+   "ocr_real_words": 0.895,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.885,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9131,
+   "ocr_real_words": 0.678,
+   "ocr_clean": 0.848,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.588,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027398_18720404_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.345,
+    0.758,
+    0.464,
+    0.969
+   ],
+   "ocr_hint": "ftprfftg wheat, No. 1 $1/15\ndo do 1,01\ndo do 90 cts.\nCorn in the ear,.... 22 do\nShel!ed corn, 22 do\ntats, No. No.Itejected - 22 do\nItejected No.Itejected Oats 2",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
