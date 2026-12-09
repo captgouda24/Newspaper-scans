@@ -1,0 +1,177 @@
+{
+ "issue": "ML_sn84020107_19040708e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 4938,
+   "ocr_real_words": 0.951,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.95,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_europeanstarling_ver01:data:sn84020107:00542866317:1904070801:0143"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 4902,
+   "ocr_real_words": 0.937,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.046,
+   "ocr_q": 0.929,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_europeanstarling_ver01:data:sn84020107:00542866317:1904070801:0144"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4128,
+   "ocr_real_words": 0.949,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.95,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_europeanstarling_ver01:data:sn84020107:00542866317:1904070801:0145"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2095,
+   "ocr_real_words": 0.937,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.936,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_europeanstarling_ver01:data:sn84020107:00542866317:1904070801:0146"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19040708_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.803,
+    0.741,
+    0.95,
+    0.912
+   ],
+   "ocr_hint": "market was generally 10 cents higher\nThursday. Good cows were strong and\nfeeders slow. Receipts of all cattle were\nlight.\nbeeves are quoted at 95.75 to 96.00,\nw",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19040708_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.553,
+    0.892,
+    0.691,
+    0.971
+   ],
+   "ocr_hint": "Local Grain Markets\nWheat WheatWheat.. -\nWheat.. WheatWheat.. 83\nCorn CornWhite -\nWhite CornWhite .... 4214\nMixed.... 42)4\nOats\u2014\nOats. 87\nFor 8als,\nChautauqua c",
+   "distant_hint": false,
+   "source": "local_override"
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "page_id": "sn84020107_19040708_e1_s01",
+    "box": [
+     0.551,
+     0.696,
+     0.693,
+     0.956
+    ],
+    "ocr_hint": "Sept 13.05 12.87-90 12.92 13.05\nChicago\u2014Hogs, 29,000, Cattle, 3,000. Es Estimated -\ntimated Estimated tomorrow hogs, 27,000\nKansas City\u2014Hogs, .... Cattle, ....\n",
+    "distant_cities": [
+     "chicago"
+    ]
+   },
+   {
+    "page_seq": 2,
+    "page_id": "sn84020107_19040708_e1_s02",
+    "box": [
+     0.559,
+     0.579,
+     0.702,
+     0.887
+    ],
+    "ocr_hint": "Omaha Grain exchange:\nWheat\u2014July, 87o; Sept., T7gc; Dec., 76*\nCorn-July, 4814c. Sept.. 44Vic; Dee., 8914o\nOuts\u2014July. a$V4s; Sept., 81c.\nOmaha Cash Prices\u2014No. 2 ",
+    "distant_cities": [
+     "omaha"
+    ]
+   }
+  ],
+  "local_override": [
+   {
+    "page_seq": 1,
+    "box": [
+     0.553,
+     0.892,
+     0.691,
+     0.971
+    ],
+    "ocr_hint": "Local Grain Markets\nWheat WheatWheat.. -\nWheat.. WheatWheat.. 83\nCorn CornWhite -\nWhite CornWhite .... 4214\nMixed.... 42)4\nOats\u2014\nOats. 87\nFor 8als,\nChautauqua c"
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   1
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00671,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
