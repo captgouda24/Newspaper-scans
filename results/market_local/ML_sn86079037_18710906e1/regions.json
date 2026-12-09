@@ -1,0 +1,102 @@
+{
+ "issue": "ML_sn86079037_18710906e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4909,
+   "ocr_real_words": 0.794,
+   "ocr_clean": 0.944,
+   "ocr_digits": 0.066,
+   "ocr_q": 0.766,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6163,
+   "ocr_real_words": 0.688,
+   "ocr_clean": 0.888,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.624,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4885,
+   "ocr_real_words": 0.681,
+   "ocr_clean": 0.924,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.643,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5062,
+   "ocr_real_words": 0.605,
+   "ocr_clean": 0.87,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.538,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn86079037_18710906_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.299,
+    0.574,
+    0.439,
+    0.74
+   ],
+   "ocr_hint": "L upper, grain 40\nAllnpicO; 40\nI'olaloss 00\nBeef, dried 25\nIlntus, country cured 15\nmitrai' cured 18\nShoulders . , 10\nBacon, side., 12\nBeeswax .... 25\nTallow 09",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00393,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
