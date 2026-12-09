@@ -1,0 +1,141 @@
+{
+ "issue": "ML_sn84020107_19040608e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4834,
+   "ocr_real_words": 0.949,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.958,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_europeanstarling_ver01:data:sn84020107:00542866317:1904060801:0039"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4793,
+   "ocr_real_words": 0.954,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.96,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_europeanstarling_ver01:data:sn84020107:00542866317:1904060801:0040"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 4946,
+   "ocr_real_words": 0.936,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.06,
+   "ocr_q": 0.923,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_europeanstarling_ver01:data:sn84020107:00542866317:1904060801:0041"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2496,
+   "ocr_real_words": 0.942,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.943,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_europeanstarling_ver01:data:sn84020107:00542866317:1904060801:0042"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19040608_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.0,
+    0.44,
+    0.56,
+    1.0
+   ],
+   "ocr_hint": "haiku screen: r2c1",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  1
+ ],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "page_id": "sn84020107_19040608_e1_s01",
+    "box": [
+     0.052,
+     0.711,
+     0.195,
+     0.953
+    ],
+    "ocr_hint": "July 11.97 12.00 12.15\n12 15-1S\n12 42\nSept 12 46 12.17 12 20 12.32\nKansas City Market.\nJuly wheat\u2014Opened 774\u00ae4; close 7tt*\u00ae*\nSept, wheat\u2014Opened 71*\u00ae*; close <0*",
+    "distant_cities": [
+     "kansas city"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   1
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 2,
+  "regions_added": 1,
+  "cost_usd": 0.0066,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
