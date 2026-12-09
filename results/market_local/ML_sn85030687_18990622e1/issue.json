@@ -1,0 +1,183 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85030687_18990622e1",
+ "pages_checked": [
+  2
+ ],
+ "reports": [
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.36,
+    0.53,
+    0.51,
+    0.74
+   ],
+   "distant": true,
+   "heading": null,
+   "market_place": "Kansas City",
+   "date_text": null,
+   "source_text": null,
+   "note": "Stock-yard report continued from above the image (native heifers, cows, feeders, stockers, hogs and sheep sales); heading cut off, Kansas City assumed",
+   "rows": [],
+   "place": {
+    "place": "Kansas City",
+    "state": "KS",
+    "lat": 39.1141708,
+    "lon": -94.627457,
+    "miles": 191.5,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.36,
+    0.74,
+    0.51,
+    0.79
+   ],
+   "distant": true,
+   "heading": "Butter, Eggs and Poultry",
+   "market_place": "Kansas City, Mo.",
+   "date_text": "June 19",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Kansas City",
+    "state": "KS",
+    "lat": 39.1141708,
+    "lon": -94.627457,
+    "miles": 191.5,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.36,
+    0.79,
+    0.51,
+    0.83
+   ],
+   "distant": false,
+   "heading": "St. Joseph Live Stock.",
+   "market_place": "South St. Joseph, Mo.",
+   "date_text": "June 19",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": "Cattle",
+     "commodity_text": "Cattle",
+     "grade_text": "natives",
+     "price_text": "[4].50@5.10",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Cattle",
+     "commodity_text": "Cattle",
+     "grade_text": "Texans and Westerns",
+     "price_text": "4.20@4.9[0]",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Cattle",
+     "commodity_text": "Cattle",
+     "grade_text": "cows and heifers",
+     "price_text": "2.0[0]@4.95",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Cattle",
+     "commodity_text": "Cattle",
+     "grade_text": "yearlings and calves",
+     "price_text": "4.25@5.00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Cattle",
+     "commodity_text": "Cattle",
+     "grade_text": "stockers and feeders",
+     "price_text": "3.50@4.8[0]",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Hogs",
+     "commodity_text": "Hogs",
+     "grade_text": "top",
+     "price_text": "3.8[0]",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Hogs",
+     "commodity_text": "Hogs",
+     "grade_text": "bulk of sales",
+     "price_text": "[3].65@3.72½",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "South St. Joseph",
+    "state": "MO",
+    "lat": null,
+    "lon": null,
+    "miles": null,
+    "tier": "unknown",
+    "terminal": false,
+    "cls": "unknown"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.36,
+    0.83,
+    0.51,
+    0.87
+   ],
+   "distant": true,
+   "heading": "Chicago Live Stock.",
+   "market_place": "Chicago",
+   "date_text": "June 19",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 602.5,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "The top report is cut off at the top edge, so its heading and town are not visible. The St. Joseph natives price is printed as \"$1.50@5.10\" and is read as 4.50."
+}

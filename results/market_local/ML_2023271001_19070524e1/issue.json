@@ -1,0 +1,13 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_2023271001_19070524e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [
+   6
+  ]
+ },
+ "notes": "NOT READ: regions.json has no regions and lists pages 1-6 in pages_without_ocr (foreign-language paper; haiku screen failed on all pages). Rule 4 requires fetching page overviews with fetch_page_tiles.py, but Bash permission was denied and no pre-fetched images were found, so no page was examined. Empty reports do NOT mean the issue has no market report; it needs to be read again. Page 6: loc.gov lists no image."
+}
