@@ -1,0 +1,158 @@
+{
+ "issue": "ML_sn85032490_18861118e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5796,
+   "ocr_real_words": 0.762,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.738,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4515,
+   "ocr_real_words": 0.81,
+   "ocr_clean": 0.934,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.772,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3272,
+   "ocr_real_words": 0.568,
+   "ocr_clean": 0.844,
+   "ocr_digits": 0.07,
+   "ocr_q": 0.49,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5390,
+   "ocr_real_words": 0.899,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.89,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7392,
+   "ocr_real_words": 0.652,
+   "ocr_clean": 0.877,
+   "ocr_digits": 0.078,
+   "ocr_q": 0.584,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2744,
+   "ocr_real_words": 0.664,
+   "ocr_clean": 0.915,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.62,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3922,
+   "ocr_real_words": 0.645,
+   "ocr_clean": 0.886,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.584,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3743,
+   "ocr_real_words": 0.849,
+   "ocr_clean": 0.943,
+   "ocr_digits": 0.07,
+   "ocr_q": 0.818,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85032490_18861118_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.035,
+    0.691,
+    0.296,
+    0.795
+   ],
+   "ocr_hint": "NEWMARKETS",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 5,
+    "page_id": "sn85032490_18861118_e1_s05",
+    "box": [
+     0.3,
+     0.551,
+     0.447,
+     0.675
+    ],
+    "ocr_hint": "'ew York Grain and Provl-don.-..\nWheat Firmer; ungraded red, TSH'ft-'j; o. 2 red,\niji, e!ator, -Si -,,ti:, afloat, N.-.2red. NovaiaDer,\nSi li-cembr. m'6 .......",
+    "distant_cities": [
+     "kansas city",
+     "new york"
+    ]
+   }
+  ]
+ }
+}
