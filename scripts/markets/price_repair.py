@@ -422,6 +422,8 @@ def run(a):
             ty, val, conf, note = decide(r, candidates(r))
             if ty == "illegible_digit" and val is not None:
                 conf = "inferred"
+            elif ty == "decimal_shift" and val is not None:
+                conf = "low"        # hand check: 2 of 6 right (product misclassified, fraction+unit combos)
         if ty == "as_parsed":        # cannot happen (out of band) but keep it safe
             ty, val, conf = "ambiguous", None, ""
         cols["repair_type"].append(ty); cols["repaired_std"].append(val if val is not None else np.nan)
