@@ -1765,7 +1765,14 @@ def model_clearance(who):
     return None, None
 
 
-GPT_OK = "GPT-6.1 Sol, medium"       # the only OpenAI model and setting allowed on market_local
+GPT_OK = "GPT-6.1 Terra, xhigh"      # the OpenAI model and setting for market_local (Codex single-shot reader,
+# scripts/reader_settings.json; notes/codex_single.md). GPT-6.1 Sol at medium (the earlier one) is still allowed.
+GPT_ALLOWED = (("6.1", "terra", "xhigh"), ("6.1", "sol", "medium"))
+
+
+def gpt_allowed(ml):
+    """True if the --who's model text (lower case) names an allowed OpenAI model and setting for market_local"""
+    return any(re.search(re.escape(v), ml) and m in ml and re.search(r"\b" + e + r"\b", ml) for v, m, e in GPT_ALLOWED)
 
 
 def person_in_who(who):
@@ -1790,10 +1797,12 @@ def model_gate(who, ttype=None):
                 f"(this name has {'no model' if not mod else 'no model version: ' + mod}). Use the same name every time"
                 + (" (put your exact Gemini model and setting in the brackets)" if gem else "") + ":\n" + cmds(w, gem))
     ml = mod.lower()
-    if ttype in ON_TRIAL and re.search(r"gpt|openai|codex", ml) and not (re.search(r"6\.1", ml) and "sol" in ml and "medium" in ml):
-        return (f"WRONG MODEL: {mod}. For market_local the project uses {GPT_OK.replace(',', ' at')} reasoning only (the "
-                f"larger models and higher settings cost much more usage for this work).\n"
-                f"1. Switch the model: in Codex type /model, pick GPT-6.1 Sol, reasoning medium.\n"
+    if ttype in ON_TRIAL and re.search(r"gpt|openai|codex", ml) and not gpt_allowed(ml):
+        return (f"WRONG MODEL: {mod}. For market_local the project uses {GPT_OK.replace(',', ' at')} reasoning (or "
+                f"GPT-6.1 Sol at medium) only: other models and settings were less accurate or cost much more usage "
+                f"for this work.\n"
+                f"1. Switch the model: in Codex type /model, pick GPT-6.1 Terra, reasoning xhigh (lanes.py sets it "
+                f"itself).\n"
                 f"2. Then run one of:\n" + cmds(f'"{name} ({GPT_OK})"'))
     status, row = model_clearance(who)
     st = (status or "").lower()

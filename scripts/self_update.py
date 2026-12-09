@@ -166,9 +166,17 @@ def effective(engine, cli, pin, who_model="", defaults=None):
                 notes.append(f"{FLAG[k]} {cli[k]} overridden by the central setting {c[k]} "
                              "(scripts/reader_settings.json); add --pin to keep yours")
     if engine == "codex" and who_model:
+        # the queue records the model and setting named in --who: run what it names, and say how to switch
         wm = norm_model(who_model.split(",")[0])
+        we = (who_model.split(",")[1].strip().lower().split() or [""])[0] if "," in who_model else ""
         if out.get("model") and wm and norm_model(out["model"]) != wm:
             notes.append(f"central Codex model {out['model']} differs from the model in --who ({who_model}): keeping "
                          f"{cli.get('model') or wm}; restart with the new model in --who to switch")
             out["model"] = cli.get("model") or wm
+            if out.get("lean_model") and norm_model(out["lean_model"]) != norm_model(out["model"]):
+                out["lean_model"] = out["model"]
+        if we and out.get("effort") and out["effort"].lower() != we:
+            notes.append(f"central Codex effort {out['effort']} differs from the setting in --who ({who_model}): "
+                         f"keeping {cli.get('effort') or we}; restart with the new setting in --who to switch")
+            out["effort"] = cli.get("effort") or we
     return out, notes

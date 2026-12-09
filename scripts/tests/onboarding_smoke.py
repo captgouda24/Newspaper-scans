@@ -363,7 +363,7 @@ def t_codex_wrong_model(sb):
     url = sb.queue("codexwrong", [("ML_sntest05_18800105e1", 0)])
     c = sb.volunteer("codexwrong")
     e = sb.env(url, CODEX_SANDBOX="seatbelt", CODEX_THREAD_ID="smoke")
-    good = '"Codex Tester (GPT-6.1 Sol, medium)"'
+    good = '"Codex Tester (GPT-6.1 Terra, xhigh)"'
     r = py(c, e, "scripts/queue.py", "claim", "--who", "Codex Tester", "--type", "market_local")
     expect(r.returncode == 9 and "MODEL NAME NEEDED" in r.stdout and f"feeder.py solo --who {good}" in r.stdout,
            "no-model refusal lacks the exact command", r)
@@ -432,7 +432,7 @@ def t_codex_solo_cycle(sb):
     url = sb.queue("codexok", [(a, 1), (b, 0)])
     c = sb.volunteer("codexok")
     e = sb.env(url, CODEX_SANDBOX="seatbelt", CODEX_THREAD_ID="smoke")
-    who = "Codex Tester (GPT-6.1 Sol, medium)"
+    who = "Codex Tester (GPT-6.1 Terra, xhigh)"
     r = py(c, e, "scripts/doctor.py", "--who", who, "--skip-network")
     expect(r.returncode == 0 and last_line(r) == "READY", "doctor not READY for Codex with the right model", r)
     expect("engine: codex" in r.stdout and f'feeder.py solo --who "{who}"' in r.stdout

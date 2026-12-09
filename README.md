@@ -11,13 +11,13 @@
    cd Newspaper-scans
    python3 scripts/doctor.py --who "Your Name"
    ```
-   On Windows use `py scripts\doctor.py --who "Your Name"`. Codex or other OpenAI models add the model to your name: `--who "Your Name (GPT-6.1 Sol, medium)"`; Gemini adds its model and setting the same way. Use exactly the same `--who` every time.
+   On Windows use `py scripts\doctor.py --who "Your Name"`. Codex or other OpenAI models add the model to your name: `--who "Your Name (GPT-6.1 Terra, xhigh)"`; Gemini adds its model and setting the same way. Use exactly the same `--who` every time.
 3. **Fix every line that starts with `FAILED`** (each says how), and run the doctor again until its last line is `READY`. It then prints the exact command to start with, which is one of these:
    - **Claude (Claude Code), the fastest way,** in a terminal on your own computer: `python3 scripts/lanes.py --who "Your Name" --engine claude --lanes 20`. It runs 20 readers at once with no permission prompts, pauses at your usage limit and goes on after the reset. Add `--until 07:30` to stop at a set time; Ctrl-C stops it and releases unread issues. Inside one Claude Code chat instead: [`COLLABORATE.md`](COLLABORATE.md), "What the session does".
-   - **Codex (OpenAI),** 40 readers at once from a normal terminal: `python3 scripts/lanes.py --who "Your Name (GPT-6.1 Sol, medium)" --engine codex --lanes 40`. Inside one Codex chat: `python3 scripts/markets/feeder.py solo --who "Your Name (GPT-6.1 Sol, medium)"`. Details: [`AGENTS.md`](AGENTS.md).
+   - **Codex (OpenAI),** 40 readers at once from a normal terminal: `python3 scripts/lanes.py --who "Your Name (GPT-6.1 Terra, xhigh)" --engine codex --lanes 40`. Inside one Codex chat: `python3 scripts/markets/feeder.py solo --who "Your Name (GPT-6.1 Terra, xhigh)"`. Details: [`AGENTS.md`](AGENTS.md).
    - **Gemini or any other agent without Claude subagents:** `python3 scripts/markets/feeder.py solo --who "Your Name (<model>, <setting>)"`, following [`AGENTS.md`](AGENTS.md).
 
-OpenAI models must be **GPT-6.1 Sol at medium**; the queue refuses others and says what to run instead. Claude re-reads a share of every other model's issues to check them.
+OpenAI models must be **GPT-6.1 Terra at xhigh** (GPT-6.1 Sol at medium is still accepted); the queue refuses others and says what to run instead. Claude re-reads a share of every other model's issues to check them.
 
 ## What to read
 - [`COLLABORATE.md`](COLLABORATE.md): how the shared queue works, budgets, rules.

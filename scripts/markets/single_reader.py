@@ -2,6 +2,14 @@
 tools (Sonnet, effort medium). The default Claude lane of scripts/lanes.py since 2026-12-09 (owner's decision;
 notes/all_markets.md has the tests behind it).
 
+Codex (--engine codex, notes/codex_single.md): the same reader with ONE `codex exec` call per issue: the same v2
+prompt on stdin, every image attached with `-i`, a read-only sandbox in an empty working directory, and the reply
+(the compact lines) taken from the `--output-last-message` file (else the last agent message of the --json events on
+stdout). Default GPT-6.1 Terra at xhigh (owner's benchmark: 213, 213, 214 of 225 on the adjudicated 13 issues).
+Its fallback (check readings, no pre-fetched images, a reply still invalid after the retry, FIX NEEDED) is the Codex
+agent lane's reader for that one issue (`codex exec` with the workspace sandbox; it may fetch more zooms), with the
+same model, so the queue's record of the model (--who) stays true.
+
 Per issue: `feeder.py next --one` hands it out; the reply (the compact issue.tsv lines) is checked as `feeder.py
 finish` would (compact_tsv.parse + repair, then validate_local.py's checks); an invalid reply is sent back ONCE with
 the problems; then `feeder.py finish` submits it. Opus is kept where the single shot cannot do the job:
@@ -11,6 +19,7 @@ the problems; then `feeder.py finish` submits it. Opus is kept where the single 
     lean reader too.
 
   python3 scripts/markets/single_reader.py lane --who NAME [--issues 6] [--model sonnet] [--effort medium] [--cmd claude]
+  python3 scripts/markets/single_reader.py lane --engine codex --who "NAME (GPT-6.1 Terra, xhigh)" --model gpt-6.1-terra --effort xhigh
       (started by scripts/lanes.py; reads up to --issues issues, stops at WAIT / FULL / FINISHED)
   python3 scripts/markets/single_reader.py prompt PARAMS.json WORKDIR      print the single-shot prompt text (no images)
 """
@@ -25,6 +34,10 @@ import prefetch_zooms as pz  # noqa: E402
 PY = sys.executable
 FEEDER = Path(os.environ.get("LANES_FEEDER", str(ROOT / "scripts" / "markets" / "feeder.py")))
 MODEL, EFFORT, LEAN_MODEL = "sonnet", "medium", "opus"
+CODEX_MODEL, CODEX_EFFORT = "gpt-6.1-terra", "xhigh"
+# the Codex agent lane's sandbox flags (scripts/lanes.py): the lean fallback writes into the issue's work dir and may
+# fetch a zoom (network)
+CODEX_AGENT_ARGS = ["--sandbox", "workspace-write", "-c", "sandbox_workspace_write.network_access=true"]
 SYS = ("You are a careful transcriber of historical newspaper scans. Reply with the transcription only, in the exact "
        "format the user gives. Never ask questions.")
 SPEC_REPLY = compact_tsv.SPEC.replace("OUTPUT: write issue.tsv (path below), plain text,",
@@ -33,6 +46,7 @@ SPEC_REPLY += ("\nIf a market report runs past an edge of an image, so that rows
                "a line MORE<TAB><image number><TAB>top, bottom, left or right, and write what you can read: the issue "
                "is then shown again with that image enlarged.")
 TAIL = "Look at every image, then reply with the compact lines for this issue and nothing else."
+CODEX_TAIL = TAIL + " Do not use tools or run commands: everything you need is in this message and its images."
 RETRY = ("Your reply above failed the format check:\n{errs}\nReply again with the COMPLETE corrected lines for this "
          "issue, in the same format, and nothing else.")
 # the lean (agent) reader: scripts/lanes.py's claude lane flags
@@ -46,10 +60,11 @@ def _env():
 
 
 # ---------------------------------------------------------------- the prompt
-def head(tid, P, zooms):
+def head(tid, P, zooms, engine="claude"):
     """the text part: rules, output format, the issue's paper and image list"""
     lines = [pz.RULES_BASE + "\n" + SPEC_REPLY + f"\n\nISSUE {tid}"] + pz.paper_lines(P)
-    lines.append("IMAGES (attached below in this order; page_seq, page_id, page box shown):")
+    where = "attached to this message" if engine == "codex" else "attached below"
+    lines.append(f"IMAGES ({where} in this order; page_seq, page_id, page box shown):")
     for k, z in enumerate(zooms, 1):
         what = "overview of a page without OCR" if z["kind"] == "overview" else f"box {z['box']}"
         if "region" in z:
@@ -66,6 +81,11 @@ def content(tid, P, zooms):
                                            "data": base64.b64encode(open(z["path"], "rb").read()).decode()}}]
     c.append({"type": "text", "text": TAIL})
     return c
+
+
+def codex_prompt(tid, P, zooms):
+    """the Codex single-shot prompt (stdin of `codex exec`): the same text as content(); the images go with -i"""
+    return head(tid, P, zooms, "codex") + "\n" + CODEX_TAIL
 
 
 # ---------------------------------------------------------------- the format check (what feeder.py finish checks)
@@ -174,6 +194,80 @@ def single_call(c, model=MODEL, effort=EFFORT, cmd="claude", timeout=900):
     return r
 
 
+def _codex_events(out):
+    """(text, tokens, error, completed) from `codex exec --json` events: the last agent message, input + output tokens
+    (cached input is part of input, reasoning part of output), the error of a failed turn"""
+    text, tok, err, done = "", 0, None, False
+    for line in (out or "").splitlines():
+        try:
+            e = json.loads(line)
+        except ValueError:
+            continue
+        if not isinstance(e, dict):
+            continue
+        t = e.get("type")
+        it = e.get("item") or {}
+        if t == "item.completed" and (it.get("type") or it.get("item_type")) in ("agent_message", "assistant_message"):
+            text = it.get("text") or text
+        elif t == "turn.completed":
+            u = e.get("usage") or {}
+            tok += (u.get("input_tokens") or 0) + (u.get("output_tokens") or 0)
+            done = True
+        elif t in ("turn.failed", "error"):
+            m = e.get("error") if t == "turn.failed" else e
+            err = (m or {}).get("message") if isinstance(m, dict) else str(m)
+    return text, tok, err, done
+
+
+def codex_argv(model, effort, images, last, cmd="codex"):
+    """the single-shot `codex exec` command: no approvals, read-only sandbox, the reply also in the file `last`, every
+    image attached with -i; the prompt is read from stdin ("-", after "--" so it is not taken for an image)"""
+    argv = [cmd, "-a", "never", "exec", "-m", model, "-c", f'model_reasoning_effort="{effort}"',
+            "--skip-git-repo-check", "--json", "--sandbox", "read-only", "--output-last-message", last]
+    for p in images:
+        argv += ["-i", os.path.abspath(p)]
+    return argv + ["--", "-"]
+
+
+def codex_call(prompt, images, model=CODEX_MODEL, effort=CODEX_EFFORT, cmd="codex", timeout=900):
+    """one `codex exec` call in a fresh empty directory (no AGENTS.md or project files reach it): the reply is the
+    --output-last-message file, else the last agent message on stdout. Retried once if it returns no reply."""
+    import tempfile
+    r = {}
+    for _ in (1, 2):
+        with tempfile.TemporaryDirectory(prefix="codex_single_") as d:
+            last = os.path.join(d, "reply.txt")
+            try:
+                p = subprocess.run(codex_argv(model, effort, images, last, cmd), cwd=d, input=prompt,
+                                   capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=timeout)
+                text, tok, err, done = _codex_events(p.stdout)
+                try:
+                    text = open(last, encoding="utf-8").read() or text
+                except OSError:
+                    pass
+                if p.returncode != 0 and not err:
+                    err = f"codex exited {p.returncode}: " + ((p.stderr or "").strip().splitlines() or [""])[-1][:300]
+                ok = p.returncode == 0 and not err and bool(text.strip())
+                r2 = dict(text=text, ok=ok, cost=0, tokens=tok, error=None if ok else (err or "no reply"))
+            except subprocess.TimeoutExpired:
+                r2 = dict(text="", ok=False, cost=0, tokens=0, error="timeout")
+            except OSError as e:
+                r2 = dict(text="", ok=False, cost=0, tokens=0, error=f"cannot run {cmd}: {e}")
+        r = {**r2, "tokens": r2["tokens"] + r.get("tokens", 0)}
+        if r2["ok"]:
+            break
+    return r
+
+
+def ask(tid, P, zooms, model, effort, cmd, engine="claude", extra=None):
+    """one single-shot call for an issue (extra: text added after the images, e.g. the retry)"""
+    if engine == "codex":
+        t = codex_prompt(tid, P, zooms) + ("\n\n" + extra if extra else "")
+        return codex_call(t, [z["path"] for z in zooms], model, effort, cmd)
+    c = content(tid, P, zooms) + ([{"type": "text", "text": extra}] if extra else [])
+    return single_call(c, model, effort, cmd)
+
+
 EXT = {"top": 0.15, "bottom": 0.15, "left": 0.08, "right": 0.08}   # how far a zoom grows on a MORE request
 CUT = re.compile(r"cut off|cut-off|cuts off|crop|truncat|continues (below|above|beyond|past|off|on)|runs? (off|past|"
                  r"beyond)|beyond the (image|edge|bottom|top)|past the (image|edge|bottom|top)|(bottom|top|right|left) "
@@ -242,12 +336,12 @@ def enlarge(zooms, want, P, W):
     return out
 
 
-def read_single(tid, P, W, zooms, model=MODEL, effort=EFFORT, cmd="claude"):
-    """read one issue single-shot. A reply that asks for more of an image (MORE, or a report it says is cut off at a
-    zoom's edge) is read again once with that zoom enlarged; then one retry on an invalid reply. On success writes
-    W/issue.tsv. Returns a record (with "zooms": the images finally shown)."""
-    c = content(tid, P, zooms)
-    r = single_call(c, model, effort, cmd)
+def read_single(tid, P, W, zooms, model=MODEL, effort=EFFORT, cmd="claude", engine="claude"):
+    """read one issue single-shot (engine "claude": `claude -p`; "codex": `codex exec`). A reply that asks for more of
+    an image (MORE, or a report it says is cut off at a zoom's edge) is read again once with that zoom enlarged; then
+    one retry on an invalid reply. On success writes W/issue.tsv. Returns a record (with "zooms": the images finally
+    shown)."""
+    r = ask(tid, P, zooms, model, effort, cmd, engine)
     enlarged = 0
     want = more_requests(r["text"], tid, zooms) if r["ok"] and W else {}
     if want:
@@ -255,15 +349,14 @@ def read_single(tid, P, W, zooms, model=MODEL, effort=EFFORT, cmd="claude"):
         if z2:
             cost, tokens = r["cost"], r["tokens"]
             zooms, enlarged = z2, len(want)
-            c = content(tid, P, zooms)
-            r = single_call(c, model, effort, cmd)
+            r = ask(tid, P, zooms, model, effort, cmd, engine)
             r = {**r, "cost": r["cost"] + cost, "tokens": r["tokens"] + tokens}
     errs = check(r["text"], tid, P, zooms)[0] if r["ok"] else [r.get("error") or "no reply"]
     rec = dict(cost=r["cost"], tokens=r["tokens"], retried=False, first_errors=errs, enlarged=enlarged, zooms=zooms)
     if errs and r["ok"]:
-        c2 = c + [{"type": "text", "text": "Your earlier reply:\n----\n" + (r["text"] or "").strip() + "\n----\n" +
-                   RETRY.format(errs="\n".join("- " + e for e in errs[:20]))}]
-        r = single_call(c2, model, effort, cmd)
+        r = ask(tid, P, zooms, model, effort, cmd, engine,
+                "Your earlier reply:\n----\n" + (r["text"] or "").strip() + "\n----\n" +
+                RETRY.format(errs="\n".join("- " + e for e in errs[:20])))
         errs = check(r["text"], tid, P, zooms)[0] if r["ok"] else [r.get("error") or "no reply"]
         rec.update(retried=True, cost=rec["cost"] + r["cost"], tokens=rec["tokens"] + r["tokens"])
     rec.update(ok=not errs, errors=errs, text=r["text"])
@@ -274,12 +367,14 @@ def read_single(tid, P, W, zooms, model=MODEL, effort=EFFORT, cmd="claude"):
     return rec
 
 
-def read_lean(it, model=LEAN_MODEL, effort=EFFORT, cmd="claude", fix=None, timeout=1800):
-    """the Opus lean (agent) reader for one handed-out issue: the compact prompt (it writes W/issue.tsv and may fetch
-    more zooms), or, without pre-fetched images, the old prompt (it writes out/issue.json)"""
+def read_lean(it, model=LEAN_MODEL, effort=EFFORT, cmd="claude", fix=None, timeout=1800, engine="claude",
+              codex_args=None):
+    """the lean (agent) reader for one handed-out issue: Claude: Opus with the compact prompt (it writes W/issue.tsv
+    and may fetch more zooms); Codex: `codex exec` with the agent lane's sandbox and the JSON prompt the Codex agent
+    lanes used (it writes out/issue.json). Without pre-fetched images: the old prompt (out/issue.json)."""
     tid, P, W = it["task_id"], it["params_file"], it["workdir"]
     if it.get("zooms"):
-        p = pz.reader_prompt(tid, P, W, it["zooms"], reply=False, out="tsv")
+        p = pz.reader_prompt(tid, P, W, it["zooms"], reply=False, out="json" if engine == "codex" else "tsv")
     else:
         p = (f"Transcribe the market prices in one newspaper issue. Read {ROOT}/work/types/market_local.md, section "
              f"\"Worker rules\", and follow it exactly. Params: {P}. Regions: {W}/regions.json. Work dir: {W}. Write "
@@ -288,6 +383,18 @@ def read_lean(it, model=LEAN_MODEL, effort=EFFORT, cmd="claude", fix=None, timeo
     if fix:
         p += "\nAn earlier reading of this issue failed the format check:\n" + fix + "\nWrite a correct file."
     p += "\nThen stop with a one-line summary. Run no other commands."
+    if engine == "codex":
+        extra = codex_args.split() if codex_args else CODEX_AGENT_ARGS + [
+            "--add-dir", str(Path(os.environ.get("QUEUE_WORKTREE", str(Path.home() / ".newspaper-queue"))))]
+        argv = [cmd, "exec", "-m", model, "-c", f'model_reasoning_effort="{effort}"', "--skip-git-repo-check",
+                "--json", *extra, "--", p]
+        try:
+            out = subprocess.run(argv, cwd=ROOT, stdin=subprocess.DEVNULL, capture_output=True, text=True,
+                                 encoding="utf-8", errors="replace", timeout=timeout).stdout
+        except (subprocess.TimeoutExpired, OSError):
+            out = ""
+        text, tok, err, done = _codex_events(out)
+        return dict(text=text, ok=done and not err, cost=0, tokens=tok, error=err)
     argv = [cmd, "-p", p, "--system-prompt", LEAN_SYS, "--tools", "Read,Write,Bash", "--setting-sources", "",
             "--strict-mcp-config", "--disable-slash-commands", "--no-session-persistence", "--permission-mode",
             "dontAsk", "--settings", str(ROOT / ".claude" / "headless-settings.json"), "--model", model,
@@ -325,13 +432,19 @@ def log(msg):
 
 def one_issue(a, it):
     tid, P, W = it["task_id"], it["params_file"], it["workdir"]
+    engine = getattr(a, "engine", "claude") or "claude"
+    lean_model = getattr(a, "lean_model", None) or (a.model if engine == "codex" else LEAN_MODEL)
+    codex_args = getattr(a, "codex_args", None)
     lean = tid.endswith("_R") or not it.get("zooms")
     tok, how = 0, "lean (check reading)" if tid.endswith("_R") else "lean (no images pre-fetched)"
     if not lean:
-        r = read_single(tid, P, W, it["zooms"], a.model, a.effort, a.cmd)
-        tok, how = r["tokens"], f"single {a.model}" + (" + retry" if r["retried"] else "") + f" ${r['cost']:.4f}"
+        r = read_single(tid, P, W, it["zooms"], a.model, a.effort, a.cmd, engine)
+        tok = r["tokens"]
+        how = (f"single {a.model}" + (" + retry" if r["retried"] else "") + (f" + enlarged" if r["enlarged"] else "")
+               + (f" ${r['cost']:.4f}" if engine == "claude" else f" {r['tokens']} tokens"))
         if not r["ok"]:
-            log(f"{tid}: single-shot reply invalid after the retry ({'; '.join(r['errors'][:3])}): Opus lean reads it")
+            log(f"{tid}: single-shot reply invalid after the retry ({'; '.join(r['errors'][:3])}): "
+                f"{lean_model} lean reads it")
             lean = True
             how += " -> lean"
     if lean:
@@ -339,11 +452,15 @@ def one_issue(a, it):
             os.remove(os.path.join(W, compact_tsv.TSV_NAME))
         except OSError:
             pass
-        r = read_lean(it, a.lean_model, a.effort, a.cmd)
+        r = read_lean(it, lean_model, a.effort, a.cmd, engine=engine, codex_args=codex_args)
         tok += r["tokens"]
     rc, out = feeder("finish", tid, "--who", a.who, "--tokens", str(tok))
     if "FIX NEEDED" in out:
-        r = read_lean(it, a.lean_model, a.effort, a.cmd, fix=out[-1500:])
+        try:
+            os.remove(os.path.join(W, compact_tsv.TSV_NAME))     # the lean reader writes its own file
+        except OSError:
+            pass
+        r = read_lean(it, lean_model, a.effort, a.cmd, fix=out[-1500:], engine=engine, codex_args=codex_args)
         tok += r["tokens"]
         rc, out = feeder("finish", tid, "--who", a.who, "--tokens", str(tok))
     log(f"{tid}: {how}; " + (out.strip().splitlines() or ["?"])[-1])
@@ -368,19 +485,29 @@ def main():
     sp = ap.add_subparsers(dest="cmd_", required=True)
     l = sp.add_parser("lane")
     l.add_argument("--who", required=True)
+    l.add_argument("--engine", choices=["claude", "codex"], default="claude")
     l.add_argument("--issues", type=int, default=6)
-    l.add_argument("--model", default=MODEL)
-    l.add_argument("--lean-model", default=LEAN_MODEL)
-    l.add_argument("--effort", default=EFFORT)
-    l.add_argument("--cmd", default="claude")
+    l.add_argument("--model", default=None, help="default: sonnet (claude), gpt-6.1-terra (codex)")
+    l.add_argument("--lean-model", default=None, help="the fallback reader's model; default: opus (claude), the "
+                   "--model (codex: the model named in --who)")
+    l.add_argument("--effort", default=None, help="default: medium (claude), xhigh (codex)")
+    l.add_argument("--cmd", default=None, help="the claude or codex command (default: the engine's name)")
+    l.add_argument("--codex-args", default=None, help="Codex: replace the lean fallback's sandbox flags")
     p = sp.add_parser("prompt")
     p.add_argument("params"); p.add_argument("workdir")
+    p.add_argument("--engine", choices=["claude", "codex"], default="claude")
     a = ap.parse_args()
     if a.cmd_ == "lane":
+        cx = a.engine == "codex"
+        a.model = a.model or (CODEX_MODEL if cx else MODEL)
+        a.effort = a.effort or (CODEX_EFFORT if cx else EFFORT)
+        a.lean_model = a.lean_model or (a.model if cx else LEAN_MODEL)
+        a.cmd = a.cmd or a.engine
         lane(a)
     else:
         z = json.load(open(os.path.join(a.workdir, "zooms.json"), encoding="utf-8"))
-        print(head(json.load(open(a.params, encoding="utf-8"))["task_id"], a.params, z) + "\n" + TAIL)
+        tid = json.load(open(a.params, encoding="utf-8"))["task_id"]
+        print(codex_prompt(tid, a.params, z) if a.engine == "codex" else head(tid, a.params, z) + "\n" + TAIL)
 
 
 if __name__ == "__main__":

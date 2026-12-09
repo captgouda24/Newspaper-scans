@@ -2,7 +2,7 @@
 """Setup doctor: run this first, on any computer, before working on the queue.
 
     python3 scripts/doctor.py --who "Your Name"                         (Windows: py scripts\\doctor.py --who "Your Name")
-    python3 scripts/doctor.py --who "Your Name (GPT-6.1 Sol, medium)"   (Codex / OpenAI; Gemini: its model and setting)
+    python3 scripts/doctor.py --who "Your Name (GPT-6.1 Terra, xhigh)"   (Codex / OpenAI; Gemini: its model and setting)
 
 It checks everything a new volunteer needs and fixes what is safe to fix (it updates your copy of the repository with
 `git pull --ff-only`). Each problem is one line starting with FAILED, followed by what to do. Run it again until its
@@ -415,7 +415,7 @@ def next_steps(q, a, engine):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--who", default="", help='your name; non-Claude models add the model, e.g. "Jane Roe (GPT-6.1 Sol, medium)"')
+    ap.add_argument("--who", default="", help='your name; non-Claude models add the model, e.g. "Jane Roe (GPT-6.1 Terra, xhigh)"')
     ap.add_argument("--engine", choices=["claude", "codex", "gemini"], default=None)
     ap.add_argument("--no-fix", action="store_true", help="only check; don't run git pull")
     ap.add_argument("--skip-network", action="store_true", help="skip the web requests to loc.gov and huggingface.co")

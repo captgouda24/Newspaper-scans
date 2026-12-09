@@ -1,7 +1,7 @@
 """Run many readers at once for local market prices (market_local): N separate headless agent processes ("lanes"),
 each reading issue after issue, fed by one feeder. Works with Claude Code or Codex (OpenAI); no subagents needed.
 
-  python3 scripts/lanes.py --who "Jane Doe (GPT-6.1 Sol, medium)" --engine codex --lanes 40
+  python3 scripts/lanes.py --who "Jane Doe (GPT-6.1 Terra, xhigh)" --engine codex --lanes 40
   python3 scripts/lanes.py --who "Jane Doe" --engine claude --lanes 16 --stop-at 90 --week-stop-at 95 --until 07:30
   python3 scripts/lanes.py --who "Jane Doe" --stop          (stop a running lanes.py gently, from any terminal)
 (`py` instead of `python3` on Windows.) It can run detached (`nohup ... &`, `setsid`, `start /b`): it never reads the
@@ -23,7 +23,11 @@ From the repository root, on your own computer, with the tool installed and logg
      check readings (_R) and replies still invalid go to the Opus lean reader below (notes/all_markets.md: same rows
      as Opus lean on the 13-issue test and the 25-issue gate, about a quarter of the cost). --reader lean keeps the
      Opus agent lanes described next.
-     Agent lanes (Codex, or Claude with --reader lean):
+     Codex lanes (default, --reader single, since notes/codex_single.md): the same single-shot loop with ONE `codex
+     exec` call per issue (GPT-6.1 Terra, effort xhigh; the images attached with -i, read-only sandbox, the reply
+     taken from stdout / --output-last-message); check readings, issues without pre-fetched images and replies still
+     invalid go to the Codex agent reader below, same model. --reader lean keeps the Codex agent lanes.
+     Agent lanes (Codex or Claude with --reader lean):
      Each lane is one headless `codex exec` or `claude -p` process that takes one issue at a time (`feeder.py next
      --one`), opens the zooms the feeder already fetched for it in one turn, writes its output, and submits it while
      asking for the next one (`feeder.py finish --next`): about 3 turns an issue. After a few issues, or as soon as
@@ -49,7 +53,7 @@ towards the pace that uses the weekly allowance up to --week-stop-at exactly by 
 remaining hours), between --min-lanes and --max-lanes (default: what the computer's memory and cores allow); fewer
 lanes when lanes keep failing; it waits out a full 5-hour window, a feeder crash or an empty queue instead of exiting,
 and with --every-week sleeps through a used-up week and goes on after the reset.
-  python3 scripts/lanes.py --who "Jane Doe (GPT-6.1 Sol, medium)" --engine codex --auto --every-week --lanes 40
+  python3 scripts/lanes.py --who "Jane Doe (GPT-6.1 Terra, xhigh)" --engine codex --auto --every-week --lanes 40
 """
 import argparse, datetime as dt, importlib, importlib.util, json, os, shutil, signal, subprocess, sys, time
 from pathlib import Path
@@ -125,7 +129,11 @@ def reader_defaults(engine):
     """Built-in reader settings (when scripts/reader_settings.json says nothing) for a reader structure."""
     def d(structure):
         if engine == "codex":
-            return {"model": "gpt-6.1-sol", "effort": "medium"}
+            # single-shot: GPT-6.1 Terra xhigh (213, 213, 214 of 225; notes/codex_single.md); the agent lane: Sol medium
+            # (its lean fallback uses the single reader's model: the model named in --who)
+            if structure in ("lean", "agent"):
+                return {"model": "gpt-6.1-sol", "effort": "medium"}
+            return {"model": "gpt-6.1-terra", "effort": "xhigh"}
         if structure == "lean":
             return {"model": "opus", "effort": "medium"}
         return {"model": "sonnet", "effort": "medium", "lean_model": "opus"}
@@ -141,16 +149,21 @@ def reader_conf(a):
         who_model = queue_mod_cached().model_in_who(a.who) if a.engine == "codex" else ""
     except Exception:
         who_model = ""
-    cli = {"structure": getattr(a, "reader", None) if a.engine == "claude" else None, "model": a.model, "effort": a.effort}
+    st = getattr(a, "reader", None)
+    if a.engine == "codex" and st == "lean":
+        st = "agent"               # Codex's lean reader is its agent lane (reader_settings.json calls it "agent")
+    cli = {"structure": st, "model": a.model, "effort": a.effort}
     c, notes = self_update.effective(a.engine, cli, getattr(a, "pin", False), who_model, reader_defaults(a.engine))
     if a.engine == "claude" and c.get("structure") not in ("single", "lean"):
         c["structure"] = "single"
+    if a.engine == "codex":
+        c["structure"] = "agent" if c.get("structure") in ("agent", "lean") else "single"
     key = json.dumps([c, notes], sort_keys=True)
     if getattr(a, "_conf_key", None) != key:
         a._conf_key = key
         for n in notes:
             log("NOTICE: " + n)
-        log(f"reader settings: " + (f"{c.get('structure')} reader, " if a.engine == "claude" else "")
+        log(f"reader settings: " + f"{c.get('structure')} reader, "
             + f"{c.get('model')}, effort {c.get('effort')}"
             + (f", instructions {c['instructions_version']}" if c.get("instructions_version") else "")
             + (" (pinned by --pin)" if getattr(a, "pin", False) else " (scripts/reader_settings.json)"))
@@ -195,6 +208,14 @@ def lane_cmd(a, lane):
         return [PY, str(ROOT / "scripts" / "markets" / "single_reader.py"), "lane", "--who", a.who,
                 "--issues", str(a.issues_per_run), "--model", conf["model"], "--effort", conf["effort"],
                 "--lean-model", conf.get("lean_model") or "opus", "--cmd", a.cmd or "claude"]
+    if a.engine == "codex" and conf["structure"] == "single":
+        # Codex single-shot (notes/codex_single.md): one `codex exec` per issue, images attached with -i, read-only
+        # sandbox, the TSV reply from stdout; its fallback (check readings, no images, still invalid) is the Codex
+        # agent reader with the same model (the --who names it)
+        return [PY, str(ROOT / "scripts" / "markets" / "single_reader.py"), "lane", "--engine", "codex",
+                "--who", a.who, "--issues", str(a.issues_per_run), "--model", conf["model"], "--effort",
+                conf["effort"], "--lean-model", conf.get("lean_model") or conf["model"], "--cmd", a.cmd or "codex",
+                *(["--codex-args", a.codex_args] if a.codex_args else [])]
     p = lane_prompt(a, lane)
     if a.engine == "claude":
         return [a.cmd or "claude", "-p", p, "--system-prompt", MIN_SYS, "--tools", "Read,Write,Bash",
@@ -453,16 +474,17 @@ def auto_lanes(cap, want, got, busy, lo, hi):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--who", required=True, help='your name; for a non-Claude model add it in brackets, e.g. "Jane (GPT-6.1 Sol, medium)"')
+    ap.add_argument("--who", required=True, help='your name; for a non-Claude model add it in brackets, e.g. "Jane (GPT-6.1 Terra, xhigh)"')
     ap.add_argument("--stop", action="store_true", help="stop the lanes.py running for this --who gently (readers "
                     "finish their issue, unread issues are released) and wait for it to exit")
     ap.add_argument("--engine", choices=["claude", "codex"])
     ap.add_argument("--lanes", type=int, default=40, help="readers running at once")
     ap.add_argument("--issues-per-run", type=int, default=6, help="issues a lane reads before restarting fresh")
     ap.add_argument("--reader", choices=["single", "lean"], default=None,
-                    help="Claude only: single = Sonnet single-shot reader (scripts/markets/single_reader.py), lean = "
-                         "the Opus agent lane (reads every issue itself). Default: the central setting in "
-                         "scripts/reader_settings.json, which overrides this flag unless --pin")
+                    help="single = single-shot reader (scripts/markets/single_reader.py: Claude Sonnet, Codex "
+                         "GPT-6.1 Terra), lean = the agent lane (Claude: Opus; Codex: the old codex exec agent; reads "
+                         "every issue itself). Default: the central setting in scripts/reader_settings.json, which "
+                         "overrides this flag unless --pin")
     ap.add_argument("--model", default=None, help="default: the central setting (scripts/reader_settings.json), "
                     "which overrides this flag unless --pin")
     ap.add_argument("--effort", default=None, help="default: the central setting (scripts/reader_settings.json)")
@@ -486,7 +508,8 @@ def main():
     ap.add_argument("--every-week", action="store_true", help="at --week-stop-at, sleep until the weekly meter resets "
                     "and go on, instead of exiting")
     ap.add_argument("--cmd", default=None, help="path of the claude or codex command")
-    ap.add_argument("--codex-args", default=None, help="replace the default Codex sandbox flags (quoted string)")
+    ap.add_argument("--codex-args", default=None, help="replace the default Codex sandbox flags of the agent lane "
+                    "and of the single-shot reader's agent fallback (quoted string)")
     a = ap.parse_args()
     if a.engine == "codex":
         a.stop_at = None      # Codex plans may have no 5-hour window (or report it oddly): only the weekly limit applies
@@ -512,7 +535,7 @@ def main():
     if g:
         sys.exit(g)
     if a.engine == "codex" and not q.non_claude(a.who):
-        sys.exit('with --engine codex, put the model in --who, e.g. --who "Jane (GPT-6.1 Sol, medium)"')
+        sys.exit('with --engine codex, put the model in --who, e.g. --who "Jane (GPT-6.1 Terra, xhigh)"')
     if hasattr(signal, "SIGHUP"):
         signal.signal(signal.SIGHUP, signal.SIG_IGN)    # survive the terminal closing (also for the lanes it starts)
     stop = until_dt(a.until)
@@ -602,7 +625,7 @@ def main():
     upd = {"start": self_update.START, "checked": time.time()}
     self_update.announce(log)
     rc = reader_conf(a)
-    log(f"lanes started: {a.engine}" + (f" ({rc['structure']} reader)" if a.engine == "claude" else "") + ", " +
+    log(f"lanes started: {a.engine}" + f" ({rc['structure']} reader)" + ", " +
         (f"--auto from {au['cap']} lanes (between {a.min_lanes} and {hi})" if a.auto else f"{a.lanes} lanes") +
         f", for {a.who}" + (f", until {stop:%H:%M}" if stop else "") +
         (f"; stops at {a.stop_at:g}% of each 5-hour window, " if a.stop_at is not None else "; ") +

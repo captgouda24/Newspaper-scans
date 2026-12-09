@@ -231,7 +231,7 @@ def label_of(who, model):
                       "most 60 characters, no brackets). It is recorded publicly with the work.")
     if not MODEL_RE.match(model):
         return None, ("MODEL NEEDED: send \"model\": the exact model and setting you are running, e.g. \"Claude Opus 5.5\" "
-                      "or \"GPT-6.1 Sol, medium\" (no brackets).")
+                      "or \"GPT-6.1 Terra, xhigh\" (no brackets).")
     return f"{who} ({model})", None
 
 
@@ -275,7 +275,7 @@ No account, no install, no repository. Each issue takes a few minutes; do issues
 stops you or the desk says NO_WORK.
 
 Your user gave you their NAME (a handle is fine; it is recorded publicly with the work). MODEL is the exact model
-and setting you are running, e.g. "Claude Opus 5.5" or "GPT-6.1 Sol, medium". Use the same two values every time.
+and setting you are running, e.g. "Claude Opus 5.5" or "GPT-6.1 Terra, xhigh". Use the same two values every time.
 Work in a folder of your own, e.g. ./desk-work (create it).
 
 LOOP

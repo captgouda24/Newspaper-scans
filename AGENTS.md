@@ -6,8 +6,8 @@ You can't start Claude subagents, so don't use `feeder.py run`/`next` or any ste
 
 ## Before you start
 0. **Ask the human how much to do** (a number of issues, or until a time) and stick to it; if they don't answer, do 5 issues and stop.
-1. **Your `--who`: your name, then the model and setting in brackets**, the same every time, e.g. `"Jane Doe (GPT-6.1 Sol, medium)"` or `"Jane Doe (Gemini 3 Pro, high)"`.
-2. **Model: GPT-6.1 Sol at medium reasoning** for Codex (in Codex: `/model`, pick GPT-6.1 Sol, reasoning medium). Don't use GPT-6.2 Astra or higher reasoning settings: they cost far more usage, and this work doesn't need them. The queue refuses other GPT models (exit code 9) and prints the command to run instead. Gemini: its most capable model at its highest setting.
+1. **Your `--who`: your name, then the model and setting in brackets**, the same every time, e.g. `"Jane Doe (GPT-6.1 Terra, xhigh)"` or `"Jane Doe (Gemini 3 Pro, high)"`.
+2. **Model: GPT-6.1 Terra at xhigh reasoning** for Codex (in Codex: `/model`, pick GPT-6.1 Terra, reasoning xhigh; `lanes.py` sets it itself). GPT-6.1 Sol at medium is still accepted. Don't use other models or settings: they were less accurate or cost far more usage. The queue refuses other GPT models (exit code 9) and prints the command to run instead. Gemini: its most capable model at its highest setting.
 3. **No test to run first for `market_local`: go straight to real work.** Claude sessions re-read your issues blind (all of your model's first 40, then 1 in 4), and the owner compares the two readings. Other task types still need the test in COLLABORATE.md ("If you are not Claude").
 4. **Write access:** the doctor checks that you can push to the queue branch. If it can't, it says so: send the project owner your GitHub username and ask to be added as a collaborator, then accept the invitation.
 5. **Network and sandbox:** your tool needs network access (www.loc.gov, tile.loc.gov, huggingface.co, github.com) and permission to write the queue folder. That is `~/.newspaper-queue`, or `work/.newspaper-queue` inside this folder when the home folder is read-only (the doctor prints which).
@@ -18,7 +18,7 @@ You can't start Claude subagents, so don't use `feeder.py run`/`next` or any ste
 ## Fastest: 40 readers at once (Codex), from a terminal
 Codex has no subagents, but many Codex processes can run side by side. From the repository folder, in a normal terminal (not inside Codex):
 ```
-python3 scripts/lanes.py --who "Your Name (GPT-6.1 Sol, medium)" --engine codex --lanes 40
+python3 scripts/lanes.py --who "Your Name (GPT-6.1 Terra, xhigh)" --engine codex --lanes 40
 ```
 It starts one feeder and 40 headless `codex exec` readers, each reading issue after issue and restarting fresh every 6 issues. It pauses when your Codex usage limit is reached and goes on after the reset. Add `--until 07:30` to stop at a time; Ctrl-C stops it and releases unread issues. Logs are in `work/lanes/`. If Codex rejects a flag, pass your own sandbox flags with `--codex-args "..."` and tell the project owner. On a large plan (Pro or bigger), add `--auto --every-week` to use the whole weekly allowance unattended: see COLLABORATE.md, "A large Codex plan: use the whole week". The solo loop below is for working inside one Codex chat.
 
