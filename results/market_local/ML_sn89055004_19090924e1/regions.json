@@ -1,0 +1,96 @@
+{
+ "issue": "ML_sn89055004_19090924e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3047,
+   "ocr_real_words": 0.93,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.929,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:idhi:batch_idhi_hillerman_ver01:data:sn89055004:00415666482:1909092401:0064"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6071,
+   "ocr_real_words": 0.88,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.868,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:idhi:batch_idhi_hillerman_ver01:data:sn89055004:00415666482:1909092401:0065"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4948,
+   "ocr_real_words": 0.934,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.936,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:idhi:batch_idhi_hillerman_ver01:data:sn89055004:00415666482:1909092401:0066"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2828,
+   "ocr_real_words": 0.841,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.055,
+   "ocr_q": 0.813,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:idhi:batch_idhi_hillerman_ver01:data:sn89055004:00415666482:1909092401:0067"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn89055004_19090924_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.3,
+    0.561,
+    0.446,
+    0.676
+   ],
+   "ocr_hint": "mule, 5 cows, 5 calves, 1 bull, 30\nhogs, 1 male hog, farm implements,\n100 bu. barley, 20 tons of hay, 25\nlbs clover seed, 40 a. good pasture,\nhousehold goods, i",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}
