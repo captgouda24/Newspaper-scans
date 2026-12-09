@@ -1,0 +1,17 @@
+task_id,page_seq,report,row,commodity_text,grade_text,price_text,product,fix,unit_old,unit_new,usd_old,usd_new,verdict,what_the_image_shows
+ML_sn84028271_18820215e1,3,1,5,Hickory nuts,,0.50 0.80,nuts,two_prices,lb,lb,0.5,0.65,right,"Hickory nuts 0.50 | 0.80 in two columns: two prices, now 0.50-0.80 (was 0.50 only)"
+ML_sn87052181_18950420e1,3,0,15,Navy Beans,,2 00 2.25,beans_dry,two_prices,bu,bu,2.0,2.125,right,Navy Beans 2 00 2.25: $2.00-2.25 (was $2.00)
+ML_sn87052181_18941229e1,3,0,15,Navy Beans,,2.00 2.25,beans_dry,two_prices,bu,bu,2.0,2.125,right,Navy Beans 2.00 2.25: $2.00-2.25 (was $2.00)
+ML_sn84029696_18990923e1,3,0,7,Hogs,"No. 3, Av. Wt. 2[3]0",4 07½,hogs_live,fraction,cwt,cwt,7.5,4.075,right,"Hogs No. 3, av. wt. 230, price 4 07½: $4.075/cwt (was $7.50)"
+ML_sn92067139_18900628e1,2,0,1,Hogs,mixed and heavy,$3.47½@3.55,hogs_live,fraction,cwt,cwt,3.76,3.5125,right,Hogs mixed and heavy $3.47½@3.55 per cwt (was mean $3.76)
+ML_sn85030287_19040519e1,2,0,0,Hogs,,$4 00@$4 52½,hogs_live,fraction,cwt,cwt,2.2625,4.2625,right,HOGS $4 00 @ $4 52½: $4.00-4.525/cwt (was mean $2.26)
+ML_sn82014635_18921015e1,3,0,37,Hogs,,5 07½,hogs_live,fraction,cwt,cwt,7.5,5.075,right,Hogs 52 head av 242 price 5 07½: $5.075/cwt (was $7.50)
+ML_sn96076776_19200219e1,1,0,8,Calves,dressed,20-.22,calves,livestock_cents_lb,each,cwt,0.21,21.0,right,"Calves, dressed .20-.22 (per lb dressed weight): $21/cwt; note dressed, not live weight"
+ML_sn96076642_19191217e1,6,0,7,Lambs,alive,.12,sheep,livestock_cents_lb,cwt,cwt,0.12,12.0,right,"Lambs, alive .12 (12c/lb): $12/cwt (was $0.12/cwt)"
+ML_sn87076843_18960919e1,5,1,12,Calves,live,4½to5c,calves,livestock_cents_lb+fraction,each,cwt,0.045,4.75,right,Calves (live) 4½to5c per lb: per cwt $4.50-5.00 (was $0.045 each; 'to' after ½ now split)
+ML_sn87052181_18911121e1,3,0,22,Wool,Unwashed,18 24,wool,range,lb,lb,18.24,0.21,right,"Unwashed wool 18 24 (cents, two columns): 18@24c (was $18.24); column alignment of the print is ragged"
+ML_sn87052181_18920416e1,3,0,24,Wool,Unwashed,18 24,wool,range,lb,lb,18.24,0.21,right,Unwashed wool 18 24: 18@24c (was $18.24)
+ML_sn82014635_18910215e1,3,0,31,Hogs,"62 head, dock 360, av. 262",3 35,hogs_live,weight_class_unit,each,cwt,3.35,3.35,right,"Hogs 62 head, dock 360, av 262, 3 35: $3.35 per cwt, not per head"
+ML_sn82014635_18930715e1,7,0,20,Hogs,"6 head, dock 40, av. 193",5 55,hogs_live,weight_class_unit,each,cwt,5.55,5.55,right,"Hogs 6 head, dock 40, av 193, 5 55: $5.55 per cwt, not per head"
+ML_sn87076916_18850415e1,4,0,29,Dried Apples,,8 1-3c,apples_dried,other,lb,lb,0.055,0.08333,right,Dried apples 8 1-3c per lb: 8⅓c (was 5.5c)
+ML_sn88077573_19081015e1,7,1,8,Lard,,12 1-2c,lard,other,lb,lb,0.07,0.125,right,Lard 12 1-2c per lb: 12½c (was 7c)

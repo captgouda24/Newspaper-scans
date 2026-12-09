@@ -178,6 +178,90 @@ def test_side_from_context():
     assert C.side_std("unspecified", "GRAIN", "THE MARKETS.") == ("unspecified", "")
 
 
+# ---- parser fixes from the price-repair study (output/price_repair/repaired_rows.csv.gz; notes/price_repair.md)
+def test_fraction_after_decimals():
+    # the fraction is of the last decimal place: '.12½' is 12½ cents, not 12 cents + half a dollar ($0.62)
+    assert C.parse_price(".12½") == (.125, .125, "ok")            # eggs, ML_2023271001_19080529e1
+    assert C.parse_price("0.12½") == (.125, .125, "ok")           # butter, ML_2019270501_18961016e1
+    assert C.parse_price(".06¼") == (.0625, .0625, "ok")          # flour per lb, ML_2010270504_19180222e1
+    assert C.parse_price(".20½@ .23½")[:2] == (.205, .235)        # oats, ML_2018270203_19051221e1 (was $0.715)
+    assert C.parse_price(".20—.22½")[:2] == (.2, .225)            # butter per Pfund
+    assert C.parse_price("$1.12½")[:2] == (1.125, 1.125)
+
+
+def test_fraction_after_dollars_and_cents():
+    # '3 77½' is $3.77½, not 77½ cents ($0.775) or $77.50
+    assert C.parse_price("3 77½", typical=5) == (3.775, 3.775, "ok")    # hogs, ML_sn82014635_18900515e1
+    assert C.parse_price("$3 77½")[:2] == (3.775, 3.775)
+    assert C.parse_price("3 77 1/2", typical=5)[:2] == (3.775, 3.775)
+    assert C.parse_price("4 22½", typical=5)[:2] == (4.225, 4.225)       # hogs, ML_sn82014635_18900916e1 (was $22.50)
+    assert C.parse_price("$5 40@5 62½")[:2] == (5.4, 5.625)              # bacon sides per cwt (was $3.01)
+    assert C.parse_price("$4 47½@4 52½")[:2] == (4.475, 4.525)           # hogs (was $50.00)
+    assert C.parse_price("4 1/2c")[:2] == (.045, .045)                   # was 4c: no \b between '2' and 'c'
+    assert C.parse_price("621/2", typical=.6)[:2] == (.625, .625)        # a fraction typed against its number
+
+
+def test_two_numbers_without_separator():
+    # read as a range when the joined reading ($18.22) is far from the typical price and the range is the one
+    # reading near it (price_repair's rule), or when the text is plainly two prices
+    lo, hi, f = C.parse_price("18 20", typical=.2)                  # eggs, ML_sn2006060001_18880216e1
+    assert (lo, hi, f) == (.18, .2, "inferred")
+    assert C.parse_price("40 42", typical=.35)[:2] == (.4, .42)     # oats, ML_sn2006060001_18830315e1
+    assert C.parse_price("84 85", typical=.9)[:2] == (.84, .85)     # wheat, ML_sn2006060001_18880216e1
+    assert C.parse_price("10 11", typical=.1)[:2] == (.1, .11)      # rice per lb, ML_sn82016419_18710317e1
+    assert C.parse_price("18 22", typical=20)[:2] == (18.22, 18.22) # where $18.22 is the plausible reading: kept
+    assert C.parse_price("4 50", typical=5)[:2] == (4.5, 4.5)       # dollars and cents, not a range
+    assert C.parse_price("18 22")[:2] == (18.22, 18.22)             # no typical price: unchanged
+    assert C.parse_price("10 12 1-2", typical=.2)[:2] == (.1, .125) # butter (not $10.12½)
+    assert C.parse_price("23 23⅛", typical=.35)[:2] == (.23, .23125) # oats, July close
+    assert C.parse_price("25 30c")[:2] == (.25, .3)                 # cents marked: two prices
+    assert C.parse_price("1 50 1 60")[:2] == (1.5, 1.6)             # two dollars-and-cents prices
+
+
+def test_weight_classes_are_not_units():
+    # hogs_live / cattle grade text: weight classes and head counts (702 livestock rows got unit lb from these)
+    for g, p in [("over 220 lbs.", "hogs_live"), ("110 to 150 lbs", "hogs_live"), ("120@200 lbs", "hogs_live"),
+                 ("Selected heavy, over 300 pounds", "hogs_live"), ("Light packing, 150 to 200 lbs.", "hogs_live"),
+                 ("Steers, 1,100 to 1,300 pounds", "cattle"), ("Native shipping steers, fancy, 1400@1650 lbs", "cattle"),
+                 ("10 head, dock 40, av. wt. 260", "hogs_live"), ("200 lbs", "hogs_live"),
+                 ("No. 2, test 56 lbs.", "wheat"), ("red, 58 lb. test", "wheat")]:
+        assert C.parse_unit(None, g, None, p) == (None, None, None), g
+    assert C.parse_unit(None, "per 100 lbs", None, "hogs_live")[:2] == ("cwt", 1)
+    assert C.parse_unit(None, "per head", None, "cattle")[:2] == ("each", 1)
+    assert C.parse_unit(None, "yearling steers (19 head)", None, "cattle")[:2] == ("each", 1)  # no average weight
+    assert C.parse_unit(None, "5 lb cans")[:2] == ("lb", 1)          # a package, not a weight class
+
+
+def _row(product, price, grade=None, per=None):
+    r = {"product": product, "commodity_text": product, "grade_text": grade, "price_text": price, "per_text": per,
+         "side": None, "section": None, "heading": None, "default_unit": ""}
+    return C.standardize(r)
+
+
+def test_livestock_cents_are_per_lb():
+    # cents for cattle, hogs, sheep, calves, lambs with no printed unit: per lb live weight -> $ per 100 lb
+    r = _row("hogs_live", "15@16c")                                  # ML_2010270500_19220216e1
+    assert (r["unit"], r["usd_lo"], r["usd_hi"], r["unit_source"]) == ("cwt", 15, 16, "cents_lb")
+    r = _row("sheep", "3c", "Good stock, wethers, 75@85")            # ML_sn82014635_18900318e1
+    assert (r["unit"], r["usd"]) == ("cwt", 3)
+    r = _row("cattle", ".03 to .08")                                 # a decimal under 40 cents is per lb too
+    assert (r["unit"], r["usd_lo"], r["usd_hi"]) == ("cwt", 3, 8)
+    r = _row("calves", "5 cents")                                    # default unit each: still per lb
+    assert (r["unit"], r["usd"]) == ("cwt", 5)
+    r = _row("calves", "4½to5c", "live")                             # ML_sn87076843_18960919e1 (image checked)
+    assert (r["unit"], r["usd_lo"], r["usd_hi"]) == ("cwt", 4.5, 5)
+    r = _row("hogs_live", "6.00", "over 220 lbs.")                   # dollars, weight class ignored: per cwt
+    assert (r["unit"], r["usd"], r["unit_source"]) == ("cwt", 6, "default")
+    r = _row("cattle", "3 cents", "Mr. Ford of Ray county to Mark and Rupple, June 15, 5 head, 3,830 pounds")
+    assert (r["unit"], r["usd"]) == ("cwt", 3)                       # a sale by weight, not per head
+    r = _row("cattle", "4c", per="per head")                         # a printed unit wins
+    assert (r["unit"], r["usd"]) == ("each", .04)
+    r = _row("cattle", "$2¼@3c.", "Texans")                          # a stray '$': not converted to $114/cwt
+    assert r["unit_source"] == "default"
+    r = _row("cattle", "20 00@30 00")                                # per head prices stay as they are
+    assert r["usd"] == 25 and r["unit_source"] == "default"
+
+
 if __name__ == "__main__":
     fails = 0
     for k, f in sorted(globals().items()):

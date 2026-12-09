@@ -1,0 +1,166 @@
+{
+ "old": {
+  "rows": 345386,
+  "in_band": 279629,
+  "repaired": 9504,
+  "repaired_by_family": {
+   "unit_mismatch": 5818,
+   "illegible_digit": 1173,
+   "decimal_shift": 843,
+   "range": 712,
+   "cents_dollars": 609,
+   "fraction": 330,
+   "unparsed": 19
+  },
+  "repaired_by_conf": {
+   "high": 4089,
+   "low": 3073,
+   "inferred": 1173,
+   "medium": 1169
+  },
+  "outcome_oob": {
+   "out_of_scope": 23301,
+   "no_candidate": 10832,
+   "unit_mismatch": 5818,
+   "ambiguous": 5073,
+   "illegible": 2371,
+   "illegible_digit": 1173,
+   "decimal_shift": 843,
+   "range": 712,
+   "cents_dollars": 609,
+   "fraction": 330,
+   "missing_print": 193,
+   "conflict": 160,
+   "unparsed": 19
+  },
+  "bench_rows": 79194,
+  "in_02_2": 73834,
+  "out_02_2": 5360,
+  "rescued_02_2": 3768
+ },
+ "new": {
+  "rows": 345386,
+  "in_band": 285448,
+  "repaired": 5839,
+  "repaired_by_family": {
+   "unit_mismatch": 3212,
+   "illegible_digit": 1178,
+   "decimal_shift": 801,
+   "cents_dollars": 618,
+   "range": 16,
+   "unparsed": 14
+  },
+  "repaired_by_conf": {
+   "low": 2615,
+   "high": 1308,
+   "inferred": 1178,
+   "medium": 738
+  },
+  "outcome_oob": {
+   "out_of_scope": 22152,
+   "no_candidate": 10710,
+   "ambiguous": 4223,
+   "unit_mismatch": 3212,
+   "illegible": 2379,
+   "illegible_digit": 1178,
+   "decimal_shift": 801,
+   "cents_dollars": 618,
+   "missing_print": 193,
+   "conflict": 97,
+   "range": 16,
+   "unparsed": 14
+  },
+  "bench_rows": 79229,
+  "in_02_2": 77036,
+  "out_02_2": 2193,
+  "rescued_02_2": 1216
+ },
+ "band_02_2": {
+  "out_to_in": 3202,
+  "in_to_out": 0,
+  "in_to_in_changed": 870
+ },
+ "band_02_2_out_to_in_by_product": {
+  "hogs_live": 1301,
+  "cattle": 1247,
+  "corn": 191,
+  "oats": 143,
+  "wheat": 134,
+  "butter": 106,
+  "potatoes": 71,
+  "eggs": 9
+ },
+ "band_02_2_in_to_out_by_product": {},
+ "ref_band": {
+  "out_to_in": 6143,
+  "in_to_out": 324
+ },
+ "old_repairs_now_in_band_as_parsed": {
+  "unit_mismatch": 2635,
+  "range": 696,
+  "fraction": 330,
+  "decimal_shift": 40,
+  "cents_dollars": 17,
+  "unparsed": 5
+ },
+ "old_repairs_now_in_band_as_parsed_n": 3723,
+ "old_repairs_new_value_equals_repair": {
+  "cents_dollars": {
+   "sum": 2,
+   "size": 609
+  },
+  "decimal_shift": {
+   "sum": 0,
+   "size": 843
+  },
+  "fraction": {
+   "sum": 329,
+   "size": 330
+  },
+  "range": {
+   "sum": 696,
+   "size": 712
+  },
+  "unit_mismatch": {
+   "sum": 2544,
+   "size": 5818
+  },
+  "unparsed": {
+   "sum": 0,
+   "size": 5
+  }
+ },
+ "changed_rows": 9281,
+ "changed_by_fix": {
+  "fraction": 1694,
+  "range": 1678,
+  "livestock_cents_lb": 1474,
+  "livestock_cents_lb+fraction": 1376,
+  "two_prices": 1045,
+  "weight_class_unit": 996,
+  "other": 849,
+  "weight_class_unit+fraction": 78,
+  "livestock_cents_lb+weight_class_unit+fraction": 70,
+  "livestock_cents_lb+weight_class_unit": 21
+ },
+ "prev_in_ref_band_value_changed": 2494,
+ "prev_in_ref_band_value_changed_by_fix": {
+  "two_prices": 922,
+  "other": 690,
+  "fraction": 450,
+  "livestock_cents_lb": 233,
+  "livestock_cents_lb+fraction": 97,
+  "range": 93,
+  "weight_class_unit": 8,
+  "weight_class_unit+fraction": 1
+ },
+ "prev_in_02_2_value_changed": 870,
+ "prev_in_02_2_value_changed_by_fix": {
+  "fraction": 303,
+  "two_prices": 231,
+  "weight_class_unit": 211,
+  "other": 122,
+  "livestock_cents_lb+fraction": 2,
+  "weight_class_unit+fraction": 1
+ }
+}

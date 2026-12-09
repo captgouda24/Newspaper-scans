@@ -283,7 +283,7 @@ def events(tmp):
 
 def run(tmp, env, reader, who, *args):
     out = open(tmp / "run.log", "w")
-    return out, subprocess.Popen([PY, str(ROOT / "scripts/lanes.py"), "--who", who, "--engine", "claude", "--cmd",
+    return out, subprocess.Popen([PY, str(ROOT / "scripts/lanes.py"), "--who", who, "--engine", "claude", "--reader", "lean", "--cmd",
                                   str(reader), *args], cwd=ROOT, env=env, stdout=out, stderr=subprocess.STDOUT,
                                  stdin=subprocess.DEVNULL)
 
