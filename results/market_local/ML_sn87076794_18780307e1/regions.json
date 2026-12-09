@@ -1,0 +1,149 @@
+{
+ "issue": "ML_sn87076794_18780307e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 14483,
+   "ocr_real_words": 0.837,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.822,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775149:1878030701:0407"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 10547,
+   "ocr_real_words": 0.867,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.851,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775149:1878030701:0408"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11667,
+   "ocr_real_words": 0.882,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.884,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775149:1878030701:0409"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7853,
+   "ocr_real_words": 0.841,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.825,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775149:1878030701:0410"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076794_18780307_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.029,
+    0.308,
+    0.138,
+    0.436
+   ],
+   "ocr_hint": "Long, Htiortand Weak Hlght Corrected by\nthe aid or rrencu 1 rial majm.\nOrrifa Hooat-I A. M. to 4 P. M.\n1 ataxia Ht, Tiaiat. a).\nWILLIAM Mm CliWrOED. M .\n1CLKUTI",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076794_18780307_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.497,
+    0.037,
+    0.609,
+    0.163
+   ],
+   "ocr_hint": "COMMERCIAL. TIFFIIN MARKETS.\nCOMMERCIAL. TIFFIIN MARKETS. CORRECTED WEEKLY BY BUSINESS MEN.\nGRAIN\nV, heat Old choice. -115\nNew \" 11S\nNo 2 -ltr.\n\" No 3 .\nNo grad",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076794_18780307_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.774,
+    0.765,
+    0.972,
+    0.879
+   ],
+   "ocr_hint": "COUNTRY PRODUCE WANTED, wtfi W.S2S\nshare of the public patronage la solicited. Call and examine oar atucft o good.\nHUDSON & GILLILAND\nF. K.SHAWHAN,",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn87076794_18780307_e1_s02",
+    "box": [
+     0.497,
+     0.188,
+     0.61,
+     0.325
+    ],
+    "ocr_hint": "LIVE STOCK MARKETS.\nNEW YORK, March 4, '78.\nBeevea The receipts to-day havo been\nhead, making 9,V)0 head for the week\nagdnst UW head for last week. The market\nv",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

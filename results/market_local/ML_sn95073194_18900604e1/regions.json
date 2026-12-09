@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn95073194_18900604e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 1829,
+   "ocr_real_words": 0.952,
+   "ocr_clean": 0.996,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.968,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539264:1890060401:0374"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6573,
+   "ocr_real_words": 0.936,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.95,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539264:1890060401:0375"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3265,
+   "ocr_real_words": 0.918,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.921,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539264:1890060401:0376"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5479,
+   "ocr_real_words": 0.818,
+   "ocr_clean": 0.945,
+   "ocr_digits": 0.061,
+   "ocr_q": 0.79,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539264:1890060401:0377"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn95073194_18900604_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.697,
+    0.745,
+    0.826,
+    0.875
+   ],
+   "ocr_hint": "TITE MARKETS.\n8I00X City LItk Stick. '\nHogs Eetimated recoipte. 3,600; official -res- I\nterday, 1.730. Maraet atoat st adv iih la t\nnight's close, the bul't sel",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn95073194_18900604_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.588,
+    0.445,
+    0.717,
+    0.588
+   ],
+   "ocr_hint": "COLUMBUS MARKETS.\nJ2\"OuriUotationsof themarketsareobtained\nTiie-slav afternoon, and are eorreet and relialde\nat the time.\nWheat S'\nNew corn J I\nOats\nH)e\nFlour -",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
