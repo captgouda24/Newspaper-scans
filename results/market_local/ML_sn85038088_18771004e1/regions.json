@@ -1,0 +1,118 @@
+{
+ "issue": "ML_sn85038088_18771004e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9482,
+   "ocr_real_words": 0.954,
+   "ocr_clean": 0.995,
+   "ocr_digits": 0.007,
+   "ocr_q": 0.969,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028897:1877100401:0271"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6296,
+   "ocr_real_words": 0.867,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.088,
+   "ocr_q": 0.862,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028897:1877100401:0272"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8596,
+   "ocr_real_words": 0.88,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.879,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028897:1877100401:0273"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 10514,
+   "ocr_real_words": 0.881,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.874,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028897:1877100401:0274"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038088_18771004_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.509,
+    0.837,
+    0.633,
+    0.971
+   ],
+   "ocr_hint": "CORRECTED BY A. P. ASHBROOK.\nNew Wheat bush\nClover 8bkd\nCor bush\nFlonr per barrel, (retail) New 8 00\nFlour, per barrel, (retail) old s 00\nOats f bush\nRtb bush :",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038088_18771004_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.293,
+    0.772,
+    0.418,
+    0.914
+   ],
+   "ocr_hint": "entine-Norman breed of cattle produce\nthe best milkers in the world. The cows\nof this breed, itjs claimed, give upon an\naverage twenty quarts a day some\nas much",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn85038088_18771004_e1_s04",
+    "box": [
+     0.497,
+     0.018,
+     0.706,
+     0.307
+    ],
+    "ocr_hint": "CINCINNATI Flour Patent, $7 50(88 50 : fancy.\n$65037 50; family, 16 20(36 35 -.spring, t 156 75;\nextra, o fvi ; superone, 4oU(g5; low eraaes.\n3 f 04. Kye Flour,",
+    "distant_cities": [
+     "cincinnati"
+    ]
+   }
+  ]
+ }
+}
