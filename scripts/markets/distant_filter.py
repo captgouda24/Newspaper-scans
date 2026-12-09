@@ -390,7 +390,14 @@ REGIONAL_LIST = ["st joseph", "south st joseph", "denver", "peoria", "indianapol
             "dayton", "lancaster", "albany", "rochester", "syracuse", "portland", "spokane", "salt lake", "galveston",
             "houston", "dallas", "atlanta", "savannah", "charleston", "norfolk", "wheeling", "lafayette", "bloomington"]
 # ... plus the market cities (tiers A and B of data/market_cities.csv) that are not on the wire list
-REGIONAL = sorted((set(REGIONAL_LIST) | _mpl().market_towns()) - TERMINAL)
+def _market_towns():
+    try:
+        return _mpl().market_towns()
+    except OSError:     # data/market_cities.csv not checked out (a sparse clone): the explicit list alone
+        return set()
+
+
+REGIONAL = sorted((set(REGIONAL_LIST) | _market_towns()) - TERMINAL)
 
 
 def regional_head(line):
