@@ -1,0 +1,109 @@
+{
+ "issue": "ML_sn88059319_18951105e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2546,
+   "ocr_real_words": 0.908,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.061,
+   "ocr_q": 0.896,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_frawley_ver01:data:sn88059319:0041566879A:1895110501:0080"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7239,
+   "ocr_real_words": 0.814,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.051,
+   "ocr_q": 0.795,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_frawley_ver01:data:sn88059319:0041566879A:1895110501:0081"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7026,
+   "ocr_real_words": 0.926,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.931,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_frawley_ver01:data:sn88059319:0041566879A:1895110501:0082"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 6811,
+   "ocr_real_words": 0.906,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.9,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_frawley_ver01:data:sn88059319:0041566879A:1895110501:0083"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88059319_18951105_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.576,
+    0.709,
+    0.72,
+    0.905
+   ],
+   "ocr_hint": "(Corrected each issue.)\nWheat\nBarley\nOats\nCoin\nTimothy Seed per bushel $1\nFlax seed T,\nClover par cwt\nLive Hot '..8.00\u00ae 3.10 Oliolco Creamery Butter 20\u00ae\nUusalte",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00491,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
