@@ -14,7 +14,8 @@ records your name on the dashboard); network to www.loc.gov, tile.loc.gov and hu
 running (Claude Code, Codex, Gemini) and whether the `claude` or `codex` command that scripts/lanes.py needs is
 installed and logged in (with one tiny live test call: a login that has expired is a blocker, with the command to
 sign in again); whether your plan's usage meter can be read here (if not, it says so and prints commands
-with an explicit budget: --no-meter --max-issues N / --hours H); whether this is OpenAI Codex Cloud (there it
+with an explicit budget: --no-meter --max-issues N / --hours H; Codex runs unmetered and needs neither: they stop when
+Codex's own usage limit is hit); whether this is OpenAI Codex Cloud (there it
 recommends feeder.py solo: nested `codex exec` readers can't run in a cloud task); the --who naming rules; and
 whether the queue lets your model work on market_local.
 
@@ -548,7 +549,12 @@ def check_who(q, a, engine, have_queue):
 
 def check_meter(q, a, engine):
     """Can the plan usage meter be read here? lanes.py and feeder.py stop at a usage percentage only if it can; without
-    it they refuse to run unless given an explicit budget (--no-meter with --max-issues N or --hours H)."""
+    it they refuse to run unless given an explicit budget (--no-meter with --max-issues N or --hours H). Codex is
+    unmetered by default (queue.CODEX_UNMETERED): nothing is read and nothing is warned about."""
+    if hasattr(q, "meter_off") and q.meter_off(engine):
+        METER.update(known=None, reason="")
+        ok("usage meter: " + q.CODEX_UNMETERED)
+        return
     cloud = q.codex_cloud()
     if engine == "codex" and not cloud and shutil.which("codex"):
         lim = q.meter_reading("codex")
@@ -602,13 +608,18 @@ def next_steps(q, a, engine):
     print("\nNEXT: start working (from this folder):")
     if q.codex_cloud():
         sw = who if q.model_in_who(who) else f"{name} (GPT-6.1 Terra, xhigh)"
-        print(f'  {cmd("markets/feeder.py", "solo", "--who", chr(34) + sw + chr(34), "--no-meter --max-issues 20")}')
+        print(f'  {cmd("markets/feeder.py", "solo", "--who", chr(34) + sw + chr(34)) + budget}')
         print("    Codex Cloud: you (the cloud agent) read each issue yourself, one at a time; follow what it prints "
               "(AGENTS.md, \"The loop\"). The --who must name the model that really reads: run the task on GPT-6.1 "
               "Terra at xhigh reasoning (or GPT-6.1 Sol at medium); the queue refuses other GPT models.")
-        print("    Budget: the usage meter can't be read in Codex Cloud, so ask the human for a number of issues "
-              "(--max-issues N) or a time (--hours H, keep it inside the task's time limit, e.g. --hours 1) and pass "
-              "it on the first call; later `solo --who ...` calls keep it. It prints FINISHED at the budget.")
+        if nm:
+            print("    Budget: the usage meter can't be read here, so ask the human for a number of issues "
+                  "(--max-issues N) or a time (--hours H, keep it inside the task's time limit, e.g. --hours 1) and "
+                  "pass it on the first call; later `solo --who ...` calls keep it. It prints FINISHED at the budget.")
+        else:
+            print("    Codex runs unmetered: no usage meter is read; stop when Codex says its usage limit is reached "
+                  "(then run the `feeder.py stop` below). If the human gave a budget, add --max-issues N or --hours H "
+                  "on the first call (keep it inside the task's time limit); it prints FINISHED there.")
         print(f'  Before the task ends: {cmd("markets/feeder.py", "stop", "--who", chr(34) + sw + chr(34))} (releases '
               "claimed issues you didn't read). Every finished issue is pushed to the queue at once; nothing in the "
               "repository needs committing. To continue, start a new task and run the same commands (it resumes).")

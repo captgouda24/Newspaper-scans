@@ -216,6 +216,45 @@ def probe(engine, exe, model=None, timeout=None, use_cache=True):
     return {"status": status, "detail": detail, "cached": False}
 
 
+# the reader CLI's own usage / rate limit (Codex: "You've hit your usage limit ..."): passing, never a login failure
+LIMIT_RE = re.compile(r"usage limit|rate.?limit(?:ed| reached| exceeded)|\b429\b|too many requests|quota exceeded|"
+                      r"insufficient_quota|hit your (?:usage )?limit", re.I)
+
+
+def log_limit_error(path, tail=16384):
+    """The usage/rate-limit message in a lane's log (its last `tail` bytes), else None: plain (non-JSON) lines (the
+    single-shot reader's own log lines quote the CLI's error), a `claude -p` result with is_error, or a `codex exec
+    --json` error / turn.failed event; never the transcript."""
+    try:
+        with open(path, "rb") as f:
+            f.seek(0, 2)
+            f.seek(max(0, f.tell() - tail))
+            text = f.read().decode("utf-8", "replace")
+    except OSError:
+        return None
+    for line in text.splitlines():
+        line = line.strip()
+        if not line:
+            continue
+        try:
+            e = json.loads(line)
+        except ValueError:
+            if LIMIT_RE.search(line):
+                return line[:300]
+            continue
+        if not isinstance(e, dict):
+            continue
+        t, msg = e.get("type"), None
+        if t == "result" and e.get("is_error"):
+            msg = e.get("result")
+        elif t in ("error", "turn.failed"):
+            err = e.get("error") if t == "turn.failed" else e.get("message") or e.get("error")
+            msg = err.get("message") if isinstance(err, dict) else err
+        if msg and LIMIT_RE.search(str(msg)):
+            return str(msg)[:300]
+    return None
+
+
 def log_auth_error(path, tail=16384):
     """The login-failure message in a lane's log (its last `tail` bytes), else None. Only the CLI's own error output
     counts: plain (non-JSON) lines, a `claude -p` result with is_error, a `codex exec --json` error or turn.failed

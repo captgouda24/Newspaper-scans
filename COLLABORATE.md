@@ -2,7 +2,7 @@
 
 > **Start here.** Clone the repository, then from its folder run `python3 scripts/doctor.py --who "Your Name"` (Windows: `py scripts\doctor.py --who "Your Name"`). Fix each `FAILED` line as it says and run it again until its last line is `READY`; it then prints the command to start with. The work right now is local market prices (`market_local`). **Best place to run it: a Claude Code cloud session** (see "Run it in a cloud session" below). Claude users: `python3 scripts/lanes.py --who "Your Name" --engine claude --auto --every-week --lanes 20` from a terminal (recommended: it reads with the project's central reader settings, Sonnet single-shot, and scales the lane count to use your whole week), or the feeder loop in "What the session does" below inside one Claude Code chat (that loop reads with the chat's own model, not the central Sonnet single-shot reader). Codex and Gemini users: follow `AGENTS.md`. Don't pick Dun or ads tasks unless the owner asks.
 
-**Start the run unless doctor prints `NOT READY`.** Warnings are not reasons to stop. Retry transient git/network errors yourself; don't stop to ask the owner. Automatic deletion of regenerable caches under `work/` is expected and allowed. Only blockers print `NOT READY`: Python older than 3.9, no git checkout or no fetch from GitHub, no write access to the queue branch, no `--who`, a model the queue refuses, or a reader CLI (`codex` / `claude`) whose login has expired (the doctor makes one tiny test call to check). Everything else is a `WARN` line and the doctor still prints `READY` with the command to start. That includes no usage meter (start with `--no-meter` and a budget), a busy queue branch ("rejected", "non-fast-forward", "remote contains newer commits"), low disk, a slow network and a missing optional tool. A push that loses a race to someone else's is contention: the scripts fetch, rebase and retry by themselves.
+**Start the run unless doctor prints `NOT READY`.** Warnings are not reasons to stop. Retry transient git/network errors yourself; don't stop to ask the owner. Automatic deletion of regenerable caches under `work/` is expected and allowed. Only blockers print `NOT READY`: Python older than 3.9, no git checkout or no fetch from GitHub, no write access to the queue branch, no `--who`, a model the queue refuses, or a reader CLI (`codex` / `claude`) whose login has expired (the doctor makes one tiny test call to check). Everything else is a `WARN` line and the doctor still prints `READY` with the command to start. That includes no usage meter (Claude/Gemini: start with `--no-meter` and a budget; Codex runs unmetered anyway), a busy queue branch ("rejected", "non-fast-forward", "remote contains newer commits"), low disk, a slow network and a missing optional tool. A push that loses a race to someone else's is contention: the scripts fetch, rebase and retry by themselves.
 
 **`LOGIN EXPIRED`** (from the doctor, `lanes.py` or a reader log): the `codex` or `claude` command's sign-in is dead ("Your access token could not be refreshed", "Please sign in again", "Invalid API key", "Please run /login"). Don't retry: every reader would fail the same way. The run has already stopped and released its claimed issues. Tell the human the one command to sign in again, Codex: `codex logout && codex login` (no browser on that computer: `codex logout && codex login --device-auth`); Claude: `claude /login` (no browser: `claude setup-token`). Then start again with the command the line prints.
 
@@ -26,8 +26,7 @@ laptops on the dashboard ran 40–130.
 > `python3 scripts/lanes.py --who "Your Name" --engine claude --auto --every-week --lanes 32` in the background, detached (setsid nohup),
 > and keep checking it every 20 minutes: report issues per hour, restart it if it stopped, and tell me if anything fails.
 
-Codex Cloud (chatgpt.com/codex) is different: lanes.py can't run there and the usage meter can't be read; follow
-AGENTS.md, "Codex Cloud".
+Codex Cloud (chatgpt.com/codex) is different: lanes.py can't run there; follow AGENTS.md, "Codex Cloud".
 
 32 lanes fit a cloud machine's 16 GB (each Claude reader uses about 200 MB); don't run other heavy jobs (bulk
 downloads) in the same session. Keep the chat open while it works; for overnight runs see "Keep it running while
@@ -89,15 +88,21 @@ start "lanes" /b py scripts\lanes.py --who "Your Name" --engine codex --auto --e
 python3 scripts/lanes.py --who "Your Name" --stop
 ```
 What it does, with nobody watching:
-- **Lane count, `--auto`:** starts at 40 lanes. Every 30 minutes it compares the weekly meter's burn rate with the pace that would reach 97% (`--week-stop-at`) exactly at the weekly reset (percent left / hours left), and moves the count towards it: at most x1.5 or x2/3 a step. It never goes above `--max-lanes` (default: what the computer's memory and cores allow, about 250 MB a lane: about 50 lanes on a 16 GB laptop, 120 on 32 GB, 250 on 64 GB) and starts no lane while memory is short. It raises the count only while the lanes are the limit; when the feed of ready issues is the limit, more lanes would only wait. On repeated errors it drops by a third.
-- **Limits:** a full 5-hour window (if your plan has one) pauses new lanes until it resets. At 97% of the week it lets running readers finish, releases unread issues and, with `--every-week`, sleeps until the weekly reset and starts again. Without `--every-week` it exits.
+- **Lane count, `--auto`:** starts at 40 lanes. With a meter (Claude, or Codex with `--meter`; Codex runs unmetered by default, see below), every 30 minutes it compares the weekly meter's burn rate with the pace that would reach 97% (`--week-stop-at`) exactly at the weekly reset (percent left / hours left), and moves the count towards it: at most x1.5 or x2/3 a step. It never goes above `--max-lanes` (default: what the computer's memory and cores allow, about 250 MB a lane: about 50 lanes on a 16 GB laptop, 120 on 32 GB, 250 on 64 GB) and starts no lane while memory is short. It raises the count only while the lanes are the limit; when the feed of ready issues is the limit, more lanes would only wait. On repeated errors it drops by a third.
+- **Limits (metered runs):** a full 5-hour window (if your plan has one) pauses new lanes until it resets. At 97% of the week it lets running readers finish, releases unread issues and, with `--every-week`, sleeps until the weekly reset and starts again. Without `--every-week` it exits.
 - **No exits on a hiccup:** if no work is open, it looks again every 30 minutes. If the feeder crashes, it restarts it (up to 5 times an hour).
 - **Feed:** issues already prepared in bulk (`market_local/bulk_regions` on Hugging Face, made on the project's machines) are claimed first and need no Library of Congress lookup. Only their zooms touch loc.gov, within its published image-service limit, so one computer feeds about 30-60 issues to read a minute. Issues not prepared yet need one lookup each at 15 a minute, which feeds about 9 to read a minute (about 40 Codex lanes busy).
 - **Measured on one Codex account (2026-12-07/08):** 25 lanes read up to 360 issues an hour, using 2.5-3 points of that plan's weekly meter an hour (about 0.008 points an issue). That plan's week is about 12,000 read issues, used up in about 35 hours at that pace. A plan k times larger needs about 1.25 x k issues read a minute, all week. Issues not prepared yet cover up to about 7x; beyond that the week is used up only while prepared issues last. The log says when the feed, not the lane count, is the limit (`work/lanes/<date>.log`, lines starting `--auto:`).
 
-**No meter, no blind run.** lanes.py stops at the limits above only when it can read the plan meter. If the meter
-stays unreadable for 30 minutes, it stops instead of running without a limit. Where the meter can't be read (the
-doctor says so), give the budget yourself: `--no-meter --max-issues N`, `--no-meter --hours H` or `--no-meter
+**Codex runs unmetered** (since 2026-12-09; the Codex meter kept stopping runs falsely): no meter is read, no
+`--week-stop-at` or percentage stop applies, and `--auto` keeps its lane count (it drops only on errors). When Codex's
+own usage limit is hit, the readers release their issue and lanes.py pauses new lanes (15, 30, then 60 minutes) and
+tries again. `--max-issues N`, `--hours H` and `--until` still cap the run. `--meter` (or `QUEUE_CODEX_METER=1`)
+turns the metered behaviour back on.
+
+**No meter, no blind run (Claude, or Codex with `--meter`).** lanes.py stops at the limits above only when it can
+read the plan meter. If the meter stays unreadable for 30 minutes, it stops instead of running without a limit. Where
+the meter can't be read (the doctor says so), give the budget yourself: `--no-meter --max-issues N`, `--no-meter --hours H` or `--no-meter
 --until 07:30`. `--max-issues` and `--hours` also cap a metered run.
 
 Check it with `tail work/lanes/$(date +%F).log` (Windows: open the newest file in `work\lanes\`). Send the owner the `--auto:` lines if the weekly meter is far from 97% near the reset.

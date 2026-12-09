@@ -412,8 +412,10 @@ def _solo_cycle(sb, c, e, who, url, read_id, empty_id, win=None):
     (wd0 / "zooms.json").write_text(json.dumps([{"path": str(img), "page_seq": 2, "page_id": read_id.split("_")[1] + "_"
                                                  + read_id.split("_")[2][:8] + "_e1_s02", "box": [0.08, 0.48, 0.32, 0.72],
                                                  "kind": "zoom"}]))
-    # no usage meter in the sandbox (QUEUE_NO_LIMITS, no Codex session log): without a budget solo refuses (exit 8)
-    r = py(c, e, "scripts/markets/feeder.py", "solo", "--who", who, "--max-seconds", "120", win=win)
+    # no usage meter in the sandbox (QUEUE_NO_LIMITS, no Codex session log): with the meter on (Codex: opt-in,
+    # QUEUE_CODEX_METER=1; Codex runs unmetered by default) and without a budget, solo refuses (exit 8)
+    r = py(c, dict(e, QUEUE_CODEX_METER="1"), "scripts/markets/feeder.py", "solo", "--who", who, "--max-seconds", "120",
+           win=win)
     expect(r.returncode == 8 and "METER UNAVAILABLE" in r.stdout and "--no-meter" in r.stdout,
            "solo ran without a meter or a budget", r)
     r = py(c, e, "scripts/markets/feeder.py", "solo", "--who", who, "--max-seconds", "120", "--no-meter",

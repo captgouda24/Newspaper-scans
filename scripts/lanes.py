@@ -7,13 +7,16 @@ each reading issue after issue, fed by one feeder. Works with Claude Code or Cod
 (`py` instead of `python3` on Windows.) It can run detached (`nohup ... &`, `setsid`, `start /b`): it never reads the
 terminal, ignores hang-ups, and logs to work/lanes/.
 
-Usage caps: every 5 minutes it reads the plan meters (one tiny probe; Codex: its session log). When the 5-hour
-window reaches --stop-at percent (default 95) it starts no more lanes, lets running readers finish their issue,
-releases unread issues, sleeps until the window resets and goes on. When the weekly meter reaches --week-stop-at
-(default 97) it does the same and exits for good. --until stops at a local time.
-No meter, no blind run: if the plan meter stays unreadable for LANES_METER_GRACE seconds (default 30 min; Codex's
-meter appears once its first readers have answered), lanes.py drains and stops, unless it was started with
---no-meter and an explicit budget (--max-issues N, --hours H or --until HH:MM), at which it stops by itself.
+Codex runs unmetered (since 2026-12-09; the Codex meter kept stopping runs falsely): no meter is read and nothing
+stops at a usage percentage; when Codex's own usage limit is hit, the readers release their issue and lanes.py pauses
+new lanes (15, 30, then 60 min) and tries again. --meter (or QUEUE_CODEX_METER=1) restores the metered behaviour below.
+Usage caps (Claude, or Codex with --meter): every 5 minutes it reads the plan meters (one tiny probe; Codex: its
+session log). When the 5-hour window reaches --stop-at percent (default 95) it starts no more lanes, lets running
+readers finish their issue, releases unread issues, sleeps until the window resets and goes on. When the weekly meter
+reaches --week-stop-at (default 97) it does the same and exits for good. --until stops at a local time.
+No meter, no blind run (metered runs only): if the plan meter stays unreadable for LANES_METER_GRACE seconds (default
+30 min), lanes.py drains and stops, unless it was started with --no-meter and an explicit budget (--max-issues N,
+--hours H or --until HH:MM), at which it stops by itself.
 --max-issues / --hours also work as caps on a metered run. --keep-cache: never delete cached page images, OCR or
 lane logs under work/ (scripts/disk_guard.py; only such regenerable caches are ever deleted).
 
@@ -591,10 +594,18 @@ def main():
     ap.add_argument("--no-meter", action="store_true", help="run although the plan usage meter can't be read; needs "
                     "a budget: --max-issues N, --hours H or --until HH:MM (without it, a run whose meter stays "
                     "unreadable for 30 min stops)")
+    ap.add_argument("--meter", action="store_true", help="Codex: read the Codex plan meter and stop at "
+                    "--week-stop-at as before (same as QUEUE_CODEX_METER=1). Default for Codex: unmetered, it runs "
+                    "until Codex's own usage limit, then waits and retries")
     ap.add_argument("--keep-cache", action="store_true", help="never delete cached page images, OCR or lane logs "
                     "under work/ (same as MARKET_KEEP_CACHE=1); the disk then fills, so watch its free space")
     a = ap.parse_args()
-    if a.no_meter and a.max_issues is None and a.hours is None and not a.until and not a.stop:
+    if a.meter:
+        os.environ["QUEUE_CODEX_METER"] = "1"           # inherited by the feeder and the readers
+    # Codex is unmetered by default (queue.CODEX_UNMETERED): no meter reads, no percentage stops, no budget needed
+    a._metered = not (a.engine == "codex" and (os.environ.get("QUEUE_CODEX_METER") or "").strip().lower()
+                      not in ("1", "true", "yes", "on"))
+    if a.no_meter and a._metered and a.max_issues is None and a.hours is None and not a.until and not a.stop:
         ap.error("--no-meter needs a budget: --max-issues N, --hours H or --until HH:MM (it stops there by itself)")
     for k in ("max_issues", "hours"):
         if getattr(a, k) is not None and getattr(a, k) <= 0:
@@ -792,13 +803,20 @@ def main():
                                                   f"{a.hours:g} h" if a.hours is not None else "",
                                                   f"until {stop:%H:%M}" if stop else "") if x) if
            (a.max_issues is not None or a.hours is not None) else ""))
-    if a.no_meter:
+    if not a._metered:
+        log("Codex runs unmetered: no usage meter is read and nothing stops at a usage percentage (or "
+            "--week-stop-at); when Codex's own usage limit is hit, readers release their issue and lanes.py pauses "
+            "new lanes and retries. --max-issues / --hours / --until still cap the run. --meter (or "
+            "QUEUE_CODEX_METER=1) turns the old meter back on.")
+    elif a.no_meter:
         log("--no-meter: running without requiring a plan usage meter; it stops at the budget above. Readings are "
             "still honoured if the meter becomes readable. Watch your plan's usage page yourself.")
     if disk_guard_keep():
         log(disk_guard_warning())
     meter_lost = None     # since when the meter has been unreadable
     quick = []            # times of lanes that exited within 90 s
+    quick_logs = []       # (time, log path) of those lanes: an unmetered run looks in them for a usage-limit error
+    limit_pauses = 0      # unmetered: usage-limit pauses in a row (each waits longer, up to an hour)
     pause_until = 0.0
     last_meter = 0.0
     while True:
@@ -827,9 +845,11 @@ def main():
             log(f"{why}: done")
             break
         if time.time() - last_meter >= METER_EVERY or (quick and len(quick) >= max(5, au["cap"] // 4)):
-            lim = read_meters(a.engine, q)
+            lim = read_meters(a.engine, q) if a._metered else {}
             last_meter = time.time()
-            if meter_known(lim):
+            if not a._metered:
+                pass              # Codex unmetered: no reading, so no grace stop and no percentage stop
+            elif meter_known(lim):
                 if meter_lost is not None:
                     log(f"plan meter readable again ({meter_note(lim)})")
                 meter_lost = None
@@ -879,7 +899,21 @@ def main():
             if quick and len(quick) >= max(5, au["cap"] // 4):
                 quick = []        # acted on here; fewer quick exits than that are kept (they age out after 5 min)
                 five = (lim or {}).get("five_hour") or {}
-                if five.get("used_pct") is not None and five["used_pct"] >= 98 and five.get("resets_at"):
+                limit_msg = None
+                if not a._metered:
+                    limit_msg = next((m for m in (reader_auth.log_limit_error(lp) for _, lp in reversed(quick_logs))
+                                      if m), None)
+                    quick_logs = []
+                if limit_msg:
+                    # Codex's own usage limit: the readers released their issues (nothing failed); wait and retry,
+                    # longer each time it is still hit (15, 30, 60 min), and keep the lane count
+                    wait = min(3600, 900 * 2 ** limit_pauses)
+                    limit_pauses += 1
+                    pause_until = time.time() + wait
+                    log(f"CODEX USAGE LIMIT reached ({limit_msg[:200]}): the readers released their issues; no new "
+                        f"lanes until {dt.datetime.fromtimestamp(pause_until):%H:%M}, then lanes.py tries again "
+                        "(Ctrl-C or --stop to end the run)")
+                elif five.get("used_pct") is not None and five["used_pct"] >= 98 and five.get("resets_at"):
                     # the plan's short (5-hour) window is full: lanes fail at once until it resets; wait for that
                     try:
                         pause_until = max(time.time() + 120, dt.datetime.fromisoformat(five["resets_at"]).timestamp() + 60)
@@ -896,7 +930,11 @@ def main():
                         au.update(cap=max(a.min_lanes, int(au["cap"] * 0.7)), changed=time.time(), peak=0)
                         set_width()
                         log(f"--auto: {au['cap']} lanes after errors")
-            if a.auto and time.time() - au["changed"] >= AUTO_EVERY:
+            if a.auto and not a._metered and time.time() - au["changed"] >= AUTO_EVERY:
+                log(f"--auto: Codex unmetered: {au['cap']} lanes kept (up to {au['peak']} ran); the count changes "
+                    "only on errors")
+                au.update(changed=time.time(), peak=0)
+            elif a.auto and time.time() - au["changed"] >= AUTO_EVERY:
                 want, got = week_pace(au["hist"], a.week_stop_at)
                 busy = au["peak"] >= 0.8 * au["cap"]
                 new = auto_lanes(au["cap"], want, got, busy, a.min_lanes, hi)
@@ -948,7 +986,12 @@ def main():
                 del lanes[lane]
                 if took < 90:
                     quick.append(time.time())
+                    if getattr(p, "log_path", None):
+                        quick_logs.append((time.time(), p.log_path))
+                else:
+                    limit_pauses = 0      # a lane worked normally: the usage limit (if any) has passed
         quick = [t for t in quick if time.time() - t < 300]
+        quick_logs = [x for x in quick_logs if time.time() - x[0] < 300]
         if time.time() >= pause_until and not st.get("done") and not st.get("stopping"):
             # start only as many lanes as the feed keeps busy: a lane with nothing to read stops (WAIT) instead of
             # polling, and every poll re-sends the lane's whole context. Lanes alive but not holding an issue
