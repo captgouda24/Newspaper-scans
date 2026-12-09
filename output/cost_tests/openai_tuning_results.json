@@ -125,6 +125,26 @@
       "output_tokens": 4562,
       "reasoning_output_tokens": 1548
     },
+    "gpt-6.2-astra_low_single_r1": {
+      "issues": 3,
+      "matched": 94,
+      "target": 96,
+      "seconds": 77.64917265400072,
+      "input_tokens": 59275,
+      "cached_input_tokens": 41856,
+      "output_tokens": 3133,
+      "reasoning_output_tokens": 77
+    },
+    "gpt-6.2-sol_high_single_r1": {
+      "issues": 3,
+      "matched": 93,
+      "target": 96,
+      "seconds": 181.46776608300001,
+      "input_tokens": 57453,
+      "cached_input_tokens": 0,
+      "output_tokens": 8506,
+      "reasoning_output_tokens": 5496
+    },
     "gpt-6.2-sol_low_single_r1": {
       "issues": 3,
       "matched": 92,
@@ -144,6 +164,270 @@
       "cached_input_tokens": 0,
       "output_tokens": 4987,
       "reasoning_output_tokens": 1890
+    },
+    "gpt-6.2-sol_xhigh_single_r1": {
+      "issues": 3,
+      "matched": 93,
+      "target": 96,
+      "seconds": 258.82252547100006,
+      "input_tokens": 57449,
+      "cached_input_tokens": 8576,
+      "output_tokens": 12299,
+      "reasoning_output_tokens": 9208
+    }
+  },
+  "claude": {
+    "Sonnet single, no local call, run 1": {
+      "api_cost_per_issue": 0.026011846153846156,
+      "lumber_out": {
+        "full": {
+          "target": 225,
+          "matched": 185,
+          "exact": 142,
+          "label_split": 43,
+          "differ": 5,
+          "missed": 35,
+          "extra": 0,
+          "nonlocal_rows": 235,
+          "out_of_scope_rows": 0,
+          "reader_flag_distant_rows": 0,
+          "map_rescue": 0,
+          "invalid_files": 1
+        },
+        "screen": {
+          "target": 96,
+          "matched": 93,
+          "exact": 63,
+          "label_split": 30,
+          "differ": 3,
+          "missed": 0,
+          "extra": 0,
+          "nonlocal_rows": 76,
+          "out_of_scope_rows": 0,
+          "reader_flag_distant_rows": 0,
+          "map_rescue": 0,
+          "invalid_files": 0
+        }
+      },
+      "lumber_in": {
+        "full": {
+          "target": 247,
+          "matched": 185,
+          "exact": 142,
+          "label_split": 43,
+          "differ": 5,
+          "missed": 57,
+          "extra": 0,
+          "nonlocal_rows": 235,
+          "out_of_scope_rows": 0,
+          "reader_flag_distant_rows": 0,
+          "map_rescue": 0,
+          "invalid_files": 1
+        },
+        "screen": {
+          "target": 96,
+          "matched": 93,
+          "exact": 63,
+          "label_split": 30,
+          "differ": 3,
+          "missed": 0,
+          "extra": 0,
+          "nonlocal_rows": 76,
+          "out_of_scope_rows": 0,
+          "reader_flag_distant_rows": 0,
+          "map_rescue": 0,
+          "invalid_files": 0
+        }
+      }
+    },
+    "Sonnet single, no local call, run 2": {
+      "api_cost_per_issue": 0.019293476923076924,
+      "lumber_out": {
+        "full": {
+          "target": 225,
+          "matched": 215,
+          "exact": 169,
+          "label_split": 46,
+          "differ": 4,
+          "missed": 6,
+          "extra": 1,
+          "nonlocal_rows": 219,
+          "out_of_scope_rows": 22,
+          "reader_flag_distant_rows": 0,
+          "map_rescue": 0,
+          "invalid_files": 0
+        },
+        "screen": {
+          "target": 96,
+          "matched": 93,
+          "exact": 70,
+          "label_split": 23,
+          "differ": 3,
+          "missed": 0,
+          "extra": 0,
+          "nonlocal_rows": 76,
+          "out_of_scope_rows": 0,
+          "reader_flag_distant_rows": 0,
+          "map_rescue": 0,
+          "invalid_files": 0
+        }
+      },
+      "lumber_in": {
+        "full": {
+          "target": 247,
+          "matched": 237,
+          "exact": 170,
+          "label_split": 67,
+          "differ": 4,
+          "missed": 6,
+          "extra": 1,
+          "nonlocal_rows": 219,
+          "out_of_scope_rows": 0,
+          "reader_flag_distant_rows": 0,
+          "map_rescue": 0,
+          "invalid_files": 0
+        },
+        "screen": {
+          "target": 96,
+          "matched": 93,
+          "exact": 70,
+          "label_split": 23,
+          "differ": 3,
+          "missed": 0,
+          "extra": 0,
+          "nonlocal_rows": 76,
+          "out_of_scope_rows": 0,
+          "reader_flag_distant_rows": 0,
+          "map_rescue": 0,
+          "invalid_files": 0
+        }
+      }
+    },
+    "Sonnet single, no local call, run 3": {
+      "api_cost_per_issue": 0.016206915384615387,
+      "lumber_out": {
+        "full": {
+          "target": 225,
+          "matched": 195,
+          "exact": 187,
+          "label_split": 8,
+          "differ": 5,
+          "missed": 25,
+          "extra": 1,
+          "nonlocal_rows": 238,
+          "out_of_scope_rows": 22,
+          "reader_flag_distant_rows": 0,
+          "map_rescue": 0,
+          "invalid_files": 0
+        },
+        "screen": {
+          "target": 96,
+          "matched": 93,
+          "exact": 88,
+          "label_split": 5,
+          "differ": 3,
+          "missed": 0,
+          "extra": 0,
+          "nonlocal_rows": 76,
+          "out_of_scope_rows": 0,
+          "reader_flag_distant_rows": 0,
+          "map_rescue": 0,
+          "invalid_files": 0
+        }
+      },
+      "lumber_in": {
+        "full": {
+          "target": 247,
+          "matched": 216,
+          "exact": 188,
+          "label_split": 28,
+          "differ": 5,
+          "missed": 26,
+          "extra": 2,
+          "nonlocal_rows": 238,
+          "out_of_scope_rows": 0,
+          "reader_flag_distant_rows": 0,
+          "map_rescue": 0,
+          "invalid_files": 0
+        },
+        "screen": {
+          "target": 96,
+          "matched": 93,
+          "exact": 88,
+          "label_split": 5,
+          "differ": 3,
+          "missed": 0,
+          "extra": 0,
+          "nonlocal_rows": 76,
+          "out_of_scope_rows": 0,
+          "reader_flag_distant_rows": 0,
+          "map_rescue": 0,
+          "invalid_files": 0
+        }
+      }
+    },
+    "Opus lean (re-run)": {
+      "api_cost_per_issue": 0.08075549230769231,
+      "lumber_out": {
+        "full": {
+          "target": 225,
+          "matched": 218,
+          "exact": 211,
+          "label_split": 7,
+          "differ": 7,
+          "missed": 0,
+          "extra": 0,
+          "nonlocal_rows": 0,
+          "out_of_scope_rows": 0,
+          "reader_flag_distant_rows": 0,
+          "map_rescue": 0,
+          "invalid_files": 0
+        },
+        "screen": {
+          "target": 96,
+          "matched": 93,
+          "exact": 91,
+          "label_split": 2,
+          "differ": 3,
+          "missed": 0,
+          "extra": 0,
+          "nonlocal_rows": 0,
+          "out_of_scope_rows": 0,
+          "reader_flag_distant_rows": 0,
+          "map_rescue": 0,
+          "invalid_files": 0
+        }
+      },
+      "lumber_in": {
+        "full": {
+          "target": 247,
+          "matched": 218,
+          "exact": 211,
+          "label_split": 7,
+          "differ": 7,
+          "missed": 22,
+          "extra": 0,
+          "nonlocal_rows": 0,
+          "out_of_scope_rows": 0,
+          "reader_flag_distant_rows": 0,
+          "map_rescue": 0,
+          "invalid_files": 0
+        },
+        "screen": {
+          "target": 96,
+          "matched": 93,
+          "exact": 91,
+          "label_split": 2,
+          "differ": 3,
+          "missed": 0,
+          "extra": 0,
+          "nonlocal_rows": 0,
+          "out_of_scope_rows": 0,
+          "reader_flag_distant_rows": 0,
+          "map_rescue": 0,
+          "invalid_files": 0
+        }
+      }
     }
   },
   "completeness": []

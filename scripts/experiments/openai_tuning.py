@@ -47,6 +47,31 @@ def metrics(items):
                     "input_tokens", "cached_input_tokens", "output_tokens", "reasoning_output_tokens")})
 
 
+def claude_baselines():
+    target = bench.targets()
+    side = json.loads(bench.OUT.with_name("no_local_call_results.json").read_text())["arms"]
+    rerun = json.loads(bench.OUT.with_name("adjudication_rerun.json").read_text())
+    data = [(name, v["texts"], v["cost_per_issue"], v["lumber_out"]["per_issue"])
+            for name, v in side.items() if name.startswith("Sonnet single, no local call")]
+    name = "Opus lean (re-run)"
+    data.append((name, {tid: r["text"] for tid, r in rerun["lean:opus"].items()},
+                 side[name]["cost_per_issue"], side[name]["lumber_out"]["per_issue"]))
+    totals = {}
+    for name, texts, cost, reference_scores in data:
+        groups = {}
+        for scope, lumber in (("lumber_out", False), ("lumber_in", True)):
+            per = {}
+            for tid, text in texts.items():
+                invalid = reference_scores[tid].get("invalid", False)
+                reps = [] if invalid else bench.nc.reports_of(text, tid) or []
+                s = bench.align([w for w in target[tid] if lumber or w["rep"] != "lumber"],
+                                bench.nc.reader_rows(reps, tid, lumber))
+                per[tid] = {**s, "invalid": invalid}
+            groups[scope] = dict(full=bench.nc.tot(per), screen=bench.nc.tot({k: per[k] for k in bench.SCREEN}))
+        totals[name] = dict(api_cost_per_issue=cost, **groups)
+    return totals
+
+
 def completeness(arm, budget):
     model, effort, structure = arm
     original = bench.RUNS / ("_".join(arm) + "_r1")
@@ -84,7 +109,7 @@ def main():
         completeness(a.completeness, a.budget)
     snapshot = json.loads(bench.OUT.read_text())
     feats = {tid: features(tid) for tid in bench.nc.IDS}
-    out = dict(threshold=a.threshold, features=feats, effort=[], tokens={})
+    out = dict(threshold=a.threshold, features=feats, effort=[], tokens={}, claude=claude_baselines())
     full = {}
     for name, per in snapshot.get("per_issue", {}).items():
         out["tokens"][name] = metrics(list(per.values()))

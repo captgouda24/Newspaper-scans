@@ -129,6 +129,92 @@
       "matched_rows_per_week": null,
       "seconds_per_issue": 35.02315979866663
     },
+    "gpt-6.2-astra_low_single_r1": {
+      "issues": 3,
+      "totals": {
+        "lumber_out": {
+          "target": 96,
+          "matched": 94,
+          "exact": 0,
+          "label_split": 0,
+          "differ": 2,
+          "missed": 0,
+          "extra": 0,
+          "nonlocal_rows": 76,
+          "out_of_scope_rows": 0,
+          "reader_flag_distant_rows": 0,
+          "map_rescue": 0,
+          "invalid_files": 0,
+          "input_gap_misses": 0,
+          "doubtful_filled": 0
+        },
+        "lumber_in": {
+          "target": 96,
+          "matched": 94,
+          "exact": 0,
+          "label_split": 0,
+          "differ": 2,
+          "missed": 0,
+          "extra": 0,
+          "nonlocal_rows": 76,
+          "out_of_scope_rows": 0,
+          "reader_flag_distant_rows": 0,
+          "map_rescue": 0,
+          "invalid_files": 0,
+          "input_gap_misses": 0,
+          "doubtful_filled": 0
+        }
+      },
+      "weekly_points": 0.0,
+      "weekly_pct_per_issue": null,
+      "issues_per_week": null,
+      "accuracy_weighted_issues_per_week": null,
+      "matched_rows_per_week": null,
+      "seconds_per_issue": 25.883057551333575
+    },
+    "gpt-6.2-sol_high_single_r1": {
+      "issues": 3,
+      "totals": {
+        "lumber_out": {
+          "target": 96,
+          "matched": 93,
+          "exact": 0,
+          "label_split": 0,
+          "differ": 2,
+          "missed": 1,
+          "extra": 0,
+          "nonlocal_rows": 76,
+          "out_of_scope_rows": 0,
+          "reader_flag_distant_rows": 0,
+          "map_rescue": 0,
+          "invalid_files": 0,
+          "input_gap_misses": 0,
+          "doubtful_filled": 1
+        },
+        "lumber_in": {
+          "target": 96,
+          "matched": 93,
+          "exact": 0,
+          "label_split": 0,
+          "differ": 2,
+          "missed": 1,
+          "extra": 0,
+          "nonlocal_rows": 76,
+          "out_of_scope_rows": 0,
+          "reader_flag_distant_rows": 0,
+          "map_rescue": 0,
+          "invalid_files": 0,
+          "input_gap_misses": 0,
+          "doubtful_filled": 1
+        }
+      },
+      "weekly_points": 0.0,
+      "weekly_pct_per_issue": null,
+      "issues_per_week": null,
+      "accuracy_weighted_issues_per_week": null,
+      "matched_rows_per_week": null,
+      "seconds_per_issue": 60.489255361000005
+    },
     "gpt-6.2-sol_low_single_r1": {
       "issues": 3,
       "totals": {
@@ -214,6 +300,49 @@
       "accuracy_weighted_issues_per_week": null,
       "matched_rows_per_week": null,
       "seconds_per_issue": 37.82941941333335
+    },
+    "gpt-6.2-sol_xhigh_single_r1": {
+      "issues": 3,
+      "totals": {
+        "lumber_out": {
+          "target": 96,
+          "matched": 93,
+          "exact": 0,
+          "label_split": 0,
+          "differ": 2,
+          "missed": 1,
+          "extra": 0,
+          "nonlocal_rows": 76,
+          "out_of_scope_rows": 0,
+          "reader_flag_distant_rows": 0,
+          "map_rescue": 0,
+          "invalid_files": 0,
+          "input_gap_misses": 0,
+          "doubtful_filled": 1
+        },
+        "lumber_in": {
+          "target": 96,
+          "matched": 93,
+          "exact": 0,
+          "label_split": 0,
+          "differ": 2,
+          "missed": 1,
+          "extra": 0,
+          "nonlocal_rows": 76,
+          "out_of_scope_rows": 0,
+          "reader_flag_distant_rows": 0,
+          "map_rescue": 0,
+          "invalid_files": 0,
+          "input_gap_misses": 0,
+          "doubtful_filled": 1
+        }
+      },
+      "weekly_points": 0.0,
+      "weekly_pct_per_issue": null,
+      "issues_per_week": null,
+      "accuracy_weighted_issues_per_week": null,
+      "matched_rows_per_week": null,
+      "seconds_per_issue": 86.27417515700002
     }
   },
   "per_issue": {
@@ -3076,6 +3205,738 @@
         }
       }
     },
+    "gpt-6.2-astra_low_single_r1": {
+      "ML_sn82015486_18700113e1": {
+        "id": "ML_sn82015486_18700113e1",
+        "model": "gpt-6.2-astra",
+        "effort": "low",
+        "structure": "single",
+        "rep": 1,
+        "attempts": [
+          {
+            "session_id": "01a25855-8978-7ed1-9d64-05fa0fbb3621",
+            "tokens": {
+              "input_tokens": 17977,
+              "cached_input_tokens": 13952,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 1007,
+              "reasoning_output_tokens": 0,
+              "total_tokens": 18984
+            },
+            "returncode": 0,
+            "before": {
+              "at": "2026-12-09T01:05:30.433715+00:00",
+              "source": "codex",
+              "tokens_total": 26676,
+              "seven_day": {
+                "used_pct": 52.0,
+                "resets_at": "2026-12-14T02:01:41+00:00"
+              }
+            },
+            "after": {
+              "at": "2026-12-09T01:05:54.941099+00:00",
+              "source": "codex",
+              "tokens_total": 18984,
+              "seven_day": {
+                "used_pct": 52.0,
+                "resets_at": "2026-12-14T02:01:41+00:00"
+              }
+            },
+            "seconds": 24.515765365000334,
+            "command": [
+              "codex",
+              "-a",
+              "never",
+              "exec",
+              "-m",
+              "gpt-6.2-astra",
+              "-c",
+              "model_reasoning_effort=\"low\"",
+              "--skip-git-repo-check",
+              "--json",
+              "--sandbox",
+              "read-only",
+              "--output-last-message",
+              "/workspace/openai-reader-test/work/cost_tests/openai/gpt-6.2-astra_low_single_r1/ML_sn82015486_18700113e1/reply-1.txt",
+              "-i",
+              "/workspace/openai-reader-test/work/model_tests/market_local/combined_prod/ML_sn82015486_18700113e1/pages/sn82015486_18700113_e1_s03/zoom1.jpg",
+              "--",
+              "-"
+            ]
+          }
+        ],
+        "errors": [],
+        "invalid": false,
+        "done": true,
+        "meter_batch": "1796778330423534725",
+        "scores": {
+          "lumber_out": {
+            "target": 40,
+            "matched": 40,
+            "differ": 0,
+            "missed": 0,
+            "extra": 0,
+            "differ_rows": [],
+            "missed_rows": [],
+            "extra_rows": [],
+            "nonlocal_rows": 20,
+            "doubtful_filled": 0,
+            "input_gap_misses": 0
+          },
+          "lumber_in": {
+            "target": 40,
+            "matched": 40,
+            "differ": 0,
+            "missed": 0,
+            "extra": 0,
+            "differ_rows": [],
+            "missed_rows": [],
+            "extra_rows": [],
+            "nonlocal_rows": 20,
+            "doubtful_filled": 0,
+            "input_gap_misses": 0
+          }
+        }
+      },
+      "ML_sn83035174_18700413e1": {
+        "id": "ML_sn83035174_18700413e1",
+        "model": "gpt-6.2-astra",
+        "effort": "low",
+        "structure": "single",
+        "rep": 1,
+        "attempts": [
+          {
+            "session_id": "01a25855-897f-7611-bd7e-9dae1aa8f97c",
+            "tokens": {
+              "input_tokens": 21305,
+              "cached_input_tokens": 13952,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 1443,
+              "reasoning_output_tokens": 0,
+              "total_tokens": 22748
+            },
+            "returncode": 0,
+            "before": {
+              "at": "2026-12-09T01:05:30.431402+00:00",
+              "source": "codex",
+              "tokens_total": 26676,
+              "seven_day": {
+                "used_pct": 52.0,
+                "resets_at": "2026-12-14T02:01:41+00:00"
+              }
+            },
+            "after": {
+              "at": "2026-12-09T01:06:05.931040+00:00",
+              "source": "codex",
+              "tokens_total": 22748,
+              "seven_day": {
+                "used_pct": 52.0,
+                "resets_at": "2026-12-14T02:01:41+00:00"
+              }
+            },
+            "seconds": 35.50530795900022,
+            "command": [
+              "codex",
+              "-a",
+              "never",
+              "exec",
+              "-m",
+              "gpt-6.2-astra",
+              "-c",
+              "model_reasoning_effort=\"low\"",
+              "--skip-git-repo-check",
+              "--json",
+              "--sandbox",
+              "read-only",
+              "--output-last-message",
+              "/workspace/openai-reader-test/work/cost_tests/openai/gpt-6.2-astra_low_single_r1/ML_sn83035174_18700413e1/reply-1.txt",
+              "-i",
+              "/workspace/openai-reader-test/work/model_tests/market_local/combined_prod/ML_sn83035174_18700413e1/pages/sn83035174_18700413_e1_s01/zoom1.jpg",
+              "-i",
+              "/workspace/openai-reader-test/work/model_tests/market_local/combined_prod/ML_sn83035174_18700413e1/pages/sn83035174_18700413_e1_s03/zoom1.jpg",
+              "-i",
+              "/workspace/openai-reader-test/work/model_tests/market_local/combined_prod/ML_sn83035174_18700413e1/pages/sn83035174_18700413_e1_s03/zoom2.jpg",
+              "--",
+              "-"
+            ]
+          }
+        ],
+        "errors": [],
+        "invalid": false,
+        "done": true,
+        "meter_batch": "1796778330423534725",
+        "scores": {
+          "lumber_out": {
+            "target": 26,
+            "matched": 25,
+            "differ": 1,
+            "missed": 0,
+            "extra": 0,
+            "differ_rows": [
+              {
+                "reference": {
+                  "key": "oats|",
+                  "val": "48",
+                  "raw": "48",
+                  "rep": 0
+                },
+                "reader": {
+                  "key": "oats|",
+                  "val": "43",
+                  "bucket": "local",
+                  "place": "Ashland, O.",
+                  "flag": "L",
+                  "raw": "43",
+                  "label": "Oats (℔ bushel)",
+                  "page": 3
+                }
+              }
+            ],
+            "missed_rows": [],
+            "extra_rows": [],
+            "nonlocal_rows": 56,
+            "doubtful_filled": 0,
+            "input_gap_misses": 0
+          },
+          "lumber_in": {
+            "target": 26,
+            "matched": 25,
+            "differ": 1,
+            "missed": 0,
+            "extra": 0,
+            "differ_rows": [
+              {
+                "reference": {
+                  "key": "oats|",
+                  "val": "48",
+                  "raw": "48",
+                  "rep": 0
+                },
+                "reader": {
+                  "key": "oats|",
+                  "val": "43",
+                  "bucket": "local",
+                  "place": "Ashland, O.",
+                  "flag": "L",
+                  "raw": "43",
+                  "label": "Oats (℔ bushel)",
+                  "page": 3
+                }
+              }
+            ],
+            "missed_rows": [],
+            "extra_rows": [],
+            "nonlocal_rows": 56,
+            "doubtful_filled": 0,
+            "input_gap_misses": 0
+          }
+        }
+      },
+      "ML_sn85038121_18700120e1": {
+        "id": "ML_sn85038121_18700120e1",
+        "model": "gpt-6.2-astra",
+        "effort": "low",
+        "structure": "single",
+        "rep": 1,
+        "attempts": [
+          {
+            "session_id": "01a25855-897c-7ad3-bdb8-53a5ff15e5de",
+            "tokens": {
+              "input_tokens": 19993,
+              "cached_input_tokens": 13952,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 683,
+              "reasoning_output_tokens": 77,
+              "total_tokens": 20676
+            },
+            "returncode": 0,
+            "before": {
+              "at": "2026-12-09T01:05:30.429052+00:00",
+              "source": "codex",
+              "tokens_total": 26676,
+              "seven_day": {
+                "used_pct": 52.0,
+                "resets_at": "2026-12-14T02:01:41+00:00"
+              }
+            },
+            "after": {
+              "at": "2026-12-09T01:05:48.053277+00:00",
+              "source": "codex",
+              "tokens_total": 20676,
+              "seven_day": {
+                "used_pct": 52.0,
+                "resets_at": "2026-12-14T02:01:41+00:00"
+              }
+            },
+            "seconds": 17.62809933000017,
+            "command": [
+              "codex",
+              "-a",
+              "never",
+              "exec",
+              "-m",
+              "gpt-6.2-astra",
+              "-c",
+              "model_reasoning_effort=\"low\"",
+              "--skip-git-repo-check",
+              "--json",
+              "--sandbox",
+              "read-only",
+              "--output-last-message",
+              "/workspace/openai-reader-test/work/cost_tests/openai/gpt-6.2-astra_low_single_r1/ML_sn85038121_18700120e1/reply-1.txt",
+              "-i",
+              "/workspace/openai-reader-test/work/model_tests/market_local/combined_prod/ML_sn85038121_18700120e1/pages/sn85038121_18700120_e1_s01/zoom1.jpg",
+              "-i",
+              "/workspace/openai-reader-test/work/model_tests/market_local/combined_prod/ML_sn85038121_18700120e1/pages/sn85038121_18700120_e1_s02/zoom1.jpg",
+              "--",
+              "-"
+            ]
+          }
+        ],
+        "errors": [],
+        "invalid": false,
+        "done": true,
+        "meter_batch": "1796778330423534725",
+        "scores": {
+          "lumber_out": {
+            "target": 30,
+            "matched": 29,
+            "differ": 1,
+            "missed": 0,
+            "extra": 0,
+            "differ_rows": [
+              {
+                "reference": {
+                  "key": "molasses|nochoice",
+                  "val": "80to0?",
+                  "raw": "80 to 0?",
+                  "rep": 0
+                },
+                "reader": {
+                  "key": "molasses|nochoice",
+                  "val": "80to?0",
+                  "bucket": "local",
+                  "place": null,
+                  "flag": "L",
+                  "raw": "80 to ?0",
+                  "label": "Molasses, N. O. choice (per gal)",
+                  "page": 2
+                }
+              }
+            ],
+            "missed_rows": [],
+            "extra_rows": [],
+            "nonlocal_rows": 0,
+            "doubtful_filled": 0,
+            "input_gap_misses": 0
+          },
+          "lumber_in": {
+            "target": 30,
+            "matched": 29,
+            "differ": 1,
+            "missed": 0,
+            "extra": 0,
+            "differ_rows": [
+              {
+                "reference": {
+                  "key": "molasses|nochoice",
+                  "val": "80to0?",
+                  "raw": "80 to 0?",
+                  "rep": 0
+                },
+                "reader": {
+                  "key": "molasses|nochoice",
+                  "val": "80to?0",
+                  "bucket": "local",
+                  "place": null,
+                  "flag": "L",
+                  "raw": "80 to ?0",
+                  "label": "Molasses, N. O. choice (per gal)",
+                  "page": 2
+                }
+              }
+            ],
+            "missed_rows": [],
+            "extra_rows": [],
+            "nonlocal_rows": 0,
+            "doubtful_filled": 0,
+            "input_gap_misses": 0
+          }
+        }
+      }
+    },
+    "gpt-6.2-sol_high_single_r1": {
+      "ML_sn82015486_18700113e1": {
+        "id": "ML_sn82015486_18700113e1",
+        "model": "gpt-6.2-sol",
+        "effort": "high",
+        "structure": "single",
+        "rep": 1,
+        "attempts": [
+          {
+            "session_id": "01a25852-0fc6-7a72-8770-815268553b76",
+            "tokens": {
+              "input_tokens": 18161,
+              "cached_input_tokens": 0,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 2187,
+              "reasoning_output_tokens": 1157,
+              "total_tokens": 20348
+            },
+            "returncode": 0,
+            "before": {
+              "at": "2026-12-09T01:01:42.671245+00:00",
+              "source": "codex",
+              "tokens_total": 21983,
+              "seven_day": {
+                "used_pct": 52.0,
+                "resets_at": "2026-12-14T02:01:41+00:00"
+              }
+            },
+            "after": {
+              "at": "2026-12-09T01:02:30.130513+00:00",
+              "source": "codex",
+              "tokens_total": 20348,
+              "seven_day": {
+                "used_pct": 52.0,
+                "resets_at": "2026-12-14T02:01:41+00:00"
+              }
+            },
+            "seconds": 47.463450101000035,
+            "command": [
+              "codex",
+              "-a",
+              "never",
+              "exec",
+              "-m",
+              "gpt-6.2-sol",
+              "-c",
+              "model_reasoning_effort=\"high\"",
+              "--skip-git-repo-check",
+              "--json",
+              "--sandbox",
+              "read-only",
+              "--output-last-message",
+              "/workspace/openai-reader-test/work/cost_tests/openai/gpt-6.2-sol_high_single_r1/ML_sn82015486_18700113e1/reply-1.txt",
+              "-i",
+              "/workspace/openai-reader-test/work/model_tests/market_local/combined_prod/ML_sn82015486_18700113e1/pages/sn82015486_18700113_e1_s03/zoom1.jpg",
+              "--",
+              "-"
+            ]
+          }
+        ],
+        "errors": [],
+        "invalid": false,
+        "done": true,
+        "meter_batch": "1796778102665472800",
+        "scores": {
+          "lumber_out": {
+            "target": 40,
+            "matched": 40,
+            "differ": 0,
+            "missed": 0,
+            "extra": 0,
+            "differ_rows": [],
+            "missed_rows": [],
+            "extra_rows": [],
+            "nonlocal_rows": 20,
+            "doubtful_filled": 0,
+            "input_gap_misses": 0
+          },
+          "lumber_in": {
+            "target": 40,
+            "matched": 40,
+            "differ": 0,
+            "missed": 0,
+            "extra": 0,
+            "differ_rows": [],
+            "missed_rows": [],
+            "extra_rows": [],
+            "nonlocal_rows": 20,
+            "doubtful_filled": 0,
+            "input_gap_misses": 0
+          }
+        }
+      },
+      "ML_sn83035174_18700413e1": {
+        "id": "ML_sn83035174_18700413e1",
+        "model": "gpt-6.2-sol",
+        "effort": "high",
+        "structure": "single",
+        "rep": 1,
+        "attempts": [
+          {
+            "session_id": "01a25852-0fea-7882-be55-1993563be00e",
+            "tokens": {
+              "input_tokens": 20300,
+              "cached_input_tokens": 0,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 4546,
+              "reasoning_output_tokens": 3172,
+              "total_tokens": 24846
+            },
+            "returncode": 0,
+            "before": {
+              "at": "2026-12-09T01:01:42.677144+00:00",
+              "source": "codex",
+              "tokens_total": 21983,
+              "seven_day": {
+                "used_pct": 52.0,
+                "resets_at": "2026-12-14T02:01:41+00:00"
+              }
+            },
+            "after": {
+              "at": "2026-12-09T01:03:17.297868+00:00",
+              "source": "codex",
+              "tokens_total": 24846,
+              "seven_day": {
+                "used_pct": 52.0,
+                "resets_at": "2026-12-14T02:01:41+00:00"
+              }
+            },
+            "seconds": 94.63001243200006,
+            "command": [
+              "codex",
+              "-a",
+              "never",
+              "exec",
+              "-m",
+              "gpt-6.2-sol",
+              "-c",
+              "model_reasoning_effort=\"high\"",
+              "--skip-git-repo-check",
+              "--json",
+              "--sandbox",
+              "read-only",
+              "--output-last-message",
+              "/workspace/openai-reader-test/work/cost_tests/openai/gpt-6.2-sol_high_single_r1/ML_sn83035174_18700413e1/reply-1.txt",
+              "-i",
+              "/workspace/openai-reader-test/work/model_tests/market_local/combined_prod/ML_sn83035174_18700413e1/pages/sn83035174_18700413_e1_s01/zoom1.jpg",
+              "-i",
+              "/workspace/openai-reader-test/work/model_tests/market_local/combined_prod/ML_sn83035174_18700413e1/pages/sn83035174_18700413_e1_s03/zoom1.jpg",
+              "-i",
+              "/workspace/openai-reader-test/work/model_tests/market_local/combined_prod/ML_sn83035174_18700413e1/pages/sn83035174_18700413_e1_s03/zoom2.jpg",
+              "--",
+              "-"
+            ]
+          }
+        ],
+        "errors": [],
+        "invalid": false,
+        "done": true,
+        "meter_batch": "1796778102665472800",
+        "scores": {
+          "lumber_out": {
+            "target": 26,
+            "matched": 25,
+            "differ": 0,
+            "missed": 1,
+            "extra": 0,
+            "differ_rows": [],
+            "missed_rows": [
+              {
+                "key": "bacon|",
+                "val": "",
+                "raw": "—",
+                "rep": 0
+              }
+            ],
+            "extra_rows": [],
+            "nonlocal_rows": 56,
+            "doubtful_filled": 0,
+            "input_gap_misses": 0
+          },
+          "lumber_in": {
+            "target": 26,
+            "matched": 25,
+            "differ": 0,
+            "missed": 1,
+            "extra": 0,
+            "differ_rows": [],
+            "missed_rows": [
+              {
+                "key": "bacon|",
+                "val": "",
+                "raw": "—",
+                "rep": 0
+              }
+            ],
+            "extra_rows": [],
+            "nonlocal_rows": 56,
+            "doubtful_filled": 0,
+            "input_gap_misses": 0
+          }
+        }
+      },
+      "ML_sn85038121_18700120e1": {
+        "id": "ML_sn85038121_18700120e1",
+        "model": "gpt-6.2-sol",
+        "effort": "high",
+        "structure": "single",
+        "rep": 1,
+        "attempts": [
+          {
+            "session_id": "01a25852-0fd2-73a2-acf0-e303227cbb80",
+            "tokens": {
+              "input_tokens": 18992,
+              "cached_input_tokens": 0,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 1773,
+              "reasoning_output_tokens": 1167,
+              "total_tokens": 20765
+            },
+            "returncode": 0,
+            "before": {
+              "at": "2026-12-09T01:01:42.673399+00:00",
+              "source": "codex",
+              "tokens_total": 21983,
+              "seven_day": {
+                "used_pct": 52.0,
+                "resets_at": "2026-12-14T02:01:41+00:00"
+              }
+            },
+            "after": {
+              "at": "2026-12-09T01:02:22.042023+00:00",
+              "source": "codex",
+              "tokens_total": 20765,
+              "seven_day": {
+                "used_pct": 52.0,
+                "resets_at": "2026-12-14T02:01:41+00:00"
+              }
+            },
+            "seconds": 39.37430354999992,
+            "command": [
+              "codex",
+              "-a",
+              "never",
+              "exec",
+              "-m",
+              "gpt-6.2-sol",
+              "-c",
+              "model_reasoning_effort=\"high\"",
+              "--skip-git-repo-check",
+              "--json",
+              "--sandbox",
+              "read-only",
+              "--output-last-message",
+              "/workspace/openai-reader-test/work/cost_tests/openai/gpt-6.2-sol_high_single_r1/ML_sn85038121_18700120e1/reply-1.txt",
+              "-i",
+              "/workspace/openai-reader-test/work/model_tests/market_local/combined_prod/ML_sn85038121_18700120e1/pages/sn85038121_18700120_e1_s01/zoom1.jpg",
+              "-i",
+              "/workspace/openai-reader-test/work/model_tests/market_local/combined_prod/ML_sn85038121_18700120e1/pages/sn85038121_18700120_e1_s02/zoom1.jpg",
+              "--",
+              "-"
+            ]
+          }
+        ],
+        "errors": [],
+        "invalid": false,
+        "done": true,
+        "meter_batch": "1796778102665472800",
+        "scores": {
+          "lumber_out": {
+            "target": 30,
+            "matched": 28,
+            "differ": 2,
+            "missed": 0,
+            "extra": 0,
+            "differ_rows": [
+              {
+                "reference": {
+                  "key": "apples|green",
+                  "val": "2?0to300",
+                  "raw": "2 ?0 to 3 00",
+                  "rep": 0
+                },
+                "reader": {
+                  "key": "apples|green",
+                  "val": "200to300",
+                  "bucket": "local",
+                  "place": null,
+                  "flag": "L",
+                  "raw": "2 00 to 3 00",
+                  "label": "Apples, Green (per barrel)",
+                  "page": 2
+                }
+              },
+              {
+                "reference": {
+                  "key": "molasses|nochoice",
+                  "val": "80to0?",
+                  "raw": "80 to 0?",
+                  "rep": 0
+                },
+                "reader": {
+                  "key": "molasses|nochoice",
+                  "val": "80to?0",
+                  "bucket": "local",
+                  "place": null,
+                  "flag": "L",
+                  "raw": "80 to ?0",
+                  "label": "Molasses, N. O. choice (per gal)",
+                  "page": 2
+                }
+              }
+            ],
+            "missed_rows": [],
+            "extra_rows": [],
+            "nonlocal_rows": 0,
+            "doubtful_filled": 1,
+            "input_gap_misses": 0
+          },
+          "lumber_in": {
+            "target": 30,
+            "matched": 28,
+            "differ": 2,
+            "missed": 0,
+            "extra": 0,
+            "differ_rows": [
+              {
+                "reference": {
+                  "key": "apples|green",
+                  "val": "2?0to300",
+                  "raw": "2 ?0 to 3 00",
+                  "rep": 0
+                },
+                "reader": {
+                  "key": "apples|green",
+                  "val": "200to300",
+                  "bucket": "local",
+                  "place": null,
+                  "flag": "L",
+                  "raw": "2 00 to 3 00",
+                  "label": "Apples, Green (per barrel)",
+                  "page": 2
+                }
+              },
+              {
+                "reference": {
+                  "key": "molasses|nochoice",
+                  "val": "80to0?",
+                  "raw": "80 to 0?",
+                  "rep": 0
+                },
+                "reader": {
+                  "key": "molasses|nochoice",
+                  "val": "80to?0",
+                  "bucket": "local",
+                  "place": null,
+                  "flag": "L",
+                  "raw": "80 to ?0",
+                  "label": "Molasses, N. O. choice (per gal)",
+                  "page": 2
+                }
+              }
+            ],
+            "missed_rows": [],
+            "extra_rows": [],
+            "nonlocal_rows": 0,
+            "doubtful_filled": 1,
+            "input_gap_misses": 0
+          }
+        }
+      }
+    },
     "gpt-6.2-sol_low_single_r1": {
       "ML_sn82015486_18700113e1": {
         "id": "ML_sn82015486_18700113e1",
@@ -3937,6 +4798,380 @@
             "extra_rows": [],
             "nonlocal_rows": 0,
             "doubtful_filled": 2,
+            "input_gap_misses": 0
+          }
+        }
+      }
+    },
+    "gpt-6.2-sol_xhigh_single_r1": {
+      "ML_sn82015486_18700113e1": {
+        "id": "ML_sn82015486_18700113e1",
+        "model": "gpt-6.2-sol",
+        "effort": "xhigh",
+        "structure": "single",
+        "rep": 1,
+        "attempts": [
+          {
+            "session_id": "01a25853-828b-7681-b73d-325972292738",
+            "tokens": {
+              "input_tokens": 18159,
+              "cached_input_tokens": 0,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 2773,
+              "reasoning_output_tokens": 1759,
+              "total_tokens": 20932
+            },
+            "returncode": 0,
+            "before": {
+              "at": "2026-12-09T01:03:17.560008+00:00",
+              "source": "codex",
+              "tokens_total": 24846,
+              "seven_day": {
+                "used_pct": 52.0,
+                "resets_at": "2026-12-14T02:01:41+00:00"
+              }
+            },
+            "after": {
+              "at": "2026-12-09T01:04:17.266073+00:00",
+              "source": "codex",
+              "tokens_total": 20932,
+              "seven_day": {
+                "used_pct": 52.0,
+                "resets_at": "2026-12-14T02:01:41+00:00"
+              }
+            },
+            "seconds": 59.71045957699994,
+            "command": [
+              "codex",
+              "-a",
+              "never",
+              "exec",
+              "-m",
+              "gpt-6.2-sol",
+              "-c",
+              "model_reasoning_effort=\"xhigh\"",
+              "--skip-git-repo-check",
+              "--json",
+              "--sandbox",
+              "read-only",
+              "--output-last-message",
+              "/workspace/openai-reader-test/work/cost_tests/openai/gpt-6.2-sol_xhigh_single_r1/ML_sn82015486_18700113e1/reply-1.txt",
+              "-i",
+              "/workspace/openai-reader-test/work/model_tests/market_local/combined_prod/ML_sn82015486_18700113e1/pages/sn82015486_18700113_e1_s03/zoom1.jpg",
+              "--",
+              "-"
+            ]
+          }
+        ],
+        "errors": [],
+        "invalid": false,
+        "done": true,
+        "meter_batch": "1796778197549210156",
+        "scores": {
+          "lumber_out": {
+            "target": 40,
+            "matched": 40,
+            "differ": 0,
+            "missed": 0,
+            "extra": 0,
+            "differ_rows": [],
+            "missed_rows": [],
+            "extra_rows": [],
+            "nonlocal_rows": 20,
+            "doubtful_filled": 0,
+            "input_gap_misses": 0
+          },
+          "lumber_in": {
+            "target": 40,
+            "matched": 40,
+            "differ": 0,
+            "missed": 0,
+            "extra": 0,
+            "differ_rows": [],
+            "missed_rows": [],
+            "extra_rows": [],
+            "nonlocal_rows": 20,
+            "doubtful_filled": 0,
+            "input_gap_misses": 0
+          }
+        }
+      },
+      "ML_sn83035174_18700413e1": {
+        "id": "ML_sn83035174_18700413e1",
+        "model": "gpt-6.2-sol",
+        "effort": "xhigh",
+        "structure": "single",
+        "rep": 1,
+        "attempts": [
+          {
+            "session_id": "01a25853-8297-7fc3-9578-7f010c0585a8",
+            "tokens": {
+              "input_tokens": 20300,
+              "cached_input_tokens": 0,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 6376,
+              "reasoning_output_tokens": 4931,
+              "total_tokens": 26676
+            },
+            "returncode": 0,
+            "before": {
+              "at": "2026-12-09T01:03:17.565391+00:00",
+              "source": "codex",
+              "tokens_total": 24846,
+              "seven_day": {
+                "used_pct": 52.0,
+                "resets_at": "2026-12-14T02:01:41+00:00"
+              }
+            },
+            "after": {
+              "at": "2026-12-09T01:05:30.228801+00:00",
+              "source": "codex",
+              "tokens_total": 26676,
+              "seven_day": {
+                "used_pct": 52.0,
+                "resets_at": "2026-12-14T02:01:41+00:00"
+              }
+            },
+            "seconds": 132.6726482160002,
+            "command": [
+              "codex",
+              "-a",
+              "never",
+              "exec",
+              "-m",
+              "gpt-6.2-sol",
+              "-c",
+              "model_reasoning_effort=\"xhigh\"",
+              "--skip-git-repo-check",
+              "--json",
+              "--sandbox",
+              "read-only",
+              "--output-last-message",
+              "/workspace/openai-reader-test/work/cost_tests/openai/gpt-6.2-sol_xhigh_single_r1/ML_sn83035174_18700413e1/reply-1.txt",
+              "-i",
+              "/workspace/openai-reader-test/work/model_tests/market_local/combined_prod/ML_sn83035174_18700413e1/pages/sn83035174_18700413_e1_s01/zoom1.jpg",
+              "-i",
+              "/workspace/openai-reader-test/work/model_tests/market_local/combined_prod/ML_sn83035174_18700413e1/pages/sn83035174_18700413_e1_s03/zoom1.jpg",
+              "-i",
+              "/workspace/openai-reader-test/work/model_tests/market_local/combined_prod/ML_sn83035174_18700413e1/pages/sn83035174_18700413_e1_s03/zoom2.jpg",
+              "--",
+              "-"
+            ]
+          }
+        ],
+        "errors": [],
+        "invalid": false,
+        "done": true,
+        "meter_batch": "1796778197549210156",
+        "scores": {
+          "lumber_out": {
+            "target": 26,
+            "matched": 24,
+            "differ": 1,
+            "missed": 1,
+            "extra": 0,
+            "differ_rows": [
+              {
+                "reference": {
+                  "key": "oats|",
+                  "val": "48",
+                  "raw": "48",
+                  "rep": 0
+                },
+                "reader": {
+                  "key": "oats|",
+                  "val": "43",
+                  "bucket": "local",
+                  "place": "Ashland, O.",
+                  "flag": "L",
+                  "raw": "43",
+                  "label": "Oats (⅌ bushel)",
+                  "page": 3
+                }
+              }
+            ],
+            "missed_rows": [
+              {
+                "key": "bacon|",
+                "val": "",
+                "raw": "—",
+                "rep": 0
+              }
+            ],
+            "extra_rows": [],
+            "nonlocal_rows": 56,
+            "doubtful_filled": 0,
+            "input_gap_misses": 0
+          },
+          "lumber_in": {
+            "target": 26,
+            "matched": 24,
+            "differ": 1,
+            "missed": 1,
+            "extra": 0,
+            "differ_rows": [
+              {
+                "reference": {
+                  "key": "oats|",
+                  "val": "48",
+                  "raw": "48",
+                  "rep": 0
+                },
+                "reader": {
+                  "key": "oats|",
+                  "val": "43",
+                  "bucket": "local",
+                  "place": "Ashland, O.",
+                  "flag": "L",
+                  "raw": "43",
+                  "label": "Oats (⅌ bushel)",
+                  "page": 3
+                }
+              }
+            ],
+            "missed_rows": [
+              {
+                "key": "bacon|",
+                "val": "",
+                "raw": "—",
+                "rep": 0
+              }
+            ],
+            "extra_rows": [],
+            "nonlocal_rows": 56,
+            "doubtful_filled": 0,
+            "input_gap_misses": 0
+          }
+        }
+      },
+      "ML_sn85038121_18700120e1": {
+        "id": "ML_sn85038121_18700120e1",
+        "model": "gpt-6.2-sol",
+        "effort": "xhigh",
+        "structure": "single",
+        "rep": 1,
+        "attempts": [
+          {
+            "session_id": "01a25853-829b-7f33-9ee4-c1917bfb0efc",
+            "tokens": {
+              "input_tokens": 18990,
+              "cached_input_tokens": 8576,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 3150,
+              "reasoning_output_tokens": 2518,
+              "total_tokens": 22140
+            },
+            "returncode": 0,
+            "before": {
+              "at": "2026-12-09T01:03:17.562761+00:00",
+              "source": "codex",
+              "tokens_total": 24846,
+              "seven_day": {
+                "used_pct": 52.0,
+                "resets_at": "2026-12-14T02:01:41+00:00"
+              }
+            },
+            "after": {
+              "at": "2026-12-09T01:04:23.995150+00:00",
+              "source": "codex",
+              "tokens_total": 22140,
+              "seven_day": {
+                "used_pct": 52.0,
+                "resets_at": "2026-12-14T02:01:41+00:00"
+              }
+            },
+            "seconds": 66.43941767799993,
+            "command": [
+              "codex",
+              "-a",
+              "never",
+              "exec",
+              "-m",
+              "gpt-6.2-sol",
+              "-c",
+              "model_reasoning_effort=\"xhigh\"",
+              "--skip-git-repo-check",
+              "--json",
+              "--sandbox",
+              "read-only",
+              "--output-last-message",
+              "/workspace/openai-reader-test/work/cost_tests/openai/gpt-6.2-sol_xhigh_single_r1/ML_sn85038121_18700120e1/reply-1.txt",
+              "-i",
+              "/workspace/openai-reader-test/work/model_tests/market_local/combined_prod/ML_sn85038121_18700120e1/pages/sn85038121_18700120_e1_s01/zoom1.jpg",
+              "-i",
+              "/workspace/openai-reader-test/work/model_tests/market_local/combined_prod/ML_sn85038121_18700120e1/pages/sn85038121_18700120_e1_s02/zoom1.jpg",
+              "--",
+              "-"
+            ]
+          }
+        ],
+        "errors": [],
+        "invalid": false,
+        "done": true,
+        "meter_batch": "1796778197549210156",
+        "scores": {
+          "lumber_out": {
+            "target": 30,
+            "matched": 29,
+            "differ": 1,
+            "missed": 0,
+            "extra": 0,
+            "differ_rows": [
+              {
+                "reference": {
+                  "key": "apples|green",
+                  "val": "2?0to300",
+                  "raw": "2 ?0 to 3 00",
+                  "rep": 0
+                },
+                "reader": {
+                  "key": "apples|green",
+                  "val": "200to300",
+                  "bucket": "local",
+                  "place": null,
+                  "flag": "L",
+                  "raw": "2 00 to 3 00",
+                  "label": "Apples, Green (per barrel)",
+                  "page": 2
+                }
+              }
+            ],
+            "missed_rows": [],
+            "extra_rows": [],
+            "nonlocal_rows": 0,
+            "doubtful_filled": 1,
+            "input_gap_misses": 0
+          },
+          "lumber_in": {
+            "target": 30,
+            "matched": 29,
+            "differ": 1,
+            "missed": 0,
+            "extra": 0,
+            "differ_rows": [
+              {
+                "reference": {
+                  "key": "apples|green",
+                  "val": "2?0to300",
+                  "raw": "2 ?0 to 3 00",
+                  "rep": 0
+                },
+                "reader": {
+                  "key": "apples|green",
+                  "val": "200to300",
+                  "bucket": "local",
+                  "place": null,
+                  "flag": "L",
+                  "raw": "2 00 to 3 00",
+                  "label": "Apples, Green (per barrel)",
+                  "page": 2
+                }
+              }
+            ],
+            "missed_rows": [],
+            "extra_rows": [],
+            "nonlocal_rows": 0,
+            "doubtful_filled": 1,
             "input_gap_misses": 0
           }
         }

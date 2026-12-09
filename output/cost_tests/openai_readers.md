@@ -4,15 +4,28 @@
 
 The fresh ChatGPT device sign-in resolved the HTTP 401. The headless probe and first real arm completed on Codex CLI 0.172.0-alpha.2 and Python 3.12.14, based on `claude/adjudicate-cheap` at `5ccd1d5a023157d1b415bd7a328f237e161729dd`. All 13 input manifests and crops were prepared with the repository helpers. No paid API or production queue was used.
 
-| Screen arm | Matched | Differ | Missed | Extra | Invalid | Seconds/issue | Reported weekly change |
-|---|---:|---:|---:|---:|---:|---:|---:|
-| `gpt-5.6-luna_low_single` | 38/96 | 1 | 57 | 0 | 2 | 62.5 | 0.0 points |
-| `gpt-6-luna_low_single` | 85/96 | 11 | 0 | 19 | 0 | 29.2 | 0.0 points |
-| `gpt-6.1-sol_medium_single` | 90/96 | 6 | 0 | 0 | 0 | 35.0 | 0.0 points |
-| `gpt-6.2-sol_low_single` | 92/96 | 4 | 0 | 0 | 0 | 28.8 | 0.0 points |
-| `gpt-6.2-sol_medium_single` | 92/96 | 4 | 0 | 0 | 0 | 37.8 | 0.0 points |
+<!-- measured-results:start -->
 
-The GPT-6.1 Sol medium and both GPT-6.2 Sol screens passed format validation on their first attempts. The weekly meter displayed 52% both before and after these arms. This does not establish a zero usage cost. No 5-hour window was returned for this account and request, so the runner checks the weekly budget and treats a CLI rate-limit response as a stop. The full screen, full-set runs, tuning, and later-year validation were not complete at this checkpoint. No model recommendation yet.
+| Arm | Issues | Matched excluding lumber | Matched including lumber | Differ / missed / extra / invalid | Weekly points observed | Weekly %/issue | Issues/week | Matched rows/week | Seconds/issue |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| `gpt-5.6-luna_low_single_r1` | 3 | 38/96 | 38/96 | 1 / 57 / 0 / 2 | 0.0 | unresolved | unresolved | unresolved | 62.5 |
+| `gpt-6-luna_low_single_r1` | 3 | 85/96 | 85/96 | 11 / 0 / 19 / 0 | 0.0 | unresolved | unresolved | unresolved | 29.2 |
+| `gpt-6.1-sol_medium_single_r1` | 3 | 90/96 | 90/96 | 6 / 0 / 0 / 0 | 0.0 | unresolved | unresolved | unresolved | 35.0 |
+| `gpt-6.2-astra_low_single_r1` | 3 | 94/96 | 94/96 | 2 / 0 / 0 / 0 | 0.0 | unresolved | unresolved | unresolved | 25.9 |
+| `gpt-6.2-sol_high_single_r1` | 3 | 93/96 | 93/96 | 2 / 1 / 0 / 0 | 0.0 | unresolved | unresolved | unresolved | 60.5 |
+| `gpt-6.2-sol_low_single_r1` | 3 | 92/96 | 92/96 | 4 / 0 / 0 / 0 | 0.0 | unresolved | unresolved | unresolved | 28.8 |
+| `gpt-6.2-sol_medium_single_r1` | 3 | 92/96 | 92/96 | 4 / 0 / 0 / 0 | 0.0 | unresolved | unresolved | unresolved | 37.8 |
+| `gpt-6.2-sol_xhigh_single_r1` | 3 | 93/96 | 93/96 | 2 / 1 / 0 / 0 | 0.0 | unresolved | unresolved | unresolved | 86.3 |
+
+A displayed zero is below the meter's resolution, not zero billed usage. See the JSON for per-issue attempts, cached and uncached input, reasoning, differ rows, and input-gap misses.
+- Sonnet single, no local call, run 1 under matching report alignment and digit rules: 93/96 on the screen, 185/225 overall. API cost $0.026/issue, not a ChatGPT meter equivalent.
+- Sonnet single, no local call, run 2 under matching report alignment and digit rules: 93/96 on the screen, 215/225 overall. API cost $0.019/issue, not a ChatGPT meter equivalent.
+- Sonnet single, no local call, run 3 under matching report alignment and digit rules: 93/96 on the screen, 195/225 overall. API cost $0.016/issue, not a ChatGPT meter equivalent.
+- Opus lean (re-run) under matching report alignment and digit rules: 93/96 on the screen, 218/225 overall. API cost $0.081/issue, not a ChatGPT meter equivalent.
+
+<!-- measured-results:end -->
+
+The GPT-6.1 Sol medium and all tested GPT-6.2 Sol screens passed format validation on their first attempts. The weekly meter displayed 52% both before and after these arms. This does not establish a zero usage cost. No 5-hour window was returned for this account and request, so the runner checks the weekly budget and treats a CLI rate-limit response as a stop. The full screen, full-set runs, tuning, and later-year validation were not complete at this checkpoint. No model recommendation yet.
 
 The lean preflight fails before inference on this managed executor. Nested Codex's sandbox sees its app-server socket directory masked with permissions `000`. A real lean attempt could not write TSV through either shell or file tools. Those attempts are kept locally as infrastructure diagnostics, not scored as reader errors. Single-shot uses attached crops and does not need nested tools. The sweep tests only one arm at a time, with up to three issues from that arm in flight and a single before/after meter measurement for the batch.
 
