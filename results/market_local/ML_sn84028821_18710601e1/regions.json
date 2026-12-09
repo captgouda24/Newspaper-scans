@@ -1,0 +1,152 @@
+{
+ "issue": "ML_sn84028821_18710601e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8099,
+   "ocr_real_words": 0.906,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.895,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6332,
+   "ocr_real_words": 0.753,
+   "ocr_clean": 0.918,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.706,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 8100,
+   "ocr_real_words": 0.851,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.058,
+   "ocr_q": 0.825,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6160,
+   "ocr_real_words": 0.82,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.798,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028821_18710601_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.535,
+    0.067,
+    0.656,
+    0.215
+   ],
+   "ocr_hint": "CLOVEIt -sEED. V. bnh 5 01)\nTIMOTHY SEED.\nKLAA. SEED, - 1 CO\nWHITE HEAXS. 1 40\nPOTATOES. 73a 80\nHAY, W ton, 7 01)\nEfiGS, t doz., 12\ninrTTEP., (in mil) p lb. 13\n",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028821_18710601_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.537,
+    0.446,
+    0.654,
+    0.673
+   ],
+   "ocr_hint": "Pittsburg Market.\nPittsburg Market. PITTSBURG, May 30, 1871.\nWHEAT White. . , . l,53al,58\nBed AVinter' l,43al,4S\nCORX In car 70a72:\nOATS 58alo\nRYE (iSal.00\nBARL",
+   "distant_hint": false,
+   "source": "local_override"
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn84028821_18710601_e1_s03",
+    "box": [
+     0.535,
+     0.356,
+     0.656,
+     0.558
+    ],
+    "ocr_hint": "New York Market. NEW YORK. May 30, 1871.\nCOTTOX Jlidilling 17\nFLOUR-Westeni fi,O0aS,25\nC - Ohio A .. . H,75a7,10\nWIIEAT-Spring. 1,CU.H,C5\nneu annier l,57al,m\nBA",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ],
+  "local_override": [
+   {
+    "page_seq": 3,
+    "box": [
+     0.537,
+     0.446,
+     0.654,
+     0.673
+    ],
+    "ocr_hint": "Pittsburg Market.\nPittsburg Market. PITTSBURG, May 30, 1871.\nWHEAT White. . , . l,53al,58\nBed AVinter' l,43al,4S\nCORX In car 70a72:\nOATS 58alo\nRYE (iSal.00\nBARL"
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00485,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
