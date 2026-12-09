@@ -453,9 +453,9 @@ def cmd_run(a):
         s["handed"] = {}
     s["done"] = False
     s["limit"] = budget_from_args(s, a)
-    s["no_meter"] = bool(a.no_meter)
+    s["no_meter"] = bool(getattr(a, "no_meter", False))
     s.pop("meter_missing_since", None)
-    if a.keep_cache:
+    if getattr(a, "keep_cache", False):
         os.environ["MARKET_KEEP_CACHE"] = "1"       # disk_guard.housekeeping() then deletes nothing
     global STOP_AT_PCT, MAX_WIDTH, WEEK_STOP_PCT
     STOP_AT_PCT = a.stop_at
@@ -464,7 +464,7 @@ def cmd_run(a):
     if a.fixed_width:
         s.update({"fixed": True, "width": a.fixed_width, "pace_note": f"fixed width {a.fixed_width} (scripts/lanes.py)"})
         lim = None
-    elif a.no_meter:
+    elif getattr(a, "no_meter", False):
         s.update({"fixed": False, "width": min(MAX_WIDTH, START_WIDTH),
                   "pace_note": f"no meter (--no-meter): width {min(MAX_WIDTH, START_WIDTH)}, budget {budget_note(s['limit'])}"})
         lim = None
@@ -1185,13 +1185,13 @@ def cmd_solo(a):
     if s.get("done"):                     # a new solo session: its budget and limits come from this call
         s.update({"done": False, "started": now().isoformat(), "limit": None, "no_meter": False, "week_stop_at": None,
                   "stop_at": None, "meter_at": 0, "meter_ok_at": 0, "meter": None})
-    if a.max_issues is not None or a.hours is not None:
+    if getattr(a, "max_issues", None) is not None or getattr(a, "hours", None) is not None:
         s["limit"] = budget_from_args(s, a)
-    if a.no_meter:
+    if getattr(a, "no_meter", False):
         s["no_meter"] = True
-    if a.week_stop_at is not None:
+    if getattr(a, "week_stop_at", None) is not None:
         s["week_stop_at"] = a.week_stop_at
-    if a.stop_at is not None:
+    if getattr(a, "stop_at", None) is not None:
         s["stop_at"] = a.stop_at
     save(d, s)
     (d / "STOP").unlink(missing_ok=True)
