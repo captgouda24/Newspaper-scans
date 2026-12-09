@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn87075213_18970408e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4464,
+   "ocr_real_words": 0.897,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.901,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_charlie_ver01:data:sn87075213:00237283818:1897040801:0477"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3944,
+   "ocr_real_words": 0.921,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.92,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_charlie_ver01:data:sn87075213:00237283818:1897040801:0478"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3189,
+   "ocr_real_words": 0.899,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.901,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_charlie_ver01:data:sn87075213:00237283818:1897040801:0479"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4959,
+   "ocr_real_words": 0.85,
+   "ocr_clean": 0.935,
+   "ocr_digits": 0.131,
+   "ocr_q": 0.812,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_charlie_ver01:data:sn87075213:00237283818:1897040801:0480"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87075213_18970408_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.213,
+    0.853,
+    0.369,
+    0.981
+   ],
+   "ocr_hint": "feeders, 14 003140; bulls, stags and cows;\n12.0033.75; fresh cows and springers, t:0B45\nHoos Prime medium and best Yorkers\nJ1203125; common to fair Yorkers, U 1",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87075213_18970408_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.213,
+    0.612,
+    0.369,
+    0.764
+   ],
+   "ocr_hint": "THE MARKETS.\nFlour Spring fancy, 63 OSS 103; sprlnj\nfamily, S3.C043.69. spring patent,. SU5I(4 CO;\nwinter patent. 5145(41 TO. fancy, 81.053i.U5;\nfamily, UCS&aCO",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn88059319_19000803e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6977,
+   "ocr_real_words": 0.908,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.907,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_frawley_ver01:data:sn88059319:00415622867:1900080301:0039"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7842,
+   "ocr_real_words": 0.908,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.916,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_frawley_ver01:data:sn88059319:00415622867:1900080301:0040"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7597,
+   "ocr_real_words": 0.857,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.843,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_frawley_ver01:data:sn88059319:00415622867:1900080301:0041"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 6102,
+   "ocr_real_words": 0.911,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.06,
+   "ocr_q": 0.888,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_frawley_ver01:data:sn88059319:00415622867:1900080301:0042"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88059319_19000803_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.178,
+    0.315,
+    0.439,
+    0.581
+   ],
+   "ocr_hint": "China, whom Emperor William hasl keys, G@7c chickens, G@10c ducks, 7i4@9o\njust promoted to the rank of generalj per pound geese, $3.00@c.00 per dozen,\ncommandin",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88059319_19000803_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.303,
+    0.626,
+    0.476,
+    0.812
+   ],
+   "ocr_hint": "Feeling steady. Prices were unchanged.\nQuotations ranged at 15.50@5.90 for choice\nto extra Steers J5.16@5.50 for good to choice\ndo. $4.80@5.25 for fair to good ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
