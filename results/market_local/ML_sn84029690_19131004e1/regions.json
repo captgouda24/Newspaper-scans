@@ -1,0 +1,76 @@
+{
+ "issue": "ML_sn84029690_19131004e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_douglas_ver01:data:sn84029690:00212473194:1913100401:0608"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_douglas_ver01:data:sn84029690:00212473194:1913100401:0609"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_douglas_ver01:data:sn84029690:00212473194:1913100401:0610"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_douglas_ver01:data:sn84029690:00212473194:1913100401:0611"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84029690_19131004_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.668,
+    0.152,
+    0.936,
+    0.322
+   ],
+   "ocr_hint": "Car load of boxed apples at 1,25 to 1 40\nCar Oregon red potatoes at 1,15 a bushel\nCar white potatoes at 1 10, good cookig.\npJ J Jppi has 600 head of Cattle on t",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84029690_19131004_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.436,
+    0.592,
+    0.578,
+    0.772
+   ],
+   "ocr_hint": "To produce saisfactory results it\nIs necessary that sweet c'over be in inoculated -\nit is not growing along roadsides and\nin fence corners or anywhere else in\nt",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
