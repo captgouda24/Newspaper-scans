@@ -1,0 +1,76 @@
+{
+ "issue": "ML_sn87076843_18810304e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282747:1881030401:0063"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282747:1881030401:0064"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282747:1881030401:0065"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282747:1881030401:0068"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18810304_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.704,
+    0.21,
+    0.834,
+    0.338
+   ],
+   "ocr_hint": "PERRYSBURG MARKET.\nconnncrsu ir a. !.. rtsomunr.\nPsaiiTSIDHO, 0., Match 4 1611.\nWheat, new i85e'Kgga .....Ue\nCorn?) 100 lbs. MCjKluinLibl.JS 10St it\ndo abelled ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076843_18810304_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.635,
+    0.371,
+    0.764,
+    0.547
+   ],
+   "ocr_hint": "POTATOES per bush M (ft 75\nHEEDS-Tlmothy 215 44 2 W\nFLOUU-Famlly .. . .u ft 00 t t5 10\nWHEAT 101 ft 105\nCOItN 43 m. ti'.i\nHYE 100 S 1014\nOATS 1 4 :1 ft\nnUTTEIt-",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

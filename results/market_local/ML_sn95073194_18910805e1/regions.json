@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn95073194_18910805e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5776,
+   "ocr_real_words": 0.943,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.955,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539264:1891080501:0623"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5210,
+   "ocr_real_words": 0.943,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.954,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539264:1891080501:0624"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5707,
+   "ocr_real_words": 0.906,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.909,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539264:1891080501:0625"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6511,
+   "ocr_real_words": 0.949,
+   "ocr_clean": 0.995,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.964,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539264:1891080501:0626"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn95073194_18910805_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.497,
+    0.801,
+    0.621,
+    0.955
+   ],
+   "ocr_hint": "THE MARKETS.\nCATTLB OOBamoB to prime. f 3 85 8.10\nHogs Shipping grades 5.00 & 5.70\nShctt.. 4.10 d 4.C0\nWhbat Cash 89 li\nvUM wAaaaaea\nUJUs\nBlHIJg s 68 Q .70\nBctt",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn95073194_18910805_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.481,
+    0.246,
+    0.607,
+    0.418
+   ],
+   "ocr_hint": "Wheat 02\nCorn 40\nOats 13\nKye 40\nKonr 52 nogs 00\nButter 810\nEggs 1254\nFathogs f45OQ4 80\nFat cows ft S02 00\nFat sheep $300t4 00\n&t nt?rri,.. S 5Ki\nFeeders $25Og30",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
