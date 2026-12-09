@@ -1,0 +1,76 @@
+{
+ "issue": "ML_sn84029696_19020301e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_douglas_ver01:data:sn84029696:00212473157:1902030101:0659"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_douglas_ver01:data:sn84029696:00212473157:1902030101:0660"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_douglas_ver01:data:sn84029696:00212473157:1902030101:0661"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_douglas_ver01:data:sn84029696:00212473157:1902030101:0662"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84029696_19020301_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.842,
+    0.557,
+    0.983,
+    0.709
+   ],
+   "ocr_hint": "letuand and prices paid tor the\nhir tiors by the extern bier;-\".\nfor\nPainting, etc,\nreasonable prices Al-o general\nwork or with my team. 2\"ew\nbottoms put in can",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84029696_19020301_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.681,
+    0.006,
+    0.824,
+    0.162
+   ],
+   "ocr_hint": "MARKETS CORRECTED DAILY.\nHCK f h.-dce to heavy iW 6 23\nwheat Xo. hard 3 73\nCORN-Vo. ' M lei . A seir\nSAY Choice timothy IS .VJ a\nBUTTER 6. 2-t\nEGG a 23\nWHEAT No",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

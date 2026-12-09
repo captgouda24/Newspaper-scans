@@ -1,0 +1,114 @@
+{
+ "issue": "ML_sn84020107_19020108e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 3,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00542866263:1902010801:0178"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00542866263:1902010801:0179"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00542866263:1902010801:0180"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00542866263:1902010801:0181"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19020108_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.29,
+    0.562,
+    0.433,
+    0.993
+   ],
+   "ocr_hint": "closed 5\u00a912%c down. Closing prices:\nWheat-May, 83%@83%c: July, 82%#.\nCorn\u2014May, C7%c; July, 66%c.\nOats\u2014May, 46%c; July, 40*;c.\nPork\u2014Jan., $18.80; May, $17.22%.\nL",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84020107_19020108_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.682,
+    0.61,
+    0.823,
+    0.734
+   ],
+   "ocr_hint": "Local Grain Markets.\nBeatrice. Jan, 8.\u2014The market quotations\nfor this locality at 5 p. m. today are:\nWheat. 75*076\nCorn. 63064\nOats. 45\nBye. 59\nBav, loose. 9.00",
+   "distant_hint": false,
+   "source": "local_override"
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn84020107_19020108_e1_s04",
+    "box": [
+     0.68,
+     0.557,
+     0.825,
+     0.731
+    ],
+    "ocr_hint": "Kansas Oitt, Jan. 2-Cash wheat No. 2\nred, 92093c; No. 2 hard winter, 81*c; No. 3\nhard winter, 80*c. No. 2 mixed corn,87*c;\nNo. 3 mixed corn!66\u00ae68*c. No. 2 white",
+    "distant_cities": [
+     "kansas city"
+    ]
+   }
+  ],
+  "local_override": [
+   {
+    "page_seq": 4,
+    "box": [
+     0.682,
+     0.61,
+     0.823,
+     0.734
+    ],
+    "ocr_hint": "Local Grain Markets.\nBeatrice. Jan, 8.\u2014The market quotations\nfor this locality at 5 p. m. today are:\nWheat. 75*076\nCorn. 63064\nOats. 45\nBye. 59\nBav, loose. 9.00"
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
