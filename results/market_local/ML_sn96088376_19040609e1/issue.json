@@ -1,0 +1,57 @@
+{
+ "schema": "market_local/v1",
+ "issue": "ML_sn96088376_19040609e1",
+ "pages_checked": [
+  1
+ ],
+ "reports": [
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.55,
+    0.57,
+    0.69,
+    0.63
+   ],
+   "distant": false,
+   "heading": "Baker City Wool Sales.",
+   "market_place": "Baker City",
+   "date_text": "last week",
+   "source_text": null,
+   "note": "State news dispatch; unsure if Baker City is local to this paper, recorded as local per rule.",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wool",
+     "grade_text": null,
+     "price_text": "10½ to 12 cents",
+     "per_text": "per pound",
+     "side": "buying",
+     "legible": true
+    }
+   ]
+  },
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.55,
+    0.64,
+    0.69,
+    0.98
+   ],
+   "distant": true,
+   "heading": "PORTLAND MARKETS.",
+   "market_place": "Portland",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": []
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Portland Markets treated as distant big-city wire report (Oregon state news column); Baker City wool item is a state-news dispatch, recorded as local with doubt."
+}
