@@ -1,0 +1,94 @@
+{
+ "issue": "ML_sn87076843_19050505e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282759:1905050501:0978"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282759:1905050501:0979"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282759:1905050501:0980"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282759:1905050501:0981"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282759:1905050501:0982"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282759:1905050501:0983"
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282759:1905050501:0984"
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282759:1905050501:0985"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_19050505_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.041,
+    0.458,
+    0.203,
+    0.615
+   ],
+   "ocr_hint": "Lard per 100 lbs \" lob:\nBeef (live) - S'i to So\nCalves (dressed) ftoSc\nCalves (live) , 1 to 5c\nPork (live) Sl-00 to $5 00\nl'orfc (dressed) - (5 50 to C SO\nOeese",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 7,
+    "page_id": "sn87076843_19050505_e1_s07",
+    "box": [
+     0.492,
+     0.684,
+     0.648,
+     0.989
+    ],
+    "ocr_hint": "Bonlan. Oro-Bonlan. THE MARKETS.\nNew York, May 3, 1905.\nFlour Minnesota patent $5.255.G0.\nWheat No. 2 red 91 c.\nCorn No. 2 yellow 53c.\nOats Clipped white 3539c.",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}
