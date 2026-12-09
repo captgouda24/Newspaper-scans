@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn85038229_18700506e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3877,
+   "ocr_real_words": 0.88,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.853,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775812:1870050601:0385"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4965,
+   "ocr_real_words": 0.734,
+   "ocr_clean": 0.922,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.692,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775812:1870050601:0386"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 3524,
+   "ocr_real_words": 0.899,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.894,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775812:1870050601:0387"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6159,
+   "ocr_real_words": 0.773,
+   "ocr_clean": 0.944,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.746,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775812:1870050601:0388"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038229_18700506_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.737,
+    0.035,
+    0.859,
+    0.17
+   ],
+   "ocr_hint": "PRODUCE.\ni- ' n :...;. ,\nLard, by the ke..li.l.i ( Hi .1 A, i',.i, h\" ,:'\n\" at retail ....l.oirr ... t '...0J -,\" :'.c\nT!low peril, -e l-a..:n-r p-r i7,\";\"'i',\n",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038229_18700506_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.74,
+    0.242,
+    0.856,
+    0.387
+   ],
+   "ocr_hint": "Board of Trade to-day :\nXew YoHi, Jl-.iy \"1 12.40 p. x.\nFlour a shade better. Mr\"he;it 1c Letter with\na fair export and milling demand. Corn\ndull agd scarcely s",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00484,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   5,
+   6,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
