@@ -1,0 +1,115 @@
+{
+ "issue": "ML_sn84022835_18830601e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5091,
+   "ocr_real_words": 0.6,
+   "ocr_clean": 0.878,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.538,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dunning_ver01:data:sn84022835:00237285025:1883060101:0254"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10074,
+   "ocr_real_words": 0.626,
+   "ocr_clean": 0.868,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.555,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dunning_ver01:data:sn84022835:00237285025:1883060101:0255"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8372,
+   "ocr_real_words": 0.573,
+   "ocr_clean": 0.843,
+   "ocr_digits": 0.052,
+   "ocr_q": 0.493,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dunning_ver01:data:sn84022835:00237285025:1883060101:0256"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3883,
+   "ocr_real_words": 0.802,
+   "ocr_clean": 0.936,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.767,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dunning_ver01:data:sn84022835:00237285025:1883060101:0257"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84022835_18830601_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.593,
+    0.326,
+    0.946,
+    0.664
+   ],
+   "ocr_hint": "goods and prices before purchasing elsewhere.\nRED CLOUD, NEB. CSLTber BaTOSa\nwho is too busy to write an ad. Look out next week.\nWhet-70 ( 12 eta.\nOat 25 cts.\nC",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00646,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
