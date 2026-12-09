@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn83040198_18940201e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7452,
+   "ocr_real_words": 0.885,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.075,
+   "ocr_q": 0.874,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_finney_ver02:data:sn83040198:00212473480:1894020101:0678"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4647,
+   "ocr_real_words": 0.896,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.887,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_finney_ver02:data:sn83040198:00212473480:1894020101:0679"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4358,
+   "ocr_real_words": 0.878,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.084,
+   "ocr_q": 0.861,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_finney_ver02:data:sn83040198:00212473480:1894020101:0680"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4657,
+   "ocr_real_words": 0.892,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.061,
+   "ocr_q": 0.882,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_finney_ver02:data:sn83040198:00212473480:1894020101:0681"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83040198_18940201_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.689,
+    0.661,
+    0.828,
+    0.787
+   ],
+   "ocr_hint": "fresh, weak. 12c ice house, nasalab e But Butter -\nfresh roil fane.-. 15c: pood 13c picking. i0a\nPoultry Ugh! receipt., quiet and weak\nroosters 15c tie as be sp",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
