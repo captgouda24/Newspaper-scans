@@ -1,0 +1,105 @@
+{
+ "issue": "ML_sn84022985_18750720e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12713,
+   "ocr_real_words": 0.928,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.938,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:arhi:batch_arhi_ilmenite_ver01:data:sn84022985:00516990065:1875072001:0097"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10453,
+   "ocr_real_words": 0.87,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.876,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:arhi:batch_arhi_ilmenite_ver01:data:sn84022985:00516990065:1875072001:0098"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8146,
+   "ocr_real_words": 0.767,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.11,
+   "ocr_q": 0.756,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:arhi:batch_arhi_ilmenite_ver01:data:sn84022985:00516990065:1875072001:0099"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 14342,
+   "ocr_real_words": 0.893,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.891,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:arhi:batch_arhi_ilmenite_ver01:data:sn84022985:00516990065:1875072001:0100"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84022985_18750720_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.348,
+    0.405,
+    0.469,
+    0.541
+   ],
+   "ocr_hint": "or powers, which produce good results\nfrom a ilefective apparatus. The ability\nto cover a large tield of view by rapid or\nminute oscillations, mentioned above, ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "box": [
+     0.661,
+     0.173,
+     0.782,
+     0.481
+    ],
+    "ocr_hint": "FLOUR\u2014Good to Choice. 5. 5.75\n__ _ 2 Chicago\nWHEAT\u2014 No. Chicago. .. 1 i 19\nCORN\u2014Western Mixed. 82\nO TS--W estern. 674\nPORK\u2014Ae88 20 20.10\nCOTTON\u2014 Middling.\nBEEF ",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ }
+}
