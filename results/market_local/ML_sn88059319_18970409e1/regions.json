@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn88059319_18970409e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4130,
+   "ocr_real_words": 0.923,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.924,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_frawley_ver01:data:sn88059319:0041566879A:1897040901:0674"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5740,
+   "ocr_real_words": 0.935,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.94,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_frawley_ver01:data:sn88059319:0041566879A:1897040901:0675"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5448,
+   "ocr_real_words": 0.943,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.943,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_frawley_ver01:data:sn88059319:0041566879A:1897040901:0676"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6095,
+   "ocr_real_words": 0.919,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.921,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_frawley_ver01:data:sn88059319:0041566879A:1897040901:0677"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88059319_18970409_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.701,
+    0.554,
+    0.933,
+    0.718
+   ],
+   "ocr_hint": "Wheat 55@60\nBarley 12 @18\nOats 10 ai4\nCora 15\u00ae 19\nTimothy Seed per bushel\nFlax seed OC0\nClover por cwt 4.00 @7.00\nLive Hogs \u00a93.C0\nBeef on foot 2\nSteers SH \u00ae3!4 ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88059319_18970409_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.539,
+    0.052,
+    0.681,
+    0.178
+   ],
+   "ocr_hint": "products of agriculture,barley 30 cents\nper bushel of 48 pounds, corn 15 cents\nper bushel of 56 pounds, wheat 25\ncents per bushel, beans 50 cents per\nbushel of ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88059319_18970409_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.169,
+    0.503,
+    0.31,
+    0.761
+   ],
+   "ocr_hint": "feeling strong. Prices well maintained.\nQuotations ranged at $6.10@5.G0 for choice\nto extra shipping Steers f4.60O6.05for good\nto choice do. fl.l6@4.75 for fair",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

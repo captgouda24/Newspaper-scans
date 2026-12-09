@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn95073194_18980302e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11615,
+   "ocr_real_words": 0.85,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.838,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539288:1898030201:0602"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7400,
+   "ocr_real_words": 0.937,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.058,
+   "ocr_q": 0.939,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539288:1898030201:0603"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10016,
+   "ocr_real_words": 0.716,
+   "ocr_clean": 0.903,
+   "ocr_digits": 0.056,
+   "ocr_q": 0.66,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539288:1898030201:0604"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8999,
+   "ocr_real_words": 0.747,
+   "ocr_clean": 0.931,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.71,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539288:1898030201:0605"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn95073194_18980302_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.71,
+    0.742,
+    0.835,
+    0.87
+   ],
+   "ocr_hint": "\"Highest market prices paid for\nHides and Tallow.\nCOLUMBUS, - - NEBRASKA\nTO THE PUBLIC.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn95073194_18980302_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.066,
+    0.516,
+    0.157,
+    0.6
+   ],
+   "ocr_hint": "COLUMBUS MARKETS.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

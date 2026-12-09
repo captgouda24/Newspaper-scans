@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85030821_18980701e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5952,
+   "ocr_real_words": 0.937,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.937,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030821:0021247289A:1898070101:0130"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8035,
+   "ocr_real_words": 0.905,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.905,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030821:0021247289A:1898070101:0131"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5237,
+   "ocr_real_words": 0.928,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.931,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030821:0021247289A:1898070101:0132"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6220,
+   "ocr_real_words": 0.867,
+   "ocr_clean": 0.951,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.843,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030821:0021247289A:1898070101:0133"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85030821_18980701_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.439,
+    0.38,
+    0.564,
+    0.491
+   ],
+   "ocr_hint": "TT 'ill pay the highest market\nprice for Wheat, 30 cents per\nbushel for Corn in trade, and\nwill give from 24 to 32 pounds\nof Flour for 1 bushel of wheat wheat-C",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85030821_18980701_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.43,
+    0.744,
+    0.569,
+    0.865
+   ],
+   "ocr_hint": "OATS No. 2 mixed 14 Ci 2-\nHYE-Na 2 Zi U ti\nFLOUR Patent, per barrel... 4 00 G 4 13\nFancy 3 6-) G JSJ\nHAY Choice timothy 8 oO Ui, 9 0)\nFaney praine. - 8 Si 00\nBR",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
