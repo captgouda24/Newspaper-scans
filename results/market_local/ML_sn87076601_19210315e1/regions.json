@@ -1,0 +1,192 @@
+{
+ "issue": "ML_sn87076601_19210315e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4114,
+   "ocr_real_words": 0.954,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.963,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2134,
+   "ocr_real_words": 0.919,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.062,
+   "ocr_q": 0.92,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2641,
+   "ocr_real_words": 0.923,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.935,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2187,
+   "ocr_real_words": 0.916,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.046,
+   "ocr_q": 0.922,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2065,
+   "ocr_real_words": 0.9,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.056,
+   "ocr_q": 0.904,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2125,
+   "ocr_real_words": 0.871,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.083,
+   "ocr_q": 0.87,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 14,
+   "ocr_words": 2912,
+   "ocr_real_words": 0.897,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.178,
+   "ocr_q": 0.878,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1836,
+   "ocr_real_words": 0.917,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.928,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076601_19210315_e1_s07",
+   "page_seq": 7,
+   "box": [
+    0.034,
+    0.475,
+    0.182,
+    0.606
+   ],
+   "ocr_hint": "5 lbs Snow White Soup Beans 33e\n5 lb: . Marrowfat B aas\n5 lbs. Lima Beans ... Be !\n5 lbs. Bulk Rolled Oats 2Uc |\n5 lbs. Yellow Corn Meal HIc !\n5 lbs. New York S",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn87076601_19210315_e1_s07",
+   "page_seq": 7,
+   "box": [
+    0.421,
+    0.233,
+    0.7,
+    0.999
+   ],
+   "ocr_hint": "At the close of the day's market,;\nhogs were refused at 89.75 to\n810.40 per hundredweight.\nCHICAGO UNION STOCK YARDS.\nHogs\u2014Receipts 26,000\nMarket, slow.\nTop 11.",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 7,
+    "page_id": "sn87076601_19210315_e1_s07",
+    "box": [
+     0.424,
+     0.001,
+     0.573,
+     0.246
+    ],
+    "ocr_hint": "THE MARKETS\nT(.\nLIBERTY BOND OPENING.\nNew York, March 15.\u2014Opening\nLiberty bonds: first 3*s, 90.00;\nfirst 4s, 86.58; first 4 \u2018s, 86.90;\nsecond 4\u2018s, 86.70; third ",
+    "distant_cities": [
+     "chicago",
+     "toledo"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

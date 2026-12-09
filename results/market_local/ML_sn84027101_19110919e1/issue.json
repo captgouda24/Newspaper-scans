@@ -1,0 +1,86 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84027101_19110919e1",
+ "pages_checked": [
+  12
+ ],
+ "reports": [
+  {
+   "page_seq": 12,
+   "bbox": [
+    0.58,
+    0.65,
+    0.71,
+    0.73
+   ],
+   "distant": false,
+   "heading": "Marktberichte.",
+   "market_place": "Dubuque",
+   "date_text": "den 18. September",
+   "source_text": "Für den Großverkauf",
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Mehl",
+     "grade_text": "Patent",
+     "price_text": "5.20-5.80",
+     "per_text": "per Barrel",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Kleie",
+     "grade_text": null,
+     "price_text": "24.00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Dubuque",
+    "state": "IA",
+    "lat": 42.505512,
+    "lon": -90.667314,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 12,
+   "bbox": [
+    0.58,
+    0.73,
+    0.71,
+    0.87
+   ],
+   "distant": true,
+   "heading": "Chicago",
+   "market_place": "Chicago",
+   "date_text": "den 19. September",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 161.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Only page 12 has a market report (Marktberichte, with a Chicago wire section); the Dubuque rows are partly unreadable at this size."
+}

@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn87076794_18750513e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12077,
+   "ocr_real_words": 0.85,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.84,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 6,
+   "ocr_words": 10665,
+   "ocr_real_words": 0.88,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.868,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9664,
+   "ocr_real_words": 0.924,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.93,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9398,
+   "ocr_real_words": 0.818,
+   "ocr_clean": 0.931,
+   "ocr_digits": 0.065,
+   "ocr_q": 0.778,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076794_18750513_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.562,
+    0.016,
+    0.677,
+    0.236
+   ],
+   "ocr_hint": "GRAIN\nBabley.. 1 OD\nCloves SEXD.per biuh 7 W\nCobs Shelled , 7J73\nFlax Hbed 1 W\nRye... 70\nTimothy Beko ?V2 50\nWheat, red. .ll.Vil22 TIFFIN MARKETS.\nCORRECTED WEE",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076794_18750513_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.562,
+    0.167,
+    0.677,
+    0.538
+   ],
+   "ocr_hint": "GRAIN\nBabley.. 1 OD\nCloves SEXD.per biuh 7 W\nCobs Shelled , 7J73\nFlax Hbed 1 W\nRye... 70\nTimothy Beko ?V2 50\nWheat, red. .ll.Vil22 Market dull and weak at a dec",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

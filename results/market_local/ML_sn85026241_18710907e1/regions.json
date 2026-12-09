@@ -1,0 +1,99 @@
+{
+ "issue": "ML_sn85026241_18710907e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9100,
+   "ocr_real_words": 0.894,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.89,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775423:1871090701:0065"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7411,
+   "ocr_real_words": 0.857,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.837,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775423:1871090701:0066"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 7034,
+   "ocr_real_words": 0.851,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.051,
+   "ocr_q": 0.831,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775423:1871090701:0067"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8315,
+   "ocr_real_words": 0.799,
+   "ocr_clean": 0.948,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.774,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775423:1871090701:0068"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026241_18710907_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.371,
+    0.63,
+    0.505,
+    0.921
+   ],
+   "ocr_hint": "s.1me prices, now there is a difference of from\nto y. cent ? fl.\nFrom the Pittsburgh papers of Monday.\nAPPLES. S22,7S ? hl)l.\nBUTTER Prime lSa20c; common 10al2c",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

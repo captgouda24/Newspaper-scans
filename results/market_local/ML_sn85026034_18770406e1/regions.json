@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn85026034_18770406e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10319,
+   "ocr_real_words": 0.869,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.854,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8996,
+   "ocr_real_words": 0.785,
+   "ocr_clean": 0.946,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.759,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 8756,
+   "ocr_real_words": 0.819,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.797,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8787,
+   "ocr_real_words": 0.768,
+   "ocr_clean": 0.921,
+   "ocr_digits": 0.057,
+   "ocr_q": 0.722,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026034_18770406_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.017,
+    0.305,
+    0.139,
+    0.446
+   ],
+   "ocr_hint": "Local Produce Market.\nFINDLAY, O. March 30, 1877.\n( Thickens, 8 cents\nTurkeys, 810 cent\nbucks\", 7 cents\nEirs, 11 cents.\nHutter. 1418cenU.\nHidi!, preen, 55 cents",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026034_18770406_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.017,
+    0.476,
+    0.139,
+    0.702
+   ],
+   "ocr_hint": "FINDLAY, O. March 30, 1877. Live Stock Markets.\nEa-iT Lisbhtt, Ap'l 8. Cat'le Ueccipts\nto-day ll'J bead. Iradc dull, few buyers\nand offering mostly on hand.\nHoe",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

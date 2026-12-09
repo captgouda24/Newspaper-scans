@@ -1,0 +1,123 @@
+{
+ "issue": "ML_sn85038238_18730206e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11602,
+   "ocr_real_words": 0.938,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.952,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038238:00296028812:1873020601:0540"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6757,
+   "ocr_real_words": 0.876,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.871,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038238:00296028812:1873020601:0541"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 7152,
+   "ocr_real_words": 0.807,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.096,
+   "ocr_q": 0.785,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038238:00296028812:1873020601:0542"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 11639,
+   "ocr_real_words": 0.841,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.828,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038238:00296028812:1873020601:0543"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038238_18730206_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.503,
+    0.818,
+    0.634,
+    0.97
+   ],
+   "ocr_hint": "Cleveland 'Wholesale Market.\nr-i- whii. icttx. sin. 2.1: Amber\nXX, $9.50; No. 1 Red XXX 9,00.\nBuckwheat r mur s,aa,au.\n'Rye Flour f5,50a6.00.\ni-i..V 1 ,,1175? N",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85038238_18730206_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.618,
+    0.028,
+    0.748,
+    0.193
+   ],
+   "ocr_hint": "for country produce t\nWhet. H CO\nOrn, old. 40\nClover seed. 4 75\nOits. 5\nButter, 19(9\nE.gs 85\nIrd. &\nPotatoes, A\"Q\nFlour, retail, 6 40\nEast Liber t v Live \"Stock",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038238_18730206_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.617,
+    0.062,
+    0.748,
+    0.378
+   ],
+   "ocr_hint": "FLOUll Good to I hole 8.00 8. 80\nH SAT No. SPnrta Las LTS\nCORN Western Mixed M .87\nOATS Western, hw......... .51\nR T B W astern 0 .W\nPORK Mom 14.00\nLARD OS 814 ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

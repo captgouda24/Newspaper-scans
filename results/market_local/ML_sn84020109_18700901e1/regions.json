@@ -1,0 +1,111 @@
+{
+ "issue": "ML_sn84020109_18700901e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7307,
+   "ocr_real_words": 0.901,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.891,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237280544:1870090101:0089"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8517,
+   "ocr_real_words": 0.882,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.861,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237280544:1870090101:0090"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8467,
+   "ocr_real_words": 0.829,
+   "ocr_clean": 0.94,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.796,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237280544:1870090101:0091"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4465,
+   "ocr_real_words": 0.886,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.868,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237280544:1870090101:0092"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020109_18700901_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.476,
+    0.518,
+    0.609,
+    0.641
+   ],
+   "ocr_hint": "Corn. shelled -JlVffi-i: Onions ......... 80\nCorn, In the ear......-K)0 J-V Wool Un ashed20(t25\nSpring Wheat. .ftVaJTS \" Tub WaslieaSG40\nuais...... 2Ueg33 Honey",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020109_18700901_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.618,
+    0.368,
+    0.708,
+    0.469
+   ],
+   "ocr_hint": "Every Produce Dealer,\n.Every Fanner,\nEvery Manufacturer,\nEVERYBODY!",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

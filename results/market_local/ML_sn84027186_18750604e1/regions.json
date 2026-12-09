@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn84027186_18750604e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8479,
+   "ocr_real_words": 0.928,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.932,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6538,
+   "ocr_real_words": 0.873,
+   "ocr_clean": 0.946,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.844,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6083,
+   "ocr_real_words": 0.885,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.058,
+   "ocr_q": 0.865,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4411,
+   "ocr_real_words": 0.839,
+   "ocr_clean": 0.944,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.809,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027186_18750604_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.212,
+    0.12,
+    0.359,
+    0.282
+   ],
+   "ocr_hint": "Country Produce.\n\u201et\u00aeT it\nGoods, Free of Charge.\nIndeoendvnce June 1866. 15-tf\nNew Grocery,\nKINS.\nCORNER OF MAIN AND WALNUT 8T8.\nFamily Groceries,\nWhich they wil",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027186_18750604_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.038,
+    0.703,
+    0.259,
+    0.831
+   ],
+   "ocr_hint": ".Itllh service. 1S:30 A. M. and 7:00 V. M. Hab- Hab- SabHab- GRAIN AND\nbath Kcbool, IS o'clock. Prayer meetin Wed-\nacsday evening at 7:00, WHEAT ... $ -70\u00ae.75\nM",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

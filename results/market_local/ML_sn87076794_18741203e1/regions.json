@@ -1,0 +1,118 @@
+{
+ "issue": "ML_sn87076794_18741203e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 12180,
+   "ocr_real_words": 0.791,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.776,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10614,
+   "ocr_real_words": 0.838,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.827,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 11936,
+   "ocr_real_words": 0.86,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.052,
+   "ocr_q": 0.855,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9455,
+   "ocr_real_words": 0.836,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.053,
+   "ocr_q": 0.809,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076794_18741203_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.209,
+    0.415,
+    0.317,
+    0.505
+   ],
+   "ocr_hint": "GEHERAL PRODUCE.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076794_18741203_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.366,
+    0.73,
+    0.481,
+    0.859
+   ],
+   "ocr_hint": "TIFFIN MARKETS.\nCORRECTED WEEKLY BY BUSINESS MEN.\nApplbs, dried, per a s\nApplks, green\nrJBtawAX\nttUTTBB\nCobh M ral, per lb.\nboos, per aoa .\nFba tubus, live gees",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076794_18741203_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.841,
+    0.743,
+    0.948,
+    0.838
+   ],
+   "ocr_hint": "Countrj Produce,\nSalt Fish, Bacon,",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

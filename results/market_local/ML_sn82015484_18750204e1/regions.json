@@ -1,0 +1,99 @@
+{
+ "issue": "ML_sn82015484_18750204e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10473,
+   "ocr_real_words": 0.843,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.833,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_allen_ver02:data:sn82015484:00294555651:1875020401:0328"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12925,
+   "ocr_real_words": 0.801,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.007,
+   "ocr_q": 0.796,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_allen_ver02:data:sn82015484:00294555651:1875020401:0329"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9332,
+   "ocr_real_words": 0.751,
+   "ocr_clean": 0.933,
+   "ocr_digits": 0.046,
+   "ocr_q": 0.716,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_allen_ver02:data:sn82015484:00294555651:1875020401:0331"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5967,
+   "ocr_real_words": 0.671,
+   "ocr_clean": 0.899,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.616,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_allen_ver02:data:sn82015484:00294555651:1875020401:0333"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn82015484_18750204_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.265,
+    0.56,
+    0.411,
+    0.68
+   ],
+   "ocr_hint": "ly mainly common. 'Sale of good native steers at 15 43a 5 50; r.ir\nto medium butchcra (4 25oS00; fair to good Texan 13 CIO\na 4 23.\nWheat Quiet and weak: No. 2 a",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

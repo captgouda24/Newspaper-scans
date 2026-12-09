@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn85038158_18761005e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7713,
+   "ocr_real_words": 0.916,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.919,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12267,
+   "ocr_real_words": 0.933,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.943,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 6,
+   "ocr_words": 13265,
+   "ocr_real_words": 0.886,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.872,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 8712,
+   "ocr_real_words": 0.921,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.916,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18761005_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.558,
+    0.36,
+    0.68,
+    0.778
+   ],
+   "ocr_hint": "4 40. Grain W heat, prime to choice white is\nquotable at $1 121 18; prime to choice red is\nheld at 81 iO&i 14; hill, 1 1 liigl 18. Corn, No. a, 48\n(ijt'jc. Bye,",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85038158_18761005_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.446,
+    0.65,
+    0.565,
+    0.992
+   ],
+   "ocr_hint": "Lard Oil a 1 90\nCoal Oil ..... ......... a 30\nHominy, ft...... . .... a\nSalt, Kanawha and Ohio, bbl a 1 75\nHams, City sugar cured....- a 16\nClover Seed, m a\nSap",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

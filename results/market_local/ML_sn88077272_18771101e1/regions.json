@@ -1,0 +1,123 @@
+{
+ "issue": "ML_sn88077272_18771101e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8785,
+   "ocr_real_words": 0.88,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.875,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00280774844:1877110101:0552"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7327,
+   "ocr_real_words": 0.838,
+   "ocr_clean": 0.943,
+   "ocr_digits": 0.102,
+   "ocr_q": 0.807,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00280774844:1877110101:0553"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7359,
+   "ocr_real_words": 0.839,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.073,
+   "ocr_q": 0.818,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00280774844:1877110101:0554"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 7436,
+   "ocr_real_words": 0.658,
+   "ocr_clean": 0.903,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.607,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00280774844:1877110101:0555"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88077272_18771101_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.502,
+    0.804,
+    0.629,
+    0.955
+   ],
+   "ocr_hint": "PRODUCE EMPORIUM.\nFT. C HILL\nINVITES especial attention to his\nstock of FAMILY GROCERIES\nPRODUCE, of which he keeps a full\nand complete .stock at his old stand\n",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88077272_18771101_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.514,
+    0.622,
+    0.645,
+    0.961
+   ],
+   "ocr_hint": "and Minnesota patent process, t8's. Grain Wheat\nis steady and unchanged. Corn, yellow Western,\n63c; mixed Western, 62c. Oats are steady;\nWestern, S435c.; mixed ",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn88077272_18771101_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.514,
+    0.8,
+    0.643,
+    0.932
+   ],
+   "ocr_hint": "and Minnesota patent process, t8's. Grain Wheat\nis steady and unchanged. Corn, yellow Western,\n63c; mixed Western, 62c. Oats are steady;\nWestern, S435c.; mixed ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

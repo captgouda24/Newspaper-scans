@@ -1,0 +1,143 @@
+{
+ "issue": "ML_sn92056106_18780501e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12845,
+   "ocr_real_words": 0.937,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.944,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 13465,
+   "ocr_real_words": 0.919,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.91,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9560,
+   "ocr_real_words": 0.916,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.908,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10623,
+   "ocr_real_words": 0.856,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.832,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn92056106_18780501_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.764,
+    0.206,
+    0.952,
+    0.32
+   ],
+   "ocr_hint": "Corn\u2014weak, easy, 41 cash, 40%\n41 May, 41'sJ June.\nOats\u2014easy, 26.?^ cash, 26,% May, and aches In tb* World of Metlicine,\n26% June.\nRye\u201460.\nBarley\u2014\nPork\u2014 heavy, l",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn92056106_18780501_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.673,
+    0.502,
+    0.845,
+    0.596
+   ],
+   "ocr_hint": "Heat Spring Wheat Flour, per sack........ .. 1 50\ndo Fall do do do ......... .. 1 50\nCarolina liice, 12 pounds ..$1 00\nHand picked Beans, 6 pounds 25c Baby",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn92056106_18780501_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.852,
+    0.507,
+    0.96,
+    0.611
+   ],
+   "ocr_hint": "The Highest Prices Paid for\nthe above Artiolei.\nBrancbHnuaee (W High St. Boston: 137 and in\nHampshire Street, Quincy, 111.",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn92056106_18780501_e1_s02",
+    "box": [
+     0.77,
+     0.35,
+     0.874,
+     0.449
+    ],
+    "ocr_hint": "Live Stock Market\nST. LOUIS, April 30.\nHogs\u2014receipts 3,200, lower, light",
+    "distant_cities": [
+     "st louis"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,111 @@
+{
+ "issue": "ML_sn84020109_18710907e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8554,
+   "ocr_real_words": 0.849,
+   "ocr_clean": 0.945,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.819,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237280544:1871090701:0301"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9177,
+   "ocr_real_words": 0.789,
+   "ocr_clean": 0.925,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.746,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237280544:1871090701:0302"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7674,
+   "ocr_real_words": 0.82,
+   "ocr_clean": 0.931,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.78,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237280544:1871090701:0303"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4447,
+   "ocr_real_words": 0.836,
+   "ocr_clean": 0.946,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.808,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237280544:1871090701:0304"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020109_18710907_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.116,
+    0.154,
+    0.251,
+    0.249
+   ],
+   "ocr_hint": "Meat Markets, two Agricultural Implement Housed,\none BarbcrShop, one Real Estate and Insurance\nAgency, two Brick Yards, lots or Clergymen. Phy Physicians. -\nSal",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020109_18710907_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.157,
+    0.539,
+    0.288,
+    0.644
+   ],
+   "ocr_hint": "and barley for 1S71.\nWheat lr100.000......'20 bn 22,000,000 bn.\nOaUs 410.000 3.5 \" 15,003,000 \"\nCorn 272,000. 37 10,000,000 \"\nBarley 00,070. 30 \" 2.000,000 \"",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

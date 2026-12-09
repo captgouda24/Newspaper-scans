@@ -1,0 +1,131 @@
+{
+ "issue": "ML_sn85038158_18770802e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9050,
+   "ocr_real_words": 0.884,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.861,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11792,
+   "ocr_real_words": 0.907,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.008,
+   "ocr_q": 0.91,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 13494,
+   "ocr_real_words": 0.872,
+   "ocr_clean": 0.948,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.845,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 7626,
+   "ocr_real_words": 0.864,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.058,
+   "ocr_q": 0.85,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18770802_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.336,
+    0.66,
+    0.46,
+    0.813
+   ],
+   "ocr_hint": "Hillsboro Prices Current.\nCorrected Weekly by Scott Roads, Wholesale\nand Retail Grocers and Produce Dealers.\nFor the Week ending Tuesday, July 31, 1877.\nBUYING ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038158_18770802_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.336,
+    0.822,
+    0.46,
+    0.949
+   ],
+   "ocr_hint": "RETAIL PRICES OF GROCERIES & PRODUCE\nGroceries and other articles retail from stores at\nthe following prices:\nSugar, N. O. lb l!a 12\n\" Kenned, Crushed & Powdere",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn85038158_18770802_e1_s03",
+    "box": [
+     0.653,
+     0.415,
+     0.774,
+     0.564
+    ],
+    "ocr_hint": "The Markets.\nCINCINNATI. Flour Pafenf, Iff mpny (oner,\n$7(38 60; family, So 5U(a6 KS; spring, J7 .TS-iStei\"\ntra, 6m6 25; superfine, t'(i$l; low grades. ;H i'lfj",
+    "distant_cities": [
+     "cincinnati"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

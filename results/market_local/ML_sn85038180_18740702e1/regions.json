@@ -1,0 +1,135 @@
+{
+ "issue": "ML_sn85038180_18740702e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 1880,
+   "ocr_real_words": 0.894,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.901,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_konscak_ver01:data:sn85038180:00296029014:1874070201:0235"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7598,
+   "ocr_real_words": 0.798,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.778,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_konscak_ver01:data:sn85038180:00296029014:1874070201:0236"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 4612,
+   "ocr_real_words": 0.752,
+   "ocr_clean": 0.939,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.721,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_konscak_ver01:data:sn85038180:00296029014:1874070201:0237"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3295,
+   "ocr_real_words": 0.931,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.937,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_konscak_ver01:data:sn85038180:00296029014:1874070201:0238"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038180_18740702_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.04,
+    0.568,
+    0.167,
+    0.656
+   ],
+   "ocr_hint": "COUNTRY PRODUCE,",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038180_18740702_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.255,
+    0.083,
+    0.383,
+    0.179
+   ],
+   "ocr_hint": "Cattle 15,097 215,499\nMules.-.. .-.. 614 49,633\nSheep 11,141 17,262\nHogs.. 9.X38 22,002",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038180_18740702_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.588,
+    0.461,
+    0.713,
+    0.585
+   ],
+   "ocr_hint": "Cheese, 20a\nTobacco, 60a 1 00\nFish, Mackerel,.\nv nite, - a\nCorn Meal, bu 75a ....\nFlour, bbl 7 00a 7 50\nSalt, 2 00a ....\nMolasses, N. O., ( gal 1 00a ....\nLard ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038180_18740702_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.611,
+    0.329,
+    0.695,
+    0.425
+   ],
+   "ocr_hint": "JACKSON MARKETS.\n' STREET, JACKSON, O.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

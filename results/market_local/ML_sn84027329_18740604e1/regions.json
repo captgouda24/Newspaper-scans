@@ -1,0 +1,123 @@
+{
+ "issue": "ML_sn84027329_18740604e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4370,
+   "ocr_real_words": 0.865,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.85,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528876:1874060401:0430"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 11040,
+   "ocr_real_words": 0.935,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.939,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528876:1874060401:0431"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5979,
+   "ocr_real_words": 0.924,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.936,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528876:1874060401:0432"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6228,
+   "ocr_real_words": 0.933,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.942,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528876:1874060401:0433"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027329_18740604_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.841,
+    0.617,
+    0.955,
+    0.711
+   ],
+   "ocr_hint": "Wheat 26,011\nCorn 2.263\nPotatoes 1,431\nOats 846",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027329_18740604_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.74,
+    0.096,
+    0.939,
+    0.386
+   ],
+   "ocr_hint": "HOGS.\u2014But slight change in prices\nclosing at 3.00(54.30.\nSHEEP.\u2014.4OO@.SOO.\nEGGS.\u2014Bc.\nBUTTER.\u2014SIight decline,22(s-220.\nTIMOTHY SEED.\u20142.2@2.2ti.\nCLOVER SEED.\u20144.7S",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84027329_18740604_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.738,
+    0.787,
+    0.841,
+    0.908
+   ],
+   "ocr_hint": "Markets, *-\nFinance,\nConcessional,\nCommercial,\nSporting,\nFashions,\nTemnerance.\nLeligiou, Ac\nand",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

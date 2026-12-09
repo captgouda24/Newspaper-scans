@@ -1,0 +1,123 @@
+{
+ "issue": "ML_sn85038229_18730207e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6631,
+   "ocr_real_words": 0.913,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.915,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775800:1873020701:0450"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6999,
+   "ocr_real_words": 0.953,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.967,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775800:1873020701:0451"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 5142,
+   "ocr_real_words": 0.965,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.98,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775800:1873020701:0452"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4579,
+   "ocr_real_words": 0.928,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.939,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775800:1873020701:0453"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038229_18730207_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.751,
+    0.67,
+    0.867,
+    0.775
+   ],
+   "ocr_hint": "PRODUCE,\nG ROGER! J",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038229_18730207_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.544,
+    0.58,
+    0.666,
+    0.712
+   ],
+   "ocr_hint": "GRAIN.\nWheat tl.56al.65 Buckwneat ... 60e\nCorn 71 62e\nOat 30c I\nSEEDS and HAY.\nrL.u,!! nerbii ...S1.50 I Clover seed .15.00\nTimothvMed. .$2 .503.00 1 Ray per tO",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038229_18730207_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.544,
+    0.803,
+    0.666,
+    0.995
+   ],
+   "ocr_hint": "MARKETS.\nCLEVELAND, Feb. 5.\nWHEAT fl.70al.75.\nCORN 45a46c\nOAT8-37a39.\nCDOVEB 8EED-$5.30a5.40.\nTIMOTHY $3.70a380.\nDRESSED HOQS-t4.40a4.86. Live Stock Markets.\nBU",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

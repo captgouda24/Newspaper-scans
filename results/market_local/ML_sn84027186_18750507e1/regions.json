@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn84027186_18750507e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8811,
+   "ocr_real_words": 0.938,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.944,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7738,
+   "ocr_real_words": 0.888,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.873,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 6159,
+   "ocr_real_words": 0.916,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.907,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5468,
+   "ocr_real_words": 0.903,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.895,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027186_18750507_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.864,
+    0.224,
+    0.983,
+    0.318
+   ],
+   "ocr_hint": "To produce cowslips in whiter\u2014drive\nyour cattle on the ice.\nThe only way a young lady could spell",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027186_18750507_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.133,
+    0.721,
+    0.257,
+    0.919
+   ],
+   "ocr_hint": "WHEAT $ ,80(& .84\nCORN 55cts per 70#a\nOATS ,M\nMARLEY 75@1.00\nRVE \u00a9.55\nTIMOTHY SEED ffM.QO\nCLOVER SEED s.IX)67.50\nWOOL, LIVE STOCK, AND HIDES.\nWOOL- Klecce Washe",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
