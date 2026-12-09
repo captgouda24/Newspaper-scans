@@ -174,3 +174,9 @@ GitHub: https://github.com/captgouda24/Newspaper-scans (public since 2026-12-05)
 - **Result (finished 2026-12-08):** 937 issues, 7,279 pages screened, 0 pages failed, $12.67 of Haiku; 67 of 240 decades had a local page (high/medium confidence) and are reopened: foreign-language 21 of 33, ordinary 45 of 150, non-commercial 1 of 57; 11 more issues had only low-confidence local pages (not reopened).
 - **Size / checksum:** `rescreen_issues.jsonl` 1.07 MB, sha256 `1fadd555501ad060`; `reopen.json` 9 KB, sha256 `db88d2bdcb99ce31` (at the commit that finished the run).
 - **Location:** this repository, branch `claude/screen-fixes`.
+
+## GAEZ-style land quality and weather (branch `claude/gaez`, added 2026-12-09; notes in `notes/gaez.md`)
+| File | Size | SHA-256 (prefix) | Source / how produced | Branch |
+|---|---|---|---|---|
+| `data/gaez/soils/county_nccpi_sda_modern.csv` | 0.3M | `a2700eef6d8879d4` | NRCS NCCPI 3.0 (overall + corn, soybean, small-grain, cotton submodels) area-weighted per SSURGO survey area (= modern county) for KS NE IA OH MI MO, from NRCS Soil Data Access (https://sdmdataaccess.sc.egov.usda.gov, no login; public domain). `scripts/gaez/sda_county_nccpi.py`. 2026-12-09 | claude/gaez |
+| `data/gaez/counties/ahcb_versions.gpkg`, `county_year.csv` | 1.5M, 1.4M | see `notes/gaez.md` | Newberry Library, Atlas of Historical County Boundaries (https://publications.newberry.org/ahcb/downloads/gis/{ST}_AtlasHCB.zip; free reuse, cite the Newberry Library): county versions alive on 1 June of any year 1870-1920 (EPSG:5070, simplified 50 m) and a county-year table. `scripts/gaez/ahcb_county_years.py`. 2026-12-09 | claude/gaez |
