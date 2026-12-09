@@ -1,0 +1,203 @@
+{
+ "issue": "ML_sn82015854_18760406e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4642,
+   "ocr_real_words": 0.851,
+   "ocr_clean": 0.928,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.806,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 6899,
+   "ocr_real_words": 0.841,
+   "ocr_clean": 0.935,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.803,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7293,
+   "ocr_real_words": 0.93,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.93,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3371,
+   "ocr_real_words": 0.675,
+   "ocr_clean": 0.823,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.567,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2878,
+   "ocr_real_words": 0.785,
+   "ocr_clean": 0.898,
+   "ocr_digits": 0.065,
+   "ocr_q": 0.72,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7245,
+   "ocr_real_words": 0.871,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.852,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6505,
+   "ocr_real_words": 0.776,
+   "ocr_clean": 0.879,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.697,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4240,
+   "ocr_real_words": 0.864,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.843,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn82015854_18760406_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.205,
+    0.539,
+    0.371,
+    0.676
+   ],
+   "ocr_hint": "3, closed at fl.01?4^1 02 cash, (\"ash corn\nclosed at 47c for No. 2. Cash oats, No. 2,\nsold at S3*3^(slia%c April options were\nsotd at K8c. Rye, No. 2, ti-V'/AVv",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn82015854_18760406_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.508,
+    0.746,
+    0.673,
+    0.877
+   ],
+   "ocr_hint": "Ing leudIng staple*: Flour\u2014XXX. Fullf.Y00s(5.75\nWheat\u2014No. 2 Red Winter, fl.M(tfl.51^\nNo. 3 Ked Winter, |1.&\">/!.:$! Corn\u2014No.\n2 Mixed, Outs\u2014No.2,8.*(ft8.,*4c\nRye",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn82015854_18760406_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.458,
+    0.3,
+    0.685,
+    0.453
+   ],
+   "ocr_hint": "PRODUCE of all kinds wasted In\nfxchdtige.\n1VE US A TKIA ij. Yard Nearest\n3tf\nHOWE SEWING MACHINES\nTaking The Lead.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn82015854_18760406_e1_s02",
+    "box": [
+     0.05,
+     0.765,
+     0.216,
+     0.915
+    ],
+    "ocr_hint": "tations quotations for produce: No. 2 Chicago H)ritttr\nWheat, ll.'^l.OT No.2 Mllwuukoe, $1.'JH(4\nUJs Burlev, 7^78c OaU, Western Mixed\n4\u00ae(r47c Com, Weatcrn Mixed",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
