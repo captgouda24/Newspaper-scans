@@ -1,0 +1,86 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84027101_18920607e1",
+ "pages_checked": [
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.35,
+    0.47,
+    0.52,
+    0.71
+   ],
+   "distant": false,
+   "heading": "Marktbericht. Preise für den Großverkauf.",
+   "market_place": "Dubuque",
+   "date_text": "Dubuque, den 6. Juni 1892",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": "Brennmaterial",
+     "commodity_text": "Eichenholz (Maple)",
+     "grade_text": "per Kord",
+     "price_text": "4.[5]0-4.[7]5",
+     "per_text": "per Kord",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": "Brennmaterial",
+     "commodity_text": "Bohnen",
+     "grade_text": "per Bushel",
+     "price_text": "1.[8]0",
+     "per_text": "per Bushel",
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Dubuque",
+    "state": "IA",
+    "lat": 42.505512,
+    "lon": -90.667314,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.35,
+    0.72,
+    0.52,
+    0.76
+   ],
+   "distant": true,
+   "heading": "Minneapolis Marktbericht (Per Telegraph)",
+   "market_place": "Minneapolis",
+   "date_text": "6. Juni 1892",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Minneapolis",
+    "state": "MN",
+    "lat": 44.9799654,
+    "lon": -93.2638361,
+    "miles": 214.5,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 8 only has market reports. The Dubuque price table is too small to read at this scale, so only two rows are given, with uncertain digits bracketed. An enlarged view is requested."
+}
