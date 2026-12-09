@@ -169,6 +169,14 @@ def month_issue(u):
     return first, pages
 
 
+def year_count(u):
+    """Number of page hits the title has in the unit's year (one request); None if unreadable."""
+    y = int(u["year"])
+    body = U.get(f"https://{u['host']}/search?t={u['pub_id']}&i=t&bdd={y // 10 * 10}&by={y}&bcn=1")
+    m = re.search(rb'name="BrowseResultCount" type="hidden" value="(\d+)"', body or b"")
+    return int(m.group(1)) if m else None
+
+
 def pubdate_id(url):
     body = U.get(url)
     m = re.search(rb"PubdateId=(\d+)", body or b"")
@@ -303,6 +311,10 @@ def fetch(hours, shard_size, max_units):
             r = json.loads(l); done[r["unit"]] = "empty" if r.get("empty") else r["issue"]
     with gzip.open(D / "sample.tsv.gz", "rt") as f:
         units = list(csv.DictReader(f, delimiter="\t"))
+    by_year = collections.defaultdict(list)
+    for v in units:
+        by_year[f"Padv_{v['host'].split('.')[0]}_{v['pub_id']}_{v['year']}"].append(v)
+    empty_years = set()
     # a title-year already has its yearly issue if any of its units produced an issue
     have_year = {u.rsplit("_", 1)[0] + "_" + u.rsplit("_", 1)[1][:4] for u, w in done.items() if w != "empty"}
     log(f"fetch: {len(done)} units done, {len(units) - len(done)} to go, {n_shards} shards on HF")
@@ -317,9 +329,17 @@ def fetch(hours, shard_size, max_units):
             rec = fetch_unit(u, prelocate)
         except U.Blocked as e:
             log(f"STOPPED: {e}"); ship(n_shards); sys.exit(75)
+        recs = [rec]
+        if rec.get("empty") and key not in empty_years:
+            if year_count(u) == 0:        # the whole title-year is missing: mark its other months too
+                empty_years.add(key)
+        if rec.get("empty") and key in empty_years:
+            recs += [{"unit": v["unit"], "empty": True, "note": "year empty"} for v in by_year.get(key, [])
+                     if v["unit"] not in done and v["unit"] != u["unit"]]
         with open(pend, "a") as f:
-            f.write(json.dumps(rec) + "\n")
-        done[u["unit"]] = "empty" if rec.get("empty") else rec["issue"]
+            for r2 in recs:
+                f.write(json.dumps(r2) + "\n")
+                done[r2["unit"]] = "empty" if r2.get("empty") else r2["issue"]
         if not rec.get("empty"):
             have_year.add(key)
         n += 1
