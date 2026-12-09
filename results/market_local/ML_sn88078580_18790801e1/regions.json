@@ -1,0 +1,102 @@
+{
+ "issue": "ML_sn88078580_18790801e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11046,
+   "ocr_real_words": 0.898,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.893,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10188,
+   "ocr_real_words": 0.936,
+   "ocr_clean": 0.995,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.951,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 10659,
+   "ocr_real_words": 0.934,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.944,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8521,
+   "ocr_real_words": 0.878,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.876,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88078580_18790801_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.816,
+    0,
+    0.961,
+    0.277
+   ],
+   "ocr_hint": "The markets are fall of vegetables and the\nprlcea generally are low. Tomatoes sell for\n1c. per pound; new potatoes for 20c. and\nstring beans 20c. per peck ; gre",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00352,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

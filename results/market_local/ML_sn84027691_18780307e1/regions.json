@@ -1,0 +1,175 @@
+{
+ "issue": "ML_sn84027691_18780307e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12169,
+   "ocr_real_words": 0.924,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.924,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 13357,
+   "ocr_real_words": 0.92,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.919,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12349,
+   "ocr_real_words": 0.774,
+   "ocr_clean": 0.934,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.739,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 13518,
+   "ocr_real_words": 0.887,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.872,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 6,
+   "ocr_words": 10641,
+   "ocr_real_words": 0.809,
+   "ocr_clean": 0.923,
+   "ocr_digits": 0.053,
+   "ocr_q": 0.762,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 12681,
+   "ocr_real_words": 0.864,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.849,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027691_18780307_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.537,
+    0.761,
+    0.654,
+    0.929
+   ],
+   "ocr_hint": "K. C. LIVE STOCK MARKET.\nCattle Receipts, 0; shipments, 2t: dull\nand declining; sales, shipping steers, S3 Ua\n3 70; butchers' steers, S3 25a3 30; cows, S2 57)\"J",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027691_18780307_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.538,
+    0.254,
+    0.655,
+    0.524
+   ],
+   "ocr_hint": "HOME MARKETS.\nHAY 1I a su\nBEANS SI T5jj200 perbu.\nKYE-3V3 10c; choice white, tOc.\nEOUS-Sc. ; retail llJc\nCHEESE Kansas , kgll'fc\nKLOUIt Cnoicrt family XXXX, S3 ",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 5,
+    "page_id": "sn84027691_18780307_e1_s05",
+    "box": [
+     0.537,
+     0.548,
+     0.653,
+     0.673
+    ],
+    "ocr_hint": "ST. LOUIS PRODUCE MARKET.\nFlour Dall and lower; fancy, S6 2oa3 73\nchoice, 5 7-sirl 00; family, S5 luuj Ul; XXX,\nS5 aiy.' Si ; XX, tl D0a5 lo.\nWu bat Two cents l",
+    "distant_cities": [
+     "st louis"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "failed": [],
+  "local_pages": [
+   5
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00979,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
