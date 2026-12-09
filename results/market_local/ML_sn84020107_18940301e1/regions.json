@@ -1,0 +1,76 @@
+{
+ "issue": "ML_sn84020107_18940301e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_crane_ver01:data:sn84020107:00517014096:1894030101:0192"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_crane_ver01:data:sn84020107:00517014096:1894030101:0193"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_crane_ver01:data:sn84020107:00517014096:1894030101:0194"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_crane_ver01:data:sn84020107:00517014096:1894030101:0195"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_18940301_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.428,
+    0.582,
+    0.574,
+    0.696
+   ],
+   "ocr_hint": "Market active and steady 5 to\n; 10 cents lower. Light $4.98\n! to $5.20 mixed $4 85 to $5.40; heavy\nI $4 75 to $5.05; rough *4.70 to $4 80.\nCattle, receipts 10.0",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_18940301_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.558,
+    0.422,
+    0.701,
+    0.512
+   ],
+   "ocr_hint": "60}. Corn SOJ. Oats 2$*. Pork *11.87.\nLard 87 00. Ribs 86.15.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
