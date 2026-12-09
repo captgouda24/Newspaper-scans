@@ -190,3 +190,75 @@ page); (2) per volume, the table pages and layout (A or B) — a page finder lik
 lines name a crop and many counties) does most of it; about 15-30 min of checking per volume; (3) the same
 validation against printed totals. Estimate: ~1-2 days of agent time for all 27 volumes once images are available;
 layout-B volumes (county chapters, roughly 1877-1890) take longer than layout-A ones.
+
+## Phase 2: weather
+
+Output: `data/gaez/panel/county_year_weather_1870_1920.csv.gz` (29,140 county-years; AHCB version alive on 1 June).
+Monthly companions: `data/gaez/weather/prism_county_month_1895_1920.csv.gz`, `station_county_month_1870_1920.csv.gz`.
+Scripts: `scripts/gaez/prism_fetch.py`, `ghcnd_monthly.py`, `station_prep.py`, `gaez_dd.py`, `weather_panel.py`.
+
+**Variables** (same definitions as the nClimDiv panel; gs = Apr-Sep): `gs_pcpn` (in, total), `gs_tmax/gs_tmin/gs_tmpc`
+(F, mean of monthly values, tmpc = (tmax+tmin)/2), `gdd_approx` (sum days x max(0, tmpc - 50F)), plus `gdd10_29` and
+`edd29` (C degree days, Apr-Sep), `jja_pcpn`, `ann_pcpn` (in). Main columns are PRISM for 1895-1920 (`source=prism`)
+and the station method for 1870-1894 (`source=station`). `st_*` = station method for **all** years (use these for a
+series built the same way throughout); `st_n_t`/`st_n_p` = mean (Apr-Sep) number of sites used (capped at 12),
+`st_dist_t_km`/`st_dist_p_km` = mean distance to the nearest site, `st_n_dtr` = max/min sites for the diurnal range.
+`lbda_pdsi` = LBDA v3 JJA **PMDI** (tree rings to 1899, NClimGrid instrumental from 1900). `nc_*` = nClimDiv panel
+(1895-1920). `prism_cover` = share of the county on valid PRISM land cells (min 0.64, Great Lakes shore).
+
+**PRISM (1895-1920).** AN 4 km monthly tmax/tmin/ppt, national zips clipped to lon -109..-75.5, lat 32.5..50 and
+deleted. County means = cell values weighted by exact cell x polygon intersection area (cos-lat), nodata cells dropped.
+Degree days are computed per cell, then averaged (county-mean tmin/tmax gives the same GDD and 0.3% less EDD).
+
+**Degree days from monthly tmin/tmax.** Daily cycle = sine between tmin and tmax (single-sine, Schlenker-Roberts
+style: GDD 10-29C, EDD >29C). Within-month variability: each day's tmin and tmax are shifted together by e ~ N(0, sd_m^2),
+integrated by Gauss-Hermite quadrature. sd_m fitted by calendar month (separately for GDD and EDD) to minimise the
+error against true daily-sine degree days from GHCN-Daily station-months 1895-1920 in the 6 states (~24k per month):
+sd = 5.5/4.7/3.5/3.0/3.1/4.5 C (GDD, Apr-Sep), close to the observed SD of daily means. Station-season fit
+(19,420 station-years): GDD R2 0.998, bias -3.6 (mean 1,614); EDD R2 0.955, corr 0.977, bias -0.7 (mean 52). Without
+the variance term EDD is biased down by 6-7 per summer month. Table: `data/gaez/weather/dd_calibration.csv`.
+
+**Station method (1870-1920).** Sources: GHCN-Daily (TMAX/TMIN/PRCP to monthly; >= 20 days temperature, <= 3 missing
+days precipitation, QC-flagged values dropped), GHCN-M v4 TAVG (unadjusted qcu) and PRCP, MRCC FORTS daily
+(Signal Service / Smithsonian / forts, to 1892; max/min-thermometer and fixed-hour means are separate series),
+stations within lon -109..-75.5, lat 32.5..51.5 that have a PRISM cell (Canadian stations therefore dropped).
+Anomalies: per series x calendar month, temperature x - (PRISM 1895-1920 climatology at the station's cell + offset),
+precipitation x / (climatology x factor); offset/factor from the series' overlap with PRISM in 1895-1920 (>= 5 years).
+Series without overlap (most FORTS and 1870s-80s series) are anchored to neighbouring anchored series in shared years
+(median over >= 3 years of x - clim - interpolated neighbour anomaly; ratio of sums for precipitation), which also
+absorbs fixed-hour vs max/min observing biases. Anomalies outside +/-10 C or ratios > 8 are dropped; series at the
+same 0.02 deg site are averaged. Interpolation to county-version representative points: inverse distance squared,
+<= 12 nearest sites within 300 km (temperature) / 150 km (precipitation). County value = PRISM 1895-1920 county
+climatology + tavg anomaly (+/- half the interpolated diurnal-range anomaly from max/min stations, 0 if none) or
+climatology x precipitation ratio. Degree days from these monthly values as above.
+
+**Coverage.** Median distance to the nearest temperature site falls from ~79 km (1870) to 57 (1885), 45 (1890),
+22 (1895), 14 (1920); precipitation 72 km (1870) -> 50 (1885) -> 20 (1895). Pre-1895 county-years missing
+gs_pcpn: 7.3% (17-22% in 1870-74, western KS/NE and northern MI beyond 150 km); gs_tmpc: 0.1%.
+
+**Splice validation (1895-1920, station method vs PRISM, 579 county versions with >= 15 years;
+`data/gaez/weather/validation_station_vs_prism.csv`).** Median county time-series correlation (10th percentile):
+
+| network | gs_tmpc | gs_tmax | gs_tmin | gs_pcpn | gdd10_29 | edd29 |
+|---|---|---|---|---|---|---|
+| full 1895-1920 network | 0.988 (0.959) | 0.985 | 0.972 | 0.961 (0.894) | 0.987 | 0.989 (0.960) |
+| only sites reporting in the 1880s | 0.975 (0.949) | 0.942 | 0.904 | 0.935 (0.832) | 0.972 | 0.959 (0.860) |
+| only sites reporting in the 1870s | 0.967 (0.928) | 0.917 | 0.901 | 0.923 (0.776) | 0.965 | 0.945 (0.874) |
+
+Mean biases are negligible (gs_tmpc < 0.01 F, gs_pcpn < 0.03 in); EDD is slightly low with the sparse networks
+(-0.9 / -1.5 of ~60) because interpolation smooths extremes. The thinned-network rows are the relevant check for
+1870-1894 quality. Caveat: PRISM is itself built from (mostly) these stations, so the full-network numbers are
+optimistic; the 1870s-sites test is less so. Within-county (demeaned) correlations are similar (0.96 / 0.91 / 0.94).
+
+**Other checks.** PRISM vs nClimDiv (1895-1920, county-years): gs_tmpc corr 0.992 but PRISM 0.73 F warmer
+(nClimDiv is homogenised/TOB-adjusted), so gdd_approx +116; gs_pcpn corr 0.973, diff -0.03 in. Do not mix the two
+sources' levels. LBDA vs nClimDiv JJA PDSI: corr 0.955 for 1900-1920 (instrumental) but 0.78 including 1895-99
+(tree rings); LBDA vs gs_pcpn: 0.39 (1870-94), 0.51 (1900-20). 10 lake-shore county versions with no valid LBDA cell
+take the nearest cell.
+
+**Caveats.** (1) A level break at 1895 is avoided by construction (same PRISM climatology), but the variance of the
+station series is lower when stations are sparse; use `st_*` for all years, or period fixed effects, if this matters.
+(2) tmax/tmin before ~1880 rest mostly on tavg stations (GHCN-M, fixed-hour FORTS): the diurnal-range anomaly is
+often zero, so gs_tmax/gs_tmin/EDD are less reliable than gs_tmpc. (3) FORTS values are quality-controlled by MRCC
+only in part; flags 2/3/ER/M are dropped. (4) PRISM AN is not recommended for long-term trends (station network
+changes); fine for year-to-year shocks.
