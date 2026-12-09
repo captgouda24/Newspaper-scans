@@ -1,0 +1,168 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn2006060001_18881101e1",
+ "pages_checked": [
+  1,
+  6,
+  5
+ ],
+ "reports": [
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.35,
+    0.47,
+    0.49,
+    0.561
+   ],
+   "distant": false,
+   "heading": "Capac Journal item on butter prices",
+   "market_place": "Capac",
+   "date_text": null,
+   "source_text": null,
+   "note": "Capac Journal butter paid by merchants in running text",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Butter",
+     "grade_text": null,
+     "price_text": "20 cts.",
+     "per_text": "per pound",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Butter",
+     "grade_text": null,
+     "price_text": "22 cts.",
+     "per_text": "per pound",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Capac",
+    "state": "MI",
+    "lat": 43.0125274,
+    "lon": -82.9279881,
+    "miles": 10.4,
+    "tier": "nearby",
+    "terminal": false,
+    "cls": "local"
+   }
+  },
+  {
+   "page_seq": 6,
+   "bbox": [
+    0.357,
+    0.41,
+    0.535,
+    0.692
+   ],
+   "distant": true,
+   "heading": "Detroit Markets.",
+   "market_place": "Detroit",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Detroit",
+    "state": "MI",
+    "lat": 42.331427,
+    "lon": -83.0457538,
+    "miles": 56.6,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 6,
+   "bbox": [
+    0.357,
+    0.699,
+    0.535,
+    0.771
+   ],
+   "distant": true,
+   "heading": "New York Market.",
+   "market_place": "New York",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 481.5,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 6,
+   "bbox": [
+    0.357,
+    0.776,
+    0.535,
+    0.824
+   ],
+   "distant": true,
+   "heading": "Buffalo Live Stock Market",
+   "market_place": "Buffalo",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Buffalo",
+    "state": "NY",
+    "lat": 42.8864468,
+    "lon": -78.8783689,
+    "miles": 198.8,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 6,
+   "bbox": [
+    0.357,
+    0.828,
+    0.535,
+    0.876
+   ],
+   "distant": true,
+   "heading": "Chicago Live Stock Market",
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 262.5,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 3,
+  "pages_without_ocr": [
+   5
+  ],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 5 holds only ads and county news, no market reports. The Capac item is a news paragraph on butter prices, and the $39 butter sale has no unit price so it is left out."
+}
