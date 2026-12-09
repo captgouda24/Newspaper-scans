@@ -99,7 +99,16 @@ def run_title(lccn, a):
             continue
         if a.max_issues and n_new >= a.max_issues:
             break
-        man = json.loads(get(murl, a.pace))
+        body = get(murl, a.pace)
+        try:
+            man = json.loads(body) if body else None
+        except ValueError:
+            man = None
+        if not man or not man.get("sequences"):
+            print(f"{tid}: issue manifest missing or unreadable; skipped", flush=True)
+            with open(d / "skipped.txt", "a") as f:
+                f.write(tid + "\n")
+            continue
         canv = man["sequences"][0]["canvases"]
         pages, regs, no_ocr, texts = [], [], [], []
         iiif = {}
