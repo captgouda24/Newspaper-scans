@@ -402,7 +402,12 @@ def _solo_cycle(sb, c, e, who, url, read_id, empty_id, win=None):
     (wd0 / "zooms.json").write_text(json.dumps([{"path": str(img), "page_seq": 2, "page_id": read_id.split("_")[1] + "_"
                                                  + read_id.split("_")[2][:8] + "_e1_s02", "box": [0.08, 0.48, 0.32, 0.72],
                                                  "kind": "zoom"}]))
-    r = py(c, e, "scripts/markets/feeder.py", "solo", "--who", who, "--max-seconds", "120", win=win, timeout=900)
+    # no usage meter in the sandbox (QUEUE_NO_LIMITS, no Codex session log): without a budget solo refuses (exit 8)
+    r = py(c, e, "scripts/markets/feeder.py", "solo", "--who", who, "--max-seconds", "120", win=win)
+    expect(r.returncode == 8 and "METER UNAVAILABLE" in r.stdout and "--no-meter" in r.stdout,
+           "solo ran without a meter or a budget", r)
+    r = py(c, e, "scripts/markets/feeder.py", "solo", "--who", who, "--max-seconds", "120", "--no-meter",
+           "--max-issues", "5", win=win, timeout=900)
     expect(r.returncode == 0 and f"READ {read_id}" in r.stdout, "solo did not hand out the issue to read", r)
     m = re.search(r"python3 scripts/markets/feeder\.py finish (\S+) --who \"([^\"]+)\"", r.stdout)
     expect(m and m.group(1) == read_id and m.group(2) == who, "solo did not print the finish command", r)

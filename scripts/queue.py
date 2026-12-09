@@ -1076,6 +1076,63 @@ def other_probe(who):
     return codex_probe()
 
 
+# Markers of an OpenAI Codex Cloud task container (chatgpt.com/codex, not the codex CLI on one's own computer). Its
+# base image (github.com/openai/codex-universal) installs /opt/codex/setup_universal.sh and its environments set
+# CODEX_ENV_<LANGUAGE>_VERSION. The cloud agent runs outside the container: there is no `codex` CLI session log there,
+# so the plan's usage meter cannot be read (notes/codex_cloud.md). NEWSPAPER_HOST=codex-cloud (or =local) overrides.
+CODEX_CLOUD_FILES = ("/opt/codex/setup_universal.sh",)
+
+
+def codex_cloud():
+    """True when this process runs in a Codex Cloud task container. Conservative: needs a Codex Cloud marker and no
+    Claude Code session (a Claude Code session never counts, whatever image it runs in)."""
+    host = (os.environ.get("NEWSPAPER_HOST") or "").strip().lower().replace("_", "-")
+    if host:
+        return host == "codex-cloud"
+    if os.environ.get("CLAUDECODE") or os.environ.get("CLAUDE_CODE_ENTRYPOINT"):
+        return False
+    if any(k.startswith("CODEX_ENV_") for k in os.environ):
+        return True
+    return any(os.path.exists(f) for f in CODEX_CLOUD_FILES)
+
+
+def meter_reading(engine, who=""):
+    """The plan meters for this engine as limits_probe returns them ({"five_hour": ..., "seven_day": ...} or
+    None), with no tokens-only readings: a reading counts only when it has a percentage."""
+    if engine == "gemini":
+        return None                       # Gemini (Antigravity, Gemini CLI) keeps no plan meter anywhere we can read
+    lim = codex_probe() if engine == "codex" else limits_probe()
+    if not lim or not any(isinstance(lim.get(k), dict) and lim[k].get("used_pct") is not None
+                          for k in ("five_hour", "seven_day")):
+        return None
+    return lim
+
+
+def meter_unavailable_reason(engine):
+    """Why the plan meter cannot be read here, in one plain sentence (for a null meter_reading)."""
+    if engine == "gemini":
+        return ("Gemini keeps no plan usage meter that a script can read (Antigravity's logs have tokens only), so "
+                "nothing here can see how much of your allowance is used.")
+    if engine == "codex" and codex_cloud():
+        return ("this is Codex Cloud: the agent runs outside this container, so there is no Codex CLI session log "
+                "(~/.codex/sessions) and no rate-limit reading anywhere a script can see. Nothing here can tell how "
+                "much of your weekly or 5-hour allowance is used; check it yourself in ChatGPT's Codex usage page.")
+    if engine == "codex":
+        home = Path(os.environ.get("CODEX_HOME", str(Path.home() / ".codex"))) / "sessions"
+        if not shutil.which("codex"):
+            return (f"the `codex` command is not installed here and {home} holds no recent session log with a "
+                    "rate-limit reading.")
+        return (f"{home} holds no Codex session log from the last 6 hours with a rate-limit reading yet. It appears "
+                "once Codex has answered (lanes.py reads it after its first issues); a run that still can't read it "
+                "stops instead of running blind.")
+    if os.environ.get("QUEUE_NO_LIMITS"):
+        return "QUEUE_NO_LIMITS is set, so the Claude meter is not read."
+    if not shutil.which("claude"):
+        return "the `claude` command is not installed here, so the Claude plan meter can't be read."
+    return ("`claude -p` printed no rate-limit reading (an old Claude Code, an account without plan limits, or a "
+            "failed call).")
+
+
 def limits_probe():
     """The account's plan usage limits (5-hour and weekly: percent used, reset time), read from the rate_limit_event that
     `claude -p --output-format stream-json` prints. One tiny call to the smallest model, run from a neutral folder so no
@@ -1746,7 +1803,8 @@ def non_claude(who):
         return True
     if os.environ.get("CLAUDECODE"):
         return False
-    return os.environ.get("QUEUE_METER") == "codex" or any(os.environ.get(k) for k in OTHER_ENV if k.startswith(("CODEX", "GEMINI_CLI")))
+    return (os.environ.get("QUEUE_METER") == "codex" or any(os.environ.get(k) for k in OTHER_ENV if k.startswith(("CODEX", "GEMINI_CLI")))
+            or codex_cloud())
 
 
 def model_clearance(who):

@@ -22,6 +22,9 @@ laptops on the dashboard ran 40–130.
 > `python3 scripts/lanes.py --who "Your Name" --engine claude --auto --every-week --lanes 32` in the background, detached (setsid nohup),
 > and keep checking it every 20 minutes: report issues per hour, restart it if it stopped, and tell me if anything fails.
 
+Codex Cloud (chatgpt.com/codex) is different: lanes.py can't run there and the usage meter can't be read; follow
+AGENTS.md, "Codex Cloud".
+
 32 lanes fit a cloud machine's 16 GB (each Claude reader uses about 200 MB); don't run other heavy jobs (bulk
 downloads) in the same session. Keep the chat open while it works; for overnight runs see "Keep it running while
 you're away" below.
@@ -87,6 +90,11 @@ What it does, with nobody watching:
 - **No exits on a hiccup:** if no work is open, it looks again every 30 minutes. If the feeder crashes, it restarts it (up to 5 times an hour).
 - **Feed:** issues already prepared in bulk (`market_local/bulk_regions` on Hugging Face, made on the project's machines) are claimed first and need no Library of Congress lookup. Only their zooms touch loc.gov, within its published image-service limit, so one computer feeds about 30-60 issues to read a minute. Issues not prepared yet need one lookup each at 15 a minute, which feeds about 9 to read a minute (about 40 Codex lanes busy).
 - **Measured on one Codex account (2026-12-07/08):** 25 lanes read up to 360 issues an hour, using 2.5-3 points of that plan's weekly meter an hour (about 0.008 points an issue). That plan's week is about 12,000 read issues, used up in about 35 hours at that pace. A plan k times larger needs about 1.25 x k issues read a minute, all week. Issues not prepared yet cover up to about 7x; beyond that the week is used up only while prepared issues last. The log says when the feed, not the lane count, is the limit (`work/lanes/<date>.log`, lines starting `--auto:`).
+
+**No meter, no blind run.** lanes.py stops at the limits above only when it can read the plan meter. If the meter
+stays unreadable for 30 minutes, it stops instead of running without a limit. Where the meter can't be read (the
+doctor says so), give the budget yourself: `--no-meter --max-issues N`, `--no-meter --hours H` or `--no-meter
+--until 07:30`. `--max-issues` and `--hours` also cap a metered run.
 
 Check it with `tail work/lanes/$(date +%F).log` (Windows: open the newest file in `work\lanes\`). Send the owner the `--auto:` lines if the weekly meter is far from 97% near the reset.
 
@@ -183,6 +191,7 @@ After calibration, quality is checked in three ways:
 - No paid APIs. All model work happens inside your own Claude session.
 - Never push to `main` or to anyone else's results. `queue.py` handles all writes, and it writes only to the `queue-state` branch.
 - Results are small text files (JSON or CSV). Never commit page images; re-download them from the Library of Congress when needed.
+- **What the scripts delete.** Only regenerable caches under `work/` in this checkout: page images and OCR of issues the queue has already accepted (`work/queue-tasks/`, `scripts/disk_guard.py`), reader logs older than 2 days (`work/lanes/`), and their own temporary files. Never results, data, the repository's files or anything else of yours. To turn even that off (for example if your agent is told never to delete files), add `--keep-cache` to `lanes.py` or `feeder.py run`, or set `MARKET_KEEP_CACHE=1`. The disk then fills quickly (a 32-lane run once filled 30 GB in a few hours), and below 4 GB free the feeder stops claiming, so watch the free space. `python3 scripts/disk_guard.py` frees it later.
 - When unsure, record the problem in `--notes` rather than guessing. Notes are read before the data is merged.
 
 ## How the queue avoids duplicate work

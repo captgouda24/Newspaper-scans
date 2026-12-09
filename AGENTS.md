@@ -4,6 +4,25 @@
 
 You can't start Claude subagents, so don't use `feeder.py run`/`next` or any step that says "Agent", "scan-worker" or "subagent". Use **solo mode** inside a chat (you read each issue yourself, one at a time), or `scripts/lanes.py --engine codex` from a terminal.
 
+## Codex Cloud (a task at chatgpt.com/codex, not the codex CLI)
+The doctor detects Codex Cloud and says so. There, `lanes.py` can't run (it starts nested `codex exec` readers, which need the Codex CLI logged in on the machine, and a cloud task has a time limit), and **your plan's usage meter can't be read**: the cloud agent runs outside the task container, so there is no Codex session log (`~/.codex/sessions`) or rate-limit reading for a script to see. So:
+1. `python3 scripts/doctor.py --who "<your name> (GPT-6.1 Terra, xhigh)"` until `READY`. It prints `WARNING USAGE METER NOT AVAILABLE`; that is expected in Codex Cloud.
+2. Ask the human how much to do: a number of issues, or a time that fits inside the task. Nothing can check a usage percentage (such as "stop at 90% of my week") for you, so turn it into issues or hours and let the human watch their usage page.
+3. `python3 scripts/markets/feeder.py solo --who "<your name> (GPT-6.1 Terra, xhigh)" --no-meter --max-issues 20` (or `--hours 1`), then follow "The loop" below. Later `solo --who "..."` calls keep the budget, and it prints `FINISHED` when the budget is used.
+4. Before the task ends, run `python3 scripts/markets/feeder.py stop --who "<who>"`. Each finished issue is already pushed to the queue branch. There is nothing to commit and no diff or PR to make. To do more, start a new task (it resumes).
+Run the task on GPT-6.1 Terra at xhigh reasoning (or GPT-6.1 Sol at medium) and name that model in `--who`; the queue refuses other GPT models. The network needs www.loc.gov, tile.loc.gov, huggingface.co and github.com, and the agent needs git push access to the repository (the doctor checks it).
+
+## No usage meter: run with an explicit budget
+`lanes.py` and `feeder.py` stop at a usage percentage only when they can read the plan meter. They never run without one by default. The doctor says when it can't be read here (Codex Cloud, Gemini, a machine without a Codex session log). Without a meter, `feeder.py solo` stops with `METER UNAVAILABLE` (exit code 8), and `lanes.py` stops if the meter stays unreadable for 30 minutes. To run anyway, give the budget yourself: `--no-meter --max-issues N` or `--no-meter --hours H` (`lanes.py` also takes `--until HH:MM`). `--max-issues` and `--hours` also work as caps when the meter is readable. With a meter, `solo` stops at `--week-stop-at` (default 97%) and `--stop-at` (5-hour window, default 95%). For example, `--week-stop-at 90` stops at 90% of the week.
+
+## Files the scripts delete
+Only regenerable caches under `work/` in this checkout:
+- page images and OCR of issues the queue has already accepted (`work/queue-tasks/<id>/`; they can be downloaded again from the Library of Congress);
+- per-reader logs in `work/lanes/` older than 2 days;
+- the scripts' own temporary files.
+
+Never results, data, the repository's files or anything else of yours. `feeder.py solo` prunes no caches at all (only its own temporary downloads); `lanes.py` and `feeder.py run` prune the caches above. If your instructions say never to delete files, add `--keep-cache` (`lanes.py`, `feeder.py run`, `disk_guard.py`) or set `MARKET_KEEP_CACHE=1`, and nothing is deleted. The disk then fills quickly (a 32-lane run once filled 30 GB in a few hours), and below 4 GB free the feeder stops claiming, so watch the free space.
+
 ## Before you start
 0. **Ask the human how much to do** (a number of issues, or until a time) and stick to it; if they don't answer, do 5 issues and stop.
 1. **Your `--who`.** With `scripts/lanes.py --engine codex` (recommended): just your name, e.g. `--who "Jane Doe"`. lanes.py reads with the project's central Codex model and setting (`scripts/reader_settings.json`) and records your issues under your name with that model (`Jane Doe (GPT-6.1 Terra, xhigh)`). Inside one chat (solo mode) the chat's own model reads, so name it: your name, then the model and setting in brackets, the same every time, e.g. `"Jane Doe (GPT-6.1 Terra, xhigh)"` or `"Jane Doe (Gemini 3 Pro, high)"`.
@@ -26,11 +45,12 @@ This is the recommended path. It starts one feeder and up to 40 headless readers
 The queue reads Codex's own session log (`~/.codex/sessions/`) for the tokens each issue took and your plan's usage meters (5-hour and weekly), and records them with each task. Pass `--tokens 0` to `finish`; don't guess. If `CODEX_HOME` is set elsewhere, that folder is used. Keep the default sandbox's read access to it. Gemini in Antigravity: tokens per issue are read from Antigravity's transcripts (`~/.gemini/antigravity/brain/`), but it keeps no plan meter there, so write your plan's usage percentage into `--notes` every 10 issues. For a full report of a test run (scores, tokens per issue, meter): `python3 scripts/models/report_antigravity.py --who "<name> (<model>)" --plan "<plan>" --meter-before N --meter-after M --window weekly`.
 
 ## The loop
-1. `python3 scripts/markets/feeder.py solo --who "<who>" --notes "<model, setting>"`
+1. `python3 scripts/markets/feeder.py solo --who "<who>" --notes "<model, setting>"` (first call of a session: add the human's budget, `--max-issues N` or `--hours H`, plus `--no-meter` where the usage meter can't be read)
    - `READ <task_id>`: read that issue yourself, following its instructions (the rules are inline, with the images already fetched for it; if it says to, follow `work/types/market_local.md`, sections "Worker rules" and "Output"). Then run the `finish` command it prints. `FIX NEEDED` means: fix the file as the validator says, then run `finish` again.
    - `AGAIN`: run `solo` again. In the meantime it has finished empty issues by itself.
    - `RESUME`: an issue you started wasn't finished. Do it now.
-   - `FINISHED`: no work is open. Stop.
+   - `FINISHED`: no work is open, or the budget or usage limit is reached. Stop.
+   - `METER UNAVAILABLE` (exit code 8): the usage meter can't be read here. Ask the human for a number of issues or hours, then run the command it prints with `--no-meter --max-issues N` or `--hours H`.
    - `MODEL NAME NEEDED` or `WRONG MODEL` (exit code 9): your `--who` or model is not allowed. Switch the model if it says so, then run the exact command it prints.
 2. Repeat. Each `solo` call returns within about 4 minutes, and nothing runs in the background.
 3. Stop when the human's budget (a number of issues, or a time) is reached, or your usage runs low. Then run `python3 scripts/markets/feeder.py stop --who "<who>"`, which releases the issues you claimed but didn't read.

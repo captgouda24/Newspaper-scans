@@ -12,7 +12,10 @@ Checks: Python version; git; this checkout is the project's main branch and up t
 and written; the queue branch can be fetched and pushed (a dry-run push, plus the queue's own setup check, which
 records your name on the dashboard); network to www.loc.gov, tile.loc.gov and huggingface.co; which agent you are
 running (Claude Code, Codex, Gemini) and whether the `claude` or `codex` command that scripts/lanes.py needs is
-installed and logged in; the --who naming rules; and whether the queue lets your model work on market_local.
+installed and logged in; whether your plan's usage meter can be read here (if not, it says so and prints commands
+with an explicit budget: --no-meter --max-issues N / --hours H); whether this is OpenAI Codex Cloud (there it
+recommends feeder.py solo: nested `codex exec` readers can't run in a cloud task); the --who naming rules; and
+whether the queue lets your model work on market_local.
 
 Options: --no-fix (don't run git pull), --skip-network (no outside web requests; for tests), --engine claude|codex|gemini
 (which reader you will run, if the guess from your environment and --who is wrong).
@@ -36,6 +39,7 @@ except Exception:
     pass
 
 FAILS, NOTES = [], []
+METER = {"known": None, "reason": ""}     # check_meter(): was the plan usage meter readable here, and if not, why
 
 
 def ok(msg):
@@ -277,6 +281,8 @@ def guess_engine(q, a):
         return a.engine
     mod = q.model_in_who(a.who or "").lower()
     kind = q.agent_kind()
+    if q.codex_cloud() and not re.search(r"gemini", mod):
+        return "codex"
     if re.search(r"gemini", mod) or kind == "gemini":
         return "gemini"
     if re.search(r"gpt|openai|codex|\bo\d", mod) or kind == "codex":
@@ -286,6 +292,12 @@ def guess_engine(q, a):
 
 def check_agent(q, a, engine):
     kind = q.agent_kind()
+    if q.codex_cloud():
+        ok(f"running inside OpenAI Codex Cloud (a chatgpt.com/codex task container); reader engine: {engine}")
+        note("Codex Cloud: scripts/lanes.py can't run here (it starts nested `codex exec` readers, which need the "
+             "Codex CLI logged in on this machine, and a cloud task has a time limit). Work with feeder.py solo "
+             "instead: you, the cloud agent, read each issue yourself with your own model (printed below).")
+        return True
     ok("running inside " + {"claude": "Claude Code", "codex": "Codex", "gemini": "Gemini (CLI or Antigravity)",
                             None: "a plain terminal (no agent detected)"}[kind]
        + f"; reader engine: {engine}" + ("" if a.engine else " (guessed; override with --engine)"))
@@ -395,6 +407,35 @@ def check_who(q, a, engine, have_queue):
     return True
 
 
+def check_meter(q, a, engine):
+    """Can the plan usage meter be read here? lanes.py and feeder.py stop at a usage percentage only if it can; without
+    it they refuse to run unless given an explicit budget (--no-meter with --max-issues N or --hours H)."""
+    cloud = q.codex_cloud()
+    if engine == "codex" and not cloud and shutil.which("codex"):
+        lim = q.meter_reading("codex")
+        if lim is None:
+            METER.update(known=None, reason="")
+            note("usage meter: no Codex reading yet (no session log of the last 6 hours with rate limits). It appears "
+                 "once Codex has answered: lanes.py reads it after its first issues and stops if it never appears; "
+                 "inside a Codex chat it appears after the chat's first reply.")
+            return
+    else:
+        lim = q.meter_reading(engine, a.who)
+    if lim is not None:
+        METER.update(known=True)
+        five, week = lim.get("five_hour") or {}, lim.get("seven_day") or {}
+        ok(f"usage meter readable: 5-hour {five.get('used_pct', '?')}%, weekly {week.get('used_pct', '?')}% (runs stop "
+           "at the limits you give, e.g. --week-stop-at 90)")
+        return
+    METER.update(known=False, reason=q.meter_unavailable_reason(engine))
+    print("WARNING USAGE METER NOT AVAILABLE: " + METER["reason"], flush=True)
+    print("        What it means: nothing here can stop work at a usage percentage (for example 90% of your weekly "
+          "limit). The scripts therefore won't run unmetered by default: start them with an explicit budget, "
+          "`--no-meter --max-issues N` (a number of issues) or `--no-meter --hours H`, as printed below, and check "
+          "your plan's usage page yourself.", flush=True)
+    NOTES.append("usage meter not available")
+
+
 def setup_check(q, a):
     """The queue's own setup check: records the name on the dashboard and proves a real push works."""
     env = dict(os.environ, QUEUE_NO_NET_PROBE="1")       # the network was probed above
@@ -413,29 +454,63 @@ def setup_check(q, a):
 def next_steps(q, a, engine):
     who = a.who
     name = q.person_in_who(who)
+    nm = METER["known"] is False          # the meter can't be read here: every command carries an explicit budget
+    budget = " --no-meter --max-issues 20" if nm else ""
     print("\nNEXT: start working (from this folder):")
+    if q.codex_cloud():
+        sw = who if q.model_in_who(who) else f"{name} (GPT-6.1 Terra, xhigh)"
+        print(f'  {cmd("markets/feeder.py", "solo", "--who", chr(34) + sw + chr(34), "--no-meter --max-issues 20")}')
+        print("    Codex Cloud: you (the cloud agent) read each issue yourself, one at a time; follow what it prints "
+              "(AGENTS.md, \"The loop\"). The --who must name the model that really reads: run the task on GPT-6.1 "
+              "Terra at xhigh reasoning (or GPT-6.1 Sol at medium); the queue refuses other GPT models.")
+        print("    Budget: the usage meter can't be read in Codex Cloud, so ask the human for a number of issues "
+              "(--max-issues N) or a time (--hours H, keep it inside the task's time limit, e.g. --hours 1) and pass "
+              "it on the first call; later `solo --who ...` calls keep it. It prints FINISHED at the budget.")
+        print(f'  Before the task ends: {cmd("markets/feeder.py", "stop", "--who", chr(34) + sw + chr(34))} (releases '
+              "claimed issues you didn't read). Every finished issue is pushed to the queue at once; nothing in the "
+              "repository needs committing. To continue, start a new task and run the same commands (it resumes).")
+        cache_note(q)
+        return
     if engine == "claude":
-        print(f'  {cmd("lanes.py", "--who", chr(34) + who + chr(34), "--engine claude --auto --every-week --lanes 20")}')
+        print(f'  {cmd("lanes.py", "--who", chr(34) + who + chr(34), "--engine claude --auto --every-week --lanes 20" + budget)}')
         print("    recommended: headless Claude readers in a terminal, with the project's central reader settings (Sonnet "
               "single-shot); --auto --every-week moves the lane count so your weekly allowance is used by its reset. "
               "Ctrl-C stops and releases unread issues.")
         print("  Inside one Claude Code chat instead: COLLABORATE.md, \"What the session does\" (feeder.py run / next / "
               "finish). That loop reads with the chat's own model, not the central Sonnet single-shot reader.")
     elif engine == "codex":
-        print(f'  {cmd("lanes.py", "--who", chr(34) + name + chr(34), "--engine codex --auto --every-week --lanes 40")}')
+        print(f'  {cmd("lanes.py", "--who", chr(34) + name + chr(34), "--engine codex --auto --every-week --lanes 40" + budget)}')
         print("    recommended: headless Codex readers from a normal terminal (not inside Codex), with the project's "
               "central model and setting (scripts/reader_settings.json); the queue records them in your name.")
-        print(f'  Inside one Codex chat instead: {cmd("markets/feeder.py", "solo", "--who", chr(34) + name + " (GPT-6.1 Terra, xhigh)" + chr(34))}'
+        print(f'  Inside one Codex chat instead: {cmd("markets/feeder.py", "solo", "--who", chr(34) + name + " (GPT-6.1 Terra, xhigh)" + chr(34)) + budget}'
               "   (set the chat to that model and setting first; then follow what it prints; AGENTS.md, \"The loop\")")
     else:
-        print(f'  {cmd("markets/feeder.py", "solo", "--who", chr(34) + who + chr(34))}')
-        print("    you read each issue yourself, one at a time; follow what it prints (AGENTS.md, \"The loop\").")
+        print(f'  {cmd("markets/feeder.py", "solo", "--who", chr(34) + who + chr(34)) + (budget or " --no-meter --max-issues 20")}')
+        print("    you read each issue yourself, one at a time; follow what it prints (AGENTS.md, \"The loop\"). Gemini "
+              "keeps no usage meter a script can read: ask the human for a number of issues or hours and pass it as "
+              "--max-issues N or --hours H with --no-meter.")
     if engine in ("claude", "codex"):
         w = who if engine == "claude" else name
         print(f'  Stop lanes.py gently with: {cmd("lanes.py", "--who", chr(34) + w + chr(34), "--stop")} (readers finish '
               f'their issue; unread issues are released).')
     else:
         print(f'  Stop early with: {cmd("markets/feeder.py", "stop", "--who", chr(34) + who + chr(34))} (releases unread issues).')
+    if nm and engine in ("claude", "codex"):
+        print("  No usage meter here: the commands above carry --no-meter --max-issues 20. Put the human's budget there "
+              "(--max-issues N or --hours H); without --no-meter they stop rather than run without a usage limit.")
+    cache_note(q)
+
+
+def cache_note(q):
+    if q.codex_cloud():
+        print("  Disk: feeder.py solo deletes no cached files (only its own temporary downloads). (Background runs delete only regenerable caches under "
+              "work/: page images and OCR of issues already submitted, old reader logs; --keep-cache or "
+              "MARKET_KEEP_CACHE=1 turns even that off. Never results, data or your own files.)")
+        return
+    print("  Disk: a run deletes only regenerable caches under work/ (page images and OCR of issues already submitted, "
+          "reader logs older than 2 days); never results, data or your own files. If your agent must never delete "
+          "files, add --keep-cache (lanes.py / feeder.py run) or set MARKET_KEEP_CACHE=1; then watch the free disk "
+          "space (a 32-lane run once filled 30 GB in a few hours).")
 
 
 def main():
@@ -462,6 +537,7 @@ def main():
     engine = guess_engine(q, a)
     check_agent(q, a, engine)
     who_ok = check_who(q, a, engine, have_queue)
+    check_meter(q, a, engine)
     if have_queue and who_ok and not FAILS:
         setup_check(q, a)
     if FAILS:
@@ -469,6 +545,9 @@ def main():
               f"`{cmd('doctor.py', '--who', chr(34) + (a.who or 'Your Name') + chr(34))}` again.")
         sys.exit(1)
     next_steps(q, a, engine)
+    if METER["known"] is False:
+        print("\nNO USAGE METER HERE: start only with an explicit budget (--no-meter --max-issues N or --hours H), "
+              "as printed above.")
     print("\nREADY")
     sys.exit(0)
 

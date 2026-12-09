@@ -11,6 +11,11 @@ Usage caps: every 5 minutes it reads the plan meters (one tiny probe; Codex: its
 window reaches --stop-at percent (default 95) it starts no more lanes, lets running readers finish their issue,
 releases unread issues, sleeps until the window resets and goes on. When the weekly meter reaches --week-stop-at
 (default 97) it does the same and exits for good. --until stops at a local time.
+No meter, no blind run: if the plan meter stays unreadable for LANES_METER_GRACE seconds (default 30 min; Codex's
+meter appears once its first readers have answered), lanes.py drains and stops, unless it was started with
+--no-meter and an explicit budget (--max-issues N, --hours H or --until HH:MM), at which it stops by itself.
+--max-issues / --hours also work as caps on a metered run. --keep-cache: never delete cached page images, OCR or
+lane logs under work/ (scripts/disk_guard.py; only such regenerable caches are ever deleted).
 
 From the repository root, on your own computer, with the tool installed and logged in. It:
   1. starts the feeder (scripts/markets/feeder.py run --fixed-width N): it claims issues, pre-locates them from the OCR
@@ -98,6 +103,17 @@ prompts or schemas."""
 MIN_SYS = ("You are a careful transcriber of historical newspaper scans, running headless. Use the Read tool to open "
            "image files, the Write tool to write output files at the paths the user gives, and Bash only for the "
            "commands the user gives, exactly as written. Follow the user's rules exactly; never ask questions. Be brief.")
+
+
+def disk_guard_keep():
+    return (os.environ.get("MARKET_KEEP_CACHE") or "").strip().lower() not in ("", "0", "no", "false")
+
+
+def disk_guard_warning():
+    spec = importlib.util.spec_from_file_location("disk_guard_l", ROOT / "scripts" / "disk_guard.py")
+    m = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(m)
+    return m.keep_cache_warning()
 
 
 def queue_mod():
@@ -358,6 +374,7 @@ def request_stop(who, wait=1800):
 
 
 METER_EVERY = int(os.environ.get("LANES_METER_EVERY", "300"))   # seconds between meter readings (never per issue)
+METER_GRACE = int(os.environ.get("LANES_METER_GRACE", "1800"))  # an unreadable meter for this long stops a metered run
 FEEDER = Path(os.environ.get("LANES_FEEDER", str(ROOT / "scripts" / "markets" / "feeder.py")))   # tests: a fake feeder
 
 
@@ -399,6 +416,23 @@ def meter_verdict(lim, stop_at, week_stop_at, now=None):
             t = now + 1800                # no reset time known: look again in half an hour
         return "pause", max(t, now + 120)  # a reset time already past: the reading is stale, look again soon
     return "go", None
+
+
+def meter_known(lim):
+    """True when a reading has a percentage for at least one window (a Codex reading can carry tokens only)."""
+    return any(isinstance((lim or {}).get(k), dict) and lim[k].get("used_pct") is not None
+               for k in ("five_hour", "seven_day"))
+
+
+def budget_state(a, read, now=None):
+    """Why the run budget is spent (--max-issues N issues read since the start, --hours H since the start), or None.
+    `read` = issues read since this run (and its self-update restarts) began."""
+    now = time.time() if now is None else now
+    if a.max_issues is not None and read >= a.max_issues:
+        return f"issue budget reached ({read} of --max-issues {a.max_issues} read)"
+    if a.hours is not None and now >= a._t0 + a.hours * 3600:
+        return f"time budget reached (--hours {a.hours:g})"
+    return None
 
 
 def meter_note(lim):
@@ -546,7 +580,20 @@ def main():
     ap.add_argument("--cmd", default=None, help="path of the claude or codex command")
     ap.add_argument("--codex-args", default=None, help="replace the default Codex sandbox flags of the agent lane "
                     "and of the single-shot reader's agent fallback (quoted string)")
+    ap.add_argument("--max-issues", type=int, default=None, help="read at most this many issues, then stop (empty "
+                    "issues finished automatically don't count)")
+    ap.add_argument("--hours", type=float, default=None, help="stop after this many hours")
+    ap.add_argument("--no-meter", action="store_true", help="run although the plan usage meter can't be read; needs "
+                    "a budget: --max-issues N, --hours H or --until HH:MM (without it, a run whose meter stays "
+                    "unreadable for 30 min stops)")
+    ap.add_argument("--keep-cache", action="store_true", help="never delete cached page images, OCR or lane logs "
+                    "under work/ (same as MARKET_KEEP_CACHE=1); the disk then fills, so watch its free space")
     a = ap.parse_args()
+    if a.no_meter and a.max_issues is None and a.hours is None and not a.until and not a.stop:
+        ap.error("--no-meter needs a budget: --max-issues N, --hours H or --until HH:MM (it stops there by itself)")
+    for k in ("max_issues", "hours"):
+        if getattr(a, k) is not None and getattr(a, k) <= 0:
+            ap.error(f"--{k.replace('_', '-')} must be more than 0")
     if a.engine == "codex":
         a.stop_at = None      # Codex plans may have no 5-hour window (or report it oddly): only the weekly limit applies
     if a.wait_for_work is None:
@@ -577,6 +624,13 @@ def main():
     g = q.model_gate(qwho(a), "market_local")
     if g:
         sys.exit(g)
+    if a.keep_cache:
+        os.environ["MARKET_KEEP_CACHE"] = "1"           # the feeder (and disk_guard) it starts delete nothing
+    # the budget counts from the first start of this run: a self-update restart (same command line) keeps it
+    if not os.environ.get("LANES_BUDGET_T0"):
+        os.environ["LANES_BUDGET_T0"] = str(time.time())
+        os.environ["LANES_BUDGET_N0"] = str(len(feeder_state(qwho(a)).get("finished", [])))
+    a._t0, a._n0 = float(os.environ["LANES_BUDGET_T0"]), int(os.environ.get("LANES_BUDGET_N0") or 0)
     if hasattr(signal, "SIGHUP"):
         signal.signal(signal.SIGHUP, signal.SIG_IGN)    # survive the terminal closing (also for the lanes it starts)
     stop = until_dt(a.until)
@@ -591,11 +645,19 @@ def main():
         f.parent.mkdir(parents=True, exist_ok=True)
         f.write_text(str(au["cap"]), encoding="utf-8")
 
+    def read_so_far():
+        return max(0, len(feeder_state(qwho(a)).get("finished", [])) - a._n0)
+
     def start_feeder():
         set_width()
+        extra = []
+        if a.max_issues is not None:       # the feeder hands out no more than the budget has room for
+            extra += ["--max-issues", str(max(1, a.max_issues - read_so_far()))]
+        if a.hours is not None:
+            extra += ["--hours", f"{max(0.01, (a._t0 + a.hours * 3600 - time.time()) / 3600):.3f}"]
         fd["p"] = subprocess.Popen([PY, str(FEEDER), "run", "--who", qwho(a), "--budget",
                                     "fixed", "--fixed-width", str(au["cap"]), "--notes",
-                                    f"lanes.py {a.engine} x{au['cap']}" + (" auto" if a.auto else "")],
+                                    f"lanes.py {a.engine} x{au['cap']}" + (" auto" if a.auto else "")] + extra,
                                    cwd=ROOT, stdin=subprocess.DEVNULL, stdout=open(LOGS / "feeder.log", "a", encoding="utf-8"),
                                    stderr=subprocess.STDOUT)
 
@@ -670,7 +732,17 @@ def main():
         (f"--auto from {au['cap']} lanes (between {a.min_lanes} and {hi})" if a.auto else f"{a.lanes} lanes") +
         f", for {qwho(a)}" + (f", until {stop:%H:%M}" if stop else "") +
         (f"; stops at {a.stop_at:g}% of each 5-hour window, " if a.stop_at is not None else "; ") +
-        f"stops for good at {a.week_stop_at:g}% of the week")
+        f"stops for good at {a.week_stop_at:g}% of the week"
+        + (f"; budget: " + ", ".join(x for x in (f"{a.max_issues} issues" if a.max_issues is not None else "",
+                                                  f"{a.hours:g} h" if a.hours is not None else "",
+                                                  f"until {stop:%H:%M}" if stop else "") if x) if
+           (a.max_issues is not None or a.hours is not None) else ""))
+    if a.no_meter:
+        log("--no-meter: running without requiring a plan usage meter; it stops at the budget above. Readings are "
+            "still honoured if the meter becomes readable. Watch your plan's usage page yourself.")
+    if disk_guard_keep():
+        log(disk_guard_warning())
+    meter_lost = None     # since when the meter has been unreadable
     quick = []            # times of lanes that exited within 90 s
     pause_until = 0.0
     last_meter = 0.0
@@ -692,9 +764,32 @@ def main():
             stop_path(a.who).unlink(missing_ok=True)
             log("stopped on request")
             break
+        why = budget_state(a, read_so_far())
+        if why:
+            if fd["p"] or lanes:
+                drain(why)
+            log(f"{why}: done")
+            break
         if time.time() - last_meter >= METER_EVERY or (quick and len(quick) >= max(5, au["cap"] // 4)):
             lim = read_meters(a.engine, q)
             last_meter = time.time()
+            if meter_known(lim):
+                if meter_lost is not None:
+                    log(f"plan meter readable again ({meter_note(lim)})")
+                meter_lost = None
+            elif meter_lost is None:
+                meter_lost = time.time()
+                if not a.no_meter:
+                    log(f"plan meter not readable ({q.meter_unavailable_reason(a.engine)}): lanes.py stops if it stays "
+                        f"unreadable for {METER_GRACE // 60} min; to run without it, restart with --no-meter and "
+                        "--max-issues N or --hours H")
+            elif not a.no_meter and time.time() - meter_lost >= METER_GRACE:
+                if fd["p"] or lanes:
+                    drain(f"METER UNAVAILABLE for {METER_GRACE // 60} min")
+                log(f"METER UNAVAILABLE for {METER_GRACE // 60} min: stopped rather than run without a usage limit. "
+                    f"Why: {q.meter_unavailable_reason(a.engine)} To run without it, give an explicit budget: "
+                    f"lanes.py --who \"{a.who}\" --engine {a.engine} --no-meter --max-issues N (or --hours H)")
+                break
             v, t = meter_verdict(lim, a.stop_at, a.week_stop_at)
             wk = (lim or {}).get("seven_day") or {}
             if wk.get("used_pct") is not None:
