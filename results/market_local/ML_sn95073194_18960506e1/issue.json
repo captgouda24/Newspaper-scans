@@ -1,0 +1,211 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn95073194_18960506e1",
+ "pages_checked": [
+  2
+ ],
+ "reports": [
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.7,
+    0.19,
+    0.85,
+    0.28
+   ],
+   "distant": true,
+   "heading": "South Omaha Live Stock.",
+   "market_place": "South Omaha",
+   "date_text": "May 4",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "South Omaha",
+    "state": "NE",
+    "lat": 41.2105544,
+    "lon": -95.9625144,
+    "miles": 74.1,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.7,
+    0.28,
+    0.85,
+    0.35
+   ],
+   "distant": true,
+   "heading": "Chicago Live Stock.",
+   "market_place": "Chicago",
+   "date_text": "May 4",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 501.9,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.7,
+    0.38,
+    0.85,
+    0.6
+   ],
+   "distant": false,
+   "heading": "COLUMBUS MARKETS.",
+   "market_place": "Columbus",
+   "date_text": "Tuesday afternoon",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": null,
+     "price_text": "48",
+     "per_text": null,
+     "side": "buying",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Shelled Corn",
+     "grade_text": null,
+     "price_text": "14",
+     "per_text": null,
+     "side": "buying",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Oats",
+     "grade_text": null,
+     "price_text": "11@12",
+     "per_text": null,
+     "side": "buying",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Rye",
+     "grade_text": null,
+     "price_text": "18@20",
+     "per_text": null,
+     "side": "buying",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Flour in 500 lb. lots",
+     "grade_text": null,
+     "price_text": "$4 50@5 00",
+     "per_text": null,
+     "side": "buying",
+     "legible": true
+    },
+    {
+     "section": "PRODUCE",
+     "commodity_text": "Butter",
+     "grade_text": null,
+     "price_text": "8@12",
+     "per_text": null,
+     "side": "buying",
+     "legible": true
+    },
+    {
+     "section": "PRODUCE",
+     "commodity_text": "Eggs",
+     "grade_text": null,
+     "price_text": "8",
+     "per_text": null,
+     "side": "buying",
+     "legible": true
+    },
+    {
+     "section": "PRODUCE",
+     "commodity_text": "Potatoes",
+     "grade_text": null,
+     "price_text": "35@50",
+     "per_text": null,
+     "side": "buying",
+     "legible": true
+    },
+    {
+     "section": "LIVE STOCK",
+     "commodity_text": "Fat hogs",
+     "grade_text": null,
+     "price_text": "$2 65@2 80",
+     "per_text": null,
+     "side": "buying",
+     "legible": true
+    },
+    {
+     "section": "LIVE STOCK",
+     "commodity_text": "Fat cows",
+     "grade_text": null,
+     "price_text": "$2 10@2 50",
+     "per_text": null,
+     "side": "buying",
+     "legible": true
+    },
+    {
+     "section": "LIVE STOCK",
+     "commodity_text": "Fat sheep",
+     "grade_text": null,
+     "price_text": "$1 50@2 00",
+     "per_text": null,
+     "side": "buying",
+     "legible": true
+    },
+    {
+     "section": "LIVE STOCK",
+     "commodity_text": "Fat steers",
+     "grade_text": null,
+     "price_text": "$3 25@3 50",
+     "per_text": null,
+     "side": "buying",
+     "legible": true
+    },
+    {
+     "section": "LIVE STOCK",
+     "commodity_text": "Feeders",
+     "grade_text": null,
+     "price_text": "$2 50@2 75",
+     "per_text": null,
+     "side": "buying",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Columbus",
+    "state": "NE",
+    "lat": 41.430265,
+    "lon": -97.359439,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Bboxes approximate; top of image has a Chicago/Omaha grain wire (oats, pork, ribs, cash quotations) not separately recorded. Columbus rows' unit and side not printed; side set to b by guess."
+}
