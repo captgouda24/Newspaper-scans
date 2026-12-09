@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn83025167_18860204e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8068,
+   "ocr_real_words": 0.896,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.879,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn83025167:00279528414:1886020401:0260"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7512,
+   "ocr_real_words": 0.851,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.828,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn83025167:00279528414:1886020401:0261"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6325,
+   "ocr_real_words": 0.831,
+   "ocr_clean": 0.941,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.799,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn83025167:00279528414:1886020401:0262"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6667,
+   "ocr_real_words": 0.853,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.827,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn83025167:00279528414:1886020401:0263"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83025167_18860204_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.454,
+    0.576,
+    0.607,
+    0.748
+   ],
+   "ocr_hint": "Baled hay, 96.75 asked tlmotty 910.00.\nDrained beef, choice steers T^e. tfi\nveal, 7 @8 c. Live Stock\u2014Sales of stem ranged 92.50.\n(3x3 per iCO. Hogs .'A\n-'oa was",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

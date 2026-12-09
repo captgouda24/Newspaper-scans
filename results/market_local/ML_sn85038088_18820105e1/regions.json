@@ -1,0 +1,125 @@
+{
+ "issue": "ML_sn85038088_18820105e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11250,
+   "ocr_real_words": 0.921,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.935,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028885:1882010501:0490"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9661,
+   "ocr_real_words": 0.856,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.848,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028885:1882010501:0491"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7192,
+   "ocr_real_words": 0.758,
+   "ocr_clean": 0.936,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.724,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028885:1882010501:0492"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 10716,
+   "ocr_real_words": 0.89,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.882,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028885:1882010501:0493"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038088_18820105_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.049,
+    0.084,
+    0.173,
+    0.178
+   ],
+   "ocr_hint": "auta, 3,521,720 bushels; barley, 590,000\nbuhheU, Arerage per - aere : Wheat,\n28 buxhols ; oats, 66 bushels; barley, 49",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn85038088_18820105_e1_s04",
+    "box": [
+     0.495,
+     0.59,
+     0.62,
+     0.92
+    ],
+    "ocr_hint": "THE MARKETS,\nCINCINNATI. Cottoh Middling llc.\nFlaitr F.ncv tft TUfAl -VI - niMrflne. 5 0035 23.\nBt flour, 15 60(5 90. Buckwheat flour, l '59\nper Dri. aaa 94 -ja",
+    "distant_cities": [
+     "cincinnati"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

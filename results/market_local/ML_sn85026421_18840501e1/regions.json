@@ -1,0 +1,125 @@
+{
+ "issue": "ML_sn85026421_18840501e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3186,
+   "ocr_real_words": 0.347,
+   "ocr_clean": 0.887,
+   "ocr_digits": 0.073,
+   "ocr_q": 0.314,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669227:1884050101:0472"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3323,
+   "ocr_real_words": 0.776,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.753,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669227:1884050101:0473"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3384,
+   "ocr_real_words": 0.828,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.821,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669227:1884050101:0474"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2786,
+   "ocr_real_words": 0.951,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.965,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669227:1884050101:0475"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026421_18840501_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.613,
+    0.108,
+    0.849,
+    0.332
+   ],
+   "ocr_hint": "(Corrected, weekly.\nBaldwin, Mich., May 1. 1831.\nFlour per bbl 5 00f7 00\nWheat per bushel 85 00\nPotatoes, new , CO to 70\nPork per lb 0f) II\nDressed Hogs 5 to 7c",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn85026421_18840501_e1_s02",
+    "box": [
+     0.828,
+     0.527,
+     0.957,
+     0.706
+    ],
+    "ocr_hint": "Oats A qu!et market at prices ranalrja:\nfrom 80 to 40 cents.\nPhovisioss Detroit rev mess $183$18 25;\nfamily pork, $18 C518 60; clear THrk. t!9 50\n19 75; ahort c",
+    "distant_cities": [
+     "detroit"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

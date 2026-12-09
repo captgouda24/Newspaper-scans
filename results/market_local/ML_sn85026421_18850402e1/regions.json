@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85026421_18850402e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2607,
+   "ocr_real_words": 0.352,
+   "ocr_clean": 0.824,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.297,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669227:1885040201:0613"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3445,
+   "ocr_real_words": 0.898,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.902,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669227:1885040201:0614"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4286,
+   "ocr_real_words": 0.813,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.811,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669227:1885040201:0615"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3787,
+   "ocr_real_words": 0.738,
+   "ocr_clean": 0.93,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.701,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669227:1885040201:0616"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026421_18850402_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.739,
+    0.292,
+    0.952,
+    0.421
+   ],
+   "ocr_hint": "CSFarm Produce -\nSUGARS! SPICES 1 CANNED GOODS! '\nSALT & SMOKED MEATS 1 POTATOES ! r \"\nGEO, a townsend, Baldwin, Mich.-",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026421_18850402_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.495,
+    0.732,
+    0.621,
+    0.952
+   ],
+   "ocr_hint": "Wheat-No. 2 red..... 75\nFlour ...... 4 25\nCorn V 40\nGate. 82\nBarley 1 80\nRye per 100... 4 90\nBuckwheat 2 45\nCorn meal ft 1)0 .....13 60\nplover Seed, tj bu....; ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
