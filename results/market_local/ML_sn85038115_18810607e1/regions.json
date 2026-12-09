@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn85038115_18810607e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7618,
+   "ocr_real_words": 0.87,
+   "ocr_clean": 0.972,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.864,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027406:1881060701:0482"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8583,
+   "ocr_real_words": 0.751,
+   "ocr_clean": 0.929,
+   "ocr_digits": 0.052,
+   "ocr_q": 0.713,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027406:1881060701:0483"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 9,
+   "ocr_words": 7073,
+   "ocr_real_words": 0.776,
+   "ocr_clean": 0.938,
+   "ocr_digits": 0.064,
+   "ocr_q": 0.744,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027406:1881060701:0484"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6328,
+   "ocr_real_words": 0.775,
+   "ocr_clean": 0.937,
+   "ocr_digits": 0.065,
+   "ocr_q": 0.742,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027406:1881060701:0485"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18810607_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.27,
+    0.239,
+    0.396,
+    0.485
+   ],
+   "ocr_hint": "Jobbing quotations are as follows:\nWhite wheat family 5 75a6 00; rye flour\n& 50. '\n' Grain We Quote prime red winter,\nshipping and milling new wheat 1 10;for\npr",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18810607_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.485,
+    0.366,
+    0.614,
+    0.709
+   ],
+   "ocr_hint": "'' June 3. Flonr 4 OOatt 60 ; , Wheat 1\nOTal 10; Corn 43c; Oats 37c; -Rye\n1,17, Barley 97c , fi,\n19al 24; Coin I5a57c; Oats 44a50o;\nRye 5o; Barley 45c- . - r CA",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18810607_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.488,
+    0.157,
+    0.613,
+    0.405
+   ],
+   "ocr_hint": "Wedf( field Produce TIarket.\nIflour, per barrel...;......$5 506 00\nFlour per hundred ....... 2 00\nWheat, per bushel..,..:.........9&al 00\nCorn, ........50060\nCo",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

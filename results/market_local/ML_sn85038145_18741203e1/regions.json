@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85038145_18741203e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8015,
+   "ocr_real_words": 0.928,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.934,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_odoric_ver01:data:sn85038145:00415665805:1874120301:0525"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 8415,
+   "ocr_real_words": 0.912,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.911,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_odoric_ver01:data:sn85038145:00415665805:1874120301:0526"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6103,
+   "ocr_real_words": 0.916,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.921,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_odoric_ver01:data:sn85038145:00415665805:1874120301:0527"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5253,
+   "ocr_real_words": 0.858,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.835,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_odoric_ver01:data:sn85038145:00415665805:1874120301:0528"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038145_18741203_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.167,
+    0.205,
+    0.297,
+    0.419
+   ],
+   "ocr_hint": "14 hogs at $3 60 gro3sv averaging 265\nlbs ; 45 bushels of wheat, at $1 60 per\nbushel ; 70 bushels of oats, at 4Jc pe on if necessary ; 50 bushels wheat, 60\nbush",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038145_18741203_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.175,
+    0.524,
+    0.302,
+    0.67
+   ],
+   "ocr_hint": "The markets Pork is 86 groars,\nspring wheat $1 75 per bu. corn 70c in\nChampaign, and oa(gjbOc among the\ncattle feeders. y\nThere are several thousand cattle\nfeed",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

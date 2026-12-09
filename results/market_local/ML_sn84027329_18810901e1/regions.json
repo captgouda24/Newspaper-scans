@@ -1,0 +1,136 @@
+{
+ "issue": "ML_sn84027329_18810901e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10263,
+   "ocr_real_words": 0.912,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.91,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279529005:1881090101:0312"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 11534,
+   "ocr_real_words": 0.937,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.94,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279529005:1881090101:0313"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9966,
+   "ocr_real_words": 0.927,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.928,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279529005:1881090101:0314"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9848,
+   "ocr_real_words": 0.913,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.898,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279529005:1881090101:0315"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027329_18810901_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.506,
+    0.922,
+    0.614,
+    1
+   ],
+   "ocr_hint": "Wheat in this neighborhood Is going from 0 to\n8 bushels per acre, oats from 80 to 60 And corn\nfrom 80 to 60, making an average tor corn of",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027329_18810901_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.686,
+    0.299,
+    0.793,
+    0.486
+   ],
+   "ocr_hint": "HAY\u2014Rules steady at these prices: Best\nstraigiit timothy, 97-256-7.75; mixed with\nclover, 96.0067.00; mixed with other grasses.\n96.00; upland prairie, 95.00.\nFL",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027329_18810901_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.686,
+    0.046,
+    0.794,
+    0.148
+   ],
+   "ocr_hint": "Flour, brls 07,818 52,074\nWheat, bu 700,030 551,801\nCorn, bu 3,044,002 3,500,207\nOats.hu 428,800 562,571\nRye, bu 47,207 00,400\nBariev, bu 34,723 87,842\nLive hog",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027329_18810901_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.373,
+    0.01,
+    0.481,
+    0.107
+   ],
+   "ocr_hint": "1880: Oats, 33.49 bushels; corn, 31.07;\nbarley, 23.21. The increase in acreage\nfor 1881 is: Oats, 8.07 per cent.; corn,\n12.62 per cent.: and barley. 71.24 per",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
