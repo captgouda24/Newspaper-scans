@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn87076843_18760804e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3812,
+   "ocr_real_words": 0.92,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.928,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1876080401:0322"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2117,
+   "ocr_real_words": 0.945,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.946,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1876080401:0323"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4752,
+   "ocr_real_words": 0.942,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.955,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1876080401:0324"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2896,
+   "ocr_real_words": 0.89,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.894,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1876080401:0325"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18760804_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.007,
+    0.495,
+    0.157,
+    0.633
+   ],
+   "ocr_hint": "Wheat HSrl 20 Flour bl 6 i0ri7 00\nCorn V 100 tbs 0(ii65 Oats 2\ndo ahelled, ...4(Hnj45 Rye 85\nDressed lleef 6(7 Cloveraeed Vbu 5 00\nParkVbbl -25 00 Chicken lb 8\n",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "page_id": "sn87076843_18760804_e1_s01",
+    "box": [
+     0.807,
+     0.763,
+     0.975,
+     0.917
+    ],
+    "ocr_hint": "THE MARKETS.\nNEW YORK.\nNEW YORK. AUGUST 1, 1876.\nLIVK STOCK-Cattle $8. 7ft u.tl0S\nFLOl'R Good to Choice . 4.7 & 4.U0\nWHKAT-No. JChlcsvo Mb W 1 06\nOOKN-Western M",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}
