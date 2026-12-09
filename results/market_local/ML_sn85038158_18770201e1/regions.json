@@ -1,0 +1,134 @@
+{
+ "issue": "ML_sn85038158_18770201e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 9109,
+   "ocr_real_words": 0.854,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.054,
+   "ocr_q": 0.841,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11862,
+   "ocr_real_words": 0.938,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.947,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 14114,
+   "ocr_real_words": 0.887,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.879,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11399,
+   "ocr_real_words": 0.892,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.891,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18770201_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.846,
+    0.629,
+    0.994,
+    0.899
+   ],
+   "ocr_hint": "Healer, are navinz the following prices ior in.\nvarious articles names .\nWheat, Red, bushel, 1 S5a 1 45\nCorn, ............... a 30\nOats, -; a 2 OO\nTimothy Seed,",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn85038158_18770201_e1_s03",
+    "box": [
+     0.639,
+     0.524,
+     0.762,
+     0.828
+    ],
+    "ocr_hint": "TOLEDO. Grain Wheat, No. 1 white Michi\ngan. 11 48; extra white Micnuran neia si i so,\nII 62 offered ; amber Michigan, $1 f) ; No. 2 am amber -\nrejected red, 11 ",
+    "distant_cities": [
+     "toledo"
+    ]
+   },
+   {
+    "page_seq": 3,
+    "page_id": "sn85038158_18770201_e1_s03",
+    "box": [
+     0.64,
+     0.439,
+     0.762,
+     0.607
+    ],
+    "ocr_hint": "CINCINNATI Floor Quotations range as fol follows -\n$77 25; spring. IS 407 25; extra, 16 75;\nsuperfine, $5 756. Rye flour is quiet and steady\nat 14 404 75. Buckw",
+    "distant_cities": [
+     "cincinnati",
+     "toledo"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
