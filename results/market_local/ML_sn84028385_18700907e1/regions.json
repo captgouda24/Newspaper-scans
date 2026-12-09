@@ -1,0 +1,114 @@
+{
+ "issue": "ML_sn84028385_18700907e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12261,
+   "ocr_real_words": 0.874,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.87,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10135,
+   "ocr_real_words": 0.855,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.836,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 8860,
+   "ocr_real_words": 0.853,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.046,
+   "ocr_q": 0.833,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8215,
+   "ocr_real_words": 0.793,
+   "ocr_clean": 0.944,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.765,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028385_18700907_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.643,
+    0.748,
+    0.766,
+    0.924
+   ],
+   "ocr_hint": "Pittsburgh Live Stock Market.\nSATURDAY, September 3.\nThe run of stock of all descriptions\nwas very heavy, particularly cattle. Al Although -\non Saturday afterno",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84028385_18700907_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.645,
+    0.087,
+    0.862,
+    0.259
+   ],
+   "ocr_hint": "WARREN RETAIL MARKET.\nFlour white Wb'tJI..V. ayrup.extra tsiaLM\nBuckwheat floor per Lard Oil, L,Jl.t0\naack Unseed Oil U\"\nWhit Lime l. Boiled Otr a gal. 1,'jS\nba",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0044,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

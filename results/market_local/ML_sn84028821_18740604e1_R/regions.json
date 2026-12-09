@@ -1,0 +1,164 @@
+{
+ "issue": "ML_sn84028821_18740604e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9298,
+   "ocr_real_words": 0.85,
+   "ocr_clean": 0.945,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.82,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7292,
+   "ocr_real_words": 0.86,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.845,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 9119,
+   "ocr_real_words": 0.864,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.85,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6624,
+   "ocr_real_words": 0.827,
+   "ocr_clean": 0.944,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.798,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028821_18740604_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.543,
+    0.152,
+    0.663,
+    0.294
+   ],
+   "ocr_hint": "SEED.W bnsh., 5 00\nTIMOTHY SEED,\ni laa accu, - -WHITE 1 50\nBEANS, \" - -POTATOES, 1 MARKETS.\nMillersburg Market.\nJune 3, 1874.\nFLOUR. bbl. Betall. S703\nWHEAT. Wh",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028821_18740604_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.741,
+    0.858,
+    0.899,
+    0.999
+   ],
+   "ocr_hint": "Produce, cither In cash or trade.\nof\naiuicnourff, -prii ji, i4. All\nThe Wonderful exchange lor gooil\nPET CANARY BIRD !\nPatent Just Procured.\nWill Slur for Honrs",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028821_18740604_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.543,
+    0.438,
+    0.68,
+    0.533
+   ],
+   "ocr_hint": "Pittsburg Market.\nPITTSBURG, June 1, 1874.\nWheat White tl 43\nBed 1 38\nAmber... 1 40\nIt 1T.-V ' 73c\noats 62c\nBte r 1 05\nFlour White XXX a 00\nWhite XX 8 25\nRed an",
+   "distant_hint": false,
+   "source": "local_override"
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn84028821_18740604_e1_s03",
+    "box": [
+     0.541,
+     0.41,
+     0.663,
+     0.61
+    ],
+    "ocr_hint": "Pittsburg Market.\nPITTSBURG, June 1, 1874.\nWheat White tl 43\nBed 1 38\nAmber... 1 40\noats 62c\nBte r 1 05\nFlour White XXX a 00 Potatoes pcrbbl I 45al 50\nNew York ",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ],
+  "local_override": [
+   {
+    "page_seq": 3,
+    "box": [
+     0.543,
+     0.438,
+     0.68,
+     0.533
+    ],
+    "ocr_hint": "Pittsburg Market.\nPITTSBURG, June 1, 1874.\nWheat White tl 43\nBed 1 38\nAmber... 1 40\nIt 1T.-V ' 73c\noats 62c\nBte r 1 05\nFlour White XXX a 00\nWhite XX 8 25\nRed an"
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0035,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
