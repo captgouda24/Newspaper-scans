@@ -1,0 +1,118 @@
+{
+ "issue": "ML_sn85026034_18770105e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9237,
+   "ocr_real_words": 0.818,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.796,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10606,
+   "ocr_real_words": 0.771,
+   "ocr_clean": 0.929,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.732,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 8082,
+   "ocr_real_words": 0.813,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.788,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7657,
+   "ocr_real_words": 0.659,
+   "ocr_clean": 0.9,
+   "ocr_digits": 0.066,
+   "ocr_q": 0.606,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026034_18770105_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.02,
+    0.369,
+    0.165,
+    0.576
+   ],
+   "ocr_hint": "Local Produce Market.\nFINDLAY. O., Jan. 4, 1877.\nChickens, 8 cents\nTurkeys, 8 cents\nDucks, 7 cents\nGeese, 4 cents\n. Eggs, 20 cents.\n\" butter, l&a20 cents.\nHides",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026034_18770105_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.05,
+    0.713,
+    0.152,
+    0.836
+   ],
+   "ocr_hint": "Wheat $ 38gl 4.\nOaU 8137c.\nCorn 15&48c.. , - t\nToudo, O., Jan. 2. 1877.\nOats 8586J- . . r -Corn\n4445a\nNew York, Jan 2. 1877.\nWheat t 38&1 41.\nOats 41&51c.\nCorn ",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85026034_18770105_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.239,
+    0.718,
+    0.356,
+    0.867
+   ],
+   "ocr_hint": "produce the result s'ated.\nEx-Auditor Newton has been appoint\ned to f.H the oliice of County Commis\nsioner of Wood County, made vacant by\nthe resignation of Hen",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,131 @@
+{
+ "issue": "ML_sn87076794_18750603e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 12429,
+   "ocr_real_words": 0.844,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.828,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 8273,
+   "ocr_real_words": 0.878,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.864,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10062,
+   "ocr_real_words": 0.823,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.053,
+   "ocr_q": 0.814,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10120,
+   "ocr_real_words": 0.782,
+   "ocr_clean": 0.927,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.741,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076794_18750603_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.409,
+    0.032,
+    0.524,
+    0.125
+   ],
+   "ocr_hint": "TIFFIN MARKETS.\nCORRECTED WEEKLY BY BUSINESS MEN.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076794_18750603_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.409,
+    0.184,
+    0.524,
+    0.45
+   ],
+   "ocr_hint": "TELEGRAPH MARKETS.\nTOLEDO June 2d, '75. LIVE STOCK MARKETS.\nNEW YORK, May 31.\nweek, exclusive ot 14 car loadi of thin Tex Texas -\nwu very good. Tbe market was m",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "page_id": "sn87076794_18750603_e1_s01",
+    "box": [
+     0.321,
+     0.456,
+     0.431,
+     0.593
+    ],
+    "ocr_hint": "Chicago markets, and display orders\nthat they have filled from New . Eng England, -\nBut this manufacturing develop\nments of the oldest of the Northwest Northwes",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,143 @@
+{
+ "issue": "ML_sn92056106_18750505e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10025,
+   "ocr_real_words": 0.904,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.905,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 7,
+   "ocr_words": 10464,
+   "ocr_real_words": 0.89,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.878,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7265,
+   "ocr_real_words": 0.858,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.847,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7090,
+   "ocr_real_words": 0.756,
+   "ocr_clean": 0.917,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.708,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn92056106_18750505_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.653,
+    0.524,
+    0.98,
+    0.827
+   ],
+   "ocr_hint": "Atchison\u2014Tho prospect is flattering Clover 6.0006.25\nfor a good wheat harvest in this sec section. - Potatoes. ss4 .... .* s...,\ntion. section. It is not believ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn92056106_18750505_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.653,
+    0.454,
+    0.85,
+    0.569
+   ],
+   "ocr_hint": "In tho early dealing tho market was\nstrong, priccs advancing 1 H'a3 ?J per\ncent, the latter on Panama but ou the Oats\u2014Quiet at 03,'\u00a3@05c,\nannouncement r,f the c",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn92056106_18750505_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.438,
+    0.762,
+    0.554,
+    0.865
+   ],
+   "ocr_hint": "Produce\nHost Thouronsht Best",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn92056106_18750505_e1_s02",
+    "box": [
+     0.734,
+     0.226,
+     0.876,
+     0.376
+    ],
+    "ocr_hint": "of de\u00ad Chicago Market,\nvoted HICAGO, May\n[By Telegraph] 4.\na wise\nWheat\u2014Weak and lower at $1 04,3\ncash $1\nMay 7Gc.\nOats\u2014Active and lower, 62%o cash\n63^c June.\nH",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

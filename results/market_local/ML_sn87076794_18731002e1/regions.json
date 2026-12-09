@@ -1,0 +1,119 @@
+{
+ "issue": "ML_sn87076794_18731002e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11679,
+   "ocr_real_words": 0.859,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.848,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 6,
+   "ocr_words": 11208,
+   "ocr_real_words": 0.872,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.855,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9729,
+   "ocr_real_words": 0.87,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.861,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5343,
+   "ocr_real_words": 0.848,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.83,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076794_18731002_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.484,
+    0.326,
+    0.597,
+    0.456
+   ],
+   "ocr_hint": "TIFFIN MARKETS.\nCORRECTED WEEKLY BY BUSINESS MEN.\nApples, dried, per A\nAPPI.KS, fee ii\nBeeswax\n3CTTEB . 1-S\nCork Hral, per lb.\ntMu, peruox .\nFeathers, live gcen",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn87076794_18731002_e1_s02",
+    "box": [
+     0.391,
+     0.655,
+     0.597,
+     0.89
+    ],
+    "ocr_hint": "by our grocers for country produce:\napples, 4oQ0c per bushel; eggs, 18c\nper dozen; butter .18(3 2Zo per pound;\npotatoes, 75c per bushel. Telegraph Markets.\nWhea",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

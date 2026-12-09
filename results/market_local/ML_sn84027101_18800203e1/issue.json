@@ -1,0 +1,86 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84027101_18800203e1",
+ "pages_checked": [
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.64,
+    0.54,
+    0.78,
+    0.81
+   ],
+   "distant": false,
+   "heading": "Dubuque Wholesale Marktbericht.",
+   "market_place": "Dubuque",
+   "date_text": "Dubuque, den 1. Feb. 1880.",
+   "source_text": null,
+   "note": "Most price rows are too small to read in this scan; only the first two flour rows are transcribed.",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Mehl",
+     "grade_text": "XXX",
+     "price_text": "5.75",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Mehl",
+     "grade_text": "doppelt extra",
+     "price_text": "6.00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Dubuque",
+    "state": "IA",
+    "lat": 42.505512,
+    "lon": -90.667314,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.64,
+    0.85,
+    0.78,
+    0.89
+   ],
+   "distant": true,
+   "heading": "Milwaukee Marktbericht.",
+   "market_place": "Milwaukee",
+   "date_text": "1. Feb. 1880",
+   "source_text": "Per Telegraph",
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Milwaukee",
+    "state": "WI",
+    "lat": 43.0389025,
+    "lon": -87.9064736,
+    "miles": 144.8,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 8 only. The Dubuque table is very small in the scan, so most of its rows are not transcribed. The Milwaukee report is a short telegraph item."
+}

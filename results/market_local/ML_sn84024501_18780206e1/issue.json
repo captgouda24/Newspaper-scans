@@ -1,0 +1,97 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84024501_18780206e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4
+ ],
+ "reports": [
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.05,
+    0.05,
+    0.17,
+    0.14
+   ],
+   "distant": false,
+   "heading": "Markedspriser.",
+   "market_place": "Decorah",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Hvede",
+     "grade_text": "No. 1",
+     "price_text": "1.0[4]",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Hvede",
+     "grade_text": "No. 2",
+     "price_text": "0.9[8]",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Poteter",
+     "grade_text": null,
+     "price_text": "40 à 50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Decorah",
+    "state": "IA",
+    "lat": 43.3032932,
+    "lon": -91.7883408,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.05,
+    0.12,
+    0.17,
+    0.14
+   ],
+   "distant": true,
+   "heading": "Milwaukee",
+   "market_place": "Milwaukee",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Milwaukee",
+    "state": "WI",
+    "lat": 43.0389025,
+    "lon": -87.9064736,
+    "miles": 196.4,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": []
+ },
+ "notes": "Page 4 top-left \"Markedspriser\" is very small print and mostly illegible at this resolution; Decorah rows are low-confidence readings. The Milwaukee entry is wire-style and noted only."
+}

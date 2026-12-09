@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn84027186_18770202e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8272,
+   "ocr_real_words": 0.926,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.923,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9307,
+   "ocr_real_words": 0.954,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.96,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 9005,
+   "ocr_real_words": 0.923,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.059,
+   "ocr_q": 0.919,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10067,
+   "ocr_real_words": 0.876,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.864,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027186_18770202_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.029,
+    0.277,
+    0.253,
+    0.496
+   ],
+   "ocr_hint": "TIMOTHY SEEB!!\".\".*\"!!.\".\".\"\".\"\" @2.40\nCl.OVKR SEED a 12.00\nFLAX @1.00 1.1# Clothing, at the\nWOOL, LIVE STOCK, AND HIDES. and\nWOOL\u2014Kleecc Washed 30\u00ae.40 New Tork",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027186_18770202_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.124,
+    0.916,
+    0.244,
+    1
+   ],
+   "ocr_hint": "Country Produce.\n|W A wagon always In attendance to Dellrei\ni*oods. Free rtf Chsfffc",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

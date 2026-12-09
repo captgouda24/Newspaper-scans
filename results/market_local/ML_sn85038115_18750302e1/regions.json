@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn85038115_18750302e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5046,
+   "ocr_real_words": 0.915,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.917,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7797,
+   "ocr_real_words": 0.855,
+   "ocr_clean": 0.951,
+   "ocr_digits": 0.055,
+   "ocr_q": 0.83,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 8613,
+   "ocr_real_words": 0.822,
+   "ocr_clean": 0.938,
+   "ocr_digits": 0.077,
+   "ocr_q": 0.788,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4865,
+   "ocr_real_words": 0.868,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.856,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18750302_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.697,
+    0.13,
+    0.825,
+    0.399
+   ],
+   "ocr_hint": "WOODS FIELD PRODUCE M A RKKT\nCORBKCTSn V8BKLT BT KRTTRRKR & MORRIS.'\nMondat, March' 1. 1875 S\nFlour per barrel 6 50\nFlour per hundred. ..3 50\nBuckwheat flour...",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18750302_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.608,
+    0.271,
+    0.735,
+    0.382
+   ],
+   "ocr_hint": "Produce taken in Exchange\nfor Goods at market rates.\nCall and Examine my Stock.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

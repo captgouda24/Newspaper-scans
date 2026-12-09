@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn84027329_18780307e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11010,
+   "ocr_real_words": 0.879,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.876,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 12900,
+   "ocr_real_words": 0.94,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.941,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9872,
+   "ocr_real_words": 0.936,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.942,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9251,
+   "ocr_real_words": 0.922,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.921,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027329_18780307_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.758,
+    0.09,
+    0.864,
+    0.298
+   ],
+   "ocr_hint": "Wheat- milling per mi 80\u00ae>0\n** Shippers \u2022* \u2019\u2019 7r$k<ssSO\nOats\u2014White \u201c \u201d 18\n\u2022\u2022 -Mixed - \u201c 17\nCorn\u2014 \u201c \u201c 25\nItYE \u2014 \u201d \u2022* 35\nBarley\u2014 ** *\u2019 2f1@25\nTimothy Seed\u2014 \u201c \u201d se",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027329_18780307_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.759,
+    0.511,
+    0.864,
+    0.636
+   ],
+   "ocr_hint": "Country Produce\nThankful to one and all for the liberal\npatronage you have given us during the\nlast year, and hoping to merit a continu continuance -\nance conti",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
