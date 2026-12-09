@@ -1,0 +1,133 @@
+{
+ "issue": "ML_sn87076843_18740102e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 6457,
+   "ocr_real_words": 0.896,
+   "ocr_clean": 0.972,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.889,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1874010201:0810"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4562,
+   "ocr_real_words": 0.894,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.885,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1874010201:0811"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3190,
+   "ocr_real_words": 0.938,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.947,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1874010201:0812"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3100,
+   "ocr_real_words": 0.932,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.942,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1874010201:0813"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8010,
+   "ocr_real_words": 0.693,
+   "ocr_clean": 0.943,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.668,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1874010201:0814"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18740102_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.392,
+    0.442,
+    0.52,
+    0.61
+   ],
+   "ocr_hint": "Country produce taken in cx\nchange for goods including cord\nwood.\nGoods delivered to all within\nthe Corporal ion.\nWilliams Bro. & Fi.vkbeiser\nK. D. Pica, Trust.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076843_18740102_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.259,
+    0.454,
+    0.393,
+    0.602
+   ],
+   "ocr_hint": "CORRECTED WEEKLY BY GILBERT BEACH AND\nJAMES P. AVERILL.\nPERRYSBURG, JANUARY 9, 1873.\nwbsat 11 jo.ai 30! Flour Vbbl $8 SO\nCorn V lOOIbs Sic Osa 84i3o\ndo shelled ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "page_id": "sn87076843_18740102_e1_s01",
+    "box": [
+     0.255,
+     0.171,
+     0.388,
+     0.512
+    ],
+    "ocr_hint": "THE MARKETS.\nNEW YORK.\nDECEMBER 29, 1873.\nCotton. Middling optaml, 15W.liic.\nLivi Stock. Beef Cattle $7. SOi.H.M. Uogn Uogn-Llve, -\nLlve, Uogn-Llve, $5.2.7(j;.3",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}

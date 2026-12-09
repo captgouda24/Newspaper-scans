@@ -1,0 +1,122 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85038145_18790807e1",
+ "pages_checked": [
+  2,
+  3
+ ],
+ "reports": [
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.28,
+    0.32,
+    0.39,
+    0.41
+   ],
+   "distant": true,
+   "heading": "New York Live Stock Market.",
+   "market_place": "New York",
+   "date_text": "August 4th, 1879",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 504.7,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.28,
+    0.42,
+    0.39,
+    0.49
+   ],
+   "distant": true,
+   "heading": "Cincinnati Live Stock Market.",
+   "market_place": "Cincinnati",
+   "date_text": "August 4th, 1879",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Cincinnati",
+    "state": "OH",
+    "lat": 39.1034569,
+    "lon": -84.5152726,
+    "miles": 64.9,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.72,
+    0.05,
+    0.8,
+    0.08
+   ],
+   "distant": false,
+   "heading": "Jeffersonville Crumbs.",
+   "market_place": "Jeffersonville",
+   "date_text": null,
+   "source_text": "Special correspondence of the Herald.",
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Hay",
+     "grade_text": null,
+     "price_text": "$7.00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Corn",
+     "grade_text": null,
+     "price_text": "33c.",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": null,
+     "price_text": "97½c. to $1.00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Jeffersonville",
+    "state": "OH",
+    "lat": 39.6536719,
+    "lon": -83.5638094,
+    "miles": 10.5,
+    "tier": "nearby",
+    "terminal": false,
+    "cls": "local"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": null
+}

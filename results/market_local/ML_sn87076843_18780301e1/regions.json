@@ -1,0 +1,118 @@
+{
+ "issue": "ML_sn87076843_18780301e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3661,
+   "ocr_real_words": 0.933,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.163,
+   "ocr_q": 0.939,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1878030101:0654"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2896,
+   "ocr_real_words": 0.879,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.878,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1878030101:0655"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 1792,
+   "ocr_real_words": 0.892,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.9,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1878030101:0656"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 3558,
+   "ocr_real_words": 0.936,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.947,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1878030101:0657"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18780301_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.015,
+    0.373,
+    0.157,
+    0.522
+   ],
+   "ocr_hint": "PERRYSBURG MARKETS.\nPERRYSBURG MARKETS. CORRECTED WEEKLY BY F. R. MILLER & CO.\nPERRYSBURG MARKETS. CORRECTED WEEKLY BY F. R. MILLER & CO. PERRYSBURG, February 2",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076843_18780301_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.735,
+    0.439,
+    0.863,
+    0.589
+   ],
+   "ocr_hint": "Highest Cash Prices Paid.\nAddress IT. W. FEKTILIZINQ CO.,\nfftfeaans. rrl.. tcmmt It I- X Mlt.\nOr, Sit us 0., Jftjia4flpA4S, fm.\nBT. K. Also for Beat Bone 311111",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn87076843_18780301_e1_s04",
+    "box": [
+     0.73,
+     0.096,
+     0.864,
+     0.373
+    ],
+    "ocr_hint": "THE MARKETS.\nNEW YORK, Feb. 26, 1878.\nFIXirjl-Ritra Ohio 5 () j 7 25\nWHEAT No. 1 lied Winter... Ill 1 85\nNo. 9 Milwaukee... lm Oft 1 20\nCORN Western Mixed Bfi f",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}
