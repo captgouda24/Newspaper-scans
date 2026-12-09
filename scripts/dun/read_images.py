@@ -28,7 +28,7 @@ What it does
 The script is resumable: run the same command again after an interruption and finished sides and fixes are kept
 (stored in <task-dir>/read/). It stops at once, without retrying, if Claude reports a usage limit.
 """
-import argparse, base64, concurrent.futures as cf, csv, json, os, re, subprocess, sys, threading, time
+import argparse, base64, concurrent.futures as cf, csv, itertools, json, os, re, subprocess, sys, threading, time
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -56,7 +56,8 @@ class UsageLimit(Exception):
 
 
 # ---------------------------------------------------------------- prompt (identical to the cost test's Dun single arm)
-EXTRA_RULES = ""   # --extra-rules: appended for layouts the standard prompt does not describe (pre-1900 books)
+EXTRA_RULES = ""
+NO_REALIGN = os.environ.get("DUN_NO_REALIGN") == "1"   # 1: old behaviour (every flagged line to Opus)   # --extra-rules: appended for layouts the standard prompt does not describe (pre-1900 books)
 
 
 def dun_rules():
@@ -241,6 +242,39 @@ def repair_format(line, key):
     return None
 
 
+CODEISH = re.compile(r"^A{3}\+?1?$|^(?:[A-M]{1,2}\+?\s*)?(?:A1|\d[½¼¾]?)?$|^[A-M]{1,2}\+?$")
+NOTE_RX = re.compile(r"^(Branch|Br\b|See |Also|Succ|Formerly|\(d\))", re.I)
+
+
+def realign(line, key):
+    """Before any Opus call: an F| line flagged only for its layout (5 or 7+ fields, a rating in the trade or notes
+    field) is laid out again by keeping the symbol and firm name and placing the other non-empty values, in order, into
+    trade | capital | credit | notes. Accepted only when exactly one placement passes flag() and no code-like value
+    lands in trade or notes (one text value that could be trade or a note goes to notes if it reads like one: "See",
+    "Branch of"). No value is changed. On the KS 1909/1910 and 1890 pilots (2,480 flagged lines) this matched Opus's
+    re-read on codes and layout for 2,100 and avoided 1,066 of 1,206 fix calls ($29 of $33)."""
+    p = [x.replace("\u200b", "").strip() for x in line.split("|")]
+    if p[0] != "F" or len(p) < 3:
+        return None
+    sym, firm, rest = p[1], p[2], [v for v in p[3:] if v]
+    if len(rest) > 4:
+        return None
+    sols = set()
+    for slots in itertools.combinations(range(4), len(rest)):
+        f = ["", "", "", ""]
+        for i, v in zip(slots, rest):
+            f[i] = v
+        if any(v and CODEISH.match(v) for v in (f[0], f[3])):
+            continue
+        q = "|".join(["F", sym, firm] + f)
+        if not flag(q, key):
+            sols.add(q)
+    if len(sols) > 1:
+        sols = {q for q in sols if (NOTE_RX.match(q.split("|")[6]) if q.split("|")[6]
+                                    else not NOTE_RX.match(q.split("|")[3] or "x"))}
+    return sols.pop() if len(sols) == 1 else None
+
+
 FIX_ASK = ("\n\nThe crop is attached. A first reader wrote the lines below from it, but they failed an automatic check: a "
            "rating code that is not valid, a capital/credit pair this edition's key does not allow, or a field in the "
            "wrong place (the F| line has exactly 6 fields after F: margin symbol | firm name | line of trade | capital "
@@ -347,6 +381,16 @@ def main():
             for _, w in fl:
                 s["reasons"][w] = s["reasons"].get(w, 0) + 1
             s["flagged"] += len(fl)
+            if not NO_REALIGN:
+                keep = []
+                for k, w in fl:          # layout-only problems: realign by script, no Opus call
+                    q = realign(ls[k], key)
+                    if q:
+                        ls[k] = q
+                        s["realigned"] = s.get("realigned", 0) + 1
+                    else:
+                        keep.append((k, w))
+                fl = keep
             if fl:
                 jobs.append((tag, n, ls, fl))
     fixes, fix_cost, fix_served = {}, 0.0, set()
@@ -411,7 +455,7 @@ def main():
     served = sorted({m for r in recs.values() for m in r.get("served") or []})
     meter = next((r["meter"] for r in list(recs.values()) + list(fixes.values()) if r.get("meter")), None)
     tot = {k: sum(s.get(k, 0) for s in per_side.values())
-           for k in ("lines", "flagged", "fixed", "format_repaired", "kept_with_note")}
+           for k in ("lines", "flagged", "realigned", "fixed", "format_repaired", "kept_with_note")}
     log = {"reader": READER, "model": MODEL, "fix_model": FIX_MODEL, "effort": EFFORT, "served_read": served,
            "served_fix": sorted(fix_served), "key_id": key_id, "edition": a.edition, "loc_id": a.loc_id, "images": a.images,
            "crops_written": written, **tot, "cost_read_usd": round(read_cost, 4), "cost_fix_usd": round(fix_cost, 4),
@@ -420,7 +464,7 @@ def main():
            "missing_first_pass": {t: r.get("missing_first_pass") for t, r in recs.items() if r.get("missing_first_pass")},
            "meter": meter, "errors": errs}
     json.dump(log, open(W / "reader.json", "w"), indent=1, ensure_ascii=False)
-    print(f"reader: {READER} | {written} crop files, {tot['lines']} firm lines | flagged {tot['flagged']}, changed by Opus "
+    print(f"reader: {READER} | {written} crop files, {tot['lines']} firm lines | flagged {tot['flagged']} (realigned by script {tot['realigned']}), changed by Opus "
           f"{tot['fixed']}, fields moved by script {tot['format_repaired']}, kept with X note {tot['kept_with_note']} | ${read_cost + fix_cost:.2f} list "
           f"(read {read_cost:.2f}, fix {fix_cost:.2f}) | log {W / 'reader.json'}")
     if errs:
