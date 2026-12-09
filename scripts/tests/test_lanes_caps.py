@@ -114,7 +114,7 @@ def test_caps(tmp):
     meters(mf, 10, 10)
     who = "Cap Test (Claude test)"
     out = open(tmp / "caps.log", "w")
-    p = subprocess.Popen([PY, str(ROOT / "scripts/lanes.py"), "--who", who, "--engine", "claude", "--lanes", "2",
+    p = subprocess.Popen([PY, str(ROOT / "scripts/lanes.py"), "--who", who, "--engine", "claude", "--reader", "lean", "--lanes", "2",
                           "--cmd", str(reader), "--stop-at", "90", "--week-stop-at", "97"], cwd=ROOT, env=env,
                          stdout=out, stderr=subprocess.STDOUT, stdin=subprocess.DEVNULL)
     wait_for(lambda: events(tmp).count("lane-start") >= 2, 90, "two lanes started")
@@ -143,7 +143,7 @@ def test_detached_stop(tmp):
     env, reader = setup(tmp)
     meters(tmp / "meters.json", 10, 10)
     who = "Stop Test (Claude test)"
-    args = [PY, str(ROOT / "scripts/lanes.py"), "--who", who, "--engine", "claude", "--lanes", "2", "--cmd", str(reader),
+    args = [PY, str(ROOT / "scripts/lanes.py"), "--who", who, "--engine", "claude", "--reader", "lean", "--lanes", "2", "--cmd", str(reader),
             "--stop-at", "95", "--week-stop-at", "97", "--until", (dt.datetime.now() + dt.timedelta(hours=2)).strftime("%H:%M")]
     # detached, no terminal: new session, stdin/stdout not a tty (as `nohup ... &` or `setsid`)
     p = subprocess.Popen(args, cwd=ROOT, env=env, stdin=subprocess.DEVNULL, stdout=open(tmp / "detached.out", "w"),

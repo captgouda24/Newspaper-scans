@@ -17,6 +17,13 @@ From the repository root, on your own computer, with the tool installed and logg
      (several at once, under one machine-wide Library of Congress rate limit), finishes empty issues itself, and
      queues the flagged ones;
   2. runs up to N lanes, but only as many as the feed keeps busy (lanes alive <= issues ready + issues being read).
+     Claude lanes (default, --reader single, since 2026-12-09): each lane is a small Python loop
+     (scripts/markets/single_reader.py) that takes one issue at a time, sends ALL its pre-fetched zooms to Sonnet in
+     ONE call with no tools (effort medium), checks the reply as `finish` would (one automatic retry), and submits it;
+     check readings (_R) and replies still invalid go to the Opus lean reader below (notes/all_markets.md: same rows
+     as Opus lean on the 13-issue test and the 25-issue gate, about a quarter of the cost). --reader lean keeps the
+     Opus agent lanes described next.
+     Agent lanes (Codex, or Claude with --reader lean):
      Each lane is one headless `codex exec` or `claude -p` process that takes one issue at a time (`feeder.py next
      --one`), opens the zooms the feeder already fetched for it in one turn, writes its output, and submits it while
      asking for the next one (`feeder.py finish --next`): about 3 turns an issue. After a few issues, or as soon as
@@ -35,7 +42,7 @@ The Library of Congress allows about 15 issue lookups a minute from one address,
 15 issues a minute however many lanes run. Codex readers (several minutes an issue) can use about 40 lanes; Claude
 readers (1-2 minutes an issue) are held by that feed at about 20-30 lanes.
 """
-import argparse, datetime as dt, importlib.util, json, os, shutil, signal, subprocess, sys, time
+import argparse, datetime as dt, importlib, importlib.util, json, os, shutil, signal, subprocess, sys, time
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -102,6 +109,8 @@ def until_dt(s):
 
 
 def lane_prompt(a, lane):
+    importlib.reload(prefetch_zooms)    # the rules as on disk now: a long run picks up a new instructions version
+    # (prefetch_zooms.RULES_VERSION) with its next lane, like the feeder's per-issue prompts
     # Claude lanes write the compact issue.tsv (feeder `--tsv`; `finish` converts it to issue.json): about 35% fewer
     # output tokens. Codex lanes keep issue.json.
     tsv = a.engine == "claude"
@@ -121,6 +130,12 @@ def lane_env(a):
 
 
 def lane_cmd(a, lane):
+    if a.engine == "claude" and a.reader == "single":
+        # Sonnet single-shot (scripts/markets/single_reader.py): one call per issue, every image in one message, no
+        # tools; check readings (_R) and replies still invalid after one retry go to the Opus lean reader
+        return [PY, str(ROOT / "scripts" / "markets" / "single_reader.py"), "lane", "--who", a.who,
+                "--issues", str(a.issues_per_run), "--model", a.model or "sonnet", "--effort", a.effort,
+                "--cmd", a.cmd or "claude"]
     p = lane_prompt(a, lane)
     if a.engine == "claude":
         return [a.cmd or "claude", "-p", p, "--system-prompt", MIN_SYS, "--tools", "Read,Write,Bash",
@@ -271,7 +286,10 @@ def main():
     ap.add_argument("--engine", choices=["claude", "codex"])
     ap.add_argument("--lanes", type=int, default=40, help="readers running at once")
     ap.add_argument("--issues-per-run", type=int, default=6, help="issues a lane reads before restarting fresh")
-    ap.add_argument("--model", default=None, help="default: opus (claude), gpt-6.1-sol (codex)")
+    ap.add_argument("--reader", choices=["single", "lean"], default="single",
+                    help="Claude only: single = Sonnet single-shot reader (default since 2026-12-09; "
+                         "scripts/markets/single_reader.py), lean = the Opus agent lane (reads every issue itself)")
+    ap.add_argument("--model", default=None, help="default: sonnet (claude single), opus (claude lean), gpt-6.1-sol (codex)")
     ap.add_argument("--effort", default="medium")
     ap.add_argument("--until", default=None, help="local time to stop, e.g. 07:30")
     ap.add_argument("--stop-at", type=float, default=None, help="optional, Claude only: use each 5-hour window up to "
@@ -377,7 +395,7 @@ def main():
             time.sleep(min(15, max(1, t - time.time())))
         return True
 
-    log(f"lanes started: {a.engine}, {a.lanes} lanes, for {a.who}" + (f", until {stop:%H:%M}" if stop else "") +
+    log(f"lanes started: {a.engine}" + (f" ({a.reader} reader)" if a.engine == "claude" else "") + f", {a.lanes} lanes, for {a.who}" + (f", until {stop:%H:%M}" if stop else "") +
         (f"; stops at {a.stop_at:g}% of each 5-hour window, " if a.stop_at is not None else "; ") +
         f"stops for good at {a.week_stop_at:g}% of the week")
     quick = []            # times of lanes that exited within 90 s

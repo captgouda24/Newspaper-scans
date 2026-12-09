@@ -36,7 +36,10 @@ RETRY = ("Your reply above failed the format check:\n{errs}\nReply again with th
 LEAN_SYS = ("You are a careful transcriber of historical newspaper scans, running headless. Use the Read tool to open "
             "image files, the Write tool to write output files at the paths the user gives, and Bash only for the "
             "commands the user gives, exactly as written. Follow the user's rules exactly; never ask questions. Be brief.")
-ENV = dict(os.environ, FORCE_PROMPT_CACHING_5M="1")
+
+
+def _env():
+    return dict(os.environ, FORCE_PROMPT_CACHING_5M="1")
 
 
 # ---------------------------------------------------------------- the prompt
@@ -132,7 +135,7 @@ def single_call(c, model=MODEL, effort=EFFORT, cmd="claude", timeout=900):
     r = {}
     for _ in (1, 2):
         try:
-            p = subprocess.run(argv, cwd=_neutral(), env=ENV, input=msg, capture_output=True, text=True,
+            p = subprocess.run(argv, cwd=_neutral(), env=_env(), input=msg, capture_output=True, text=True,
                                encoding="utf-8", errors="replace", timeout=timeout)
             r2 = _stream(p.stdout)
         except subprocess.TimeoutExpired:
@@ -182,7 +185,7 @@ def read_lean(it, model=LEAN_MODEL, effort=EFFORT, cmd="claude", fix=None, timeo
             "dontAsk", "--settings", str(ROOT / ".claude" / "headless-settings.json"), "--model", model,
             "--effort", effort, "--output-format", "stream-json", "--verbose"]
     try:
-        out = subprocess.run(argv, cwd=ROOT, env=ENV, stdin=subprocess.DEVNULL, capture_output=True, text=True,
+        out = subprocess.run(argv, cwd=ROOT, env=_env(), stdin=subprocess.DEVNULL, capture_output=True, text=True,
                              encoding="utf-8", errors="replace", timeout=timeout).stdout
     except subprocess.TimeoutExpired:
         out = ""

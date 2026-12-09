@@ -1,0 +1,235 @@
+"""Unit tests of the all-markets change (market_local/v2, notes/all_markets.md): the compact output with M/W flags and
+the bbox repair, market-place tiers, the reader prompt (wire list, paper line, zoom padding), the Sonnet single-shot
+reader's check and retry (with a fake `claude`), and the place-keyed price panel. No network, a few seconds.
+
+  python3 scripts/tests/test_all_markets.py      # or: python3 -m pytest scripts/tests/test_all_markets.py
+"""
+import json, os, stat, sys, tempfile
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(ROOT / "scripts" / "markets"))
+import commodities as C  # noqa: E402
+import compact_tsv  # noqa: E402
+import market_place_lookup as mpl  # noqa: E402
+import prefetch_zooms as pz  # noqa: E402
+import single_reader as sr  # noqa: E402
+
+
+# ---- compact output and repair
+def test_flags_and_schema():
+    d = compact_tsv.parse("P\t3\nR\t3\t0.1 0.2 0.3 0.4\tM\tMARKETS.\tSt. Joseph\t\t\t\n\t\tWheat\t\t55\t\tu\t1\n"
+                          "R\t3\t0.5 0.1 0.7 0.3\tW\tCHICAGO\tChicago\t\t\t\nR\t4\t0.1 0.1 0.2 0.2\tD\tX\tNew York\t\t\t\n"
+                          "R\t4\t0.1 0.3 0.2 0.4\tL\tY\t\t\t\t\n\t\tOats\t\t30\t\tb\t1\n", "T")
+    assert d["schema"] == compact_tsv.SCHEMA == "market_local/v2"
+    assert [r["distant"] for r in d["reports"]] == [False, True, True, False]     # v1's L/D still read
+
+
+def test_bbox_in_four_fields_is_joined():
+    d = compact_tsv.parse("P\t2\nR\t2\t0.52\t0.62\t0.85\t0.97\tM\tDelaware Markets\tDelaware\t\t\t\n"
+                          "\t\tWheat\t\t1 00\t\tb\t1\n", "T")
+    r = d["reports"][0]
+    assert r["bbox"] == [0.52, 0.62, 0.85, 0.97] and r["heading"] == "Delaware Markets" and r["market_place"] == "Delaware"
+    assert not r["distant"] and r["rows"][0]["price_text"] == "1 00"
+
+
+def test_bbox_repairs():
+    assert compact_tsv.repair_bbox([0.6, 0.9, 0.4, 0.5]) == [0.4, 0.5, 0.6, 0.9]          # swapped corners
+    assert compact_tsv.repair_bbox([10, 20, 30, 40]) == [0.1, 0.2, 0.3, 0.4]              # percentages
+    assert compact_tsv.repair_bbox(["0.1", "0.2", "0.3", "1.01"]) == [0.1, 0.2, 0.3, 1.0]  # strings, a hair over 1
+    assert compact_tsv.repair_bbox([0.1, 0.2, 0.3]) == [0.1, 0.2, 0.3]                    # not fixable: left alone
+    j = {"reports": [{"bbox": [0.5, 0.5, 0.1, 0.1]}, {"bbox": [0.1, 0.1, 0.2, 0.2]}]}
+    assert compact_tsv.repair(j) == 1 and j["reports"][0]["bbox"] == [0.1, 0.1, 0.5, 0.5]
+
+
+# ---- market places
+L = None
+
+
+def lk():
+    global L
+    if L is None:
+        L = mpl.Lookup()
+    return L
+
+
+def test_tiers():
+    r = lambda mp, lccn: mpl.resolve(mp, lccn, L=lk())
+    assert r("St. Joseph", "sn82015486")["tier"] == "nearby"            # White Cloud, Kan.: 28 mi
+    assert r("St. Joseph", "sn82015486")["terminal"] is True
+    assert r("St. Louis", "sn82015486")["tier"] == "terminal"
+    assert r("", "sn82015486")["tier"] == "home"
+    assert r("Cleveland", "sn83035083")["tier"] == "nearby"            # Ravenna: 33 mi
+    assert r("Cleveland", "sn83035174")["tier"] == "terminal"          # Ashland: 54 mi
+    assert r("Toledo", "sn87058333")["tier"] == "home"                 # Toledo, Iowa paper
+    assert r("Liverpool", "sn83035174")["tier"] == "terminal"
+    o = r("Orford", "sn87058333")
+    assert o["tier"] == "unknown" and o["place"] == "Orford" and o["miles"] is None
+
+
+def test_near_wire():
+    assert [c for c, _ in mpl.near_wire("sn83035083")] == ["Cleveland"]   # Ravenna
+    assert mpl.near_wire("sn82015486") == []                               # White Cloud: St. Joseph is not on the list
+
+
+# ---- the reader prompt
+def test_rules_name_the_wire_list_and_no_local_call():
+    t = pz.RULES_BASE
+    for c in ("Chicago", "New York", "Liverpool", "Toledo (Ohio)", "Cleveland", "New Orleans"):
+        assert c in t
+    assert "TRANSCRIBE EVERY MARKET REPORT" in t and "Do not judge whether" in t
+    assert "St. Joseph" in t                       # named as a market to transcribe
+    assert "M or W" in compact_tsv.SPEC and "ONE field" in compact_tsv.SPEC
+    assert pz.RULES_VERSION.startswith(compact_tsv.SCHEMA)
+
+
+def _issue(tmp, lccn="sn83035083", place="ravenna", state="Ohio", box=(0.5, 0.817, 0.689, 0.937)):
+    P = tmp / "params.json"
+    P.write_text(json.dumps({"task_id": f"ML_{lccn}_18700113e1", "pages": [
+        {"page_id": f"{lccn}_18700113_e1_s02", "lccn": lccn, "place": place, "state": state, "page_seq": 2}]}))
+    (tmp / "regions.json").write_text(json.dumps({"regions": [
+        {"page_id": f"{lccn}_18700113_e1_s02", "page_seq": 2, "box": list(box)}], "pages_without_ocr": []}))
+    return P
+
+
+def test_paper_lines_and_padding():
+    with tempfile.TemporaryDirectory() as d:
+        tmp = Path(d)
+        P = _issue(tmp)
+        lines = pz.paper_lines(str(P))
+        assert lines[0] == "PAPER printed in: Ravenna, Ohio"
+        assert lines[1].startswith("NEAR THIS PAPER") and "Cleveland (33 mi)" in lines[1]
+        calls = []
+        old_run, old_staged, old_shrink = pz._run, pz._staged, pz._shrink
+        try:
+            pz._staged = lambda page, box, pages: None
+
+            def fake_run(args):
+                calls.append(args)
+                p = tmp / "pages" / args[1] / "zoom1.jpg"
+                p.parent.mkdir(parents=True, exist_ok=True)
+                p.write_bytes(b"x")
+                return f"{p} (scale 1.0)"
+            pz._run, pz._shrink = fake_run, lambda p: None
+            z = pz.prefetch(str(P), str(tmp))
+        finally:
+            pz._run, pz._staged, pz._shrink = old_run, old_staged, old_shrink
+        # the Ravenna report starts at 0.740; the old 0.06 padding began the zoom at 0.757
+        assert z[0]["box"] == [0.49, 0.717, 0.699, 0.997], z[0]["box"]
+        assert z[0]["box"][1] < 0.740
+
+
+# ---- the single-shot reader
+FAKE = r'''#!/usr/bin/env python3
+import json, os, sys
+msg = json.loads(sys.stdin.readline())
+n_text = sum(1 for c in msg["message"]["content"] if c["type"] == "text")
+retry = any("failed the format check" in c.get("text", "") for c in msg["message"]["content"] if c["type"] == "text")
+open(os.environ["FAKE_LOG"], "a").write(("retry" if retry else "first") + "\n")
+good = "P\t2\nR\t2\t0.5 0.72 0.7 0.99\tM\tRAVENNA MARKET.\tRavenna\t\t\t\n\t\tWheat\t\t1 10\tper bu\tb\t1\n"
+bad = "```\nP\t2\nR\t2\t0.5 0.72 0.7 0.99\tM\tRAVENNA MARKET.\tRavenna\t\t\t\n```\n"
+text = good if retry else bad
+print(json.dumps({"type": "result", "result": text, "is_error": False, "total_cost_usd": 0.01,
+                  "usage": {"input_tokens": 100, "output_tokens": 50}}))
+'''
+
+
+def test_single_reader_retry_and_write():
+    with tempfile.TemporaryDirectory() as d:
+        tmp = Path(d)
+        P = _issue(tmp)
+        img = tmp / "z.jpg"
+        img.write_bytes(b"\xff\xd8\xff")
+        zs = [{"path": str(img), "page_seq": 2, "page_id": "x", "box": [0.49, 0.717, 0.699, 0.997], "kind": "zoom"}]
+        fake = tmp / "fake_claude.py"
+        fake.write_text(FAKE)
+        fake.chmod(fake.stat().st_mode | stat.S_IEXEC)
+        os.environ["FAKE_LOG"] = str(tmp / "log")
+        r = sr.read_single("ML_sn83035083_18700113e1", str(P), str(tmp), zs, cmd=str(fake))
+        assert r["ok"] and r["retried"], r
+        assert "needs at least one price row" in r["first_errors"][0]
+        assert (tmp / "log").read_text().split() == ["first", "retry"]
+        t = (tmp / compact_tsv.TSV_NAME).read_text()
+        assert t.startswith("P\t2\nR\t2") and "Wheat" in t and "```" not in t
+        assert r["tokens"] == 300 and abs(r["cost"] - 0.02) < 1e-9
+        h = sr.head("ML_sn83035083_18700113e1", str(P), zs)
+        assert "NEAR THIS PAPER" in h and "image 1: page 2" in h and "reply with ONLY these lines" in h
+
+
+def test_clean_keeps_records_only():
+    t = "Here you go:\n```\nP\t1\nR\t1\t0.1 0.1 0.2 0.2\tM\tX\t\t\t\t\n\t\tCorn\t\t40\t\tu\t1\n```\nC\tsure\n"
+    assert sr.clean(t) == "P\t1\nR\t1\t0.1 0.1 0.2 0.2\tM\tX\t\t\t\t\n\t\tCorn\t\t40\t\tu\t1\n"
+
+
+# ---- the panel
+def test_panel_merges_same_place_date_across_papers():
+    def row(lccn, issue, place, usd, reading="first", miles=28.0):
+        return {"reading": reading, "lccn": lccn, "issue": issue, "date": "1870-01-13", "place_key": place,
+                "place_tier": "nearby", "place_lat": 39.7, "place_lon": -94.8, "place_terminal": True,
+                "place_miles": miles, "product": "wheat", "family": "wheat", "group": "grain", "commodity_text": "Wheat",
+                "grade_text": "No. 2", "side_std": "buying", "unit": "bu", "unit_qty": 1, "usd_lo": usd, "usd_hi": usd,
+                "usd": usd, "price_flag": "ok", "price_text": str(usd)}
+    rows = [row("a", "ML_a_1", "Saint Joseph, MO", 0.55), row("b", "ML_b_1", "Saint Joseph, MO", 0.55, miles=40.0),
+            row("b", "ML_b_1_R", "Saint Joseph, MO", 0.55, reading="check"),
+            row("c", "ML_c_1", "Saint Joseph, MO", 0.56), row("a", "ML_a_1", "White Cloud, KS", 0.50)]
+    P = C.panel_rows(rows)
+    assert len(P) == 3
+    sj = [o for o in P if o["place_key"] == "Saint Joseph, MO" and o["usd"] == 0.55][0]
+    assert sj["n_papers"] == 2 and sj["papers"] == "a;b" and sj["min_miles"] == 28.0
+    assert C.place_key({"place": "Saint Joseph", "state": "MO", "tier": "nearby"}, "St. Joseph", "x") == "Saint Joseph, MO"
+    assert C.place_key({"place": "Orford", "state": None, "tier": "unknown"}, "Orford", "sn1") == "? Orford [sn1]"
+
+
+FAKE_FEEDER = r'''import json, os, sys
+log = os.environ["FAKE_LOG"]
+open(log, "a").write("feeder " + " ".join(sys.argv[1:3]) + "\n")
+if sys.argv[1] == "next":
+    n = sum(1 for l in open(log) if l.startswith("feeder next"))
+    print("WIDTH 1 | running 0" if n == 1 else "WAIT: nothing ready yet")
+    if n == 1:
+        print("\nSTART ML_sn83035083_18700113e1  (1 regions, 1 images pre-fetched)\nPROMPT: ...")
+elif sys.argv[1] == "finish":
+    t = os.path.join(os.environ["FAKE_W"], "issue.tsv")
+    print("OK: 1 market reports" if os.path.exists(t) else "FIX NEEDED")
+'''
+
+
+def test_lane_loop_reads_then_stops_on_wait():
+    with tempfile.TemporaryDirectory() as d:
+        tmp = Path(d)
+        P = _issue(tmp)
+        img = tmp / "z.jpg"
+        img.write_bytes(b"\xff\xd8\xff")
+        zs = [{"path": str(img), "page_seq": 2, "page_id": "x", "box": [0.49, 0.717, 0.699, 0.997], "kind": "zoom"}]
+        fd = tmp / "feed" / "tester"
+        fd.mkdir(parents=True)
+        (fd / "state.json").write_text(json.dumps({"handed": {"ML_sn83035083_18700113e1": {
+            "task_id": "ML_sn83035083_18700113e1", "params_file": str(P), "workdir": str(tmp), "zooms": zs}}}))
+        (tmp / "fake_feeder.py").write_text(FAKE_FEEDER)
+        fake = tmp / "fake_claude.py"
+        fake.write_text(FAKE)
+        fake.chmod(fake.stat().st_mode | stat.S_IEXEC)
+        os.environ.update(FAKE_LOG=str(tmp / "log"), FAKE_W=str(tmp), MARKET_FEED_DIR=str(tmp / "feed"))
+        old = sr.FEEDER
+        sr.FEEDER = tmp / "fake_feeder.py"
+        try:
+            sr.lane(type("A", (), dict(who="Tester", issues=3, model="sonnet", lean_model="opus", effort="medium",
+                                       cmd=str(fake)))())
+        finally:
+            sr.FEEDER = old
+            os.environ.pop("MARKET_FEED_DIR")
+        assert (tmp / "log").read_text().split("\n")[:-1] == [
+            "feeder next --who", "first", "retry", "feeder finish ML_sn83035083_18700113e1", "feeder next --who"]
+
+
+if __name__ == "__main__":
+    fails = 0
+    for n, f in list(globals().items()):
+        if n.startswith("test_") and callable(f):
+            try:
+                f()
+                print("ok  ", n)
+            except Exception as e:
+                fails += 1
+                print("FAIL", n, repr(e))
+    sys.exit(1 if fails else 0)
