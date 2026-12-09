@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn84027186_18770105e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8457,
+   "ocr_real_words": 0.914,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.907,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8316,
+   "ocr_real_words": 0.905,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.053,
+   "ocr_q": 0.891,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7164,
+   "ocr_real_words": 0.892,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.88,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9249,
+   "ocr_real_words": 0.862,
+   "ocr_clean": 0.948,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.834,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027186_18770105_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.331,
+    0.627,
+    0.557,
+    0.768
+   ],
+   "ocr_hint": "Horses of increased value on account i boarbon whiskey to produce the\nI \\f 1 ilna ao*..n\nMules same ns horses neeordin 1 O\ngrade,\nFat cattle.... .$15 to $25 Mar",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027186_18770105_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.129,
+    0.907,
+    0.195,
+    0.997
+   ],
+   "ocr_hint": "Country Produce.\ntioode. Free of Charge.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
