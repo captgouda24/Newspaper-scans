@@ -1,0 +1,169 @@
+{
+ "issue": "ML_sn84027183_18740205e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4464,
+   "ocr_real_words": 0.875,
+   "ocr_clean": 0.94,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.84,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7329,
+   "ocr_real_words": 0.899,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.883,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7254,
+   "ocr_real_words": 0.952,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.005,
+   "ocr_q": 0.963,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4480,
+   "ocr_real_words": 0.851,
+   "ocr_clean": 0.941,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.818,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3213,
+   "ocr_real_words": 0.798,
+   "ocr_clean": 0.903,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.736,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7004,
+   "ocr_real_words": 0.89,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.87,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6870,
+   "ocr_real_words": 0.793,
+   "ocr_clean": 0.91,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.737,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4465,
+   "ocr_real_words": 0.816,
+   "ocr_clean": 0.928,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.774,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027183_18740205_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.819,
+    0.568,
+    0.945,
+    0.674
+   ],
+   "ocr_hint": "TliE MARKETS.\nNEW TORE, January 49. 1\nDressed",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027183_18740205_e1_s08",
+   "page_seq": 8,
+   "box": [
+    0.672,
+    0.386,
+    0.93,
+    0.487
+   ],
+   "ocr_hint": "Butter firm 23cts.\nEggs, per doz. 12$ WM nrp Coupon.\n(\"hickens, live per lb. 8\nTurkeys, 6",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 8,
+    "page_id": "sn84027183_18740205_e1_s08",
+    "box": [
+     0.723,
+     0.68,
+     0.952,
+     0.779
+    ],
+    "ocr_hint": "Markets.\nCHICAGO, Feb. 2,18T4. HEfifiE PtiiiTS.\nactive and irregu\u00ad",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ }
+}
