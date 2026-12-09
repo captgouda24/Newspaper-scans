@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn88059319_18990502e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8747,
+   "ocr_real_words": 0.805,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.8,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_frawley_ver01:data:sn88059319:00415622855:1899050201:0542"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5314,
+   "ocr_real_words": 0.915,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.916,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_frawley_ver01:data:sn88059319:00415622855:1899050201:0543"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6396,
+   "ocr_real_words": 0.925,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.92,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_frawley_ver01:data:sn88059319:00415622855:1899050201:0544"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5243,
+   "ocr_real_words": 0.927,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.927,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_frawley_ver01:data:sn88059319:00415622855:1899050201:0545"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88059319_18990502_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.819,
+    0.794,
+    0.99,
+    0.936
+   ],
+   "ocr_hint": "Timothy Seed per buibel O .75\nFlax seed \u00ae1.03\nClover per cwt 8.00 $4.00\nLlVS Hogg 3.00 \u00a93.40 1\nBeet on loot 2H Q8\nSteers SO 4\nChoice Dairy Butter 12Q15\nChoice C",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
