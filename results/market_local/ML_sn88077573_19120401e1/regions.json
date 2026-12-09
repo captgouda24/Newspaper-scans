@@ -1,0 +1,156 @@
+{
+ "issue": "ML_sn88077573_19120401e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3915,
+   "ocr_real_words": 0.714,
+   "ocr_clean": 0.939,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.685,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4103,
+   "ocr_real_words": 0.717,
+   "ocr_clean": 0.943,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.69,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 4482,
+   "ocr_real_words": 0.747,
+   "ocr_clean": 0.924,
+   "ocr_digits": 0.072,
+   "ocr_q": 0.705,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4590,
+   "ocr_real_words": 0.69,
+   "ocr_clean": 0.92,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.649,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4546,
+   "ocr_real_words": 0.724,
+   "ocr_clean": 0.928,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.687,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5345,
+   "ocr_real_words": 0.727,
+   "ocr_clean": 0.948,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.704,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4399,
+   "ocr_real_words": 0.784,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.769,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4265,
+   "ocr_real_words": 0.718,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.696,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88077573_19120401_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.055,
+    0.135,
+    0.323,
+    0.288
+   ],
+   "ocr_hint": "'.EAST nUFFAfcO LIVE STOCK.\nIJnst HufTnlo. N. Y., April 1 Cattle\nUccolptB' 4,'iiO henil; ihutkct S'oW, 13\ntoj2r,e' 'lower, prime steers 7.25(0)8;\nhu(chcr grades",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
