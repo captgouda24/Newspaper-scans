@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn84020109_18710406e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9162,
+   "ocr_real_words": 0.901,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.878,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237280544:1871040601:0213"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7700,
+   "ocr_real_words": 0.728,
+   "ocr_clean": 0.871,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.648,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237280544:1871040601:0214"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8424,
+   "ocr_real_words": 0.761,
+   "ocr_clean": 0.903,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.702,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237280544:1871040601:0215"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5782,
+   "ocr_real_words": 0.818,
+   "ocr_clean": 0.941,
+   "ocr_digits": 0.055,
+   "ocr_q": 0.787,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237280544:1871040601:0216"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020109_18710406_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.159,
+    0.128,
+    0.291,
+    0.261
+   ],
+   "ocr_hint": "bushel Barley ........... 4 00\nm.KrKJf I UvAvMMatHiHHttHiHHH.timHt nnimn. 20U\nBest specimen of not less than half\nbushel Oats.. ...... ......... .... 4 (0\nSecon",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
