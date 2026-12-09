@@ -1,0 +1,127 @@
+{
+ "issue": "ML_sn87076794_18720104e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10726,
+   "ocr_real_words": 0.879,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.867,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 10099,
+   "ocr_real_words": 0.886,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.875,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 9904,
+   "ocr_real_words": 0.854,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.077,
+   "ocr_q": 0.83,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6211,
+   "ocr_real_words": 0.838,
+   "ocr_clean": 0.943,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.807,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076794_18720104_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.415,
+    0.882,
+    0.533,
+    1
+   ],
+   "ocr_hint": "FOREIGN MARKETS.\ninn ati. Butter lriais. Esgsai. Feath\nCist\nw a'... Apples J I HI per bul. Iiried\ni.H. Eionr o.Va77... Wheat-Red\nn. Rye Barley Live Hon\nture. li",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076794_18720104_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.513,
+    0,
+    0.624,
+    0.119
+   ],
+   "ocr_hint": "TIFFIN MARKETS.\nCORRECTED WEEKLY BY BUSINESS MEN.\nAppLES.freen per bnu t\"\nApples, dried, par Sb Yi\nBeeswax\nButter ! to 1\nCobs Meal, per lb.\nr-.H, per uox ...\nFe",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076794_18720104_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.423,
+    0.595,
+    0.535,
+    0.752
+   ],
+   "ocr_hint": "Markets. Chickens 6c Ducks Sc.\nTurkeys 8c Geese 43 to SOc, each.\nPork, heavy live, $4 00 per cwt Markets. Chickens 6c Ducks Sc.\nTurkeys 8c Geese 43 to SOc, each",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2,
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00365,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
