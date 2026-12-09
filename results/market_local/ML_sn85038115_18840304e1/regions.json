@@ -1,0 +1,119 @@
+{
+ "issue": "ML_sn85038115_18840304e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7746,
+   "ocr_real_words": 0.895,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.901,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602739A:1884030401:0467"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7106,
+   "ocr_real_words": 0.848,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.841,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602739A:1884030401:0468"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 8034,
+   "ocr_real_words": 0.82,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.81,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602739A:1884030401:0469"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7807,
+   "ocr_real_words": 0.825,
+   "ocr_clean": 0.928,
+   "ocr_digits": 0.118,
+   "ocr_q": 0.782,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602739A:1884030401:0470"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18840304_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.691,
+    0.686,
+    0.817,
+    0.894
+   ],
+   "ocr_hint": "Wnnll tor.k Market.\nMarch S Cattle 3a4e per pound\nFeb. 29. Floor J 005 00; Wheal\nSew I'wrU.\nFh Flour 3 056 25; th$\n07al 08; Corn 6la62c; Oata 4147c.\nBaltimore.\n",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85038115_18840304_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.692,
+    0.457,
+    0.929,
+    0.638
+   ],
+   "ocr_hint": "Woodsfield Produce tlrket.\nCOHKBvTBB WBSKIT BY V. SB. JB\nMonday, March 3, 1884\nFlour, per barrel 15 00t5 50\nFlour dot hundred 2 50a2 75\nWheat,' per bushel, new ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "page_id": "sn85038115_18840304_e1_s01",
+    "box": [
+     0.735,
+     0.396,
+     0.861,
+     0.542
+    ],
+    "ocr_hint": "Produce Exchange, the Mining Board,\nthe Petroleum Exchange of New York,\nthe same exchanges in Chicago and Boa\nton, and add them up. They number at\na rough guess",
+    "distant_cities": [
+     "chicago",
+     "new york"
+    ]
+   }
+  ]
+ }
+}
