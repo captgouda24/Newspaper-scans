@@ -1,0 +1,136 @@
+{
+ "issue": "ML_sn85026421_18820803e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4473,
+   "ocr_real_words": 0.379,
+   "ocr_clean": 0.887,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.343,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669227:1882080301:0068"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 1996,
+   "ocr_real_words": 0.881,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.877,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669227:1882080301:0069"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9525,
+   "ocr_real_words": 0.897,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.899,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669227:1882080301:0070"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5616,
+   "ocr_real_words": 0.723,
+   "ocr_clean": 0.897,
+   "ocr_digits": 0.069,
+   "ocr_q": 0.663,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669227:1882080301:0071"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026421_18820803_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.477,
+    0.643,
+    0.601,
+    0.848
+   ],
+   "ocr_hint": "White wheat, per bu $120 Q 123\nRye, per bu 75 M\nCorn, per bu t 80 90\nOats, per bu., new 68 60\nApples, per bbl\nBeans, per bu 3 60 8 00\nButter, per B 14 20\nBeeswa",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026421_18820803_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.477,
+    0.835,
+    0.605,
+    0.968
+   ],
+   "ocr_hint": "White wheat, per bu 1 f 28\nFlour, per bbl g 78 8 25\nFlour, patent process 7 78 8 00\nBosk wheat floui, per 100 1\nBye. per b 4 75 5 80\nBarley, per 100 8 1 90 - 9 ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026421_18820803_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.501,
+    0.35,
+    0.629,
+    0.498
+   ],
+   "ocr_hint": "York markets. Average cooking that\nof a Ave cent city restaurant. Coffee?\nslops. Tea? ditto. No ice. Eggs?\nBrought from town. House full. Ac\ncommodations six co",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026421_18820803_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.378,
+    0.091,
+    0.507,
+    0.241
+   ],
+   "ocr_hint": "Cum 44 buuli 7ft to 1 00\nMeal 44 cwt 2 01) to 2 60\nChickens ilrcnel 10e to lo\nFresh Beef per cwt G 00(7 00\nEggs per iloz 20 to 2Je\nPlaster per bbl 1 40\nJlutterp",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
