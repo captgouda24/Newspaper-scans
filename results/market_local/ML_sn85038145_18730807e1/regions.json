@@ -1,0 +1,123 @@
+{
+ "issue": "ML_sn85038145_18730807e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7322,
+   "ocr_real_words": 0.922,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.923,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_odoric_ver01:data:sn85038145:00415665805:1873080701:0319"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6048,
+   "ocr_real_words": 0.861,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.86,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_odoric_ver01:data:sn85038145:00415665805:1873080701:0320"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5858,
+   "ocr_real_words": 0.914,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.921,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_odoric_ver01:data:sn85038145:00415665805:1873080701:0321"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 4078,
+   "ocr_real_words": 0.867,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.856,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_odoric_ver01:data:sn85038145:00415665805:1873080701:0322"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038145_18730807_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.418,
+    0.387,
+    0.627,
+    0.497
+   ],
+   "ocr_hint": "Coiantry Produce\nTaken in Exchange for Goods or Cash. Give us a call.\nDoor from corner ofFajette St., Washington, O.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038145_18730807_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.616,
+    0.824,
+    0.742,
+    0.924
+   ],
+   "ocr_hint": "Country Produce.\nNovember 7th. 1P7S. 51 1 v.\nSTXICZEY SECTS",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038145_18730807_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.617,
+    0.602,
+    0.74,
+    0.686
+   ],
+   "ocr_hint": "COUNTRY PRODUCE of all kinds.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

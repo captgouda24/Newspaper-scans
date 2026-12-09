@@ -1,0 +1,67 @@
+{
+ "issue": "ML_sn84022835_18790306e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4786,
+   "ocr_real_words": 0.692,
+   "ocr_clean": 0.908,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.642,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dunning_ver01:data:sn84022835:00237285013:1879030601:0130"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3191,
+   "ocr_real_words": 0.793,
+   "ocr_clean": 0.936,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.758,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dunning_ver01:data:sn84022835:00237285013:1879030601:0131"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84022835_18790306_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.618,
+    0.383,
+    0.8,
+    0.595
+   ],
+   "ocr_hint": "Farm Produce.\nCHARGES : : REASON A HLK U. MiNr.it.\nOrders may be left at the millinery\nstores and post office.\nOrders by mail will receive protup'\nattention.\nKE",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
