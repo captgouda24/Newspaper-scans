@@ -1,0 +1,129 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84027101_18880605e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.62,
+    0.27,
+    0.73,
+    0.41
+   ],
+   "distant": false,
+   "heading": "Marktbericht. Preise für den Großverkauf.",
+   "market_place": "Dubuque",
+   "date_text": "Dubuque, den 4. Juni 1888",
+   "source_text": null,
+   "note": "Prices read at low resolution; many digits uncertain",
+   "rows": [
+    {
+     "section": "Brennmaterial",
+     "commodity_text": "Eichenholz",
+     "grade_text": "per Korde",
+     "price_text": "3.50@4.00",
+     "per_text": "per Korde",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Brennmaterial",
+     "commodity_text": "Zuckerahorn (Maple)",
+     "grade_text": "per Korde",
+     "price_text": "5.25@5.75",
+     "per_text": "per Korde",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Brennmaterial",
+     "commodity_text": "Steinkohle, Illinois",
+     "grade_text": null,
+     "price_text": "4.[0]0@4.[5]0",
+     "per_text": "per Tonne",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": "Brennmaterial",
+     "commodity_text": "Steinkohle, Lehigh",
+     "grade_text": null,
+     "price_text": "10.00",
+     "per_text": "per Tonne",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": "Brennmaterial",
+     "commodity_text": "Steinkohle, Lackawanna",
+     "grade_text": null,
+     "price_text": "8.50@8.75",
+     "per_text": "per Tonne",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": "Farmprodukte",
+     "commodity_text": "Bohnen",
+     "grade_text": null,
+     "price_text": "2.20@2.75",
+     "per_text": "per Bushel",
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Dubuque",
+    "state": "IA",
+    "lat": 42.505512,
+    "lon": -90.667314,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.62,
+    0.41,
+    0.73,
+    0.46
+   ],
+   "distant": true,
+   "heading": "Milwaukee Marktbericht.",
+   "market_place": "Milwaukee",
+   "date_text": "4. Juni 1888",
+   "source_text": "Per Telegraph",
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Milwaukee",
+    "state": "WI",
+    "lat": 43.0389025,
+    "lon": -87.9064736,
+    "miles": 144.8,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Dubuque report's farm produce, grain, meat and fat sections were too small to read reliably; only the clearest rows are given."
+}

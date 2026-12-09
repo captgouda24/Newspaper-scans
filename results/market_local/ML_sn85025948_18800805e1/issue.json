@@ -1,0 +1,70 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85025948_18800805e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.74,
+    0.66,
+    0.99,
+    0.74
+   ],
+   "distant": true,
+   "heading": "Chicago Markt",
+   "market_place": "Chicago",
+   "date_text": "Montag, 3. Aug.",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 275.7,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.74,
+    0.96,
+    0.99,
+    1.0
+   ],
+   "distant": true,
+   "heading": "Cincinnatier Marktbericht",
+   "market_place": "Cincinnati",
+   "date_text": "Cincinnati, 3. August 1880",
+   "source_text": null,
+   "note": "Runs past the bottom edge of the image",
+   "rows": [],
+   "place": {
+    "place": "Cincinnati",
+    "state": "OH",
+    "lat": 39.1034569,
+    "lon": -84.5152726,
+    "miles": 100.4,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "The price lists on page 3 (Columbus Marktbericht, Pittsburger Viehmarkt and the long list at the top right) are too small to read in the overview, so they are left out until an enlarged image is shown. The New Yorker Geldmarkt is a money market and was skipped. Pages 1, 2 and 4 have no market reports."
+}

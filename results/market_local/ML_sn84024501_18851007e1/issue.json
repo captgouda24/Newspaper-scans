@@ -1,0 +1,106 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84024501_18851007e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4
+ ],
+ "reports": [
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.11,
+    0.4,
+    0.19,
+    0.62
+   ],
+   "distant": true,
+   "heading": "Markeds-Beretninger. Chicago",
+   "market_place": "Chicago",
+   "date_text": "5te Oktober 1885",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 233.2,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.11,
+    0.74,
+    0.19,
+    0.8
+   ],
+   "distant": true,
+   "heading": "Milwaukee",
+   "market_place": "Milwaukee",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Milwaukee",
+    "state": "WI",
+    "lat": 43.0389025,
+    "lon": -87.9064736,
+    "miles": 196.4,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.05,
+    0.07,
+    0.15,
+    0.23
+   ],
+   "distant": false,
+   "heading": "Markeds-Liste",
+   "market_place": "Decorah",
+   "date_text": "Decorah, 6te Oktbr. 1885",
+   "source_text": null,
+   "note": "Prices unreadable at overview scale",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Hvede",
+     "grade_text": "No. 1",
+     "price_text": "?",
+     "per_text": "pr. Bush.",
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Decorah",
+    "state": "IA",
+    "lat": 43.3032932,
+    "lon": -91.7883408,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Only overview images were available. The St. Paul report on page 1 (about 0.11 0.79 0.19 0.85) was left out because no prices could be read. The Decorah price list on page 4 is kept with one placeholder row because its figures were illegible. Bboxes are approximate."
+}

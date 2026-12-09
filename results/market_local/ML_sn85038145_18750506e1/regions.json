@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn85038145_18750506e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6036,
+   "ocr_real_words": 0.9,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.888,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_odoric_ver01:data:sn85038145:00415665817:1875050601:0041"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8115,
+   "ocr_real_words": 0.876,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.874,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_odoric_ver01:data:sn85038145:00415665817:1875050601:0042"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7326,
+   "ocr_real_words": 0.887,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.885,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_odoric_ver01:data:sn85038145:00415665817:1875050601:0043"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 1700,
+   "ocr_real_words": 0.877,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.868,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_odoric_ver01:data:sn85038145:00415665817:1875050601:0044"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038145_18750506_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.054,
+    0.76,
+    0.188,
+    0.87
+   ],
+   "ocr_hint": "Markets, where I have bought\na large and elegant\nstock of\nDRY GOODS, made.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038145_18750506_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.484,
+    0.267,
+    0.611,
+    0.381
+   ],
+   "ocr_hint": "No quotations. The prospects are, however,\nfavorable for the balance of the week.\nHogs The receipts for the last 3 days were\n12,923 head, and for the week 21,12",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85038145_18750506_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.066,
+    0.882,
+    0.3,
+    0.996
+   ],
+   "ocr_hint": "All Kinds of Grain and Provisions!\nAT WASHINGTON ELEVATOR!\nHighest Cash Prices paid for Hogs, and all kinds .of Grain and Produce.\nKep constantly on hand, choic",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
