@@ -1,0 +1,41 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn98066406_19050505e1",
+ "pages_checked": [
+  3
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.34,
+    0.637,
+    0.5,
+    0.991
+   ],
+   "distant": true,
+   "heading": "GENERAL MARKETS.",
+   "market_place": "Detroit",
+   "date_text": null,
+   "source_text": null,
+   "note": "Wire report of the Detroit exchange (rule 5 exception); identified from the OCR hint only, no zoom could be fetched.",
+   "rows": [],
+   "place": {
+    "place": "Detroit",
+    "state": "MI",
+    "lat": 42.331427,
+    "lon": -83.0457538,
+    "miles": 56.6,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 3,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "INCOMPLETE: the Bash tool was denied in this session, so no zooms could be fetched. Only the one pre-fetched zoom (page 3, box 0.184,0.254,0.363,0.632) was read: it is a news article about standard time in Detroit, not a market report. Two regions were NOT inspected: page 4 box [0.094,0.25,0.266,0.348], OCR hint 'Highest Prices Paid for Farm Produce.' (likely a produce dealer's ad, may or may not carry prices), and page 3 box [0.34,0.637,0.5,0.991] 'GENERAL MARKETS. DETROIT...', recorded as a distant wire report from its OCR hint (Yale, Mich. is about 60 miles from Detroit, so no rows). This issue should be re-read once image fetching is available."
+}

@@ -1,0 +1,68 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84020107_19040802e1",
+ "pages_checked": [
+  2,
+  3
+ ],
+ "reports": [
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.295,
+    0.675,
+    0.439,
+    0.866
+   ],
+   "distant": true,
+   "heading": "CHICAGO GRAIN AND PROVISIONS",
+   "market_place": "Chicago",
+   "date_text": "Chicago, Aug. 1.",
+   "source_text": null,
+   "note": "Wire report of a big exchange: heading, place and box only, no rows.",
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 486.1,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.295,
+    0.868,
+    0.439,
+    0.96
+   ],
+   "distant": true,
+   "heading": "Chicago Live Stock.",
+   "market_place": "Chicago",
+   "date_text": "Chicago, Aug. 1.",
+   "source_text": null,
+   "note": "Wire report of a big exchange (runs past the bottom of the flagged region); no rows.",
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 486.1,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 3,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "No local (Beatrice) market report found in the flagged regions. Page 2 region holds two wire reports of the Chicago exchange (grain/provisions and live stock), noted without rows per rule 5. Page 3 region (distant_hint) is a house advertisement for the paper itself mentioning 'the Chicago, Kansas City and Omaha markets ... and Beatrice markets' - no prices, not a market report."
+}
