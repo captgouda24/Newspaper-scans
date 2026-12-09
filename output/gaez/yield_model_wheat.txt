@@ -1,0 +1,53 @@
+weather file: data/gaez/panel/county_year_weather.csv.gz
+N=1995 counties=496 years=[np.int64(1909), np.int64(1918), np.int64(1919), np.int64(1920), np.int64(1921), np.int64(1922), np.int64(1923), np.int64(1924), np.int64(1925)]
+sources: {'nass_county': 1407, 'census_hornbeck': 588}
+leave-one-year-out R2 (log yield) = 0.147
+
+                            WLS Regression Results                            
+==============================================================================
+Dep. Variable:                     ly   R-squared:                       0.453
+Model:                            WLS   Adj. R-squared:                  0.447
+Method:                 Least Squares   F-statistic:                     48.42
+Date:                Wed, 09 Dec 2026   Prob (F-statistic):          1.36e-105
+Time:                        05:43:44   Log-Likelihood:                -442.25
+No. Observations:                1995   AIC:                             930.5
+Df Residuals:                    1972   BIC:                             1059.
+Df Model:                          22                                         
+Covariance Type:              cluster                                         
+====================================================================================
+                       coef    std err          z      P>|z|      [0.025      0.975]
+------------------------------------------------------------------------------------
+Intercept           -7.2240      7.175     -1.007      0.314     -21.286       6.838
+C(state)[T.KS]      -0.0037      0.056     -0.066      0.947      -0.113       0.105
+C(state)[T.MO]       0.0653      0.047      1.386      0.166      -0.027       0.158
+C(state)[T.NE]       0.0813      0.053      1.532      0.125      -0.023       0.185
+C(state)[T.OH]       0.2431      0.046      5.331      0.000       0.154       0.332
+C(year)[T.1918]     -0.1736      0.045     -3.827      0.000      -0.262      -0.085
+C(year)[T.1919]     -0.0958      0.037     -2.588      0.010      -0.168      -0.023
+C(year)[T.1920]     -0.4008      0.047     -8.611      0.000      -0.492      -0.310
+C(year)[T.1921]     -0.4870      0.048    -10.173      0.000      -0.581      -0.393
+C(year)[T.1922]     -0.3234      0.044     -7.280      0.000      -0.411      -0.236
+C(year)[T.1923]     -0.1841      0.042     -4.378      0.000      -0.266      -0.102
+C(year)[T.1924]     -0.1612      0.042     -3.876      0.000      -0.243      -0.080
+C(year)[T.1925]     -0.1916      0.044     -4.390      0.000      -0.277      -0.106
+nccpi_smallgrain     1.8106      0.458      3.951      0.000       0.912       2.709
+nccpi               -1.2695      0.390     -3.253      0.001      -2.034      -0.505
+gz                   0.0501      0.008      6.442      0.000       0.035       0.065
+gdd_approx          -0.0004      0.000     -1.366      0.172      -0.001       0.000
+gs_tmax              0.2846      0.195      1.457      0.145      -0.098       0.667
+gs_pcpn              0.0273      0.011      2.395      0.017       0.005       0.050
+gdd_approx_sq     1.014e-07   4.77e-08      2.128      0.033    8.01e-09    1.95e-07
+gs_tmax_sq          -0.0021      0.001     -1.675      0.094      -0.005       0.000
+gs_pcpn_sq          -0.0004      0.000     -1.839      0.066      -0.001    2.83e-05
+jja_pdsi            -0.0484      0.008     -6.341      0.000      -0.063      -0.033
+==============================================================================
+Omnibus:                      258.050   Durbin-Watson:                   1.852
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):             1638.605
+Skew:                          -0.422   Prob(JB):                         0.00
+Kurtosis:                       7.359   Cond. No.                     1.21e+10
+==============================================================================
+
+Notes:
+[1] Standard Errors are robust to cluster correlation (CRV1)
+[2] The condition number is large, 1.21e+10. This might indicate that there are
+strong multicollinearity or other numerical problems.
