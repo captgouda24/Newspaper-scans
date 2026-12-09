@@ -24,6 +24,7 @@ def report():
         "|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|",
     ]
     replicates = defaultdict(list)
+    shared = data.get("meter_context", {}).get("concurrent_pipeline_reported", False)
     for name, v in data["summary"].items():
         l, b = (v["totals"][k] for k in ("lumber_out", "lumber_in"))
         counts = " / ".join(str(l[k]) for k in ("differ", "missed", "extra", "invalid_files"))
@@ -32,16 +33,34 @@ def report():
                     f"{fmt(v['issues_per_week'], 0)} | {fmt(v['matched_rows_per_week'], 0)} | "
                     f"{fmt(v['seconds_per_issue'])} |")
         if v["issues"] == len(bench.nc.IDS) and not name.startswith("completeness_"):
-            replicates[name.rsplit("_r", 1)[0]].append(l["matched"])
+            replicates[name.rsplit("_r", 1)[0]].append((l["matched"], v["weekly_points"]))
     rows.extend(["", "A displayed zero is below the meter's resolution, not zero billed usage. See the JSON for "
                  "per-issue attempts, cached and uncached input, reasoning, differ rows, and input-gap misses."])
-    for name, hits in replicates.items():
-        if len(hits) > 1:
-            rows.append(f"- `{name}` full-run matches /225: {', '.join(map(str, hits))}. "
-                        f"Mean {statistics.mean(hits):.1f}, sample standard deviation {statistics.stdev(hits):.1f}.")
+    if shared:
+        rows.append("A separate scanning pipeline ran during the benchmark. If it used the same Codex account, "
+                    "the observed meter points include its activity. Per-arm token and accuracy results are still valid.")
+    for name, reps in replicates.items():
+        if len(reps) <= 1:
+            continue
+        hits, points = zip(*reps)
+        rows.append(f"- `{name}` full-run matches /225: {', '.join(map(str, hits))}. "
+                    f"Mean {statistics.mean(hits):.1f}, sample standard deviation {statistics.stdev(hits):.1f}.")
+        if not shared and all(p is not None for p in points) and sum(points) >= 3:
+            charge = sum(points) / (len(reps) * len(bench.nc.IDS))
+            rows.append(f"  Pooled weekly charge {charge:.4f}%/issue, about {100 / charge:.0f} issues/week "
+                        f"and {100 * sum(hits) / sum(points):.0f} matched rows/week.")
     tuning = bench.OUT.with_name("openai_tuning_results.json")
     if tuning.exists():
-        baselines = json.loads(tuning.read_text()).get("claude", {})
+        tuning_data = json.loads(tuning.read_text())
+        rows.extend(["", "| Arm | Total input tokens/issue | Cached input tokens/issue | Output tokens/issue | "
+                     "Reasoning tokens/issue |", "|---|---:|---:|---:|---:|"])
+        for label, item in tuning_data.get("tokens", {}).items():
+            keys = ("input_tokens", "cached_input_tokens", "output_tokens", "reasoning_output_tokens")
+            vals = [fmt(item[k] / item["issues"], 0) if item.get(k) is not None else "not reported" for k in keys]
+            rows.append(f"| `{label}` | " + " | ".join(vals) + " |")
+        rows.extend(["", "Cached input is a subset of input, and reasoning is a subset of output. Totals include "
+                     "format retries. These are measured counts, not plan-price estimates.", ""])
+        baselines = tuning_data.get("claude", {})
         for name, v in baselines.items():
             s = v["lumber_out"]
             rows.append(f"- {name} under matching report alignment and digit rules: "

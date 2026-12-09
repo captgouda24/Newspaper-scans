@@ -316,7 +316,10 @@ def score():
             ) if tid == RAVENNA and r["structure"] == "single" and not r["invalid"] else 0
             scores[scope] = score
         per[tid] = {**{k: v for k, v in r.items() if k != "text"}, "scores": scores}
-    summaries = {}
+    context_file = RUNS / "meter_context.json"
+    meter_context = json.loads(context_file.read_text()) if context_file.exists() else {}
+    shared_meter = meter_context.get("concurrent_pipeline_reported", False)
+    summaries, meter_batches = {}, {}
     for name, per in arms.items():
         attempts = [a for r in per.values() for a in r["attempts"]]
         deltas = [delta(a["before"], a["after"], "seven_day") for r in per.values()
@@ -325,9 +328,10 @@ def score():
             path = RUNS / name / f"meter-{batch_id}.json"
             snapshot = json.loads(path.read_text()) if path.exists() else {}
             deltas.append(delta(snapshot.get("before"), snapshot.get("after"), "seven_day"))
+            meter_batches.setdefault(name, {})[batch_id] = snapshot
         # Only extrapolate several points of measured movement, not a quantized zero.
         points = sum(deltas) if all(d is not None for d in deltas) else None
-        rate = points / len(per) if points is not None and points >= 3 else None
+        rate = points / len(per) if not shared_meter and points is not None and points >= 3 else None
         totals = {scope: nc.tot({tid: {**r["scores"][scope], "invalid": r["invalid"]}
                                 for tid, r in per.items()}) for scope in ("lumber_out", "lumber_in")}
         accuracy = totals["lumber_out"]["matched"] / max(totals["lumber_out"]["target"], 1)
@@ -339,7 +343,10 @@ def score():
                                accuracy_weighted_issues_per_week=100 / rate * accuracy if rate else None,
                                matched_rows_per_week=100 / rate * totals["lumber_out"]["matched"] / len(per) if rate else None,
                                seconds_per_issue=sum(a["seconds"] for a in attempts) / len(per))
-    dump(OUT, dict(summary=summaries, per_issue=arms, blocked_structures=blocked))
+    base = RUNS / "baseline.json"
+    dump(OUT, dict(summary=summaries, per_issue=arms, blocked_structures=blocked, meter_batches=meter_batches,
+                   weekly_budget_baseline=json.loads(base.read_text()) if base.exists() else None,
+                   meter_context=meter_context))
 
 
 def main():

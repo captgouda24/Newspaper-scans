@@ -9,9 +9,16 @@ The fresh ChatGPT device sign-in resolved the HTTP 401. The headless probe and f
 | Arm | Issues | Matched excluding lumber | Matched including lumber | Differ / missed / extra / invalid | Weekly points observed | Weekly %/issue | Issues/week | Matched rows/week | Seconds/issue |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | `gpt-5.6-luna_low_single_r1` | 3 | 38/96 | 38/96 | 1 / 57 / 0 / 2 | 0.0 | unresolved | unresolved | unresolved | 62.5 |
+| `gpt-6-astra_high_single_r1` | 3 | 92/96 | 92/96 | 4 / 0 / 0 / 0 | 0.0 | unresolved | unresolved | unresolved | 42.9 |
+| `gpt-6-astra_low_single_r1` | 3 | 93/96 | 93/96 | 3 / 0 / 0 / 0 | 0.0 | unresolved | unresolved | unresolved | 30.8 |
+| `gpt-6-astra_medium_single_r1` | 3 | 92/96 | 92/96 | 4 / 0 / 0 / 0 | 0.0 | unresolved | unresolved | unresolved | 38.6 |
+| `gpt-6-astra_xhigh_single_r1` | 3 | 93/96 | 93/96 | 2 / 1 / 1 / 0 | 0.0 | unresolved | unresolved | unresolved | 100.6 |
 | `gpt-6-luna_low_single_r1` | 3 | 85/96 | 85/96 | 11 / 0 / 19 / 0 | 0.0 | unresolved | unresolved | unresolved | 29.2 |
+| `gpt-6-sol_low_single_r1` | 3 | 90/96 | 90/96 | 5 / 1 / 0 / 0 | 0.0 | unresolved | unresolved | unresolved | 30.6 |
+| `gpt-6.1-sol_high_single_r1` | 3 | 92/96 | 92/96 | 3 / 1 / 1 / 0 | 0.0 | unresolved | unresolved | unresolved | 54.2 |
 | `gpt-6.1-sol_low_single_r1` | 3 | 91/96 | 91/96 | 5 / 0 / 0 / 0 | 0.0 | unresolved | unresolved | unresolved | 36.7 |
 | `gpt-6.1-sol_medium_single_r1` | 3 | 90/96 | 90/96 | 6 / 0 / 0 / 0 | 0.0 | unresolved | unresolved | unresolved | 35.0 |
+| `gpt-6.1-sol_xhigh_single_r1` | 3 | 93/96 | 93/96 | 2 / 1 / 1 / 0 | 0.0 | unresolved | unresolved | unresolved | 110.0 |
 | `gpt-6.1-terra_high_single_r1` | 3 | 93/96 | 93/96 | 3 / 0 / 0 / 0 | 0.0 | unresolved | unresolved | unresolved | 26.8 |
 | `gpt-6.1-terra_low_single_r1` | 3 | 92/96 | 92/96 | 3 / 1 / 1 / 0 | 0.0 | unresolved | unresolved | unresolved | 21.8 |
 | `gpt-6.1-terra_medium_single_r1` | 3 | 91/96 | 91/96 | 4 / 1 / 0 / 0 | 0.0 | unresolved | unresolved | unresolved | 23.2 |
@@ -26,6 +33,36 @@ The fresh ChatGPT device sign-in resolved the HTTP 401. The headless probe and f
 | `gpt-6.2-sol_xhigh_single_r1` | 3 | 93/96 | 93/96 | 2 / 1 / 0 / 0 | 0.0 | unresolved | unresolved | unresolved | 86.3 |
 
 A displayed zero is below the meter's resolution, not zero billed usage. See the JSON for per-issue attempts, cached and uncached input, reasoning, differ rows, and input-gap misses.
+A separate scanning pipeline ran during the benchmark. If it used the same Codex account, the observed meter points include its activity. Per-arm token and accuracy results are still valid.
+
+| Arm | Total input tokens/issue | Cached input tokens/issue | Output tokens/issue | Reasoning tokens/issue |
+|---|---:|---:|---:|---:|
+| `gpt-5.6-luna_low_single_r1` | 34063 | 21333 | 3076 | 879 |
+| `gpt-6-astra_high_single_r1` | 18720 | 12288 | 1887 | 852 |
+| `gpt-6-astra_low_single_r1` | 18327 | 10581 | 1290 | 256 |
+| `gpt-6-astra_medium_single_r1` | 18721 | 13099 | 1411 | 384 |
+| `gpt-6-astra_xhigh_single_r1` | 18327 | 12288 | 4606 | 3575 |
+| `gpt-6-luna_low_single_r1` | 24331 | 7765 | 1273 | 0 |
+| `gpt-6-sol_low_single_r1` | 17879 | 2389 | 1483 | 502 |
+| `gpt-6.1-sol_high_single_r1` | 17878 | 12288 | 2499 | 1496 |
+| `gpt-6.1-sol_low_single_r1` | 18782 | 12416 | 1310 | 307 |
+| `gpt-6.1-sol_medium_single_r1` | 18784 | 12416 | 1521 | 516 |
+| `gpt-6.1-sol_xhigh_single_r1` | 18783 | 12416 | 5279 | 4278 |
+| `gpt-6.1-terra_high_single_r1` | 18720 | 8192 | 1267 | 307 |
+| `gpt-6.1-terra_low_single_r1` | 18326 | 12288 | 997 | 0 |
+| `gpt-6.1-terra_medium_single_r1` | 18722 | 12288 | 1078 | 99 |
+| `gpt-6.1-terra_xhigh_single_r1` | 18720 | 13099 | 1642 | 684 |
+| `gpt-6.2-astra_high_single_r1` | 20154 | 11776 | 2157 | 1137 |
+| `gpt-6.2-astra_low_single_r1` | 19758 | 13952 | 1044 | 26 |
+| `gpt-6.2-astra_medium_single_r1` | 20154 | 13952 | 1156 | 136 |
+| `gpt-6.2-astra_xhigh_single_r1` | 20152 | 13952 | 3465 | 2443 |
+| `gpt-6.2-sol_high_single_r1` | 19151 | 0 | 2835 | 1832 |
+| `gpt-6.2-sol_low_single_r1` | 19150 | 11051 | 1249 | 229 |
+| `gpt-6.2-sol_medium_single_r1` | 19149 | 0 | 1662 | 630 |
+| `gpt-6.2-sol_xhigh_single_r1` | 19150 | 2859 | 4100 | 3069 |
+
+Cached input is a subset of input, and reasoning is a subset of output. Totals include format retries. These are measured counts, not plan-price estimates.
+
 - Sonnet single, no local call, run 1 under matching report alignment and digit rules: 93/96 on the screen, 185/225 overall. API cost $0.026/issue, not a ChatGPT meter equivalent.
 - Sonnet single, no local call, run 2 under matching report alignment and digit rules: 93/96 on the screen, 215/225 overall. API cost $0.019/issue, not a ChatGPT meter equivalent.
 - Sonnet single, no local call, run 3 under matching report alignment and digit rules: 93/96 on the screen, 195/225 overall. API cost $0.016/issue, not a ChatGPT meter equivalent.

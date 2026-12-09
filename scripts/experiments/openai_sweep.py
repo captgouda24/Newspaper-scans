@@ -44,11 +44,8 @@ def run_arm(arm, *, budget, screen=False, rep=1):
     opts = ["--screen"] if screen else ["--batch-read"]
     proc = subprocess.run([sys.executable, str(Path(bench.__file__)), "run", *arm,
                            "--rep", str(rep), "--budget", str(budget), *opts])
-    try:
-        bench.score()
-    except SystemExit as e:
-        print(e, flush=True)
-    return proc.returncode
+    scored = subprocess.run([sys.executable, str(Path(bench.__file__)), "score"])
+    return proc.returncode or scored.returncode
 
 
 def token_proxy(per):
