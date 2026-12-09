@@ -1,0 +1,44 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_2019270503_18860106e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4
+ ],
+ "reports": [
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.06,
+    0.24,
+    0.17,
+    0.34
+   ],
+   "distant": true,
+   "heading": "Chicago Markeds",
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 560.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 1 also has a \"St. Paul Markedet\" table in the left column (about x 0.06-0.17, y 0.35-0.46). Its commodity names and prices are too blurred to read, so it is left out. Pages 2-4 are ads and articles with no market reports."
+}
