@@ -1,0 +1,92 @@
+{
+ "issue": "ML_sn95073194_18790205e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": false,
+   "note": "OCR unreadable: 'NoneType' object has no attribute 'group'",
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:206539239:1879020501:0094"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5270,
+   "ocr_real_words": 0.952,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.956,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:206539239:1879020501:0095"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 2409,
+   "ocr_real_words": 0.317,
+   "ocr_clean": 0.863,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.28,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:206539239:1879020501:0096"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4539,
+   "ocr_real_words": 0.819,
+   "ocr_clean": 0.942,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.788,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:206539239:1879020501:0097"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn95073194_18790205_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.863,
+    0.033,
+    0.992,
+    0.347
+   ],
+   "ocr_hint": "Barley 20W\nFlour, $2252 75\nGraliam .' .\". 2S0g3OO\nIUickwucat Flour, per lb 05\nMeal 801 00\nButter, 10012)-\nEggs, KkV\nPotatoes,.. J3U\nBcanfbu loO2(X\nPeas 1 003l 5",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [
+  1
+ ],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn82016419_18770907e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6750,
+   "ocr_real_words": 0.798,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.773,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 15750,
+   "ocr_real_words": 0.825,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.415,
+   "ocr_q": 0.814,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12681,
+   "ocr_real_words": 0.834,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.399,
+   "ocr_q": 0.825,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6028,
+   "ocr_real_words": 0.745,
+   "ocr_clean": 0.928,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.706,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn82016419_18770907_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.371,
+    0.831,
+    0.451,
+    0.93
+   ],
+   "ocr_hint": "Farm Produce, Ao.\ne",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn82016419_18770907_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.535,
+    0.697,
+    0.653,
+    0.856
+   ],
+   "ocr_hint": "Country Produce!\n, OUR MOTTOi .\n99 BeatGoods at Bottom Prices\na wiiiri w ruin.\n- . .. .... :--.iU? i\nEMPOSIA. - KANSAS.\nt-tr , . . ..\nj Jas. B. HInkle;\nDEALEklN",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

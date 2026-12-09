@@ -1,0 +1,99 @@
+{
+ "issue": "ML_sn85038238_18721205e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12263,
+   "ocr_real_words": 0.948,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.953,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038238:00296028812:1872120501:0504"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6896,
+   "ocr_real_words": 0.842,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.062,
+   "ocr_q": 0.822,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038238:00296028812:1872120501:0505"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 7416,
+   "ocr_real_words": 0.855,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.062,
+   "ocr_q": 0.842,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038238:00296028812:1872120501:0506"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 13113,
+   "ocr_real_words": 0.853,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.84,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038238:00296028812:1872120501:0507"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038238_18721205_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.341,
+    0.466,
+    0.529,
+    0.779
+   ],
+   "ocr_hint": "fir country produce:\nWheat, $1 30 s -WWt\nC. ru, . U, 35\n\" new. 30\nClover seed, 4 \"5\nOats. '25\nButter, 14(3 1G\nEs, 23\nLard. 5\nPotatoes, S5 40\nFlour, retail. 8 CO",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

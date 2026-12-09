@@ -1,0 +1,118 @@
+{
+ "issue": "ML_sn87076794_18751104e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 13430,
+   "ocr_real_words": 0.824,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.051,
+   "ocr_q": 0.8,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 9280,
+   "ocr_real_words": 0.85,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.064,
+   "ocr_q": 0.835,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9874,
+   "ocr_real_words": 0.871,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.87,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10338,
+   "ocr_real_words": 0.847,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.832,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076794_18751104_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.389,
+    0.239,
+    0.507,
+    0.664
+   ],
+   "ocr_hint": "grain-\nBarley.. 100\nCloves BBsn.per btuh. am\nCo Bj-f,helled .50\nFlax 1 :\nRTB.\nTimothy Heed IJoos5\"25\nWheat, red old. .1 Oi'l 15\nWh EAT.Tred new Skrcil 10\n- w ni",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn87076794_18751104_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.392,
+    0.691,
+    0.501,
+    0.809
+   ],
+   "ocr_hint": "10-aay, so no quotations.\nHogs Receipts bavs been 10,615 bead mak making -\ning making a total for the week of 2L5M5 head aeslnst\n22,075 head week before ; Yorke",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076794_18751104_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.506,
+    0.186,
+    0.591,
+    0.274
+   ],
+   "ocr_hint": "Farm Produce.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

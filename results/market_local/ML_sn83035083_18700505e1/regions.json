@@ -1,0 +1,99 @@
+{
+ "issue": "ML_sn83035083_18700505e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8950,
+   "ocr_real_words": 0.84,
+   "ocr_clean": 0.94,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.807,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027157:1870050501:0422"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7315,
+   "ocr_real_words": 0.863,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.844,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027157:1870050501:0423"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8328,
+   "ocr_real_words": 0.856,
+   "ocr_clean": 0.942,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.823,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027157:1870050501:0424"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7843,
+   "ocr_real_words": 0.813,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.795,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027157:1870050501:0425"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83035083_18700505_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.511,
+    0.681,
+    0.637,
+    0.803
+   ],
+   "ocr_hint": "Buyers pay tho following prices\nWheat, SI 00 Butter. ... S3\nRye...., uol Cheese, dull.. . ..10 14\nCorn... TO Eggs.,..,.... .. ia\nOats...'. . 40 Beef 8\nBarley 1 ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

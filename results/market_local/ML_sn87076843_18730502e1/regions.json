@@ -1,0 +1,136 @@
+{
+ "issue": "ML_sn87076843_18730502e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5387,
+   "ocr_real_words": 0.972,
+   "ocr_clean": 0.996,
+   "ocr_digits": 0.006,
+   "ocr_q": 0.989,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1873050201:0669"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4037,
+   "ocr_real_words": 0.931,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.943,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1873050201:0670"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 3481,
+   "ocr_real_words": 0.871,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.868,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1873050201:0671"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 3040,
+   "ocr_real_words": 0.92,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.931,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1873050201:0672"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18730502_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.468,
+    0.282,
+    0.6,
+    0.429
+   ],
+   "ocr_hint": "CORRECTED WEEKLY BY GILBERT BEACH AND\nJAMES P. AVERILL.\nPARRYSBURG. May 2. 1873.\nWheatVbn. 1 J'll nil; Flour 1 bl.... SO 35\nCorn l\"0 Iba .... 45cOata 30,v31c\ndo",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076843_18730502_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.612,
+    0.226,
+    0.747,
+    0.379
+   ],
+   "ocr_hint": "CORN-No. .40 64 .41\nOATS No. a . 6a .an'4\nKYE No. 1 .H7 64 .\nBARLEY-No. I .HO .85\nCLEVELAND.\nWIIRAT-No. Red 1.(W 64 $1.B4\nCORN .411 64 .M)\nOATS-No. 1 ,4a 44 .43",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn87076843_18730502_e1_s04",
+    "box": [
+     0.611,
+     0.02,
+     0.846,
+     0.146
+    ],
+    "ocr_hint": "THE MARKETS. RADWAY.!S READY\nNEW YORK, April 25, 1873.\nPEKF CATTtBi. r ,$io an i3.oo\nMOMS -Liva. D.in e.tio , Cures the Worst Pains\nH ft Rl'-IXvn .T . . . . , ;",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

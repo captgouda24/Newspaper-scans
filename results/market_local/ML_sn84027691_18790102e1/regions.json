@@ -1,0 +1,176 @@
+{
+ "issue": "ML_sn84027691_18790102e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11998,
+   "ocr_real_words": 0.836,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.814,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 11852,
+   "ocr_real_words": 0.872,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.848,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9401,
+   "ocr_real_words": 0.852,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.831,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7996,
+   "ocr_real_words": 0.846,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.829,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 11158,
+   "ocr_real_words": 0.864,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.841,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10808,
+   "ocr_real_words": 0.887,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.878,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027691_18790102_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.472,
+    0.713,
+    0.592,
+    0.808
+   ],
+   "ocr_hint": "Wheat.No. 2, 60c.; wheat No. 3,'58c. ; wheat.\nNo. 4 , 54c corn, 20c. ; oats, 20c, ; barley, ISc.\nrye. tSc; butter, ISc ; eggs, 13:. ; potatoes, is:,\nlive hogs, ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027691_18790102_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.233,
+    0.573,
+    0.374,
+    0.717
+   ],
+   "ocr_hint": "The markets formerly consuming Urltlsh\nmanufactures have been compelled to seek\nsupplies elsewhere, and the demand thus\ncreated stimulated production in other c",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn84027691_18790102_e1_s02",
+    "box": [
+     0.784,
+     0.495,
+     0.904,
+     0.755
+    ],
+    "ocr_hint": "CHICAGO PRODUCE MARKET\nFloor Quiet and unchanged.\nW Hi at Quiet ai.d firm . .No. -'. real winter.\n90c; No 2sprnu, tji'js L-, cash;S J.c, Janu.\narytM'-e. Februar",
+    "distant_cities": [
+     "chicago",
+     "kansas city"
+    ]
+   },
+   {
+    "page_seq": 2,
+    "page_id": "sn84027691_18790102_e1_s02",
+    "box": [
+     0.786,
+     0.162,
+     0.905,
+     0.302
+    ],
+    "ocr_hint": "Markets by Telegraph\nNEW YORK XtOHKT MAMX.I.T.\nMonet Active II Mil 0; cosing at St 04\nMfucantile Pai-ek llime, SI U4al Is3.\nCirsniMS Receipts. JI,34.,H.\nTiie As",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
