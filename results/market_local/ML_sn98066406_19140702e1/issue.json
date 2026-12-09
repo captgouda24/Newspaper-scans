@@ -1,0 +1,94 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn98066406_19140702e1",
+ "pages_checked": [
+  4,
+  7
+ ],
+ "reports": [
+  {
+   "page_seq": 7,
+   "bbox": [
+    0.45,
+    0.27,
+    0.57,
+    0.4
+   ],
+   "distant": true,
+   "heading": null,
+   "market_place": "Buffalo",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Buffalo",
+    "state": "NY",
+    "lat": 42.8864468,
+    "lon": -78.8783689,
+    "miles": 198.8,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 7,
+   "bbox": [
+    0.45,
+    0.4,
+    0.57,
+    0.63
+   ],
+   "distant": true,
+   "heading": "Grains Etc.",
+   "market_place": "DETROIT",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Detroit",
+    "state": "MI",
+    "lat": 42.331427,
+    "lon": -83.0457538,
+    "miles": 56.6,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 7,
+   "bbox": [
+    0.45,
+    0.64,
+    0.57,
+    0.95
+   ],
+   "distant": true,
+   "heading": "General Markets.",
+   "market_place": "Detroit",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Detroit",
+    "state": "MI",
+    "lat": 42.331427,
+    "lon": -83.0457538,
+    "miles": 56.6,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 3,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "The live stock report at the top of the page 7 column starts above the image, so its heading and dateline are not visible; Buffalo is inferred from its content. General Markets and the hides paragraph print no town and are taken as part of the Detroit wire report. The page 4 \"Wool and Poultry Bought\" notice gives no prices."
+}

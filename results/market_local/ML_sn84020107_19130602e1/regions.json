@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn84020107_19130602e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3146,
+   "ocr_real_words": 0.963,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.972,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:0051701476A:1913060201:0629"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4271,
+   "ocr_real_words": 0.94,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.944,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:0051701476A:1913060201:0630"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2887,
+   "ocr_real_words": 0.943,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.95,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:0051701476A:1913060201:0631"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 3828,
+   "ocr_real_words": 0.958,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.123,
+   "ocr_q": 0.946,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:0051701476A:1913060201:0632"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19130602_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.476,
+    0.473,
+    0.647,
+    0.755
+   ],
+   "ocr_hint": "the whole the market Is more satis satisfactory -\nfactory satisfactory than for several weeks back.\nChicago, 111., May 31.\u2014Cattle 31.\u2014CattleReceipts -\nReceipts ",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84020107_19130602_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.477,
+    0.023,
+    0.802,
+    0.401
+   ],
+   "ocr_hint": "weights show a 5 to 20c advance.\nQuotations on cattle: Good to\nchoice beef steers $8.00 to 8.75; fair\nto good beef steers $7.75 to 8.00;\ncommon to fair beef ste",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19130602_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.51,
+    0.037,
+    0.617,
+    0.13
+   ],
+   "ocr_hint": "MARKETS",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
