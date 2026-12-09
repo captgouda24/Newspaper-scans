@@ -1,0 +1,19 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_2018270203_19110105e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "source": "bulk OCR"
+ },
+ "notes": "NOT READ: all 6 pages lack OCR (pages_without_ocr 1-6), no regions; pages/index.json shows the page 1 fetch failed and no images exist in pages/. The worker's Bash call to fetch overviews (rule 4) was denied, so no page was viewed. Empty reports does NOT mean no market report; this issue needs re-reading."
+}
