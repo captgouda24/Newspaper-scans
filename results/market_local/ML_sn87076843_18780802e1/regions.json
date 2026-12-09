@@ -1,0 +1,153 @@
+{
+ "issue": "ML_sn87076843_18780802e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2994,
+   "ocr_real_words": 0.917,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.927,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1878080201:0744"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6307,
+   "ocr_real_words": 0.943,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.957,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1878080201:0745"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5235,
+   "ocr_real_words": 0.944,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.956,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1878080201:0747"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 863,
+   "ocr_real_words": 0.925,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.798,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1878080201:0748"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4171,
+   "ocr_real_words": 0.875,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.875,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1878080201:0746"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18780802_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.725,
+    0.799,
+    0.855,
+    0.907
+   ],
+   "ocr_hint": "wheat, amounting to 4.50 bushels. This\nyear its wheat crop will bo between\n41.000,000 and 60,000,000 bushels.\npects; wheat averages 25 bushels, oats\n60, aud the",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076843_18780802_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.017,
+    0.401,
+    0.168,
+    0.538
+   ],
+   "ocr_hint": "PERRYSBURG MARKETS.\nCORRECTED WEEKLY BY F. R. MILLER & CO.\nPERRYSBURG, August 2, 1878.\nWheat. SnrtJSilEma. 8c\nCorn V 100 Ilia 50. Flour V blf5 M8 03\ndo .hailed-",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn87076843_18780802_e1_s04",
+    "box": [
+     0.617,
+     0.719,
+     0.752,
+     0.85
+    ],
+    "ocr_hint": "THE MARKETS.\nNEW YORK, July 29. 1878.\nFLOUR Extra Ohio 4 00 5 75\nWHEAT o. 2 Ked Winter... 1 m (i I W\nNo. 2 Milwaukee... 1 CO ? I Oft\nCORN Western Mixed 40 48!4\n",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
