@@ -1,0 +1,109 @@
+{
+ "issue": "ML_sn83035083_18840904e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7700,
+   "ocr_real_words": 0.877,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.877,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027224:1884090401:0008"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6651,
+   "ocr_real_words": 0.821,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.806,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027224:1884090401:0009"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6092,
+   "ocr_real_words": 0.837,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.812,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027224:1884090401:0010"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9671,
+   "ocr_real_words": 0.767,
+   "ocr_clean": 0.913,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.715,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027224:1884090401:0011"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83035083_18840904_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.05,
+    0.543,
+    0.176,
+    0.73
+   ],
+   "ocr_hint": "THIS markets-\nriOUR New Process, $1.50 ; Pastry $1. 45\nFEED Bran. IWc. per 100 lbs.; Middlings\nCORN Shelled brings 65c.; ears, 880.\nOATS 40cts. ;new 83 cts. THI",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00474,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

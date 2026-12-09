@@ -1,0 +1,135 @@
+{
+ "issue": "ML_sn82016419_18800402e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 13153,
+   "ocr_real_words": 0.738,
+   "ocr_clean": 0.909,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.685,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472992:1880040201:0273"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 13285,
+   "ocr_real_words": 0.855,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.84,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472992:1880040201:0274"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12447,
+   "ocr_real_words": 0.785,
+   "ocr_clean": 0.941,
+   "ocr_digits": 0.094,
+   "ocr_q": 0.755,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472992:1880040201:0275"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 9542,
+   "ocr_real_words": 0.78,
+   "ocr_clean": 0.938,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.748,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472992:1880040201:0276"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn82016419_18800402_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.669,
+    0.718,
+    0.865,
+    0.91
+   ],
+   "ocr_hint": "Cooper, W. V. Astor, S. L. M. Barlow, Fat ho((, per l'0 lbs a eo-s ii\nGeneral Sickles, Postmaster James, L. r at steers, ier lb THM-4 no\nClogham, Philadelphia; ",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn82016419_18800402_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.762,
+    0.853,
+    0.938,
+    0.947
+   ],
+   "ocr_hint": "Cattle Receipts. 843: sbiuments. oau. alar. i party un no. ..an on or smraf.\nket fairly artire but not uuotabir ehanfed: I\nnative shipping steers, averaging-151",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn82016419_18800402_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.575,
+    0.348,
+    0.862,
+    0.458
+   ],
+   "ocr_hint": "SConntry produce taken in exchange\nllcmeiabor the place !\nThinl door south of Firet National\nthomas gray, Stove and Tinware Store",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.0065,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
