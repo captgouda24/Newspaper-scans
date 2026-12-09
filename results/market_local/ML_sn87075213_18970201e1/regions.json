@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn87075213_18970201e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4597,
+   "ocr_real_words": 0.9,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.897,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_charlie_ver01:data:sn87075213:00237283818:1897020101:0231"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3822,
+   "ocr_real_words": 0.904,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.893,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_charlie_ver01:data:sn87075213:00237283818:1897020101:0232"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2973,
+   "ocr_real_words": 0.883,
+   "ocr_clean": 0.972,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.877,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_charlie_ver01:data:sn87075213:00237283818:1897020101:0233"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5382,
+   "ocr_real_words": 0.831,
+   "ocr_clean": 0.938,
+   "ocr_digits": 0.13,
+   "ocr_q": 0.796,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_charlie_ver01:data:sn87075213:00237283818:1897020101:0234"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87075213_18970201_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.212,
+    0.656,
+    0.372,
+    0.809
+   ],
+   "ocr_hint": "THE MARKETS.\nri.oun Winter patent $1 76SI 05: do fancy,\nil'-iiiii 50. ilo family, f J 0&3.9), extra, U75Q\n3125. low grade, ti 50O.S.75; sprlnx patent, fl 55\n(84",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87075213_18970201_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.214,
+    0.864,
+    0.373,
+    0.987
+   ],
+   "ocr_hint": "Oats-January, IStfc. May, !7Siai8cs July,\nI813'ie.\nCATTLE Prlmo, U80S5.00; feeders, 13.003\nLOO: bulls, stags and cows, SiCOaaco\nUogs Market active and unchanged",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
