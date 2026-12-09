@@ -1,0 +1,45 @@
+issue,page_seq,report,row,commodity_text,grade_text,price_text,per_text,product,usd,repair_type,repair_confidence,repaired_value,repaired_unit,verdict,what_the_image_shows
+ML_sn87076843_19000119e1,5.0,1.0,2.0,Bulls,,03 to 3½c,,cattle,0.0325,unit_lb_cwt,high,0.0325,lb,correct,Bulls 03 to 3½c per lb
+ML_sn96076642_19180918e1,7.0,0.0,4.0,Hogs,dressed,.25,,hogs_live,0.25,unit_lb_cwt,high,0.25,lb,correct,Hogs dressed .25 = 25c/lb
+ML_sn85038161_18970121e1,6.0,0.0,32.0,Milch Cows,with calves,20 00a 30 00,,cattle,25.0,unit_cwt_each,high,25.0,each,correct,Milch cows with calves 20 00a30 00 per head
+ML_sn84028194_18800619e1,2.0,0.0,30.0,Beef,,5 00,,beef_fresh,5.0,unit_lb_cwt,high,5.0,cwt,unverifiable,"reader put the Dressed Hogs ""5 00"" on the Beef line (Beef is 4½ / 12); the unit reading of 5 00 per cwt is right for that number"
+ML_sn85038115_18820516e1,2.0,2.0,3.0,Hogs,,7a7½c,,hogs_live,0.0725,unit_lb_cwt,high,0.0725,lb,correct,Hogs 7a7½c per lb
+ML_sn87058308_18971230e1,4.0,1.0,1.0,Cows,3 year olds,$26,,cattle,26.0,unit_cwt_each,medium,26.0,each,correct,3 year old cows $26 per head (auction report)
+ML_sn85038709_19030925e1,8.0,0.0,18.0,Live Pork,,4.00@5.25,,pork_fresh,4.625,unit_lb_cwt,medium,4.625,cwt,correct,Live Pork 4.00@5.25 per cwt
+ML_sn84028296_18841016e1,5.0,0.0,55.0,"Napoleon Mills, Gem.",,1 25,,flour_wheat,1.25,unit_bbl_bu,low,1.25,bu,wrong,"Napoleon Mills Gem flour 1 25 is per sack, not per bushel"
+ML_sn95073194_18800519e1,3.0,0.0,0.0,Wheat,"No. 1, test 59 lbs",85,,wheat,0.85,unit_lb_bu,low,0.85,bu,correct,"Wheat No. 1 test 59 lbs 85c per bushel (unit had been taken from ""59 lbs"")"
+ML_sn84028296_18920721e1,5.0,0.0,30.0,flour,No. 2,1 10,,flour_wheat,1.1,unit_bbl_bu,low,1.1,bu,wrong,"No. 2 flour 1 10 is per sack, not per bushel"
+ML_sn87076843_18940915e1,4.0,0.0,19.0,Chickens,old,.5c,,chickens,0.005,decimal_shift,low,0.05,lb,correct,Chickens old .5c = 5c/lb
+ML_sn84027239_18700223e1,2.0,0.0,15.0,N.O.,com. to ch'ce,13@14,,molasses_syrup,0.135,decimal_shift,low,1.35,gal,wrong,"""N.O. com. to ch'ce 13@14"" is New Orleans sugar per lb, misclassified as molasses; x10 makes it $1.35/gal"
+ML_sn82014635_19000116e1,3.0,0.0,1.0,packers,"Medium weight, 200 to 250 lbs.",4 47½@4 52½,,hogs_live,0.5,decimal_shift,low,0.05,lb,wrong,"packers 4 47½@4 52½ = $4.50/cwt (fraction bug + unit taken from ""200 to 250 lbs""); x10 gives $5.00"
+ML_sn94056415_18940525e1,7.0,0.0,9.0,Eggs,,.8,,eggs,0.8,decimal_shift,low,0.08,doz,correct,Eggs .8 = 8c/doz
+ML_sn87052181_19090821e1,5.0,0.0,7.0,Onions,,20,per bushel,onions,0.2,decimal_shift,low,2.0,bu,wrong,Onions per bushel printed 20; x10 to $2.00 is not supported
+ML_sn82016014_19060815e1,8.0,0.0,36.0,Sweet potatoes,,7c,per lb.,sweet_potatoes,0.07,decimal_shift,low,0.007,lb,wrong,Sweet potatoes per pound 7c printed; /10 wrong (reference per bushel)
+ML_sn85038709_19160518e1,8.0,0.0,19.0,Butter,,.20 and 26c,,butter,0.002,cents_dollars,high,0.2,lb,correct,Butter .20 and 26c: cents
+ML_sn87076843_18910321e1,8.0,0.0,18.0,Chickens,(live)(spring),.06 to07c,per lb,chickens,0.0006,cents_dollars,high,0.06,lb,correct,Chickens .06 to07c
+ML_sn85038709_19140219e1,5.0,0.0,6.0,Rye,,.56c,,rye,0.0056,cents_dollars,high,0.56,bu,correct,Rye .56c = 56c
+ML_sn94056415_19040520e1,1.0,0.0,0.0,Corn,,$ 42,,corn,42.0,cents_dollars,medium,0.42,bu,correct,Corn $ 42 = 42c
+ML_sn87076843_19010920e1,5.0,1.0,1.0,Lard,,8½ to 9 c,per 100 lbs.,lard,0.0875,cents_dollars,medium,8.75,cwt,correct,"Lard ""per 100 lbs"" 8½ to 9c is per lb"
+ML_sn85038158_18841217e1,1.0,0.0,40.0,Hams,City sugar cured,13 14,,ham,13.14,range,high,0.135,lb,correct,Hams 13 14
+ML_sn87052181_19141205e1,3.0,0.0,27.0,Hams,,12 14,,ham,12.14,range,high,0.13,lb,correct,Hams 12 14
+ML_sn87052181_18950817e1,3.0,0.0,2.0,Hams,canvassed,12 13,,ham,12.13,range,high,0.125,lb,correct,Hams canvassed 12 13
+ML_sn87052181_19000217e1,3.0,0.0,1.0,Corn,,32 33,,corn,32.33,range,high,0.325,bu,correct,Corn 32 33
+ML_sn85038161_19070516e1,2.0,0.0,10.0,Lard,,9 10,,lard,9.1,range,medium,0.095,lb,correct,Lard 9 10
+ML_sn96076776_19150716e1,8.0,0.0,17.0,Cream,,.26½,,butterfat,0.76,fraction,high,0.265,lb,correct,Cream .26½
+ML_sn88078580_18780419e1,2.0,0.0,9.0,"Peaches, dried",,.12½ to .15,per lb,peaches_dried,0.385,fraction,high,0.1375,lb,correct,Peaches dried .12½ to .15
+ML_sn82016419_18721115e1,3.0,0.0,35.0,Mess Pork,,.12½,per lb,pork_salt,0.62,fraction,high,0.125,lb,correct,Mess Pork .12½
+ML_sn85038222_18740528e1,3.0,0.0,13.0,Hams,country,.12½,,ham,0.62,fraction,high,0.125,lb,correct,Hams country .12½
+ML_sn87057934_19181017e1,4.0,0.0,53.0,Irish potatoes,High,.62½,peck,potatoes,1.12,fraction,low,0.625,bu,correct,Irish potatoes peck .62½
+ML_sn96076998_18860218e1,3.0,0.0,0.0,Oats,No. 2 white,4? cents,per bushel,oats,,illegible_digit,inferred,0.4,bu,unverifiable,"""4) cents"": digit not legible on the image either"
+ML_sn87076843_18971023e1,5.0,0.0,26.0,Butter,,20?,,butter,,illegible_digit,inferred,0.205,lb,wrong,Butter reads 20 (fill 25)
+ML_sn84029696_19000113e1,2.0,0.0,22.0,Wheat,May,68?,,wheat,,illegible_digit,inferred,0.685,bu,correct,Wheat May 68? fill 68½; print is 68 and a fraction (within 1%)
+ML_sn97070614_19070125e1,5.0,0.0,2.0,Potatoes,,4?,,potatoes,,illegible_digit,inferred,0.4,bu,correct,Potatoes 4? fill 40; print looks like 40
+ML_sn85026421_18790130e1,1.0,0.0,18.0,Eggs,,18 @ 2?c,per doz,eggs,,illegible_digit,inferred,0.215,doz,wrong,Eggs 18 @ 20c (fill 25)
+ML_sn88059319_19001016e1,1.0,0.0,14.0,Potatoes,,3?..4?,,potatoes,,illegible_digit,inferred,0.3,bu,unverifiable,"""3).4"" damaged"
+ML_sn85038229_18711229e1,3.0,0.0,24.0,Hay,,$8.0?a$10.0?,per ton,hay,,illegible_digit,inferred,9.0,ton,correct,Hay $8.00a$10.00
+ML_sn84028297_18950221e1,5.0,0.0,23.0,Sheep,,200@300,per head,sheep,,unparsed,high,2.5,each,correct,Sheep per head 2 00@3 00
+ML_sn84028297_18940913e1,5.0,0.0,23.0,Sheep,,2[0]0@ 300,per head,sheep,,unparsed,high,2.5,each,correct,Sheep per head 2 00@3 00
+ML_sn85038115_18831016e1,,,,Bulls,,3a3½c,,,,unit_lb_cwt,high,,,correct,"per lb (first sample, before restart)"
+ML_sn85033781_19010719e1,,,,Fat cattle,,3½ to 4c,,,,unit_lb_cwt,high,,,correct,"per lb (first sample, before restart)"
+ML_sn87075048_19050824e1,,,,Hogs,,5c,,,,unit_lb_cwt,high,,,correct,"per lb (first sample, before restart)"
+ML_sn87075048_19051228e1,,,,Hogs,,5c,,,,unit_lb_cwt,high,,,correct,"per lb (first sample, before restart)"

@@ -1,0 +1,13 @@
+commodity,transcribed,adjudicated_print,rule_outcome,rule_reading,verdict
+Flour (per 100),2?75@3.25,2 75@3.25 (no digit missing; faint decimal point),illegible (flag),,safe flag (the print has no missing digit; the faint mark is a decimal point)
+Eggs,?2@25,22@25,illegible (flag),,safe flag
+Oats (per bushel),4?,48,illegible_digit (inferred),40,"wrong digit (40 vs 48), marked inferred, -17%"
+No. 1 white fish (per barrel),"7,0?","7,00",illegible_digit (inferred),"7,00",correct
+Wheat (bu.),95@1 ?0,95@1 60,illegible (flag),,safe flag
+Dried Apples (lb.),0,0 printed (digit failed to print),missing_print (flag),,correct flag
+Dried Peaches,1?,13,illegible_digit (inferred),10,"wrong digit (10 vs 13), marked inferred, -23%"
+Flax Seed (per bushel),1 50 1 60,1 50 to 1 60,range re-read,$1.50@1.60,correct (as-parsed 1.50 drops the upper price; re-read only tried when out of band)
+"Molasses, N. O. choice (per gal)",80 to 0?,80 to 0? (upper price unreadable),illegible (flag),,correct flag
+"Hogs, Live",7to7?,7to7¾,illegible (flag),,"correct flag (a fraction, not a digit)"
+Oats (per bushel),30to?5,30to35,illegible (flag),,safe flag
+"Apples, Green (barrel)",2 ?0 to 3 00,"2 ?0 to 3 00 (6 or 0, uncertain)",illegible (flag),,correct flag
