@@ -1,0 +1,99 @@
+{
+ "issue": "ML_sn85026034_18770601e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9040,
+   "ocr_real_words": 0.862,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.85,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774996:1877060101:0322"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10783,
+   "ocr_real_words": 0.838,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.82,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774996:1877060101:0323"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 10403,
+   "ocr_real_words": 0.861,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.853,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774996:1877060101:0324"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7454,
+   "ocr_real_words": 0.799,
+   "ocr_clean": 0.921,
+   "ocr_digits": 0.092,
+   "ocr_q": 0.752,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774996:1877060101:0325"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026034_18770601_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.036,
+    0.416,
+    0.149,
+    0.574
+   ],
+   "ocr_hint": "Sheep If-lts, 2 c7.'5(:.\nTallow C4 cents.\nLrd!8l0 cents.\nFlax seed, $1 25.\nHags, 11 cents.\nBeeswax, 23 cents.\nTimothy Seed $1 50 per bu.\nClover Seed 10.12cls pe",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

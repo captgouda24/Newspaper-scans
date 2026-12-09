@@ -1,0 +1,111 @@
+{
+ "issue": "ML_sn83035174_18700907e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6935,
+   "ocr_real_words": 0.548,
+   "ocr_clean": 0.869,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.487,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn83035174:00296027315:1870090701:0438"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5687,
+   "ocr_real_words": 0.48,
+   "ocr_clean": 0.849,
+   "ocr_digits": 0.066,
+   "ocr_q": 0.416,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn83035174:00296027315:1870090701:0439"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6858,
+   "ocr_real_words": 0.777,
+   "ocr_clean": 0.934,
+   "ocr_digits": 0.046,
+   "ocr_q": 0.742,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn83035174:00296027315:1870090701:0440"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6329,
+   "ocr_real_words": 0.814,
+   "ocr_clean": 0.938,
+   "ocr_digits": 0.046,
+   "ocr_q": 0.779,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn83035174:00296027315:1870090701:0441"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83035174_18700907_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.71,
+    0.3,
+    0.837,
+    0.498
+   ],
+   "ocr_hint": "Wheat ... -.. . .\"HVIJ l 42\n..\" red no. 1 . : r.'ss'-'t1 i 144\nCorn ifi J U 92\nOats hn'.mvl so\nRye ' - - ' '! ''V ;- 1 -95\nBarley .. -ul:: ;: !-, i l 00\nPork, m",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83035174_18700907_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.711,
+    0.136,
+    0.837,
+    0.278
+   ],
+   "ocr_hint": "Flour barrel... .-jj,7,00\nWheat bushel,. 1,16\nCorn' bushel.. . ... 7ft\nOat. bushel, 37\nRjfe ..-bushel, k..-.... 1 70\nBarley bushel, ..75 to .,120\nBatter, & poun",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

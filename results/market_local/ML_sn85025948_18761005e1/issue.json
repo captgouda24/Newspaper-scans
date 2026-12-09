@@ -1,0 +1,115 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85025948_18761005e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.85,
+    0.09,
+    0.98,
+    0.16
+   ],
+   "distant": false,
+   "heading": "Pittsburger Viehmarkt",
+   "market_place": "Pittsburg",
+   "date_text": "5. Okt. 1876",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Cattle",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Pittsburgh",
+    "state": "PA",
+    "lat": 40.4406248,
+    "lon": -79.9958864,
+    "miles": 161.7,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.85,
+    0.28,
+    0.98,
+    0.35
+   ],
+   "distant": false,
+   "heading": "Columbus Marktbericht",
+   "market_place": "Columbus",
+   "date_text": "Columbus, 5. Okt. 1876",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Produce",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Columbus",
+    "state": "OH",
+    "lat": 39.962762,
+    "lon": -82.996291,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.85,
+    0.6,
+    0.98,
+    0.76
+   ],
+   "distant": true,
+   "heading": "Cincinnatier Marktbericht",
+   "market_place": "Cincinnati",
+   "date_text": "Cincinnati, 4. Okt. 1876",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Cincinnati",
+    "state": "OH",
+    "lat": 39.1034569,
+    "lon": -84.5152726,
+    "miles": 100.4,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": []
+ },
+ "notes": "Page 3 also has a \"New Yorker Geldmarkt\" money-market item, which I skipped because it is not a produce market report."
+}

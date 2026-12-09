@@ -1,0 +1,43 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85025948_18781107e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.73,
+    0.6,
+    0.98,
+    0.8
+   ],
+   "distant": true,
+   "heading": "Cincinnatier Marktbericht",
+   "market_place": "Cincinnati",
+   "date_text": "Cincinnati, 4. Nov.",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Cincinnati",
+    "state": "OH",
+    "lat": 39.1034569,
+    "lon": -84.5152726,
+    "miles": 100.4,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": []
+ },
+ "notes": "Page 3 also has a Pittsburger Viehmarkt report (about 0.73 0.32 0.98 0.40) and a Columbus Marktbericht dated Columbus, 4. Nov. 1878 (about 0.74 0.50 0.98 0.58). Their price tables are too small to read at overview resolution, so both are left out rather than invented. The New Yorker Geldmarkt is a bond list and is skipped."
+}

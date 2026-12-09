@@ -1,0 +1,67 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_2010270504_19020520e1",
+ "pages_checked": [
+  3
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.79,
+    0.256,
+    0.93,
+    0.372
+   ],
+   "distant": true,
+   "heading": "HOGS/SHEEP (continuation, heading not in image)",
+   "market_place": null,
+   "date_text": null,
+   "source_text": null,
+   "note": "Top of image is the end of a stock-yard report whose heading is cut off above",
+   "rows": [],
+   "place": {
+    "place": "North Platte",
+    "state": "NE",
+    "lat": 41.132507,
+    "lon": -100.763969,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.79,
+    0.376,
+    0.93,
+    0.481
+   ],
+   "distant": true,
+   "heading": "KANSAS CITY",
+   "market_place": "Kansas City",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Kansas City",
+    "state": "KS",
+    "lat": 39.1141708,
+    "lon": -94.627457,
+    "miles": 352.8,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "The first W record is the tail of a stock report (hogs, sheep) with no heading or town visible, probably Omaha. The Kansas City report is a wire stock-yard report, noted only."
+}

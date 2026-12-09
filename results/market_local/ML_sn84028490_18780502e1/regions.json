@@ -1,0 +1,178 @@
+{
+ "issue": "ML_sn84028490_18780502e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8959,
+   "ocr_real_words": 0.917,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.925,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9571,
+   "ocr_real_words": 0.892,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.892,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6035,
+   "ocr_real_words": 0.895,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.095,
+   "ocr_q": 0.879,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6289,
+   "ocr_real_words": 0.937,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.947,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8475,
+   "ocr_real_words": 0.919,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.927,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6412,
+   "ocr_real_words": 0.909,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.91,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5723,
+   "ocr_real_words": 0.895,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.892,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5709,
+   "ocr_real_words": 0.91,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.909,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028490_18780502_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.063,
+    0.426,
+    0.218,
+    0.53
+   ],
+   "ocr_hint": "Wheat 4SS 430 57 35 23\nOats 507 367 61 22 49\nHay 458 387 15 96\nTurnips... 429 422 56 17\nPotatoes, ..441 439 58 12 56",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028490_18780502_e1_s08",
+   "page_seq": 8,
+   "box": [
+    0.655,
+    0.859,
+    0.813,
+    0.992
+   ],
+   "ocr_hint": "The following will be found correct quotations\nthlr day of tne Retail price to consumers of the\narticles named :\nApple Butter, new, V gal ... 60 to 60\nButter, l",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028490_18780502_e1_s08",
+   "page_seq": 8,
+   "box": [
+    0.798,
+    0.599,
+    0.96,
+    0.769
+   ],
+   "ocr_hint": "Fresh Pork 4ia\nBeef Steaks, ft lb 014.\n\" Roasts \" 8 to 12\nDried Beef \" 15\nHams, suxar cured, V lb 10\n\" country ' ,, 19\n8houlders \" . g\nBreakfast Bacon ' 7\n8alt ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

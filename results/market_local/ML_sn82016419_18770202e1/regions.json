@@ -1,0 +1,144 @@
+{
+ "issue": "ML_sn82016419_18770202e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11046,
+   "ocr_real_words": 0.882,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.878,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 9210,
+   "ocr_real_words": 0.873,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.063,
+   "ocr_q": 0.866,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7523,
+   "ocr_real_words": 0.88,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.878,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8875,
+   "ocr_real_words": 0.875,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.873,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn82016419_18770202_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.54,
+    0.342,
+    0.658,
+    0.64
+   ],
+   "ocr_hint": "Grain Wheat lower, exrent for medium\ngrades; No. zfall, $1 41 X bid cash; sales at\n(1 46 February : No. 8 do (1 36 cash ; (l 41 Va\nCorn Firmer; 88.0 ca-h; 382 F",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn82016419_18770202_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.752,
+    0.221,
+    0.868,
+    0.31
+   ],
+   "ocr_hint": "Country Produce!",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn82016419_18770202_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.855,
+    0.439,
+    0.974,
+    0.588
+   ],
+   "ocr_hint": "COUNTRY PRODUCE\nOi all kinds taken in exchange\nfor goods.\nCommercial 8t. 2 Doors above\nthe Postoffiee,\nJEMPOBIA, KAN.\n1877. 1877.\nEmporia Nursery",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn82016419_18770202_e1_s02",
+    "box": [
+     0.539,
+     0.123,
+     0.653,
+     0.292
+    ],
+    "ocr_hint": "Cattle Market quiet. We a note:\nFat native shippers, lX)tol5 004400 &$4 SO\nr air uaiive snippers, izw no law uu b to\nMed. nut. shippers, 1100 to 1200 8 87J S6\nn",
+    "distant_cities": [
+     "kansas city",
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

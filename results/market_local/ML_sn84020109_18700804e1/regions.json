@@ -1,0 +1,111 @@
+{
+ "issue": "ML_sn84020109_18700804e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7743,
+   "ocr_real_words": 0.799,
+   "ocr_clean": 0.922,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.752,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237280544:1870080401:0073"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8059,
+   "ocr_real_words": 0.833,
+   "ocr_clean": 0.938,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.798,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237280544:1870080401:0074"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9051,
+   "ocr_real_words": 0.743,
+   "ocr_clean": 0.89,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.676,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237280544:1870080401:0075"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5572,
+   "ocr_real_words": 0.821,
+   "ocr_clean": 0.93,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.78,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237280544:1870080401:0076"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020109_18700804_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.594,
+    0.73,
+    0.726,
+    0.834
+   ],
+   "ocr_hint": "Corn.sbelied.. --50a-r'5l.Cranbcrries, \"? Q- 15\ntoriivin inu ea.j,i'-. nuuc. m\nSpring-v heat..Kit.o PVK- lrt !.\"\nOats.- . .. Jg llutter. I.Vrj20\nItarlev Oats. 3",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020109_18700804_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.868,
+    0.675,
+    0.984,
+    0.775
+   ],
+   "ocr_hint": "Every Produce Dealer; i\nEvery Dairyman,\nEvery Parator,\nEvory Ma.nuib.eturcr,\nEVERY BODY!",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
