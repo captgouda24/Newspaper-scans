@@ -1,0 +1,111 @@
+{
+ "issue": "ML_sn83025161_18710407e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7032,
+   "ocr_real_words": 0.837,
+   "ocr_clean": 0.945,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.808,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7311,
+   "ocr_real_words": 0.835,
+   "ocr_clean": 0.928,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.792,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7967,
+   "ocr_real_words": 0.833,
+   "ocr_clean": 0.941,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.801,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4896,
+   "ocr_real_words": 0.773,
+   "ocr_clean": 0.909,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.718,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83025161_18710407_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.066,
+    0.169,
+    0.179,
+    0.281
+   ],
+   "ocr_hint": "ets markets cast of the Allcghanios, during\nthese years, ranged about as follows:\nJJcef, for the quarters, $'J pork, in\nthe hog, $8 sheep, apiece, $\u2022 calves,\n!i",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83025161_18710407_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.44,
+    0.44,
+    1.0,
+    1.0
+   ],
+   "ocr_hint": "haiku screen: r2c2",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  3
+ ],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 1,
+  "cost_usd": 0.00672,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
