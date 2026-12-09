@@ -1,0 +1,108 @@
+{
+ "issue": "ML_sn85033637_18780507e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4980,
+   "ocr_real_words": 0.387,
+   "ocr_clean": 0.906,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.358,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85033637:00415669197:1878050701:0177"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 0,
+   "ocr_real_words": 0.0,
+   "ocr_clean": 0.0,
+   "ocr_digits": 0.0,
+   "ocr_q": 0.0,
+   "ocr_band": "no_ocr",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85033637:00415669197:1878050701:0178"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3753,
+   "ocr_real_words": 0.592,
+   "ocr_clean": 0.93,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.563,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85033637:00415669197:1878050701:0179"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3571,
+   "ocr_real_words": 0.514,
+   "ocr_clean": 0.927,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.487,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85033637:00415669197:1878050701:0180"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85033637_18780507_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.745,
+    0.004,
+    0.93,
+    0.153
+   ],
+   "ocr_hint": "MARKETS. Poultry.\nCorrtcUd maery Jonday Afternoon.\nTha following Is the tranaactlooa by receipts\nand shipments far tha week ending May 4:\neaara bbceitts raou wa",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00386,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3,
+   4,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
