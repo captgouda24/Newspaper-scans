@@ -1,0 +1,93 @@
+{
+ "issue": "ML_sn85038119_18970422e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4946,
+   "ocr_real_words": 0.936,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.941,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_echo_ver01:data:sn85038119:00237286406:1897042201:0392"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 9428,
+   "ocr_real_words": 0.948,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.957,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_echo_ver01:data:sn85038119:00237286406:1897042201:0393"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7576,
+   "ocr_real_words": 0.916,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.914,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_echo_ver01:data:sn85038119:00237286406:1897042201:0394"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3966,
+   "ocr_real_words": 0.889,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.887,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_echo_ver01:data:sn85038119:00237286406:1897042201:0395"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn85038119_18970422_e1_s02",
+    "box": [
+     0.264,
+     0.692,
+     0.39,
+     1
+    ],
+    "ocr_hint": "MARKET REPORTS.\nChicago Cattle, common to prime,\n$3.50 to $5.50; hogs, shipping grades,\n$3.00 to $4.25; sheep, fair to choice, $2.00\nto $5.50; wheat, No. 2 red,",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ }
+}
