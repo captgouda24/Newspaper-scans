@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn95073194_19030107e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3478,
+   "ocr_real_words": 0.881,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.866,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539306:1903010701:0259"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7821,
+   "ocr_real_words": 0.888,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.881,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539306:1903010701:0260"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5234,
+   "ocr_real_words": 0.899,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.902,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539306:1903010701:0261"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3909,
+   "ocr_real_words": 0.948,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.961,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539306:1903010701:0262"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn95073194_19030107_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.507,
+    0.09,
+    0.634,
+    0.258
+   ],
+   "ocr_hint": "COLTJMBUB MARKETS.\nWheat, 51\nCorn, oldahelled-V bushel 27\nOats, new V bushel 23\nBar ley- bushel 25\nRye-V bushel 35\nHogs-Vowt 5 505 85\nFatsteers-Vcwt 4 00\nFatcow",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn95073194_19030107_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.615,
+    0.64,
+    0.74,
+    0.768
+   ],
+   "ocr_hint": "gsafHighest market prices paid fsc\nHides and TaUow.\nTHIRTEENTH ST..\nD0LUMBU8, NEBRASK1\nFur PmnallT Cniictei Excn&ns",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn95073194_19030107_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.273,
+    0.386,
+    0.398,
+    0.554
+   ],
+   "ocr_hint": "produce rich, brilliant-colored feath feathers. -\ners. feathers. Pea meal and sunflower seed are\nrich in nitrogen.\nCorn helps to hasten the molt;\nwheat is rich ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
