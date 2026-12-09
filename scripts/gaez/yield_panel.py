@@ -40,7 +40,10 @@ kb = "data/gaez/crops/ks_board_county_year.csv"
 if os.path.exists(kb):
     k = pd.read_csv(kb)
     if {"year", "county", "crop", "acres", "bushels"} <= set(k.columns):
-        k["crop"] = k.crop.str.lower().replace({"winter wheat": "wheat", "spring wheat": "wheat"})
+        k = k[k.flag.isna()] if "flag" in k else k   # drop rows the extractor flagged
+        if "county_std" in k:
+            k["county"] = k.county_std
+        k["crop"] = k.crop.str.lower().str.replace("_", " ").replace({"winter wheat": "wheat", "spring wheat": "wheat"})
         k = k.groupby(["year", "county", "crop"], as_index=False)[["acres", "bushels"]].sum(min_count=1)
         k["name"] = k.county.str.upper().str.replace(r"[^A-Z ]", "", regex=True).str.strip()
         c2 = cy[cy.state == "KS"].assign(name=lambda d: d.name.str.upper().str.replace(r"[^A-Z ]", "", regex=True).str.strip())
