@@ -1,0 +1,88 @@
+{
+ "issue": "ML_sn87076843_18870401e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282735:1887040101:0201"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282735:1887040101:0202"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282735:1887040101:0203"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282735:1887040101:0204"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18870401_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.012,
+    0.857,
+    0.143,
+    0.995
+   ],
+   "ocr_hint": "PERRYSBPRG MARKETS.\nI OOUUICTinuY I.L.KINOIDUKT.\nI 1'errysburg April 1, 1887.\nWhoat. 7sc Etgs 17o\nCorn V 100 Iba 60(35Sc Moiir v ouuj.i.umo uu\ndotiiolled...Ofi)",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076843_18870401_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.616,
+    0.365,
+    0.793,
+    0.545
+   ],
+   "ocr_hint": "Hulk, on market 15 00 Ca is U)\nTATTLE 3 ft) Co 4 73 y?\"',,sr\nHOGS SCO 5 W\nn.ouR-ramiiy a ii ntsco\nWHEAT M P6 RJ\nHVK aiijrj ci\nCOHN 39 Cft .Yl5\nOATS -.-J'; 30\nHO",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn87076843_18870401_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.616,
+    0.264,
+    0.744,
+    0.397
+   ],
+   "ocr_hint": "THE MARKETS.\nrr.OUIt Hxtra Ohio 8 3 11 TH 3 no\nWHEAT lied Winter Wan PS \"J\nNo. 1 White ro 5a Ol'S\nCORN No.2 41 H 49J,\nOATS Mixed Wostcrn &i Ch or\npome Mess 13 s",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

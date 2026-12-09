@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn85033549_18890605e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4450,
+   "ocr_real_words": 0.874,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.061,
+   "ocr_q": 0.865,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_flint_ver01:data:sn85033549:0029602398A:1889060501:0794"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 4596,
+   "ocr_real_words": 0.878,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.051,
+   "ocr_q": 0.874,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_flint_ver01:data:sn85033549:0029602398A:1889060501:0795"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5477,
+   "ocr_real_words": 0.923,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.934,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_flint_ver01:data:sn85033549:0029602398A:1889060501:0796"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5760,
+   "ocr_real_words": 0.846,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.834,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_flint_ver01:data:sn85033549:0029602398A:1889060501:0797"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85033549_18890605_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.374,
+    0.763,
+    0.499,
+    1
+   ],
+   "ocr_hint": "The followinir market ntiof.nt.inna\nApples, new, $2.50 to $2.75 per bbl.\nBatter, H to 19 per pound.\nLive fowls, Oc to lOo per pound.\nLive turkeys, 9c to 10c per",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

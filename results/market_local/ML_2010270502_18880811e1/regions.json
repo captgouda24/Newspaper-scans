@@ -1,0 +1,112 @@
+{
+ "issue": "ML_2010270502_18880811e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5043,
+   "ocr_real_words": 0.882,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.882,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_harrison_ver01:data:2010270502:00211102500:1888081101:0229"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4912,
+   "ocr_real_words": 0.86,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.277,
+   "ocr_q": 0.849,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_harrison_ver01:data:2010270502:00211102500:1888081101:0230"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6801,
+   "ocr_real_words": 0.896,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.9,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_harrison_ver01:data:2010270502:00211102500:1888081101:0231"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3849,
+   "ocr_real_words": 0.888,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.89,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_harrison_ver01:data:2010270502:00211102500:1888081101:0232"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "2010270502_18880811_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.322,
+    0.662,
+    0.458,
+    0.76
+   ],
+   "ocr_hint": "paying the following prices: Dalrv but\nter 15 a 20; eggs 16: potatoes SOcts:\nchickens 2.75 per doz; cabbage 75 cts per\ndozen ; oats 90 cents per hundred. Good,",
+   "distant_hint": false
+  },
+  {
+   "page_id": "2010270502_18880811_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.804,
+    0.464,
+    0.941,
+    0.617
+   ],
+   "ocr_hint": "highest market prices paid.\nThe best salro in the world for cuts, braises,\nsores, ulcere, salt rheum, fever sores, tetter,\nchapped hands, chilblains, corns and ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

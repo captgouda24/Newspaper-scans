@@ -1,0 +1,90 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn87076872_18861202e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4
+ ],
+ "reports": [
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.25,
+    0.76,
+    0.35,
+    0.84
+   ],
+   "distant": false,
+   "heading": "Münster Marktbericht.",
+   "market_place": "Münster",
+   "date_text": "December 1, 1886",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": "?",
+     "commodity_text": "?",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Münster",
+    "state": null,
+    "lat": null,
+    "lon": null,
+    "miles": null,
+    "tier": "unknown",
+    "terminal": false,
+    "cls": "unknown"
+   }
+  },
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.25,
+    0.9,
+    0.35,
+    0.995
+   ],
+   "distant": false,
+   "heading": "Marktbericht.",
+   "market_place": "New Bremen",
+   "date_text": "December 1, 1886",
+   "source_text": "Edward Purpus, P.M.",
+   "note": null,
+   "rows": [
+    {
+     "section": "?",
+     "commodity_text": "?",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "New Bremen",
+    "state": "OH",
+    "lat": 40.393023,
+    "lon": -84.37667,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Both market tables on page 4 are too small to read at this overview resolution, so each has only a placeholder row with an illegible price. The commodities and prices are not readable, and the place of the second report is assumed to be the paper's own town."
+}

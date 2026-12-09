@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn96076998_18880705e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4625,
+   "ocr_real_words": 0.892,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.896,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_douglas_ver01:data:sn96076998:00415669240:1888070501:0773"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4813,
+   "ocr_real_words": 0.915,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.927,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_douglas_ver01:data:sn96076998:00415669240:1888070501:0774"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5023,
+   "ocr_real_words": 0.954,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.966,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_douglas_ver01:data:sn96076998:00415669240:1888070501:0775"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4252,
+   "ocr_real_words": 0.953,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.961,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_douglas_ver01:data:sn96076998:00415669240:1888070501:0776"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn96076998_18880705_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.035,
+    0.097,
+    0.16,
+    0.228
+   ],
+   "ocr_hint": "(lold Dust flour, per barrel 4i\nKxwlslir flinr. per barrel, 14 2,\nKTtrR mm ne\"f, per barrel. tN.OO.\nMess pork. per barrel $'8,r5.\nJteflned lard. per pound, 10 e",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn96076998_18880705_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.194,
+    0.68,
+    0.334,
+    1
+   ],
+   "ocr_hint": "Corn No. 48 vi .\nOats No. .35 t4 .38\nBarley No. 2 ci ( 3\nButter Choice Creamery 18 jj .19\nCheesk Full Cream, flat (18 frS .09\nKoos Fresh 14 (' .15\nPotatoes New,",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
