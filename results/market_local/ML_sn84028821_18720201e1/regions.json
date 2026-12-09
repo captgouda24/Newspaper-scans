@@ -1,0 +1,114 @@
+{
+ "issue": "ML_sn84028821_18720201e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8594,
+   "ocr_real_words": 0.887,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.873,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 6,
+   "ocr_words": 7695,
+   "ocr_real_words": 0.858,
+   "ocr_clean": 0.951,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.833,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7402,
+   "ocr_real_words": 0.771,
+   "ocr_clean": 0.933,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.735,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5522,
+   "ocr_real_words": 0.8,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.775,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028821_18720201_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.534,
+    0.284,
+    0.751,
+    0.752
+   ],
+   "ocr_hint": "OATS Xo. 1 State\nRYE Xo. 2\nBARLEY 73cl,10\nPORK No. 1 Hess 1S.U0 BUTTER ChOiCO roll 22o(5c24\nCHEEsE Prime 14ftcl5c\nEGGS Fresh 28c(gi3:!o\nPOTATOES Retail\nFrom car",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84028821_18720201_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.534,
+    0.075,
+    0.654,
+    0.206
+   ],
+   "ocr_hint": "CORRECTED BY\nH. & B. HERZER,\nGeneral Produce and Commission Merchants.\nFeb. 1. 1872.\nFLOUIU M libl. .Retail. 0 M) 7 CO\nW1IKAT, White u linh, M -10\nW1IKAT. Ited.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00331,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 2,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
