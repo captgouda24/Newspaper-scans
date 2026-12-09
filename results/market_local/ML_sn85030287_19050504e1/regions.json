@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85030287_19050504e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3521,
+   "ocr_real_words": 0.937,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.946,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_eisenhower_ver01:data:sn85030287:00212473406:1905050401:0389"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7771,
+   "ocr_real_words": 0.964,
+   "ocr_clean": 0.995,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.98,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_eisenhower_ver01:data:sn85030287:00212473406:1905050401:0390"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5898,
+   "ocr_real_words": 0.926,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.933,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_eisenhower_ver01:data:sn85030287:00212473406:1905050401:0391"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4160,
+   "ocr_real_words": 0.913,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.182,
+   "ocr_q": 0.916,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_eisenhower_ver01:data:sn85030287:00212473406:1905050401:0392"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85030287_19050504_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.284,
+    0.066,
+    0.41,
+    0.274
+   ],
+   "ocr_hint": "HOGS. 5 U & i 25\nWHEAT No. i Bed. t 84 1 BOH\nCORN No. 2... i7H ft 47\nOATS No. 2 3J\nBEEP STEERS 4 00\nCOWS HEIKERS ... 2 5) & 3 5) HOGS ..5 5 W U t 5 (13\nCOWS .. ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85030287_19050504_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.502,
+    0.322,
+    0.745,
+    0.415
+   ],
+   "ocr_hint": "Market Price for Produce\n4 98",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

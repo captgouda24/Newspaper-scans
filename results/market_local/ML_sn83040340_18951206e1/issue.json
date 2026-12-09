@@ -1,0 +1,197 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn83040340_18951206e1",
+ "pages_checked": [
+  2
+ ],
+ "reports": [
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.774,
+    0.3,
+    0.95,
+    0.385
+   ],
+   "distant": true,
+   "heading": null,
+   "market_place": "Kansas City",
+   "date_text": null,
+   "source_text": null,
+   "note": "Tail of a Kansas City live stock wire report (hog sales table, sheep, horses); heading above the zoomed area.",
+   "rows": [],
+   "place": {
+    "place": "Kansas City",
+    "state": "KS",
+    "lat": 39.1141708,
+    "lon": -94.627457,
+    "miles": 92.5,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.774,
+    0.385,
+    0.95,
+    0.441
+   ],
+   "distant": true,
+   "heading": "Chicago Live Stock.",
+   "market_place": "Chicago",
+   "date_text": "CHICAGO, Dec. 2.",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 492.3,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.774,
+    0.444,
+    0.95,
+    0.478
+   ],
+   "distant": true,
+   "heading": "St. Louis Live Stock.",
+   "market_place": "St. Louis",
+   "date_text": "ST. LOUIS, Dec. 2.",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Saint Louis",
+    "state": "MO",
+    "lat": 38.6272733,
+    "lon": -90.1978889,
+    "miles": 286.6,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.774,
+    0.482,
+    0.95,
+    0.564
+   ],
+   "distant": true,
+   "heading": "Chicago Grain and Provisions.",
+   "market_place": "Chicago",
+   "date_text": "Dec. 2.",
+   "source_text": null,
+   "note": "Futures table: opened, highest, lowest, closing.",
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 492.3,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.774,
+    0.572,
+    0.95,
+    0.791
+   ],
+   "distant": true,
+   "heading": "Kansas City Grain.",
+   "market_place": "Kansas City",
+   "date_text": "KANSAS CITY, Dec. 2.",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Kansas City",
+    "state": "KS",
+    "lat": 39.1141708,
+    "lon": -94.627457,
+    "miles": 92.5,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.774,
+    0.794,
+    0.95,
+    0.833
+   ],
+   "distant": true,
+   "heading": "St. Louis Grain.",
+   "market_place": "St. Louis",
+   "date_text": "ST. LOUIS, Dec. 2.",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Saint Louis",
+    "state": "MO",
+    "lat": 38.6272733,
+    "lon": -90.1978889,
+    "miles": 286.6,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.774,
+    0.838,
+    0.95,
+    0.9
+   ],
+   "distant": true,
+   "heading": "Kansas City Produce.",
+   "market_place": "Kansas City",
+   "date_text": "KANSAS CITY, Dec. 2.",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Kansas City",
+    "state": "KS",
+    "lat": 39.1141708,
+    "lon": -94.627457,
+    "miles": 92.5,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Only flagged region (p.2, col. 6) is a stack of wire market reports from Kansas City, Chicago and St. Louis; all are big-exchange wire reports (Iola is well over 50 miles from Kansas City), so headings/places/boxes only, no rows. One extra zoom fetched upward (0.774,0.30-0.64) because the Kansas City Grain report was cut off at the region's top; it showed the Chicago/St. Louis live stock and Chicago grain reports above. No local Iola market report found in the flagged regions."
+}
