@@ -1,0 +1,176 @@
+{
+ "schema": "market_local/v1",
+ "issue": "ML_sn88077573_19070816e1",
+ "pages_checked": [
+  7
+ ],
+ "reports": [
+  {
+   "page_seq": 7,
+   "bbox": [
+    0.18,
+    0.37,
+    0.31,
+    0.48
+   ],
+   "distant": true,
+   "heading": "UNION STOCK YARDS.",
+   "market_place": "Union Stock Yards, Ill.",
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 250.4,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 7,
+   "bbox": [
+    0.18,
+    0.06,
+    0.44,
+    0.51
+   ],
+   "distant": true,
+   "heading": "CLEVELAND.",
+   "market_place": "Cleveland",
+   "rows": [],
+   "place": {
+    "place": "Cleveland",
+    "state": "OH",
+    "lat": 41.4994954,
+    "lon": -81.6954088,
+    "miles": 97.8,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 7,
+   "bbox": [
+    0.32,
+    0.13,
+    0.44,
+    0.27
+   ],
+   "distant": true,
+   "heading": "PITTSBURG.",
+   "market_place": "Pittsburg, Pa.",
+   "rows": [],
+   "place": {
+    "place": "Pittsburg",
+    "state": "PA",
+    "lat": null,
+    "lon": null,
+    "miles": null,
+    "tier": "unknown",
+    "terminal": false,
+    "cls": "unknown"
+   }
+  },
+  {
+   "page_seq": 7,
+   "bbox": [
+    0.32,
+    0.06,
+    0.56,
+    0.51
+   ],
+   "distant": true,
+   "heading": "CHICAGO GRAIN",
+   "market_place": "Chicago",
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 250.4,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 7,
+   "bbox": [
+    0.45,
+    0.24,
+    0.56,
+    0.33
+   ],
+   "distant": true,
+   "heading": "TOLEDO GRAIN",
+   "market_place": "Toledo",
+   "rows": [],
+   "place": {
+    "place": "Toledo",
+    "state": "OH",
+    "lat": 41.6639383,
+    "lon": -83.555212,
+    "miles": 77.5,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 7,
+   "bbox": [
+    0.45,
+    0.34,
+    0.56,
+    0.39
+   ],
+   "distant": true,
+   "heading": "NEW YORK PRODUCE",
+   "market_place": "New York",
+   "rows": [],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 478.2,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 7,
+   "bbox": [
+    0.45,
+    0.4,
+    0.56,
+    0.5
+   ],
+   "distant": true,
+   "heading": "BOSTON WOOL",
+   "market_place": "Boston",
+   "rows": [],
+   "place": {
+    "place": "Boston",
+    "state": "MA",
+    "lat": 42.3584308,
+    "lon": -71.0597732,
+    "miles": 636.2,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "All shown reports are distant. Cleveland and Chicago Grain continue from the bottom of one column to the top of the next; bounding boxes include those continuations. Boston Wool discusses the distant wool market and shipments without a printed price."
+}
