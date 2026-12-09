@@ -1,0 +1,94 @@
+{
+ "issue": "ML_sn84027670_18820105e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7792,
+   "ocr_real_words": 0.798,
+   "ocr_clean": 0.938,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.764,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5384,
+   "ocr_real_words": 0.856,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.836,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8045,
+   "ocr_real_words": 0.881,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.873,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7849,
+   "ocr_real_words": 0.713,
+   "ocr_clean": 0.892,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.649,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027670_18820105_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.472,
+    0.073,
+    0.6,
+    0.185
+   ],
+   "ocr_hint": "WINTER WHEAT-No. 1. No.\n2,$I.05S1.10; No.3, 80c85c; Re\njected, .\nMILLET-GOc\nCORN-)c0tt5c.\nOATS-fiOc\nRYE 75cT8e,\nPOTATOE8-1.501.75per bush",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
