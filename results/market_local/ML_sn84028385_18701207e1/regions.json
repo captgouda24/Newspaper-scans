@@ -1,0 +1,125 @@
+{
+ "issue": "ML_sn84028385_18701207e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11326,
+   "ocr_real_words": 0.805,
+   "ocr_clean": 0.948,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.779,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12497,
+   "ocr_real_words": 0.869,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.857,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 9757,
+   "ocr_real_words": 0.818,
+   "ocr_clean": 0.945,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.79,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7199,
+   "ocr_real_words": 0.776,
+   "ocr_clean": 0.927,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.735,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028385_18701207_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.642,
+    0.711,
+    0.766,
+    0.857
+   ],
+   "ocr_hint": "Pittsburgh Live Stock Market.\nSATURDAY, Dec. 3, 1870.\nThe run of cattle was fair. They, bow bow-ever, -\nthose of last week. The pens were all\ncleared out. Most ",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84028385_18701207_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.651,
+    0.206,
+    0.766,
+    0.337
+   ],
+   "ocr_hint": "and the market steady. We quote as\nfollows :\nCity -made XXX white TCentuckv,\n,1.50; XX do o.OO'aS.aS; XX Amber\nJ7.007.-5; XX red So. 1 $0.50(3,8.75;\nX red, Ko. ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028385_18701207_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.75,
+    0.024,
+    0.868,
+    0.163
+   ],
+   "ocr_hint": "Retail Price Current. Corrected Weekly.\nWaaagir. Ohio, December , Itro.\nWst, White $:,201.\ndo Amber ... J\ndo Ncj. 1 Ri i i)\nlo jio. t 4a 1,10\nUO J w\nO-rn, shell",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn84028385_18701207_e1_s03",
+    "box": [
+     0.642,
+     0.465,
+     0.766,
+     0.661
+    ],
+    "ocr_hint": "common to good stock steers ; 15.50 for\ncommon to msaium snipping steers, ana\n.7 Ml for good to choice snipping steers.\nThe market nlosed auu ana neavy.\nHoo Kal",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ }
+}
