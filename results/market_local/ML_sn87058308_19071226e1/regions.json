@@ -1,0 +1,219 @@
+{
+ "issue": "ML_sn87058308_19071226e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5056,
+   "ocr_real_words": 0.937,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.948,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 11,
+   "ocr_words": 5111,
+   "ocr_real_words": 0.96,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.964,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5377,
+   "ocr_real_words": 0.949,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.961,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6066,
+   "ocr_real_words": 0.936,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.948,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5990,
+   "ocr_real_words": 0.952,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.964,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4764,
+   "ocr_real_words": 0.923,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.93,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5503,
+   "ocr_real_words": 0.956,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.97,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5431,
+   "ocr_real_words": 0.932,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.007,
+   "ocr_q": 0.944,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 9,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5361,
+   "ocr_real_words": 0.935,
+   "ocr_clean": 0.995,
+   "ocr_digits": 0.006,
+   "ocr_q": 0.95,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87058308_19071226_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.67,
+    0.528,
+    0.935,
+    0.965
+   ],
+   "ocr_hint": "WHEAT\u2014Spot easy; No. 2 red, $1.04%;\nNo. 1 northern Duluth. $1.22%; No. 2 hard\nwinter, $1.16; December, $1.06%\u00ae 1.06%,\nclosed $1.06%; May, sl.ll 7-16\u00ae1.12%, clos",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn87058308_19071226_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.676,
+    0.053,
+    0.928,
+    0.104
+   ],
+   "ocr_hint": "Grain and Hay\u2014Street Price*.\nTO-DAY S MARKETS.\nOats, per bu 35@40'\nRye, per bu 60@70<\nCorn, per bu 35\u00ae 40<\nWheat, per bu. 65@80i",
+   "distant_hint": false,
+   "source": "local_override"
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn87058308_19071226_e1_s02",
+    "box": [
+     0.67,
+     0.025,
+     0.964,
+     0.573
+    ],
+    "ocr_hint": "Receipts and Opening Prices.\nHogs\u2014\u2022 Receipts, 23,000. 6 to 10\nlower than yesterday's average; trade\nslow. Mixed and butchers, 14.35\u00ae)\n4.75; good to choice heavy",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ],
+  "local_override": [
+   {
+    "page_seq": 2,
+    "box": [
+     0.676,
+     0.053,
+     0.928,
+     0.104
+    ],
+    "ocr_hint": "Grain and Hay\u2014Street Price*.\nTO-DAY S MARKETS.\nOats, per bu 35@40'\nRye, per bu 60@70<\nCorn, per bu 35\u00ae 40<\nWheat, per bu. 65@80i"
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
