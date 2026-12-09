@@ -1,0 +1,96 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84024501_18970601e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4
+ ],
+ "reports": [
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.63,
+    0.2,
+    0.71,
+    0.3
+   ],
+   "distant": true,
+   "heading": "Hovedpriser i forskjellige Byer",
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": null,
+   "note": "Cash prices by city table (Chicago, New York, St. Louis, Minneapolis, Duluth, Toledo, Detroit, Liverpool)",
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 233.2,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.63,
+    0.3,
+    0.71,
+    0.38
+   ],
+   "distant": true,
+   "heading": "Minneapolis Hvedepriser",
+   "market_place": "Minneapolis",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Minneapolis",
+    "state": "MN",
+    "lat": 44.9799654,
+    "lon": -93.2638361,
+    "miles": 137.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.63,
+    0.38,
+    0.71,
+    0.47
+   ],
+   "distant": true,
+   "heading": "Kontantkats i Minneapolis",
+   "market_place": "Minneapolis",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Minneapolis",
+    "state": "MN",
+    "lat": 44.9799654,
+    "lon": -93.2638361,
+    "miles": 137.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 4 \"Markedsberetning\" column is printed too small to read; the Decorah Markets rows (top of the column, about x 0.63-0.71, y 0.10-0.20) could not be transcribed reliably, so that report is left out."
+}
