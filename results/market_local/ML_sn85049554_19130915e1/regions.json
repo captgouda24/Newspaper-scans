@@ -1,0 +1,186 @@
+{
+ "issue": "ML_sn85049554_19130915e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5654,
+   "ocr_real_words": 0.923,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.928,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4783,
+   "ocr_real_words": 0.927,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.052,
+   "ocr_q": 0.917,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3843,
+   "ocr_real_words": 0.918,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.909,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5393,
+   "ocr_real_words": 0.918,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.905,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5141,
+   "ocr_real_words": 0.93,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.935,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2833,
+   "ocr_real_words": 0.929,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.921,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4471,
+   "ocr_real_words": 0.913,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.896,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3219,
+   "ocr_real_words": 0.927,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.912,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 9,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3618,
+   "ocr_real_words": 0.89,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.869,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 10,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 6019,
+   "ocr_real_words": 0.929,
+   "ocr_clean": 0.933,
+   "ocr_digits": 0.129,
+   "ocr_q": 0.885,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85049554_19130915_e1_s10",
+   "page_seq": 10,
+   "box": [
+    0.404,
+    0.028,
+    0.552,
+    0.212
+   ],
+   "ocr_hint": "ket market 10 cents higher.\nBeeves 6.90 9.8tt\nTexas steers 6.75@ 8.90\nWestern steers .. 6.10(g) 8.00\nStockers and feeders 5.60\u00ae 8.00\nCows and heifers 3.65# 8.60",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 10,
+    "page_id": "sn85049554_19130915_e1_s10",
+    "box": [
+     0.021,
+     0.762,
+     0.469,
+     0.95
+    ],
+    "ocr_hint": "Eggs\u2014 Unchanged receipts, 8.613\ncases.\nPoultry\u2014Alive, unchanged.\nPork\u2014January, 19.65.\nlArd\u2014January, 10S2'\u00a3.\nRite\u2014January. 10.37^.\nChicago Potato Market.\nChicago",
+    "distant_cities": [
+     "chicago",
+     "minneapolis"
+    ]
+   }
+  ]
+ }
+}
