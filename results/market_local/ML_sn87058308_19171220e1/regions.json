@@ -1,0 +1,175 @@
+{
+ "issue": "ML_sn87058308_19171220e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3876,
+   "ocr_real_words": 0.952,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.965,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_feebas_ver01:data:sn87058308:00340584168:1917122001:0487"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5173,
+   "ocr_real_words": 0.939,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.947,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_feebas_ver01:data:sn87058308:00340584168:1917122001:0488"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 5273,
+   "ocr_real_words": 0.947,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.051,
+   "ocr_q": 0.953,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_feebas_ver01:data:sn87058308:00340584168:1917122001:0489"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5739,
+   "ocr_real_words": 0.955,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.969,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_feebas_ver01:data:sn87058308:00340584168:1917122001:0490"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5270,
+   "ocr_real_words": 0.922,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.932,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_feebas_ver01:data:sn87058308:00340584168:1917122001:0491"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4889,
+   "ocr_real_words": 0.905,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.095,
+   "ocr_q": 0.912,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_feebas_ver01:data:sn87058308:00340584168:1917122001:0492"
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5360,
+   "ocr_real_words": 0.929,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.936,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_feebas_ver01:data:sn87058308:00340584168:1917122001:0493"
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5767,
+   "ocr_real_words": 0.929,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.942,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_feebas_ver01:data:sn87058308:00340584168:1917122001:0494"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn87058308_19171220_e1_s03",
+    "box": [
+     0.823,
+     0.078,
+     0.969,
+     0.497
+    ],
+    "ocr_hint": "CHICAGO LIVE STOCK.\nU. S. Yards, 111., Dee. 19, 9 a. m.\nHOGS \u2014Strong and generally 20\nhigher than yesterday's average;qual average;quality -\nity average;quality",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.01326,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
