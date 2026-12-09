@@ -75,7 +75,8 @@ def test_staged_no_loc():
         assert v and Image.open(v[0]).size[0] <= 1600
         W = os.path.join(td, "w"); os.makedirs(W)
         z = prefetch_zooms.prefetch(issue(W), W)
-        assert [x["kind"] for x in z] == ["zoom", "overview"]
+        assert [x["kind"] for x in z] == ["zoom", "zoom", "overview"]    # + the continuation zoom (0.77-0.90)
+        assert z[1]["box"] == [0.49, 0.77, 0.76, 0.9] and z[0]["box"][0::2] == [0.49, 0.76], z
         # box 0.48-0.76 x 0.40-0.80 (padded 0.10 above and below since 2026-12-09) of a 3200 x 4000 page is 896 x 1600
         # full-size px: LoC sends that, the reader gets 75%
         zi = Image.open(z[0]["path"])
