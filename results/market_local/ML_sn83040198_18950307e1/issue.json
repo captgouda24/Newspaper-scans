@@ -1,0 +1,67 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn83040198_18950307e1",
+ "pages_checked": [
+  2
+ ],
+ "reports": [
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.576,
+    0.627,
+    0.757,
+    0.73
+   ],
+   "distant": true,
+   "heading": "THE GENERAL MARKET.",
+   "market_place": "Kansas City",
+   "date_text": "KANSAS CITY, March 5.",
+   "source_text": null,
+   "note": "Wire report of a big exchange; not transcribed.",
+   "rows": [],
+   "place": {
+    "place": "Kansas City",
+    "state": "KS",
+    "lat": 39.1141708,
+    "lon": -94.627457,
+    "miles": 229.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.576,
+    0.73,
+    0.757,
+    0.926
+   ],
+   "distant": true,
+   "heading": "ST. LOUIS.",
+   "market_place": "St. Louis",
+   "date_text": null,
+   "source_text": null,
+   "note": "Second section of THE GENERAL MARKET; wire report of a big exchange, not transcribed. Runs past the bottom of the fetched zoom; bottom of bbox estimated from the OCR region.",
+   "rows": [],
+   "place": {
+    "place": "Saint Louis",
+    "state": "MO",
+    "lat": 38.6272733,
+    "lon": -90.1978889,
+    "miles": 463.5,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 3,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "No local (Great Bend) market report found. Page 2 region is a wire 'THE GENERAL MARKET' table (Kansas City, then St. Louis) - both excepted big exchanges, noted without rows. The page 4 and page 8 regions could not be zoomed: the fetch_page_tiles.py commands were denied by the sandbox (no permission), so they were judged from their OCR hints only - page 4 is a statutory tax-valuation list of livestock ('Neat cattle ... Feeding cattle 10 00'), page 8 is a produce dealer's ad (M. C. Beye, 'PRODUCE Bought ... Sold') with no price list; neither is a market report."
+}
