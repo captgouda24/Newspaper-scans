@@ -1,0 +1,148 @@
+{
+ "issue": "ML_sn87076843_18710303e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2380,
+   "ocr_real_words": 0.541,
+   "ocr_clean": 0.876,
+   "ocr_digits": 0.051,
+   "ocr_q": 0.484,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1871030301:0208"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4886,
+   "ocr_real_words": 0.831,
+   "ocr_clean": 0.927,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.787,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1871030301:0209"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6554,
+   "ocr_real_words": 0.837,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.815,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1871030301:0210"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 9327,
+   "ocr_real_words": 0.756,
+   "ocr_clean": 0.881,
+   "ocr_digits": 0.136,
+   "ocr_q": 0.68,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1871030301:0211"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18710303_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.255,
+    0.842,
+    0.386,
+    0.98
+   ],
+   "ocr_hint": "CORRECTED WEEKLY BY GILBERT BEACH AND\nJAMES F. AVERILL.\nPERRYSBURG, March 2, 1871.\nWheat 1bu. 1 20&1 85 Flour $ bl.S 2 ,Vo 7 26\nCorn ) 100 lbs .... 60o UtS OfuH",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076843_18710303_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.475,
+    0.117,
+    0.602,
+    0.284
+   ],
+   "ocr_hint": "Cash paid for Grain and Produce\nAngusl 1. 1870.\nTONTOCANY MILL.\nThis Milt Is now completed, and ready to do\nCUSTOM WOltK,\nWith Promptness, and in a Satisfactory",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn87076843_18710303_e1_s04",
+    "box": [
+     0.591,
+     0.405,
+     0.725,
+     0.751
+    ],
+    "ocr_hint": "THE MARKETS.\nNEW YORK, Feb. 25, 1871.\nBEHF CATTLE Fair to Prime t l'J B ) 13 M\nUOUS Live 8 0J 8.60\nBHEEP '. 4.50 & 7. 50\nCOTTON-Middllng Wi\nr LOUR Extra II. BO ",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00334,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3,
+   4,
+   5,
+   7,
+   8,
+   10
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
