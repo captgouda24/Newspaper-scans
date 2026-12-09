@@ -1,0 +1,76 @@
+{
+ "issue": "ML_sn87076843_18880302e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282735:1888030201:0393"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282735:1888030201:0394"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282735:1888030201:0395"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282735:1888030201:0396"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18880302_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.622,
+    0.564,
+    0.863,
+    0.68
+   ],
+   "ocr_hint": "Familiar Quotations. CunUtr.!fi-jt..arl1it and sothar.\nHpuf mmr ihran-a fraqtiantly tnat lurtadlec aud cviivaiia\nnn X ralaablt work of rrfrrtaco.\nI-ow JAfc tn w",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076843_18880302_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.01,
+    0.846,
+    0.143,
+    0.98
+   ],
+   "ocr_hint": "PERRYSBURG MARKETS.\nooamof idbt i.b.iixoisrtaT.\nPerrytburff, llarcb 2.1888.\nWheal. . 8O0 Hires SOo\nCorn lOOIbaCOiaOSc Flour V bblJ3.00a5.OO\ndoihelled SSoOtts SO",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

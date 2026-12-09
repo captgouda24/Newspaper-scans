@@ -1,0 +1,104 @@
+{
+ "issue": "ML_sn87076843_18910502e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282796:1891050201:0088"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282796:1891050201:0089"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282796:1891050201:0090"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282796:1891050201:0091"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282796:1891050201:0092"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282796:1891050201:0093"
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282796:1891050201:0094"
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282796:1891050201:0097"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18910502_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.781,
+    0.419,
+    0.944,
+    0.596
+   ],
+   "ocr_hint": "Produce Ext'liangu to-lny:\nWhe.il CiifIi No. 2 Mrt red, t?l.l'J;\nMo. o do., !?1 0S; May opened tit $1,111,\nro-f to $1,121, nnd closed ut $1,12. July,\n$1 0.T; Au",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076843_18910502_e1_s07",
+   "page_seq": 7,
+   "box": [
+    0.481,
+    0.333,
+    0.704,
+    0.636
+   ],
+   "ocr_hint": "SHEEP. BOO to 7 so W8M i A H\nHOGS 4 40 aw wJSs H a w.\nFLOUR-Cnintry XX Whito..S 5 GO at 6co ma\nWHEAT- ). -' 1 ir.'ifo 1 16\nCORN 75 So 77\nOATSt-No. I 50\nCUEESE-C",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
