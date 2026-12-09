@@ -1,0 +1,119 @@
+{
+ "issue": "ML_sn87075001_18700204e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5869,
+   "ocr_real_words": 0.852,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.857,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10683,
+   "ocr_real_words": 0.769,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.758,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9556,
+   "ocr_real_words": 0.562,
+   "ocr_clean": 0.894,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.513,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4725,
+   "ocr_real_words": 0.722,
+   "ocr_clean": 0.939,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.692,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87075001_18700204_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.314,
+    0.71,
+    0.466,
+    0.863
+   ],
+   "ocr_hint": "FLOUR Best family f3,50j\nWHK AT 91,00 per bushel.\nCORN MKAL 0,80 per bushel.\nCORN 8S per bushel, wholesale.\nBARLKY. Spring, 90.90. Kail. 91.05.\nOAT a 40 tents p",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn87075001_18700204_e1_s03",
+    "box": [
+     0.399,
+     0.287,
+     0.539,
+     0.427
+    ],
+    "ocr_hint": "THE MARKETS.\nNEW YORK.\nBrsr Cattx Fair to Prime $1100 (SIT no\nHooe-Llv .....I0H anill\ngaasr Fair to Prime 4 40 eg AO\nCottoW MMillInn kg V\nruvca Extra weatern f ",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
