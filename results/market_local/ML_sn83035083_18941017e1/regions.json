@@ -1,0 +1,104 @@
+{
+ "issue": "ML_sn83035083_18941017e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5702,
+   "ocr_real_words": 0.94,
+   "ocr_clean": 0.995,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.955,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8128,
+   "ocr_real_words": 0.92,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.925,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5704,
+   "ocr_real_words": 0.927,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.936,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8540,
+   "ocr_real_words": 0.933,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.197,
+   "ocr_q": 0.927,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83035083_18941017_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.041,
+    0.81,
+    0.163,
+    0.999
+   ],
+   "ocr_hint": "Dealers pay the following prices :\nBatter 20o\nEggs 18c\nCheese 9tfo\nLard 9o\nPotatoes, new.... 40c\nHoney .-. 15o\nChickens S6o\nTurkeys To\nBeef B5V4o\n, Hams 10llc\nS",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00498,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
