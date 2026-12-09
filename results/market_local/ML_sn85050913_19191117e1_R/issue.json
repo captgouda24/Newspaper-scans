@@ -1,0 +1,157 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85050913_19191117e1_R",
+ "pages_checked": [
+  6
+ ],
+ "reports": [
+  {
+   "page_seq": 6,
+   "bbox": [
+    0.8,
+    0.1,
+    0.965,
+    0.27
+   ],
+   "distant": true,
+   "heading": "RANGE IN PRICES",
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": null,
+   "note": "Chicago futures corn and oats range (Open/High/Low/Close), with cattle and sheep receipts",
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 318.6,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 6,
+   "bbox": [
+    0.8,
+    0.21,
+    0.965,
+    0.27
+   ],
+   "distant": false,
+   "heading": "LOCAL MARKET.",
+   "market_place": "Webster City",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Shelled corn",
+     "grade_text": null,
+     "price_text": "$1.05",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Ear corn",
+     "grade_text": null,
+     "price_text": "1.00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Oats",
+     "grade_text": null,
+     "price_text": ".61",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": null,
+     "price_text": "2.00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Barley",
+     "grade_text": null,
+     "price_text": "1.00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Eggs",
+     "grade_text": null,
+     "price_text": "50c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Butter",
+     "grade_text": null,
+     "price_text": "40c to 48c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Webster City",
+    "state": "IA",
+    "lat": 42.4694197,
+    "lon": -93.8158563,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 6,
+   "bbox": [
+    0.43,
+    0.52,
+    0.585,
+    0.71
+   ],
+   "distant": true,
+   "heading": "DAILY MARKETS",
+   "market_place": "Chicago",
+   "date_text": "Nov. 17",
+   "source_text": "Furnished by The Trans-Mississippi Grain Company, H. H. Audley, Manager",
+   "note": "Chicago corn, oats, provisions commentary",
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 318.6,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Image 2 top paragraphs are corn yield test results, not market reports. Bboxes are estimated from the image box offsets."
+}
