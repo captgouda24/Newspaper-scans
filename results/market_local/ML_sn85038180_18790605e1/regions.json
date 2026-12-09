@@ -1,0 +1,99 @@
+{
+ "issue": "ML_sn85038180_18790605e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7249,
+   "ocr_real_words": 0.811,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.787,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_konscak_ver01:data:sn85038180:00296029038:1879060501:0231"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3433,
+   "ocr_real_words": 0.901,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.914,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_konscak_ver01:data:sn85038180:00296029038:1879060501:0232"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4252,
+   "ocr_real_words": 0.924,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.093,
+   "ocr_q": 0.932,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_konscak_ver01:data:sn85038180:00296029038:1879060501:0233"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3739,
+   "ocr_real_words": 0.925,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.938,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_konscak_ver01:data:sn85038180:00296029038:1879060501:0234"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038180_18790605_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.391,
+    0.537,
+    0.517,
+    0.682
+   ],
+   "ocr_hint": "JACKSON MARKETS.\nWheat 80 1 00\nCorn 40\nOats 25\nPotatoes 1 00\nApples, dried (12\n\" green 75 to 1 00\nCoal 6\nButter 10\nBacon hams G 8\n\" shoulders\n\" sides 8 a 7\nLard",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

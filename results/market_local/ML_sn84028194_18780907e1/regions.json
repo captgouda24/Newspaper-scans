@@ -1,0 +1,123 @@
+{
+ "issue": "ML_sn84028194_18780907e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11503,
+   "ocr_real_words": 0.821,
+   "ocr_clean": 0.936,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.785,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:00296029002:1878090701:0178"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 10713,
+   "ocr_real_words": 0.879,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.089,
+   "ocr_q": 0.867,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:00296029002:1878090701:0179"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 11207,
+   "ocr_real_words": 0.869,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.868,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:00296029002:1878090701:0180"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12708,
+   "ocr_real_words": 0.81,
+   "ocr_clean": 0.942,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.779,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:00296029002:1878090701:0181"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028194_18780907_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.342,
+    0.697,
+    0.453,
+    0.932
+   ],
+   "ocr_hint": "XII White Wheat... 6 60\nBye .- . 8 60\nGraham Flour per bbl 5 60\nCorn Meal, per cwt 1 00\nShorts per cwt 80\nChop Feed per cwt 1 SO\nSalt, per bbl 1 14 White Wheat.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028194_18780907_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.443,
+    0.282,
+    0.551,
+    0.383
+   ],
+   "ocr_hint": "Chickens, live weight 7 7\nDucks, live weight 8 9\nTurkeys, live weight 9\n\" dressed\nGeese, each 50",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028194_18780907_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.149,
+    0.483,
+    0.265,
+    0.629
+   ],
+   "ocr_hint": "The markets are abundantly supplied\nwith all kinds of fruit.\nThk Emerald Band gave a dance at\ntheir halloa Thu.sday evening.\nThk present week ought to have been",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,111 @@
+{
+ "issue": "ML_sn84022835_18780103e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4535,
+   "ocr_real_words": 0.797,
+   "ocr_clean": 0.948,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.772,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dunning_ver01:data:sn84022835:00237285001:1878010301:0636"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7192,
+   "ocr_real_words": 0.928,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.008,
+   "ocr_q": 0.93,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dunning_ver01:data:sn84022835:00237285001:1878010301:0637"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7529,
+   "ocr_real_words": 0.773,
+   "ocr_clean": 0.907,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.717,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dunning_ver01:data:sn84022835:00237285001:1878010301:0638"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4641,
+   "ocr_real_words": 0.863,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.843,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dunning_ver01:data:sn84022835:00237285001:1878010301:0639"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84022835_18780103_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.168,
+    0.718,
+    0.307,
+    0.892
+   ],
+   "ocr_hint": "Beef Usttle... 9 7S 1134\nHogS LS TO.. . 520 52S\nsheep IdTe. 2S\nFlour Good to choice, 335 ft 5 60\nWheat No 2 Bed 129\nCorn Wenwrn mixed .\nOats Western 55 39\nBatte",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84022835_18780103_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.392,
+    0.199,
+    0.524,
+    0.365
+   ],
+   "ocr_hint": "Rye \" - -.32\nBarley \" 15 to 35\nBroom Corn $ ton $60. to$75\nPotatoes fibush ...30\nBeans \"(white) 1.00 tol 50\nCastor Beans \" 70 to 75\nBuckwheat \"... ........... .",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

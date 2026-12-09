@@ -1,0 +1,111 @@
+{
+ "issue": "ML_sn85038229_18731205e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4116,
+   "ocr_real_words": 0.93,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.937,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775794:1873120501:0096"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6523,
+   "ocr_real_words": 0.796,
+   "ocr_clean": 0.934,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.759,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775794:1873120501:0097"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 1689,
+   "ocr_real_words": 0.946,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.954,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775794:1873120501:0098"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3723,
+   "ocr_real_words": 0.924,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.937,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775794:1873120501:0099"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038229_18731205_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.437,
+    0.743,
+    0.559,
+    1
+   ],
+   "ocr_hint": "PRODUCE.\nCheese... ...... SOc.Potatocs 7tgM)\nButter X?c Onions JI.S5 j1.00\nKggn SOctGreen Apples 40ts30c\nLwd by the keg.. G-Dried Apples per lb o\nretail 1m l Dr",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038229_18731205_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.816,
+    0.552,
+    0.87,
+    0.639
+   ],
+   "ocr_hint": "Produce.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,67 @@
+{
+ "issue": "ML_sn84020109_18740101e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7336,
+   "ocr_real_words": 0.821,
+   "ocr_clean": 0.928,
+   "ocr_digits": 0.051,
+   "ocr_q": 0.779,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237280532:1874010101:0122"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5798,
+   "ocr_real_words": 0.867,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.846,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237280532:1874010101:0123"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020109_18740101_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.018,
+    0.349,
+    0.137,
+    0.515
+   ],
+   "ocr_hint": "Produce and Provision 3IarXte t.\nVheat FallOOSSl; sprIug70-S90c.\nCorn, 303-35 cts.\nQat, 20 ctr\nBarley. r.005l.l0. , 4\nBye, 1050 cts.\nFlour, best quality Fall, 5",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

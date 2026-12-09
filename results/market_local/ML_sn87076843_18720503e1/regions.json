@@ -1,0 +1,111 @@
+{
+ "issue": "ML_sn87076843_18720503e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 14626,
+   "ocr_real_words": 0.884,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.884,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1872050301:0456"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4773,
+   "ocr_real_words": 0.944,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.951,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1872050301:0457"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 3425,
+   "ocr_real_words": 0.815,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.8,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1872050301:0458"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 5553,
+   "ocr_real_words": 0.923,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.925,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1872050301:0459"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18720503_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.362,
+    0.29,
+    0.503,
+    0.485
+   ],
+   "ocr_hint": "TOLEDO MARKET.\nTOLEDO, May 2, 1872.\nWheal Vbn 1533170 Floor V bbl. X.SOigo\nCorn $ 100 ItJ ...,!c Uats\nPurk, mesa u a Clover Seed V bu. 4\nPotatoes ... 60.tt85c C",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn87076843_18720503_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.609,
+    0.057,
+    0.74,
+    0.41
+   ],
+   "ocr_hint": "GRAIN -wheat Hprlng, No. 1.. 1.H8 1.40\nLARD\nPORK Mess vi. sn (f tft\nWOOL Tab-washed M 4 .Hft\nFLOTTt-Fntnlly. . 8 00 i S ST.\nWIIKAT Red.... J.il\nCORN .48 .4M\nOAT",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

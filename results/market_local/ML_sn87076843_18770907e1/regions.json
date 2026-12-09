@@ -1,0 +1,148 @@
+{
+ "issue": "ML_sn87076843_18770907e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3442,
+   "ocr_real_words": 0.874,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.872,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1877090701:0554"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3462,
+   "ocr_real_words": 0.942,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.075,
+   "ocr_q": 0.942,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1877090701:0555"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 2723,
+   "ocr_real_words": 0.881,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.879,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1877090701:0556"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 3107,
+   "ocr_real_words": 0.908,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.916,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1877090701:0557"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18770907_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.001,
+    0.51,
+    0.15,
+    0.611
+   ],
+   "ocr_hint": "PERRYSBURG MARKETS.\nPERRYSBURG MARKETS. CORRECTED WEEKLY BY F R. MILLER & CO.\nPERRYSBURG, September 7, 1877.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076843_18770907_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.708,
+    0.823,
+    0.836,
+    0.977
+   ],
+   "ocr_hint": "PRODUCE W.VVnCD.-We want\ntho Prodn io yon and your ughbor\nhave, and muro too. Vu will take Lux\nchange ami pay the Iliglu sc ilaiktt pri\nce luraiiy thing in the ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076843_18770907_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.738,
+    0.222,
+    0.862,
+    0.325
+   ],
+   "ocr_hint": "CORN 47 4H\nOATS m 31\nRYE isrt 58\nBARl.KY m 7')\nBUTTER Western Reaerve.. 1! 'JO\nCentral Ohio 14 15\nHOGS Common to 4 40 ft 10",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn87076843_18770907_e1_s04",
+    "box": [
+     0.735,
+     0.055,
+     0.871,
+     0.188
+    ],
+    "ocr_hint": "THE MARKETS.\nNEW YORK, Sept. 4, 1877.\nFT)rjR Bitm Ohio it en i $7 15\nWUBAT Red Weatern 1 4A $ I 1 44\nNo. Milwaukee... I tl a 1\nCORN Weptern Mixed 5Km Ml\nu.T!t i",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

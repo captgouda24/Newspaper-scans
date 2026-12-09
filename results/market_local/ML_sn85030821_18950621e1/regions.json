@@ -1,0 +1,122 @@
+{
+ "issue": "ML_sn85030821_18950621e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5674,
+   "ocr_real_words": 0.929,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.921,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4563,
+   "ocr_real_words": 0.94,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.932,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9261,
+   "ocr_real_words": 0.883,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.865,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5714,
+   "ocr_real_words": 0.915,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.906,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85030821_18950621_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.197,
+    0.729,
+    0.352,
+    0.803
+   ],
+   "ocr_hint": "CLOSING PRICES.\n\"V7HEAT June, 74 September, J6J,;\nDecern ler. 7SV.\nCOitN-Juiie. 4t?ic; July. 5)4'e; September,\nclic ; December, 43s : May, 42Jg-j bid.\nOATS-June",
+   "distant_hint": false,
+   "narrowed_from": [
+    0.193,
+    0.656,
+    0.354,
+    0.805
+   ]
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "local_override": [],
+  "narrowed": [
+   {
+    "page_seq": 1,
+    "box": [
+     0.193,
+     0.656,
+     0.354,
+     0.805
+    ],
+    "crops": [
+     [
+      0.197,
+      0.729,
+      0.352,
+      0.803
+     ]
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
