@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn84028194_18790503e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 14109,
+   "ocr_real_words": 0.933,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.947,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:00296029002:1879050301:0314"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 9759,
+   "ocr_real_words": 0.912,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.09,
+   "ocr_q": 0.903,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:00296029002:1879050301:0315"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8896,
+   "ocr_real_words": 0.879,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.871,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:00296029002:1879050301:0316"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 12626,
+   "ocr_real_words": 0.929,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.94,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:00296029002:1879050301:0317"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028194_18790503_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.531,
+    0.343,
+    0.645,
+    0.542
+   ],
+   "ocr_hint": "Red Wheat 05 .. --\nRye 40 ....\nCorn, shelled 35 ....\nEar Corn, per 11 lbs . 35 ....\nOats 25 30\nButter 12.'S 13\nLard B 8\nCheese 1 10\nTallow 5 6\nChickens, $4 lb (",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028194_18790503_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.532,
+    0.707,
+    0.649,
+    0.818
+   ],
+   "ocr_hint": "Chickens, live weight 9 9\n\" dressed. 11 12\nDucks, live weight 10 11\ndressed 12 12s\nTurkeys, live weight 11 12\ndressed 12) 13\nGeese, each : 50 BO\n\" dressed 7\nFEA",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028194_18790503_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.643,
+    0.095,
+    0.782,
+    0.239
+   ],
+   "ocr_hint": "States produce 5,000,000 gallons of\nwine annually. The single port of Nor Norfolk, -\nstrawberries last year. Illinois, a\nprairie State, whose fruit growing is\no",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

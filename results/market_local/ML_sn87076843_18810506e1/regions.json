@@ -1,0 +1,76 @@
+{
+ "issue": "ML_sn87076843_18810506e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282747:1881050601:0103"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282747:1881050601:0104"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282747:1881050601:0105"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282747:1881050601:0106"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18810506_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.584,
+    0.233,
+    0.715,
+    0.365
+   ],
+   "ocr_hint": "PERRYSBURG MARKET.\nconiiKCTED nr e. l. kiisocdury.\nWheal, new.. .05eTggs 9c\nCorn ) 100 lbs ... D0eFlmir1bli.$ll 50(S7 00\ndo shelled. -'I5c0au 30c\nDresscil Beef ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076843_18810506_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.625,
+    0.316,
+    0.755,
+    0.578
+   ],
+   "ocr_hint": "FLOUR Extra Ohio $ I 4'i fit 673\nWHEAT-ltcd Winter No. 3 1 -aUM 1 20\nCORN-No.2. M'ia 60\nOATS-Mlxed Western a 47 WOOL-I'ullcd M 40\n. Unwashed It 33\nOATTLR, 25 (A",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

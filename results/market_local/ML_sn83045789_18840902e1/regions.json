@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn83045789_18840902e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 1771,
+   "ocr_real_words": 0.925,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.919,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn83045789:00237281913:1884090201:0362"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2153,
+   "ocr_real_words": 0.917,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.915,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn83045789:00237281913:1884090201:0363"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3244,
+   "ocr_real_words": 0.931,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.051,
+   "ocr_q": 0.936,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn83045789:00237281913:1884090201:0364"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7931,
+   "ocr_real_words": 0.677,
+   "ocr_clean": 0.908,
+   "ocr_digits": 0.056,
+   "ocr_q": 0.628,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn83045789:00237281913:1884090201:0365"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83045789_18840902_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.657,
+    0.395,
+    0.776,
+    0.556
+   ],
+   "ocr_hint": "ber. December. Cobs Market Tery dull; 48,'cll'c caihi\nI8e bid September; 47,'o October; llifcbld\nNovember.\nOats Market stronger ; K327c eaah ; I'.'.'Q\n23Tc Mil ",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn83045789_18840902_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.658,
+    0.066,
+    0.879,
+    0.338
+   ],
+   "ocr_hint": "WICHITA MARKETS.\nShlppta stMM M SAM 4 Is Now in\nBatcher' ttatrs SW04M\nFatcowtaad halfir SM04 M\nralthlpplnirbon. bt SSNftU\nttoekandrMdlaglMfl 4 4B04 40\nshp a asm",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

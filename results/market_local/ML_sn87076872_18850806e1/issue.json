@@ -1,0 +1,67 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn87076872_18850806e1",
+ "pages_checked": [
+  4
+ ],
+ "reports": [
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.14,
+    0.36,
+    0.34,
+    0.41
+   ],
+   "distant": true,
+   "heading": "Cincinnati Marktpreise.",
+   "market_place": "Cincinnati",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Cincinnati",
+    "state": "OH",
+    "lat": 39.1034569,
+    "lon": -84.5152726,
+    "miles": 89.4,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.14,
+    0.4,
+    0.34,
+    0.45
+   ],
+   "distant": true,
+   "heading": "Viehmarkt",
+   "market_place": "Cincinnati",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Cincinnati",
+    "state": "OH",
+    "lat": 39.1034569,
+    "lon": -84.5152726,
+    "miles": 89.4,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 4 has a \"Marktbericht\" dated 5. Aug. 1885 (New Bremen, about x 0.14-0.34, y 0.24-0.29) and a \"Minster Marktbericht\" dated 4. Aug. 1885 (about x 0.14-0.34, y 0.57-0.64). Their price tables are too small to read at overview resolution, so they are left out rather than guessed. The Viehmarkt heading is assumed to belong to the Cincinnati report."
+}
