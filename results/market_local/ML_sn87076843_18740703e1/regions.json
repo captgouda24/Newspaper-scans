@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn87076843_18740703e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4842,
+   "ocr_real_words": 0.862,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.842,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1874070301:0919"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4123,
+   "ocr_real_words": 0.865,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.854,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1874070301:0920"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 6912,
+   "ocr_real_words": 0.9,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.9,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1874070301:0921"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1,
+   "ocr_real_words": 0.0,
+   "ocr_clean": 0.0,
+   "ocr_digits": 0.0,
+   "ocr_q": 0.0,
+   "ocr_band": "no_ocr",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1874070301:0922"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18740703_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.703,
+    0.01,
+    0.837,
+    0.176
+   ],
+   "ocr_hint": "CORRECTED WEEKLY BY GILBERT BEACH AND\nJAMES P. AVERILL.\nPERRYSBURG, July 3, 1874.\nwhesl U5rfl 23 Flour Vbbl (8 1)0\nCora l lr0uSa.iiH70n Oats 47ffi4ofl\ndo shelle",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "page_id": "sn87076843_18740703_e1_s01",
+    "box": [
+     0.147,
+     0.555,
+     0.282,
+     0.953
+    ],
+    "ocr_hint": "THE MARKETS.\nNEW YORK.\nJUNE 29, 1874.\nCotton. Middling upland, te'.'ff.lTc.\nLive Stock. Beef Cattle $11. Mts.Vt.HI. Hogs\nDressed, $7.75(87.874. Sheep Live. tl.O",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}
