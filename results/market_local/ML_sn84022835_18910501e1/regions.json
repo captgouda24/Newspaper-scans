@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn84022835_18910501e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4428,
+   "ocr_real_words": 0.778,
+   "ocr_clean": 0.936,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.744,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dunning_ver01:data:sn84022835:00237285050:1891050101:0038"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8989,
+   "ocr_real_words": 0.872,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.861,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dunning_ver01:data:sn84022835:00237285050:1891050101:0039"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 8274,
+   "ocr_real_words": 0.837,
+   "ocr_clean": 0.932,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.797,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dunning_ver01:data:sn84022835:00237285050:1891050101:0040"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3920,
+   "ocr_real_words": 0.766,
+   "ocr_clean": 0.917,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.717,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dunning_ver01:data:sn84022835:00237285050:1891050101:0041"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84022835_18910501_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.505,
+    0.646,
+    0.63,
+    0.751
+   ],
+   "ocr_hint": "CATTLE Common to prime. 4 M CN\nHx;vsGood: to choice '.'. tU M\nrLOUft Coodtocholc ...... 4 10 w tU\nWHEAT No. 3rcd IIUjK 124\nCORN No. 3. .c . . ....... M t M\nQATE",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84022835_18910501_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.506,
+    0.469,
+    0.634,
+    0.619
+   ],
+   "ocr_hint": "THE GENERAL MARKETS.\nCATTLE Fhlppltij: ntccrs. I 2i u I U\nHOGS 7imJ 10 choice heavy Its u 4\nWHEAT Nu. J red W 10 7\ncons So. 2 ; f 70\nOATS No. 2 MUw UW THE GENER",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
