@@ -1,0 +1,128 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_2019270503_18930202e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.01,
+    0.42,
+    0.16,
+    0.47
+   ],
+   "distant": true,
+   "heading": "MARKEDS-TIDENDE",
+   "market_place": "Chicago",
+   "date_text": "b. 30. Januar",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 560.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.01,
+    0.47,
+    0.16,
+    0.52
+   ],
+   "distant": true,
+   "heading": "MARKEDS-TIDENDE",
+   "market_place": "Omaha",
+   "date_text": "b. 30. Januar",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Omaha",
+    "state": "NE",
+    "lat": 41.2586096,
+    "lon": -95.937792,
+    "miles": 130.6,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.01,
+    0.52,
+    0.16,
+    0.58
+   ],
+   "distant": false,
+   "heading": "MARKEDS-TIDENDE",
+   "market_place": "Dannebrog",
+   "date_text": "d. 1. Februar",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Hvede",
+     "grade_text": null,
+     "price_text": "5[0]",
+     "per_text": "Cts.",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Majs",
+     "grade_text": null,
+     "price_text": "3[0]",
+     "per_text": "Cts.",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Havre",
+     "grade_text": null,
+     "price_text": "2[4]",
+     "per_text": "Cts.",
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Dannebrog",
+    "state": "NE",
+    "lat": 41.214337,
+    "lon": -98.45145,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Dannebrog column on page 1 is tiny and mostly illegible; rows are rough guesses. Chicago and Omaha entries also appear on page 1 in the same column (noted only)."
+}

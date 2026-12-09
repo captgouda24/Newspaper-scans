@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn84027329_18811103e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10937,
+   "ocr_real_words": 0.921,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.923,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279529005:1881110301:0353"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9325,
+   "ocr_real_words": 0.937,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.939,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279529005:1881110301:0354"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7455,
+   "ocr_real_words": 0.91,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.902,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279529005:1881110301:0355"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8103,
+   "ocr_real_words": 0.916,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.907,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279529005:1881110301:0356"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027329_18811103_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.217,
+    0.743,
+    0.324,
+    0.917
+   ],
+   "ocr_hint": "The markets in general continue firm\u2014save\non hogs\u2014on which there has been a great vari variation -\nation variation during the past month. The increase of\nrailro",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84027329_18811103_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.014,
+    0.552,
+    0.122,
+    0.68
+   ],
+   "ocr_hint": "conditions of the Scottish markets.\nThus this paragraph:\nIMEEE. \u2014At the fortnightly sale\nprices ruled as under:\u2014Fat cattle, 113,\n!2s *sd to \u00a32O: stirks (grazing",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

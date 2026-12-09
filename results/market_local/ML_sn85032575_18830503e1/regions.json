@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn85032575_18830503e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5755,
+   "ocr_real_words": 0.902,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.888,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn85032575:00237281895:1883050301:0364"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3126,
+   "ocr_real_words": 0.839,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.818,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn85032575:00237281895:1883050301:0365"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3377,
+   "ocr_real_words": 0.892,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.877,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn85032575:00237281895:1883050301:0366"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 9834,
+   "ocr_real_words": 0.724,
+   "ocr_clean": 0.927,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.686,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn85032575:00237281895:1883050301:0367"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85032575_18830503_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.261,
+    0.578,
+    0.397,
+    0.715
+   ],
+   "ocr_hint": "PRODUCE, CASIT OR TRADE.\nIN A FIRST-CLASS GRO-\nCERY\nSTORE.\nTHU CITY.\nliOs\nlilllLk.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85032575_18830503_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.044,
+    0.742,
+    0.244,
+    0.897
+   ],
+   "ocr_hint": "varieties, 77,669. sugar for frosting.\nNumber of stands or bees, 15,448 ;\number r pounds or honey produced, Clover seed will germinate when 3\n41,810; number of ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85032575_18830503_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.053,
+    0.527,
+    0.246,
+    0.654
+   ],
+   "ocr_hint": "tion valuation or school projicrty, $4,281,749. juice of one Icmou. Itui! till i lie sugar\n920 $23,-920 680; mules, $1,532,320; milk cows, whites of two egg, au",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

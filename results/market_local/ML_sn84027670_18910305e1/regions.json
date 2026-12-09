@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn84027670_18910305e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5390,
+   "ocr_real_words": 0.592,
+   "ocr_clean": 0.916,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.554,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_funston_ver01:data:sn84027670:00237283429:1891030501:0521"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7608,
+   "ocr_real_words": 0.771,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.764,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_funston_ver01:data:sn84027670:00237283429:1891030501:0522"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7332,
+   "ocr_real_words": 0.761,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.751,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_funston_ver01:data:sn84027670:00237283429:1891030501:0523"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5768,
+   "ocr_real_words": 0.583,
+   "ocr_clean": 0.919,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.548,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_funston_ver01:data:sn84027670:00237283429:1891030501:0524"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027670_18910305_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.26,
+    0.597,
+    0.388,
+    0.748
+   ],
+   "ocr_hint": "Corrected every Thnrsdy morn morning -\ning morning by the Saline Mill A Elevator\ncompany.\nWheal M\nWilliam Tlmmons, Postmaster of\nIdavllle, III., wrltee; \"Electr",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

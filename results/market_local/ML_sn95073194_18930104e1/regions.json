@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn95073194_18930104e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3215,
+   "ocr_real_words": 0.754,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.748,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539276:1893010401:0212"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2754,
+   "ocr_real_words": 0.82,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.829,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539276:1893010401:0213"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 2919,
+   "ocr_real_words": 0.843,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.829,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539276:1893010401:0214"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2293,
+   "ocr_real_words": 0.849,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.858,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539276:1893010401:0215"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn95073194_18930104_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.61,
+    0.726,
+    0.737,
+    0.907
+   ],
+   "ocr_hint": "Some markets for honey are much\nhigher than others, and it is well to\nstudj the different ones before ship shipping -\nping shipping it The nearer home that one\n",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn95073194_18930104_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.609,
+    0.723,
+    0.849,
+    1
+   ],
+   "ocr_hint": "stock that can be procured in the market. 52-tf\nTuesday afternoon, and are correct and reliable\nnt the time.\nShelled Corn 24\nEar Corn 21\nOats a\nA J v\nFlour 12 5",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

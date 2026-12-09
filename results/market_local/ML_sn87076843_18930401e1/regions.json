@@ -1,0 +1,104 @@
+{
+ "issue": "ML_sn87076843_18930401e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282796:1893040101:0899"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282796:1893040101:0900"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282796:1893040101:0901"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282796:1893040101:0902"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282796:1893040101:0903"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282796:1893040101:0904"
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282796:1893040101:0905"
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282796:1893040101:0906"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18930401_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.498,
+    0.759,
+    0.659,
+    0.866
+   ],
+   "ocr_hint": "The visible supply of grain in the\nUnited States on the 27th was: Wheat,\n73,211,000 bushels; corn, 15,101,000\nbushels; oats, 4,509,000 bushels; rye,\n954,000 bus",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076843_18930401_e1_s07",
+   "page_seq": 7,
+   "box": [
+    0.187,
+    0.418,
+    0.346,
+    0.735
+   ],
+   "ocr_hint": "CATTLE 470 5 40\nS1I11KP 1 00 54 57T\nHOGS 770 823\nFLOim-Counlrv XX White.. 3 (M Cb 4 IS\nWHEAT No. 2 70 ffj 72\nCOKN-No.2 40'jra 47\nOATS No. 2 3S 49\nHUTTEIi-Choicc",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

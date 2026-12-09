@@ -1,0 +1,90 @@
+{
+ "issue": "ML_sn84029671_18930407e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_douglas_ver01:data:sn84029671:00212473285:1893040701:0016"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_douglas_ver01:data:sn84029671:00212473285:1893040701:0017"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_douglas_ver01:data:sn84029671:00212473285:1893040701:0018"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_douglas_ver01:data:sn84029671:00212473285:1893040701:0019"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_douglas_ver01:data:sn84029671:00212473285:1893040701:0020"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_douglas_ver01:data:sn84029671:00212473285:1893040701:0021"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84029671_18930407_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.503,
+    0.718,
+    0.745,
+    0.859
+   ],
+   "ocr_hint": "fWi.st Majei Prices Paid - s\no o 6 :o e - for Biiiict, Eggs Eic,\no .\nv,goo-trjrKKyyryyr\nj f\nDa Ycu\nI 'J\nO",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84029671_18930407_e1_s06",
+   "page_seq": 6,
+   "box": [
+    0.607,
+    0.593,
+    0.732,
+    0.873
+   ],
+   "ocr_hint": "CATTLE Best beeves I 3 50 & 5 15\nHOGS-Good to choice heavy.. 5 60 03\nWHEAT No 4 red. .. el J& 8i\nCORN No S mixed ' 1 ( S3'4\nOATS No. 2 mixed. JSV4fi 28JU\nKYE-No",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

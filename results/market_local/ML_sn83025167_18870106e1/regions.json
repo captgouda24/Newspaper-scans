@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn83025167_18870106e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 8853,
+   "ocr_real_words": 0.956,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.966,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn83025167:00279528414:1887010601:0461"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6937,
+   "ocr_real_words": 0.838,
+   "ocr_clean": 0.929,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.795,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn83025167:00279528414:1887010601:0462"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5058,
+   "ocr_real_words": 0.874,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.852,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn83025167:00279528414:1887010601:0463"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7981,
+   "ocr_real_words": 0.897,
+   "ocr_clean": 0.972,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.89,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn83025167:00279528414:1887010601:0464"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83025167_18870106_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.814,
+    0.697,
+    0.941,
+    1
+   ],
+   "ocr_hint": "GRAIN GRAINWheat, -\nWheat, GRAINWheat, No. Hard ..9 74lisf 75 7574,', -\nWheat, No. 1 Northern.... 74 74,', 7574,',\nBarley, No. 2 47\nKye, No. 2 45\nBaled Hay, tim",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn83025167_18870106_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.59,
+    0.471,
+    0.714,
+    0.681
+   ],
+   "ocr_hint": "Wheat No. 2, 05c. Wheat No. 3,60.\nBailey, 35c to 40c.\nOats, 23c to 25c.\nCoru, 40c.\nHay. tame, $5 00 to Wild $4.50\nTimothy seed, $1.05,\nFlax, 80c.\nClover, $3.40 ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83025167_18870106_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.386,
+    0.357,
+    0.601,
+    0.514
+   ],
+   "ocr_hint": "rattle, 1,000,000 horses, 9,000,(X)J sheep, and\n3,750.(100 swine\nHolland for the number of inhabitants, is rich\nin live stock, having 1,5U),(MI cattle. 1,000, 1",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

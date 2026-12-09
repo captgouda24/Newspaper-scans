@@ -1,0 +1,104 @@
+{
+ "issue": "ML_sn87076843_18910207e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282735:1891020701:1195"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282735:1891020701:1196"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282735:1891020701:1197"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282735:1891020701:1198"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282735:1891020701:1199"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282735:1891020701:1200"
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 3,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282735:1891020701:1201"
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 3,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282735:1891020701:1202"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18910207_e1_s07",
+   "page_seq": 7,
+   "box": [
+    0.345,
+    0.666,
+    0.59,
+    0.94
+   ],
+   "ocr_hint": "CATTLE 40) & fi 77K\nSHEEP. 4 IX) to it W\nHOGS 340 Cl 400\nFLOUH-Counfy XX white. 9 4 TO ft$ B 25\nWHEAT No. 3 09 64 1 00\nCORN W to 57\nOATS No. 3 43 s 51 POTATOES ",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn87076843_18910207_e1_s08",
+   "page_seq": 8,
+   "box": [
+    0.215,
+    0.161,
+    0.446,
+    0.39
+   ],
+   "ocr_hint": "Steers 03 o .WKc\nCows 01!i lo 0&\nUnlvc.i(ilrccil) ) to c\nCalves (live) 3t4e\nfork, per bbl 110 00\nPork (live) .e3t3iec\nl'ork (drciseil) c t3exnimpatrt.\nlicesc 9 ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

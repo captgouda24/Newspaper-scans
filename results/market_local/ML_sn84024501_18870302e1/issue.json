@@ -1,0 +1,137 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84024501_18870302e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 5,
+   "bbox": [
+    0.63,
+    0.08,
+    0.79,
+    0.3
+   ],
+   "distant": true,
+   "heading": "Chicago, 26de Februar 1887",
+   "market_place": "Chicago",
+   "date_text": "26de Februar 1887",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 233.2,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 5,
+   "bbox": [
+    0.63,
+    0.3,
+    0.79,
+    0.33
+   ],
+   "distant": true,
+   "heading": "Milwaukee, 26de Februar 1887",
+   "market_place": "Milwaukee",
+   "date_text": "26de Februar 1887",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Milwaukee",
+    "state": "WI",
+    "lat": 43.0389025,
+    "lon": -87.9064736,
+    "miles": 196.4,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 5,
+   "bbox": [
+    0.63,
+    0.33,
+    0.79,
+    0.46
+   ],
+   "distant": false,
+   "heading": "Decorah Marked",
+   "market_place": "Decorah",
+   "date_text": "Decorah, 28de Februar 1887",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Rug",
+     "grade_text": null,
+     "price_text": "45",
+     "per_text": "pr. Bushel",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Timothy",
+     "grade_text": null,
+     "price_text": "1.55",
+     "per_text": "pr. Bushel",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Levende Svin",
+     "grade_text": null,
+     "price_text": "5.00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Flæsk",
+     "grade_text": null,
+     "price_text": "18",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Decorah",
+    "state": "IA",
+    "lat": 43.3032932,
+    "lon": -91.7883408,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Decorah Marked rows are poorly legible at overview resolution; only a few prices were read, others omitted. Date year may be misprinted as 1886."
+}
