@@ -1,0 +1,111 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84027101_18970406e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.83,
+    0.64,
+    0.98,
+    0.76
+   ],
+   "distant": false,
+   "heading": "Marktbericht. Preise für den Großverkauf.",
+   "market_place": "Dubuque",
+   "date_text": "Dubuque, den 3. April 1897.",
+   "source_text": null,
+   "note": "Printed in German; the scan is small and many digits are hard to read",
+   "rows": [
+    {
+     "section": "Preise für den Großverkauf",
+     "commodity_text": "Weizen",
+     "grade_text": "per Bushel",
+     "price_text": ".[1]8",
+     "per_text": "per Bushel",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": "Preise für den Großverkauf",
+     "commodity_text": "Hafer",
+     "grade_text": null,
+     "price_text": ".1[7]",
+     "per_text": "per Bushel",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": "Preise für den Großverkauf",
+     "commodity_text": "Butter",
+     "grade_text": "per Pfund",
+     "price_text": ".1[7]-.20",
+     "per_text": "per Pfund",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": "Preise für den Großverkauf",
+     "commodity_text": "Schweine",
+     "grade_text": "per Fuß",
+     "price_text": "3.5[3]-3.80",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Dubuque",
+    "state": "IA",
+    "lat": 42.505512,
+    "lon": -90.667314,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.83,
+    0.77,
+    0.98,
+    0.83
+   ],
+   "distant": true,
+   "heading": "Chicago, 3. April 1897.",
+   "market_place": "Chicago",
+   "date_text": "Chicago, 3. April 1897.",
+   "source_text": null,
+   "note": "Chicago report noted only",
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 161.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Only page 8 has a market report (Marktbericht, lower right). All other pages are fiction, articles and ads. The page 8 type is very small, so most prices are uncertain."
+}
