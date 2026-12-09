@@ -1,0 +1,67 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn95069780_19010905e1",
+ "pages_checked": [
+  6
+ ],
+ "reports": [
+  {
+   "page_seq": 6,
+   "bbox": [
+    0.769,
+    0.068,
+    0.94,
+    0.385
+   ],
+   "distant": true,
+   "heading": "THE LIVE STOCK MARKET. Latest Quotations From South Omaha and Kansas City. SOUTH OMAHA.",
+   "market_place": "South Omaha",
+   "date_text": null,
+   "source_text": null,
+   "note": "Wire stock yards report (South Omaha); not transcribed per rule 5.",
+   "rows": [],
+   "place": {
+    "place": "South Omaha",
+    "state": "NE",
+    "lat": 41.2105544,
+    "lon": -95.9625144,
+    "miles": 261.9,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 6,
+   "bbox": [
+    0.769,
+    0.39,
+    0.94,
+    0.495
+   ],
+   "distant": true,
+   "heading": "KANSAS CITY.",
+   "market_place": "Kansas City",
+   "date_text": null,
+   "source_text": null,
+   "note": "Wire stock yards report (Kansas City), second part of the same live stock market item; not transcribed per rule 5.",
+   "rows": [],
+   "place": {
+    "place": "Kansas City",
+    "state": "KS",
+    "lat": 39.1141708,
+    "lon": -94.627457,
+    "miles": 403.4,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Both flagged regions on page 6 are parts of one wire item, \"THE LIVE STOCK MARKET - Latest Quotations From South Omaha and Kansas City\", recorded as two distant reports (South Omaha, Kansas City) with no rows. Valentine, Neb. is far from both cities. One extra zoom was fetched to cover the continuation below the second region's edge. No local Valentine market report found in the flagged regions."
+}
