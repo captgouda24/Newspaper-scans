@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85026421_18830607e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6100,
+   "ocr_real_words": 0.644,
+   "ocr_clean": 0.869,
+   "ocr_digits": 0.061,
+   "ocr_q": 0.572,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669227:1883060701:0256"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4288,
+   "ocr_real_words": 0.962,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.007,
+   "ocr_q": 0.976,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669227:1883060701:0257"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1912,
+   "ocr_real_words": 0.927,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.932,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669227:1883060701:0258"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6019,
+   "ocr_real_words": 0.622,
+   "ocr_clean": 0.842,
+   "ocr_digits": 0.071,
+   "ocr_q": 0.535,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669227:1883060701:0259"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026421_18830607_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.495,
+    0.292,
+    0.677,
+    0.458
+   ],
+   "ocr_hint": "(Corrected, weekly.)\n'Haltlwin, Mich., June 7, 1SS3.\nFlour per bid U 0UYm7 00\nWheat per bushel '85r-1M)\nPotatoes, 00 to 70e\nPork\" per 'lb. ...... . . 1112\nDress",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026421_18830607_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.269,
+    0.256,
+    0.373,
+    0.433
+   ],
+   "ocr_hint": "Wheat-No. 1, white $ 1 00\nFlour 25\nCorn 54 Dressed Chickens 14\nDressed Turkeys 10\nGeese U\nDucks 1$\nCheese 15\nPotatoes, V bu 40\nnoney 18\nBeans, picked 3 10\nBeans",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

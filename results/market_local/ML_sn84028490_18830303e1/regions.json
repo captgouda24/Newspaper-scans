@@ -1,0 +1,138 @@
+{
+ "issue": "ML_sn84028490_18830303e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7297,
+   "ocr_real_words": 0.916,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.928,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_jaques_ver01:data:sn84028490:00280774856:1883030301:0641"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5452,
+   "ocr_real_words": 0.841,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.827,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_jaques_ver01:data:sn84028490:00280774856:1883030301:0642"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6846,
+   "ocr_real_words": 0.818,
+   "ocr_clean": 0.943,
+   "ocr_digits": 0.151,
+   "ocr_q": 0.788,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_jaques_ver01:data:sn84028490:00280774856:1883030301:0643"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6064,
+   "ocr_real_words": 0.853,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.839,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_jaques_ver01:data:sn84028490:00280774856:1883030301:0644"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028490_18830303_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.448,
+    0.734,
+    0.587,
+    0.926
+   ],
+   "ocr_hint": "CANTON RETAIL MARKET.\nDEMOCRAT OFFICE.\nCANTON, OHIO, Mch. 3.\nTrie roltowtaur wttl be found oorreet q notations tola daf\nof the retail price to enreiimera of toe",
+   "distant_hint": false,
+   "source": "local_override"
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn84028490_18830303_e1_s04",
+    "box": [
+     0.446,
+     0.597,
+     0.589,
+     0.739
+    ],
+    "ocr_hint": "MARKETS.\nCOMMERCIAL MARKETS.\nNEW YORK, Mch. 2, 1883.\nSaperWeauni.W 00 Unaradeu t)4978e\nUomman. 4 Dole DO Noi ...704i't71Hr\nUhotce 4 t)0o7 00 No. 8 ... ot.J4B\nKi",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ],
+  "local_override": [
+   {
+    "page_seq": 4,
+    "box": [
+     0.448,
+     0.734,
+     0.587,
+     0.926
+    ],
+    "ocr_hint": "CANTON RETAIL MARKET.\nDEMOCRAT OFFICE.\nCANTON, OHIO, Mch. 3.\nTrie roltowtaur wttl be found oorreet q notations tola daf\nof the retail price to enreiimera of toe"
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85026421_18780103e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1979,
+   "ocr_real_words": 0.915,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.925,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1878010301:0152"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2863,
+   "ocr_real_words": 0.926,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.931,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1878010301:0153"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3832,
+   "ocr_real_words": 0.327,
+   "ocr_clean": 0.843,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.282,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1878010301:0154"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4113,
+   "ocr_real_words": 0.387,
+   "ocr_clean": 0.885,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.35,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1878010301:0155"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026421_18780103_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.618,
+    0.211,
+    0.855,
+    0.36
+   ],
+   "ocr_hint": "Cheese Old 123121c; new, 131 cts.\nDressed IIoos $4 766 00 per head.\nEgos Fresh 18319 cts ; Limed, 17c, 1 or brown; does not stain\nHay 18312 OOper ton.\nII ides G",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026421_18780103_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.825,
+    0.178,
+    0.967,
+    0.361
+   ],
+   "ocr_hint": "Meadow hay contains about 62 per -\ncent, of digestible material, with a\nsmall percentage of albuminoids.\nWheat straw has In it 85 per cent.,\nbarley straw 38 per",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

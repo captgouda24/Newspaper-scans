@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn84020109_18790206e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6755,
+   "ocr_real_words": 0.889,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.889,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237285190:1879020601:0556"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6394,
+   "ocr_real_words": 0.896,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.887,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237285190:1879020601:0557"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 6,
+   "ocr_words": 6266,
+   "ocr_real_words": 0.891,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.874,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237285190:1879020601:0558"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6893,
+   "ocr_real_words": 0.848,
+   "ocr_clean": 0.951,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.824,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237285190:1879020601:0559"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020109_18790206_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.147,
+    0.247,
+    0.279,
+    0.407
+   ],
+   "ocr_hint": "Country produce taken in exchange\nfor goods at the Grocery and Provi Provi-ion -\nion Provi-ion store of T. L. Jones.\nBuy the Miiburn Wagon, the\nbest for the lea",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020109_18790206_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.835,
+    0.758,
+    0.967,
+    0.889
+   ],
+   "ocr_hint": "Apples, dried- Pea ekes.. .23\nBarley.. .-IS Potatoes. Irish . C8\nBeans, eastor.. Potatoes, sweet 30\nBeans, white white-Bran - j Peas ,m\nBuebwbeat as Salt , ,, 5",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020109_18790206_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.836,
+    0.445,
+    0.969,
+    0.673
+   ],
+   "ocr_hint": "CORRECTED BT S. . BAIXHY, STeOK BEAI.KK\nHogs $3 -JftStt 50\nSteers, fair to choice 3 3MM 0\nCows, fat .2C02S8 CORRECTED WEEHCLT BT H. C. ETT. DEAL EH.\nIN DRUGS, G",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
