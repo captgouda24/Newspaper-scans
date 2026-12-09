@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn85038088_18750702e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 9803,
+   "ocr_real_words": 0.905,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.161,
+   "ocr_q": 0.918,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028903:1875070201:0368"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 9596,
+   "ocr_real_words": 0.909,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.054,
+   "ocr_q": 0.905,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028903:1875070201:0369"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7994,
+   "ocr_real_words": 0.831,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.807,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028903:1875070201:0370"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5477,
+   "ocr_real_words": 0.834,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.826,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028903:1875070201:0371"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038088_18750702_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.15,
+    0.714,
+    0.363,
+    0.873
+   ],
+   "ocr_hint": "Charles E. Speaks, John S. Hull. Best J bushel of lima beans 100\nClass M. Long wool and mutton Sheep. Best display of beans 1 00\nBest buck 2 year old and over 4",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038088_18750702_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.239,
+    0.067,
+    0.552,
+    0.357
+   ],
+   "ocr_hint": "Best pair of Dominique 1 1 00 Best Peck of bltiagraa seed 2 00\n2d best 50 2d best-4 44 1 00\nBest pair of bantams 1 1 00 Best vield 1 acre of wheat 3 00\nBext pai",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038088_18750702_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.543,
+    0.652,
+    0.66,
+    0.798
+   ],
+   "ocr_hint": "CORRECTED BY ASHBROOK A CO.\nWheat bush... 1 15\nCorn l bush\nRte bush\nOats f4 bush . 40\nTimothy Seed Seed-Flax - 2 75\nFlax Seed-Flax Seed 1.25\nClovkr .Seed 6 00\nC",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
