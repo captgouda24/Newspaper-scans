@@ -80,5 +80,38 @@ Branch: `claude/dun-near-papers`. Detailed outputs are in `output/dun_near/`.
 
 Results of 1–3 are in section 4 below.
 
-## 4. Test results
-(filled in when the runs finish)
+## 4. Test results (2026-12-09)
+
+**Setup.** Each version read the same 6 test units, once each:
+- three gold units: 1910 Iowa p. 300 cols 1–2; 1890 Iowa image 410; 1890 Kansas image 497;
+- two 1910 Kansas sides (336 L/R);
+- two city-band sides (1910 346R Wichita; 1909 331R Lawrence/Leavenworth).
+
+All versions include the new script realignment. Runs are in the scratchpad (`exp/`, runner `exp/run_exp.sh`).
+
+| Version | Gold: names | Gold: codes | Lines on the 4 non-gold sides | Read $ | Opus fix $ |
+|---|---|---|---|---|---|
+| base prompt | .989 / 1.0 / .996 | 1.0 / 1.0 / .992 | 3,203 | 1.73 | 0.00 |
+| + context prompt | .989 / .996 / .996 | 1.0 / 1.0 / .992 | 3,197 | 2.01 | 0.00 |
+| + context, 75% images | .993 / .996 / .992 | 1.0 / .996 / 1.0 | 3,196 | 1.88 | 0.00 |
+| + context, Haiku first reader | .989 / .996 / .996 | 1.0 / 1.0 / .996 | **2,894 (−10%)** | 0.39 | 0.77 |
+
+**Findings:**
+- **The script realignment removed every Opus call** in the Sonnet runs. A 1910 side now costs about $0.33, against
+  $0.50–0.64 before.
+- **The context prompt** did not improve accuracy: the gold pages are already at the ceiling. It cost about 16% more,
+  so it is not adopted. It may still help weaker readers or older books, untested.
+- **75% images** saved almost nothing. A side costs about 18k output tokens against about 37k input, so output
+  dominates. One ½ was missed. Not adopted.
+- **Haiku** is very cheap, but it dropped 7–18% of the lines on dense city pages, and Opus had many lines to re-read.
+  Rejected as first reader.
+- **Town scores on the partial gold page** (2 of 5 columns) show band errors that `fix_city_towns.py` corrects only
+  when all 5 columns are read. They are not prompt effects.
+
+**Adopted:** base prompt + script realignment.
+
+## 5. The all-firms panel, five states
+- `scripts/dun_near/state_sides.py` picks a state's sides from the running heads and stops at the bank list.
+- `scripts/dun_near/state_task.sh` reads them and writes `output/dun_panel/<year>/<STATE>/`.
+- **1910 sides:** Ohio 102, Michigan 68, Iowa 53, Kansas 39, Nebraska 27. That is 289 sides, about $95 at list
+  prices.
