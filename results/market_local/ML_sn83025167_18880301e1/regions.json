@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn83025167_18880301e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9596,
+   "ocr_real_words": 0.911,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.92,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn83025167:00279528414:1888030101:0704"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6001,
+   "ocr_real_words": 0.845,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.819,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn83025167:00279528414:1888030101:0705"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5176,
+   "ocr_real_words": 0.826,
+   "ocr_clean": 0.934,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.788,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn83025167:00279528414:1888030101:0706"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6544,
+   "ocr_real_words": 0.901,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.887,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn83025167:00279528414:1888030101:0707"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83025167_18880301_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.612,
+    0.4,
+    0.737,
+    0.505
+   ],
+   "ocr_hint": "Highest Prices Paid for Fine Table\nButter and Freshly laid Eggs.\nCome and examine our stock, learn\nour prices and try our food*",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83025167_18880301_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.054,
+    0.38,
+    0.182,
+    0.609
+   ],
+   "ocr_hint": "TO-DAYS QUOTATIONS.\nWheat No. 2, 60c. Wheat No. 3,50.\nBarley, 50c to 5i|$\nOats, 25c to 26c\\\nCorD, 10 to 42\nHay. tarn\"*, $ 9 00 Wild $7.00\nTimothy seed, $2.30,\nF",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
