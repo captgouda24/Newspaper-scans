@@ -387,6 +387,7 @@ def nudge_one(s, arm, tid, force):
 def nudge(a):
     arm = f"{a.model}_{a.effort}_r{a.rep}"
     ids = a.only or ids_of(a.set)
+    nl.KIT = KITS[a.set]
     with cf.ThreadPoolExecutor(a.par) as ex:
         for tid, st in ex.map(lambda t: nudge_one(a.set, arm, t, a.all), ids):
             print(a.set, arm, "nudge", tid, st, flush=True)
@@ -453,9 +454,63 @@ def score_content(s, tid, text, lumber):
     reps, fx = content_reports(s, tid, text)
     if reps is None:
         return dict(target=len(tg), matched=0, missed=len(tg), invalid=True, page_fixed=0)
-    out = nl.score_rows(tg, nl.reader_rows(reps, tid, lumber))
+    out = score_all_rows(tg, nl.reader_rows(reps, tid, lumber))
     out.update(invalid=False, page_fixed=fx)
     return out
+
+
+STOP = {"per", "lb", "lbs", "bu", "bushel", "gross", "gal", "gallon", "doz", "dozen", "cwt", "ton", "no", "the", "and",
+        "grain", "produce", "retail", "prices", "buying", "selling", "paid", "market", "markets"}
+
+
+def label_loose(a, b):
+    """same row under a different label layout: a section or unit word added, words reordered ('wheat|milling' vs
+    'grain|millingwheat'), a one-letter typo. Used only together with the same digits in the price."""
+    if nl.label_same(a, b):
+        return True
+    x, y = a.replace("|", ""), b.replace("|", "")
+    for w in sorted(STOP, key=len, reverse=True):
+        x2, y2 = x.replace(w, ""), y.replace(w, "")
+        if len(x2) >= 3 and len(y2) >= 3:
+            x, y = x2, y2
+    if not x or not y:
+        return False
+    if x in y or y in x or sorted(x) == sorted(y):
+        return True
+    return False
+
+
+def score_all_rows(target, rows):
+    """local/distant call ignored: target rows are matched against EVERY transcribed row (exact, then label split),
+    whatever report the reader put it in (reader boxes are often off by a few lines, so box mapping loses whole
+    reports). Same label, other price (differ) is paired only with rows not in a report that maps to a reference
+    distant report; extras are counted the same way."""
+    T, M = [dict(t) for t in target], [dict(w) for w in rows]
+    used_t, used_m = set(), set()
+
+    def pair(cond, pool):
+        n = 0
+        for i in pool:
+            if i in used_m:
+                continue
+            for j, t in enumerate(T):
+                if j not in used_t and cond(t, M[i]):
+                    used_t.add(j); used_m.add(i); n += 1
+                    break
+        return n
+    allm = range(len(M))
+    loc = [i for i in allm if M[i]["bucket"] == "local"]
+    exact = pair(lambda t, m: t["key"] == m["key"] and t["val"] == m["val"], allm)
+    lab = pair(lambda t, m: t["val"] == m["val"] and nl.label_same(t["key"], m["key"]), allm)
+    loose = pair(lambda t, m: canon_price(t["val"]) == canon_price(m["val"]) and canon_price(t["val"]) and
+                 label_loose(t["key"], m["key"]), allm)
+    differ = pair(lambda t, m: t["key"] == m["key"] or label_loose(t["key"], m["key"]), loc)
+    missed = [T[j] for j in range(len(T)) if j not in used_t]
+    extra = [M[i] for i in loc if i not in used_m]
+    return dict(target=len(T), matched=exact + lab + loose, exact=exact, label_split=lab, loose=loose, differ=differ,
+                missed=len(missed),
+                extra=len(extra), nonlocal_rows=sum(1 for w in M if w["bucket"] == "nonlocal"),
+                missed_rows=[(t["key"], t["val"]) for t in missed], extra_rows=[(m["key"], m["val"]) for m in extra])
 
 
 def score(a):
@@ -465,6 +520,7 @@ def score(a):
         if not KITS[s].exists() or not (E / s).exists():
             continue
         ids = ids_of(s)
+        nl.KIT = KITS[s]
         R["sizes"][s] = {}
         for t in ids:
             z = size_of(KITS[s], t)
@@ -503,9 +559,10 @@ def score(a):
                             nr = json.load(open(f))
                             extra_cost += nr["total_cost"]
                             n_re += 1
-                            per2[t] = score_content(s, t, nr["text"], lumber)
-                            per2[t]["renudged"] = True
-                            continue
+                            if not nr["invalid"]:     # an invalid re-read is discarded (the first reply stands)
+                                per2[t] = score_content(s, t, nr["text"], lumber)
+                                per2[t]["renudged"] = True
+                                continue
                         per2[t] = perc[t]
                     arm[L + "_nudged"] = dict(totals=nl.tot(per2), per_issue=per2, reread=n_re,
                                               extra_cost_per_issue=extra_cost / len(ids),
@@ -580,6 +637,51 @@ def tables(a):
                       f"{c['differ']} | extra {b['extra']} -> {c['extra']} | +${v['lumber_out_nudged']['extra_cost_per_issue']:.4f}/issue |{extra}")
 
 
+def size_table(a):
+    """miss and misread rates on small vs big issues, by model x effort (both sets pooled, runs pooled)"""
+    R = json.load(open(OUT))
+    Z = {(s, t): z for s in R["sizes"] for t, z in R["sizes"][s].items()}
+    groups = collections.defaultdict(list)
+    for k, v in R["arms"].items():
+        groups[(v["model"], v["effort"])].append(k)
+
+    def rank(xs):
+        o = sorted(range(len(xs)), key=lambda i: xs[i]); r = [0] * len(xs)
+        for j, i in enumerate(o):
+            r[i] = j
+        return r
+
+    def spearman(x, y):
+        rx, ry = rank(x), rank(y); n = len(x)
+        mx, my = sum(rx) / n, sum(ry) / n
+        c = sum((a - mx) * (b - my) for a, b in zip(rx, ry))
+        d = (sum((a - mx) ** 2 for a in rx) * sum((b - my) ** 2 for b in ry)) ** .5
+        return c / d if d else 0
+    keys = [k for k in Z if Z[k]["ref_rows"] > 0]
+    for pr in ("crops", "mpx", "ocr_price_tokens", "ocr_price_lines"):
+        print(f"spearman(ref_rows, {pr}) over {len(keys)} issues with local rows: "
+              f"{spearman([Z[k]['ref_rows'] for k in keys], [Z[k][pr] for k in keys]):.2f}")
+    for cut_name, cut in (("ref rows", lambda z: z["ref_rows"] >= 30), ("OCR price lines", lambda z: z["ocr_price_lines"] >= 50)):
+        print(f"\nbig = {cut_name} {'>= 30' if cut_name == 'ref rows' else '>= 50'}: "
+              f"{sum(cut(Z[k]) for k in keys)} big, {sum(not cut(Z[k]) for k in keys)} small issues")
+        print("| model | effort | runs | small: missed | small: misread | small rows | big: missed | big: misread | big rows | big: missed % | $/issue |")
+        print("|---|---|---|---|---|---|---|---|---|---|---|")
+        for (m, e), arms in sorted(groups.items(), key=lambda x: (x[0][0], ["low", "medium", "high", "xhigh"].index(x[0][1]))):
+            c = collections.Counter(); cost = []
+            runs = collections.Counter(k.split("/")[0] for k in arms)
+            for k in arms:
+                s = k.split("/")[0]
+                v = R["arms"][k]
+                cost.append(v["cost_per_issue"])
+                for t, p in v["lumber_out_content"]["per_issue"].items():
+                    if Z[(s, t)]["ref_rows"] == 0:
+                        continue
+                    b = "big" if cut(Z[(s, t)]) else "small"
+                    c[b + "m"] += p["missed"]; c[b + "d"] += p.get("differ", 0); c[b + "n"] += p["target"]
+            print(f"| {m} | {e} | {dict(runs)} | {c['smallm']} | {c['smalld']} | {c['smalln']} | {c['bigm']} | {c['bigd']} | "
+                  f"{c['bign']} | {100 * c['bigm'] / max(c['bign'], 1):.1f} | {sum(cost) / len(cost):.4f} |")
+
+
 def main():
     ap = argparse.ArgumentParser()
     sp = ap.add_subparsers(dest="cmd", required=True)
@@ -587,12 +689,14 @@ def main():
         r = sp.add_parser(n); r.add_argument("model"); r.add_argument("effort"); r.add_argument("rep", type=int)
         r.add_argument("--set", default="main"); r.add_argument("--par", type=int, default=4)
         r.add_argument("--only", nargs="*"); r.add_argument("--all", action="store_true")
-    sp.add_parser("import"); sp.add_parser("select"); sp.add_parser("pick"); sp.add_parser("prepare_val"); sp.add_parser("score"); sp.add_parser("tables"); sp.add_parser("sizes")
+    sp.add_parser("import"); sp.add_parser("select"); sp.add_parser("pick"); sp.add_parser("prepare_val"); sp.add_parser("score"); sp.add_parser("tables"); sp.add_parser("size_table"); sp.add_parser("sizes")
     a = ap.parse_args()
     if a.cmd == "run":
         run(a)
     elif a.cmd == "nudge":
         nudge(a)
+    elif a.cmd == "size_table":
+        size_table(a)
     elif a.cmd == "tables":
         tables(a)
     elif a.cmd == "pick":
