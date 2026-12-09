@@ -1,0 +1,179 @@
+{
+ "issue": "ML_sn85038158_18820705e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5814,
+   "ocr_real_words": 0.851,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.833,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8855,
+   "ocr_real_words": 0.872,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.862,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9962,
+   "ocr_real_words": 0.86,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.059,
+   "ocr_q": 0.844,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4388,
+   "ocr_real_words": 0.899,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.881,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7735,
+   "ocr_real_words": 0.862,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.838,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8840,
+   "ocr_real_words": 0.921,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.008,
+   "ocr_q": 0.925,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7958,
+   "ocr_real_words": 0.824,
+   "ocr_clean": 0.926,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.78,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4994,
+   "ocr_real_words": 0.747,
+   "ocr_clean": 0.908,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.693,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18820705_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.801,
+    0.421,
+    0.964,
+    0.582
+   ],
+   "ocr_hint": "Hillsboro Prices Current.\nC't.rnrtr.l Weekly hy S.vtt t !nus. Vlioli Vlioli-H;.le -\nPr t!te Wt r-k eliding Titpay. June '21, 1SS2.\nurviNvi n:in:s von covntiiy r",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 7,
+    "page_id": "sn85038158_18820705_e1_s07",
+    "box": [
+     0.549,
+     0.66,
+     0.698,
+     0.801
+    ],
+    "ocr_hint": "THE MARKETS.\nCINCINNATI, July 1, 1882.\ni,i vk sr K'K.-O\nClloic\n1 -nil- 1\nI1U..--C\nHHKl.l'-o 111 i ,1 1. 1\nKLol U KhiiiiI i l\nf.lll.V\ni;ll.UN-W In-nt- -No I..\nCo",
+    "distant_cities": [
+     "cincinnati"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
