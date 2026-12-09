@@ -1,0 +1,127 @@
+{
+ "issue": "ML_sn87076794_18700603e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9215,
+   "ocr_real_words": 0.872,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.862,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 10806,
+   "ocr_real_words": 0.781,
+   "ocr_clean": 0.929,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.741,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9603,
+   "ocr_real_words": 0.779,
+   "ocr_clean": 0.913,
+   "ocr_digits": 0.053,
+   "ocr_q": 0.727,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7126,
+   "ocr_real_words": 0.836,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.814,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076794_18700603_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.489,
+    0.118,
+    0.604,
+    0.211
+   ],
+   "ocr_hint": "TIFFIN MARKETS.\nCORRECTED WEEKLY BY BUSINESS MEN.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn87076794_18700603_e1_s02",
+    "box": [
+     0.489,
+     0.313,
+     0.604,
+     0.498
+    ],
+    "ocr_hint": "TOLEDO. Floor OOftC 00. Wheat Am\nber tl 17(u.I IS. IteUlltul-2. l oru b7f.MI.\nOuU 52(ii55. live Ki. Sieed Clover S7 U\nTimothy $.150. Flax$20U. Potatoes flf,(iil",
+    "distant_cities": [
+     "toledo"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0039,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

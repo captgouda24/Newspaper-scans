@@ -1,0 +1,114 @@
+{
+ "issue": "ML_sn87076794_18751202e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 12551,
+   "ocr_real_words": 0.826,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.814,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 11665,
+   "ocr_real_words": 0.837,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.067,
+   "ocr_q": 0.812,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10257,
+   "ocr_real_words": 0.854,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.846,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9710,
+   "ocr_real_words": 0.832,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.811,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076794_18751202_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.365,
+    0.779,
+    0.478,
+    0.91
+   ],
+   "ocr_hint": "COMMERCIAL. TIFFIN MARKETS.\nCORRECTED WEEKLY BY BUSINESS MEN.\nApvlbs, dried, tr-a ',\nAPPLES, nn sooiur\nBebhwax\nbOTTia 22l\nComa Mcal, m no.\nsMn, peraoa .\nFa muta",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076794_18751202_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.458,
+    0.026,
+    0.571,
+    0.248
+   ],
+   "ocr_hint": "TIFFIN WOOL MARKET. TELEGRAPH MARKETS.\nWbriit-Eteady : Xelred. MO; So 2 do.\ndo ; do i-:Tjr,-T, ..\nCom air ooumuu .\nM- lo-T.ilxed, S7 ; new, ears on iracs, n.\nOa",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00394,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn85038115_18711107e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8825,
+   "ocr_real_words": 0.891,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.884,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6420,
+   "ocr_real_words": 0.888,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.876,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 6742,
+   "ocr_real_words": 0.836,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.815,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8504,
+   "ocr_real_words": 0.798,
+   "ocr_clean": 0.946,
+   "ocr_digits": 0.176,
+   "ocr_q": 0.771,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18711107_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.603,
+    0.745,
+    0.72,
+    0.831
+   ],
+   "ocr_hint": "Produce and Commission - .",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18711107_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.39,
+    0.148,
+    0.518,
+    0.404
+   ],
+   "ocr_hint": "HOGS Dull and lower, sales of 4, 4,-230 -\n230 4,-230 at86a6.50.\nFIttKburg Live Stock market.\nCATTLE Extra, 1200 to 1500\npounds steers, 85 75 per 100 pounds ;\n12",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00672,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

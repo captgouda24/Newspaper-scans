@@ -1,0 +1,146 @@
+{
+ "issue": "ML_sn85038158_18750506e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7079,
+   "ocr_real_words": 0.885,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.069,
+   "ocr_q": 0.875,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 12532,
+   "ocr_real_words": 0.95,
+   "ocr_clean": 0.995,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.965,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 8,
+   "ocr_words": 13614,
+   "ocr_real_words": 0.904,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.903,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 8724,
+   "ocr_real_words": 0.911,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.074,
+   "ocr_q": 0.91,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18750506_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.44,
+    0.468,
+    0.564,
+    0.713
+   ],
+   "ocr_hint": "BUYING PRICES FOR COUNTRY PRODUCE,\nDealers are pavine the following orlces for the\nvanouB articles namea :\nWheat, Red, bushel, new.... a 1 is\nCorn a to\nOats, a ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038158_18750506_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.44,
+    0.639,
+    0.559,
+    0.907
+   ],
+   "ocr_hint": "Live chickens, doz a 3 00\nPoultry, Dressed\nTurkeys, & a\nHoney, lb a 23\nBeeves, cwt, cross r4 00a 5 00\n\" shipping 6 00a 6 50\nSheep, per cwt 8 00a 4 00\nHogs, cwt ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn85038158_18750506_e1_s03",
+    "box": [
+     0.659,
+     0.331,
+     0.782,
+     0.613
+    ],
+    "ocr_hint": "Wheat-No. 2 Bed Winter .. 1 40 9 1 42\nlo 2 Chicago Spring . 1 06 9 i m\nCorn No. 2 Mixed . 75\nOats No 2.\nBarley No. 2 bpnng.. - 1 30\nEye ... 1 07 1 09\nPork Mess.",
+    "distant_cities": [
+     "chicago",
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 4,
+  "regions_added": 0,
+  "cost_usd": 0.00771,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

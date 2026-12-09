@@ -1,0 +1,114 @@
+{
+ "issue": "ML_sn92056106_18750203e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10599,
+   "ocr_real_words": 0.826,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.806,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 10851,
+   "ocr_real_words": 0.881,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.868,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8481,
+   "ocr_real_words": 0.763,
+   "ocr_clean": 0.921,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.717,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6442,
+   "ocr_real_words": 0.795,
+   "ocr_clean": 0.936,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.76,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn92056106_18750203_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.754,
+    0.689,
+    0.972,
+    0.809
+   ],
+   "ocr_hint": "Wheat\u2014-Dull and lower at 86\u2022\u00a3$\ncash or Feb'y. 88 Mareh.\nCorn\u2014Qniet and weak at\u00a36sl\u00a3t\nOats\u2014Dull at\nRye \u2014Nominal 96@97.\nBarley\u2014Lower at $1 22 if. June?\" wi Burlin",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn92056106_18750203_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.755,
+    0.395,
+    0.972,
+    0.531
+   ],
+   "ocr_hint": "Blarts for Pennsylvania to-morrow. Barley .7\nHe ia tlieir only solicitor.\nTRKNTON, Jan. 27.\u2014The Legislature, Oats, per bnsbal ....\nto-day, elected Theodore F. R",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0043,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

@@ -1,0 +1,139 @@
+{
+ "issue": "ML_sn92056106_18740903e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 15522,
+   "ocr_real_words": 0.788,
+   "ocr_clean": 0.942,
+   "ocr_digits": 0.399,
+   "ocr_q": 0.758,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 10521,
+   "ocr_real_words": 0.898,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.888,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8596,
+   "ocr_real_words": 0.831,
+   "ocr_clean": 0.935,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.794,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9219,
+   "ocr_real_words": 0.755,
+   "ocr_clean": 0.923,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.712,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn92056106_18740903_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.746,
+    0.087,
+    0.949,
+    0.238
+   ],
+   "ocr_hint": "steers and native cows at $2.CO.i$3.50 Veal 79 Ca*h Gifts of 250 each.,\ncalves were in request at 3 25a8.60 for 250 ft78 Canh Gifts of 100 each,. Chicago Live S",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn92056106_18740903_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.747,
+    0.631,
+    0.865,
+    0.746
+   ],
+   "ocr_hint": "Grain\u2014\nOats, per bushel 33@35\nHay HayTimothy, -\nTimothy, HayTimothy, per ton 10.Cs\nPrairie, per tee... G.Cf\nSeed\u2014\nTimothy 2.00@2.50\nClover 4.60Q5.25",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn92056106_18740903_e1_s02",
+    "box": [
+     0.644,
+     0.295,
+     0.865,
+     0.535
+    ],
+    "ocr_hint": "S. Judge Smalley, democrat, as repre representative - Corn\u2014Firm but slow at 70c.\nsentative representative in the legislature, by 89 ma majority. - Oat6\u2014Slow but",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00345,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
