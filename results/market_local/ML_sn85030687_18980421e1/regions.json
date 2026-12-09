@@ -1,0 +1,193 @@
+{
+ "issue": "ML_sn85030687_18980421e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3736,
+   "ocr_real_words": 0.904,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.907,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5062,
+   "ocr_real_words": 0.978,
+   "ocr_clean": 0.998,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.997,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4352,
+   "ocr_real_words": 0.955,
+   "ocr_clean": 0.996,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.971,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4646,
+   "ocr_real_words": 0.895,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.069,
+   "ocr_q": 0.877,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3963,
+   "ocr_real_words": 0.91,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.917,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4773,
+   "ocr_real_words": 0.924,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.927,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4010,
+   "ocr_real_words": 0.901,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.899,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 5145,
+   "ocr_real_words": 0.872,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.062,
+   "ocr_q": 0.858,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85030687_18980421_e1_s08",
+   "page_seq": 8,
+   "box": [
+    0.494,
+    0.83,
+    0.655,
+    0.956
+   ],
+   "ocr_hint": "colored Young America. 10c. Poul Poultry -\ntry Poultry Receipts yesterday. 73 coops.\nSteady with fairly active demand.\nHens, 6V4c per lb: roosters, old, 15c\neac",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 8,
+    "page_id": "sn85030687_18980421_e1_s08",
+    "box": [
+     0.496,
+     0.227,
+     0.728,
+     0.621
+    ],
+    "ocr_hint": "J728c: Xo. 2 i-: -ed. 2729c; Xo.\nJ mixed, 28428c; X o. 4 mixed, 1 im\n27(ft)28c; No. 2 yellow, 2828c.\nDnts lieeeipts yesterday. 9 enrs. In s 1 vv\ntore. 23.300 bi",
+    "distant_cities": [
+     "kansas city"
+    ]
+   },
+   {
+    "page_seq": 8,
+    "page_id": "sn85030687_18980421_e1_s08",
+    "box": [
+     0.496,
+     0.067,
+     0.734,
+     0.198
+    ],
+    "ocr_hint": "Chicago, III., April 18. Flour\nHeady. Wheat No. 2. spring. 92\n8c; No. 2, red, $l.t V61.08. Corn\nSo. 2, 3131V4c Oats No. 2, 26\n!6c; No.2, white, f. o. b., 30V431",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

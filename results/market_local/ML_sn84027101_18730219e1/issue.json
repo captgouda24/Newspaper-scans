@@ -1,0 +1,155 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84027101_18730219e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.11,
+    0.7,
+    0.27,
+    0.82
+   ],
+   "distant": true,
+   "heading": "Chicago Marktbericht.",
+   "market_place": "Chicago",
+   "date_text": "17. Februar 1873",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 161.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.11,
+    0.83,
+    0.27,
+    0.87
+   ],
+   "distant": true,
+   "heading": "Milwaukee Marktbericht.",
+   "market_place": "Milwaukee",
+   "date_text": "15. Februar 1873",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Milwaukee",
+    "state": "WI",
+    "lat": 43.0389025,
+    "lon": -87.9064736,
+    "miles": 144.8,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.59,
+    0.61,
+    0.76,
+    0.85
+   ],
+   "distant": false,
+   "heading": "Dubuque Wholesale Marktbericht.",
+   "market_place": "Dubuque",
+   "date_text": "18. Februar 1873",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Mehl",
+     "grade_text": "extra",
+     "price_text": "$[6].50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Mehl",
+     "grade_text": "doppelt extra",
+     "price_text": "[7].50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Weizen per Bsh.",
+     "grade_text": null,
+     "price_text": "1.00–1.[2]0",
+     "per_text": "per Bsh.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Mais",
+     "grade_text": null,
+     "price_text": "25—27",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Hafer",
+     "grade_text": null,
+     "price_text": "23—25",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Gerste",
+     "grade_text": null,
+     "price_text": "40—65",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Dubuque",
+    "state": "IA",
+    "lat": 42.505512,
+    "lon": -90.667314,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "The Dubuque wholesale market report on page 8 is too small to read reliably beyond its first rows; enlargement is needed."
+}

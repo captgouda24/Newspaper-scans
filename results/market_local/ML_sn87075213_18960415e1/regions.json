@@ -1,0 +1,111 @@
+{
+ "issue": "ML_sn87075213_18960415e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4196,
+   "ocr_real_words": 0.883,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.886,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_charlie_ver01:data:sn87075213:00237283806:1896041501:0381"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 3750,
+   "ocr_real_words": 0.897,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.061,
+   "ocr_q": 0.883,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_charlie_ver01:data:sn87075213:00237283806:1896041501:0382"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3146,
+   "ocr_real_words": 0.911,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.912,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_charlie_ver01:data:sn87075213:00237283806:1896041501:0383"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3460,
+   "ocr_real_words": 0.906,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.056,
+   "ocr_q": 0.902,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_charlie_ver01:data:sn87075213:00237283806:1896041501:0384"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87075213_18960415_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.346,
+    0.744,
+    0.505,
+    0.934
+   ],
+   "ocr_hint": "Calls on' May corn opened at 0 Ho, sold at\n30a30Uo, last price 30c. Puts openod at\nSOHc, the only price.\nWheat No. 2 red, spot, 727tHo; May,\n70X&71c; July, 70k7",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87075213_18960415_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.347,
+    0.5,
+    0.505,
+    0.724
+   ],
+   "ocr_hint": "JO0a2.35; rye, northwestern, g2.50Q2.65, do\ncity, 92. 6032- 7a\nWheat No. 2 red nominally quotable at\n73Ha7c Sales: No. 3 red, track, 71Wc; sam sample -\nple samp",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

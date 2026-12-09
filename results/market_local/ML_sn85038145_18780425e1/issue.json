@@ -1,0 +1,68 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85038145_18780425e1",
+ "pages_checked": [
+  2,
+  4
+ ],
+ "reports": [
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.28,
+    0.52,
+    0.39,
+    0.66
+   ],
+   "distant": true,
+   "heading": null,
+   "market_place": "New York",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 504.7,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.28,
+    0.66,
+    0.39,
+    0.74
+   ],
+   "distant": true,
+   "heading": "Cincinnati Live Stock Market.",
+   "market_place": "Cincinnati",
+   "date_text": "April 22, 1878.",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Cincinnati",
+    "state": "OH",
+    "lat": 39.1034569,
+    "lon": -84.5152726,
+    "miles": 64.9,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 3,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "The first wire report on page 2 starts above the image, so its heading and city are not visible; New York is inferred from its content. The assessors' valuation rates for stock and grain on page 2 are tax valuations and were skipped."
+}

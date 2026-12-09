@@ -1,0 +1,99 @@
+{
+ "issue": "ML_sn85038119_18870217e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6655,
+   "ocr_real_words": 0.864,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.839,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_echo_ver01:data:sn85038119:00237282668:1887021701:0180"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6783,
+   "ocr_real_words": 0.849,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.83,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_echo_ver01:data:sn85038119:00237282668:1887021701:0181"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5760,
+   "ocr_real_words": 0.834,
+   "ocr_clean": 0.941,
+   "ocr_digits": 0.053,
+   "ocr_q": 0.802,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_echo_ver01:data:sn85038119:00237282668:1887021701:0182"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6462,
+   "ocr_real_words": 0.683,
+   "ocr_clean": 0.861,
+   "ocr_digits": 0.085,
+   "ocr_q": 0.601,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_echo_ver01:data:sn85038119:00237282668:1887021701:0183"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038119_18870217_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.172,
+    0.776,
+    0.284,
+    0.889
+   ],
+   "ocr_hint": "produce exchange, was as fol follows: -\nlows: follows: Wheat.01,322,513 bushels,\ndecrease 447.44S; corn 1G.S21.701,\nincrease 334,1 G3; oats 4.9Gi,720.\nincrease ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

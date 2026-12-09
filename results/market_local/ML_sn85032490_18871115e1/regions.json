@@ -1,0 +1,205 @@
+{
+ "issue": "ML_sn85032490_18871115e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6432,
+   "ocr_real_words": 0.847,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.825,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6847,
+   "ocr_real_words": 0.915,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.913,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 7,
+   "ocr_words": 10021,
+   "ocr_real_words": 0.798,
+   "ocr_clean": 0.909,
+   "ocr_digits": 0.101,
+   "ocr_q": 0.741,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5968,
+   "ocr_real_words": 0.943,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.952,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7174,
+   "ocr_real_words": 0.891,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.884,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5199,
+   "ocr_real_words": 0.878,
+   "ocr_clean": 0.972,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.872,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4057,
+   "ocr_real_words": 0.899,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.897,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4376,
+   "ocr_real_words": 0.881,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.067,
+   "ocr_q": 0.859,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85032490_18871115_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.041,
+    0.783,
+    0.186,
+    0.963
+   ],
+   "ocr_hint": "CORN Excite! and largely higher: cash. 4-\"v3\n40Svc; November. HWUjiC. caving fJtjc; Decem Decem-lier. -\niq 44c; closing 4S5C\nOATS Firm and c higher; cash, i25Uc",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85032490_18871115_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.042,
+    0.636,
+    0.186,
+    0.758
+   ],
+   "ocr_hint": "Cash quotations were as follows:\nFLOint Ruled quiet with less doing; prices are\ngteadx and witho jt peclal chungo.\nWHEAT No. 2 spring, 7SJ-&J73M; o. 3 spring, 6",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85032490_18871115_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.068,
+    0.049,
+    0.165,
+    0.144
+   ],
+   "ocr_hint": "MARKETS BY TELEGRAPH.\nNew Torlr Money.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn85032490_18871115_e1_s03",
+    "box": [
+     0.172,
+     0.053,
+     0.316,
+     0.312
+    ],
+    "ocr_hint": "LARD-JG.S5.\nKansi City Lire Stock.\nKansas Crrr. Nor. 11. The Live Stock Indicator\nreports: CATTLE Receipts, 4,KM shipments, S.50'.\nchoice corn fed natives stead",
+    "distant_cities": [
+     "chicago",
+     "kansas city",
+     "st louis"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
