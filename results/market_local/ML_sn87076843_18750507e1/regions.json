@@ -1,0 +1,118 @@
+{
+ "issue": "ML_sn87076843_18750507e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3050,
+   "ocr_real_words": 0.924,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.934,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1875050701:0050"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6165,
+   "ocr_real_words": 0.816,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.794,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1875050701:0051"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 1,
+   "ocr_real_words": 0.0,
+   "ocr_clean": 0.0,
+   "ocr_digits": 0.0,
+   "ocr_q": 0.0,
+   "ocr_band": "no_ocr",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1875050701:0052"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4690,
+   "ocr_real_words": 0.967,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.979,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1875050701:0053"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18750507_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.002,
+    0.389,
+    0.156,
+    0.495
+   ],
+   "ocr_hint": "PERRYSBURG MARKETS.\nCORRECTED WEEKLY BY GILBERT BEACH AND\nJAMES F. AVERILL.\nPERRYSBURG, May 7. 1875.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076843_18750507_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.389,
+    0.757,
+    0.518,
+    0.905
+   ],
+   "ocr_hint": "terested JNew iork produce house.\nWo have heretofore, as farmers, been\ntrying to get rich through tho exporta exportation -\ntion exportation cf wheat and corn. ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "page_id": "sn87076843_18750507_e1_s01",
+    "box": [
+     0.15,
+     0.422,
+     0.288,
+     0.837
+    ],
+    "ocr_hint": "THE MARKETS.\nMAY 4, 1875.\nNEW YORK.\nCoctom. Middling npland, lti?i&16Xc\nLiva Stook. Boef Cattle il0.W31ii.rs. Hogs\nLive, J Sheep Live (unshorn),\n$11.0048.01.\nJi",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}
