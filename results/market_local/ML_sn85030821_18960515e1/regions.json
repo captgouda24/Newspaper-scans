@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85030821_18960515e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5375,
+   "ocr_real_words": 0.932,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.091,
+   "ocr_q": 0.924,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030821:00212472888:1896051501:0328"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5172,
+   "ocr_real_words": 0.937,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.935,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030821:00212472888:1896051501:0329"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8989,
+   "ocr_real_words": 0.885,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.865,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030821:00212472888:1896051501:0330"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5315,
+   "ocr_real_words": 0.919,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.914,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030821:00212472888:1896051501:0331"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85030821_18960515_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.041,
+    0.583,
+    0.313,
+    0.687
+   ],
+   "ocr_hint": "Winter wheat.. 7,585 10.337 25.351 i6,4.t6 2,253 5,519\nSpring wheat.. 15.762 49.833 46.613 51,670 34,410 40,319\nCorn 25.938 19.778 28,415 27,003 19,341 17,673\nO",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85030821_18960515_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.296,
+    0.758,
+    0.571,
+    0.859
+   ],
+   "ocr_hint": "Mrs. W. K. Brown and children left white barley at 19 cents cer bushel.\nSaturday for Colorado Springs to join Thomas P. Leonard.\nMr. Browu ia his new location. ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
