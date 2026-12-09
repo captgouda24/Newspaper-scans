@@ -1,0 +1,156 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn86063815_18970303e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.64,
+    0.67,
+    0.99,
+    0.8
+   ],
+   "distant": false,
+   "heading": "Marktbericht. New Philadelphia Produkten-Markt.",
+   "market_place": "New Philadelphia",
+   "date_text": "Corrected on 3 März 1897",
+   "source_text": null,
+   "note": "prices too small to read in the overview",
+   "rows": [
+    {
+     "section": "Produkten-Markt",
+     "commodity_text": "Weizen",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": "per Bushel",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": "Produkten-Markt",
+     "commodity_text": "Korn",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": "per Bushel",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": "Produkten-Markt",
+     "commodity_text": "Hafer",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": "per Bushel",
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "New Philadelphia",
+    "state": "OH",
+    "lat": 40.489626,
+    "lon": -81.445585,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.64,
+    0.8,
+    0.99,
+    0.88
+   ],
+   "distant": false,
+   "heading": "Pittsburg",
+   "market_place": "Pittsburg",
+   "date_text": null,
+   "source_text": null,
+   "note": "prices too small to read in the overview",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Weizen",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": "per Bushel",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Korn",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": "per Bushel",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Hafer",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": "per Bushel",
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Pittsburgh",
+    "state": "PA",
+    "lat": 40.4406248,
+    "lon": -79.9958864,
+    "miles": 76.3,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.64,
+    0.88,
+    0.99,
+    0.93
+   ],
+   "distant": true,
+   "heading": "Chicago Getreidemarkt",
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 336.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "The market tables on page 8 (lower right) are too small to read at overview resolution, so the price rows are placeholders with illegible prices and the bboxes are approximate. The other pages contain no market reports."
+}
