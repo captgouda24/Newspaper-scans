@@ -1,0 +1,137 @@
+{
+ "issue": "ML_sn85026421_18810901e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6747,
+   "ocr_real_words": 0.727,
+   "ocr_clean": 0.916,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.681,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1881090101:0920"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 0,
+   "ocr_real_words": 0.0,
+   "ocr_clean": 0.0,
+   "ocr_digits": 0.0,
+   "ocr_q": 0.0,
+   "ocr_band": "no_ocr",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1881090101:0921"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1779,
+   "ocr_real_words": 0.861,
+   "ocr_clean": 0.972,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.854,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1881090101:0922"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4780,
+   "ocr_real_words": 0.378,
+   "ocr_clean": 0.926,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.357,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1881090101:0923"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026421_18810901_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.378,
+    0.561,
+    0.506,
+    0.695
+   ],
+   "ocr_hint": "(Corrected, weekly.)\nBaldwin, Mich., Bcpt. 1, 1881.\nFlour per bbl 6 00 ($7 00\nWheat per bushel 1 \"i 10\nPotatoes, wl,to.?V\nPork per lb 10allJ (Corrected, weekly.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn85026421_18810901_e1_s02",
+    "box": [
+     0.163,
+     0.072,
+     0.375,
+     0.18
+    ],
+    "ocr_hint": "St. Louis insurance men say that they have FkD Bran, car lota, V ton. IS 75\nso far this year paid mora in losses than they Coarse middlings.... 14 w\nhave receiv",
+    "distant_cities": [
+     "st louis"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00644,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
