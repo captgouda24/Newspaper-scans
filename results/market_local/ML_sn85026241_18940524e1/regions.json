@@ -1,0 +1,99 @@
+{
+ "issue": "ML_sn85026241_18940524e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 10,
+   "ocr_words": 7360,
+   "ocr_real_words": 0.947,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.053,
+   "ocr_q": 0.958,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775319:1894052401:0517"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6005,
+   "ocr_real_words": 0.914,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.922,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775319:1894052401:0518"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8783,
+   "ocr_real_words": 0.919,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.092,
+   "ocr_q": 0.924,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775319:1894052401:0519"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6820,
+   "ocr_real_words": 0.896,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.06,
+   "ocr_q": 0.894,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775319:1894052401:0520"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026241_18940524_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.267,
+    0.214,
+    0.406,
+    0.689
+   ],
+   "ocr_hint": "Cattle KH 11.866\nSheep 4.306 7,451\nHogs 399 2,104 Cattle..... 601 11,119\nSheep 1,659 3,177\nHogs 336 1,351 Cattle 660 8,792 752 10,548\nSheep 360 496 3.982 10,995",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

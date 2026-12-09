@@ -1,0 +1,99 @@
+{
+ "issue": "ML_sn87075048_18950216e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6881,
+   "ocr_real_words": 0.803,
+   "ocr_clean": 0.941,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.772,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_delta_ver01:data:sn87075048:00237289535:1895021601:0709"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4068,
+   "ocr_real_words": 0.851,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.051,
+   "ocr_q": 0.828,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_delta_ver01:data:sn87075048:00237289535:1895021601:0710"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5986,
+   "ocr_real_words": 0.759,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.742,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_delta_ver01:data:sn87075048:00237289535:1895021601:0711"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4823,
+   "ocr_real_words": 0.719,
+   "ocr_clean": 0.911,
+   "ocr_digits": 0.058,
+   "ocr_q": 0.669,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_delta_ver01:data:sn87075048:00237289535:1895021601:0712"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87075048_18950216_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.45,
+    0.665,
+    0.593,
+    0.97
+   ],
+   "ocr_hint": "lings. ear-lings. fJ 5U4 IH. Lambs best, ti 25\n5 40; common to fair, W 004 76. Calves\nVeal, W 09U .\nHogs Choice medium and heavy, $J 23\n4 80; Yorkeio, 4 2U4 25;",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

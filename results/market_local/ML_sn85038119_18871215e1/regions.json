@@ -1,0 +1,111 @@
+{
+ "issue": "ML_sn85038119_18871215e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7981,
+   "ocr_real_words": 0.815,
+   "ocr_clean": 0.948,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.789,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_echo_ver01:data:sn85038119:00237282668:1887121501:0364"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5604,
+   "ocr_real_words": 0.838,
+   "ocr_clean": 0.938,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.803,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_echo_ver01:data:sn85038119:00237282668:1887121501:0365"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5347,
+   "ocr_real_words": 0.839,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.069,
+   "ocr_q": 0.813,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_echo_ver01:data:sn85038119:00237282668:1887121501:0366"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8131,
+   "ocr_real_words": 0.747,
+   "ocr_clean": 0.91,
+   "ocr_digits": 0.088,
+   "ocr_q": 0.694,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_echo_ver01:data:sn85038119:00237282668:1887121501:0367"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038119_18871215_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.335,
+    0.54,
+    0.45,
+    0.709
+   ],
+   "ocr_hint": "Produce and Dr. Prices- Baking\nGrand Opening, Saturday, Dec.\n17ih from $ o'clock p. m. till 9. p.\nin., when all are'invitcd to call. and\nexamine ihe display and",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038119_18871215_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.496,
+    0.143,
+    0.541,
+    0.227
+   ],
+   "ocr_hint": "Markets.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
