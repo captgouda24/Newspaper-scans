@@ -1,0 +1,140 @@
+{
+ "issue": "ML_sn84027329_18740402e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8830,
+   "ocr_real_words": 0.916,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.916,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528876:1874040201:0391"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 11593,
+   "ocr_real_words": 0.942,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.947,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528876:1874040201:0392"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 11543,
+   "ocr_real_words": 0.946,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.951,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528876:1874040201:0393"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5815,
+   "ocr_real_words": 0.906,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.059,
+   "ocr_q": 0.909,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528876:1874040201:0394"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7819,
+   "ocr_real_words": 0.912,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.06,
+   "ocr_q": 0.912,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528876:1874040201:0395"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027329_18740402_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.845,
+    0.823,
+    0.959,
+    0.996
+   ],
+   "ocr_hint": "in quotations. Closing, 90(31.00\nCORN.\u2014This cereal has declined slight slightly. -\nly. slightly. The closing sales were made at 50.\nA vast amount of our county ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027329_18740402_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.853,
+    0.758,
+    0.962,
+    1
+   ],
+   "ocr_hint": "HOGS.\u2014But slight change in prices,\nSHEEP.\u2014A marked advance, closing at\nEGGS.\u2014StiU on the decline, and within\nBUTTER\u2014 Slight declme 28c.\nTIMOTHY SEED.\u20142.\u2018,\\32.2W",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4,
+   5
+  ],
+  "failed": [],
+  "local_pages": [
+   2,
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00658,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

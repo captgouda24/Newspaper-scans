@@ -1,0 +1,109 @@
+{
+ "issue": "ML_sn83035083_18700707e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8566,
+   "ocr_real_words": 0.704,
+   "ocr_clean": 0.876,
+   "ocr_digits": 0.07,
+   "ocr_q": 0.63,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027157:1870070701:0458"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7353,
+   "ocr_real_words": 0.845,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.832,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027157:1870070701:0459"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9151,
+   "ocr_real_words": 0.868,
+   "ocr_clean": 0.951,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.844,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027157:1870070701:0460"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7296,
+   "ocr_real_words": 0.814,
+   "ocr_clean": 0.942,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.783,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027157:1870070701:0461"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83035083_18700707_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.404,
+    0.115,
+    0.643,
+    0.23
+   ],
+   "ocr_hint": "city. The loss of Oresrou is also a se- Corn... TO Cheese, duU...... 9 10\nvere blow to the Administration. Oats GO Beef 8 9\nThe seat of Mr. Williams, the presen",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00523,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

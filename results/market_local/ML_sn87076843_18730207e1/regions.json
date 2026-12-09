@@ -1,0 +1,138 @@
+{
+ "issue": "ML_sn87076843_18730207e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8250,
+   "ocr_real_words": 0.824,
+   "ocr_clean": 0.943,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.794,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1873020701:0619"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3920,
+   "ocr_real_words": 0.838,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.831,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1873020701:0620"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3938,
+   "ocr_real_words": 0.906,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.075,
+   "ocr_q": 0.905,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1873020701:0621"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 3758,
+   "ocr_real_words": 0.806,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.784,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1873020701:0622"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18730207_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.355,
+    0.856,
+    0.493,
+    0.993
+   ],
+   "ocr_hint": "PERRYSBURG MARKET. CORRECTED WEEKLY BY GILBERT BEACH AND\nJAMES P. AVERILL.\nPERRYSBURG. Feb. 7, 1873.\nWhestVI.it. 1 5041 S.i FI.1111 fl 11.... $11 Ml\nCom V I Oil",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn87076843_18730207_e1_s04",
+    "box": [
+     0.611,
+     0.026,
+     0.848,
+     0.266
+    ],
+    "ocr_hint": "THE MARKETS.\nNEW YORK, Jan. 30, 1873. \"Middle Region of Western Iowa.\"\nHOUS Lira. 6.00 U S 87 A A\n8HKKP Live t.75 O 7.7H fthunriftnt climate unmrnAiol (fever an",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00531,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   3,
+   4,
+   5,
+   7,
+   8,
+   10
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

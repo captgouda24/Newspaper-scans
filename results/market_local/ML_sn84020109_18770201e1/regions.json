@@ -1,0 +1,122 @@
+{
+ "issue": "ML_sn84020109_18770201e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6021,
+   "ocr_real_words": 0.898,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.887,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237285190:1877020101:0130"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7523,
+   "ocr_real_words": 0.927,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.93,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237285190:1877020101:0131"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5870,
+   "ocr_real_words": 0.834,
+   "ocr_clean": 0.944,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.804,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237285190:1877020101:0132"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7544,
+   "ocr_real_words": 0.882,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.861,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237285190:1877020101:0133"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020109_18770201_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.245,
+    0.527,
+    0.359,
+    0.709
+   ],
+   "ocr_hint": "Choiee fall-wheat, $1 00.\nSpring wheat. 90(8133.\nBarly, 154Qe.\nRye. 4G50c.\nCorn, 20c.\nCorn Meal, $1 01.2S'per 100.\nBuckwheat, -loe. ,\nSteers fat, 3tffc4c.\nCows,",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020109_18770201_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.75,
+    0.739,
+    0.836,
+    0.826
+   ],
+   "ocr_hint": "PRODUCE",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00511,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

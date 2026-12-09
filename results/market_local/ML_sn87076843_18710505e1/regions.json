@@ -1,0 +1,138 @@
+{
+ "issue": "ML_sn87076843_18710505e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5656,
+   "ocr_real_words": 0.814,
+   "ocr_clean": 0.94,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.781,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1871050501:0246"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4910,
+   "ocr_real_words": 0.906,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.911,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1871050501:0247"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 8588,
+   "ocr_real_words": 0.703,
+   "ocr_clean": 0.924,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.663,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1871050501:0248"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 4289,
+   "ocr_real_words": 0.765,
+   "ocr_clean": 0.915,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.715,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1871050501:0249"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18710505_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.387,
+    0.271,
+    0.517,
+    0.462
+   ],
+   "ocr_hint": "CORRECTED WEEKLY BY GILBERT BRACH AND\nJAMES P. AVERILL.\nPERRYSBURG, May 4, 1871.\nWheafjflhii. 1 30 1 40 Flour at bl.7 J5S7 40\nCorn V 100 It.s 5c (Jrvto 48(4 50c",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn87076843_18710505_e1_s04",
+    "box": [
+     0.577,
+     0.19,
+     0.71,
+     0.542
+    ],
+    "ocr_hint": "THE MARKETS.\nNEW YORK, April 28, 1871.\nBHOT CATTLS Fair to Prlme.llS.oo $H 00\nHLH4S Live a ts i.m\nDressed 7.75 a 8.5'\nSHEEP Wool S 00 8.50\nSheared S.tm et 7.1 0",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00508,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   3,
+   4,
+   5,
+   7,
+   8,
+   10
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
