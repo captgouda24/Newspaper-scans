@@ -1,0 +1,116 @@
+{
+ "issue": "ML_sn84029671_18910306e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_douglas_ver01:data:sn84029671:00212473273:1891030601:0128"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_douglas_ver01:data:sn84029671:00212473273:1891030601:0129"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_douglas_ver01:data:sn84029671:00212473273:1891030601:0130"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_douglas_ver01:data:sn84029671:00212473273:1891030601:0131"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_douglas_ver01:data:sn84029671:00212473273:1891030601:0132"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_douglas_ver01:data:sn84029671:00212473273:1891030601:0133"
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_douglas_ver01:data:sn84029671:00212473273:1891030601:0134"
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_douglas_ver01:data:sn84029671:00212473273:1891030601:0135"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84029671_18910306_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.567,
+    0.332,
+    0.746,
+    0.474
+   ],
+   "ocr_hint": "CORN No. t t'JSs 6H\nOATS No. 2 4i 4HIA\nRYE No. 2 60 Ut 81\nKl'TTRIt Creamery 2A a i7\nKiiui io oo a 10 i2li\nCATTLE Shipping steers 3 00 a 4 40\nHo;S Packing and al",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84029671_18910306_e1_s06",
+   "page_seq": 6,
+   "box": [
+    0.58,
+    0.574,
+    0.758,
+    0.679
+   ],
+   "ocr_hint": "Corn 23.70O' 1'J.7SS 00 i\nWheat - Ss4,Oil 2\"v0!l,\"\nFlour 3,b01,Uni; XS.f.So.lXlO\nCopper ore 7.47S.HOO\nCotton Uli.tiXI.CKK)\nCotton manufacturings.. C:il.OJ! 1,'J",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84029671_18910306_e1_s06",
+   "page_seq": 6,
+   "box": [
+    0.581,
+    0.706,
+    0.759,
+    0.87
+   ],
+   "ocr_hint": "market to farmers may be seen by com comparing -\nparing comparing our exports of farm products to\nthat country in 1800 with the total ex exports -\nports exports",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

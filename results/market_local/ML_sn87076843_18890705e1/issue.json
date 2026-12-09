@@ -1,0 +1,188 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn87076843_18890705e1",
+ "pages_checked": [
+  1
+ ],
+ "reports": [
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.03,
+    0.2,
+    0.14,
+    0.27
+   ],
+   "distant": false,
+   "heading": "PERRYSBURG MARKETS.",
+   "market_place": "Perrysburg",
+   "date_text": "Perrysburg, July 5, 1889.",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Corn",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Oats",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Potatoes",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Butter",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Eggs",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Perrysburg",
+    "state": "OH",
+    "lat": 41.557114,
+    "lon": -83.627836,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.03,
+    0.275,
+    0.14,
+    0.34
+   ],
+   "distant": false,
+   "heading": "TOLEDO MARKETS.",
+   "market_place": "Toledo",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Toledo",
+    "state": "OH",
+    "lat": 41.6639383,
+    "lon": -83.555212,
+    "miles": 8.3,
+    "tier": "nearby",
+    "terminal": true,
+    "cls": "terminal_near"
+   }
+  },
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.03,
+    0.345,
+    0.14,
+    0.41
+   ],
+   "distant": false,
+   "heading": "UNION ELEVATOR.",
+   "market_place": "Toledo, Ohio",
+   "date_text": "July 5th, 1889",
+   "source_text": "Abner L. Backus & Sons",
+   "note": "Prices for farmers",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": "No. 2 Red",
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": "No. 2 White",
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": "No. 2 Mixed",
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Toledo",
+    "state": "OH",
+    "lat": 41.6639383,
+    "lon": -83.555212,
+    "miles": 8.3,
+    "tier": "nearby",
+    "terminal": true,
+    "cls": "terminal_near"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   1
+  ],
+  "source": "bulk OCR"
+ },
+ "notes": "Only a low-resolution overview was available, so the prices in all three left-column reports were unreadable. The rows are placeholders and the bboxes are approximate. The Toledo Markets and Union Elevator reports may contain more commodities than are listed here."
+}
