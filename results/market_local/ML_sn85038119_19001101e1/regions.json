@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85038119_19001101e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3191,
+   "ocr_real_words": 0.888,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.871,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_delta_ver01:data:sn85038119:0023728642A:1900110101:0156"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8553,
+   "ocr_real_words": 0.937,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.937,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_delta_ver01:data:sn85038119:0023728642A:1900110101:0157"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7130,
+   "ocr_real_words": 0.897,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.884,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_delta_ver01:data:sn85038119:0023728642A:1900110101:0158"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6549,
+   "ocr_real_words": 0.923,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.924,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_delta_ver01:data:sn85038119:0023728642A:1900110101:0159"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038119_19001101_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.287,
+    0.686,
+    0.416,
+    0.993
+   ],
+   "ocr_hint": "$3.00 to $5.S7; hogs, shipping grades,\n$3.00 to $4.S0; sheep, fair to choice. $3.(10\nto $4.15; wheat. No. 2 red, 73e to 74c;\ncorn. No. 2, 4(!c to 47c; oats. No.",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85038119_19001101_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.28,
+    0.799,
+    0.404,
+    0.905
+   ],
+   "ocr_hint": "Cattle, per cwt. .. .$0.50 $5.75 .80\nHogs, per cwt... . 0.25 5..\"5 .70\nCorn, per hu . .52 ' .13 .00\n(Jats, per hu . .32 .10\nPotatoes, per hu. . .80 .30 .11\nButt",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
