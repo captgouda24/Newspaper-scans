@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn84029838_18900102e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9196,
+   "ocr_real_words": 0.854,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.837,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_cessna_ver01:data:sn84029838:00237283119:1890010201:0304"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11421,
+   "ocr_real_words": 0.88,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.87,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_cessna_ver01:data:sn84029838:00237283119:1890010201:0305"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6005,
+   "ocr_real_words": 0.928,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.922,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_cessna_ver01:data:sn84029838:00237283119:1890010201:0306"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9161,
+   "ocr_real_words": 0.877,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.866,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_cessna_ver01:data:sn84029838:00237283119:1890010201:0307"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84029838_18900102_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.598,
+    0.502,
+    0.726,
+    0.637
+   ],
+   "ocr_hint": "In speculative markets corn hss dropred\n2Jf cents, with snles of 11,000,000 l.ushe s.\nWheat sales were but 97,CO0,CO3 bushels and\nthe pr.ee is unchanged, but oa",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84029838_18900102_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.485,
+    0.834,
+    0.837,
+    0.998
+   ],
+   "ocr_hint": "POTATOES-Homo grown 15 tj 20\nCATTLB-Stoers 2 SO e S 00\nHOGS Mixed 3 5) 3 10\nSHEEP Nativm 3 00 5:0\nKLOTJ&-Winter wheat S 00 fe 1 83\nWHEAT-No, 2 red ?.\nCORN No.2 ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

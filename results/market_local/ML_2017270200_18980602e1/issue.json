@@ -1,0 +1,229 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_2017270200_18980602e1",
+ "pages_checked": [
+  5
+ ],
+ "reports": [
+  {
+   "page_seq": 5,
+   "bbox": [
+    0.555,
+    0.04,
+    0.69,
+    0.35
+   ],
+   "distant": false,
+   "heading": "Wöchentlicher Marktbericht.",
+   "market_place": "Lincoln, Neb.",
+   "date_text": "Nebraska 2. Juni",
+   "source_text": "Cashpreise für folgende Artikel",
+   "note": "Prices are hard to read at this resolution",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Weizen",
+     "grade_text": "No. 2",
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Mehl, bestes Patent",
+     "grade_text": "per 100 Pfd",
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Mehl, zweite Qualität",
+     "grade_text": "per 100 Pfd",
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Corn",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Hafer",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Roggen",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Lincoln",
+    "state": "NE",
+    "lat": 40.813599,
+    "lon": -96.70261,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 5,
+   "bbox": [
+    0.555,
+    0.35,
+    0.69,
+    0.4
+   ],
+   "distant": false,
+   "heading": "Preise im Kleinhandel.",
+   "market_place": "Lincoln, Neb.",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Mehl",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Lincoln",
+    "state": "NE",
+    "lat": 40.813599,
+    "lon": -96.70261,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 5,
+   "bbox": [
+    0.555,
+    0.4,
+    0.69,
+    0.45
+   ],
+   "distant": false,
+   "heading": "Lincolner Kleinhandel-Viehpreise.",
+   "market_place": "Lincoln, Neb.",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Schweine",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Stiere",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Lincoln",
+    "state": "NE",
+    "lat": 40.813599,
+    "lon": -96.70261,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 5,
+   "bbox": [
+    0.555,
+    0.45,
+    0.69,
+    0.58
+   ],
+   "distant": true,
+   "heading": "Süd Omaha Viehmarkt",
+   "market_place": "South Omaha",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "South Omaha",
+    "state": "NE",
+    "lat": 41.2105544,
+    "lon": -95.9625144,
+    "miles": 47.3,
+    "tier": "nearby",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 5,
+   "bbox": [
+    0.555,
+    0.58,
+    0.69,
+    0.69
+   ],
+   "distant": true,
+   "heading": "Andere Märkte. Chicago Cashpreise",
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 474.9,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 5 market tables are tiny in the overview and prices could not be read; rows are placeholders with illegible prices. South Omaha livestock report noted as W without rows."
+}
