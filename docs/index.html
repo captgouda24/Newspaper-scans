@@ -59,6 +59,18 @@ td.n{text-align:right;white-space:nowrap}td.t{white-space:nowrap}
 td.note{max-width:520px;color:var(--mute)}
 .err{color:var(--red)}
 a{color:var(--go)}
+h2.fold{cursor:pointer;user-select:none}h2.fold::before{content:"\25BE";display:inline-block;width:1.1em;color:var(--mute);transition:transform .15s}
+h2.fold.shut::before{transform:rotate(-90deg)}.fold-body.shut{display:none}
+.foldall{font:inherit;font-size:13px;padding:3px 10px;margin-top:10px;cursor:pointer}
+table.sortable th{cursor:pointer;user-select:none;white-space:nowrap}table.sortable th:hover{color:var(--ink)}
+table.sortable th.asc::after{content:" \25B2";font-size:10px}table.sortable th.desc::after{content:" \25BC";font-size:10px}
+table.sortable th.asc,table.sortable th.desc{color:var(--ink);font-weight:600}
+td.hot{background:light-dark(#dfeced,#21363a)}
+#wstats tfoot td{font-weight:600;border-top:2px solid var(--rule)}
+#wstats th.drag-over{box-shadow:inset 3px 0 0 var(--go)}
+.wtools{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-top:8px;font-size:14px}
+.wtools details{background:var(--panel);border:1px solid var(--rule);border-radius:8px;padding:4px 10px}
+.wtools details summary{cursor:pointer}.cols{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:2px 12px;padding:6px 0;font-size:13px}
 @media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px}.stack td{display:flow-root;border:0;padding:2px 10px;padding-inline-start:7.5em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7em;margin-inline-start:-7.5em;color:var(--mute)}.stack td:empty{display:none}}
 </style>
 </head>
@@ -66,6 +78,8 @@ a{color:var(--go)}
 <div class="band">
   <h1 id="title">Who is working now</h1>
   <p class="sub" id="sub">Loading the shared work queue&hellip;</p>
+  <button type="button" class="foldall" data-fold="1">Collapse all</button> <button type="button" class="foldall" data-fold="0">Expand all</button>
+  <h2>Progress</h2>
   <div class="goal" id="goal"><div class="k">Loading progress&hellip;</div></div>
   <h2>Collaborators</h2>
   <p class="sub">Everyone in the queue, plus anyone in your contact list who hasn't started. <span id="ordlbl">Most inactive first, so you know whom to nudge.</span> <button type="button" id="crewrev">Reverse order</button> Contact details stay in this browser only (see below); they are never uploaded.</p>
@@ -79,25 +93,29 @@ a{color:var(--go)}
 
   <h2>Running now</h2>
   <p class="sub" id="runsum"></p>
-  <div class="scroll"><table class="stack" id="run"><thead><tr><th>Who</th><th>Status</th><th>Holding</th><th title="Tasks finished in the last hour">Last hour</th><th title="Tasks finished in the last 24 hours">Last 24 h</th><th title="Hours their tasks were being worked in the last 7 days (claim to finish, joined across gaps under 15 minutes)">Session hours (7 d)</th><th title="Tasks finished per session hour, last 7 days">Tasks per hour</th><th>Last activity</th></tr></thead><tbody></tbody></table></div>
+  <div class="scroll"><table class="stack sortable" id="run"><thead><tr><th>Who</th><th>Status</th><th>Holding</th><th title="Tasks finished in the last hour">Last hour</th><th title="Tasks finished in the last 24 hours">Last 24 h</th><th title="Hours their tasks were being worked in the last 7 days (claim to finish, joined across gaps under 15 minutes)">Session hours (7 d)</th><th title="Tasks finished per session hour, last 7 days">Tasks per hour</th><th>Last activity</th></tr></thead><tbody></tbody></table></div>
   <h2>Rates and time to finish</h2>
   <p class="sub">Measured over the last 7 days. A <b>session hour</b> is an hour in which someone's Claude session was working tasks (the person need not watch it). <b>Person-hours left</b> = tasks left &divide; tasks per session hour, with one session at a time. <b>Usage per task</b> is the rise in the weekly usage meter per task finished, averaged over everyone with meter readings: a rough, plan-dependent figure that includes anything else those accounts did. <b>Weekly allowances left</b> = tasks left &times; usage per task &divide; 100%: how many full weeks of one person's plan the rest would take.</p>
-  <div class="scroll"><table class="stack" id="rates"><thead><tr><th>Task type</th><th>Done, last 24 h</th><th>Session hours (7 d)</th><th>Tasks per session hour</th><th>Tokens per task</th><th>Usage per task</th><th>Tasks left</th><th>Person-hours left</th><th>Weekly allowances left</th></tr></thead><tbody></tbody></table></div>
+  <div class="scroll"><table class="stack sortable" id="rates"><thead><tr><th>Task type</th><th>Done, last 24 h</th><th>Session hours (7 d)</th><th>Tasks per session hour</th><th>Tokens per task</th><th>Usage per task</th><th>Tasks left</th><th>Person-hours left</th><th>Weekly allowances left</th></tr></thead><tbody></tbody></table></div>
   <details class="contacts" style="margin-top:12px"><summary>Every open claim, one by one</summary><div class="board" id="board"></div></details>
   <div class="strip" id="strip"></div>
 
-  <h2>People</h2>
-  <p class="sub">Whole issues counts issues with every page finished. Issues touched counts issues where at least one page or ad is done. Dun pages are reference-book scan pages, and Dun lines are business entries.</p>
-  <p class="sub"><label><input type="checkbox" id="bots"> Include the owner's pilot test workers</label></p>
-  <div class="scroll"><table class="stack" id="people"><thead><tr><th>Who</th><th>Calibration</th><th>In progress</th><th>Tasks done</th><th title="Every page of the issue finished">Whole issues</th><th title="Issues with at least one page or ad done">Issues touched</th><th>Newspaper pages</th><th>Ads</th><th>Items (priced)</th><th>Market quotes</th><th>Dun pages</th><th>Dun lines</th><th>Last active</th></tr></thead><tbody></tbody></table></div>
+  <h2>Worker stats</h2>
+  <p class="sub">One row per worker, like a stats page: click a column heading to sort by it (click again to flip), drag headings to rearrange columns, and choose columns below. Whole issues counts issues with every page finished; issues touched counts issues where at least one page or ad is done. Dun pages are reference-book scan pages, and Dun lines are business entries. Rates are over the last 7 days.</p>
+  <div class="wtools">
+    <label><input type="checkbox" id="bymate"> One row per person (joins a person's queue names, using your contact list)</label>
+    <label><input type="checkbox" id="bots"> Include the owner's pilot test workers</label>
+    <details><summary>Columns</summary><div class="cols" id="wcols"></div><button type="button" id="wreset" class="foldall">Reset columns</button></details>
+  </div>
+  <div class="scroll"><table class="stack sortable" id="wstats"><thead><tr></tr></thead><tbody></tbody><tfoot></tfoot></table></div>
 
   <h2>Recently finished</h2>
-  <div class="scroll"><table class="stack" id="done"><thead><tr><th>Finished</th><th>Who</th><th>Task</th><th>Took</th><th>Usage</th><th>Notes</th></tr></thead><tbody></tbody></table></div>
+  <div class="scroll"><table class="stack sortable" id="done"><thead><tr><th>Finished</th><th>Who</th><th>Task</th><th>Took</th><th>Usage</th><th>Notes</th></tr></thead><tbody></tbody></table></div>
 
   <h2>Recently released</h2>
-  <div class="scroll"><table class="stack" id="rel"><thead><tr><th>When</th><th>Who</th><th>Task</th><th>Why</th></tr></thead><tbody></tbody></table></div>
+  <div class="scroll"><table class="stack sortable" id="rel"><thead><tr><th>When</th><th>Who</th><th>Task</th><th>Why</th></tr></thead><tbody></tbody></table></div>
 
-  <p class="sub" style="margin-top:24px">Data: <a href="https://github.com/captgouda24/Newspaper-scans/blob/queue-state/status.json">status.json</a> on the repository's queue-state branch, rewritten whenever anyone claims, finishes or releases a task. This page reloads it every two minutes. Instructions for collaborators: <a href="https://claude.ai/artifact/WkBatB1c1x2dhuR6RpQ9yL">work queue page</a>.</p>
+  <p class="sub foot" style="margin-top:24px">Data: <a href="https://github.com/captgouda24/Newspaper-scans/blob/queue-state/status.json">status.json</a> on the repository's queue-state branch, rewritten whenever anyone claims, finishes or releases a task. This page reloads it every two minutes. Instructions for collaborators: <a href="https://claude.ai/artifact/WkBatB1c1x2dhuR6RpQ9yL">work queue page</a>.</p>
 </div>
 <script>
 {
@@ -217,6 +235,131 @@ function crew(d) {
       <div class="meta">${r.done} tasks done${r.done ? `, ${r.d7} this week, ${r.d24} today` : ""}${r.last ? ` &middot; last active ${esc(ago(r.last))}` : ""}${r.whos.some(w => w !== nm) ? `<br>as ${esc(r.whos.join("; "))}` : ""}${c.notes ? `<br>${esc(c.notes)}` : ""}</div>
       ${acts ? `<div class="acts">${acts}</div>` : (r.c ? "" : '<div class="meta">Not in your contact list</div>')}</div>`; }).join("") || '<div class="empty">Nobody yet.</div>';
 }
+
+// ---- Worker stats: one row per worker, sortable, columns can be dragged, hidden, and joined by person ----
+const num = x => x == null || x === "" ? null : +x;
+const NUMF = x => x == null ? "" : (Math.abs(x) >= 100 || Number.isInteger(x) ? Math.round(x).toLocaleString() : x.toFixed(1));
+const STAT_RANK = {working: 3, idle: 2, off: 1};
+function wcolumns(rows) {
+  const types = [...new Set(rows.flatMap(r => Object.keys(r.by_type || {})))].sort();
+  const U = (k, l, t, on = true) => ({k, l, t, on, sum: true, v: r => num((r.units || {})[k])});
+  return [
+    {k: "who", l: "Worker", text: true, on: true, v: r => r.who},
+    {k: "status", l: "Status", text: true, on: true, v: r => STAT_RANK[r.status] || 0, f: r => r.status === "working" ? '<b style="color:var(--go)">Working</b>' : r.status === "idle" ? '<span title="Not working, but still holding claims">Idle</span>' : "Off"},
+    {k: "calib", l: "Calibration", text: true, on: false, v: r => (r.calib || []).join("; ") || (r.checked ? "not yet" : "")},
+    {k: "open", l: "In progress", on: true, sum: true, v: r => num(r.open)},
+    {k: "done", l: "Tasks", t: "Tasks finished, all time", on: true, sum: true, v: r => num(r.done)},
+    {k: "d1h", l: "Last hour", on: true, sum: true, v: r => num(r.done_1h)},
+    {k: "d24", l: "24 h", t: "Tasks finished in the last 24 hours", on: true, sum: true, v: r => num(r.done_24h)},
+    {k: "d7", l: "7 d", t: "Tasks finished in the last 7 days", on: true, sum: true, v: r => num(r.done_7d)},
+    {k: "hrs", l: "Session hrs", t: "Hours their tasks were being worked in the last 7 days", on: true, sum: true, dec: true, v: r => num(r.hours_7d)},
+    {k: "rate", l: "Tasks/hr", t: "Tasks finished per session hour, last 7 days", on: true, dec: true, v: r => r.hours_7d ? (r.done_7d || 0) / r.hours_7d : num(r.per_hour_7d)},
+    ...types.map(t => ({k: "t:" + t, l: label(t), t: label(t) + ": tasks finished", on: false, sum: true, v: r => num(((r.by_type || {})[t] || {}).tasks)})),
+    U("issues_complete", "Whole issues", "Every page of the issue finished"), U("issues_touched", "Issues touched", "At least one page or ad done"),
+    U("pages", "Pages"), U("ads", "Ads"), U("items", "Items"), U("priced_items", "Priced items", "", false),
+    U("market_reports", "Market reports", "", false), U("quotes", "Market quotes"), U("dun_pages", "Dun pages"), U("dun_lines", "Dun lines"),
+    {k: "first", l: "First active", on: false, time: true, v: r => Date.parse(r.first) || null, f: r => esc(local(r.first))},
+    {k: "last", l: "Last active", on: true, time: true, v: r => Date.parse(r.last || r.checked) || null, f: r => esc(ago(r.last || r.checked))},
+  ];
+}
+const WKEY = "dash-wstats-cols-v1";
+const wPrefs = () => { try { return JSON.parse(localStorage.getItem(WKEY) || "{}"); } catch (e) { return {}; } };
+function wjoin(d) {
+  const act = new Map(((d.activity || {}).people || []).map(p => [p.who, p]));
+  let rows = (d.people || []).filter(p => showBots || !(isBot(p.who) && !p.open)).map(p => ({...p, ...(act.get(p.who) || {}), done_24h: p.done_24h, done_7d: p.done_7d, open: p.open}));
+  if (document.getElementById("bymate").checked) {
+    const cs = loadC(), m = new Map();
+    for (const r of rows) { const c = matchC(r.who, cs), key = c ? "c" + cs.indexOf(c) : "w" + r.who;
+      const g = m.get(key); if (!g) { m.set(key, {...r, who: c ? ((c.names || "").split(";")[0].trim() || r.who) : r.who, whos: [r.who], units: {...(r.units || {})}, by_type: JSON.parse(JSON.stringify(r.by_type || {}))}); continue; }
+      g.whos.push(r.who);
+      for (const k of ["open", "done", "done_1h", "done_24h", "done_7d", "hours_7d"]) g[k] = (g[k] || 0) + (r[k] || 0);
+      for (const [k, v] of Object.entries(r.units || {})) g.units[k] = (g.units[k] || 0) + (v || 0);
+      for (const [t, b] of Object.entries(r.by_type || {})) { const x = g.by_type[t] = g.by_type[t] || {tasks: 0, items: 0}; x.tasks += b.tasks || 0; x.items += b.items || 0; }
+      if ((STAT_RANK[r.status] || 0) > (STAT_RANK[g.status] || 0)) g.status = r.status;
+      g.last = [g.last || "", r.last || ""].sort().pop(); g.first = [g.first, r.first].filter(Boolean).sort()[0]; g.calib = [...(g.calib || []), ...(r.calib || [])]; }
+    rows = [...m.values()];
+  }
+  return rows;
+}
+function wstats(d) {
+  const rows = wjoin(d), all = wcolumns(rows), pr = wPrefs();
+  const order = [...(pr.order || []).filter(k => all.some(c => c.k === k)), ...all.map(c => c.k).filter(k => !(pr.order || []).includes(k))];
+  const on = k => (pr.hide || {})[k] === undefined ? all.find(c => c.k === k).on : !pr.hide[k];
+  const cols = order.map(k => all.find(c => c.k === k)).filter(c => on(c.k));
+  document.getElementById("wcols").innerHTML = order.map(k => { const c = all.find(x => x.k === k);
+    return `<label><input type="checkbox" data-wcol="${esc(k)}"${on(k) ? " checked" : ""}> ${esc(c.l)}</label>`; }).join("");
+  const t = document.getElementById("wstats");
+  t.tHead.rows[0].innerHTML = cols.map(c => `<th draggable="true" data-k="${esc(c.k)}"${c.text ? ' data-text="1"' : ""}${c.t ? ` title="${esc(c.t)}"` : ""}>${esc(c.l)}</th>`).join("");
+  const cell = (c, r) => { const v = c.v(r);
+    const shown = c.f ? c.f(r) : c.text ? esc(v) : c.dec && v != null ? (v >= 100 ? Math.round(v).toLocaleString() : v.toFixed(1)) : NUMF(v);
+    const extra = c.k === "who" && r.whos && r.whos.length > 1 ? `<br><span class="sub" style="font-size:12px">as ${esc(r.whos.join("; "))}</span>` : "";
+    return `<td class="${c.text ? "" : "n"}" data-v="${v == null ? "" : esc(v)}">${shown}${extra}</td>`; };
+  t.tBodies[0].innerHTML = rows.map(r => `<tr>${cols.map(c => cell(c, r)).join("")}</tr>`).join("") || `<tr><td colspan="${cols.length}">Nobody yet.</td></tr>`;
+  const tot = {done_7d: 0, hours_7d: 0}; rows.forEach(r => { tot.done_7d += r.done_7d || 0; tot.hours_7d += r.hours_7d || 0; });
+  t.tFoot.innerHTML = rows.length ? `<tr>${cols.map(c => c.k === "who" ? `<td>Total (${rows.length})</td>`
+    : c.k === "rate" ? `<td class="n">${tot.hours_7d ? NUMF(tot.done_7d / tot.hours_7d) : ""}</td>`
+    : c.sum ? `<td class="n">${NUMF(rows.reduce((s, r) => s + (c.v(r) || 0), 0))}</td>` : "<td></td>").join("")}</tr>` : "";
+  applySort(t);
+}
+document.addEventListener("change", e => { const k = e.target.dataset && e.target.dataset.wcol; if (k === undefined) return;
+  const pr = wPrefs(); pr.hide = pr.hide || {}; pr.hide[k] = !e.target.checked; localStorage.setItem(WKEY, JSON.stringify(pr)); if (last) wstats(last); });
+let dragK = null;
+document.addEventListener("dragstart", e => { const th = e.target.closest && e.target.closest("#wstats th"); if (th) { dragK = th.dataset.k; e.dataTransfer.effectAllowed = "move"; } });
+document.addEventListener("dragover", e => { const th = e.target.closest && e.target.closest("#wstats th"); if (th && dragK) { e.preventDefault(); document.querySelectorAll("#wstats th.drag-over").forEach(x => x.classList.remove("drag-over")); th.classList.add("drag-over"); } });
+document.addEventListener("drop", e => { const th = e.target.closest && e.target.closest("#wstats th"); if (!th || !dragK) return; e.preventDefault();
+  const pr = wPrefs(), ks = [...document.querySelectorAll("#wstats th")].map(x => x.dataset.k);
+  const hidden = (pr.order || []).filter(k => !ks.includes(k)); const o = ks.filter(k => k !== dragK); o.splice(o.indexOf(th.dataset.k), 0, dragK);
+  pr.order = [...o, ...hidden]; localStorage.setItem(WKEY, JSON.stringify(pr)); dragK = null; if (last) wstats(last); });
+document.addEventListener("dragend", () => { dragK = null; document.querySelectorAll("#wstats th.drag-over").forEach(x => x.classList.remove("drag-over")); });
+
+// ---- Sorting for every table marked .sortable: click a heading to sort (numbers high-to-low first), again to flip ----
+const SKEY = "dash-sort-v1";
+const sPrefs = () => { try { return JSON.parse(localStorage.getItem(SKEY) || "{}"); } catch (e) { return {}; } };
+const thKey = th => th.dataset.k || String(th.cellIndex);
+function cellVal(td) {
+  if (!td) return null;
+  if (td.dataset.v !== undefined) { const v = td.dataset.v; return v === "" ? null : isNaN(+v) ? v.toLowerCase() : +v; }
+  const t = td.textContent.trim(); if (!t || t === "–") return null;
+  const m = t.replace(/,/g, "").match(/^-?\d+(\.\d+)?/); return m ? parseFloat(m[0]) : t.toLowerCase();
+}
+function applySort(t) {
+  const st = sPrefs()[t.id], ths = [...t.tHead.rows[0].cells];
+  ths.forEach(th => th.classList.remove("asc", "desc"));
+  const tb = t.tBodies[0]; tb.querySelectorAll("td.hot").forEach(x => x.classList.remove("hot"));
+  if (!st) return; const th = ths.find(x => thKey(x) === st.k); if (!th) return;
+  th.classList.add(st.dir); const i = th.cellIndex, n = ths.length;
+  const rows = [...tb.rows], data = rows.filter(r => r.cells.length === n), rest = rows.filter(r => r.cells.length !== n);
+  const sgn = st.dir === "asc" ? 1 : -1;
+  data.sort((a, b) => { const x = cellVal(a.cells[i]), y = cellVal(b.cells[i]);
+    if (x === null || y === null) return (x === null) - (y === null);
+    if (typeof x !== typeof y) return typeof x === "number" ? -1 : 1;
+    return sgn * (x < y ? -1 : x > y ? 1 : 0); });
+  data.forEach(r => { tb.appendChild(r); r.cells[i].classList.add("hot"); }); rest.forEach(r => tb.appendChild(r));
+}
+document.addEventListener("click", e => { const th = e.target.closest && e.target.closest("table.sortable thead th"); if (!th) return;
+  const t = th.closest("table"), pr = sPrefs(), k = thKey(th), cur = pr[t.id];
+  const numeric = !th.dataset.text && [...t.tBodies[0].rows].some(r => typeof cellVal(r.cells[th.cellIndex]) === "number");
+  pr[t.id] = cur && cur.k === k ? {k, dir: cur.dir === "desc" ? "asc" : "desc"} : {k, dir: numeric ? "desc" : "asc"};
+  localStorage.setItem(SKEY, JSON.stringify(pr)); applySort(t); });
+const sortAll = () => document.querySelectorAll("table.sortable").forEach(applySort);
+
+// ---- Collapsible sections: click a heading to fold it; remembered in this browser ----
+const FKEY = "dash-folded-v1";
+const folded = () => { try { return JSON.parse(localStorage.getItem(FKEY) || "{}"); } catch (e) { return {}; } };
+function setupFolds() {
+  const f = folded();
+  for (const h of document.querySelectorAll(".band > h2")) {
+    const body = document.createElement("div"); body.className = "fold-body";
+    let n = h.nextElementSibling; while (n && n.tagName !== "H2" && !n.classList.contains("foot") && n.tagName !== "SCRIPT") { const nx = n.nextElementSibling; body.appendChild(n); n = nx; }
+    h.after(body); h.classList.add("fold"); h.tabIndex = 0; h.setAttribute("role", "button");
+    const shut = !!f[h.textContent]; h.classList.toggle("shut", shut); body.classList.toggle("shut", shut); h.setAttribute("aria-expanded", String(!shut));
+  }
+}
+function fold(h, shut) { h.classList.toggle("shut", shut); h.nextElementSibling.classList.toggle("shut", shut); h.setAttribute("aria-expanded", String(!shut));
+  const f = folded(); if (shut) f[h.textContent] = 1; else delete f[h.textContent]; localStorage.setItem(FKEY, JSON.stringify(f)); }
+document.addEventListener("click", e => { const h = e.target.closest && e.target.closest("h2.fold"); if (h) fold(h, !h.classList.contains("shut"));
+  if (e.target.dataset && e.target.dataset.fold !== undefined) document.querySelectorAll("h2.fold").forEach(x => fold(x, e.target.dataset.fold === "1")); });
+document.addEventListener("keydown", e => { const h = e.target.closest && e.target.closest("h2.fold"); if (h && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); fold(h, !h.classList.contains("shut")); } });
 const isBot = w => /^Claude (pilot|worker)/.test(w || "");
 
 async function load() {
@@ -257,7 +400,7 @@ var render = function (d) {
   document.querySelector("#run tbody").innerHTML = shown.map(p => `<tr><td>${esc(p.who)}</td><td>${stat(p)}</td>
     <td>${Object.entries(p.open_by_type || {}).map(([t, n]) => `${n} ${esc(label(t))}`).join(", ") || "&ndash;"}</td>
     <td class="n">${p.done_1h}</td><td class="n">${p.done_24h}</td><td class="n">${hr(p.hours_7d)}</td><td class="n">${hr(p.per_hour_7d)}</td>
-    <td class="t">${esc(ago(p.last))}</td></tr>`).join("") || '<tr><td colspan="8">Nobody has worked in the last 24 hours.</td></tr>';
+    <td class="t" data-v="${Date.parse(p.last) || ""}">${esc(ago(p.last))}</td></tr>`).join("") || '<tr><td colspan="8">Nobody has worked in the last 24 hours.</td></tr>';
   const TT = Object.entries(A.types || {}).sort((a, b) => (b[1].done_24h - a[1].done_24h) || (b[1].done_7d - a[1].done_7d));
   document.querySelector("#rates tbody").innerHTML = TT.map(([t, x]) => `<tr><td>${esc(label(t))}</td><td class="n">${x.done_24h.toLocaleString()}</td>
     <td class="n">${hr(x.hours_7d)}</td><td class="n">${hr(x.per_person_hour)}</td><td class="n">${x.tokens_per_task ? Math.round(x.tokens_per_task / 1000) + "k" : "&ndash;"}</td>
@@ -274,27 +417,27 @@ var render = function (d) {
       <div class="k">done &middot; ${(c.ready||0).toLocaleString()} open &middot; ${(c.claimed||0)} in progress</div>
       <div class="bar"><i style="width:${pct.toFixed(2)}%"></i></div></div>`; }).join("");
 
-  const ppl = (d.people || []).filter(p => showBots || !(isBot(p.who) && !p.open)).sort((a, b) => ((b.last||b.checked||"")).localeCompare(a.last||a.checked||""));
-  document.querySelector("#people tbody").innerHTML = ppl.map(p =>
-    `<tr><td>${esc(p.who)}</td><td>${esc((p.calib||[]).join("; ") || (p.checked ? "not yet" : ""))}</td><td class="n">${p.open||0}</td>
-     <td class="n">${p.done||0}</td>${unitCells(p)}<td class="t">${esc(ago(p.last || p.checked))}</td></tr>`).join("")
-    || '<tr><td colspan="13">Nobody yet.</td></tr>';
+  wstats(d);
 
   document.querySelector("#done tbody").innerHTML = (d.recent_done || []).slice(0, 25).map(x =>
-    `<tr><td class="t">${esc(local(x.done_at))}</td><td>${esc(x.who)}</td><td>${esc(label(x.type))} &middot; ${esc(x.task_id)}</td>
-     <td class="n">${esc(dur(x.claimed_at, x.done_at))}</td><td class="t">${esc(x.usage)}</td><td class="note">${esc((x.notes||"").slice(0, 220))}</td></tr>`).join("")
+    `<tr><td class="t" data-v="${Date.parse(x.done_at) || ""}">${esc(local(x.done_at))}</td><td>${esc(x.who)}</td><td>${esc(label(x.type))} &middot; ${esc(x.task_id)}</td>
+     <td class="n" data-v="${(Date.parse(x.done_at) - Date.parse(x.claimed_at)) || ""}">${esc(dur(x.claimed_at, x.done_at))}</td><td class="t">${esc(x.usage)}</td><td class="note">${esc((x.notes||"").slice(0, 220))}</td></tr>`).join("")
     || '<tr><td colspan="6">Nothing finished yet.</td></tr>';
 
   document.querySelector("#rel tbody").innerHTML = (d.released || []).map(x =>
-    `<tr><td class="t">${esc(local(x.at))}</td><td>${esc(x.who)}</td><td>${esc(x.task_id)}</td><td class="note">${esc((x.why||"").slice(0, 220))}</td></tr>`).join("")
+    `<tr><td class="t" data-v="${Date.parse(x.at) || ""}">${esc(local(x.at))}</td><td>${esc(x.who)}</td><td>${esc(x.task_id)}</td><td class="note">${esc((x.why||"").slice(0, 220))}</td></tr>`).join("")
     || '<tr><td colspan="4">None.</td></tr>';
 }
 
 new MutationObserver(() => { for (const c of document.querySelectorAll(".stack td:not([data-l])")) { let i = 0, p = c; while (p = p.previousElementSibling) i += p.colSpan; c.dataset.l = c.closest("table").rows[0].cells[i]?.textContent || ""; } }).observe(document.body, {childList: true, subtree: true});
 let last = null;
 const _render = render;
-render = d => { last = d; _render(d); };
-document.getElementById("bots").addEventListener("change", e => { showBots = e.target.checked; if (last) _render(last); });
+render = d => { last = d; _render(d); sortAll(); };
+document.getElementById("bots").addEventListener("change", e => { showBots = e.target.checked; if (last) render(last); });
+document.getElementById("bymate").checked = localStorage.getItem("dash-bymate") === "1";
+document.getElementById("bymate").addEventListener("change", e => { localStorage.setItem("dash-bymate", e.target.checked ? "1" : "0"); if (last) wstats(last); });
+document.getElementById("wreset").addEventListener("click", () => { localStorage.removeItem(WKEY); if (last) wstats(last); });
+setupFolds();
 drawContacts();
 document.getElementById("cadd").addEventListener("click", () => { const cs = loadC(); cs.push({names: "", github: "", email: "", phone: "", notes: ""}); saveC(cs); drawContacts(); document.getElementById("cdet").open = true; });
 document.getElementById("cexp").addEventListener("click", () => { const cs = loadC();
