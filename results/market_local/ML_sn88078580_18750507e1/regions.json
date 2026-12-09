@@ -1,0 +1,94 @@
+{
+ "issue": "ML_sn88078580_18750507e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8707,
+   "ocr_real_words": 0.902,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.076,
+   "ocr_q": 0.9,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5939,
+   "ocr_real_words": 0.896,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.898,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8760,
+   "ocr_real_words": 0.891,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.895,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5540,
+   "ocr_real_words": 0.856,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.845,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88078580_18750507_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.591,
+    0.549,
+    0.726,
+    0.69
+   ],
+   "ocr_hint": "THE MARKETS.\nAshtabuia Market.\nASHTANCLA, May 6. 1875.\nWhat No. 1, White $1.80 to 1.87\ndo No, 1, ed $1.80 to 1.83\nCobs Shelled . -:- 15\nso In the ear, per 100 1",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,99 @@
+{
+ "issue": "ML_sn85038088_18750903e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10043,
+   "ocr_real_words": 0.945,
+   "ocr_clean": 0.999,
+   "ocr_digits": 0.003,
+   "ocr_q": 0.964,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028903:1875090301:0403"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 9163,
+   "ocr_real_words": 0.923,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.057,
+   "ocr_q": 0.927,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028903:1875090301:0404"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5052,
+   "ocr_real_words": 0.919,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.918,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028903:1875090301:0405"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5730,
+   "ocr_real_words": 0.844,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.829,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028903:1875090301:0406"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038088_18750903_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.542,
+    0.021,
+    0.661,
+    0.205
+   ],
+   "ocr_hint": "CORRECTED BY ASHBROOK A CO.\nWheat V bush\nNew\nCobb H bush\nBra bosh\nOld Oat8$ bush 40 to SO\nKiv \" \" 25 to 85\nTimothy Sbkd J 7S\nFlax 8xbd 1 25\nCloves Sbkd 9 00\nCts",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

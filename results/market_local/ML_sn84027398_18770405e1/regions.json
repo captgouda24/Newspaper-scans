@@ -1,0 +1,94 @@
+{
+ "issue": "ML_sn84027398_18770405e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7738,
+   "ocr_real_words": 0.877,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.857,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8080,
+   "ocr_real_words": 0.811,
+   "ocr_clean": 0.914,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.757,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7417,
+   "ocr_real_words": 0.889,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.873,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7288,
+   "ocr_real_words": 0.776,
+   "ocr_clean": 0.878,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.696,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027398_18770405_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.376,
+    0.619,
+    0.532,
+    0.723
+   ],
+   "ocr_hint": "Timothy seed ..11 15\u00ae1 rtf.\nFlour, at retail, per **ck.. \u2022'i JUfc2\nCorn meal,\nButter |6\nEius\nPotato**.....\nLard.. 12",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

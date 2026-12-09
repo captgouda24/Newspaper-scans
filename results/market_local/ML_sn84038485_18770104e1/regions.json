@@ -1,0 +1,134 @@
+{
+ "issue": "ML_sn84038485_18770104e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 10981,
+   "ocr_real_words": 0.922,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.912,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6787,
+   "ocr_real_words": 0.827,
+   "ocr_clean": 0.928,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.784,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6668,
+   "ocr_real_words": 0.772,
+   "ocr_clean": 0.908,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.716,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6425,
+   "ocr_real_words": 0.759,
+   "ocr_clean": 0.915,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.709,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10219,
+   "ocr_real_words": 0.898,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.882,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84038485_18770104_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.339,
+    0.695,
+    0.455,
+    0.804
+   ],
+   "ocr_hint": "ing leading staples: Flour\u2014XXX, Full, $6.U0(rt 6.25\nWheat\u2014No. 2 Red Winter,\nNo. 3 Red Whiter, $l.3i@1.34J^ Corn CornNo. -\nNo. CornNo. 2 Mixed, 40@41c. Oats\u2014No. ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "page_id": "sn84038485_18770104_e1_s01",
+    "box": [
+     0.741,
+     0.787,
+     0.959,
+     0.953
+    ],
+    "ocr_hint": "THE exploring party conducted by HOGS\u2014Light .%... *.*0 &\nMessrs. O'Albertis and Ilargrave have Heavy 6 70 &\nsuccessfully concluded their expedi expedition - SHE",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn84027186_18741002e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6754,
+   "ocr_real_words": 0.869,
+   "ocr_clean": 0.946,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.84,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8763,
+   "ocr_real_words": 0.763,
+   "ocr_clean": 0.907,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.707,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7239,
+   "ocr_real_words": 0.897,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.873,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4262,
+   "ocr_real_words": 0.869,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.845,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027186_18741002_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.647,
+    0.703,
+    0.701,
+    0.786
+   ],
+   "ocr_hint": "Country Produce.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027186_18741002_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.146,
+    0.647,
+    0.242,
+    0.731
+   ],
+   "ocr_hint": "INDEPENDENCE MARKETS.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
