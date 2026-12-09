@@ -1,0 +1,184 @@
+{
+ "issue": "ML_sn96076641_19020619e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4313,
+   "ocr_real_words": 0.897,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.894,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_franklin_ver01:data:sn96076641:00415669562:1902061901:0798"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4038,
+   "ocr_real_words": 0.879,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.878,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_franklin_ver01:data:sn96076641:00415669562:1902061901:0799"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2092,
+   "ocr_real_words": 0.892,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.88,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_franklin_ver01:data:sn96076641:00415669562:1902061901:0800"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 3873,
+   "ocr_real_words": 0.916,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.92,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_franklin_ver01:data:sn96076641:00415669562:1902061901:0801"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4382,
+   "ocr_real_words": 0.849,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.83,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_franklin_ver01:data:sn96076641:00415669562:1902061901:0802"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2863,
+   "ocr_real_words": 0.8,
+   "ocr_clean": 0.945,
+   "ocr_digits": 0.112,
+   "ocr_q": 0.772,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_franklin_ver01:data:sn96076641:00415669562:1902061901:0803"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn96076641_19020619_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.566,
+    0.191,
+    0.722,
+    0.341
+   ],
+   "ocr_hint": "BELDING MARKETS.\nHki.dimi, June 10\nFlour, ewt, retail a 10\nV c't. patent 8 30\nOrn Metil f ewt I 10\n\" \" V to\" . 21 00\nFred. ewt, chop I V()\nV ton 41 00\nI Iran, l",
+   "distant_hint": false,
+   "source": "local_override"
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn96076641_19020619_e1_s04",
+    "box": [
+     0.563,
+     0.054,
+     0.711,
+     0.295
+    ],
+    "ocr_hint": "'the Detroit Live Stock Market: Prime\nsteers and heifers, $.50 (d 0.60; handy\nbutcher's cattle, $1 25(0)5.25; common\n$2.75(i4.00; canner's cows, $1. 50(a) 2 50;",
+    "distant_cities": [
+     "detroit"
+    ]
+   }
+  ],
+  "local_override": [
+   {
+    "page_seq": 4,
+    "box": [
+     0.566,
+     0.191,
+     0.722,
+     0.341
+    ],
+    "ocr_hint": "BELDING MARKETS.\nHki.dimi, June 10\nFlour, ewt, retail a 10\nV c't. patent 8 30\nOrn Metil f ewt I 10\n\" \" V to\" . 21 00\nFred. ewt, chop I V()\nV ton 41 00\nI Iran, l"
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   4,
+   5,
+   6
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00662,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   12
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
