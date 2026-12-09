@@ -113,3 +113,80 @@ for OH MI MO) are therefore missing until the owner gets an IPUMS key (free) or 
   - Multi-town lccns have one row per town.
   - Pre-railroad land quality: combine `rail_year_*` with the time-invariant soil, GAEZ and suitability measures. These are
     exogenous to settlement by construction: modern soils and 1961-90 climate.
+
+## Phase 2: Kansas annual crops (pilot, 2026-12-09)
+
+**Goal.** Annual county acres and bushels of winter wheat, spring wheat, corn and oats from the Kansas State Board of
+Agriculture reports (1872-1920). Output `data/gaez/crops/ks_board_county_year.csv` (year, county as printed,
+`county_std` = AHCB name, crop, acres, bushels, value, `acres_sown` (WW 1917-18), IA id, `seq` = IA leaf, printed
+`page`, `flag`), validation `ks_board_validation.csv`, script `scripts/gaez/ks_board_crops.py`.
+
+**Access.** HathiTrust (record 009149269, 77 full-view volumes, the complete run) refuses scripted access: `pt`,
+`imgsrv/image`, `imgsrv/text` and `htd` all return 403 (Cloudflare); not pursued further. Internet Archive has only
+these Board volumes with county crop tables (searched by creator, title, identifier patterns):
+
+| IA id | Report | Crop years | Table pages (IA leaf `seq`; printed page) | Layout |
+|---|---|---|---|---|
+| `quarterlyreporto00unse` | Quarterly report, quarter ending Dec 1879 | 1879 | 11-13 (p. 11-13): WW+rye, SW+corn, barley+oats | A: crop tables, counties in rows |
+| `cu31924089430007` | Centennial ed., 4th annual report | 1875 | one table per county chapter, seq 54-297 | C: county tables (crop rows; acres, yield, product, price, value) — **not used** (see below) |
+| `kansasagricultur9418kans` | 4th biennial 1883-84 | 1883, 1884 | one table per county chapter, seq 22-455; state summary seq 515 (p. 505) | B: county tables (crop rows) |
+| `kansasagricultur1491kans` | 9th biennial 1893-94 | 1893, 1894 | WW 252-253, SW 254-255, corn 255-256, oats 257-258 (p. 240-246) | A |
+| `kansasagricultur2621kans` | 21st biennial 1917-18 | 1917, 1918 | WW 1917 620-621, WW 1918 622-623 (sown and harvested), SW 624-625, corn 626-627, oats 628-629 (p. 598-607) | A |
+| `worldsfairreport00unse` | World's Fair report 1893 | state series only | — | — |
+
+So 7 crop years were extractable: 1879, 1883, 1884, 1893, 1894, 1917, 1918. No IA volume covers 1889, 1899 or 1909,
+so the planned comparison with the 1909 census (`hornbeck_census_1910_1920.csv`) could not be made.
+
+**Method.** IA `_djvu.xml` gives every OCR word with its box. Words are grouped into lines by y; numbers the OCR split
+(`355, 140`, `2 054`, `43; 441`, `7/294`, `44^151`) are re-joined; column right edges are the medians over the
+page's complete rows, and each number goes to the nearest column (cents columns skipped). Layout A: the row label is
+fuzzy-matched to the Kansas county names of the AHCB county-year table; where the OCR lost the name (common on
+sparse spring-wheat pages) the county is inferred from the row's y between the nearest named rows in the
+alphabetical county list (flag `county_inferred_from_row_position`, 77 rows). Layout B: the county comes from the
+chapter title / map caption (running heads only if they match strictly); crop rows are recognised by fuzzy labels
+(`Cora`, `Com`, `Cats`) below the table header. Flags: `acres_missing`, `bushels_missing` (often a real blank:
+crop failures in western Kansas 1893-94), `yield_out_of_range` (>80 bu/acre), `value_check_failed` (value/bushels
+far from the table's median price, i.e. an OCR digit error somewhere in the row). 2,379 county-crop-year rows,
+2,040 without any flag.
+
+**Validation 1: county sums vs the state totals printed in the same table** (relative difference, acres / bushels):
+
+| Year | Winter wheat | Spring wheat | Corn | Oats |
+|---|---|---|---|---|
+| 1879 | 0.0% / -0.3% | 0.0% / 0.0% | -0.3% / +0.1% | 0.0% / 0.0% |
+| 1883 | -1.2% / -0.9% | -0.4% / +4.5% | -2.5% / +0.7% | -2.2% / -0.9% |
+| 1884 | -0.6% / -1.8% | -0.1% / -0.1% | -0.3% / -2.9% | -1.0% / -0.4% |
+| 1893 | -1.3% / 0.0% | -1.7% / -0.6% | 0.0% / 0.0% | -0.1% / 0.0% |
+| 1894 | -0.9% / -0.3% | -0.4% / 0.0% | 0.0% / 0.0% | -1.0% / 0.0% |
+| 1917 | 0.0% / 0.0% | -2.2% / -7.4% | -0.9% / 0.0% | -0.3% / 0.0% |
+| 1918 | -3.4% / 0.0% | -2.6% / -1.8% | 0.0% / 0.0% | -0.6% / -0.1% |
+
+(1883-84 totals are from the State Summary, p. 505, which may include counties without a chapter.) Remaining gaps
+are single rows the OCR garbled or dropped (e.g. 1918 Reno WW acres read `2.9,326`; 1917 oats Hamilton, Lane,
+Stanton not found; 1917-18 spring-wheat acres often missing because the IA OCR dropped lone small numbers).
+
+**Validation 2: Board state totals / NASS state estimates** (`board_vs_nass_*` in the validation file; NASS has all
+wheat, so WW+SW): 1917-18 agree within 1-10% (corn acres 1.00 and 1.01; wheat acres 0.95 and 0.94). Earlier years
+differ much more (1879 corn acres 0.88, oats 1.32; 1893-94 wheat acres 1.46 and 1.25, 1894 corn acres 1.79), which
+reflects the later NASS revisions of 19th-century state estimates rather than extraction error (the Board's own
+totals are matched above). For 1879, NASS equals the 1880 census (1,861k wheat acres, 105.6M bu corn): the Board has
++4% wheat acres, -12% corn acres and +3% corn bushels. Malin (1942) warns that the Board's early figures were
+assessor returns with estimated yields.
+
+**1875 not used.** The Cornell scan of the centennial report has disturbed page order (county chapters interleaved)
+and old OCR that loses the table headers; county attribution was unreliable (32 of ~70 counties), so the config is
+disabled in the script.
+
+**Re-OCR test.** Tesseract 5 (`apt-get install tesseract-ocr`) on IA page images
+(`https://archive.org/download/<id>/page/n<seq-1>.jpg`) recovers some numbers the IA OCR dropped, but the dot
+leaders produce noise; worth it only as a fallback for pages that fail the total check (needs leader removal).
+
+**Cost of the full run (1872-1920).** The extractor is cheap (seconds of CPU per volume); the blocker is access.
+The Board printed county tables for every year: annual reports 1872-76 and 22 biennial reports 1877/78-1919/20,
+each covering two years, so 49 crop years from ~27 volumes, all on HathiTrust (full view). Needed: (1) page images
+or OCR for those volumes — e.g. the owner downloading the public-domain PDFs in a browser (or a HathiTrust research
+dataset request), then tesseract with word boxes (hOCR/TSV) on the ~8-15 table pages per volume (~1 min CPU per
+page); (2) per volume, the table pages and layout (A or B) — a page finder like the one used here (pages whose top
+lines name a crop and many counties) does most of it; about 15-30 min of checking per volume; (3) the same
+validation against printed totals. Estimate: ~1-2 days of agent time for all 27 volumes once images are available;
+layout-B volumes (county chapters, roughly 1877-1890) take longer than layout-A ones.
