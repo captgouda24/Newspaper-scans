@@ -1,0 +1,633 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn87058308_19130717e1",
+ "pages_checked": [
+  3
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.68,
+    0.14,
+    0.81,
+    0.43
+   ],
+   "distant": true,
+   "heading": "Chicago Grain Markets / Provision Markets / Cash Quotations",
+   "market_place": "Chicago",
+   "date_text": "July 16",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 261.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.68,
+    0.418,
+    0.81,
+    0.432
+   ],
+   "distant": false,
+   "heading": "Peoria cash quotations",
+   "market_place": "Peoria, Ill.",
+   "date_text": "July 16",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Corn",
+     "grade_text": "No. 3 yellow",
+     "price_text": "62c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Corn",
+     "grade_text": "yellow",
+     "price_text": "62c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Oats",
+     "grade_text": "Standard",
+     "price_text": "39¼@39½c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Oats",
+     "grade_text": "No. 3 white",
+     "price_text": "38¾@38¾c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Peoria",
+    "state": "IL",
+    "lat": 40.6936488,
+    "lon": -89.5889864,
+    "miles": 164.7,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.68,
+    0.435,
+    0.81,
+    0.62
+   ],
+   "distant": true,
+   "heading": "CHICAGO LIVE STOCK",
+   "market_place": "Chicago",
+   "date_text": "July 16",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 261.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.68,
+    0.62,
+    0.81,
+    0.95
+   ],
+   "distant": true,
+   "heading": "Today's Markets, Chicago Union Stock Yards",
+   "market_place": "Chicago",
+   "date_text": "July 16",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 261.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.815,
+    0.37,
+    0.957,
+    0.771
+   ],
+   "distant": false,
+   "heading": "LOCAL MARKETS.",
+   "market_place": "Oskaloosa",
+   "date_text": "July 16",
+   "source_text": "Local Wholesale",
+   "note": "Vegetable prices cut off at right edge",
+   "rows": [
+    {
+     "section": "Live Stock",
+     "commodity_text": "Hogs",
+     "grade_text": "Light",
+     "price_text": "$8.00@8.35",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Live Stock",
+     "commodity_text": "Hogs",
+     "grade_text": "Good to choice",
+     "price_text": "$8.00@8.35",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Live Stock",
+     "commodity_text": "Hogs",
+     "grade_text": "Rough heavy",
+     "price_text": "$7.95@8.25",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Live Stock",
+     "commodity_text": "Hogs",
+     "grade_text": "Packers",
+     "price_text": "$7.70@8.10",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Live Stock",
+     "commodity_text": "Cattle",
+     "grade_text": "Steers",
+     "price_text": "$4.45@6.45",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Live Stock",
+     "commodity_text": "Cattle",
+     "grade_text": "Cows and heifers",
+     "price_text": "$2.05@4.30",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Live Stock",
+     "commodity_text": "Cattle",
+     "grade_text": "Stockers and feeders",
+     "price_text": "$5.45@6.55",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Live Stock",
+     "commodity_text": "Sheep",
+     "grade_text": "Lambs",
+     "price_text": "$5.00@6.00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Live Stock",
+     "commodity_text": "Sheep",
+     "grade_text": "Sheep",
+     "price_text": "$2.75@3.75",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Grain—Wholesale",
+     "commodity_text": "Wheat",
+     "grade_text": null,
+     "price_text": "75@80c",
+     "per_text": "per bu",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Grain—Wholesale",
+     "commodity_text": "Oats",
+     "grade_text": null,
+     "price_text": "32@34c",
+     "per_text": "per bu",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Grain—Wholesale",
+     "commodity_text": "Corn",
+     "grade_text": null,
+     "price_text": "50@52c",
+     "per_text": "per bu",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Grain—Wholesale",
+     "commodity_text": "Rye",
+     "grade_text": null,
+     "price_text": "50c",
+     "per_text": "per bu",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Grain—Wholesale",
+     "commodity_text": "Barley",
+     "grade_text": null,
+     "price_text": "45@50c",
+     "per_text": "per bu",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Grain—Wholesale",
+     "commodity_text": "Bran",
+     "grade_text": null,
+     "price_text": "$23.00",
+     "per_text": "per ton",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Grain—Wholesale",
+     "commodity_text": "R. shorts",
+     "grade_text": null,
+     "price_text": "$26.00",
+     "per_text": "per ton",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Grain—Wholesale",
+     "commodity_text": "White middlings",
+     "grade_text": null,
+     "price_text": "$28.00",
+     "per_text": "per ton",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Grain—Wholesale",
+     "commodity_text": "Oats straw",
+     "grade_text": null,
+     "price_text": "$5.00",
+     "per_text": "per ton",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Grain—Wholesale",
+     "commodity_text": "Hay",
+     "grade_text": null,
+     "price_text": "$10.00@$12.00",
+     "per_text": "per ton",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Poultry—Wholesale Prices",
+     "commodity_text": "Old hens, alive",
+     "grade_text": null,
+     "price_text": "11c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Poultry—Wholesale Prices",
+     "commodity_text": "Ducks",
+     "grade_text": null,
+     "price_text": "13c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Poultry—Wholesale Prices",
+     "commodity_text": "Geese",
+     "grade_text": null,
+     "price_text": "9c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Poultry—Wholesale Prices",
+     "commodity_text": "Roosters",
+     "grade_text": null,
+     "price_text": "6c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Poultry—Wholesale Prices",
+     "commodity_text": "Dressed",
+     "grade_text": null,
+     "price_text": "18@20c",
+     "per_text": "per lb",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Fresh Fish",
+     "commodity_text": "Catfish",
+     "grade_text": null,
+     "price_text": "15c",
+     "per_text": "per lb",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Fresh Fish",
+     "commodity_text": "Buffalo",
+     "grade_text": null,
+     "price_text": "10c",
+     "per_text": "per lb",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Fresh Fish",
+     "commodity_text": "Carp",
+     "grade_text": null,
+     "price_text": "8c",
+     "per_text": "per lb",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Produce",
+     "commodity_text": "Butter, country",
+     "grade_text": null,
+     "price_text": "20@25c",
+     "per_text": "per lb",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Produce",
+     "commodity_text": "Butter, creamery",
+     "grade_text": null,
+     "price_text": "28@35c",
+     "per_text": "per lb",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Produce",
+     "commodity_text": "Butter fat",
+     "grade_text": null,
+     "price_text": "25c",
+     "per_text": null,
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Produce",
+     "commodity_text": "Eggs, fresh",
+     "grade_text": null,
+     "price_text": "13c",
+     "per_text": "per dozen",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Produce",
+     "commodity_text": "Eggs, wholesale price",
+     "grade_text": null,
+     "price_text": "12c",
+     "per_text": "per doz",
+     "side": "buying",
+     "legible": true
+    },
+    {
+     "section": "Fruit",
+     "commodity_text": "Limes",
+     "grade_text": null,
+     "price_text": "3 for 5c",
+     "per_text": null,
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Fruit",
+     "commodity_text": "Grape fruit",
+     "grade_text": null,
+     "price_text": "10@15c",
+     "per_text": "each",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Fruit",
+     "commodity_text": "Lemons",
+     "grade_text": null,
+     "price_text": "30@40c",
+     "per_text": "per dozen",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Fruit",
+     "commodity_text": "Oranges",
+     "grade_text": null,
+     "price_text": "30@50c",
+     "per_text": "per doz",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Fruit",
+     "commodity_text": "Bananas",
+     "grade_text": null,
+     "price_text": "15@20c",
+     "per_text": "per doz",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Fruit",
+     "commodity_text": "Strawberries",
+     "grade_text": null,
+     "price_text": "15c, 2 for 25c",
+     "per_text": "qt. box",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Fruit",
+     "commodity_text": "Raspberries",
+     "grade_text": null,
+     "price_text": "20c",
+     "per_text": "per box",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Fruit",
+     "commodity_text": "Cherries",
+     "grade_text": null,
+     "price_text": "$1.50@1.75",
+     "per_text": "per bu",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Vegetables",
+     "commodity_text": "Apricots",
+     "grade_text": null,
+     "price_text": "15@20c",
+     "per_text": "per lb",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Vegetables",
+     "commodity_text": "Gooseberries",
+     "grade_text": null,
+     "price_text": "10c",
+     "per_text": "per quart",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Vegetables",
+     "commodity_text": "New peas",
+     "grade_text": null,
+     "price_text": "10c",
+     "per_text": "per lb",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Vegetables",
+     "commodity_text": "New turnips",
+     "grade_text": null,
+     "price_text": "3@5c",
+     "per_text": "per lb",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Vegetables",
+     "commodity_text": "New wax beans",
+     "grade_text": null,
+     "price_text": "10c",
+     "per_text": "lb",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Vegetables",
+     "commodity_text": "New cabbage",
+     "grade_text": null,
+     "price_text": "4c",
+     "per_text": "per lb",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Vegetables",
+     "commodity_text": "Onions, Bermuda",
+     "grade_text": null,
+     "price_text": "4c",
+     "per_text": "per lb",
+     "side": "selling",
+     "legible": false
+    },
+    {
+     "section": "Vegetables",
+     "commodity_text": "Potatoes",
+     "grade_text": null,
+     "price_text": "4[?]",
+     "per_text": "bushel",
+     "side": "selling",
+     "legible": false
+    },
+    {
+     "section": "Vegetables",
+     "commodity_text": "New carrots",
+     "grade_text": null,
+     "price_text": "8c",
+     "per_text": "bunch",
+     "side": "selling",
+     "legible": false
+    },
+    {
+     "section": "Vegetables",
+     "commodity_text": "Radishes",
+     "grade_text": null,
+     "price_text": "2",
+     "per_text": "bunch",
+     "side": "selling",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Oskaloosa",
+    "state": "IA",
+    "lat": 41.296244,
+    "lon": -92.645022,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Vegetable list on image 3 is cut off at the right edge; several prices are truncated."
+}
