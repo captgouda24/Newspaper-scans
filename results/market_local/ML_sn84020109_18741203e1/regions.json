@@ -1,0 +1,135 @@
+{
+ "issue": "ML_sn84020109_18741203e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7176,
+   "ocr_real_words": 0.872,
+   "ocr_clean": 0.942,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.839,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237280532:1874120301:0320"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8095,
+   "ocr_real_words": 0.942,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.945,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237280532:1874120301:0321"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6478,
+   "ocr_real_words": 0.889,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.874,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237280532:1874120301:0322"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5894,
+   "ocr_real_words": 0.851,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.826,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237280532:1874120301:0323"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020109_18741203_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.298,
+    0.692,
+    0.431,
+    0.787
+   ],
+   "ocr_hint": "wheat at that place at 4So, Barley, 75\ncts ; Rye SO cts ; Corn, 55 cts ; Butter,\n30cts; Potatoes, 75 cts. These are",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020109_18741203_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.479,
+    0.421,
+    0.73,
+    0.567
+   ],
+   "ocr_hint": "produce corn, wheat, oats, barley\nand rye.\n20-w4- Geo. G. Furnas.\nThe people should all know that W.\nE. Small, in connection with his ba-\nffcery ; an'drestauran",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020109_18741203_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.881,
+    0.496,
+    0.966,
+    0.584
+   ],
+   "ocr_hint": "Produce.\nNovember SO.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2,
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00605,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
