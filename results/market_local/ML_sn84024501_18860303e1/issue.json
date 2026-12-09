@@ -1,0 +1,142 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84024501_18860303e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4
+ ],
+ "reports": [
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.23,
+    0.17,
+    0.31,
+    0.54
+   ],
+   "distant": true,
+   "heading": "Markeds-Berretninger",
+   "market_place": "Chicago",
+   "date_text": "1ste Marts 1886",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 233.2,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.23,
+    0.55,
+    0.31,
+    0.6
+   ],
+   "distant": true,
+   "heading": "Milwaukee",
+   "market_place": "Milwaukee",
+   "date_text": "Marts 1886",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Milwaukee",
+    "state": "WI",
+    "lat": 43.0389025,
+    "lon": -87.9064736,
+    "miles": 196.4,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.07,
+    0.09,
+    0.19,
+    0.2
+   ],
+   "distant": false,
+   "heading": "Markeds-Priis",
+   "market_place": "Decorah",
+   "date_text": "1ste Marts 1886",
+   "source_text": null,
+   "note": "prices unreadable at overview resolution",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Hvede",
+     "grade_text": "No. 1",
+     "price_text": "?",
+     "per_text": "pr. Bu.",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Rug",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": "pr. Bu.",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Byg",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": "pr. Bu.",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Havre",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": "pr. Bu.",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Mais",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": "pr. Bu.",
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Decorah",
+    "state": "IA",
+    "lat": 43.3032932,
+    "lon": -91.7883408,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 1 also has a St. Paul report (about 0.23 0.60 0.31 0.66); its prices could not be read at overview resolution, so it was left out. Commodity names in the Decorah table are approximate and the prices are unreadable."
+}

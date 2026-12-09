@@ -1,0 +1,50 @@
+{
+ "issue": "ML_sn87076843_18871007e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282735:1887100701:0311"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282735:1887100701:0312"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18871007_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.629,
+    0.537,
+    0.758,
+    0.777
+   ],
+   "ocr_hint": "SEEDS-TImothy 2 W (h 5 53\nHAY Jlnlcrt Utn (A1-, 01\n-\" i Hulk, on market II n IT re\nCATTLE 4 10 lil 4 4)\nHOGS IK O I 00\nFLOUU-rnmily 3 It iiH 3 40\nWHEAT nUH 77\nI",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

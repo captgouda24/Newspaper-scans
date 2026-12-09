@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85030221_18860107e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 13148,
+   "ocr_real_words": 0.833,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.829,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030221:00212473017:1886010701:0496"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 14705,
+   "ocr_real_words": 0.83,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.832,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030221:00212473017:1886010701:0497"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 12325,
+   "ocr_real_words": 0.783,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.768,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030221:00212473017:1886010701:0498"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 13498,
+   "ocr_real_words": 0.89,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.894,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030221:00212473017:1886010701:0499"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85030221_18860107_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.308,
+    0.139,
+    0.492,
+    0.259
+   ],
+   "ocr_hint": "millions; tjorn 1,1136: wheat 857: oats\n629. The area of corn is 73,01)0,000 of ported and perhaps contagions.\nacres; of wheat 81,000,000; of cats 23, 23,-000,0",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85030221_18860107_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.883,
+    0.456,
+    0.991,
+    0.577
+   ],
+   "ocr_hint": "The hla-hest prices paid lor Sonooirownia-,\nBiaaOToaaP-B-Plnrnb. W.J .So ten,'\nHeritage. Lewi Lut,C. Mooa, \" '\nA.O. idntUton.M.W.I'nuiin. \"\nSavings Bank.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
