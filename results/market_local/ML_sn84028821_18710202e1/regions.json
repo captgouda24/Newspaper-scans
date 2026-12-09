@@ -1,0 +1,150 @@
+{
+ "issue": "ML_sn84028821_18710202e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8355,
+   "ocr_real_words": 0.822,
+   "ocr_clean": 0.931,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.782,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6688,
+   "ocr_real_words": 0.899,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.894,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 7741,
+   "ocr_real_words": 0.877,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.857,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6935,
+   "ocr_real_words": 0.827,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.804,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028821_18710202_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.437,
+    0.899,
+    0.531,
+    0.997
+   ],
+   "ocr_hint": "COUNTRY PRODUCE !\nBOUGHT AND SOLD.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028821_18710202_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.549,
+    0.026,
+    0.674,
+    0.165
+   ],
+   "ocr_hint": "General Produce and Commission Merchants.\nFEBRUARY, 1. 1871.\nFLOUR. bbL, Retail, - tGOO\nWHEAT. No. 1 bn.h- .-. 1.20 a! 30\nWl IE AT, No. I. Red. bush, i!\" - 1 10",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028821_18710202_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.137,
+    0.784,
+    0.253,
+    0.994
+   ],
+   "ocr_hint": "COUNTRY PRODUCE\".\nKen. 14. TOtf. C. & J. SCHULEIt.\nTOI. H. GAED.\nK lOffll\nMeat Market\nI TTOuld respectfully annonnre that I Veen\nconstantly on hand a good suppl",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028821_18710202_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.551,
+    0.338,
+    0.672,
+    0.397
+   ],
+   "ocr_hint": "Pittsburg Market.\nPITTSBURG, Feb. 1, 1871.\nWHEAT White. . . .-.i j l,45al0\nKcd Winter .. l,33ai.4U\nCOBX In ear G5a07c\nOATS. , ..-.., . 48a47o\nRYE ..k...i. .t,-4",
+   "distant_hint": false,
+   "source": "local_override"
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn84028821_18710202_e1_s03",
+    "box": [
+     0.549,
+     0.31,
+     0.674,
+     0.533
+    ],
+    "ocr_hint": "Pittsburg Market.\nPITTSBURG, Feb. 1, 1871.\nWHEAT White. . . .-.i j l,45al0\nCOBX In ear G5a07c\nOATS. , ..-.., . 48a47o\nRYE ..k...i. .t,-4- 85a90c\nBARLEY S5a90e\nF",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ],
+  "local_override": [
+   {
+    "page_seq": 3,
+    "box": [
+     0.551,
+     0.338,
+     0.672,
+     0.397
+    ],
+    "ocr_hint": "Pittsburg Market.\nPITTSBURG, Feb. 1, 1871.\nWHEAT White. . . .-.i j l,45al0\nKcd Winter .. l,33ai.4U\nCOBX In ear G5a07c\nOATS. , ..-.., . 48a47o\nRYE ..k...i. .t,-4"
+   }
+  ]
+ }
+}
