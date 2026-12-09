@@ -1,0 +1,219 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn87076843_19040701e1",
+ "pages_checked": [
+  7
+ ],
+ "reports": [
+  {
+   "page_seq": 7,
+   "bbox": [
+    0.489,
+    0.503,
+    0.628,
+    0.575
+   ],
+   "distant": true,
+   "heading": "THE MARKETS.",
+   "market_place": "New York",
+   "date_text": "New York, June 28, 1904.",
+   "source_text": null,
+   "note": "Wire report of a big exchange; no rows per rule 5.",
+   "rows": [],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 503.8,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 7,
+   "bbox": [
+    0.489,
+    0.574,
+    0.628,
+    0.648
+   ],
+   "distant": true,
+   "heading": "THE MARKETS.",
+   "market_place": "Cleveland",
+   "date_text": "Cleveland, June 28.",
+   "source_text": null,
+   "note": "Wire report of a big exchange; no rows per rule 5.",
+   "rows": [],
+   "place": {
+    "place": "Cleveland",
+    "state": "OH",
+    "lat": 41.4994954,
+    "lon": -81.6954088,
+    "miles": 100.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 7,
+   "bbox": [
+    0.489,
+    0.649,
+    0.628,
+    0.678
+   ],
+   "distant": false,
+   "heading": "THE MARKETS.",
+   "market_place": "Toledo",
+   "date_text": "Toledo, June 28.",
+   "source_text": null,
+   "note": "Toledo is within about 50 miles of Perrysburg, so transcribed in full (rule 5).",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": "Cash",
+     "price_text": "$1.00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Corn",
+     "grade_text": "Cash",
+     "price_text": "49¾c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Oats",
+     "grade_text": "Cash",
+     "price_text": "42½c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Cloverseed",
+     "grade_text": "Cash",
+     "price_text": "$6.1[0]",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Toledo",
+    "state": "OH",
+    "lat": 41.6639383,
+    "lon": -83.555212,
+    "miles": 8.3,
+    "tier": "nearby",
+    "terminal": true,
+    "cls": "terminal_near"
+   }
+  },
+  {
+   "page_seq": 7,
+   "bbox": [
+    0.489,
+    0.677,
+    0.628,
+    0.717
+   ],
+   "distant": true,
+   "heading": "THE MARKETS.",
+   "market_place": "East Buffalo",
+   "date_text": "East Buffalo, June 28.",
+   "source_text": null,
+   "note": "Buffalo stock yards: wire report of a big exchange; no rows per rule 5.",
+   "rows": [],
+   "place": {
+    "place": "Buffalo",
+    "state": "NY",
+    "lat": 42.8864468,
+    "lon": -78.8783689,
+    "miles": 259.7,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 7,
+   "bbox": [
+    0.489,
+    0.716,
+    0.628,
+    0.738
+   ],
+   "distant": false,
+   "heading": "THE MARKETS.",
+   "market_place": "Pittsburg",
+   "date_text": "Pittsburg, June 28.",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Cattle",
+     "grade_text": "Choice steers",
+     "price_text": "$6.10@6.25",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Cattle",
+     "grade_text": "good",
+     "price_text": "$5.30@5.60",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Sheep",
+     "grade_text": "Prime wethers",
+     "price_text": "$4.70",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Sheep",
+     "grade_text": "lambs",
+     "price_text": "$4.00@6.50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Pittsburgh",
+    "state": "PA",
+    "lat": 40.4406248,
+    "lon": -79.9958864,
+    "miles": 204.5,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Single flagged region on page 7 is a wire column headed \"THE MARKETS.\" with five dated reports: New York, Cleveland, Toledo, East Buffalo, Pittsburg. Fetched one extra zoom (zoom2) because the column ran past the region's bottom edge. No Perrysburg/local market report in the issue. Toledo transcribed in full (paper printed within ~50 miles); Pittsburg transcribed as it is not on the rule 5 exception list."
+}

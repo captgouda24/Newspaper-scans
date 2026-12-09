@@ -1,0 +1,577 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85030287_19030604e1",
+ "pages_checked": [
+  2,
+  4
+ ],
+ "reports": [
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.712,
+    0.05,
+    0.822,
+    0.098
+   ],
+   "distant": true,
+   "heading": "MARKETS CORRECTED DAILY — Kansas City.",
+   "market_place": "Kansas City",
+   "date_text": "Corrected daily",
+   "source_text": null,
+   "note": "wire report of a big exchange; no rows per rule 5",
+   "rows": [],
+   "place": {
+    "place": "Kansas City",
+    "state": "KS",
+    "lat": 39.1141708,
+    "lon": -94.627457,
+    "miles": 334.8,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.712,
+    0.098,
+    0.822,
+    0.116
+   ],
+   "distant": true,
+   "heading": "Chicago Live Stock.",
+   "market_place": "Chicago",
+   "date_text": "Corrected daily",
+   "source_text": null,
+   "note": "wire report of a big exchange; no rows per rule 5",
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 744.9,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.712,
+    0.119,
+    0.822,
+    0.131
+   ],
+   "distant": true,
+   "heading": "Chicago Grain.",
+   "market_place": "Chicago",
+   "date_text": "Corrected daily",
+   "source_text": null,
+   "note": "wire report of a big exchange; no rows per rule 5",
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 744.9,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.712,
+    0.134,
+    0.822,
+    0.15
+   ],
+   "distant": true,
+   "heading": "St. Louis Live Stock.",
+   "market_place": "St. Louis",
+   "date_text": "Corrected daily",
+   "source_text": null,
+   "note": "wire report of a big exchange; no rows per rule 5",
+   "rows": [],
+   "place": {
+    "place": "Saint Louis",
+    "state": "MO",
+    "lat": 38.6272733,
+    "lon": -90.1978889,
+    "miles": 560.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.712,
+    0.153,
+    0.822,
+    0.17
+   ],
+   "distant": true,
+   "heading": "Cotton.",
+   "market_place": "Liverpool",
+   "date_text": "Corrected daily",
+   "source_text": null,
+   "note": "Liverpool line of the Cotton table; foreign market, no rows per rule 5",
+   "rows": [],
+   "place": {
+    "place": "Liverpool",
+    "state": null,
+    "lat": null,
+    "lon": null,
+    "miles": null,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.712,
+    0.153,
+    0.822,
+    0.17
+   ],
+   "distant": true,
+   "heading": "Cotton.",
+   "market_place": "New York",
+   "date_text": "Corrected daily",
+   "source_text": null,
+   "note": "New York line of the Cotton table; no rows per rule 5",
+   "rows": [],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 1428.2,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.712,
+    0.153,
+    0.822,
+    0.17
+   ],
+   "distant": false,
+   "heading": "Cotton.",
+   "market_place": "Galveston",
+   "date_text": "Corrected daily",
+   "source_text": null,
+   "note": "Galveston line of the Cotton table (not on the rule 5 exception list)",
+   "rows": [
+    {
+     "section": "Middlings",
+     "commodity_text": "Cotton",
+     "grade_text": "Middling",
+     "price_text": "11 7-16¢",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Galveston",
+    "state": "TX",
+    "lat": 29.3013889,
+    "lon": -94.7977778,
+    "miles": 637.5,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.712,
+    0.173,
+    0.822,
+    0.211
+   ],
+   "distant": false,
+   "heading": "Wichita Grain.",
+   "market_place": "Wichita",
+   "date_text": "Corrected daily",
+   "source_text": null,
+   "note": "futures table: Open, High, Low, Close Today, Close Y'day; several fraction pairs are blurred",
+   "rows": [
+    {
+     "section": "Open",
+     "commodity_text": "Wheat",
+     "grade_text": "July",
+     "price_text": "73¾",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "High",
+     "commodity_text": "Wheat",
+     "grade_text": "July",
+     "price_text": "73⅞",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Low",
+     "commodity_text": "Wheat",
+     "grade_text": "July",
+     "price_text": "73½",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Close Today",
+     "commodity_text": "Wheat",
+     "grade_text": "July",
+     "price_text": "73[½⅝]",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Close Y'day",
+     "commodity_text": "Wheat",
+     "grade_text": "July",
+     "price_text": "73[⅝¾]",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Open",
+     "commodity_text": "Wheat",
+     "grade_text": "Sept",
+     "price_text": "70[¾⅞]",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "High",
+     "commodity_text": "Wheat",
+     "grade_text": "Sept",
+     "price_text": "70⅞",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Low",
+     "commodity_text": "Wheat",
+     "grade_text": "Sept",
+     "price_text": "70[½⅝]",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Close Today",
+     "commodity_text": "Wheat",
+     "grade_text": "Sept",
+     "price_text": "70⅝",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Close Y'day",
+     "commodity_text": "Wheat",
+     "grade_text": "Sept",
+     "price_text": "70⅝",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Open",
+     "commodity_text": "Corn",
+     "grade_text": "July",
+     "price_text": "45⅝",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "High",
+     "commodity_text": "Corn",
+     "grade_text": "July",
+     "price_text": "45¾",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Low",
+     "commodity_text": "Corn",
+     "grade_text": "July",
+     "price_text": "45[¾]",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Close Today",
+     "commodity_text": "Corn",
+     "grade_text": "July",
+     "price_text": "45½",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Close Y'day",
+     "commodity_text": "Corn",
+     "grade_text": "July",
+     "price_text": "45[½¾]",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Open",
+     "commodity_text": "Corn",
+     "grade_text": "Sept",
+     "price_text": "4[5]⅛",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "High",
+     "commodity_text": "Corn",
+     "grade_text": "Sept",
+     "price_text": "4[5]¼",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Low",
+     "commodity_text": "Corn",
+     "grade_text": "Sept",
+     "price_text": "45-⅛",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Close Today",
+     "commodity_text": "Corn",
+     "grade_text": "Sept",
+     "price_text": "45",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Close Y'day",
+     "commodity_text": "Corn",
+     "grade_text": "Sept",
+     "price_text": "44[⅞]",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Open",
+     "commodity_text": "Oats",
+     "grade_text": "July",
+     "price_text": "33⅞@34",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "High",
+     "commodity_text": "Oats",
+     "grade_text": "July",
+     "price_text": "34[⅛¼]",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Low",
+     "commodity_text": "Oats",
+     "grade_text": "July",
+     "price_text": "33[⅞]@34",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Close Today",
+     "commodity_text": "Oats",
+     "grade_text": "July",
+     "price_text": "34",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Close Y'day",
+     "commodity_text": "Oats",
+     "grade_text": "July",
+     "price_text": "33⅞",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Open",
+     "commodity_text": "Oats",
+     "grade_text": "Sept",
+     "price_text": "31¼",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "High",
+     "commodity_text": "Oats",
+     "grade_text": "Sept",
+     "price_text": "31[⅛]",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Low",
+     "commodity_text": "Oats",
+     "grade_text": "Sept",
+     "price_text": "31⅛",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Close Today",
+     "commodity_text": "Oats",
+     "grade_text": "Sept",
+     "price_text": "31¼",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Close Y'day",
+     "commodity_text": "Oats",
+     "grade_text": "Sept",
+     "price_text": "31⅛",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Wichita",
+    "state": "KS",
+    "lat": 37.6922361,
+    "lon": -97.3375448,
+    "miles": 167.0,
+    "tier": "regional",
+    "terminal": false,
+    "cls": "distant"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.712,
+    0.211,
+    0.822,
+    0.234
+   ],
+   "distant": false,
+   "heading": "Wichita Live Stock.",
+   "market_place": "Wichita",
+   "date_text": "Corrected daily",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Hogs",
+     "grade_text": null,
+     "price_text": "$5 35 @ $5 62½",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Cattle",
+     "grade_text": "Stockers",
+     "price_text": "4 15 @ 5 15",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Cattle",
+     "grade_text": "Cows",
+     "price_text": "@ 2 25",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Cattle",
+     "grade_text": "Heifers",
+     "price_text": "@ 2 75",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Cattle",
+     "grade_text": "Steers",
+     "price_text": "@ 4 00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Wichita",
+    "state": "KS",
+    "lat": 37.6922361,
+    "lon": -97.3375448,
+    "miles": 167.0,
+    "tier": "regional",
+    "terminal": false,
+    "cls": "distant"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 2 region is one boxed table 'MARKETS CORRECTED DAILY' with sub-tables for Kansas City, Chicago Live Stock, Chicago Grain, St. Louis Live Stock, Cotton (Liverpool/New York/Galveston) and Wichita Grain / Wichita Live Stock; the big-exchange sub-tables are recorded as distant with no rows, Wichita and Galveston transcribed. No Meade (local) market report in this issue. Page 4 region (0.764,0.564-0.85,0.65) is a grocery retail ad, 'CASH SALES AND SMALL PROFITS ... Produce taken in exchange' — store retail ad, skipped. Wichita futures fractions are blurred; several readings bracketed (the doubled fractions appear to be printed ranges)."
+}

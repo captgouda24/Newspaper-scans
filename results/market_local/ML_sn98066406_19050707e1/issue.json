@@ -1,0 +1,145 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn98066406_19050707e1",
+ "pages_checked": [
+  3
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.208,
+    0.692,
+    0.349,
+    0.731
+   ],
+   "distant": true,
+   "heading": "GENERAL MARKETS. Monday, July 3. DETROIT.",
+   "market_place": "Detroit",
+   "date_text": "Monday, July 3",
+   "source_text": null,
+   "note": "Wire grain report; no rows per rule 5.",
+   "rows": [],
+   "place": {
+    "place": "Detroit",
+    "state": "MI",
+    "lat": 42.331427,
+    "lon": -83.0457538,
+    "miles": 56.6,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.208,
+    0.733,
+    0.349,
+    0.766
+   ],
+   "distant": true,
+   "heading": "GENERAL MARKETS. CHICAGO.",
+   "market_place": "Chicago",
+   "date_text": "Monday, July 3",
+   "source_text": null,
+   "note": "Wire grain/provisions report; no rows per rule 5.",
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 262.5,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.208,
+    0.769,
+    0.349,
+    0.857
+   ],
+   "distant": true,
+   "heading": "Live Stock Markets. DETROIT.",
+   "market_place": "Detroit",
+   "date_text": "Monday, July 3",
+   "source_text": null,
+   "note": "Wire stock-yard report; no rows per rule 5.",
+   "rows": [],
+   "place": {
+    "place": "Detroit",
+    "state": "MI",
+    "lat": 42.331427,
+    "lon": -83.0457538,
+    "miles": 56.6,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.208,
+    0.862,
+    0.349,
+    0.917
+   ],
+   "distant": true,
+   "heading": "Live Stock Markets. CHICAGO.",
+   "market_place": "Chicago",
+   "date_text": "Monday, July 3",
+   "source_text": null,
+   "note": "Wire stock-yard report; no rows per rule 5.",
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 262.5,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.208,
+    0.92,
+    0.349,
+    0.957
+   ],
+   "distant": true,
+   "heading": "Live Stock Markets. EAST BUFFALO.",
+   "market_place": "East Buffalo",
+   "date_text": "Monday, July 3",
+   "source_text": null,
+   "note": "Wire stock-yard report (Buffalo); no rows per rule 5.",
+   "rows": [],
+   "place": {
+    "place": "Buffalo",
+    "state": "NY",
+    "lat": 42.8864468,
+    "lon": -78.8783689,
+    "miles": 198.8,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 3,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Only the page 3 zoom was pre-fetched. The Bash fetch commands for the page 4 region (0.319,0.265,0.49,0.363, OCR \"Highest Prices Paid for Farm Produce\") and the page 8 region (0.069,0.827,0.228,0.921, OCR \"Empire Produce Co.'s\") were denied by the sandbox, so those two regions could NOT be inspected; both look like produce-dealer advertisements but may contain a buying price list and should be re-read. Page 3 holds only wire reports of big exchanges (Detroit, Chicago, East Buffalo); Yale, Mich. is roughly 60 miles from Detroit, so the Detroit reports were treated as distant with no rows. No local Yale market report seen on page 3."
+}

@@ -1,0 +1,138 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_2018270203_19030206e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 5,
+   "bbox": [
+    0.73,
+    0.8,
+    0.88,
+    0.94
+   ],
+   "distant": false,
+   "heading": "LOUP CITY MARKET REPORT.",
+   "market_place": "Loup City",
+   "date_text": "Corrected Weekly.",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": null,
+     "price_text": "50",
+     "per_text": "bu",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Rye",
+     "grade_text": null,
+     "price_text": "29 to [54]",
+     "per_text": "bu",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Oats",
+     "grade_text": null,
+     "price_text": "25",
+     "per_text": "bu",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Stockers and Steers",
+     "grade_text": null,
+     "price_text": "2.00",
+     "per_text": "head",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Cows",
+     "grade_text": null,
+     "price_text": "2.60",
+     "per_text": "head",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Eggs",
+     "grade_text": null,
+     "price_text": "15",
+     "per_text": "doz",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Loup City",
+    "state": "NE",
+    "lat": 41.274608,
+    "lon": -98.974561,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.65,
+    0.12,
+    1.0,
+    0.38
+   ],
+   "distant": true,
+   "heading": "THE LIVE STOCK MARKET.",
+   "market_place": "South Omaha and Kansas City",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "South Omaha",
+    "state": "NE",
+    "lat": 41.2105544,
+    "lon": -95.9625144,
+    "miles": 156.5,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "source": "bulk OCR"
+ },
+ "notes": "South Omaha and Kansas City livestock report (p.8) covers only big-exchange cities, noted as distant only."
+}
