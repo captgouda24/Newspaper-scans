@@ -1,0 +1,94 @@
+{
+ "issue": "ML_sn85038145_18780124e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8364,
+   "ocr_real_words": 0.886,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.879,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9799,
+   "ocr_real_words": 0.874,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.871,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9568,
+   "ocr_real_words": 0.915,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.055,
+   "ocr_q": 0.915,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4143,
+   "ocr_real_words": 0.863,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.858,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038145_18780124_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.168,
+    0.369,
+    0.369,
+    0.517
+   ],
+   "ocr_hint": "lbs; very poor down to 6k7c, to dress FIRST TRACT.\n53 lbs; very good Cherokee steers, 1,000\nlbs oc, to dress aa ids; exporters tooK\n950 fat steers, 1,3001,400 l",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
