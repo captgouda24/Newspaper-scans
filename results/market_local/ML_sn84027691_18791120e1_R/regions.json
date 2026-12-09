@@ -1,0 +1,148 @@
+{
+ "issue": "ML_sn84027691_18791120e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12477,
+   "ocr_real_words": 0.814,
+   "ocr_clean": 0.94,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.781,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_funston_ver01:data:sn84027691:00237283351:1879112001:0458"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12573,
+   "ocr_real_words": 0.79,
+   "ocr_clean": 0.939,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.758,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_funston_ver01:data:sn84027691:00237283351:1879112001:0459"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12393,
+   "ocr_real_words": 0.552,
+   "ocr_clean": 0.852,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.481,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_funston_ver01:data:sn84027691:00237283351:1879112001:0460"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11899,
+   "ocr_real_words": 0.687,
+   "ocr_clean": 0.9,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.632,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_funston_ver01:data:sn84027691:00237283351:1879112001:0461"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10964,
+   "ocr_real_words": 0.753,
+   "ocr_clean": 0.932,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.717,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_funston_ver01:data:sn84027691:00237283351:1879112001:0462"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12461,
+   "ocr_real_words": 0.867,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.86,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_funston_ver01:data:sn84027691:00237283351:1879112001:0463"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027691_18791120_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.44,
+    0.0,
+    1.0,
+    0.56
+   ],
+   "ocr_hint": "haiku screen: r1c2",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  2
+ ],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 1,
+  "cost_usd": 0.01066,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
