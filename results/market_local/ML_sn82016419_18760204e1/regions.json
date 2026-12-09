@@ -1,0 +1,111 @@
+{
+ "issue": "ML_sn82016419_18760204e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9513,
+   "ocr_real_words": 0.908,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.91,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10574,
+   "ocr_real_words": 0.885,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.88,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9400,
+   "ocr_real_words": 0.906,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.903,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6551,
+   "ocr_real_words": 0.824,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.81,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn82016419_18760204_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.536,
+    0.866,
+    0.739,
+    0.967
+   ],
+   "ocr_hint": "St.. Louis markets : Wheat no 2,\n$1.50 ; no 3, $L35 ; no 4, 1.02. Corn omphant rebels.\n33 1 2 to 40 cts. Oota 34 1-2 to 36 1-2 THE WOMAN SUFFRAGISTS\ncts. Cattle",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn82016419_18760204_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.44,
+    0.44,
+    1.0,
+    1.0
+   ],
+   "ocr_hint": "haiku screen: r2c2",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  3
+ ],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 1,
+  "cost_usd": 0.00628,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

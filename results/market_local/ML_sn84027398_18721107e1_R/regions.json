@@ -1,0 +1,107 @@
+{
+ "issue": "ML_sn84027398_18721107e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7687,
+   "ocr_real_words": 0.804,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.783,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6622,
+   "ocr_real_words": 0.791,
+   "ocr_clean": 0.922,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.745,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5925,
+   "ocr_real_words": 0.851,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.069,
+   "ocr_q": 0.83,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7328,
+   "ocr_real_words": 0.688,
+   "ocr_clean": 0.875,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.615,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027398_18721107_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.48,
+    0.084,
+    0.693,
+    0.254
+   ],
+   "ocr_hint": "Barley &61\nButter ...$ 10 16\nCattle ft 00(55 50 AND\nHogs, live, I 45(2)4 50\nWheat, uew $00(41,00 as well as\nCorn,... 18@ 20\nOata, 20\u00ae 26 Glass,\nBarley. 20\u00ae 26 I",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00706,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
