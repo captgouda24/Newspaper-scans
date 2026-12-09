@@ -1,0 +1,102 @@
+{
+ "issue": "ML_sn84027398_18720801e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7879,
+   "ocr_real_words": 0.87,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.846,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7782,
+   "ocr_real_words": 0.831,
+   "ocr_clean": 0.938,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.796,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6920,
+   "ocr_real_words": 0.901,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.891,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10106,
+   "ocr_real_words": 0.758,
+   "ocr_clean": 0.896,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.694,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027398_18720801_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.544,
+    0.018,
+    0.695,
+    0.205
+   ],
+   "ocr_hint": "Wheat, No.2spring I llj^l 31J\nWheat. No. 3 1 li\nCorn 421 (si 42\u00a7\nOats ..... 26f\u00ae26*\nRye 81\nBarley ol(rt68t\nButter \u2022?. IS\nCattle 50& 7 00\nHogs, live 4 55W4 80\nWh",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00355,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

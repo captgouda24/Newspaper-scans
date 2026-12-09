@@ -1,0 +1,120 @@
+{
+ "issue": "ML_sn85038158_18730605e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7276,
+   "ocr_real_words": 0.855,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.835,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7781,
+   "ocr_real_words": 0.82,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.802,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 6,
+   "ocr_words": 7551,
+   "ocr_real_words": 0.863,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.853,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9942,
+   "ocr_real_words": 0.791,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.768,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18730605_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.453,
+    0.659,
+    0.53,
+    0.743
+   ],
+   "ocr_hint": "Country Produce.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038158_18730605_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.535,
+    0.432,
+    0.654,
+    0.666
+   ],
+   "ocr_hint": "Flour, cwt a 4 00\nnuvKn iitbi rtuiir, .wt. ........... .. m\nCom Meal, bushel ofla CO\nPotatoes, \" 40a 00\nWhite Beans, bushel 1 Sua i 00\nDrird Apples,\n\" Peaches 6",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00707,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
