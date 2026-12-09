@@ -1,0 +1,176 @@
+{
+ "issue": "ML_sn94055463_19030205e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5327,
+   "ocr_real_words": 0.774,
+   "ocr_clean": 0.935,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.74,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_hershey_ver01:data:sn94055463:00206538521:1903020501:0378"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7274,
+   "ocr_real_words": 0.505,
+   "ocr_clean": 0.827,
+   "ocr_digits": 0.091,
+   "ocr_q": 0.427,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_hershey_ver01:data:sn94055463:00206538521:1903020501:0379"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7273,
+   "ocr_real_words": 0.572,
+   "ocr_clean": 0.858,
+   "ocr_digits": 0.069,
+   "ocr_q": 0.501,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_hershey_ver01:data:sn94055463:00206538521:1903020501:0380"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6136,
+   "ocr_real_words": 0.794,
+   "ocr_clean": 0.938,
+   "ocr_digits": 0.052,
+   "ocr_q": 0.761,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_hershey_ver01:data:sn94055463:00206538521:1903020501:0381"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10392,
+   "ocr_real_words": 0.401,
+   "ocr_clean": 0.88,
+   "ocr_digits": 0.088,
+   "ocr_q": 0.361,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_hershey_ver01:data:sn94055463:00206538521:1903020501:0382"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9502,
+   "ocr_real_words": 0.35,
+   "ocr_clean": 0.851,
+   "ocr_digits": 0.124,
+   "ocr_q": 0.305,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_hershey_ver01:data:sn94055463:00206538521:1903020501:0383"
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6378,
+   "ocr_real_words": 0.547,
+   "ocr_clean": 0.828,
+   "ocr_digits": 0.101,
+   "ocr_q": 0.463,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_hershey_ver01:data:sn94055463:00206538521:1903020501:0384"
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4521,
+   "ocr_real_words": 0.767,
+   "ocr_clean": 0.915,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.716,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_hershey_ver01:data:sn94055463:00206538521:1903020501:0385"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn94055463_19030205_e1_s03",
+    "box": [
+     0.063,
+     0.885,
+     0.223,
+     0.99
+    ],
+    "ocr_hint": "New York , -Cuttll' . S4.00 to $5.50\n110\"8 , $3,00 to $ lI,3i : ; sheep , $3,00 te\n$1110 ; whent , Xo. rell , 811' to 82e ; corn\nNo. , fiSc to WI' ; ontll , No.",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
