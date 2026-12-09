@@ -1,0 +1,116 @@
+{
+ "issue": "ML_sn87058308_18871103e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 12671,
+   "ocr_real_words": 0.927,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.934,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_ditto_ver02:data:sn87058308:00279529029:1887110301:0534"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 11245,
+   "ocr_real_words": 0.952,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.959,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_ditto_ver02:data:sn87058308:00279529029:1887110301:0535"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8198,
+   "ocr_real_words": 0.94,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.947,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_ditto_ver02:data:sn87058308:00279529029:1887110301:0536"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 13326,
+   "ocr_real_words": 0.95,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.962,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_ditto_ver02:data:sn87058308:00279529029:1887110301:0537"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87058308_18871103_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.404,
+    0.857,
+    0.511,
+    1
+   ],
+   "ocr_hint": "POTATOES 600 00\nCORN.... '\u25a0$*& 40\nOATS 20\u00ae 25\nBUTTER, $\nEGGS 1*\nHOGS, per 100 $s 3.75\u00ae 4 00\nHAY, per ton, prairie, $10.00; timothy. 12.00\nWHEAT\u2014Cash, 72*; Dec.,",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00643,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
