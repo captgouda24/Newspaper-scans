@@ -1,0 +1,204 @@
+{
+ "issue": "ML_sn84028490_18820706e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6855,
+   "ocr_real_words": 0.956,
+   "ocr_clean": 0.999,
+   "ocr_digits": 0.006,
+   "ocr_q": 0.976,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4491,
+   "ocr_real_words": 0.882,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.871,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5199,
+   "ocr_real_words": 0.883,
+   "ocr_clean": 0.972,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.877,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5146,
+   "ocr_real_words": 0.952,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.962,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6866,
+   "ocr_real_words": 0.92,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.93,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5404,
+   "ocr_real_words": 0.903,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.901,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6606,
+   "ocr_real_words": 0.881,
+   "ocr_clean": 0.972,
+   "ocr_digits": 0.134,
+   "ocr_q": 0.875,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 5865,
+   "ocr_real_words": 0.936,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.94,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028490_18820706_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.548,
+    0.577,
+    0.658,
+    0.666
+   ],
+   "ocr_hint": "Produce received daily.\nI also deal at wholesale In",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028490_18820706_e1_s08",
+   "page_seq": 8,
+   "box": [
+    0.667,
+    0.625,
+    0.824,
+    0.84
+   ],
+   "ocr_hint": "CANTON RETAIL MARKET.\nDEMOCRAT OFFICE.\nCANTON, OHIO. July 6.\nThe following will be found correct (imitations this day\nof the retail price to consumers of the ar",
+   "distant_hint": false,
+   "source": "local_override"
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 8,
+    "page_id": "sn84028490_18820706_e1_s08",
+    "box": [
+     0.665,
+     0.452,
+     0.826,
+     0.817
+    ],
+    "ocr_hint": "No. 2 spring 81 Hay dull Sc\nUngraded white 1 IHhl. 81 Tallow steady 7 ii 8\nUngraded ml. II 05rr 1 47 Ebbs western .lttV4'?2ni,\nNo. a red. . ..1 4Hf( 1 B0'4 Lard",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ],
+  "local_override": [
+   {
+    "page_seq": 8,
+    "box": [
+     0.667,
+     0.625,
+     0.824,
+     0.84
+    ],
+    "ocr_hint": "CANTON RETAIL MARKET.\nDEMOCRAT OFFICE.\nCANTON, OHIO. July 6.\nThe following will be found correct (imitations this day\nof the retail price to consumers of the ar"
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
