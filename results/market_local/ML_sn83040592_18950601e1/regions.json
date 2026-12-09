@@ -1,0 +1,137 @@
+{
+ "issue": "ML_sn83040592_18950601e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5075,
+   "ocr_real_words": 0.926,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.937,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_jones_ver01:data:sn83040592:00212473972:1895060101:0696"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5819,
+   "ocr_real_words": 0.956,
+   "ocr_clean": 0.996,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.973,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_jones_ver01:data:sn83040592:00212473972:1895060101:0697"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 3114,
+   "ocr_real_words": 0.358,
+   "ocr_clean": 0.898,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.329,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_jones_ver01:data:sn83040592:00212473972:1895060101:0698"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3464,
+   "ocr_real_words": 0.935,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.942,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_jones_ver01:data:sn83040592:00212473972:1895060101:0699"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83040592_18950601_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.679,
+    0.885,
+    0.823,
+    0.993
+   ],
+   "ocr_hint": "Highest Prices Paid for Beef\n. Cattle, Hogs, Poultry,\nCame, Etc\nOpposite Coopke's Store.\"",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83040592_18950601_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.691,
+    0.591,
+    0.833,
+    0.728
+   ],
+   "ocr_hint": "Kan 4 Itv Produce.\nKansas Citt. May . -Eggs-Market weak weaker: -\ner: weaker: Skto for candled stock.\nPoultry The supply li goo.l snd market\nsteady; en. 7c; spr",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn83040592_18950601_e1_s03",
+    "box": [
+     0.692,
+     0.282,
+     0.834,
+     0.418
+    ],
+    "ocr_hint": "St. Louis Live Stock.\nST. Locis. May W.-Cattle Receipts. 4400:\nshipments, 000: market strong snd active and\nsome sales higher: beef steers range Ki\"\n3.73: light",
+    "distant_cities": [
+     "st louis"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

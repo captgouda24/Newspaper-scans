@@ -1,0 +1,88 @@
+{
+ "issue": "ML_sn84029671_18931103e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_douglas_ver01:data:sn84029671:00212473285:1893110301:0144"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_douglas_ver01:data:sn84029671:00212473285:1893110301:0145"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_douglas_ver01:data:sn84029671:00212473285:1893110301:0146"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_douglas_ver01:data:sn84029671:00212473285:1893110301:0147"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84029671_18931103_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.418,
+    0.178,
+    0.577,
+    0.299
+   ],
+   "ocr_hint": "Produce or their equivalent only goes.\nIf yon have the Cash you will find it\nboth pleasant and profitable to buy\nyour needs of\nNATHAN ROBERTS.\nKINSLEY, - KANSAS",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84029671_18931103_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.676,
+    0.322,
+    0.918,
+    0.414
+   ],
+   "ocr_hint": "Highest Market Price Paid for Produce.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84029671_18931103_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.572,
+    0.569,
+    0.906,
+    0.861
+   ],
+   "ocr_hint": "THE GENERAL MARKETS.\nCATTLE Best beeves $ 3 75 4 1J\nStockers 8 00 3 i)\nNative cows 2 2 30\nEOGS-Good to choice heavy.. 4 25 6h 6 2)\nWHEAT No. 2 red....;; 60 & it",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
