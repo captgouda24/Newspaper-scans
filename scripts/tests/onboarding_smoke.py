@@ -312,12 +312,14 @@ def t_normal_home(sb):
 
 
 def t_behind_main(sb):
-    """A clone made before main changed: doctor updates it (git pull --ff-only); with --no-fix it says to pull."""
+    """A clone made before main changed: doctor updates it (git pull --ff-only); with --no-fix it warns to pull (a
+    warning, not a blocker: every claim pulls main itself)."""
     url = sb.queue("behind", [("ML_sntest02_18800105e1", 0)])
     c1, c2 = sb.volunteer("behind1"), sb.volunteer("behind2")
     sb.advance_origin()
     r = py(c1, sb.env(url), "scripts/doctor.py", "--who", "Late Volunteer", "--skip-network", "--no-fix")
-    expect(r.returncode == 1 and "behind main" in r.stdout and "git pull" in r.stdout, "doctor --no-fix missed an old checkout", r)
+    expect(r.returncode == 0 and last_line(r) == "READY" and "WARN    your copy is 1 commits behind main" in r.stdout
+           and "git pull" in r.stdout, "doctor --no-fix missed an old checkout (or made it a blocker)", r)
     r = py(c2, sb.env(url), "scripts/doctor.py", "--who", "Late Volunteer", "--skip-network")
     expect(r.returncode == 0 and "updated your copy" in r.stdout and last_line(r) == "READY", "doctor did not update", r)
     expect((c2 / "work/types/_smoke_marker.txt").exists(), "the pull did not bring the new commit", r)
