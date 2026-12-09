@@ -1,0 +1,98 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn2006060001_18890502e1",
+ "pages_checked": [
+  2,
+  3,
+  5,
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.645,
+    0.526,
+    0.792,
+    0.6
+   ],
+   "distant": true,
+   "heading": "New York Produce Market",
+   "market_place": "New York",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 481.5,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.645,
+    0.601,
+    0.792,
+    0.647
+   ],
+   "distant": true,
+   "heading": "Chicago Live Stock Market",
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 262.5,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.645,
+    0.648,
+    0.792,
+    0.935
+   ],
+   "distant": true,
+   "heading": "Detroit Produce Markets",
+   "market_place": "Detroit",
+   "date_text": null,
+   "source_text": null,
+   "note": "Includes a Live Stock section at the end (image 2); the Detroit report runs across images 1 and 2.",
+   "rows": [],
+   "place": {
+    "place": "Detroit",
+    "state": "MI",
+    "lat": 42.331427,
+    "lon": -83.0457538,
+    "miles": 56.6,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 3,
+  "pages_without_ocr": [
+   3
+  ],
+  "source": "bulk OCR"
+ },
+ "notes": "Images 3, 4 and 5 contain no market reports (advertisements and articles only)."
+}
