@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn85038119_19010103e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4888,
+   "ocr_real_words": 0.895,
+   "ocr_clean": 0.972,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.888,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_delta_ver01:data:sn85038119:0023728642A:1901010301:0195"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 8452,
+   "ocr_real_words": 0.94,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.945,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_delta_ver01:data:sn85038119:0023728642A:1901010301:0196"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7275,
+   "ocr_real_words": 0.896,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.892,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_delta_ver01:data:sn85038119:0023728642A:1901010301:0197"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3839,
+   "ocr_real_words": 0.866,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.851,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_delta_ver01:data:sn85038119:0023728642A:1901010301:0199"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038119_19010103_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.04,
+    0.268,
+    0.17,
+    0.364
+   ],
+   "ocr_hint": "The Highest Cash Prices paid.\nWrite or call at office in Logan, at\ndepot.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038119_19010103_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.279,
+    0.678,
+    0.404,
+    0.985
+   ],
+   "ocr_hint": "$3.00 to $5.90; hogs, shipping grades,\n$3.00 to $5.05; sheep, fair to choice. $3.00\nto $4.75; wheat, No. 2 red, 09c to 70c;\ncorn. No. 2, 35c to 3Cc: oats. No. 2",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038119_19010103_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.5,
+    0.33,
+    0.625,
+    0.423
+   ],
+   "ocr_hint": "2S2; 2,8!(4,-2S2; rye, 1,591,320: buckwheat. (537,930;\npotatoes, 2.011,054, and hay, 39.132.S90.\nThe corn crop of 1900 was one of the",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
