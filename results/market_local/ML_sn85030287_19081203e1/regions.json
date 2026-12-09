@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn85030287_19081203e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1453,
+   "ocr_real_words": 0.943,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.952,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_eisenhower_ver01:data:sn85030287:00212473418:1908120301:0463"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2885,
+   "ocr_real_words": 0.928,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.932,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_eisenhower_ver01:data:sn85030287:00212473418:1908120301:0464"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2581,
+   "ocr_real_words": 0.935,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.103,
+   "ocr_q": 0.941,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_eisenhower_ver01:data:sn85030287:00212473418:1908120301:0465"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1572,
+   "ocr_real_words": 0.932,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.165,
+   "ocr_q": 0.911,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_eisenhower_ver01:data:sn85030287:00212473418:1908120301:0466"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85030287_19081203_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.379,
+    0.171,
+    0.654,
+    0.306
+   ],
+   "ocr_hint": "Turkeys 81b and over, 9c per pound, under 81b not wanted\nOld Tom Turkeys 8c lb\nHens 6c per lb\nSprings all sizes 6c lb\nDucks F. F. F. 6c lb",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
