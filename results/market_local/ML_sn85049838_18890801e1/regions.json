@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85049838_18890801e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 6542,
+   "ocr_real_words": 0.923,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.933,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_gardevoir_ver02:data:sn85049838:00340584387:1889080101:0862"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10352,
+   "ocr_real_words": 0.869,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.854,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_gardevoir_ver02:data:sn85049838:00340584387:1889080101:0863"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5162,
+   "ocr_real_words": 0.892,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.89,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_gardevoir_ver02:data:sn85049838:00340584387:1889080101:0864"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9175,
+   "ocr_real_words": 0.938,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.943,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_gardevoir_ver02:data:sn85049838:00340584387:1889080101:0865"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85049838_18890801_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.582,
+    0.738,
+    0.788,
+    0.957
+   ],
+   "ocr_hint": "EGGS 10 M II\nI 'ATTLE\u2014 Beeves 4 iO sz 145\nHOGS 4:10 (</4 .V>\nSHEEP 3UO (s>4 20\nWHEAT\u2014Red M\nCORN\u2014Mixed 43\nOATS -Mixed Western.... 2!)\nI\u2019OKK. 1350@13 75\nLARI) U 5",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85049838_18890801_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.276,
+    0.833,
+    0.4,
+    0.974
+   ],
+   "ocr_hint": "hatching. They produce stronger\nchicks than eggs from pullets.\nI sow, says an experienced and prac practical -\ntical practical writer, a few rows of carrots\neve",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn84022835_18910306e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5391,
+   "ocr_real_words": 0.625,
+   "ocr_clean": 0.892,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.569,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dunning_ver01:data:sn84022835:00237285050:1891030601:0005"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9221,
+   "ocr_real_words": 0.837,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.811,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dunning_ver01:data:sn84022835:00237285050:1891030601:0006"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8575,
+   "ocr_real_words": 0.81,
+   "ocr_clean": 0.937,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.775,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dunning_ver01:data:sn84022835:00237285050:1891030601:0007"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4080,
+   "ocr_real_words": 0.7,
+   "ocr_clean": 0.911,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.651,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dunning_ver01:data:sn84022835:00237285050:1891030601:0008"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84022835_18910306_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.5,
+    0.717,
+    0.627,
+    0.856
+   ],
+   "ocr_hint": "THE GENERAL MARKETS.\nDTTuU-chlp;ilTic atrrra I1C\nIlutebrr.' atcera IX 1 Zi\nNative eo 55 a) 7\nHOG Gonl to choice hcary J 25 m\nWUKATStx. J rsj JO n\nNo.1 barrt .. ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn87076872_18851105e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4
+ ],
+ "reports": [
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.04,
+    0.87,
+    0.17,
+    0.955
+   ],
+   "distant": true,
+   "heading": "Cincinnati Marktpreise.",
+   "market_place": "Cincinnati",
+   "date_text": "November 4, 1885",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Cincinnati",
+    "state": "OH",
+    "lat": 39.1034569,
+    "lon": -84.5152726,
+    "miles": 89.4,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 4 also has \"Minster Marktbericht\" (Minster, Nov. 4, 1885, bbox about 0.24 0.455 0.36 0.585) and \"Marktbericht\" (New Bremen, Nov. 4, 1885, bbox about 0.04 0.76 0.17 0.875). Their price rows are too small to read at this resolution, so they are left out rather than guessed."
+}
