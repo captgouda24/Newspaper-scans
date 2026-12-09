@@ -1,0 +1,114 @@
+{
+ "issue": "ML_sn82015080_18890320e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8613,
+   "ocr_real_words": 0.91,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.906,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_harvey_ver03:data:sn82015080:00212473790:1889032001:0046"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7214,
+   "ocr_real_words": 0.892,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.883,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_harvey_ver03:data:sn82015080:00212473790:1889032001:0047"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7239,
+   "ocr_real_words": 0.928,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.928,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_harvey_ver03:data:sn82015080:00212473790:1889032001:0048"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 11599,
+   "ocr_real_words": 0.915,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.916,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_harvey_ver03:data:sn82015080:00212473790:1889032001:0049"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn82015080_18890320_e1_s04",
+    "box": [
+     0.721,
+     0.648,
+     0.85,
+     0.78
+    ],
+    "ocr_hint": "Markets including the closing reports from\nNew York, Chicago. St. Louis and Kansas City.\nThe Star controls and publishes exclusively\nthe full day Associated Pre",
+    "distant_cities": [
+     "chicago",
+     "kansas city",
+     "new york",
+     "st louis"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00654,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
