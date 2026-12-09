@@ -1,5 +1,5 @@
 {
- "_about": "Central reader settings for scripts/lanes.py (read when each lane starts; volunteers' machines pull main and restart on their own, scripts/self_update.py). model/effort: what the readers run unless the volunteer passes --pin. structure: the reader's output (tsv = compact issue.tsv, json = out/issue.json). instructions_version: the market_local instructions these settings go with (logged).",
- "claude": {"model": "opus", "effort": "medium", "structure": "tsv", "instructions_version": "v1"},
- "codex": {"model": "gpt-6.1-sol", "effort": "medium", "structure": "json", "instructions_version": "v1"}
+ "_about": "Central reader settings for scripts/lanes.py, read when each lane starts. Volunteers' machines pull main and restart on their own (scripts/self_update.py), so a change here reaches every running machine within about 10 minutes plus the issues being read. These override the volunteer's --reader/--model/--effort unless they pass --pin. structure: Claude 'single' (Sonnet single-shot, scripts/markets/single_reader.py; lean_model reads the _R checks and invalid replies) or 'lean' (the Opus agent lane); Codex lanes are always agent lanes. instructions_version: the reader rules these settings go with (prefetch_zooms.RULES_VERSION), logged.",
+ "claude": {"structure": "single", "model": "sonnet", "effort": "medium", "lean_model": "opus", "instructions_version": "market_local/v2"},
+ "codex": {"structure": "agent", "model": "gpt-6.1-sol", "effort": "medium", "instructions_version": "market_local/v2"}
 }

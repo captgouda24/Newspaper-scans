@@ -17,6 +17,13 @@ From the repository root, on your own computer, with the tool installed and logg
      (several at once, under one machine-wide Library of Congress rate limit), finishes empty issues itself, and
      queues the flagged ones;
   2. runs up to N lanes, but only as many as the feed keeps busy (lanes alive <= issues ready + issues being read).
+     Claude lanes (default, --reader single, since 2026-12-09): each lane is a small Python loop
+     (scripts/markets/single_reader.py) that takes one issue at a time, sends ALL its pre-fetched zooms to Sonnet in
+     ONE call with no tools (effort medium), checks the reply as `finish` would (one automatic retry), and submits it;
+     check readings (_R) and replies still invalid go to the Opus lean reader below (notes/all_markets.md: same rows
+     as Opus lean on the 13-issue test and the 25-issue gate, about a quarter of the cost). --reader lean keeps the
+     Opus agent lanes described next.
+     Agent lanes (Codex, or Claude with --reader lean):
      Each lane is one headless `codex exec` or `claude -p` process that takes one issue at a time (`feeder.py next
      --one`), opens the zooms the feeder already fetched for it in one turn, writes its output, and submits it while
      asking for the next one (`feeder.py finish --next`): about 3 turns an issue. After a few issues, or as soon as
@@ -44,7 +51,7 @@ lanes when lanes keep failing; it waits out a full 5-hour window, a feeder crash
 and with --every-week sleeps through a used-up week and goes on after the reset.
   python3 scripts/lanes.py --who "Jane Doe (GPT-6.1 Sol, medium)" --engine codex --auto --every-week --lanes 40
 """
-import argparse, datetime as dt, importlib.util, json, os, shutil, signal, subprocess, sys, time
+import argparse, datetime as dt, importlib, importlib.util, json, os, shutil, signal, subprocess, sys, time
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -114,27 +121,37 @@ def until_dt(s):
     return t if t > dt.datetime.now() else t + dt.timedelta(days=1)
 
 
-DEFAULTS = {"claude": {"model": "opus", "effort": "medium", "structure": "tsv"},
-            "codex": {"model": "gpt-6.1-sol", "effort": "medium", "structure": "json"}}
+def reader_defaults(engine):
+    """Built-in reader settings (when scripts/reader_settings.json says nothing) for a reader structure."""
+    def d(structure):
+        if engine == "codex":
+            return {"model": "gpt-6.1-sol", "effort": "medium"}
+        if structure == "lean":
+            return {"model": "opus", "effort": "medium"}
+        return {"model": "sonnet", "effort": "medium", "lean_model": "opus"}
+    return d
 
 
 def reader_conf(a):
-    """The model, effort and output structure for the next lane: the central scripts/reader_settings.json (read
-    fresh, so a change pulled from main reaches the next lane), unless --pin keeps the volunteer's --model/--effort.
-    A notice is logged whenever the volunteer's flags are overridden (once per change)."""
+    """The reader structure (Claude: single / lean), model and effort for the next lane: the central
+    scripts/reader_settings.json (read fresh, so a change pulled from main reaches the next lane), unless --pin keeps
+    the volunteer's --reader/--model/--effort. A notice is logged whenever the volunteer's flags are overridden (once
+    per change)."""
     try:
         who_model = queue_mod_cached().model_in_who(a.who) if a.engine == "codex" else ""
     except Exception:
         who_model = ""
-    c, notes = self_update.effective(a.engine, a.model, a.effort, getattr(a, "pin", False), who_model,
-                                     DEFAULTS.get(a.engine))
-    c = {**DEFAULTS.get(a.engine, {}), **{k: v for k, v in c.items() if v}}
+    cli = {"structure": getattr(a, "reader", None) if a.engine == "claude" else None, "model": a.model, "effort": a.effort}
+    c, notes = self_update.effective(a.engine, cli, getattr(a, "pin", False), who_model, reader_defaults(a.engine))
+    if a.engine == "claude" and c.get("structure") not in ("single", "lean"):
+        c["structure"] = "single"
     key = json.dumps([c, notes], sort_keys=True)
     if getattr(a, "_conf_key", None) != key:
         a._conf_key = key
         for n in notes:
             log("NOTICE: " + n)
-        log(f"reader settings: {c.get('model')}, effort {c.get('effort')}, {c.get('structure')}"
+        log(f"reader settings: " + (f"{c.get('structure')} reader, " if a.engine == "claude" else "")
+            + f"{c.get('model')}, effort {c.get('effort')}"
             + (f", instructions {c['instructions_version']}" if c.get("instructions_version") else "")
             + (" (pinned by --pin)" if getattr(a, "pin", False) else " (scripts/reader_settings.json)"))
     return c
@@ -149,11 +166,12 @@ def queue_mod_cached():
     return _QM["q"]
 
 
-def lane_prompt(a, lane, conf=None):
+def lane_prompt(a, lane):
+    importlib.reload(prefetch_zooms)    # the rules as on disk now: a long run picks up a new instructions version
+    # (prefetch_zooms.RULES_VERSION) with its next lane, like the feeder's per-issue prompts
     # Claude lanes write the compact issue.tsv (feeder `--tsv`; `finish` converts it to issue.json): about 35% fewer
-    # output tokens. Codex lanes keep issue.json. (reader_settings.json "structure")
-    conf = conf or DEFAULTS.get(a.engine, {})
-    tsv = conf.get("structure", "tsv" if a.engine == "claude" else "json") == "tsv"
+    # output tokens. Codex lanes keep issue.json.
+    tsv = a.engine == "claude"
     return PROMPT.format(lane=lane, n=a.lanes, who=a.who, k=a.issues_per_run, py="python3" if os.name != "nt" else "py",
                          rules=prefetch_zooms.rules("tsv" if tsv else "json"), flag=" --tsv" if tsv else "",
                          outfile="issue.tsv" if tsv else "out/issue.json")
@@ -171,7 +189,13 @@ def lane_env(a):
 
 def lane_cmd(a, lane):
     conf = reader_conf(a)
-    p = lane_prompt(a, lane, conf)
+    if a.engine == "claude" and conf["structure"] == "single":
+        # Sonnet single-shot (scripts/markets/single_reader.py): one call per issue, every image in one message, no
+        # tools; check readings (_R) and replies still invalid after one retry go to the Opus lean reader
+        return [PY, str(ROOT / "scripts" / "markets" / "single_reader.py"), "lane", "--who", a.who,
+                "--issues", str(a.issues_per_run), "--model", conf["model"], "--effort", conf["effort"],
+                "--lean-model", conf.get("lean_model") or "opus", "--cmd", a.cmd or "claude"]
+    p = lane_prompt(a, lane)
     if a.engine == "claude":
         return [a.cmd or "claude", "-p", p, "--system-prompt", MIN_SYS, "--tools", "Read,Write,Bash",
                 "--setting-sources", "", "--strict-mcp-config", "--disable-slash-commands", "--no-session-persistence",
@@ -435,11 +459,15 @@ def main():
     ap.add_argument("--engine", choices=["claude", "codex"])
     ap.add_argument("--lanes", type=int, default=40, help="readers running at once")
     ap.add_argument("--issues-per-run", type=int, default=6, help="issues a lane reads before restarting fresh")
-    ap.add_argument("--model", default=None, help="default: the central setting in scripts/reader_settings.json "
-                    "(which overrides this flag unless --pin)")
+    ap.add_argument("--reader", choices=["single", "lean"], default=None,
+                    help="Claude only: single = Sonnet single-shot reader (scripts/markets/single_reader.py), lean = "
+                         "the Opus agent lane (reads every issue itself). Default: the central setting in "
+                         "scripts/reader_settings.json, which overrides this flag unless --pin")
+    ap.add_argument("--model", default=None, help="default: the central setting (scripts/reader_settings.json), "
+                    "which overrides this flag unless --pin")
     ap.add_argument("--effort", default=None, help="default: the central setting (scripts/reader_settings.json)")
-    ap.add_argument("--pin", action="store_true", help="keep your --model/--effort even when the project's central "
-                    "reader settings (scripts/reader_settings.json) say otherwise")
+    ap.add_argument("--pin", action="store_true", help="keep your --reader/--model/--effort even when the project's "
+                    "central reader settings (scripts/reader_settings.json) say otherwise")
     ap.add_argument("--until", default=None, help="local time to stop, e.g. 07:30")
     ap.add_argument("--stop-at", type=float, default=None, help="optional, Claude only: use each 5-hour window up to "
                     "this percent, then let running readers finish, sleep until the window resets and go on (default: "
@@ -573,9 +601,10 @@ def main():
 
     upd = {"start": self_update.START, "checked": time.time()}
     self_update.announce(log)
-    reader_conf(a)
-    log(f"lanes started: {a.engine}, " + (f"--auto from {au['cap']} lanes (between {a.min_lanes} and {hi})"
-                                         if a.auto else f"{a.lanes} lanes") + f", for {a.who}" + (f", until {stop:%H:%M}" if stop else "") +
+    rc = reader_conf(a)
+    log(f"lanes started: {a.engine}" + (f" ({rc['structure']} reader)" if a.engine == "claude" else "") + ", " +
+        (f"--auto from {au['cap']} lanes (between {a.min_lanes} and {hi})" if a.auto else f"{a.lanes} lanes") +
+        f", for {a.who}" + (f", until {stop:%H:%M}" if stop else "") +
         (f"; stops at {a.stop_at:g}% of each 5-hour window, " if a.stop_at is not None else "; ") +
         f"stops for good at {a.week_stop_at:g}% of the week")
     quick = []            # times of lanes that exited within 90 s

@@ -137,29 +137,38 @@ def norm_model(s):
     return "-".join((s or "").lower().replace(",", " ").split()[:3]) if s else ""
 
 
-def effective(engine, cli_model, cli_effort, pin, who_model="", defaults=None):
-    """The model and effort a lane runs, and notices for the log. Central settings win unless --pin; --pin keeps the
-    volunteer's --model/--effort. A Codex --who names its model (the queue records it): if the central model differs
-    from it, the --who's model is kept and a notice says to change --who."""
-    defaults = defaults or {}
+KEYS = ("structure", "model", "effort", "lean_model")
+FLAG = {"structure": "--reader", "model": "--model", "effort": "--effort", "lean_model": "--lean-model"}
+
+
+def effective(engine, cli, pin, who_model="", defaults=None):
+    """The reader settings a lane runs, and notices for the log.
+    cli: the volunteer's flags {"structure", "model", "effort"} (None = not given). defaults(structure) -> the built-in
+    {"model", "effort", "lean_model"} of a reader structure. The central settings (reader_settings.json) win unless
+    pin; with --pin the volunteer's flags win, and a structure other than the central one takes that structure's own
+    default model. A Codex --who names its model (the queue records it): if the central model differs from it, the
+    --who's model is kept and a notice says to change --who."""
+    defaults = defaults or (lambda st: {})
     c = reader_settings(engine)
     notes = []
+    out = dict(c)
     if pin:
-        model = cli_model or c.get("model") or defaults.get("model")
-        effort = cli_effort or c.get("effort") or defaults.get("effort")
-        return {**c, "model": model, "effort": effort}, notes
-    model = c.get("model") or cli_model or defaults.get("model")
-    effort = c.get("effort") or cli_effort or defaults.get("effort")
-    if cli_model and c.get("model") and cli_model != c["model"]:
-        notes.append(f"--model {cli_model} overridden by the central setting {c['model']} "
-                     "(scripts/reader_settings.json); add --pin to keep yours")
-    if cli_effort and c.get("effort") and cli_effort != c["effort"]:
-        notes.append(f"--effort {cli_effort} overridden by the central setting {c['effort']} "
-                     "(scripts/reader_settings.json); add --pin to keep yours")
+        st = cli.get("structure") or c.get("structure")
+        base = c if st == c.get("structure") else {}
+        for k in KEYS:
+            out[k] = cli.get(k) or base.get(k) or defaults(st).get(k) if k != "structure" else st
+    else:
+        st = c.get("structure") or cli.get("structure")
+        for k in KEYS:
+            v = c.get(k) if k != "structure" else st
+            out[k] = v or cli.get(k) or (defaults(st).get(k) if k != "structure" else None)
+            if cli.get(k) and c.get(k) and cli[k] != c[k]:
+                notes.append(f"{FLAG[k]} {cli[k]} overridden by the central setting {c[k]} "
+                             "(scripts/reader_settings.json); add --pin to keep yours")
     if engine == "codex" and who_model:
         wm = norm_model(who_model.split(",")[0])
-        if model and wm and norm_model(model) != wm:
-            notes.append(f"central Codex model {model} differs from the model in --who ({who_model}): keeping "
-                         f"{cli_model or wm}; restart with the new model in --who to switch")
-            model = cli_model or wm
-    return {**c, "model": model, "effort": effort}, notes
+        if out.get("model") and wm and norm_model(out["model"]) != wm:
+            notes.append(f"central Codex model {out['model']} differs from the model in --who ({who_model}): keeping "
+                         f"{cli.get('model') or wm}; restart with the new model in --who to switch")
+            out["model"] = cli.get("model") or wm
+    return out, notes

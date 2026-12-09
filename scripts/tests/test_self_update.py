@@ -48,6 +48,8 @@ def make_repos(name):
     shutil.copytree(ROOT / "scripts", seed / "scripts", ignore=shutil.ignore_patterns("__pycache__", "*.pyc"))
     (seed / ".claude").mkdir()
     (seed / ".claude" / "headless-settings.json").write_text("{}")
+    (seed / "scripts" / "reader_settings.json").write_text(json.dumps(
+        {"claude": {"structure": "lean", "model": "opus", "effort": "medium"}}))   # agent lanes: the fake reader
     (seed / "data").mkdir()
     (seed / "data" / "x.txt").write_text("0\n")
     git("init", "-q", "-b", "main", cwd=seed)
@@ -72,27 +74,41 @@ def push(base, rel, text, msg):
 # ---------------------------------------------------------------- 1
 def test_settings():
     f = TMP / "rs.json"
-    f.write_text(json.dumps({"claude": {"model": "sonnet", "effort": "high", "structure": "tsv"},
-                             "codex": {"model": "gpt-7", "effort": "medium", "structure": "json"}}))
+    f.write_text(json.dumps({"claude": {"structure": "single", "model": "sonnet", "effort": "high", "lean_model": "opus"},
+                             "codex": {"model": "gpt-7", "effort": "medium"}}))
     os.environ["READER_SETTINGS"] = str(f)
     import importlib.util
     spec = importlib.util.spec_from_file_location("self_update", ROOT / "scripts" / "self_update.py")
     su = importlib.util.module_from_spec(spec); spec.loader.exec_module(su)
-    c, n = su.effective("claude", None, None, False)
-    assert (c["model"], c["effort"], n) == ("sonnet", "high", []), (c, n)
-    c, n = su.effective("claude", "opus", "medium", False)
-    assert (c["model"], c["effort"]) == ("sonnet", "high") and len(n) == 2 and "--pin" in n[0], (c, n)
-    c, n = su.effective("claude", "opus", None, True)
-    assert (c["model"], c["effort"], n) == ("opus", "high", []), (c, n)
-    c, n = su.effective("codex", None, None, False, "GPT-6.1 Sol, medium")
+    os.environ["LANES_LOG_DIR"] = str(TMP / "logs"); (TMP / "logs").mkdir(exist_ok=True)
+    spec = importlib.util.spec_from_file_location("lanes_t", ROOT / "scripts" / "lanes.py")
+    lanes = importlib.util.module_from_spec(spec); spec.loader.exec_module(lanes)
+    dflt = lanes.reader_defaults("claude")
+    none = {"structure": None, "model": None, "effort": None}
+    c, n = su.effective("claude", none, False, defaults=dflt)
+    assert (c["structure"], c["model"], c["effort"], n) == ("single", "sonnet", "high", []), (c, n)
+    c, n = su.effective("claude", {"structure": "lean", "model": "opus", "effort": "medium"}, False, defaults=dflt)
+    assert (c["structure"], c["model"], c["effort"]) == ("single", "sonnet", "high") and len(n) == 3, (c, n)
+    assert all("--pin" in x for x in n), n
+    c, n = su.effective("claude", {"structure": "lean", "model": None, "effort": None}, True, defaults=dflt)
+    assert (c["structure"], c["model"], c["effort"], n) == ("lean", "opus", "medium", []), (c, n)
+    c, n = su.effective("claude", {"structure": None, "model": "haiku", "effort": None}, True, defaults=dflt)
+    assert (c["structure"], c["model"], c["effort"]) == ("single", "haiku", "high"), c
+    c, n = su.effective("codex", none, False, "GPT-6.1 Sol, medium", lanes.reader_defaults("codex"))
     assert c["model"] == "gpt-6.1-sol" and "--who" in n[0], (c, n)
-    c, n = su.effective("codex", None, None, False, "GPT-7, medium")
+    c, n = su.effective("codex", none, False, "GPT-7, medium", lanes.reader_defaults("codex"))
     assert c["model"] == "gpt-7" and not n, (c, n)
     f.write_text("not json")
-    c, n = su.effective("claude", None, None, False, defaults={"model": "opus", "effort": "medium"})
-    assert (c["model"], c["effort"]) == ("opus", "medium"), c
+    c, n = su.effective("claude", none, False, defaults=dflt)
+    assert (c["structure"], c["model"], c["effort"]) == (None, "sonnet", "medium"), c
     os.environ.pop("READER_SETTINGS")
-    print("1. reader settings: central wins (notice), --pin keeps the flags, Codex keeps the --who's model: ok")
+    import argparse
+    a = argparse.Namespace(engine="claude", who="X", reader=None, model=None, effort=None, pin=False, cmd="claude",
+                           issues_per_run=6, lanes=1)
+    cmd = lanes.lane_cmd(a, 1)       # the repository's own reader_settings.json: production values
+    assert cmd[1].endswith("single_reader.py") and cmd[cmd.index("--model") + 1] == "sonnet", cmd
+    print("1. reader settings: central wins (notice), --pin keeps the flags, Codex keeps the --who's model; "
+          "repository settings = Sonnet single-shot: ok")
 
 
 # ---------------------------------------------------------------- 2
@@ -192,7 +208,7 @@ def test_lanes_live():
         time.sleep(15)
         assert "restarting" not in txt() and p.poll() is None, txt()
         new = push(base, "scripts/reader_settings.json",
-                   json.dumps({"claude": {"model": "sonnet", "effort": "medium", "structure": "tsv"}}), "to sonnet")
+                   json.dumps({"claude": {"model": "sonnet", "effort": "medium", "structure": "lean"}}), "to sonnet")
         wait_for(lambda: f"main updated to {new[:10]}" in txt(), 60, "update noticed")
         wait_for(lambda: "feeder-stop" in evs() and "lane-exit" in evs(), 90, "drained")
         wait_for(lambda: f"updated to {new[:10]}" in txt().split("restarting on main", 1)[-1], 90, "restarted")
@@ -203,7 +219,8 @@ def test_lanes_live():
         assert evs().count("feeder-run") == 2, evs()
         # local edit: no further restart
         (vol / "scripts" / "queue.py").write_text((vol / "scripts" / "queue.py").read_text() + "\n# local\n")
-        push(base, "scripts/reader_settings.json", json.dumps({"claude": {"model": "haiku"}}), "to haiku")
+        push(base, "scripts/reader_settings.json", json.dumps({"claude": {"model": "haiku", "structure": "lean"}}),
+             "to haiku")
         time.sleep(20)
         assert txt().count("restarting on main") == 1 and p.poll() is None, txt()
     finally:

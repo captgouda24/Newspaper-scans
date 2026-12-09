@@ -846,7 +846,7 @@ def fill(who, notes, d, pre_times, chunk=CLAIM_CHUNK):
                       open(os.path.join(W, "regions.json"), "w", encoding="utf-8"), indent=1)
             out = os.path.join(W, "out", "issue.json")
             if not os.path.exists(out):
-                json.dump({"schema": "market_local/v1", "issue": t["claimed"], "pages_checked": [], "reports": [],
+                json.dump({"schema": compact_tsv.SCHEMA, "issue": t["claimed"], "pages_checked": [], "reports": [],
                            "screen": {"regions": len(rec["regions"]), "pages_without_ocr": rec["pages_without_ocr"],
                                       "source": "bulk OCR"}, "notes": None}, open(out, "w", encoding="utf-8"), indent=1)
             pr = subprocess.CompletedProcess([], 0, "bulk", "")
@@ -930,10 +930,10 @@ def fill(who, notes, d, pre_times, chunk=CLAIM_CHUNK):
 
 
 # ---------------------------------------------------------------- coordinator commands
-PROMPT = ("Transcribe the local market prices in one newspaper issue. Read {root}/work/types/market_local.md, section "
+PROMPT = ("Transcribe the market prices in one newspaper issue. Read {root}/work/types/market_local.md, section "
           "\"Worker rules\", and follow it exactly. Params: {P}. Regions: {W}/regions.json. Work dir: {W}. Write "
           "{W}/out/issue.json (it already exists: replace `reports`, `pages_checked` and `notes`, keep `schema`, `issue` "
-          "and `screen`). Reply with one line: local reports, local price rows, distant reports.")
+          "and `screen`). Reply with one line: market reports, price rows, wire reports noted.")
 
 
 def reader_text(it, brief=False, out="json"):
@@ -1056,6 +1056,29 @@ def cmd_solo(a):
             return
 
 
+def place_and_repair(f, tid):
+    """Before validation (market_local/v2, notes/all_markets.md): deterministic format repairs (compact_tsv.repair: a
+    bbox written as four fields, swapped corners, percentages; a page_seq that is the image number), and each report's resolved market place, distance from
+    the paper and tier (market_place_lookup.annotate), so the stored reading keeps them. Never fails the finish."""
+    try:
+        d = json.load(open(f, encoding="utf-8"))
+    except Exception:
+        return
+    try:
+        try:
+            zooms = json.load(open(os.path.join(os.path.dirname(os.path.dirname(f)), "zooms.json"), encoding="utf-8"))
+        except Exception:
+            zooms = None
+        compact_tsv.repair(d, zooms)        # bbox slips; page numbers that are image numbers (Sonnet)
+        import market_place_lookup
+        market_place_lookup.annotate(d, tid.split("_")[1])
+        tmp = f + ".tmp"
+        json.dump(d, open(tmp, "w", encoding="utf-8"), indent=1, ensure_ascii=False)
+        os.replace(tmp, f)
+    except Exception:
+        pass
+
+
 def cmd_finish(a):
     d = sdir(a.who)
     s = load(d)
@@ -1073,6 +1096,7 @@ def cmd_finish(a):
             print(f"cannot convert {os.path.join(W, compact_tsv.TSV_NAME)}: {e}")
             sys.exit(f"FIX NEEDED: {fix}")
     shutil.copy(os.path.join(W, "regions.json"), os.path.join(W, "out"))
+    place_and_repair(os.path.join(W, "out", "issue.json"), a.id)
     v = subprocess.run([sys.executable, "-I", str(ROOT / "scripts/markets/validate_local.py"), P, os.path.join(W, "out")],
                        capture_output=True, text=True, encoding="utf-8", errors="replace")
     print(v.stdout.strip())
@@ -1112,13 +1136,13 @@ def cmd_finish(a):
             s["reader_min"] = round(0.7 * s.get("reader_min", READER_MIN) + 0.3 * took, 1)
             save(d, s)
     if getattr(a, "next", False) and not s.get("solo"):
-        print(f"DONE {a.id}: {rows} local prices. Next issue:", flush=True)
+        print(f"DONE {a.id}: {rows} prices. Next issue:", flush=True)
         # the wait counts from the start of this command: the whole command stays under WAIT_CAP (prompt cache)
         cmd_next(argparse.Namespace(who=a.who, wait=WAIT_CAP, one=True,
                                     brief=a.brief, tsv=a.tsv))
         return
     nxt = f'solo --who "{a.who}"' if s.get("solo") else "next"
-    print(f"DONE {a.id}: {rows} local prices. Now run `feeder.py {nxt}`.")
+    print(f"DONE {a.id}: {rows} prices. Now run `feeder.py {nxt}`.")
 
 
 def cmd_stop(a):
