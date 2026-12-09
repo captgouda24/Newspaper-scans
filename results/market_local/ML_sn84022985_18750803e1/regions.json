@@ -1,0 +1,92 @@
+{
+ "issue": "ML_sn84022985_18750803e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12716,
+   "ocr_real_words": 0.908,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.916,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:arhi:batch_arhi_ilmenite_ver01:data:sn84022985:00516990065:1875080301:0105"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10121,
+   "ocr_real_words": 0.868,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.869,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:arhi:batch_arhi_ilmenite_ver01:data:sn84022985:00516990065:1875080301:0106"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8586,
+   "ocr_real_words": 0.74,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.137,
+   "ocr_q": 0.733,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:arhi:batch_arhi_ilmenite_ver01:data:sn84022985:00516990065:1875080301:0107"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 14104,
+   "ocr_real_words": 0.908,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.905,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:arhi:batch_arhi_ilmenite_ver01:data:sn84022985:00516990065:1875080301:0108"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "box": [
+     0.677,
+     0.703,
+     0.905,
+     0.948
+    ],
+    "ocr_hint": "SHEEP\u2014 (lippid 431 g 6..0 197 Wade Street, Cincinati, Olio.\n.. .... & 14%\nFLOUR\u2014Good to Choice, 840 6.9.\nWHEAT\u2014No.2< hicago. >.35 @ 1.8:% with perfect comfort,\n",
+    "distant_cities": [
+     "cincinnati"
+    ]
+   }
+  ]
+ }
+}
