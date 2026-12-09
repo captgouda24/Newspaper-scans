@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn85038229_18700304e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4693,
+   "ocr_real_words": 0.927,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.921,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775812:1870030401:0349"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5099,
+   "ocr_real_words": 0.775,
+   "ocr_clean": 0.937,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.742,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775812:1870030401:0350"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 3461,
+   "ocr_real_words": 0.894,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.881,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775812:1870030401:0351"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8702,
+   "ocr_real_words": 0.77,
+   "ocr_clean": 0.921,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.725,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775812:1870030401:0352"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038229_18700304_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.642,
+    0.15,
+    0.761,
+    0.544
+   ],
+   "ocr_hint": "FREMONT RETAIL MARKET.\nJOURNAL OFFICE, FREMONT March 4, O. 1870.\nPer bll tiS.Oo\nDressed Hogs $9toll\nBEEF Per lb .'. 5ca6c\nPRODUCE.\nCheese Potatoesper busa.30a35",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

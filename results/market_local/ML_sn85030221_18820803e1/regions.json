@@ -1,0 +1,162 @@
+{
+ "issue": "ML_sn85030221_18820803e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12757,
+   "ocr_real_words": 0.889,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.893,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030221:00212473005:1882080301:0451"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 16399,
+   "ocr_real_words": 0.873,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.126,
+   "ocr_q": 0.875,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030221:00212473005:1882080301:0452"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 11524,
+   "ocr_real_words": 0.869,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.872,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030221:00212473005:1882080301:0453"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9630,
+   "ocr_real_words": 0.842,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.835,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030221:00212473005:1882080301:0454"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85030221_18820803_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.674,
+    0.354,
+    0.81,
+    0.492
+   ],
+   "ocr_hint": "price for country produce as Dunlap\nor any other town, in goods that for\nquality and prices cannot be beat in the\nstate. Bring in your butter, eggs,\npoultry or ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85030221_18820803_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.858,
+    0.236,
+    0.967,
+    0.421
+   ],
+   "ocr_hint": "COUNTRY PRODUCE\nOUR MOTTOs\nBEST GOODS AT 1JOTTOM PH1CES\nANI WAKKANTE1 T\nEMPORIA. KANSAS.\nLi. C. WOOD,\nSIXTH AVKXCK.\nStaple and Fancy Groceries,\nGlassware, Qneen",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85030221_18820803_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.485,
+    0.806,
+    0.855,
+    0.985
+   ],
+   "ocr_hint": "EMPORIA MARKETS. Jf hfof neqr SS IS\nB hfof nw qr\nBear 1 19 by J Johnson,Uiences3 30chs\nQuotations as given to tba Btvato out hfol awqr 1 19\nB hfof seqr t 19 3 3",
+   "distant_hint": false,
+   "source": "local_override"
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn85030221_18820803_e1_s02",
+    "box": [
+     0.577,
+     0.4,
+     0.778,
+     0.626
+    ],
+    "ocr_hint": "THE PRICES AT TRADE CENTERS of Second st to beginning\nAt St. Unit.\nSt. Louis. August i. Hogs Receipts, 1.200 ELM END ARO TOWNSHIP.\nshipments, 530; steady and un",
+    "distant_cities": [
+     "st louis"
+    ]
+   }
+  ],
+  "local_override": [
+   {
+    "page_seq": 2,
+    "box": [
+     0.485,
+     0.806,
+     0.855,
+     0.985
+    ],
+    "ocr_hint": "EMPORIA MARKETS. Jf hfof neqr SS IS\nB hfof nw qr\nBear 1 19 by J Johnson,Uiences3 30chs\nQuotations as given to tba Btvato out hfol awqr 1 19\nB hfof seqr t 19 3 3"
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

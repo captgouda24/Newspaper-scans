@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85049838_18870106e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9018,
+   "ocr_real_words": 0.869,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.876,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_gardevoir_ver02:data:sn85049838:00340584387:1887010601:0228"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5571,
+   "ocr_real_words": 0.916,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.923,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_gardevoir_ver02:data:sn85049838:00340584387:1887010601:0229"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6540,
+   "ocr_real_words": 0.863,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.858,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_gardevoir_ver02:data:sn85049838:00340584387:1887010601:0230"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9479,
+   "ocr_real_words": 0.838,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.833,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_gardevoir_ver02:data:sn85049838:00340584387:1887010601:0231"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85049838_18870106_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.494,
+    0.121,
+    0.611,
+    0.35
+   ],
+   "ocr_hint": "The meat markets have harvested\nTheo. I, Myers will go to Mon.\nCull on C. H. Cross for bob-sleds\nSoft coal base burners for sale\u2019 by\nJohn Weighton has been visi",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85049838_18870106_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.636,
+    0.708,
+    0.814,
+    0.813
+   ],
+   "ocr_hint": "Produce the Cholerst Flowers,\nALL YIELDS., NEW OATS, WHEAT, POTATOKS, BARLEY AND VEUKTABLES.\nSEEDS WARRANTED. 1000007 CENT Plants. Don\u2019t buy tili\nyou see catalo",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

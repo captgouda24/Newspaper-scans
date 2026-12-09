@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85038115_18851006e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7713,
+   "ocr_real_words": 0.882,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.883,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027388:1885100601:0282"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7466,
+   "ocr_real_words": 0.843,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.838,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027388:1885100601:0283"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 7214,
+   "ocr_real_words": 0.833,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.82,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027388:1885100601:0284"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7795,
+   "ocr_real_words": 0.831,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.216,
+   "ocr_q": 0.812,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027388:1885100601:0285"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18851006_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.491,
+    0.683,
+    0.723,
+    0.987
+   ],
+   "ocr_hint": "Green Apples per rnshel.. .40 60\nBeans, nav, per ib 2\nDried pbaohes u 8 10\nDried apples M 3\nPotatoes per bushel 23 85\nOnions per bushel 40 '60\nWtael4l stock Mar",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18851006_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.494,
+    0.503,
+    0.62,
+    0.622
+   ],
+   "ocr_hint": "CORRECTED WEEKLY BY V. 8CHrVirrR. JB & BRO\nFloor, per bbl, ohoioe $9 00\n\" 4 \" sack 65\nWheat, per bushel, ne....,. . 90\nOats, per bushel, 25\nCornmeat, per bushel",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
