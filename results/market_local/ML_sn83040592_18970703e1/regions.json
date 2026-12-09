@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn83040592_18970703e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 0,
+   "ocr_real_words": 0.0,
+   "ocr_clean": 0.0,
+   "ocr_digits": 0.0,
+   "ocr_q": 0.0,
+   "ocr_band": "no_ocr",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_jones_ver01:data:sn83040592:00212473972:1897070301:1158"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8957,
+   "ocr_real_words": 0.901,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.891,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_jones_ver01:data:sn83040592:00212473972:1897070301:1159"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3638,
+   "ocr_real_words": 0.824,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.806,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_jones_ver01:data:sn83040592:00212473972:1897070301:1160"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2524,
+   "ocr_real_words": 0.913,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.923,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_jones_ver01:data:sn83040592:00212473972:1897070301:1161"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83040592_18970703_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.545,
+    0.697,
+    0.683,
+    0.841
+   ],
+   "ocr_hint": "THE GENERAL MARKETS.\nCATTLE Best beeves S t 01 Q 4 T\nBlockers. 140 tjftO\nNsllve cows too ais\nHOOS-Cbolce to heavy I 10 O S4X\nSHEEP. in em\nWHEAT No. tred 67 s 07",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
