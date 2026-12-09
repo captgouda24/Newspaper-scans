@@ -1,0 +1,104 @@
+{
+ "issue": "ML_sn88078751_19141106e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn88078751:00237282723:1914110601:0085"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn88078751:00237282723:1914110601:0086"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn88078751:00237282723:1914110601:0087"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn88078751:00237282723:1914110601:0088"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn88078751:00237282723:1914110601:0089"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn88078751:00237282723:1914110601:0090"
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn88078751:00237282723:1914110601:0091"
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn88078751:00237282723:1914110601:0092"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88078751_19141106_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.298,
+    0.669,
+    0.442,
+    0.831
+   ],
+   "ocr_hint": "LIVE STOCK AND GRAIN (\nCattle Beevn, 4010 88: fcteere,\nUW7; eowa and helfara, t 609 I J5(\noalvci, $7810 25.\nItoga Usbt, J70T ISO; mixed, IT 05O\nT 55; haavy. J70",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88078751_19141106_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.703,
+    0.362,
+    0.928,
+    0.692
+   ],
+   "ocr_hint": "RETAIL PRICES\n8AL-VET (401b. keg).T 125\n8AL-VET (201b. keg) $1.25\n8AL-VET (10 1b. keg) t .75\nBran ' I.. ...... $1.3$ per 100 lbs.\nMiddling '. ,.......! 1.45 per",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

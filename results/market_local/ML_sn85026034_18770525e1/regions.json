@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85026034_18770525e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9157,
+   "ocr_real_words": 0.85,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.834,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774996:1877052501:0318"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10484,
+   "ocr_real_words": 0.813,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.792,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774996:1877052501:0319"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 8794,
+   "ocr_real_words": 0.852,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.837,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774996:1877052501:0320"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7524,
+   "ocr_real_words": 0.783,
+   "ocr_clean": 0.91,
+   "ocr_digits": 0.079,
+   "ocr_q": 0.728,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774996:1877052501:0321"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026034_18770525_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.713,
+    0.446,
+    0.834,
+    0.607
+   ],
+   "ocr_hint": "Brain Market.\nTOLEDO, May 22.\nAVUeut No 1 Red $1 90; No 2 $1 70\nCorn Demand fair at 5:.\nOats White 5Jc.\nClover Seed $3 50.\nWheat Xo 1- Red Winter $1 95; No 2\n$1",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85026034_18770525_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.714,
+    0.112,
+    0.834,
+    0.405
+   ],
+   "ocr_hint": "BY LEWIS THOMAS. Local Traduce Market.\nFINDLAY, O, May 24, 1877.\nChickens. $C.OO per doz.\nEggs, S'J cents.\nButter. 10l:!cents.\nHides, green, 53 cents.\nHides, dr",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
