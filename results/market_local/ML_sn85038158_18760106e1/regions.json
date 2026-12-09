@@ -1,0 +1,143 @@
+{
+ "issue": "ML_sn85038158_18760106e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7772,
+   "ocr_real_words": 0.88,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.88,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10728,
+   "ocr_real_words": 0.914,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.915,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 7,
+   "ocr_words": 12797,
+   "ocr_real_words": 0.864,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.854,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 9659,
+   "ocr_real_words": 0.899,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.068,
+   "ocr_q": 0.897,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18760106_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.545,
+    0.485,
+    0.669,
+    0.858
+   ],
+   "ocr_hint": "Wheat : . 1 10 (g 1 42\nRye . 87\nBarley -, . So 1 20\nl orn . 54 64 74\nOats 43 e sot\nMoss Pork 20 65\nLard 12J\nCattle-.. S 75. 1S 00\nSbeep... 4 SO 0 7 60\nLambs .. ",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85038158_18760106_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.545,
+    0.787,
+    0.67,
+    1
+   ],
+   "ocr_hint": "Rye Flour. a fm ft 4 U\nKm-hwheat irlour - to uu ft 6 SO\nWheat 1 00 ft 1 50\nCorn .. 47 ft- 48\nOats . 85 ft 45\nBarlejl'J.V.V.V.'.-Zl.-. 75 ft SO\nMalt . .. , 1 15 ",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85038158_18760106_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.631,
+    0.586,
+    0.754,
+    0.761
+   ],
+   "ocr_hint": "Dealers are payine the foUowtar prices for the\nVarious articles named : .\nWheat, Red, buahel.old, a 1 25\nWheat, Red, new, . 1 00s 1 10\nCorn,... a CO\nt)ala,. us ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn85038158_18760106_e1_s04",
+    "box": [
+     0.631,
+     0.878,
+     0.754,
+     1
+    ],
+    "ocr_hint": "Cincinnati Prices Current.\nCINCINNATI, Jan. 4, 1876.\nThe mild weather checked pork\npacking last week, but the cooler\nweather at the close revived the mar market",
+    "distant_cities": [
+     "cincinnati"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

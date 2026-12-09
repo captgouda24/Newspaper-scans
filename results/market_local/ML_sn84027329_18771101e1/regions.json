@@ -1,0 +1,111 @@
+{
+ "issue": "ML_sn84027329_18771101e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8834,
+   "ocr_real_words": 0.912,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.912,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528888:1877110101:0607"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 9013,
+   "ocr_real_words": 0.95,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.958,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528888:1877110101:0608"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4929,
+   "ocr_real_words": 0.925,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.93,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528888:1877110101:0609"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6661,
+   "ocr_real_words": 0.894,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.054,
+   "ocr_q": 0.88,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528888:1877110101:0610"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027329_18771101_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.635,
+    0.247,
+    0.838,
+    0.424
+   ],
+   "ocr_hint": "Wheat\u2014 milling perbu 90@95\n\u201c Shippers, \u201c ** 85fe!*i\nOATS-White *\u2022 \u201c 10\n\u201c \u2014Mixed s \u201c 17\nCorn\u2014 \u201c \u201c 85\nRye- s *\u2022 35\nBarley\u2014 \u2022\u2022 *\u2022 20@25\nTimothy Seed\u2014 \u201c \u201c 80al 00\nC",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027329_18771101_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.833,
+    0.776,
+    0.946,
+    0.867
+   ],
+   "ocr_hint": "PRODUCE,",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
