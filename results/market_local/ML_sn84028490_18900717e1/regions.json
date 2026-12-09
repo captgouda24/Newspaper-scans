@@ -1,0 +1,157 @@
+{
+ "issue": "ML_sn84028490_18900717e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6877,
+   "ocr_real_words": 0.788,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.772,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8209,
+   "ocr_real_words": 0.472,
+   "ocr_clean": 0.876,
+   "ocr_digits": 0.065,
+   "ocr_q": 0.422,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7449,
+   "ocr_real_words": 0.543,
+   "ocr_clean": 0.905,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.502,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5134,
+   "ocr_real_words": 0.826,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.809,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8145,
+   "ocr_real_words": 0.782,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.769,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5897,
+   "ocr_real_words": 0.723,
+   "ocr_clean": 0.924,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.683,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4978,
+   "ocr_real_words": 0.618,
+   "ocr_clean": 0.904,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.57,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4026,
+   "ocr_real_words": 0.57,
+   "ocr_clean": 0.883,
+   "ocr_digits": 0.055,
+   "ocr_q": 0.514,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028490_18900717_e1_s08",
+   "page_seq": 8,
+   "box": [
+    0.182,
+    0.52,
+    0.326,
+    0.654
+   ],
+   "ocr_hint": "Pittsburg Markets.\nPITTSBURG, July 11.\nI Kltt reamrr) , KUIn, IkiUCui Olilorln.\n111 \"I T\nfk4lTi'; frtHili dulry nuki.l, luuiiiivi uuuulry\nroil-, 7wi.\nHKIIIlIKH ",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 8,
+    "page_id": "sn84028490_18900717_e1_s08",
+    "box": [
+     0.182,
+     0.309,
+     0.326,
+     0.45
+    ],
+    "ocr_hint": "THE MARKETS.\nNew York Money Market.\nNEW YORK, July 15.\nMnnoy rliwi il t 3 ier oonU, tlto luwat rittel\nliliiliMMl, lr ItUll.\nFclian(.M In-, il aleatlr with ai'lu",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}
