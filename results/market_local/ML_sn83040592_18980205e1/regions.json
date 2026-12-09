@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn83040592_18980205e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7721,
+   "ocr_real_words": 0.904,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.893,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_jones_ver01:data:sn83040592:00212473984:1898020501:0107"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3361,
+   "ocr_real_words": 0.941,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.949,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_jones_ver01:data:sn83040592:00212473984:1898020501:0108"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 3552,
+   "ocr_real_words": 0.926,
+   "ocr_clean": 0.995,
+   "ocr_digits": 0.064,
+   "ocr_q": 0.941,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_jones_ver01:data:sn83040592:00212473984:1898020501:0109"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2081,
+   "ocr_real_words": 0.878,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.867,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_jones_ver01:data:sn83040592:00212473984:1898020501:0110"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83040592_18980205_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.432,
+    0.171,
+    0.576,
+    0.333
+   ],
+   "ocr_hint": "4 lbs. good coffee .23\nBent 13c baking powder 10\nBest 10c baking powder .03\n11 lbs. best navy beans 2S\nDry salt meat, per pound .054\nSmoked meat, per pound j07\n",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83040592_18980205_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.56,
+    0.44,
+    0.827,
+    0.702
+   ],
+   "ocr_hint": "POTATOES OJ S3\nCATTLE Xatlve and abipplng 4 09 O 4 90\nHOOS-Ucarr 140 199\nBHKEP-Falr to choice 19 4 09\nFLOUK-CUoice 4 TO 4 90\nWHEAT No I rod 07 IS an\nCOKN-No. S ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
