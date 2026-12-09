@@ -1,0 +1,119 @@
+{
+ "issue": "ML_sn85038158_18810317e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7896,
+   "ocr_real_words": 0.888,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.879,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 8,
+   "ocr_words": 7193,
+   "ocr_real_words": 0.87,
+   "ocr_clean": 0.937,
+   "ocr_digits": 0.065,
+   "ocr_q": 0.833,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10957,
+   "ocr_real_words": 0.935,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.945,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10586,
+   "ocr_real_words": 0.826,
+   "ocr_clean": 0.938,
+   "ocr_digits": 0.06,
+   "ocr_q": 0.792,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18810317_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.446,
+    0.493,
+    0.563,
+    0.816
+   ],
+   "ocr_hint": "Dealers are paying the following prices for the\nvarious articles named :\nCorn, . 39a 40\nOats,. . 35a 40\nTimothy Seed, bosbei 2 i ! II Dressed Chickens dor 2 tfa",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038158_18810317_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.446,
+    0.506,
+    0.563,
+    0.605
+   ],
+   "ocr_hint": "Dealers are paying the following prices for the\nvarious articles named :\nCorn, . 39a 40\nOats,. . 35a 40\nTimothy Seed, bosbei 2 i ! II and iictail Grocer? and Pr",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038158_18810317_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.446,
+    0.898,
+    0.557,
+    1
+   ],
+   "ocr_hint": "Potatoes, bbl , 2 l'2 50\nOil, Coal, Reflued, gal Ha 19\nOil, Lard, gal Ma ti\nOil, Linseed 57a '\nChickens, live, doa 3 i-Oa 3 75\nTurkeys dressed, lb la 1\"V\nTurkey",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

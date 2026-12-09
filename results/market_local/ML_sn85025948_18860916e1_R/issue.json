@@ -1,0 +1,141 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85025948_18860916e1_R",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.87,
+    0.38,
+    0.97,
+    0.65
+   ],
+   "distant": true,
+   "heading": "Cincinnati Marktbericht",
+   "market_place": "Cincinnati",
+   "date_text": "13. September 1886",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Cincinnati",
+    "state": "OH",
+    "lat": 39.1034569,
+    "lon": -84.5152726,
+    "miles": 100.4,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.87,
+    0.745,
+    0.97,
+    0.82
+   ],
+   "distant": true,
+   "heading": "Chicago Markt",
+   "market_place": "Chicago",
+   "date_text": "13. September 1886",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 275.7,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.87,
+    0.82,
+    0.97,
+    0.88
+   ],
+   "distant": true,
+   "heading": "Buffalo Viehmarkt",
+   "market_place": "Buffalo",
+   "date_text": "13. September 1886",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Buffalo",
+    "state": "NY",
+    "lat": 42.8864468,
+    "lon": -78.8783689,
+    "miles": 293.7,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.87,
+    0.885,
+    0.97,
+    0.99
+   ],
+   "distant": false,
+   "heading": "Columbus Grocery- und Produkten-Markt",
+   "market_place": "Columbus",
+   "date_text": "14. September 1886",
+   "source_text": null,
+   "note": "Wholesale and retail lists; prices not legible at this size.",
+   "rows": [
+    {
+     "section": "Wholesale prices",
+     "commodity_text": "Kaffee",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": "Retail prices",
+     "commodity_text": "Kaffee",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Columbus",
+    "state": "OH",
+    "lat": 39.962762,
+    "lon": -82.996291,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 3, right column. The Pittsburger Viehmarkt report (Pittsburg, about 0.87 0.65 0.97 0.70) is left out because no price is legible. \"New Yorker Geldmarkt\" is a money market report and is skipped. The Columbus rows are placeholders, since the prices cannot be read here."
+}

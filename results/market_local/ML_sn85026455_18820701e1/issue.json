@@ -1,0 +1,15 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85026455_18820701e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   5,
+   6
+  ],
+  "source": "bulk OCR"
+ },
+ "notes": "INCOMPLETE: no flagged regions (OCR pages 1-4, 7, 8 had 0 candidates; haiku screen failed on all pages: ModuleNotFoundError PIL). Pages 5 and 6 have no OCR and need overviews per rule 4, but the overview fetch (fetch_page_tiles.py --overview-only) was denied permission in this session and no images were pre-fetched (pages/ dir empty). Pages 5-6 not inspected; re-run needed."
+}

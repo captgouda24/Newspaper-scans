@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn83040340_18790502e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4258,
+   "ocr_real_words": 0.924,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.928,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_dole_ver01:data:sn83040340:00237283156:1879050201:0029"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 0,
+   "ocr_real_words": 0.0,
+   "ocr_clean": 0.0,
+   "ocr_digits": 0.0,
+   "ocr_q": 0.0,
+   "ocr_band": "no_ocr",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_dole_ver01:data:sn83040340:00237283156:1879050201:0030"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5951,
+   "ocr_real_words": 0.893,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.058,
+   "ocr_q": 0.885,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_dole_ver01:data:sn83040340:00237283156:1879050201:0031"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 0,
+   "ocr_real_words": 0.0,
+   "ocr_clean": 0.0,
+   "ocr_digits": 0.0,
+   "ocr_q": 0.0,
+   "ocr_band": "no_ocr",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_dole_ver01:data:sn83040340:00237283156:1879050201:0032"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83040340_18790502_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.554,
+    0.704,
+    0.696,
+    0.832
+   ],
+   "ocr_hint": "Beeves Native Steers, sales at &30ss.i0;\nHoes Sal-a at 1X0033.20.\nWheat No. 2, 93eitiXc; No. 3, 05 Vc.\nCorn No. 3 mixed, 29'830c; rejected.\nS6c\nOats No.2,27Xa28",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83040340_18790502_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.561,
+    0.118,
+    0.834,
+    0.338
+   ],
+   "ocr_hint": "employment or homes In the'.r respective lo localities, - SHEEP Common to Choice 4.50 a 3.50\nplace 1 in a condition to enable them to sup support - FLOUU-Good t",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

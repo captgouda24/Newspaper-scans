@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn85026421_18790605e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4277,
+   "ocr_real_words": 0.742,
+   "ocr_clean": 0.931,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.706,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1879060501:0446"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3925,
+   "ocr_real_words": 0.936,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.007,
+   "ocr_q": 0.944,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1879060501:0447"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3414,
+   "ocr_real_words": 0.867,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.857,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1879060501:0448"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7349,
+   "ocr_real_words": 0.654,
+   "ocr_clean": 0.905,
+   "ocr_digits": 0.057,
+   "ocr_q": 0.605,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1879060501:0449"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026421_18790605_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.726,
+    0.828,
+    0.852,
+    0.94
+   ],
+   "ocr_hint": "cattle, 1,840 hog. 14, 243 abeep. 227.\nSheep and hog are about all marketed\nand prioea remain subetantlally the same,\nhoc mlling at $340 Q $370 and. sheep at\n13",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026421_18790605_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.273,
+    0.264,
+    0.471,
+    0.37
+   ],
+   "ocr_hint": "Chickens dretwed. .\". ... i ... . 8c to 10c\nFrmh Beef nor cwt. . . . '. . ... 7 (H) 8 00\nEggs perdoz:. 10 12ic ru-lirliiitl .v.iii of (llauniMilt. YV\nPlunterper",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026421_18790605_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.737,
+    0.147,
+    0.823,
+    0.239
+   ],
+   "ocr_hint": "READY MARKETS!\nGOOD SCHOOLS!",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

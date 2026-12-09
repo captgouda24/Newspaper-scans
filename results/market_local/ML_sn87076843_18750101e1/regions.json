@@ -1,0 +1,149 @@
+{
+ "issue": "ML_sn87076843_18750101e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 2969,
+   "ocr_real_words": 0.94,
+   "ocr_clean": 0.995,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.955,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1875010101:1027"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3277,
+   "ocr_real_words": 0.929,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.939,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1875010101:1028"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 0,
+   "ocr_real_words": 0.0,
+   "ocr_clean": 0.0,
+   "ocr_digits": 0.0,
+   "ocr_q": 0.0,
+   "ocr_band": "no_ocr",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1875010101:1029"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3260,
+   "ocr_real_words": 0.931,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.941,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1875010101:1030"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18750101_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.139,
+    0.075,
+    0.664,
+    0.352
+   ],
+   "ocr_hint": "VOL. XXII.-NO. 37. PERUYSBURO. WOOD CO., OHIO, FRIDAY, JANUARY 1, 1875.\nLuHSia. First Clear, $r.2.0n&.'r.00; Second\nClear, $l8.noOjO.OO; Common Board-, $11,000\n",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076843_18750101_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.002,
+    0.742,
+    0.162,
+    0.847
+   ],
+   "ocr_hint": "PERRYSBURG MARKETS.\nWEEKLY BY GILBERT BEACH AND\nJAMES P. AVERILL.\nPERRYSBURG. January 1, 1875.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076843_18750101_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.704,
+    0.573,
+    0.83,
+    0.688
+   ],
+   "ocr_hint": "Produce on tow Coiiiuiiaaion. 30:n\nE. D. PfCI, Pres't. II. E. Pkck.\nII. A. Uaniltun, Vice-Pres. F. it..Miu.iiK,Casl.\nExchange fank",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "page_id": "sn87076843_18750101_e1_s01",
+    "box": [
+     0.012,
+     0.755,
+     0.159,
+     0.969
+    ],
+    "ocr_hint": "THE MARKETS.\nDECEMBER 28, 1874.\nNEW YORK.\nCotto. Middling unload, MV&UHc\nLiti Stock. Beef Cattle I10.uuia.(). Hons\nDressed, B 6JHry.74 ; Live. $8.7 47.00. Bbeep",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn82015484_18790306e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10442,
+   "ocr_real_words": 0.848,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.854,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_allen_ver02:data:sn82015484:00294555663:1879030601:0501"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10162,
+   "ocr_real_words": 0.828,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.815,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_allen_ver02:data:sn82015484:00294555663:1879030601:0502"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9746,
+   "ocr_real_words": 0.873,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.062,
+   "ocr_q": 0.86,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_allen_ver02:data:sn82015484:00294555663:1879030601:0503"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8115,
+   "ocr_real_words": 0.783,
+   "ocr_clean": 0.943,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.754,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_allen_ver02:data:sn82015484:00294555663:1879030601:0504"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn82015484_18790306_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.293,
+    0.61,
+    0.438,
+    0.764
+   ],
+   "ocr_hint": "Horses 1 year old, $14 ; 2 and 3 years, $30 ; over 3\nyears old, $40; stallions $100.\nCattle 1 year old, $4 ; 2 years old, $8; 3 years old\nandorr, $12 to $25.\nOx",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

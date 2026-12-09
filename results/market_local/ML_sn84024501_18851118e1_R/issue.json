@@ -1,0 +1,70 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84024501_18851118e1_R",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4
+ ],
+ "reports": [
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.14,
+    0.44,
+    0.27,
+    0.62
+   ],
+   "distant": true,
+   "heading": "Markeds-Berretninger. Chicago, 16de November, 1885",
+   "market_place": "Chicago",
+   "date_text": "16de November, 1885",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 233.2,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.14,
+    0.62,
+    0.27,
+    0.72
+   ],
+   "distant": true,
+   "heading": "Markeds-Berretninger (Milwaukee)",
+   "market_place": "Milwaukee",
+   "date_text": "16de Nov. 1885",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Milwaukee",
+    "state": "WI",
+    "lat": 43.0389025,
+    "lon": -87.9064736,
+    "miles": 196.4,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "The St. Paul report on page 1 and the Decorah-Posten Markeds-Liste on page 4 (top left) are market reports, but no price in either is legible at this overview resolution, so they are left out rather than guessed. Bounding boxes are approximate."
+}

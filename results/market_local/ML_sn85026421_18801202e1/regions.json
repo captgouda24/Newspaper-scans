@@ -1,0 +1,136 @@
+{
+ "issue": "ML_sn85026421_18801202e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2597,
+   "ocr_real_words": 0.955,
+   "ocr_clean": 0.996,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.971,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1880120201:0760"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 0,
+   "ocr_real_words": 0.0,
+   "ocr_clean": 0.0,
+   "ocr_digits": 0.0,
+   "ocr_q": 0.0,
+   "ocr_band": "no_ocr",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1880120201:0761"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3350,
+   "ocr_real_words": 0.931,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.938,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1880120201:0762"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 3242,
+   "ocr_real_words": 0.338,
+   "ocr_clean": 0.901,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.311,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1880120201:0763"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026421_18801202_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.493,
+    0.747,
+    0.612,
+    0.847
+   ],
+   "ocr_hint": "READY MARKETS,\nGOOD SCHOOLS.\nSend for Pamphlet English or",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026421_18801202_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.292,
+    0.456,
+    0.385,
+    0.543
+   ],
+   "ocr_hint": "FARM PRODUCE",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026421_18801202_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.3,
+    0.119,
+    0.386,
+    0.203
+   ],
+   "ocr_hint": "THIS MARKETS '",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026421_18801202_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.386,
+    0.433,
+    0.6,
+    0.641
+   ],
+   "ocr_hint": "Flour per bbl 6 00 (S1, 6 00\nWheat per bushel 75 0 85\nPotatoes, 85 to 60\nPork per lb 4 to 7c\nApples, Dried per lb 6 to 8c\nBeans per bush 1 25 to 2 00\nOnions \" 1",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

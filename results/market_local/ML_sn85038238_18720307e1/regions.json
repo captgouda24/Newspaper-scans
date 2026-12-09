@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85038238_18720307e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11204,
+   "ocr_real_words": 0.951,
+   "ocr_clean": 0.995,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.966,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038238:00296028812:1872030701:0343"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7688,
+   "ocr_real_words": 0.88,
+   "ocr_clean": 0.972,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.874,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038238:00296028812:1872030701:0344"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8389,
+   "ocr_real_words": 0.863,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.08,
+   "ocr_q": 0.845,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038238:00296028812:1872030701:0345"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 11433,
+   "ocr_real_words": 0.884,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.875,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038238:00296028812:1872030701:0346"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038238_18720307_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.386,
+    0.645,
+    0.516,
+    0.987
+   ],
+   "ocr_hint": "Fish, White ..$3.50 per. 150\n\" Pickeral ....6.50 bbl bbl-,...4.50 -\nHeritig..... ,\nMeat, Hams ,...4.50 bbl-,...4.50 .....15 to 18c-\n\" Side 12c.tr,\n\" Pickled , 1",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85038238_18720307_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.639,
+    0.604,
+    0.768,
+    0.94
+   ],
+   "ocr_hint": "BEEF CATTLE $10.00 1 .40\nUOGS-Live 4 75 Q 5.1\nSHEEP Live 50 S5\nCOTTON Middling .s\nFLOCR Good to Choice 7.05 & 7.60\nWHEAT Kurina-. Ko. 1.54 4 I 55 BARLEY Western",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
