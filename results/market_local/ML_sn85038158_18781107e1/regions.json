@@ -1,0 +1,120 @@
+{
+ "issue": "ML_sn85038158_18781107e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11509,
+   "ocr_real_words": 0.904,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.905,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11646,
+   "ocr_real_words": 0.891,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.887,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 6,
+   "ocr_words": 10842,
+   "ocr_real_words": 0.902,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.904,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6885,
+   "ocr_real_words": 0.904,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.074,
+   "ocr_q": 0.889,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18781107_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.851,
+    0.353,
+    0.97,
+    0.732
+   ],
+   "ocr_hint": "Dealers are payiEj the following prices for the\nrarioua articles named :\nWheat, Red, bushel ,. . 75a SO\ntorn, a 3')\nOats, , isa SO\nTimothy Seed, bushel . 1 A'a ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038158_18781107_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.851,
+    0.326,
+    0.97,
+    0.462
+   ],
+   "ocr_hint": "Dealers are payiEj the following prices for the\nrarioua articles named :\nWheat, Red, bushel ,. . 75a SO\ntorn, a 3')\nOats, , isa SO\nTimothy Seed, bushel . 1 A'a ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00674,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
