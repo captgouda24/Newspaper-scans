@@ -1,0 +1,118 @@
+{
+ "issue": "ML_sn85032575_18850904e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": false,
+   "note": "OCR unreadable: 'NoneType' object has no attribute 'group'",
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn85032575:00237281901:1885090401:0376"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 7448,
+   "ocr_real_words": 0.766,
+   "ocr_clean": 0.946,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.74,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn85032575:00237281901:1885090401:0377"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3726,
+   "ocr_real_words": 0.809,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.786,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn85032575:00237281901:1885090401:0378"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3893,
+   "ocr_real_words": 0.712,
+   "ocr_clean": 0.935,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.68,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn85032575:00237281901:1885090401:0379"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85032575_18850904_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.756,
+    0.618,
+    0.957,
+    0.858
+   ],
+   "ocr_hint": "MARKETS BY TELEGRAPH.\nForeign. Exchange Hall at l sWfbrslxtr\nlt ftml tl rf rB .I.... .. '\nOorernraont bon.la Dull and teailT.\nbtate bonds Dall.\nMoner On call ta",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [
+  1
+ ],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn85032575_18850904_e1_s02",
+    "box": [
+     0.85,
+     0.01,
+     0.97,
+     0.229
+    ],
+    "ocr_hint": "Chicago Live Stock.\nCattle RVcelpta, 7300; shipments, 1AO;\nstronger; shipping steer4 81 24flu0: cows,\n-At\nbulls and mixed. ,1?33IC0; through Texas\ncattle, S3 30",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
