@@ -1,0 +1,109 @@
+{
+ "issue": "ML_sn85026034_18750604e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10921,
+   "ocr_real_words": 0.764,
+   "ocr_clean": 0.916,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.714,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774984:1875060401:0567"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10905,
+   "ocr_real_words": 0.811,
+   "ocr_clean": 0.907,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.751,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774984:1875060401:0568"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8932,
+   "ocr_real_words": 0.723,
+   "ocr_clean": 0.885,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.654,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774984:1875060401:0569"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7229,
+   "ocr_real_words": 0.719,
+   "ocr_clean": 0.884,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.649,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774984:1875060401:0570"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026034_18750604_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.536,
+    0.408,
+    0.656,
+    0.554
+   ],
+   "ocr_hint": "Died. Local Produce Market.\nFINDLAY, Ohio June 4, 1875.\nEirirs, 11 ci-ii is.\nLiiin-r, 12 lo li; ci-nls.\nClover Seesl !i '((.'.ijc. s r pound.\nTimothy Seed, $'.n",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00496,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

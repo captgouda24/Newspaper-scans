@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn83035216_18730503e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8160,
+   "ocr_real_words": 0.836,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.054,
+   "ocr_q": 0.82,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6553,
+   "ocr_real_words": 0.697,
+   "ocr_clean": 0.932,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.664,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8364,
+   "ocr_real_words": 0.847,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.829,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7312,
+   "ocr_real_words": 0.643,
+   "ocr_clean": 0.916,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.602,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83035216_18730503_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.661,
+    0.756,
+    0.813,
+    0.983
+   ],
+   "ocr_hint": "ally nominally arm at 7sc lor good No. . Th. grain in .tor. in\nthe cits ou Saturday evening last Is rnportsal a. S.iMli.\n418 hu wheat. 6.71H.HI1 buoorn. l.laS. ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00164,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
