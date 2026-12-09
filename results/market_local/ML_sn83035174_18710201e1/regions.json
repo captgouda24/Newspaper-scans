@@ -1,0 +1,123 @@
+{
+ "issue": "ML_sn83035174_18710201e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6443,
+   "ocr_real_words": 0.599,
+   "ocr_clean": 0.882,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.54,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn83035174:00296027327:1871020101:0007"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7887,
+   "ocr_real_words": 0.909,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.909,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn83035174:00296027327:1871020101:0008"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6244,
+   "ocr_real_words": 0.844,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.826,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn83035174:00296027327:1871020101:0009"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6001,
+   "ocr_real_words": 0.775,
+   "ocr_clean": 0.934,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.74,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn83035174:00296027327:1871020101:0010"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83035174_18710201_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.181,
+    0.183,
+    0.308,
+    0.348
+   ],
+   "ocr_hint": "MEAT MARKETS.\nUutcliCTH. .tni dealers in fresh JVrcf, 5Vrk,\nVeal, Mutton. lUilns?ua. Meat market j-\npite b irst Zattcnal liank, Main htreet\nAshland, Ohio.\nButch",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83035174_18710201_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.72,
+    0.213,
+    0.847,
+    0.388
+   ],
+   "ocr_hint": "7,25. Buckwheat flour. 6 50 to 7.25.\nRye flour, 4,75 to 5,25. -Wheat dull.\n$1,25. Oats, 48c. Rye, 85c.\nPork. Mess 10c. Lard, in keffs\n13c. Hams, smoked 16c shou",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83035174_18710201_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.725,
+    0.035,
+    0.85,
+    0.176
+   ],
+   "ocr_hint": "FloUr barrel.---. 7,00\nWheat bushel, 1,25\nCorn bushel 50\nOats , Vushel, 42\nRye bushel, 70\nBarley bushel, 75 to 85\nButter pound, 22\nFgg? dozen, . 20\nCheese ound,",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
