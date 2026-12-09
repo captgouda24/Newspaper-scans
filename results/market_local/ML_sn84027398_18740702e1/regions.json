@@ -1,0 +1,107 @@
+{
+ "issue": "ML_sn84027398_18740702e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7666,
+   "ocr_real_words": 0.819,
+   "ocr_clean": 0.938,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.785,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6457,
+   "ocr_real_words": 0.745,
+   "ocr_clean": 0.906,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.689,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6010,
+   "ocr_real_words": 0.829,
+   "ocr_clean": 0.948,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.803,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6910,
+   "ocr_real_words": 0.644,
+   "ocr_clean": 0.858,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.565,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027398_18740702_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.389,
+    0.507,
+    0.588,
+    0.623
+   ],
+   "ocr_hint": "Oats 9tOats 36\nCorn 47\nBarley 60 Gt,\nBye\nCattla 4G0%S5i\nHogs 4 00 4 7-: !0e\nFlour, at rstail, par sack... $1 76 1\nCom msal, ... 4/ A. i.\nButter 124 13",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00838,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
