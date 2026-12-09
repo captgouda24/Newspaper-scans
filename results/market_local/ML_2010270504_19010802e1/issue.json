@@ -1,0 +1,67 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_2010270504_19010802e1",
+ "pages_checked": [
+  3
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.499,
+    0.012,
+    0.658,
+    0.358
+   ],
+   "distant": true,
+   "heading": "THE LIVE STOCK MARKET.",
+   "market_place": "South Omaha",
+   "date_text": null,
+   "source_text": null,
+   "note": "Wire report, \"Latest Quotation From South Omaha\"; cattle, hogs, sheep in running text. Not transcribed (big-exchange exception).",
+   "rows": [],
+   "place": {
+    "place": "South Omaha",
+    "state": "NE",
+    "lat": 41.2105544,
+    "lon": -95.9625144,
+    "miles": 249.8,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.499,
+    0.36,
+    0.658,
+    0.455
+   ],
+   "distant": true,
+   "heading": "KANSAS CITY.",
+   "market_place": "Kansas City",
+   "date_text": null,
+   "source_text": null,
+   "note": "Wire live stock quotations (cattle, hogs, sheep and lambs). Not transcribed (big-exchange exception).",
+   "rows": [],
+   "place": {
+    "place": "Kansas City",
+    "state": "KS",
+    "lat": 39.1141708,
+    "lon": -94.627457,
+    "miles": 352.8,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Only flagged region (p3) holds wire live stock markets: South Omaha report continuing from the top of the column, followed by a Kansas City section. No local North Platte market report in the flagged regions."
+}

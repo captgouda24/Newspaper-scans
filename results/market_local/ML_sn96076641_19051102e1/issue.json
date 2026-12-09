@@ -1,0 +1,145 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn96076641_19051102e1",
+ "pages_checked": [
+  2
+ ],
+ "reports": [
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.44,
+    0.335,
+    0.6,
+    0.478
+   ],
+   "distant": true,
+   "heading": "THE MARKETS.",
+   "market_place": "Detroit",
+   "date_text": null,
+   "source_text": null,
+   "note": "Live stock wire report (cattle, veal calves, hogs, sheep); Belding is far from Detroit, so no rows.",
+   "rows": [],
+   "place": {
+    "place": "Detroit",
+    "state": "MI",
+    "lat": 42.331427,
+    "lon": -83.0457538,
+    "miles": 122.8,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.44,
+    0.48,
+    0.6,
+    0.527
+   ],
+   "distant": true,
+   "heading": "THE MARKETS.",
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": null,
+   "note": "Live stock wire report.",
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 150.5,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.44,
+    0.528,
+    0.6,
+    0.642
+   ],
+   "distant": true,
+   "heading": "THE MARKETS.",
+   "market_place": "East Buffalo",
+   "date_text": null,
+   "source_text": null,
+   "note": "Live stock wire report (Buffalo stock yards).",
+   "rows": [],
+   "place": {
+    "place": "Buffalo",
+    "state": "NY",
+    "lat": 42.8864468,
+    "lon": -78.8783689,
+    "miles": 321.2,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.44,
+    0.64,
+    0.6,
+    0.772
+   ],
+   "distant": true,
+   "heading": "Grain, Etc.",
+   "market_place": "Detroit",
+   "date_text": null,
+   "source_text": null,
+   "note": "Grain wire report (wheat, corn, oats, rye, beans, cloverseed, timothy).",
+   "rows": [],
+   "place": {
+    "place": "Detroit",
+    "state": "MI",
+    "lat": 42.331427,
+    "lon": -83.0457538,
+    "miles": 122.8,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.44,
+    0.774,
+    0.6,
+    0.82
+   ],
+   "distant": true,
+   "heading": "Grain, Etc.",
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": null,
+   "note": "Grain wire report, cash quotations.",
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 150.5,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Both flagged regions fall in one column of page 2 headed \"THE MARKETS.\" / \"Grain, Etc.\": all are wire reports of big exchanges (Detroit, Chicago, East Buffalo), so headings, places and boxes only, no rows. Belding, Mich. is well over 50 miles from Detroit. No local or other-town market report found in the flagged regions; fetched two extra zooms (0.47-0.70, 0.675-0.90) to follow the column past the region edges, which ended at an \"Amusements in Detroit\" item."
+}
