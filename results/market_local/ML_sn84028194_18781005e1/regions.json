@@ -1,0 +1,119 @@
+{
+ "issue": "ML_sn84028194_18781005e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11784,
+   "ocr_real_words": 0.827,
+   "ocr_clean": 0.942,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.796,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:00296029002:1878100501:0194"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 11833,
+   "ocr_real_words": 0.854,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.055,
+   "ocr_q": 0.842,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:00296029002:1878100501:0195"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10665,
+   "ocr_real_words": 0.799,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.778,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:00296029002:1878100501:0196"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11272,
+   "ocr_real_words": 0.616,
+   "ocr_clean": 0.847,
+   "ocr_digits": 0.059,
+   "ocr_q": 0.533,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:00296029002:1878100501:0197"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028194_18781005_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.44,
+    0.805,
+    0.556,
+    0.94
+   ],
+   "ocr_hint": "ASHTABULA MARKET\nApples, green, per bushel fiS 25\nApples, dried, per lb $ 03\nBeans while, per bushel 1 00 U 1 III\nButter, per ll 14 (a) 16\nCheese, per tb 97 to ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028194_18781005_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.441,
+    0.285,
+    0.553,
+    0.451
+   ],
+   "ocr_hint": "XX White Wheat 5 50\nRye 3 50\nGraham Flour per bbl 5 50\nCorn Meal, per cwt 1 00\nShorts per cwt 90\nChop Feed per cwt. . .'. 1 00\nSalt, per bbl 1 15 Red Wheat 85 .",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00722,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
