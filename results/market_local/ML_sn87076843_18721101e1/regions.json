@@ -1,0 +1,123 @@
+{
+ "issue": "ML_sn87076843_18721101e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5783,
+   "ocr_real_words": 0.784,
+   "ocr_clean": 0.912,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.731,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1872110101:0561"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3995,
+   "ocr_real_words": 0.849,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.846,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1872110101:0562"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2788,
+   "ocr_real_words": 0.875,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.87,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1872110101:0563"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 6,
+   "ocr_words": 11445,
+   "ocr_real_words": 0.852,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.842,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1872110101:0564"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18721101_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.501,
+    0.217,
+    0.737,
+    0.321
+   ],
+   "ocr_hint": "PRODUCE TASCESS M EKGHAHGE\nCook's niock, I'crrysburgTe O.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076843_18721101_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.369,
+    0.503,
+    0.5,
+    0.615
+   ],
+   "ocr_hint": "CORRECTED WEEKLY BY GILBERT BEACH AND\nJAMES P. AVERILL.\nPERRYSBURG. Oct. 31, 1872.\n, Wheslfbti. 1 2e.il SO Flour? bl... H 09\nIl'ork bW - U 0(1 thickens lb ...8o",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076843_18721101_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.593,
+    0.51,
+    0.731,
+    0.856
+   ],
+   "ocr_hint": "COTTON Middling 19 -1\nFLOUR Good to Choice 1S B.IU\nWHEAT No. t SpriDB 1.R3 1.53\nCORN Western Mixed 63 .65\nOATS Western .47\nRYE Western 81\nFORK Hess 15.50 a 15.6",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
