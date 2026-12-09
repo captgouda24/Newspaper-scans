@@ -1,0 +1,121 @@
+{
+ "issue": "ML_sn88077272_18781205e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10842,
+   "ocr_real_words": 0.608,
+   "ocr_clean": 0.884,
+   "ocr_digits": 0.066,
+   "ocr_q": 0.549,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027236:1878120501:0211"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4823,
+   "ocr_real_words": 0.722,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.704,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027236:1878120501:0212"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5949,
+   "ocr_real_words": 0.455,
+   "ocr_clean": 0.837,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.389,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027236:1878120501:0213"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 8,
+   "ocr_words": 10669,
+   "ocr_real_words": 0.857,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.843,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027236:1878120501:0214"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88077272_18781205_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.039,
+    0.061,
+    0.161,
+    0.179
+   ],
+   "ocr_hint": "Oats 16 cents. . v j\nCorn 22 cents. , k 7\"v , t '\n\"Wheat 80 cents. - T 5\n' Wear thick shoes. . f '\nHen. fruit Is too high, ., ;, ; . j '7\nHogs from $2.25 to $2.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88077272_18781205_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.822,
+    0.552,
+    0.921,
+    0.652
+   ],
+   "ocr_hint": "PRODUCE 7\nW. W. JEFFERSON",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 3,
+  "regions_added": 0,
+  "cost_usd": 0.0049,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
