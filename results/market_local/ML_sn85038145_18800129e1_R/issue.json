@@ -1,0 +1,50 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85038145_18800129e1_R",
+ "pages_checked": [
+  5
+ ],
+ "reports": [
+  {
+   "page_seq": 5,
+   "bbox": [
+    0.69,
+    0.03,
+    0.85,
+    0.42
+   ],
+   "distant": false,
+   "heading": "January Stock Sale.",
+   "market_place": null,
+   "date_text": null,
+   "source_text": null,
+   "note": "Stock sale report: general cattle price range plus individual named sales per head (yearlings, 2-year-olds, oxen, cows, calves) not itemized; left edge of column cut in zoom",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Cattle",
+     "grade_text": null,
+     "price_text": "$2.40 to $4.50",
+     "per_text": "per cwt.",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Washington Court House",
+    "state": "OH",
+    "lat": 39.536561,
+    "lon": -83.43875,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": []
+ },
+ "notes": "Original zoom files missing; one extra zoom fetched of the stock sale column. Individual auction sales (e.g. 10 head 3-year-olds at $52 50 per head, 2-year-olds at $33, $46, yearlings $20, $25, $35, $18 50 per head) treated as private sales, only the general cattle price row transcribed. No regular market quotation table seen on page 5."
+}

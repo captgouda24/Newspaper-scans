@@ -1,0 +1,147 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn89067274_19200722e1_R",
+ "pages_checked": [
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.05,
+    0.08,
+    0.18,
+    0.12
+   ],
+   "distant": false,
+   "heading": "LOCAL MARKET",
+   "market_place": null,
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "New Corn",
+     "grade_text": null,
+     "price_text": "$1.65, $1.70",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Oats",
+     "grade_text": null,
+     "price_text": "80c, 82c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": null,
+     "price_text": "$2.63, $2.64",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Mexico",
+    "state": "MO",
+    "lat": 39.170285,
+    "lon": -91.87336,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.05,
+    0.12,
+    0.18,
+    0.15
+   ],
+   "distant": true,
+   "heading": "Chicago",
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 288.9,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.05,
+    0.15,
+    0.18,
+    0.17
+   ],
+   "distant": true,
+   "heading": "St. Louis Cash",
+   "market_place": "St. Louis",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Saint Louis",
+    "state": "MO",
+    "lat": 38.6272733,
+    "lon": -90.1978889,
+    "miles": 97.6,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.05,
+    0.17,
+    0.18,
+    0.21
+   ],
+   "distant": true,
+   "heading": "St. Louis Stock Yards",
+   "market_place": "St. Louis",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Saint Louis",
+    "state": "MO",
+    "lat": 38.6272733,
+    "lon": -90.1978889,
+    "miles": 97.6,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Under \"STOCK NEWS\" heading. Local market prices given as two figures each (e.g. \"$1.65, $1.70\"), kept as printed in one row. A news item about the Producers Grain Company purchase follows; it is not a market report."
+}
