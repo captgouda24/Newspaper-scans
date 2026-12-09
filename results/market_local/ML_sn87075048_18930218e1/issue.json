@@ -1,0 +1,218 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn87075048_18930218e1",
+ "pages_checked": [
+  7
+ ],
+ "reports": [
+  {
+   "page_seq": 7,
+   "bbox": [
+    0.46,
+    0.658,
+    0.588,
+    0.746
+   ],
+   "distant": true,
+   "heading": "THE MARKETS - CINCINNATI",
+   "market_place": "Cincinnati",
+   "date_text": "Feb. 13",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Cincinnati",
+    "state": "OH",
+    "lat": 39.1034569,
+    "lon": -84.5152726,
+    "miles": 116.7,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 7,
+   "bbox": [
+    0.46,
+    0.746,
+    0.588,
+    0.778
+   ],
+   "distant": true,
+   "heading": "NEW YORK",
+   "market_place": "New York",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 451.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 7,
+   "bbox": [
+    0.46,
+    0.779,
+    0.588,
+    0.806
+   ],
+   "distant": true,
+   "heading": "CHICAGO",
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 317.6,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 7,
+   "bbox": [
+    0.46,
+    0.807,
+    0.588,
+    0.839
+   ],
+   "distant": true,
+   "heading": "BALTIMORE",
+   "market_place": "Baltimore",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Baltimore",
+    "state": "MD",
+    "lat": 39.2903848,
+    "lon": -76.6121893,
+    "miles": 309.7,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 7,
+   "bbox": [
+    0.46,
+    0.843,
+    0.588,
+    0.871
+   ],
+   "distant": false,
+   "heading": "INDIANAPOLIS",
+   "market_place": "Indianapolis",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": "Grain",
+     "commodity_text": "Wheat, No. 2",
+     "grade_text": null,
+     "price_text": "@ 78[?]",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": "Grain",
+     "commodity_text": "Corn, No. 2 mixed",
+     "grade_text": null,
+     "price_text": "@ 3[9]",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": "Grain",
+     "commodity_text": "Oats, No. 2",
+     "grade_text": null,
+     "price_text": "@ 3[0]",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Indianapolis",
+    "state": "IN",
+    "lat": 39.7683765,
+    "lon": -86.1580423,
+    "miles": 200.2,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 7,
+   "bbox": [
+    0.46,
+    0.876,
+    0.588,
+    0.902
+   ],
+   "distant": false,
+   "heading": "LOUISVILLE",
+   "market_place": "Louisville",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Flour",
+     "grade_text": "Winter patent",
+     "price_text": "4 00@4 10",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Pork",
+     "grade_text": "Mess",
+     "price_text": "@19[?]",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Louisville",
+    "state": "KY",
+    "lat": 38.2542376,
+    "lon": -85.759407,
+    "miles": 201.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Cincinnati and the other big-exchange reports are noted only. The Indianapolis and Louisville columns are partly cut off or faded at the right edge, so those prices are low confidence."
+}
