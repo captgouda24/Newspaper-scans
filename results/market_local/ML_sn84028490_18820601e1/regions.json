@@ -1,0 +1,191 @@
+{
+ "issue": "ML_sn84028490_18820601e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6642,
+   "ocr_real_words": 0.956,
+   "ocr_clean": 0.997,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.974,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5263,
+   "ocr_real_words": 0.903,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.062,
+   "ocr_q": 0.892,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4132,
+   "ocr_real_words": 0.902,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.902,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4830,
+   "ocr_real_words": 0.949,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.008,
+   "ocr_q": 0.961,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6875,
+   "ocr_real_words": 0.944,
+   "ocr_clean": 0.996,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.96,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4612,
+   "ocr_real_words": 0.845,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.823,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6595,
+   "ocr_real_words": 0.878,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.143,
+   "ocr_q": 0.865,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 6805,
+   "ocr_real_words": 0.887,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.882,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028490_18820601_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.331,
+    0.381,
+    0.488,
+    0.513
+   ],
+   "ocr_hint": "Produce received daily.\nI also deal at wholesale In\nTobacco & Cigars,\nPETER JJCHWALM",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028490_18820601_e1_s08",
+   "page_seq": 8,
+   "box": [
+    0.372,
+    0.337,
+    0.53,
+    0.476
+   ],
+   "ocr_hint": "The following will he found correct quotations this day\nof the retail price to consumers of the articles named:\nApple Butter, V gal. ...80 Cheese, f rti 1818\nBu",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 8,
+    "page_id": "sn84028490_18820601_e1_s08",
+    "box": [
+     0.369,
+     0.188,
+     0.534,
+     0.396
+    ],
+    "ocr_hint": "No. 2 red. .. 1 4U',V 1 47 wool.\nn.1.'.1? i ,i ; \" i \" i i ! i? Oh lo and Penn 4 2 fi 4 7,\nJ-o. 1 white,. 14J14.1, illlrilS\nCORN DIM.. Ungraded 2:ri82\nUnKraded ",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
