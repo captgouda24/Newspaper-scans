@@ -196,6 +196,40 @@ def test_more_enlarges_and_rereads():
         k.close()
 
 
+def test_more_second_round_capped():
+    """a re-read that still says a report is cut off gets one more enlargement (MORE_ROUNDS = 2), no third; a request
+    that cannot grow the zoom (page edge) ends the rounds (Alma 1889; notes/crop_headnote_fix.md)"""
+    old = pz.fetch_box
+    fetched = []
+
+    def fake_fetch(page, page_id, box, P, pages):
+        fetched.append(box)
+        os.makedirs(pages, exist_ok=True)
+        p = os.path.join(pages, f"big{len(fetched)}.jpg")
+        open(p, "wb").write(b"\xff\xd8\xff")
+        return p
+    pz.fetch_box = fake_fetch
+    assert sr.MORE_ROUNDS == 2
+    k = Kit([{"how": "file", "text": GOOD + "MORE\t1\tbottom\n"}, {"how": "file", "text": GOOD + "MORE\t1\ttop\n"},
+             {"how": "file", "text": GOOD + "MORE\t1\tleft\n"}, {"how": "file", "text": GOOD}])
+    try:
+        r = sr.read_single(TID, str(k.P), k.d, k.zooms, "gpt-6.1-terra", "xhigh", str(k.fake), engine="codex")
+        assert r["ok"] and r["more_rounds"] == 2 and r["enlarged"] == 2, r
+        assert len(k.calls()) == 3, k.calls()                               # first read + 2 re-reads, no third
+        assert fetched == [[0.49, 0.717, 0.699, 1.0], [0.49, 0.567, 0.699, 1.0]], fetched
+    finally:
+        k.close()
+    fetched.clear()
+    k = Kit([{"how": "file", "text": GOOD + "MORE\t1\tbottom\n"}, {"how": "file", "text": GOOD + "MORE\t1\tbottom\n"},
+             {"how": "file", "text": GOOD}])
+    try:
+        r = sr.read_single(TID, str(k.P), k.d, k.zooms, "gpt-6.1-terra", "xhigh", str(k.fake), engine="codex")
+        assert r["ok"] and r["more_rounds"] == 1 and len(k.calls()) == 2, (r, k.calls())   # at the page's edge
+    finally:
+        pz.fetch_box = old
+        k.close()
+
+
 def test_codex_agent_fallback_argv():
     k = Kit([])
     try:

@@ -40,7 +40,7 @@ ROADC = {"concrete": 0.12, "hard_surfaced": 0.12, "macadam_gravel": 0.15, "impro
 THETAS = [1.0, 3.8, 8.22]
 import os
 WATERC = 0.0049; WATER = os.environ.get("WATER", "1") == "1"
-DHW = os.environ.get("DH_ALLYEARS", "/tmp/claude-0/s/458128740077/scratchpad/dl/nber/hr/NetworkDatabase_HR_2021/All Years")
+DHW = os.environ.get("DH_ALLYEARS", "work/dl/nber/hr/NetworkDatabase_HR_2021/All Years")   # set DH_ALLYEARS to your copy
 fwd = Transformer.from_crs(4326, 5070, always_xy=True)
 MI = 1609.344
 

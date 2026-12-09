@@ -107,15 +107,54 @@ TILE_MAX = 0.5        # (= MERGE_MAX_H) a zoom longer than this (fraction of the
 TILE_OVERLAP = 0.03   # tiles overlap this much, so a row cut by one tile's edge is whole in the next
 
 
+MIN_W = 0.17          # a region narrower than this (page fractions) is widened to it about its centre (then padded),
+MIN_BELOW = 0.40      # and the zooms reach at least this far below the region's top (2026-12-09,
+# notes/crop_headnote_fix.md): a pre-located OCR region often covers only part of the report (Alma 1889: the heading
+# only, the price column cut on the right; Wichita 1905 and Napoleon 1884: the local block or a second report below
+# the padded zoom), and the single shot cannot fetch the rest; about 30% of its missed rows came from such crops
+# (notes/crop_errors.md). The part below is a separate CONTINUATION zoom, not a taller zoom: zooms are saved at most
+# MAX_PX on the long side, so stretching a zoom to 0.5 of the page cost resolution, and with it digits and rows (the
+# gate test of the stretched zooms: -3.1 points), and stacked regions each stretched gave overlapping duplicates.
+
+
 def _pad(b):
     x0, y0, x1, y1 = b
+    if x1 - x0 < MIN_W:                       # widen about the centre, shifted to stay on the page
+        c = min(max((x0 + x1) / 2, MIN_W / 2), 1 - MIN_W / 2)
+        x0, x1 = min(x0, c - MIN_W / 2), max(x1, c + MIN_W / 2)
     return [round(max(0.0, x0 - PAD_X), 3), round(max(0.0, y0 - PAD_UP), 3),
             round(min(1.0, x1 + PAD_X), 3), round(min(1.0, y1 + PAD_Y), 3)]
 
 
+def _same_column(a, b):
+    return min(a[2], b[2]) - max(a[0], b[0]) >= 0.5 * min(a[2] - a[0], b[2] - b[0])
+
+
+def _continuations(regions, zs):
+    """for each region, a zoom of what lies below the zooms of its column down to MIN_BELOW below its top (when at
+    least 0.03 of it is not covered yet), overlapping the zoom above by TILE_OVERLAP"""
+    out = []
+    for r in sorted(regions, key=lambda r: (r["page_id"], -r["box"][1])):   # lowest first: one continuation per column
+        want = round(min(1.0, r["box"][1] + MIN_BELOW), 3)
+        b = _pad(r["box"])
+        bottom, grown = b[3], True
+        while grown:                          # follow the zooms of this column that touch the covered part
+            grown = False
+            for z in zs + out:
+                zb = z["box"]
+                if z["page_id"] == r["page_id"] and _same_column(zb, b) and zb[1] <= bottom + 0.005 and zb[3] > bottom:
+                    bottom, grown = zb[3], True
+        if want - bottom >= 0.03:
+            out.append({"page_seq": r["page_seq"], "page_id": r["page_id"],
+                        "box": [b[0], round(max(0.0, bottom - TILE_OVERLAP), 3), b[2], want]})
+    return out
+
+
 def plan(regions):
-    """The zooms to fetch: each region's box padded (PAD_X across, PAD_UP above, PAD_Y below), then small vertical
-    gaps between zooms of a page bridged (BRIDGE_GAP, MERGE_MAX_H). Returns [{"page_seq", "page_id", "box"}]."""
+    """The zooms to fetch: each region's box padded (PAD_X across, PAD_UP above, PAD_Y below; widened to MIN_W), then
+    small vertical gaps between zooms of a page bridged (BRIDGE_GAP, MERGE_MAX_H), then a continuation zoom below a
+    region whose zooms stop short of MIN_BELOW below its top (a heading-only region gets its table too).
+    Returns [{"page_seq", "page_id", "box"}]."""
     zs = [{"page_seq": r["page_seq"], "page_id": r["page_id"], "box": _pad(r["box"])} for r in regions]
     if not BRIDGE:
         return zs
@@ -141,12 +180,14 @@ def plan(regions):
     for top, bot, u in list(gap_pairs()):      # then a zoom of each remaining gap, overlapping both a little
         zs.append(dict(top, box=[u[0], round(max(0.0, top["box"][3] - 0.03), 3), u[2],
                                  round(min(1.0, bot["box"][1] + 0.03), 3)]))
+    if MIN_BELOW:
+        zs += _continuations(regions, zs)
     return sorted([t for z in zs for t in _tiles_of(z)], key=lambda z: (z["page_seq"], z["box"][1], z["box"][0]))
 
 
 def _cuts(a, b):
     """[a, b] cut into equal overlapping pieces no longer than TILE_MAX (one piece if it already fits)"""
-    n = max(1, math.ceil((b - a - TILE_OVERLAP) / (TILE_MAX - TILE_OVERLAP) - 1e-9))
+    n = max(1, math.ceil((b - a - TILE_OVERLAP - 0.002) / (TILE_MAX - TILE_OVERLAP)))   # 0.002: rounding slack
     step = (b - a - TILE_OVERLAP) / n
     return [(round(a + k * step, 3), round(a + (k + 1) * step + TILE_OVERLAP, 3)) for k in range(n)] if n > 1 \
         else [(a, b)]
@@ -217,7 +258,8 @@ def prefetch(P, W):
     return out
 
 
-RULES_VERSION = "market_local/v2 (2026-12-09): every market report, wire reports of the big exchanges noted only"
+RULES_VERSION = ("market_local/v2 (2026-12-09): every market report, wire reports of the big exchanges noted only; "
+                 "columns a headnote defines are rows with side and section")
 # Bump RULES_VERSION and compact_tsv.SCHEMA together whenever the rules below change what a reader transcribes:
 # readings made under different rules are not comparable (compare_checks.py, model clearance, the panel).
 
@@ -249,7 +291,10 @@ for a digit you cannot read at all, and legible: false only if the row is mostly
 "Hogs", grade "light").
 - If a report, part or column is labelled as buying or selling prices ("Prices paid", "We pay", "Buying", "Selling", \
 "Retail", "Wholesale"), keep that label in the section field of each of its rows, as printed ("Retail prices", \
-"Buying prices for country produce"), with any other section words.
+"Buying prices for country produce"), with any other section words. If a note under the heading says what the columns mean, give \
+each column its own row with side buying/selling, and put the note's words for that row's column in section \
+("Country produce: merchants paying", "Wholesale", "Retail"). Two figures joined by @ or / that the note calls two \
+columns are two rows, not a range.
 - bbox: page fractions (0-1, origin top left) read from the image's edge ticks to about 0.01, x0 < x1 and y0 < y1; \
 it encloses the heading and every line. Images are labelled with their page box; an overview shows the whole page."""
 

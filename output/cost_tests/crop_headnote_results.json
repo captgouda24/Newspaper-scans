@@ -1,0 +1,2979 @@
+{
+ "ids": [
+  "ML_sn83035565_19080116e1",
+  "ML_sn84029386_19100721e1",
+  "ML_2023271003_19181128e1",
+  "ML_2017270200_18950418e1",
+  "ML_sn83040198_19100826e1",
+  "ML_sn97070614_19081218e1",
+  "ML_sn85038158_18831017e1",
+  "ML_sn95073194_19100420e1",
+  "ML_sn84028490_19020715e1",
+  "ML_sn84028296_18840717e1",
+  "ML_sn87058308_18880621e1",
+  "ML_sn88077272_18851231e1",
+  "ML_sn85049554_19000915e1",
+  "ML_sn2006060001_18931215e1",
+  "ML_sn84038095_19120117e1",
+  "ML_sn96077385_18920916e1",
+  "ML_sn88068010_19080417e1",
+  "ML_sn84038306_19050920e1",
+  "ML_sn96076641_19060524e1",
+  "ML_sn84020107_19150615e1",
+  "ML_sn85033637_18980118e1",
+  "ML_sn84028262_19180920e1",
+  "ML_sn86053634_18860915e1",
+  "ML_sn85026421_18820420e1",
+  "ML_sn87076843_18840919e1",
+  "ML_sn85026421_18810421e1",
+  "ML_sn85032575_18841219e1",
+  "ML_sn86053634_18800616e1",
+  "ML_sn87058308_18861125e1",
+  "ML_sn84028297_18951128e1",
+  "ML_sn87076843_18961121e1",
+  "ML_sn87057928_18980721e1",
+  "ML_2018270203_18980715e1",
+  "ML_sn84028490_19071126e1",
+  "ML_sn84028490_19061228e1",
+  "ML_sn84038095_19080916e1",
+  "ML_sn84038306_19050719e1",
+  "ML_sn85038161_19130717e1",
+  "ML_sn85038161_19130619e1",
+  "ML_sn96076776_19150521e1",
+  "ML_sn94056446_19110421e1",
+  "ML_sn84028473_19180621e1",
+  "ML_sn94056415_19010419e1",
+  "ML_sn87057934_19011024e1",
+  "ML_sn88077067_19111027e1",
+  "ML_sn96076998_18870217e1",
+  "ML_sn85030221_18850219e1",
+  "ML_sn86061214_19030915e1",
+  "ML_2023271004_19190102e1",
+  "ML_sn85050913_19170116e1",
+  "ML_sn85042052_18940303e1",
+  "ML_sn88059319_19100315e1",
+  "ML_sn85032801_18980526e1",
+  "ML_sn85030529_18990120e1",
+  "ML_sn83025167_18870421e1",
+  "ML_sn88078751_19191017e1",
+  "ML_sn83035083_18860415e1",
+  "ML_sn84028140_19020828e1",
+  "ML_sn85029856_19131121e1",
+  "ML_sn85038709_18890315e1",
+  "ML_sn87075269_18981027e1",
+  "ML_sn84028272_18981221e1",
+  "ML_sn82016014_19010415e1",
+  "ML_sn88078580_18800130e1",
+  "ML_sn83025182_19100815e1",
+  "ML_sn85033781_19000711e1",
+  "ML_sn87052143_18840816e1",
+  "ML_sn83045789_18860515e1",
+  "ML_sn84022835_18921125e1",
+  "ML_sn86061215_19110216e1",
+  "ML_sn84029385_18851015e1",
+  "ML_sn88078581_18800416e1",
+  "ML_sn83040340_18901219e1",
+  "ML_2018270201_18930119e1",
+  "ML_sn84029853_19050615e1",
+  "ML_2023271001_19080724e1",
+  "ML_sn87075048_19050824e1",
+  "ML_sn85029677_18910219e1",
+  "ML_sn84027101_18940717e1",
+  "ML_sn87052181_19040716e1"
+ ],
+ "arms": {
+  "s0.75_medium_r1": {
+   "totals": {
+    "target": 1986,
+    "matched": 1894,
+    "differ": 47,
+    "missed": 45,
+    "rows_read": 2501,
+    "cells": 1300,
+    "invalid": 0,
+    "cells_lost": 38,
+    "cost_per_issue": 0.0308327925,
+    "retries": 1,
+    "enlarged": 4,
+    "usage": {
+     "in": 6794.0875,
+     "cache_read": 2430.8625,
+     "cache_write": 87.8625,
+     "out": 1678.1875,
+     "think": 576.0375
+    },
+    "n": 80,
+    "pct": 95.37
+   },
+   "per_issue": {
+    "ML_sn83035565_19080116e1": {
+     "target": 14,
+     "matched": 14,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 23,
+     "cells": 13,
+     "cells_lost": []
+    },
+    "ML_sn84029386_19100721e1": {
+     "target": 8,
+     "matched": 8,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 12,
+     "cells": 8,
+     "cells_lost": []
+    },
+    "ML_2023271003_19181128e1": {
+     "target": 9,
+     "matched": 9,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 9,
+     "cells": 9,
+     "cells_lost": []
+    },
+    "ML_2017270200_18950418e1": {
+     "target": 42,
+     "matched": 36,
+     "differ": 5,
+     "missed": 1,
+     "invalid": false,
+     "rows_read": 45,
+     "cells": 41,
+     "cells_lost": [
+      "?crystall mehl springweizen",
+      "?foam mehl patent sea winterweizen",
+      "?gepre heu prairie tes",
+      "?kartoffeln",
+      "?kartoffeln s",
+      "?no roggen"
+     ]
+    },
+    "ML_sn83040198_19100826e1": {
+     "target": 17,
+     "matched": 17,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 17,
+     "cells": 14,
+     "cells_lost": []
+    },
+    "ML_sn97070614_19081218e1": {
+     "target": 20,
+     "matched": 18,
+     "differ": 0,
+     "missed": 2,
+     "invalid": false,
+     "rows_read": 19,
+     "cells": 15,
+     "cells_lost": [
+      "hay"
+     ]
+    },
+    "ML_sn85038158_18831017e1": {
+     "target": 50,
+     "matched": 50,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 103,
+     "cells": 29,
+     "cells_lost": []
+    },
+    "ML_sn95073194_19100420e1": {
+     "target": 5,
+     "matched": 5,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 5,
+     "cells": 4,
+     "cells_lost": []
+    },
+    "ML_sn84028490_19020715e1": {
+     "target": 47,
+     "matched": 47,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 48,
+     "cells": 19,
+     "cells_lost": []
+    },
+    "ML_sn84028296_18840717e1": {
+     "target": 63,
+     "matched": 62,
+     "differ": 0,
+     "missed": 1,
+     "invalid": false,
+     "rows_read": 66,
+     "cells": 35,
+     "cells_lost": []
+    },
+    "ML_sn87058308_18880621e1": {
+     "target": 9,
+     "matched": 8,
+     "differ": 1,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 9,
+     "cells": 7,
+     "cells_lost": [
+      "eggs"
+     ]
+    },
+    "ML_sn88077272_18851231e1": {
+     "target": 30,
+     "matched": 29,
+     "differ": 1,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 59,
+     "cells": 27,
+     "cells_lost": [
+      "lard"
+     ]
+    },
+    "ML_sn85049554_19000915e1": {
+     "target": 18,
+     "matched": 18,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 20,
+     "cells": 13,
+     "cells_lost": []
+    },
+    "ML_sn2006060001_18931215e1": {
+     "target": 22,
+     "matched": 16,
+     "differ": 6,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 23,
+     "cells": 18,
+     "cells_lost": [
+      "apples",
+      "butter",
+      "honey",
+      "oats"
+     ]
+    },
+    "ML_sn84038095_19120117e1": {
+     "target": 9,
+     "matched": 9,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 9,
+     "cells": 9,
+     "cells_lost": []
+    },
+    "ML_sn96077385_18920916e1": {
+     "target": 10,
+     "matched": 10,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 10,
+     "cells": 9,
+     "cells_lost": []
+    },
+    "ML_sn88068010_19080417e1": {
+     "target": 5,
+     "matched": 0,
+     "differ": 0,
+     "missed": 5,
+     "invalid": false,
+     "rows_read": 0,
+     "cells": 3,
+     "cells_lost": [
+      "cattle",
+      "corn",
+      "hogs_live"
+     ]
+    },
+    "ML_sn84038306_19050920e1": {
+     "target": 19,
+     "matched": 19,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 19,
+     "cells": 13,
+     "cells_lost": []
+    },
+    "ML_sn96076641_19060524e1": {
+     "target": 19,
+     "matched": 19,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 19,
+     "cells": 14,
+     "cells_lost": []
+    },
+    "ML_sn84020107_19150615e1": {
+     "target": 13,
+     "matched": 10,
+     "differ": 0,
+     "missed": 3,
+     "invalid": false,
+     "rows_read": 35,
+     "cells": 10,
+     "cells_lost": [
+      "butter"
+     ]
+    },
+    "ML_sn85033637_18980118e1": {
+     "target": 27,
+     "matched": 27,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 27,
+     "cells": 19,
+     "cells_lost": []
+    },
+    "ML_sn84028262_19180920e1": {
+     "target": 28,
+     "matched": 28,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 28,
+     "cells": 20,
+     "cells_lost": []
+    },
+    "ML_sn86053634_18860915e1": {
+     "target": 16,
+     "matched": 16,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 29,
+     "cells": 12,
+     "cells_lost": []
+    },
+    "ML_sn85026421_18820420e1": {
+     "target": 46,
+     "matched": 43,
+     "differ": 3,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 49,
+     "cells": 30,
+     "cells_lost": [
+      "eggs"
+     ]
+    },
+    "ML_sn87076843_18840919e1": {
+     "target": 19,
+     "matched": 18,
+     "differ": 1,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 31,
+     "cells": 18,
+     "cells_lost": [
+      "eggs"
+     ]
+    },
+    "ML_sn85026421_18810421e1": {
+     "target": 31,
+     "matched": 31,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 31,
+     "cells": 28,
+     "cells_lost": []
+    },
+    "ML_sn85032575_18841219e1": {
+     "target": 41,
+     "matched": 40,
+     "differ": 1,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 44,
+     "cells": 24,
+     "cells_lost": [
+      "corn"
+     ]
+    },
+    "ML_sn86053634_18800616e1": {
+     "target": 14,
+     "matched": 13,
+     "differ": 1,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 14,
+     "cells": 14,
+     "cells_lost": [
+      "potatoes"
+     ]
+    },
+    "ML_sn87058308_18861125e1": {
+     "target": 8,
+     "matched": 8,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 9,
+     "cells": 7,
+     "cells_lost": []
+    },
+    "ML_sn84028297_18951128e1": {
+     "target": 62,
+     "matched": 58,
+     "differ": 0,
+     "missed": 4,
+     "invalid": false,
+     "rows_read": 77,
+     "cells": 37,
+     "cells_lost": [
+      "apples"
+     ]
+    },
+    "ML_sn87076843_18961121e1": {
+     "target": 30,
+     "matched": 29,
+     "differ": 1,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 41,
+     "cells": 19,
+     "cells_lost": []
+    },
+    "ML_sn87057928_18980721e1": {
+     "target": 8,
+     "matched": 8,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 8,
+     "cells": 8,
+     "cells_lost": []
+    },
+    "ML_2018270203_18980715e1": {
+     "target": 8,
+     "matched": 8,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 8,
+     "cells": 7,
+     "cells_lost": []
+    },
+    "ML_sn84028490_19071126e1": {
+     "target": 85,
+     "matched": 83,
+     "differ": 2,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 99,
+     "cells": 31,
+     "cells_lost": []
+    },
+    "ML_sn84028490_19061228e1": {
+     "target": 77,
+     "matched": 76,
+     "differ": 0,
+     "missed": 1,
+     "invalid": false,
+     "rows_read": 131,
+     "cells": 27,
+     "cells_lost": []
+    },
+    "ML_sn84038095_19080916e1": {
+     "target": 5,
+     "matched": 5,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 5,
+     "cells": 5,
+     "cells_lost": []
+    },
+    "ML_sn84038306_19050719e1": {
+     "target": 16,
+     "matched": 16,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 18,
+     "cells": 12,
+     "cells_lost": []
+    },
+    "ML_sn85038161_19130717e1": {
+     "target": 31,
+     "matched": 31,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 31,
+     "cells": 23,
+     "cells_lost": []
+    },
+    "ML_sn85038161_19130619e1": {
+     "target": 29,
+     "matched": 28,
+     "differ": 1,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 31,
+     "cells": 23,
+     "cells_lost": []
+    },
+    "ML_sn96076776_19150521e1": {
+     "target": 21,
+     "matched": 21,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 21,
+     "cells": 18,
+     "cells_lost": []
+    },
+    "ML_sn94056446_19110421e1": {
+     "target": 11,
+     "matched": 11,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 17,
+     "cells": 10,
+     "cells_lost": []
+    },
+    "ML_sn84028473_19180621e1": {
+     "target": 51,
+     "matched": 50,
+     "differ": 1,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 54,
+     "cells": 28,
+     "cells_lost": []
+    },
+    "ML_sn94056415_19010419e1": {
+     "target": 8,
+     "matched": 8,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 8,
+     "cells": 8,
+     "cells_lost": []
+    },
+    "ML_sn87057934_19011024e1": {
+     "target": 5,
+     "matched": 5,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 5,
+     "cells": 4,
+     "cells_lost": []
+    },
+    "ML_sn88077067_19111027e1": {
+     "target": 27,
+     "matched": 27,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 27,
+     "cells": 20,
+     "cells_lost": []
+    },
+    "ML_sn96076998_18870217e1": {
+     "target": 36,
+     "matched": 33,
+     "differ": 3,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 48,
+     "cells": 25,
+     "cells_lost": [
+      "butter",
+      "pork_fresh",
+      "pork_salt"
+     ]
+    },
+    "ML_sn85030221_18850219e1": {
+     "target": 37,
+     "matched": 29,
+     "differ": 6,
+     "missed": 2,
+     "invalid": false,
+     "rows_read": 35,
+     "cells": 22,
+     "cells_lost": [
+      "cheese",
+      "pork_fresh"
+     ]
+    },
+    "ML_sn86061214_19030915e1": {
+     "target": 49,
+     "matched": 45,
+     "differ": 3,
+     "missed": 1,
+     "invalid": false,
+     "rows_read": 60,
+     "cells": 27,
+     "cells_lost": [
+      "hay"
+     ]
+    },
+    "ML_2023271004_19190102e1": {
+     "target": 9,
+     "matched": 9,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 9,
+     "cells": 9,
+     "cells_lost": []
+    },
+    "ML_sn85050913_19170116e1": {
+     "target": 6,
+     "matched": 6,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 6,
+     "cells": 5,
+     "cells_lost": []
+    },
+    "ML_sn85042052_18940303e1": {
+     "target": 28,
+     "matched": 28,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 29,
+     "cells": 20,
+     "cells_lost": []
+    },
+    "ML_sn88059319_19100315e1": {
+     "target": 11,
+     "matched": 11,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 12,
+     "cells": 9,
+     "cells_lost": []
+    },
+    "ML_sn85032801_18980526e1": {
+     "target": 17,
+     "matched": 17,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 17,
+     "cells": 14,
+     "cells_lost": []
+    },
+    "ML_sn85030529_18990120e1": {
+     "target": 11,
+     "matched": 11,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 11,
+     "cells": 10,
+     "cells_lost": []
+    },
+    "ML_sn83025167_18870421e1": {
+     "target": 33,
+     "matched": 33,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 58,
+     "cells": 26,
+     "cells_lost": []
+    },
+    "ML_sn88078751_19191017e1": {
+     "target": 9,
+     "matched": 9,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 11,
+     "cells": 5,
+     "cells_lost": []
+    },
+    "ML_sn83035083_18860415e1": {
+     "target": 11,
+     "matched": 11,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 11,
+     "cells": 7,
+     "cells_lost": []
+    },
+    "ML_sn84028140_19020828e1": {
+     "target": 43,
+     "matched": 43,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 45,
+     "cells": 25,
+     "cells_lost": []
+    },
+    "ML_sn85029856_19131121e1": {
+     "target": 17,
+     "matched": 17,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 18,
+     "cells": 14,
+     "cells_lost": []
+    },
+    "ML_sn85038709_18890315e1": {
+     "target": 29,
+     "matched": 28,
+     "differ": 1,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 124,
+     "cells": 21,
+     "cells_lost": [
+      "beans_dry"
+     ]
+    },
+    "ML_sn87075269_18981027e1": {
+     "target": 18,
+     "matched": 18,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 26,
+     "cells": 12,
+     "cells_lost": []
+    },
+    "ML_sn84028272_18981221e1": {
+     "target": 21,
+     "matched": 21,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 21,
+     "cells": 16,
+     "cells_lost": []
+    },
+    "ML_sn82016014_19010415e1": {
+     "target": 17,
+     "matched": 15,
+     "differ": 2,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 17,
+     "cells": 11,
+     "cells_lost": []
+    },
+    "ML_sn88078580_18800130e1": {
+     "target": 51,
+     "matched": 28,
+     "differ": 0,
+     "missed": 23,
+     "invalid": false,
+     "rows_read": 54,
+     "cells": 20,
+     "cells_lost": [
+      "chickens",
+      "lard",
+      "salt",
+      "turkeys",
+      "vinegar"
+     ]
+    },
+    "ML_sn83025182_19100815e1": {
+     "target": 9,
+     "matched": 9,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 19,
+     "cells": 6,
+     "cells_lost": []
+    },
+    "ML_sn85033781_19000711e1": {
+     "target": 13,
+     "matched": 11,
+     "differ": 2,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 13,
+     "cells": 11,
+     "cells_lost": [
+      "cattle"
+     ]
+    },
+    "ML_sn87052143_18840816e1": {
+     "target": 41,
+     "matched": 38,
+     "differ": 2,
+     "missed": 1,
+     "invalid": false,
+     "rows_read": 43,
+     "cells": 23,
+     "cells_lost": []
+    },
+    "ML_sn83045789_18860515e1": {
+     "target": 36,
+     "matched": 36,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 40,
+     "cells": 20,
+     "cells_lost": []
+    },
+    "ML_sn84022835_18921125e1": {
+     "target": 10,
+     "matched": 10,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 17,
+     "cells": 9,
+     "cells_lost": []
+    },
+    "ML_sn86061215_19110216e1": {
+     "target": 105,
+     "matched": 104,
+     "differ": 1,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 115,
+     "cells": 35,
+     "cells_lost": []
+    },
+    "ML_sn84029385_18851015e1": {
+     "target": 20,
+     "matched": 19,
+     "differ": 1,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 20,
+     "cells": 13,
+     "cells_lost": [
+      "eggs"
+     ]
+    },
+    "ML_sn88078581_18800416e1": {
+     "target": 50,
+     "matched": 49,
+     "differ": 0,
+     "missed": 1,
+     "invalid": false,
+     "rows_read": 61,
+     "cells": 20,
+     "cells_lost": []
+    },
+    "ML_sn83040340_18901219e1": {
+     "target": 11,
+     "matched": 11,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 11,
+     "cells": 10,
+     "cells_lost": []
+    },
+    "ML_2018270201_18930119e1": {
+     "target": 14,
+     "matched": 14,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 15,
+     "cells": 13,
+     "cells_lost": []
+    },
+    "ML_sn84029853_19050615e1": {
+     "target": 6,
+     "matched": 6,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 7,
+     "cells": 3,
+     "cells_lost": []
+    },
+    "ML_2023271001_19080724e1": {
+     "target": 10,
+     "matched": 10,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 10,
+     "cells": 9,
+     "cells_lost": []
+    },
+    "ML_sn87075048_19050824e1": {
+     "target": 22,
+     "matched": 22,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 39,
+     "cells": 17,
+     "cells_lost": []
+    },
+    "ML_sn85029677_18910219e1": {
+     "target": 11,
+     "matched": 11,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 11,
+     "cells": 11,
+     "cells_lost": []
+    },
+    "ML_sn84027101_18940717e1": {
+     "target": 13,
+     "matched": 11,
+     "differ": 2,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 46,
+     "cells": 13,
+     "cells_lost": [
+      "?eier",
+      "?talg"
+     ]
+    },
+    "ML_sn87052181_19040716e1": {
+     "target": 29,
+     "matched": 29,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 29,
+     "cells": 27,
+     "cells_lost": []
+    }
+   },
+   "cost": {
+    "ML_sn83035565_19080116e1": 0.0316655,
+    "ML_sn84029386_19100721e1": 0.0179415,
+    "ML_2023271003_19181128e1": 0.011301499999999999,
+    "ML_2017270200_18950418e1": 0.037364299999999996,
+    "ML_sn83040198_19100826e1": 0.0100363,
+    "ML_sn97070614_19081218e1": 0.012014299999999999,
+    "ML_sn85038158_18831017e1": 0.0614863,
+    "ML_sn95073194_19100420e1": 0.0079263,
+    "ML_sn84028490_19020715e1": 0.0177503,
+    "ML_sn84028296_18840717e1": 0.0228943,
+    "ML_sn87058308_18880621e1": 0.0079763,
+    "ML_sn88077272_18851231e1": 0.0500243,
+    "ML_sn85049554_19000915e1": 0.0286063,
+    "ML_sn2006060001_18931215e1": 0.0098843,
+    "ML_sn84038095_19120117e1": 0.0118783,
+    "ML_sn96077385_18920916e1": 0.0103743,
+    "ML_sn88068010_19080417e1": 0.0061623,
+    "ML_sn84038306_19050920e1": 0.0075063000000000005,
+    "ML_sn96076641_19060524e1": 0.0100003,
+    "ML_sn84020107_19150615e1": 0.017096300000000002,
+    "ML_sn85033637_18980118e1": 0.0131603,
+    "ML_sn84028262_19180920e1": 0.0152383,
+    "ML_sn86053634_18860915e1": 0.0126223,
+    "ML_sn85026421_18820420e1": 0.037682299999999995,
+    "ML_sn87076843_18840919e1": 0.0312903,
+    "ML_sn85026421_18810421e1": 0.0297163,
+    "ML_sn85032575_18841219e1": 0.09332660000000001,
+    "ML_sn86053634_18800616e1": 0.0095163,
+    "ML_sn87058308_18861125e1": 0.013190299999999999,
+    "ML_sn84028297_18951128e1": 0.037170299999999996,
+    "ML_sn87076843_18961121e1": 0.0316683,
+    "ML_sn87057928_18980721e1": 0.007942300000000001,
+    "ML_2018270203_18980715e1": 0.0477683,
+    "ML_sn84028490_19071126e1": 0.0641983,
+    "ML_sn84028490_19061228e1": 0.049092300000000005,
+    "ML_sn84038095_19080916e1": 0.0071183,
+    "ML_sn84038306_19050719e1": 0.0097903,
+    "ML_sn85038161_19130717e1": 0.0187803,
+    "ML_sn85038161_19130619e1": 0.0236363,
+    "ML_sn96076776_19150521e1": 0.0105363,
+    "ML_sn94056446_19110421e1": 0.0159463,
+    "ML_sn84028473_19180621e1": 0.0226783,
+    "ML_sn94056415_19010419e1": 0.022272300000000002,
+    "ML_sn87057934_19011024e1": 0.0110583,
+    "ML_sn88077067_19111027e1": 0.0139383,
+    "ML_sn96076998_18870217e1": 0.0457983,
+    "ML_sn85030221_18850219e1": 0.13125460000000003,
+    "ML_sn86061214_19030915e1": 0.2031949,
+    "ML_2023271004_19190102e1": 0.0081263,
+    "ML_sn85050913_19170116e1": 0.0066843,
+    "ML_sn85042052_18940303e1": 0.0132423,
+    "ML_sn88059319_19100315e1": 0.0074163,
+    "ML_sn85032801_18980526e1": 0.0077163,
+    "ML_sn85030529_18990120e1": 0.0091223,
+    "ML_sn83025167_18870421e1": 0.0318063,
+    "ML_sn88078751_19191017e1": 0.0448183,
+    "ML_sn83035083_18860415e1": 0.0106383,
+    "ML_sn84028140_19020828e1": 0.023868300000000002,
+    "ML_sn85029856_19131121e1": 0.0072303,
+    "ML_sn85038709_18890315e1": 0.0468123,
+    "ML_sn87075269_18981027e1": 0.030586299999999997,
+    "ML_sn84028272_18981221e1": 0.0131023,
+    "ML_sn82016014_19010415e1": 0.0188363,
+    "ML_sn88078580_18800130e1": 0.0273503,
+    "ML_sn83025182_19100815e1": 0.0271143,
+    "ML_sn85033781_19000711e1": 0.021516300000000002,
+    "ML_sn87052143_18840816e1": 0.029962300000000004,
+    "ML_sn83045789_18860515e1": 0.0429343,
+    "ML_sn84022835_18921125e1": 0.0190823,
+    "ML_sn86061215_19110216e1": 0.2977606,
+    "ML_sn84029385_18851015e1": 0.0110643,
+    "ML_sn88078581_18800416e1": 0.0486703,
+    "ML_sn83040340_18901219e1": 0.0265503,
+    "ML_2018270201_18930119e1": 0.0119943,
+    "ML_sn84029853_19050615e1": 0.0406226,
+    "ML_2023271001_19080724e1": 0.018664299999999998,
+    "ML_sn87075048_19050824e1": 0.0385143,
+    "ML_sn85029677_18910219e1": 0.0070683,
+    "ML_sn84027101_18940717e1": 0.0881663,
+    "ML_sn87052181_19040716e1": 0.010106299999999999
+   }
+  },
+  "s0.75_medium_r2": {
+   "totals": {
+    "target": 1986,
+    "matched": 1889,
+    "differ": 33,
+    "missed": 64,
+    "rows_read": 2576,
+    "cells": 1300,
+    "invalid": 0,
+    "cells_lost": 48,
+    "cost_per_issue": 0.03296316125,
+    "retries": 4,
+    "enlarged": 5,
+    "usage": {
+     "in": 7258.575,
+     "cache_read": 2577.3,
+     "cache_write": 87.8625,
+     "out": 1796.8625,
+     "think": 567.6875
+    },
+    "n": 80,
+    "pct": 95.12
+   },
+   "per_issue": {
+    "ML_sn83035565_19080116e1": {
+     "target": 14,
+     "matched": 14,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 23,
+     "cells": 13,
+     "cells_lost": []
+    },
+    "ML_sn84029386_19100721e1": {
+     "target": 8,
+     "matched": 8,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 12,
+     "cells": 8,
+     "cells_lost": []
+    },
+    "ML_2023271003_19181128e1": {
+     "target": 9,
+     "matched": 9,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 9,
+     "cells": 9,
+     "cells_lost": []
+    },
+    "ML_2017270200_18950418e1": {
+     "target": 42,
+     "matched": 36,
+     "differ": 3,
+     "missed": 3,
+     "invalid": false,
+     "rows_read": 45,
+     "cells": 41,
+     "cells_lost": [
+      "?crystall mehl springweizen",
+      "?foam mehl patent sea winterweizen",
+      "?gepre heu prairie tes",
+      "?kartoffeln",
+      "?kartoffeln s",
+      "?no roggen"
+     ]
+    },
+    "ML_sn83040198_19100826e1": {
+     "target": 17,
+     "matched": 17,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 17,
+     "cells": 14,
+     "cells_lost": []
+    },
+    "ML_sn97070614_19081218e1": {
+     "target": 20,
+     "matched": 18,
+     "differ": 1,
+     "missed": 1,
+     "invalid": false,
+     "rows_read": 19,
+     "cells": 15,
+     "cells_lost": [
+      "butter",
+      "hay"
+     ]
+    },
+    "ML_sn85038158_18831017e1": {
+     "target": 50,
+     "matched": 50,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 83,
+     "cells": 29,
+     "cells_lost": []
+    },
+    "ML_sn95073194_19100420e1": {
+     "target": 5,
+     "matched": 5,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 5,
+     "cells": 4,
+     "cells_lost": []
+    },
+    "ML_sn84028490_19020715e1": {
+     "target": 47,
+     "matched": 43,
+     "differ": 0,
+     "missed": 4,
+     "invalid": false,
+     "rows_read": 45,
+     "cells": 19,
+     "cells_lost": [
+      "?fertilizer"
+     ]
+    },
+    "ML_sn84028296_18840717e1": {
+     "target": 63,
+     "matched": 62,
+     "differ": 0,
+     "missed": 1,
+     "invalid": false,
+     "rows_read": 66,
+     "cells": 35,
+     "cells_lost": []
+    },
+    "ML_sn87058308_18880621e1": {
+     "target": 9,
+     "matched": 8,
+     "differ": 1,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 9,
+     "cells": 7,
+     "cells_lost": [
+      "eggs"
+     ]
+    },
+    "ML_sn88077272_18851231e1": {
+     "target": 30,
+     "matched": 29,
+     "differ": 1,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 59,
+     "cells": 27,
+     "cells_lost": [
+      "lard"
+     ]
+    },
+    "ML_sn85049554_19000915e1": {
+     "target": 18,
+     "matched": 18,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 43,
+     "cells": 13,
+     "cells_lost": []
+    },
+    "ML_sn2006060001_18931215e1": {
+     "target": 22,
+     "matched": 21,
+     "differ": 1,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 23,
+     "cells": 18,
+     "cells_lost": []
+    },
+    "ML_sn84038095_19120117e1": {
+     "target": 9,
+     "matched": 9,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 9,
+     "cells": 9,
+     "cells_lost": []
+    },
+    "ML_sn96077385_18920916e1": {
+     "target": 10,
+     "matched": 10,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 10,
+     "cells": 9,
+     "cells_lost": []
+    },
+    "ML_sn88068010_19080417e1": {
+     "target": 5,
+     "matched": 0,
+     "differ": 0,
+     "missed": 5,
+     "invalid": false,
+     "rows_read": 0,
+     "cells": 3,
+     "cells_lost": [
+      "cattle",
+      "corn",
+      "hogs_live"
+     ]
+    },
+    "ML_sn84038306_19050920e1": {
+     "target": 19,
+     "matched": 19,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 19,
+     "cells": 13,
+     "cells_lost": []
+    },
+    "ML_sn96076641_19060524e1": {
+     "target": 19,
+     "matched": 19,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 19,
+     "cells": 14,
+     "cells_lost": []
+    },
+    "ML_sn84020107_19150615e1": {
+     "target": 13,
+     "matched": 13,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 36,
+     "cells": 10,
+     "cells_lost": []
+    },
+    "ML_sn85033637_18980118e1": {
+     "target": 27,
+     "matched": 27,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 27,
+     "cells": 19,
+     "cells_lost": []
+    },
+    "ML_sn84028262_19180920e1": {
+     "target": 28,
+     "matched": 28,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 28,
+     "cells": 20,
+     "cells_lost": []
+    },
+    "ML_sn86053634_18860915e1": {
+     "target": 16,
+     "matched": 16,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 29,
+     "cells": 12,
+     "cells_lost": []
+    },
+    "ML_sn85026421_18820420e1": {
+     "target": 46,
+     "matched": 44,
+     "differ": 2,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 49,
+     "cells": 30,
+     "cells_lost": [
+      "eggs",
+      "flour_buckwheat"
+     ]
+    },
+    "ML_sn87076843_18840919e1": {
+     "target": 19,
+     "matched": 19,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 31,
+     "cells": 18,
+     "cells_lost": []
+    },
+    "ML_sn85026421_18810421e1": {
+     "target": 31,
+     "matched": 31,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 76,
+     "cells": 28,
+     "cells_lost": []
+    },
+    "ML_sn85032575_18841219e1": {
+     "target": 41,
+     "matched": 40,
+     "differ": 1,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 43,
+     "cells": 24,
+     "cells_lost": [
+      "corn"
+     ]
+    },
+    "ML_sn86053634_18800616e1": {
+     "target": 14,
+     "matched": 13,
+     "differ": 1,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 14,
+     "cells": 14,
+     "cells_lost": [
+      "potatoes"
+     ]
+    },
+    "ML_sn87058308_18861125e1": {
+     "target": 8,
+     "matched": 8,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 9,
+     "cells": 7,
+     "cells_lost": []
+    },
+    "ML_sn84028297_18951128e1": {
+     "target": 62,
+     "matched": 30,
+     "differ": 0,
+     "missed": 32,
+     "invalid": false,
+     "rows_read": 78,
+     "cells": 37,
+     "cells_lost": [
+      "apples",
+      "beans_dry",
+      "beef_cured",
+      "chop_feed",
+      "corn",
+      "cornmeal",
+      "ducks",
+      "eggs",
+      "flour_buckwheat",
+      "flour_rye",
+      "millfeed",
+      "onions",
+      "salt",
+      "sheep"
+     ]
+    },
+    "ML_sn87076843_18961121e1": {
+     "target": 30,
+     "matched": 29,
+     "differ": 1,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 41,
+     "cells": 19,
+     "cells_lost": []
+    },
+    "ML_sn87057928_18980721e1": {
+     "target": 8,
+     "matched": 8,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 8,
+     "cells": 8,
+     "cells_lost": []
+    },
+    "ML_2018270203_18980715e1": {
+     "target": 8,
+     "matched": 8,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 8,
+     "cells": 7,
+     "cells_lost": []
+    },
+    "ML_sn84028490_19071126e1": {
+     "target": 85,
+     "matched": 83,
+     "differ": 2,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 103,
+     "cells": 31,
+     "cells_lost": []
+    },
+    "ML_sn84028490_19061228e1": {
+     "target": 77,
+     "matched": 76,
+     "differ": 0,
+     "missed": 1,
+     "invalid": false,
+     "rows_read": 131,
+     "cells": 27,
+     "cells_lost": []
+    },
+    "ML_sn84038095_19080916e1": {
+     "target": 5,
+     "matched": 5,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 5,
+     "cells": 5,
+     "cells_lost": []
+    },
+    "ML_sn84038306_19050719e1": {
+     "target": 16,
+     "matched": 16,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 18,
+     "cells": 12,
+     "cells_lost": []
+    },
+    "ML_sn85038161_19130717e1": {
+     "target": 31,
+     "matched": 31,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 31,
+     "cells": 23,
+     "cells_lost": []
+    },
+    "ML_sn85038161_19130619e1": {
+     "target": 29,
+     "matched": 28,
+     "differ": 1,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 31,
+     "cells": 23,
+     "cells_lost": []
+    },
+    "ML_sn96076776_19150521e1": {
+     "target": 21,
+     "matched": 21,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 21,
+     "cells": 18,
+     "cells_lost": []
+    },
+    "ML_sn94056446_19110421e1": {
+     "target": 11,
+     "matched": 11,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 17,
+     "cells": 10,
+     "cells_lost": []
+    },
+    "ML_sn84028473_19180621e1": {
+     "target": 51,
+     "matched": 46,
+     "differ": 0,
+     "missed": 5,
+     "invalid": false,
+     "rows_read": 47,
+     "cells": 28,
+     "cells_lost": [
+      "corn",
+      "oats",
+      "wheat"
+     ]
+    },
+    "ML_sn94056415_19010419e1": {
+     "target": 8,
+     "matched": 8,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 14,
+     "cells": 8,
+     "cells_lost": []
+    },
+    "ML_sn87057934_19011024e1": {
+     "target": 5,
+     "matched": 5,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 5,
+     "cells": 4,
+     "cells_lost": []
+    },
+    "ML_sn88077067_19111027e1": {
+     "target": 27,
+     "matched": 26,
+     "differ": 1,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 27,
+     "cells": 20,
+     "cells_lost": []
+    },
+    "ML_sn96076998_18870217e1": {
+     "target": 36,
+     "matched": 34,
+     "differ": 2,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 48,
+     "cells": 25,
+     "cells_lost": [
+      "pork_fresh",
+      "pork_salt"
+     ]
+    },
+    "ML_sn85030221_18850219e1": {
+     "target": 37,
+     "matched": 27,
+     "differ": 6,
+     "missed": 4,
+     "invalid": false,
+     "rows_read": 35,
+     "cells": 22,
+     "cells_lost": [
+      "?fancy",
+      "cheese",
+      "chop_feed",
+      "pork_fresh",
+      "wheat"
+     ]
+    },
+    "ML_sn86061214_19030915e1": {
+     "target": 49,
+     "matched": 45,
+     "differ": 3,
+     "missed": 1,
+     "invalid": false,
+     "rows_read": 60,
+     "cells": 27,
+     "cells_lost": [
+      "hay"
+     ]
+    },
+    "ML_2023271004_19190102e1": {
+     "target": 9,
+     "matched": 9,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 9,
+     "cells": 9,
+     "cells_lost": []
+    },
+    "ML_sn85050913_19170116e1": {
+     "target": 6,
+     "matched": 6,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 6,
+     "cells": 5,
+     "cells_lost": []
+    },
+    "ML_sn85042052_18940303e1": {
+     "target": 28,
+     "matched": 28,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 29,
+     "cells": 20,
+     "cells_lost": []
+    },
+    "ML_sn88059319_19100315e1": {
+     "target": 11,
+     "matched": 11,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 12,
+     "cells": 9,
+     "cells_lost": []
+    },
+    "ML_sn85032801_18980526e1": {
+     "target": 17,
+     "matched": 17,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 17,
+     "cells": 14,
+     "cells_lost": []
+    },
+    "ML_sn85030529_18990120e1": {
+     "target": 11,
+     "matched": 11,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 11,
+     "cells": 10,
+     "cells_lost": []
+    },
+    "ML_sn83025167_18870421e1": {
+     "target": 33,
+     "matched": 33,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 58,
+     "cells": 26,
+     "cells_lost": []
+    },
+    "ML_sn88078751_19191017e1": {
+     "target": 9,
+     "matched": 9,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 11,
+     "cells": 5,
+     "cells_lost": []
+    },
+    "ML_sn83035083_18860415e1": {
+     "target": 11,
+     "matched": 11,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 11,
+     "cells": 7,
+     "cells_lost": []
+    },
+    "ML_sn84028140_19020828e1": {
+     "target": 43,
+     "matched": 43,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 45,
+     "cells": 25,
+     "cells_lost": []
+    },
+    "ML_sn85029856_19131121e1": {
+     "target": 17,
+     "matched": 17,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 18,
+     "cells": 14,
+     "cells_lost": []
+    },
+    "ML_sn85038709_18890315e1": {
+     "target": 29,
+     "matched": 28,
+     "differ": 1,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 125,
+     "cells": 21,
+     "cells_lost": [
+      "beans_dry"
+     ]
+    },
+    "ML_sn87075269_18981027e1": {
+     "target": 18,
+     "matched": 18,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 26,
+     "cells": 12,
+     "cells_lost": []
+    },
+    "ML_sn84028272_18981221e1": {
+     "target": 21,
+     "matched": 21,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 22,
+     "cells": 16,
+     "cells_lost": []
+    },
+    "ML_sn82016014_19010415e1": {
+     "target": 17,
+     "matched": 15,
+     "differ": 1,
+     "missed": 1,
+     "invalid": false,
+     "rows_read": 17,
+     "cells": 11,
+     "cells_lost": []
+    },
+    "ML_sn88078580_18800130e1": {
+     "target": 51,
+     "matched": 47,
+     "differ": 0,
+     "missed": 4,
+     "invalid": false,
+     "rows_read": 55,
+     "cells": 20,
+     "cells_lost": [
+      "turkeys"
+     ]
+    },
+    "ML_sn83025182_19100815e1": {
+     "target": 9,
+     "matched": 9,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 19,
+     "cells": 6,
+     "cells_lost": []
+    },
+    "ML_sn85033781_19000711e1": {
+     "target": 13,
+     "matched": 11,
+     "differ": 2,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 13,
+     "cells": 11,
+     "cells_lost": [
+      "cattle"
+     ]
+    },
+    "ML_sn87052143_18840816e1": {
+     "target": 41,
+     "matched": 40,
+     "differ": 0,
+     "missed": 1,
+     "invalid": false,
+     "rows_read": 43,
+     "cells": 23,
+     "cells_lost": []
+    },
+    "ML_sn83045789_18860515e1": {
+     "target": 36,
+     "matched": 36,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 40,
+     "cells": 20,
+     "cells_lost": []
+    },
+    "ML_sn84022835_18921125e1": {
+     "target": 10,
+     "matched": 10,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 35,
+     "cells": 9,
+     "cells_lost": []
+    },
+    "ML_sn86061215_19110216e1": {
+     "target": 105,
+     "matched": 104,
+     "differ": 0,
+     "missed": 1,
+     "invalid": false,
+     "rows_read": 115,
+     "cells": 35,
+     "cells_lost": []
+    },
+    "ML_sn84029385_18851015e1": {
+     "target": 20,
+     "matched": 19,
+     "differ": 1,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 20,
+     "cells": 13,
+     "cells_lost": [
+      "eggs"
+     ]
+    },
+    "ML_sn88078581_18800416e1": {
+     "target": 50,
+     "matched": 50,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 61,
+     "cells": 20,
+     "cells_lost": []
+    },
+    "ML_sn83040340_18901219e1": {
+     "target": 11,
+     "matched": 11,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 11,
+     "cells": 10,
+     "cells_lost": []
+    },
+    "ML_2018270201_18930119e1": {
+     "target": 14,
+     "matched": 14,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 15,
+     "cells": 13,
+     "cells_lost": []
+    },
+    "ML_sn84029853_19050615e1": {
+     "target": 6,
+     "matched": 6,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 9,
+     "cells": 3,
+     "cells_lost": []
+    },
+    "ML_2023271001_19080724e1": {
+     "target": 10,
+     "matched": 10,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 10,
+     "cells": 9,
+     "cells_lost": []
+    },
+    "ML_sn87075048_19050824e1": {
+     "target": 22,
+     "matched": 22,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 39,
+     "cells": 17,
+     "cells_lost": []
+    },
+    "ML_sn85029677_18910219e1": {
+     "target": 11,
+     "matched": 11,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 11,
+     "cells": 11,
+     "cells_lost": []
+    },
+    "ML_sn84027101_18940717e1": {
+     "target": 13,
+     "matched": 12,
+     "differ": 1,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 49,
+     "cells": 13,
+     "cells_lost": [
+      "?talg"
+     ]
+    },
+    "ML_sn87052181_19040716e1": {
+     "target": 29,
+     "matched": 29,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 29,
+     "cells": 27,
+     "cells_lost": []
+    }
+   },
+   "cost": {
+    "ML_sn83035565_19080116e1": 0.031025499999999998,
+    "ML_sn84029386_19100721e1": 0.017521500000000002,
+    "ML_2023271003_19181128e1": 0.011301499999999999,
+    "ML_2017270200_18950418e1": 0.037094300000000004,
+    "ML_sn83040198_19100826e1": 0.0099863,
+    "ML_sn97070614_19081218e1": 0.0122743,
+    "ML_sn85038158_18831017e1": 0.10143060000000001,
+    "ML_sn95073194_19100420e1": 0.0079263,
+    "ML_sn84028490_19020715e1": 0.0362266,
+    "ML_sn84028296_18840717e1": 0.022234300000000002,
+    "ML_sn87058308_18880621e1": 0.0082663,
+    "ML_sn88077272_18851231e1": 0.0490743,
+    "ML_sn85049554_19000915e1": 0.0324863,
+    "ML_sn2006060001_18931215e1": 0.0092143,
+    "ML_sn84038095_19120117e1": 0.0115483,
+    "ML_sn96077385_18920916e1": 0.0102943,
+    "ML_sn88068010_19080417e1": 0.0073823,
+    "ML_sn84038306_19050920e1": 0.007496299999999999,
+    "ML_sn96076641_19060524e1": 0.010120299999999999,
+    "ML_sn84020107_19150615e1": 0.018166300000000003,
+    "ML_sn85033637_18980118e1": 0.013450299999999998,
+    "ML_sn84028262_19180920e1": 0.0138883,
+    "ML_sn86053634_18860915e1": 0.012572299999999998,
+    "ML_sn85026421_18820420e1": 0.0711266,
+    "ML_sn87076843_18840919e1": 0.032840299999999996,
+    "ML_sn85026421_18810421e1": 0.0409463,
+    "ML_sn85032575_18841219e1": 0.0918466,
+    "ML_sn86053634_18800616e1": 0.0094263,
+    "ML_sn87058308_18861125e1": 0.0133203,
+    "ML_sn84028297_18951128e1": 0.0350503,
+    "ML_sn87076843_18961121e1": 0.0256383,
+    "ML_sn87057928_18980721e1": 0.007942300000000001,
+    "ML_2018270203_18980715e1": 0.0492383,
+    "ML_sn84028490_19071126e1": 0.06430830000000001,
+    "ML_sn84028490_19061228e1": 0.0523323,
+    "ML_sn84038095_19080916e1": 0.0076483,
+    "ML_sn84038306_19050719e1": 0.0097903,
+    "ML_sn85038161_19130717e1": 0.0192403,
+    "ML_sn85038161_19130619e1": 0.0267563,
+    "ML_sn96076776_19150521e1": 0.0082063,
+    "ML_sn94056446_19110421e1": 0.014266299999999999,
+    "ML_sn84028473_19180621e1": 0.0453986,
+    "ML_sn94056415_19010419e1": 0.023212299999999998,
+    "ML_sn87057934_19011024e1": 0.0108983,
+    "ML_sn88077067_19111027e1": 0.013078300000000001,
+    "ML_sn96076998_18870217e1": 0.038148299999999996,
+    "ML_sn85030221_18850219e1": 0.13207460000000001,
+    "ML_sn86061214_19030915e1": 0.19659690000000005,
+    "ML_2023271004_19190102e1": 0.0081763,
+    "ML_sn85050913_19170116e1": 0.0067343,
+    "ML_sn85042052_18940303e1": 0.0132023,
+    "ML_sn88059319_19100315e1": 0.0073963,
+    "ML_sn85032801_18980526e1": 0.0077163,
+    "ML_sn85030529_18990120e1": 0.0089523,
+    "ML_sn83025167_18870421e1": 0.0319963,
+    "ML_sn88078751_19191017e1": 0.0450583,
+    "ML_sn83035083_18860415e1": 0.0105083,
+    "ML_sn84028140_19020828e1": 0.0215683,
+    "ML_sn85029856_19131121e1": 0.0077602999999999995,
+    "ML_sn85038709_18890315e1": 0.0449723,
+    "ML_sn87075269_18981027e1": 0.0295763,
+    "ML_sn84028272_18981221e1": 0.0132923,
+    "ML_sn82016014_19010415e1": 0.0186163,
+    "ML_sn88078580_18800130e1": 0.025690300000000003,
+    "ML_sn83025182_19100815e1": 0.0270243,
+    "ML_sn85033781_19000711e1": 0.0144263,
+    "ML_sn87052143_18840816e1": 0.0301923,
+    "ML_sn83045789_18860515e1": 0.0367243,
+    "ML_sn84022835_18921125e1": 0.0233423,
+    "ML_sn86061215_19110216e1": 0.34334089999999995,
+    "ML_sn84029385_18851015e1": 0.0112943,
+    "ML_sn88078581_18800416e1": 0.0488703,
+    "ML_sn83040340_18901219e1": 0.0210003,
+    "ML_2018270201_18930119e1": 0.0123343,
+    "ML_sn84029853_19050615e1": 0.018830299999999998,
+    "ML_2023271001_19080724e1": 0.0189143,
+    "ML_sn87075048_19050824e1": 0.0364843,
+    "ML_sn85029677_18910219e1": 0.0071483,
+    "ML_sn84027101_18940717e1": 0.1456406,
+    "ML_sn87052181_19040716e1": 0.0099563
+   }
+  },
+  "s0.75_medium_r3": {
+   "totals": {
+    "target": 1986,
+    "matched": 1924,
+    "differ": 35,
+    "missed": 27,
+    "rows_read": 2482,
+    "cells": 1300,
+    "invalid": 0,
+    "cells_lost": 28,
+    "cost_per_issue": 0.02997251875,
+    "retries": 1,
+    "enlarged": 3,
+    "usage": {
+     "in": 6768.1,
+     "cache_read": 2489.4375,
+     "cache_write": 0.0,
+     "out": 1618.7375,
+     "think": 496.05
+    },
+    "n": 80,
+    "pct": 96.88
+   },
+   "per_issue": {
+    "ML_sn83035565_19080116e1": {
+     "target": 14,
+     "matched": 14,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 23,
+     "cells": 13,
+     "cells_lost": []
+    },
+    "ML_sn84029386_19100721e1": {
+     "target": 8,
+     "matched": 8,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 12,
+     "cells": 8,
+     "cells_lost": []
+    },
+    "ML_2023271003_19181128e1": {
+     "target": 9,
+     "matched": 9,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 9,
+     "cells": 9,
+     "cells_lost": []
+    },
+    "ML_2017270200_18950418e1": {
+     "target": 42,
+     "matched": 36,
+     "differ": 0,
+     "missed": 6,
+     "invalid": false,
+     "rows_read": 45,
+     "cells": 41,
+     "cells_lost": [
+      "?crystall mehl springweizen",
+      "?foam mehl patent sea winterweizen",
+      "?gepre heu prairie tes",
+      "?kartoffeln",
+      "?kartoffeln s",
+      "?no roggen"
+     ]
+    },
+    "ML_sn83040198_19100826e1": {
+     "target": 17,
+     "matched": 17,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 17,
+     "cells": 14,
+     "cells_lost": []
+    },
+    "ML_sn97070614_19081218e1": {
+     "target": 20,
+     "matched": 18,
+     "differ": 0,
+     "missed": 2,
+     "invalid": false,
+     "rows_read": 19,
+     "cells": 15,
+     "cells_lost": [
+      "hay"
+     ]
+    },
+    "ML_sn85038158_18831017e1": {
+     "target": 50,
+     "matched": 50,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 83,
+     "cells": 29,
+     "cells_lost": []
+    },
+    "ML_sn95073194_19100420e1": {
+     "target": 5,
+     "matched": 5,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 5,
+     "cells": 4,
+     "cells_lost": []
+    },
+    "ML_sn84028490_19020715e1": {
+     "target": 47,
+     "matched": 47,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 48,
+     "cells": 19,
+     "cells_lost": []
+    },
+    "ML_sn84028296_18840717e1": {
+     "target": 63,
+     "matched": 61,
+     "differ": 1,
+     "missed": 1,
+     "invalid": false,
+     "rows_read": 66,
+     "cells": 35,
+     "cells_lost": []
+    },
+    "ML_sn87058308_18880621e1": {
+     "target": 9,
+     "matched": 8,
+     "differ": 1,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 9,
+     "cells": 7,
+     "cells_lost": [
+      "eggs"
+     ]
+    },
+    "ML_sn88077272_18851231e1": {
+     "target": 30,
+     "matched": 29,
+     "differ": 1,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 82,
+     "cells": 27,
+     "cells_lost": [
+      "lard"
+     ]
+    },
+    "ML_sn85049554_19000915e1": {
+     "target": 18,
+     "matched": 18,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 20,
+     "cells": 13,
+     "cells_lost": []
+    },
+    "ML_sn2006060001_18931215e1": {
+     "target": 22,
+     "matched": 16,
+     "differ": 6,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 23,
+     "cells": 18,
+     "cells_lost": [
+      "cheese",
+      "eggs"
+     ]
+    },
+    "ML_sn84038095_19120117e1": {
+     "target": 9,
+     "matched": 9,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 9,
+     "cells": 9,
+     "cells_lost": []
+    },
+    "ML_sn96077385_18920916e1": {
+     "target": 10,
+     "matched": 10,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 10,
+     "cells": 9,
+     "cells_lost": []
+    },
+    "ML_sn88068010_19080417e1": {
+     "target": 5,
+     "matched": 0,
+     "differ": 0,
+     "missed": 5,
+     "invalid": false,
+     "rows_read": 0,
+     "cells": 3,
+     "cells_lost": [
+      "cattle",
+      "corn",
+      "hogs_live"
+     ]
+    },
+    "ML_sn84038306_19050920e1": {
+     "target": 19,
+     "matched": 19,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 20,
+     "cells": 13,
+     "cells_lost": []
+    },
+    "ML_sn96076641_19060524e1": {
+     "target": 19,
+     "matched": 19,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 19,
+     "cells": 14,
+     "cells_lost": []
+    },
+    "ML_sn84020107_19150615e1": {
+     "target": 13,
+     "matched": 13,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 13,
+     "cells": 10,
+     "cells_lost": []
+    },
+    "ML_sn85033637_18980118e1": {
+     "target": 27,
+     "matched": 27,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 27,
+     "cells": 19,
+     "cells_lost": []
+    },
+    "ML_sn84028262_19180920e1": {
+     "target": 28,
+     "matched": 28,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 28,
+     "cells": 20,
+     "cells_lost": []
+    },
+    "ML_sn86053634_18860915e1": {
+     "target": 16,
+     "matched": 16,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 29,
+     "cells": 12,
+     "cells_lost": []
+    },
+    "ML_sn85026421_18820420e1": {
+     "target": 46,
+     "matched": 45,
+     "differ": 1,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 49,
+     "cells": 30,
+     "cells_lost": [
+      "eggs"
+     ]
+    },
+    "ML_sn87076843_18840919e1": {
+     "target": 19,
+     "matched": 18,
+     "differ": 1,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 31,
+     "cells": 18,
+     "cells_lost": [
+      "eggs"
+     ]
+    },
+    "ML_sn85026421_18810421e1": {
+     "target": 31,
+     "matched": 31,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 77,
+     "cells": 28,
+     "cells_lost": []
+    },
+    "ML_sn85032575_18841219e1": {
+     "target": 41,
+     "matched": 41,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 44,
+     "cells": 24,
+     "cells_lost": []
+    },
+    "ML_sn86053634_18800616e1": {
+     "target": 14,
+     "matched": 13,
+     "differ": 1,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 14,
+     "cells": 14,
+     "cells_lost": [
+      "potatoes"
+     ]
+    },
+    "ML_sn87058308_18861125e1": {
+     "target": 8,
+     "matched": 8,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 9,
+     "cells": 7,
+     "cells_lost": []
+    },
+    "ML_sn84028297_18951128e1": {
+     "target": 62,
+     "matched": 61,
+     "differ": 0,
+     "missed": 1,
+     "invalid": false,
+     "rows_read": 98,
+     "cells": 37,
+     "cells_lost": []
+    },
+    "ML_sn87076843_18961121e1": {
+     "target": 30,
+     "matched": 29,
+     "differ": 1,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 41,
+     "cells": 19,
+     "cells_lost": []
+    },
+    "ML_sn87057928_18980721e1": {
+     "target": 8,
+     "matched": 8,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 8,
+     "cells": 8,
+     "cells_lost": []
+    },
+    "ML_2018270203_18980715e1": {
+     "target": 8,
+     "matched": 8,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 8,
+     "cells": 7,
+     "cells_lost": []
+    },
+    "ML_sn84028490_19071126e1": {
+     "target": 85,
+     "matched": 83,
+     "differ": 2,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 103,
+     "cells": 31,
+     "cells_lost": []
+    },
+    "ML_sn84028490_19061228e1": {
+     "target": 77,
+     "matched": 76,
+     "differ": 0,
+     "missed": 1,
+     "invalid": false,
+     "rows_read": 111,
+     "cells": 27,
+     "cells_lost": []
+    },
+    "ML_sn84038095_19080916e1": {
+     "target": 5,
+     "matched": 5,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 5,
+     "cells": 5,
+     "cells_lost": []
+    },
+    "ML_sn84038306_19050719e1": {
+     "target": 16,
+     "matched": 16,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 18,
+     "cells": 12,
+     "cells_lost": []
+    },
+    "ML_sn85038161_19130717e1": {
+     "target": 31,
+     "matched": 31,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 31,
+     "cells": 23,
+     "cells_lost": []
+    },
+    "ML_sn85038161_19130619e1": {
+     "target": 29,
+     "matched": 28,
+     "differ": 1,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 31,
+     "cells": 23,
+     "cells_lost": []
+    },
+    "ML_sn96076776_19150521e1": {
+     "target": 21,
+     "matched": 21,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 21,
+     "cells": 18,
+     "cells_lost": []
+    },
+    "ML_sn94056446_19110421e1": {
+     "target": 11,
+     "matched": 11,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 17,
+     "cells": 10,
+     "cells_lost": []
+    },
+    "ML_sn84028473_19180621e1": {
+     "target": 51,
+     "matched": 49,
+     "differ": 1,
+     "missed": 1,
+     "invalid": false,
+     "rows_read": 51,
+     "cells": 28,
+     "cells_lost": [
+      "ham"
+     ]
+    },
+    "ML_sn94056415_19010419e1": {
+     "target": 8,
+     "matched": 8,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 35,
+     "cells": 8,
+     "cells_lost": []
+    },
+    "ML_sn87057934_19011024e1": {
+     "target": 5,
+     "matched": 5,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 5,
+     "cells": 4,
+     "cells_lost": []
+    },
+    "ML_sn88077067_19111027e1": {
+     "target": 27,
+     "matched": 27,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 27,
+     "cells": 20,
+     "cells_lost": []
+    },
+    "ML_sn96076998_18870217e1": {
+     "target": 36,
+     "matched": 34,
+     "differ": 2,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 48,
+     "cells": 25,
+     "cells_lost": [
+      "pork_fresh",
+      "pork_salt"
+     ]
+    },
+    "ML_sn85030221_18850219e1": {
+     "target": 37,
+     "matched": 27,
+     "differ": 5,
+     "missed": 5,
+     "invalid": false,
+     "rows_read": 45,
+     "cells": 22,
+     "cells_lost": [
+      "cheese",
+      "mutton",
+      "pork_fresh",
+      "potatoes"
+     ]
+    },
+    "ML_sn86061214_19030915e1": {
+     "target": 49,
+     "matched": 46,
+     "differ": 2,
+     "missed": 1,
+     "invalid": false,
+     "rows_read": 60,
+     "cells": 27,
+     "cells_lost": []
+    },
+    "ML_2023271004_19190102e1": {
+     "target": 9,
+     "matched": 9,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 9,
+     "cells": 9,
+     "cells_lost": []
+    },
+    "ML_sn85050913_19170116e1": {
+     "target": 6,
+     "matched": 6,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 6,
+     "cells": 5,
+     "cells_lost": []
+    },
+    "ML_sn85042052_18940303e1": {
+     "target": 28,
+     "matched": 28,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 29,
+     "cells": 20,
+     "cells_lost": []
+    },
+    "ML_sn88059319_19100315e1": {
+     "target": 11,
+     "matched": 11,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 12,
+     "cells": 9,
+     "cells_lost": []
+    },
+    "ML_sn85032801_18980526e1": {
+     "target": 17,
+     "matched": 17,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 17,
+     "cells": 14,
+     "cells_lost": []
+    },
+    "ML_sn85030529_18990120e1": {
+     "target": 11,
+     "matched": 11,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 11,
+     "cells": 10,
+     "cells_lost": []
+    },
+    "ML_sn83025167_18870421e1": {
+     "target": 33,
+     "matched": 33,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 58,
+     "cells": 26,
+     "cells_lost": []
+    },
+    "ML_sn88078751_19191017e1": {
+     "target": 9,
+     "matched": 9,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 11,
+     "cells": 5,
+     "cells_lost": []
+    },
+    "ML_sn83035083_18860415e1": {
+     "target": 11,
+     "matched": 11,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 11,
+     "cells": 7,
+     "cells_lost": []
+    },
+    "ML_sn84028140_19020828e1": {
+     "target": 43,
+     "matched": 42,
+     "differ": 1,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 46,
+     "cells": 25,
+     "cells_lost": []
+    },
+    "ML_sn85029856_19131121e1": {
+     "target": 17,
+     "matched": 17,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 18,
+     "cells": 14,
+     "cells_lost": []
+    },
+    "ML_sn85038709_18890315e1": {
+     "target": 29,
+     "matched": 28,
+     "differ": 1,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 30,
+     "cells": 21,
+     "cells_lost": [
+      "beans_dry"
+     ]
+    },
+    "ML_sn87075269_18981027e1": {
+     "target": 18,
+     "matched": 18,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 26,
+     "cells": 12,
+     "cells_lost": []
+    },
+    "ML_sn84028272_18981221e1": {
+     "target": 21,
+     "matched": 21,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 21,
+     "cells": 16,
+     "cells_lost": []
+    },
+    "ML_sn82016014_19010415e1": {
+     "target": 17,
+     "matched": 15,
+     "differ": 2,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 17,
+     "cells": 11,
+     "cells_lost": []
+    },
+    "ML_sn88078580_18800130e1": {
+     "target": 51,
+     "matched": 47,
+     "differ": 0,
+     "missed": 4,
+     "invalid": false,
+     "rows_read": 55,
+     "cells": 20,
+     "cells_lost": []
+    },
+    "ML_sn83025182_19100815e1": {
+     "target": 9,
+     "matched": 9,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 19,
+     "cells": 6,
+     "cells_lost": []
+    },
+    "ML_sn85033781_19000711e1": {
+     "target": 13,
+     "matched": 11,
+     "differ": 2,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 13,
+     "cells": 11,
+     "cells_lost": [
+      "cattle"
+     ]
+    },
+    "ML_sn87052143_18840816e1": {
+     "target": 41,
+     "matched": 40,
+     "differ": 1,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 44,
+     "cells": 23,
+     "cells_lost": []
+    },
+    "ML_sn83045789_18860515e1": {
+     "target": 36,
+     "matched": 36,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 40,
+     "cells": 20,
+     "cells_lost": []
+    },
+    "ML_sn84022835_18921125e1": {
+     "target": 10,
+     "matched": 10,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 35,
+     "cells": 9,
+     "cells_lost": []
+    },
+    "ML_sn86061215_19110216e1": {
+     "target": 105,
+     "matched": 105,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 132,
+     "cells": 35,
+     "cells_lost": []
+    },
+    "ML_sn84029385_18851015e1": {
+     "target": 20,
+     "matched": 19,
+     "differ": 1,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 20,
+     "cells": 13,
+     "cells_lost": [
+      "eggs"
+     ]
+    },
+    "ML_sn88078581_18800416e1": {
+     "target": 50,
+     "matched": 50,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 61,
+     "cells": 20,
+     "cells_lost": []
+    },
+    "ML_sn83040340_18901219e1": {
+     "target": 11,
+     "matched": 11,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 11,
+     "cells": 10,
+     "cells_lost": []
+    },
+    "ML_2018270201_18930119e1": {
+     "target": 14,
+     "matched": 14,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 15,
+     "cells": 13,
+     "cells_lost": []
+    },
+    "ML_sn84029853_19050615e1": {
+     "target": 6,
+     "matched": 6,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 9,
+     "cells": 3,
+     "cells_lost": []
+    },
+    "ML_2023271001_19080724e1": {
+     "target": 10,
+     "matched": 10,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 10,
+     "cells": 9,
+     "cells_lost": []
+    },
+    "ML_sn87075048_19050824e1": {
+     "target": 22,
+     "matched": 22,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 39,
+     "cells": 17,
+     "cells_lost": []
+    },
+    "ML_sn85029677_18910219e1": {
+     "target": 11,
+     "matched": 11,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 11,
+     "cells": 11,
+     "cells_lost": []
+    },
+    "ML_sn84027101_18940717e1": {
+     "target": 13,
+     "matched": 12,
+     "differ": 1,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 14,
+     "cells": 13,
+     "cells_lost": [
+      "?talg"
+     ]
+    },
+    "ML_sn87052181_19040716e1": {
+     "target": 29,
+     "matched": 29,
+     "differ": 0,
+     "missed": 0,
+     "invalid": false,
+     "rows_read": 29,
+     "cells": 27,
+     "cells_lost": []
+    }
+   },
+   "cost": {
+    "ML_sn83035565_19080116e1": 0.0270623,
+    "ML_sn84029386_19100721e1": 0.011778299999999998,
+    "ML_2023271003_19181128e1": 0.0056783,
+    "ML_2017270200_18950418e1": 0.0374543,
+    "ML_sn83040198_19100826e1": 0.010356299999999999,
+    "ML_sn97070614_19081218e1": 0.011324299999999999,
+    "ML_sn85038158_18831017e1": 0.05051629999999999,
+    "ML_sn95073194_19100420e1": 0.0079263,
+    "ML_sn84028490_19020715e1": 0.0200503,
+    "ML_sn84028296_18840717e1": 0.0227843,
+    "ML_sn87058308_18880621e1": 0.0082863,
+    "ML_sn88077272_18851231e1": 0.0538243,
+    "ML_sn85049554_19000915e1": 0.0285563,
+    "ML_sn2006060001_18931215e1": 0.0111743,
+    "ML_sn84038095_19120117e1": 0.0115483,
+    "ML_sn96077385_18920916e1": 0.0094643,
+    "ML_sn88068010_19080417e1": 0.0053422999999999995,
+    "ML_sn84038306_19050920e1": 0.0083863,
+    "ML_sn96076641_19060524e1": 0.0099003,
+    "ML_sn84020107_19150615e1": 0.0173763,
+    "ML_sn85033637_18980118e1": 0.013010299999999999,
+    "ML_sn84028262_19180920e1": 0.013838300000000001,
+    "ML_sn86053634_18860915e1": 0.0124923,
+    "ML_sn85026421_18820420e1": 0.0354223,
+    "ML_sn87076843_18840919e1": 0.0312703,
+    "ML_sn85026421_18810421e1": 0.04199629999999999,
+    "ML_sn85032575_18841219e1": 0.044330299999999996,
+    "ML_sn86053634_18800616e1": 0.0094263,
+    "ML_sn87058308_18861125e1": 0.0129503,
+    "ML_sn84028297_18951128e1": 0.042290299999999996,
+    "ML_sn87076843_18961121e1": 0.030448299999999998,
+    "ML_sn87057928_18980721e1": 0.0079823,
+    "ML_2018270203_18980715e1": 0.046418299999999996,
+    "ML_sn84028490_19071126e1": 0.1267866,
+    "ML_sn84028490_19061228e1": 0.0445623,
+    "ML_sn84038095_19080916e1": 0.0070883000000000005,
+    "ML_sn84038306_19050719e1": 0.0097903,
+    "ML_sn85038161_19130717e1": 0.0187403,
+    "ML_sn85038161_19130619e1": 0.0237163,
+    "ML_sn96076776_19150521e1": 0.0082263,
+    "ML_sn94056446_19110421e1": 0.0159463,
+    "ML_sn84028473_19180621e1": 0.0288483,
+    "ML_sn94056415_19010419e1": 0.0274223,
+    "ML_sn87057934_19011024e1": 0.010828299999999999,
+    "ML_sn88077067_19111027e1": 0.0139383,
+    "ML_sn96076998_18870217e1": 0.0403883,
+    "ML_sn85030221_18850219e1": 0.1406486,
+    "ML_sn86061214_19030915e1": 0.12489259999999999,
+    "ML_2023271004_19190102e1": 0.0080963,
+    "ML_sn85050913_19170116e1": 0.0067443,
+    "ML_sn85042052_18940303e1": 0.0130823,
+    "ML_sn88059319_19100315e1": 0.0074163,
+    "ML_sn85032801_18980526e1": 0.0080863,
+    "ML_sn85030529_18990120e1": 0.0091323,
+    "ML_sn83025167_18870421e1": 0.031976300000000006,
+    "ML_sn88078751_19191017e1": 0.0440383,
+    "ML_sn83035083_18860415e1": 0.010488299999999999,
+    "ML_sn84028140_19020828e1": 0.023878299999999998,
+    "ML_sn85029856_19131121e1": 0.0072303,
+    "ML_sn85038709_18890315e1": 0.0252323,
+    "ML_sn87075269_18981027e1": 0.034486300000000004,
+    "ML_sn84028272_18981221e1": 0.0129223,
+    "ML_sn82016014_19010415e1": 0.0179463,
+    "ML_sn88078580_18800130e1": 0.022910299999999998,
+    "ML_sn83025182_19100815e1": 0.0265643,
+    "ML_sn85033781_19000711e1": 0.014456300000000002,
+    "ML_sn87052143_18840816e1": 0.0292723,
+    "ML_sn83045789_18860515e1": 0.042234299999999995,
+    "ML_sn84022835_18921125e1": 0.0231923,
+    "ML_sn86061215_19110216e1": 0.3678469,
+    "ML_sn84029385_18851015e1": 0.0113843,
+    "ML_sn88078581_18800416e1": 0.0455503,
+    "ML_sn83040340_18901219e1": 0.0254303,
+    "ML_2018270201_18930119e1": 0.0122743,
+    "ML_sn84029853_19050615e1": 0.0190103,
+    "ML_2023271001_19080724e1": 0.0186443,
+    "ML_sn87075048_19050824e1": 0.036164299999999996,
+    "ML_sn85029677_18910219e1": 0.0071483,
+    "ML_sn84027101_18940717e1": 0.0724163,
+    "ML_sn87052181_19040716e1": 0.0100563
+   }
+  }
+ }
+}
