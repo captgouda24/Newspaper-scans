@@ -1,0 +1,157 @@
+{
+ "issue": "ML_sn98066406_19110420e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2572,
+   "ocr_real_words": 0.913,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.918,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 4747,
+   "ocr_real_words": 0.901,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.063,
+   "ocr_q": 0.884,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6186,
+   "ocr_real_words": 0.932,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.942,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2441,
+   "ocr_real_words": 0.904,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.912,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3318,
+   "ocr_real_words": 0.864,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.046,
+   "ocr_q": 0.846,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3807,
+   "ocr_real_words": 0.909,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.008,
+   "ocr_q": 0.911,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5223,
+   "ocr_real_words": 0.907,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.904,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2467,
+   "ocr_real_words": 0.922,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.926,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn98066406_19110420_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.678,
+    0.395,
+    0.818,
+    0.853
+   ],
+   "ocr_hint": "DETROIT Cattle Market !ull ami\nhml l0o to lGc lower Hum lat week's\nlaiifr. IJcst steers anl lielfers, $fi:\ngood to choice uteers and heifer, 1 000\nto l.iOO lbs.",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn98066406_19110420_e1_s02",
+    "box": [
+     0.679,
+     0.407,
+     0.818,
+     0.519
+    ],
+    "ocr_hint": "DETROIT Cattle Market !ull ami\nhml l0o to lGc lower Hum lat week's\nlaiifr. IJcst steers anl lielfers, $fi:\ngood to choice uteers and heifer, 1 000\nto l.iOO lbs.",
+    "distant_cities": [
+     "detroit"
+    ]
+   }
+  ]
+ }
+}
