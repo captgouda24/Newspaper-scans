@@ -1,0 +1,108 @@
+{
+ "issue": "ML_sn90051300_18990504e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 3898,
+   "ocr_real_words": 0.887,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.052,
+   "ocr_q": 0.885,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:cohi:batch_cohi_jasper_ver01:data:sn90051300:00340586104:1899050401:0217"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8689,
+   "ocr_real_words": 0.899,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.903,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:cohi:batch_cohi_jasper_ver01:data:sn90051300:00340586104:1899050401:0218"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7077,
+   "ocr_real_words": 0.88,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.868,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:cohi:batch_cohi_jasper_ver01:data:sn90051300:00340586104:1899050401:0219"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4065,
+   "ocr_real_words": 0.855,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.844,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:cohi:batch_cohi_jasper_ver01:data:sn90051300:00340586104:1899050401:0220"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn90051300_18990504_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.452,
+    0.379,
+    0.585,
+    0.531
+   ],
+   "ocr_hint": "market:\nChoice atoers, corn fed . .#4.50(314.90\nTexas steers, meal fed ..\nCows and heifers, corn fed\nChoice steers, 1,200 to\n1,400 lbs 4.00(^4.50\nChoice steers,",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn90051300_18990504_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.73,
+    0.803,
+    0.887,
+    0.892
+   ],
+   "ocr_hint": "Highest Prices Paid",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}
