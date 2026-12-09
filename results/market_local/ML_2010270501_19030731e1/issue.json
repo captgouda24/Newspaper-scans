@@ -1,0 +1,67 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_2010270501_19030731e1",
+ "pages_checked": [
+  6
+ ],
+ "reports": [
+  {
+   "page_seq": 6,
+   "bbox": [
+    0.81,
+    0.148,
+    0.96,
+    0.4
+   ],
+   "distant": true,
+   "heading": "(heading not visible; livestock report of cattle, hogs and sheep)",
+   "market_place": null,
+   "date_text": null,
+   "source_text": null,
+   "note": "Starts above the image; heading and city not shown",
+   "rows": [],
+   "place": {
+    "place": "Alliance",
+    "state": "NE",
+    "lat": 42.097065,
+    "lon": -102.873559,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 6,
+   "bbox": [
+    0.81,
+    0.41,
+    0.96,
+    0.545
+   ],
+   "distant": true,
+   "heading": "KANSAS CITY",
+   "market_place": "Kansas City",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Kansas City",
+    "state": "KS",
+    "lat": 39.1141708,
+    "lon": -94.627457,
+    "miles": 478.9,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "The first report runs off the top of image 1, so its heading and city could not be read. The text after it (the Washington postal indictments item) is not a market report."
+}

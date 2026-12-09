@@ -1,0 +1,123 @@
+{
+ "issue": "ML_sn85038145_18730911e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7564,
+   "ocr_real_words": 0.905,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.903,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_odoric_ver01:data:sn85038145:00415665805:1873091101:0339"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7552,
+   "ocr_real_words": 0.848,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.833,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_odoric_ver01:data:sn85038145:00415665805:1873091101:0340"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5865,
+   "ocr_real_words": 0.891,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.895,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_odoric_ver01:data:sn85038145:00415665805:1873091101:0341"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4181,
+   "ocr_real_words": 0.864,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.852,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_odoric_ver01:data:sn85038145:00415665805:1873091101:0342"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038145_18730911_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.41,
+    0.528,
+    0.611,
+    0.701
+   ],
+   "ocr_hint": "New York Live Stock JHajrKet.\nXev Yoek, Sept. 8. 1873.\ndav to-dav were 0 2HO head, making the total for the\ntivSeer na-tivSeer wus tuore thau final -to- ttomand",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85038145_18730911_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.618,
+    0.832,
+    0.744,
+    0.934
+   ],
+   "ocr_hint": "Country Produce.\nNovember 7th. 1P7S. 61ly.\nSTUCKEY BEO'S",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038145_18730911_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.62,
+    0.612,
+    0.742,
+    0.696
+   ],
+   "ocr_hint": "COUNTRY PRODUCE of all kinds",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

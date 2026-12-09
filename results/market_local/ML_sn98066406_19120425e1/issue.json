@@ -1,0 +1,118 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn98066406_19120425e1",
+ "pages_checked": [
+  7
+ ],
+ "reports": [
+  {
+   "page_seq": 7,
+   "bbox": [
+    0.31,
+    0.31,
+    0.45,
+    0.42
+   ],
+   "distant": true,
+   "heading": "LIVE STOCK (Detroit)",
+   "market_place": "Detroit",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Detroit",
+    "state": "MI",
+    "lat": 42.331427,
+    "lon": -83.0457538,
+    "miles": 56.6,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 7,
+   "bbox": [
+    0.31,
+    0.42,
+    0.45,
+    0.51
+   ],
+   "distant": true,
+   "heading": "EAST BUFFALO, N. Y.",
+   "market_place": "East Buffalo, N. Y.",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Buffalo",
+    "state": "NY",
+    "lat": 42.8864468,
+    "lon": -78.8783689,
+    "miles": 198.8,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 7,
+   "bbox": [
+    0.31,
+    0.51,
+    0.45,
+    0.59
+   ],
+   "distant": true,
+   "heading": "GRAIN, ETC.",
+   "market_place": null,
+   "date_text": null,
+   "source_text": null,
+   "note": "Grain report with no town printed; likely Detroit",
+   "rows": [],
+   "place": {
+    "place": "Yale",
+    "state": "MI",
+    "lat": 43.129961,
+    "lon": -82.798296,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 7,
+   "bbox": [
+    0.31,
+    0.59,
+    0.45,
+    0.88
+   ],
+   "distant": true,
+   "heading": "GENERAL MARKETS.",
+   "market_place": "Detroit",
+   "date_text": null,
+   "source_text": null,
+   "note": "Hay line says \"track, Detroit\"",
+   "rows": [],
+   "place": {
+    "place": "Detroit",
+    "state": "MI",
+    "lat": 42.331427,
+    "lon": -83.0457538,
+    "miles": 56.6,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 3,
+  "pages_without_ocr": []
+ },
+ "notes": "The grain and general markets sections print no town heading. Treated as Detroit wire reports, inferred from the hay line."
+}
