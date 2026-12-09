@@ -1,0 +1,101 @@
+{
+ "issue": "ML_sn85026034_18740102e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10622,
+   "ocr_real_words": 0.83,
+   "ocr_clean": 0.931,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.789,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11226,
+   "ocr_real_words": 0.725,
+   "ocr_clean": 0.896,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.664,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 9174,
+   "ocr_real_words": 0.836,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.822,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10598,
+   "ocr_real_words": 0.692,
+   "ocr_clean": 0.891,
+   "ocr_digits": 0.073,
+   "ocr_q": 0.63,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026034_18740102_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.675,
+    0.018,
+    0.784,
+    0.123
+   ],
+   "ocr_hint": "FINDLAY MARKETS.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn85026034_18740102_e1_s03",
+    "box": [
+     0.58,
+     0.739,
+     0.695,
+     0.885
+    ],
+    "ocr_hint": "Live Stock Markets.\nCHICAGO, Dec. 30.\nCattli Receipts to-day 31Ki head. The\nmarket was active and prices firm. The\nquality is improving. Sales of fair to\nchoice",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ }
+}

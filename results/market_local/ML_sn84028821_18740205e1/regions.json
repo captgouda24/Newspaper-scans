@@ -1,0 +1,125 @@
+{
+ "issue": "ML_sn84028821_18740205e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9504,
+   "ocr_real_words": 0.893,
+   "ocr_clean": 0.972,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.886,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 8285,
+   "ocr_real_words": 0.884,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.88,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9676,
+   "ocr_real_words": 0.876,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.874,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7319,
+   "ocr_real_words": 0.851,
+   "ocr_clean": 0.972,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.845,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028821_18740205_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.544,
+    0.261,
+    0.664,
+    0.414
+   ],
+   "ocr_hint": "Millersburg Market.\nFebruary 4, 1874.\nFLOtTR, 9 bbl, Retail, - - - as 00\nWHEAT, White bnslL, . - - lav\nWHEAT, Bed, $ bush, -. : ' i 145\nOOKS, per bush .1 -BYE, ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028821_18740205_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.644,
+    0.374,
+    0.757,
+    0.476
+   ],
+   "ocr_hint": "Produce ? Taken in Ex\nMay 1, lens. J7tf",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028821_18740205_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.829,
+    0.83,
+    0.946,
+    0.942
+   ],
+   "ocr_hint": "Produce and Commissloa Xerehaata,\nFlour, Craln and M ill Stuffs,\nsalt, rrsn, , ,",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn84028821_18740205_e1_s02",
+    "box": [
+     0.544,
+     0.599,
+     0.663,
+     0.702
+    ],
+    "ocr_hint": "New York Market. NEW YORK, Feb. 4, 1874.\nWheat White -Si a\n- Bed 1 48\nFlour Choice 5 Ma7 50\n\" --Snperflne Western. t 50at 00\nCork. . , 75c\nOats....... 57c",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}
