@@ -81,6 +81,37 @@ TRAILER = ("\n\nCo-Authored-By: Claude <noreply@anthropic.com>")
 PY = "py" if os.name == "nt" else "python3"     # the Python command to show people (Windows: the py launcher)
 PROJECT = "captgouda24/Newspaper-scans"
 LAST_PUSH_ERROR = ""                             # git's message when the last push was refused (see push_refusal_advice)
+LAST_PUSH_KIND = ""                              # why the last push_change failed: "auth", "conflict" or "contention"
+# a push that loses races (someone else pushed first: "non-fast-forward", "fetch first", "remote contains work that
+# you do not have") is retried, with a fresh fetch + rebase and a jittered, growing pause, until at least
+# PUSH_PATIENCE seconds have passed; only a refused login or permission ends it at once
+PUSH_PATIENCE = float(os.environ.get("QUEUE_PUSH_PATIENCE", "120"))
+AUTH_ERR_RE = re.compile(r"\b(403|401)\b|denied|not allowed|authenticat|could not read (Username|Password)|"
+                         r"permission|terminal prompts disabled|no credentials", re.I)
+CONTENTION_RE = re.compile(r"non-fast-forward|fetch first|rejected|remote contains work|updates were rejected|"
+                           r"cannot lock ref|failed to update ref|stale info|incorrect old value", re.I)
+
+
+def push_error_kind(err):
+    """'auth' (no permission or not logged in: retrying won't help), 'contention' (someone pushed first: fetch,
+    rebase and retry) or 'other' (network and the like: also worth retrying)."""
+    e = err or ""
+    if AUTH_ERR_RE.search(e):
+        return "auth"
+    if CONTENTION_RE.search(e):
+        return "contention"
+    return "other"
+
+
+def push_permission(cwd=None):
+    """(True, "") if this machine may push to the queue repository, else (False, git's message). Race-free: a dry-run
+    push of HEAD to a new, unused branch name can't be refused as non-fast-forward, but the server still checks the
+    login and write access (the receive-pack advertisement needs them)."""
+    probe = f"refs/heads/push-probe-{os.getpid()}-{random.randrange(10**6)}"
+    r = subprocess.run(["git", "push", "--dry-run", "--quiet", "origin", f"HEAD:{probe}"], cwd=str(cwd or WT),
+                       capture_output=True, text=True, stdin=subprocess.DEVNULL)
+    err = ((r.stderr or "") + (r.stdout or "")).strip()
+    return (r.returncode == 0, "" if r.returncode == 0 else err)
 
 
 def push_refusal_advice(err, who=None):
@@ -297,10 +328,16 @@ def _rebase_taking_upstream_summaries():
     return False
 
 
-def push_change(paths, message, retries=12):
-    """Commit `paths` and push; on rejection rebase and retry. Returns False if our change conflicts.
+def push_change(paths, message, retries=12, patience=None):
+    """Commit `paths` and push; on rejection rebase and retry. Returns False if our change conflicts, the push is
+    refused for lack of access (LAST_PUSH_KIND says which), or it kept losing races for `retries` tries and
+    `patience` seconds (default PUSH_PATIENCE).
     On a busy queue someone pushes every few seconds, so a retry must be quick: fetch, rebase (taking upstream's
-    summary files), push. After a few lost races a short random pause lets machines in step fall out of step."""
+    summary files), push. After a few lost races a random, growing pause lets machines in step fall out of step."""
+    global LAST_PUSH_KIND
+    LAST_PUSH_KIND = ""
+    t0 = time.time()
+    patience = PUSH_PATIENCE if patience is None else patience
     # a folder emptied by this change (e.g. the last wip/ claim) no longer exists and is not in the
     # index, so git would reject the whole pathspec; pass only paths git can still match
     tracked = set(subprocess.run(["git", "ls-files", "--", *paths], cwd=WT, capture_output=True,
@@ -316,7 +353,8 @@ def push_change(paths, message, retries=12):
     elif sh("git", "rev-list", "--count", f"origin/{BRANCH}..HEAD", check=False).stdout.strip() == "0":
         _mark_clean()
         return True       # nothing changed and nothing of ours unpushed
-    for n in range(retries):
+    n = 0
+    while n < retries or time.time() - t0 < patience:
         if claim_late():
             break       # a claim past its time limit: give up cleanly (sync below) rather than be killed mid-git
         pr = sh("git", "push", "--quiet", "origin", f"HEAD:{BRANCH}", check=False)
@@ -324,24 +362,27 @@ def push_change(paths, message, retries=12):
             _mark_clean()
             return True
         err = (pr.stderr or pr.stdout).strip()
-        if re.search(r"\b(403|401)\b|denied|not allowed|authenticat|could not read Username|permission", err, re.I):
+        if push_error_kind(err) == "auth":
             global LAST_PUSH_ERROR
-            LAST_PUSH_ERROR = err
+            LAST_PUSH_ERROR, LAST_PUSH_KIND = err, "auth"
             sys.stderr.write(f"git push to {BRANCH} was refused:\n{err[-600:]}\n")
             sync()
             return False      # access problem, not a race: retrying will not help
-        if n >= 3:
-            time.sleep(random.uniform(0, 1.5))
+        n += 1
+        if n >= 3:            # lost several races (or a network hiccup): a random, growing pause, at most 10 s
+            time.sleep(random.uniform(0, min(10.0, 0.4 * 2 ** (n - 3))))
         if sh("git", "fetch", "--quiet", "--depth", "50", "origin", BRANCH, check=False).returncode != 0:
             continue
         if not _rebase_taking_upstream_summaries():
             sh("git", "rebase", "--abort", check=False)
             sync()
+            LAST_PUSH_KIND = "conflict"
             return False
         if sh("git", "rev-list", "--count", f"origin/{BRANCH}..HEAD").stdout.strip() == "0":
             _mark_clean()
             return True       # nothing of ours left to push (the change was only summary files)
     sync()
+    LAST_PUSH_KIND = "contention"
     return False
 
 
@@ -1076,6 +1117,63 @@ def other_probe(who):
     return codex_probe()
 
 
+# Markers of an OpenAI Codex Cloud task container (chatgpt.com/codex, not the codex CLI on one's own computer). Its
+# base image (github.com/openai/codex-universal) installs /opt/codex/setup_universal.sh and its environments set
+# CODEX_ENV_<LANGUAGE>_VERSION. The cloud agent runs outside the container: there is no `codex` CLI session log there,
+# so the plan's usage meter cannot be read (notes/codex_cloud.md). NEWSPAPER_HOST=codex-cloud (or =local) overrides.
+CODEX_CLOUD_FILES = ("/opt/codex/setup_universal.sh",)
+
+
+def codex_cloud():
+    """True when this process runs in a Codex Cloud task container. Conservative: needs a Codex Cloud marker and no
+    Claude Code session (a Claude Code session never counts, whatever image it runs in)."""
+    host = (os.environ.get("NEWSPAPER_HOST") or "").strip().lower().replace("_", "-")
+    if host:
+        return host == "codex-cloud"
+    if os.environ.get("CLAUDECODE") or os.environ.get("CLAUDE_CODE_ENTRYPOINT"):
+        return False
+    if any(k.startswith("CODEX_ENV_") for k in os.environ):
+        return True
+    return any(os.path.exists(f) for f in CODEX_CLOUD_FILES)
+
+
+def meter_reading(engine, who=""):
+    """The plan meters for this engine as limits_probe returns them ({"five_hour": ..., "seven_day": ...} or
+    None), with no tokens-only readings: a reading counts only when it has a percentage."""
+    if engine == "gemini":
+        return None                       # Gemini (Antigravity, Gemini CLI) keeps no plan meter anywhere we can read
+    lim = codex_probe() if engine == "codex" else limits_probe()
+    if not lim or not any(isinstance(lim.get(k), dict) and lim[k].get("used_pct") is not None
+                          for k in ("five_hour", "seven_day")):
+        return None
+    return lim
+
+
+def meter_unavailable_reason(engine):
+    """Why the plan meter cannot be read here, in one plain sentence (for a null meter_reading)."""
+    if engine == "gemini":
+        return ("Gemini keeps no plan usage meter that a script can read (Antigravity's logs have tokens only), so "
+                "nothing here can see how much of your allowance is used.")
+    if engine == "codex" and codex_cloud():
+        return ("this is Codex Cloud: the agent runs outside this container, so there is no Codex CLI session log "
+                "(~/.codex/sessions) and no rate-limit reading anywhere a script can see. Nothing here can tell how "
+                "much of your weekly or 5-hour allowance is used; check it yourself in ChatGPT's Codex usage page.")
+    if engine == "codex":
+        home = Path(os.environ.get("CODEX_HOME", str(Path.home() / ".codex"))) / "sessions"
+        if not shutil.which("codex"):
+            return (f"the `codex` command is not installed here and {home} holds no recent session log with a "
+                    "rate-limit reading.")
+        return (f"{home} holds no Codex session log from the last 6 hours with a rate-limit reading yet. It appears "
+                "once Codex has answered (lanes.py reads it after its first issues); a run that still can't read it "
+                "stops instead of running blind.")
+    if os.environ.get("QUEUE_NO_LIMITS"):
+        return "QUEUE_NO_LIMITS is set, so the Claude meter is not read."
+    if not shutil.which("claude"):
+        return "the `claude` command is not installed here, so the Claude plan meter can't be read."
+    return ("`claude -p` printed no rate-limit reading (an old Claude Code, an account without plan limits, or a "
+            "failed call).")
+
+
 def limits_probe():
     """The account's plan usage limits (5-hour and weekly: percent used, reset time), read from the rate_limit_event that
     `claude -p --output-format stream-json` prints. One tiny call to the smallest model, run from a neutral folder so no
@@ -1592,6 +1690,11 @@ def cmd_check(a):
     write_status()
     if push_change(["collaborators", "STATUS.md", "status.json", "progress.json"], f"queue: setup check by {a.who}"):
         print("ok      can push to the queue branch")
+    elif LAST_PUSH_KIND != "auth" and push_permission()[0]:
+        # others kept pushing first (or the network hiccuped): that is contention, not a setup problem
+        print("WARN    the queue branch was busy (other people pushing at the same moment), so the setup check's "
+              "record did not land this time. Your login and write access are fine: start working; the queue "
+              "commands retry by themselves.")
     else:
         ok = False
         print("FAILED  could not push to the queue branch.\n  " + push_refusal_advice(LAST_PUSH_ERROR, a.who))
@@ -1746,7 +1849,8 @@ def non_claude(who):
         return True
     if os.environ.get("CLAUDECODE"):
         return False
-    return os.environ.get("QUEUE_METER") == "codex" or any(os.environ.get(k) for k in OTHER_ENV if k.startswith(("CODEX", "GEMINI_CLI")))
+    return (os.environ.get("QUEUE_METER") == "codex" or any(os.environ.get(k) for k in OTHER_ENV if k.startswith(("CODEX", "GEMINI_CLI")))
+            or codex_cloud())
 
 
 def model_clearance(who):

@@ -243,7 +243,7 @@ def test_feeder_standalone():
     vol = base / "vol"
     script = r'''
 import os, sys, json, time
-sys.argv = ["feeder.py", "run", "--who", "F Test", "--budget", "window"]
+sys.argv = ["feeder.py", "run", "--who", "F Test", "--budget", "window", "--no-meter", "--hours", "1"]   # no meter here
 sys.path.insert(0, os.environ["VOL"] + "/scripts/markets")
 import feeder
 feeder.meter = lambda: None

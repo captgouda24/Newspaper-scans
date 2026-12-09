@@ -23,6 +23,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 # this checkout's own versions of these files go into the test "GitHub" copy (so uncommitted fixes are tested)
 OVERLAY = ["scripts/queue.py", "scripts/doctor.py", "scripts/loc_rate.py", "scripts/tests/onboarding_smoke.py",
+           "scripts/markets/feeder.py", "scripts/lanes.py", "scripts/disk_guard.py",
            "README.md", "COLLABORATE.md", "AGENTS.md", "GEMINI.md", "scripts/region/rail_vs_papers.py",
            "scripts/region/shocks.py", "scripts/ads/recall/07_portal_ocr_vs_loc.py",
            "scripts/markets/local_test/fetch_rural.py", "scripts/markets/local_test/evalw.py",
@@ -311,12 +312,14 @@ def t_normal_home(sb):
 
 
 def t_behind_main(sb):
-    """A clone made before main changed: doctor updates it (git pull --ff-only); with --no-fix it says to pull."""
+    """A clone made before main changed: doctor updates it (git pull --ff-only); with --no-fix it warns to pull (a
+    warning, not a blocker: every claim pulls main itself)."""
     url = sb.queue("behind", [("ML_sntest02_18800105e1", 0)])
     c1, c2 = sb.volunteer("behind1"), sb.volunteer("behind2")
     sb.advance_origin()
     r = py(c1, sb.env(url), "scripts/doctor.py", "--who", "Late Volunteer", "--skip-network", "--no-fix")
-    expect(r.returncode == 1 and "behind main" in r.stdout and "git pull" in r.stdout, "doctor --no-fix missed an old checkout", r)
+    expect(r.returncode == 0 and last_line(r) == "READY" and "WARN    your copy is 1 commits behind main" in r.stdout
+           and "git pull" in r.stdout, "doctor --no-fix missed an old checkout (or made it a blocker)", r)
     r = py(c2, sb.env(url), "scripts/doctor.py", "--who", "Late Volunteer", "--skip-network")
     expect(r.returncode == 0 and "updated your copy" in r.stdout and last_line(r) == "READY", "doctor did not update", r)
     expect((c2 / "work/types/_smoke_marker.txt").exists(), "the pull did not bring the new commit", r)
@@ -402,7 +405,12 @@ def _solo_cycle(sb, c, e, who, url, read_id, empty_id, win=None):
     (wd0 / "zooms.json").write_text(json.dumps([{"path": str(img), "page_seq": 2, "page_id": read_id.split("_")[1] + "_"
                                                  + read_id.split("_")[2][:8] + "_e1_s02", "box": [0.08, 0.48, 0.32, 0.72],
                                                  "kind": "zoom"}]))
-    r = py(c, e, "scripts/markets/feeder.py", "solo", "--who", who, "--max-seconds", "120", win=win, timeout=900)
+    # no usage meter in the sandbox (QUEUE_NO_LIMITS, no Codex session log): without a budget solo refuses (exit 8)
+    r = py(c, e, "scripts/markets/feeder.py", "solo", "--who", who, "--max-seconds", "120", win=win)
+    expect(r.returncode == 8 and "METER UNAVAILABLE" in r.stdout and "--no-meter" in r.stdout,
+           "solo ran without a meter or a budget", r)
+    r = py(c, e, "scripts/markets/feeder.py", "solo", "--who", who, "--max-seconds", "120", "--no-meter",
+           "--max-issues", "5", win=win, timeout=900)
     expect(r.returncode == 0 and f"READ {read_id}" in r.stdout, "solo did not hand out the issue to read", r)
     m = re.search(r"python3 scripts/markets/feeder\.py finish (\S+) --who \"([^\"]+)\"", r.stdout)
     expect(m and m.group(1) == read_id and m.group(2) == who, "solo did not print the finish command", r)
@@ -436,7 +444,7 @@ def t_codex_solo_cycle(sb):
     r = py(c, e, "scripts/doctor.py", "--who", who, "--skip-network")
     expect(r.returncode == 0 and last_line(r) == "READY", "doctor not READY for Codex with the right model", r)
     expect("engine: codex" in r.stdout and f'feeder.py solo --who "{who}"' in r.stdout
-           and "--engine codex --lanes 40" in r.stdout, "doctor did not give the Codex commands", r)
+           and "--engine codex --auto --every-week --lanes 40" in r.stdout, "doctor did not give the Codex commands", r)
     _solo_cycle(sb, c, e, who, url, a, b)
 
 

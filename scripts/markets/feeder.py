@@ -25,7 +25,7 @@ How the coordinating Claude session uses it (from the repository root):
   3. To stop early: python3 scripts/markets/feeder.py stop   (stops claiming, releases unread issues, keeps running readers).
 State lives in work/market-feed/<name>/ in the repository (state.json, log.txt; not committed).
 """
-import argparse, collections, concurrent.futures, contextlib, datetime as dt, json, os, re, shutil, subprocess, sys, time
+import argparse, collections, concurrent.futures, contextlib, datetime as dt, json, os, random, re, shutil, subprocess, sys, time
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import prefetch_zooms  # noqa: E402  pre-fetched zooms and the compact reader prompt
@@ -254,6 +254,7 @@ def release_many(who, items, notes, tries=6):
 
 
 DISK_EVERY = 300     # seconds between disk housekeeping rounds (scripts/disk_guard.py)
+METER_GRACE = int(os.environ.get("MARKET_METER_GRACE", "1800"))   # a metered run whose meter is gone this long stops
 NO_WORK_GRACE = 900   # the queue can run dry for a while (push contention, decades opening): stop only after 15 min of it
 
 
@@ -271,6 +272,82 @@ def probe_for(who):
     m = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(m)
     return m.other_probe(who) if m.non_claude(who) else None
+
+
+def queue_mod():
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("queue_mod", ROOT / "scripts/queue.py")
+    m = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(m)
+    return m
+
+
+def engine_for(who, qm=None):
+    """Which plan meter belongs to this --who: "gemini", "codex" or "claude" (as doctor.py guesses it)."""
+    qm = qm or queue_mod()
+    mod = qm.model_in_who(who or "").lower()
+    if re.search(r"gemini", mod) or (not mod and qm.agent_kind() == "gemini"):
+        return "gemini"
+    if qm.non_claude(who):
+        return "codex"
+    return "claude"
+
+
+# ---------------------------------------------------------------- run budgets (any mode; required with --no-meter)
+EXIT_NO_METER = 8      # the plan meter can't be read and no explicit budget was given (--no-meter --max-issues/--hours)
+
+
+def budget_from_args(s, a):
+    """The budget {"max_issues", "until", "n0"} that --max-issues / --hours give, counted from now, or None."""
+    mx, hours = getattr(a, "max_issues", None), getattr(a, "hours", None)
+    if mx is None and hours is None:
+        return None
+    return {"max_issues": mx, "n0": len(s.get("finished", [])),
+            "until": (now() + dt.timedelta(hours=hours)).isoformat() if hours is not None else None,
+            "set_at": now().isoformat()}
+
+
+def budget_left(s):
+    """(issues that may still be handed out, or None for no issue cap; why the budget is spent, or None)."""
+    b = s.get("limit") or {}
+    if b.get("until") and now() >= dt.datetime.fromisoformat(b["until"]):
+        return 0, f"time budget reached (--hours, until {dt.datetime.fromisoformat(b['until']).astimezone():%H:%M})"
+    if b.get("max_issues") is None:
+        return None, None
+    read = len(s.get("finished", [])) - int(b.get("n0") or 0)
+    if read >= b["max_issues"]:
+        return 0, f"issue budget reached ({read} of --max-issues {b['max_issues']} read)"
+    return max(0, b["max_issues"] - read - len(s.get("handed") or {})), None
+
+
+def budget_note(b):
+    if not b:
+        return ""
+    parts = []
+    if b.get("max_issues") is not None:
+        parts.append(f"at most {b['max_issues']} issues")
+    if b.get("until"):
+        parts.append(f"until {dt.datetime.fromisoformat(b['until']).astimezone():%Y-%m-%d %H:%M}")
+    return " and ".join(parts)
+
+
+def no_meter_message(who, engine, reason, cmdname):
+    w = f'"{who}"'
+    return (f"METER UNAVAILABLE: the plan usage meter can't be read here: {reason}\n"
+            f"Without it nothing can stop this run at a usage percentage (e.g. 90% of your week), so it does not run "
+            f"unmetered by default. Ask the human how much to do, then give that budget explicitly:\n"
+            f"  python3 scripts/markets/feeder.py {cmdname} --who {w} --no-meter --max-issues 20   (a number of issues)\n"
+            f"  python3 scripts/markets/feeder.py {cmdname} --who {w} --no-meter --hours 2         (a time)\n"
+            f"It stops at that budget by itself; watch your plan's usage page yourself meanwhile.")
+
+
+def check_no_meter_args(ap, a):
+    if getattr(a, "no_meter", False) and getattr(a, "max_issues", None) is None and getattr(a, "hours", None) is None:
+        ap.error("--no-meter needs a budget: --max-issues N or --hours H (the run stops there by itself)")
+    for k in ("max_issues", "hours"):
+        v = getattr(a, k, None)
+        if v is not None and v <= 0:
+            ap.error(f"--{k.replace('_', '-')} must be more than 0")
 
 
 # ---------------------------------------------------------------- pacing
@@ -375,6 +452,11 @@ def cmd_run(a):
         s["ready"] = list(s["handed"].values()) + s["ready"]
         s["handed"] = {}
     s["done"] = False
+    s["limit"] = budget_from_args(s, a)
+    s["no_meter"] = bool(getattr(a, "no_meter", False))
+    s.pop("meter_missing_since", None)
+    if getattr(a, "keep_cache", False):
+        os.environ["MARKET_KEEP_CACHE"] = "1"       # disk_guard.housekeeping() then deletes nothing
     global STOP_AT_PCT, MAX_WIDTH, WEEK_STOP_PCT
     STOP_AT_PCT = a.stop_at
     WEEK_STOP_PCT = a.week_stop_at
@@ -382,14 +464,29 @@ def cmd_run(a):
     if a.fixed_width:
         s.update({"fixed": True, "width": a.fixed_width, "pace_note": f"fixed width {a.fixed_width} (scripts/lanes.py)"})
         lim = None
+    elif getattr(a, "no_meter", False):
+        s.update({"fixed": False, "width": min(MAX_WIDTH, START_WIDTH),
+                  "pace_note": f"no meter (--no-meter): width {min(MAX_WIDTH, START_WIDTH)}, budget {budget_note(s['limit'])}"})
+        lim = None
     else:
         s["fixed"] = False
-        lim = meter()
+        qm = queue_mod()
+        eng = engine_for(a.who, qm)
+        lim = qm.meter_reading(eng, a.who)
+        if lim is None:
+            time.sleep(float(os.environ.get("MARKET_METER_RETRY", "10")))     # one retry: a probe can fail once
+            lim = qm.meter_reading(eng, a.who)
+        if lim is None:
+            print(no_meter_message(a.who, eng, qm.meter_unavailable_reason(eng), "run --budget fixed"))
+            sys.exit(EXIT_NO_METER)
         pace(s, lim)
     s["start_meter"] = lim
     s.pop("idle_stop", None)
     save(d, s)
-    log(d, f"feeder started: budget {a.budget}; {s.get('pace_note')}")
+    log(d, f"feeder started: budget {a.budget}" + (f"; run budget {budget_note(s['limit'])}" if s.get("limit") else "")
+           + f"; {s.get('pace_note')}")
+    if disk_guard.keep_cache():
+        log(d, disk_guard.keep_cache_warning())
     self_update.announce(lambda m: log(d, m))
     upd = {"start": self_update.START, "checked": time.time()}
 
@@ -449,14 +546,29 @@ def cmd_run(a):
                    f"disk ok again ({free:.1f} GB free): claiming resumes")
             if low_disk and (disk_job is None or disk_job.done()):
                 disk_job, last_disk = disk_ex.submit(disk_guard.housekeeping), time.time()
-        if time.time() - last_pace >= PACE_EVERY and not s["stopping"] and not s.get("fixed"):
+        if time.time() - last_pace >= PACE_EVERY and not s["stopping"] and not s.get("fixed") and not s.get("no_meter"):
             lim = meter()
             with locked(d):
                 s = load(d)
                 pace(s, lim)
+                if any(isinstance(v, dict) and v.get("used_pct") is not None for v in (lim or {}).values()):
+                    s.pop("meter_missing_since", None)
+                else:
+                    s.setdefault("meter_missing_since", time.time())
+                    if time.time() - s["meter_missing_since"] >= METER_GRACE:
+                        # never run on blind: a run that was started metered stops once the meter is gone for good
+                        s["stopping"] = True
+                        s["pace_note"] = (f"METER UNAVAILABLE for {METER_GRACE // 60} min: stopping (restart with "
+                                          "--no-meter and --max-issues N or --hours H to go on without it)")
                 save(d, s)
             last_pace = time.time()
             log(d, s["pace_note"])
+        if not s["stopping"] and s.get("limit"):
+            left, why = budget_left(s)
+            if why:
+                with locked(d):
+                    s = load(d); s["stopping"] = True; s["pace_note"] = why + ": stopping"; save(d, s)
+                log(d, why + ": stopping (unread issues are released; readers finish their issue)")
         if s["stopping"] and any(not f.done() for f in fills):
             time.sleep(5)       # a round still pre-locating adds its issues to `ready`: release them with the rest
             continue
@@ -969,6 +1081,9 @@ def cmd_next(a):
         k = max(0, s["width"] - running)
         if getattr(a, "one", False):
             k = 1     # one reader process asks for one issue: the number of processes (lanes) is the limit
+        left, _why = budget_left(s)
+        if left is not None:
+            k = min(k, left)      # --max-issues / --hours: hand out no more than the budget has room for
         # an issue handed out more than 30 minutes ago whose reader died goes back to the front of the queue
         for tid, it in list(s["handed"].items()):
             if (now() - dt.datetime.fromisoformat(it["at"])).total_seconds() > 1800:
@@ -1004,9 +1119,56 @@ def solo_text(it, who):
     return SOLO.format(tid=it["task_id"], n=it["regions"], body=body, who=who)
 
 
+def solo_end(a, d, s, why):
+    """Solo budget or meter limit reached: release the issues claimed but not handed out, and say FINISHED."""
+    items = s["ready"]
+    left = release_many(a.who, items, f"solo session stopped: {why}") if items else []
+    s["ready"], s["done"] = left, True
+    save(d, s)
+    b = s.get("limit") or {}
+    print(f"FINISHED: {why}. {len(s['finished']) - int(b.get('n0') or 0)} issues read in this session, "
+          f"{s['empty_done']} empty issues finished in all; released {len(items) - len(left)} unread issues."
+          + (f" NOT released (run `feeder.py stop --who \"{a.who}\"`): {len(left)}" if left else "") + " Stop now.")
+
+
+def solo_meter_check(a, d, s, qm, eng):
+    """None if the meters allow another issue (or --no-meter was given); else why not. Exits EXIT_NO_METER when the
+    meter can't be read and the session has no explicit budget. Reads the meter at most every 5 minutes."""
+    if s.get("no_meter"):
+        return None
+    if time.time() - s.get("meter_at", 0) >= 300 or not s.get("meter_at"):
+        lim = qm.meter_reading(eng, a.who)
+        s["meter_at"] = time.time()
+        if lim is not None:
+            s["meter"], s["meter_ok_at"] = lim, time.time()
+        save(d, s)
+    lim = s.get("meter") if s.get("meter_ok_at") and time.time() - s["meter_ok_at"] < METER_GRACE else None
+    if lim is None:
+        print(no_meter_message(a.who, eng, qm.meter_unavailable_reason(eng), "solo"))
+        sys.exit(EXIT_NO_METER)
+    five, week = lim.get("five_hour") or {}, lim.get("seven_day") or {}
+    wstop = s.get("week_stop_at") or WEEK_STOP_PCT
+    fstop = s.get("stop_at") or STOP_AT_PCT
+    if week.get("used_pct") is not None and week["used_pct"] >= wstop:
+        return f"weekly usage meter at {week['used_pct']:g}% (limit {wstop:g}%)"
+    if five.get("used_pct") is not None and five["used_pct"] >= fstop:
+        return f"5-hour usage meter at {five['used_pct']:g}% (limit {fstop:g}%)"
+    return None
+
+
 def cmd_solo(a):
     """One issue at a time, for a single agent that reads issues itself (Codex, Gemini, or any tool without Claude
-    subagents). Runs in the foreground and returns within a few minutes: no background process, no usage meter."""
+    subagents). Runs in the foreground and returns within a few minutes: no background process.
+    Limits: the plan meter where it can be read (--week-stop-at, default 97%; --stop-at for the 5-hour window, default
+    95%), and --max-issues / --hours. Where the meter can't be read (Codex Cloud, Gemini) it refuses to start
+    (EXIT_NO_METER) unless --no-meter is given with --max-issues or --hours. The first call of a session sets the
+    budget; later calls (`solo --who ...` alone) keep it."""
+    qm = queue_mod()
+    g = qm.model_gate(a.who, "market_local")
+    if g:
+        print(g)
+        sys.exit(9)
+    eng = engine_for(a.who, qm)
     d = sdir(a.who)
     s = load(d)
     if s and s.get("pid") and not s.get("solo") and not s.get("done"):
@@ -1014,13 +1176,24 @@ def cmd_solo(a):
             sys.exit("a background feeder (`run`) is running for this name: use `next`/`finish`, or `stop` it first")
     if not s or not s.get("solo"):
         s = {"who": a.who, "budget": "solo", "solo": True, "width": 1, "spent": 0.0, "notes": a.notes,
-             "started": now().isoformat(), "stopping": False, "done": False,
+             "started": now().isoformat(), "stopping": False, "done": True,
              "ready": (s or {}).get("ready", []) + list(((s or {}).get("handed") or {}).values()), "handed": {},
              "finished": (s or {}).get("finished", []), "empty_done": (s or {}).get("empty_done", 0),
              "empties_pending": (s or {}).get("empties_pending", []),
              "submit_pending": (s or {}).get("submit_pending", []),
              "flag_rate": 3.0, "reader_min": READER_MIN, "pace_note": "solo: one issue at a time"}
-        save(d, s)
+    if s.get("done"):                     # a new solo session: its budget and limits come from this call
+        s.update({"done": False, "started": now().isoformat(), "limit": None, "no_meter": False, "week_stop_at": None,
+                  "stop_at": None, "meter_at": 0, "meter_ok_at": 0, "meter": None})
+    if getattr(a, "max_issues", None) is not None or getattr(a, "hours", None) is not None:
+        s["limit"] = budget_from_args(s, a)
+    if getattr(a, "no_meter", False):
+        s["no_meter"] = True
+    if getattr(a, "week_stop_at", None) is not None:
+        s["week_stop_at"] = a.week_stop_at
+    if getattr(a, "stop_at", None) is not None:
+        s["stop_at"] = a.stop_at
+    save(d, s)
     (d / "STOP").unlink(missing_ok=True)
     if s["handed"]:                       # the last issue handed out was never finished: give it again
         it = next(iter(s["handed"].values()))
@@ -1029,6 +1202,12 @@ def cmd_solo(a):
         return
     if s.get("submit_pending"):       # readings a background feeder had not submitted yet
         submit_readings(a.who, d, force=True)
+        s = load(d)
+    left, why = budget_left(s)
+    why = why or ("budget used" if left == 0 else None) or solo_meter_check(a, d, s, qm, eng)
+    if why:
+        solo_end(a, d, load(d), why)
+        return
     t_end = time.time() + a.max_seconds
     pre_times = []
     while True:
@@ -1038,7 +1217,10 @@ def cmd_solo(a):
             lim = probe_for(a.who) or {}
             s["handed"][it["task_id"]] = {**it, "at": now().isoformat(), "tok0": lim.get("tokens_total")}
             save(d, s)
-            print(f"read {len(s['finished'])} | empty issues finished {s['empty_done']} | ready {len(s['ready'])}\n")
+            b = s.get("limit")
+            print(f"read {len(s['finished'])} | empty issues finished {s['empty_done']} | ready {len(s['ready'])}"
+                  + (f" | budget: {budget_note(b)} ({len(s['finished']) - int(b.get('n0') or 0)} read so far)" if b else "")
+                  + (" | NO METER: watch your plan's usage yourself" if s.get("no_meter") else "") + "\n")
             print(solo_text(it, a.who))
             return
         if time.time() >= t_end:
@@ -1046,7 +1228,8 @@ def cmd_solo(a):
                   f"--who \"{a.who}\"` again")
             return
         print("claiming and pre-locating issues (about 10 s each; empty ones are finished automatically)...", flush=True)
-        got = fill(a.who, a.notes, d, pre_times, chunk=SOLO_CHUNK)
+        left, _ = budget_left(s)
+        got = fill(a.who, a.notes, d, pre_times, chunk=SOLO_CHUNK if left is None else max(1, min(SOLO_CHUNK, left)))
         if got < 0:
             time.sleep(20)
             continue
@@ -1125,8 +1308,13 @@ def cmd_finish(a):
             save(d, s)
             queued = True
     if not queued:
-        r = q("done", "--who", a.who, "--id", a.id, "--results", entry["results"], "--items", str(rows),
-              "--tokens", str(a.tokens), "--notes", notes)
+        for attempt in range(4):
+            r = q("done", "--who", a.who, "--id", a.id, "--results", entry["results"], "--items", str(rows),
+                  "--tokens", str(a.tokens), "--notes", notes)
+            if r.returncode == 0 or ("Push failed" not in (r.stdout or "") + (r.stderr or "") and r.returncode != 124):
+                break
+            # the queue branch was busy (others kept pushing first): contention, not an error; wait and retry
+            time.sleep(random.uniform(10, 30) * (attempt + 1))
         if r.returncode != 0:
             sys.exit(f"done failed:\n{r.stdout[-500:]}{r.stderr[-500:]}")
         with locked(d):
@@ -1186,6 +1374,19 @@ def main():
         if n == "solo":
             p.add_argument("--notes", default="", help="added to each task's notes (e.g. the model and setting)")
             p.add_argument("--max-seconds", type=int, default=240, help="return AGAIN after this long with nothing to read")
+            p.add_argument("--week-stop-at", type=float, default=None, help="stop when the weekly meter reaches this "
+                           "percent (default 97; kept for the session)")
+            p.add_argument("--stop-at", type=float, default=None, help="stop when the 5-hour meter reaches this percent "
+                           "(default 95; kept for the session)")
+        if n in ("run", "solo"):
+            p.add_argument("--max-issues", type=int, default=None, help="read at most this many issues, then stop "
+                           "(empty issues finished automatically don't count)")
+            p.add_argument("--hours", type=float, default=None, help="stop handing out issues after this many hours")
+            p.add_argument("--no-meter", action="store_true", help="run without a readable plan usage meter (Codex "
+                           "Cloud, Gemini); needs --max-issues or --hours")
+        if n == "run":
+            p.add_argument("--keep-cache", action="store_true", help="never delete cached page images, OCR or lane "
+                           "logs under work/ (same as MARKET_KEEP_CACHE=1); watch the free disk space yourself")
         if n == "next":
             p.add_argument("--wait", type=int, default=0, help="if nothing is ready, wait up to this many seconds for it")
             p.add_argument("--one", action="store_true", help="hand out at most one issue (one reader process per call)")
@@ -1201,6 +1402,8 @@ def main():
                            "(as `next --one --wait`, the wait capped so the whole command takes at most MARKET_WAIT_CAP s): one "
                            "command per issue for a lane")
     a = ap.parse_args()
+    if a.cmd in ("run", "solo"):
+        check_no_meter_args(ap, a)
     {"run": cmd_run, "next": cmd_next, "finish": cmd_finish, "stop": cmd_stop, "status": cmd_status, "solo": cmd_solo}[a.cmd](a)
     if a.cmd == "run" and UPDATE_TO:
         self_update.reexec(UPDATE_TO[0], lambda m: log(sdir(a.who), m))

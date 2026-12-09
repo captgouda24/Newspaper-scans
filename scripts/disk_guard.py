@@ -10,7 +10,13 @@ The feeder now calls housekeeping() every few minutes:
 - reader lane logs older than LANE_LOG_DAYS are deleted (work/lanes/claude-NN-*.log; the daily summary logs stay);
 - free_gb() tells the feeder to stop claiming and pre-fetching while the disk is below MIN_FREE_GB.
 
-Run by hand: python3 scripts/disk_guard.py [--dry-run]
+Only regenerable caches under work/ are ever deleted (page images and OCR re-downloadable from the Library of
+Congress, and old per-lane logs); never results, data, the repository's files or anything else of the user's.
+Keep them all: --keep-cache on lanes.py / feeder.py / this script, or MARKET_KEEP_CACHE=1 (keep_cache()). Nothing is
+then deleted; the disk fills quickly (a 32-lane run filled 30 GB in a few hours), and below MIN_FREE_GB the feeder stops
+claiming until space is freed by hand.
+
+Run by hand: python3 scripts/disk_guard.py [--dry-run] [--keep-cache]
 """
 import argparse
 import os
@@ -25,6 +31,17 @@ LANES = ROOT / "work" / "lanes"
 MIN_FREE_GB = float(os.environ.get("MARKET_MIN_FREE_GB", "4"))
 LANE_LOG_DAYS = float(os.environ.get("MARKET_LANE_LOG_DAYS", "2"))
 CACHE_EXT = {".jpg", ".jpeg", ".png", ".jp2", ".xml", ".tif", ".gif", ".webp"}
+
+
+def keep_cache():
+    """True when cache cleanup is turned off (--keep-cache sets MARKET_KEEP_CACHE=1 for the processes it starts)."""
+    return (os.environ.get("MARKET_KEEP_CACHE") or "").strip().lower() not in ("", "0", "no", "false")
+
+
+def keep_cache_warning():
+    return (f"--keep-cache: no cached page images, OCR or lane logs will be deleted, so they pile up under "
+            f"work/queue-tasks/ (a 32-lane run once filled 30 GB in a few hours); {free_gb():.0f} GB free now. Below {MIN_FREE_GB:g} GB free the feeder stops claiming. To free space later, run "
+            f"`python3 scripts/disk_guard.py` (it deletes only the images/OCR of issues already submitted).")
 
 
 def free_gb(path=ROOT):
@@ -57,6 +74,8 @@ def _submitted(tid, results):
 
 def prune_task_caches(results=None, dry=False):
     """Delete cached images/OCR of issues the queue already holds results for. Returns (dirs, bytes) freed."""
+    if keep_cache():
+        return 0, 0
     results = results or queue_results_dir()
     n = freed = 0
     if not TASKS.exists() or not results.exists():
@@ -81,7 +100,7 @@ def prune_task_caches(results=None, dry=False):
 
 def prune_lane_logs(days=LANE_LOG_DAYS, dry=False):
     """Delete per-lane reader logs older than `days` (the daily summary YYYY-MM-DD.log and feeder.log stay)."""
-    if not LANES.exists():
+    if keep_cache() or not LANES.exists():
         return 0, 0
     cut = time.time() - days * 86400
     n = freed = 0
@@ -99,7 +118,10 @@ def prune_lane_logs(days=LANE_LOG_DAYS, dry=False):
 
 
 def housekeeping(dry=False):
-    """Prune what is safe to prune. Returns a one-line summary (empty when nothing was freed)."""
+    """Prune what is safe to prune. Returns a one-line summary (empty when nothing was freed). With keep_cache()
+    nothing is deleted."""
+    if keep_cache():
+        return ""
     a, fa = prune_task_caches(dry=dry)
     b, fb = prune_lane_logs(dry=dry)
     if not (fa or fb):
@@ -111,7 +133,13 @@ def housekeeping(dry=False):
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--keep-cache", action="store_true", help="delete nothing (same as MARKET_KEEP_CACHE=1)")
     a = ap.parse_args()
+    if a.keep_cache:
+        os.environ["MARKET_KEEP_CACHE"] = "1"
+    if keep_cache():
+        print(f"{free_gb():.1f} GB free; cache cleanup is off (--keep-cache / MARKET_KEEP_CACHE): nothing deleted")
+        return
     print(f"{free_gb():.1f} GB free before")
     print(housekeeping(dry=a.dry_run) or "nothing to prune")
 
