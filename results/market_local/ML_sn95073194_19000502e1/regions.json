@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn95073194_19000502e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6482,
+   "ocr_real_words": 0.951,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.008,
+   "ocr_q": 0.961,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:0020653929A:1900050201:0378"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3048,
+   "ocr_real_words": 0.915,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.928,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:0020653929A:1900050201:0379"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 5811,
+   "ocr_real_words": 0.884,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.866,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:0020653929A:1900050201:0380"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2040,
+   "ocr_real_words": 0.938,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.949,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:0020653929A:1900050201:0381"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn95073194_19000502_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.827,
+    0.742,
+    0.955,
+    0.858
+   ],
+   "ocr_hint": "JawHighest market prices paid for\nHides and Tallow.\nTHIRTEENTH ST.,\n23trtr",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn95073194_19000502_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.029,
+    0.684,
+    0.163,
+    0.922
+   ],
+   "ocr_hint": "Wheat, $ bushel 50\nCorn, shelled bushel . . . 29\nCorn, ear ? bushel 29\nOats. $ busheL 20\nRye--g bushel 40\n\" Barley, f? bushel 25\n. Hogs-J cwt 4 85 5 00\nPat catt",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn95073194_19000502_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.373,
+    0.544,
+    0.501,
+    0.695
+   ],
+   "ocr_hint": "The markets are sometimes over-supplied\nmerely because there has been\nno system In forwarding fruit. It fre frequently -\nquently frequently happens that one cit",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
