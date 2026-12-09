@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85030221_18830301e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12879,
+   "ocr_real_words": 0.8,
+   "ocr_clean": 0.94,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.768,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030221:00212473005:1883030101:0582"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 14434,
+   "ocr_real_words": 0.872,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.862,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030221:00212473005:1883030101:0583"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11595,
+   "ocr_real_words": 0.757,
+   "ocr_clean": 0.937,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.724,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030221:00212473005:1883030101:0584"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10695,
+   "ocr_real_words": 0.818,
+   "ocr_clean": 0.951,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.795,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030221:00212473005:1883030101:0585"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85030221_18830301_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.764,
+    0.87,
+    0.971,
+    0.998
+   ],
+   "ocr_hint": "U'offS Receipts, J.flUO; shipments, 400; eas Fat suo - \"8 C03 28\nier; tight. tf M&T 00; packing, C u&7 5; Fbt SbM-p, . '- . ' ---! s rin im -\nheavy. 17 tS7 M.\" ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85030221_18830301_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.851,
+    0.126,
+    0.962,
+    0.296
+   ],
+   "ocr_hint": "COUNTRY PRODUCE\nt OUK MOTTO\nBEST GOODS AT BOTTOM PRICES\nAND WARRANTED TO\nPLEASE.\nEMPORIA, KANSAS.\nLi. C. WOOD,\ncilXTll AVION IK,\nMaple and ancy Groceries. \"\nGla",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

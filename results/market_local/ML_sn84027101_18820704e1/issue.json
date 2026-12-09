@@ -1,0 +1,171 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84027101_18820704e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.67,
+    0.41,
+    0.8,
+    0.63
+   ],
+   "distant": false,
+   "heading": "Dubuque Wholesale Marktpreise",
+   "market_place": "Dubuque",
+   "date_text": "Dubuque, den 1. Juli 1882",
+   "source_text": null,
+   "note": "Only a few rows legible at this scale; most of the table is unreadable",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Mehl",
+     "grade_text": "XXX",
+     "price_text": "6.[7]5",
+     "per_text": "per Bbl",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Eier",
+     "grade_text": null,
+     "price_text": ".1[4]-.1[5]",
+     "per_text": "per Dutzend",
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Dubuque",
+    "state": "IA",
+    "lat": 42.505512,
+    "lon": -90.667314,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.74,
+    0.68,
+    0.84,
+    0.73
+   ],
+   "distant": true,
+   "heading": "New-York Marktbericht",
+   "market_place": "New York",
+   "date_text": "1. Juli 1882",
+   "source_text": "Per Telegraph",
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 868.1,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.74,
+    0.73,
+    0.84,
+    0.78
+   ],
+   "distant": true,
+   "heading": "Milwaukee Marktbericht",
+   "market_place": "Milwaukee",
+   "date_text": "1. Juli 1882",
+   "source_text": "Per Telegraph",
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Milwaukee",
+    "state": "WI",
+    "lat": 43.0389025,
+    "lon": -87.9064736,
+    "miles": 144.8,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.74,
+    0.78,
+    0.84,
+    0.84
+   ],
+   "distant": true,
+   "heading": "St. Louis Marktbericht",
+   "market_place": "St. Louis",
+   "date_text": "1. Juli 1882",
+   "source_text": "Per Telegraph",
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Saint Louis",
+    "state": "MO",
+    "lat": 38.6272733,
+    "lon": -90.1978889,
+    "miles": 269.1,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.74,
+    0.85,
+    0.84,
+    0.93
+   ],
+   "distant": true,
+   "heading": "Chicago Marktbericht",
+   "market_place": "Chicago",
+   "date_text": "1. Juli 1882",
+   "source_text": "Per Telegraph",
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 161.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "The Dubuque wholesale table on page 8 is set in very small type and most rows could not be read reliably; only two rows are given, with uncertain digits marked."
+}

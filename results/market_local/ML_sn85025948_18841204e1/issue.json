@@ -1,0 +1,196 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85025948_18841204e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.91,
+    0.1,
+    0.99,
+    0.17
+   ],
+   "distant": true,
+   "heading": "Chicago Markt",
+   "market_place": "Chicago",
+   "date_text": "Montag, 1. Dezember 1884",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 275.7,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.91,
+    0.18,
+    0.99,
+    0.23
+   ],
+   "distant": false,
+   "heading": "Pittsburger Viehmarkt",
+   "market_place": "Pittsburg",
+   "date_text": "1. Dezember 1884",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Rindvieh",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Schweine",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Pittsburgh",
+    "state": "PA",
+    "lat": 40.4406248,
+    "lon": -79.9958864,
+    "miles": 161.7,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.91,
+    0.3,
+    0.99,
+    0.44
+   ],
+   "distant": false,
+   "heading": "Columbus Grocery- und Produkten-Markt",
+   "market_place": "Columbus",
+   "date_text": "1. Dezember 1884",
+   "source_text": null,
+   "note": "Wholesale and retail lists; prices too small to read in the overview",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wholesale",
+     "grade_text": "Kaffee",
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Retail",
+     "grade_text": "Kaffee",
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Columbus",
+    "state": "OH",
+    "lat": 39.962762,
+    "lon": -82.996291,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.91,
+    0.46,
+    0.99,
+    0.55
+   ],
+   "distant": false,
+   "heading": "Columbus Getreide-Markt",
+   "market_place": "Columbus",
+   "date_text": "Columbus, O., 2. Dezember 1884",
+   "source_text": null,
+   "note": "Grain and produce list; prices too small to read in the overview",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Weizen",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Columbus",
+    "state": "OH",
+    "lat": 39.962762,
+    "lon": -82.996291,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.79,
+    0.66,
+    0.92,
+    0.91
+   ],
+   "distant": true,
+   "heading": "Cincinnatier Marktbericht",
+   "market_place": "Cincinnati",
+   "date_text": "Cincinnati, 1. Dezember 1884",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Cincinnati",
+    "state": "OH",
+    "lat": 39.1034569,
+    "lon": -84.5152726,
+    "miles": 100.4,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Only overview images were provided and the print is too small to read digits, so the rows listed are placeholders and the bboxes are approximate. A New Yorker Geldmarkt item on page 3 is a money market and was skipped. Pages 1, 2 and 4 hold no market reports."
+}

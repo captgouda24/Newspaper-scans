@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn83035083_18801202e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9293,
+   "ocr_real_words": 0.85,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.846,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027200:1880120201:0241"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7866,
+   "ocr_real_words": 0.79,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.766,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027200:1880120201:0242"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8017,
+   "ocr_real_words": 0.9,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.906,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027200:1880120201:0243"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8229,
+   "ocr_real_words": 0.789,
+   "ocr_clean": 0.926,
+   "ocr_digits": 0.056,
+   "ocr_q": 0.746,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027200:1880120201:0244"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83035083_18801202_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.486,
+    0.562,
+    0.723,
+    0.687
+   ],
+   "ocr_hint": "FLOUB Sew Process. $1 90; Pastry $1 Iu i' 'i if,ferics to'msky;-';\nper sack; O. K.f 1 60.\nF K K I Bran . SW per 10U I r. ; M id.ll i n gs. 1 ,02\";\nChop. S1.X5; ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

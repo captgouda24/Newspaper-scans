@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85030821_18990217e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6780,
+   "ocr_real_words": 0.902,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.892,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030821:0021247289A:1899021701:0276"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4554,
+   "ocr_real_words": 0.922,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.912,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030821:0021247289A:1899021701:0277"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4178,
+   "ocr_real_words": 0.908,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.908,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030821:0021247289A:1899021701:0278"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 6306,
+   "ocr_real_words": 0.865,
+   "ocr_clean": 0.943,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.834,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030821:0021247289A:1899021701:0279"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85030821_18990217_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.188,
+    0.285,
+    0.332,
+    0.382
+   ],
+   "ocr_hint": "That's what this new corn cost. Yields 313\nbushels per acre. Big Four Oats 250 bushels '\nSalzer s Rape to pasture sheep and cattle!\nat 25c per acre yields 50 to",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85030821_18990217_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.443,
+    0.693,
+    0.586,
+    0.959
+   ],
+   "ocr_hint": "OATS No. i mi ted -8 v '-\nRYE No. 2 t2 i 64\nFLOUK Pateni, per barrel S 4 ti 8 ('J\nHAY Choice tirnotby 7 1U 7\nBRAN a - ri &J\nECTTKR Choice crvasi-!.-; U -J\nCKEHi",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

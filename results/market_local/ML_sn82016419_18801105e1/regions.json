@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn82016419_18801105e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 14236,
+   "ocr_real_words": 0.905,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.909,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212473005:1880110501:0044"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11466,
+   "ocr_real_words": 0.901,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.909,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212473005:1880110501:0045"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 9044,
+   "ocr_real_words": 0.879,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.059,
+   "ocr_q": 0.874,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212473005:1880110501:0047"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8433,
+   "ocr_real_words": 0.796,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.772,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212473005:1880110501:0048"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn82016419_18801105_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.511,
+    0.369,
+    0.701,
+    0.53
+   ],
+   "ocr_hint": "EMPORIA MARKETS.\nWheat, No. 3\nWheat, rejected 50\nCorn, good SI SO\nMock Feed, oer 100 Iba. Americus Notes. I MARKET QUOTATIONS. EMPORIA MARKETS.\nWheat, No. 3\nWhe",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn82016419_18801105_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.617,
+    0.708,
+    0.701,
+    0.82
+   ],
+   "ocr_hint": "FOREIGN MARKETS.\nWall Street,\nasv Toss, November 3.\nLin Stack Markets.\n6. LuL'ia, Novetnberl.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn82016419_18801105_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.033,
+    0.173,
+    0.142,
+    0.392
+   ],
+   "ocr_hint": "COUNTRY PRODUCE\nItKST (i(Mli)SAT IIOTTOM VHWKH\nAND WAltKANTKD TO\nS. B. RIGGS,\nLand ana Insuraace Agent.\nABSTRACTS OF TITLE CARE CAREFULLY -\nRepresents First Cla",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

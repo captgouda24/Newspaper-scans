@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85038229_18740501e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4642,
+   "ocr_real_words": 0.959,
+   "ocr_clean": 0.997,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.977,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775794:1874050101:0181"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3506,
+   "ocr_real_words": 0.922,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.934,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775794:1874050101:0182"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 3220,
+   "ocr_real_words": 0.721,
+   "ocr_clean": 0.847,
+   "ocr_digits": 0.057,
+   "ocr_q": 0.623,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775794:1874050101:0183"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3521,
+   "ocr_real_words": 0.937,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.944,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775794:1874050101:0184"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038229_18740501_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.032,
+    0.462,
+    0.149,
+    0.618
+   ],
+   "ocr_hint": "Chicago prices of grain and provis\nions suflered a large depreciation\nThe shrinkage of the Gtock in store\nhere in a single day was not less than\n1200,000, and o",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85038229_18740501_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.444,
+    0.605,
+    0.569,
+    0.765
+   ],
+   "ocr_hint": "PRODUCE.\nButter . . .3H-'.32c Onions 1.35 (1.V)\nEl-.'s\nLard by the ki itftV'Dl'i'-d Apple per lh S\nTallow, wholetuie ticiFcalhers ...S-Oc\nBeesvnut Potatoes $1.0",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

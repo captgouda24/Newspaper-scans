@@ -1,0 +1,137 @@
+{
+ "issue": "ML_sn85026421_18810707e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2923,
+   "ocr_real_words": 0.933,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.941,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1881070701:0888"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 3720,
+   "ocr_real_words": 0.308,
+   "ocr_clean": 0.809,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.255,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1881070701:0889"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3505,
+   "ocr_real_words": 0.322,
+   "ocr_clean": 0.839,
+   "ocr_digits": 0.055,
+   "ocr_q": 0.276,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1881070701:0890"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3437,
+   "ocr_real_words": 0.902,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.909,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1881070701:0891"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026421_18810707_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.027,
+    0.443,
+    0.153,
+    0.65
+   ],
+   "ocr_hint": "READY MARKETS,\nSend for Pamphlet English or\nGerman. Title perfect.\nAddress,\nW. 0. HUGHART.yt\n1 W\"; Grand Rapid Mich.\nK. B. Slieridan,\nLlERCHAriT TAILOR,\nReed Ci",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026421_18810707_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.268,
+    0.476,
+    0.395,
+    0.631
+   ],
+   "ocr_hint": "Onions ..i........ .150 to 21KJ\nTumlpM41 \" : 25 to 30c\nItye . \" ' \" 50 to 75o\nTimothy ; \" ............ 2 50 to 3 25\n.(lover ' \" 5 00 to 5 50\nlkickwheat \" '. .V ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn85026421_18810707_e1_s02",
+    "box": [
+     0.174,
+     0.647,
+     0.384,
+     0.841
+    ],
+    "ocr_hint": "ll DETROIT STOCK-MARKETS.\n4 The cattle market waa dull with prices en Crops oi a Decade,\ngood butchering stock 25c lower and on stock'\nars and feeders UtOc lowe",
+    "distant_cities": [
+     "detroit"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

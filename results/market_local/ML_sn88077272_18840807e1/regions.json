@@ -1,0 +1,137 @@
+{
+ "issue": "ML_sn88077272_18840807e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6181,
+   "ocr_real_words": 0.794,
+   "ocr_clean": 0.948,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.769,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:0029602725A:1884080701:0451"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5820,
+   "ocr_real_words": 0.761,
+   "ocr_clean": 0.921,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.716,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:0029602725A:1884080701:0452"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9022,
+   "ocr_real_words": 0.856,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.836,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:0029602725A:1884080701:0453"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 6,
+   "ocr_words": 6012,
+   "ocr_real_words": 0.83,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.054,
+   "ocr_q": 0.811,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:0029602725A:1884080701:0454"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88077272_18840807_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.504,
+    0.545,
+    0.63,
+    0.736
+   ],
+   "ocr_hint": "PRODUCE\ntaken in exchange for groceries. Che\nme a call, and try my prices and goods.\nEaton, Dec. 20, '83-lv\nPIANOS AND ORGANS.\nChicberixig, At prices where. cse",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88077272_18840807_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.721,
+    0.865,
+    0.85,
+    0.988
+   ],
+   "ocr_hint": "COUNTRY PRODUCE.\nW. Cr BAKFILL,\nREAJ\nEidson'a Hook Store, opposite Court\n1 House. Money to loan on long or short\nI time, iu large or small sums, on mort mort-I ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn88077272_18840807_e1_s04",
+    "box": [
+     0.704,
+     0.661,
+     0.84,
+     0.941
+    ],
+    "ocr_hint": "THE MARKETS.\nCINCINNATI, August 4, 1884.\nLI VE STOCK Cattle-Commonta 00 & 8 2\nChoice butchers 1 50 B 5 3L\nHOGS Common . t 80 5 20\nGood packers 5 36 & 6 60\nSHEEP",
+    "distant_cities": [
+     "cincinnati"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
