@@ -1,0 +1,169 @@
+{
+ "issue": "ML_sn84020107_19151208e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2953,
+   "ocr_real_words": 0.962,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.97,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014795:1915120801:1204"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3434,
+   "ocr_real_words": 0.921,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.922,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014795:1915120801:1205"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 6,
+   "ocr_words": 3514,
+   "ocr_real_words": 0.915,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.067,
+   "ocr_q": 0.9,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014795:1915120801:1206"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3174,
+   "ocr_real_words": 0.902,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.902,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014795:1915120801:1207"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2649,
+   "ocr_real_words": 0.77,
+   "ocr_clean": 0.934,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.735,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014795:1915120801:1208"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2690,
+   "ocr_real_words": 0.949,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.957,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014795:1915120801:1209"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19151208_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.49,
+    0.559,
+    0.66,
+    0.876
+   ],
+   "ocr_hint": "Local Grain Market MarketFnrnlshed -\nFnrnlshed MarketFnrnlshed by Black Broa.\nNew wheat .99c\nNew corn .54c\nOats.34c Cash Poultry and Produce.\nFurnished by the B",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19151208_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.815,
+    0.488,
+    0.959,
+    0.585
+   ],
+   "ocr_hint": "Highest prices for produce.\nMORRIS St WHITE\n613 Court. Phone 393.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn84020107_19151208_e1_s03",
+    "box": [
+     0.492,
+     0.209,
+     0.66,
+     0.376
+    ],
+    "ocr_hint": "MARKETS\nSouth Omaha, Dec. 8.\u2014Cattle 8.\u2014CattleReceipts -\nReceipts 8.\u2014CattleReceipts 8,200; market steady;\nsteers $5.25 to 10.00; cows anil\nheifers $3.25 to 6.50;",
+    "distant_cities": [
+     "omaha"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
