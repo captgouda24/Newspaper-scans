@@ -1,0 +1,95 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85034418_19210616e1",
+ "pages_checked": [
+  8,
+  10
+ ],
+ "reports": [
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.316,
+    0.641,
+    0.437,
+    0.918
+   ],
+   "distant": true,
+   "heading": "FEED / FRUITS AND VEGETABLES / LIVESTOCK AND MEATS",
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": null,
+   "note": "weekly national market summary quoting Chicago, New York, Minneapolis and other cities; top (hay section) cut off",
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 265.2,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 10,
+   "bbox": [
+    0.824,
+    0.169,
+    0.946,
+    0.195
+   ],
+   "distant": false,
+   "heading": "MARKET REPORT",
+   "market_place": null,
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Eggs",
+     "grade_text": null,
+     "price_text": ".20",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Butter",
+     "grade_text": null,
+     "price_text": ".20-26",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Lard",
+     "grade_text": null,
+     "price_text": ".10",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Crestline",
+    "state": "OH",
+    "lat": 40.787338,
+    "lon": -82.738032,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 3,
+  "pages_without_ocr": []
+ },
+ "notes": "Image 1 is a wire-style weekly summary of hay, feed, fruit and livestock prices, mostly big-exchange cities, so it is noted only."
+}
