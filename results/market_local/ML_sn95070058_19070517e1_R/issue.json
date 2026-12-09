@@ -1,0 +1,77 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn95070058_19070517e1_R",
+ "pages_checked": [
+  2
+ ],
+ "reports": [
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.52,
+    0.185,
+    0.66,
+    0.48
+   ],
+   "distant": true,
+   "heading": "WHEAT NEARS DOLLAR MARK",
+   "market_place": "Chicago",
+   "date_text": "Chicago, May 13",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 501.6,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.52,
+    0.485,
+    0.66,
+    0.53
+   ],
+   "distant": false,
+   "heading": "NORFOLK MARKET UP.",
+   "market_place": "Norfolk",
+   "date_text": "Monday",
+   "source_text": null,
+   "note": "Item does not name the commodity; context suggests wheat",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Norfolk market",
+     "grade_text": null,
+     "price_text": "75 cents",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Norfolk",
+    "state": "NE",
+    "lat": 42.032095,
+    "lon": -97.411869,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Chicago wheat wire report noted only (opened at 96 cents). The Norfolk item reports a ten-cent rise to 75 cents."
+}
