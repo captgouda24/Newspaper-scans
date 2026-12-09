@@ -1,0 +1,169 @@
+{
+ "issue": "ML_sn85032490_18870916e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5441,
+   "ocr_real_words": 0.904,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.903,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4910,
+   "ocr_real_words": 0.934,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.94,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10024,
+   "ocr_real_words": 0.745,
+   "ocr_clean": 0.921,
+   "ocr_digits": 0.068,
+   "ocr_q": 0.701,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6170,
+   "ocr_real_words": 0.928,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.93,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 6199,
+   "ocr_real_words": 0.922,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.081,
+   "ocr_q": 0.905,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4547,
+   "ocr_real_words": 0.912,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.908,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4298,
+   "ocr_real_words": 0.891,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.883,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4525,
+   "ocr_real_words": 0.903,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.061,
+   "ocr_q": 0.889,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85032490_18870916_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.316,
+    0.619,
+    0.461,
+    0.718
+   ],
+   "ocr_hint": "Drovers Journal reports: Cattle, receipts 11000; ship shipments -\n$3 C05 10; itockers and feeders, 81 73&3 iw; cows,\nbulls and mixed, 81 25aS 25; Texas cattle, ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85032490_18870916_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.316,
+    0.335,
+    0.462,
+    0.575
+   ],
+   "ocr_hint": "Cheese Fuu cream, 14Q14M: fiats. 7&S.\nFlour, dull, steady; quotations xx73; 111 55\nQ90; family $1 tOl 10; choice $1 S01 4o; fancy to\nextra fancy 81 C01 5; paten",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 5,
+    "page_id": "sn85032490_18870916_e1_s05",
+    "box": [
+     0.33,
+     0.034,
+     0.452,
+     0.133
+    ],
+    "ocr_hint": "MARKETS BY TELEGBAPH.\nNew Yorx Sionej.",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}
