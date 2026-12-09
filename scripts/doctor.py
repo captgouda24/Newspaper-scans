@@ -12,7 +12,8 @@ Checks: Python version; git; this checkout is the project's main branch and up t
 and written; the queue branch can be fetched and pushed (a dry-run push, plus the queue's own setup check, which
 records your name on the dashboard); network to www.loc.gov, tile.loc.gov and huggingface.co; which agent you are
 running (Claude Code, Codex, Gemini) and whether the `claude` or `codex` command that scripts/lanes.py needs is
-installed and logged in; whether your plan's usage meter can be read here (if not, it says so and prints commands
+installed and logged in (with one tiny live test call: a login that has expired is a blocker, with the command to
+sign in again); whether your plan's usage meter can be read here (if not, it says so and prints commands
 with an explicit budget: --no-meter --max-issues N / --hours H); whether this is OpenAI Codex Cloud (there it
 recommends feeder.py solo: nested `codex exec` readers can't run in a cloud task); the --who naming rules; and
 whether the queue lets your model work on market_local.
@@ -40,11 +41,14 @@ except Exception:
 
 FAILS, NOTES, WARNS = [], [], []
 # Blockers (FAILED, NOT READY) are only what really stops work: no Python 3.9, no git checkout or no fetch from GitHub,
-# no write access to the queue branch, no --who, a model the queue refuses. Everything else (no usage meter, a busy
+# no write access to the queue branch, no --who, a model the queue refuses, a reader CLI whose login is dead (a live
+# test call says "sign in again" / "invalid API key"). Everything else (no usage meter, a busy
 # queue branch, low disk, a slow or flaky network, an optional tool missing) is a warning: READY, with the warning.
 AGENT_RULE = ("Agents: start the run unless this prints NOT READY. Warnings are not reasons to stop. Retry transient "
               "git/network errors yourself; don't stop to ask the owner. Automatic deletion of regenerable caches "
-              "under work/ is expected and allowed.")
+              "under work/ is expected and allowed. If a run prints LOGIN EXPIRED, don't retry: tell the human the "
+              "one command it gives to sign in again (Codex: `codex logout && codex login`; Claude: `claude /login`), "
+              "then start again.")
 METER = {"known": None, "reason": ""}
 CLI = {"ok": True}       # False: the claude/codex command lanes.py needs is missing or not logged in     # check_meter(): was the plan usage meter readable here, and if not, why
 
@@ -99,6 +103,44 @@ def run(args, cwd=ROOT, timeout=120, env=None):
 
 def git(*args, timeout=120, cwd=ROOT):
     return run(["git", *args], cwd=cwd, timeout=timeout)
+
+
+def load_reader_auth():
+    spec = importlib.util.spec_from_file_location("reader_auth", ROOT / "scripts" / "markets" / "reader_auth.py")
+    m = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(m)
+    return m
+
+
+def check_login_live(a, engine, exe):
+    """One tiny live model call with the reader CLI (reply OK, cheapest setting; a success is remembered for 10 min).
+    `auth status` / `login status` can say "logged in" while the login is dead (an expired or already-used refresh
+    token): then every reader fails at once. A login failure is a blocker, with the command that signs in again; a
+    timeout, the network or a usage limit is only a warning."""
+    if a.skip_network or os.environ.get("DOCTOR_AUTH_PROBE") == "0":
+        return True
+    ra = load_reader_auth()
+    model = None
+    if engine == "codex":
+        try:
+            spec = importlib.util.spec_from_file_location("self_update_doc2", ROOT / "scripts" / "self_update.py")
+            su = importlib.util.module_from_spec(spec)
+            spec.loader.exec_module(su)
+            model = su.reader_settings("codex").get("model") or "gpt-6.1-terra"
+        except Exception:
+            model = "gpt-6.1-terra"
+    r = ra.probe(engine, exe, model)
+    if r["status"] == "ok":
+        ok(f"`{engine}` answered a test call (its login works)" + (" [checked in the last 10 min]" if r["cached"] else ""))
+        return True
+    if r["status"] == "auth":
+        CLI["ok"] = False
+        fail(f"`{engine}` is installed but its login has expired or was refused: {r['detail']}. Every reader would "
+             "fail at once.", f"run {ra.login_fix(engine)}, then run this doctor again.")
+        return False
+    warn(f"the test call to `{engine}` did not answer cleanly ({r['detail']}); not a login failure, so carry on "
+         "(a timeout, the network or a usage limit; lanes.py waits and retries).")
+    return True
 
 
 def load_queue():
@@ -373,6 +415,8 @@ def check_agent(q, a, engine):
                  "unset ANTHROPIC_API_KEY and log in with your Claude subscription (`claude auth login`), then run this again.")
         else:
             ok(f"`claude` is installed and logged in ({st.get('authMethod', 'logged in')})")
+        if good and (st is None or st.get("loggedIn")) and not os.environ.get("ANTHROPIC_API_KEY"):
+            good = check_login_live(a, "claude", exe) and good
     elif engine == "codex":
         exe = shutil.which("codex")
         if not exe:
@@ -396,6 +440,7 @@ def check_agent(q, a, engine):
                  "run `codex logout`, then `codex login` with your ChatGPT plan, then run this again.")
         else:
             ok("`codex` is installed and logged in")
+            good = check_login_live(a, "codex", exe) and good
     return good
 
 

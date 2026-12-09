@@ -69,6 +69,7 @@ LOGS = Path(os.environ.get("LANES_LOG_DIR", str(ROOT / "work" / "lanes")))   # t
 
 sys.path.insert(0, str(ROOT / "scripts" / "markets"))
 import prefetch_zooms  # noqa: E402  the reader rules, inline (no instruction file to read)
+import reader_auth  # noqa: E402  a reader's CLI login failed: stop every lane, release the claims, say how to sign in
 # loaded by path: putting scripts/ on sys.path would shadow the stdlib `queue` with scripts/queue.py
 _su_spec = importlib.util.spec_from_file_location("self_update", Path(__file__).resolve().parents[1] / "scripts" / "self_update.py")
 self_update = importlib.util.module_from_spec(_su_spec)  # noqa: E402  restart on main's new code; central reader settings (scripts/reader_settings.json)
@@ -212,6 +213,8 @@ def single_disabled():
         t = float(h.get("disabled_at") or 0)
     except Exception:
         return None
+    if reader_auth.is_auth_error(h.get("last_error")):
+        return None        # a dead login (recorded by older code): the agent lane would fail the same way
     if t and time.time() - t < SINGLE_OFF_HOURS * 3600:
         return (f"Codex single-shot calls failed on {h.get('fails', '?')} issues in a row on this machine "
                 f"({h.get('last_error', '?')}); using the Codex agent lane until "
@@ -605,6 +608,10 @@ def main():
     if not a.engine:
         ap.error("--engine claude or --engine codex is required")
     _lock = single_instance(a.who)  # noqa: F841
+    t_run0 = time.time()
+    reader_auth.clear_marker()          # a login failure of an earlier run is not this run's
+    # the lanes print this after LOGIN EXPIRED: the exact command to start again with
+    os.environ.setdefault("LANES_RESTART_CMD", reader_auth.restart_command())
     cmd0 = a.cmd or a.engine
     if not shutil.which(cmd0) and not Path(cmd0).exists():
         sys.exit(f"{cmd0} not found: install it and log in first")
@@ -676,8 +683,25 @@ def main():
             feeder.terminate()
         fd["p"] = None
 
-    def shutdown():
-        """Stop now: end the lanes, release unread issues (issues being read are handed out again next run)."""
+    def release_left(why):
+        """Release every issue the feeder still holds for readers (all lanes are stopped by now): unread, handed out
+        to a lane that was ended, or whose release failed before. Returns the number not released."""
+        st = feeder_state(qwho(a))
+        if not (st.get("ready") or st.get("handed") or st.get("unreleased")):
+            return 0
+        try:
+            r = subprocess.run([PY, str(FEEDER), "release-left", "--who", qwho(a), "--why", why], cwd=ROOT,
+                               stdin=subprocess.DEVNULL, capture_output=True, text=True, encoding="utf-8",
+                               errors="replace", timeout=1200)
+            log("queue cleanup: " + ((r.stdout + r.stderr).strip().splitlines() or ["?"])[-1])
+        except (subprocess.TimeoutExpired, OSError) as e:
+            log(f"queue cleanup: release did not finish ({e.__class__.__name__})")
+        st = feeder_state(qwho(a))
+        return len(st.get("unreleased", [])) + len(st.get("handed", {})) + len(st.get("ready", []))
+
+    def shutdown(why="readers stopped before reading"):
+        """Stop now: end the lanes, release every claimed issue no reader will finish (unread, and those the ended
+        lanes were reading), then end the feeder. The cleanup completes before this returns, or says what is left."""
         for p, _ in lanes.values():
             if p.poll() is None:
                 p.terminate()
@@ -687,7 +711,36 @@ def main():
             except subprocess.TimeoutExpired:
                 p.kill()
         lanes.clear()
+        if fd["p"] or feeder_state(qwho(a)).get("handed"):
+            release_left(why)      # before stop_feeder: otherwise it waits up to 15 min for readers that are gone
         stop_feeder()
+        left = release_left(why)   # anything the feeder still held (e.g. a release it could not push)
+        if left:
+            log(f"queue cleanup: {left} claimed issues could not be released (the queue branch stayed busy): run "
+                f"`{reader_auth.restart_command([str(FEEDER), 'release-left', '--who', qwho(a)])}` later; claims not "
+                "released expire by themselves after 48 hours")
+        else:
+            log("queue cleanup: done (no claimed issue left unread)")
+
+    def login_check():
+        """A lane's reader CLI could not log in (marker from single_reader.py, or an agent lane's log): every lane
+        would fail the same way. Stop them all, release the claims, print the one command to sign in, exit 10."""
+        m = reader_auth.expired_since(t_run0)
+        if not m:
+            for p, _ in lanes.values():
+                if p.poll() is not None and getattr(p, "log_path", None):
+                    err = reader_auth.log_auth_error(p.log_path)
+                    if err:
+                        reader_auth.mark_expired(a.engine, err)
+                        m = {"engine": a.engine, "error": err}
+                        break
+        if not m:
+            return
+        log(f"a reader's {a.engine} login failed ({(m.get('error') or '?')[:200]}): stopping every lane and "
+            "releasing the claimed issues (not retried: every lane would fail the same way)")
+        shutdown(f"{a.engine} login expired")
+        log(reader_auth.expired_line(a.engine, os.environ["LANES_RESTART_CMD"]))
+        sys.exit(10)
 
     def drain(why):
         """Stop gently: start no more lanes, have the feeder release unread issues and hand out nothing more (lanes then
@@ -747,6 +800,7 @@ def main():
     pause_until = 0.0
     last_meter = 0.0
     while True:
+        login_check()
         if stop and dt.datetime.now() >= stop:
             log("reached --until: stopping")
             shutdown()
@@ -870,6 +924,7 @@ def main():
             shutdown()
             break
         if st.get("done") or feeder.poll() is not None:
+            login_check()      # a lane's login failure ends the feeder too: not "no work open"
             if not any(p.poll() is None for p, _ in lanes.values()):
                 log(f"feeder finished and every lane is done: {len(st.get('finished', []))} issues read, "
                     f"{st.get('empty_done', 0)} empty issues finished")
@@ -884,6 +939,7 @@ def main():
                     last_meter = 0.0
                     continue
                 break
+        login_check()          # before a lane that exited is forgotten (its log says why)
         for lane, (p, t0) in list(lanes.items()):
             if p.poll() is not None:
                 took = time.time() - t0
@@ -909,8 +965,10 @@ def main():
                 if lane in lanes:
                     continue
                 f = open(LOGS / f"{a.engine}-{lane:02d}-{dt.datetime.now():%H%M%S}.log", "w", encoding="utf-8")
-                lanes[lane] = (subprocess.Popen(lane_cmd(a, lane), cwd=ROOT, stdin=subprocess.DEVNULL, stdout=f,
-                                                stderr=subprocess.STDOUT, env=lane_env(a)), time.time())
+                lp = subprocess.Popen(lane_cmd(a, lane), cwd=ROOT, stdin=subprocess.DEVNULL, stdout=f,
+                                      stderr=subprocess.STDOUT, env=lane_env(a))
+                lp.log_path = f.name
+                lanes[lane] = (lp, time.time())
                 want -= 1
                 time.sleep(2)     # stagger the starts
         time.sleep(15)

@@ -29,6 +29,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import compact_tsv  # noqa: E402
+import reader_auth  # noqa: E402  login failures of the reader CLI (not counted as reader failures)
 import prefetch_zooms as pz  # noqa: E402
 
 PY = sys.executable
@@ -145,7 +146,7 @@ def to_tsv(d):
 
 
 # ---------------------------------------------------------------- model calls
-def _stream(out):
+def _stream(out, err_text=""):
     res, text = None, ""
     for line in out.splitlines():
         try:
@@ -163,8 +164,12 @@ def _stream(out):
     u = (res or {}).get("usage") or {}
     tok = sum(u.get(k) or 0 for k in ("input_tokens", "output_tokens", "cache_read_input_tokens",
                                       "cache_creation_input_tokens"))
+    error = (res or {}).get("result") if res and res.get("is_error") else None
+    if not res and (err_text or "").strip():      # no result event: the CLI failed before the call (e.g. not logged in)
+        error = (err_text.strip().splitlines() or [""])[-1][:300]
+    auth = reader_auth.is_auth_error(error) or (not res and reader_auth.is_auth_error(err_text))
     return dict(text=text, ok=bool(res) and not res.get("is_error"), cost=(res or {}).get("total_cost_usd") or 0,
-                tokens=tok, error=(res or {}).get("result") if res and res.get("is_error") else None)
+                tokens=tok, error=error, auth=bool(auth) and not (res and not res.get("is_error")))
 
 
 def _neutral():
@@ -185,11 +190,11 @@ def single_call(c, model=MODEL, effort=EFFORT, cmd="claude", timeout=900):
         try:
             p = subprocess.run(argv, cwd=_neutral(), env=_env(), input=msg, capture_output=True, text=True,
                                encoding="utf-8", errors="replace", timeout=timeout)
-            r2 = _stream(p.stdout)
+            r2 = _stream(p.stdout, p.stderr)
         except subprocess.TimeoutExpired:
             r2 = dict(text="", ok=False, cost=0, tokens=0, error="timeout")
         r = {**r2, "cost": r2["cost"] + r.get("cost", 0), "tokens": r2["tokens"] + r.get("tokens", 0)}
-        if r2["ok"]:
+        if r2["ok"] or r2.get("auth"):      # a dead login fails again at once: no retry
             break
     return r
 
@@ -248,13 +253,16 @@ def codex_call(prompt, images, model=CODEX_MODEL, effort=CODEX_EFFORT, cmd="code
                 if p.returncode != 0 and not err:
                     err = f"codex exited {p.returncode}: " + ((p.stderr or "").strip().splitlines() or [""])[-1][:300]
                 ok = p.returncode == 0 and not err and bool(text.strip())
-                r2 = dict(text=text, ok=ok, cost=0, tokens=tok, error=None if ok else (err or "no reply"))
+                auth = not ok and (reader_auth.is_auth_error(err) or reader_auth.is_auth_error(p.stderr))
+                if auth and not reader_auth.is_auth_error(err):
+                    err = next(l.strip() for l in (p.stderr or "").splitlines() if reader_auth.is_auth_error(l))[:300]
+                r2 = dict(text=text, ok=ok, cost=0, tokens=tok, error=None if ok else (err or "no reply"), auth=auth)
             except subprocess.TimeoutExpired:
                 r2 = dict(text="", ok=False, cost=0, tokens=0, error="timeout")
             except OSError as e:
                 r2 = dict(text="", ok=False, cost=0, tokens=0, error=f"cannot run {cmd}: {e}")
         r = {**r2, "tokens": r2["tokens"] + r.get("tokens", 0)}
-        if r2["ok"]:
+        if r2["ok"] or r2.get("auth"):      # a dead login fails again at once: no retry
             break
     return r
 
@@ -342,6 +350,10 @@ def read_single(tid, P, W, zooms, model=MODEL, effort=EFFORT, cmd="claude", engi
     one retry on an invalid reply. On success writes W/issue.tsv. Returns a record (with "zooms": the images finally
     shown)."""
     r = ask(tid, P, zooms, model, effort, cmd, engine)
+    if r.get("auth"):          # the CLI's login is dead: no MORE re-read, no retry
+        return dict(cost=r["cost"], tokens=r["tokens"], retried=False, first_errors=[r.get("error")], enlarged=0,
+                    zooms=zooms, ok=False, errors=[r.get("error") or "login failed"], text="", call_failed=True,
+                    auth=True)
     enlarged = 0
     want = more_requests(r["text"], tid, zooms) if r["ok"] and W else {}
     if want:
@@ -358,6 +370,7 @@ def read_single(tid, P, W, zooms, model=MODEL, effort=EFFORT, cmd="claude", engi
                 "Your earlier reply:\n----\n" + (r["text"] or "").strip() + "\n----\n" +
                 RETRY.format(errs="\n".join("- " + e for e in errs[:20])))
         errs = check(r["text"], tid, P, zooms)[0] if r["ok"] else [r.get("error") or "no reply"]
+        rec["auth"] = bool(r.get("auth"))
         rec.update(retried=True, cost=rec["cost"] + r["cost"], tokens=rec["tokens"] + r["tokens"])
     rec.update(ok=not errs, errors=errs, text=r["text"], call_failed=not r["ok"])
     if not errs and W:
@@ -389,22 +402,26 @@ def read_lean(it, model=LEAN_MODEL, effort=EFFORT, cmd="claude", fix=None, timeo
         argv = [cmd, "exec", "-m", model, "-c", f'model_reasoning_effort="{effort}"', "--skip-git-repo-check",
                 "--json", *extra, "--", p]
         try:
-            out = subprocess.run(argv, cwd=ROOT, stdin=subprocess.DEVNULL, capture_output=True, text=True,
-                                 encoding="utf-8", errors="replace", timeout=timeout).stdout
+            proc = subprocess.run(argv, cwd=ROOT, stdin=subprocess.DEVNULL, capture_output=True, text=True,
+                                  encoding="utf-8", errors="replace", timeout=timeout)
+            out, errout = proc.stdout, proc.stderr
         except (subprocess.TimeoutExpired, OSError):
-            out = ""
+            out, errout = "", ""
         text, tok, err, done = _codex_events(out)
-        return dict(text=text, ok=done and not err, cost=0, tokens=tok, error=err)
+        ok = done and not err
+        auth = not ok and (reader_auth.is_auth_error(err) or reader_auth.is_auth_error(errout))
+        return dict(text=text, ok=ok, cost=0, tokens=tok, error=err, auth=auth)
     argv = [cmd, "-p", p, "--system-prompt", LEAN_SYS, "--tools", "Read,Write,Bash", "--setting-sources", "",
             "--strict-mcp-config", "--disable-slash-commands", "--no-session-persistence", "--permission-mode",
             "dontAsk", "--settings", str(ROOT / ".claude" / "headless-settings.json"), "--model", model,
             "--effort", effort, "--output-format", "stream-json", "--verbose"]
     try:
-        out = subprocess.run(argv, cwd=ROOT, env=_env(), stdin=subprocess.DEVNULL, capture_output=True, text=True,
-                             encoding="utf-8", errors="replace", timeout=timeout).stdout
+        proc = subprocess.run(argv, cwd=ROOT, env=_env(), stdin=subprocess.DEVNULL, capture_output=True, text=True,
+                              encoding="utf-8", errors="replace", timeout=timeout)
+        out, errout = proc.stdout, proc.stderr
     except subprocess.TimeoutExpired:
-        out = ""
-    return _stream(out)
+        out, errout = "", ""
+    return _stream(out, errout)
 
 
 # ---------------------------------------------------------------- the lane loop
@@ -441,6 +458,8 @@ def record_health(failed, error=None):
     """Codex: count issues in a row whose single-shot call failed (no reply: an error, a crash, a changed CLI) on this
     machine; at HEALTH_FAILS, mark single-shot disabled (lanes.py then starts the Codex agent lane for a while, so a
     single-shot bug cannot stall every Codex volunteer). A good call resets the count. Returns True when it disabled."""
+    if failed and reader_auth.is_auth_error(error):
+        return False          # a dead login: the agent lane would fail too (one_issue stops on it before this)
     f = health_file()
     try:
         h = json.loads(f.read_text(encoding="utf-8"))
@@ -466,6 +485,23 @@ def record_health(failed, error=None):
     return hit
 
 
+def login_failed(a, engine, tid, error):
+    """The reader CLI's login is dead (token could not be refreshed, sign in again, invalid API key): every further
+    call fails the same way, so this is no reader failure (not counted toward the agent-lane fallback) and no issue
+    is read. Leave the marker lanes.py watches (it stops every lane), release this issue and every other unread
+    claimed issue at once, and print the one command to sign in again."""
+    reader_auth.mark_expired(engine, error)
+    log(f"{tid}: the {engine} command's login failed ({(error or '?')[:200]}): no more issues are read; releasing "
+        "every unread claimed issue")
+    try:
+        rc, out = feeder("release-left", "--who", a.who, "--why", f"{engine} login expired")
+        log((out.strip().splitlines() or ["?"])[-1])
+    except Exception as e:      # lanes.py releases them again when it stops
+        log(f"release failed ({e!r}); lanes.py releases them when it stops")
+    log(reader_auth.expired_line(engine, os.environ.get("LANES_RESTART_CMD") or reader_auth.restart_command()))
+    a.issues = 0
+
+
 def one_issue(a, it):
     tid, P, W = it["task_id"], it["params_file"], it["workdir"]
     engine = getattr(a, "engine", "claude") or "claude"
@@ -475,6 +511,8 @@ def one_issue(a, it):
     tok, how = 0, "lean (check reading)" if tid.endswith("_R") else "lean (no images pre-fetched)"
     if not lean:
         r = read_single(tid, P, W, it["zooms"], a.model, a.effort, a.cmd, engine)
+        if r.get("auth"):
+            return login_failed(a, engine, tid, (r.get("errors") or [None])[0])
         tok = r["tokens"]
         how = (f"single {a.model}" + (" + retry" if r["retried"] else "") + (f" + enlarged" if r["enlarged"] else "")
                + (f" ${r['cost']:.4f}" if engine == "claude" else f" {r['tokens']} tokens"))
@@ -493,6 +531,8 @@ def one_issue(a, it):
         except OSError:
             pass
         r = read_lean(it, lean_model, a.effort, a.cmd, engine=engine, codex_args=codex_args)
+        if r.get("auth"):
+            return login_failed(a, engine, tid, r.get("error"))
         tok += r["tokens"]
     rc, out = feeder("finish", tid, "--who", a.who, "--tokens", str(tok))
     if "FIX NEEDED" in out:
@@ -501,6 +541,8 @@ def one_issue(a, it):
         except OSError:
             pass
         r = read_lean(it, lean_model, a.effort, a.cmd, fix=out[-1500:], engine=engine, codex_args=codex_args)
+        if r.get("auth"):
+            return login_failed(a, engine, tid, r.get("error"))
         tok += r["tokens"]
         rc, out = feeder("finish", tid, "--who", a.who, "--tokens", str(tok))
     log(f"{tid}: {how}; " + (out.strip().splitlines() or ["?"])[-1])

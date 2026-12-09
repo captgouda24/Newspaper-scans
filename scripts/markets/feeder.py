@@ -23,6 +23,8 @@ How the coordinating Claude session uses it (from the repository root):
      lanes.py lane) runs `finish <task_id> --next [--brief]` instead: it submits and prints the next issue. `next` prints FINISHED when the budget is spent and every
      reader is done; WAIT <s> when nothing is ready yet.
   3. To stop early: python3 scripts/markets/feeder.py stop   (stops claiming, releases unread issues, keeps running readers).
+     `release-left --who NAME` releases every issue held for readers that are gone (unread, or handed out to a reader
+     that stopped); scripts/lanes.py runs it when it ends its lanes, and a lane runs it when its CLI's login failed.
 State lives in work/market-feed/<name>/ in the repository (state.json, log.txt; not committed).
 """
 import argparse, collections, concurrent.futures, contextlib, datetime as dt, json, os, random, re, shutil, subprocess, sys, time
@@ -247,8 +249,8 @@ def release_many(who, items, notes, tries=6):
     ids = [it["task_id"] for it in items]
     for n in range(tries):
         r = q("release", "--who", who, "--id", *ids, "--notes", notes)
-        if r.returncode == 0:
-            return []
+        if r.returncode == 0 or "Nothing released:" in (r.stdout or "") + (r.stderr or ""):
+            return []         # (an id no longer claimed by this person is skipped: nothing left to release)
         time.sleep(min(120, 15 * (n + 1)))
     return items
 
@@ -451,6 +453,8 @@ def cmd_run(a):
     if s["handed"]:   # a previous run was cut off (usage limit, crash) while these readers ran: read them again
         s["ready"] = list(s["handed"].values()) + s["ready"]
         s["handed"] = {}
+    if s.get("unreleased"):   # a release that failed when the last run stopped: still claimed by us, so read them
+        s["ready"] = s.pop("unreleased") + s["ready"]
     s["done"] = False
     s["limit"] = budget_from_args(s, a)
     s["no_meter"] = bool(getattr(a, "no_meter", False))
@@ -1333,9 +1337,68 @@ def cmd_finish(a):
     print(f"DONE {a.id}: {rows} prices. Now run `feeder.py {nxt}`.")
 
 
+def stale_hours():
+    try:
+        return queue_mod().STALE_HOURS
+    except Exception:
+        return 48
+
+
+def release_left(who, why, tries=6):
+    """Release every issue this feeder state holds that no reader will finish: unread (`ready`), handed out to
+    readers that are gone (`handed`), and any whose release failed before (`unreleased`). Used when the readers have
+    stopped (scripts/lanes.py after ending its lanes; a lane whose CLI login failed, when no lane can read; `stop`
+    with no feeder running). The feeder stops claiming. Returns (released, items not released)."""
+    d = sdir(who)
+    with locked(d):
+        s = load(d)
+        if not s:
+            return 0, []
+        seen, items = set(), []
+        for it in s.get("unreleased", []) + s.get("ready", []) + list(s.get("handed", {}).values()):
+            if it["task_id"] not in seen:
+                seen.add(it["task_id"])
+                items.append({k: v for k, v in it.items() if k not in ("at", "tok0")})
+        s["ready"], s["handed"], s["unreleased"] = [], {}, []
+        if not s.get("solo"):
+            s["stopping"] = True
+        save(d, s)
+    if not s.get("solo"):
+        (d / "STOP").write_text(now().isoformat(), encoding="utf-8")
+    if not items:
+        return 0, []
+    left = release_many(who, items, why, tries=tries)
+    if left:
+        with locked(d):
+            s = load(d)
+            s["unreleased"] = left + s.get("unreleased", [])     # a running feeder retries them; a new run reads them
+            save(d, s)
+        log(d, f"release of {len(left)} issues failed ({why}); kept to retry")
+    else:
+        log(d, f"released {len(items)} issues ({why})")
+    return len(items) - len(left), left
+
+
+def cmd_release_left(a):
+    n, left = release_left(a.who, a.why or "readers stopped before reading", tries=a.tries)
+    if left:
+        print(f"NOT RELEASED {len(left)} issues (the queue branch was busy): run `feeder.py release-left --who "
+              f"\"{a.who}\"` again later (a running feeder retries them by itself); claims not released expire by "
+              f"themselves after {stale_hours()} hours. Released {n}.")
+        sys.exit(3)
+    print(f"RELEASED {n} unread issues; they are open for others again." if n else "nothing to release")
+
+
 def cmd_stop(a):
     d = sdir(a.who)
     s = load(d)
+    if s and not s.get("solo") and not s.get("done") and not (s.get("pid") and pid_alive(s["pid"])):
+        # no feeder is running to act on STOP (it crashed or was killed): release its issues here, now
+        n, left = release_left(a.who, "feeder stopped before reading")
+        print(f"STOPPED (no feeder running): released {n} unread issues." +
+              (f" NOT released, the queue branch was busy (run this again later; they expire by themselves after "
+               f"{stale_hours()} hours): {len(left)}" if left else ""))
+        return
     if s and s.get("solo"):
         items = s["ready"] + list(s["handed"].values())
         left = release_many(a.who, items, "solo session stopped before reading") if items else []
@@ -1359,9 +1422,12 @@ def cmd_status(a):
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sp = ap.add_subparsers(dest="cmd", required=True)
-    for n in ("run", "next", "finish", "stop", "status", "solo"):
+    for n in ("run", "next", "finish", "stop", "status", "solo", "release-left"):
         p = sp.add_parser(n)
         p.add_argument("--who", required=True)
+        if n == "release-left":
+            p.add_argument("--why", default="", help="the release note")
+            p.add_argument("--tries", type=int, default=6, help="release attempts (busy queue branch)")
         if n == "run":
             p.add_argument("--budget", required=True, help='points of the 5-hour usage meter to spend, or "window"')
             p.add_argument("--week-budget", type=float, default=None, help="points of the weekly meter to spend at most")
@@ -1404,7 +1470,8 @@ def main():
     a = ap.parse_args()
     if a.cmd in ("run", "solo"):
         check_no_meter_args(ap, a)
-    {"run": cmd_run, "next": cmd_next, "finish": cmd_finish, "stop": cmd_stop, "status": cmd_status, "solo": cmd_solo}[a.cmd](a)
+    {"run": cmd_run, "next": cmd_next, "finish": cmd_finish, "stop": cmd_stop, "status": cmd_status, "solo": cmd_solo,
+     "release-left": cmd_release_left}[a.cmd](a)
     if a.cmd == "run" and UPDATE_TO:
         self_update.reexec(UPDATE_TO[0], lambda m: log(sdir(a.who), m))
 
