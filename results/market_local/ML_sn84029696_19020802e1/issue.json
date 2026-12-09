@@ -1,0 +1,650 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84029696_19020802e1",
+ "pages_checked": [
+  3
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.571,
+    0.055,
+    0.698,
+    0.091
+   ],
+   "distant": true,
+   "heading": "Kansas City",
+   "market_place": "Kansas City",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Kansas City",
+    "state": "KS",
+    "lat": 39.1141708,
+    "lon": -94.627457,
+    "miles": 252.4,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.571,
+    0.093,
+    0.698,
+    0.112
+   ],
+   "distant": true,
+   "heading": "Chicago Live Stock",
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 647.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.571,
+    0.114,
+    0.698,
+    0.13
+   ],
+   "distant": true,
+   "heading": "Chicago Grain",
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 647.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.571,
+    0.132,
+    0.698,
+    0.147
+   ],
+   "distant": true,
+   "heading": "St. Louis Live Stock",
+   "market_place": "St. Louis",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Saint Louis",
+    "state": "MO",
+    "lat": 38.6272733,
+    "lon": -90.1978889,
+    "miles": 491.5,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.571,
+    0.15,
+    0.698,
+    0.169
+   ],
+   "distant": false,
+   "heading": "Cotton",
+   "market_place": null,
+   "date_text": null,
+   "source_text": "Liverpool, New York, Galveston table",
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Cotton",
+     "grade_text": "Liverpool Uplands",
+     "price_text": "4 29-32d",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Cotton",
+     "grade_text": "New York Uplands",
+     "price_text": "9 1-16¢",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Cotton",
+     "grade_text": "New York Gulf",
+     "price_text": "9 5-16¢",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Cotton",
+     "grade_text": "Galveston Gulf",
+     "price_text": "8 13-16¢",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Hays",
+    "state": "KS",
+    "lat": 38.87821,
+    "lon": -99.317831,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.571,
+    0.17,
+    0.698,
+    0.229
+   ],
+   "distant": false,
+   "heading": "Wichita Grain",
+   "market_place": "Wichita",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": "Wheat",
+     "commodity_text": "July",
+     "grade_text": "Open",
+     "price_text": "74¼",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Wheat",
+     "commodity_text": "July",
+     "grade_text": "High",
+     "price_text": "74¼",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Wheat",
+     "commodity_text": "July",
+     "grade_text": "Low",
+     "price_text": "73",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Wheat",
+     "commodity_text": "July",
+     "grade_text": "Close Today",
+     "price_text": "73¼",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Wheat",
+     "commodity_text": "July",
+     "grade_text": "Close Y'day",
+     "price_text": "74¼",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Wheat",
+     "commodity_text": "Sept",
+     "grade_text": "Open",
+     "price_text": "71⅛",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Wheat",
+     "commodity_text": "Sept",
+     "grade_text": "High",
+     "price_text": "71⅛",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Wheat",
+     "commodity_text": "Sept",
+     "grade_text": "Low",
+     "price_text": "70⅝",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Wheat",
+     "commodity_text": "Sept",
+     "grade_text": "Close Today",
+     "price_text": "70⅞-71",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Wheat",
+     "commodity_text": "Sept",
+     "grade_text": "Close Y'day",
+     "price_text": "71[¾]",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": "Wheat",
+     "commodity_text": "Dec",
+     "grade_text": "Open",
+     "price_text": "70½",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Wheat",
+     "commodity_text": "Dec",
+     "grade_text": "High",
+     "price_text": "70⅝",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Wheat",
+     "commodity_text": "Dec",
+     "grade_text": "Low",
+     "price_text": "70⅛",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Wheat",
+     "commodity_text": "Dec",
+     "grade_text": "Close Today",
+     "price_text": "70¼-⅜",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Wheat",
+     "commodity_text": "Dec",
+     "grade_text": "Close Y'day",
+     "price_text": "70⅝-½",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": "Corn",
+     "commodity_text": "July",
+     "grade_text": "Open",
+     "price_text": "62½",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Corn",
+     "commodity_text": "July",
+     "grade_text": "High",
+     "price_text": "65",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Corn",
+     "commodity_text": "July",
+     "grade_text": "Low",
+     "price_text": "61",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Corn",
+     "commodity_text": "July",
+     "grade_text": "Close Today",
+     "price_text": "61",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Corn",
+     "commodity_text": "July",
+     "grade_text": "Close Y'day",
+     "price_text": "63",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Corn",
+     "commodity_text": "Sept",
+     "grade_text": "Open",
+     "price_text": "59",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Corn",
+     "commodity_text": "Sept",
+     "grade_text": "High",
+     "price_text": "59",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Corn",
+     "commodity_text": "Sept",
+     "grade_text": "Low",
+     "price_text": "57⅞",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Corn",
+     "commodity_text": "Sept",
+     "grade_text": "Close Today",
+     "price_text": "58⅛",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Corn",
+     "commodity_text": "Sept",
+     "grade_text": "Close Y'day",
+     "price_text": "59¼",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Corn",
+     "commodity_text": "Dec",
+     "grade_text": "Open",
+     "price_text": "44¾",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Corn",
+     "commodity_text": "Dec",
+     "grade_text": "High",
+     "price_text": "45",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Corn",
+     "commodity_text": "Dec",
+     "grade_text": "Low",
+     "price_text": "44½",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Corn",
+     "commodity_text": "Dec",
+     "grade_text": "Close Today",
+     "price_text": "44¾",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Corn",
+     "commodity_text": "Dec",
+     "grade_text": "Close Y'day",
+     "price_text": "45",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Oats",
+     "commodity_text": "July",
+     "grade_text": "Open",
+     "price_text": "43",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Oats",
+     "commodity_text": "July",
+     "grade_text": "High",
+     "price_text": "43½",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Oats",
+     "commodity_text": "July",
+     "grade_text": "Low",
+     "price_text": "41",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Oats",
+     "commodity_text": "July",
+     "grade_text": "Close Today",
+     "price_text": "41",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Oats",
+     "commodity_text": "July",
+     "grade_text": "Close Y'day",
+     "price_text": "44½",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Oats",
+     "commodity_text": "Sept",
+     "grade_text": "Open",
+     "price_text": "29",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Oats",
+     "commodity_text": "Sept",
+     "grade_text": "High",
+     "price_text": "29",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Oats",
+     "commodity_text": "Sept",
+     "grade_text": "Low",
+     "price_text": "28¾",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Oats",
+     "commodity_text": "Sept",
+     "grade_text": "Close Today",
+     "price_text": "28¾",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Oats",
+     "commodity_text": "Sept",
+     "grade_text": "Close Y'day",
+     "price_text": "29",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Oats",
+     "commodity_text": "New Sept",
+     "grade_text": "Open",
+     "price_text": "33",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Oats",
+     "commodity_text": "New Sept",
+     "grade_text": "High",
+     "price_text": "33",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Oats",
+     "commodity_text": "New Sept",
+     "grade_text": "Low",
+     "price_text": "32⅞",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Oats",
+     "commodity_text": "New Sept",
+     "grade_text": "Close Today",
+     "price_text": "32¾",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Oats",
+     "commodity_text": "New Sept",
+     "grade_text": "Close Y'day",
+     "price_text": "33",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Wichita",
+    "state": "KS",
+    "lat": 37.6922361,
+    "lon": -97.3375448,
+    "miles": 135.1,
+    "tier": "regional",
+    "terminal": false,
+    "cls": "distant"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.571,
+    0.229,
+    0.698,
+    0.247
+   ],
+   "distant": false,
+   "heading": "Wichita Live Stock",
+   "market_place": "Wichita",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Hogs",
+     "grade_text": null,
+     "price_text": "5 75@7 00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Wichita",
+    "state": "KS",
+    "lat": 37.6922361,
+    "lon": -97.3375448,
+    "miles": 135.1,
+    "tier": "regional",
+    "terminal": false,
+    "cls": "distant"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Kansas City, Chicago and St. Louis noted only as wire reports; Cattle-feeders line in Wichita live stock has no price."
+}
