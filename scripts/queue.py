@@ -870,6 +870,23 @@ def _own_first_reading(tid, who):
     return tid.endswith("_R") and slug((read_json(WT / "done" / f"{tid[:-2]}.json") or {}).get("who", "")) == slug(who)
 
 
+def reread_kind(tid):
+    """What a second reading (<id>_R) is for, or None for a first reading:
+      "check"  a Claude re-read that clears or measures a reading: the issue is in checks/ (a non-Claude model's
+               reading picked by trial_check), or a source's replicate_every accuracy replicate. Read by the Opus
+               lean reader (single_reader.py), so clearance stays measured against Opus.
+      "rescue" a re-read of a first reading that failed or came back empty: requeue_failed_screen.txt (empty on the
+               OCR alone while the Haiku screen failed, or submitted as read but never read) and reopen.json (empty
+               issues of closed decades where the all-page re-screen found a local page). Read like a first
+               reading (the single-shot reader: Sonnet, or Codex's single shot). checks/ wins when both apply."""
+    if not tid.endswith("_R"):
+        return None
+    base = tid[:-2]
+    if (WT / "checks" / base).exists():
+        return "check"
+    return "rescue" if base in reopened_hits() else "check"
+
+
 def check_ids():
     """Issues read by a non-Claude model that a Claude session must read again (<id>_R) to check the model."""
     d = WT / "checks"
@@ -963,6 +980,8 @@ def materialize(name, src, cand):
                     "paper": ti.get("title", ""), "place": ti.get("city", ""), "state": ti.get("state", ""),
                     "pub_date": date, "edition": int(r["edition"]), "page_seq": k, "issue_n_pages": int(r["n_pages"]),
                     "batch": r.get("batch", ""), "reel": r.get("reel", ""), "resolve": True} for k in pages]}
+    if tid.endswith("_R"):
+        P["reread"] = reread_kind(tid)      # "check" (Opus lean reader) or "rescue" (single-shot reader)
     (WT / "tasks" / "params").mkdir(parents=True, exist_ok=True)
     (WT / "tasks" / "virtual").mkdir(parents=True, exist_ok=True)
     pf = f"tasks/params/{tid}.json"
@@ -1764,6 +1783,14 @@ def _task_params_out(t, tid):
         local = Path(os.environ.get("QUEUE_TASKS_DIR", str(ROOT / "work" / "queue-tasks"))) / tid
         local.mkdir(parents=True, exist_ok=True)
         shutil.copy(WT / params["file"], local / "params.json")
+        if tid.endswith("_R"):      # stamp what the re-read is for (reread_kind), also on _R tasks made before it
+            try:
+                P = json.loads((local / "params.json").read_text())
+                if P.get("reread") not in ("check", "rescue"):
+                    P["reread"] = reread_kind(tid)
+                    (local / "params.json").write_text(json.dumps(P, indent=1))
+            except (OSError, ValueError):
+                pass
         params = {"params_file": str(local / "params.json"), "workdir": str(local)}
     return params
 
@@ -1850,7 +1877,7 @@ def done_last_24h(who):
 # ---------------------------------------------------------------- non-Claude models must pass the accuracy test first
 ON_TRIAL = {"market_local"}   # types a non-Claude model may work on before clearance (checked by Claude re-reads)
 CHECK_ALL_FIRST = 40          # every one of a model's first 40 read issues is re-read by Claude, then 1 in CHECK_EVERY
-CHECK_EVERY = 4
+CHECK_EVERY = 8               # was 4 until 2026-12-09 (owner: check readings half as often; they were 30% of dollars)
 CLAUDE_WORDS = ("claude", "opus", "sonnet", "fable", "haiku")
 OTHER_ENV = ("CODEX_SANDBOX", "CODEX_SANDBOX_NETWORK_DISABLED", "CODEX_HOME", "CODEX_THREAD_ID", "GEMINI_CLI",
              "GEMINI_API_KEY", "OPENAI_API_KEY")
@@ -2250,7 +2277,7 @@ def trial_check(tid, ttype, who):
         pf0 = json.loads((t0 or {}).get("params") or "{}").get("file")
         if pf0 and (WT / pf0).exists():
             P = json.loads((WT / pf0).read_text())
-            P.update({"task_id": tid + "_R", "replicate_of": tid})
+            P.update({"task_id": tid + "_R", "replicate_of": tid, "reread": "check"})
             (WT / "tasks" / "virtual").mkdir(parents=True, exist_ok=True)
             (WT / "tasks" / "params" / f"{tid}_R.json").write_text(json.dumps(P, indent=1))
             (WT / "tasks" / "virtual" / f"{tid}_R.json").write_text(json.dumps(

@@ -169,7 +169,7 @@ Tested on the 13-issue set first (`output/cost_tests/reader_variants.md`), then 
 
 ## 9. Quality control for other models
 
-- **Blind Claude re-reads:** claims from a non-Claude model on `market_local` are allowed at once. Claude re-reads every one of the model's first 40 read issues, then 1 in 4, blind. The re-reads are `<id>_R` tasks offered only to Claude, ahead of new issues.
+- **Blind Claude re-reads:** claims from a non-Claude model on `market_local` are allowed at once. Claude re-reads every one of the model's first 40 read issues, then 1 in 8 (1 in 4 until 2026-12-09), blind. The re-reads are `<id>_R` tasks offered only to Claude, ahead of new issues.
 - **Comparison:** `scripts/models/compare_checks.py` compares the two readings per model: exact matches, price differences, misses, extras, and disagreements on whether a local report exists. The owner clears a model in `models_tested.md` on `queue-state`.
 
 ## 10. What is still open

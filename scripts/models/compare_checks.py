@@ -3,7 +3,7 @@
   python3 scripts/models/compare_checks.py [--detail]
 
 Issues read by a non-Claude model are marked in checks/ on the queue-state branch (all of a model's first 40, then
-1 in 4); Claude sessions are offered <id>_R for each and read it blind. This prints, per model: issues compared, local
+1 in 8); Claude sessions are offered <id>_R for each and read it blind. This prints, per model: issues compared, local
 price rows in Claude's reading, rows matched exactly, same commodity with a different price, rows missed, extra rows,
 and disagreements on whether an issue has a local report. The owner clears a model (models_tested.md) from this.
 """

@@ -123,7 +123,7 @@ this prototype).
   short text fields) before `validate_local.py`, and a submission is only accepted for an issue the desk actually
   leased to that caller. Validation proves the *shape*, not the *truth*: a confident liar can submit plausible wrong
   prices. Mitigations already in the queue: non-Claude readings get Claude re-reads (all of a model's first 40, then
-  1 in 4) and the owner compares them (`scripts/models/compare_checks.py`); every done record carries the name, model,
+  1 in 8) and the owner compares them (`scripts/models/compare_checks.py`); every done record carries the name, model,
   and "via desk". Not yet done: re-reads for Claude volunteers via the desk (anyone can *claim* to be Claude; the
   desk cannot verify the model). A cheap extension: treat every desk volunteer's first N issues as checked
   (`checks/`) whatever model they state, or sample 1 in K desk results for a Claude re-read.

@@ -266,6 +266,27 @@ def test_lane_single_then_check_reading_goes_to_agent():
         k.close()
 
 
+def test_lane_rescue_reread_stays_single_shot():
+    # a rescue re-read (_R of a failed/empty first reading: params "reread": "rescue") is read like a first reading,
+    # by the codex single shot; a check reading ("reread": "check") still goes to the agent
+    k = Kit([{"how": "file", "text": GOOD}])
+    try:
+        P = json.loads(k.P.read_text())
+        k.P.write_text(json.dumps({**P, "reread": "rescue"}))
+        fl = _lane(k, [TID + "_R"])
+        c = k.calls()
+        assert [("-a" in x["argv"]) for x in c] == [True], c
+        assert fl[:3] == ["feeder next --who", "feeder finish " + TID + "_R", "tokens 20100"], fl
+        k.log.unlink()
+        k.P.write_text(json.dumps({**P, "reread": "check"}))
+        (Path(k.d) / "flog").unlink()
+        shutil.rmtree(Path(k.d) / "feed")
+        _lane(k, [TID + "_R"])
+        assert [("-a" in x["argv"]) for x in k.calls()] == [False], k.calls()
+    finally:
+        k.close()
+
+
 def test_lane_invalid_after_retry_goes_to_agent():
     k = Kit([{"how": "file", "text": BAD}])
     try:

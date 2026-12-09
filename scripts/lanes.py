@@ -25,7 +25,8 @@ From the repository root, on your own computer, with the tool installed and logg
      Claude lanes (default, --reader single, since 2026-12-09): each lane is a small Python loop
      (scripts/markets/single_reader.py) that takes one issue at a time, sends ALL its pre-fetched zooms to Sonnet in
      ONE call with no tools (effort medium), checks the reply as `finish` would (one automatic retry), and submits it;
-     check readings (_R) and replies still invalid go to the Opus lean reader below (notes/all_markets.md: same rows
+     check readings (_R clearing other models; rescue re-reads of failed/empty first readings stay on the single
+     shot) and replies still invalid go to the Opus lean reader below (notes/all_markets.md: same rows
      as Opus lean on the 13-issue test and the 25-issue gate, about a quarter of the cost). --reader lean keeps the
      Opus agent lanes described next.
      Codex lanes (default, --reader single, since notes/codex_single.md): the same single-shot loop with ONE `codex
@@ -253,14 +254,15 @@ def lane_cmd(a, lane):
     conf = reader_conf(a)
     if a.engine == "claude" and conf["structure"] == "single":
         # Sonnet single-shot (scripts/markets/single_reader.py): one call per issue, every image in one message, no
-        # tools; check readings (_R) and replies still invalid after one retry go to the Opus lean reader
+        # tools; check readings (_R that clear/measure a reading) and replies still invalid after one retry go to the
+        # Opus lean reader; rescue re-reads (_R of failed/empty first readings) stay on the single shot
         return [PY, str(ROOT / "scripts" / "markets" / "single_reader.py"), "lane", "--who", qwho(a),
                 "--issues", str(a.issues_per_run), "--model", conf["model"], "--effort", conf["effort"],
                 "--lean-model", conf.get("lean_model") or "opus", "--cmd", a.cmd or "claude"]
     if a.engine == "codex" and conf["structure"] == "single":
         # Codex single-shot (notes/codex_single.md): one `codex exec` per issue, images attached with -i, read-only
-        # sandbox, the TSV reply from stdout; its fallback (check readings, no images, still invalid) is the Codex
-        # agent reader with the same model (the --who names it)
+        # sandbox, the TSV reply from stdout (rescue re-reads too); its fallback (check readings, no images, still
+        # invalid) is the Codex agent reader with the same model (the --who names it)
         return [PY, str(ROOT / "scripts" / "markets" / "single_reader.py"), "lane", "--engine", "codex",
                 "--who", qwho(a), "--issues", str(a.issues_per_run), "--model", conf["model"], "--effort",
                 conf["effort"], "--lean-model", conf.get("lean_model") or conf["model"], "--cmd", a.cmd or "codex",

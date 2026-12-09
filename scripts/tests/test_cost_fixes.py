@@ -205,6 +205,90 @@ def test_queue_requeue_list_and_no_rereads():
     assert Q.no_rereads(argparse.Namespace(who="Jane Doe (GPT-6.1 Terra, xhigh)"))
 
 
+def test_reread_kinds_and_check_every():
+    """rescue re-reads (requeue list, reopen.json) vs check readings (checks/, replicate_every), in queue.py (stamped
+    into the claim's params) and single_reader.py (from the params, else the lists); CHECK_EVERY is 8"""
+    Q = _load("queue_kinds", "scripts/queue.py")
+    d = Path(tempfile.mkdtemp(dir=_TMP))
+    wt = Path(tempfile.mkdtemp(dir=_TMP))
+    Q.WT, Q.RESCREEN, Q.REQUEUE_FAILED_SCREEN = wt, d, d / "requeue_failed_screen.txt"
+    Q._RS.clear()
+    Q.REQUEUE_FAILED_SCREEN.write_text("# c\nML_a_19000101e1\nML_c_19000101e1\n")
+    (d / "reopen.json").write_text(json.dumps({"a:1900": {"issues": ["ML_b_19000101e1"]}}))
+    (wt / "checks").mkdir()
+    (wt / "checks" / "ML_c_19000101e1").write_text("GPT-6.1 Terra, xhigh\n")   # in checks/ and the list: a check
+    (wt / "checks" / "ML_d_19000101e1").write_text("GPT-6.1 Terra, xhigh\n")
+    assert Q.CHECK_EVERY == 8 and Q.CHECK_ALL_FIRST == 40
+    kinds = {t: Q.reread_kind(t) for t in ("ML_a_19000101e1", "ML_a_19000101e1_R", "ML_b_19000101e1_R",
+                                           "ML_c_19000101e1_R", "ML_d_19000101e1_R", "ML_e_19000101e1_R")}
+    assert kinds == {"ML_a_19000101e1": None, "ML_a_19000101e1_R": "rescue", "ML_b_19000101e1_R": "rescue",
+                     "ML_c_19000101e1_R": "check", "ML_d_19000101e1_R": "check", "ML_e_19000101e1_R": "check"}, kinds
+    # the claim's local params copy is stamped, also for an _R task materialized before the field existed
+    (wt / "tasks" / "params").mkdir(parents=True)
+    (wt / "tasks" / "params" / "ML_a_19000101e1_R.json").write_text(json.dumps({"task_id": "ML_a_19000101e1_R"}))
+    os.environ["QUEUE_TASKS_DIR"] = str(d / "qt")
+    try:
+        out = Q._task_params_out({"params": json.dumps({"file": "tasks/params/ML_a_19000101e1_R.json"})},
+                                 "ML_a_19000101e1_R")
+    finally:
+        os.environ.pop("QUEUE_TASKS_DIR")
+    assert json.load(open(out["params_file"]))["reread"] == "rescue"
+    # trial_check marks a model-clearance re-read as a check, one in CHECK_EVERY after the first CHECK_ALL_FIRST
+    (wt / "tasks" / "params" / "ML_f_19000101e1.json").write_text(json.dumps({"task_id": "ML_f_19000101e1"}))
+    Q.load_tasks = lambda: [{"task_id": "ML_f_19000101e1", "type": "market_local",
+                             "params": json.dumps({"file": "tasks/params/ML_f_19000101e1.json"})}]
+    assert Q.trial_check("ML_f_19000101e1", "market_local", "Jane (GPT-6.1 Terra, xhigh)")
+    assert json.loads((wt / "tasks" / "params" / "ML_f_19000101e1_R.json").read_text())["reread"] == "check"
+    import hashlib
+    picked = sum(int(hashlib.md5(f"ML_x_{i}".encode()).hexdigest(), 16) % Q.CHECK_EVERY == 0 for i in range(8000))
+    assert 850 < picked < 1150, picked        # about 1 in 8
+    # single_reader: the params' field wins; without it, the lists (checks/ in the queue worktree wins)
+    old = (sr.RESCREEN, dict(sr._RESCUE), os.environ.get("QUEUE_WORKTREE"))
+    sr.RESCREEN, os.environ["QUEUE_WORKTREE"] = d, str(wt)
+    sr._RESCUE.clear()
+    try:
+        pf = d / "p.json"
+        pf.write_text(json.dumps({"reread": "check"}))
+        assert sr.reread_kind("ML_a_19000101e1_R", str(pf)) == "check"
+        assert sr.reread_kind("ML_a_19000101e1", str(pf)) is None
+        pf.write_text(json.dumps({}))
+        assert [sr.reread_kind(t, str(pf)) for t in ("ML_a_19000101e1_R", "ML_b_19000101e1_R", "ML_c_19000101e1_R",
+                                                      "ML_e_19000101e1_R")] == ["rescue", "rescue", "check", "check"]
+        assert sr.reread_kind("ML_a_19000101e1_R", str(d / "missing.json")) == "rescue"
+    finally:
+        sr.RESCREEN = old[0]
+        sr._RESCUE.clear(); sr._RESCUE.update(old[1])
+        os.environ["QUEUE_WORKTREE"] = old[2]          # set at the top of this file
+
+
+def test_one_issue_rescue_single_check_lean():
+    """Claude lane: a rescue re-read goes to the Sonnet single shot, a check reading to the Opus lean reader"""
+    tid, P, z = _issue()
+    W = tempfile.mkdtemp(dir=_TMP)
+    calls, used = [], []
+    old = (sr.read_single, sr.read_lean, sr.feeder)
+    sr.read_single = lambda *a, **k: used.append("single") or {
+        "tokens": 5000, "retried": False, "enlarged": 0, "ok": True, "errors": [], "usage": None, "calls": 1,
+        "cost": 0.01}
+    sr.read_lean = lambda it, model, *a, **k: used.append("lean " + model) or {"tokens": 40000, "cost": 0.15}
+    sr.feeder = lambda *a, **k: calls.append(a) or (0, "OK\nDONE x: 3 prices.")
+    a = argparse.Namespace(who="T", model="sonnet", effort="medium", cmd="claude", engine="claude", issues=5,
+                           lean_model="opus", codex_args=None)
+    try:
+        prm = json.load(open(P))
+        for kind, want in (("rescue", ["single"]), ("check", ["lean opus"])):
+            json.dump({**prm, "reread": kind}, open(P, "w"))
+            used.clear()
+            sr.one_issue(a, {"task_id": tid + "_R", "params_file": P, "workdir": W, "zooms": z})
+            assert used == want, (kind, used)
+            notes = calls[-1][calls[-1].index("--notes") + 1]
+            assert notes.startswith("path=rescue re-read: single sonnet" if kind == "rescue"
+                                    else "path=lean (check reading) opus"), notes
+    finally:
+        sr.read_single, sr.read_lean, sr.feeder = old
+        json.dump(prm, open(P, "w"))
+
+
 # ------------------------------------------------------------------ 3. no reading: never submitted as empty
 def _work(tmp, tid, placeholder=True, tsv=None):
     W = Path(tmp) / tid

@@ -13,8 +13,12 @@ same model, so the queue's record of the model (--who) stays true.
 Per issue: `feeder.py next --one` hands it out; the reply (the compact issue.tsv lines) is checked as `feeder.py
 finish` would (compact_tsv.parse + repair, then validate_local.py's checks); an invalid reply is sent back ONCE with
 the problems; then `feeder.py finish` submits it. Opus is kept where the single shot cannot do the job:
-  - check readings (task ids ending in _R: the Claude re-reads that clear other models) are read by the Opus lean
-    reader (the agent lane: it can fetch more zooms), as before;
+  - check readings (task ids ending in _R that clear or measure another reading: checks/ issues and accuracy
+    replicates; params "reread": "check") are read by the Opus lean reader (the agent lane: it can fetch more zooms),
+    as before (Codex: its agent reader, as before);
+  - rescue re-reads (_R of a first reading that failed or came back empty: data/markets/rescreen/
+    requeue_failed_screen.txt and reopen.json; params "reread": "rescue", owner 2026-12-09) are read like first
+    readings, by the single shot (Sonnet; Codex: its single shot);
   - an issue whose zooms could not be pre-fetched, or whose reply is still invalid after the retry, goes to the Opus
     lean reader too.
 
@@ -607,13 +611,55 @@ def issue_notes(how, recs, tok):
     return n
 
 
+RESCREEN = ROOT / "data" / "markets" / "rescreen"
+_RESCUE = {}
+
+
+def rescue_ids():
+    """Issues whose second reading is a rescue re-read (the lists queue.py reopened_hits offers as <id>_R)."""
+    if "s" not in _RESCUE:
+        ids = set()
+        try:
+            ids = {l.strip() for l in (RESCREEN / "requeue_failed_screen.txt").read_text(encoding="utf-8").splitlines()
+                   if l.strip() and not l.startswith("#")}
+        except OSError:
+            pass
+        try:
+            ro = json.loads((RESCREEN / "reopen.json").read_text(encoding="utf-8"))
+            ids |= {t for v in ro.values() for t in v.get("issues") or []}
+        except (OSError, ValueError, AttributeError):
+            pass
+        _RESCUE["s"] = ids
+    return _RESCUE["s"]
+
+
+def reread_kind(tid, params_file=None):
+    """None for a first reading; for <id>_R: "check" (Opus lean reader) or "rescue" (single shot). From the claim's
+    params ("reread", stamped by queue.py reread_kind); else (params from before that field) from the rescue lists,
+    with checks/ in the queue worktree winning, as in queue.py."""
+    if not tid.endswith("_R"):
+        return None
+    try:
+        k = json.load(open(params_file, encoding="utf-8")).get("reread") if params_file else None
+    except (OSError, ValueError, AttributeError):
+        k = None
+    if k in ("check", "rescue"):
+        return k
+    base = tid[:-2]
+    for wt in (os.environ.get("QUEUE_WORKTREE"), Path.home() / ".newspaper-queue", ROOT / "work" / ".newspaper-queue"):
+        if wt and os.path.exists(os.path.join(wt, "checks", base)):
+            return "check"
+    return "rescue" if base in rescue_ids() else "check"
+
+
 def one_issue(a, it):
     tid, P, W = it["task_id"], it["params_file"], it["workdir"]
     engine = getattr(a, "engine", "claude") or "claude"
     lean_model = getattr(a, "lean_model", None) or (a.model if engine == "codex" else LEAN_MODEL)
     codex_args = getattr(a, "codex_args", None)
-    lean = tid.endswith("_R") or not it.get("zooms")
-    tok, how = 0, "lean (check reading)" if tid.endswith("_R") else "lean (no images pre-fetched)"
+    kind = reread_kind(tid, P)
+    lean = kind == "check" or not it.get("zooms")
+    tok, how = 0, "lean (check reading)" if kind == "check" else "lean (no images pre-fetched)"
     recs = []
     if not lean:
         r = read_single(tid, P, W, it["zooms"], a.model, a.effort, a.cmd, engine)
@@ -621,7 +667,8 @@ def one_issue(a, it):
         if r.get("auth"):
             return login_failed(a, engine, tid, (r.get("errors") or [None])[0])
         tok = r["tokens"]
-        how = f"single {a.model}" + (" + retry" if r["retried"] else "") + (f" + enlarged" if r["enlarged"] else "")
+        how = (("rescue re-read: " if kind == "rescue" else "") + f"single {a.model}"
+               + (" + retry" if r["retried"] else "") + (f" + enlarged" if r["enlarged"] else ""))
         if engine == "codex" and record_health(r.get("call_failed"), (r.get("errors") or [None])[0]):
             log(f"single-shot codex calls failed on {HEALTH_FAILS} issues in a row ({r['errors'][0]}): Codex lanes use "
                 f"the agent reader for a while (scripts/lanes.py single_disabled); this lane stops after this issue")
