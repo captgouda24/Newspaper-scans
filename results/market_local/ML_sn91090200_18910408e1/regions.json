@@ -1,0 +1,110 @@
+{
+ "issue": "ML_sn91090200_18910408e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8873,
+   "ocr_real_words": 0.871,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.852,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ncu:batch_ncu_jefferson_ver02:data:sn91090200:00415667553:1891040801:0056"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8821,
+   "ocr_real_words": 0.883,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.87,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ncu:batch_ncu_jefferson_ver02:data:sn91090200:00415667553:1891040801:0057"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 8474,
+   "ocr_real_words": 0.863,
+   "ocr_clean": 0.946,
+   "ocr_digits": 0.051,
+   "ocr_q": 0.834,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ncu:batch_ncu_jefferson_ver02:data:sn91090200:00415667553:1891040801:0058"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6384,
+   "ocr_real_words": 0.807,
+   "ocr_clean": 0.933,
+   "ocr_digits": 0.067,
+   "ocr_q": 0.769,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ncu:batch_ncu_jefferson_ver02:data:sn91090200:00415667553:1891040801:0059"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn91090200_18910408_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.611,
+    0.555,
+    0.712,
+    0.687
+   ],
+   "ocr_hint": "Chicauo Produce Market. Baltimore Produce itlarket.\nceuta.",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn91090200_18910408_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.616,
+    0.715,
+    0.715,
+    0.798
+   ],
+   "ocr_hint": "Cincinnati Produce Market.",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00662,
+  "audit": true
+ }
+}
