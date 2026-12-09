@@ -1,0 +1,94 @@
+{
+ "issue": "ML_sn88078580_18770803e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9498,
+   "ocr_real_words": 0.883,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.064,
+   "ocr_q": 0.876,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6593,
+   "ocr_real_words": 0.894,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.893,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10144,
+   "ocr_real_words": 0.938,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.946,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5881,
+   "ocr_real_words": 0.89,
+   "ocr_clean": 0.972,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.884,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88078580_18770803_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.388,
+    0.292,
+    0.518,
+    0.459
+   ],
+   "ocr_hint": "DEALERS PAT THE FOLLOWIKO PRICES :\nApples, dried, per lb -t S M\nButter, per lb . to 14\nBeans, per bu , 2.50 to 8.00\ncheese, per lb . .(17 to .OS\nCorn, shelled, ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,111 @@
+{
+ "issue": "ML_sn84027329_18770301e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9184,
+   "ocr_real_words": 0.929,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.933,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528888:1877030101:0444"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 10527,
+   "ocr_real_words": 0.943,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.95,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528888:1877030101:0445"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8572,
+   "ocr_real_words": 0.938,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.103,
+   "ocr_q": 0.944,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528888:1877030101:0446"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7537,
+   "ocr_real_words": 0.917,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.918,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528888:1877030101:0447"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027329_18770301_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.063,
+    0.617,
+    0.175,
+    0.795
+   ],
+   "ocr_hint": "PRODUCE DEALERS.\nE. E. Tucker,\nGrain, lave Stock and\nOskaloosa and New Sharon.\narchitect!\nJ. S. BLAKE,\narchitect.\nRoom No. 14, 3d Floor, Rollins' Block.\nCo aer ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027329_18770301_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.733,
+    0.323,
+    0.846,
+    0.624
+   ],
+   "ocr_hint": "CORRECTED WEEKLY BY E. E. TUCKEK.\nOskaloosa, Feb. 21, 6, p. m\nWHEAT\u2014SOa7S.\nWHEAT\u2014Milling SI,OO.\nSEED WHEAT\u2014SI,6O.\nOATS\u2014white 25\nOATS\u2014Mixed 20.\nCORN\u201433@34\nPOTATO",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

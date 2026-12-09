@@ -1,0 +1,111 @@
+{
+ "issue": "ML_sn85038119_19001115e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4296,
+   "ocr_real_words": 0.805,
+   "ocr_clean": 0.939,
+   "ocr_digits": 0.087,
+   "ocr_q": 0.772,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_delta_ver01:data:sn85038119:0023728642A:1900111501:0164"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7016,
+   "ocr_real_words": 0.86,
+   "ocr_clean": 0.942,
+   "ocr_digits": 0.058,
+   "ocr_q": 0.827,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_delta_ver01:data:sn85038119:0023728642A:1900111501:0165"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8040,
+   "ocr_real_words": 0.89,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.882,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_delta_ver01:data:sn85038119:0023728642A:1900111501:0166"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8248,
+   "ocr_real_words": 0.768,
+   "ocr_clean": 0.938,
+   "ocr_digits": 0.188,
+   "ocr_q": 0.735,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_delta_ver01:data:sn85038119:0023728642A:1900111501:0167"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038119_19001115_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.48,
+    0.628,
+    0.606,
+    0.726
+   ],
+   "ocr_hint": "The Highest Cash Prices paid.\nWrite or eall at office in Logan, at\ndepot.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038119_19001115_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.283,
+    0.676,
+    0.407,
+    0.979
+   ],
+   "ocr_hint": "5-1.00 to $.\".7\"; hogs, shipping grades,\n81.00 to ?L00; sheep, fair to choice, ?'1.00\nto $4.15; wheat, No. 2 red, 74c to 7oc:\ncom. No. 2, 3Se to UOc; oats. No. ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

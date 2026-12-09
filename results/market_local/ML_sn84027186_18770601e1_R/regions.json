@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn84027186_18770601e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8125,
+   "ocr_real_words": 0.936,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.938,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7590,
+   "ocr_real_words": 0.901,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.888,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 8786,
+   "ocr_real_words": 0.916,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.055,
+   "ocr_q": 0.907,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9481,
+   "ocr_real_words": 0.898,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.886,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027186_18770601_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.038,
+    0.276,
+    0.256,
+    0.506
+   ],
+   "ocr_hint": "FLAX s1.00 1.1#\nWOOL-Fleece Washed .30\u00ae.40\nLIVE CATTLE 2.750:1.50\nLIVE HOGS 3.50(3.4.10\nHIDES-Green 6-' GROUND'FEED $ cwt -80\nCORN MEAL $ cwt & 1.00\nPOTATOES 1-",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027186_18770601_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.427,
+    0.18,
+    0.631,
+    0.325
+   ],
+   "ocr_hint": "corrected by having deep soil and\ngood rotten in mire tor them to grow\nin.\nIn old times a good part of the\nwinter in the \"regular gardens,\"\nwhere gardeners were",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,111 @@
+{
+ "issue": "ML_sn84027329_18760302e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9315,
+   "ocr_real_words": 0.941,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.944,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528888:1876030201:0173"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 10478,
+   "ocr_real_words": 0.945,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.058,
+   "ocr_q": 0.947,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528888:1876030201:0174"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8631,
+   "ocr_real_words": 0.96,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.973,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528888:1876030201:0175"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6560,
+   "ocr_real_words": 0.929,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.935,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528888:1876030201:0176"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027329_18760302_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.268,
+    0.069,
+    0.363,
+    0.171
+   ],
+   "ocr_hint": "PRODUCE DEALERS.\nGrain, Live Stock and",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027329_18760302_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.635,
+    0.01,
+    0.747,
+    0.391
+   ],
+   "ocr_hint": "WHEAT\u2014New 50@75\nCORN\u2014Steady at3s@3o\nPOTATOES\u2014New 15.\nOATS \u2014new 20@25\nRYE\u20144S to 65.\nBARLEY\u20144Sa9O.\nCATTLE\u2014Steady 3sas.\nBEESWAY\u20142O@2S cts.\nFEATHERS \u2014new 65cts.\nSHE",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
