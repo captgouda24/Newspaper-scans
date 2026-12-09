@@ -1,0 +1,179 @@
+{
+ "issue": "ML_sn84022835_18881221e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 797,
+   "ocr_real_words": 0.63,
+   "ocr_clean": 0.877,
+   "ocr_digits": 0.07,
+   "ocr_q": 0.45,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7781,
+   "ocr_real_words": 0.722,
+   "ocr_clean": 0.909,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.67,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7986,
+   "ocr_real_words": 0.847,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.839,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2635,
+   "ocr_real_words": 0.667,
+   "ocr_clean": 0.9,
+   "ocr_digits": 0.055,
+   "ocr_q": 0.613,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4295,
+   "ocr_real_words": 0.863,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.854,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7836,
+   "ocr_real_words": 0.757,
+   "ocr_clean": 0.941,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.727,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6474,
+   "ocr_real_words": 0.856,
+   "ocr_clean": 0.941,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.822,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3588,
+   "ocr_real_words": 0.749,
+   "ocr_clean": 0.911,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.697,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84022835_18881221_e1_s07",
+   "page_seq": 7,
+   "box": [
+    0.69,
+    0.404,
+    0.958,
+    0.554
+   ],
+   "ocr_hint": "THE GENERAL MARKETS.\nlliujo U-rr. t 5 a 1\nSfctlerow 3 tJ a 4 'it\nHrXJS-Ooodto choice hcirj. t '. a\nWHEAT No. t re-l .. a tl\nNo. ott V, vi.\nCOKN-No.tf. .. ni4\nOA",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn84022835_18881221_e1_s02",
+    "box": [
+     0.31,
+     0.128,
+     0.452,
+     0.277
+    ],
+    "ocr_hint": "The Chicago speculative markets wrre\ncaptured by the bears on tbe 14th ana at\nthe close wheat, corn, oats and provisions\nwere found sharply lower than on the pr",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
