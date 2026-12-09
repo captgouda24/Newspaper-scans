@@ -1,0 +1,193 @@
+{
+ "issue": "ML_sn88077573_19100502e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3962,
+   "ocr_real_words": 0.849,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.844,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4846,
+   "ocr_real_words": 0.88,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.876,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4694,
+   "ocr_real_words": 0.793,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.786,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4119,
+   "ocr_real_words": 0.84,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.841,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4262,
+   "ocr_real_words": 0.801,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.804,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 4355,
+   "ocr_real_words": 0.766,
+   "ocr_clean": 0.93,
+   "ocr_digits": 0.158,
+   "ocr_q": 0.727,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5098,
+   "ocr_real_words": 0.852,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.843,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3676,
+   "ocr_real_words": 0.821,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.821,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88077573_19100502_e1_s06",
+   "page_seq": 6,
+   "box": [
+    0.554,
+    0.419,
+    0.698,
+    0.95
+   ],
+   "ocr_hint": "receipts In several years; market Is\nslow, GOo lowor. Common to choice\n6(0)8.76.\nSheep and lambs Receipts 14,000;\nslow, 2Gc lower. Choice clipped 8.50\n8.70; cul",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88077573_19100502_e1_s08",
+   "page_seq": 8,
+   "box": [
+    0.685,
+    0.453,
+    0.956,
+    0.569
+   ],
+   "ocr_hint": "n Btenm plpo burst at tho Nusbaum Special Prices\ntailor shop on South Stato street. On\nApril 2na, a grass flr on some vacant\nlots owned by Copelund and Durfeo F",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 6,
+    "page_id": "sn88077573_19100502_e1_s06",
+    "box": [
+     0.578,
+     0.215,
+     0.675,
+     0.314
+    ],
+    "ocr_hint": "THE MARKETS\nCHICAGO GRAIN.",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
