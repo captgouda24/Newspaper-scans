@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn84027670_18850101e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8668,
+   "ocr_real_words": 0.79,
+   "ocr_clean": 0.937,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.756,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_ingalls_ver02:data:sn84027670:00237283405:1885010101:0308"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7284,
+   "ocr_real_words": 0.702,
+   "ocr_clean": 0.927,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.665,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_ingalls_ver02:data:sn84027670:00237283405:1885010101:0309"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5474,
+   "ocr_real_words": 0.857,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.843,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_ingalls_ver02:data:sn84027670:00237283405:1885010101:0310"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6886,
+   "ocr_real_words": 0.629,
+   "ocr_clean": 0.9,
+   "ocr_digits": 0.052,
+   "ocr_q": 0.578,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_ingalls_ver02:data:sn84027670:00237283405:1885010101:0311"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027670_18850101_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.091,
+    0.635,
+    0.167,
+    0.721
+   ],
+   "ocr_hint": "Country Produce,",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027670_18850101_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.491,
+    0.136,
+    0.612,
+    0.228
+   ],
+   "ocr_hint": "Quotations at roll call being upon\nDebate. Question, Resolved that",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn85038115_18850303e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7543,
+   "ocr_real_words": 0.87,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.87,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027388:1885030301:0155"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8178,
+   "ocr_real_words": 0.838,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.836,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027388:1885030301:0156"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 6858,
+   "ocr_real_words": 0.81,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.793,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027388:1885030301:0157"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7866,
+   "ocr_real_words": 0.824,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.189,
+   "ocr_q": 0.799,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027388:1885030301:0158"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18850303_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.383,
+    0.363,
+    0.509,
+    0.555
+   ],
+   "ocr_hint": "Live Stock Dealer.\nraffle, Hogs. Sheep and Calves.\nPatties having (took for tale are requested\nto eall en. or address, ';\nHannibal, Konrne cou&ty, Ohio.\nmch3,'8",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18850303_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.274,
+    0.512,
+    0.401,
+    0.624
+   ],
+   "ocr_hint": "GROCER MARKET,\neoaasoTBD wisctt r v. scarwnsa.' ia k sso\nFlour, per bbl, eholoo.. $4 60s 75\nm.Am saca. ............. ....6560\nWheat, per bashsl, nee nee-Oats, -",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18850303_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.274,
+    0.67,
+    0.402,
+    0.91
+   ],
+   "ocr_hint": "Butter psr lb IS 20\nEggs per dosen 18 18\nQreen Apples per taihel......40 80\nBeans, navy, per .b 2\nDried paobes M 8 10\nDried apples \" 3\nPoUtoes per bushel .... .",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
