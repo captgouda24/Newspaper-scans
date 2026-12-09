@@ -218,7 +218,8 @@ def hf_done(site):
     from huggingface_hub import HfApi
     done = set()
     try:
-        files = [f for f in HfApi().list_repo_files(REPO, repo_type="dataset") if f.startswith(f"portal/{site}/done/")]
+        files = [f.path for f in HfApi().list_repo_tree(REPO, path_in_repo=f"portal/{site}/done", repo_type="dataset")
+                 if f.path.endswith(".txt")]
     except Exception:
         files = []
     from huggingface_hub import hf_hub_download
