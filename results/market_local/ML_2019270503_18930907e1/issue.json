@@ -1,0 +1,102 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_2019270503_18930907e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.0,
+    0.43,
+    0.14,
+    0.52
+   ],
+   "distant": true,
+   "heading": "MARKEDS-TIDENDE.",
+   "market_place": "Omaha",
+   "date_text": "d. 4. September",
+   "source_text": null,
+   "note": "Left edge cut off; stock yards report noted only",
+   "rows": [],
+   "place": {
+    "place": "Omaha",
+    "state": "NE",
+    "lat": 41.2586096,
+    "lon": -95.937792,
+    "miles": 130.6,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.0,
+    0.52,
+    0.14,
+    0.63
+   ],
+   "distant": false,
+   "heading": "MARKEDS-TIDENDE.",
+   "market_place": "Dannebrog",
+   "date_text": "d. 6. September",
+   "source_text": null,
+   "note": "Left edge cut off; text mostly unreadable",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Feeders",
+     "grade_text": null,
+     "price_text": "[2].00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Kjør",
+     "grade_text": null,
+     "price_text": "1.00@1.25",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "?",
+     "grade_text": null,
+     "price_text": "13 Cts",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Dannebrog",
+    "state": "NE",
+    "lat": 41.214337,
+    "lon": -98.45145,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 8 has a retail grocery price list (\"Fra 1. September vil vi give\", Ebers Aarsted) which was skipped as a store ad. The page 1 market column is cut off at the left edge, so most digits and commodity names are guesses."
+}

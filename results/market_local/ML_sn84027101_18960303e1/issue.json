@@ -1,0 +1,113 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84027101_18960303e1",
+ "pages_checked": [
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.73,
+    0.58,
+    0.9,
+    0.72
+   ],
+   "distant": false,
+   "heading": "Marktbericht. Preise für Landesprodukt.",
+   "market_place": "Dubuque",
+   "date_text": "Dubuque, den 29. Februar 1896",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": "Getreide und Mehl",
+     "commodity_text": "Weizen",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": "per Bushel",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": "Getreide und Mehl",
+     "commodity_text": "Mehl, Patent",
+     "grade_text": null,
+     "price_text": "4.65",
+     "per_text": "per Barrel",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": "Farmprodukte",
+     "commodity_text": "Butter",
+     "grade_text": null,
+     "price_text": ".16@.20",
+     "per_text": "per Pfund",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": "Farmprodukte",
+     "commodity_text": "Eier",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": "per Dutzend",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": "Farmprodukte",
+     "commodity_text": "Heu, Prairie, baled",
+     "grade_text": null,
+     "price_text": "7.00@8.00",
+     "per_text": "per Tonne",
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Dubuque",
+    "state": "IA",
+    "lat": 42.505512,
+    "lon": -90.667314,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.73,
+    0.73,
+    0.9,
+    0.77
+   ],
+   "distant": true,
+   "heading": "Chicago, 29. Feb. 1896",
+   "market_place": "Chicago",
+   "date_text": "29. Feb. 1896",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 161.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 8 print is very small in the overview and mostly unreadable. All Dubuque prices are low-confidence guesses, and the Dubuque rows are incomplete."
+}
