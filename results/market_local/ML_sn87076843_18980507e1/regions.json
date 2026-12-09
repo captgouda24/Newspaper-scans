@@ -1,0 +1,129 @@
+{
+ "issue": "ML_sn87076843_18980507e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282772:1898050701:0534"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282772:1898050701:0535"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282772:1898050701:0536"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282772:1898050701:0537"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 3,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282772:1898050701:0538"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282772:1898050701:0541"
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 3,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282772:1898050701:0542"
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282772:1898050701:0543"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18980507_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.026,
+    0.494,
+    0.191,
+    0.69
+   ],
+   "ocr_hint": "Wheat Red 1 15\nWheat White 1 00\nCorn Yellow 15c\nCorn Whlto IBc\nOats 29c\nEye 50c\nDressed Beet GctCc\nLard Dor 100 tts 7c Potatoes St 00\nApples, por bu 21.50\nbutte",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076843_18980507_e1_s07",
+   "page_seq": 7,
+   "box": [
+    0.492,
+    0.666,
+    0.654,
+    0.951
+   ],
+   "ocr_hint": "WOOL Domestic lleeco 17 ft !\nPulled, Texas 12 a H\nII A V Good tocholio.... f5 40 7ft\nCATTLE -Nntivo Kteors. 105 CO 5 25\nSHEEP Unshorn 4 00 4 70\nHOGS. 4 IS 4 31 ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 5,
+    "page_id": "sn87076843_18980507_e1_s05",
+    "box": [
+     0.613,
+     0.068,
+     0.767,
+     0.181
+    ],
+    "ocr_hint": "Country Produce.\nGIVE THEM A CALL.\nMrs. Dr. A. V. Colo of Chicago, is",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
