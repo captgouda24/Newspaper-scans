@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn87076843_18801001e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6580,
+   "ocr_real_words": 0.959,
+   "ocr_clean": 0.997,
+   "ocr_digits": 0.003,
+   "ocr_q": 0.977,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1880100101:1154"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1657,
+   "ocr_real_words": 0.888,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.898,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1880100101:1155"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3189,
+   "ocr_real_words": 0.877,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.886,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1880100101:1156"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 3736,
+   "ocr_real_words": 0.908,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.218,
+   "ocr_q": 0.921,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1880100101:1157"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18801001_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.398,
+    0.216,
+    0.528,
+    0.359
+   ],
+   "ocr_hint": "produce, it has become a matter\nof greater importance to dairymen\nto know how to dispose of their\nskim milk to the best advantage. Tak Taking -\ning Taking ono y",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn87076843_18801001_e1_s04",
+    "box": [
+     0.508,
+     0.722,
+     0.642,
+     0.859
+    ],
+    "ocr_hint": "THE MARKETS.\nNEW YORK Sept 27 1880.\nFLOUR Extra Ohio 4 111 0 4 75\nWHKAT lied Winter No. 3 1 OU da 1 Uti'i\nCOKN No. a a W4\nOATS Mixed Western 41', j 44\nI'OUK Mes",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}
