@@ -1,0 +1,104 @@
+{
+ "issue": "ML_sn85026034_18770302e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9965,
+   "ocr_real_words": 0.87,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.858,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10491,
+   "ocr_real_words": 0.879,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.875,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 8923,
+   "ocr_real_words": 0.861,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.849,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8041,
+   "ocr_real_words": 0.831,
+   "ocr_clean": 0.944,
+   "ocr_digits": 0.073,
+   "ocr_q": 0.801,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026034_18770302_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.013,
+    0.275,
+    0.153,
+    0.732
+   ],
+   "ocr_hint": "Timothy Seed $1 50 per bu.- '\n, , Clover Seed 12al3cus per pound.\nPotatoes 73SUcts per bu.\nGreen apples, 50 cts per libl.\nDried apples o3ic per lb.\nFINDLAY. O, ",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00489,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

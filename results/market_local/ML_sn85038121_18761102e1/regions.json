@@ -1,0 +1,130 @@
+{
+ "issue": "ML_sn85038121_18761102e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5720,
+   "ocr_real_words": 0.898,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.893,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 6680,
+   "ocr_real_words": 0.893,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.892,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5553,
+   "ocr_real_words": 0.907,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.907,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3533,
+   "ocr_real_words": 0.848,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.046,
+   "ocr_q": 0.83,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038121_18761102_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.613,
+    0.624,
+    0.746,
+    0.882
+   ],
+   "ocr_hint": "BUYING PRICES FOR COUNTRY PRODUCE\nWheat, red, per hush., 1 1S0 00\n\" white, 1 2S0 00\nCorn, 35i0\nUats 2.j00\nFlaxseed 75\nFlour, cwt 3 00(33 25\nBuckwheat flour, cwt",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038121_18761102_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.615,
+    0.596,
+    0.746,
+    0.754
+   ],
+   "ocr_hint": "BUYING PRICES FOR COUNTRY PRODUCE\nWheat, red, per hush., 1 1S0 00\n\" white, 1 2S0 00\nCorn, 35i0\nUats 2.j00\nFlaxseed 75\nFlour, cwt 3 00(33 25\nBuckwheat flour, cwt",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038121_18761102_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.0,
+    0.44,
+    0.56,
+    1.0
+   ],
+   "ocr_hint": "haiku screen: r2c1",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  3
+ ],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2,
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 1,
+  "cost_usd": 0.00348,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 3,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

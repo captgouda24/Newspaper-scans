@@ -1,0 +1,166 @@
+{
+ "issue": "ML_sn82016419_18770601e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9574,
+   "ocr_real_words": 0.903,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.903,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 8910,
+   "ocr_real_words": 0.906,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.053,
+   "ocr_q": 0.902,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8875,
+   "ocr_real_words": 0.905,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.906,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 4691,
+   "ocr_real_words": 0.828,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.814,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn82016419_18770601_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.533,
+    0.04,
+    0.762,
+    0.551
+   ],
+   "ocr_hint": "Wheat No. S fl SO; So. 4 fl 85; rejected\n$1 IS.\nCorn 23 to 30 cents.\nOats 25 cts. and very little coming in.\nIiay-f3 00 per ton.\nWood f 3 50 to $4 for soft and ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn82016419_18770601_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.343,
+    0.506,
+    0.46,
+    0.706
+   ],
+   "ocr_hint": "Country Produce. COUNTRY PRODUCE\nOi all kinds taken in exchange",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn82016419_18770601_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.539,
+    0.627,
+    0.654,
+    0.82
+   ],
+   "ocr_hint": "produce.\nFlour Buyers and sellers apart; very little\ndone.\nGrain Wheat higher: No. 3 red falL fl 82a\ni ous ; no. 4 uo, si 41.\ncorn uigner;43a43xc cash; opened a",
+   "distant_hint": false,
+   "source": "local_override"
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn82016419_18770601_e1_s02",
+    "box": [
+     0.537,
+     0.591,
+     0.656,
+     0.71
+    ],
+    "ocr_hint": "ST. LOUIS MARKET.\nFlour Buyers and sellers apart; very little\ndone.\nGrain Wheat higher: No. 3 red falL fl 82a\ni ous ; no. 4 uo, si 41.\ncorn uigner;43a43xc cash;",
+    "distant_cities": [
+     "st louis"
+    ]
+   }
+  ],
+  "local_override": [
+   {
+    "page_seq": 2,
+    "box": [
+     0.539,
+     0.627,
+     0.654,
+     0.82
+    ],
+    "ocr_hint": "produce.\nFlour Buyers and sellers apart; very little\ndone.\nGrain Wheat higher: No. 3 red falL fl 82a\ni ous ; no. 4 uo, si 41.\ncorn uigner;43a43xc cash; opened a"
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00509,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

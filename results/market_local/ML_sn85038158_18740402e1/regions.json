@@ -1,0 +1,185 @@
+{
+ "issue": "ML_sn85038158_18740402e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7078,
+   "ocr_real_words": 0.878,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.874,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 13388,
+   "ocr_real_words": 0.938,
+   "ocr_clean": 0.995,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.953,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 6,
+   "ocr_words": 12719,
+   "ocr_real_words": 0.868,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.858,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 9608,
+   "ocr_real_words": 0.871,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.089,
+   "ocr_q": 0.856,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18740402_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.237,
+    0.899,
+    0.354,
+    0.989
+   ],
+   "ocr_hint": "The latest quotations for Ohio\nfleece in Boston, are 55 59 c:",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85038158_18740402_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.435,
+    0.452,
+    0.556,
+    0.766
+   ],
+   "ocr_hint": "Dealers are paying the following prices for the\nvarious articles named :\nWheat, Red, bu?hcl, new 1 SSa 1 SO\n\" White \" a\nCorn, 40a 48\nOats, 40\nBarley, Full TOa 7",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038158_18740402_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.442,
+    0.732,
+    0.553,
+    0.792
+   ],
+   "ocr_hint": "44 -Sorghum , , Sua\n''Golden Svriip 60a\nLard Oil.\" a 1 00\nCoal Oil 20\nHominy, lb 04\nSslt, Kanawha and Ohio, bbl 9 90\nHams, City sugar cured a 16\nClover Seed, lb",
+   "distant_hint": false,
+   "narrowed_from": [
+    0.439,
+    0.748,
+    0.554,
+    0.882
+   ]
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn85038158_18740402_e1_s03",
+    "box": [
+     0.555,
+     0.19,
+     0.675,
+     0.59
+    ],
+    "ocr_hint": "The Markets.\nNEW YORK.\nBeeves 10 S 13\nHoos Live 7 871a 7 624\nCotton 16\nFloub Superfine Western..... 6 60 6 66\nWheat No. 2. Chicago 1 49 1 52\nEye Western and 8ta",
+    "distant_cities": [
+     "milwaukee",
+     "new york",
+     "st louis"
+    ]
+   }
+  ],
+  "local_override": [],
+  "narrowed": [
+   {
+    "page_seq": 4,
+    "box": [
+     0.439,
+     0.748,
+     0.554,
+     0.882
+    ],
+    "crops": [
+     [
+      0.442,
+      0.732,
+      0.553,
+      0.792
+     ]
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 2,
+  "regions_added": 0,
+  "cost_usd": 0.00824,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

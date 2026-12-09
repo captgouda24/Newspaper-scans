@@ -1,0 +1,161 @@
+{
+ "issue": "ML_sn85038158_18750401e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7187,
+   "ocr_real_words": 0.9,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.901,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 13203,
+   "ocr_real_words": 0.953,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.967,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 7,
+   "ocr_words": 12925,
+   "ocr_real_words": 0.897,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.897,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 9183,
+   "ocr_real_words": 0.917,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.918,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18750401_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.435,
+    0.524,
+    0.561,
+    0.81
+   ],
+   "ocr_hint": "milsboro Prices Current.\nCorrected Weekly by Scott A Roads, Wholesale\nand Retail Grocers and Produce Dealers.\nFor the Week ending Tuesday, liar. 30, 187S.\nBUYIN",
+   "distant_hint": false,
+   "source": "local_override"
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn85038158_18750401_e1_s03",
+    "box": [
+     0.654,
+     0.245,
+     0.779,
+     0.852
+    ],
+    "ocr_hint": "The Markets.\nNEW YORK.\nCattle Poor to prime steers............. 13\nSheep\nHogs City dressed 10 ioj5\nWeU-rn dressed - 9 t\nCotton . 17\nFlour Superfine Western ....",
+    "distant_cities": [
+     "milwaukee",
+     "new york"
+    ]
+   },
+   {
+    "page_seq": 4,
+    "page_id": "sn85038158_18750401_e1_s04",
+    "box": [
+     0.435,
+     0.518,
+     0.563,
+     0.849
+    ],
+    "ocr_hint": "Flour, cwt a 1\nBnckwhcat Flonr, cw;.. 4 00a 6 00\nCorn Meal, bushel a\nPotatoes, \" ' 80a\nSweet Potatoes, bush al\nWhite Beans, bushel 1 2Sa 1\nDried Apples, lb.....",
+    "distant_cities": [
+     "cincinnati"
+    ]
+   }
+  ],
+  "local_override": [
+   {
+    "page_seq": 4,
+    "box": [
+     0.435,
+     0.524,
+     0.561,
+     0.81
+    ],
+    "ocr_hint": "milsboro Prices Current.\nCorrected Weekly by Scott A Roads, Wholesale\nand Retail Grocers and Produce Dealers.\nFor the Week ending Tuesday, liar. 30, 187S.\nBUYIN"
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00664,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

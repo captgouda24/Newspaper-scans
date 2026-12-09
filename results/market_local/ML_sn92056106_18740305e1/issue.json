@@ -1,0 +1,773 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn92056106_18740305e1",
+ "pages_checked": [
+  2
+ ],
+ "reports": [
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.565,
+    0.07,
+    0.665,
+    0.15
+   ],
+   "distant": true,
+   "heading": "CHICAGO MARKET",
+   "market_place": "Chicago",
+   "date_text": "Chicago, Mar. 4",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 253.2,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.565,
+    0.15,
+    0.665,
+    0.186
+   ],
+   "distant": true,
+   "heading": "Chicago Live Stock Market",
+   "market_place": "Chicago",
+   "date_text": "Chicago, Mar. 4",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 253.2,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.565,
+    0.188,
+    0.665,
+    0.243
+   ],
+   "distant": true,
+   "heading": "ST. LOUIS MARKET",
+   "market_place": "St. Louis",
+   "date_text": "St. Louis, Mar. 4",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Saint Louis",
+    "state": "MO",
+    "lat": 38.6272733,
+    "lon": -90.1978889,
+    "miles": 203.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.565,
+    0.245,
+    0.665,
+    0.265
+   ],
+   "distant": true,
+   "heading": "St. Louis Live Stock Market",
+   "market_place": "St. Louis",
+   "date_text": "St. Louis, Mar. 4",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Saint Louis",
+    "state": "MO",
+    "lat": 38.6272733,
+    "lon": -90.1978889,
+    "miles": 203.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.565,
+    0.268,
+    0.665,
+    0.312
+   ],
+   "distant": true,
+   "heading": "NEW YORK MARKET",
+   "market_place": "New York",
+   "date_text": "New York, Mar. 4",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 960.2,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.565,
+    0.315,
+    0.665,
+    0.515
+   ],
+   "distant": false,
+   "heading": "Ottumwa Produce Market",
+   "market_place": "Ottumwa",
+   "date_text": "March 5, 1874",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": "Winter",
+     "price_text": "1.00@1.25",
+     "per_text": "per bushel",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": "Spring",
+     "price_text": "90@1.00",
+     "per_text": "per bushel",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Corn",
+     "grade_text": "Yellow",
+     "price_text": "40@44",
+     "per_text": "per bushel",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Corn",
+     "grade_text": "White",
+     "price_text": "40@44",
+     "per_text": "per bushel",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Rye",
+     "grade_text": "Black",
+     "price_text": "55",
+     "per_text": "per bushel",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Rye",
+     "grade_text": "White",
+     "price_text": "55@60",
+     "per_text": "per bushel",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Grain",
+     "grade_text": "Oats",
+     "price_text": "30@35",
+     "per_text": "per bushel",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Grain",
+     "grade_text": "Barley",
+     "price_text": "50@1.00",
+     "per_text": "per bushel",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Hay",
+     "grade_text": "Timothy",
+     "price_text": "6.50@10.00",
+     "per_text": "per ton",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Hay",
+     "grade_text": "Prairie",
+     "price_text": "3.00@5.00",
+     "per_text": "per ton",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Seeds",
+     "grade_text": "Timothy",
+     "price_text": "2.[0]0@2.60",
+     "per_text": "per bushel",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Seeds",
+     "grade_text": "Clover",
+     "price_text": "4.[8]0@5.00",
+     "per_text": "per bushel",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wool",
+     "grade_text": "Washed—Fine",
+     "price_text": "35",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wool",
+     "grade_text": "Washed—Coarse",
+     "price_text": "42@60",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wool",
+     "grade_text": "Unwashed—Fine, heavy to light",
+     "price_text": "20@28",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wool",
+     "grade_text": "Unwashed—Medium to coarse",
+     "price_text": "24@[3]6",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wool",
+     "grade_text": "Tub-washed—Poor to prime",
+     "price_text": "40@48",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wool",
+     "grade_text": "Burry wool",
+     "price_text": "5 per cent. off",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wool",
+     "grade_text": "Dingy, poorly washed",
+     "price_text": "2@10c less",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Hides",
+     "grade_text": "Dry flint",
+     "price_text": "15",
+     "per_text": "per lb",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Hides",
+     "grade_text": "Dry salted",
+     "price_text": "1[2]",
+     "per_text": "per lb",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Hides",
+     "grade_text": "Green",
+     "price_text": "6½",
+     "per_text": "per lb",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Hides",
+     "grade_text": "Green salt cured",
+     "price_text": "7",
+     "per_text": "per lb",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Hides",
+     "grade_text": "Veal hides",
+     "price_text": "8",
+     "per_text": "per lb",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Hides",
+     "grade_text": "Sheep pelts",
+     "price_text": "10@1.25",
+     "per_text": "per piece",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Chickens",
+     "grade_text": "Live",
+     "price_text": "1.50@1.75",
+     "per_text": "per dozen",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Chickens",
+     "grade_text": "Dressed",
+     "price_text": "6",
+     "per_text": "per lb",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Turkeys",
+     "grade_text": "Live",
+     "price_text": "40@60",
+     "per_text": "per piece",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Turkeys",
+     "grade_text": "Dressed",
+     "price_text": "7@8",
+     "per_text": "per lb",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Ottumwa",
+    "state": "IA",
+    "lat": 41.0232527,
+    "lon": -92.4132637,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.565,
+    0.518,
+    0.665,
+    0.722
+   ],
+   "distant": false,
+   "heading": "Ottumwa Market",
+   "market_place": "Ottumwa",
+   "date_text": "March 5, 1874",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Flour",
+     "grade_text": "Spring",
+     "price_text": "$1.25@2.00",
+     "per_text": "per sack, 50 lbs",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Flour",
+     "grade_text": "Winter",
+     "price_text": "2.00@2.25",
+     "per_text": "per sack, 50 lbs",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Flour",
+     "grade_text": "Buckwheat",
+     "price_text": "1.50",
+     "per_text": "25 lbs",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Flour",
+     "grade_text": "Cornmeal",
+     "price_text": "40",
+     "per_text": "25 lbs",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Butter",
+     "grade_text": "Prime yellow",
+     "price_text": "30",
+     "per_text": "per lb",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Butter",
+     "grade_text": "Common white",
+     "price_text": "25",
+     "per_text": "per lb",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Eggs",
+     "grade_text": "Fresh",
+     "price_text": "18",
+     "per_text": "per dozen",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Eggs",
+     "grade_text": "Unpacked",
+     "price_text": "15",
+     "per_text": "per dozen",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Tea",
+     "grade_text": "Imperial",
+     "price_text": "1.00",
+     "per_text": "per lb",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Tea",
+     "grade_text": "Young Hyson",
+     "price_text": "50@1.50",
+     "per_text": "per lb",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Tea",
+     "grade_text": "Gunpowder",
+     "price_text": "1.25@1.50",
+     "per_text": "per lb",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Tea",
+     "grade_text": "Japan",
+     "price_text": "90@1.00",
+     "per_text": "per lb",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Sugar",
+     "grade_text": "Brown (Cuba)",
+     "price_text": "9@10",
+     "per_text": "per lb",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Sugar",
+     "grade_text": "Light (Orleans)",
+     "price_text": "11",
+     "per_text": "per lb",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Sugar",
+     "grade_text": "Clarified (yellow)",
+     "price_text": "12",
+     "per_text": "per lb",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Sugar",
+     "grade_text": "Coffee \"A\"",
+     "price_text": "11½",
+     "per_text": "per lb",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Sugar",
+     "grade_text": "Coffee \"C\"",
+     "price_text": "11",
+     "per_text": "per lb",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Sugar",
+     "grade_text": "White crushed",
+     "price_text": "14",
+     "per_text": "per lb",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Coffee",
+     "grade_text": "Rio",
+     "price_text": "33½",
+     "per_text": "per lb",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Coffee",
+     "grade_text": "Laguira",
+     "price_text": "35",
+     "per_text": "per lb",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Coffee",
+     "grade_text": "Java",
+     "price_text": "40",
+     "per_text": "per lb",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Meats",
+     "grade_text": "Ham, sugar-cured",
+     "price_text": "15",
+     "per_text": "per lb",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Meats",
+     "grade_text": "Country-cured",
+     "price_text": "10",
+     "per_text": "per lb",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Meats",
+     "grade_text": "Shoulders, country",
+     "price_text": "6@8",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Lard",
+     "grade_text": "Fresh",
+     "price_text": "8",
+     "per_text": "per lb",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Lard",
+     "grade_text": "Common",
+     "price_text": "8",
+     "per_text": "per lb",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Tallow",
+     "grade_text": null,
+     "price_text": "6",
+     "per_text": "per lb",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Cheese",
+     "grade_text": "Factory",
+     "price_text": "25",
+     "per_text": "per lb",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Vegetables",
+     "grade_text": "Potatoes",
+     "price_text": "1.00",
+     "per_text": "per bushel",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Vegetables",
+     "grade_text": "Turnips",
+     "price_text": "70",
+     "per_text": "per bushel",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Vegetables",
+     "grade_text": "Cabbage",
+     "price_text": "8½",
+     "per_text": "per head",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Salt",
+     "grade_text": null,
+     "price_text": "2.40",
+     "per_text": "per barrel",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Ottumwa",
+    "state": "IA",
+    "lat": 41.0232527,
+    "lon": -92.4132637,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.565,
+    0.727,
+    0.665,
+    0.985
+   ],
+   "distant": true,
+   "heading": "Chicago Live Stock Market",
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 253.2,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": []
+ },
+ "notes": null
+}
