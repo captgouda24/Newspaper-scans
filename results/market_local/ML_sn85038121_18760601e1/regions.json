@@ -1,0 +1,119 @@
+{
+ "issue": "ML_sn85038121_18760601e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5938,
+   "ocr_real_words": 0.905,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.906,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn85038121:00280775368:1876060101:0235"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 6087,
+   "ocr_real_words": 0.872,
+   "ocr_clean": 0.972,
+   "ocr_digits": 0.057,
+   "ocr_q": 0.866,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn85038121:00280775368:1876060101:0236"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4281,
+   "ocr_real_words": 0.864,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.849,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn85038121:00280775368:1876060101:0237"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5834,
+   "ocr_real_words": 0.868,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.087,
+   "ocr_q": 0.867,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn85038121:00280775368:1876060101:0238"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038121_18760601_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.384,
+    0.031,
+    0.518,
+    0.199
+   ],
+   "ocr_hint": "BUYING PRICES FOR COUNTRY PRODUCE.\nWheat, red, per bush 250 00\n\" white, 35(1 40\nCorn.- \" \" 3S49\nRye , 1 3000\nBarley 1 1500\nSugar Caue Soed, per bush, 25\nOats . ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038121_18760601_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.385,
+    0.223,
+    0.515,
+    0.327
+   ],
+   "ocr_hint": "Butter ' 20 to 25\nLard 151S\nFlour, good family br'iJa, ewt 4 000\" 00\ndo do do bbl 8 000 00\nCorn-Meal bush i 6080",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00342,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 3,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
