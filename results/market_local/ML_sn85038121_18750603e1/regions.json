@@ -1,0 +1,130 @@
+{
+ "issue": "ML_sn85038121_18750603e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5772,
+   "ocr_real_words": 0.906,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.91,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7279,
+   "ocr_real_words": 0.873,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.863,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4458,
+   "ocr_real_words": 0.878,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.874,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4610,
+   "ocr_real_words": 0.891,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.054,
+   "ocr_q": 0.885,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038121_18750603_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.266,
+    0.174,
+    0.395,
+    0.301
+   ],
+   "ocr_hint": "Produce, Provisions,\nand Liquors\nGALLIPOLTS, - - - OHIO.\nManufacturer's Agents",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038121_18750603_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.267,
+    0.453,
+    0.396,
+    0.575
+   ],
+   "ocr_hint": "COUNTRY PRODUCE ol all kinds\nwanted, for which the highest 'market\nprice will be paid.\n1 i-r-ir AV\nD. S. FORD,\nWholesale and Retail",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038121_18750603_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.383,
+    0.845,
+    0.511,
+    0.998
+   ],
+   "ocr_hint": "Country Produce taken in\nexchange for Goods.'\nApril 23, 1874\nDyes! Dyes!\nLogwood, .\nMadder, -,\n. - Indigo,\ni,.-. ., , Blue Vitriol, \"\nM0ayt!4!A1WS, pRUO STOKE'",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038121_18750603_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.837,
+    0.467,
+    0.965,
+    0.57
+   ],
+   "ocr_hint": "Produce, Provisions, Fancy Groceries,\nCotton, Hemp- and Gnm Packing;",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

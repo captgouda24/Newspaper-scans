@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn85038121_18760810e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5359,
+   "ocr_real_words": 0.867,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.863,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 7506,
+   "ocr_real_words": 0.872,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.862,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6624,
+   "ocr_real_words": 0.85,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.83,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4699,
+   "ocr_real_words": 0.88,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.876,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038121_18760810_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.259,
+    0.462,
+    0.388,
+    0.687
+   ],
+   "ocr_hint": "Produce, Provisions and\nGALLIPOLIS, - - - - OHIO.\nJan. 13, 187C ly\nA. S. Clark. A. R. Clark. J. C. Kerr,\nA. B. & A. R. CLARK & CO.,\n(Successors to A. B. CLARK &",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038121_18760810_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.504,
+    0.362,
+    0.636,
+    0.644
+   ],
+   "ocr_hint": "BUYING PRICES FOR COUNTRY PRODUCE\nWheat, red, por hush., 000 00\n\" white, 1 000 00\nCorn, i')10\nOats 2D00\nFlaxseed 7;\nFlour, cwt 3 003 2;\nBuckwheat Hour, cwt 00\nC",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

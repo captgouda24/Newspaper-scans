@@ -1,0 +1,123 @@
+{
+ "issue": "ML_sn85038119_19040218e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6202,
+   "ocr_real_words": 0.697,
+   "ocr_clean": 0.902,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.642,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_delta_ver01:data:sn85038119:00237286431:1904021801:0223"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7798,
+   "ocr_real_words": 0.949,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.958,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_delta_ver01:data:sn85038119:00237286431:1904021801:0224"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7268,
+   "ocr_real_words": 0.874,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.864,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_delta_ver01:data:sn85038119:00237286431:1904021801:0225"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5315,
+   "ocr_real_words": 0.637,
+   "ocr_clean": 0.879,
+   "ocr_digits": 0.055,
+   "ocr_q": 0.572,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_delta_ver01:data:sn85038119:00237286431:1904021801:0226"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038119_19040218_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.835,
+    0.595,
+    0.995,
+    0.901
+   ],
+   "ocr_hint": "$3.00 to $5.30; hogs, shipping grades,\n$1.00 to $5.45; sheep, fair to choice, $2S\nto $-1.40; wheat, Xo. 2 red, 93c to 98c;\ncorn, Xo. 2, 4So to 49c; oats, standa",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038119_19040218_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.838,
+    0.239,
+    1,
+    0.358
+   ],
+   "ocr_hint": "Speculative influences again produced\nhigher prices. May wheat touched 06\ncents. The coarse grains were remark remarkably -\nably remarkably strong, closings com",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038119_19040218_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.614,
+    0.47,
+    0.777,
+    0.582
+   ],
+   "ocr_hint": "Uoaatry Produce",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

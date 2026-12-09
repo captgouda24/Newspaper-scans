@@ -1,0 +1,191 @@
+{
+ "issue": "ML_sn84027183_18740507e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4381,
+   "ocr_real_words": 0.836,
+   "ocr_clean": 0.93,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.794,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 7362,
+   "ocr_real_words": 0.903,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.892,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6681,
+   "ocr_real_words": 0.947,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.954,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4106,
+   "ocr_real_words": 0.77,
+   "ocr_clean": 0.88,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.693,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2907,
+   "ocr_real_words": 0.791,
+   "ocr_clean": 0.912,
+   "ocr_digits": 0.046,
+   "ocr_q": 0.737,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7191,
+   "ocr_real_words": 0.9,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.891,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6265,
+   "ocr_real_words": 0.816,
+   "ocr_clean": 0.913,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.761,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4960,
+   "ocr_real_words": 0.853,
+   "ocr_clean": 0.946,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.824,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027183_18740507_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.366,
+    0.251,
+    0.529,
+    0.347
+   ],
+   "ocr_hint": "souri Missouri returns *57. The average prices of the lead leading -\ning leading articles are as follows: Wheat, $117 corn,\nMr,. oat*. 49c. hay, f'.lM swine, *4",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027183_18740507_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.662,
+    0.8,
+    0.888,
+    0.916
+   ],
+   "ocr_hint": "Liniment oAd, and rub in well with tbe hand. CORN-No. 2\nHORSR MBN\" and others who pretend to RYE-No. 1\nknow say that the following directions had BARLKY-No. 4.\n",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn84027183_18740507_e1_s02",
+    "box": [
+     0.85,
+     0.557,
+     0.969,
+     0.652
+    ],
+    "ocr_hint": "THE MARKETS*\nKEW YORK, April 30. 1874.",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

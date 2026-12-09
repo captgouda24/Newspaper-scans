@@ -1,0 +1,122 @@
+{
+ "issue": "ML_sn88078580_18750806e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8960,
+   "ocr_real_words": 0.871,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.079,
+   "ocr_q": 0.862,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4779,
+   "ocr_real_words": 0.855,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.842,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 10234,
+   "ocr_real_words": 0.911,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.919,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5919,
+   "ocr_real_words": 0.882,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.878,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88078580_18750806_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.71,
+    0.388,
+    1.0,
+    0.552
+   ],
+   "ocr_hint": "this helpless woman a moderate support Springfield, to Miss Mary Sullivan, of Conneaut\nDIED.\nAnnouncements free: Commendatory Notices\nhalf rates.\nBenton In Conn",
+   "distant_hint": false,
+   "narrowed_from": [
+    0.816,
+    0.402,
+    1,
+    0.653
+   ]
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "local_override": [],
+  "narrowed": [
+   {
+    "page_seq": 3,
+    "box": [
+     0.816,
+     0.402,
+     1,
+     0.653
+    ],
+    "crops": [
+     [
+      0.71,
+      0.388,
+      1.0,
+      0.552
+     ]
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

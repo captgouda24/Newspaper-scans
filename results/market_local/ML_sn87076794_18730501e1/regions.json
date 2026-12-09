@@ -1,0 +1,131 @@
+{
+ "issue": "ML_sn87076794_18730501e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10708,
+   "ocr_real_words": 0.843,
+   "ocr_clean": 0.944,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.813,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 10593,
+   "ocr_real_words": 0.866,
+   "ocr_clean": 0.951,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.842,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8746,
+   "ocr_real_words": 0.884,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.877,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5374,
+   "ocr_real_words": 0.762,
+   "ocr_clean": 0.917,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.713,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076794_18730501_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.774,
+    0.768,
+    0.883,
+    0.984
+   ],
+   "ocr_hint": "Country Produce.\nAlso Aent for two oflhe U-st Nnneries in\nOiiio.\nI AN FUKNlsSII\nFEUIT\nOrnamental Trees,\nGrapes of van.,,.\nShrubbery. Flowers, .\nWith or without ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076794_18730501_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.385,
+    0.77,
+    0.5,
+    0.995
+   ],
+   "ocr_hint": "GRAIN\nEakl.it 80\nClover 8Ei,per bush -4 004 1 So\nCorn :3.M\nFlax Beep . - t 1 SO\nOats\nRtb. ..to\nTimothy 8eeo 2 ooa 00\nWheat, red 1 54l 56\n\" White . 1 00\nHogs, li",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn87076794_18730501_e1_s02",
+    "box": [
+     0.48,
+     0.219,
+     0.593,
+     0.352
+    ],
+    "ocr_hint": "TELEGRAPH MARKETS.\nTELEGRAPH MARKETS. TOLEDO-NOON, April 30.\nVt hentilull and Kleelinlng, No. i White\nWaliasham. No. 2. White Mieh. liW; Amber\n170, Seller May l",
+    "distant_cities": [
+     "toledo"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

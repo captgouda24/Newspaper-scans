@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn82016419_18750402e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9271,
+   "ocr_real_words": 0.882,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.873,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6750,
+   "ocr_real_words": 0.884,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.88,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8458,
+   "ocr_real_words": 0.885,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.88,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4789,
+   "ocr_real_words": 0.813,
+   "ocr_clean": 0.94,
+   "ocr_digits": 0.103,
+   "ocr_q": 0.78,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn82016419_18750402_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.234,
+    0.257,
+    0.349,
+    0.35
+   ],
+   "ocr_hint": "thing something like $18,000 or $20,000. This\nwill be expended in seed corn, oats,\npotatoes, etn , and the $0,000 voted",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn82016419_18750402_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.737,
+    0.597,
+    0.864,
+    0.762
+   ],
+   "ocr_hint": "Country Produce Hough\nUuv his goods for rash md eell at\nI\nthever lowest cash prices.\nRvan Sc. Conner,i .1\nEmporia Carriage Factory\nHoreeshoelng et Repairing.\nMe",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

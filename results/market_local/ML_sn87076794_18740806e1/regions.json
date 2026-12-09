@@ -1,0 +1,144 @@
+{
+ "issue": "ML_sn87076794_18740806e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12641,
+   "ocr_real_words": 0.84,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.831,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 9397,
+   "ocr_real_words": 0.816,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.801,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 12332,
+   "ocr_real_words": 0.836,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.816,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7682,
+   "ocr_real_words": 0.814,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.794,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076794_18740806_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.389,
+    0.663,
+    0.506,
+    0.794
+   ],
+   "ocr_hint": "TIFFIN MARKETS.\nCORRECTED WEEKLY BY BUSINESS MEN.\nApples, dried, per B -\nAri-LEH, fwn\nBKK.1WAX\nOCTrER Hals\n(John Meal, perlo. 2.S\noss, per dos , 14\nKka ruEjta, ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076794_18740806_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.404,
+    0.574,
+    0.512,
+    0.689
+   ],
+   "ocr_hint": "and selling for f 1.00 per bushel; oats,\n30 to 33c; potatoes, 75 to $1.00; ap apples, -\n8 to ISc.\" per head; peaches, 15c per\nqt; blackberries, 12c. per qt; pic",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076794_18740806_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.494,
+    0.109,
+    0.605,
+    0.261
+   ],
+   "ocr_hint": "MARKETS.\nWheat, 11.00 ; corn, 50c : oats, new\nSOc ; old, Z-r,x potatoes, 50c ; apples,\n50c ; butter, 14c. ; eggs, 14c ; MARKETS.\nWheat, 11.00 ; corn, 50c : oats",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn87076794_18740806_e1_s02",
+    "box": [
+     0.388,
+     0.837,
+     0.511,
+     0.981
+    ],
+    "ocr_hint": "TELEGRAPH MARKETS.\nNEW YORK, Aug. 5, '74.\nWheat-Firm ; cliicage, IX; Milwaukee,\n1M- . . ..\nCorn Firm ; 81. '\nOata-Irrejular ; ;tA.\nGold 9V . ,\nWheat Firm ; 1 V?",
+    "distant_cities": [
+     "milwaukee",
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

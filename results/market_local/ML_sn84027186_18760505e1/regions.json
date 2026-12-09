@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn84027186_18760505e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8990,
+   "ocr_real_words": 0.948,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.955,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8070,
+   "ocr_real_words": 0.916,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.902,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7500,
+   "ocr_real_words": 0.914,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.083,
+   "ocr_q": 0.899,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9117,
+   "ocr_real_words": 0.929,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.929,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027186_18760505_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.026,
+    0.263,
+    0.246,
+    0.479
+   ],
+   "ocr_hint": "INDEPENDENCE MARKETS. 12 13 14 15 10:1\" 1s 10 11 12 13 14 15 1C\nWHEAT\u2014MILLING 75\u00ae .8.\") 8,10,11 12 13 14 15, \"iri, \"3 4| 0 6,7\nWHEAT\u2014 55\u00ae .SO\nCORN NKW 30\u00ae.40 pe",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027186_18760505_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.126,
+    0.904,
+    0.193,
+    0.994
+   ],
+   "ocr_hint": "Country Produce.\nGoods, Free of Charge.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

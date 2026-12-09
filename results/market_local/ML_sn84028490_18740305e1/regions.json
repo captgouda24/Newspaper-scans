@@ -1,0 +1,94 @@
+{
+ "issue": "ML_sn84028490_18740305e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11597,
+   "ocr_real_words": 0.846,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.836,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9915,
+   "ocr_real_words": 0.601,
+   "ocr_clean": 0.85,
+   "ocr_digits": 0.065,
+   "ocr_q": 0.522,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 11925,
+   "ocr_real_words": 0.708,
+   "ocr_clean": 0.904,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.654,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7626,
+   "ocr_real_words": 0.751,
+   "ocr_clean": 0.933,
+   "ocr_digits": 0.065,
+   "ocr_q": 0.716,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028490_18740305_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.626,
+    0.199,
+    0.761,
+    0.322
+   ],
+   "ocr_hint": "The live stock market at\nas active yeaterduy with -vary much the same\nfeatures ss cbaraoterised last wono.y.cJku e ana\nhaas were in goad a.ipplyand of fair qual",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

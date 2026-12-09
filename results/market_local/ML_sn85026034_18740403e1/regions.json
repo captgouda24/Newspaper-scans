@@ -1,0 +1,94 @@
+{
+ "issue": "ML_sn85026034_18740403e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11048,
+   "ocr_real_words": 0.78,
+   "ocr_clean": 0.875,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.697,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7759,
+   "ocr_real_words": 0.854,
+   "ocr_clean": 0.924,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.806,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8989,
+   "ocr_real_words": 0.798,
+   "ocr_clean": 0.919,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.749,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10736,
+   "ocr_real_words": 0.581,
+   "ocr_clean": 0.811,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.481,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026034_18740403_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.53,
+    0.268,
+    0.645,
+    0.418
+   ],
+   "ocr_hint": "Country Produce. GOODS DELIVERED\nFREE OF CHARGE.\nStep into Charlie Hall i Cos., and try a\nglass of that rich New Jersey Crab Apple\nOlder.\nJonx DoxxKRsiiACH is n",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

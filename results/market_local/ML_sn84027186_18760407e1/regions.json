@@ -1,0 +1,118 @@
+{
+ "issue": "ML_sn84027186_18760407e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8920,
+   "ocr_real_words": 0.951,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.958,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7727,
+   "ocr_real_words": 0.937,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.944,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8426,
+   "ocr_real_words": 0.915,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.071,
+   "ocr_q": 0.904,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9396,
+   "ocr_real_words": 0.928,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.923,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027186_18760407_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.135,
+    0.3,
+    0.257,
+    0.443
+   ],
+   "ocr_hint": "FARM PRODUCE taken in EXCHANGE\nGoods Delivered to any part of the\nCity Free of Charge.\nCAFFALL & E0SZELL.\nIndependence,March 15th, 1875. tf84-\nNew Grocery,",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027186_18760407_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.031,
+    0.261,
+    0.244,
+    0.495
+   ],
+   "ocr_hint": "INDEPENDENCE MARKETS, Apr 19 20 21 i.\"J 23 .. lliOct 17 18i 19 20 31\nWHEAT\u2014MILLING\n(X)RN*\nNEW*.*....*.'.'.'.V.V. .*@.30 per 70 lt.s 30 ..I..!.*.1..,\nCORN OLD .S",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027186_18760407_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.122,
+    0.905,
+    0.241,
+    0.998
+   ],
+   "ocr_hint": "Country Produce.\n|W A wagon always in attndWea to Dellvei\nGoods, Free of Charge*\nUdeoendence Jane 1866. JS-tf",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

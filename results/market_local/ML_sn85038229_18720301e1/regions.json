@@ -1,0 +1,111 @@
+{
+ "issue": "ML_sn85038229_18720301e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3010,
+   "ocr_real_words": 0.454,
+   "ocr_clean": 0.765,
+   "ocr_digits": 0.095,
+   "ocr_q": 0.355,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775800:1872030101:0253"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3716,
+   "ocr_real_words": 0.837,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.82,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775800:1872030101:0254"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 5470,
+   "ocr_real_words": 0.92,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.916,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775800:1872030101:0255"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8717,
+   "ocr_real_words": 0.797,
+   "ocr_clean": 0.939,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.764,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775800:1872030101:0256"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038229_18720301_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.539,
+    0.839,
+    0.754,
+    0.965
+   ],
+   "ocr_hint": "milk cows, 3 good cows coming in, 2 heifers\ncoming in, 1 blooded bull, 5 head youn cat cat-and -\nand cat-and tie, 2 choice breeding sows, 1 boar, 12 sho-its.\n17",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038229_18720301_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.64,
+    0.582,
+    0.76,
+    0.934
+   ],
+   "ocr_hint": "PRODUCE.\nCheese, ...13c Fotatoes ..50c\ntimter ,.16c Onions pel bush.... ...75\nSire . .2ix UreenApples : 41.25\nLard, by Uie keg. ...6c Linen ApnieeperiD....\n\" at",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
