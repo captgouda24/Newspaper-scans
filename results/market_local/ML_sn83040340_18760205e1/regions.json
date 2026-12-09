@@ -1,0 +1,79 @@
+{
+ "issue": "ML_sn83040340_18760205e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 3569,
+   "ocr_real_words": 0.94,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.945,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_dole_ver01:data:sn83040340:00237283132:1876020501:0232"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7779,
+   "ocr_real_words": 0.857,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.84,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_dole_ver01:data:sn83040340:00237283132:1876020501:0233"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83040340_18760205_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.826,
+    0.433,
+    0.967,
+    0.596
+   ],
+   "ocr_hint": "LIVESTOCK MARKET, PROVISION MAlS-\nKET, BREAD-STUPF MABKET, BUTTEK\nMARKET, GKAIN MARKET, CHEESE\nMARKET, GENERAL PRODUCE\nMARKET, CATTLE MARKET,\nThee indei-enilent",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83040340_18760205_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.415,
+    0.446,
+    0.557,
+    0.575
+   ],
+   "ocr_hint": "IOLA MARKET.\nLive hogs GOO\nDressed hogs 7.00\nMilch cows 20 00(330 00\nFat cattle 2 00i 59\nWheat, best SI CO\nWheat, 2nd best 7!c\nCorn 20c\nOats 20c\nGreen Apples SI",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

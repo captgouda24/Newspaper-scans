@@ -1,0 +1,99 @@
+{
+ "issue": "ML_sn85029677_18830118e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7310,
+   "ocr_real_words": 0.942,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.066,
+   "ocr_q": 0.939,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_curry_ver01:data:sn85029677:00212473030:1883011801:0085"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4841,
+   "ocr_real_words": 0.813,
+   "ocr_clean": 0.922,
+   "ocr_digits": 0.093,
+   "ocr_q": 0.765,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_curry_ver01:data:sn85029677:00212473030:1883011801:0086"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5955,
+   "ocr_real_words": 0.812,
+   "ocr_clean": 0.93,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.771,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_curry_ver01:data:sn85029677:00212473030:1883011801:0087"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8288,
+   "ocr_real_words": 0.89,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.874,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_curry_ver01:data:sn85029677:00212473030:1883011801:0088"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85029677_18830118_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.308,
+    0.691,
+    0.448,
+    0.979
+   ],
+   "ocr_hint": "COTTON Middling 9\nBEEVES Exports 5 50 5 00\nHOGS Common to Select.... 5 ! 6 20\nSHEEP Fair to Choice 4 00 4 50\nFLOL'lt XXX to Choice 3 75 4 70\nWHEAT No. 2 Winter ",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
