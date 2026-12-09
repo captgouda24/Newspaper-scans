@@ -1,0 +1,111 @@
+{
+ "issue": "ML_sn82015484_18740507e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10080,
+   "ocr_real_words": 0.872,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.875,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_allen_ver02:data:sn82015484:00294555651:1874050701:0163"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8426,
+   "ocr_real_words": 0.766,
+   "ocr_clean": 0.935,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.731,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_allen_ver02:data:sn82015484:00294555651:1874050701:0164"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8369,
+   "ocr_real_words": 0.767,
+   "ocr_clean": 0.935,
+   "ocr_digits": 0.069,
+   "ocr_q": 0.732,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_allen_ver02:data:sn82015484:00294555651:1874050701:0165"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8499,
+   "ocr_real_words": 0.838,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.824,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_allen_ver02:data:sn82015484:00294555651:1874050701:0166"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn82015484_18740507_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.418,
+    0.404,
+    0.56,
+    0.517
+   ],
+   "ocr_hint": "or May. 611c: seller Julr. 70c.\nOsU Firm. No.2mUed32i2S3e.\nRye Held firm at 96397c.\nPork In demand at (IS 75317 00.\nDry Salt Meata Firm and higher. Loose clear ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn82015484_18740507_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.431,
+    0.583,
+    0.577,
+    0.683
+   ],
+   "ocr_hint": "70 barrels of salt, 70 of lime, 90 of flour, GO of\nwhisky, aw sacks or flour, b cords ot hard wood,\n7 cords of soft wood, 18 to 20 head if cattle, 50 to\nCO head",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn85038145_18710803e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8076,
+   "ocr_real_words": 0.9,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.891,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_odoric_ver01:data:sn85038145:00415665799:1871080301:0950"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8075,
+   "ocr_real_words": 0.824,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.809,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_odoric_ver01:data:sn85038145:00415665799:1871080301:0951"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6680,
+   "ocr_real_words": 0.882,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.877,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_odoric_ver01:data:sn85038145:00415665799:1871080301:0952"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4226,
+   "ocr_real_words": 0.905,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.905,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_odoric_ver01:data:sn85038145:00415665799:1871080301:0953"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038145_18710803_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.478,
+    0.075,
+    0.606,
+    0.179
+   ],
+   "ocr_hint": "Fat Hogs are selling at $3,75 per cwt y\nOld corn is selling at 50 cents in this\nmarket. ' ' :\nFat cattle bring f 4. and $4,50 in this",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn85038145_18710803_e1_s03",
+    "box": [
+     0.595,
+     0.478,
+     0.783,
+     0.605
+    ],
+    "ocr_hint": "Cincinnati Live Stock market.\nCATTLE We quote shipping cattle at $4 mm\n4 75: prime to extra butchers' stock at f4 (NS4 25:\nmedium at $3 (Ma-i 50, and common at ",
+    "distant_cities": [
+     "cincinnati"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

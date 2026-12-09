@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn85038115_18740210e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7665,
+   "ocr_real_words": 0.886,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.871,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 8668,
+   "ocr_real_words": 0.9,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.897,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7628,
+   "ocr_real_words": 0.751,
+   "ocr_clean": 0.933,
+   "ocr_digits": 0.055,
+   "ocr_q": 0.716,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4961,
+   "ocr_real_words": 0.854,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.838,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18740210_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.822,
+    0.066,
+    0.95,
+    0.188
+   ],
+   "ocr_hint": "Wheat per huriheL , I. 5(1\nFlour per barrel ,U.. 9.00\nFlour per hundred....... .4,60\nCorn per bushel 69\nOats \" .... 4(1\nBeans \" .,.M...2,00\nFlax-seed '\"\nBarley ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18740210_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.822,
+    0.304,
+    0.955,
+    0.555
+   ],
+   "ocr_hint": "- FM.runrv f Flour 5 008 .30'\nWk at 1 5:1 95 Corn 8Cc K 94'i\n97c Oais 5355c - \" : j. : - -:\ni Cinclnuatl. , .\nFebruary 6 Flour' T 007- 25 i-'\nWheat 1 451 50 Rye",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

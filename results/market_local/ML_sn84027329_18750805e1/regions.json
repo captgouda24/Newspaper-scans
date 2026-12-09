@@ -1,0 +1,94 @@
+{
+ "issue": "ML_sn84027329_18750805e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9925,
+   "ocr_real_words": 0.905,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.905,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 9777,
+   "ocr_real_words": 0.941,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.944,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11723,
+   "ocr_real_words": 0.934,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.944,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5564,
+   "ocr_real_words": 0.941,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.952,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027329_18750805_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.732,
+    0.005,
+    0.931,
+    0.359
+   ],
+   "ocr_hint": "HOME MARKETS. WAGONS, PLOWS, ETC.\nOskaloosa, August 4,, 5 p. m TO THE\nWHEAT\u2014 70(380\nCORN\u2014Steady at 50\nPOTATOES\u2014New 40.\nOATS\u2014Steady 40(345\nRYE\u20144S to 65.\nBARLEY\u2014 ",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

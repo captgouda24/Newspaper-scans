@@ -1,0 +1,130 @@
+{
+ "issue": "ML_sn84027398_18720704e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7967,
+   "ocr_real_words": 0.862,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.839,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7190,
+   "ocr_real_words": 0.837,
+   "ocr_clean": 0.934,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.799,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7246,
+   "ocr_real_words": 0.88,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.854,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8974,
+   "ocr_real_words": 0.764,
+   "ocr_clean": 0.886,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.691,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027398_18720704_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.052,
+    0.845,
+    0.114,
+    0.93
+   ],
+   "ocr_hint": "Meat Markets",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027398_18720704_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.75,
+    0.74,
+    0.973,
+    0.855
+   ],
+   "ocr_hint": "The prices of the leading articles of Wbatsortof ascent Is a\nconsumption here are about as follows A tiip up, for it brings you down.\nDressed lumber, $4 per hun",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027398_18720704_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.339,
+    0.345,
+    0.459,
+    0.449
+   ],
+   "ocr_hint": "The prices for produce have fallen\noft'some iu tbe last two weeks, quoted\nnow Wheat, UOcts to $1 00 oats, 20\n2-iciH corn, 2 LTets butter, 10\n12cts eggs, lOcts.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027398_18720704_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.442,
+    0.105,
+    0.662,
+    0.303
+   ],
+   "ocr_hint": "Wheat, new tl 1W$)1 20\nCorn,.- 80(s) 32\nOats, \u00a38@ 80\nBarley 37 At\nRye, \"0\nPotatoes, |5\u00ae 20\nWheat, new, $1 00@1 10\nCorn, 28\u00a930 Reason\nKye, 5 THE\nOats 25\nBarley, ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

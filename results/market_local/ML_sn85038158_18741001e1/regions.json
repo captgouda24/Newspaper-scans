@@ -1,0 +1,158 @@
+{
+ "issue": "ML_sn85038158_18741001e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7424,
+   "ocr_real_words": 0.915,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.923,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12853,
+   "ocr_real_words": 0.949,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.007,
+   "ocr_q": 0.963,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 12849,
+   "ocr_real_words": 0.926,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.933,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 7,
+   "ocr_words": 8685,
+   "ocr_real_words": 0.896,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.071,
+   "ocr_q": 0.888,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18741001_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.437,
+    0.466,
+    0.555,
+    0.736
+   ],
+   "ocr_hint": "Dealers are paying the following prices for the\nvarious articles named :\nWheat, Red, Tjoshel, new. Ma 95\n\" \" \" old a\nCorn, 85a so\nOats, 40a 45\nTimothy Seed, bus",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038158_18741001_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.437,
+    0.779,
+    0.555,
+    0.993
+   ],
+   "ocr_hint": "tive demand, and prices rule lower on nearly au ar articles. -\nticles. articles. Wheat White, winter, buBh 115(3 120\n\" Red, winter, 1 08 1 12\nCorn, 84 85\nOat 49",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038158_18741001_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.437,
+    0.443,
+    0.555,
+    0.582
+   ],
+   "ocr_hint": "Dealers are paying the following prices for the\nvarious articles named :\nWheat, Red, Tjoshel, new. Ma 95\n\" \" \" old a\nCorn, 85a so\nOats, 40a 45\nTimothy Seed, bus",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn85038158_18741001_e1_s03",
+    "box": [
+     0.748,
+     0.667,
+     0.87,
+     1
+    ],
+    "ocr_hint": "WHEAT No. 2, Chicago...... 1 08 (g) 1 10 1 20\nCORN Western Mix'd, 94\nOATS New Mixed Western- 60 63), 61\nPORK New Mess 23 00\nLard Prime Steam.. . 14?4(3\nWestern ",
+    "distant_cities": [
+     "chicago",
+     "new york"
+    ]
+   },
+   {
+    "page_seq": 3,
+    "page_id": "sn85038158_18741001_e1_s03",
+    "box": [
+     0.749,
+     0.635,
+     0.87,
+     0.791
+    ],
+    "ocr_hint": "The Markets.\nNEW YORK.\nBeeves .\nHocs-dressed 9M\nCnrros lb\nFLOCB Superfine Western, 4 40 500 6 40\nWHEAT No. 2, Chicago...... 1 08 (g) 1 10 1 20\nCORN Western Mix'",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

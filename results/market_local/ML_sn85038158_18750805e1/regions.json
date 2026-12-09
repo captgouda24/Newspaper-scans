@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn85038158_18750805e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8955,
+   "ocr_real_words": 0.869,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.051,
+   "ocr_q": 0.861,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10118,
+   "ocr_real_words": 0.933,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.942,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 7,
+   "ocr_words": 12902,
+   "ocr_real_words": 0.919,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.919,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6565,
+   "ocr_real_words": 0.894,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.888,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18750805_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.657,
+    0.592,
+    0.778,
+    0.735
+   ],
+   "ocr_hint": "to-day (Tuesday) for the leading articles of produce\nare as follows:\nWheat Old, $1 40a 1 SO; new, lat ft; Corn 70c;\nOats SO; Commeal, 75; Flonr, buying, $7 so p",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038158_18750805_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.755,
+    0.278,
+    0.875,
+    0.784
+   ],
+   "ocr_hint": "Flour 4 90 (4 8 25\nP.je Flour.. S 00 & 25\nw neat.... 1 3 1\nRye... 92 1 10\nBarley.. 1 JM\nlorn.. 82 ss;$\nOats 60 66\nMess Pork... 21 00\nLard. 19\nCattle .....u.4 IS",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

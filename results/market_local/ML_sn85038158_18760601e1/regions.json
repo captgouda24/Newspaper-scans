@@ -1,0 +1,145 @@
+{
+ "issue": "ML_sn85038158_18760601e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7864,
+   "ocr_real_words": 0.938,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.945,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10824,
+   "ocr_real_words": 0.931,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.939,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 13963,
+   "ocr_real_words": 0.893,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.883,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 7549,
+   "ocr_real_words": 0.933,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.935,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18760601_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.437,
+    0.634,
+    0.562,
+    0.843
+   ],
+   "ocr_hint": "Dealers are paying the following prices for the\nvarious articles namea :\nWheat, Red, hnshcl.old 1 20a 1 S\nWheat, Red,ncw...... a 1 W\nCorn, Wi 65\nOate, 35a 40\nTi",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038158_18760601_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.439,
+    0.814,
+    0.557,
+    0.945
+   ],
+   "ocr_hint": "RETAIL PRICES OF GROCERIES & PRODUCE.\nGroceries and other articles retail from stores at\nthe following pnees:\nSugar, N. O. lb 9a 10\n\" Refined, Crushed & Powdere",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn85038158_18760601_e1_s03",
+    "box": [
+     0.657,
+     0.479,
+     0.778,
+     0.674
+    ],
+    "ocr_hint": "steady at $4 2nl 50 Grain AYneat, Exira Mich Michigan -\nigan Michigan white, 91 40 ; prime to choice white, St 20\nSO: No. 1 Michigan amber, il 25: crime to\n1\neh",
+    "distant_cities": [
+     "cincinnati"
+    ]
+   },
+   {
+    "page_seq": 3,
+    "page_id": "sn85038158_18760601_e1_s03",
+    "box": [
+     0.657,
+     0.756,
+     0.778,
+     0.889
+    ],
+    "ocr_hint": "mon. common. S2 5u(33 50. Hogs, S6 15(36 00.\nNEW YOltK Cattle SS ot'(!0 50. Sheep Sheep-Prime -\nPrime Sheep-Prime sheared, $0(37; unshorn, $7 50. spring lajuos,",
+    "distant_cities": [
+     "cincinnati"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

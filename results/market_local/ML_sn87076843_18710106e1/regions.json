@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn87076843_18710106e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 3679,
+   "ocr_real_words": 0.841,
+   "ocr_clean": 0.944,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.811,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1871010601:0176"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4905,
+   "ocr_real_words": 0.848,
+   "ocr_clean": 0.941,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.815,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1871010601:0177"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4752,
+   "ocr_real_words": 0.924,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.93,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1871010601:0178"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8436,
+   "ocr_real_words": 0.77,
+   "ocr_clean": 0.931,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.733,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1871010601:0179"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18710106_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.821,
+    0.809,
+    0.955,
+    0.937
+   ],
+   "ocr_hint": "BKKF CATTLE 8 00\nIlOUS-Uve.... 0 ft 7.60 8.50\nurossou v\nST. LOUIS.\nBEEFCATTLB-Cholco...... 15.50 ffl.50 5.00\nHOOS-Ltva .K) 6.40\nFLOUR-XX. 475 B.SO\nWHKAT-No. lHe",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "page_id": "sn87076843_18710106_e1_s01",
+    "box": [
+     0.821,
+     0.632,
+     0.955,
+     0.833
+    ],
+    "ocr_hint": "THE MARKETS.\nNEW YORK, Dec. 30, 1870.\nBKEF CATTLS Fair to Prime $14.50 OI15.M\nUOtiS Live 7.85\nDroeBOQ ? ' 9 IX)\nSHEEP 5.511\nCOTTON Middling '! .IB 45\nFLOUR Extr",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
