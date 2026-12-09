@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn85030821_18970903e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6582,
+   "ocr_real_words": 0.908,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.889,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030821:00212472888:1897090301:0624"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7661,
+   "ocr_real_words": 0.868,
+   "ocr_clean": 0.942,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.836,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030821:00212472888:1897090301:0625"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4891,
+   "ocr_real_words": 0.911,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.911,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030821:00212472888:1897090301:0626"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6811,
+   "ocr_real_words": 0.903,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.88,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030821:00212472888:1897090301:0627"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85030821_18970903_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.561,
+    0.695,
+    0.79,
+    0.895
+   ],
+   "ocr_hint": "CATTLE r-tt beeves 4 bo 6; 4 fri\nHOGS-Oioice to heivy 3 35 fj, 4\nSHEEP 2 hi k; 2 45\nVi'IiilAT-.Vo. 2 rcl 7 it OF SHOES YOU 6UY.\nCORN No. 2 racxed Li ks, 25'i\nCA",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

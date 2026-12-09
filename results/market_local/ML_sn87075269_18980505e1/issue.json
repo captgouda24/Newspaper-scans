@@ -1,0 +1,226 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn87075269_18980505e1",
+ "pages_checked": [
+  7
+ ],
+ "reports": [
+  {
+   "page_seq": 7,
+   "bbox": [
+    0.41,
+    0.69,
+    0.58,
+    0.76
+   ],
+   "distant": true,
+   "heading": "THE MARKETS - NEW YORK",
+   "market_place": "New York",
+   "date_text": "May 2",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 407.5,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 7,
+   "bbox": [
+    0.41,
+    0.764,
+    0.58,
+    0.847
+   ],
+   "distant": true,
+   "heading": "CLEVELAND",
+   "market_place": "Cleveland",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Cleveland",
+    "state": "OH",
+    "lat": 41.4994954,
+    "lon": -81.6954088,
+    "miles": 113.8,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 7,
+   "bbox": [
+    0.41,
+    0.849,
+    0.58,
+    0.869
+   ],
+   "distant": true,
+   "heading": "CINCINNATI",
+   "market_place": "Cincinnati",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Cincinnati",
+    "state": "OH",
+    "lat": 39.1034569,
+    "lon": -84.5152726,
+    "miles": 161.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 7,
+   "bbox": [
+    0.41,
+    0.872,
+    0.58,
+    0.886
+   ],
+   "distant": true,
+   "heading": "TOLEDO",
+   "market_place": "Toledo",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Toledo",
+    "state": "OH",
+    "lat": 41.6639383,
+    "lon": -83.555212,
+    "miles": 159.8,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 7,
+   "bbox": [
+    0.41,
+    0.888,
+    0.58,
+    0.906
+   ],
+   "distant": true,
+   "heading": "BUFFALO",
+   "market_place": "Buffalo",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Buffalo",
+    "state": "NY",
+    "lat": 42.8864468,
+    "lon": -78.8783689,
+    "miles": 254.3,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 7,
+   "bbox": [
+    0.41,
+    0.909,
+    0.58,
+    0.936
+   ],
+   "distant": false,
+   "heading": "PITTSBURG.",
+   "market_place": "Pittsburg",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Beeves",
+     "grade_text": "Prime",
+     "price_text": "5 05@5 10",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Beeves",
+     "grade_text": "Common",
+     "price_text": "3 90@4 15",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Sheep",
+     "grade_text": "Choice clipped",
+     "price_text": "4 20@4 25",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Sheep",
+     "grade_text": "Choice clipped lambs",
+     "price_text": "4 85@5 00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Hogs",
+     "grade_text": "Best Yorkers",
+     "price_text": "4 00@4 05",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Hogs",
+     "grade_text": "Roughs",
+     "price_text": "2 50@3 5[0]",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Pittsburgh",
+    "state": "PA",
+    "lat": 40.4406248,
+    "lon": -79.9958864,
+    "miles": 96.7,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "The markets block is headed \"THE MARKETS\" and lists New York (May 2) first, followed by the other cities; bboxes are estimated."
+}
