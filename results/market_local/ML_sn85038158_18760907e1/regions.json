@@ -1,0 +1,103 @@
+{
+ "issue": "ML_sn85038158_18760907e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8663,
+   "ocr_real_words": 0.896,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.896,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12016,
+   "ocr_real_words": 0.94,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.951,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 8,
+   "ocr_words": 13563,
+   "ocr_real_words": 0.921,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.921,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7513,
+   "ocr_real_words": 0.92,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.92,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn85038158_18760907_e1_s03",
+    "box": [
+     0.753,
+     0.399,
+     0.875,
+     0.623
+    ],
+    "ocr_hint": "CINCINNATI Flour Quotations range as fol\nlows : latent, I7(g ; fancy, So 75(0)7 : family,\nS55 29; spring, 55 75; extra, Uft 40:\nsuperfine. (3(33 50. Kre flour I",
+    "distant_cities": [
+     "cincinnati"
+    ]
+   },
+   {
+    "page_seq": 3,
+    "page_id": "sn85038158_18760907_e1_s03",
+    "box": [
+     0.753,
+     0.552,
+     0.875,
+     0.809
+    ],
+    "ocr_hint": "winter, new, 86c Corn, high mixed, 47c; low\nmixed, 46c.; no grade, 45c : damaged, euc Oats,\nNo. 2, 32jc; No. 2 wnite 34c; Micmgan, rajC\nreiected. 28c\nNEW YORK. ",
+    "distant_cities": [
+     "buffalo",
+     "cincinnati"
+    ]
+   }
+  ]
+ }
+}
