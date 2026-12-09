@@ -58,11 +58,19 @@ PRE_PARALLEL = int(os.environ.get("MARKET_PRE_PARALLEL", "12"))  # issues pre-lo
 FILLERS = int(os.environ.get("MARKET_FILLERS", "2"))   # claim+pre-locate rounds running at once: the next batch is
 # claimed and pre-located while the last one finishes, instead of readers waiting through every claim push
 # (2026-12-08: one round at a time fed 24 Claude lanes about 1 issue a minute on a busy queue)
-SOLO_CHUNK = 6          # issues claimed at a time in solo mode (keeps each `solo` call to a minute or two)
+SOLO_CHUNK = 12         # issues claimed at a time in solo mode (12 pre-locate at once (PRE_PARALLEL): a `solo` call
+# still takes a minute or two; 6 a time cost a claim push and an empties push per 6 issues)
 # Finished readings are submitted by the running feeder in batches (one done-many commit), not by each reader's
 # `finish` (one commit and one wait for the machine-wide queue lock per issue: 85% of lane time, 2026-12-08).
-SUBMIT_BATCH = int(os.environ.get("MARKET_SUBMIT_BATCH", "16"))      # submit at once when this many are waiting
-SUBMIT_EVERY = float(os.environ.get("MARKET_SUBMIT_EVERY", "30"))    # else when the oldest has waited this long (s)
+# Empty issues found by a claim round wait in the same batch (state["empties_pending"]), so one commit carries both.
+# 2026-12-09 (queue-state history, last 24 h): finish commits carried a median of 7 issues; 30% carried 1-3, because
+# the 30 s timer fired long before 16 were waiting on all but the fastest machine, and every claim round pushed its
+# empties separately. Machines finish 1-13 issues a minute, so 48 / 150 s makes every machine push its finishes at
+# most every 2.5 minutes (the fastest: ~33 a commit; a 2-a-minute machine: ~5). Waiting readings are kept in the
+# feeder's state.json (a restart submits them first; stop, drain and self-update submit them before exiting) and a
+# claim lasts STALE_HOURS (48 h), so the wait costs nothing but 2.5 minutes of dashboard lag.
+SUBMIT_BATCH = int(os.environ.get("MARKET_SUBMIT_BATCH", "48"))      # submit at once when this many are waiting
+SUBMIT_EVERY = float(os.environ.get("MARKET_SUBMIT_EVERY", "150"))   # else when the oldest has waited this long (s)
 # A lane waits at most this long for its next issue: readers run with the 5-minute prompt cache, and a wait past it
 # re-writes the lane's whole context (~13k tokens) on the next turn; measured on 2026-12-08, 376 of 449 turns after
 # a wait of 300 s or more missed the cache, none after a wait under 300 s. 240 s leaves room for the turn itself.
@@ -161,79 +169,97 @@ def log(d, msg):
 GOOD_IIIF = re.compile(r"service:ndnp:[a-z]+:batch_[a-z0-9_]+:data:[a-z0-9]+:[0-9a-z]+:\d{10}:\d{4}$", re.I)
 
 
+def _kill_tree(p):
+    """End a timed-out queue command AND its git child. Killing only queue.py (subprocess.run's timeout) left its git
+    push/rebase running in the queue folder after the machine's queue lock was free again; the next queue command then
+    took the lock, removed that git's live index.lock as stale and ran git in the same folder at the same time."""
+    try:
+        if os.name == "nt":
+            subprocess.run(["taskkill", "/F", "/T", "/PID", str(p.pid)], capture_output=True, timeout=60)
+        else:
+            os.killpg(p.pid, 9)
+    except Exception:
+        pass
+    try:
+        p.kill()
+    except Exception:
+        pass
+
+
 def q(*args, timeout=600):
     """Run a queue command. A command that hangs (a busy queue branch) comes back as a failure with returncode 124
-    instead of raising, so the caller retries it as it would any failed queue command."""
+    instead of raising, so the caller retries it as it would any failed queue command. On a timeout the command and
+    its git children are all ended (own process group), so no git keeps running in the queue folder unlocked."""
+    kw = ({"creationflags": subprocess.CREATE_NEW_PROCESS_GROUP} if os.name == "nt" else {"start_new_session": True})
+    p = subprocess.Popen([sys.executable, str(ROOT / "scripts/queue.py"), *args], cwd=ROOT, stdin=subprocess.DEVNULL,
+                         stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True, encoding="utf-8", errors="replace",
+                         **kw)
     try:
-        return subprocess.run([sys.executable, str(ROOT / "scripts/queue.py"), *args], cwd=ROOT, capture_output=True,
-                              text=True, encoding="utf-8", errors="replace", timeout=timeout)
-    except subprocess.TimeoutExpired as e:
-        out = e.stdout.decode("utf-8", "replace") if isinstance(e.stdout, bytes) else (e.stdout or "")
-        return subprocess.CompletedProcess(e.cmd, 124, out, f"queue.py {args[0]} timed out after {timeout} s")
+        out, err = p.communicate(timeout=timeout)
+        return subprocess.CompletedProcess(p.args, p.returncode, out, err)
+    except subprocess.TimeoutExpired:
+        _kill_tree(p)
+        try:
+            out, _ = p.communicate(timeout=30)
+        except Exception:
+            out = ""
+        return subprocess.CompletedProcess(p.args, 124, out or "", f"queue.py {args[0]} timed out after {timeout} s")
 
 
-def submit_empties(who, d, new=()):
-    """Finish issues with nothing to read in one done-many commit: the new ones plus any whose done-many failed
-    before (kept in state["empties_pending"], still claimed, and retried here until the queue takes them).
-    Only issues the queue accepted count in empty_done. Returns the number still pending."""
+def submit_empties(who, d, new=(), force=None):
+    """Queue issues with nothing to read (state["empties_pending"]) and submit them with the waiting readings in one
+    done-many commit (submit_readings). A running background feeder waits for a full batch or SUBMIT_EVERY like the
+    readings; elsewhere (solo, a stopping feeder, force=True) they go at once. Returns the number still waiting."""
     with locked(d):
-        s = load(d)
-        pending = s.get("empties_pending", []) + list(new)
-        s["empties_pending"] = []
-        save(d, s)
-    if not pending:
-        return 0
-    f = d / "empties.json"
-    f.write_text(json.dumps(pending), encoding="utf-8")
-    r = q("done-many", "--who", who, "--file", str(f))
-    ok = r.returncode == 0
-    if not ok:
-        log(d, f"done-many failed for {len(pending)} empty issues; keeping them to retry: "
-               f"{r.stdout[-300:]}{r.stderr[-300:]}")
-    with locked(d):
-        s = load(d)
-        if ok:
-            s["empty_done"] = s.get("empty_done", 0) + len(pending)
-        else:
-            s["empties_pending"] = pending + s.get("empties_pending", [])
-        save(d, s)
-    return 0 if ok else len(pending)
+        s = load(d) or {}
+        if new:
+            t = time.time()
+            s["empties_pending"] = s.get("empties_pending", []) + [{**e, "at": e.get("at", t)} for e in new]
+            save(d, s)
+        if force is None:
+            force = bool(s.get("solo") or s.get("stopping") or s.get("pid") != os.getpid())
+    return submit_readings(who, d, force=force)
 
 
 def submit_readings(who, d, force=False):
-    """Submit finished readings (queued by `finish` in state["submit_pending"]) in one done-many commit, when
-    SUBMIT_BATCH are waiting, the oldest has waited SUBMIT_EVERY seconds, or with force. A failed commit keeps them
-    to retry; an issue the queue refuses for good (NOT_DONE: not this person's claim any more) is logged and dropped.
+    """Submit finished readings (queued by `finish` in state["submit_pending"]) and empty issues (empties_pending) in
+    one done-many commit, when SUBMIT_BATCH are waiting, the oldest has waited SUBMIT_EVERY seconds, or with force. A
+    failed commit keeps them to retry; an issue the queue refuses for good (NOT_DONE: not this person's claim any
+    more) is logged and dropped. Only issues the queue accepted count in submitted / empty_done.
     Returns the number still waiting."""
     with locked(d):
-        s = load(d)
-        pend = s.get("submit_pending", [])
-        if not pend:
+        s = load(d) or {}
+        pend, emp = s.get("submit_pending", []), s.get("empties_pending", [])
+        if not pend and not emp:
             return 0
-        if not force and len(pend) < SUBMIT_BATCH and time.time() - min(e.get("at", 0) for e in pend) < SUBMIT_EVERY:
-            return len(pend)
-        s["submit_pending"] = []
+        if not force and len(pend) + len(emp) < SUBMIT_BATCH and \
+                time.time() - min(e.get("at", 0) for e in pend + emp) < SUBMIT_EVERY:
+            return len(pend) + len(emp)
+        s["submit_pending"], s["empties_pending"] = [], []
         save(d, s)
     f = d / "readings.json"
-    f.write_text(json.dumps([{k: e[k] for k in ("id", "results", "items", "tokens", "notes")} for e in pend]),
-                 encoding="utf-8")
+    f.write_text(json.dumps([{k: e.get(k, 0 if k in ("items", "tokens") else "") for k in
+                              ("id", "results", "items", "tokens", "notes")} for e in pend + emp]), encoding="utf-8")
     r = q("done-many", "--who", who, "--file", str(f))
     refused = dict(re.findall(r"^NOT_DONE (\S+): (.*)$", r.stdout or "", re.M))
     ok = r.returncode == 0 or (r.returncode == 2 and refused)
-    keep = [] if ok else pend
     if ok:
         for tid, why in refused.items():
             log(d, f"queue refused the reading of {tid} ({why}); its results stay in its workdir")
     else:
-        log(d, f"done-many failed for {len(pend)} readings; keeping them to retry: {r.stdout[-300:]}{r.stderr[-300:]}")
+        log(d, f"done-many failed for {len(pend)} readings and {len(emp)} empty issues; keeping them to retry: "
+               f"{r.stdout[-300:]}{r.stderr[-300:]}")
     with locked(d):
-        s = load(d)
-        s["submit_pending"] = keep + s.get("submit_pending", [])
+        s = load(d) or {}
         if ok:
-            s["submitted"] = s.get("submitted", 0) + len(pend) - len(refused)
+            s["submitted"] = s.get("submitted", 0) + sum(1 for e in pend if e["id"] not in refused)
+            s["empty_done"] = s.get("empty_done", 0) + sum(1 for e in emp if e["id"] not in refused)
             s.setdefault("refused", []).extend(refused)
+        else:
+            s["submit_pending"] = pend + s.get("submit_pending", [])
+            s["empties_pending"] = emp + s.get("empties_pending", [])
         save(d, s)
-        return len(s["submit_pending"])
+        return len(s.get("submit_pending", [])) + len(s.get("empties_pending", []))
 
 
 def _feeder_alive(s):
@@ -531,7 +557,7 @@ def cmd_run(a):
                 (d / "STOP").write_text(now().isoformat(), encoding="utf-8")
         if (d / "STOP").exists():
             s["stopping"] = True
-        if s.get("submit_pending"):
+        if s.get("submit_pending") or s.get("empties_pending"):
             submit_readings(a.who, d, force=s["stopping"])
             s = load(d)
             if (d / "STOP").exists():
@@ -602,15 +628,12 @@ def cmd_run(a):
                         s = load(d); s["unreleased"] = left; save(d, s)
                     time.sleep(60)
                     continue
-            if submit_empties(a.who, d):       # empty issues whose done-many failed: finish them before exiting
-                time.sleep(60)
-                continue
-            if submit_readings(a.who, d, force=True):     # finished readings not yet submitted
+            if submit_readings(a.who, d, force=True):     # finished readings and empty issues not yet submitted
                 time.sleep(30)
                 continue
             with locked(d):
                 s = load(d)
-                if not s["handed"] and not s.get("submit_pending"):
+                if not s["handed"] and not s.get("submit_pending") and not s.get("empties_pending"):
                     log(d, "all readers finished: feeder done")
                     s["done"] = True; save(d, s)
                     return
@@ -646,7 +669,7 @@ def cmd_run(a):
         lookahead = max(4, 2 * s["width"])
         if len(s["ready"]) >= lookahead:
             if s.get("empties_pending") and not fills:
-                submit_empties(a.who, d)
+                submit_readings(a.who, d)
             time.sleep(10)
             continue
         if len(fills) < FILLERS and time.time() >= pause_until and not low_disk:
@@ -1026,6 +1049,7 @@ def fill(who, notes, d, pre_times, chunk=CLAIM_CHUNK):
     # each issue goes to "ready" the moment its own pre-locate ends: one slow issue (Haiku p90 ~390 s) no longer holds
     # back the whole claim chunk while readers sit idle
     scost = 0.0
+    to_release = []     # (item, why): released together after the round
     ex = concurrent.futures.ThreadPoolExecutor(PRE_PARALLEL)
     for fut in concurrent.futures.as_completed([ex.submit(pre, t) for t in tasks]):
         try:
@@ -1036,7 +1060,7 @@ def fill(who, notes, d, pre_times, chunk=CLAIM_CHUNK):
         tid, P, W = t["claimed"], t["params"]["params_file"], t["params"]["workdir"]
         if pr.returncode != 0:
             log(d, f"prelocate failed for {tid}; releasing: {pr.stderr.strip()[-300:]}")
-            q("release", "--who", who, "--id", tid, "--notes", "prelocate failed")
+            to_release.append(({"task_id": tid}, "prelocate failed"))
             continue
         reg = json.load(open(os.path.join(W, "regions.json"), encoding="utf-8"))     # page_filter already applied in pre()
         scost += (reg.get("haiku_screen") or {}).get("cost_usd") or 0.0
@@ -1076,10 +1100,12 @@ def fill(who, notes, d, pre_times, chunk=CLAIM_CHUNK):
                                 "notes": why + (f"; {notes}" if notes else "")})
             else:
                 log(d, f"validate failed for empty {tid}; releasing")
-                q("release", "--who", who, "--id", tid, "--notes", "validate failed")
+                to_release.append(({"task_id": tid}, "validate failed"))
     ex.shutdown()
-    if give_back:
-        release_many(who, [{"task_id": t["claimed"]} for t in give_back], "haiku screen failed: re-read released")
+    # one release commit per reason for the whole round (each used to be a queue command, lock wait and push of its own)
+    to_release += [({"task_id": t["claimed"]}, "haiku screen failed: re-read released") for t in give_back]
+    for why in dict.fromkeys(w for _, w in to_release):
+        release_many(who, [it for it, w in to_release if w == why], why)
     pre_times.append((time.time() - t_batch) / max(len(tasks), 1)); del pre_times[:-30]
     submit_empties(who, d, empties)
     with locked(d):
@@ -1261,7 +1287,7 @@ def cmd_solo(a):
         print("RESUME: this issue was handed out but not finished.\n" +
               solo_text(it, a.who))
         return
-    if s.get("submit_pending"):       # readings a background feeder had not submitted yet
+    if s.get("submit_pending") or s.get("empties_pending"):     # readings a background feeder had not submitted yet
         submit_readings(a.who, d, force=True)
         s = load(d)
     left, why = budget_left(s)
@@ -1460,7 +1486,21 @@ def release_left(who, why, tries=6):
     return len(items) - len(left), left
 
 
+def flush_left(who):
+    """Submit finished readings and empty issues still waiting in the batch (state.json) when no feeder is running to
+    do it (it was ended, crashed, or stopped before its last submit went through): finished work is never released.
+    Returns the number still waiting."""
+    s = load(sdir(who)) or {}
+    if not (s.get("submit_pending") or s.get("empties_pending")) or _feeder_alive(s):
+        return 0
+    return submit_readings(who, sdir(who), force=True)
+
+
 def cmd_release_left(a):
+    waiting = flush_left(a.who)
+    if waiting:
+        print(f"NOT SUBMITTED {waiting} finished issues (the queue branch was busy): they stay in the feeder's state "
+              f"and the next feeder run submits them first")
     n, left = release_left(a.who, a.why or "readers stopped before reading", tries=a.tries)
     if left:
         print(f"NOT RELEASED {len(left)} issues (the queue branch was busy): run `feeder.py release-left --who "
@@ -1474,7 +1514,9 @@ def cmd_stop(a):
     d = sdir(a.who)
     s = load(d)
     if s and not s.get("solo") and not s.get("done") and not (s.get("pid") and pid_alive(s["pid"])):
-        # no feeder is running to act on STOP (it crashed or was killed): release its issues here, now
+        # no feeder is running to act on STOP (it crashed or was killed): submit its finished issues and release the
+        # unread ones here, now
+        flush_left(a.who)
         n, left = release_left(a.who, "feeder stopped before reading")
         print(f"STOPPED (no feeder running): released {n} unread issues." +
               (f" NOT released, the queue branch was busy (run this again later; they expire by themselves after "

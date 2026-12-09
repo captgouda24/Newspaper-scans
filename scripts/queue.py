@@ -108,8 +108,11 @@ def push_permission(cwd=None):
     push of HEAD to a new, unused branch name can't be refused as non-fast-forward, but the server still checks the
     login and write access (the receive-pack advertisement needs them)."""
     probe = f"refs/heads/push-probe-{os.getpid()}-{random.randrange(10**6)}"
-    r = subprocess.run(["git", "push", "--dry-run", "--quiet", "origin", f"HEAD:{probe}"], cwd=str(cwd or WT),
-                       capture_output=True, text=True, stdin=subprocess.DEVNULL)
+    try:
+        r = subprocess.run(["git", "push", "--dry-run", "--quiet", "origin", f"HEAD:{probe}"], cwd=str(cwd or WT),
+                           capture_output=True, text=True, stdin=subprocess.DEVNULL, timeout=GIT_NET_TIMEOUT)
+    except subprocess.TimeoutExpired:
+        return (False, f"git push --dry-run timed out after {GIT_NET_TIMEOUT:.0f} s (network)")
     err = ((r.stderr or "") + (r.stdout or "")).strip()
     return (r.returncode == 0, "" if r.returncode == 0 else err)
 
@@ -165,8 +168,19 @@ def agent_kind():
     return None
 
 
-def sh(*args, cwd=WT, check=True, quiet=False):
-    r = subprocess.run(args, cwd=cwd, text=True, capture_output=True)
+# A fetch or push over a stalled connection can hang for a very long time, and it runs holding the machine-wide queue
+# lock (take_lock), so every claim, finish and release of every lane on the machine waited behind it until the
+# feeder's own timeout killed queue.py (leaving the git child running). Network git calls get this limit instead; a
+# timed-out call counts as a failed attempt (returncode 124) and push_change retries it like any other.
+GIT_NET_TIMEOUT = float(os.environ.get("QUEUE_GIT_TIMEOUT", "180"))
+
+
+def sh(*args, cwd=WT, check=True, quiet=False, timeout=None):
+    try:
+        r = subprocess.run(args, cwd=cwd, text=True, capture_output=True, stdin=subprocess.DEVNULL, timeout=timeout)
+    except subprocess.TimeoutExpired as e:
+        out = e.stdout.decode("utf-8", "replace") if isinstance(e.stdout, bytes) else (e.stdout or "")
+        r = subprocess.CompletedProcess(args, 124, out, f"timed out after {timeout:.0f} s: {' '.join(args[:3])}")
     if check and r.returncode != 0:
         if not quiet:
             sys.stderr.write(f"$ {' '.join(args)}\n{r.stdout}{r.stderr}")
@@ -219,7 +233,26 @@ def ensure_worktree():
         sh("git", "remote", "set-url", "origin", REPO_URL)
     sh("git", "config", "user.name", os.environ.get("GIT_AUTHOR_NAME", "newspaper-queue"))
     sh("git", "config", "user.email", os.environ.get("GIT_AUTHOR_EMAIL", "queue@users.noreply.github.com"))
+    _union_merge_logs()
     sync()
+
+
+UNION_FILES = ("released/log.csv",)     # append-only logs every machine writes to
+
+
+def _union_merge_logs():
+    """Two machines that both append a line to released/log.csv conflicted on the rebase before a push (both add at
+    the end of the file), so push_change gave up as a real conflict and the release was retried from scratch. Git's
+    built-in union merge keeps both lines; set it for this clone only (.git/info/attributes)."""
+    f = WT / ".git" / "info" / "attributes"
+    try:
+        have = f.read_text() if f.exists() else ""
+        add = [f"{x} merge=union" for x in UNION_FILES if f"{x} merge=union" not in have]
+        if add:
+            f.parent.mkdir(parents=True, exist_ok=True)
+            f.write_text(have + ("" if not have or have.endswith("\n") else "\n") + "\n".join(add) + "\n")
+    except OSError:
+        pass
 
 
 def _clear_interrupted_git():
@@ -290,7 +323,7 @@ def sync():
     _DONE_STEMS.clear()   # done/ changes with the branch
     mark = _take_clean_mark()
     interrupted = _clear_interrupted_git()
-    sh("git", "fetch", "--quiet", "--depth", "50", "origin", BRANCH)
+    sh("git", "fetch", "--quiet", "--depth", "50", "origin", BRANCH, timeout=GIT_NET_TIMEOUT)
     if mark and not interrupted:
         # the last command pushed everything it wrote: only follow the branch (no full reset and clean of the folder)
         head = sh("git", "rev-parse", "HEAD", check=False).stdout.strip()
@@ -357,7 +390,7 @@ def push_change(paths, message, retries=12, patience=None):
     while n < retries or time.time() - t0 < patience:
         if claim_late():
             break       # a claim past its time limit: give up cleanly (sync below) rather than be killed mid-git
-        pr = sh("git", "push", "--quiet", "origin", f"HEAD:{BRANCH}", check=False)
+        pr = sh("git", "push", "--quiet", "origin", f"HEAD:{BRANCH}", check=False, timeout=GIT_NET_TIMEOUT)
         if pr.returncode == 0:
             _mark_clean()
             return True
@@ -371,7 +404,8 @@ def push_change(paths, message, retries=12, patience=None):
         n += 1
         if n >= 3:            # lost several races (or a network hiccup): a random, growing pause, at most 10 s
             time.sleep(random.uniform(0, min(10.0, 0.4 * 2 ** (n - 3))))
-        if sh("git", "fetch", "--quiet", "--depth", "50", "origin", BRANCH, check=False).returncode != 0:
+        if sh("git", "fetch", "--quiet", "--depth", "50", "origin", BRANCH, check=False,
+              timeout=GIT_NET_TIMEOUT).returncode != 0:
             continue
         if not _rebase_taking_upstream_summaries():
             sh("git", "rebase", "--abort", check=False)

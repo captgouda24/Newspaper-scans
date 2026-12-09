@@ -13,6 +13,11 @@ Local bare repositories and stand-ins; no network. About half a minute.
 5. doctor.py: the dry-run push check warns on contention and fails only on a permission refusal; the setup check's
    busy-branch WARN is a warning; low disk is a warning; report() prints READY with a WARNINGS list and the rule for
    agents when there are only warnings, and NOT READY (still with the start command) when there is a blocker.
+6. Many lanes on one machine: N processes sharing ONE queue clone (each taking the queue lock, as queue.py's __main__
+   does) and two other machines push at the same time; each also appends to released/log.csv (union merge). Every
+   change lands, every log line survives, and no git lock file is left behind.
+7. A stalled network git call no longer holds the machine's queue lock forever: sh(timeout=) returns 124, and
+   push_change against a remote whose receive-pack hangs gives up within its patience.
 """
 import contextlib, importlib.util, io, os, subprocess, sys, tempfile, threading, time, types
 from pathlib import Path
@@ -238,8 +243,78 @@ def test_doctor(tmp):
     print("5. doctor: contention and low disk are warnings, a refusal is a blocker; READY / NOT READY report: ok")
 
 
+LANE = r"""
+import importlib.util, os, sys, time
+from pathlib import Path
+spec = importlib.util.spec_from_file_location("q_lane", sys.argv[1])
+Q = importlib.util.module_from_spec(spec); spec.loader.exec_module(Q)
+Q.WT, Q.BRANCH = Path(os.environ["QUEUE_WORKTREE"]), "queue-state"
+name, n = sys.argv[2], int(sys.argv[3])
+ok = 0
+for i in range(n):
+    lk = Q.take_lock(); Q.HAVE_LOCK[0] = lk is not None
+    try:
+        Q.ensure_worktree()
+        (Q.WT / "done").mkdir(exist_ok=True)
+        (Q.WT / "done" / f"{name}-{i}.json").write_text("x")
+        (Q.WT / "released").mkdir(exist_ok=True)
+        with open(Q.WT / "released" / "log.csv", "a") as fh:
+            fh.write(f"{name},{i}\n")
+        ok += Q.push_change([f"done/{name}-{i}.json", "released"], f"queue: {name} finished {i}", patience=120)
+    finally:
+        if lk: lk.close()
+print("OK", ok)
+"""
+
+
+def test_many_lanes(tmp, lanes=6, machines=2, each=4):
+    bare = setup(tmp)
+    shared = clone(bare, tmp / "shared")
+    git("config", "remote.origin.url", str(bare), cwd=shared)
+    others = [clone(bare, tmp / f"m{k}") for k in range(machines)]
+    lane_py = tmp / "lane.py"
+    lane_py.write_text(LANE)
+    env = dict(os.environ, QUEUE_REPO_URL=str(bare), GIT_AUTHOR_NAME="t", GIT_AUTHOR_EMAIL="t@t")
+    t0 = time.time()
+    procs = [subprocess.Popen([sys.executable, str(lane_py), str(ROOT / "scripts" / "queue.py"), f"lane{k}", str(each)],
+                              env=dict(env, QUEUE_WORKTREE=str(shared)), stdout=subprocess.PIPE, stderr=subprocess.PIPE,
+                              text=True) for k in range(lanes)]
+    procs += [subprocess.Popen([sys.executable, str(lane_py), str(ROOT / "scripts" / "queue.py"), f"mach{k}", str(each)],
+                               env=dict(env, QUEUE_WORKTREE=str(o)), stdout=subprocess.PIPE, stderr=subprocess.PIPE,
+                               text=True) for k, o in enumerate(others)]
+    outs = [p.communicate(timeout=600) for p in procs]
+    took = time.time() - t0
+    for p, (o, e) in zip(procs, outs):
+        assert p.returncode == 0 and o.strip() == f"OK {each}", (p.returncode, o, e[-2000:])
+    chk = clone(bare, tmp / "chk-lanes")
+    n = lanes + machines
+    assert len(list((chk / "done").glob("*.json"))) == n * each
+    lines = (chk / "released" / "log.csv").read_text().split()
+    assert len(lines) == n * each and len(set(lines)) == n * each, lines
+    assert not list((shared / ".git").glob("*.lock")) and not (shared / ".git" / "rebase-merge").exists()
+    print(f"6. {lanes} lanes on one clone + {machines} machines, {n * each} pushes: all landed, released/log.csv "
+          f"union-merged, no git lock left ({took:.1f} s): ok")
+
+
+def test_net_timeout(tmp):
+    bare = setup(tmp)
+    wt = clone(bare, tmp / "wtn")
+    Q = load_queue(wt)
+    r = Q.sh(sys.executable, "-c", "import time; time.sleep(5)", check=False, timeout=0.5)
+    assert r.returncode == 124 and "timed out" in r.stderr, r
+    git("config", "remote.origin.receivepack", "sleep 20 && git-receive-pack", cwd=wt)
+    Q.GIT_NET_TIMEOUT = 1.0
+    (wt / "x.json").write_text("x")
+    t0 = time.time()
+    with contextlib.redirect_stderr(io.StringIO()):
+        ok = Q.push_change(["x.json"], "x", retries=2, patience=3)
+    took = time.time() - t0
+    assert not ok and Q.LAST_PUSH_KIND == "contention" and took < 15, (ok, Q.LAST_PUSH_KIND, took)
+    print(f"7. a hung push gives up after its patience ({took:.1f} s) instead of holding the queue lock: ok")
+
+
 if __name__ == "__main__":
-    for f in (test_classify, test_push_change, test_check_warns, test_doctor):
+    for f in (test_classify, test_push_change, test_check_warns, test_doctor, test_many_lanes, test_net_timeout):
         with tempfile.TemporaryDirectory() as t:
             f(Path(t))
     print("all ok")

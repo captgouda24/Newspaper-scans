@@ -700,7 +700,8 @@ def main():
         """Release every issue the feeder still holds for readers (all lanes are stopped by now): unread, handed out
         to a lane that was ended, or whose release failed before. Returns the number not released."""
         st = feeder_state(qwho(a))
-        if not (st.get("ready") or st.get("handed") or st.get("unreleased")):
+        if not (st.get("ready") or st.get("handed") or st.get("unreleased") or st.get("submit_pending")
+                or st.get("empties_pending")):    # (release-left also submits finished issues still waiting)
             return 0
         try:
             r = subprocess.run([PY, str(FEEDER), "release-left", "--who", qwho(a), "--why", why], cwd=ROOT,

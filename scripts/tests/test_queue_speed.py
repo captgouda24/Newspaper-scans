@@ -17,6 +17,10 @@ throwaway feeder state: no network, no real queue, no model. About a minute.
 6. feeder submit_readings: batches by size and age, keeps readings when done-many fails, drops NOT_DONE ones.
 7. feeder `run`, stopping: does not report done (nor idle, which lets lanes.py end it) while readings are unsubmitted.
 8. `next --wait 300` returns by MARKET_WAIT_CAP (the 5-minute prompt cache of a waiting lane).
+9. Bigger pushes (2026-12-09): a running feeder waits for 48 issues or 150 s; empty issues found by a claim round
+   wait with the readings and go in the SAME done-many commit (one push); solo / a stopping feeder submit them at
+   once; a failed commit keeps both kinds, and both survive in state.json.
+10. A timed-out queue command is ended with its child processes (no git left running in the queue folder unlocked).
 """
 import argparse, contextlib, datetime as dt, importlib.util, io, json, os, subprocess, sys, tempfile, time
 from pathlib import Path
@@ -346,6 +350,89 @@ def test_next_wait_cap(tmp):
     print("ok   next --wait 300 returns by MARKET_WAIT_CAP")
 
 
+def test_bigger_batches(tmp):
+    F = load_feeder(tmp / "feed9")
+    assert F.SUBMIT_BATCH == 48 and F.SUBMIT_EVERY == 150 and F.SOLO_CHUNK == 12
+    fq = FakeQ()
+    F.q = fq
+    t = time.time()
+    rd = [{"id": f"R{i}", "results": "/x", "items": 1, "tokens": 0, "notes": "", "at": t - 100} for i in range(10)]
+    d = feeder_state(F, "Ann", submit_pending=rd)
+    em = [{"id": f"E{i}", "results": "/x", "items": 0, "tokens": 0, "notes": "empty"} for i in range(20)]
+    # a running feeder (this process): empties wait with the readings (30 < 48, oldest 100 s < 150 s)
+    assert F.submit_empties("Ann", d, em) == 30 and not fq.calls
+    s = F.load(d)
+    assert len(s["empties_pending"]) == 20 and all("at" in e for e in s["empties_pending"]), "not kept in state"
+    # a failed commit keeps both kinds
+    fq.fail = True
+    assert F.submit_readings("Ann", d, force=True) == 30
+    s = F.load(d)
+    assert len(s["submit_pending"]) == 10 and len(s["empties_pending"]) == 20
+    fq.fail = False
+    # 18 more readings: 48 waiting -> ONE done-many with readings and empties together
+    s["submit_pending"] += [{"id": f"S{i}", "results": "/x", "items": 1, "tokens": 0, "notes": "", "at": time.time()}
+                            for i in range(18)]
+    F.save(d, s)
+    n0 = len(fq.calls)
+    assert F.submit_readings("Ann", d) == 0
+    dm = [c for c in fq.calls[n0:] if c[0] == "done-many"]
+    assert len(dm) == 1, fq.calls[n0:]
+    s = F.load(d)
+    assert s["empty_done"] == 20 and s.get("submitted", 0) == 28 and not s["empties_pending"], s
+    # age: a small batch goes once its oldest waited SUBMIT_EVERY
+    s["submit_pending"] = [{"id": "OLD", "results": "/x", "items": 1, "tokens": 0, "notes": "", "at": time.time() - 151}]
+    F.save(d, s)
+    assert F.submit_readings("Ann", d) == 0
+    # solo (and a stopping feeder): empties go at once
+    s = F.load(d); s["solo"] = True; F.save(d, s)
+    n0 = len(fq.calls)
+    assert F.submit_empties("Ann", d, [{"id": "E99", "results": "/x", "items": 0, "tokens": 0, "notes": ""}]) == 0
+    assert [c[0] for c in fq.calls[n0:]] == ["done-many"]
+    # the feeder is gone (killed, crashed): release-left (lanes.py shutdown) and stop submit what still waits
+    d = feeder_state(F, "Bo", pid=2 ** 22 + 12345, submits_pid=2 ** 22 + 12345,
+                     submit_pending=[{"id": "W1", "results": "/x", "items": 1, "tokens": 0, "notes": "", "at": time.time()}],
+                     empties_pending=[{"id": "W2", "results": "/x", "items": 0, "tokens": 0, "notes": "", "at": time.time()}])
+    n0 = len(fq.calls)
+    with contextlib.redirect_stdout(io.StringIO()):
+        F.cmd_release_left(argparse.Namespace(who="Bo", why=None, tries=1))
+    assert [c[0] for c in fq.calls[n0:]] == ["done-many"], fq.calls[n0:]
+    s = F.load(d)
+    assert not s["submit_pending"] and not s["empties_pending"] and s["empty_done"] == 1
+    print("ok   bigger pushes: 48 / 150 s, empties ride with readings in one commit, solo submits at once, state kept; "
+          "release-left submits what a gone feeder left waiting")
+
+
+def test_q_kills_tree(tmp):
+    F = load_feeder(tmp / "feed10")
+    pidf = tmp / "child.pid"
+    code = (f"import subprocess, sys, time; c = subprocess.Popen([sys.executable, '-c', 'import time; time.sleep(60)']);"
+            f"open({str(pidf)!r}, 'w').write(str(c.pid)); time.sleep(60)")
+    kw = {"start_new_session": True} if os.name != "nt" else {"creationflags": subprocess.CREATE_NEW_PROCESS_GROUP}
+    p = subprocess.Popen([sys.executable, "-c", code], **kw)
+    for _ in range(100):
+        if pidf.exists() and pidf.read_text():
+            break
+        time.sleep(0.1)
+    child = int(pidf.read_text())
+    F._kill_tree(p)
+    p.wait(timeout=10)
+    time.sleep(0.5)
+    try:
+        os.waitpid(child, os.WNOHANG)
+    except ChildProcessError:
+        pass
+    alive = os.path.exists(f"/proc/{child}") and "Z" not in open(f"/proc/{child}/stat").read().split()[2]
+    assert not alive, "the child of a timed-out queue command kept running"
+    # and q() itself comes back as 124 on a timeout
+    F.ROOT = tmp
+    (tmp / "scripts").mkdir(exist_ok=True)
+    (tmp / "scripts" / "queue.py").write_text("import time; time.sleep(30)")
+    t0 = time.time()
+    r = F.q("status", timeout=1)
+    assert r.returncode == 124 and time.time() - t0 < 10, r
+    print("ok   q(): a timed-out queue command is ended with its children (returncode 124)")
+
+
 if __name__ == "__main__":
     with tempfile.TemporaryDirectory() as td:
         tmp = Path(td)
@@ -358,4 +445,7 @@ if __name__ == "__main__":
         test_submit_readings(tmp)
         test_run_stop_waits_for_submissions(tmp)
         test_next_wait_cap(tmp)
+        test_bigger_batches(tmp)
+        if os.name != "nt":
+            test_q_kills_tree(tmp)
     print("all ok")
