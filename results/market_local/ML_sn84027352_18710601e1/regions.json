@@ -1,0 +1,129 @@
+{
+ "issue": "ML_sn84027352_18710601e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7021,
+   "ocr_real_words": 0.794,
+   "ocr_clean": 0.948,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.769,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7850,
+   "ocr_real_words": 0.816,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.794,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6788,
+   "ocr_real_words": 0.607,
+   "ocr_clean": 0.842,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.522,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4886,
+   "ocr_real_words": 0.67,
+   "ocr_clean": 0.892,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.61,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027352_18710601_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.653,
+    0.778,
+    0.774,
+    0.962
+   ],
+   "ocr_hint": "Corrected by MOBIABTY A M'LIADARLIK,\nBncKWHKAT^a*bai^'^V.V.7.\"'.V.*.\"li!li!l..(!!!5SaSo\nBYE\nCLOVER aoiiimon rwl... 9.00\nIleeoe washed.................\nflint\nKre",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn84027352_18710601_e1_s02",
+    "box": [
+     0.656,
+     0.581,
+     0.778,
+     0.749
+    ],
+    "ocr_hint": "Chicago General Market.\nFboca\u2014Quiet extra 15 50a6 ftO ftOWHXAT\u2014Steady -\nWHXAT\u2014Steady ftOWHXAT\u2014Steady fl 27 cash.\nPORK\u2014at II 50 cash. 1 J,!\nLARD\u2014Steady, at 10c\nC",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0051,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
