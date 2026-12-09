@@ -1,0 +1,576 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn83045789_18850808e1",
+ "pages_checked": [
+  1
+ ],
+ "reports": [
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.675,
+    0.113,
+    0.775,
+    0.15
+   ],
+   "distant": true,
+   "heading": "Corn, oats, rye, eggs and butter, hay and provisions",
+   "market_place": null,
+   "date_text": "Aug. 7",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Wichita",
+    "state": "KS",
+    "lat": 37.6860234,
+    "lon": -97.335571,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.675,
+    0.154,
+    0.775,
+    0.205
+   ],
+   "distant": true,
+   "heading": "St. Louis Grain and Produce",
+   "market_place": "St. Louis",
+   "date_text": "August 7, 1885",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Saint Louis",
+    "state": "MO",
+    "lat": 38.6272733,
+    "lon": -90.1978889,
+    "miles": 393.1,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.675,
+    0.209,
+    0.775,
+    0.257
+   ],
+   "distant": true,
+   "heading": "Kansas City Live Stock",
+   "market_place": "Kansas City",
+   "date_text": "August 7, 1885",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Kansas City",
+    "state": "KS",
+    "lat": 39.1141708,
+    "lon": -94.627457,
+    "miles": 176.7,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.675,
+    0.261,
+    0.775,
+    0.311
+   ],
+   "distant": true,
+   "heading": "Chicago Live Stock",
+   "market_place": "Chicago",
+   "date_text": "August 7, 1885",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 588.9,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.675,
+    0.315,
+    0.775,
+    0.504
+   ],
+   "distant": false,
+   "heading": "WICHITA MARKETS. Wichita Live Stock Market.",
+   "market_place": "Wichita",
+   "date_text": "August 7, 1885",
+   "source_text": "Revised daily by the Wichita Stock Yard Co",
+   "note": null,
+   "rows": [
+    {
+     "section": "Grain",
+     "commodity_text": "New milling wheat",
+     "grade_text": "No. 1",
+     "price_text": "75",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Grain",
+     "commodity_text": "New shipping wheat",
+     "grade_text": "lower grades",
+     "price_text": "40@70",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Grain",
+     "commodity_text": "Mixed Corn",
+     "grade_text": null,
+     "price_text": "3[0]",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": "Grain",
+     "commodity_text": "White Corn",
+     "grade_text": null,
+     "price_text": "3[2]",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": "Grain",
+     "commodity_text": "Oats",
+     "grade_text": null,
+     "price_text": "20",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Horses",
+     "commodity_text": "Heavy Draft",
+     "grade_text": null,
+     "price_text": "$125@150",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Horses",
+     "commodity_text": "Drivers",
+     "grade_text": null,
+     "price_text": "85@115",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Horses",
+     "commodity_text": "Medium work",
+     "grade_text": null,
+     "price_text": "100@14[0]",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Horses",
+     "commodity_text": "Ponies, broke",
+     "grade_text": null,
+     "price_text": "15@60",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Horses",
+     "commodity_text": "Ponies, wild",
+     "grade_text": null,
+     "price_text": "15@25",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Cattle",
+     "commodity_text": "Shipping steers",
+     "grade_text": null,
+     "price_text": "$4 20@4 40",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Cattle",
+     "commodity_text": "Butchers' steers",
+     "grade_text": null,
+     "price_text": "3 25@3 75",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Cattle",
+     "commodity_text": "Fat cows and heifers",
+     "grade_text": null,
+     "price_text": "3 25@3 50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Mules",
+     "commodity_text": "13½ to 14 hands, 4 to 7 years old",
+     "grade_text": null,
+     "price_text": "65@90",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Mules",
+     "commodity_text": "14 to 15 hands, 4 to 7 years old",
+     "grade_text": null,
+     "price_text": "100@13[0]",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Mules",
+     "commodity_text": "15 to 16 hands, 4 to 7 years old",
+     "grade_text": null,
+     "price_text": "115@150",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Hogs",
+     "commodity_text": "Stock and feeders",
+     "grade_text": null,
+     "price_text": "$3 25@3 75",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Hogs",
+     "commodity_text": "Fat shipping hogs, best",
+     "grade_text": null,
+     "price_text": "3 10@3 3[0]",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Sheep",
+     "commodity_text": "Fat sheep",
+     "grade_text": null,
+     "price_text": "$2 00@2 50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Produce",
+     "commodity_text": "Irish Potatoes",
+     "grade_text": null,
+     "price_text": "40@50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Produce",
+     "commodity_text": "Eggs",
+     "grade_text": null,
+     "price_text": "10@12½",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Produce",
+     "commodity_text": "Butter",
+     "grade_text": null,
+     "price_text": "15@20",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Produce",
+     "commodity_text": "Cheese",
+     "grade_text": null,
+     "price_text": "2[0]",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": "Produce",
+     "commodity_text": "Turnips",
+     "grade_text": null,
+     "price_text": "40",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Produce",
+     "commodity_text": "Onions",
+     "grade_text": null,
+     "price_text": "75@1 00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Produce",
+     "commodity_text": "Apples, Sedgwick county",
+     "grade_text": null,
+     "price_text": "50@1 00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Produce",
+     "commodity_text": "Peaches",
+     "grade_text": null,
+     "price_text": "1 00@2 50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Produce",
+     "commodity_text": "Chickens",
+     "grade_text": "per dozen",
+     "price_text": "$2 00@2 50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Produce",
+     "commodity_text": "S. C. Hams",
+     "grade_text": null,
+     "price_text": "12½@14",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Produce",
+     "commodity_text": "S. C. Bk. Bacon",
+     "grade_text": null,
+     "price_text": "12½@14",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Produce",
+     "commodity_text": "Bacon sides",
+     "grade_text": null,
+     "price_text": "10",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Produce",
+     "commodity_text": "D. S. Sides",
+     "grade_text": null,
+     "price_text": "10",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Produce",
+     "commodity_text": "Shoulders",
+     "grade_text": null,
+     "price_text": "8@9",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Produce",
+     "commodity_text": "Lard",
+     "grade_text": null,
+     "price_text": "12½",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Produce",
+     "commodity_text": "Corn meal",
+     "grade_text": null,
+     "price_text": "1 20",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Produce",
+     "commodity_text": "Flour, high patent",
+     "grade_text": null,
+     "price_text": "3 25",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Produce",
+     "commodity_text": "Flour, patent",
+     "grade_text": null,
+     "price_text": "3 00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Produce",
+     "commodity_text": "Flour, XXXX",
+     "grade_text": null,
+     "price_text": "2 75",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Produce",
+     "commodity_text": "Flour XXX",
+     "grade_text": null,
+     "price_text": "2 50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Produce",
+     "commodity_text": "Chop feed",
+     "grade_text": null,
+     "price_text": "80@1 00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Produce",
+     "commodity_text": "Bran",
+     "grade_text": null,
+     "price_text": "55",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Produce",
+     "commodity_text": "Shorts",
+     "grade_text": null,
+     "price_text": "65@75",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Wichita",
+    "state": "KS",
+    "lat": 37.6860234,
+    "lon": -97.335571,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.574,
+    0.801,
+    0.671,
+    0.935
+   ],
+   "distant": true,
+   "heading": "Chicago Grain and Produce",
+   "market_place": "Chicago",
+   "date_text": "August 7, 1885",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 588.9,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.574,
+    0.94,
+    0.671,
+    0.965
+   ],
+   "distant": true,
+   "heading": "Kansas City Grain and Produce",
+   "market_place": "Kansas City",
+   "date_text": "August 7, 1885",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Kansas City",
+    "state": "KS",
+    "lat": 39.1141708,
+    "lon": -94.627457,
+    "miles": 176.7,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "New York Market (money, bonds, stocks) is not a produce market, skipped. The first corn/oats/rye item on image 1 has no visible heading; it is probably Kansas City."
+}

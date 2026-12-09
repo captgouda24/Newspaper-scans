@@ -1,0 +1,137 @@
+{
+ "issue": "ML_sn83045789_18851008e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6588,
+   "ocr_real_words": 0.861,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.849,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn83045789:00237281937:1885100801:0284"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 344,
+   "ocr_real_words": 0.846,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.055,
+   "ocr_q": 0.293,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn83045789:00237281937:1885100801:0285"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4256,
+   "ocr_real_words": 0.811,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.792,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn83045789:00237281937:1885100801:0286"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 4116,
+   "ocr_real_words": 0.843,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.835,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn83045789:00237281937:1885100801:0287"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83045789_18851008_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.345,
+    0.634,
+    0.463,
+    0.763
+   ],
+   "ocr_hint": "S:. locals Grain sua Produce.\nFlour Ka-Ir but not lower\nWheat Dull unsettled and generally hither.\neIoe-l l;.'c abov- ye.terdav; o 2 red,\nca-h V4g:c' , Oct !.',",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83045789_18851008_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.352,
+    0.08,
+    0.564,
+    0.305
+   ],
+   "ocr_hint": "Butchers' steers 3xSJ7S\nfat mi wr and belrers 2 7s3 0\nShipping steers S SOSJ3 7i\n1S to 14 hands, 4 to 7 years old.: t 6SS3SS\nII to IS hands, 4 to 7 years old 10",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn83045789_18851008_e1_s04",
+    "box": [
+     0.346,
+     0.33,
+     0.463,
+     0.463
+    ],
+    "ocr_hint": "Kanns City Cram and Produce,\n1 he liailv Indicator reports wheat receipt\n1J.SC ba; shipments ft OOobu.InB'ore.TIS 1.\nhigher So. 3 red, 7-,'i bid. \".3 akl! Nov\ns",
+    "distant_cities": [
+     "kansas city"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

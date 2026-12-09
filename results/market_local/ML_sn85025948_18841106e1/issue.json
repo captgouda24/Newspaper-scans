@@ -1,0 +1,202 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85025948_18841106e1",
+ "pages_checked": [
+  3
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.66,
+    0.27,
+    0.8,
+    0.32
+   ],
+   "distant": false,
+   "heading": "Pittsburger Viehmarkt",
+   "market_place": "Pittsburg",
+   "date_text": "Pittsburg, 3. November 1884",
+   "source_text": null,
+   "note": "Prices too small to read",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Rindvieh",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Schafe",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Schweine",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Pittsburgh",
+    "state": "PA",
+    "lat": 40.4406248,
+    "lon": -79.9958864,
+    "miles": 161.7,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.66,
+    0.32,
+    0.8,
+    0.37
+   ],
+   "distant": true,
+   "heading": "Chicago Markt",
+   "market_place": "Chicago",
+   "date_text": "Montag, 3. November 1884",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 275.7,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.66,
+    0.41,
+    0.8,
+    0.47
+   ],
+   "distant": false,
+   "heading": "Columbus Getreide-Markt",
+   "market_place": "Columbus, O.",
+   "date_text": "Columbus, O., 4. November 1884",
+   "source_text": null,
+   "note": "Prices too small to read",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Mehl",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Columbus",
+    "state": "OH",
+    "lat": 39.962762,
+    "lon": -82.996291,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.66,
+    0.47,
+    0.8,
+    0.58
+   ],
+   "distant": false,
+   "heading": "Columbus Grocery- und Produkten-Markt",
+   "market_place": "Columbus, O.",
+   "date_text": "Columbus, O., 4. November 1884",
+   "source_text": null,
+   "note": "Prices too small to read",
+   "rows": [
+    {
+     "section": "Wholesale",
+     "commodity_text": "Kaffee",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": null,
+     "side": "selling",
+     "legible": false
+    },
+    {
+     "section": "Retail",
+     "commodity_text": "Kaffee (Java)",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": null,
+     "side": "selling",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Columbus",
+    "state": "OH",
+    "lat": 39.962762,
+    "lon": -82.996291,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.66,
+    0.69,
+    0.8,
+    0.92
+   ],
+   "distant": true,
+   "heading": "Cincinnatier Marktbericht",
+   "market_place": "Cincinnati",
+   "date_text": "Cincinnati, 3. November 1884",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Cincinnati",
+    "state": "OH",
+    "lat": 39.1034569,
+    "lon": -84.5152726,
+    "miles": 100.4,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 3 right columns hold the market reports; the scan is too small to read the prices, so those rows are marked \"?\" and the commodity names are approximate. Pages 1, 2 and 4 have no market reports. The New Yorker Geldmarkt is a money market and was skipped."
+}

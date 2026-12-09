@@ -1,0 +1,137 @@
+{
+ "issue": "ML_sn83045789_18860202e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 8,
+   "ocr_words": 3303,
+   "ocr_real_words": 0.854,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.842,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn83045789:00237281937:1886020201:0715"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3450,
+   "ocr_real_words": 0.758,
+   "ocr_clean": 0.923,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.714,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn83045789:00237281937:1886020201:0716"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6615,
+   "ocr_real_words": 0.821,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.81,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn83045789:00237281937:1886020201:0717"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3944,
+   "ocr_real_words": 0.886,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.883,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn83045789:00237281937:1886020201:0718"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83045789_18860202_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.54,
+    0.59,
+    0.759,
+    0.816
+   ],
+   "ocr_hint": "els bushels of grain in the United States and Cana Canada, -\nda, Canada, January 30th, incrcaso or decrease, com compared -\npared compared with tho previous wee",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83045789_18860202_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.642,
+    0.263,
+    0.96,
+    0.588
+   ],
+   "ocr_hint": "Oats slow ami nnlet: cash. SSJ.&29: Feb. \"WHITE\n; March iSX29. closing ss'f; -May iT,,\nciojeu 3i;i.\nRye dull; No. 2, M.S'.\nBarley dull; No. 2, 60.\nFlax Seed ste",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "page_id": "sn83045789_18860202_e1_s01",
+    "box": [
+     0.544,
+     0.9,
+     0.659,
+     1
+    ],
+    "ocr_hint": "MARKETS BY TELEGRAPH.\nChicago urain aad Pro lues.\nWheat resumed its old position to-day, I",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
