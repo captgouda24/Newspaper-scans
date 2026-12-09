@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn87076843_18730704e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3307,
+   "ocr_real_words": 0.849,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.046,
+   "ocr_q": 0.834,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1873070401:0705"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3259,
+   "ocr_real_words": 0.683,
+   "ocr_clean": 0.881,
+   "ocr_digits": 0.054,
+   "ocr_q": 0.615,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1873070401:0706"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 3770,
+   "ocr_real_words": 0.641,
+   "ocr_clean": 0.867,
+   "ocr_digits": 0.051,
+   "ocr_q": 0.568,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1873070401:0707"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 8676,
+   "ocr_real_words": 0.89,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.874,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1873070401:0708"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18730704_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.462,
+    0.367,
+    0.594,
+    0.515
+   ],
+   "ocr_hint": "CORRECTED WEEKLY BY GILBERT REACH AND\nJAMES P. AVERILL.\nPERRYSBURG, July 4, 1873.\nWbeatDbn. i 3J,ai I 4H;Klour V bl.... 00\nCorn V 100 Tbs .... ic Outs 30,432c\nd",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076843_18730704_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.486,
+    0.65,
+    0.621,
+    0.84
+   ],
+   "ocr_hint": "BEEP CATTLE $10.fll tia.50\nHO(iS Live b.'i kl) 0..JU\nSHEEP Live 4.M 6.00\nCOTTON Middling Ka .1\nr iAJUii uooa io noice o.t v i.u\nWHEAT No. S Chicago 1.45 & 1.48\n",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn87076843_18730704_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.496,
+    0.869,
+    0.623,
+    1
+   ],
+   "ocr_hint": "WHEAT-No. I Bed $130 St $1.40\nCOHN 45 ft .48\nOATB-No. 1 Hi & .58\nWHEAT No. t $1.74 St $175\nAmber l.oO tt 1.54\nCORN No. 1 88 ft .40\nOATb 54 O .57\nWHEAT Amber Mic",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

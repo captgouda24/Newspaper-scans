@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn88077272_18770503e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9671,
+   "ocr_real_words": 0.846,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.821,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00280774844:1877050301:0446"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6118,
+   "ocr_real_words": 0.928,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.935,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00280774844:1877050301:0447"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8290,
+   "ocr_real_words": 0.783,
+   "ocr_clean": 0.9,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.72,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00280774844:1877050301:0448"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 8737,
+   "ocr_real_words": 0.781,
+   "ocr_clean": 0.913,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.729,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00280774844:1877050301:0449"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88077272_18770503_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.718,
+    0.814,
+    0.854,
+    0.983
+   ],
+   "ocr_hint": "PRODUCE EMPORIUM.\nof FT. C- HILL\nINVITES especial attention to liis\n1\nPRODUCE, of which, he keeps a full\nand complete stock at his old stand on\nBaron Street Eat",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88077272_18770503_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.49,
+    0.315,
+    0.62,
+    0.65
+   ],
+   "ocr_hint": "superane, 17 25(3776. Vjt lovr. 55 60. Grain\nwheat, prune to efioicer site It quotable at li 10\n82 IS. prim to choice d belli at It 092 is\namDer, sz 10. urn, oo",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

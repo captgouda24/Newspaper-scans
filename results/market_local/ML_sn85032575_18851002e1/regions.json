@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn85032575_18851002e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10398,
+   "ocr_real_words": 0.943,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.957,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn85032575:00237281901:1885100201:0392"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 8,
+   "ocr_words": 6991,
+   "ocr_real_words": 0.811,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.797,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn85032575:00237281901:1885100201:0393"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3377,
+   "ocr_real_words": 0.954,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.965,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn85032575:00237281901:1885100201:0394"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4135,
+   "ocr_real_words": 0.951,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.962,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn85032575:00237281901:1885100201:0395"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85032575_18851002_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.566,
+    0.76,
+    0.674,
+    0.942
+   ],
+   "ocr_hint": "Butchers' steers 3 S33 75\nFat cows and heifers il 75(33 00\nShipping steers ....1 2 60J 7\nMX to It hands, 4 to 7 years old t 65390\nIt to 13 hands, 4 to 7 yeara o",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85032575_18851002_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.571,
+    0.599,
+    0.675,
+    0.775
+   ],
+   "ocr_hint": "MARKETS BY TELEGRAPH.\nKansas City Oram and Produce.\nKansas Crrr. September 30.\nTbe Dally Indicator reports wheat receipts\nCorn receipts 3.0t5 bu; shlpm'ts 10,73",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85032575_18851002_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.66,
+    0.253,
+    0.768,
+    0.557
+   ],
+   "ocr_hint": "weights firmer and general market active;\npackers. S3 501 00; yorkers, $1 uv4 ltHi\nbatchers', SI lu 20.\nSheep Receipts 1100; shipments. 400; good\ngrades find re",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
