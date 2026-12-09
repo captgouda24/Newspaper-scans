@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T17:07:10.976259+00:00",
+ "generated": "2026-12-09T17:13:38.396398+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -34,12 +34,12 @@
    "done": 30
   },
   "market_local": {
-   "ready": 225149,
+   "ready": 225012,
    "held": 0,
    "pilot": 0,
-   "claimed": 5664,
+   "claimed": 5679,
    "stale": 0,
-   "done": 79831
+   "done": 79953
   },
   "market_tables": {
    "ready": 0,
@@ -66,7 +66,7 @@
   "printed_pages_per_image": 2
  },
  "local_markets": {
-  "expected_left": 229314,
+  "expected_left": 229193,
   "expected_note": "sample left plus every decade's rest: nothing is skipped, decades with an empty sample are read last; 649 of 704 fully sampled paper-decades print local markets",
   "est_share_printing_local": 0.922,
   "screen_total": 24513,
@@ -83,8 +83,8 @@
    "reads": 106,
    "reads_without_local": 71,
    "false_alarm_rate": 0.67,
-   "reads_any_decade": 11519,
-   "reads_any_decade_without_local": 2232,
+   "reads_any_decade": 11545,
+   "reads_any_decade_without_local": 2234,
    "false_alarm_rate_any_decade": 0.194,
    "warn_above": 0.35,
    "warning": "skip-screen false alarms 67% of 106 reads > 35%: raise MARKET_SKIP_SCREEN_MIN",
@@ -92,31 +92,31 @@
   },
   "issues_total": 300501,
   "issues_quarterly": 0,
-  "issues_done": 71187,
-  "issues_with_local": 22125,
-  "price_rows": 645471,
+  "issues_done": 71308,
+  "issues_with_local": 22176,
+  "price_rows": 646590,
   "papers_total": 2872,
   "papers_seen": 1256,
   "papers_with_local": 440
  },
  "activity": {
-  "generated": "2026-12-09T17:07:36.456415+00:00",
+  "generated": "2026-12-09T17:14:05.317552+00:00",
   "active_min": 30,
   "people": [
    {
     "who": "Nathan Nguyen",
     "status": "working",
-    "open": 787,
+    "open": 802,
     "open_by_type": {
-     "market_local": 787
+     "market_local": 802
     },
     "oldest_claim": "2026-12-09T02:25:04.860867+00:00",
-    "last": "2026-12-09T17:06:28.799861+00:00",
-    "done_1h": 61,
-    "done_24h": 1235,
-    "done_7d": 1536,
-    "hours_7d": 28.43,
-    "per_hour_7d": 54.0
+    "last": "2026-12-09T17:12:41.717901+00:00",
+    "done_1h": 183,
+    "done_24h": 1357,
+    "done_7d": 1658,
+    "hours_7d": 28.54,
+    "per_hour_7d": 58.1
    },
    {
     "who": "Lea",
@@ -127,8 +127,8 @@
     },
     "oldest_claim": "2026-12-08T08:54:07.909119+00:00",
     "last": "2026-12-09T17:04:38.866060+00:00",
-    "done_1h": 315,
-    "done_24h": 5630,
+    "done_1h": 309,
+    "done_24h": 5629,
     "done_7d": 8884,
     "hours_7d": 57.58,
     "per_hour_7d": 154.3
@@ -142,8 +142,8 @@
     },
     "oldest_claim": "2026-12-08T06:57:43.682357+00:00",
     "last": "2026-12-09T16:56:03.189940+00:00",
-    "done_1h": 203,
-    "done_24h": 2307,
+    "done_1h": 182,
+    "done_24h": 2306,
     "done_7d": 3402,
     "hours_7d": 30.12,
     "per_hour_7d": 113.0
@@ -173,7 +173,7 @@
     "oldest_claim": "2026-12-08T08:46:41.577153+00:00",
     "last": "2026-12-09T13:52:27.646145+00:00",
     "done_1h": 0,
-    "done_24h": 20744,
+    "done_24h": 20713,
     "done_7d": 36340,
     "hours_7d": 27.88,
     "per_hour_7d": 1303.4
@@ -248,7 +248,7 @@
     "oldest_claim": "2026-12-07T18:31:01.007705+00:00",
     "last": "2026-12-09T06:22:31.404713+00:00",
     "done_1h": 0,
-    "done_24h": 668,
+    "done_24h": 666,
     "done_7d": 847,
     "hours_7d": 17.79,
     "per_hour_7d": 47.6
@@ -736,40 +736,22 @@
   ],
   "types": {
    "market_local": {
-    "done_1h": 579,
-    "done_24h": 42946,
-    "done_7d": 79831,
-    "hours_7d": 338.06,
+    "done_1h": 674,
+    "done_24h": 43033,
+    "done_7d": 79953,
+    "hours_7d": 338.17,
     "people_7d": 28,
-    "items_7d": 736513,
-    "tokens_7d": 328981693,
+    "items_7d": 737707,
+    "tokens_7d": 338978551,
     "week_pct": 278.0,
     "week_pct_tasks": 19519,
-    "per_person_hour": 236.1,
-    "left": 229314,
+    "per_person_hour": 236.4,
+    "left": 229193,
     "left_note": "sample left plus every decade's rest: nothing is skipped, decades with an empty sample are read last; 649 of 704 fully sampled paper-decades print local markets",
-    "person_hours_left": 971,
+    "person_hours_left": 969,
     "week_pct_per_task": 0.014,
-    "weekly_allowances_left": 32.7,
-    "tokens_per_task": 4121
-   },
-   "market_tables": {
-    "done_1h": 0,
-    "done_24h": 0,
-    "done_7d": 119,
-    "hours_7d": 3.85,
-    "people_7d": 4,
-    "items_7d": 3770,
-    "tokens_7d": 14998315,
-    "week_pct": 12.0,
-    "week_pct_tasks": 92,
-    "per_person_hour": 30.9,
-    "left": 6,
-    "left_note": "",
-    "person_hours_left": 0,
-    "week_pct_per_task": 0.13,
-    "weekly_allowances_left": 0.0,
-    "tokens_per_task": 126036
+    "weekly_allowances_left": 32.6,
+    "tokens_per_task": 4240
    },
    "dun_refbook_pages": {
     "done_1h": 0,
@@ -788,6 +770,24 @@
     "week_pct_per_task": 0.692,
     "weekly_allowances_left": 114.0,
     "tokens_per_task": 211030
+   },
+   "market_tables": {
+    "done_1h": 0,
+    "done_24h": 0,
+    "done_7d": 119,
+    "hours_7d": 3.85,
+    "people_7d": 4,
+    "items_7d": 3770,
+    "tokens_7d": 14998315,
+    "week_pct": 12.0,
+    "week_pct_tasks": 92,
+    "per_person_hour": 30.9,
+    "left": 6,
+    "left_note": "",
+    "person_hours_left": 0,
+    "week_pct_per_task": 0.13,
+    "weekly_allowances_left": 0.0,
+    "tokens_per_task": 126036
    },
    "ads_page": {
     "done_1h": 0,
@@ -845,9 +845,9 @@
    }
   },
   "working_now": 3,
-  "done_1h": 579,
-  "done_24h": 42946,
-  "hours_24h": 137.9
+  "done_1h": 674,
+  "done_24h": 43033,
+  "hours_24h": 137.5
  },
  "people": [
   {
@@ -924,7 +924,7 @@
     "priced_items": 457,
     "dun_pages": 16,
     "dun_lines": 24112,
-    "issues_complete": 4,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -1448,7 +1448,7 @@
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 28,
+    "issues_complete": 34,
     "market_reports": 69,
     "quotes": 763
    },
@@ -1483,7 +1483,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 1,
+    "issues_complete": 5,
     "market_reports": 0,
     "quotes": 0
    },
@@ -1567,7 +1567,7 @@
     "market_reports": 0,
     "quotes": 0
    },
-   "checked": "2026-12-09T14:14:35.985120+00:00",
+   "checked": "2026-12-09T17:00:35.751995+00:00",
    "calib": [],
    "done": 3402,
    "items": 38767,
@@ -1609,7 +1609,7 @@
     "priced_items": 547,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 2,
+    "issues_complete": 5,
     "market_reports": 0,
     "quotes": 0
    },
@@ -1735,7 +1735,7 @@
     "priced_items": 171,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 5,
+    "issues_complete": 7,
     "market_reports": 16,
     "quotes": 152
    },
@@ -1784,20 +1784,20 @@
     "priced_items": 1703,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 92,
+    "issues_complete": 80,
     "market_reports": 216,
     "quotes": 2409
    },
    "checked": "2026-12-09T16:58:17.843878+00:00",
    "calib": [],
-   "done": 1536,
-   "items": 21973,
-   "last": "2026-12-09T17:06:28.799861+00:00",
-   "open": 787,
+   "done": 1658,
+   "items": 23167,
+   "last": "2026-12-09T17:12:41.717901+00:00",
+   "open": 802,
    "by_type": {
     "market_local": {
-     "tasks": 1436,
-     "items": 17342
+     "tasks": 1558,
+     "items": 18536
     },
     "market_tables": {
      "tasks": 79,
@@ -1808,8 +1808,8 @@
      "items": 2222
     }
    },
-   "done_24h": 1235,
-   "done_7d": 1536,
+   "done_24h": 1357,
+   "done_7d": 1658,
    "first": "2026-12-06T03:15:29.874433+00:00",
    "limits": {
     "at": "2026-12-09T02:32:51.456210+00:00",
@@ -1849,7 +1849,7 @@
      "items": 75798
     }
    },
-   "done_24h": 5630,
+   "done_24h": 5629,
    "done_7d": 8884,
    "first": "2026-12-07T03:05:11.117969+00:00",
    "limits": {
@@ -1991,7 +1991,7 @@
      "items": 283243
     }
    },
-   "done_24h": 20744,
+   "done_24h": 20713,
    "done_7d": 36340,
    "first": "2026-12-08T08:36:29.536531+00:00",
    "limits": null
@@ -2037,7 +2037,7 @@
      "items": 5396
     }
    },
-   "done_24h": 668,
+   "done_24h": 666,
    "done_7d": 847,
    "first": "2026-12-07T18:23:15.394841+00:00",
    "limits": {
@@ -2822,13 +2822,6 @@
    "stale": false
   },
   {
-   "task_id": "ML_sn84038335_19030507e1",
-   "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T17:06:28.549570+00:00",
-   "stale": false
-  },
-  {
    "task_id": "ML_sn90061371_19090331e1",
    "type": "market_local",
    "who": "Addison LeClair",
@@ -2966,6 +2959,13 @@
    "type": "market_local",
    "who": "Addison LeClair",
    "claimed_at": "2026-12-09T00:48:56.766402+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn87058308_19041103e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:10:41.538311+00:00",
    "stale": false
   },
   {
@@ -3225,13 +3225,6 @@
    "type": "market_local",
    "who": "Nathan Nguyen",
    "claimed_at": "2026-12-09T11:05:59.370029+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn98066406_19031106e1",
-   "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T17:06:28.589415+00:00",
    "stale": false
   },
   {
@@ -3746,6 +3739,13 @@
    "stale": false
   },
   {
+   "task_id": "ML_sn84029853_19040107e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:08:36.711654+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_sn88078751_19110418e1",
    "type": "market_local",
    "who": "Ame",
@@ -3886,6 +3886,13 @@
    "stale": false
   },
   {
+   "task_id": "ML_sn84028490_19040802e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:11:44.965302+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_sn85029677_18880921e1_R",
    "type": "market_local",
    "who": "Nathan Nguyen",
@@ -3897,6 +3904,13 @@
    "type": "market_local",
    "who": "muduri",
    "claimed_at": "2026-12-08T09:33:47.211065+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn86061214_19020603e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:11:44.749014+00:00",
    "stale": false
   },
   {
@@ -3932,13 +3946,6 @@
    "type": "market_local",
    "who": "Addison LeClair",
    "claimed_at": "2026-12-09T10:07:29.782088+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn84029671_18990407e1",
-   "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T17:03:43.437209+00:00",
    "stale": false
   },
   {
@@ -4072,13 +4079,6 @@
    "type": "market_local",
    "who": "Nicholas Decker",
    "claimed_at": "2026-12-08T03:09:45.042744+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn95070058_19040701e1",
-   "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T17:03:43.716759+00:00",
    "stale": false
   },
   {
@@ -4471,13 +4471,6 @@
    "type": "market_local",
    "who": "Nicholas Decker",
    "claimed_at": "2026-12-08T07:17:15.798437+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn84029853_19040804e1",
-   "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T17:06:28.685118+00:00",
    "stale": false
   },
   {
@@ -5034,6 +5027,13 @@
    "stale": false
   },
   {
+   "task_id": "ML_sn87057928_19050202e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:11:45.004258+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_sn85049554_19191016e1",
    "type": "market_local",
    "who": "Ame",
@@ -5321,10 +5321,24 @@
    "stale": false
   },
   {
+   "task_id": "ML_2017270200_19001004e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:11:44.660494+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_sn84027101_18910623e1",
    "type": "market_local",
    "who": "Lea",
    "claimed_at": "2026-12-08T18:45:07.259377+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn95073194_19041005e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:10:41.527365+00:00",
    "stale": false
   },
   {
@@ -5423,6 +5437,13 @@
    "type": "market_local",
    "who": "Nathan Nguyen",
    "claimed_at": "2026-12-09T04:42:53.398335+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn85032585_19060106e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:11:45.079270+00:00",
    "stale": false
   },
   {
@@ -5951,6 +5972,13 @@
    "stale": false
   },
   {
+   "task_id": "ML_sn87076843_19020704e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:10:41.287441+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_sn84029838_18830927e1",
    "type": "market_local",
    "who": "Lea",
@@ -6105,13 +6133,6 @@
    "stale": false
   },
   {
-   "task_id": "ML_sn96076641_19050105e1",
-   "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T17:03:43.751595+00:00",
-   "stale": false
-  },
-  {
    "task_id": "ML_sn85033637_18780219e1_R",
    "type": "market_local",
    "who": "muduri",
@@ -6165,6 +6186,13 @@
    "type": "market_local",
    "who": "Addison LeClair",
    "claimed_at": "2026-12-08T11:42:10.612926+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn85038709_19050203e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:11:45.013828+00:00",
    "stale": false
   },
   {
@@ -6354,6 +6382,13 @@
    "type": "market_local",
    "who": "Nathan Nguyen",
    "claimed_at": "2026-12-09T05:42:50.222801+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn94055463_19020605e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:10:41.260087+00:00",
    "stale": false
   },
   {
@@ -7309,6 +7344,13 @@
    "stale": false
   },
   {
+   "task_id": "ML_sn85030821_18980401e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:11:44.618307+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_sn83040592_19080220e1_R",
    "type": "market_local",
    "who": "Lea",
@@ -7743,13 +7785,6 @@
    "stale": false
   },
   {
-   "task_id": "ML_sn84029386_19051005e1",
-   "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T17:06:28.790106+00:00",
-   "stale": false
-  },
-  {
    "task_id": "ML_sn83025167_18830111e1",
    "type": "market_local",
    "who": "muduri",
@@ -8051,6 +8086,13 @@
    "stale": false
   },
   {
+   "task_id": "ML_2010270504_19010802e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:10:41.232009+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_sn84027329_18830125e1",
    "type": "market_local",
    "who": "Nicholas Decker (GPT-6.1 Sol, medium)",
@@ -8317,6 +8359,13 @@
    "stale": false
   },
   {
+   "task_id": "ML_sn94056415_19040701e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:10:41.506668+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_sn83035083_18920831e1",
    "type": "market_local",
    "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
@@ -8503,13 +8552,6 @@
    "type": "market_local",
    "who": "Addison LeClair",
    "claimed_at": "2026-12-08T11:09:55.274576+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn87076872_19050105e1",
-   "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T16:59:58.136691+00:00",
    "stale": false
   },
   {
@@ -8734,13 +8776,6 @@
    "type": "market_local",
    "who": "Addison LeClair",
    "claimed_at": "2026-12-09T02:12:51.561030+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn84027101_19020401e1",
-   "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T17:03:43.502861+00:00",
    "stale": false
   },
   {
@@ -9262,13 +9297,6 @@
    "stale": false
   },
   {
-   "task_id": "ML_sn84027101_19050606e1",
-   "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T17:06:28.760470+00:00",
-   "stale": false
-  },
-  {
    "task_id": "ML_sn84028140_19010416e1_R",
    "type": "market_local",
    "who": "Ame",
@@ -9329,13 +9357,6 @@
    "type": "market_local",
    "who": "muduri",
    "claimed_at": "2026-12-08T09:23:09.079808+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn84038306_19040706e1",
-   "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T17:00:27.510855+00:00",
    "stale": false
   },
   {
@@ -9560,13 +9581,6 @@
    "type": "market_local",
    "who": "Addison LeClair",
    "claimed_at": "2026-12-08T14:25:18.954222+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn85038119_19020807e1",
-   "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T17:06:28.474784+00:00",
    "stale": false
   },
   {
@@ -9843,20 +9857,6 @@
    "stale": false
   },
   {
-   "task_id": "ML_sn85030529_19010405e1",
-   "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T17:03:43.468405+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn98066406_19040401e1",
-   "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T17:06:28.623719+00:00",
-   "stale": false
-  },
-  {
    "task_id": "ML_sn82015484_18820817e1",
    "type": "market_local",
    "who": "Addison LeClair",
@@ -9910,6 +9910,13 @@
    "type": "market_local",
    "who": "Nathan Nguyen",
    "claimed_at": "2026-12-09T08:52:44.264303+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn84022835_19031106e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:11:44.874620+00:00",
    "stale": false
   },
   {
@@ -10144,6 +10151,13 @@
    "stale": false
   },
   {
+   "task_id": "ML_sn84038095_19040907e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:10:41.516887+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_sn84027101_19131230e1_R",
    "type": "market_local",
    "who": "Ame",
@@ -10232,6 +10246,13 @@
    "type": "market_local",
    "who": "Lorenzo Ruffino",
    "claimed_at": "2026-12-09T06:10:05.161079+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn82016014_19020401e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:11:44.728154+00:00",
    "stale": false
   },
   {
@@ -10508,6 +10529,13 @@
    "stale": false
   },
   {
+   "task_id": "ML_2010270508_19030403e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:11:44.790506+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_sn84029853_19021016e1",
    "type": "market_local",
    "who": "muduri",
@@ -10764,6 +10792,13 @@
    "type": "market_local",
    "who": "Ame",
    "claimed_at": "2026-12-08T05:46:49.705307+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_2018270203_19010906e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:11:44.690226+00:00",
    "stale": false
   },
   {
@@ -11026,6 +11061,13 @@
    "stale": false
   },
   {
+   "task_id": "ML_2010270501_19040205e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:10:41.413494+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_2010270508_19040916e1_R",
    "type": "market_local",
    "who": "Nathan Nguyen",
@@ -11058,6 +11100,13 @@
    "type": "market_local",
    "who": "muduri",
    "claimed_at": "2026-12-08T06:19:27.037739+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn94055463_19060201e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:10:41.586725+00:00",
    "stale": false
   },
   {
@@ -11156,6 +11205,13 @@
    "type": "market_local",
    "who": "Addison LeClair",
    "claimed_at": "2026-12-09T01:21:33.244681+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn85033781_19030403e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:10:41.334480+00:00",
    "stale": false
   },
   {
@@ -11656,10 +11712,10 @@
    "stale": false
   },
   {
-   "task_id": "ML_sn83045473_19050303e1",
+   "task_id": "ML_sn98066406_19021107e1",
    "type": "market_local",
    "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T17:00:27.841057+00:00",
+   "claimed_at": "2026-12-09T17:11:44.759344+00:00",
    "stale": false
   },
   {
@@ -12076,13 +12132,6 @@
    "stale": false
   },
   {
-   "task_id": "ML_sn85030287_19030903e1",
-   "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T17:03:43.647047+00:00",
-   "stale": false
-  },
-  {
    "task_id": "ML_sn96076641_18960716e1",
    "type": "market_local",
    "who": "Nicholas Decker",
@@ -12234,6 +12283,13 @@
    "type": "market_local",
    "who": "muduri",
    "claimed_at": "2026-12-09T11:34:09.965785+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn84029696_19060303e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:11:45.098672+00:00",
    "stale": false
   },
   {
@@ -12629,6 +12685,13 @@
    "stale": false
   },
   {
+   "task_id": "ML_sn87076839_19040302e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:11:44.905833+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_2010270500_19211222e1",
    "type": "market_local",
    "who": "@a_moral_animal",
@@ -12944,6 +13007,13 @@
    "stale": false
   },
   {
+   "task_id": "ML_sn83040592_18991007e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:10:41.196098+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_2019270503_18880321e1",
    "type": "market_local",
    "who": "Lea",
@@ -12955,6 +13025,13 @@
    "type": "market_local",
    "who": "Nicholas Decker",
    "claimed_at": "2026-12-08T02:56:50.158516+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn96076839_19050603e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:10:41.576386+00:00",
    "stale": false
   },
   {
@@ -13084,6 +13161,13 @@
    "stale": false
   },
   {
+   "task_id": "ML_sn87057928_19030903e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:11:44.842017+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_sn84028490_18800603e1",
    "type": "market_local",
    "who": "Lea",
@@ -13193,13 +13277,6 @@
    "type": "market_local",
    "who": "Addison LeClair",
    "claimed_at": "2026-12-08T08:58:45.129255+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn95069780_19040204e1",
-   "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T17:00:27.797317+00:00",
    "stale": false
   },
   {
@@ -13319,6 +13396,13 @@
    "type": "market_local",
    "who": "Lea",
    "claimed_at": "2026-12-08T22:14:02.967104+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn85030821_19040101e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:11:44.884330+00:00",
    "stale": false
   },
   {
@@ -13847,6 +13931,13 @@
    "stale": false
   },
   {
+   "task_id": "ML_sn85030821_19030306e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:11:44.780034+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_sn87075048_19020102e1",
    "type": "market_local",
    "who": "Digger Rockwell",
@@ -14078,13 +14169,6 @@
    "stale": false
   },
   {
-   "task_id": "ML_sn83040592_19040707e1",
-   "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T17:06:28.670561+00:00",
-   "stale": false
-  },
-  {
    "task_id": "ML_sn96076839_19180719e1_R",
    "type": "market_local",
    "who": "Nathan Nguyen",
@@ -14246,6 +14330,13 @@
    "stale": false
   },
   {
+   "task_id": "ML_sn95073194_19030902e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:11:44.831696+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_sn85038088_18780411e1",
    "type": "market_local",
    "who": "Nicholas Decker (GPT-6.1 Sol, medium)",
@@ -14264,13 +14355,6 @@
    "type": "market_local",
    "who": "Nathan Nguyen",
    "claimed_at": "2026-12-09T14:10:34.927896+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn85030821_19060316e1",
-   "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T17:00:27.681102+00:00",
    "stale": false
   },
   {
@@ -14306,13 +14390,6 @@
    "type": "market_local",
    "who": "Lorenzo Ruffino",
    "claimed_at": "2026-12-08T23:43:11.015956+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn87058308_18990406e1",
-   "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T17:03:43.427776+00:00",
    "stale": false
   },
   {
@@ -14397,13 +14474,6 @@
    "type": "market_local",
    "who": "Lea",
    "claimed_at": "2026-12-09T08:26:52.879001+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn87076872_19030205e1",
-   "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T17:03:43.314247+00:00",
    "stale": false
   },
   {
@@ -14519,13 +14589,6 @@
    "stale": false
   },
   {
-   "task_id": "ML_sn84038335_19050302e1",
-   "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T17:06:28.707329+00:00",
-   "stale": false
-  },
-  {
    "task_id": "ML_sn85038119_18950124e1_R",
    "type": "market_local",
    "who": "Addison LeClair",
@@ -14607,20 +14670,6 @@
    "type": "market_local",
    "who": "Lea",
    "claimed_at": "2026-12-09T00:51:43.086364+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn97070614_19000601e1",
-   "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T17:03:43.401851+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_2018270203_19030703e1",
-   "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T17:03:43.636738+00:00",
    "stale": false
   },
   {
@@ -15093,13 +15142,6 @@
    "stale": false
   },
   {
-   "task_id": "ML_sn84029386_19010905e1",
-   "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T17:06:28.415444+00:00",
-   "stale": false
-  },
-  {
    "task_id": "ML_sn85038119_18860819e1_R",
    "type": "market_local",
    "who": "Nathan Nguyen",
@@ -15128,13 +15170,6 @@
    "stale": false
   },
   {
-   "task_id": "ML_sn82014635_19011208e1",
-   "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T17:06:28.435501+00:00",
-   "stale": false
-  },
-  {
    "task_id": "ML_sn83040592_19130626e1_R",
    "type": "market_local",
    "who": "Lea",
@@ -15153,13 +15188,6 @@
    "type": "market_local",
    "who": "Lorenzo Ruffino",
    "claimed_at": "2026-12-09T08:20:18.225217+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn85030287_19050504e1",
-   "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T17:03:43.784727+00:00",
    "stale": false
   },
   {
@@ -15534,13 +15562,6 @@
    "stale": false
   },
   {
-   "task_id": "ML_sn84038306_19011002e1",
-   "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T17:06:28.425509+00:00",
-   "stale": false
-  },
-  {
    "task_id": "ML_sn84029671_18940921e1",
    "type": "market_local",
    "who": "Addison LeClair",
@@ -15733,7 +15754,7 @@
    "task_id": "ML_sn82016014_19021108e1",
    "type": "market_local",
    "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T17:06:28.505988+00:00",
+   "claimed_at": "2026-12-09T17:10:41.146634+00:00",
    "stale": false
   },
   {
@@ -15811,6 +15832,13 @@
    "type": "market_local",
    "who": "Addison LeClair",
    "claimed_at": "2026-12-08T09:40:50.657481+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn85030821_19060119e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:10:41.166080+00:00",
    "stale": false
   },
   {
@@ -16556,6 +16584,13 @@
    "stale": false
   },
   {
+   "task_id": "ML_sn84020107_19040201e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:11:44.894618+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_sn91068245_18960227e1",
    "type": "market_local",
    "who": "Addison LeClair",
@@ -16829,13 +16864,6 @@
    "stale": false
   },
   {
-   "task_id": "ML_sn87057928_19041201e1",
-   "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T17:03:43.728085+00:00",
-   "stale": false
-  },
-  {
    "task_id": "ML_2023271005_19200826e1",
    "type": "market_local",
    "who": "Lea",
@@ -16941,6 +16969,13 @@
    "stale": false
   },
   {
+   "task_id": "ML_sn85030287_19020703e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:08:36.586284+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_sn85038115_18750112e1",
    "type": "market_local",
    "who": "muduri",
@@ -16959,6 +16994,13 @@
    "type": "market_local",
    "who": "Nathan Nguyen",
    "claimed_at": "2026-12-09T04:42:53.413838+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_2017270205_19000802e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:10:41.205456+00:00",
    "stale": false
   },
   {
@@ -17043,6 +17085,13 @@
    "type": "market_local",
    "who": "Lea",
    "claimed_at": "2026-12-09T14:44:09.283852+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn82014635_19030208e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:10:41.325289+00:00",
    "stale": false
   },
   {
@@ -17193,24 +17242,10 @@
    "stale": false
   },
   {
-   "task_id": "ML_sn85030821_19030918e1",
-   "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T17:06:28.350779+00:00",
-   "stale": false
-  },
-  {
    "task_id": "ML_sn89066901_19211013e1",
    "type": "market_local",
    "who": "Lea",
    "claimed_at": "2026-12-08T15:03:40.139543+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn84029696_19050902e1",
-   "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T17:06:28.779601+00:00",
    "stale": false
   },
   {
@@ -17337,6 +17372,13 @@
    "type": "market_local",
    "who": "Addison LeClair",
    "claimed_at": "2026-12-09T02:12:51.576146+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn84029853_19020403e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:10:41.250914+00:00",
    "stale": false
   },
   {
@@ -17655,20 +17697,6 @@
    "stale": false
   },
   {
-   "task_id": "ML_2010270501_19020711e1",
-   "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T17:06:28.465541+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn84028490_19020509e1",
-   "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T17:03:43.513568+00:00",
-   "stale": false
-  },
-  {
    "task_id": "ML_sn89077774_19060720e1",
    "type": "market_local",
    "who": "Addison LeClair",
@@ -17715,13 +17743,6 @@
    "type": "market_local",
    "who": "@a_moral_animal",
    "claimed_at": "2026-12-09T06:39:51.193109+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn85030529_19021107e1",
-   "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T17:03:43.566205+00:00",
    "stale": false
   },
   {
@@ -17785,6 +17806,13 @@
    "type": "market_local",
    "who": "Ame",
    "claimed_at": "2026-12-09T00:29:09.018757+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn84029386_19040602e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:10:41.453678+00:00",
    "stale": false
   },
   {
@@ -18201,6 +18229,13 @@
    "stale": false
   },
   {
+   "task_id": "ML_sn87076872_19020904e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:08:36.616239+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_sn83040592_19030117e1",
    "type": "market_local",
    "who": "muduri",
@@ -18551,6 +18586,13 @@
    "stale": false
   },
   {
+   "task_id": "ML_sn85049554_19010808e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:11:44.671047+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_sn94055463_19040714e1",
    "type": "market_local",
    "who": "muduri",
@@ -18740,6 +18782,13 @@
    "stale": false
   },
   {
+   "task_id": "ML_sn88059319_19050203e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:11:45.023547+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_2010270504_19000403e1",
    "type": "market_local",
    "who": "Addison LeClair",
@@ -18765,6 +18814,13 @@
    "type": "market_local",
    "who": "Nathan Nguyen",
    "claimed_at": "2026-12-09T08:52:44.281624+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn88059319_19050303e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:08:36.860181+00:00",
    "stale": false
   },
   {
@@ -18807,6 +18863,13 @@
    "type": "market_local",
    "who": "muduri",
    "claimed_at": "2026-12-09T06:12:11.708234+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn84029386_19050601e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:11:45.041027+00:00",
    "stale": false
   },
   {
@@ -18933,13 +18996,6 @@
    "type": "market_local",
    "who": "Lea",
    "claimed_at": "2026-12-09T07:39:07.061761+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn87076843_19020207e1",
-   "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T17:06:28.445258+00:00",
    "stale": false
   },
   {
@@ -19300,6 +19356,13 @@
    "stale": false
   },
   {
+   "task_id": "ML_sn85030529_19040805e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:08:36.789442+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_sn98066406_19111019e1",
    "type": "market_local",
    "who": "Nathan Nguyen",
@@ -19573,13 +19636,6 @@
    "stale": false
   },
   {
-   "task_id": "ML_sn94055463_19030205e1",
-   "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T17:00:27.752689+00:00",
-   "stale": false
-  },
-  {
    "task_id": "ML_sn84027101_18840318e1_R",
    "type": "market_local",
    "who": "Nathan Nguyen",
@@ -19692,6 +19748,13 @@
    "stale": false
   },
   {
+   "task_id": "ML_sn94055463_19040505e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:10:41.433786+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_sn83040340_18870121e1",
    "type": "market_local",
    "who": "muduri",
@@ -19738,6 +19801,13 @@
    "type": "market_local",
    "who": "muduri",
    "claimed_at": "2026-12-09T07:12:15.560107+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn85049838_18931102e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:10:41.176676+00:00",
    "stale": false
   },
   {
@@ -20140,6 +20210,13 @@
    "stale": false
   },
   {
+   "task_id": "ML_sn95069780_19041103e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:11:44.994573+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_sn84022835_19060427e1",
    "type": "market_local",
    "who": "Nicholas Decker",
@@ -20350,6 +20427,13 @@
    "stale": false
   },
   {
+   "task_id": "ML_sn85049554_19020901e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:10:41.305318+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_sn85032585_19030124e1",
    "type": "market_local",
    "who": "Ame",
@@ -20476,6 +20560,13 @@
    "stale": false
   },
   {
+   "task_id": "ML_sn85030821_19020307e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:11:44.718110+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_sn84027691_18780207e1",
    "type": "market_local",
    "who": "muduri",
@@ -20588,13 +20679,6 @@
    "stale": false
   },
   {
-   "task_id": "ML_sn87076843_19030904e1",
-   "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T17:06:28.298820+00:00",
-   "stale": false
-  },
-  {
    "task_id": "ML_sn91069201_18741125e1",
    "type": "market_local",
    "who": "Lea",
@@ -20676,6 +20760,13 @@
    "type": "market_local",
    "who": "Digger Rockwell",
    "claimed_at": "2026-12-09T14:40:51.536285+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn85030529_19040401e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:10:41.423915+00:00",
    "stale": false
   },
   {
@@ -20966,6 +21057,13 @@
    "stale": false
   },
   {
+   "task_id": "ML_sn96076641_19040901e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:08:36.799129+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_sn85032018_18940124e1",
    "type": "market_local",
    "who": "muduri",
@@ -21229,13 +21327,6 @@
    "type": "market_local",
    "who": "Nathan Nguyen",
    "claimed_at": "2026-12-09T06:53:34.385990+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn84038306_19021105e1",
-   "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T17:03:43.555602+00:00",
    "stale": false
   },
   {
@@ -21516,6 +21607,13 @@
    "type": "market_local",
    "who": "Lorenzo Ruffino",
    "claimed_at": "2026-12-08T21:28:33.744747+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn87058308_18990504e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:11:44.638244+00:00",
    "stale": false
   },
   {
@@ -21824,13 +21922,6 @@
    "type": "market_local",
    "who": "Lea",
    "claimed_at": "2026-12-08T15:03:40.127860+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn83040592_19031003e1",
-   "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T17:03:43.667074+00:00",
    "stale": false
   },
   {
@@ -22226,6 +22317,13 @@
    "stale": false
   },
   {
+   "task_id": "ML_sn82015080_19010904e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:11:44.681071+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_sn84027186_18780118e1",
    "type": "market_local",
    "who": "Ame",
@@ -22422,13 +22520,6 @@
    "stale": false
   },
   {
-   "task_id": "ML_sn87075048_19031203e1",
-   "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T17:06:28.283355+00:00",
-   "stale": false
-  },
-  {
    "task_id": "ML_sn84027718_18750730e1",
    "type": "market_local",
    "who": "Addison LeClair",
@@ -22468,13 +22559,6 @@
    "type": "market_local",
    "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
    "claimed_at": "2026-12-09T03:52:13.007319+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn83040198_19050407e1",
-   "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T17:03:43.774630+00:00",
    "stale": false
   },
   {
@@ -22629,6 +22713,13 @@
    "type": "market_local",
    "who": "Ame",
    "claimed_at": "2026-12-09T02:40:44.603754+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn84022835_19040603e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:11:44.925603+00:00",
    "stale": false
   },
   {
@@ -22954,6 +23045,13 @@
    "stale": false
   },
   {
+   "task_id": "ML_sn84029671_19030904e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:11:44.853069+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_2017270200_18960618e1_R",
    "type": "market_local",
    "who": "Nathan Nguyen",
@@ -23164,6 +23262,13 @@
    "stale": false
   },
   {
+   "task_id": "ML_sn85030529_19051006e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:11:45.070173+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_sn84027101_18910804e1_R",
    "type": "market_local",
    "who": "Nathan Nguyen",
@@ -23290,6 +23395,13 @@
    "stale": false
   },
   {
+   "task_id": "ML_sn98066406_19020606e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:10:41.269114+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_sn87058308_18950725e1",
    "type": "market_local",
    "who": "Ame",
@@ -23315,13 +23427,6 @@
    "type": "market_local",
    "who": "Lea",
    "claimed_at": "2026-12-08T15:57:08.748612+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn85049554_19030108e1",
-   "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T17:03:43.586588+00:00",
    "stale": false
   },
   {
@@ -23836,6 +23941,13 @@
    "stale": false
   },
   {
+   "task_id": "ML_2010270501_19040701e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:11:44.935352+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_sn85025948_18870324e1",
    "type": "market_local",
    "who": "Nicholas Decker (GPT-6.1 Sol, medium)",
@@ -23854,6 +23966,13 @@
    "type": "market_local",
    "who": "Addison LeClair",
    "claimed_at": "2026-12-08T14:25:18.924478+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn85030529_19050407e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:10:41.565013+00:00",
    "stale": false
   },
   {
@@ -23945,6 +24064,13 @@
    "type": "market_local",
    "who": "muduri",
    "claimed_at": "2026-12-09T05:22:33.686766+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn83045473_19060209e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:10:41.620434+00:00",
    "stale": false
   },
   {
@@ -24085,13 +24211,6 @@
    "type": "market_local",
    "who": "Addison LeClair",
    "claimed_at": "2026-12-09T12:30:13.995082+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_2017270200_18910903e1_R",
-   "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T17:00:27.718847+00:00",
    "stale": false
   },
   {
@@ -24809,13 +24928,6 @@
    "stale": false
   },
   {
-   "task_id": "ML_sn85049554_19010301e1",
-   "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T17:03:43.457916+00:00",
-   "stale": false
-  },
-  {
    "task_id": "ML_2019270502_19020124e1",
    "type": "market_local",
    "who": "Nathan Nguyen",
@@ -25250,13 +25362,6 @@
    "stale": false
   },
   {
-   "task_id": "ML_sn86063815_18980505e1",
-   "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T17:00:27.564172+00:00",
-   "stale": false
-  },
-  {
    "task_id": "ML_sn84029838_18790215e1_R",
    "type": "market_local",
    "who": "Nathan Nguyen",
@@ -25345,6 +25450,13 @@
    "type": "market_local",
    "who": "Lea",
    "claimed_at": "2026-12-09T07:48:23.249576+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn96076641_19051102e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:08:36.889168+00:00",
    "stale": false
   },
   {
@@ -25485,13 +25597,6 @@
    "type": "market_local",
    "who": "Addison LeClair",
    "claimed_at": "2026-12-08T20:28:12.619409+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn85030821_19000316e1",
-   "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T17:00:27.654409+00:00",
    "stale": false
   },
   {
@@ -25663,6 +25768,13 @@
    "stale": false
   },
   {
+   "task_id": "ML_sn95073194_19041207e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:10:41.549922+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_sn86069620_18840925e1",
    "type": "market_local",
    "who": "@a_moral_animal",
@@ -25758,6 +25870,13 @@
    "type": "market_local",
    "who": "muduri",
    "claimed_at": "2026-12-09T07:12:15.533566+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn85030821_19010503e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:10:41.223381+00:00",
    "stale": false
   },
   {
@@ -25947,6 +26066,13 @@
    "type": "market_local",
    "who": "Alexander",
    "claimed_at": "2026-12-08T18:15:06.390040+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn82014635_19030507e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:11:44.801019+00:00",
    "stale": false
   },
   {
@@ -26223,6 +26349,13 @@
    "stale": false
   },
   {
+   "task_id": "ML_sn86061214_19011105e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:11:44.699471+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_sn87075213_18980716e1",
    "type": "market_local",
    "who": "Nathan Nguyen",
@@ -26479,13 +26612,6 @@
    "type": "market_local",
    "who": "Addison LeClair",
    "claimed_at": "2026-12-09T10:20:26.877757+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_2017270200_19000607e1",
-   "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T17:06:28.395817+00:00",
    "stale": false
   },
   {
@@ -27049,6 +27175,13 @@
    "stale": false
   },
   {
+   "task_id": "ML_sn85038161_19040107e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:08:36.721898+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_sn84029853_19060419e1",
    "type": "market_local",
    "who": "Addison LeClair",
@@ -27067,6 +27200,13 @@
    "type": "market_local",
    "who": "Lorenzo Ruffino",
    "claimed_at": "2026-12-09T08:21:11.935434+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn87057934_19040602e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:10:41.463731+00:00",
    "stale": false
   },
   {
@@ -27091,10 +27231,10 @@
    "stale": false
   },
   {
-   "task_id": "ML_sn86061215_19050209e1",
+   "task_id": "ML_sn84027101_19041004e1",
    "type": "market_local",
    "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T16:59:57.878617+00:00",
+   "claimed_at": "2026-12-09T17:08:36.808791+00:00",
    "stale": false
   },
   {
@@ -27231,6 +27371,13 @@
    "stale": false
   },
   {
+   "task_id": "ML_2018270203_19060201e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:11:45.088585+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_sn84029853_18930421e1_R",
    "type": "market_local",
    "who": "@a_moral_animal",
@@ -27291,13 +27438,6 @@
    "type": "market_local",
    "who": "Nathan Nguyen",
    "claimed_at": "2026-12-09T09:49:55.390576+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_2018270203_19050601e1",
-   "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T17:06:28.750927+00:00",
    "stale": false
   },
   {
@@ -27368,6 +27508,13 @@
    "type": "market_local",
    "who": "Lea",
    "claimed_at": "2026-12-09T15:38:46.042196+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_2010270508_19040902e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:11:44.984993+00:00",
    "stale": false
   },
   {
@@ -27896,6 +28043,13 @@
    "stale": false
   },
   {
+   "task_id": "ML_sn85030529_19000803e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:10:41.214484+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_sn83040592_18950223e1_R",
    "type": "market_local",
    "who": "Nathan Nguyen",
@@ -28054,13 +28208,6 @@
    "type": "market_local",
    "who": "Lea",
    "claimed_at": "2026-12-08T10:20:25.370639+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn86063815_19030402e1",
-   "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T17:06:28.538477+00:00",
    "stale": false
   },
   {
@@ -28225,13 +28372,6 @@
    "stale": false
   },
   {
-   "task_id": "ML_sn95073194_19021001e1",
-   "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T17:03:43.544809+00:00",
-   "stale": false
-  },
-  {
    "task_id": "ML_sn95073194_18880104e1_R",
    "type": "market_local",
    "who": "Lea",
@@ -28257,13 +28397,6 @@
    "type": "market_local",
    "who": "Lea",
    "claimed_at": "2026-12-08T12:34:53.482971+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn97070614_19050505e1",
-   "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T17:06:28.741132+00:00",
    "stale": false
   },
   {
@@ -28418,13 +28551,6 @@
    "type": "market_local",
    "who": "muduri",
    "claimed_at": "2026-12-09T06:12:11.669070+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_2019270502_19040701e1",
-   "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T17:00:27.806276+00:00",
    "stale": false
   },
   {
@@ -28722,13 +28848,6 @@
    "stale": false
   },
   {
-   "task_id": "ML_sn87057934_19060201e1",
-   "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T17:06:28.799861+00:00",
-   "stale": false
-  },
-  {
    "task_id": "ML_sn83025167_18820921e1_R",
    "type": "market_local",
    "who": "Lorenzo Ruffino",
@@ -28806,10 +28925,10 @@
    "stale": false
   },
   {
-   "task_id": "ML_sn84022835_19020801e1",
+   "task_id": "ML_sn98066406_19060202e1",
    "type": "market_local",
    "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T17:03:43.534467+00:00",
+   "claimed_at": "2026-12-09T17:10:41.598615+00:00",
    "stale": false
   },
   {
@@ -28824,20 +28943,6 @@
    "type": "market_local",
    "who": "@a_moral_animal",
    "claimed_at": "2026-12-09T15:27:38.829901+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_2018270203_19040602e1",
-   "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T17:06:28.645794+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn95069780_19020306e1",
-   "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T17:06:28.310139+00:00",
    "stale": false
   },
   {
@@ -28999,6 +29104,13 @@
    "type": "market_local",
    "who": "Lea",
    "claimed_at": "2026-12-08T22:45:14.133141+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn82014635_19031008e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:10:41.382375+00:00",
    "stale": false
   },
   {
@@ -29177,13 +29289,6 @@
    "stale": false
   },
   {
-   "task_id": "ML_2017270200_19000705e1",
-   "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T17:06:28.405437+00:00",
-   "stale": false
-  },
-  {
    "task_id": "ML_sn89067274_18830712e1",
    "type": "market_local",
    "who": "Addison LeClair",
@@ -29342,6 +29447,13 @@
    "type": "market_local",
    "who": "Nicholas Decker",
    "claimed_at": "2026-12-08T07:15:03.625368+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn85049554_19040801e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:11:44.945333+00:00",
    "stale": false
   },
   {
@@ -29625,6 +29737,13 @@
    "stale": false
   },
   {
+   "task_id": "ML_sn84038095_19040601e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:10:41.443769+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_sn87058235_19000822e1",
    "type": "market_local",
    "who": "Addison LeClair",
@@ -29660,13 +29779,6 @@
    "stale": false
   },
   {
-   "task_id": "ML_2018270203_19050105e1",
-   "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T17:06:28.696591+00:00",
-   "stale": false
-  },
-  {
    "task_id": "ML_sn86092392_18870929e1",
    "type": "market_local",
    "who": "Addison LeClair",
@@ -29678,6 +29790,13 @@
    "type": "market_local",
    "who": "muduri",
    "claimed_at": "2026-12-08T07:13:05.069334+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn85038153_19020110e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:11:44.708650+00:00",
    "stale": false
   },
   {
@@ -29923,13 +30042,6 @@
    "type": "market_local",
    "who": "Ame",
    "claimed_at": "2026-12-08T03:34:17.635410+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn97070614_19030306e1",
-   "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T17:06:28.527437+00:00",
    "stale": false
   },
   {
@@ -30213,6 +30325,13 @@
    "stale": false
   },
   {
+   "task_id": "ML_2023271001_19030703e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:10:41.352777+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_sn98066406_19111116e1_R",
    "type": "market_local",
    "who": "Ame",
@@ -30304,13 +30423,6 @@
    "stale": false
   },
   {
-   "task_id": "ML_sn85030821_19050804e1",
-   "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T17:06:28.769556+00:00",
-   "stale": false
-  },
-  {
    "task_id": "ML_sn84027101_19110418e1",
    "type": "market_local",
    "who": "Ame",
@@ -30364,6 +30476,13 @@
    "type": "market_local",
    "who": "Nicholas Decker (GPT-6.1 Sol, medium)",
    "claimed_at": "2026-12-08T21:14:08.322653+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn82016014_18990801e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:11:44.649799+00:00",
    "stale": false
   },
   {
@@ -30532,6 +30651,13 @@
    "type": "market_local",
    "who": "muduri",
    "claimed_at": "2026-12-09T07:01:22.776380+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn87076872_19040107e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:10:41.403302+00:00",
    "stale": false
   },
   {
@@ -30857,6 +30983,13 @@
    "stale": false
   },
   {
+   "task_id": "ML_sn87076872_19050907e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:11:45.049951+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_sn87052181_18960215e1",
    "type": "market_local",
    "who": "Addison LeClair",
@@ -30882,13 +31015,6 @@
    "type": "market_local",
    "who": "Nathan Nguyen",
    "claimed_at": "2026-12-09T14:10:35.009908+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn85030529_19040506e1",
-   "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T17:03:43.696826+00:00",
    "stale": false
   },
   {
@@ -31011,13 +31137,6 @@
    "stale": false
   },
   {
-   "task_id": "ML_sn85030821_19030515e1",
-   "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T17:06:28.338677+00:00",
-   "stale": false
-  },
-  {
    "task_id": "ML_sn82015484_18750318e1",
    "type": "market_local",
    "who": "Nathan Nguyen",
@@ -31120,6 +31239,13 @@
    "type": "market_local",
    "who": "Addison LeClair",
    "claimed_at": "2026-12-09T02:12:51.593487+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn82015080_19060207e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:10:41.609664+00:00",
    "stale": false
   },
   {
@@ -31246,6 +31372,13 @@
    "type": "market_local",
    "who": "Lea",
    "claimed_at": "2026-12-09T04:28:08.395122+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn88059319_19050908e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:11:45.060070+00:00",
    "stale": false
   },
   {
@@ -31788,13 +31921,6 @@
    "stale": false
   },
   {
-   "task_id": "ML_sn95073194_19040203e1",
-   "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T17:03:43.373642+00:00",
-   "stale": false
-  },
-  {
    "task_id": "ML_sn85030287_19080917e1_R",
    "type": "market_local",
    "who": "Lorenzo Ruffino",
@@ -31932,6 +32058,13 @@
    "type": "market_local",
    "who": "Ame",
    "claimed_at": "2026-12-09T02:42:10.888537+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn83040592_19040602e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:08:36.770298+00:00",
    "stale": false
   },
   {
@@ -32194,6 +32327,13 @@
    "stale": false
   },
   {
+   "task_id": "ML_sn87076872_19040804e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:11:44.975336+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_sn84030031_18860715e1",
    "type": "market_local",
    "who": "muduri",
@@ -32247,13 +32387,6 @@
    "type": "market_local",
    "who": "Lea",
    "claimed_at": "2026-12-09T15:00:10.686425+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_2010270501_19040603e1",
-   "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T17:03:43.707053+00:00",
    "stale": false
   },
   {
@@ -32586,13 +32719,6 @@
    "stale": false
   },
   {
-   "task_id": "ML_sn87058308_19030702e1",
-   "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T17:06:28.560027+00:00",
-   "stale": false
-  },
-  {
    "task_id": "ML_sn84024501_18990616e1_R",
    "type": "market_local",
    "who": "Nathan Nguyen",
@@ -32639,13 +32765,6 @@
    "type": "market_local",
    "who": "Lea",
    "claimed_at": "2026-12-08T22:03:39.282320+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn88059319_19031201e1",
-   "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T17:03:43.677190+00:00",
    "stale": false
   },
   {
@@ -32751,13 +32870,6 @@
    "type": "market_local",
    "who": "Addison LeClair",
    "claimed_at": "2026-12-08T15:28:23.116622+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn84028272_18970602e1",
-   "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T17:06:28.373550+00:00",
    "stale": false
   },
   {
@@ -33685,13 +33797,6 @@
    "stale": false
   },
   {
-   "task_id": "ML_sn84020107_19040408e1",
-   "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T17:06:28.635599+00:00",
-   "stale": false
-  },
-  {
    "task_id": "ML_sn89066695_18930907e1",
    "type": "market_local",
    "who": "Lea",
@@ -33811,13 +33916,6 @@
    "stale": false
   },
   {
-   "task_id": "ML_2019270502_19030306e1",
-   "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T17:03:43.607024+00:00",
-   "stale": false
-  },
-  {
    "task_id": "ML_sn85033781_18761229e1",
    "type": "market_local",
    "who": "muduri",
@@ -33857,13 +33955,6 @@
    "type": "market_local",
    "who": "Lea",
    "claimed_at": "2026-12-09T06:13:47.504643+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn85030821_19040415e1",
-   "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T17:06:28.325947+00:00",
    "stale": false
   },
   {
@@ -34007,13 +34098,6 @@
    "stale": false
   },
   {
-   "task_id": "ML_sn82016014_19040108e1",
-   "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T17:06:28.599923+00:00",
-   "stale": false
-  },
-  {
    "task_id": "ML_sn83025167_18900918e1_R",
    "type": "market_local",
    "who": "@a_moral_animal",
@@ -34053,6 +34137,13 @@
    "type": "market_local",
    "who": "Lea",
    "claimed_at": "2026-12-08T11:57:46.966341+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn87075048_19030507e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:10:41.343708+00:00",
    "stale": false
   },
   {
@@ -34116,13 +34207,6 @@
    "type": "market_local",
    "who": "Lea",
    "claimed_at": "2026-12-09T01:53:32.829300+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn87076872_19020807e1",
-   "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T17:03:43.304417+00:00",
    "stale": false
   },
   {
@@ -34294,13 +34378,6 @@
    "stale": false
   },
   {
-   "task_id": "ML_sn84029671_19040701e1",
-   "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T17:06:28.658448+00:00",
-   "stale": false
-  },
-  {
    "task_id": "ML_sn87058075_19180315e1",
    "type": "market_local",
    "who": "Addison LeClair",
@@ -34319,13 +34396,6 @@
    "type": "market_local",
    "who": "Nicholas Decker (GPT-6.1 Sol, medium)",
    "claimed_at": "2026-12-09T02:04:18.285767+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_2018270203_19021003e1",
-   "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T17:00:27.744220+00:00",
    "stale": false
   },
   {
@@ -34553,6 +34623,13 @@
    "stale": false
   },
   {
+   "task_id": "ML_sn95069780_19040602e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:10:41.474744+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_sn95070058_19100318e1_R",
    "type": "market_local",
    "who": "Nathan Nguyen",
@@ -34774,6 +34851,13 @@
    "type": "market_local",
    "who": "Ame",
    "claimed_at": "2026-12-09T02:42:10.892475+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn83040198_19040701e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:10:41.496280+00:00",
    "stale": false
   },
   {
@@ -35008,6 +35092,13 @@
    "stale": false
   },
   {
+   "task_id": "ML_sn87058308_19030205e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:11:44.769945+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_sn84029690_19171117e1",
    "type": "market_local",
    "who": "muduri",
@@ -35040,13 +35131,6 @@
    "type": "market_local",
    "who": "Nicholas Decker (GPT-6.1 Sol, medium)",
    "claimed_at": "2026-12-08T08:34:58.367786+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_2018270203_19050406e1",
-   "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T17:03:43.764172+00:00",
    "stale": false
   },
   {
@@ -35169,6 +35253,13 @@
    "stale": false
   },
   {
+   "task_id": "ML_sn85030821_19031002e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:11:44.863446+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_sn84038306_19021217e1_R",
    "type": "market_local",
    "who": "Lea",
@@ -35201,6 +35292,13 @@
    "type": "market_local",
    "who": "Alexander",
    "claimed_at": "2026-12-08T18:15:06.402068+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn83040198_19020801e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:10:41.296394+00:00",
    "stale": false
   },
   {
@@ -35292,13 +35390,6 @@
    "type": "market_local",
    "who": "muduri",
    "claimed_at": "2026-12-08T07:36:57.720893+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn83040340_18951206e1",
-   "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T17:06:28.362516+00:00",
    "stale": false
   },
   {
@@ -35593,13 +35684,6 @@
    "type": "market_local",
    "who": "Lea",
    "claimed_at": "2026-12-08T19:30:05.821356+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn94055463_19030806e1",
-   "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T17:06:28.579697+00:00",
    "stale": false
   },
   {
@@ -35911,13 +35995,6 @@
    "stale": false
   },
   {
-   "task_id": "ML_sn84027101_19030303e1",
-   "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T17:06:28.516697+00:00",
-   "stale": false
-  },
-  {
    "task_id": "ML_sn82016419_18700304e1",
    "type": "market_local",
    "who": "Lorenzo Ruffino",
@@ -36212,6 +36289,13 @@
    "stale": false
   },
   {
+   "task_id": "ML_sn86061214_19000809e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:08:36.490369+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_sn85030529_19010315e1_R",
    "type": "market_local",
    "who": "muduri",
@@ -36244,6 +36328,13 @@
    "type": "market_local",
    "who": "Lea",
    "claimed_at": "2026-12-09T04:50:17.747233+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn82014635_19020701e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:10:41.278054+00:00",
    "stale": false
   },
   {
@@ -36338,13 +36429,6 @@
    "stale": false
   },
   {
-   "task_id": "ML_sn84028490_19050502e1",
-   "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T17:06:28.718312+00:00",
-   "stale": false
-  },
-  {
    "task_id": "ML_sn84020107_18931017e1_R",
    "type": "market_local",
    "who": "Nicholas Decker",
@@ -36356,6 +36440,13 @@
    "type": "market_local",
    "who": "Nathan Nguyen",
    "claimed_at": "2026-12-09T11:05:59.470761+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_2023271001_19021205e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:10:41.315268+00:00",
    "stale": false
   },
   {
@@ -37066,13 +37157,6 @@
    "stale": false
   },
   {
-   "task_id": "ML_sn85030529_19020606e1",
-   "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T17:06:28.455314+00:00",
-   "stale": false
-  },
-  {
    "task_id": "ML_sn82015080_19021119e1",
    "type": "market_local",
    "who": "Lea",
@@ -37262,6 +37346,13 @@
    "stale": false
   },
   {
+   "task_id": "ML_sn87076843_19011004e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:10:41.241083+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_sn87078321_18960226e1",
    "type": "market_local",
    "who": "Ame",
@@ -37434,6 +37525,13 @@
    "type": "market_local",
    "who": "Lea",
    "claimed_at": "2026-12-08T18:30:11.450015+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn84020107_19040802e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:11:44.954756+00:00",
    "stale": false
   },
   {
@@ -37850,13 +37948,6 @@
    "stale": false
   },
   {
-   "task_id": "ML_sn97070614_19041202e1",
-   "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T17:03:43.739594+00:00",
-   "stale": false
-  },
-  {
    "task_id": "ML_sn85038709_18881026e1",
    "type": "market_local",
    "who": "muduri",
@@ -37959,13 +38050,6 @@
    "type": "market_local",
    "who": "muduri",
    "claimed_at": "2026-12-09T10:31:38.647204+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_2023271001_19031204e1",
-   "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T17:03:43.686990+00:00",
    "stale": false
   },
   {
@@ -38424,13 +38508,6 @@
    "stale": false
   },
   {
-   "task_id": "ML_sn87058235_19030805e1",
-   "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T17:06:28.570009+00:00",
-   "stale": false
-  },
-  {
    "task_id": "ML_2010270500_19130925e1",
    "type": "market_local",
    "who": "Nicholas Decker (GPT-6.1 Sol, medium)",
@@ -38529,6 +38606,13 @@
    "stale": false
   },
   {
+   "task_id": "ML_sn98066406_19050505e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:11:45.032386+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_sn85032573_18730925e1",
    "type": "market_local",
    "who": "Nicholas Decker (GPT-6.1 Sol, medium)",
@@ -38540,20 +38624,6 @@
    "type": "market_local",
    "who": "Nathan Nguyen",
    "claimed_at": "2026-12-09T11:05:59.456740+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn96076641_19031001e1",
-   "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T17:03:43.657427+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn85038709_19040401e1",
-   "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T17:06:28.610844+00:00",
    "stale": false
   },
   {
@@ -39152,6 +39222,13 @@
    "stale": false
   },
   {
+   "task_id": "ML_sn84038335_19030806e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:10:41.362131+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_sn90061771_18710921e1",
    "type": "market_local",
    "who": "Nicholas Decker (GPT-6.1 Sol, medium)",
@@ -39506,13 +39583,6 @@
    "type": "market_local",
    "who": "Nicholas Decker",
    "claimed_at": "2026-12-08T05:42:40.245259+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn84029853_19030702e1",
-   "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T17:03:43.626554+00:00",
    "stale": false
   },
   {
@@ -39957,6 +40027,13 @@
    "stale": false
   },
   {
+   "task_id": "ML_sn86061214_19030609e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:08:36.672469+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_sn85033781_18741218e1_R",
    "type": "market_local",
    "who": "Lea",
@@ -39971,17 +40048,17 @@
    "stale": false
   },
   {
-   "task_id": "ML_sn87057934_19030205e1",
-   "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T17:03:43.596199+00:00",
-   "stale": false
-  },
-  {
    "task_id": "ML_sn96076998_18901120e1_R",
    "type": "market_local",
    "who": "Lea",
    "claimed_at": "2026-12-09T13:24:25.055026+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn86061214_19030709e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:11:44.821829+00:00",
    "stale": false
   },
   {
@@ -40202,13 +40279,6 @@
    "stale": false
   },
   {
-   "task_id": "ML_sn85038709_19021107e1",
-   "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T17:06:28.495539+00:00",
-   "stale": false
-  },
-  {
    "task_id": "ML_sn82015080_19090120e1",
    "type": "market_local",
    "who": "Digger Rockwell",
@@ -40328,13 +40398,6 @@
    "stale": false
   },
   {
-   "task_id": "ML_sn87058235_19040706e1",
-   "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T17:00:27.815111+00:00",
-   "stale": false
-  },
-  {
    "task_id": "ML_sn89052197_19140319e1_R",
    "type": "market_local",
    "who": "muduri",
@@ -40388,6 +40451,13 @@
    "type": "market_local",
    "who": "Lea",
    "claimed_at": "2026-12-08T22:45:14.150264+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn85033781_19040603e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:10:41.485817+00:00",
    "stale": false
   },
   {
@@ -40465,13 +40535,6 @@
    "type": "market_local",
    "who": "Lea",
    "claimed_at": "2026-12-09T05:54:20.393058+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn95069780_19030507e1",
-   "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T17:03:43.354036+00:00",
    "stale": false
   },
   {
@@ -40741,6 +40804,13 @@
    "stale": false
   },
   {
+   "task_id": "ML_sn83040198_19060406e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:10:41.631282+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_sn84022835_18880518e1",
    "type": "market_local",
    "who": "Ame",
@@ -40976,6 +41046,13 @@
    "type": "market_local",
    "who": "muduri",
    "claimed_at": "2026-12-08T07:36:57.716661+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_2019270501_18990505e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:10:41.186190+00:00",
    "stale": false
   },
   {
@@ -41371,6 +41448,13 @@
    "stale": false
   },
   {
+   "task_id": "ML_sn87076839_19020402e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:11:44.738645+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_sn85030287_19010620e1_R",
    "type": "market_local",
    "who": "Lea",
@@ -41438,6 +41522,13 @@
    "type": "market_local",
    "who": "Ame",
    "claimed_at": "2026-12-08T04:52:42.693879+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn83040592_19040407e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:11:44.915886+00:00",
    "stale": false
   },
   {
@@ -41560,6 +41651,13 @@
    "stale": false
   },
   {
+   "task_id": "ML_2017270200_19000920e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:08:36.439156+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_sn85025948_18800520e1",
    "type": "market_local",
    "who": "Addison LeClair",
@@ -41606,13 +41704,6 @@
    "type": "market_local",
    "who": "muduri",
    "claimed_at": "2026-12-09T06:12:11.657798+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn87075213_18990908e1",
-   "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T17:06:28.384870+00:00",
    "stale": false
   },
   {
@@ -41665,6 +41756,13 @@
    "stale": false
   },
   {
+   "task_id": "ML_sn85038119_19030507e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:11:44.811635+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_sn85032585_19040806e1",
    "type": "market_local",
    "who": "Nicholas Decker (GPT-6.1 Sol, medium)",
@@ -41704,6 +41802,13 @@
    "type": "market_local",
    "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
    "claimed_at": "2026-12-09T08:50:48.589587+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn85038161_19040707e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:08:36.779537+00:00",
    "stale": false
   },
   {
@@ -41784,6 +41889,13 @@
    "stale": false
   },
   {
+   "task_id": "ML_sn86063815_19040107e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:10:41.392508+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_sn88064122_18870205e1",
    "type": "market_local",
    "who": "Lea",
@@ -41840,13 +41952,6 @@
    "stale": false
   },
   {
-   "task_id": "ML_sn87057934_19011205e1",
-   "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T17:03:43.490419+00:00",
-   "stale": false
-  },
-  {
    "task_id": "ML_sn89066695_18941108e1",
    "type": "market_local",
    "who": "Addison LeClair",
@@ -41879,6 +41984,13 @@
    "type": "market_local",
    "who": "Lorenzo Ruffino",
    "claimed_at": "2026-12-08T21:19:40.160323+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn84024501_19030901e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:10:41.372314+00:00",
    "stale": false
   },
   {
@@ -42113,13 +42225,6 @@
    "stale": false
   },
   {
-   "task_id": "ML_sn95069780_19010905e1",
-   "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T17:03:43.334616+00:00",
-   "stale": false
-  },
-  {
    "task_id": "ML_sn84027670_18770719e1",
    "type": "market_local",
    "who": "Nicholas Decker (GPT-6.1 Sol, medium)",
@@ -42220,557 +42325,599 @@
  ],
  "recent_done": [
   {
-   "task_id": "ML_sn85030821_19040617e1",
+   "task_id": "ML_sn85030529_19020404e1",
    "type": "market_local",
    "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T17:03:43.417076+00:00",
-   "done_at": "2026-12-09T17:05:52.382615+00:00",
+   "claimed_at": "2026-12-09T17:08:36.554343+00:00",
+   "done_at": "2026-12-09T17:12:41.717901+00:00",
+   "items": 38,
+   "tokens": 156956,
+   "usage": "",
+   "notes": "1 regions; reader 2 min; width 16; feeder; path=lean (no images pre-fetched) opus; usage in=16 cache_read=120127 cache_write=26631 out=10182 think=4172 calls=11 cost=$0.4811; screen FAILED on all 10 pages (ModuleNotFoundError: No module named 'PIL'); lanes.py claude x16"
+  },
+  {
+   "task_id": "ML_sn95070058_19050106e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:08:36.838789+00:00",
+   "done_at": "2026-12-09T17:12:41.709337+00:00",
    "items": 0,
-   "tokens": 66790,
+   "tokens": 73428,
    "usage": "",
-   "notes": "1 regions; reader 1 min; width 16; feeder; path=lean (no images pre-fetched) opus; usage in=10 cache_read=49058 cache_write=15297 out=2425 think=657 calls=8 cost=$0.1808; screen FAILED on all 4 pages (ModuleNotFoundError: No module named 'PIL'); lanes.py claude x16"
+   "notes": "1 regions; reader 0 min; width 16; feeder; path=lean (no images pre-fetched) opus; usage in=10 cache_read=55257 cache_write=16496 out=1665 think=84 calls=8 cost=$0.1724; screen FAILED on all 8 pages (ModuleNotFoundError: No module named 'PIL'); lanes.py claude x16"
   },
   {
-   "task_id": "ML_2019270502_19040401e1",
+   "task_id": "ML_sn87075048_19020807e1",
    "type": "market_local",
    "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T17:00:27.397681+00:00",
-   "done_at": "2026-12-09T17:05:52.366012+00:00",
-   "items": 7,
-   "tokens": 44406,
+   "claimed_at": "2026-12-09T17:08:36.605865+00:00",
+   "done_at": "2026-12-09T17:12:41.699450+00:00",
+   "items": 18,
+   "tokens": 96203,
    "usage": "",
-   "notes": "0 regions; reader 1 min; width 16; feeder; path=single sonnet; usage in=37602 cache_read=1951 cache_write=0 out=4853 think=4616 calls=1 cost=$0.1241; screen FAILED on all 16 pages (ModuleNotFoundError: No module named 'PIL'); lanes.py claude x16"
+   "notes": "1 regions; reader 2 min; width 16; feeder; path=lean (no images pre-fetched) opus; usage in=12 cache_read=67350 cache_write=21151 out=7690 think=3211 calls=9 cost=$0.3582; screen FAILED on all 4 pages (ModuleNotFoundError: No module named 'PIL'); lanes.py claude x16"
   },
   {
-   "task_id": "ML_2019270501_18990901e1",
+   "task_id": "ML_sn87076839_19040203e1",
    "type": "market_local",
    "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T16:59:57.717034+00:00",
-   "done_at": "2026-12-09T17:05:52.350866+00:00",
-   "items": 21,
-   "tokens": 47645,
+   "claimed_at": "2026-12-09T17:08:36.731888+00:00",
+   "done_at": "2026-12-09T17:12:41.689036+00:00",
+   "items": 6,
+   "tokens": 158148,
    "usage": "",
-   "notes": "0 regions; reader 1 min; width 16; feeder; path=single sonnet; usage in=38644 cache_read=1951 cache_write=0 out=7050 think=6484 calls=1 cost=$0.1482; screen FAILED on all 16 pages (ModuleNotFoundError: No module named 'PIL'); lanes.py claude x16"
+   "notes": "2 regions; reader 1 min; width 16; feeder; path=lean (no images pre-fetched) opus; usage in=18 cache_read=130595 cache_write=22558 out=4977 think=1125 calls=12 cost=$0.3308; screen FAILED on all 8 pages (ModuleNotFoundError: No module named 'PIL'); lanes.py claude x16"
   },
   {
-   "task_id": "ML_sn82016014_19020808e1",
+   "task_id": "ML_sn95073194_19040504e1",
    "type": "market_local",
    "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T17:00:27.735968+00:00",
-   "done_at": "2026-12-09T17:05:52.340914+00:00",
-   "items": 56,
-   "tokens": 194004,
+   "claimed_at": "2026-12-09T17:08:36.760514+00:00",
+   "done_at": "2026-12-09T17:12:41.680820+00:00",
+   "items": 15,
+   "tokens": 135383,
    "usage": "",
-   "notes": "1 regions; reader 2 min; width 16; feeder; path=lean (no images pre-fetched) opus; usage in=18 cache_read=150459 cache_write=31673 out=11854 think=3455 calls=12 cost=$0.5696; screen FAILED on all 8 pages (ModuleNotFoundError: No module named 'PIL'); lanes.py claude x16"
+   "notes": "2 regions; reader 1 min; width 16; feeder; path=lean (no images pre-fetched) opus; usage in=16 cache_read=109056 cache_write=21182 out=5129 think=1288 calls=12 cost=$0.3152; screen FAILED on all 4 pages (ModuleNotFoundError: No module named 'PIL'); lanes.py claude x16"
   },
   {
-   "task_id": "ML_sn84024501_18880620e1_R",
+   "task_id": "ML_sn84028490_19050502e1",
    "type": "market_local",
    "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T16:59:57.777872+00:00",
-   "done_at": "2026-12-09T17:05:52.331827+00:00",
-   "items": 22,
-   "tokens": 29846,
+   "claimed_at": "2026-12-09T17:06:28.718312+00:00",
+   "done_at": "2026-12-09T17:12:41.672545+00:00",
+   "items": 81,
+   "tokens": 272334,
    "usage": "",
-   "notes": "0 regions; reader 1 min; width 16; feeder; path=rescue re-read: single sonnet; usage in=21466 cache_read=1951 cache_write=0 out=6429 think=5625 calls=1 cost=$0.1076; screen FAILED on all 9 pages (ModuleNotFoundError: No module named 'PIL'); lanes.py claude x16"
+   "notes": "2 regions; reader 3 min; width 16; feeder; path=lean (no images pre-fetched) opus; usage in=24 cache_read=223234 cache_write=34709 out=14367 think=5133 calls=14 cost=$0.6878; screen FAILED on all 8 pages (ModuleNotFoundError: No module named 'PIL'); lanes.py claude x16"
   },
   {
-   "task_id": "ML_sn84027101_18970817e1_R",
+   "task_id": "ML_sn85038153_19020701e1",
    "type": "market_local",
    "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T16:59:57.794570+00:00",
-   "done_at": "2026-12-09T17:05:52.323628+00:00",
+   "claimed_at": "2026-12-09T17:08:36.576178+00:00",
+   "done_at": "2026-12-09T17:12:41.663053+00:00",
+   "items": 24,
+   "tokens": 140084,
+   "usage": "",
+   "notes": "2 regions; reader 1 min; width 16; feeder; path=lean (no images pre-fetched) opus; usage in=18 cache_read=114171 cache_write=19751 out=6144 think=1090 calls=12 cost=$0.3342; screen FAILED on all 4 pages (ModuleNotFoundError: No module named 'PIL'); lanes.py claude x16"
+  },
+  {
+   "task_id": "ML_sn86063815_19030402e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:06:28.538477+00:00",
+   "done_at": "2026-12-09T17:12:41.653739+00:00",
+   "items": 0,
+   "tokens": 53231,
+   "usage": "",
+   "notes": "0 regions; reader 2 min; width 16; feeder; path=single sonnet + retry; usage in=40447 cache_read=3902 cache_write=0 out=8882 think=8488 calls=2 cost=$0.1705; screen FAILED on all 8 pages (ModuleNotFoundError: No module named 'PIL'); lanes.py claude x16"
+  },
+  {
+   "task_id": "ML_sn84027101_19030303e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:06:28.516697+00:00",
+   "done_at": "2026-12-09T17:12:01.334966+00:00",
    "items": 11,
-   "tokens": 30076,
+   "tokens": 30417,
    "usage": "",
-   "notes": "0 regions; reader 1 min; width 16; feeder; path=rescue re-read: single sonnet; usage in=21462 cache_read=1951 cache_write=0 out=6663 think=6114 calls=1 cost=$0.1099; screen FAILED on all 8 pages (ModuleNotFoundError: No module named 'PIL'); lanes.py claude x16"
+   "notes": "0 regions; reader 2 min; width 16; feeder; path=single sonnet; usage in=20535 cache_read=1951 cache_write=0 out=7931 think=7641 calls=1 cost=$0.1208; screen FAILED on all 8 pages (ModuleNotFoundError: No module named 'PIL'); lanes.py claude x16"
   },
   {
-   "task_id": "ML_sn84029853_19031105e1",
+   "task_id": "ML_sn97070614_19041202e1",
    "type": "market_local",
    "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T17:00:27.778995+00:00",
-   "done_at": "2026-12-09T17:05:52.314455+00:00",
-   "items": 4,
-   "tokens": 146592,
+   "claimed_at": "2026-12-09T17:08:36.425970+00:00",
+   "done_at": "2026-12-09T17:12:01.325445+00:00",
+   "items": 14,
+   "tokens": 130150,
    "usage": "",
-   "notes": "2 regions; reader 2 min; width 16; feeder; path=lean (no images pre-fetched) opus; usage in=16 cache_read=115532 cache_write=23223 out=7821 think=3432 calls=11 cost=$0.3985; screen FAILED on all 8 pages (ModuleNotFoundError: No module named 'PIL'); lanes.py claude x16"
+   "notes": "2 regions; reader 1 min; width 16; feeder; path=lean (no images pre-fetched) opus; usage in=14 cache_read=99084 cache_write=24663 out=6389 think=1620 calls=12 cost=$0.3635; screen FAILED on all 8 pages (ModuleNotFoundError: No module named 'PIL'); lanes.py claude x16"
   },
   {
-   "task_id": "ML_sn84038095_19030603e1",
+   "task_id": "ML_sn85049554_19010301e1",
    "type": "market_local",
    "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T17:03:43.616646+00:00",
-   "done_at": "2026-12-09T17:05:45.522694+00:00",
+   "claimed_at": "2026-12-09T17:08:36.408514+00:00",
+   "done_at": "2026-12-09T17:12:01.314811+00:00",
+   "items": 18,
+   "tokens": 132904,
+   "usage": "",
+   "notes": "2 regions; reader 1 min; width 16; feeder; path=lean (no images pre-fetched) opus; usage in=14 cache_read=103240 cache_write=23584 out=6066 think=1535 calls=11 cost=$0.3507; screen FAILED on all 8 pages (ModuleNotFoundError: No module named 'PIL'); lanes.py claude x16"
+  },
+  {
+   "task_id": "ML_sn94056415_19000601e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:08:36.480085+00:00",
+   "done_at": "2026-12-09T17:12:01.305265+00:00",
+   "items": 9,
+   "tokens": 80815,
+   "usage": "",
+   "notes": "1 regions; reader 1 min; width 16; feeder; path=lean (no images pre-fetched) opus; usage in=10 cache_read=58534 cache_write=19092 out=3179 think=506 calls=9 cost=$0.2281; screen FAILED on all 8 pages (ModuleNotFoundError: No module named 'PIL'); lanes.py claude x16"
+  },
+  {
+   "task_id": "ML_sn83040592_19010105e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:08:36.510288+00:00",
+   "done_at": "2026-12-09T17:12:01.296694+00:00",
+   "items": 0,
+   "tokens": 103676,
+   "usage": "",
+   "notes": "2 regions; reader 1 min; width 16; feeder; path=lean (no images pre-fetched) opus; usage in=14 cache_read=83095 cache_write=17045 out=3522 think=926 calls=10 cost=$0.2362; screen FAILED on all 4 pages (ModuleNotFoundError: No module named 'PIL'); lanes.py claude x16"
+  },
+  {
+   "task_id": "ML_sn84029386_19051005e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:06:28.790106+00:00",
+   "done_at": "2026-12-09T17:12:01.287480+00:00",
+   "items": 0,
+   "tokens": 133383,
+   "usage": "",
+   "notes": "1 regions; reader 1 min; width 16; feeder; path=lean (no images pre-fetched) opus; usage in=14 cache_read=103784 cache_write=23275 out=6310 think=3050 calls=10 cost=$0.3552; screen FAILED on all 12 pages (ModuleNotFoundError: No module named 'PIL'); lanes.py claude x16"
+  },
+  {
+   "task_id": "ML_sn84022835_19020307e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:08:36.542914+00:00",
+   "done_at": "2026-12-09T17:12:01.273071+00:00",
+   "items": 0,
+   "tokens": 79453,
+   "usage": "",
+   "notes": "1 regions; reader 0 min; width 16; feeder; path=lean (no images pre-fetched) opus; usage in=10 cache_read=58035 cache_write=19343 out=2065 think=325 calls=8 cost=$0.2016; screen FAILED on all 8 pages (ModuleNotFoundError: No module named 'PIL'); lanes.py claude x16"
+  },
+  {
+   "task_id": "ML_sn87076843_19020207e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:06:28.445258+00:00",
+   "done_at": "2026-12-09T17:11:10.461179+00:00",
+   "items": 42,
+   "tokens": 191175,
+   "usage": "",
+   "notes": "2 regions; reader 3 min; width 16; feeder; path=lean (no images pre-fetched) opus; usage in=18 cache_read=149712 cache_write=29390 out=12055 think=5068 calls=13 cost=$0.5600; screen FAILED on all 8 pages (ModuleNotFoundError: No module named 'PIL'); lanes.py claude x16"
+  },
+  {
+   "task_id": "ML_sn85030821_19020321e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:08:36.449894+00:00",
+   "done_at": "2026-12-09T17:11:10.450745+00:00",
+   "items": 0,
+   "tokens": 82398,
+   "usage": "",
+   "notes": "1 regions; reader 1 min; width 16; feeder; path=lean (no images pre-fetched) opus; usage in=12 cache_read=62773 cache_write=16060 out=3553 think=733 calls=10 cost=$0.2206; screen FAILED on all 4 pages (ModuleNotFoundError: No module named 'PIL'); lanes.py claude x16"
+  },
+  {
+   "task_id": "ML_sn87057934_19060201e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:06:28.799861+00:00",
+   "done_at": "2026-12-09T17:11:10.439635+00:00",
+   "items": 15,
+   "tokens": 174601,
+   "usage": "",
+   "notes": "3 regions; reader 1 min; width 16; feeder; path=lean (no images pre-fetched) opus; usage in=18 cache_read=143254 cache_write=25967 out=5362 think=807 calls=14 cost=$0.3681; screen FAILED on all 8 pages (ModuleNotFoundError: No module named 'PIL'); lanes.py claude x16"
+  },
+  {
+   "task_id": "ML_sn84027101_19050606e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:06:28.760470+00:00",
+   "done_at": "2026-12-09T17:11:10.429249+00:00",
+   "items": 8,
+   "tokens": 29522,
+   "usage": "",
+   "notes": "0 regions; reader 0 min; width 16; feeder; path=single sonnet; usage in=27268 cache_read=1951 cache_write=0 out=303 think=0 calls=1 cost=$0.0580; screen FAILED on all 10 pages (ModuleNotFoundError: No module named 'PIL'); lanes.py claude x16"
+  },
+  {
+   "task_id": "ML_sn85030821_19070215e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:08:36.469667+00:00",
+   "done_at": "2026-12-09T17:11:10.418614+00:00",
+   "items": 0,
+   "tokens": 65770,
+   "usage": "",
+   "notes": "1 regions; reader 0 min; width 16; feeder; path=lean (no images pre-fetched) opus; usage in=10 cache_read=49552 cache_write=14489 out=1719 think=163 calls=8 cost=$0.1584; screen FAILED on all 4 pages (ModuleNotFoundError: No module named 'PIL'); lanes.py claude x16"
+  },
+  {
+   "task_id": "ML_2010270504_19020207e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:08:36.530739+00:00",
+   "done_at": "2026-12-09T17:11:10.408321+00:00",
+   "items": 0,
+   "tokens": 66064,
+   "usage": "",
+   "notes": "1 regions; reader 0 min; width 16; feeder; path=lean (no images pre-fetched) opus; usage in=10 cache_read=49692 cache_write=14719 out=1643 think=92 calls=8 cost=$0.1580; screen FAILED on all 4 pages (ModuleNotFoundError: No module named 'PIL'); lanes.py claude x16"
+  },
+  {
+   "task_id": "ML_sn97070614_19050505e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:06:28.741132+00:00",
+   "done_at": "2026-12-09T17:11:10.396544+00:00",
+   "items": 16,
+   "tokens": 145355,
+   "usage": "",
+   "notes": "1 regions; reader 1 min; width 16; feeder; path=lean (no images pre-fetched) opus; usage in=16 cache_read=118912 cache_write=21660 out=4767 think=856 calls=11 cost=$0.3141; screen FAILED on all 8 pages (ModuleNotFoundError: No module named 'PIL'); lanes.py claude x16"
+  },
+  {
+   "task_id": "ML_sn97070614_19030306e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:06:28.527437+00:00",
+   "done_at": "2026-12-09T17:11:10.387143+00:00",
+   "items": 23,
+   "tokens": 164716,
+   "usage": "",
+   "notes": "2 regions; reader 2 min; width 16; feeder; path=lean (no images pre-fetched) opus; usage in=18 cache_read=132270 cache_write=24679 out=7749 think=2057 calls=11 cost=$0.4142; screen FAILED on all 8 pages (ModuleNotFoundError: No module named 'PIL'); lanes.py claude x16"
+  },
+  {
+   "task_id": "ML_sn83040592_19040707e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:06:28.670561+00:00",
+   "done_at": "2026-12-09T17:11:10.375809+00:00",
+   "items": 13,
+   "tokens": 125287,
+   "usage": "",
+   "notes": "2 regions; reader 1 min; width 16; feeder; path=lean (no images pre-fetched) opus; usage in=14 cache_read=97294 cache_write=22305 out=5674 think=1694 calls=11 cost=$0.3300; screen FAILED on all 8 pages (ModuleNotFoundError: No module named 'PIL'); lanes.py claude x16"
+  },
+  {
+   "task_id": "ML_sn84038335_19050406e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:08:36.869563+00:00",
+   "done_at": "2026-12-09T17:11:04.215611+00:00",
    "items": 0,
    "tokens": 0,
    "usage": "",
    "notes": "0 regions after the Haiku screen (0 pages screened, $0): nothing to read (feeder); OCR ONLY on 12 pages: Haiku screen failed (ModuleNotFoundError: No module named 'PIL'); lanes.py claude x16"
   },
   {
-   "task_id": "ML_sn85030821_19021107e1",
+   "task_id": "ML_sn84038335_19050202e1",
    "type": "market_local",
    "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T17:03:43.576676+00:00",
-   "done_at": "2026-12-09T17:05:45.513669+00:00",
-   "items": 0,
-   "tokens": 0,
-   "usage": "",
-   "notes": "0 regions after the Haiku screen (0 pages screened, $0): nothing to read (feeder); OCR ONLY on 4 pages: Haiku screen failed (ModuleNotFoundError: No module named 'PIL'); lanes.py claude x16"
-  },
-  {
-   "task_id": "ML_sn85030821_19020704e1",
-   "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T17:03:43.524607+00:00",
-   "done_at": "2026-12-09T17:05:45.504832+00:00",
-   "items": 0,
-   "tokens": 0,
-   "usage": "",
-   "notes": "0 regions after the Haiku screen (0 pages screened, $0): nothing to read (feeder); OCR ONLY on 4 pages: Haiku screen failed (ModuleNotFoundError: No module named 'PIL'); lanes.py claude x16"
-  },
-  {
-   "task_id": "ML_sn84038306_19010703e1",
-   "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T17:03:43.478943+00:00",
-   "done_at": "2026-12-09T17:05:45.495318+00:00",
-   "items": 0,
-   "tokens": 0,
-   "usage": "",
-   "notes": "0 regions after the Haiku screen (0 pages screened, $0): nothing to read (feeder); OCR ONLY on 8 pages: Haiku screen failed (ModuleNotFoundError: No module named 'PIL'); lanes.py claude x16"
-  },
-  {
-   "task_id": "ML_sn96076641_19001206e1",
-   "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T17:03:43.382863+00:00",
-   "done_at": "2026-12-09T17:05:45.486322+00:00",
-   "items": 0,
-   "tokens": 0,
-   "usage": "",
-   "notes": "0 regions after the Haiku screen (0 pages screened, $0): nothing to read (feeder); OCR ONLY on 8 pages: Haiku screen failed (ModuleNotFoundError: No module named 'PIL'); lanes.py claude x16"
-  },
-  {
-   "task_id": "ML_sn85030529_18991006e1",
-   "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T17:03:43.446900+00:00",
-   "done_at": "2026-12-09T17:05:45.477434+00:00",
-   "items": 0,
-   "tokens": 0,
-   "usage": "",
-   "notes": "0 regions after the Haiku screen (0 pages screened, $0): nothing to read (feeder); OCR ONLY on 8 pages: Haiku screen failed (ModuleNotFoundError: No module named 'PIL'); lanes.py claude x16"
-  },
-  {
-   "task_id": "ML_sn84029386_19040505e1",
-   "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T17:03:43.288057+00:00",
-   "done_at": "2026-12-09T17:05:45.468891+00:00",
-   "items": 0,
-   "tokens": 0,
-   "usage": "",
-   "notes": "0 regions after the Haiku screen (0 pages screened, $0): nothing to read (feeder); OCR ONLY on 12 pages: Haiku screen failed (ModuleNotFoundError: No module named 'PIL'); lanes.py claude x16"
-  },
-  {
-   "task_id": "ML_sn94055463_19021002e1",
-   "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T17:03:43.324996+00:00",
-   "done_at": "2026-12-09T17:05:45.460738+00:00",
+   "claimed_at": "2026-12-09T17:08:36.849968+00:00",
+   "done_at": "2026-12-09T17:11:04.204517+00:00",
    "items": 0,
    "tokens": 0,
    "usage": "",
    "notes": "0 regions after the Haiku screen (0 pages screened, $0): nothing to read (feeder); OCR ONLY on 10 pages: Haiku screen failed (ModuleNotFoundError: No module named 'PIL'); lanes.py claude x16"
   },
   {
-   "task_id": "ML_sn95069780_19040407e1",
+   "task_id": "ML_sn94056446_19041014e1",
    "type": "market_local",
    "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T17:03:43.363575+00:00",
-   "done_at": "2026-12-09T17:05:45.451814+00:00",
+   "claimed_at": "2026-12-09T17:08:36.828368+00:00",
+   "done_at": "2026-12-09T17:11:04.194969+00:00",
+   "items": 0,
+   "tokens": 0,
+   "usage": "",
+   "notes": "0 regions after the Haiku screen (0 pages screened, $0): nothing to read (feeder); OCR ONLY on 21 pages: Haiku screen failed (ModuleNotFoundError: No module named 'PIL'); lanes.py claude x16"
+  },
+  {
+   "task_id": "ML_sn84028490_19041004e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:08:36.818826+00:00",
+   "done_at": "2026-12-09T17:11:04.184479+00:00",
    "items": 0,
    "tokens": 0,
    "usage": "",
    "notes": "0 regions after the Haiku screen (0 pages screened, $0): nothing to read (feeder); OCR ONLY on 8 pages: Haiku screen failed (ModuleNotFoundError: No module named 'PIL'); lanes.py claude x16"
   },
   {
-   "task_id": "ML_sn96076641_19021106e1",
+   "task_id": "ML_sn95070058_19040205e1",
    "type": "market_local",
    "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T17:03:43.391984+00:00",
-   "done_at": "2026-12-09T17:05:45.442757+00:00",
+   "claimed_at": "2026-12-09T17:08:36.751121+00:00",
+   "done_at": "2026-12-09T17:11:04.173295+00:00",
+   "items": 0,
+   "tokens": 0,
+   "usage": "",
+   "notes": "0 regions after the Haiku screen (0 pages screened, $0): nothing to read (feeder); OCR ONLY on 9 pages: Haiku screen failed (ModuleNotFoundError: No module named 'PIL'); lanes.py claude x16"
+  },
+  {
+   "task_id": "ML_sn85030821_19031106e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:08:36.700367+00:00",
+   "done_at": "2026-12-09T17:11:04.162255+00:00",
+   "items": 0,
+   "tokens": 0,
+   "usage": "",
+   "notes": "0 regions after the Haiku screen (0 pages screened, $0): nothing to read (feeder); OCR ONLY on 4 pages: Haiku screen failed (ModuleNotFoundError: No module named 'PIL'); lanes.py claude x16"
+  },
+  {
+   "task_id": "ML_sn86061215_19031103e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:08:36.690899+00:00",
+   "done_at": "2026-12-09T17:11:04.151546+00:00",
    "items": 0,
    "tokens": 0,
    "usage": "",
    "notes": "0 regions after the Haiku screen (0 pages screened, $0): nothing to read (feeder); OCR ONLY on 8 pages: Haiku screen failed (ModuleNotFoundError: No module named 'PIL'); lanes.py claude x16"
   },
   {
-   "task_id": "ML_sn86063815_19091118e1_R",
+   "task_id": "ML_sn85030821_19030807e1",
    "type": "market_local",
    "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T17:00:27.573047+00:00",
-   "done_at": "2026-12-09T17:05:13.699056+00:00",
-   "items": 12,
-   "tokens": 194680,
+   "claimed_at": "2026-12-09T17:08:36.681367+00:00",
+   "done_at": "2026-12-09T17:11:04.140967+00:00",
+   "items": 0,
+   "tokens": 0,
    "usage": "",
-   "notes": "0 regions; reader 1 min; width 16; feeder; path=lean (check reading) opus; usage in=14 cache_read=160044 cache_write=30929 out=3693 think=38 calls=14 cost=$0.3657; screen FAILED on all 8 pages (ModuleNotFoundError: No module named 'PIL'); lanes.py claude x16"
+   "notes": "0 regions after the Haiku screen (0 pages screened, $0): nothing to read (feeder); OCR ONLY on 4 pages: Haiku screen failed (ModuleNotFoundError: No module named 'PIL'); lanes.py claude x16"
   },
   {
-   "task_id": "ML_sn85025948_18941220e1_R",
+   "task_id": "ML_sn85030821_19030605e1",
    "type": "market_local",
    "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T17:00:27.520141+00:00",
-   "done_at": "2026-12-09T17:05:13.689204+00:00",
-   "items": 13,
-   "tokens": 34933,
+   "claimed_at": "2026-12-09T17:08:36.662884+00:00",
+   "done_at": "2026-12-09T17:11:04.129775+00:00",
+   "items": 0,
+   "tokens": 0,
    "usage": "",
-   "notes": "0 regions; reader 1 min; width 16; feeder; path=rescue re-read: single sonnet; usage in=29998 cache_read=1951 cache_write=0 out=2984 think=2424 calls=1 cost=$0.0902; screen FAILED on all 12 pages (ModuleNotFoundError: No module named 'PIL'); lanes.py claude x16"
+   "notes": "0 regions after the Haiku screen (0 pages screened, $0): nothing to read (feeder); OCR ONLY on 4 pages: Haiku screen failed (ModuleNotFoundError: No module named 'PIL'); lanes.py claude x16"
   },
   {
-   "task_id": "ML_2023271001_19030102e1_R",
+   "task_id": "ML_sn84029696_19030404e1",
    "type": "market_local",
    "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T16:59:58.074524+00:00",
-   "done_at": "2026-12-09T17:05:13.678532+00:00",
+   "claimed_at": "2026-12-09T17:08:36.653847+00:00",
+   "done_at": "2026-12-09T17:11:04.118305+00:00",
    "items": 0,
-   "tokens": 128410,
+   "tokens": 0,
    "usage": "",
-   "notes": "0 regions; reader 1 min; width 16; feeder; path=lean (check reading) opus; usage in=10 cache_read=96320 cache_write=28687 out=3393 think=536 calls=12 cost=$0.3123; screen FAILED on all 8 pages (ModuleNotFoundError: No module named 'PIL'); lanes.py claude x16"
+   "notes": "0 regions after the Haiku screen (0 pages screened, $0): nothing to read (feeder); OCR ONLY on 4 pages: Haiku screen failed (ModuleNotFoundError: No module named 'PIL'); lanes.py claude x16"
   },
   {
-   "task_id": "ML_sn84027101_18960915e1_R",
+   "task_id": "ML_sn84038335_19030402e1",
    "type": "market_local",
    "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T16:59:57.786270+00:00",
-   "done_at": "2026-12-09T17:05:13.668274+00:00",
-   "items": 6,
-   "tokens": 29864,
+   "claimed_at": "2026-12-09T17:08:36.644141+00:00",
+   "done_at": "2026-12-09T17:11:04.107616+00:00",
+   "items": 0,
+   "tokens": 0,
    "usage": "",
-   "notes": "0 regions; reader 1 min; width 16; feeder; path=rescue re-read: single sonnet; usage in=21464 cache_read=1951 cache_write=0 out=6449 think=6166 calls=1 cost=$0.1078; screen FAILED on all 8 pages (ModuleNotFoundError: No module named 'PIL'); lanes.py claude x16"
+   "notes": "0 regions after the Haiku screen (0 pages screened, $0): nothing to read (feeder); OCR ONLY on 8 pages: Haiku screen failed (ModuleNotFoundError: No module named 'PIL'); lanes.py claude x16"
   },
   {
-   "task_id": "ML_sn85038119_19041201e1",
+   "task_id": "ML_sn83040198_19030102e1",
    "type": "market_local",
    "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T17:00:27.823668+00:00",
-   "done_at": "2026-12-09T17:05:13.658699+00:00",
-   "items": 6,
-   "tokens": 101548,
+   "claimed_at": "2026-12-09T17:08:36.625495+00:00",
+   "done_at": "2026-12-09T17:11:04.096583+00:00",
+   "items": 0,
+   "tokens": 0,
    "usage": "",
-   "notes": "2 regions; reader 1 min; width 16; feeder; path=lean (no images pre-fetched) opus; usage in=14 cache_read=78786 cache_write=17722 out=5026 think=1365 calls=10 cost=$0.2759; screen FAILED on all 4 pages (ModuleNotFoundError: No module named 'PIL'); lanes.py claude x16"
+   "notes": "0 regions after the Haiku screen (0 pages screened, $0): nothing to read (feeder); OCR ONLY on 8 pages: Haiku screen failed (ModuleNotFoundError: No module named 'PIL'); lanes.py claude x16"
   },
   {
-   "task_id": "ML_sn82014635_19021008e1",
+   "task_id": "ML_sn83040340_19020704e1",
    "type": "market_local",
    "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T16:59:57.743800+00:00",
-   "done_at": "2026-12-09T17:05:13.648616+00:00",
-   "items": 130,
-   "tokens": 253549,
+   "claimed_at": "2026-12-09T17:08:36.595858+00:00",
+   "done_at": "2026-12-09T17:11:04.086255+00:00",
+   "items": 0,
+   "tokens": 0,
    "usage": "",
-   "notes": "1 regions; reader 4 min; width 16; feeder; path=lean (no images pre-fetched) opus; usage in=20 cache_read=186047 cache_write=48156 out=19326 think=4649 calls=14 cost=$0.8772; screen FAILED on all 8 pages (ModuleNotFoundError: No module named 'PIL'); lanes.py claude x16"
+   "notes": "0 regions after the Haiku screen (0 pages screened, $0): nothing to read (feeder); OCR ONLY on 12 pages: Haiku screen failed (ModuleNotFoundError: No module named 'PIL'); lanes.py claude x16"
   },
   {
-   "task_id": "ML_sn84029853_19000301e1",
+   "task_id": "ML_sn84029386_19020501e1",
    "type": "market_local",
    "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T16:59:58.005486+00:00",
-   "done_at": "2026-12-09T17:05:13.638880+00:00",
-   "items": 33,
-   "tokens": 292962,
+   "claimed_at": "2026-12-09T17:08:36.565371+00:00",
+   "done_at": "2026-12-09T17:11:04.075640+00:00",
+   "items": 0,
+   "tokens": 0,
    "usage": "",
-   "notes": "1 regions; reader 3 min; width 16; feeder; path=lean (no images pre-fetched) opus + fix (lean); usage in=28 cache_read=221941 cache_write=54928 out=16065 think=3999 calls=20 cost=$0.8560; screen FAILED on all 8 pages (ModuleNotFoundError: No module named 'PIL'); lanes.py claude x16"
+   "notes": "0 regions after the Haiku screen (0 pages screened, $0): nothing to read (feeder); OCR ONLY on 12 pages: Haiku screen failed (ModuleNotFoundError: No module named 'PIL'); lanes.py claude x16"
   },
   {
-   "task_id": "ML_sn85030821_19000615e1",
+   "task_id": "ML_sn85030821_19050915e1",
    "type": "market_local",
    "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T17:00:27.662948+00:00",
-   "done_at": "2026-12-09T17:05:13.628487+00:00",
+   "claimed_at": "2026-12-09T17:08:36.459880+00:00",
+   "done_at": "2026-12-09T17:11:04.065234+00:00",
    "items": 0,
-   "tokens": 194910,
+   "tokens": 0,
    "usage": "",
-   "notes": "1 regions; reader 2 min; width 16; feeder; path=lean (no images pre-fetched) opus; usage in=20 cache_read=162653 cache_write=25705 out=6532 think=2592 calls=13 cost=$0.4054; screen FAILED on all 4 pages (ModuleNotFoundError: No module named 'PIL'); lanes.py claude x16"
+   "notes": "0 regions after the Haiku screen (0 pages screened, $0): nothing to read (feeder); OCR ONLY on 4 pages: Haiku screen failed (ModuleNotFoundError: No module named 'PIL'); lanes.py claude x16"
   },
   {
-   "task_id": "ML_sn97070614_19020307e1",
+   "task_id": "ML_sn84022835_19020103e1",
    "type": "market_local",
    "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T16:59:58.039201+00:00",
-   "done_at": "2026-12-09T17:05:13.617980+00:00",
-   "items": 27,
-   "tokens": 221694,
-   "usage": "",
-   "notes": "1 regions; reader 3 min; width 16; feeder; path=lean (no images pre-fetched) opus; usage in=20 cache_read=179325 cache_write=30557 out=11792 think=5409 calls=14 cost=$0.5755; screen FAILED on all 8 pages (ModuleNotFoundError: No module named 'PIL'); lanes.py claude x16"
-  },
-  {
-   "task_id": "ML_sn83040198_19030904e1",
-   "type": "market_local",
-   "who": "Lea",
-   "claimed_at": "2026-12-09T16:56:20.452523+00:00",
-   "done_at": "2026-12-09T17:04:38.866060+00:00",
+   "claimed_at": "2026-12-09T17:08:36.520926+00:00",
+   "done_at": "2026-12-09T17:11:04.053904+00:00",
    "items": 0,
    "tokens": 0,
    "usage": "",
-   "notes": "0 regions after the Haiku screen (12 pages screened, all pages, $0.01877): nothing to read (feeder); lanes.py claude x16"
+   "notes": "0 regions after the Haiku screen (0 pages screened, $0): nothing to read (feeder); OCR ONLY on 8 pages: Haiku screen failed (ModuleNotFoundError: No module named 'PIL'); lanes.py claude x16"
   },
   {
-   "task_id": "ML_sn84038335_19021002e1",
-   "type": "market_local",
-   "who": "Lea",
-   "claimed_at": "2026-12-09T16:56:20.439248+00:00",
-   "done_at": "2026-12-09T17:04:38.863506+00:00",
-   "items": 0,
-   "tokens": 0,
-   "usage": "",
-   "notes": "0 regions after the Haiku screen (8 pages screened, all pages, $0.013): nothing to read (feeder); lanes.py claude x16"
-  },
-  {
-   "task_id": "ML_sn84029853_19030205e1",
-   "type": "market_local",
-   "who": "Lea",
-   "claimed_at": "2026-12-09T16:56:20.443782+00:00",
-   "done_at": "2026-12-09T17:04:38.860999+00:00",
-   "items": 0,
-   "tokens": 0,
-   "usage": "",
-   "notes": "0 regions after the Haiku screen (8 pages screened, all pages, $0.01576): nothing to read (feeder); lanes.py claude x16"
-  },
-  {
-   "task_id": "ML_sn84029671_19030807e1",
-   "type": "market_local",
-   "who": "Lea",
-   "claimed_at": "2026-12-09T16:56:20.448225+00:00",
-   "done_at": "2026-12-09T17:04:38.858520+00:00",
-   "items": 0,
-   "tokens": 0,
-   "usage": "",
-   "notes": "0 regions after the Haiku screen (9 pages screened, all pages, $0.01458): nothing to read (feeder); lanes.py claude x16"
-  },
-  {
-   "task_id": "ML_sn87058308_19040602e1",
-   "type": "market_local",
-   "who": "Lea",
-   "claimed_at": "2026-12-09T16:56:20.461326+00:00",
-   "done_at": "2026-12-09T17:04:38.856016+00:00",
-   "items": 0,
-   "tokens": 0,
-   "usage": "",
-   "notes": "0 regions after the Haiku screen (8 pages screened, all pages, $0.0131): nothing to read (feeder); lanes.py claude x16"
-  },
-  {
-   "task_id": "ML_sn84020107_19030808e1",
-   "type": "market_local",
-   "who": "Lea",
-   "claimed_at": "2026-12-09T16:56:20.450362+00:00",
-   "done_at": "2026-12-09T17:04:38.853461+00:00",
-   "items": 0,
-   "tokens": 0,
-   "usage": "",
-   "notes": "0 regions after the Haiku screen (4 pages screened, all pages, $0.00653): nothing to read (feeder); lanes.py claude x16"
-  },
-  {
-   "task_id": "ML_2023271001_19020801e1_R",
-   "type": "market_local",
-   "who": "Lea",
-   "claimed_at": "2026-12-09T16:56:20.433905+00:00",
-   "done_at": "2026-12-09T17:04:38.850904+00:00",
-   "items": 0,
-   "tokens": 0,
-   "usage": "",
-   "notes": "0 regions after the Haiku screen (8 pages screened, all pages, $0.01333): nothing to read (feeder); lanes.py claude x16"
-  },
-  {
-   "task_id": "ML_2017270200_19000405e1",
-   "type": "market_local",
-   "who": "Lea",
-   "claimed_at": "2026-12-09T16:56:20.417807+00:00",
-   "done_at": "2026-12-09T17:04:38.848358+00:00",
-   "items": 0,
-   "tokens": 0,
-   "usage": "",
-   "notes": "0 regions after the Haiku screen (12 pages screened, all pages, $0.01983): nothing to read (feeder); lanes.py claude x16"
-  },
-  {
-   "task_id": "ML_2010270501_19020808e1_R",
-   "type": "market_local",
-   "who": "Lea",
-   "claimed_at": "2026-12-09T16:56:20.436805+00:00",
-   "done_at": "2026-12-09T17:04:38.845812+00:00",
-   "items": 0,
-   "tokens": 0,
-   "usage": "",
-   "notes": "0 regions after the Haiku screen (8 pages screened, all pages, $0.01315): nothing to read (feeder); lanes.py claude x16"
-  },
-  {
-   "task_id": "ML_sn84029696_19020503e1",
-   "type": "market_local",
-   "who": "Lea",
-   "claimed_at": "2026-12-09T16:56:20.428694+00:00",
-   "done_at": "2026-12-09T17:04:38.843121+00:00",
-   "items": 0,
-   "tokens": 0,
-   "usage": "",
-   "notes": "0 regions after the Haiku screen (4 pages screened, all pages, $0.00621): nothing to read (feeder); lanes.py claude x16"
-  },
-  {
-   "task_id": "ML_sn94056415_19011206e1",
-   "type": "market_local",
-   "who": "Lea",
-   "claimed_at": "2026-12-09T16:56:20.424191+00:00",
-   "done_at": "2026-12-09T17:04:38.840558+00:00",
-   "items": 0,
-   "tokens": 0,
-   "usage": "",
-   "notes": "0 regions after the Haiku screen (8 pages screened, all pages, $0.0135): nothing to read (feeder); lanes.py claude x16"
-  },
-  {
-   "task_id": "ML_sn85029856_19220316e1_R",
-   "type": "market_local",
-   "who": "Lea",
-   "claimed_at": "2026-12-09T16:56:20.394204+00:00",
-   "done_at": "2026-12-09T17:04:38.838075+00:00",
-   "items": 0,
-   "tokens": 0,
-   "usage": "",
-   "notes": "0 regions after the Haiku screen (10 pages screened, all pages, $0.01673): nothing to read (feeder); lanes.py claude x16"
-  },
-  {
-   "task_id": "ML_2017270200_19000621e1",
-   "type": "market_local",
-   "who": "Lea",
-   "claimed_at": "2026-12-09T16:56:20.386169+00:00",
-   "done_at": "2026-12-09T17:04:38.835485+00:00",
-   "items": 0,
-   "tokens": 0,
-   "usage": "",
-   "notes": "0 regions after the Haiku screen (12 pages screened, all pages, $0.0198): nothing to read (feeder); lanes.py claude x16"
-  },
-  {
-   "task_id": "ML_sn85038088_18810901e1_R",
-   "type": "market_local",
-   "who": "Lea",
-   "claimed_at": "2026-12-09T16:56:20.399993+00:00",
-   "done_at": "2026-12-09T17:04:38.832958+00:00",
-   "items": 0,
-   "tokens": 0,
-   "usage": "",
-   "notes": "0 regions after the Haiku screen (4 pages screened, all pages, $0.00631): nothing to read (feeder); lanes.py claude x16"
-  },
-  {
-   "task_id": "ML_sn87058308_18990601e1_R",
-   "type": "market_local",
-   "who": "Lea",
-   "claimed_at": "2026-12-09T16:56:20.411322+00:00",
-   "done_at": "2026-12-09T17:04:38.830298+00:00",
-   "items": 0,
-   "tokens": 0,
-   "usage": "",
-   "notes": "0 regions after the Haiku screen (4 pages screened, all pages, $0.00617): nothing to read (feeder); lanes.py claude x16"
-  },
-  {
-   "task_id": "ML_sn85038119_18950307e1_R",
-   "type": "market_local",
-   "who": "Lea",
-   "claimed_at": "2026-12-09T16:56:20.405752+00:00",
-   "done_at": "2026-12-09T17:04:38.827683+00:00",
-   "items": 0,
-   "tokens": 0,
-   "usage": "",
-   "notes": "0 regions after the Haiku screen (4 pages screened, all pages, $0.00638): nothing to read (feeder); lanes.py claude x16"
-  },
-  {
-   "task_id": "ML_sn85030821_19000921e1",
-   "type": "market_local",
-   "who": "Lea",
-   "claimed_at": "2026-12-09T16:56:20.388267+00:00",
-   "done_at": "2026-12-09T17:04:38.825148+00:00",
-   "items": 0,
-   "tokens": 0,
-   "usage": "",
-   "notes": "0 regions after the Haiku screen (4 pages screened, all pages, $0.00601): nothing to read (feeder); lanes.py claude x16"
-  },
-  {
-   "task_id": "ML_sn87075048_18961218e1_R",
-   "type": "market_local",
-   "who": "Lea",
-   "claimed_at": "2026-12-09T16:56:20.384002+00:00",
-   "done_at": "2026-12-09T17:04:38.822397+00:00",
-   "items": 0,
-   "tokens": 0,
-   "usage": "",
-   "notes": "0 regions after the Haiku screen (4 pages screened, all pages, $0.00621): nothing to read (feeder); lanes.py claude x16"
-  },
-  {
-   "task_id": "ML_2018270203_19030403e1",
+   "task_id": "ML_sn84029386_19010905e1",
    "type": "market_local",
    "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T16:59:58.101582+00:00",
-   "done_at": "2026-12-09T17:04:26.822652+00:00",
+   "claimed_at": "2026-12-09T17:06:28.415444+00:00",
+   "done_at": "2026-12-09T17:10:57.965429+00:00",
+   "items": 17,
+   "tokens": 196030,
+   "usage": "",
+   "notes": "2 regions; reader 2 min; width 16; feeder; path=lean (no images pre-fetched) opus; usage in=18 cache_read=160899 cache_write=27894 out=7219 think=2062 calls=15 cost=$0.4354; screen FAILED on all 12 pages (ModuleNotFoundError: No module named 'PIL'); lanes.py claude x16"
+  },
+  {
+   "task_id": "ML_sn84029696_19050902e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:06:28.779601+00:00",
+   "done_at": "2026-12-09T17:10:57.955894+00:00",
    "items": 0,
-   "tokens": 22600,
+   "tokens": 64553,
    "usage": "",
-   "notes": "0 regions; reader 0 min; width 16; feeder; path=single sonnet; usage in=20531 cache_read=1951 cache_write=0 out=118 think=0 calls=1 cost=$0.0426; screen FAILED on all 8 pages (ModuleNotFoundError: No module named 'PIL'); lanes.py claude x16"
+   "notes": "1 regions; reader 1 min; width 16; feeder; path=lean (no images pre-fetched) opus; usage in=10 cache_read=48238 cache_write=14307 out=1998 think=139 calls=9 cost=$0.1635; screen FAILED on all 4 pages (ModuleNotFoundError: No module named 'PIL'); lanes.py claude x16"
   },
   {
-   "task_id": "ML_sn85030287_19050105e1",
+   "task_id": "ML_2017270200_19000607e1",
    "type": "market_local",
    "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T17:00:27.832482+00:00",
-   "done_at": "2026-12-09T17:04:26.812828+00:00",
+   "claimed_at": "2026-12-09T17:06:28.395817+00:00",
+   "done_at": "2026-12-09T17:10:57.945838+00:00",
    "items": 0,
-   "tokens": 65526,
+   "tokens": 32205,
    "usage": "",
-   "notes": "1 regions; reader 0 min; width 16; feeder; path=lean (no images pre-fetched) opus; usage in=10 cache_read=49355 cache_write=14368 out=1793 think=53 calls=9 cost=$0.1594; screen FAILED on all 4 pages (ModuleNotFoundError: No module named 'PIL'); lanes.py claude x16"
+   "notes": "0 regions; reader 0 min; width 16; feeder; path=single sonnet; usage in=30227 cache_read=1951 cache_write=0 out=27 think=0 calls=1 cost=$0.0611; screen FAILED on all 12 pages (ModuleNotFoundError: No module named 'PIL'); lanes.py claude x16"
   },
   {
-   "task_id": "ML_sn85038153_19010208e1",
+   "task_id": "ML_sn85030529_19020606e1",
    "type": "market_local",
    "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T16:59:58.030763+00:00",
-   "done_at": "2026-12-09T17:04:26.803567+00:00",
-   "items": 31,
-   "tokens": 240765,
+   "claimed_at": "2026-12-09T17:06:28.455314+00:00",
+   "done_at": "2026-12-09T17:10:57.936008+00:00",
+   "items": 44,
+   "tokens": 89329,
    "usage": "",
-   "notes": "3 regions; reader 3 min; width 16; feeder; path=lean (no images pre-fetched) opus; usage in=24 cache_read=197097 cache_write=31977 out=11667 think=4103 calls=17 cost=$0.5902; screen FAILED on all 4 pages (ModuleNotFoundError: No module named 'PIL'); lanes.py claude x16"
+   "notes": "1 regions; reader 2 min; width 16; feeder; path=lean (no images pre-fetched) opus; usage in=10 cache_read=55878 cache_write=24273 out=9168 think=3172 calls=8 cost=$0.4089; screen FAILED on all 8 pages (ModuleNotFoundError: No module named 'PIL'); lanes.py claude x16"
   },
   {
-   "task_id": "ML_sn85038119_19030903e1",
+   "task_id": "ML_sn85030821_19050804e1",
    "type": "market_local",
    "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T17:00:27.770263+00:00",
-   "done_at": "2026-12-09T17:04:26.794383+00:00",
-   "items": 6,
-   "tokens": 69236,
+   "claimed_at": "2026-12-09T17:06:28.769556+00:00",
+   "done_at": "2026-12-09T17:10:57.926262+00:00",
+   "items": 0,
+   "tokens": 84527,
    "usage": "",
-   "notes": "1 regions; reader 1 min; width 16; feeder; path=lean (no images pre-fetched) opus; usage in=10 cache_read=48493 cache_write=16566 out=4167 think=1123 calls=8 cost=$0.2320; screen FAILED on all 4 pages (ModuleNotFoundError: No module named 'PIL'); lanes.py claude x16"
+   "notes": "1 regions; reader 1 min; width 16; feeder; path=lean (no images pre-fetched) opus; usage in=12 cache_read=66737 cache_write=15683 out=2095 think=384 calls=8 cost=$0.1838; screen FAILED on all 4 pages (ModuleNotFoundError: No module named 'PIL'); lanes.py claude x16"
   },
   {
-   "task_id": "ML_sn83040198_19030605e1",
+   "task_id": "ML_2018270203_19050601e1",
    "type": "market_local",
    "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T17:00:27.761612+00:00",
-   "done_at": "2026-12-09T17:04:26.785533+00:00",
-   "items": 4,
-   "tokens": 127339,
+   "claimed_at": "2026-12-09T17:06:28.750927+00:00",
+   "done_at": "2026-12-09T17:10:57.915837+00:00",
+   "items": 8,
+   "tokens": 23453,
    "usage": "",
-   "notes": "2 regions; reader 1 min; width 16; feeder; path=lean (no images pre-fetched) opus; usage in=14 cache_read=102350 cache_write=21776 out=3199 think=647 calls=10 cost=$0.2673; screen FAILED on all 8 pages (ModuleNotFoundError: No module named 'PIL'); lanes.py claude x16"
+   "notes": "0 regions; reader 0 min; width 16; feeder; path=single sonnet; usage in=21110 cache_read=1951 cache_write=0 out=392 think=162 calls=1 cost=$0.0465; screen FAILED on all 8 pages (ModuleNotFoundError: No module named 'PIL'); lanes.py claude x16"
   },
   {
-   "task_id": "ML_sn85030287_19020403e1",
+   "task_id": "ML_2018270203_19050105e1",
    "type": "market_local",
    "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-09T16:59:58.048080+00:00",
-   "done_at": "2026-12-09T17:04:26.777013+00:00",
-   "items": 38,
-   "tokens": 137199,
+   "claimed_at": "2026-12-09T17:06:28.696591+00:00",
+   "done_at": "2026-12-09T17:10:57.905041+00:00",
+   "items": 0,
+   "tokens": 22970,
    "usage": "",
-   "notes": "1 regions; reader 2 min; width 16; feeder; path=lean (no images pre-fetched) opus; usage in=16 cache_read=103291 cache_write=23762 out=10130 think=3352 calls=10 cost=$0.4535; screen FAILED on all 4 pages (ModuleNotFoundError: No module named 'PIL'); lanes.py claude x16"
+   "notes": "0 regions; reader 0 min; width 16; feeder; path=single sonnet; usage in=21000 cache_read=1951 cache_write=0 out=19 think=0 calls=1 cost=$0.0426; screen FAILED on all 8 pages (ModuleNotFoundError: No module named 'PIL'); lanes.py claude x16"
+  },
+  {
+   "task_id": "ML_2018270203_19040602e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:06:28.645794+00:00",
+   "done_at": "2026-12-09T17:10:57.894819+00:00",
+   "items": 0,
+   "tokens": 23489,
+   "usage": "",
+   "notes": "0 regions; reader 0 min; width 16; feeder; path=single sonnet; usage in=21519 cache_read=1951 cache_write=0 out=19 think=0 calls=1 cost=$0.0436; screen FAILED on all 8 pages (ModuleNotFoundError: No module named 'PIL'); lanes.py claude x16"
+  },
+  {
+   "task_id": "ML_sn84038306_19011002e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:06:28.425509+00:00",
+   "done_at": "2026-12-09T17:10:57.882792+00:00",
+   "items": 22,
+   "tokens": 256861,
+   "usage": "",
+   "notes": "2 regions; reader 2 min; width 16; feeder; path=lean (no images pre-fetched) opus; usage in=24 cache_read=222245 cache_write=27038 out=7554 think=2190 calls=17 cost=$0.4691; screen FAILED on all 8 pages (ModuleNotFoundError: No module named 'PIL'); lanes.py claude x16"
+  },
+  {
+   "task_id": "ML_sn82016014_19040108e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-09T17:06:28.599923+00:00",
+   "done_at": "2026-12-09T17:10:57.871817+00:00",
+   "items": 0,
+   "tokens": 133126,
+   "usage": "",
+   "notes": "3 regions; reader 1 min; width 16; feeder; path=lean (no images pre-fetched) opus; usage in=14 cache_read=107631 cache_write=21414 out=4067 think=1379 calls=10 cost=$0.2894; screen FAILED on all 12 pages (ModuleNotFoundError: No module named 'PIL'); lanes.py claude x16"
   }
  ],
  "released": [
+  {
+   "at": "2026-12-09T17:13:06.622199+00:00",
+   "task_id": "ML_sn86061215_19050801e1",
+   "who": "Nathan Nguyen",
+   "why": "no reading: the reader produced nothing (model calls failed?)"
+  },
+  {
+   "at": "2026-12-09T17:12:13.561728+00:00",
+   "task_id": "ML_sn87057928_19040204e1",
+   "who": "Nathan Nguyen",
+   "why": "no reading: the reader produced nothing (model calls failed?)"
+  },
+  {
+   "at": "2026-12-09T17:12:08.261395+00:00",
+   "task_id": "ML_sn84029386_19030305e1",
+   "who": "Nathan Nguyen",
+   "why": "no reading: the reader produced nothing (model calls failed?)"
+  },
+  {
+   "at": "2026-12-09T17:11:55.700827+00:00",
+   "task_id": "ML_sn85033781_19001207e1",
+   "who": "Nathan Nguyen",
+   "why": "no reading: the reader produced nothing (model calls failed?)"
+  },
+  {
+   "at": "2026-12-09T17:09:36.385474+00:00",
+   "task_id": "ML_sn82016014_19021108e1",
+   "who": "Nathan Nguyen",
+   "why": "no reading: the reader produced nothing (model calls failed?)"
+  },
+  {
+   "at": "2026-12-09T17:08:02.649227+00:00",
+   "task_id": "ML_sn97070614_19041202e1",
+   "who": "Nathan Nguyen",
+   "why": "no reading: the reader produced nothing (model calls failed?)"
+  },
+  {
+   "at": "2026-12-09T17:07:57.391189+00:00",
+   "task_id": "ML_sn85049554_19010301e1",
+   "who": "Nathan Nguyen",
+   "why": "no reading: the reader produced nothing (model calls failed?)"
+  },
   {
    "at": "2026-12-09T17:06:37.448351+00:00",
    "task_id": "ML_sn84028296_18901002e1_R",
@@ -42786,48 +42933,6 @@
   {
    "at": "2026-12-09T17:06:37.448037+00:00",
    "task_id": "ML_sn83040340_18990317e1_R",
-   "who": "Nathan Nguyen",
-   "why": "haiku screen failed: re-read released"
-  },
-  {
-   "at": "2026-12-09T17:06:37.447885+00:00",
-   "task_id": "ML_sn87058308_19051221e1_R",
-   "who": "Nathan Nguyen",
-   "why": "haiku screen failed: re-read released"
-  },
-  {
-   "at": "2026-12-09T17:06:37.447733+00:00",
-   "task_id": "ML_sn85038119_18910820e1_R",
-   "who": "Nathan Nguyen",
-   "why": "haiku screen failed: re-read released"
-  },
-  {
-   "at": "2026-12-09T17:06:37.447565+00:00",
-   "task_id": "ML_sn83040592_19120321e1_R",
-   "who": "Nathan Nguyen",
-   "why": "haiku screen failed: re-read released"
-  },
-  {
-   "at": "2026-12-09T17:06:37.447408+00:00",
-   "task_id": "ML_sn84022835_18990317e1_R",
-   "who": "Nathan Nguyen",
-   "why": "haiku screen failed: re-read released"
-  },
-  {
-   "at": "2026-12-09T17:06:37.447269+00:00",
-   "task_id": "ML_sn84027670_18720704e1_R",
-   "who": "Nathan Nguyen",
-   "why": "haiku screen failed: re-read released"
-  },
-  {
-   "at": "2026-12-09T17:06:37.447126+00:00",
-   "task_id": "ML_sn84029853_18970819e1_R",
-   "who": "Nathan Nguyen",
-   "why": "haiku screen failed: re-read released"
-  },
-  {
-   "at": "2026-12-09T17:06:37.446966+00:00",
-   "task_id": "ML_sn84027691_18790220e1_R",
    "who": "Nathan Nguyen",
    "why": "haiku screen failed: re-read released"
   }
