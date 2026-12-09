@@ -375,15 +375,31 @@ hay straw dairy creamery stock exchange board trade closing opening noon cash fu
 current wire telegraphic""".split())
 
 
+# Regional market towns whose reports papers near them print (an explicit list: a "<Word> Market" heading is too often
+# "Pork market", "Tallow market" or a garbled terminal name: 13 of 62 crops in the first try held only wire reports).
+REGIONAL = ["st joseph", "south st joseph", "denver", "peoria", "indianapolis", "louisville", "wichita", "topeka",
+            "sioux city", "lincoln", "des moines", "fort worth", "oklahoma city", "springfield", "quincy", "dubuque",
+            "davenport", "cedar rapids", "hutchinson", "atchison", "leavenworth", "sedalia", "joplin", "salina",
+            "grand rapids", "fort wayne", "terre haute", "evansville", "nashville", "memphis", "richmond", "columbus",
+            "dayton", "lancaster", "albany", "rochester", "syracuse", "portland", "spokane", "salt lake", "galveston",
+            "houston", "dallas", "atlanta", "savannah", "charleston", "norfolk", "wheeling", "lafayette", "bloomington"]
+
+
 def regional_head(line):
-    """A heading naming a market town that is not a big wire terminal: "St. Joseph Live Stock.", "Wichita Markets."."""
+    """A heading naming a regional market town (REGIONAL, OCR-fuzzy) that is not a big wire terminal: "St. Joseph Live
+    Stock.", "Wichita Markets."."""
     m = REGIONAL_HEAD.search(line or "")
     if not m:
         return False
     words = _norm(m.group(1)).split()
-    if not words or any(w in NOT_PLACE for w in words) or not any(len(w) >= 4 for w in words):
+    if not words or any(w in NOT_PLACE for w in words) or cities_in(m.group(1), cities="extended") & TERMINAL:
         return False
-    return not (cities_in(m.group(1), cities="extended") & TERMINAL)
+    w = "".join(words)
+    for r in REGIONAL:
+        k = r.replace(" ", "")
+        if w == k or w.endswith(k) and len(w) - len(k) <= 5 or len(k) >= 6 and _lev(w, k, 1) <= 1:
+            return True
+    return False
 
 
 def classify_subblock(sb, place=None, state=None):
