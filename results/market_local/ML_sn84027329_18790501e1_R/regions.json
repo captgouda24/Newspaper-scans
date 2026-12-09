@@ -1,0 +1,161 @@
+{
+ "issue": "ML_sn84027329_18790501e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 9707,
+   "ocr_real_words": 0.926,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.93,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528992:1879050101:0321"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3384,
+   "ocr_real_words": 0.964,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.005,
+   "ocr_q": 0.978,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528992:1879050101:0322"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3604,
+   "ocr_real_words": 0.967,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.007,
+   "ocr_q": 0.98,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528992:1879050101:0323"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3141,
+   "ocr_real_words": 0.947,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.959,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528992:1879050101:0324"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9309,
+   "ocr_real_words": 0.947,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.955,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528992:1879050101:0325"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 8497,
+   "ocr_real_words": 0.929,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.929,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528992:1879050101:0326"
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7707,
+   "ocr_real_words": 0.917,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.92,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528992:1879050101:0327"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027329_18790501_e1_s06",
+   "page_seq": 6,
+   "box": [
+    0.398,
+    0.581,
+    0.505,
+    0.864
+   ],
+   "ocr_hint": "Wheat\u2014 mtllinp per bu ;0@75\n\u201c Shippers, \u201c *>o@7<J\nOats\u2014White \u2022\u2022 \u201c 20\n** \u2014Mixed \u201c \u201c 10@18\nCorn\u2014 \u201c * 20 to 26\nKve\u2014 ** \u2022\u2022 a r $\nBarley\u2014 \u201c *\u2022 20@25\nTimotht Seed .. ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "failed": [],
+  "local_pages": [
+   6
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.01067,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   11
+  ],
+  "dropped": 2,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

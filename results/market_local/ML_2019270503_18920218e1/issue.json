@@ -1,0 +1,157 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_2019270503_18920218e1",
+ "pages_checked": [
+  1
+ ],
+ "reports": [
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.0,
+    0.41,
+    0.13,
+    0.47
+   ],
+   "distant": true,
+   "heading": "MARKEDS-TIDENDE",
+   "market_place": "Chicago",
+   "date_text": "d. 15. Februar",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 560.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.0,
+    0.47,
+    0.13,
+    0.54
+   ],
+   "distant": true,
+   "heading": "MARKEDS-TIDENDE",
+   "market_place": "Omaha",
+   "date_text": "d. 15. Februar",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Omaha",
+    "state": "NE",
+    "lat": 41.2586096,
+    "lon": -95.937792,
+    "miles": 130.6,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.0,
+    0.54,
+    0.13,
+    0.59
+   ],
+   "distant": false,
+   "heading": "MARKEDS-TIDENDE",
+   "market_place": "Dannebrog",
+   "date_text": "d. 17. Februar",
+   "source_text": null,
+   "note": "left edge of the scan cuts off the commodity names",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "?",
+     "grade_text": null,
+     "price_text": "58@60 Cts.",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "?",
+     "grade_text": null,
+     "price_text": "24 Cts.",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "?",
+     "grade_text": null,
+     "price_text": "20@25 Cts.",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "?",
+     "grade_text": null,
+     "price_text": "21 Cts.",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "?",
+     "grade_text": null,
+     "price_text": "$3.90@4.00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "?",
+     "grade_text": null,
+     "price_text": "20 Cts.",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Smør",
+     "grade_text": null,
+     "price_text": "16@18 Cts.",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Dannebrog",
+    "state": "NE",
+    "lat": 41.214337,
+    "lon": -98.45145,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Commodity names for the Dannebrog report are lost at the cut left edge of the scan; the Chicago and Omaha reports are wire reports."
+}
