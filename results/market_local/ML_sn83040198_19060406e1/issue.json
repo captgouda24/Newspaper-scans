@@ -1,0 +1,14 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn83040198_19060406e1",
+ "pages_checked": [
+  3
+ ],
+ "reports": [],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 3 region (0.056,0.117-0.323,0.213) is a retail ad, D. Turner & Son Grocers, 'Highest Prices Paid for Produce', with no printed prices: not a market report. Page 5 region (0.475,0.308-0.635,0.576) COULD NOT BE READ: no zoom was pre-fetched for page 5 and the fetch_page_tiles.py command was denied by the sandbox (Bash permission denied in don't-ask mode), so no image of it exists. Its OCR hint shows a live-stock price list (dressed beef and export, cows, stock cows and heifers, veal and stock calves, stockers), probably a Kansas City live stock wire report, but it was not transcribed and no place could be verified. This issue needs re-running with image fetching allowed."
+}

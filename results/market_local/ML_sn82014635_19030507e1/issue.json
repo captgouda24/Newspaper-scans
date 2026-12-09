@@ -1,0 +1,93 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn82014635_19030507e1",
+ "pages_checked": [
+  3
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.164,
+    0.013,
+    0.439,
+    0.137
+   ],
+   "distant": true,
+   "heading": null,
+   "market_place": null,
+   "date_text": null,
+   "source_text": null,
+   "note": "Tail of a wire live stock report (Hogs/Sheep receipts, Colorado lambs); heading lies above the fetched zoom, almost certainly the Kansas City or Chicago stock yards. No rows per rule 5.",
+   "rows": [],
+   "place": {
+    "place": "Wichita",
+    "state": "KS",
+    "lat": 37.6860234,
+    "lon": -97.335571,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.162,
+    0.23,
+    0.607,
+    0.469
+   ],
+   "distant": true,
+   "heading": "QUIETNESS PREVAILED",
+   "market_place": "Chicago",
+   "date_text": "Chicago, May 6",
+   "source_text": null,
+   "note": "Chicago board of trade wire report (wheat, corn, oats, provisions); no rows per rule 5.",
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 588.9,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.03,
+    0.492,
+    0.438,
+    0.825
+   ],
+   "distant": true,
+   "heading": null,
+   "market_place": null,
+   "date_text": null,
+   "source_text": null,
+   "note": "Wire live stock report (native steers, Texas and Indian steers, cows, heifers, canners); big-city stock yards, no rows per rule 5.",
+   "rows": [],
+   "place": {
+    "place": "Wichita",
+    "state": "KS",
+    "lat": 37.6860234,
+    "lon": -97.335571,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 3,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Only one zoom (page 3, box 0.154,0.0,0.449,0.237) had been pre-fetched; my attempts to fetch the two remaining zooms with scripts/ads/fetch_page_tiles.py were blocked (Bash permission denied in this session), so regions 1 and 2 were classified from their OCR hints plus the part visible in zoom1. All three regions are big-exchange wire reports (Chicago board of trade, stock yards), so no price rows are due. No local Wichita market report was seen in the flagged regions."
+}
