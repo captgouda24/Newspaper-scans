@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn85026241_18711102e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9950,
+   "ocr_real_words": 0.822,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.798,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775423:1871110201:0099"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10769,
+   "ocr_real_words": 0.67,
+   "ocr_clean": 0.91,
+   "ocr_digits": 0.078,
+   "ocr_q": 0.622,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775423:1871110201:0100"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 8232,
+   "ocr_real_words": 0.796,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.77,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775423:1871110201:0101"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6379,
+   "ocr_real_words": 0.692,
+   "ocr_clean": 0.9,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.636,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775423:1871110201:0102"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026241_18711102_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.377,
+    0.416,
+    0.512,
+    0.669
+   ],
+   "ocr_hint": "Pittsburgh Produce Market.\nFrom th PlUsbargb papers of Monday.\nAPHLE3. Prime S3 25; good 2.75 V bbL\nBUTTER 18s20c.\nEGOS Fresh 2S29e ft do.\nFLOUR-rBfld winter, f",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

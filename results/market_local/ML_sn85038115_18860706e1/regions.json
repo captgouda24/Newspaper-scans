@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn85038115_18860706e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7858,
+   "ocr_real_words": 0.863,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.862,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027388:1886070601:0445"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7580,
+   "ocr_real_words": 0.844,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.835,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027388:1886070601:0446"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 5894,
+   "ocr_real_words": 0.819,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.051,
+   "ocr_q": 0.8,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027388:1886070601:0447"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5656,
+   "ocr_real_words": 0.692,
+   "ocr_clean": 0.929,
+   "ocr_digits": 0.105,
+   "ocr_q": 0.657,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027388:1886070601:0448"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18860706_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.487,
+    0.584,
+    0.614,
+    0.834
+   ],
+   "ocr_hint": "Bacon Hog ronnd,per lb.... 7-' ' 8\nButter psr lb . . 7 '8\nBggs per doxen.. 9 10\nQreen Apples per bushel. 50 60\nBeans, nary, per lb......... 2\nDried peaohea \" 8 ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
