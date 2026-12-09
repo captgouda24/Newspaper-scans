@@ -1,0 +1,832 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn82014635_18951001e1",
+ "pages_checked": [
+  3
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.7,
+    0.08,
+    0.83,
+    0.11
+   ],
+   "distant": true,
+   "heading": "GRAIN MARKET. CHICAGO.",
+   "market_place": "Chicago",
+   "date_text": "Sept. 30",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 588.9,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.7,
+    0.11,
+    0.83,
+    0.14
+   ],
+   "distant": true,
+   "heading": "KANSAS CITY.",
+   "market_place": "Kansas City, Mo.",
+   "date_text": "Sept. 30",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Kansas City",
+    "state": "MO",
+    "lat": 39.0997266,
+    "lon": -94.5785667,
+    "miles": 178.4,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.7,
+    0.14,
+    0.83,
+    0.19
+   ],
+   "distant": true,
+   "heading": "ST. LOUIS.",
+   "market_place": "St. Louis, Mo.",
+   "date_text": "Sept. 30",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Saint Louis",
+    "state": "MO",
+    "lat": 38.6272733,
+    "lon": -90.1978889,
+    "miles": 393.1,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.7,
+    0.19,
+    0.83,
+    0.24
+   ],
+   "distant": true,
+   "heading": "COFFEE MARKET.",
+   "market_place": "New York",
+   "date_text": "Sept. 30",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 1262.7,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.705,
+    0.24,
+    0.83,
+    0.375
+   ],
+   "distant": false,
+   "heading": "WICHITA MARKETS.",
+   "market_place": "Wichita",
+   "date_text": null,
+   "source_text": null,
+   "note": "Cattle and hogs, representative sales",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Cattle",
+     "grade_text": "feeder, 1 head, ave 1200",
+     "price_text": "$3.00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Cattle",
+     "grade_text": "feeder, 1 head, ave 1020",
+     "price_text": "2.75",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Cattle",
+     "grade_text": "heifers, 7 head, ave 852",
+     "price_text": "2.65",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Cattle",
+     "grade_text": "heifer, 1 head, ave 1120",
+     "price_text": "2.85",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Cattle",
+     "grade_text": "heifers, 2 head, ave 570",
+     "price_text": "2.00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Cattle",
+     "grade_text": "cow, 1 head, ave 1170",
+     "price_text": "2.00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Cattle",
+     "grade_text": "cow, 1 head, ave 1030",
+     "price_text": "1.50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Cattle",
+     "grade_text": "cow, 1 head, ave 890",
+     "price_text": "1.00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Cattle",
+     "grade_text": "cow, 1 head, ave 860",
+     "price_text": "1.00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Cattle",
+     "grade_text": "cows, 4 head, ave 1030",
+     "price_text": "2.60",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Cattle",
+     "grade_text": "bulls, 2 head, ave 1580",
+     "price_text": "2.35",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Cattle",
+     "grade_text": "bull, 1 head, ave 1200",
+     "price_text": "2.30",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Hogs",
+     "grade_text": "65 head, dock 240, ave 227",
+     "price_text": "$3.90",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Hogs",
+     "grade_text": "6 head, dock 80, ave 240",
+     "price_text": "3.85",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Hogs",
+     "grade_text": "7 head, ave 288",
+     "price_text": "3.85",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Hogs",
+     "grade_text": "8 head, ave 288",
+     "price_text": "3.82½",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Hogs",
+     "grade_text": "8 head, ave 278",
+     "price_text": "3.80",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Hogs",
+     "grade_text": "7 head, ave 194",
+     "price_text": "3.80",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Hogs",
+     "grade_text": "10 head, ave 165",
+     "price_text": "3.65",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Hogs",
+     "grade_text": "6 head, dock 80, ave 250",
+     "price_text": "$3.[90]",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Hogs",
+     "grade_text": "6 head, ave 248",
+     "price_text": "3.85",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Hogs",
+     "grade_text": "6 head, ave 238",
+     "price_text": "3.82½",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Hogs",
+     "grade_text": "6 head, ave 38",
+     "price_text": "3.80",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Hogs",
+     "grade_text": "9 head, ave 245",
+     "price_text": "3.80",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Hogs",
+     "grade_text": "7 head, ave 182",
+     "price_text": "3.70",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Hogs",
+     "grade_text": "12 head, dock 40, ave 88",
+     "price_text": "3.50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Wichita",
+    "state": "KS",
+    "lat": 37.6860234,
+    "lon": -97.335571,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.705,
+    0.405,
+    0.83,
+    0.575
+   ],
+   "distant": false,
+   "heading": "THE ROYSE PRODUCE COMPANY",
+   "market_place": "Wichita",
+   "date_text": "Sept. 22, 1895",
+   "source_text": "Royse Produce Company",
+   "note": "Prices delivered in Wichita",
+   "rows": [
+    {
+     "section": "Eggs",
+     "commodity_text": "Eggs",
+     "grade_text": "fresh (loss off)",
+     "price_text": "11",
+     "per_text": null,
+     "side": "buying",
+     "legible": true
+    },
+    {
+     "section": "Butter",
+     "commodity_text": "Butter",
+     "grade_text": "Choice",
+     "price_text": "10½",
+     "per_text": null,
+     "side": "buying",
+     "legible": true
+    },
+    {
+     "section": "Butter",
+     "commodity_text": "Butter",
+     "grade_text": "Common",
+     "price_text": "8½",
+     "per_text": null,
+     "side": "buying",
+     "legible": true
+    },
+    {
+     "section": "Butter",
+     "commodity_text": "Butter",
+     "grade_text": "Poor",
+     "price_text": "5",
+     "per_text": null,
+     "side": "buying",
+     "legible": true
+    },
+    {
+     "section": "Poultry",
+     "commodity_text": "Hens",
+     "grade_text": null,
+     "price_text": "5½",
+     "per_text": null,
+     "side": "buying",
+     "legible": true
+    },
+    {
+     "section": "Poultry",
+     "commodity_text": "Spring Chickens",
+     "grade_text": "3½ lbs and under",
+     "price_text": "7",
+     "per_text": null,
+     "side": "buying",
+     "legible": true
+    },
+    {
+     "section": "Poultry",
+     "commodity_text": "Spring Chickens",
+     "grade_text": "3½ lbs and over",
+     "price_text": "5½",
+     "per_text": null,
+     "side": "buying",
+     "legible": true
+    },
+    {
+     "section": "Poultry",
+     "commodity_text": "Hens, Turkey",
+     "grade_text": null,
+     "price_text": "6½",
+     "per_text": null,
+     "side": "buying",
+     "legible": true
+    },
+    {
+     "section": "Poultry",
+     "commodity_text": "Toms",
+     "grade_text": null,
+     "price_text": "5½",
+     "per_text": null,
+     "side": "buying",
+     "legible": true
+    },
+    {
+     "section": "Poultry",
+     "commodity_text": "Dux",
+     "grade_text": null,
+     "price_text": "5½",
+     "per_text": null,
+     "side": "buying",
+     "legible": true
+    },
+    {
+     "section": "Poultry",
+     "commodity_text": "Geese",
+     "grade_text": null,
+     "price_text": "4½",
+     "per_text": null,
+     "side": "buying",
+     "legible": true
+    },
+    {
+     "section": "Poultry",
+     "commodity_text": "Roosters",
+     "grade_text": null,
+     "price_text": "2",
+     "per_text": null,
+     "side": "buying",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Wichita",
+    "state": "KS",
+    "lat": 37.6860234,
+    "lon": -97.335571,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.705,
+    0.583,
+    0.83,
+    0.756
+   ],
+   "distant": false,
+   "heading": "WICHITA POULTRY CO.",
+   "market_place": "Wichita",
+   "date_text": "Sept. 21, 1895",
+   "source_text": "O. P. Cozatt, Wichita Poultry Co.",
+   "note": "Prices delivered in Wichita",
+   "rows": [
+    {
+     "section": "Eggs",
+     "commodity_text": "Eggs",
+     "grade_text": "fresh, per doz. (loss off)",
+     "price_text": "11",
+     "per_text": null,
+     "side": "buying",
+     "legible": true
+    },
+    {
+     "section": "Butter",
+     "commodity_text": "Butter",
+     "grade_text": "Choice and Fresh",
+     "price_text": "[9]½",
+     "per_text": null,
+     "side": "buying",
+     "legible": true
+    },
+    {
+     "section": "Butter",
+     "commodity_text": "Butter",
+     "grade_text": "Common",
+     "price_text": "7½",
+     "per_text": null,
+     "side": "buying",
+     "legible": true
+    },
+    {
+     "section": "Butter",
+     "commodity_text": "Butter",
+     "grade_text": "Poor",
+     "price_text": "5",
+     "per_text": null,
+     "side": "buying",
+     "legible": true
+    },
+    {
+     "section": "Poultry",
+     "commodity_text": "Spring Chix",
+     "grade_text": "up to 3¼ lbs, per lb",
+     "price_text": "7",
+     "per_text": null,
+     "side": "buying",
+     "legible": true
+    },
+    {
+     "section": "Poultry",
+     "commodity_text": "Spring Chix",
+     "grade_text": "3½ lbs and over",
+     "price_text": "5½",
+     "per_text": null,
+     "side": "buying",
+     "legible": true
+    },
+    {
+     "section": "Poultry",
+     "commodity_text": "Turkey Hens",
+     "grade_text": null,
+     "price_text": "6½",
+     "per_text": null,
+     "side": "buying",
+     "legible": true
+    },
+    {
+     "section": "Poultry",
+     "commodity_text": "Turkey Toms",
+     "grade_text": null,
+     "price_text": "5½",
+     "per_text": null,
+     "side": "buying",
+     "legible": true
+    },
+    {
+     "section": "Poultry",
+     "commodity_text": "Hens",
+     "grade_text": null,
+     "price_text": "5½",
+     "per_text": null,
+     "side": "buying",
+     "legible": true
+    },
+    {
+     "section": "Poultry",
+     "commodity_text": "Roosters",
+     "grade_text": "large",
+     "price_text": "2",
+     "per_text": null,
+     "side": "buying",
+     "legible": true
+    },
+    {
+     "section": "Poultry",
+     "commodity_text": "Dux",
+     "grade_text": "full-feathered and fat",
+     "price_text": "5½",
+     "per_text": null,
+     "side": "buying",
+     "legible": true
+    },
+    {
+     "section": "Poultry",
+     "commodity_text": "Geese",
+     "grade_text": "full-feathered and fat",
+     "price_text": "4½",
+     "per_text": null,
+     "side": "buying",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Wichita",
+    "state": "KS",
+    "lat": 37.6860234,
+    "lon": -97.335571,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.58,
+    0.683,
+    0.7,
+    0.775
+   ],
+   "distant": true,
+   "heading": "WOOL MARKET.",
+   "market_place": "London",
+   "date_text": "Sept. 30",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "London",
+    "state": null,
+    "lat": null,
+    "lon": null,
+    "miles": null,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.58,
+    0.78,
+    0.7,
+    0.81
+   ],
+   "distant": true,
+   "heading": "COTTON MARKET. NEW YORK",
+   "market_place": "New York",
+   "date_text": "Sept. 30",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 1262.7,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.58,
+    0.81,
+    0.7,
+    0.84
+   ],
+   "distant": true,
+   "heading": "NEW ORLEANS",
+   "market_place": "New Orleans",
+   "date_text": "Sept. 30",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "New Orleans",
+    "state": "LA",
+    "lat": 29.9546482,
+    "lon": -90.075072,
+    "miles": 677.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.58,
+    0.844,
+    0.7,
+    0.866
+   ],
+   "distant": true,
+   "heading": "PRODUCE MARKETS. CHICAGO.",
+   "market_place": "Chicago",
+   "date_text": "Sept. 30",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 588.9,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.58,
+    0.866,
+    0.7,
+    0.89
+   ],
+   "distant": true,
+   "heading": "KANSAS CITY.",
+   "market_place": "Kansas City",
+   "date_text": "Sept. 30",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Kansas City",
+    "state": "KS",
+    "lat": 39.1141708,
+    "lon": -94.627457,
+    "miles": 176.7,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.58,
+    0.89,
+    0.7,
+    0.915
+   ],
+   "distant": true,
+   "heading": "NEW YORK.",
+   "market_place": "New York",
+   "date_text": "Sept. 30",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 1262.7,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.58,
+    0.915,
+    0.7,
+    0.962
+   ],
+   "distant": true,
+   "heading": "ST. LOUIS.",
+   "market_place": "St. Louis",
+   "date_text": "Sept. 30",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Saint Louis",
+    "state": "MO",
+    "lat": 38.6272733,
+    "lon": -90.1978889,
+    "miles": 393.1,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "A Bran/Hay/Wool paragraph at the top of the grain column (x 0.705, y 0.05-0.075) has no heading on this page; likely St. Louis or another big exchange, so it was not transcribed."
+}
