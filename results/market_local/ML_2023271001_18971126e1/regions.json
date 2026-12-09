@@ -1,0 +1,116 @@
+{
+ "issue": "ML_2023271001_18971126e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 6798,
+   "ocr_real_words": 0.953,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.046,
+   "ocr_q": 0.953,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "de",
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5095,
+   "ocr_real_words": 0.905,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.896,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "de",
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4139,
+   "ocr_real_words": 0.932,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.935,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "de",
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6629,
+   "ocr_real_words": 0.939,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.934,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "de",
+    "en"
+   ]
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [
+  1,
+  2,
+  3,
+  4
+ ],
+ "distant_filter": {
+  "local_override": [],
+  "narrowed": [
+   {
+    "page_seq": 1,
+    "box": [
+     0.701,
+     0.71,
+     0.845,
+     1
+    ],
+    "crops": [
+     [
+      0.703,
+      0.765,
+      0.838,
+      0.85
+     ]
+    ]
+   }
+  ]
+ },
+ "keyword_screen": {
+  "skipped": "foreign-language paper",
+  "ocr_regions": 1
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "all pages",
+  "foreign_language": true
+ }
+}

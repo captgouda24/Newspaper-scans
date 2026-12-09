@@ -1,0 +1,99 @@
+{
+ "issue": "ML_sn87075048_18950615e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6547,
+   "ocr_real_words": 0.74,
+   "ocr_clean": 0.943,
+   "ocr_digits": 0.057,
+   "ocr_q": 0.713,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_delta_ver01:data:sn87075048:00237289535:1895061501:0861"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4934,
+   "ocr_real_words": 0.805,
+   "ocr_clean": 0.951,
+   "ocr_digits": 0.072,
+   "ocr_q": 0.782,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_delta_ver01:data:sn87075048:00237289535:1895061501:0862"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4418,
+   "ocr_real_words": 0.786,
+   "ocr_clean": 0.945,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.759,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_delta_ver01:data:sn87075048:00237289535:1895061501:0863"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3849,
+   "ocr_real_words": 0.789,
+   "ocr_clean": 0.917,
+   "ocr_digits": 0.077,
+   "ocr_q": 0.739,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_delta_ver01:data:sn87075048:00237289535:1895061501:0864"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87075048_18950615_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.178,
+    0.77,
+    0.319,
+    0.868
+   ],
+   "ocr_hint": "as low as $2.75, and cattle 2c Is.\nNow hogs nro worth Sf I 25, cattle\nfrom !! to cents and wheat $1,00",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
