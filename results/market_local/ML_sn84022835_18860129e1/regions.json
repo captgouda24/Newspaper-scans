@@ -1,0 +1,166 @@
+{
+ "issue": "ML_sn84022835_18860129e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4277,
+   "ocr_real_words": 0.65,
+   "ocr_clean": 0.898,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.596,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4564,
+   "ocr_real_words": 0.753,
+   "ocr_clean": 0.915,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.704,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8453,
+   "ocr_real_words": 0.848,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.832,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8861,
+   "ocr_real_words": 0.815,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.788,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8073,
+   "ocr_real_words": 0.842,
+   "ocr_clean": 0.936,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.805,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7354,
+   "ocr_real_words": 0.803,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.779,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6858,
+   "ocr_real_words": 0.746,
+   "ocr_clean": 0.926,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.706,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4570,
+   "ocr_real_words": 0.745,
+   "ocr_clean": 0.934,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.711,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 5,
+    "page_id": "sn84022835_18860129_e1_s05",
+    "box": [
+     0.699,
+     0.476,
+     1,
+     0.631
+    ],
+    "ocr_hint": "MARKETS. m - VTaTaLl aJlad J\nKANSAS CITV. January 27. H W iT I taafV\n4 V M wk f -\no c M Mmmm PmataaB .1\nu . s. Bi m,mwW J&k \"\"\n' Jt \"' M laaW vjni M ?M$P\naflib ",
+    "distant_cities": [
+     "kansas city"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
