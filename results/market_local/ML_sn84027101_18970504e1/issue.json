@@ -1,0 +1,69 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84027101_18970504e1",
+ "pages_checked": [
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.44,
+    0.39,
+    0.66,
+    0.56
+   ],
+   "distant": false,
+   "heading": "Marktbericht. Preise für den Großverkauf.",
+   "market_place": "Dubuque",
+   "date_text": "Dubuque, den 1. Mai 1897.",
+   "source_text": null,
+   "note": "Print too small to read reliably; rows below are best readings",
+   "rows": [
+    {
+     "section": "Getreide und Mehl",
+     "commodity_text": "Weizen",
+     "grade_text": null,
+     "price_text": ".1[8]@.2[0]",
+     "per_text": "per Bushel",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": "Getreide und Mehl",
+     "commodity_text": "Mehl, Straight",
+     "grade_text": null,
+     "price_text": "4.2[5]@4.[4]0",
+     "per_text": "per Barrel",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": "Farmprodukte",
+     "commodity_text": "Butter",
+     "grade_text": null,
+     "price_text": ".1[2]@.1[7]",
+     "per_text": "per Pfund",
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Dubuque",
+    "state": "IA",
+    "lat": 42.505512,
+    "lon": -90.667314,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 8 market table is barely legible at this scale; most rows were omitted rather than guessed, and the bbox is approximate."
+}
