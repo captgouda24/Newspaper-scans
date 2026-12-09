@@ -1,0 +1,118 @@
+{
+ "issue": "ML_2010270509_18820601e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8395,
+   "ocr_real_words": 0.863,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.858,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7930,
+   "ocr_real_words": 0.844,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.828,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5316,
+   "ocr_real_words": 0.875,
+   "ocr_clean": 0.946,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.846,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8711,
+   "ocr_real_words": 0.871,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.862,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "2010270509_18820601_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.046,
+    0.577,
+    0.173,
+    0.684
+   ],
+   "ocr_hint": "Potatoes jut bushel..... 60\nButler per IS............. 20\nKggs |K*r dozen.... 15\nBeaux per bushel. 2 00 a 3 50\nCattle per 100 lbs.... 2 00 a 3 00\nHuge !**r too ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "2010270509_18820601_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.714,
+    0.464,
+    0.952,
+    0.552
+   ],
+   "ocr_hint": "Prices Reasonable. - Produce Take*.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "2010270509_18820601_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.498,
+    0.755,
+    0.621,
+    0.9
+   ],
+   "ocr_hint": "THE MARKETS.\nWheat\u2014No. A. 1 10\nWheat\u2014No. 8..\nWheat\u2014Rejected.,\nBarley\u2014No. 2.,\nBn\u2014No. 8...\nCobh\u2014Na 2.,\nOats\u2014No. 2..\nHoes\u2014Live.\nCattle\u2014 ....\nCalebs\u2014...,\n8hbef\u2014.\nWh",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
