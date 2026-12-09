@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn85038088_18820622e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9477,
+   "ocr_real_words": 0.921,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.933,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028885:1882062201:0570"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7655,
+   "ocr_real_words": 0.864,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.856,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028885:1882062201:0571"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5778,
+   "ocr_real_words": 0.859,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.847,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028885:1882062201:0572"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 9421,
+   "ocr_real_words": 0.897,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.889,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028885:1882062201:0573"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038088_18820622_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.494,
+    0.86,
+    0.621,
+    1
+   ],
+   "ocr_hint": "8 25; fair to good packers, 17 6U14K 00; Stork hogs,\nS5 75($7 25. . Sheep, good to choice, 4 25,i5 00.\nLambs, common to fair, S4 75(35 50, and good to\nchoice, S",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn85038088_18820622_e1_s04",
+    "box": [
+     0.493,
+     0.661,
+     0.622,
+     0.788
+    ],
+    "ocr_hint": "THE MARKETS.\nCINCINNATI. Flour Fancy, fi 35(97 00;fam- ,\nily, S5 65ri5 90. Eye flour, t 254 50. Grain Grain-Wheat, -\nWheat, Grain-Wheat, No. 2 red, tl 34; prime",
+    "distant_cities": [
+     "cincinnati"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

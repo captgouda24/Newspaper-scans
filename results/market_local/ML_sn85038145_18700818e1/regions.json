@@ -1,0 +1,118 @@
+{
+ "issue": "ML_sn85038145_18700818e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7209,
+   "ocr_real_words": 0.825,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.095,
+   "ocr_q": 0.812,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6244,
+   "ocr_real_words": 0.879,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.882,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6773,
+   "ocr_real_words": 0.846,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.834,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4685,
+   "ocr_real_words": 0.707,
+   "ocr_clean": 0.927,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.669,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038145_18700818_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.613,
+    0.267,
+    0.712,
+    0.4
+   ],
+   "ocr_hint": "Hamburg chickens 1\nBattoa Greys 1\ngame chickens .t 1\nCuviiga black ducks 1\nwhite A.vMnirg ducks 1\nItonian ducks 1\ncommon ducks 1\nBreman geeS,e 1\nGl-nv Chinese g",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038145_18700818_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.173,
+    0.21,
+    0.287,
+    0.311
+   ],
+   "ocr_hint": "COUNTRY PRODUCE!\nWest Luiimtur, .June S, 1870. iifSly",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038145_18700818_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.835,
+    0.53,
+    0.963,
+    0.651
+   ],
+   "ocr_hint": "Country Produce\nOF ALL KINDS WANTED!\njlarpli 17, 1870, 17tf '\nFOR SIGHT IS PRICELESS.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

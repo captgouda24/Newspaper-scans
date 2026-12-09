@@ -1,0 +1,111 @@
+{
+ "issue": "ML_sn83040198_18940222e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5099,
+   "ocr_real_words": 0.9,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.902,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_finney_ver02:data:sn83040198:00212473492:1894022201:0002"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4458,
+   "ocr_real_words": 0.747,
+   "ocr_clean": 0.924,
+   "ocr_digits": 0.069,
+   "ocr_q": 0.705,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_finney_ver02:data:sn83040198:00212473492:1894022201:0003"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3729,
+   "ocr_real_words": 0.803,
+   "ocr_clean": 0.945,
+   "ocr_digits": 0.053,
+   "ocr_q": 0.775,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_finney_ver02:data:sn83040198:00212473492:1894022201:0004"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5668,
+   "ocr_real_words": 0.899,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.9,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_finney_ver02:data:sn83040198:00212473492:1894022201:0005"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83040198_18940222_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.677,
+    0.65,
+    0.816,
+    0.842
+   ],
+   "ocr_hint": "Hay Rece p-s 0 cars market firm timothy, -choice,\n7.0.; fancy prairie. J5. i: poo-J to choice, i.63\nCi4oo. common to medium. 4j0 5.0j.\nST. Louis, Feb. 2 . Kecti",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn83040198_18940222_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.69,
+    0.736,
+    0.942,
+    0.859
+   ],
+   "ocr_hint": "PRODUCE\niBouglit Sc Sold-\n! M.C. Beye,\n! Fourth Door West of First National Bank. COPYRIGHTS. Sr\niOHKAT BF.ND. KANSAS",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

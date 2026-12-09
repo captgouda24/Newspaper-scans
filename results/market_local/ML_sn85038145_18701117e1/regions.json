@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn85038145_18701117e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6072,
+   "ocr_real_words": 0.827,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.811,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6014,
+   "ocr_real_words": 0.691,
+   "ocr_clean": 0.91,
+   "ocr_digits": 0.055,
+   "ocr_q": 0.642,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 7558,
+   "ocr_real_words": 0.737,
+   "ocr_clean": 0.925,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.697,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4110,
+   "ocr_real_words": 0.671,
+   "ocr_clean": 0.897,
+   "ocr_digits": 0.064,
+   "ocr_q": 0.614,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038145_18701117_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.255,
+    0.788,
+    0.387,
+    0.965
+   ],
+   "ocr_hint": "country produce in thin market: Uutter,\n25o.; Kgga, 20c ; Lard. 14c; Hucon, IHc.j\nI-hiino, lillu ; lleans tl BP to $'2 50 per\nhtishid; Potatoes, Wic. to flt)e ;",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038145_18701117_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.733,
+    0.773,
+    0.863,
+    0.884
+   ],
+   "ocr_hint": "COUNTRY PRODUCE!\nOf all kinds, such as Racon. Butter, and KffffS, ,\ntaken in exchange lor tioods and Oroceriub.\nWest Lancaster, J uiie it, 1810. Sbly\nNEAV LIVER",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

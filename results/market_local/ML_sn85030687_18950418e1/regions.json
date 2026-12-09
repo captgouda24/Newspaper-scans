@@ -1,0 +1,191 @@
+{
+ "issue": "ML_sn85030687_18950418e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3278,
+   "ocr_real_words": 0.839,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.814,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4694,
+   "ocr_real_words": 0.905,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.904,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4140,
+   "ocr_real_words": 0.884,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.888,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3601,
+   "ocr_real_words": 0.859,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.839,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4265,
+   "ocr_real_words": 0.844,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.816,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 6917,
+   "ocr_real_words": 0.937,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.07,
+   "ocr_q": 0.936,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3978,
+   "ocr_real_words": 0.898,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.899,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 4934,
+   "ocr_real_words": 0.85,
+   "ocr_clean": 0.921,
+   "ocr_digits": 0.12,
+   "ocr_q": 0.799,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85030687_18950418_e1_s06",
+   "page_seq": 6,
+   "box": [
+    0.804,
+    0.123,
+    0.968,
+    0.523
+   ],
+   "ocr_hint": "60c; No. 2 red. 661i5fi14c. No. 2 corn, V0\n454c: No. 3 yellow, 4414c No. 2 oats. 28c;\nNo. 2 white. 3214f321ic; No. 3, 815i3214c\nNo. 2 rye, 69K.C. No. 2 barley, ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85030687_18950418_e1_s08",
+   "page_seq": 8,
+   "box": [
+    0.488,
+    0.698,
+    0.65,
+    0.813
+   ],
+   "ocr_hint": "2 mixed oats, II cars 29c: -o. 3. nominally, 2?o;\nNo 4, nominally, -Tc; No. I wblto oats, nomi nominally, -\nweak. Timothy, choice. I8.W39.00; No. I,\nt7.7M38.85;",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 8,
+    "page_id": "sn85030687_18950418_e1_s08",
+    "box": [
+     0.491,
+     0.315,
+     0.653,
+     0.457
+    ],
+    "ocr_hint": "St. Louis Live Stock.\nSr. Louis, April 17. Cattle Hecotpts,\n2,uuu: shipments. 1,210; murnet easlor; more\n(rood cuttle than usual offered and buyers more\nIndepen",
+    "distant_cities": [
+     "st louis"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
