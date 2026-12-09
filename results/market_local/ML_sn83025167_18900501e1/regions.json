@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn83025167_18900501e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9335,
+   "ocr_real_words": 0.93,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.933,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn83025167:00279528426:1890050101:0289"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7084,
+   "ocr_real_words": 0.856,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.829,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn83025167:00279528426:1890050101:0290"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5196,
+   "ocr_real_words": 0.856,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.051,
+   "ocr_q": 0.833,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn83025167:00279528426:1890050101:0291"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8166,
+   "ocr_real_words": 0.933,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.935,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn83025167:00279528426:1890050101:0292"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83025167_18900501_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.056,
+    0.883,
+    0.181,
+    1
+   ],
+   "ocr_hint": "been corrected by placing an open\nTeasel of water near the head of the bed.\nTHE Agricultural Department at Wash\nington is receiving many applications\nfor seeds ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83025167_18900501_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.056,
+    0.455,
+    0.181,
+    0.671
+   ],
+   "ocr_hint": "TO-DAYS QUOTATIONS.\nWheat No. 2, HOC.\nBarley, 30 to 00\nOats, 18c to 20c.\nCorn, 20 to\nHay, tame $5.00 Wild $8\nTimctny seed. $1.00\nFlax $1.25\nClover, $2 .r$0 to $",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83025167_18900501_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.061,
+    0.776,
+    0.273,
+    0.927
+   ],
+   "ocr_hint": "Highest Prices Paid for Fine Table\nButter and Freshly luid Eggs\nDome and examiue our stock, learn\nour prices nnd try our good*. 'Rah for Protwtion.\n1\u00a3N WASTED O",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
