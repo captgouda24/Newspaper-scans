@@ -1,0 +1,120 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84027101_18951203e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.69,
+    0.52,
+    0.81,
+    0.67
+   ],
+   "distant": false,
+   "heading": "Marktbericht.",
+   "market_place": "Dubuque",
+   "date_text": "Dubuque, den 30. November 1895.",
+   "source_text": null,
+   "note": "Preise für den Großverkauf. Small print, only partly legible.",
+   "rows": [
+    {
+     "section": "Getreide und Mehl",
+     "commodity_text": "Weizen",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": "per Bushel",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": "Getreide und Mehl",
+     "commodity_text": "Kleie",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": "per Tonne",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": "Farmprodukte",
+     "commodity_text": "Butter",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": "per Pfund",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": "Farmprodukte",
+     "commodity_text": "Heu",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": "per Tonne",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": "Fleisch, Vieh, etc.",
+     "commodity_text": "Schweine",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": "per 100 Pfund",
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Dubuque",
+    "state": "IA",
+    "lat": 42.505512,
+    "lon": -90.667314,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.69,
+    0.62,
+    0.81,
+    0.67
+   ],
+   "distant": true,
+   "heading": "Chicago, 30. Nov. 1895",
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 161.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Only page 8 has a market report. The print is very small at this resolution, so all Dubuque prices are unreadable (marked ?). The Chicago block below the Dubuque list is noted only."
+}
