@@ -1,0 +1,132 @@
+{
+ "issue": "ML_sn85038158_18741203e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9628,
+   "ocr_real_words": 0.878,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.881,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 13117,
+   "ocr_real_words": 0.953,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.967,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 12461,
+   "ocr_real_words": 0.888,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.893,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 6,
+   "ocr_words": 8546,
+   "ocr_real_words": 0.882,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.089,
+   "ocr_q": 0.874,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18741203_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.544,
+    0.463,
+    0.664,
+    0.849
+   ],
+   "ocr_hint": "Dealers are paying the following prices for tbe\nvarious articles named :\nWheat, Red, bnsbel, new 90a (5\n\" \" old a\nCorn, a 55\nOats, a 45\nTimothy Seed, bushel 2 7",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85038158_18741203_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.545,
+    0.443,
+    0.664,
+    0.577
+   ],
+   "ocr_hint": "Dealers are paying the following prices for tbe\nvarious articles named :\nWheat, Red, bnsbel, new 90a (5\n\" \" old a\nCorn, a 55\nOats, a 45\nTimothy Seed, bushel 2 7",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn85038158_18741203_e1_s03",
+    "box": [
+     0.659,
+     0.627,
+     0.783,
+     1
+    ],
+    "ocr_hint": "The Markets.\nNEW YORK.\nBEEVES\nHOGS dressed. . S'A S\nCotton 14 15\nFlock Superfine Western, 4 (X) 4 50\nWheat No. 2, Chicago 1 10 1 11\nHo. 2, AlUwautee, 1 1 fgl\nRY",
+    "distant_cities": [
+     "detroit",
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
