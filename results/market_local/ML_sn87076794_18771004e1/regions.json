@@ -1,0 +1,113 @@
+{
+ "issue": "ML_sn87076794_18771004e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 13335,
+   "ocr_real_words": 0.849,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.046,
+   "ocr_q": 0.821,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 7179,
+   "ocr_real_words": 0.889,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.875,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9237,
+   "ocr_real_words": 0.873,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.874,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9223,
+   "ocr_real_words": 0.863,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.848,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076794_18771004_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.406,
+    0.806,
+    0.517,
+    0.95
+   ],
+   "ocr_hint": "TIFFIN MARKETS.\nCORRECTED WEEKLY BY BUSINESS MEN.\nORAIX\nWheat Old choice. .11\nATS . 25\nCorn Shelled.. - 42\nRTI . 50\nCXOVEK MBK.D -15 00\nLAI HEEO 100\nppliw, drie",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076794_18771004_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.497,
+    0.573,
+    0.607,
+    0.724
+   ],
+   "ocr_hint": "Produce Commission Merchants\nNos. 52 amd 54 Central Sony,\nWest WasJtington Market, .... tf. Y.\nEggs and Poultry a Specialty.\nREFERENCE ;\nJ.L.JEWETT,\nCash'r Irvi",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn87076794_18771004_e1_s02",
+    "box": [
+     0.497,
+     0.268,
+     0.611,
+     0.405
+    ],
+    "ocr_hint": "LIVE STOCK MARKETS.\nNEW YORK, Oct. 1.\nBeeves The receipts yestorday and to-day\nhave been 4,9tH head, making 11,) head for\nthe week, against 10,0 bead for last w",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}

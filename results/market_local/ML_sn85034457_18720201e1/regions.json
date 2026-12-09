@@ -1,0 +1,145 @@
+{
+ "issue": "ML_sn85034457_18720201e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7675,
+   "ocr_real_words": 0.963,
+   "ocr_clean": 0.999,
+   "ocr_digits": 0.004,
+   "ocr_q": 0.983,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn85034457:00280774832:1872020101:0150"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4753,
+   "ocr_real_words": 0.877,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.86,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn85034457:00280774832:1872020101:0151"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9921,
+   "ocr_real_words": 0.867,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.86,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn85034457:00280774832:1872020101:0152"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 9859,
+   "ocr_real_words": 0.925,
+   "ocr_clean": 0.995,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.94,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn85034457:00280774832:1872020101:0153"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85034457_18720201_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.571,
+    0.221,
+    0.702,
+    0.332
+   ],
+   "ocr_hint": "COUNTRY PRODUCE.\nA liberal patronajre is solicited;.\nApril 13, 1R71 Cmos.\nEATON STEAM ELEVATOR",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85034457_18720201_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.566,
+    0.498,
+    0.705,
+    0.677
+   ],
+   "ocr_hint": "EATON MARKET.\nREVISED WEEKLY BY GEORGE LOCKWOOD\nWHOLESALE AND RETAIL DEALER IN\nFAMILY GROCERIES AND FINE TEAS\nBuying. Selling.\nFlour, per bbl $ 6 73 f0 T\nPotato",
+   "distant_hint": false,
+   "source": "local_override"
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn85034457_18720201_e1_s02",
+    "box": [
+     0.565,
+     0.405,
+     0.707,
+     0.544
+    ],
+    "ocr_hint": "A. HAINES, Sen'r, Secretary. CINCINNATI MARKETS.\nA. HAINES, Sen'r, Secretary. CINCINNATI MARKETS. FROM DAILY ENQ'R OF WEDNESDAY, DEC. 12TH\nBtTTB?. MOLASSKS 3Tr.",
+    "distant_cities": [
+     "cincinnati"
+    ]
+   },
+   {
+    "page_seq": 4,
+    "page_id": "sn85034457_18720201_e1_s04",
+    "box": [
+     0.438,
+     0.699,
+     0.584,
+     0.998
+    ],
+    "ocr_hint": "The Markets.\nCHICAGO.\nBeeves Choice . . a\nStock Cattle Common 3 00 o 4 (8\nHos Live 4 20 a 4 30\nBatter Choioe 22 a 24\nEggs.- 35 o 37\nFlour White Winter Extra 8 0",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ],
+  "local_override": [
+   {
+    "page_seq": 2,
+    "box": [
+     0.566,
+     0.498,
+     0.705,
+     0.677
+    ],
+    "ocr_hint": "EATON MARKET.\nREVISED WEEKLY BY GEORGE LOCKWOOD\nWHOLESALE AND RETAIL DEALER IN\nFAMILY GROCERIES AND FINE TEAS\nBuying. Selling.\nFlour, per bbl $ 6 73 f0 T\nPotato"
+   }
+  ]
+ }
+}
