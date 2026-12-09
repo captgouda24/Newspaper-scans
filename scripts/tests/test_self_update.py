@@ -6,7 +6,7 @@ real ones. About 2 minutes.
   python3 scripts/tests/test_self_update.py
 
 1. reader settings: the central setting wins over --model/--effort (with a notice); --pin keeps the volunteer's;
-   a Codex --who naming another model keeps the --who's model.
+   a Codex --who naming another model gets the central one (with a notice; lanes.py records it).
 2. pending(): a data-only change on main moves the start commit on (no restart); a change under scripts/ is an
    update; never while the checkout has local pipeline changes.
 3. lanes.py live: main gets a data-only commit (no restart), then a scripts/reader_settings.json change (model
@@ -95,7 +95,7 @@ def test_settings():
     c, n = su.effective("claude", {"structure": None, "model": "haiku", "effort": None}, True, defaults=dflt)
     assert (c["structure"], c["model"], c["effort"]) == ("single", "haiku", "high"), c
     c, n = su.effective("codex", none, False, "GPT-6.1 Sol, medium", lanes.reader_defaults("codex"))
-    assert c["model"] == "gpt-6.1-sol" and "--who" in n[0], (c, n)
+    assert c["model"] == "gpt-7" and "--who" in n[0], (c, n)      # the central setting wins (lanes.py records it)
     c, n = su.effective("codex", none, False, "GPT-7, medium", lanes.reader_defaults("codex"))
     assert c["model"] == "gpt-7" and not n, (c, n)
     f.write_text("not json")
@@ -107,7 +107,7 @@ def test_settings():
                            issues_per_run=6, lanes=1)
     cmd = lanes.lane_cmd(a, 1)       # the repository's own reader_settings.json: production values
     assert cmd[1].endswith("single_reader.py") and cmd[cmd.index("--model") + 1] == "sonnet", cmd
-    print("1. reader settings: central wins (notice), --pin keeps the flags, Codex keeps the --who's model; "
+    print("1. reader settings: central wins (notice), --pin keeps the flags, Codex: the central model beats the --who's; "
           "repository settings = Sonnet single-shot: ok")
 
 

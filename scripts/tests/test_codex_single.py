@@ -10,6 +10,7 @@ import argparse, importlib.util, json, os, shutil, stat, sys, tempfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
+os.environ["LANES_LOG_DIR"] = tempfile.mkdtemp(prefix="codex_single_logs_")   # never the checkout's work/lanes
 sys.path.insert(0, str(ROOT / "scripts" / "markets"))
 import compact_tsv  # noqa: E402
 import prefetch_zooms as pz  # noqa: E402
@@ -280,7 +281,6 @@ def test_lane_invalid_after_retry_goes_to_agent():
 
 # ---- reader settings and the queue's gate
 def _lanes():
-    os.environ.setdefault("LANES_LOG_DIR", tempfile.mkdtemp(prefix="codex_single_logs_"))
     return _load("lanes_cx", "scripts/lanes.py")
 
 
@@ -292,32 +292,90 @@ def test_settings_resolution():
     assert su.reader_settings("codex")["model"] == "gpt-6.1-terra"           # the repository's own settings
     c, n = su.effective("codex", none, False, "GPT-6.1 Terra, xhigh", d)
     assert (c["structure"], c["model"], c["effort"], n) == ("single", "gpt-6.1-terra", "xhigh", []), (c, n)
-    c, n = su.effective("codex", none, False, "GPT-6.1 Sol, medium", d)       # an older --who: run what it names
-    assert (c["model"], c["effort"]) == ("gpt-6.1-sol", "medium") and len(n) == 2, (c, n)
-    assert all("--who" in x for x in n), n
+    c, n = su.effective("codex", none, False, "GPT-6.1 Sol, medium", d)       # an older --who: the central setting
+    assert (c["model"], c["effort"]) == ("gpt-6.1-terra", "xhigh") and len(n) == 1, (c, n)
+    assert "--who names GPT-6.1 Sol, medium" in n[0] and "--pin" in n[0], n
+    c, n = su.effective("codex", none, True, "GPT-6.1 Sol, medium", d)        # --pin: the --who's model and setting
+    assert (c["structure"], c["model"], c["effort"], n) == ("single", "gpt-6.1-sol", "medium", []), (c, n)
     c, n = su.effective("codex", {"structure": None, "model": "gpt-6.1-sol", "effort": "medium"}, False,
                         "GPT-6.1 Terra, xhigh", d)                            # flags without --pin: central wins
     assert (c["model"], c["effort"]) == ("gpt-6.1-terra", "xhigh") and len(n) == 2 and "--pin" in n[0], (c, n)
     c, n = su.effective("codex", {"structure": "agent", "model": None, "effort": None}, True, "", d)
     assert (c["structure"], c["model"], c["effort"]) == ("agent", "gpt-6.1-sol", "medium"), c   # --pin --reader lean
+    assert su.pretty_model("gpt-6.1-terra") == "GPT-6.1 Terra" and su.pretty_model("o9") == "o9"
+    assert su.who_label("Jane Doe", "gpt-6.1-terra", "xhigh") == "Jane Doe (GPT-6.1 Terra, xhigh)"
+    assert su.who_label("Jane Doe (GPT-6.1 Sol, medium)", "gpt-6.1-terra", "xhigh") == "Jane Doe (GPT-6.1 Terra, xhigh)"
+    assert su.split_who("GPT-6.1 Sol, medium") == ("gpt-6.1-sol", "medium")
 
     def a(**kw):
-        b = dict(engine="codex", who="Jane (GPT-6.1 Terra, xhigh)", reader=None, model=None, effort=None, pin=False,
+        b = dict(engine="codex", who="Jane", reader=None, model=None, effort=None, pin=False,
                  cmd=None, codex_args=None, issues_per_run=6, lanes=1)
         b.update(kw)
         return argparse.Namespace(**b)
-    cmd = lanes.lane_cmd(a(), 1)
+
+    def start(x):          # what lanes.py main() does for Codex before the first lane
+        c0 = lanes.reader_conf(x)
+        x._codex_fixed = (c0["model"], c0["effort"])
+        x.qwho = su.who_label(x.who, c0["model"], c0["effort"])
+        return x
+    x = start(a())
+    assert x.qwho == "Jane (GPT-6.1 Terra, xhigh)", x.qwho
+    cmd = lanes.lane_cmd(x, 1)
     assert cmd[1].endswith("single_reader.py") and cmd[2:5] == ["lane", "--engine", "codex"], cmd
     v = lambda f: cmd[cmd.index(f) + 1]
-    assert (v("--model"), v("--effort"), v("--lean-model"), v("--cmd")) == ("gpt-6.1-terra", "xhigh", "gpt-6.1-terra",
-                                                                         "codex"), cmd
-    cmd = lanes.lane_cmd(a(who="Jane (GPT-6.1 Sol, medium)"), 1)
-    assert (v("--model"), v("--effort"), v("--lean-model")) == ("gpt-6.1-sol", "medium", "gpt-6.1-sol"), cmd
-    cmd = lanes.lane_cmd(a(reader="lean", pin=True, who="Jane (GPT-6.1 Sol, medium)"), 1)    # the old agent lane
+    assert (v("--who"), v("--model"), v("--effort"), v("--lean-model"), v("--cmd")) == (
+        "Jane (GPT-6.1 Terra, xhigh)", "gpt-6.1-terra", "xhigh", "gpt-6.1-terra", "codex"), cmd
+    x = start(a(who="Jane (GPT-6.1 Sol, medium)"))                           # old label: central wins, recorded
+    cmd = lanes.lane_cmd(x, 1)
+    assert (v("--who"), v("--model"), v("--effort")) == ("Jane (GPT-6.1 Terra, xhigh)", "gpt-6.1-terra", "xhigh"), cmd
+    x = start(a(who="Jane (GPT-6.1 Sol, medium)", pin=True))                 # --pin keeps the --who's
+    cmd = lanes.lane_cmd(x, 1)
+    assert (v("--who"), v("--model"), v("--effort")) == ("Jane (GPT-6.1 Sol, medium)", "gpt-6.1-sol", "medium"), cmd
+    x = start(a(reader="lean", pin=True, model="gpt-6.1-sol", effort="medium"))   # the old agent lane
+    cmd = lanes.lane_cmd(x, 1)
     assert cmd[:2] == ["codex", "exec"] and cmd[cmd.index("-m") + 1] == "gpt-6.1-sol", cmd[:6]
     assert "--sandbox" in cmd and cmd[cmd.index("--sandbox") + 1] == "workspace-write"
-    cmd = lanes.lane_cmd(a(codex_args="--sandbox x"), 1)
+    assert 'feeder.py next --who "Jane (GPT-6.1 Sol, medium)"' in cmd[-1]
+    cmd = lanes.lane_cmd(start(a(codex_args="--sandbox x")), 1)
     assert cmd[-2:] == ["--codex-args", "--sandbox x"], cmd
+
+
+def test_repeated_call_failures_switch_to_agent_lane():
+    """single-shot calls failing on 3 issues in a row: single_reader marks it; lanes.py starts agent lanes (same model)
+    for a while; a good call resets the count"""
+    lanes = _lanes()
+    su = _load("self_update_cx2", "scripts/self_update.py")
+    f = sr.health_file()
+    assert f == lanes.SINGLE_HEALTH, (f, lanes.SINGLE_HEALTH)
+    f.unlink(missing_ok=True)
+    try:
+        assert not sr.record_health(True, "boom") and not sr.record_health(True, "boom")
+        assert not sr.record_health(False)                                   # reset
+        assert not sr.record_health(True, "x") and not sr.record_health(True, "x")
+        assert lanes.single_disabled() is None
+        assert sr.record_health(True, "codex exited 2: unknown flag")       # the third in a row
+        assert "unknown flag" in lanes.single_disabled()
+        x = argparse.Namespace(engine="codex", who="Jane", reader=None, model=None, effort=None, pin=False, cmd=None,
+                               codex_args=None, issues_per_run=6, lanes=1)
+        c0 = lanes.reader_conf(x)
+        x._codex_fixed, x.qwho = (c0["model"], c0["effort"]), su.who_label("Jane", c0["model"], c0["effort"])
+        cmd = lanes.lane_cmd(x, 1)
+        assert cmd[:2] == ["codex", "exec"] and cmd[cmd.index("-m") + 1] == "gpt-6.1-terra", cmd[:6]
+        h = json.loads(f.read_text())
+        h["disabled_at"] -= lanes.SINGLE_OFF_HOURS * 3600 + 1                # later: single-shot again
+        f.write_text(json.dumps(h))
+        assert lanes.single_disabled() is None and lanes.lane_cmd(x, 1)[1].endswith("single_reader.py")
+        # in the lane: the third failing issue stops the lane after it (each issue still goes to the agent reader)
+        f.unlink()
+        k = Kit([{"how": "fail", "text": ""}])
+        try:
+            fl = _lane(k, [TID, TID, TID, TID, TID])
+            assert sum(1 for l in fl if l.startswith("feeder finish")) == 3, fl
+            assert json.loads(f.read_text())["disabled_at"]
+        finally:
+            k.close()
+    finally:
+        f.unlink(missing_ok=True)
 
 
 def test_queue_gate_allows_terra_xhigh_and_sol_medium():

@@ -359,7 +359,7 @@ def read_single(tid, P, W, zooms, model=MODEL, effort=EFFORT, cmd="claude", engi
                 RETRY.format(errs="\n".join("- " + e for e in errs[:20])))
         errs = check(r["text"], tid, P, zooms)[0] if r["ok"] else [r.get("error") or "no reply"]
         rec.update(retried=True, cost=rec["cost"] + r["cost"], tokens=rec["tokens"] + r["tokens"])
-    rec.update(ok=not errs, errors=errs, text=r["text"])
+    rec.update(ok=not errs, errors=errs, text=r["text"], call_failed=not r["ok"])
     if not errs and W:
         tmp = os.path.join(W, compact_tsv.TSV_NAME + ".tmp")
         open(tmp, "w", encoding="utf-8").write(to_tsv(check(r["text"], tid, P, zooms)[1]))
@@ -430,6 +430,42 @@ def log(msg):
     print(f"{time.strftime('%H:%M:%S')} {msg}", flush=True)
 
 
+HEALTH_FAILS = int(os.environ.get("CODEX_SINGLE_MAX_FAILS", "3"))
+
+
+def health_file():
+    return Path(os.environ.get("LANES_LOG_DIR", str(ROOT / "work" / "lanes"))) / "codex-single-health.json"
+
+
+def record_health(failed, error=None):
+    """Codex: count issues in a row whose single-shot call failed (no reply: an error, a crash, a changed CLI) on this
+    machine; at HEALTH_FAILS, mark single-shot disabled (lanes.py then starts the Codex agent lane for a while, so a
+    single-shot bug cannot stall every Codex volunteer). A good call resets the count. Returns True when it disabled."""
+    f = health_file()
+    try:
+        h = json.loads(f.read_text(encoding="utf-8"))
+    except Exception:
+        h = {}
+    if not failed:
+        if not h.get("fails"):
+            return False
+        h = {"fails": 0, "disabled_at": h.get("disabled_at")}
+    else:
+        h["fails"] = int(h.get("fails") or 0) + 1
+        h["last_error"] = (error or "no reply")[:200]
+    hit = failed and h["fails"] >= HEALTH_FAILS
+    if hit:
+        h["disabled_at"] = time.time()
+    try:
+        f.parent.mkdir(parents=True, exist_ok=True)
+        tmp = f.with_suffix(".tmp%d" % os.getpid())
+        tmp.write_text(json.dumps(h), encoding="utf-8")
+        os.replace(tmp, f)
+    except OSError:
+        pass
+    return hit
+
+
 def one_issue(a, it):
     tid, P, W = it["task_id"], it["params_file"], it["workdir"]
     engine = getattr(a, "engine", "claude") or "claude"
@@ -442,6 +478,10 @@ def one_issue(a, it):
         tok = r["tokens"]
         how = (f"single {a.model}" + (" + retry" if r["retried"] else "") + (f" + enlarged" if r["enlarged"] else "")
                + (f" ${r['cost']:.4f}" if engine == "claude" else f" {r['tokens']} tokens"))
+        if engine == "codex" and record_health(r.get("call_failed"), (r.get("errors") or [None])[0]):
+            log(f"single-shot codex calls failed on {HEALTH_FAILS} issues in a row ({r['errors'][0]}): Codex lanes use "
+                f"the agent reader for a while (scripts/lanes.py single_disabled); this lane stops after this issue")
+            a.issues = 0
         if not r["ok"]:
             log(f"{tid}: single-shot reply invalid after the retry ({'; '.join(r['errors'][:3])}): "
                 f"{lean_model} lean reads it")
@@ -467,7 +507,9 @@ def one_issue(a, it):
 
 
 def lane(a):
-    for _ in range(a.issues):
+    n = 0
+    while n < a.issues:
+        n += 1
         rc, out = feeder("next", "--who", a.who, "--one", "--wait", "240", "--brief", "--tsv")
         m = re.search(r"^START (\S+)", out, re.M)
         if not m:

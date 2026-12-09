@@ -57,6 +57,16 @@ def cmd(script, *args):
     return " ".join([PY, "scripts" + SEP + script.replace("/", SEP)] + list(args))
 
 
+def codex_label(who):
+    """the --who lanes.py records a Codex run under: the name with the central model and setting
+    (scripts/reader_settings.json; self_update.who_label)"""
+    spec = importlib.util.spec_from_file_location("self_update_doc", ROOT / "scripts" / "self_update.py")
+    su = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(su)
+    c = su.reader_settings("codex")
+    return su.who_label(who, c.get("model") or "gpt-6.1-terra", c.get("effort") or "xhigh")
+
+
 def run(args, cwd=ROOT, timeout=120, env=None):
     try:
         r = subprocess.run(args, cwd=str(cwd), capture_output=True, text=True, timeout=timeout,
@@ -360,12 +370,19 @@ def check_who(q, a, engine, have_queue):
     else:
         # judge the name as the queue will when this engine runs (lanes.py sets QUEUE_METER=codex for Codex readers)
         os.environ.setdefault("QUEUE_METER" if engine == "codex" else "GEMINI_CLI", "codex" if engine == "codex" else "1")
-        g = q.model_gate(who, "market_local")
+        # no model in --who: lanes.py adds the central one (and the queue records it); a model named in --who is what
+        # a solo chat records, so it is checked as given
+        label = codex_label(who) if engine == "codex" and not mod else who
+        g = q.model_gate(label, "market_local")
         if g:
             first, rest = g.split("\n", 1)[0], " ".join(l.strip() for l in g.split("\n")[1:])
             fail(first, rest or "see AGENTS.md.")
             return False
-        ok(f'--who "{who}" names the model; the queue lets it work on market_local (Claude re-reads a share to check it)')
+        if label != who:
+            ok(f'--who "{who}": scripts/lanes.py reads with the project\'s central Codex setting and records your '
+               f'issues as "{label}" (Claude re-reads a share to check them)')
+        else:
+            ok(f'--who "{who}" names the model; the queue lets it work on market_local (Claude re-reads a share to check it)')
     if have_queue:
         rec = Path(q.WT) / "collaborators" / f"{q.slug(who)}.json"
         same = sorted(p.stem for p in (Path(q.WT) / "collaborators").glob("*.json")
@@ -398,19 +415,27 @@ def next_steps(q, a, engine):
     name = q.person_in_who(who)
     print("\nNEXT: start working (from this folder):")
     if engine == "claude":
-        print(f'  {cmd("lanes.py", "--who", chr(34) + who + chr(34), "--engine claude --lanes 20")}')
-        print("    many headless Claude readers at once, in a terminal; add --until 07:30 to stop at a time; Ctrl-C stops "
-              "and releases unread issues.")
-        print("  Inside one Claude Code chat instead: COLLABORATE.md, \"What the session does\" (feeder.py run / next / finish).")
+        print(f'  {cmd("lanes.py", "--who", chr(34) + who + chr(34), "--engine claude --auto --every-week --lanes 20")}')
+        print("    recommended: headless Claude readers in a terminal, with the project's central reader settings (Sonnet "
+              "single-shot); --auto --every-week moves the lane count so your weekly allowance is used by its reset. "
+              "Ctrl-C stops and releases unread issues.")
+        print("  Inside one Claude Code chat instead: COLLABORATE.md, \"What the session does\" (feeder.py run / next / "
+              "finish). That loop reads with the chat's own model, not the central Sonnet single-shot reader.")
     elif engine == "codex":
-        print(f'  {cmd("lanes.py", "--who", chr(34) + who + chr(34), "--engine codex --lanes 40")}')
-        print("    40 headless Codex readers at once, from a normal terminal (not inside Codex).")
-        print(f'  Inside one Codex chat instead: {cmd("markets/feeder.py", "solo", "--who", chr(34) + who + chr(34))}'
-              "   (then follow what it prints; AGENTS.md, \"The loop\")")
+        print(f'  {cmd("lanes.py", "--who", chr(34) + name + chr(34), "--engine codex --auto --every-week --lanes 40")}')
+        print("    recommended: headless Codex readers from a normal terminal (not inside Codex), with the project's "
+              "central model and setting (scripts/reader_settings.json); the queue records them in your name.")
+        print(f'  Inside one Codex chat instead: {cmd("markets/feeder.py", "solo", "--who", chr(34) + name + " (GPT-6.1 Terra, xhigh)" + chr(34))}'
+              "   (set the chat to that model and setting first; then follow what it prints; AGENTS.md, \"The loop\")")
     else:
         print(f'  {cmd("markets/feeder.py", "solo", "--who", chr(34) + who + chr(34))}')
         print("    you read each issue yourself, one at a time; follow what it prints (AGENTS.md, \"The loop\").")
-    print(f'  Stop early with: {cmd("markets/feeder.py", "stop", "--who", chr(34) + who + chr(34))} (releases unread issues).')
+    if engine in ("claude", "codex"):
+        w = who if engine == "claude" else name
+        print(f'  Stop lanes.py gently with: {cmd("lanes.py", "--who", chr(34) + w + chr(34), "--stop")} (readers finish '
+              f'their issue; unread issues are released).')
+    else:
+        print(f'  Stop early with: {cmd("markets/feeder.py", "stop", "--who", chr(34) + who + chr(34))} (releases unread issues).')
 
 
 def main():

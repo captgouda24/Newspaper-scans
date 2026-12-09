@@ -53,16 +53,35 @@ GPT-6.1 Terra at reasoning effort xhigh.
 
 ## Settings and --who
 - `reader_settings.json` codex: `{"structure": "single", "model": "gpt-6.1-terra", "effort": "xhigh"}`.
-- `--pin` keeps the volunteer's `--reader/--model/--effort`, as for Claude.
-- **A Codex `--who` names the model and setting, and the queue records them.** When the central model or effort
-  differs from the `--who`'s, the `--who`'s is kept. Each mismatch logs a NOTICE to restart with the new model in
-  `--who`.
-  - For example, an existing `"Jane (GPT-6.1 Sol, medium)"` keeps running Sol medium, now single-shot (207/225 in
-    the benchmark).
-  - The effort check is new: before, a Sol `--who` would have run Sol at the central effort.
-- **The queue's model gate** (`queue.py` `GPT_ALLOWED`) now accepts `GPT-6.1 Terra, xhigh` (recommended in its
-  messages) and still accepts `GPT-6.1 Sol, medium`.
-- The README, AGENTS.md, COLLABORATE.md, doctor and desk examples now say `GPT-6.1 Terra, xhigh`.
+- **The central setting wins, for Codex too.** A model and setting named in a Codex `--who` (the old style,
+  `"Jane (GPT-6.1 Sol, medium)"`) count as the volunteer's `--model/--effort`:
+  - without `--pin`, they are overridden by the central setting, with a NOTICE;
+  - with `--pin`, they are kept.
+  So existing Codex volunteers switch to Terra xhigh when their lanes.py restarts on main.
+- **The model actually run is recorded.** For Codex, lanes.py gives the feeder and the queue the label
+  `<name> (<model>, <effort>)` of what it really runs (`self_update.who_label`), e.g. `Jane (GPT-6.1 Terra, xhigh)`.
+  - It replaces any model the `--who` named.
+  - The queue's records and the dashboard's per-model stats therefore say what read each issue.
+  - Locks and `--stop` use `--who` as given.
+  - A central change restarts lanes.py (self_update), so the label and the lanes' model never diverge in one run.
+- Codex volunteers now put only their name in `--who`. Inside one chat (feeder.py solo), the chat's own model reads,
+  so its `--who` still names that model.
+- **The queue's model gate** (`queue.py` `GPT_ALLOWED`) accepts `GPT-6.1 Terra, xhigh` (recommended in its messages)
+  and still accepts `GPT-6.1 Sol, medium`.
+- **The doctor:**
+  - with `--engine codex` and no model in `--who`, it checks the label lanes.py will use;
+  - a model named in `--who` is checked as given, as a solo chat records it;
+  - it prints `lanes.py --who "<name>" --engine codex --auto --every-week --lanes 40`, and for Claude
+    `--engine claude --auto --every-week --lanes 20`.
+
+## Safety: single-shot failing on a machine
+- When the single-shot `codex exec` call itself fails on 3 issues in a row on one machine (no reply: a crash, an
+  unknown flag after a CLI update, an error), `single_reader.py` writes `work/lanes/codex-single-health.json`. A
+  wrong format does not count; the retry and fallback handle that.
+- Each failing issue still goes to the agent reader at once, so it is read.
+- After the third failure the lane stops. lanes.py then starts **agent lanes, with the same model**, for 6 hours
+  (`LANES_SINGLE_OFF_HOURS`), logging a NOTICE, and tries single-shot again afterwards.
+- A good call resets the count. A single-shot bug therefore cannot stall every Codex volunteer after a self-update.
 
 ## Tests
 - `scripts/tests/test_codex_single.py` uses a fake `codex` binary. It covers:
