@@ -1,0 +1,15 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84038095_19140304e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   8,
+   9
+  ],
+  "source": "bulk OCR"
+ },
+ "notes": "INCOMPLETE: no regions flagged on OCR pages 1-7 and 10 (0 candidates), but the haiku screen failed on every page (ModuleNotFoundError: PIL). Pages 8 and 9 have no OCR and no iiif_base (resolve: true); the pre-fetch of page 8 failed (pages/index.json says fetch_failed), page 9 had no image, and Bash permission to fetch overviews (rule 4) was denied. So pages 8 and 9 were not checked and no images were viewed. Re-run after resolving those pages; this is not a confirmed 'no market report' issue."
+}

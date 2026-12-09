@@ -1,0 +1,103 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_2018270203_19130605e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.06,
+    0.37,
+    0.32,
+    0.66
+   ],
+   "distant": false,
+   "heading": "Another Drop in Sugar",
+   "market_place": null,
+   "date_text": null,
+   "source_text": "A. E. CHASE",
+   "note": null,
+   "rows": [
+    {
+     "section": "We pay",
+     "commodity_text": "eggs",
+     "grade_text": null,
+     "price_text": "16 cents",
+     "per_text": null,
+     "side": "buying",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Loup City",
+    "state": "NE",
+    "lat": 41.274608,
+    "lon": -98.974561,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 5,
+   "bbox": [
+    0.3,
+    0.68,
+    0.43,
+    0.71
+   ],
+   "distant": false,
+   "heading": null,
+   "market_place": "Ravenna",
+   "date_text": null,
+   "source_text": "RAVENNA CREAMERY CO.",
+   "note": null,
+   "rows": [
+    {
+     "section": "We are paying",
+     "commodity_text": "cream",
+     "grade_text": "delivered at the creamery",
+     "price_text": "26 cents",
+     "per_text": null,
+     "side": "buying",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Ravenna",
+    "state": "NE",
+    "lat": 41.0261229,
+    "lon": -98.9125828,
+    "miles": 17.5,
+    "tier": "nearby",
+    "terminal": false,
+    "cls": "nearby"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "source": "bulk OCR"
+ },
+ "notes": "Skipped as not market reports: page 5 For Sale notice of Early Ohio potatoes at 25 cents per bushel (O. P. Gilmore, Austin, Nebr.) and store retail price ads. Page 8 Ravenna Creamery \"Dairymen Attention\" ad gives only relative premiums, no price. Page 5 \"We pay cash for eggs\" has no price."
+}
