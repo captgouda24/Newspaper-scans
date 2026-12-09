@@ -104,6 +104,9 @@ def run_title(lccn, a):
         pages, regs, no_ocr, texts = [], [], [], []
         iiif = {}
         for s, c in enumerate(canv, 1):
+            if not c.get("images"):          # a page UNL lists without an image (missing from the film)
+                pages.append({"page_seq": s, "ocr": False, "note": "no image on UNL"})
+                continue
             svc = c["images"][0]["resource"]["service"]["@id"]
             iiif[s] = (svc, c.get("width"), c.get("height"))
             ocr_url = next((x["@id"] for x in c.get("seeAlso", []) + c["images"][0].get("seeAlso", []) if x["@id"].endswith("ocr.xml")), None)
