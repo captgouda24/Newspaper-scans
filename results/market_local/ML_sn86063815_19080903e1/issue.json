@@ -1,0 +1,84 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn86063815_19080903e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.07,
+    0.61,
+    0.21,
+    0.68
+   ],
+   "distant": false,
+   "heading": "Im Käsgeschäft",
+   "market_place": null,
+   "date_text": null,
+   "source_text": null,
+   "note": "Short cheese market item in running text",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Mulchen",
+     "grade_text": null,
+     "price_text": "10 Cents",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "New Philadelphia",
+    "state": "OH",
+    "lat": 40.489626,
+    "lon": -81.445585,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 5,
+   "bbox": [
+    0.23,
+    0.86,
+    0.37,
+    0.91
+   ],
+   "distant": true,
+   "heading": "Häute- und Fell-Auktion in Zürich",
+   "market_place": "Zürich",
+   "date_text": null,
+   "source_text": null,
+   "note": "Foreign market; hide prices within the Swiss correspondence",
+   "rows": [],
+   "place": {
+    "place": "Zürich",
+    "state": null,
+    "lat": null,
+    "lon": null,
+    "miles": null,
+    "tier": "unknown",
+    "terminal": false,
+    "cls": "unknown"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 8 cheese item: \"Bahr von New York\" bought two \"Mulchen\" for 10 cents; Gerber & Co. bought two without a price set."
+}
