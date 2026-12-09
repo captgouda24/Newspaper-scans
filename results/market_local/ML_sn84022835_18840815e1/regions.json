@@ -1,0 +1,166 @@
+{
+ "issue": "ML_sn84022835_18840815e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2565,
+   "ocr_real_words": 0.432,
+   "ocr_clean": 0.782,
+   "ocr_digits": 0.083,
+   "ocr_q": 0.345,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8362,
+   "ocr_real_words": 0.723,
+   "ocr_clean": 0.91,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.672,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8877,
+   "ocr_real_words": 0.72,
+   "ocr_clean": 0.91,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.669,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4825,
+   "ocr_real_words": 0.602,
+   "ocr_clean": 0.833,
+   "ocr_digits": 0.096,
+   "ocr_q": 0.512,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7686,
+   "ocr_real_words": 0.78,
+   "ocr_clean": 0.929,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.74,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8752,
+   "ocr_real_words": 0.814,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.791,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 7767,
+   "ocr_real_words": 0.783,
+   "ocr_clean": 0.924,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.739,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5201,
+   "ocr_real_words": 0.715,
+   "ocr_clean": 0.887,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.648,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 7,
+    "page_id": "sn84022835_18840815_e1_s07",
+    "box": [
+     0.538,
+     0.682,
+     0.68,
+     0.958
+    ],
+    "ocr_hint": "' WOOL 3lisouri, untrahci.. 5 la\nI POTATOES Per buhet 45 5 o a\ni ST. LOCIS,\nCATTLE ShlppinjrStcer..... 6 40 C 73\nItutcners'SUwrB... S W 6 40\n! HOG? Good to choi",
+    "distant_cities": [
+     "st louis"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
