@@ -1,0 +1,12 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84027101_18900701e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "NOT READ: regions.json has no flagged regions and lists all 8 pages in pages_without_ocr (German-language paper; keyword screen skipped, haiku screen failed: ModuleNotFoundError PIL). Rule 4 requires fetching page overviews, but the Bash fetch command (fetch_page_tiles.py --overview-only) was denied permission, so no page images were viewed. Empty reports here do NOT mean the issue has no market report; re-run with images."
+}
