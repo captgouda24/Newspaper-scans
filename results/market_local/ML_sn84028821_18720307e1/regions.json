@@ -1,0 +1,102 @@
+{
+ "issue": "ML_sn84028821_18720307e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8386,
+   "ocr_real_words": 0.884,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.869,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7566,
+   "ocr_real_words": 0.889,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.882,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 7564,
+   "ocr_real_words": 0.877,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.868,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6140,
+   "ocr_real_words": 0.801,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.779,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028821_18720307_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.429,
+    0.591,
+    0.573,
+    0.982
+   ],
+   "ocr_hint": "FLOUR, W bbl, .Retail. -6 75 7 00\nWHEAT. White W bush- al 45\nWHEAT. Red. bush. 1 40\nCORN, per hush (new) . - 40\nitir CO\nBARLEY, ' 00\nCLO 6 00\nTIMOTHY SEED, - . ",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00378,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

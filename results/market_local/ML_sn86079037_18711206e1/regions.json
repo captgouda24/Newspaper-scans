@@ -1,0 +1,99 @@
+{
+ "issue": "ML_sn86079037_18711206e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4876,
+   "ocr_real_words": 0.804,
+   "ocr_clean": 0.944,
+   "ocr_digits": 0.053,
+   "ocr_q": 0.775,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6209,
+   "ocr_real_words": 0.669,
+   "ocr_clean": 0.886,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.605,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6377,
+   "ocr_real_words": 0.538,
+   "ocr_clean": 0.853,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.469,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4310,
+   "ocr_real_words": 0.602,
+   "ocr_clean": 0.862,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.53,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn86079037_18711206_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.0,
+    0.0,
+    0.56,
+    0.56
+   ],
+   "ocr_hint": "haiku screen: r1c1",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  3
+ ],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 1,
+  "cost_usd": 0.00724,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

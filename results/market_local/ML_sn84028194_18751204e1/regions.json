@@ -1,0 +1,107 @@
+{
+ "issue": "ML_sn84028194_18751204e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 13565,
+   "ocr_real_words": 0.895,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.895,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:0029602899A:1875120401:0307"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11094,
+   "ocr_real_words": 0.887,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.887,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:0029602899A:1875120401:0308"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10310,
+   "ocr_real_words": 0.887,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.882,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:0029602899A:1875120401:0309"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 14820,
+   "ocr_real_words": 0.914,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.008,
+   "ocr_q": 0.921,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:0029602899A:1875120401:0310"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028194_18751204_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.649,
+    0.07,
+    0.758,
+    0.242
+   ],
+   "ocr_hint": "XXX Pastry Flour 1 60\nXXXX White Wheat 8 00\nRve 00\nGraham Flour ner bbl S 00\nCorn Meal. 2S.9C ton i eo\nShorts SCOOVton 1 S\nChop Feed, KM fltoa 1 SO\nNo. 1 White ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00383,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
