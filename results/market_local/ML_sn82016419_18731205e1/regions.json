@@ -1,0 +1,116 @@
+{
+ "issue": "ML_sn82016419_18731205e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 10274,
+   "ocr_real_words": 0.886,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.881,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 11246,
+   "ocr_real_words": 0.823,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.181,
+   "ocr_q": 0.805,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8846,
+   "ocr_real_words": 0.805,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.78,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5718,
+   "ocr_real_words": 0.737,
+   "ocr_clean": 0.914,
+   "ocr_digits": 0.058,
+   "ocr_q": 0.688,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn82016419_18731205_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.85,
+    0.079,
+    0.959,
+    0.192
+   ],
+   "ocr_hint": "GRAIN.\nCorn, No. 3, in oar, per bu.hal. 25a87\nwhite shelled.\nOat.\nFLOUR,\nBest fall, 84.00 No. 3, 83.50. No. a 94.00.\nSpring wheat flour No. 1. 98.00. No. t\n2.60",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn82016419_18731205_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.855,
+    0.296,
+    0.965,
+    0.417
+   ],
+   "ocr_hint": "Chickens, live per doa -88 \" t9.9Ba8.09\nTurkeys, \" - Jtfl , MH\nQeee. \" f .08 ,i5\nChickens dressed ' J 7S 18\nPrairie rr, new, per ton, . 8.604\nCastor oil, white,",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00543,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

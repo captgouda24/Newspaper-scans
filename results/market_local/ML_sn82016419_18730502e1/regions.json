@@ -1,0 +1,129 @@
+{
+ "issue": "ML_sn82016419_18730502e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9072,
+   "ocr_real_words": 0.868,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.86,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10720,
+   "ocr_real_words": 0.882,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.875,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 9355,
+   "ocr_real_words": 0.858,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.061,
+   "ocr_q": 0.845,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5415,
+   "ocr_real_words": 0.819,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.054,
+   "ocr_q": 0.793,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn82016419_18730502_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.594,
+    0.029,
+    0.744,
+    0.341
+   ],
+   "ocr_hint": "Corn, No. 2, in er, per bushel, J3c\nlOats, little doing, 18 lSe, '\nBest rail, $&0fi.00 Xo. 2, $4.60. No.\na, 4.ou. bpnng wheat flour So. 1, $10 a\n$4: No. 2 $3.50",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn82016419_18730502_e1_s02",
+    "box": [
+     0.578,
+     0.902,
+     0.687,
+     1
+    ],
+    "ocr_hint": "Chicago Live Stock Market.\nCATTLE Quiet, good shipping grades\nsteady; 5 lOai SO for fair to choice, 4 V0\nfor medium fleshy steers and feeders; $4\n35a4 50 for fa",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00601,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
