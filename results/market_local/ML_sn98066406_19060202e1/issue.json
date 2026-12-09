@@ -1,0 +1,14 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn98066406_19060202e1",
+ "pages_checked": [
+  2
+ ],
+ "reports": [],
+ "screen": {
+  "regions": 3,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "INCOMPLETE: only the page 2 region could be examined. Page 2 region (0.433,0.575,0.574,0.768) is a Swift & Co. institutional advertisement ('Year 1905 Sales', 'Margin of Profit', 'Economic Advantages') mentioning produce/hides/wools in prose, with no prices for a market - not a market report, skipped. The zooms for the page 6 region (0.695,0.439,0.838,0.817; distant_hint true, OCR shows a live stock report with veal calves, sheep and lambs quotations) and the page 8 region (0.792,0.665,0.901,0.773; OCR hint 'Produce') were NOT pre-fetched and could not be fetched: the fetch_page_tiles.py --zoom command was denied by the sandbox (Bash permission denied in don't ask mode). Those two regions remain unread and may well contain market reports; this issue needs to be re-run once image fetching is permitted."
+}
