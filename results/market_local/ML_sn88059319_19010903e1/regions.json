@@ -1,0 +1,136 @@
+{
+ "issue": "ML_sn88059319_19010903e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3078,
+   "ocr_real_words": 0.917,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.913,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_frawley_ver01:data:sn88059319:00415622867:1901090301:0539"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 5786,
+   "ocr_real_words": 0.909,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.008,
+   "ocr_q": 0.915,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_frawley_ver01:data:sn88059319:00415622867:1901090301:0540"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6387,
+   "ocr_real_words": 0.921,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.918,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_frawley_ver01:data:sn88059319:00415622867:1901090301:0541"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5396,
+   "ocr_real_words": 0.932,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.924,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_frawley_ver01:data:sn88059319:00415622867:1901090301:0542"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88059319_19010903_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.831,
+    0.758,
+    0.971,
+    0.861
+   ],
+   "ocr_hint": "Barley 40 50\nOata 2S380\nBliellod Com\nTimothy H.-od por ewe \u2022. ..4.5024.60\nFlax soail\nClover isr svyt ....1 23\u00ae",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88059319_19010903_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.524,
+    0.06,
+    0.785,
+    0.316
+   ],
+   "ocr_hint": "CORN\u2014Higher. Cash, 6Hfc@s4%c Sep September, - Safat Deposit\ntember, September, H%@6s4c: October, 6334\u00ae64%c De December, -\ncember, December, 664S67c May. 57%@69U",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88059319_19010903_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.526,
+    0.375,
+    0.725,
+    0.516
+   ],
+   "ocr_hint": "on others. Native beef Steers, $4.C0@5.S5\nWestern Steers steady, J3.G0G4.G0 Texas Cresco, Iowa.\nSteers, $3.2&@4.30 Cows and Heifers 10c\nhigher, J2.60\u00ae-i.20 Cann",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88059319_19010903_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.041,
+    0.605,
+    0.18,
+    0.728
+   ],
+   "ocr_hint": "Highest prices paid for butter and\neggs in exchange for goods.\nH. T. WILLIAMS.\nPiles! Piles! Piles!",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
