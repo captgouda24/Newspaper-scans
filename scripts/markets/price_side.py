@@ -19,8 +19,9 @@ first; selling prices measure store markups. This module labels every row, witho
                                 other way
                     report_goods  a dual good in a list with no label at all whose other rows are raw farm goods
                                 (at least 2) and no store good: the classic dealer's list. Confidence low: nothing
-                                printed says so, so it is kept out of analysis_default; its prices relative to
-                                Chicago are compared with the labelled sides in `check` (notes/price_side.md)
+                                printed says so. Butter, eggs and potatoes from such lists are in analysis_default
+                                (their prices relative to Chicago match labelled buying prices, `check`); other
+                                dual goods are not. side_labelled = 0 splits them out (notes/price_side.md)
                     commodity_default   no label: imported / manufactured goods -> sell; raw grain, live stock, hay,
                                 wool, hides -> buy; dual goods stay unknown
   price_side_conf   high | medium | low
@@ -271,11 +272,29 @@ def assign_report(rep, rows):
     return rows
 
 
+# sides decided by something printed (a column, the row's words, a section, the heading, a one-sided report)
+LABELLED = {"column", "row_text", "section", "heading", "report"}
+# dual goods whose unlabelled-farm-list side (report_goods, low) joins the default sample (owner, 2026-12-09): their
+# prices relative to Chicago / New York match labelled buying prices (notes/price_side.md)
+LIST_DEFAULT = {"butter", "eggs", "potatoes"}
+
+
+def side_labelled(r):
+    """1 if the row's side comes from a printed label (LABELLED sources), 0 if from a rule (an unlabelled farm list,
+    a commodity default) or unknown. Robustness check, labelled-only: analysis_default == 1 and (side_labelled == 1
+    or good_class == 'farm') -- the default sample without the unlabelled-list butter, eggs and potatoes."""
+    return int(r.get("price_side_source") in LABELLED)
+
+
 def analysis_default(r):
     """1 if the row belongs in the default analysis sample (pass-through, trade costs): a farm or dual good on the
-    BUY side at high or medium confidence. Store markups use price_side == 'sell' instead."""
-    return int(r.get("good_class") in ("farm", "dual") and r.get("price_side") == "buy"
-               and r.get("price_side_conf") in ("high", "medium"))
+    BUY side at high or medium confidence, plus butter, eggs and potatoes bought in an unlabelled list of farm goods
+    (report_goods, low). Store markups use price_side == 'sell' instead."""
+    if r.get("price_side") != "buy" or r.get("good_class") not in ("farm", "dual"):
+        return 0
+    return int(r.get("price_side_conf") in ("high", "medium") or
+               (r.get("good_class") == "dual" and r.get("price_side_source") == "report_goods"
+                and r.get("product") in LIST_DEFAULT))
 
 
 SIDE_COLS = ["good_class", "price_side", "price_side_source", "price_side_conf", "price_side_level", "price_side_cue",
@@ -383,6 +402,7 @@ def cmd_summary(a):
     by_src = collections.Counter()
     by_class = collections.defaultdict(collections.Counter)
     flags = collections.Counter()
+    dflt = collections.Counter()
     n = 0
     for r in _read(a.prices):
         if r["reading"] != "first":
@@ -397,6 +417,8 @@ def cmd_summary(a):
         by_class[r["good_class"] or "(none)"]["rows"] += 1
         if r["price_side_flag"]:
             flags[r["price_side_flag"]] += 1
+        if analysis_default(r):
+            dflt[(r["good_class"], "labelled" if side_labelled(r) else "unlabelled")] += 1
     srcs = ["column", "row_text", "section", "heading", "report", "report_goods", "commodity_default"]
     with open(out / "side_by_product.csv", "w", newline="") as fh:
         w = csv.writer(fh)
@@ -414,7 +436,8 @@ def cmd_summary(a):
             w.writerow([s, src, conf, k, round(100 * k / n, 2)])
     summ = {"first_reading_rows": n,
             "by_good_class": {k: {s: v[s] for s in ("rows", "buy", "sell", "unknown")} for k, v in by_class.items()},
-            "flags": dict(flags)}
+            "flags": dict(flags),
+            "analysis_default_rows": {f"{g}_{k}": v for (g, k), v in sorted(dflt.items())}}
     dual = by_class.get("dual", collections.Counter())
     if dual["rows"]:
         summ["dual_unknown_pct"] = round(100 * dual["unknown"] / dual["rows"], 1)
