@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn84027186_18780405e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7745,
+   "ocr_real_words": 0.933,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.94,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84027186:00279528918:1878040501:0479"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7630,
+   "ocr_real_words": 0.923,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.915,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84027186:00279528918:1878040501:0480"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 7581,
+   "ocr_real_words": 0.933,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.932,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84027186:00279528918:1878040501:0481"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7827,
+   "ocr_real_words": 0.904,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.88,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84027186:00279528918:1878040501:0482"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027186_18780405_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.036,
+    0.299,
+    0.279,
+    0.526
+   ],
+   "ocr_hint": "INDEPENDENCE MARKETS.\nWheat 85\u00ae 93\nCorn- 80 lts,New 22\u00ae 23\nOats -32 lbs 17'-i@ 18\nBarley 25\u00ae 35\nTimothy Seed, \u00a91 00\nClover Seed, 4 00 50\nMax 85 @90\nWOOL. LIVE S",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

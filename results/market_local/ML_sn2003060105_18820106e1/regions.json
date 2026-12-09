@@ -1,0 +1,139 @@
+{
+ "issue": "ML_sn2003060105_18820106e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7119,
+   "ocr_real_words": 0.919,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.932,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_detroit_ver02:data:sn2003060105:00296023553:1882010601:0113"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4200,
+   "ocr_real_words": 0.871,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.07,
+   "ocr_q": 0.857,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_detroit_ver02:data:sn2003060105:00296023553:1882010601:0114"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5941,
+   "ocr_real_words": 0.816,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.795,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_detroit_ver02:data:sn2003060105:00296023553:1882010601:0115"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8167,
+   "ocr_real_words": 0.771,
+   "ocr_clean": 0.951,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.749,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_detroit_ver02:data:sn2003060105:00296023553:1882010601:0116"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn2003060105_18820106_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.067,
+    0.685,
+    0.205,
+    0.809
+   ],
+   "ocr_hint": "The market continues to bo well supplied\nwith dressed hogs which to-day sell reudily\nrow $0.80 to 27 per hundred; beef by the\naide from 4 to G cts. per lb. ; dr",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn2003060105_18820106_e1_s02",
+    "box": [
+     0.073,
+     0.732,
+     0.21,
+     0.871
+    ],
+    "ocr_hint": "receipts of grain in Detroit for the\nyear 1881 as follows: Flour, 447, 447,-909 -\n909 447,-909 barrels; wheat, 5,807,073 bushels,\ncorn, 790,357 bushels; oats, 7",
+    "distant_cities": [
+     "detroit"
+    ]
+   },
+   {
+    "page_seq": 4,
+    "page_id": "sn2003060105_18820106_e1_s04",
+    "box": [
+     0.333,
+     0.48,
+     0.429,
+     0.564
+    ],
+    "ocr_hint": "DETROIT MARKETS.",
+    "distant_cities": [
+     "detroit"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

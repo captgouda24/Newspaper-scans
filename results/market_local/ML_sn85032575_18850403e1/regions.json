@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85032575_18850403e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11405,
+   "ocr_real_words": 0.822,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.804,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn85032575:00237281901:1885040301:0284"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 5824,
+   "ocr_real_words": 0.809,
+   "ocr_clean": 0.926,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.765,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn85032575:00237281901:1885040301:0285"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5858,
+   "ocr_real_words": 0.828,
+   "ocr_clean": 0.911,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.771,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn85032575:00237281901:1885040301:0286"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3860,
+   "ocr_real_words": 0.922,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.909,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn85032575:00237281901:1885040301:0287"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85032575_18850403_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.672,
+    0.039,
+    0.78,
+    0.236
+   ],
+   "ocr_hint": "WICHITA MARKETS.\nWichita Live fctock Market.\n(Berlsed dally by the Wichita 3tk Yard Co\n1SX to It hands, i to 7 years old 903110\nHtolihantlt. to7vean old... lto4",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85032575_18850403_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.674,
+    0.266,
+    0.781,
+    0.391
+   ],
+   "ocr_hint": "Corn meal green, 73S31; dried, 889.\nVrovistona Hrv salt shonldera, rc. ; clear\nsides, 7; long sidei, b1,; clear rib sld-t. 7;\n.moted .lmnl.lers -h: lonir clear ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

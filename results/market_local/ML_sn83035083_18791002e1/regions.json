@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn83035083_18791002e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7218,
+   "ocr_real_words": 0.92,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.925,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027194:1879100201:0503"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 7098,
+   "ocr_real_words": 0.921,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.931,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027194:1879100201:0504"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7231,
+   "ocr_real_words": 0.912,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.06,
+   "ocr_q": 0.901,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027194:1879100201:0505"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8762,
+   "ocr_real_words": 0.917,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.924,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027194:1879100201:0506"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83035083_18791002_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.626,
+    0.484,
+    0.757,
+    0.653
+   ],
+   "ocr_hint": "Chop, $1; Com Meal, $1 00; Oil Meal. $3 50.\nWHBAT-1 IB.\n. CORN Shel led brings 50c ; ears.fflc.\nOATS new 27; old cts.\nRYE-No. 1 brings 45 BARLEY' None in. marke",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83035083_18791002_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.611,
+    0.216,
+    0.735,
+    0.383
+   ],
+   "ocr_hint": "Markets. Our\nDE ESS GOODS\nDepartment never was more complete, with de desirable -\nsirable desirable Low. Medium and High Priced\nFashionable Goods!\nin all the ne",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
