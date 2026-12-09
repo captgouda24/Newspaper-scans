@@ -21,19 +21,22 @@ wfile = "data/gaez/panel/county_year_weather_1870_1920.csv.gz"
 if not os.path.exists(wfile) or "--nclimdiv" in sys.argv:
     wfile = "data/gaez/panel/county_year_weather.csv.gz"
 W = pd.read_csv(wfile)
-# weather spec: prefer degree days (gdd/edd from PRISM/station) if present, else nClimDiv approximations
-if {"gdd_10_29", "edd_29"} <= set(W.columns):
-    WEATHER = ["gdd_10_29", "edd_29", "gs_pcpn"]
+# weather spec: prefer degree days (gdd/edd from PRISM/station) if present, else nClimDiv approximations.
+# Corn: Apr-Sep season. Wheat/oats: Apr-Jun season (+ Oct-Mar precipitation for wheat) when the small-grain file exists.
+if {"gdd10_29", "edd29"} <= set(W.columns):
+    GS = ["gdd10_29", "edd29", "gs_pcpn"]
 else:
-    WEATHER = ["gdd_approx", "gs_tmax", "gs_pcpn"]
-if "lbda_pdsi" in W.columns:
-    WEATHER_EXTRA = ["lbda_pdsi"]
-elif "jja_pdsi" in W.columns:
-    WEATHER_EXTRA = ["jja_pdsi"]
+    GS = ["gdd_approx", "gs_tmax", "gs_pcpn"]
+DROUGHT = [v for v in ("lbda_pdsi", "jja_pdsi") if v in W.columns][:1]
+sgf = "data/gaez/panel/county_year_weather_smallgrain.csv.gz"
+if os.path.exists(sgf) and "lbda_pdsi" in W.columns and "--nclimdiv" not in sys.argv:
+    SG = pd.read_csv(sgf).drop(columns="source")
+    W = W.merge(SG, on=["year", "id", "version"], how="left")
+    WEATHER_BY_CROP = {"corn": GS, "wheat": ["sg_gdd", "sg_edd", "sg_pcpn", "fw_pcpn"], "oats": ["sg_gdd", "sg_edd", "sg_pcpn"]}
 else:
-    WEATHER_EXTRA = []
-W = W.dropna(subset=WEATHER)
-for v in WEATHER:
+    WEATHER_BY_CROP = {c: GS for c in ("corn", "wheat", "oats")}
+W = W.drop(columns=[c for c in ("state", "source") if c in W.columns])
+for v in set(sum(WEATHER_BY_CROP.values(), [])):
     W[v + "_sq"] = W[v] ** 2
 soil = pd.read_csv("data/gaez/panel/county_soil.csv")
 gz = pd.read_csv("data/gaez/panel/county_gaez_v4.csv")
@@ -46,6 +49,7 @@ os.makedirs("output/gaez", exist_ok=True)
 preds, suits = [], []
 for crop in ["corn", "wheat", "oats"]:
     sv, gv = SOILV[crop], GZV[crop]
+    WEATHER, WEATHER_EXTRA = WEATHER_BY_CROP[crop], DROUGHT
     d = Y[Y.crop == crop].merge(base, on=["year", "id", "version", "state"])
     d = d.dropna(subset=[sv, gv] + WEATHER + WEATHER_EXTRA)
     d["ly"] = np.log(d.yield_bu_ac)
@@ -66,11 +70,24 @@ for crop in ["corn", "wheat", "oats"]:
         oos.append(pd.DataFrame({"y": te.ly, "p": p, "yr": yv}))
     oos = pd.concat(oos) if oos else pd.DataFrame(columns=["y", "p", "yr"])
     r2_oos = 1 - ((oos.y - oos.p) ** 2).sum() / ((oos.y - oos.y.mean()) ** 2).sum() if len(oos) else np.nan
+    # 5-fold cross-validation grouped by county (year and state FE estimated on the other counties): cross-sectional skill
+    rng = np.random.default_rng(20261209)
+    ids = d.id.unique(); fold = dict(zip(ids, rng.integers(0, 5, len(ids))))
+    cv = []
+    for k in range(5):
+        tr, te = d[d.id.map(fold) != k], d[d.id.map(fold) == k]
+        te = te[te.year.isin(tr.year.unique()) & te.state.isin(tr.state.unique())]
+        mm = smf.wls(f, data=tr, weights=tr.acres).fit()
+        cv.append(pd.DataFrame({"y": te.ly, "p": mm.predict(te), "yr": te.year}))
+    cv = pd.concat(cv)
+    r2_cv = 1 - ((cv.y - cv.p) ** 2).sum() / ((cv.y - cv.y.mean()) ** 2).sum()
+    loyo_by = oos.groupby("yr").apply(lambda g: pd.Series({"n": len(g), "bias": (g.p - g.y).mean()})).round(3) if len(oos) else ""
     with open(f"output/gaez/yield_model_{crop}.txt", "w") as fh:
-        fh.write(f"weather file: {wfile}\nN={len(d)} counties={d.id.nunique()} years={sorted(d.year.unique())}\n")
+        fh.write(f"county-grouped 5-fold CV R2 (log yield) = {r2_cv:.3f}\nleave-one-year-out bias by year:\n{loyo_by}\n")
+        fh.write(f"weather file: {wfile}; weather vars: {WEATHER + WEATHER_EXTRA}\nN={len(d)} counties={d.id.nunique()} years={sorted(d.year.unique())}\n")
         fh.write(f"sources: {d.source.value_counts().to_dict()}\nleave-one-year-out R2 (log yield) = {r2_oos:.3f}\n\n")
         fh.write(m.summary().as_text())
-    print(crop, "N", len(d), "R2 %.3f" % m.rsquared, "LOYO R2 %.3f" % r2_oos)
+    print(crop, "N", len(d), "R2 %.3f" % m.rsquared, "LOYO R2 %.3f" % r2_oos, "county-CV R2 %.3f" % r2_cv)
     # predictions: linear index by hand. Year FE -> mean over estimation years (reference year = 0);
     # state FE -> own state's effect, or the mean state effect for states without yield data.
     b = m.params
@@ -94,4 +111,4 @@ for crop in ["corn", "wheat", "oats"]:
 pd.concat(preds).to_csv("data/gaez/panel/potential_yield_county_year.csv.gz", index=False, float_format="%.2f")
 pd.concat(suits).pivot_table(index=["id", "version", "state"], columns="crop", values="suit_bu_ac").add_prefix("suit_").reset_index() \
     .to_csv("data/gaez/panel/suitability_county.csv", index=False, float_format="%.2f")
-print("weather:", wfile, WEATHER + WEATHER_EXTRA)
+print("weather:", wfile, WEATHER_BY_CROP, DROUGHT)

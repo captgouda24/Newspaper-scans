@@ -262,3 +262,30 @@ station series is lower when stations are sparse; use `st_*` for all years, or p
 often zero, so gs_tmax/gs_tmin/EDD are less reliable than gs_tmpc. (3) FORTS values are quality-controlled by MRCC
 only in part; flags 2/3/ER/M are dropped. (4) PRISM AN is not recommended for long-term trends (station network
 changes); fine for year-to-year shocks.
+
+## Phase 2: model v1 (1870-1920 weather; supersedes v0 above)
+- **Weather.** `county_year_weather_1870_1920.csv.gz` (PRISM 1895-, stations before, LBDA). Corn uses the Apr-Sep season:
+  GDD 10-29C, EDD above 29C and precipitation. Wheat and oats use Apr-Jun GDD, EDD and precipitation; wheat also uses
+  Oct-Mar precipitation (`county_year_weather_smallgrain.csv.gz`). All crops add LBDA summer PMDI, NCCPI and GAEZ
+  suitability. State and year FE, acre weights.
+- **Estimation sample.** IA KS NE census 1909 and 1919; NASS county estimates NE 1910-20, OH 1918-20, MO 1919-20;
+  Kansas Board of Agriculture 1879, 1883-84, 1893-94, 1917-18.
+- **Fit:**
+
+  | Crop | N | R2 | County-grouped 5-fold CV R2 | Leave-one-year-out R2 | Corr(log actual, log pred.) | Corr(county mean yield, suitability) |
+  |---|---|---|---|---|---|---|
+  | Corn | 2,681 | 0.76 | 0.73 | 0.61 | 0.82 | 0.90 |
+  | Wheat | 1,660 | 0.64 | 0.56 | -0.70 | 0.60 | 0.66 |
+  | Oats | 1,617 | 0.62 | 0.62 | 0.27 | 0.63 | 0.76 |
+
+- **Corn** follows the Schlenker-Roberts pattern: EDD lowers yield (-0.012 log points per degree-day above 29C), and
+  precipitation and PMDI raise it.
+- **Wheat and oats** are good cross-sectionally (county-CV), but the model misses aggregate year shocks. For example,
+  Kansas wheat in 1893-94 is overpredicted by about 0.75 log points (the drought and chinch-bug failures). Treat
+  `yhat_wheat` as a weather-driven potential, not a forecast of realised yields.
+- **Use in the price panel.**
+  - `suit_*`: time-invariant land quality, exogenous to settlement.
+  - `yhat_*`: weather-driven potential yield for each county-year (a supply shock).
+  - Raw weather (`edd29`, `gs_pcpn`, `lbda_pdsi`) is better as instruments, because it carries no model error.
+- **Michigan** has no county yields before 1920 in our sources. Its `yhat`/`suit` use the mean state effect
+  (`in_est_states` = False); treat them as extrapolations.
