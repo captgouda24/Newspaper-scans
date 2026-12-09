@@ -1,0 +1,126 @@
+{
+ "issue": "ML_sn84028385_18701102e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12738,
+   "ocr_real_words": 0.888,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.878,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10667,
+   "ocr_real_words": 0.816,
+   "ocr_clean": 0.945,
+   "ocr_digits": 0.067,
+   "ocr_q": 0.788,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 8911,
+   "ocr_real_words": 0.846,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.823,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8191,
+   "ocr_real_words": 0.846,
+   "ocr_clean": 0.951,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.822,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028385_18701102_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.641,
+    0.437,
+    0.766,
+    0.58
+   ],
+   "ocr_hint": "CHICAGO LIVE STOCK MARKET.\nfoi sale was mostly of a low order, such\nas common cows, thin steers, Texas and\nCherokee cattle, with which the market\nhas been fairl",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84028385_18701102_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.641,
+    0.808,
+    0.77,
+    0.945
+   ],
+   "ocr_hint": "for cattle at the close of the market : Kx-\ntra 1,200 to 1,500 steers 7a7.50: good to I\nprime 1.1U0 to 1 'DO. D.2. a..)0 : common !\nto medium. 1.0OU to l.loi). ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028385_18701102_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.747,
+    0.017,
+    0.863,
+    0.154
+   ],
+   "ocr_hint": "Retail Price Current. Corrected Weekly.\n' Warrf.x, Ohio, Xoveinljer 1,170,\nWheat, White 11JBm1 SO '\ndo .No.1 Ked M) ;\ndo So. i do 1,10 :\nRye, No. 1..\ndo -1 ?.Z ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00436,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

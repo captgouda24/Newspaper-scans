@@ -1,0 +1,104 @@
+{
+ "issue": "ML_sn84027352_18721003e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9412,
+   "ocr_real_words": 0.897,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.892,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 9702,
+   "ocr_real_words": 0.899,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.886,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8041,
+   "ocr_real_words": 0.788,
+   "ocr_clean": 0.938,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.755,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6815,
+   "ocr_real_words": 0.81,
+   "ocr_clean": 0.935,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.773,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027352_18721003_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.866,
+    0.433,
+    0.985,
+    0.63
+   ],
+   "ocr_hint": "CATTLE\u2014Receipts 1721 head, very\ndnll\u2014no market.\nHOGS\u2014Receipts 1100 head\nlower 4.50@5.05.\nFLOUR\u2014Firm.\nWHEAT\u2014Strong, No. 3 f$U $1.70 WHEAT\u2014Easior s1.51 ($53 for S",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00559,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
