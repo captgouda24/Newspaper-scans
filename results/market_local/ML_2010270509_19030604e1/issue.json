@@ -1,0 +1,104 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_2010270509_19030604e1",
+ "pages_checked": [
+  4,
+  6
+ ],
+ "reports": [
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.35,
+    0.79,
+    0.5,
+    0.84
+   ],
+   "distant": false,
+   "heading": "Enormous Prices for English Cattle.",
+   "market_place": null,
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Bulls and cows",
+     "grade_text": null,
+     "price_text": "$2,100 to $6,250",
+     "per_text": "per head",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "O'Neill",
+    "state": "NE",
+    "lat": 42.457652,
+    "lon": -98.647789,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 6,
+   "bbox": [
+    0.51,
+    0.05,
+    0.66,
+    0.4
+   ],
+   "distant": true,
+   "heading": "SOUTH OMAHA.",
+   "market_place": "South Omaha",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "South Omaha",
+    "state": "NE",
+    "lat": 41.2105544,
+    "lon": -95.9625144,
+    "miles": 162.9,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 6,
+   "bbox": [
+    0.51,
+    0.4,
+    0.66,
+    0.54
+   ],
+   "distant": true,
+   "heading": "KANSAS CITY.",
+   "market_place": "Kansas City",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Kansas City",
+    "state": "KS",
+    "lat": 39.1141708,
+    "lon": -94.627457,
+    "miles": 312.3,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": null
+}

@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn85038115_18760208e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6334,
+   "ocr_real_words": 0.558,
+   "ocr_clean": 0.826,
+   "ocr_digits": 0.06,
+   "ocr_q": 0.471,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602742A:1876020801:0458"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8098,
+   "ocr_real_words": 0.656,
+   "ocr_clean": 0.911,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.61,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602742A:1876020801:0459"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 7326,
+   "ocr_real_words": 0.701,
+   "ocr_clean": 0.887,
+   "ocr_digits": 0.087,
+   "ocr_q": 0.635,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602742A:1876020801:0460"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5173,
+   "ocr_real_words": 0.595,
+   "ocr_clean": 0.851,
+   "ocr_digits": 0.079,
+   "ocr_q": 0.517,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602742A:1876020801:0461"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18760208_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.348,
+    0.062,
+    0.49,
+    0.318
+   ],
+   "ocr_hint": "East Liberty Cattle Market.\n- CATTLE B?st 6a8 25 ; medium 5a\n5 23.; common 4 4 5; bulls 2 50a3 75;\natockers 3a4. , ; : ; .\nr HOGS-Yorkers 7 70a7 80 Phila Phila-",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn85038115_18760208_e1_s03",
+    "box": [
+     0.252,
+     0.853,
+     0.382,
+     0.977
+    ],
+    "ocr_hint": ", Chicago Cattle Market.\nt\niiijO l-f or.-:H iarf fB,bfuary-A\n.rj.CAA iLbnr-Ain xtrse.t: taaga km\n3 256; medium to fair steers, .4(25\n4 90; good steers, 5fg)5 50",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ }
+}

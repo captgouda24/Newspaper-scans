@@ -1,0 +1,118 @@
+{
+ "issue": "ML_sn87076843_18720823e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12446,
+   "ocr_real_words": 0.893,
+   "ocr_clean": 0.972,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.886,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1872082301:0520"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3695,
+   "ocr_real_words": 0.724,
+   "ocr_clean": 0.885,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.655,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1872082301:0521"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 3377,
+   "ocr_real_words": 0.954,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.965,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1872082301:0522"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4574,
+   "ocr_real_words": 0.821,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.807,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1872082301:0523"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18720823_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.469,
+    0.33,
+    0.599,
+    0.466
+   ],
+   "ocr_hint": "Porkbbl ... $14 00 Chickens V lb .. .8o\nHogs .84 45(d5 tmlTorkeyt V ft 124\nPotatoes 6i)(ct\"J: Bjans, Navy.. $2 40\nDried Apples IJoj Beana, Common 1 40\nHotter 12",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076843_18720823_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.594,
+    0.689,
+    0.736,
+    0.802
+   ],
+   "ocr_hint": "BARLEY No. 50 44\nCLEVELAND.\nWIIK AT-No. 3 Red, Now $1.41 7J\nCORN ... .4 frh\nby\nOATS No. 3, New Si -o-iX\nDETROIT.\nself self-sown - Extra l.Mtl ffa\nCORN No. 1 . .",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn87076843_18720823_e1_s04",
+    "box": [
+     0.594,
+     0.472,
+     0.728,
+     0.598
+    ],
+    "ocr_hint": "THE MARKETS.\nNEW YORK, August 15, 1872.\nBEKF CATTLE ft J1S.50\nIK Hirt Live 4..W H S.OO\nS1IKKP Live B.IK) & 7.00\nlet\nniTTON-Middlinjr\nFI.OVK (iood to Choice 7.40",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}
