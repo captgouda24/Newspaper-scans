@@ -1,0 +1,119 @@
+{
+ "issue": "ML_sn85038145_18700915e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6596,
+   "ocr_real_words": 0.906,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.908,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6221,
+   "ocr_real_words": 0.726,
+   "ocr_clean": 0.923,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.685,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7404,
+   "ocr_real_words": 0.819,
+   "ocr_clean": 0.937,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.784,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3690,
+   "ocr_real_words": 0.778,
+   "ocr_clean": 0.93,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.739,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038145_18700915_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.273,
+    0.194,
+    0.404,
+    0.309
+   ],
+   "ocr_hint": "COUNTRY PRODUCE!\nor all kinds. Mich as Bacon, llnttcr.aml F.jrgt,\ntaken in exchange lor (iiinds and Oroceiies.\nYt est L.ancasuu, j uiic ,\nD. Furtwangler,",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn85038145_18700915_e1_s03",
+    "box": [
+     0.588,
+     0.867,
+     0.828,
+     0.98
+    ],
+    "ocr_hint": "CINCINNATI MARKET.\nCATTLE We quote extra shipping ,,,.,,, .,kw 'tne ' Klastic Wk stitch\"\ncattle at 6 OOffr\" 50: prime butchers\nstock at $5 (I0(S5 61; medium do.",
+    "distant_cities": [
+     "cincinnati"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.0069,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
