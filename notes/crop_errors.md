@@ -96,8 +96,9 @@ crops are not stored. The readings only carry report boxes, which match the full
    - Extend it down so the zoom reaches at least **0.40** below the region's top.
    - On the four failing issues this makes the report boxes 100% inside, against 70%, 20% and 0% now (the last one
      was already inside).
-   - Zoom area on the 80 gold issues: 0.172 → 0.210 page per issue (+22%). Image input is about 60% of reader input
-     tokens, so the reader costs roughly +5-8% per issue.
+   - Zoom area on the 80 gold issues: 0.172 → 0.210 page per issue (+22%).
+   - Images are about 4,200 of the 5,900 uncached input tokens (cost-lever test: 0.6 scale saved about 1,500). So
+     this adds about 900 input tokens: about +$0.003 per issue, +9% of $0.029. Output tokens may also change.
    - Height alone fixes Napoleon and Wichita (+13% area); width alone fixes Alma (+6%).
 2. **One more MORE round:** allow it when the re-read still says a report is cut off (Alma runs 3 and 5).
 3. **Treat heading-only regions as headings:** a short region whose OCR hint is mostly a heading should get the
