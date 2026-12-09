@@ -1,0 +1,136 @@
+{
+ "issue": "ML_sn87076843_18720202e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5954,
+   "ocr_real_words": 0.946,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.957,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1872020201:0402"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4118,
+   "ocr_real_words": 0.775,
+   "ocr_clean": 0.94,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.744,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1872020201:0403"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 3842,
+   "ocr_real_words": 0.907,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.915,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1872020201:0404"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 5940,
+   "ocr_real_words": 0.719,
+   "ocr_clean": 0.903,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.663,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1872020201:0405"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18720202_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.393,
+    0.457,
+    0.528,
+    0.583
+   ],
+   "ocr_hint": "CORRECTED WEEKLY BY GILBERT BEACH AND\nJAMES P. AVERILL.\nPERRYSBURG, February 1, 1872.\nWheat Vn. 1 30.?1 40 Flour bl.6 00(27 50\nCorn V 100 lbs M(t'oc Oita 33..S3",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076843_18720202_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.582,
+    0.367,
+    0.714,
+    0.585
+   ],
+   "ocr_hint": "CORN New .\"I '..'. .48\nOATS Mixed\nRYE .88 .fl\nBARLEY .80 GJ .81)\nLAUD .08.W .0!l\nPORK Mess 13 14 (5 13 25\nIl(MI?-f,!-c 40\nBEEF CATTLE . 3.U0\nST. LOUIS.\nBEEF CAT",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn87076843_18720202_e1_s04",
+    "box": [
+     0.582,
+     0.211,
+     0.714,
+     0.344
+    ],
+    "ocr_hint": "THE MARKETS.\nNEW YORK January 26, 1872.\nBEK\" CATTLE.. fit no if.$i:),no\nHOU3 Live.. , 4.75 0X5\nPressed. Western. . . . 5 -r, fa h no\nSIIETT Live 8i\nCOTTOJt Midd",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
