@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn84022835_18821215e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5040,
+   "ocr_real_words": 0.67,
+   "ocr_clean": 0.874,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.598,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10041,
+   "ocr_real_words": 0.736,
+   "ocr_clean": 0.929,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.699,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8902,
+   "ocr_real_words": 0.748,
+   "ocr_clean": 0.922,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.704,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4370,
+   "ocr_real_words": 0.751,
+   "ocr_clean": 0.913,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.7,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84022835_18821215_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.492,
+    0.748,
+    0.621,
+    0.89
+   ],
+   "ocr_hint": "produce steers tli3t will easily weigh\nthirty hundred ponnds per pair at four\nto five years old. and she should be able\nto give from twelve to sixteen quarts of",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84022835_18821215_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.51,
+    0.332,
+    0.626,
+    0.453
+   ],
+   "ocr_hint": "Wheat AO C5 cbj.\nOau 22 cu.\nCorn 30 ft\",\nrotatoes 30 & 35 ct.\nFat Cutilo- S3 ) 3 50 per cwt.\nFat Ho.-$4 5ni)4 7J \"\nButter 20 ct.\nEyi 25 cu.\nChickens $1 75 ($ 2 ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
