@@ -1,0 +1,99 @@
+{
+ "issue": "ML_sn84022835_18770301e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6772,
+   "ocr_real_words": 0.887,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.873,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dunning_ver01:data:sn84022835:00237285001:1877030101:0487"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4554,
+   "ocr_real_words": 0.782,
+   "ocr_clean": 0.927,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.741,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dunning_ver01:data:sn84022835:00237285001:1877030101:0488"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4082,
+   "ocr_real_words": 0.857,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.836,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dunning_ver01:data:sn84022835:00237285001:1877030101:0489"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6733,
+   "ocr_real_words": 0.765,
+   "ocr_clean": 0.914,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.714,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dunning_ver01:data:sn84022835:00237285001:1877030101:0490"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84022835_18770301_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.297,
+    0.697,
+    0.554,
+    0.916
+   ],
+   "ocr_hint": "Beef Cattle Fair to :nolee f 4 75 asm\nFlour Fall XX 13 an\nWheat o 2 Ked\nCorn- No 2., 3f\nRye No I a bTJs\"\nPork Mesa.... 18 A0 al6 75\nlord io2 a\nFloor... ........",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
