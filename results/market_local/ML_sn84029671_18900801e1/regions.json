@@ -1,0 +1,88 @@
+{
+ "issue": "ML_sn84029671_18900801e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_douglas_ver01:data:sn84029671:00212473261:1890080101:0041"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_douglas_ver01:data:sn84029671:00212473261:1890080101:0042"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_douglas_ver01:data:sn84029671:00212473261:1890080101:0043"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_douglas_ver01:data:sn84029671:00212473261:1890080101:0044"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84029671_18900801_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.722,
+    0.719,
+    0.953,
+    0.991
+   ],
+   "ocr_hint": "CATTLB Shipping steers.... It) 4 45\nHOGS Packing and shipping S 90 at S 80\nfcliEKP Fair to choice 4 00 S SO\nFXOUUvr inter wheat. 4 o a 4 SO\nWHKAT No. 2 red...\nC",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84029671_18900801_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.482,
+    0.271,
+    0.609,
+    0.434
+   ],
+   "ocr_hint": "markets for their surplus wheat cattle\nand pork and the decrease of the tariff\nduty on clothing, hardware, tin and\nother necessaiy articles of daily and in ince",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84029671_18900801_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.504,
+    0.786,
+    0.632,
+    0.913
+   ],
+   "ocr_hint": "Produce Deal r. The following- prices are 1\npaid by the dealers: I\nWheat .. nan), 85 to SO j\nBye. 5 1\nOats\nCorn Ji to 29\nMillet Seed bo to as\nObiona 55 to 75\npo",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
