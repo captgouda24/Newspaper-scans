@@ -1,0 +1,158 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn94056415_19030605e1",
+ "pages_checked": [
+  4,
+  6
+ ],
+ "reports": [
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.238,
+    0.712,
+    0.374,
+    0.759
+   ],
+   "distant": false,
+   "heading": "McCook Market Quotations.",
+   "market_place": "McCook",
+   "date_text": "Corrected Friday morning",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Corn",
+     "grade_text": null,
+     "price_text": "36",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": null,
+     "price_text": "55",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Oats",
+     "grade_text": null,
+     "price_text": "35",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Rye",
+     "grade_text": null,
+     "price_text": "33",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Hogs",
+     "grade_text": null,
+     "price_text": "5 50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Eggs",
+     "grade_text": null,
+     "price_text": "12",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Butter",
+     "grade_text": null,
+     "price_text": "15",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Mccook",
+    "state": "NE",
+    "lat": 40.198518,
+    "lon": -100.620443,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 6,
+   "bbox": [
+    0.66,
+    0.176,
+    0.795,
+    0.389
+   ],
+   "distant": true,
+   "heading": null,
+   "market_place": null,
+   "date_text": "stock yards report, cattle/hogs/sheep",
+   "source_text": "heading cut off at top of image",
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Mccook",
+    "state": "NE",
+    "lat": 40.198518,
+    "lon": -100.620443,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 6,
+   "bbox": [
+    0.66,
+    0.386,
+    0.795,
+    0.517
+   ],
+   "distant": true,
+   "heading": "KANSAS CITY.",
+   "market_place": "Kansas City",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Kansas City",
+    "state": "KS",
+    "lat": 39.1141708,
+    "lon": -94.627457,
+    "miles": 327.4,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 3,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Image 2 top report has no visible heading or town; it is a stock-yard report (cattle, hogs, sheep) that continues above the image."
+}

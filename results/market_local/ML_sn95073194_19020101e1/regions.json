@@ -1,0 +1,129 @@
+{
+ "issue": "ML_sn95073194_19020101e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": false,
+   "note": "OCR unreadable: 'NoneType' object has no attribute 'group'",
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539306:1902010101:0045"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 3744,
+   "ocr_real_words": 0.831,
+   "ocr_clean": 0.922,
+   "ocr_digits": 0.064,
+   "ocr_q": 0.783,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539306:1902010101:0046"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3304,
+   "ocr_real_words": 0.916,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.922,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539306:1902010101:0047"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 2389,
+   "ocr_real_words": 0.778,
+   "ocr_clean": 0.928,
+   "ocr_digits": 0.067,
+   "ocr_q": 0.738,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539306:1902010101:0048"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn95073194_19020101_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.609,
+    0.08,
+    0.731,
+    0.165
+   ],
+   "ocr_hint": "Markets corrected every Tuesday af-",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn95073194_19020101_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.722,
+    0.709,
+    0.848,
+    0.8
+   ],
+   "ocr_hint": "MrHigbest market prices paid for\nHides and Tallow.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn95073194_19020101_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.162,
+    0.54,
+    0.29,
+    0.681
+   ],
+   "ocr_hint": "the market quotations based on barrels'\ngive no real idea of the true state of\nthe market. The standard barrel meas measures -\n28 Inches high, and has a circumf",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn95073194_19020101_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.276,
+    0.75,
+    0.513,
+    0.97
+   ],
+   "ocr_hint": "provisionally set at 75. Wheat and\nbarley may go up to 78, oats to .75.\nroots to 79, peas to 68, and apples to\n64 or 65. Potatoes will hardly go to exhibit st t",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [
+  1
+ ],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

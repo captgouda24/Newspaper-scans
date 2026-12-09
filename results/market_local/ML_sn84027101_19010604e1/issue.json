@@ -1,0 +1,77 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84027101_19010604e1",
+ "pages_checked": [
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.47,
+    0.08,
+    0.72,
+    0.31
+   ],
+   "distant": false,
+   "heading": "Marktberichte. Für den Großverkauf",
+   "market_place": "Dubuque",
+   "date_text": "Dubuque, den 1. Juni",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Getreide, Heu, Mehl etc.",
+     "grade_text": "?",
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Dubuque",
+    "state": "IA",
+    "lat": 42.505512,
+    "lon": -90.667314,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.47,
+    0.32,
+    0.72,
+    0.52
+   ],
+   "distant": true,
+   "heading": "Chicago, den 1. Juni. Getreide",
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 161.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 8 is only a low-resolution overview, so the Dubuque prices could not be read. They are left as \"?\" with legible 0. The Chicago report (grain, provisions, live stock) is noted only. No other market reports found on pages 1 to 7."
+}
