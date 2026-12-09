@@ -1,0 +1,135 @@
+{
+ "issue": "ML_sn84038485_18770301e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 12007,
+   "ocr_real_words": 0.859,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.838,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6019,
+   "ocr_real_words": 0.764,
+   "ocr_clean": 0.917,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.715,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6012,
+   "ocr_real_words": 0.64,
+   "ocr_clean": 0.878,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.574,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3315,
+   "ocr_real_words": 0.259,
+   "ocr_clean": 0.737,
+   "ocr_digits": 0.097,
+   "ocr_q": 0.195,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10305,
+   "ocr_real_words": 0.865,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.844,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84038485_18770301_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.531,
+    0.697,
+    0.65,
+    0.809
+   ],
+   "ocr_hint": "the followiug as tho current prices for lead leadlngstapicfr: -\nlngstapicfr: leadlngstapicfr: Flour\u2014XXX, Fall, $6.50o)7.50\nWheat\u2014No. 2 Red Winter, $1.46Jf$I.46X",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "page_id": "sn84038485_18770301_e1_s01",
+    "box": [
+     0.013,
+     0.448,
+     0.237,
+     0.586
+    ],
+    "ocr_hint": "ns quons for produce: No. 2 Chicago Spring\npVluat (New), $145 No. 2 Milwaukee\n|(Nov ), JJ.4S. Oats, Western and State,\n?.'5c Cora, AVcstern Mixed, 61c. Pork,\nFi",
+    "distant_cities": [
+     "chicago",
+     "milwaukee"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
