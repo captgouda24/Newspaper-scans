@@ -1,0 +1,112 @@
+{
+ "issue": "ML_2010270502_18880901e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4008,
+   "ocr_real_words": 0.924,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.929,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_harrison_ver01:data:2010270502:00211102500:1888090101:0237"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4345,
+   "ocr_real_words": 0.928,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.933,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_harrison_ver01:data:2010270502:00211102500:1888090101:0238"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6251,
+   "ocr_real_words": 0.908,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.91,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_harrison_ver01:data:2010270502:00211102500:1888090101:0239"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3450,
+   "ocr_real_words": 0.939,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.943,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_harrison_ver01:data:2010270502:00211102500:1888090101:0240"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "2010270502_18880901_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.574,
+    0.04,
+    0.696,
+    0.128
+   ],
+   "ocr_hint": "Corrected Weekly by T. J. Foley.\nFriday Aug. 25, 1888.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "2010270502_18880901_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.796,
+    0.764,
+    0.933,
+    0.944
+   ],
+   "ocr_hint": "highest market prices paid.\nThe best solve in the world for cats, braises,\nsores, ulcere, salt rheam, fever sores, tetter,\nchapped hands, chilblains, corns and ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

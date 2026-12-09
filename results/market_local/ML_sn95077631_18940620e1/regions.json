@@ -1,0 +1,161 @@
+{
+ "issue": "ML_sn95077631_18940620e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4010,
+   "ocr_real_words": 0.873,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.057,
+   "ocr_q": 0.855,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_flint_ver01:data:sn95077631:00296023991:1894062001:0835"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 7440,
+   "ocr_real_words": 0.889,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.148,
+   "ocr_q": 0.893,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_flint_ver01:data:sn95077631:00296023991:1894062001:0836"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5877,
+   "ocr_real_words": 0.879,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.88,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_flint_ver01:data:sn95077631:00296023991:1894062001:0837"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5689,
+   "ocr_real_words": 0.899,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.902,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_flint_ver01:data:sn95077631:00296023991:1894062001:0838"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn95077631_18940620_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.181,
+    0.877,
+    0.285,
+    0.981
+   ],
+   "ocr_hint": "Farm Produce Bought.\nFEED STORE.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn95077631_18940620_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.38,
+    0.788,
+    0.506,
+    0.889
+   ],
+   "ocr_hint": "ralr fat hogs any breed 3 00 2 00\nClass 15 Poultry.\nPair bronze turkeys 2 00 1 00\nPair common turkeys 2 00 100\nsix spring chickens 2 00 l 00",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn95077631_18940620_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.49,
+    0.018,
+    0.606,
+    0.117
+   ],
+   "ocr_hint": "Beans 2 00\nBuckwheat - 3 00\nClover, red 200 1 00\nTimothy 2 00 1 00",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn95077631_18940620_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.373,
+    0.598,
+    0.499,
+    0.698
+   ],
+   "ocr_hint": "Horses, 199. Cattle, $102. Sheep, $54.\nSwine, $41. Poultry, $58.50. Grain,\n$00.50. Fruit, $33. Vegetables, $80.50.\nPaintings, $4l.7fl. Needle work, $77.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn95077631_18940620_e1_s02",
+    "box": [
+     0.713,
+     0.287,
+     0.95,
+     0.428
+    ],
+    "ocr_hint": "Tho following quotations are copied might as well try Lo have a healthy city\nfrom the Detroit Froo Press i\nApples, 12.75 to 83.00 per barrel.\nButter, 12c to 17c",
+    "distant_cities": [
+     "detroit"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

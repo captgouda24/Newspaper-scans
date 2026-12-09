@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn95073194_18960205e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4123,
+   "ocr_real_words": 0.937,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.941,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539288:1896020501:0136"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 3635,
+   "ocr_real_words": 0.874,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.862,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539288:1896020501:0137"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2091,
+   "ocr_real_words": 0.945,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.951,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539288:1896020501:0138"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7255,
+   "ocr_real_words": 0.919,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.918,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539288:1896020501:0139"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn95073194_18960205_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.382,
+    0.28,
+    0.507,
+    0.534
+   ],
+   "ocr_hint": "Barley.... 2(8,081 42,775 $l-'4.) 520,018\nCoru 5,643.(W) 2,301,405 2.S37.W7 1,243,074\nOata 37,413 81.1GJ 13.C31 10.333\nWheat ....4,010,051) 4.C00.SM 2,497.177 2",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn95073194_18960205_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.707,
+    0.442,
+    0.833,
+    0.587
+   ],
+   "ocr_hint": "COLUMBUS -MARKETS.\niOar.jnotatioubofthcinarketsarpol.tainwl\nTuesday aft, .ruooti.iinil are correct and reliable\nat thetiuie.\n\" l\"l -.\nShelled Corn\nOnt\ni \"\nFlour",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn95073194_18960205_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.811,
+    0.771,
+    0.937,
+    0.894
+   ],
+   "ocr_hint": "BrII-Kliest market prices paid for\nHides and Tallow.\nTHIRTEENTH ST.,\nCOLUMBUS, NEBRASKA.\nUNDERTAKING !",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
