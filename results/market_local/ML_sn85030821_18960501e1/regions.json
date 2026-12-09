@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85030821_18960501e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5700,
+   "ocr_real_words": 0.924,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.924,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030821:00212472888:1896050101:0320"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5196,
+   "ocr_real_words": 0.931,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.93,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030821:00212472888:1896050101:0321"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8703,
+   "ocr_real_words": 0.873,
+   "ocr_clean": 0.951,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.848,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030821:00212472888:1896050101:0322"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 5541,
+   "ocr_real_words": 0.927,
+   "ocr_clean": 0.943,
+   "ocr_digits": 0.1,
+   "ocr_q": 0.893,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030821:00212472888:1896050101:0323"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85030821_18960501_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.821,
+    0.734,
+    0.968,
+    0.944
+   ],
+   "ocr_hint": "Hay Receipts, 32 cars; ths market Is fire\nTimothy, choice, lll.-x);l.ll.'0; No, 1, i;0.0j,i\n11,00: Na 2. V0 v9.v; No. 3, 8\".S0 -17.50;\nchoice prairie, J7.0 ) 8 ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85030821_18960501_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.823,
+    0.431,
+    0.966,
+    0.56
+   ],
+   "ocr_hint": "Sheep Receipts, 20,000; market steady: na native, -\ntive, native, 2.50.?3.7.'); western. 13 003100; Texai,\nti502S.40. lambs, ta 25-2,4 85.\nSt. Locis, April 23. ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn85049838_18931005e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8516,
+   "ocr_real_words": 0.932,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.94,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_gardevoir_ver02:data:sn85049838:00340584399:1893100501:0828"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6990,
+   "ocr_real_words": 0.899,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.9,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_gardevoir_ver02:data:sn85049838:00340584399:1893100501:0829"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5258,
+   "ocr_real_words": 0.907,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.906,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_gardevoir_ver02:data:sn85049838:00340584399:1893100501:0830"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8849,
+   "ocr_real_words": 0.929,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.926,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_gardevoir_ver02:data:sn85049838:00340584399:1893100501:0831"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85049838_18931005_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.495,
+    0.414,
+    0.619,
+    0.558
+   ],
+   "ocr_hint": "Quotations weroj\nArticles. Highest Lowest. Lept 80.\u2019Hept 29.\nWh\u2019t, 2\nHept. ...< .68%$ .06%$ .ss%$ .M%\nOct MV\u2019, I .60% .004, .66%\nHeeO'.i\", .6.1% .69% .69,%\nMay ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85049838_18931005_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.692,
+    0.109,
+    0.818,
+    0.198
+   ],
+   "ocr_hint": "Markets I\u2019o Day. Corn 27 c; oats\n21c; wheat 10 c; barley 33 c; hogs#s.Bo.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85049838_18931005_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.609,
+    0.735,
+    0.735,
+    0.837
+   ],
+   "ocr_hint": "lowa\u2019s oats and rye $27,969,894\nExceeds Colorado's silver out-\nExceeds total annual cost of\nlowa hay crops 40,297,340",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
