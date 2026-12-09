@@ -1,0 +1,132 @@
+{
+ "issue": "ML_sn87058308_18880202e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10271,
+   "ocr_real_words": 0.925,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.926,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_ditto_ver02:data:sn87058308:00279529029:1888020201:0597"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8837,
+   "ocr_real_words": 0.898,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.171,
+   "ocr_q": 0.902,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_ditto_ver02:data:sn87058308:00279529029:1888020201:0598"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8599,
+   "ocr_real_words": 0.907,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.899,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_ditto_ver02:data:sn87058308:00279529029:1888020201:0599"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 11042,
+   "ocr_real_words": 0.875,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.865,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_ditto_ver02:data:sn87058308:00279529029:1888020201:0600"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 13241,
+   "ocr_real_words": 0.933,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.939,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_ditto_ver02:data:sn87058308:00279529029:1888020201:0601"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 13098,
+   "ocr_real_words": 0.951,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.963,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_ditto_ver02:data:sn87058308:00279529029:1888020201:0602"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87058308_18880202_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.492,
+    0.856,
+    0.598,
+    1
+   ],
+   "ocr_hint": "Local Markets. Gkioago Markets.\nOaicaoo, February l, l*Sft.\nWHEAT\u2014dash, 7# 13-10, March, 76 6-IS; May.\nOATH\u2014Cash, 30; March, SI; May, SS 1-16.\nL.IVB sroca.\nCATT",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,107 @@
+{
+ "issue": "ML_sn84029136_18910903e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2224,
+   "ocr_real_words": 0.936,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.941,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5848,
+   "ocr_real_words": 0.946,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.954,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4394,
+   "ocr_real_words": 0.917,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.903,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4506,
+   "ocr_real_words": 0.955,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.966,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84029136_18910903_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.041,
+    0.848,
+    0.327,
+    0.939
+   ],
+   "ocr_hint": "Highest Market Prices Paid for Produce!",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84029136_18910903_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.317,
+    0.677,
+    0.47,
+    0.997
+   ],
+   "ocr_hint": "CATTLE\u2014Shipping Steers... .$ 4 45 5 25\nHOGS\u2014Good to choice heavy 415 \u2022 515\nWHEAT\u2014No. 2. red ?! \u2022 91M\nDORN\u2014No. 2 55 O 56*t\nDAI\u2019S\u2014No. 3 27 s 271>\nRYE\u2014No. 2 77 $ 8",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
