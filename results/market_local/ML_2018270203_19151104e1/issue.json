@@ -1,0 +1,71 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_2018270203_19151104e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10
+ ],
+ "reports": [
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.43,
+    0.43,
+    0.56,
+    0.47
+   ],
+   "distant": false,
+   "heading": null,
+   "market_place": "Kearney",
+   "date_text": null,
+   "source_text": null,
+   "note": "Short item within CONDENSED NEWS",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "barley",
+     "grade_text": null,
+     "price_text": "30 cent",
+     "per_text": "a bushel",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Kearney",
+    "state": "NE",
+    "lat": 40.699457,
+    "lon": -99.0814767,
+    "miles": 40.1,
+    "tier": "nearby",
+    "terminal": false,
+    "cls": "nearby"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "source": "bulk OCR"
+ },
+ "notes": "The only price item found is the short Kearney barley sale in the condensed state news on page 2; no market table appears in the issue. Skipped as not market reports: private sales in the local news (heifers, land) and store ads."
+}

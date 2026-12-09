@@ -1,0 +1,137 @@
+{
+ "issue": "ML_sn84020107_19150301e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3060,
+   "ocr_real_words": 0.943,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.953,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014783:1915030101:1078"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4059,
+   "ocr_real_words": 0.916,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.916,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014783:1915030101:1079"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3299,
+   "ocr_real_words": 0.946,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.95,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014783:1915030101:1080"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 3765,
+   "ocr_real_words": 0.942,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.093,
+   "ocr_q": 0.927,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014783:1915030101:1081"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19150301_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.253,
+    0.652,
+    0.361,
+    0.741
+   ],
+   "ocr_hint": "Local Markets",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19150301_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.331,
+    0.572,
+    0.501,
+    0.814
+   ],
+   "ocr_hint": "Loral Grain Market.\nFurnished by lllack Bros.\nWheat.$1.32\nCorn.64c\nOats.4 7c Springs . . :.9c\nOld roosters.6c\nHens, per pound . .. 10c\nDucks, per pound.9c\nGeese",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn84020107_19150301_e1_s04",
+    "box": [
+     0.332,
+     0.249,
+     0.501,
+     0.402
+    ],
+    "ocr_hint": "MARKETS\nSouth Omaha, March 1.\u2014Cattle 1.\u2014CattleReceipts -\nReceipts 1.\u2014CattleReceipts 5,000; market steady, 10c\nlower; steers $7.75 to 8.30; cows\nand heifers $5.5",
+    "distant_cities": [
+     "omaha"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
