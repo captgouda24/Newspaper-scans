@@ -1,0 +1,96 @@
+{
+ "issue": "ML_sn87075001_18700107e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5065,
+   "ocr_real_words": 0.826,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.831,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9957,
+   "ocr_real_words": 0.765,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.754,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9422,
+   "ocr_real_words": 0.531,
+   "ocr_clean": 0.891,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.483,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5638,
+   "ocr_real_words": 0.743,
+   "ocr_clean": 0.948,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.72,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87075001_18700107_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.441,
+    0.657,
+    0.577,
+    0.76
+   ],
+   "ocr_hint": "BAULKY. Sprinir. 80.90. Fall. 81.05.\nOATS 40 tents per bushel, wholesale\nHay 815 00 per ton.\nTIMOTHY 8KKI--3,00 wholesale\nFLAX SKMt -81 75 to 2 00.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00696,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

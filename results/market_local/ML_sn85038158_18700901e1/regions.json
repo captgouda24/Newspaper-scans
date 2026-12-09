@@ -1,0 +1,108 @@
+{
+ "issue": "ML_sn85038158_18700901e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6604,
+   "ocr_real_words": 0.904,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.902,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5682,
+   "ocr_real_words": 0.912,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.91,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 8466,
+   "ocr_real_words": 0.867,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.059,
+   "ocr_q": 0.856,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6432,
+   "ocr_real_words": 0.838,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.823,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18700901_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.811,
+    0.491,
+    0.958,
+    0.713
+   ],
+   "ocr_hint": "Hay, ton - 1 .10 0012 is\nSorghum Mulas.es, gat. ........ a l\nWood, cord - . 3 60a 4 CO\nWool, lb . lua 45\nBeeves, cwt, gross - 4 Ofla 4 W\nSheep, ler cwt a sua 3 ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038158_18700901_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.811,
+    0.768,
+    0.958,
+    0.9
+   ],
+   "ocr_hint": "CINCINNATI PRICES CURRENT.\nforlae B'seisadiao Tcwnav. Aug. 30. IftT\".\nCarefully Corrected from th- City Duiliee 0 Tuesday,\nWhite, winter, bush 1 tinf 1 4\nWheat-",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00692,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
