@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn85038088_18791204e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11141,
+   "ocr_real_words": 0.906,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.916,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028885:1879120401:0133"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 237,
+   "ocr_real_words": 0.871,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.008,
+   "ocr_q": 0.205,
+   "ocr_band": "no_ocr",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028885:1879120401:0134"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8294,
+   "ocr_real_words": 0.797,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.772,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028885:1879120401:0135"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 10253,
+   "ocr_real_words": 0.788,
+   "ocr_clean": 0.943,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.759,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028885:1879120401:0136"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038088_18791204_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.498,
+    0.051,
+    0.623,
+    0.436
+   ],
+   "ocr_hint": "are neglected, ranging down to $1 10. Corn.\nNo. 2 mixed shelled 4243e. New mixed ahelled\n42t3c. Mixed ear ia quotable at 8c, and new at 47a\n48. Rre.-No. 2 is he",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
