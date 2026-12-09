@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn85034457_18710907e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6051,
+   "ocr_real_words": 0.839,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.051,
+   "ocr_q": 0.816,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn85034457:00280774832:1871090701:0084"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7970,
+   "ocr_real_words": 0.864,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.863,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn85034457:00280774832:1871090701:0085"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 747,
+   "ocr_real_words": 0.769,
+   "ocr_clean": 0.948,
+   "ocr_digits": 0.143,
+   "ocr_q": 0.556,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn85034457:00280774832:1871090701:0086"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 1147,
+   "ocr_real_words": 0.68,
+   "ocr_clean": 0.937,
+   "ocr_digits": 0.141,
+   "ocr_q": 0.651,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn85034457:00280774832:1871090701:0087"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85034457_18710907_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.541,
+    0.564,
+    0.648,
+    0.656
+   ],
+   "ocr_hint": "COUNTRY PRODUCE.\nGEO. R. LOCKAVOOD.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn85034457_18710907_e1_s04",
+    "box": [
+     0.347,
+     0.009,
+     0.489,
+     0.174
+    ],
+    "ocr_hint": "CINCINNATI MARKETS.\nALCOIIOL, The market closed steady\n$1 83 for 98 per cent. - , -.- , .\nBROOJI CORX We quote green 4\nto 5e. per lb., and red 4 to 3c.\nBEESWAX ",
+    "distant_cities": [
+     "cincinnati"
+    ]
+   }
+  ]
+ }
+}
