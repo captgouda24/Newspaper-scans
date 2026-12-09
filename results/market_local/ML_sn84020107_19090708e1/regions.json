@@ -1,0 +1,76 @@
+{
+ "issue": "ML_sn84020107_19090708e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014904:1909070801:0086"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014904:1909070801:0087"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014904:1909070801:0088"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014904:1909070801:0089"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19090708_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.167,
+    0.659,
+    0.312,
+    1
+   ],
+   "ocr_hint": "No. 2 hard wheat.1.18\nNo. 3 hard wheat ... .-. 1.16 to 1.18\nNo. 2 white corn.68%e to 69\nNo. 3 white corn.68 %c\nNo. 4 white corn.68c\nNo. 2 yellow corn .66c\nNo. 3",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84020107_19090708_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.296,
+    0.048,
+    0.44,
+    0.139
+   ],
+   "ocr_hint": "Corn.. 60 to 64c; wheat, 61.12,\noats, 48c; hogs, $7.25. \u2022_",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
