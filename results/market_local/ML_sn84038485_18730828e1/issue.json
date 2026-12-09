@@ -1,0 +1,104 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84038485_18730828e1",
+ "pages_checked": [
+  3
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.44,
+    0.28,
+    0.72,
+    0.37
+   ],
+   "distant": false,
+   "heading": "THE MARKETS.",
+   "market_place": "Toledo, Iowa",
+   "date_text": "Aug. 27, 1873",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": null,
+     "price_text": "90@93",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Butter",
+     "grade_text": null,
+     "price_text": "12@14",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Eggs, (candled)",
+     "grade_text": null,
+     "price_text": "12½",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Green Apples",
+     "grade_text": null,
+     "price_text": "5,00",
+     "per_text": "per bbl.",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Toledo",
+    "state": "IA",
+    "lat": 41.990908,
+    "lon": -92.581705,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.44,
+    0.37,
+    0.72,
+    0.42
+   ],
+   "distant": true,
+   "heading": "THE MARKETS. (Chicago)",
+   "market_place": "Chicago",
+   "date_text": "Aug. 26",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 253.7,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Toledo list: Barley, Oats, Corn lines printed with no prices (left out). Chicago report (Wheat No. 2, Corn, Oats, Barley) is a wire report of a big exchange, noted only; it is placed directly under the Toledo list and its bbox is approximate."
+}
