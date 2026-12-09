@@ -24,12 +24,12 @@ for i, r in enumerate(R.get("reports") or []):
         errs.append(f"{w}: distant must be true or false")
     if r.get("distant"):
         if r.get("rows"):
-            errs.append(f"{w}: distant reports get heading, place and box only (rows must be empty)")
+            errs.append(f"{w}: distant (wire) reports get heading, place and box only (rows must be empty)")
         continue
     nloc += 1
     rows = r.get("rows") or []
     if not rows:
-        errs.append(f"{w}: a local report needs at least one price row")
+        errs.append(f"{w}: a transcribed report needs at least one price row")
     for j, x in enumerate(rows):
         if not x.get("commodity_text") or not x.get("price_text"):
             errs.append(f"{w} row {j + 1}: commodity_text and price_text are required")
@@ -38,4 +38,5 @@ for i, r in enumerate(R.get("reports") or []):
     nrows += len(rows)
 if errs:
     print("\n".join(errs)); sys.exit(1)
-print(f"OK: {nloc} local reports, {nrows} local price rows, {len(R.get('reports') or []) - nloc} distant reports")
+# market_local/v2: "distant" = a wire report of a big exchange, noted without rows; every other report is transcribed
+print(f"OK: {nloc} market reports, {nrows} price rows, {len(R.get('reports') or []) - nloc} wire reports noted")

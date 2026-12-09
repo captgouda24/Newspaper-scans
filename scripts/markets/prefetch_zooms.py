@@ -20,6 +20,9 @@ ROOT = Path(__file__).resolve().parents[2]
 FETCH = ROOT / "scripts" / "ads" / "fetch_page_tiles.py"
 PAD_X, PAD_Y = 0.01, 0.06       # OCR region boxes hug the text: reports run on above (heading) and below; in the
 # 13-issue test a 0.015 margin left 7 of 13 issues needing one more zoom (two more turns each)
+PAD_UP = 0.10                   # above a region: a report's heading and first lines often lie above the OCR region
+# (Ravenna, 13-issue test: region top 0.817, report top 0.740; 0.06 cut 5 rows off for every single-shot reader;
+# output/cost_tests/adjudication.md, notes/all_markets.md)
 SCALE = 0.75                    # pre-fetched images are saved at 75% linear size: image tokens scale with area, and
 # at 75% the 13-issue test lost no rows (cost -9%; 50% lost some). Zooms a reader fetches itself stay full size.
 SCALED = b"prefetch_zooms scale 0.75"
@@ -113,7 +116,7 @@ def prefetch(P, W):
     by_id = {p["page_id"]: p for p in prm["pages"]}
     for r in reg.get("regions") or []:
         x0, y0, x1, y1 = r["box"]
-        box = [round(max(0.0, x0 - PAD_X), 3), round(max(0.0, y0 - PAD_Y), 3),
+        box = [round(max(0.0, x0 - PAD_X), 3), round(max(0.0, y0 - PAD_UP), 3),
                round(min(1.0, x1 + PAD_X), 3), round(min(1.0, y1 + PAD_Y), 3)]
         zp = _staged(by_id[r["page_id"]], box, pages) if r["page_id"] in by_id else None
         if not zp:
@@ -141,15 +144,26 @@ def prefetch(P, W):
     return out
 
 
-RULES_BASE = """Transcribe the local market prices in one newspaper issue from images that are already fetched.
+RULES_VERSION = "market_local/v2 (2026-12-09): every market report, wire reports of the big exchanges noted only"
+# Bump RULES_VERSION and compact_tsv.SCHEMA together whenever the rules below change what a reader transcribes:
+# readings made under different rules are not comparable (compare_checks.py, model clearance, the panel).
+
+RULES_BASE = """Transcribe the market prices in one newspaper issue from images that are already fetched.
 RULES
-- LOCAL (transcribe): prices in the paper's own town or nearby towns for farm produce, live stock, grain, hay, wood, \
-hides, wool, poultry, dairy: "Local Markets", "Home Markets", "<Town> Markets", "Corrected weekly by...", "Prices paid \
-for produce", a dealer's buying list set as a table, a local stock-yard report in a stock-yard town, a short item like \
-"Butter sold Saturday at 20 cents". If unsure whether a market is local, record it as local and say why in `note`.
-- DISTANT (note only): a market in a big city (Chicago, New York, St. Louis, Kansas City, Omaha, Minneapolis, \
-Cincinnati, Toledo, Detroit, Milwaukee, Buffalo...): one report with "distant": true, its heading, market_place and \
-bbox, and "rows": []. A region's distant hint only means the OCR saw a city name: check it yourself.
+- TRANSCRIBE EVERY MARKET REPORT, from whatever town: prices of farm produce, live stock, grain, hay, wood, hides, \
+wool, poultry, dairy. "Local Markets", "<Town> Markets", "Corrected weekly by...", "Prices paid for produce", a \
+dealer's buying list set as a table, a stock-yard report, a market report of another town or a nearby city (St. \
+Joseph, Wichita, Peoria, Indianapolis...), a short item like "Butter sold Saturday at 20 cents". Do not judge whether \
+a market is local: a later step does that from market_place.
+- market_place: the market's town as printed for that report (heading, dateline or text), with any state printed \
+beside it ("St. Joseph", "Toledo, Iowa"); empty if the report names no town (the paper's own market). A table with \
+one price column per town is one report per column (same bbox), each with its own market_place and rows: transcribe \
+EVERY column, big cities included.
+- ONLY EXCEPTION, wire reports of the big exchanges: Chicago, New York, Boston, Philadelphia, Baltimore, Buffalo, \
+Cleveland, Toledo (Ohio), Detroit, Cincinnati, St. Louis, Milwaukee, Minneapolis, Duluth, Kansas City, Omaha, New \
+Orleans, Liverpool, London or any other foreign market (their stock yards too). Such a report is noted only: \
+heading, market_place, bbox, no rows ("distant": true). But transcribe it in full when it is a column of a table \
+that also has a column for a town not on this list, or when the ISSUE block lists the city as near this paper.
 - NOT market reports (skip; mention in `notes` only if close): most images. Store retail ads, articles, tax \
 valuation lists, prize lists, crop yields, crop statistics, feed-value tables.
 - Transcribe exactly what is printed; never invent rows or prices. Write your best reading of EVERY digit: if a \
@@ -158,18 +172,20 @@ for a digit you cannot read at all, and legible: false only if the row is mostly
 - One row per printed price. "Wheat ... 60@65" is one row with a range; buying and selling columns are two rows \
 (side buying / selling; unspecified if not said). Repeat the commodity on every grade line ("Hogs", grade "heavy"; \
 "Hogs", grade "light").
-- bbox: page fractions (0-1, origin top left) read from the image's edge ticks to about 0.01; it encloses the \
-heading and every line. Images are labelled with their page box; an overview shows the whole page."""
+- bbox: page fractions (0-1, origin top left) read from the image's edge ticks to about 0.01, x0 < x1 and y0 < y1; \
+it encloses the heading and every line. Images are labelled with their page box; an overview shows the whole page."""
 
 OUTPUT_JSON = """OUTPUT: issue.json, exactly this shape (null where not printed):
-{"schema": "market_local/v1", "issue": "<id>", "pages_checked": [<page_seq of every image>],
+{"schema": "market_local/v2", "issue": "<id>", "pages_checked": [<page_seq of every image>],
  "reports": [{"page_seq": 3, "bbox": [x0,y0,x1,y1], "distant": false, "heading": "OSKALOOSA MARKETS.",
    "market_place": "Oskaloosa", "date_text": "Corrected Wednesday", "source_text": "Corrected by ...", "note": null,
    "rows": [{"section": null, "commodity_text": "Wheat", "grade_text": "No. 2", "price_text": "60@65",
      "per_text": "per bu", "side": "buying", "legible": true}]},
+  {"page_seq": 3, "bbox": [...], "distant": false, "heading": "MARKETS.", "market_place": "St. Joseph", ...,
+   "rows": [...]},
   {"page_seq": 6, "bbox": [...], "distant": true, "heading": "CHICAGO GRAIN", "market_place": "Chicago", "rows": []}],
  "screen": <copy the SCREEN value given below>, "notes": "anything odd" or null}
-An issue with no market report gets "reports": []."""
+"distant": true only for a wire report of the exceptions above. An issue with no market report gets "reports": []."""
 
 RULES = RULES_BASE + "\n" + OUTPUT_JSON                 # issue.json output (non-Claude readers, scan-worker subagents)
 RULES_TSV = RULES_BASE + "\n" + compact_tsv.SPEC       # compact output (Claude lanes): feeder.py finish converts it
@@ -204,7 +220,7 @@ def issue_block(tid, P, W, zooms, out="json"):
     hints = {(r["page_seq"], tuple(r["box"])): r.get("distant_hint") for r in regs}
     # regions from the Haiku page screen (haiku_screen.py) are quarter pages: too coarse to transcribe from
     located = [(r["page_seq"], r["box"]) for r in regs if r.get("source") == "haiku_screen"]
-    lines = [f"ISSUE {tid}", "IMAGES (page_seq, page_id, page box shown):"]
+    lines = [f"ISSUE {tid}"] + paper_lines(P) + ["IMAGES (page_seq, page_id, page box shown):"]
     for z in zooms:
         h = " (distant hint)" if z["kind"] == "zoom" and any(v and k[0] == z["page_seq"] for k, v in hints.items()
                                                                if _inside(k[1], z["box"])) else ""
@@ -219,6 +235,27 @@ def issue_block(tid, P, W, zooms, out="json"):
     return "\n".join(lines)
 
 
+def paper_lines(P):
+    """PAPER: the paper's town (the reader's market_place is compared with it later), and the wire-list exchanges
+    within market_place_lookup.WIRE_NEAR_MI of it, whose reports this paper's reader transcribes in full"""
+    try:
+        pg = json.load(open(P, encoding="utf-8"))["pages"][0]
+    except Exception:
+        return []
+    out = []
+    if pg.get("place"):
+        out.append(f"PAPER printed in: {pg['place'].split(';')[0].strip().title()}, {pg.get('state') or ''}".strip(", "))
+    try:
+        import market_place_lookup as mpl
+        near = mpl.near_wire(pg.get("lccn") or "")
+    except Exception:
+        near = []
+    if near:
+        out.append("NEAR THIS PAPER (not wire for it: transcribe their reports in full): " +
+                   ", ".join(f"{c} ({m} mi)" for c, m in near))
+    return out
+
+
 def _inside(b, z):
     return z[0] <= b[0] + 1e-6 and z[1] <= b[1] + 1e-6 and b[2] <= z[2] + 1e-6 and b[3] <= z[3] + 1e-6
 
@@ -226,7 +263,7 @@ def _inside(b, z):
 def reader_prompt(tid, P, W, zooms, reply=True, out="json"):
     """The whole compact prompt for one reader (subagent): rules, output shape, images, steps."""
     return (rules(out) + "\n\n" + issue_block(tid, P, W, zooms, out) +
-            ("\nReply with one line: local reports, local price rows, distant reports." if reply else ""))
+            ("\nReply with one line: market reports, price rows, wire reports noted." if reply else ""))
 
 
 def main():

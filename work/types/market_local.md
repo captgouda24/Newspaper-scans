@@ -1,15 +1,15 @@
-# Task type `market_local`: local market prices in one issue (top priority)
+# Task type `market_local`: market prices in one issue (top priority)
 
-Version: v1 (2026-12-06). Output schema `market_local/v1`. Don't edit this file in a collaborator session: everyone's output must be comparable.
+Version: v2 (2026-12-09: every market report, not only local ones; notes/all_markets.md). Output schema `market_local/v2` (v1 readings: only local reports have rows). Don't edit this file in a collaborator session: everyone's output must be comparable.
 
 ## Why this matters
-The project wants the prices farmers actually got or paid **in their own town**: wheat, corn, oats, hogs, butter, eggs and the rest, as printed in the local paper ("Local Markets", "Corrected weekly by J. Smith, grocer"). Comparing towns on the same date measures trade costs. Prices at distant big-city markets (Chicago, Kansas City, Omaha, New York...) are not wanted: national series for those already exist.
+The project wants the prices farmers actually got or paid **in their own town**: wheat, corn, oats, hogs, butter, eggs and the rest, as printed in the local paper ("Local Markets", "Corrected weekly by J. Smith, grocer"). Comparing towns on the same date measures trade costs. A paper also prints the markets of other towns and regional cities (St. Joseph in a White Cloud, Kan. paper, Toledo in a Perrysburg paper, Wichita in a Dodge City paper): those are wanted too, as that place's prices (owner's decision, 2026-12-09). Only the **wire reports of the big exchanges** (Chicago, New York, Liverpool...) are skipped: the same figures are printed in thousands of papers, and national series for them already exist. Each report keeps its market place; a later step resolves it (place, miles from the paper, tier home / nearby / regional / terminal: `scripts/markets/market_place_lookup.py`), and the panel keys price series on the place, not the paper.
 
 ## What a task is
 One issue of one paper. The scope is **one issue per paper per month** (the monthly sample, below) of every paper in Chronicling America, 1870–1922, except papers in the big market cities: about 288,000 of 2.05 million issues, 2,872 papers. The 269 papers of Kansas, Nebraska, Iowa, Ohio and Michigan come first, then all other states. Many issues have no local market report at all; such an issue is finished in a minute, at almost no cost, and whole paper-decades without one are skipped (below).
 
 ## Papers left out
-Papers published in the big market cities (Chicago, New York, St. Louis, Kansas City, Omaha, Minneapolis and about 40 more, listed in `data/market_cities.csv`) are not in the queue: their market reports are the city's own exchange or stockyard prices, which published series already cover. That removes 301 papers and 307,590 issues. Distant markets printed in any other paper are still noted (heading, place, box) but not transcribed.
+Papers published in the big market cities (Chicago, New York, St. Louis, Kansas City, Omaha, Minneapolis and about 40 more, listed in `data/market_cities.csv`) are not in the queue: their market reports are the city's own exchange or stockyard prices, which published series already cover. That removes 301 papers and 307,590 issues. Wire reports of the big exchanges printed in any other paper are still noted (heading, place, box) but not transcribed.
 
 ## Which issues are read (the paper screen)
 A paper either prints a local market report regularly or not at all, and that can change over the years. So each paper's run is cut into decades, and a **sample** of each paper-decade is read first: every season, several years and, for a paper printed on several weekdays, different weekdays (4 issues for a weekly, up to 7 for a daily; 24,216 of 2.05 million issues in all, 2,246 of them in the five states). The queue then offers the rest of a decade only once a sample issue has a local market report, and skips the rest for good when the whole sample has none. One in 50 skipped issues is still read, to measure what the screen misses.
@@ -28,44 +28,46 @@ Use the **feeder**, which keeps the right number of readers running at once: as 
 - Without the feeder (by hand): `queue.py claim --type market_local --batch 20 > /tmp/claim.json`, then `prelocate_batch.py /tmp/claim.json --who "<name>"`, one reader per `READ` line, then for each: `cp $W/regions.json $W/out/`, `validate_local.py $P $W/out`, `queue.py done ...`.
 
 ## Worker prompt
-The feeder writes it (`scripts/markets/prefetch_zooms.py`, `reader_prompt`): the essentials of the worker rules and the output shape below, inline, then the issue's pre-fetched images (path, page_seq, page box), its `screen`, and the steps: open all images in one turn; fetch one more zoom only if a report is cut off at an edge (the exact command is given); write `$W/out/issue.json` with one Write; reply with one line: local reports, local price rows, distant reports. Pass it to the reader unchanged.
+The feeder writes it (`scripts/markets/prefetch_zooms.py`, `reader_prompt`): the essentials of the worker rules and the output shape below, inline, then the issue's pre-fetched images (path, page_seq, page box), its `screen`, and the steps: open all images in one turn; fetch one more zoom only if a report is cut off at an edge (the exact command is given); write `$W/out/issue.json` with one Write; reply with one line: market reports, price rows, wire reports noted. Pass it to the reader unchanged.
 
 If a zoom could not be pre-fetched, `next` says "no images pre-fetched" and prints the older prompt:
-> Transcribe the local market prices in one newspaper issue. Read <your checkout>/work/types/market_local.md, section "Worker rules", and follow it exactly. Params: `$P`. Regions: `$W/regions.json`. Work dir: `$W`. Write `$W/out/issue.json` (it already exists: replace `reports`, `pages_checked` and `notes`, keep `schema`, `issue` and `screen`). Reply with one line: local reports, local price rows, distant reports.
+> Transcribe the local market prices in one newspaper issue. Read <your checkout>/work/types/market_local.md, section "Worker rules", and follow it exactly. Params: `$P`. Regions: `$W/regions.json`. Work dir: `$W`. Write `$W/out/issue.json` (it already exists: replace `reports`, `pages_checked` and `notes`, keep `schema`, `issue` and `screen`). Reply with one line: market reports, price rows, wire reports noted.
 
 (Use the real paths, and the repository path of your own checkout.)
 
 ## Worker rules
-1. **Look only at the flagged regions.** Do not fetch page overviews or tiles, except for a page listed in `pages_without_ocr` (see 4). For each region fetch a zoom (the feeder normally fetches these, and the overviews of rule 4, before the reader starts, with the box padded by 0.01 across and 0.06 up and down):
+1. **Look only at the flagged regions.** Do not fetch page overviews or tiles, except for a page listed in `pages_without_ocr` (see 4). For each region fetch a zoom (the feeder normally fetches these, and the overviews of rule 4, before the reader starts, with the box padded by 0.01 across, 0.10 up and 0.06 down):
    `python3 -I scripts/ads/fetch_page_tiles.py --zoom <page_id> <x0> <y0> <x1> <y1> $P $W/pages`
    If a report runs past the region's edge (cut off at top or bottom, or continued in the next column), fetch one more zoom to cover the rest. Zoom further on any unclear figure.
 2. Most regions are not market reports: retail ads, articles, crop statistics. Skip those (mention them in `notes` only if they look close).
-3. `distant_hint: true` means the OCR saw a big-city name. Check it yourself: a market in a distant city gets `"distant": true`, its heading, place and box, and **no rows**.
+3. `distant_hint: true` means the OCR saw a big-city name. Check it yourself (rule 5).
 4. For a page in `pages_without_ocr`, fetch its overview (`--overview-only --only <page_id>`); if it shows a market heading or a block of short lines ending in figures, zoom on it.
-5. **What counts as local:** prices in the paper's own town or nearby towns, for farm produce, live stock, grain, hay, wood, hides, wool, poultry, dairy: "Local Markets", "Home Markets", "<Town> Markets", "Corrected weekly by...", "Prices paid for produce", a dealer's buying list set as a table, a local stock-yard report in a stock-yard town, a short item like "Butter sold Saturday at 20 cents". If unsure whether a market is local, record it as local and say why in `note`.
+5. **Transcribe every market report, from whatever town:** prices for farm produce, live stock, grain, hay, wood, hides, wool, poultry, dairy: "Local Markets", "Home Markets", "<Town> Markets", "Corrected weekly by...", "Prices paid for produce", a dealer's buying list set as a table, a stock-yard report, another town's or a regional city's market (St. Joseph, Wichita, Peoria, Indianapolis...), a short item like "Butter sold Saturday at 20 cents". Don't judge whether a market is local. `market_place` = the town as printed for that report, with any printed state ("Toledo, Iowa"); null if none is named. A table with one price column per town is one report per column (same box), each with its own `market_place`; transcribe every column.
+   **Only exception, wire reports of the big exchanges:** Chicago, New York, Boston, Philadelphia, Baltimore, Buffalo, Cleveland, Toledo (Ohio), Detroit, Cincinnati, St. Louis, Milwaukee, Minneapolis, Duluth, Kansas City, Omaha, New Orleans, Liverpool, London or any other foreign market (their stock yards too) get `"distant": true`, heading, place and box, and **no rows**. Transcribe them in full when the report is a column of a table that also has a column for a town not on this list (White Cloud | St. Joseph | St. Louis: all three), or when the paper is printed within about 50 miles of that city (the compact prompt's ISSUE block lists such cities; e.g. Toledo for Perrysburg, Cleveland for Painesville).
    Not market reports: store retail ads (skip), tax valuation lists, prize lists, crop yields, feed-value tables.
 6. **Transcribe exactly what is printed; never invent rows or prices.** Write your best reading of every digit. A faint, smudged or broken digit goes in square brackets with your reading: `4[0]`, `1.[0]0`, `12[½]`. Use `?` only for a digit you cannot read at all (no reasonable reading). A bracketed guess keeps the price and flags the doubt; a `?` loses the price.
 7. One row per printed price. "Wheat ... 60@65" is one row with a range; buying and selling columns are two rows. Repeat the commodity on every grade line ("Hogs — heavy", "Hogs — light").
 
 ## Output (`out/issue.json`)
 ```
-{"schema": "market_local/v1", "issue": "<task_id>", "pages_checked": [3, 5],
+{"schema": "market_local/v2", "issue": "<task_id>", "pages_checked": [3, 5],
  "reports": [
   {"page_seq": 3, "bbox": [x0,y0,x1,y1], "distant": false, "heading": "OSKALOOSA MARKETS.", "market_place": "Oskaloosa" or null,
    "date_text": "Corrected Wednesday" or null, "source_text": "Corrected by ..." or null, "note": null,
    "rows": [{"section": null, "commodity_text": "Wheat", "grade_text": "No. 2", "price_text": "60@65", "per_text": "per bu" or null,
              "side": "buying|selling|unspecified", "legible": true}]},
+  {"page_seq": 3, "bbox": [...], "distant": false, "heading": "MARKETS.", "market_place": "St. Joseph", "rows": [...]},
   {"page_seq": 6, "bbox": [...], "distant": true, "heading": "CHICAGO GRAIN", "market_place": "Chicago", "rows": []}
  ],
  "screen": {...}, "notes": "anything odd"}
 ```
-`bbox` is in page fractions (0–1, origin top left), read from the zoom's tick marks to about ±0.01; it encloses the heading and every line.
+`bbox` is in page fractions (0–1, origin top left), read from the zoom's tick marks to about ±0.01; it encloses the heading and every line. `"distant": true` marks only a wire report of the exceptions in rule 5. `feeder.py finish` repairs obvious bbox slips (four fields, swapped corners, percentages) before validating, and adds each report's resolved `place` (place, state, lat, lon, miles from the paper, tier).
 
 **Compact form (Claude lanes).** Claude readers started by `scripts/lanes.py` write the same content as tab-separated
 lines to `<work dir>/issue.tsv` instead (`P` pages line, one `R` line per report, a TAB-led line per price row, an
 optional `N` notes line; the exact format is in `scripts/markets/compact_tsv.py`, `SPEC`, and in their prompt).
 `feeder.py finish` converts it to `out/issue.json` (keeping `schema`, `issue` and `screen`) and validates that, so the
-results are always market_local/v1 JSON. It saves about a third of the output tokens. Every other reader (solo mode,
+results are always market_local/v2 JSON. It saves about a third of the output tokens. Every other reader (solo mode,
 Codex lanes, other models) writes `out/issue.json` as above; `finish` uses issue.json whenever there is no newer
 issue.tsv.
 
