@@ -1,0 +1,103 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85049554_19100518e1",
+ "pages_checked": [
+  10
+ ],
+ "reports": [
+  {
+   "page_seq": 10,
+   "bbox": [
+    0.045,
+    0.709,
+    0.178,
+    0.838
+   ],
+   "distant": true,
+   "heading": "",
+   "market_place": null,
+   "date_text": null,
+   "source_text": null,
+   "note": "Chicago futures table, heading cut off at top",
+   "rows": [],
+   "place": {
+    "place": "Marshalltown",
+    "state": "IA",
+    "lat": 42.036384,
+    "lon": -92.912728,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 10,
+   "bbox": [
+    0.048,
+    0.842,
+    0.178,
+    0.922
+   ],
+   "distant": true,
+   "heading": "Minneapolis Cash Grain Close.",
+   "market_place": "Minneapolis",
+   "date_text": "May 18",
+   "source_text": "E. J. Moore, Grain Merchant, 24 East Main, 'Phone 68.",
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Minneapolis",
+    "state": "MN",
+    "lat": 44.9799654,
+    "lon": -93.2638361,
+    "miles": 204.1,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 10,
+   "bbox": [
+    0.055,
+    0.926,
+    0.17,
+    0.945
+   ],
+   "distant": false,
+   "heading": "Peoria Grain.",
+   "market_place": "Peoria",
+   "date_text": "May 18",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Corn",
+     "grade_text": "No. 3",
+     "price_text": "60",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Peoria",
+    "state": "IL",
+    "lat": 40.6936488,
+    "lon": -89.5889864,
+    "miles": 195.7,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 4,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": ""
+}
