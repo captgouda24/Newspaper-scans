@@ -70,19 +70,25 @@ def clean(text):
     return "\n".join(keep) + "\n"
 
 
-def check(text, tid, P):
-    """([problems], parsed dict or None): compact_tsv.parse + repair, then validate_local.py's checks"""
+def check(text, tid, P, zooms=None):
+    """([problems], parsed dict or None): compact_tsv.parse + repair (bbox, page numbers), then validate_local.py's
+    checks, plus: each report's page must be a page shown in the images"""
     try:
         got = compact_tsv.parse(clean(text), tid)
     except ValueError as e:
         return [str(e)], None
-    compact_tsv.repair(got)
+    compact_tsv.repair(got, zooms)
     seqs = {p["page_seq"] for p in json.load(open(P, encoding="utf-8"))["pages"]}
+    shown = {z["page_seq"] for z in zooms or []}
     errs = []
     for i, r in enumerate(got["reports"]):
         w = f"R line {i + 1} ({r.get('market_place') or r.get('heading') or ''})"
         if r["page_seq"] not in seqs:
             errs.append(f"{w}: page_seq {r['page_seq']} is not a page of this issue")
+        elif shown and r["page_seq"] not in shown:
+            errs.append(f"{w}: page_seq {r['page_seq']} is not the page of any image shown (pages shown: "
+                        f"{', '.join(map(str, sorted(shown)))}); page_seq is the page number given with the image, "
+                        f"not the image number")
         b = r["bbox"]
         if not (len(b) == 4 and all(0 <= v <= 1 for v in b) and b[0] < b[2] and b[1] < b[3]):
             errs.append(f"{w}: bbox must be x0 y0 x1 y1 page fractions with x0 < x1 and y0 < y1")
@@ -94,6 +100,23 @@ def check(text, tid, P):
             if not x.get("commodity_text") or not x.get("price_text"):
                 errs.append(f"{w} row {j + 1}: commodity_text and price_text are required")
     return errs, got
+
+
+def to_tsv(d):
+    """a parsed (and repaired) reading back to the compact lines, so issue.tsv holds the repaired reading"""
+    f = lambda v: "" if v is None else str(v).replace("\t", " ").replace("\n", " ")
+    out = ["P\t" + " ".join(map(str, d.get("pages_checked") or []))]
+    for r in d["reports"]:
+        out.append("\t".join(["R", str(r["page_seq"]), " ".join(f"{v:g}" for v in r["bbox"]), "W" if r["distant"] else "M",
+                              f(r.get("heading")), f(r.get("market_place")), f(r.get("date_text")),
+                              f(r.get("source_text")), f(r.get("note"))]))
+        for w in r["rows"]:
+            out.append("\t".join(["", f(w.get("section")), f(w.get("commodity_text")), f(w.get("grade_text")),
+                                  f(w.get("price_text")), f(w.get("per_text")), (w.get("side") or "u")[0],
+                                  "1" if w.get("legible", True) else "0"]))
+    if d.get("notes"):
+        out.append("N\t" + f(d["notes"]))
+    return "\n".join(out) + "\n"
 
 
 # ---------------------------------------------------------------- model calls
@@ -150,18 +173,18 @@ def read_single(tid, P, W, zooms, model=MODEL, effort=EFFORT, cmd="claude"):
     """read one issue single-shot (one retry on an invalid reply). On success writes W/issue.tsv. Returns a record."""
     c = content(tid, P, zooms)
     r = single_call(c, model, effort, cmd)
-    errs = check(r["text"], tid, P)[0] if r["ok"] else [r.get("error") or "no reply"]
+    errs = check(r["text"], tid, P, zooms)[0] if r["ok"] else [r.get("error") or "no reply"]
     rec = dict(cost=r["cost"], tokens=r["tokens"], retried=False, first_errors=errs)
     if errs and r["ok"]:
         c2 = c + [{"type": "text", "text": "Your earlier reply:\n----\n" + (r["text"] or "").strip() + "\n----\n" +
                    RETRY.format(errs="\n".join("- " + e for e in errs[:20]))}]
         r = single_call(c2, model, effort, cmd)
-        errs = check(r["text"], tid, P)[0] if r["ok"] else [r.get("error") or "no reply"]
+        errs = check(r["text"], tid, P, zooms)[0] if r["ok"] else [r.get("error") or "no reply"]
         rec.update(retried=True, cost=rec["cost"] + r["cost"], tokens=rec["tokens"] + r["tokens"])
     rec.update(ok=not errs, errors=errs, text=r["text"])
     if not errs and W:
         tmp = os.path.join(W, compact_tsv.TSV_NAME + ".tmp")
-        open(tmp, "w", encoding="utf-8").write(clean(r["text"]))
+        open(tmp, "w", encoding="utf-8").write(to_tsv(check(r["text"], tid, P, zooms)[1]))
         os.replace(tmp, os.path.join(W, compact_tsv.TSV_NAME))
     return rec
 

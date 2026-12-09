@@ -916,14 +916,18 @@ def cmd_solo(a):
 
 def place_and_repair(f, tid):
     """Before validation (market_local/v2, notes/all_markets.md): deterministic format repairs (compact_tsv.repair: a
-    bbox written as four fields, swapped corners, percentages), and each report's resolved market place, distance from
+    bbox written as four fields, swapped corners, percentages; a page_seq that is the image number), and each report's resolved market place, distance from
     the paper and tier (market_place_lookup.annotate), so the stored reading keeps them. Never fails the finish."""
     try:
         d = json.load(open(f, encoding="utf-8"))
     except Exception:
         return
     try:
-        compact_tsv.repair(d)
+        try:
+            zooms = json.load(open(os.path.join(os.path.dirname(os.path.dirname(f)), "zooms.json"), encoding="utf-8"))
+        except Exception:
+            zooms = None
+        compact_tsv.repair(d, zooms)        # bbox slips; page numbers that are image numbers (Sonnet)
         import market_place_lookup
         market_place_lookup.annotate(d, tid.split("_")[1])
         tmp = f + ".tmp"

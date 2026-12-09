@@ -65,9 +65,10 @@ def repair_bbox(b):
     return [min(x0, x1), min(y0, y1), max(x0, x1), max(y0, y1)]
 
 
-def repair(d):
+def repair(d, zooms=None):
     """Deterministic fixes of a parsed or JSON reading before validation (feeder.py finish): each report's bbox
-    (repair_bbox). Returns the number of reports changed."""
+    (repair_bbox), then, given the images shown (zooms.json), each report's page (repair_pages). Returns the number
+    of reports changed."""
     n = 0
     for r in d.get("reports") or []:
         if "bbox" in r:
@@ -75,6 +76,72 @@ def repair(d):
             if b != r["bbox"]:
                 r["bbox"] = b
                 n += 1
+    return n + repair_pages(d, zooms)
+
+
+def _row_ok(g):
+    return bool(g[2].strip() and re.search(r"[0-9?]", g[4]) and g[6].strip().lower()[:1] in ("b", "s", "u")
+                and len(g[6].strip()) <= 11 and g[7].strip().lower() in ("", "0", "1", "true", "false"))
+
+
+def fix_row(f):
+    """A price row's fields re-aligned when a TAB is missing or extra (openweight_test.local_tsv_fix, as tested on
+    every model): the first reading that gives a commodity, a price with a digit and b/s/u + 0/1 at the end: as
+    written; with one empty field dropped; with an empty field added after the leading TAB; read from the right.
+    The row as written if no reading works (the check then reports it)."""
+    cands = [f]
+    if len(f) > 8:
+        cands += [f[:k] + f[k + 1:] for k in range(1, len(f) - 2) if not f[k].strip()]
+    if len(f) < 8:
+        cands.append(f[:1] + [""] + f[1:])
+    if len(f) >= 7:
+        cands.append(["", " ".join(x.strip() for x in f[1:-6] if x.strip())] + f[-6:])
+    for c in cands:
+        g = (c + [""] * 8)[:8] if len(c) <= 8 else c[:7] + ["\t".join(c[7:])]
+        if _row_ok(g):
+            return g
+    return f
+
+
+def _holds(z, c, tol=0.02):
+    b = z["box"]
+    return b[0] - tol <= c[0] <= b[2] + tol and b[1] - tol <= c[1] <= b[3] + tol
+
+
+def repair_pages(d, zooms):
+    """page_seq of each report checked against the images the reader was shown (zooms.json): Sonnet often writes the
+    IMAGE number as the page ("R 1" for image 1, a zoom of page 3; effort_routing.md: 17-46% of reports at medium).
+    A report whose box centre lies in no zoom of its page moves to image k's page when it is "image k" and that zoom
+    holds it, else to the one page whose zooms hold it. pages_checked becomes the pages shown if it names others.
+    Returns the number of reports moved."""
+    if not zooms:
+        return 0
+    shown = sorted({z["page_seq"] for z in zooms})
+    n = 0
+    for r in d.get("reports") or []:
+        b, pg = r.get("bbox"), r.get("page_seq")
+        if not (isinstance(b, list) and len(b) == 4 and all(isinstance(v, (int, float)) for v in b)):
+            if pg not in shown and isinstance(pg, int) and 1 <= pg <= len(zooms):
+                r["page_seq"] = zooms[pg - 1]["page_seq"]
+                n += 1
+            continue
+        c = ((b[0] + b[2]) / 2, (b[1] + b[3]) / 2)
+        if pg in shown and any(z["page_seq"] == pg and _holds(z, c) for z in zooms):
+            continue
+        new = None
+        if isinstance(pg, int) and 1 <= pg <= len(zooms) and _holds(zooms[pg - 1], c):
+            new = zooms[pg - 1]["page_seq"]
+        else:
+            ps = {z["page_seq"] for z in zooms if z.get("kind") != "overview" and _holds(z, c)}
+            if len(ps) == 1:
+                new = ps.pop()
+            elif pg not in shown and isinstance(pg, int) and 1 <= pg <= len(zooms):
+                new = zooms[pg - 1]["page_seq"]
+        if new is not None and new != pg:
+            r["page_seq"] = new
+            n += 1
+    if any(p not in shown for p in d.get("pages_checked") or []):
+        d["pages_checked"] = shown
     return n
 
 
@@ -112,6 +179,7 @@ def parse(text, tid, screen=None):
             elif f[0] == "":
                 if not out["reports"]:
                     raise ValueError("a price row before any R line")
+                f = fix_row(f)
                 f += [""] * (8 - len(f))
                 out["reports"][-1]["rows"].append({
                     "section": _nul(f[1]), "commodity_text": _nul(f[2]), "grade_text": _nul(f[3]),

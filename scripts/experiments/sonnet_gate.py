@@ -17,7 +17,7 @@ Arms:
   python3 scripts/experiments/sonnet_gate.py score         -> output/cost_tests/sonnet_gate_results.json
 Raw outputs: work/cost_tests/allmk/gate/ (gitignored).
 """
-import argparse, collections, concurrent.futures as cf, json, os, re, shutil, subprocess, sys
+import argparse, collections, concurrent.futures as cf, json, re, shutil, subprocess, sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -41,7 +41,7 @@ def show(path):
 
 def prep(a):
     """per issue: params, regions (as the production reader got them) and the two stored readings; zooms fetched twice:
-    kit_v2 with the new padding, kit_v1 with main's (0.06 above)"""
+    kit_v2 with the new padding and gap bridging, kit_v1 as main makes them (0.06 above, no bridging)"""
     for tid in IDS:
         P = show(f"tasks/params/{tid}.json")
         reg = show(f"results/market_local/{tid}/regions.json")
@@ -57,12 +57,12 @@ def prep(a):
             json.dump(reg, open(W / "regions.json", "w"), indent=1)
             json.dump({"schema": compact_tsv.SCHEMA, "issue": tid, "pages_checked": [], "reports": [],
                        "screen": (r1 or {}).get("screen"), "notes": None}, open(W / "out" / "issue.json", "w"))
-            old = pz.PAD_UP
-            pz.PAD_UP = up
+            old = pz.PAD_UP, pz.BRIDGE
+            pz.PAD_UP, pz.BRIDGE = up, kit == "kit_v2"       # main's zooms: 0.06 above, no gap bridging
             try:
                 z = pz.prefetch(str(W / "params.json"), str(W))
             finally:
-                pz.PAD_UP = old
+                pz.PAD_UP, pz.BRIDGE = old
             print(kit, tid, None if z is None else len(z), flush=True)
 
 
@@ -81,7 +81,7 @@ def run_one(arm, rep, tid):
     json.dump(zs, open(W / "zooms.json", "w"), indent=1)
     P = str(W / "params.json")
     if arm == "sonnet_new":
-        rec = sr.read_single(tid, P, str(W), zs)
+        rec = sr.read_single(tid, P, str(W), zs)     # (zs: the images shown, for the page check)
         rec["zooms"] = len(zs)
     else:
         p = subprocess.run([sys.executable, str(V1 / "v1prompt.py"), tid, P, str(W), str(W / "zooms.json"),
@@ -138,7 +138,8 @@ def target(tid):
 def score_one(text, tid, L):
     T, first = target(tid)
     P = str(G / "kit_v2" / tid / "params.json")
-    errs, got = sr.check(text, tid, P) if text else (["empty"], None)
+    zs = json.load(open(G / "kit_v2" / tid / "zooms.json"))
+    errs, got = sr.check(text, tid, P, zs) if text else (["empty"], None)
     if errs:
         return dict(target=len(T), matched=0, invalid=True, errors=errs)
     rows = [(lab(w), canon(w.get("price_text")), r) for r in got["reports"] if not r["distant"] for w in r["rows"]]

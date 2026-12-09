@@ -13,7 +13,8 @@ separately.
   python3 scripts/experiments/all_markets_test.py prompt [ID]              the single-shot prompt text (no images)
 
 Arms:
-  sonnet_single  one `claude -p` call per issue, all pre-fetched images in one message, no tools (cheap_models.py's
+  sonnet_single  the production reader scripts/markets/single_reader.py (runs 1-2: the same prompt through this
+                 script's own copy of the call, before the page repair existed); one `claude -p` call per issue, all images in one message, no tools (cheap_models.py's
                  `single` arm); the reply is checked as feeder.py finish would (after the repair) and, if invalid,
                  sent back once with the problems (no_local_call.py's retry)
   opus_lean      the production lane (scripts/lanes.py's claude flags, prefetch_zooms.reader_prompt with out="tsv");
@@ -32,8 +33,8 @@ import cheap_models as cm  # noqa: E402
 import compact_tsv  # noqa: E402
 import market_place_lookup as mpl  # noqa: E402
 import no_local_call as nl  # noqa: E402
-import openweight_test as ow  # noqa: E402
 import prefetch_zooms as pz  # noqa: E402
+import single_reader as sr  # noqa: E402
 
 SRC = ROOT / "work" / "model_tests" / "market_local" / "combined_prod"
 BASE = ROOT / "work" / "cost_tests" / "allmk"
@@ -108,58 +109,26 @@ def raw_issues(text):
 
 
 def check(text, tid):
-    """([problems], parsed dict or None): the checks of validate_local.py on the converted reading"""
-    t = cm.strip_conf(ow.clean(text or ""))[0]
-    try:
-        got = compact_tsv.parse(t, tid)
-    except ValueError as e:
-        return [str(e)], None
-    compact_tsv.repair(got)
-    seqs = {p["page_seq"] for p in json.load(open(KIT / tid / "params.json"))["pages"]}
-    errs = []
-    for i, r in enumerate(got["reports"]):
-        w = f"R line {i + 1} ({r.get('market_place') or r.get('heading') or ''})"
-        if r["page_seq"] not in seqs:
-            errs.append(f"{w}: page_seq {r['page_seq']} is not a page of this issue")
-        b = r["bbox"]
-        if not (len(b) == 4 and all(0 <= v <= 1 for v in b) and b[0] < b[2] and b[1] < b[3]):
-            errs.append(f"{w}: bbox must be x0 y0 x1 y1 page fractions with x0 < x1 and y0 < y1")
-        if r["distant"] and r["rows"]:
-            errs.append(f"{w}: a W (wire) report gets no rows")
-        if not r["distant"] and not r["rows"]:
-            errs.append(f"{w}: an M report needs at least one price row (leave out reports with no readable price)")
-        for j, x in enumerate(r["rows"]):
-            if not x.get("commodity_text") or not x.get("price_text"):
-                errs.append(f"{w} row {j + 1}: commodity_text and price_text are required")
-    return errs, got
+    """([problems], parsed dict or None): the production check (single_reader.check: parse with row re-alignment,
+    bbox and page repairs, validate_local.py's checks, pages shown)"""
+    return sr.check(text, tid, str(KIT / tid / "params.json"), zooms(tid))
 
 
 # ---------------------------------------------------------------- running
 def run_single(model, rep, tid):
+    """the production single-shot reader (single_reader.read_single): same prompt, check, repairs and retry"""
     A = RUNS / f"{model}_single_r{rep}"
     A.mkdir(parents=True, exist_ok=True)
     out = A / f"{tid}.json"
     if out.exists() and json.load(open(out)).get("done"):
         return tid, "cached"
-    c = single_content(tid)
-    cmd, cwd = cm.single_cmd("local", model)
-    rec = cm.claude(cmd, cwd, A / f"{tid}.jsonl", stdin=json.dumps(
-        {"type": "user", "message": {"role": "user", "content": c}}) + "\n")
-    rec["first_text"] = rec.get("text")
-    errs, _ = check(rec.get("text"), tid)
-    rec["first_errors"] = errs
-    cost = rec.get("cost") or 0
-    if errs:
-        c2 = c + [{"type": "text", "text": "Your earlier reply:\n----\n" + (rec.get("text") or "").strip() + "\n----\n"
-                   + nl.RETRY.format(errs="\n".join("- " + e for e in errs[:20]))}]
-        rec2 = cm.claude(cmd, cwd, A / f"{tid}.retry.jsonl", stdin=json.dumps(
-            {"type": "user", "message": {"role": "user", "content": c2}}) + "\n")
-        rec.update(text=rec2.get("text"), retry_cost=rec2.get("cost") or 0, retry_errors=check(rec2.get("text"), tid)[0])
-        cost += rec2.get("cost") or 0
-    rec.update(model=model, rep=rep, id=tid, total_cost=cost, done=True, retried=bool(errs),
-               invalid=bool(check(rec.get("text"), tid)[0]), repaired=raw_issues(rec.get("text")))
+    W = A / tid
+    W.mkdir(exist_ok=True)
+    rec = sr.read_single(tid, str(KIT / tid / "params.json"), str(W), zooms(tid), model=model)
+    rec.update(model=model, rep=rep, id=tid, total_cost=rec["cost"], done=True, invalid=not rec["ok"],
+               repaired=raw_issues(rec.get("text")))
     json.dump(rec, open(out, "w"), indent=1, ensure_ascii=False)
-    return tid, f"${cost:.4f} retried={bool(errs)} invalid={rec['invalid']} served={rec.get('served')}"
+    return tid, f"${rec['cost']:.4f} retried={rec['retried']} invalid={rec['invalid']}"
 
 
 def run_lean(model, rep, tid):

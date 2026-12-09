@@ -222,6 +222,53 @@ def test_lane_loop_reads_then_stops_on_wait():
             "feeder next --who", "first", "retry", "feeder finish ML_sn83035083_18700113e1", "feeder next --who"]
 
 
+def test_page_numbers_that_are_image_numbers():
+    zs = [{"page_seq": 3, "box": [0.04, 0.57, 0.2, 0.88], "kind": "zoom"},
+          {"page_seq": 5, "box": [0.5, 0.1, 0.7, 0.4], "kind": "zoom"}]
+    d = {"pages_checked": [1, 2], "reports": [
+        {"page_seq": 1, "bbox": [0.05, 0.6, 0.19, 0.8]},     # "image 1" = page 3
+        {"page_seq": 2, "bbox": [0.52, 0.12, 0.68, 0.3]},    # "image 2" = page 5
+        {"page_seq": 5, "bbox": [0.52, 0.12, 0.68, 0.3]},    # right already
+        {"page_seq": 7, "bbox": [0.06, 0.6, 0.18, 0.7]}]}    # no such image: the zoom holding it
+    assert compact_tsv.repair_pages(d, zs) == 3
+    assert [r["page_seq"] for r in d["reports"]] == [3, 5, 5, 3] and d["pages_checked"] == [3, 5]
+
+
+def test_check_rejects_a_page_not_shown():
+    with tempfile.TemporaryDirectory() as dd:
+        P = _issue(Path(dd))
+        zs = [{"page_seq": 2, "box": [0.49, 0.7, 0.7, 1.0], "kind": "zoom"}]
+        t = "P\t2\nR\t4\t0.1 0.1 0.2 0.2\tM\tX\t\t\t\t\n\t\tWheat\t\t1\t\tu\t1\n"
+        P2 = json.loads(P.read_text())
+        P2["pages"].append(dict(P2["pages"][0], page_seq=4))
+        P.write_text(json.dumps(P2))
+        errs, _ = sr.check(t, "T", str(P), zs)
+        assert errs and "not the page of any image shown" in errs[0], errs
+
+
+def test_tab_realignment():
+    d = compact_tsv.parse("P\t1\nR\t1\t0.1 0.1 0.2 0.2\tM\tX\t\t\t\t\n"
+                          "\tWheat\t\t1 00\tper bu\tb\t1\n"            # missing the section TAB
+                          "\t\t\tOats\t\t40\t\tu\t1\n", "T")           # one TAB too many
+    rows = d["reports"][0]["rows"]
+    assert [(w["commodity_text"], w["price_text"], w["side"]) for w in rows] == [("Wheat", "1 00", "buying"),
+                                                                              ("Oats", "40", "unspecified")]
+
+
+def test_gap_bridging():
+    R = lambda y0, y1, x0=0.1, x1=0.3: dict(page_seq=7, page_id="p", box=[x0, y0, x1, y1])
+    assert [z["box"] for z in pz.plan([R(0.2, 0.25), R(0.45, 0.5)])] == [[0.09, 0.1, 0.31, 0.56]]   # merged
+    b = [z["box"] for z in pz.plan([R(0.2, 0.3), R(0.5, 0.55)])]                                     # too tall: bridged
+    assert b == [[0.09, 0.1, 0.31, 0.36], [0.09, 0.33, 0.31, 0.43], [0.09, 0.4, 0.31, 0.61]]
+    assert len(pz.plan([R(0.2, 0.25), R(0.45, 0.5, 0.6, 0.8)])) == 2                                 # other column
+    old = pz.BRIDGE
+    pz.BRIDGE = False
+    try:
+        assert len(pz.plan([R(0.2, 0.25), R(0.45, 0.5)])) == 2
+    finally:
+        pz.BRIDGE = old
+
+
 if __name__ == "__main__":
     fails = 0
     for n, f in list(globals().items()):

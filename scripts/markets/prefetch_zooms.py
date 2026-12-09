@@ -94,6 +94,49 @@ def _staged(page, box, pages):
     return path
 
 
+BRIDGE_GAP = 0.08     # two zooms of one page, one above the other and sharing most of their width, with a gap up to
+# this between them: the gap is read too (effort_routing.md: Canton's "Retail Prices" head sat in such a gap)
+MERGE_MAX_H = 0.5     # ... by one zoom covering both when the union is no taller than this, else by a zoom of the gap
+BRIDGE = True         # (tests of main's old zooms turn it off)
+
+
+def _pad(b):
+    x0, y0, x1, y1 = b
+    return [round(max(0.0, x0 - PAD_X), 3), round(max(0.0, y0 - PAD_UP), 3),
+            round(min(1.0, x1 + PAD_X), 3), round(min(1.0, y1 + PAD_Y), 3)]
+
+
+def plan(regions):
+    """The zooms to fetch: each region's box padded (PAD_X across, PAD_UP above, PAD_Y below), then small vertical
+    gaps between zooms of a page bridged (BRIDGE_GAP, MERGE_MAX_H). Returns [{"page_seq", "page_id", "box"}]."""
+    zs = [{"page_seq": r["page_seq"], "page_id": r["page_id"], "box": _pad(r["box"])} for r in regions]
+    if not BRIDGE:
+        return zs
+    def gap_pairs():
+        for i, a in enumerate(zs):
+            for b in zs[i + 1:]:
+                if a["page_id"] != b["page_id"]:
+                    continue
+                top, bot = (a, b) if a["box"][1] <= b["box"][1] else (b, a)
+                ta, tb = top["box"], bot["box"]
+                if min(ta[2], tb[2]) - max(ta[0], tb[0]) < 0.5 * min(ta[2] - ta[0], tb[2] - tb[0]):
+                    continue
+                if 0 < tb[1] - ta[3] <= BRIDGE_GAP:
+                    yield top, bot, [min(ta[0], tb[0]), ta[1], max(ta[2], tb[2]), max(ta[3], tb[3])]
+    merged = True
+    while merged:            # first merge pairs whose union is small enough
+        merged = False
+        for top, bot, u in gap_pairs():
+            if u[3] - u[1] <= MERGE_MAX_H:
+                zs = [z for z in zs if z is not top and z is not bot] + [dict(top, box=[round(v, 3) for v in u])]
+                merged = True
+                break
+    for top, bot, u in list(gap_pairs()):      # then a zoom of each remaining gap, overlapping both a little
+        zs.append(dict(top, box=[u[0], round(max(0.0, top["box"][3] - 0.03), 3), u[2],
+                                 round(min(1.0, bot["box"][1] + 0.03), 3)]))
+    return sorted(zs, key=lambda z: (z["page_seq"], z["box"][1], z["box"][0]))
+
+
 def prefetch(P, W):
     """Fetch the zooms (and overviews of pages without OCR) for one issue. Returns the list
     [{"path", "page_seq", "page_id", "box", "kind"}] (also saved to W/zooms.json), or None if a fetch failed."""
@@ -114,10 +157,8 @@ def prefetch(P, W):
         shutil.copy(os.path.join(W, "_issues.json"), pages)     # the issue lookup prelocate made: no second loc.gov call
     out = []
     by_id = {p["page_id"]: p for p in prm["pages"]}
-    for r in reg.get("regions") or []:
-        x0, y0, x1, y1 = r["box"]
-        box = [round(max(0.0, x0 - PAD_X), 3), round(max(0.0, y0 - PAD_UP), 3),
-               round(min(1.0, x1 + PAD_X), 3), round(min(1.0, y1 + PAD_Y), 3)]
+    for r in plan(reg.get("regions") or []):
+        box = r["box"]
         zp = _staged(by_id[r["page_id"]], box, pages) if r["page_id"] in by_id else None
         if not zp:
             line = _run(["--zoom", r["page_id"], *map(str, box), str(P), pages])

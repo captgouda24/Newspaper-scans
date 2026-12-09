@@ -76,9 +76,10 @@ def test_staged_no_loc():
         W = os.path.join(td, "w"); os.makedirs(W)
         z = prefetch_zooms.prefetch(issue(W), W)
         assert [x["kind"] for x in z] == ["zoom", "overview"]
-        # box 0.48-0.76 x 0.44-0.76 of a 3200 x 4000 page is 896 x 1280 full-size px: LoC sends that, the reader gets 75%
+        # box 0.48-0.76 x 0.40-0.76 (padded 0.10 above since 2026-12-09) of a 3200 x 4000 page is 896 x 1440 full-size
+        # px: LoC sends that, the reader gets 75%
         zi = Image.open(z[0]["path"])
-        assert abs(zi.size[1] - 0.75 * 1280) <= 2, zi.size
+        assert abs(zi.size[1] - 0.75 * 1440) <= 2, zi.size
         assert calls == [], calls
 
 
