@@ -1,0 +1,95 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84027101_18960505e1",
+ "pages_checked": [
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.78,
+    0.51,
+    0.9,
+    0.6
+   ],
+   "distant": false,
+   "heading": "Marktbericht. Preise für den Großverkauf.",
+   "market_place": "Dubuque",
+   "date_text": "Dubuque, den 2. Mai 1896",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": "Getreide und Mehl",
+     "commodity_text": "Kleie",
+     "grade_text": "per Tonne",
+     "price_text": "8.00@9.00",
+     "per_text": "per Tonne",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": "Farmprodukte",
+     "commodity_text": "Butter",
+     "grade_text": "per Pfund",
+     "price_text": ".1[1]@.1[7]",
+     "per_text": "per Pfund",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": "Fleisch, Vieh, etc.",
+     "commodity_text": "Schweine",
+     "grade_text": null,
+     "price_text": "3.00",
+     "per_text": "u",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Dubuque",
+    "state": "IA",
+    "lat": 42.505512,
+    "lon": -90.667314,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.78,
+    0.6,
+    0.9,
+    0.65
+   ],
+   "distant": true,
+   "heading": "Chicago, 2. Mai 1896",
+   "market_place": "Chicago",
+   "date_text": "2. Mai 1896",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 161.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 8 Marktbericht is tiny in the overview and mostly illegible; only a few rows could be partly read. The Chicago report was treated as a wire/distant report."
+}

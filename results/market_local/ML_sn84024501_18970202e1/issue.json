@@ -1,0 +1,89 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84024501_18970202e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4
+ ],
+ "reports": [
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.84,
+    0.07,
+    0.99,
+    0.15
+   ],
+   "distant": true,
+   "heading": "Hvedepriser i forskjellige Byer",
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 233.2,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.84,
+    0.17,
+    0.99,
+    0.25
+   ],
+   "distant": false,
+   "heading": "Decorah Markets.",
+   "market_place": "Decorah",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Butter",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Eggs",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Decorah",
+    "state": "IA",
+    "lat": 43.3032932,
+    "lon": -91.7883408,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 4 right column \"Markedsberetning\" holds the market reports (Decorah, Duluth, Minneapolis, Chicago, New York, St. Louis, Kansas City, Omaha, Wisconsin tobacco). The overview is too small to read the prices, so the Decorah rows are placeholders with unreadable prices. An enlarged view of the right edge is needed."
+}
