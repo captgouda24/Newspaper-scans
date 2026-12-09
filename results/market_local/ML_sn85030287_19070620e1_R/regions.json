@@ -1,0 +1,116 @@
+{
+ "issue": "ML_sn85030287_19070620e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2706,
+   "ocr_real_words": 0.926,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.934,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_eisenhower_ver01:data:sn85030287:00212473418:1907062001:0158"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7121,
+   "ocr_real_words": 0.96,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.973,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_eisenhower_ver01:data:sn85030287:00212473418:1907062001:0159"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6161,
+   "ocr_real_words": 0.933,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.938,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_eisenhower_ver01:data:sn85030287:00212473418:1907062001:0160"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3674,
+   "ocr_real_words": 0.91,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.911,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_eisenhower_ver01:data:sn85030287:00212473418:1907062001:0161"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85030287_19070620_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.484,
+    0.648,
+    0.609,
+    0.81
+   ],
+   "ocr_hint": "Northern markets, which markets they\nvirtually invade without a competitor.\nThe profit in, growing vegetables-in\nthis territory will be seen by an exam examinat",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85030287_19070620_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.594,
+    0.137,
+    0.718,
+    0.277
+   ],
+   "ocr_hint": "acres, sold $5,000 worth of produce,\nfrom which1 he realized $63.29 per acre\nand then raised a Cotton crop on part\nof it, which made him $35 per acre,\nwhich mad",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "audit": true
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true
+ }
+}

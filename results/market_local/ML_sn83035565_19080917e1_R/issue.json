@@ -1,0 +1,166 @@
+{
+ "schema": "market_local/v1",
+ "issue": "ML_sn83035565_19080917e1_R",
+ "pages_checked": [
+  4,
+  7
+ ],
+ "reports": [
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.68,
+    0.355,
+    0.8,
+    0.475
+   ],
+   "distant": false,
+   "heading": "Greenville Markets",
+   "market_place": "Greenville",
+   "date_text": "[Corrected Every Wednesday Morning]",
+   "source_text": null,
+   "note": "Under general heading MARKETS.",
+   "rows": [
+    {
+     "section": "GRAIN",
+     "commodity_text": "New Wheat",
+     "grade_text": null,
+     "price_text": "92",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "GRAIN",
+     "commodity_text": "Corn",
+     "grade_text": null,
+     "price_text": "77",
+     "per_text": "per bushel",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "GRAIN",
+     "commodity_text": "Oats",
+     "grade_text": null,
+     "price_text": "45-47",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "GRAIN",
+     "commodity_text": "Rye",
+     "grade_text": null,
+     "price_text": "70",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "GRAIN",
+     "commodity_text": "Barley",
+     "grade_text": null,
+     "price_text": "50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "PRODUCE",
+     "commodity_text": "Eggs",
+     "grade_text": null,
+     "price_text": "20",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "PRODUCE",
+     "commodity_text": "Butter",
+     "grade_text": null,
+     "price_text": "20",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "PRODUCE",
+     "commodity_text": "Lard",
+     "grade_text": null,
+     "price_text": "8",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "PRODUCE",
+     "commodity_text": "Potatoes",
+     "grade_text": null,
+     "price_text": "80",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "PRODUCE",
+     "commodity_text": "Chickens",
+     "grade_text": null,
+     "price_text": "8",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "PRODUCE",
+     "commodity_text": "Turkeys",
+     "grade_text": null,
+     "price_text": "10",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "PRODUCE",
+     "commodity_text": "Bacon",
+     "grade_text": null,
+     "price_text": "8",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "PRODUCE",
+     "commodity_text": "Ham",
+     "grade_text": null,
+     "price_text": "12",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ]
+  },
+  {
+   "page_seq": 7,
+   "bbox": [
+    0.29,
+    0.744,
+    0.43,
+    0.965
+   ],
+   "distant": true,
+   "heading": "MARKET REPORTS.",
+   "market_place": "Cincinnati, Chicago, New York, Baltimore, Louisville, Indianapolis",
+   "date_text": "Sept. 12",
+   "source_text": null,
+   "note": null,
+   "rows": []
+  }
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Pre-fetched images were missing; fetched them with fetch_page_tiles.py using the given boxes. \"Old Wheat\" line printed with no price; not recorded as a row."
+}
