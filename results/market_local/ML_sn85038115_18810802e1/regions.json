@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn85038115_18810802e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7944,
+   "ocr_real_words": 0.894,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.892,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027406:1881080201:0515"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 8545,
+   "ocr_real_words": 0.879,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.876,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027406:1881080201:0516"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6050,
+   "ocr_real_words": 0.878,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.869,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027406:1881080201:0517"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6295,
+   "ocr_real_words": 0.811,
+   "ocr_clean": 0.928,
+   "ocr_digits": 0.11,
+   "ocr_q": 0.768,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027406:1881080201:0518"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18810802_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.71,
+    0.081,
+    0.836,
+    0.242
+   ],
+   "ocr_hint": "Wootlsfield Produce tlarket.\nOOBBSCTSB WI8CLT BT F. CHrR. JB\nFlour, per barrel 96 U0tf 25\nFloor per hundred 3 25\nWheat, per bmhel 1 001 10\nCorn, 45oO\nCorn meal ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18810802_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.713,
+    0.314,
+    0.839,
+    0.534
+   ],
+   "ocr_hint": "Wheeling Lire Stock Market,\nHogs-Market active at 5 575 90 per\nhundred in prime packing lots; Dutch\ners' 5.90. : -\nSheep In fair demand at 3 504 CO\nLambs 4 50.\n",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18810802_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.261,
+    0.026,
+    0.459,
+    0.273
+   ],
+   "ocr_hint": "the wheat market for several days\nThere is a good demand for all that\noffers a 1 10 for prime red winter hhip hhip-pine, -\npine, hhip-pine, and milling; prime M",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,161 @@
+{
+ "issue": "ML_sn88077272_18790102e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10069,
+   "ocr_real_words": 0.912,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.912,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027236:1879010201:0229"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5915,
+   "ocr_real_words": 0.911,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.911,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027236:1879010201:0230"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7934,
+   "ocr_real_words": 0.794,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.054,
+   "ocr_q": 0.768,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027236:1879010201:0231"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 6,
+   "ocr_words": 9301,
+   "ocr_real_words": 0.836,
+   "ocr_clean": 0.948,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.81,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027236:1879010201:0232"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88077272_18790102_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.737,
+    0.723,
+    0.838,
+    0.809
+   ],
+   "ocr_hint": "Cotintxv Produce.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88077272_18790102_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.856,
+    0.777,
+    0.955,
+    0.892
+   ],
+   "ocr_hint": "PRODUCE\nW. W. JEFFERSON\nIVofc 124",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88077272_18790102_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.064,
+    0.058,
+    0.133,
+    0.155
+   ],
+   "ocr_hint": "Oats 17 cents.\nCorn 22 cents. '\n\"Wheat 80 cents.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88077272_18790102_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.466,
+    0.679,
+    0.613,
+    0.934
+   ],
+   "ocr_hint": "5 5038. Grain Wheat, 88c-l ii; rye,\n58c. ; barley, two-rowed Suite, 79489c. ; corn,\ncon\nBfioe.i oats, i994tr. nea port, 57 i\"7\nLard, prime steam, 5.77c. Cotton,",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn88077272_18790102_e1_s04",
+    "box": [
+     0.469,
+     0.597,
+     0.611,
+     0.733
+    ],
+    "ocr_hint": "The Markets.\nCINCINNATT.-Flom- Patent, fi 7Si7; winter\nfamily, tl 20 6(5 25; spring, $l 85; ex Ira, S3\nS 7a; superfine, $2 753; low grade, 22 SO.\ndoor, tSs 16 B",
+    "distant_cities": [
+     "cincinnati"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

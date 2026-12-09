@@ -1,0 +1,136 @@
+{
+ "issue": "ML_sn85026421_18790403e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 3302,
+   "ocr_real_words": 0.937,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.945,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1879040301:0409"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1547,
+   "ocr_real_words": 0.87,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.871,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1879040301:0410"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3355,
+   "ocr_real_words": 0.361,
+   "ocr_clean": 0.805,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.297,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1879040301:0411"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5231,
+   "ocr_real_words": 0.391,
+   "ocr_clean": 0.93,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.371,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1879040301:0412"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026421_18790403_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.271,
+    0.371,
+    0.396,
+    0.477
+   ],
+   "ocr_hint": "of oxen and poultry. In 1S7.S, he had 4\naerc wheat, (o bushels , 8 acres corn,\n3.) acres oat3, 0 acres buckwheat, 1\nacres potatoes, 4 acre beans, acres\nmillet, ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026421_18790403_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.493,
+    0.252,
+    0.619,
+    0.361
+   ],
+   "ocr_hint": "small fruits. Keeps 2 oxen, 2 cows, 0\nyoung cattle, 2 hegs, 'J sheep and poul\ntry, in 1S, had o acres wheal, 1 uere\ncorn, a acres oats; I acre potatoes (15\nbush",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026421_18790403_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.594,
+    0.801,
+    0.721,
+    0.925
+   ],
+   "ocr_hint": "aheep 2.659. The cattle market was ao ao-tlr -\ntlr ao-tlr and firm, with prioea 2585o Higher\nthan laat week. Safes were as follows:\n4 heifers, ay 900 lbs, at f ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026421_18790403_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.277,
+    0.189,
+    0.489,
+    0.37
+   ],
+   "ocr_hint": "Flour per bbl. 4 75, 6 75\nWheat per bushel. 70 $ 80e\nPotittoes41 \" 60toWc Oar QnlnE List ,\nPork per lb 0 to 8c\nAunlcti. Dried uer lb 5 to Oc\nBeaua uer bueh 1 50",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
