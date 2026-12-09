@@ -1,0 +1,102 @@
+{
+ "issue": "ML_sn85038115_18711204e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7869,
+   "ocr_real_words": 0.891,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.881,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8518,
+   "ocr_real_words": 0.909,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.906,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 6400,
+   "ocr_real_words": 0.855,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.057,
+   "ocr_q": 0.833,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5558,
+   "ocr_real_words": 0.802,
+   "ocr_clean": 0.926,
+   "ocr_digits": 0.053,
+   "ocr_q": 0.758,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18711204_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.494,
+    0.219,
+    0.622,
+    0.607
+   ],
+   "ocr_hint": "WOnTjPFIELD PROPUCK MARKET\nC0RRECTRI WKERI.V\nSATrRDAY. December 2, 1871.\nWheat per bucthcl 1 2fial 30\nFlour per barrel 6.50(8,00\nFlour per hundred 3.50Q4 00\nCor",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00392,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

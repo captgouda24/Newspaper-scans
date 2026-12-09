@@ -1,0 +1,114 @@
+{
+ "issue": "ML_sn92056106_18730306e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10197,
+   "ocr_real_words": 0.894,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.888,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 10075,
+   "ocr_real_words": 0.9,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.888,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9123,
+   "ocr_real_words": 0.756,
+   "ocr_clean": 0.908,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.701,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7866,
+   "ocr_real_words": 0.693,
+   "ocr_clean": 0.872,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.617,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn92056106_18730306_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.758,
+    0.297,
+    0.996,
+    0.457
+   ],
+   "ocr_hint": "music greeted him on his appearouce CORN\u2014Quiet at 66@6i\u00a3.\nThe President elect and Chief Jus Justice - OATS-Steady at 50@53.\ntice Justice Chase arose simultaneou",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn92056106_18730306_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.861,
+    0.183,
+    0.982,
+    0.291
+   ],
+   "ocr_hint": "OATS\u2014Quiet at 26@6\u00a3 tor easb.\nRYE\u2014Firm sales of car lot* at 65.\nBARLEY\u2014Firmer at 72)^@74 for\ncash.\nPORK\u2014Excited, with large satMftt\n$14.45 for April.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0035,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

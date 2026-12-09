@@ -1,0 +1,118 @@
+{
+ "issue": "ML_sn84027329_18710406e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9300,
+   "ocr_real_words": 0.928,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.929,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 11576,
+   "ocr_real_words": 0.937,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.945,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5892,
+   "ocr_real_words": 0.929,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.936,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4133,
+   "ocr_real_words": 0.911,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.904,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027329_18710406_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.637,
+    0.517,
+    0.75,
+    0.687
+   ],
+   "ocr_hint": "OSKALOOSA PRODUCE MARKET.\nWheat 1.00\nCorn, DO 35\nOats 35 37\nHogs, 5U\u00a3. G.\nButter, 15 20\nEggs, 8\nFlour 3,00 3,25\nWheat, No. 2, $1.28 cash.\nCorn, No. 2,53 cash.\nC",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027329_18710406_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.234,
+    0.597,
+    0.348,
+    0.729
+   ],
+   "ocr_hint": "FLOUB AND PRODUCE,\nAlways on hand, and will be delivered\nFREE OF CHARGE anywhere in the city.\nFARMERS!\nWe buy your Chickens, Eggs, Butter,\nFeathers, Rags, Veget",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00498,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

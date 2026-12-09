@@ -1,0 +1,114 @@
+{
+ "issue": "ML_sn85038115_18720507e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7705,
+   "ocr_real_words": 0.901,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.896,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8396,
+   "ocr_real_words": 0.905,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.896,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 6761,
+   "ocr_real_words": 0.871,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.856,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5881,
+   "ocr_real_words": 0.835,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.815,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18720507_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.499,
+    0.234,
+    0.625,
+    0.422
+   ],
+   "ocr_hint": "Wheat per huhe! :...l 50\nFlour per barrel 9.00\nFlour per hundred 4 SO\nCorn per bushel GO\n0ts . \" 33\nBeans it ...1,00\nFlax-seed it , 1.50\nBarley . 1.00\nButter pe",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18720507_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.501,
+    0.675,
+    0.631,
+    0.986
+   ],
+   "ocr_hint": "Cattle, 324. Sheepj 560 Hogs, 7,525\nCATTLE Market firm, and the sup\nply inadequate to the demand. We quote\ncommon to extra butchers' cattle 83 50\nto 85 85 ; shi",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00377,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
