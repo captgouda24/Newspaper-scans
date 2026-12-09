@@ -1,0 +1,93 @@
+{
+ "issue": "ML_sn85038145_18790410e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7850,
+   "ocr_real_words": 0.936,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.94,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_odoric_ver01:data:sn85038145:00415665817:1879041001:0500"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8605,
+   "ocr_real_words": 0.928,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.934,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_odoric_ver01:data:sn85038145:00415665817:1879041001:0501"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8952,
+   "ocr_real_words": 0.901,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.897,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_odoric_ver01:data:sn85038145:00415665817:1879041001:0502"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7194,
+   "ocr_real_words": 0.897,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.901,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_odoric_ver01:data:sn85038145:00415665817:1879041001:0503"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn85038145_18790410_e1_s02",
+    "box": [
+     0.388,
+     0.659,
+     0.591,
+     0.8
+    ],
+    "ocr_hint": "New York Live Stock Market,\nBeef Cattle The receipts for to-day\nwere 4,500 head. Prices were Jc. per\nlb. off, and all the offerings were sold.\nSales were made o",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}

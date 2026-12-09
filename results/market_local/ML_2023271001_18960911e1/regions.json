@@ -1,0 +1,95 @@
+{
+ "issue": "ML_2023271001_18960911e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6594,
+   "ocr_real_words": 0.938,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.934,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "de",
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4753,
+   "ocr_real_words": 0.837,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.81,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "de",
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3348,
+   "ocr_real_words": 0.891,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.875,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "de",
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5799,
+   "ocr_real_words": 0.94,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.935,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "de",
+    "en"
+   ]
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "page_id": "2023271001_18960911_e1_s01",
+    "box": [
+     0.43,
+     0.707,
+     0.575,
+     1
+    ],
+    "ocr_hint": "Potatoes\u2014Now. 20\nOranges Pcrhox . 5 \u201c0 ft G 76\nHay- rpland. per ton. 4 0) ft r$ o>\nPotatoes Now.... 20\nApples Per 1$:* 1. 1 \u2122 0f 2 W\nmiI'TH OMAHA STOCK MAKKKT.\n",
+    "distant_cities": [
+     "chicago",
+     "new york",
+     "omaha",
+     "st louis"
+    ]
+   }
+  ]
+ }
+}
