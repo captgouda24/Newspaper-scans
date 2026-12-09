@@ -1,0 +1,136 @@
+{
+ "issue": "ML_sn84028194_18790405e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 11684,
+   "ocr_real_words": 0.954,
+   "ocr_clean": 0.995,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.969,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:00296029002:1879040501:0301"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 8672,
+   "ocr_real_words": 0.875,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.102,
+   "ocr_q": 0.853,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:00296029002:1879040501:0302"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11450,
+   "ocr_real_words": 0.872,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.868,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:00296029002:1879040501:0303"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 12751,
+   "ocr_real_words": 0.924,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.933,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:00296029002:1879040501:0304"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028194_18790405_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.532,
+    0.217,
+    0.644,
+    0.404
+   ],
+   "ocr_hint": "Market quotations\" do not affect the\nSoloman was the first man to sug suggest -\ngest suggest parting the hair in the middle. The\nWhat is the difference between ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028194_18790405_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.549,
+    0.283,
+    0.666,
+    0.546
+   ],
+   "ocr_hint": "prices .\nXX Red Winter 4 50\nXXX Amber 5 00\nXiX White Wheat 6 60\nRye 8 00\nGraham Flour per bbl 5 50\nBuckwheat Flour 5 00 5 00\nCorn Meal, per cwt 1 00\nSjhorts per",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028194_18790405_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.549,
+    0.738,
+    0.666,
+    0.848
+   ],
+   "ocr_hint": "Chickens, live weight 9 9i\nDucks, live weight 10 11\ndressed.. 1 12\nj-urseys, live weignc n i\nGeese, each 60 60\n\" dressed 7 0\nFeathers\nGeese, nrst quality perlb ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028194_18790405_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.647,
+    0.518,
+    0.862,
+    0.664
+   ],
+   "ocr_hint": "dependent on his local markets or\nneighboring dealers, or, if he attempt\nto ship at all, he must pay a higher\nhas two sides. The advantages are not\nall in favor",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

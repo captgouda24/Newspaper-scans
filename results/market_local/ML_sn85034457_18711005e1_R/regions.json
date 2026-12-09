@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85034457_18711005e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7986,
+   "ocr_real_words": 0.902,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.903,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn85034457:00280774832:1871100501:0092"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5447,
+   "ocr_real_words": 0.763,
+   "ocr_clean": 0.912,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.71,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn85034457:00280774832:1871100501:0093"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6285,
+   "ocr_real_words": 0.828,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.053,
+   "ocr_q": 0.801,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn85034457:00280774832:1871100501:0094"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7085,
+   "ocr_real_words": 0.806,
+   "ocr_clean": 0.92,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.757,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn85034457:00280774832:1871100501:0095"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85034457_18711005_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.532,
+    0.574,
+    0.667,
+    0.681
+   ],
+   "ocr_hint": "COUNTRY PRODUCE.\nA liberal Datronage is solicited.\nApril IS. 1871 Sruoa.\n-\nNE FliUS TJI-TRAI",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85034457_18711005_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.469,
+    0.011,
+    0.607,
+    0.148
+   ],
+   "ocr_hint": "sheeprM7iTsheeplror this market,\"2,GS2 !\nShippfaig hogSi 670 ; hogs for this market,\n? S t\n! Cattle. We quote shipping efrttle at\n4rrt:oc.; best butchers' cattl",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

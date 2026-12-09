@@ -1,0 +1,112 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_2010270504_19160201e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.5,
+    0.48,
+    0.65,
+    0.63
+   ],
+   "distant": false,
+   "heading": "Wheat Sells for $1.10.",
+   "market_place": null,
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": null,
+     "price_text": "$1.10",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "North Platte",
+    "state": "NE",
+    "lat": 41.132507,
+    "lon": -100.763969,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.52,
+    0.86,
+    0.67,
+    0.96
+   ],
+   "distant": false,
+   "heading": "North Platte Junk House",
+   "market_place": null,
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Hides",
+     "grade_text": "not frozen",
+     "price_text": "12c",
+     "per_text": "Per Pound",
+     "side": "buying",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Bones",
+     "grade_text": null,
+     "price_text": "$8",
+     "per_text": "Per Ton",
+     "side": "buying",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "North Platte",
+    "state": "NE",
+    "lat": 41.132507,
+    "lon": -100.763969,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 4 local item (about 0.49 0.10 0.64 0.15) says hay is being offered at \"seven dollars a ton\"; it is left out of the rows because the price is spelled in words. Not transcribed: page 5 item on a Kimball county carload of wheat that topped the Omaha market at $1.19 per bushel; page 3 \"Taken from Exchanges\" meat prices from 1873 in Farmington, Me.; retail apple ads on pages 1 and 4."
+}

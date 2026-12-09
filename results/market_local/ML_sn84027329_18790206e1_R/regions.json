@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn84027329_18790206e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 10907,
+   "ocr_real_words": 0.928,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.931,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528992:1879020601:0259"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 13904,
+   "ocr_real_words": 0.948,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.957,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528992:1879020601:0260"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 9766,
+   "ocr_real_words": 0.939,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.944,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528992:1879020601:0261"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10036,
+   "ocr_real_words": 0.909,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.907,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528992:1879020601:0262"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027329_18790206_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.581,
+    0.396,
+    0.688,
+    0.526
+   ],
+   "ocr_hint": "ures figures show the average prices paid each\nyear, from 1872 to 1878, for the various\ngrades and weights of cattle sold:\nSteers weighing 15T1874.|1875 187 b 1",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027329_18790206_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.852,
+    0.087,
+    0.958,
+    0.28
+   ],
+   "ocr_hint": "PRODUCE COMMISSION HOUSE\nCowan &McQuiston,\nProduce Commission Merchants*\ndealers in\nFlour, Fruit, Vegetables,\nOysters, Fresh Fish, &c,,\nFANCY POULTRY.\nThe Best ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027329_18790206_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.576,
+    0.372,
+    0.682,
+    0.655
+   ],
+   "ocr_hint": "Uskaloosa Markets.\nOk'FICK OS' OSKALOOSA WKEK t.YHKRALD.\nOs k a loos a, lowa, Ftb. 5 >7B\nWheat\u2014milling per bu t4)@7(l\n*\u2022 Shippers, \u2022\u201c ** i>o&7o\nOats- White *\u2022 \u201c",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
