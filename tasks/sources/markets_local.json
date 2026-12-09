@@ -1,6 +1,6 @@
 {
  "type": "market_local",
- "description": "Local market prices: every issue of every paper in Chronicling America, 1870-1922, except papers in market cities whose prices published series already cover (data/market_cities.csv on main: 301 papers, 307,590 issues left out). Kansas, Nebraska, Iowa, Ohio and Michigan first, then all other states. Paper-decade screen: sample first, rest only where the sample finds a local market. Monthly sample: one issue per paper per month (scripts/markets/month_sample.py). Order: Kansas, Nebraska, Iowa, Ohio, Michigan first, scope before thickness (screen samples, then one issue per paper-year, quarterly, monthly; scripts/markets/scope_order.py), then everything else as before.",
+ "description": "Local market prices: every issue of every paper in Chronicling America, 1870-1922, except papers in market cities whose prices published series already cover (data/market_cities.csv on main: 301 papers, 307,590 issues left out). Kansas, Nebraska, Iowa, Ohio and Michigan first, then all other states. Paper-decade screen: sample first, rest only where the sample finds a local market. Monthly sample: one issue per paper per month (scripts/markets/month_sample.py). Order: Kansas, Nebraska, Iowa, Ohio, Michigan first, scope before thickness (screen samples, then one issue per paper-year, quarterly, monthly, then weekly in open paper-decades: twice a month, then every week; scripts/markets/scope_order.py), then everything else as before.",
  "index": "tasks/sources/index_markets_local.tsv.gz",
  "titles": "tasks/sources/titles/ca_titles.json",
  "id_prefix": "ML",
@@ -54,14 +54,19 @@
    "1": "one issue per paper-year (Oct, else Apr, Jul, Jan)",
    "2": "quarterly (Jan/Apr/Jul/Oct)",
    "3": "monthly",
+   "4": "weekly fill, twice a month (open decades only)",
+   "5": "weekly fill, the other weeks (open decades only)",
    "9": "not read"
   },
+  "weekly": true,
   "n_by_layer": {
    "0": 2246,
-   "1": 8220,
-   "2": 22373,
-   "3": 59296,
-   "9": 87115
+   "1": 3352,
+   "2": 9103,
+   "3": 23020,
+   "4": 30674,
+   "5": 69046,
+   "9": 41809
   }
  }
 }
