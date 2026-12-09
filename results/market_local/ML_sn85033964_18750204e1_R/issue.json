@@ -1,0 +1,121 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85033964_18750204e1_R",
+ "pages_checked": [
+  2,
+  3,
+  4
+ ],
+ "reports": [
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.69,
+    0.3,
+    0.79,
+    0.33
+   ],
+   "distant": true,
+   "heading": "MARKET REPORTS. Nashville.",
+   "market_place": "Nashville",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Nashville",
+    "state": "TN",
+    "lat": 36.1658899,
+    "lon": -86.7844432,
+    "miles": 68.5,
+    "tier": "regional",
+    "terminal": false,
+    "cls": "distant"
+   }
+  },
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.69,
+    0.33,
+    0.79,
+    0.39
+   ],
+   "distant": true,
+   "heading": "Louisville.",
+   "market_place": "Louisville",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Louisville",
+    "state": "KY",
+    "lat": 38.2542376,
+    "lon": -85.759407,
+    "miles": 222.8,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.69,
+    0.39,
+    0.79,
+    0.47
+   ],
+   "distant": true,
+   "heading": "New Orleans.",
+   "market_place": "New Orleans",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "New Orleans",
+    "state": "LA",
+    "lat": 29.9546482,
+    "lon": -90.075072,
+    "miles": 403.1,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.69,
+    0.47,
+    0.79,
+    0.5
+   ],
+   "distant": true,
+   "heading": "Cincinnati.",
+   "market_place": "Cincinnati",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Cincinnati",
+    "state": "OH",
+    "lat": 39.1034569,
+    "lon": -84.5152726,
+    "miles": 303.5,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 3,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 4 \"MARKET REPORTS\" is ready-print (patent inside) with Nashville, Louisville, New Orleans, Cincinnati sections; all treated as distant (Nashville ~75 mi from Pulaski, big city wire report). Page 2 image was missing and re-fetched: only grocery ads. Page 3: grocery ad \"highest market price paid for Country Produce\", no prices."
+}
