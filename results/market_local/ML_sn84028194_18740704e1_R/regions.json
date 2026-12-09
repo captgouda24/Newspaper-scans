@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn84028194_18740704e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11627,
+   "ocr_real_words": 0.891,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.886,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:00296028988:1874070401:0663"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8109,
+   "ocr_real_words": 0.889,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.887,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:00296028988:1874070401:0664"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 9068,
+   "ocr_real_words": 0.87,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.069,
+   "ocr_q": 0.858,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:00296028988:1874070401:0665"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12903,
+   "ocr_real_words": 0.926,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.933,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:00296028988:1874070401:0666"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028194_18740704_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.54,
+    0.635,
+    0.648,
+    0.798
+   ],
+   "ocr_hint": "Rye do .., 7 00\nGraham Flour per bbl 8 00\nCorn Meal. 1 TO\nShorts I 85\nChop Feed, , 1 SO\nSalt, ner hhl - 9 00 Potatoes 1 00\nWhite Wheat. 1 85 1 35\nRed Wheat , 1 ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

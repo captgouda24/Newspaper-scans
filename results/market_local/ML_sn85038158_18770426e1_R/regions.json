@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn85038158_18770426e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11645,
+   "ocr_real_words": 0.857,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.843,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283600:1877042601:0019"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10219,
+   "ocr_real_words": 0.908,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.908,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283600:1877042601:0020"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 6,
+   "ocr_words": 13759,
+   "ocr_real_words": 0.848,
+   "ocr_clean": 0.941,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.815,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283600:1877042601:0021"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 9663,
+   "ocr_real_words": 0.89,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.057,
+   "ocr_q": 0.877,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283600:1877042601:0022"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18770426_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.535,
+    0.628,
+    0.655,
+    0.913
+   ],
+   "ocr_hint": "uirnne, 6 50fa7. Rye flour, 4 504 75. Grain\nWheat, prime to choice whit is quotable at\n1H) ; prime to choice red ia held at SI 80, 9\n85; amDer, St 87. Cora, 47f",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85038158_18770426_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.328,
+    0.648,
+    0.45,
+    0.803
+   ],
+   "ocr_hint": "Dealers are paying the following prices for\nWheat, Red, bushel , 1 60a I 60\nCorn, 30a 35\nOats, 3ua 35\nTimothy Seed, bushel\nFlax Seed.... 1 00a 1 25\nFlour, cwt a",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038158_18770426_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.333,
+    0.889,
+    0.445,
+    0.995
+   ],
+   "ocr_hint": "Lard Oil 1\nCoal Oil ... a 95\nHominv. lb a 4\nSalt, Kanawha and Ohio, bbl... a 1 35\nHams, City sugar cu-ed.... a U\nClover Seed, B. - a 16\nSapling do ......\nTimoth",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
