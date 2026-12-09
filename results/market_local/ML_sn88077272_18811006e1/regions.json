@@ -1,0 +1,120 @@
+{
+ "issue": "ML_sn88077272_18811006e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7185,
+   "ocr_real_words": 0.812,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.785,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027248:1881100601:0392"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6936,
+   "ocr_real_words": 0.823,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.796,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027248:1881100601:0393"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8937,
+   "ocr_real_words": 0.812,
+   "ocr_clean": 0.945,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.783,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027248:1881100601:0394"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 9440,
+   "ocr_real_words": 0.827,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.807,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027248:1881100601:0395"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88077272_18811006_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.5,
+    0.803,
+    0.599,
+    0.903
+   ],
+   "ocr_hint": "PRODUCE\nW. W. JEFFERSON",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn88077272_18811006_e1_s04",
+    "box": [
+     0.372,
+     0.585,
+     0.504,
+     0.713
+    ],
+    "ocr_hint": "THE MARKETS.\nCINCINNATI. Floue Fancy sells at 7 75ia\nI 2 : familT at 17 05ia7 ': superfine. 15 tS(a,6 80.\nnd low grades at 525fa5 75. Bye flour, 45 75\n3 Q1 I ' ",
+    "distant_cities": [
+     "cincinnati"
+    ]
+   },
+   {
+    "page_seq": 4,
+    "page_id": "sn88077272_18811006_e1_s04",
+    "box": [
+     0.372,
+     0.737,
+     0.508,
+     0.954
+    ],
+    "ocr_hint": "Wheat No 2 Chicazo soring, tl 37(31 SX\nNo. 2 winter red, tl 42. Corn, 70c cub. Oats,\n43c Barley, tl 11- Mess pork, t!9 231 50. fancy, 18 00&8 25. Wheat Firm at ",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ }
+}
