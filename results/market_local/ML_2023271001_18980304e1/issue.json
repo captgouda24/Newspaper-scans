@@ -1,0 +1,148 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_2023271001_18980304e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4
+ ],
+ "reports": [
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.45,
+    0.69,
+    0.56,
+    0.77
+   ],
+   "distant": true,
+   "heading": "LIVE STOCK AND PRODUCE MARKET (Omaha)",
+   "market_place": "Omaha",
+   "date_text": "Quotations from New York, Chicago, St. Louis, Omaha and Elsewhere",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Omaha",
+    "state": "NE",
+    "lat": 41.2586096,
+    "lon": -95.937792,
+    "miles": 338.8,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.45,
+    0.77,
+    0.56,
+    0.82
+   ],
+   "distant": true,
+   "heading": "SOUTH OMAHA STOCK MARKET",
+   "market_place": "South Omaha",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "South Omaha",
+    "state": "NE",
+    "lat": 41.2105544,
+    "lon": -95.9625144,
+    "miles": 338.8,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.45,
+    0.82,
+    0.56,
+    0.89
+   ],
+   "distant": true,
+   "heading": "CHICAGO",
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 745.4,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.45,
+    0.89,
+    0.56,
+    0.92
+   ],
+   "distant": true,
+   "heading": "NEW YORK MARKET",
+   "market_place": "New York",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 1453.6,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.45,
+    0.92,
+    0.56,
+    0.98
+   ],
+   "distant": true,
+   "heading": "KANSAS CITY",
+   "market_place": "Kansas City",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Kansas City",
+    "state": "KS",
+    "lat": 39.1141708,
+    "lon": -94.627457,
+    "miles": 470.2,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 4 market column is small and its text is not legible at this scale. All sections are big-exchange reports (Omaha, South Omaha, Chicago, New York, Kansas City), so they are noted only. The sub-section bboxes are approximate. No local Gordon market report found on pages 1-3."
+}

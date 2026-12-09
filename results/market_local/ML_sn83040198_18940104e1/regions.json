@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn83040198_18940104e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4399,
+   "ocr_real_words": 0.775,
+   "ocr_clean": 0.935,
+   "ocr_digits": 0.06,
+   "ocr_q": 0.741,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_finney_ver02:data:sn83040198:00212473480:1894010401:0662"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5390,
+   "ocr_real_words": 0.905,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.908,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_finney_ver02:data:sn83040198:00212473480:1894010401:0663"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4098,
+   "ocr_real_words": 0.896,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.888,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_finney_ver02:data:sn83040198:00212473480:1894010401:0664"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5722,
+   "ocr_real_words": 0.87,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.851,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_finney_ver02:data:sn83040198:00212473480:1894010401:0665"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83040198_18940104_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.677,
+    0.7,
+    0.82,
+    0.924
+   ],
+   "ocr_hint": "market strong. Ho m Receipts. 1,5 0: market\nactive and 1 c higher, top, ix3J bultt,\nJan. L Open?: Hih'st L,o ws'tjClosins;\nWh't Dec ... 0 s 6 t -i 6\nCorn - Dea ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83040198_18940104_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.704,
+    0.735,
+    0.85,
+    0.876
+   ],
+   "ocr_hint": "PRODUCE\nBougnt Sc sola..\nM. C. Beye,\nFourth Door West of First National Bank.\nGREAT BEND. KANSAS\nBEHTT'S OBEAIS",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
