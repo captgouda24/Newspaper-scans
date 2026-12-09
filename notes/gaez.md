@@ -73,3 +73,43 @@ for OH MI MO) are therefore missing until the owner gets an IPUMS key (free) or 
   county, lat, lon, gnis_id, lccns (space-separated), ... -> lccn -> town coordinates.
 - `output/analysis_panel/rows.parquet` (branch `claude/analysis-panel`): 366,717 price rows, 86 cols; keys `lccn`,
   `date`/`year`, `paper_state`, `paper_city`. Merge key will be (lccn, year) -> county (as of that year) -> measures.
+
+## Phase 2: built so far (2026-12-09)
+- **Counties.** AHCB versions alive on 1 June of each year 1870-1925 (`data/gaez/counties/`). Modern-to-historical area
+  crosswalk (`xwalk_modern_hist.csv`), used to move modern-county measures (SSURGO survey areas, nClimDiv) onto
+  historical counties. Assumes within-modern-county uniformity; this is weakest for large pre-1890 KS/NE frontier counties.
+- **Soil.** NCCPI 3.0 from SDA (`county_soil.csv`). State means: IA 0.77, OH 0.57, KS 0.55, MO 0.53, NE 0.47, MI 0.43.
+- **GAEZ v4.** Rain-fed suitability and attainable yield for maize, wheat and oats, low and high input, 1961-90
+  (`county_gaez_v4.csv`). Correlates 0.7 with NCCPI.
+- **Yields.** `county_year_yields.csv`: census 1909/1919 for IA KS NE (Hornbeck, CC0) and NASS county estimates
+  (NE corn 1910-25, OH 1918-24, MO 1919-25). Michigan has none, so its predictions use the mean state effect
+  (`in_est_states` = False).
+- **Model v0** (`scripts/gaez/yield_model.py`, output in `output/gaez/yield_model_*.txt`).
+  - Specification: log yield on NCCPI crop submodel, overall NCCPI, GAEZ suitability, quadratic nClimDiv growing-season
+    weather (gdd_approx, mean tmax, precipitation), JJA PDSI, and state and year FE, weighted by acres, SEs clustered by county.
+  - Fit:
+
+    | Crop | N | R2 | Leave-one-year-out R2 |
+    |---|---|---|---|
+    | Corn | 3,482 | 0.64 | 0.43 |
+    | Wheat | 1,995 | 0.45 | 0.15 |
+    | Oats | 1,995 | 0.73 | 0.43 |
+
+  - Corr(log actual, log predicted): corn 0.73, wheat 0.59, oats 0.74.
+  - Corr(county mean yield, suitability): corn 0.92, wheat 0.67, oats 0.84.
+  - Wheat is weak because April-September weather misses the winter-wheat season (fall to June). To do: a crop-specific season.
+  - Predictions: `potential_yield_county_year.csv.gz` gives potential yield for every county-year with weather; year FE are
+    set to their mean, so there is no aggregate shock. `suitability_county.csv` gives the expected yield at the county's own
+    weather distribution, which is time-invariant.
+  - v0 covers 1895-1925 only. The model switches to `county_year_weather_1870_1920.csv.gz` (PRISM + stations + LBDA)
+    automatically once that file exists.
+
+## Phase 3: link to the price panel
+- `data/gaez/link/lccn_county_year.csv.gz` maps lccn to town (paper_towns) to the AHCB county version alive each year.
+  It covers all 192 towns and 341 lccns of the six states.
+- Every lccn-year of `rows.parquet` (claude/analysis-panel) in the six states links for 1870-1922.
+- `data/gaez/link/lccn_year_measures.csv.gz` is merge-ready on (lccn, year). It carries soil, GAEZ, suitability,
+  weather, potential yields and town rail arrival year (95% of rows).
+  - Multi-town lccns have one row per town.
+  - Pre-railroad land quality: combine `rail_year_*` with the time-invariant soil, GAEZ and suitability measures. These are
+    exogenous to settlement by construction: modern soils and 1961-90 climate.
