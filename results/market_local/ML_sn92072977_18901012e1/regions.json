@@ -1,0 +1,160 @@
+{
+ "issue": "ML_sn92072977_18901012e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5366,
+   "ocr_real_words": 0.897,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.887,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ncu:batch_ncu_jefferson_ver02:data:sn92072977:00416156803:1890101201:0413"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4589,
+   "ocr_real_words": 0.902,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.897,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ncu:batch_ncu_jefferson_ver02:data:sn92072977:00416156803:1890101201:0414"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5602,
+   "ocr_real_words": 0.907,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.903,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ncu:batch_ncu_jefferson_ver02:data:sn92072977:00416156803:1890101201:0416"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2908,
+   "ocr_real_words": 0.845,
+   "ocr_clean": 0.93,
+   "ocr_digits": 0.067,
+   "ocr_q": 0.803,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ncu:batch_ncu_jefferson_ver02:data:sn92072977:00416156803:1890101201:0417"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 5395,
+   "ocr_real_words": 0.91,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.062,
+   "ocr_q": 0.909,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ncu:batch_ncu_jefferson_ver02:data:sn92072977:00416156803:1890101201:0418"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5277,
+   "ocr_real_words": 0.927,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.925,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ncu:batch_ncu_jefferson_ver02:data:sn92072977:00416156803:1890101201:0415"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn92072977_18901012_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.531,
+    0.827,
+    0.859,
+    0.999
+   ],
+   "ocr_hint": "PRODUCE We handle all khids of\ncountry produce on cemmission. Consign Consignments - BASKETS\nments Consignments solicited.\nJnel7-tf\nJOHN A. WILLIAMS,\nDEALER IN ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn92072977_18901012_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.665,
+    0.379,
+    0.834,
+    0.519
+   ],
+   "ocr_hint": "Baltimore Produce Market.\nCOTTON Closed steady. Middling up-\nlands 10.\nFLOUR Cloeed dull; Howard Street\nand Western superfine 3.003.50; do. extra\n3.754.60; do. ",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 5,
+    "box": [
+     0.668,
+     0.578,
+     0.836,
+     0.8
+    ],
+    "ocr_hint": "New York Produce Market.\nFLOUR Closed firm; fine grades of sprinc\n2.753.25 ; do. winter 2.853.G0; superfine\nspring 3.133.75; do. winter 3.303.85; South Southern",
+    "distant_cities": [
+     "new york"
+    ]
+   },
+   {
+    "page_seq": 5,
+    "box": [
+     0.69,
+     0.813,
+     0.818,
+     0.898
+    ],
+    "ocr_hint": "Cincinnati Produce Market.",
+    "distant_cities": [
+     "cincinnati"
+    ]
+   }
+  ]
+ }
+}
