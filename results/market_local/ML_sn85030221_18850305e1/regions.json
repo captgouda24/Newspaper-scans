@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn85030221_18850305e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12925,
+   "ocr_real_words": 0.91,
+   "ocr_clean": 0.996,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.926,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030221:00212473017:1885030501:0313"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12798,
+   "ocr_real_words": 0.868,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.868,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030221:00212473017:1885030501:0314"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11286,
+   "ocr_real_words": 0.796,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.772,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030221:00212473017:1885030501:0315"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 8392,
+   "ocr_real_words": 0.915,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.922,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030221:00212473017:1885030501:0316"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85030221_18850305_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.03,
+    0.029,
+    0.214,
+    0.17
+   ],
+   "ocr_hint": "Public 8axb of- Livestock. I will\nviler tor Ml at public auction at my\nfarm four mi lea east of Emporia, on tbe\nSixth arenas road, on\nWkdkdmday, Mabcii 18, 1SS5",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85030221_18850305_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.309,
+    0.143,
+    0.418,
+    0.234
+   ],
+   "ocr_hint": "bends at 100 per cent, corn, 15 cents per\nbushel : wheat 35 cents per bushel ; oats,\n12 cents per bushel ; bees, $2.00 per",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85030221_18850305_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.495,
+    0.475,
+    0.7,
+    0.632
+   ],
+   "ocr_hint": "for sick persons, and we hope this visit EMPORIA MARKETS.\nwill be beneficial to Mr. J.\nSchool bas closed in district No. 10. Kmporia. Kans.. . Feb. 15\nThe sick ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

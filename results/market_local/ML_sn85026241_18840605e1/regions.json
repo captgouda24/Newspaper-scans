@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn85026241_18840605e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 8170,
+   "ocr_real_words": 0.878,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.133,
+   "ocr_q": 0.87,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775277:1884060501:0408"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9397,
+   "ocr_real_words": 0.829,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.822,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775277:1884060501:0410"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8802,
+   "ocr_real_words": 0.877,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.875,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775277:1884060501:0411"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7730,
+   "ocr_real_words": 0.831,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.086,
+   "ocr_q": 0.818,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775277:1884060501:0412"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026241_18840605_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.489,
+    0.793,
+    0.618,
+    0.889
+   ],
+   "ocr_hint": "best pair turkeys, cock and hen, 1\nbest pair ducks 1 60c\nbest pair geese 1 J0c",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026241_18840605_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.716,
+    0.363,
+    0.834,
+    0.473
+   ],
+   "ocr_hint": "best five acres of rye 5\nbest five acres of corn 80 bu to acre . . 10\nbest five acres of oats 5\nbest five acres of barley 5\nbest five acres of timothy 5\nbest fi",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026241_18840605_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.717,
+    0.101,
+    0.847,
+    0.226
+   ],
+   "ocr_hint": "best specimen egg plants 50c\nlargest and best assortment vegetable by\none exhibitor .... 3 00\nbest specimen spring wheat 1 00\nbeat specimea fall wheat . 1 00\nbe",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

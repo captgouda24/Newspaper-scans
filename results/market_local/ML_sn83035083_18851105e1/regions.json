@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn83035083_18851105e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7280,
+   "ocr_real_words": 0.886,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.878,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027224:1885110501:0260"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5543,
+   "ocr_real_words": 0.856,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.844,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027224:1885110501:0261"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5378,
+   "ocr_real_words": 0.876,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.873,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027224:1885110501:0262"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 11078,
+   "ocr_real_words": 0.737,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.138,
+   "ocr_q": 0.721,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027224:1885110501:0263"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83035083_18851105_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.385,
+    0.454,
+    0.514,
+    0.556
+   ],
+   "ocr_hint": "democrat wheat, lat, M Adolph. R-1'bg 1 00\n' \" 1. Arthur A Uaveu.Rav. 60\nrye. lat, K B Pavau, Nelson 15\noats, 1st, M Adolph 1 on\n\" id. Arthur A Haven 60\nclover ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
