@@ -1,0 +1,99 @@
+{
+ "issue": "ML_sn85038180_18730206e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7637,
+   "ocr_real_words": 0.89,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.885,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_konscak_ver01:data:sn85038180:00296026724:1873020601:0914"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3605,
+   "ocr_real_words": 0.833,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.811,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_konscak_ver01:data:sn85038180:00296026724:1873020601:0915"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5060,
+   "ocr_real_words": 0.902,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.91,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_konscak_ver01:data:sn85038180:00296026724:1873020601:0916"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3501,
+   "ocr_real_words": 0.885,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.889,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_konscak_ver01:data:sn85038180:00296026724:1873020601:0917"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038180_18730206_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.377,
+    0.306,
+    0.507,
+    0.438
+   ],
+   "ocr_hint": "JACKSON MARKETS.\nDealers are paying the following prices for the\narticles named:\nWheat, V- bu f 1 63a\nCorn, ' 40a ...\nOats, 30a ..\nFlax Seed, a ...\nPotatoes, 80",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,111 @@
+{
+ "issue": "ML_sn83040340_18771201e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7127,
+   "ocr_real_words": 0.902,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.892,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_dole_ver01:data:sn83040340:00237283144:1877120101:0355"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6037,
+   "ocr_real_words": 0.914,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.899,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_dole_ver01:data:sn83040340:00237283144:1877120101:0356"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 0,
+   "ocr_real_words": 0.0,
+   "ocr_clean": 0.0,
+   "ocr_digits": 0.0,
+   "ocr_q": 0.0,
+   "ocr_band": "no_ocr",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_dole_ver01:data:sn83040340:00237283144:1877120101:0358"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7345,
+   "ocr_real_words": 0.916,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.915,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_dole_ver01:data:sn83040340:00237283144:1877120101:0359"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83040340_18771201_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.666,
+    0.482,
+    0.861,
+    0.656
+   ],
+   "ocr_hint": "ed corrected every Friday morning at 11 o'clock:.\nLire hogs 3 50\nMilch cows 20 00330 00\nFat catUe 3 500 3 75\nWheat, best.., I 10\nVV heat, 2d best 100 Iola,\nCorn",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83040340_18771201_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.562,
+    0.655,
+    0.707,
+    0.973
+   ],
+   "ocr_hint": "BEEVES Native Steers..... (8.00 111 00\nSHEEP. 4.00 0 5.00\nHOGS Live t... M 4.73 S S.10\nCOTTON-Mlddllng 1U\nFLOUR Good to Choice.... 80 6.00\nWHEAT No. 2 Chicago..",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

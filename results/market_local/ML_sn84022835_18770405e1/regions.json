@@ -1,0 +1,111 @@
+{
+ "issue": "ML_sn84022835_18770405e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6295,
+   "ocr_real_words": 0.911,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.918,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dunning_ver01:data:sn84022835:00237285001:1877040501:0507"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4522,
+   "ocr_real_words": 0.812,
+   "ocr_clean": 0.943,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.782,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dunning_ver01:data:sn84022835:00237285001:1877040501:0508"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4508,
+   "ocr_real_words": 0.793,
+   "ocr_clean": 0.933,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.756,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dunning_ver01:data:sn84022835:00237285001:1877040501:0509"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7857,
+   "ocr_real_words": 0.739,
+   "ocr_clean": 0.925,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.698,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dunning_ver01:data:sn84022835:00237285001:1877040501:0510"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84022835_18770405_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.49,
+    0.628,
+    0.619,
+    0.788
+   ],
+   "ocr_hint": "CORRECTED WEEKLY II V S. OAKIIER.\nWheat, per bushel SO\nCorn. \" \" 25\nPotatoes \" ti 25\nOats 20\nBarlev it\nEggs per dozen 05\nButter per pound 15\nLard \" io\nOnion per",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84022835_18770405_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.197,
+    0.457,
+    0.335,
+    0.722
+   ],
+   "ocr_hint": "losses to farmers every year.\nBeer Cattle\nSheep Live. 5 12K 5 37M\nHlotir Good to choice 4 00 a 4 7S\nWheat No 2 Chicago 143 alM\nCorn Western mixed 51 at 55\nwllio",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
