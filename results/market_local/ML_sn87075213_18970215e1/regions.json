@@ -1,0 +1,92 @@
+{
+ "issue": "ML_sn87075213_18970215e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4350,
+   "ocr_real_words": 0.838,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.811,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_charlie_ver01:data:sn87075213:00237283818:1897021501:0281"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3934,
+   "ocr_real_words": 0.865,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.856,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_charlie_ver01:data:sn87075213:00237283818:1897021501:0282"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3377,
+   "ocr_real_words": 0.844,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.822,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_charlie_ver01:data:sn87075213:00237283818:1897021501:0283"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5003,
+   "ocr_real_words": 0.796,
+   "ocr_clean": 0.918,
+   "ocr_digits": 0.126,
+   "ocr_q": 0.746,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_charlie_ver01:data:sn87075213:00237283818:1897021501:0284"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "box": [
+     0.254,
+     0.664,
+     0.373,
+     0.759
+    ],
+    "ocr_hint": "THE MARKETS.\nCINCINNATI, Keti 13.",
+    "distant_cities": [
+     "cincinnati"
+    ]
+   }
+  ]
+ }
+}
