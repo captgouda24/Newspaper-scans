@@ -1,0 +1,121 @@
+{
+ "issue": "ML_sn92056106_18731106e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10265,
+   "ocr_real_words": 0.901,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.895,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8722,
+   "ocr_real_words": 0.89,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.874,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9859,
+   "ocr_real_words": 0.761,
+   "ocr_clean": 0.896,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.696,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7694,
+   "ocr_real_words": 0.709,
+   "ocr_clean": 0.893,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.647,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn92056106_18731106_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.025,
+    0.686,
+    0.146,
+    0.85
+   ],
+   "ocr_hint": "The produce exports from the port\nof New York, for the week ending\nTnesday, reached the value of $37, $37,430,52(5. -\n430,52(5. $37,430,52(5. This is \u2022'M00,000 ",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn92056106_18731106_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.546,
+    0.761,
+    0.667,
+    0.898
+   ],
+   "ocr_hint": "Corrected by (iray A Smith,Protlnce Dealer\nIRA IN AND GENERAL MARKET\nW HEAT\u2014Winter 1.30\nCORN \u2014Yellow..' .. .2,rs\nOATS .......... i, i sa",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn92056106_18731106_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.548,
+    0.416,
+    0.757,
+    0.521
+   ],
+   "ocr_hint": "PRODUCE OF ALL KINDS WANTED.\nOttumwa, Sept. lil-dwif",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3,
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0074,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
