@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn2006060001_18860107e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4697,
+   "ocr_real_words": 0.818,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.798,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_alpena_ver01:data:sn2006060001:00202198077:1886010701:0791"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5201,
+   "ocr_real_words": 0.862,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.865,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_alpena_ver01:data:sn2006060001:00202198077:1886010701:0792"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5301,
+   "ocr_real_words": 0.699,
+   "ocr_clean": 0.916,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.654,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_alpena_ver01:data:sn2006060001:00202198077:1886010701:0793"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4554,
+   "ocr_real_words": 0.844,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.068,
+   "ocr_q": 0.821,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_alpena_ver01:data:sn2006060001:00202198077:1886010701:0794"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn2006060001_18860107_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.562,
+    0.239,
+    0.705,
+    0.372
+   ],
+   "ocr_hint": "Reports corrected every Wednesday by O. W\nNol White Wheat,. S3\nNo it white Wheat... 74\nNo 'i red Wheat 81\nNoitwhlteOats 29\nNo 1 mixed Oats 27\nllnrley , 1 10 1 8",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn2006060001_18860107_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.31,
+    0.627,
+    0.452,
+    0.919
+   ],
+   "ocr_hint": "Wheat-No. 1 white IK) 62 91\nWheat No. '& red. Vi ia 1M\nFlour, roller process 5 2i (5 5 50\nFlour, stone process........ 4 73 C' 5 00\nKuckw heat cr bbl a 75 (v\nCo",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
