@@ -1,0 +1,111 @@
+{
+ "issue": "ML_sn85026241_18820420e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7696,
+   "ocr_real_words": 0.888,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.886,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775265:1882042001:0428"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7566,
+   "ocr_real_words": 0.854,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.844,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775265:1882042001:0429"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7417,
+   "ocr_real_words": 0.882,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.882,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775265:1882042001:0431"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8236,
+   "ocr_real_words": 0.71,
+   "ocr_clean": 0.932,
+   "ocr_digits": 0.111,
+   "ocr_q": 0.676,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775265:1882042001:0432"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026241_18820420_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.489,
+    0.888,
+    0.616,
+    0.985
+   ],
+   "ocr_hint": "nnally fattens 8,000 to 4,000 turkeys\n2,000 to 8,000 geese, and l,r00 to 2,500\nducks. He cultivates a farm of 800\nacres, and manages a dairy of 40 cows.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026241_18820420_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.816,
+    0.897,
+    0.942,
+    1
+   ],
+   "ocr_hint": "handle and prices paid.\ntbey\nTH8 AUBlTllN COPTISQ CO.,\n1 K and W Genesee st, Aoonrn, n. i.\nr.haafs Astbsaa Care ner\na box: by m\n41a.\nI\nUFaAM. PhOad alphla. Pa.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
