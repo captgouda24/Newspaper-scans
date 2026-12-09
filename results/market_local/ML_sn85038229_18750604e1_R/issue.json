@@ -1,0 +1,221 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85038229_18750604e1_R",
+ "pages_checked": [
+  2,
+  6,
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.03,
+    0.21,
+    0.19,
+    0.26
+   ],
+   "distant": false,
+   "heading": "Fremont Produce Markets.",
+   "market_place": "Fremont",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": null,
+     "price_text": "1.12[½]",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Oats",
+     "grade_text": null,
+     "price_text": "60c.",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Corn",
+     "grade_text": null,
+     "price_text": "65c.",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Butter",
+     "grade_text": null,
+     "price_text": "15c. to 18c.",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Eggs",
+     "grade_text": null,
+     "price_text": "11c.",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Fremont",
+    "state": "OH",
+    "lat": 41.35058,
+    "lon": -83.121454,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.41,
+    0.6,
+    0.575,
+    0.665
+   ],
+   "distant": true,
+   "heading": "MARKETS. GRAIN.",
+   "market_place": "New York",
+   "date_text": "June 2",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 476.9,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.41,
+    0.665,
+    0.575,
+    0.7
+   ],
+   "distant": false,
+   "heading": "MARKETS. GRAIN.",
+   "market_place": "Toledo",
+   "date_text": "June 2",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": null,
+     "price_text": "$1.24",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Corn",
+     "grade_text": null,
+     "price_text": "71c.",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Oats",
+     "grade_text": null,
+     "price_text": "62c.",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Toledo",
+    "state": "OH",
+    "lat": 41.6639383,
+    "lon": -83.555212,
+    "miles": 31.2,
+    "tier": "nearby",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.41,
+    0.7,
+    0.575,
+    0.725
+   ],
+   "distant": true,
+   "heading": "MARKETS. GRAIN.",
+   "market_place": "Cleveland",
+   "date_text": "June 2",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Cleveland",
+    "state": "OH",
+    "lat": 41.4994954,
+    "lon": -81.6954088,
+    "miles": 74.6,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.41,
+    0.725,
+    0.575,
+    0.82
+   ],
+   "distant": true,
+   "heading": "LIVE STOCK.",
+   "market_place": "Buffalo",
+   "date_text": "June 2",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Buffalo",
+    "state": "NY",
+    "lat": 42.8864468,
+    "lon": -78.8783689,
+    "miles": 241.9,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 6,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 2 is fair premium list, page 6 meat market ad (skipped). East Liberty, Pa. live stock report (page 8, ~0.41 0.82 0.575 0.85+) is cut off at the image bottom; the extra zoom could not be fetched (python not found), and the visible part has no price (only \"about 1[2]½c higher than last week\"), so it is not transcribed."
+}
