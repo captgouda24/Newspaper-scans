@@ -1,0 +1,202 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_2017270200_18951219e1_R",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12
+ ],
+ "reports": [
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.17,
+    0.01,
+    0.33,
+    0.2
+   ],
+   "distant": true,
+   "heading": "Telegraphischer Bericht auswärtiger Märkte",
+   "market_place": "New York",
+   "date_text": "11. Dez.",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 1184.4,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.17,
+    0.01,
+    0.33,
+    0.2
+   ],
+   "distant": true,
+   "heading": "Telegraphischer Bericht auswärtiger Märkte",
+   "market_place": "Chicago",
+   "date_text": "11. Dez.",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 474.9,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.17,
+    0.01,
+    0.33,
+    0.2
+   ],
+   "distant": true,
+   "heading": "Telegraphischer Bericht auswärtiger Märkte",
+   "market_place": "Toledo, Ohio",
+   "date_text": "11. Dez.",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Toledo",
+    "state": "OH",
+    "lat": 41.6639383,
+    "lon": -83.555212,
+    "miles": 684.9,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 5,
+   "bbox": [
+    0.56,
+    0.46,
+    0.7,
+    0.75
+   ],
+   "distant": false,
+   "heading": "Lincoln Marktbericht",
+   "market_place": "Lincoln",
+   "date_text": null,
+   "source_text": null,
+   "note": "Printed text is very small and low resolution; most prices unreadable",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Lebende Schweine",
+     "grade_text": "Alte Schweine",
+     "price_text": "3.6[5]-3.80",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Rindvieh",
+     "grade_text": "Alte Kühe",
+     "price_text": "2.00-2.50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Schlacht-Stiere",
+     "grade_text": null,
+     "price_text": "2.00-2.50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Kälber",
+     "grade_text": null,
+     "price_text": "2.00-2.50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Farm- und Gartenprodukte",
+     "grade_text": "Eier",
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Farm- und Gartenprodukte",
+     "grade_text": "Butter",
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Farm- und Gartenprodukte",
+     "grade_text": "Kartoffeln",
+     "price_text": "?",
+     "per_text": "per Bu.",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Provisionen",
+     "grade_text": "Schmalz",
+     "price_text": "?",
+     "per_text": "per Pfund",
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Lincoln",
+    "state": "NE",
+    "lat": 40.813599,
+    "lon": -96.70261,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": []
+ },
+ "notes": "Page 5 Lincoln Marktbericht is too small to read reliably; the rows above are low-confidence readings and more rows exist (grain, hay, flour, provisions). Page 5 also has a coal price list in the Conrad H. Bauer ad, which is advertising and skipped. Page 8 has a Chicago/Omaha comparison table of German vs American prices (Sauen, Weizen, etc.), not a market report."
+}

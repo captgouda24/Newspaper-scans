@@ -1,0 +1,116 @@
+{
+ "issue": "ML_sn87058308_18991116e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5696,
+   "ocr_real_words": 0.946,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.945,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_exeggutor_ver01:data:sn87058308:0027952908A:1899111601:0512"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9906,
+   "ocr_real_words": 0.912,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.055,
+   "ocr_q": 0.907,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_exeggutor_ver01:data:sn87058308:0027952908A:1899111601:0513"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11049,
+   "ocr_real_words": 0.925,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.92,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_exeggutor_ver01:data:sn87058308:0027952908A:1899111601:0514"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11130,
+   "ocr_real_words": 0.924,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.919,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_exeggutor_ver01:data:sn87058308:0027952908A:1899111601:0515"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6158,
+   "ocr_real_words": 0.92,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.911,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_exeggutor_ver01:data:sn87058308:0027952908A:1899111601:0516"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87058308_18991116_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.391,
+    0.492,
+    0.497,
+    0.622
+   ],
+   "ocr_hint": "Beeves $4.35@6 85\nCows and heifers $1.75@6 00\nTexas steers $3.50@4.50\nStockers and feeders. . .$3.00@4.55\nWestern $4.10@5.25\nSheep\u2014\nTo-day\u2019s receipts, 15,000. S",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

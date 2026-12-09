@@ -1,0 +1,105 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_2017270200_18921215e1_R",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4
+ ],
+ "reports": [
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.87,
+    0.28,
+    0.97,
+    0.44
+   ],
+   "distant": false,
+   "heading": "Lincoln Marktbericht",
+   "market_place": "Lincoln",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Produce",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Lincoln",
+    "state": "NE",
+    "lat": 40.813599,
+    "lon": -96.70261,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.87,
+    0.44,
+    0.97,
+    0.49
+   ],
+   "distant": true,
+   "heading": "Chicago Produkten-Markt",
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 474.9,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.87,
+    0.49,
+    0.97,
+    0.54
+   ],
+   "distant": true,
+   "heading": "Chicago Vieh-Markt",
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 474.9,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": []
+ },
+ "notes": "The Lincoln Marktbericht column on page 4 is too small to read at this resolution, so the row above is a placeholder and its commodities and prices are not transcribed. Its bbox is approximate. No other market reports appear on pages 1 to 3."
+}

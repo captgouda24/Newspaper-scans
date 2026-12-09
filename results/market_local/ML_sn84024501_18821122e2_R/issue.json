@@ -1,0 +1,80 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84024501_18821122e2_R",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4
+ ],
+ "reports": [
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.08,
+    0.07,
+    0.2,
+    0.2
+   ],
+   "distant": false,
+   "heading": "Markedet",
+   "market_place": "Decorah",
+   "date_text": "Decorah, Nov. 21de 1882",
+   "source_text": null,
+   "note": "Table too small to read; prices illegible",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Hvede",
+     "grade_text": "No. 1",
+     "price_text": "?",
+     "per_text": "pr. Bush.",
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Decorah",
+    "state": "IA",
+    "lat": 43.3032932,
+    "lon": -91.7883408,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.08,
+    0.205,
+    0.2,
+    0.245
+   ],
+   "distant": true,
+   "heading": "Markedet",
+   "market_place": "Milwaukee",
+   "date_text": "Milwaukee, Nov. 21de 1882",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Milwaukee",
+    "state": "WI",
+    "lat": 43.0389025,
+    "lon": -87.9064736,
+    "miles": 196.4,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 4 top-left market tables (Decorah and Milwaukee) are very small; only the first Decorah line (Hvede No. 1) could be identified, with its price illegible."
+}

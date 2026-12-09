@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn85038088_18780801e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9775,
+   "ocr_real_words": 0.929,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.942,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028897:1878080101:0447"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6364,
+   "ocr_real_words": 0.898,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.131,
+   "ocr_q": 0.901,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028897:1878080101:0448"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7723,
+   "ocr_real_words": 0.883,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.882,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028897:1878080101:0449"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 10610,
+   "ocr_real_words": 0.886,
+   "ocr_clean": 0.972,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.88,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028897:1878080101:0450"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038088_18780801_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.132,
+    0.208,
+    0.371,
+    0.326
+   ],
+   "ocr_hint": "Best pen of five lambs 3 2d best.\n24 best 2\nSweepstakes for buck, any age S PRODUCE.\nSweepetakes tor ewe, any age 4 Class R. Flour. Butter, ele.\nEntrance fee on",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038088_18780801_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.229,
+    0.378,
+    0.463,
+    0.507
+   ],
+   "ocr_hint": "3 1 Best peek ot clover seea.,\nBest peek timotny seea.\nBest peck of bluegrass seed 1 00 PRESERTED FRUITS.\n2d best 50 . Class Y.\nBest yield one acre of wheat UU\n",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038088_18780801_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.496,
+    0.31,
+    0.704,
+    0.637
+   ],
+   "ocr_hint": "w s held at 42c per bushel. Oats, mixed quoted at 26\na'3ic. and white 29a30c. tier bushel. Hurley. 5flc.\nfor No. i fall. Hay, new brings 3s9 50, old quota-\nu:e ",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
