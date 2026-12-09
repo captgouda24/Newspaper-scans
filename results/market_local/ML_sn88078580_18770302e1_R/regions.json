@@ -1,0 +1,102 @@
+{
+ "issue": "ML_sn88078580_18770302e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9606,
+   "ocr_real_words": 0.89,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.061,
+   "ocr_q": 0.892,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5949,
+   "ocr_real_words": 0.921,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.928,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9487,
+   "ocr_real_words": 0.924,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.935,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6080,
+   "ocr_real_words": 0.865,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.857,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88078580_18770302_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.811,
+    0.85,
+    0.951,
+    0.971
+   ],
+   "ocr_hint": "Ashtabuia Market.\nASHTABULA, March 1st. 1877.\nWHMt.No.1. l.n j 4j\nuo . i. as 1.JS\nCorn, shelled,, 60\nOATS,.... S3\nCOBM MKAU S.uO\nChopped Feed, Corn 4 Oats... M.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0034,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
