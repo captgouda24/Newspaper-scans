@@ -1,0 +1,120 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84027101_19040419e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.71,
+    0.07,
+    0.87,
+    0.38
+   ],
+   "distant": false,
+   "heading": "Marktberichte.",
+   "market_place": "Dubuque",
+   "date_text": "Dubuque, den 18. April",
+   "source_text": "Für den Großverkauf",
+   "note": "Small print; most prices only partly legible",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Getreide",
+     "grade_text": "Hafer",
+     "price_text": "40@4[2]c",
+     "per_text": "per Bushel",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Getreide",
+     "grade_text": "Korn",
+     "price_text": "47@55c",
+     "per_text": "per Bushel",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Getreide",
+     "grade_text": "Roggen",
+     "price_text": "55@60c",
+     "per_text": "per Bushel",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Butter",
+     "grade_text": "Creamery",
+     "price_text": "24@25c",
+     "per_text": "per Pfund",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Eier",
+     "grade_text": null,
+     "price_text": "15c",
+     "per_text": "per Dutzend",
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Dubuque",
+    "state": "IA",
+    "lat": 42.505512,
+    "lon": -90.667314,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.71,
+    0.39,
+    0.87,
+    0.55
+   ],
+   "distant": true,
+   "heading": "Chicago, den 18. April",
+   "market_place": "Chicago",
+   "date_text": "Chicago, den 18. April",
+   "source_text": "Getreide, Provisionen, Vieh",
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 161.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 8 is small and blurry, so the Dubuque rows are partial and uncertain. Hay, flour, livestock and other Dubuque lines are not transcribed."
+}
