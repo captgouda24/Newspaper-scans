@@ -1,0 +1,118 @@
+{
+ "issue": "ML_sn85034457_18720606e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9288,
+   "ocr_real_words": 0.94,
+   "ocr_clean": 0.995,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.955,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn85034457:00280774832:1872060601:0223"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4849,
+   "ocr_real_words": 0.831,
+   "ocr_clean": 0.938,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.796,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn85034457:00280774832:1872060601:0224"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8010,
+   "ocr_real_words": 0.813,
+   "ocr_clean": 0.941,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.781,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn85034457:00280774832:1872060601:0225"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 9270,
+   "ocr_real_words": 0.831,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.818,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn85034457:00280774832:1872060601:0226"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85034457_18720606_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.433,
+    0.362,
+    0.58,
+    0.495
+   ],
+   "ocr_hint": "CORRECTED WEEKLY BY THE GROCERY\nASSOCIATION.\nBUYING. SELLING.\nFlour, per libl ? \"S . s 2\"\nPntatoen, per bushel....... \" M\nwheat, do do . ., 18.',\nCorn. do do ;t",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85034457_18720606_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.811,
+    0.516,
+    0.951,
+    0.678
+   ],
+   "ocr_hint": "PRODUCE,\nWl ITERS ma.\nTnvhn' ottontinn tn thp.ir tock Of FAM\nILY GKOCKRIK8 811(1 TRODITCK, Of which\nthey keep a full and complete stock at\ntheir old stand on -\"",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn85034457_18720606_e1_s04",
+    "box": [
+     0.427,
+     0.114,
+     0.572,
+     0.457
+    ],
+    "ocr_hint": "The Markets.\nNEW YORK.\nBeeves Prime 00\nHogs Live 6 00 a 625\nCotton Middling 25J4 a ...\nFlour .Ultra western.................... uu uww\nWh.,( TCft. 2 Knrino- 1 7",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}

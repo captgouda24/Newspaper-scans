@@ -1,0 +1,118 @@
+{
+ "issue": "ML_sn85038229_18740102e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6368,
+   "ocr_real_words": 0.914,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.921,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775794:1874010201:0113"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3761,
+   "ocr_real_words": 0.915,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.926,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775794:1874010201:0114"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 3925,
+   "ocr_real_words": 0.944,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.951,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775794:1874010201:0115"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2745,
+   "ocr_real_words": 0.938,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.947,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775794:1874010201:0116"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038229_18740102_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.569,
+    0.647,
+    0.694,
+    0.897
+   ],
+   "ocr_hint": "Cheese 20c Potatoes iSOysu\nButter .20S25c Oeions 11.35 ftvl.60\nEft's... ......... 20c :Green Apples 4u;.50c\nLard Dy mo Krg. 6c ! Dried Annies per lb\nretan. loci",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038229_18740102_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.811,
+    0.63,
+    0.865,
+    0.717
+   ],
+   "ocr_hint": "Produce.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn85038229_18740102_e1_s03",
+    "box": [
+     0.569,
+     0.865,
+     0.694,
+     0.998
+    ],
+    "ocr_hint": "CLEVELAND MARKETS.\nCLEVELAND, Dec. 30, 1873.\nNEW YORK MARKETS.\nNEW YORK, Dec 30, 1873.\nLIVE STOCK MARKETS.\nBUFFALO. Dec. 30, 1873.",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}

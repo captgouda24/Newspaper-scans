@@ -1,0 +1,128 @@
+{
+ "issue": "ML_sn85038158_18720801e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7813,
+   "ocr_real_words": 0.895,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.898,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7835,
+   "ocr_real_words": 0.834,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.815,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 9,
+   "ocr_words": 7885,
+   "ocr_real_words": 0.929,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.929,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7123,
+   "ocr_real_words": 0.853,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.843,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18720801_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.553,
+    0.522,
+    0.662,
+    0.611
+   ],
+   "ocr_hint": "Country Produce,",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038158_18720801_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.639,
+    0.442,
+    0.758,
+    0.825
+   ],
+   "ocr_hint": "Retail Grocers and Produce Dealers.\nFor the Week ending Wednesday, July 31, 1872.\nRemarks Old Red Wheat is scarce\nand would command $1.50; some lots of\nnew have",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038158_18720801_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.648,
+    0.738,
+    0.755,
+    0.803
+   ],
+   "ocr_hint": "Golden Syrup .. 75a 1 00\nLard Oil .-. M 1 10\nCoal Oil . a 40\nFeathers, Ib a 65\nWhite Beans, gal... 30a 40\nHominy, lb..... .. a 04\nSalt, Kanawha and Ohio, bbl.. ",
+   "distant_hint": false,
+   "narrowed_from": [
+    0.639,
+    0.754,
+    0.761,
+    0.898
+   ]
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "local_override": [],
+  "narrowed": [
+   {
+    "page_seq": 3,
+    "box": [
+     0.639,
+     0.754,
+     0.761,
+     0.898
+    ],
+    "crops": [
+     [
+      0.648,
+      0.738,
+      0.755,
+      0.803
+     ]
+    ]
+   }
+  ]
+ }
+}

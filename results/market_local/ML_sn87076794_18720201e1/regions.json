@@ -1,0 +1,101 @@
+{
+ "issue": "ML_sn87076794_18720201e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 13265,
+   "ocr_real_words": 0.892,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.895,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 10564,
+   "ocr_real_words": 0.907,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.904,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9906,
+   "ocr_real_words": 0.825,
+   "ocr_clean": 0.941,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.793,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6622,
+   "ocr_real_words": 0.849,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.83,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076794_18720201_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.495,
+    0.707,
+    0.609,
+    0.986
+   ],
+   "ocr_hint": "Hay, per ton- , b 00 to V t 0\nHides, dry 15\nHide, trimmed-. 89\nHides, un trimmed. 7(r\nLAID.. ,.Jxa.\nOnions 1 \"tO\nPotatoes . aigso\nMiddlings . i au\nSalt, coarse ",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn87076794_18720201_e1_s02",
+    "box": [
+     0.589,
+     0.067,
+     0.705,
+     0.25
+    ],
+    "ocr_hint": "TELEGRAPH MARKETS.\nNEW YORK, Feb, 1st.\nVhentqniet.bat nrra. Cora steady. 7i\n71. Oats steady, 6 -\"si.\nTOLEDO, Feb, 1st.\nWheat dull and unchanged. Amber 1 17'\next",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}

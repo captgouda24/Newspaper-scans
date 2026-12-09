@@ -1,0 +1,113 @@
+{
+ "issue": "ML_sn84027239_18700601e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8006,
+   "ocr_real_words": 0.921,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.917,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8863,
+   "ocr_real_words": 0.928,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.934,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 5128,
+   "ocr_real_words": 0.91,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.893,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4738,
+   "ocr_real_words": 0.861,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.839,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027239_18700601_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.14,
+    0.73,
+    0.382,
+    0.833
+   ],
+   "ocr_hint": "The five per cent, railroad tax eleotion PRODUCE.\nfas this township, advertised to take place Wheat, *0.1, 78 Butter, firkin, I5@20\non the 1st inst., has been p",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027239_18700601_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.613,
+    0.783,
+    0.858,
+    0.984
+   ],
+   "ocr_hint": "Country Produce\nWill be welcome i \u2014A if^iiiiaslS,\nTlie object in Ylew,|ai\n*0 LZVB AND rav LZV81\nBy honorable, square detMiig with all who call.\nKnumeratiug Boot",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn84027239_18700601_e1_s03",
+    "box": [
+     0.137,
+     0.428,
+     0.421,
+     0.739
+    ],
+    "ocr_hint": "The Chicago market on Wednesday,\n(we go to press on Thursday) was: Corn,\n81J, and active wheat, easier, closing\nat 97 oats, 48, rye, 78 barley, 50 to\nGO live ho",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ }
+}
