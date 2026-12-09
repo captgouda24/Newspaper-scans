@@ -1,0 +1,195 @@
+{
+ "issue": "ML_sn85032490_18871116e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6657,
+   "ocr_real_words": 0.857,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.844,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7094,
+   "ocr_real_words": 0.882,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.869,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 9,
+   "ocr_words": 9735,
+   "ocr_real_words": 0.753,
+   "ocr_clean": 0.889,
+   "ocr_digits": 0.104,
+   "ocr_q": 0.684,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5316,
+   "ocr_real_words": 0.877,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.062,
+   "ocr_q": 0.853,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7069,
+   "ocr_real_words": 0.903,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.904,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5036,
+   "ocr_real_words": 0.913,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.909,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4065,
+   "ocr_real_words": 0.889,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.879,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4327,
+   "ocr_real_words": 0.858,
+   "ocr_clean": 0.951,
+   "ocr_digits": 0.07,
+   "ocr_q": 0.833,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn85032490_18871116_e1_s03",
+    "box": [
+     0.043,
+     0.598,
+     0.188,
+     1
+    ],
+    "ocr_hint": "Wheat l(li.O. 35.10\nCorn 144.WM. 25.W.0\nOats lW.i 14S.00O\nBUTTER Firm at 2JJ2Sc for creamery; lS323c; WH EAT Or.onHi ;tadv and in a lively market.ad market.ad-v",
+    "distant_cities": [
+     "kansas city"
+    ]
+   },
+   {
+    "page_seq": 3,
+    "page_id": "sn85032490_18871116_e1_s03",
+    "box": [
+     0.067,
+     0.057,
+     0.164,
+     0.154
+    ],
+    "ocr_hint": "MARKETS BY TELEGRAPH.\nNew \"Fork Money.",
+    "distant_cities": [
+     "new york"
+    ]
+   },
+   {
+    "page_seq": 3,
+    "page_id": "sn85032490_18871116_e1_s03",
+    "box": [
+     0.171,
+     0.019,
+     0.316,
+     0.206
+    ],
+    "ocr_hint": "St. Louis Live Stock.\nST. Louis. Nor. 15. CATTLE-Receipts, 2.200: ship shipments, -\nments, shipments, none: market active and strong Choice heavy\nnative steers,",
+    "distant_cities": [
+     "chicago",
+     "st louis"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.01375,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
