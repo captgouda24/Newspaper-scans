@@ -1,0 +1,106 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84027101_19130722e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12
+ ],
+ "reports": [
+  {
+   "page_seq": 12,
+   "bbox": [
+    0.71,
+    0.35,
+    0.83,
+    0.47
+   ],
+   "distant": false,
+   "heading": "Marktberichte. Für den Großverkauf.",
+   "market_place": "Dubuque, Iowa",
+   "date_text": "Dubuque, den 21. Juli",
+   "source_text": null,
+   "note": "Wholesale; text too small to read reliably",
+   "rows": [
+    {
+     "section": "Für den Großverkauf",
+     "commodity_text": "Weizen",
+     "grade_text": null,
+     "price_text": "80—8[3]c",
+     "per_text": "per Bushel",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": "Für den Großverkauf",
+     "commodity_text": "Hafer",
+     "grade_text": null,
+     "price_text": "3[8]—[40]c",
+     "per_text": "per Bushel",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": "Für den Großverkauf",
+     "commodity_text": "Korn",
+     "grade_text": null,
+     "price_text": "55—[60]c",
+     "per_text": "per Bushel",
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Dubuque",
+    "state": "IA",
+    "lat": 42.505512,
+    "lon": -90.667314,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 12,
+   "bbox": [
+    0.71,
+    0.47,
+    0.83,
+    0.57
+   ],
+   "distant": true,
+   "heading": "Chicago, den 21. Juli. Getreide. Viehmarkt.",
+   "market_place": "Chicago",
+   "date_text": "Chicago, den 21. Juli",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 161.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Marktberichte on page 12 (right-hand column) is too small to read in the overview; the Dubuque rows above are tentative and the Groceries, Vieh and Butter, Eier und Käse sections are not transcribed. Page 12 also has farm-land ads (not market reports)."
+}
