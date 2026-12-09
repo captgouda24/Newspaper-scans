@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85026421_18820202e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3114,
+   "ocr_real_words": 0.948,
+   "ocr_clean": 0.995,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.963,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1882020201:1011"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 3264,
+   "ocr_real_words": 0.935,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.937,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1882020201:1012"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2307,
+   "ocr_real_words": 0.272,
+   "ocr_clean": 0.78,
+   "ocr_digits": 0.067,
+   "ocr_q": 0.217,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1882020201:1013"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2749,
+   "ocr_real_words": 0.924,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.932,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1882020201:1014"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026421_18820202_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.153,
+    0.506,
+    0.388,
+    0.726
+   ],
+   "ocr_hint": "a nineteenth-cento ry Infidel\" \" At any rate, I White wheat, per bu 1\nwill die quicker and easier than she whom I Flour, patent process .. 8\nshot I feel very, v",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026421_18820202_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.264,
+    0.416,
+    0.391,
+    0.573
+   ],
+   "ocr_hint": "PBICKS FROM FARMERS' WAGONS.\nWhite wheat, per bu $ 1 80 1 35\nRye, per bu 00 95\nCorn, per bu 64 65\nOats, per bu., new 46 4T\nApples, per bbl .... 3 50 3 75\nBeans,",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
