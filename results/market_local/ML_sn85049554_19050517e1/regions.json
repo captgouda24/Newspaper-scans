@@ -1,0 +1,186 @@
+{
+ "issue": "ML_sn85049554_19050517e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6424,
+   "ocr_real_words": 0.916,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.901,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5079,
+   "ocr_real_words": 0.944,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.945,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5009,
+   "ocr_real_words": 0.937,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.939,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5216,
+   "ocr_real_words": 0.951,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.956,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4373,
+   "ocr_real_words": 0.942,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.947,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4344,
+   "ocr_real_words": 0.917,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.918,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4585,
+   "ocr_real_words": 0.934,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.919,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 7,
+   "ocr_words": 5467,
+   "ocr_real_words": 0.941,
+   "ocr_clean": 0.945,
+   "ocr_digits": 0.128,
+   "ocr_q": 0.908,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85049554_19050517_e1_s08",
+   "page_seq": 8,
+   "box": [
+    0.486,
+    0.166,
+    0.615,
+    0.275
+   ],
+   "ocr_hint": "mer farmer and feeder of Ute, Iowa, was here\nwith a shipment of 1,000-lb yearling\nsteers, which sold at $5.70, and his son.\nllenry Neddermeyer, brought in a loa",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 8,
+    "page_id": "sn85049554_19050517_e1_s08",
+    "box": [
+     0.141,
+     0.414,
+     0.271,
+     0.567
+    ],
+    "ocr_hint": "\u2022'i'-ii Chicago Produce.\nPork\u2014May 12.45 July 12.65.\nLard\u2014May 7.22% @7.25 July 7.37%.\nRibs\u2014May 7.10 July 7.37%,\nRye\u2014May 77.\nTimothy\u20142.95.\nClover\u201412.00@12.50.\nBar",
+    "distant_cities": [
+     "chicago"
+    ]
+   },
+   {
+    "page_seq": 8,
+    "page_id": "sn85049554_19050517_e1_s08",
+    "box": [
+     0.256,
+     0.046,
+     0.387,
+     0.208
+    ],
+    "ocr_hint": "New York Produce.\nWheat\u2014July 91%.\n'Corn\u201453%.\nButter\u2014UiH'hanpeci Butter\u2014UiH'hanpeciEggs\u2014Unchanged. -\nEggs\u2014Unchanged. Butter\u2014UiH'hanpeciEggs\u2014Unchanged.\nPoultry\u2014Al",
+    "distant_cities": [
+     "liverpool",
+     "new york"
+    ]
+   },
+   {
+    "page_seq": 8,
+    "page_id": "sn85049554_19050517_e1_s08",
+    "box": [
+     0.369,
+     0.373,
+     0.709,
+     0.75
+    ],
+    "ocr_hint": "21,000 market higher mixed and but butchers -\n5.45 light 5.30@5.55 bulk of sales 5.49\n18,000 sheep steady to 10 lower lambs St. Louis, May 18.\n10 higher good to",
+    "distant_cities": [
+     "st louis"
+    ]
+   }
+  ]
+ }
+}
