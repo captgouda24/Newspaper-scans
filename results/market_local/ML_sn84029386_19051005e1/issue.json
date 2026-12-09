@@ -1,0 +1,171 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84029386_19051005e1",
+ "pages_checked": [
+  6
+ ],
+ "reports": [
+  {
+   "page_seq": 6,
+   "bbox": [
+    0.64,
+    0.695,
+    0.803,
+    0.733
+   ],
+   "distant": true,
+   "heading": "MARKETS BY TELEGRAPH. — Live Stock.",
+   "market_place": "Kansas City",
+   "date_text": "Kansas City, Oct. 4.",
+   "source_text": null,
+   "note": "Wire report of a big exchange (stock yards); no rows per rule 5.",
+   "rows": [],
+   "place": {
+    "place": "Kansas City",
+    "state": "KS",
+    "lat": 39.1141708,
+    "lon": -94.627457,
+    "miles": 139.5,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 6,
+   "bbox": [
+    0.64,
+    0.733,
+    0.803,
+    0.761
+   ],
+   "distant": true,
+   "heading": "MARKETS BY TELEGRAPH. — Live Stock.",
+   "market_place": "Chicago",
+   "date_text": "Chicago, Oct. 4.",
+   "source_text": null,
+   "note": "Wire report of a big exchange (stock yards); no rows per rule 5.",
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 542.2,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 6,
+   "bbox": [
+    0.64,
+    0.761,
+    0.803,
+    0.784
+   ],
+   "distant": true,
+   "heading": "MARKETS BY TELEGRAPH. — Live Stock.",
+   "market_place": "St. Louis",
+   "date_text": "St. Louis, Oct. 4.",
+   "source_text": null,
+   "note": "Wire report of a big exchange (stock yards); no rows per rule 5.",
+   "rows": [],
+   "place": {
+    "place": "Saint Louis",
+    "state": "MO",
+    "lat": 38.6272733,
+    "lon": -90.1978889,
+    "miles": 378.4,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 6,
+   "bbox": [
+    0.64,
+    0.788,
+    0.803,
+    0.837
+   ],
+   "distant": true,
+   "heading": "MARKETS BY TELEGRAPH. — Grain.",
+   "market_place": "Kansas City",
+   "date_text": "Kansas City, Oct. 4.",
+   "source_text": null,
+   "note": "Wire report of a big exchange; no rows per rule 5.",
+   "rows": [],
+   "place": {
+    "place": "Kansas City",
+    "state": "KS",
+    "lat": 39.1141708,
+    "lon": -94.627457,
+    "miles": 139.5,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 6,
+   "bbox": [
+    0.64,
+    0.837,
+    0.803,
+    0.897
+   ],
+   "distant": true,
+   "heading": "MARKETS BY TELEGRAPH. — Grain.",
+   "market_place": "Chicago",
+   "date_text": "Chicago, Oct. 4.",
+   "source_text": null,
+   "note": "Wire report of a big exchange; no rows per rule 5.",
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 542.2,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 6,
+   "bbox": [
+    0.64,
+    0.897,
+    0.803,
+    0.94
+   ],
+   "distant": true,
+   "heading": "Kansas City Produce.",
+   "market_place": "Kansas City",
+   "date_text": "Kansas City, Oct. 4.",
+   "source_text": null,
+   "note": "Wire report of a big exchange; no rows per rule 5.",
+   "rows": [],
+   "place": {
+    "place": "Kansas City",
+    "state": "KS",
+    "lat": 39.1141708,
+    "lon": -94.627457,
+    "miles": 139.5,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Only one flagged region (page 6, col. 4): a single \"MARKETS BY TELEGRAPH\" block of Oct. 4 wire reports, in sections Live Stock (Kansas City, Chicago, St. Louis), Grain (Kansas City, Chicago) and Kansas City Produce. All are big-exchange wire markets, so recorded distant with no rows; Abilene is well over 50 miles from each. The block ran past the flagged region's bottom edge, so a second zoom (y 0.88-0.99) was fetched: it ends with Kansas City Produce at about y=0.94. No Abilene or other local/nearby-town market report found in this issue."
+}
