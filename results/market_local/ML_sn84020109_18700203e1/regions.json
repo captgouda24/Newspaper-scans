@@ -1,0 +1,108 @@
+{
+ "issue": "ML_sn84020109_18700203e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7470,
+   "ocr_real_words": 0.878,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.868,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8257,
+   "ocr_real_words": 0.876,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.857,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7015,
+   "ocr_real_words": 0.783,
+   "ocr_clean": 0.928,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.742,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7869,
+   "ocr_real_words": 0.821,
+   "ocr_clean": 0.945,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.793,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020109_18700203_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.371,
+    0.919,
+    0.502,
+    1
+   ],
+   "ocr_hint": "potatoes, 30c; butter, fresh, 18-5 20; cpgs, Yi\n18; hfgs, live, 7fo7 dressed 5 10; beef cattle,\n35c; chickens per dozen, ?2,7VS 1,25; tur turkeys, -\nkeys, turke",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020109_18700203_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.372,
+    0.728,
+    0.504,
+    0.833
+   ],
+   "ocr_hint": "tli&only demand which makes prices is thai\nfor home consumption. Wheat lu St. Louis\nIs quoted at No. 2; spring in elevatorSlc; No,\n2 Red Fall SlOO.'-j 107 ; cho",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00703,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
