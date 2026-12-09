@@ -1,0 +1,116 @@
+{
+ "issue": "ML_sn87076843_18990304e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282772:1899030401:0882"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282772:1899030401:0883"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282772:1899030401:0884"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282772:1899030401:0885"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282772:1899030401:0886"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282772:1899030401:0887"
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282772:1899030401:0888"
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282772:1899030401:0889"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18990304_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.027,
+    0.208,
+    0.189,
+    0.322
+   ],
+   "ocr_hint": "Tator. lie-Tator. Market corrected every week by U. h. Muddy.\n\"Wheat Ttccl 70c\nWheat Whlto 67r\nKcw Ear Com -lie\nMixed Cora ....- 1:\nOats 2\"Je\nBye 4Sc\nBarley i2c",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076843_18990304_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.613,
+    0.105,
+    0.775,
+    0.3
+   ],
+   "ocr_hint": "Country Produce.\nGIVE THEM A CALL.\nJoo Boff is in Detroit this week\nvisiting relatives and friends.\nAll Wool Black Sorgo and Jlen Jlen-ricttas -\nricttas Jlen-ri",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn87076843_18990304_e1_s07",
+   "page_seq": 7,
+   "box": [
+    0.317,
+    0.557,
+    0.479,
+    0.876
+   ],
+   "ocr_hint": "FLOUR. 260 Co 4 25\nWHEAT Not 2 red. 8S?i3 t6'i\nCORN No.2 UH t H\nOATS No 2 white 37!, 37\nRYE No. 2 western 60'iffl 67\nBEEF Extra mess. 8 75 0 00\nPORK Family 10 5",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
