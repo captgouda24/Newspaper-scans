@@ -29,7 +29,7 @@
   .cand .k { font-size:13px; color:var(--mute); }
   .cand .v { font-size:24px; font-weight:600; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; overflow-wrap:anywhere; }
   .cand .v.absent { font-size:15px; font-weight:400; font-style:italic; font-family:inherit; }
-  .btns { display:grid; grid-template-columns:repeat(5, 1fr); gap:8px; }
+  .btns { display:grid; grid-template-columns:repeat(6, 1fr); gap:8px; }
   .btns button { font:inherit; font-size:15px; padding:12px 6px; border-radius:8px; border:1px solid var(--line); background:#fff; cursor:pointer; min-height:48px; }
   .btns button kbd { display:block; font-size:11px; color:var(--mute); }
   .btns button.on { background:var(--sel); border-color:var(--acc); outline:2px solid var(--acc); }
@@ -87,6 +87,7 @@
     <div class="btns" id="btns">
       <button data-c="X">X right<kbd>1</kbd></button>
       <button data-c="Y">Y right<kbd>2</kbd></button>
+      <button data-c="both_right">Both right<kbd>6</kbd></button>
       <button data-c="both_wrong">Both wrong<kbd>3</kbd></button>
       <button data-c="not_price">Not a price<kbd>4</kbd></button>
       <button data-c="cant_tell">Can't tell<kbd>5</kbd></button>
@@ -95,7 +96,7 @@
     <div class="nav"><button id="prev">&larr; Previous</button><button id="next">Next &rarr;</button></div>
   </div>
   <div class="dots" id="dots"></div>
-  <div class="help">Keys: 1-5 choose, &larr; &rarr; move, Enter in the text box saves and moves on. Answers are saved as you go; Claude can read them. <span id="dbst"></span> Spacing, commas vs periods, "@" vs "to" and "c" do not matter; judge the digits and fractions. "?" in a reading claims the digit cannot be read. The price asked about is the one for the commodity named above, in the market column named (for tables with several towns).</div>
+  <div class="help">Keys: 1-6 choose ("Both right" = the same price written two ways), &larr; &rarr; move, Enter in the text box saves and moves on. Answers are saved as you go; Claude can read them. <span id="dbst"></span> Spacing, commas vs periods, "@" vs "to" and "c" do not matter; judge the digits and fractions. "?" in a reading claims the digit cannot be read. The price asked about is the one for the commodity named above, in the market column named (for tables with several towns).</div>
   <div class="reveal" id="reveal" hidden></div>
 </main>
 <script>
@@ -160,7 +161,7 @@ $("wideinline").onclick = e => { e.preventDefault(); const b = $("widebox");
   b.innerHTML = b.innerHTML ? "" : `<img src="crops/${ITEMS[cur].id}_wide.jpg" alt="wider context">`; };
 document.addEventListener("keydown", e => {
   if (e.target.tagName === "INPUT" || e.metaKey || e.ctrlKey || e.altKey) return;
-  const m = {"1": "X", "2": "Y", "3": "both_wrong", "4": "not_price", "5": "cant_tell"};
+  const m = {"1": "X", "2": "Y", "3": "both_wrong", "4": "not_price", "5": "cant_tell", "6": "both_right"};
   if (m[e.key]) { e.preventDefault(); choose(m[e.key]); }
   else if (e.key === "ArrowRight") { e.preventDefault(); move(1); }
   else if (e.key === "ArrowLeft") { e.preventDefault(); move(-1); }
@@ -172,15 +173,15 @@ $("dl").onclick = () => {
   const blob = new Blob([rows.map(r => r.map(csvq).join(",")).join("\n") + "\n"], {type: "text/csv"});
   window.claude.use("downloads").then(d => d ? d.save({filename: "grades_cheap_adjudication.csv", data: rows.map(r => r.map(csvq).join(",")).join("\n") + "\n"}) : null).catch(() => {});
 };
-const OUT = {X: "X", Y: "Y", both_wrong: "both_wrong", not_price: "neither_present", cant_tell: "illegible"};
-const NICE = {X: "X right", Y: "Y right", both_wrong: "both wrong", neither_present: "not printed", not_price: "not a price", illegible: "can't tell", cant_tell: "can't tell"};
+const OUT = {both_right: "both_right", X: "X", Y: "Y", both_wrong: "both_wrong", not_price: "neither_present", cant_tell: "illegible"};
+const NICE = {both_right: "both right", X: "X right", Y: "Y right", both_wrong: "both wrong", neither_present: "not printed", not_price: "not a price", illegible: "can't tell", cant_tell: "can't tell"};
 function implied(useAdj) {
   let den = BASE.den, s = BASE.sonnet, o = BASE.opus, used = 0;
   ITEMS.forEach(i => {
     const a = ans[i.id]; let oc = a && a.choice ? OUT[a.choice] : null;
     if (oc) used++; else if (useAdj && i.adj && i.outc[i.adj]) oc = i.adj;
     if (!oc) oc = "illegible";
-    const c = i.outc[oc]; den += c[0]; s += c[1]; o += c[2];
+    const c = oc === "both_right" ? i.outc.X.map((v, j) => Math.max(v, i.outc.Y[j])) : i.outc[oc]; den += c[0]; s += c[1]; o += c[2];
   });
   return {den, s, o, used};
 }

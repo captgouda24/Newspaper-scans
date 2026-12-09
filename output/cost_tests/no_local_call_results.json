@@ -1085,12 +1085,12 @@
    "lumber_in": {
     "totals": {
      "target": 247,
-     "matched": 168,
+     "matched": 210,
      "exact": 157,
-     "label_split": 11,
+     "label_split": 53,
      "differ": 7,
-     "missed": 72,
-     "extra": 51,
+     "missed": 30,
+     "extra": 9,
      "nonlocal_rows": 0,
      "out_of_scope_rows": 0,
      "reader_flag_distant_rows": 0,
@@ -1185,28 +1185,18 @@
      },
      "ML_sn84024207_18700113e1": {
       "target": 18,
-      "matched": 16,
+      "matched": 17,
       "exact": 16,
-      "label_split": 0,
+      "label_split": 1,
       "differ": 1,
-      "missed": 1,
-      "extra": 1,
+      "missed": 0,
+      "extra": 0,
       "nonlocal_rows": 0,
       "out_of_scope_rows": 0,
       "reader_flag_distant_rows": 0,
       "map_rescue": 0,
-      "missed_rows": [
-       [
-        "driedpeaches|",
-        "13"
-       ]
-      ],
-      "extra_rows": [
-       [
-        "peaches|",
-        "13"
-       ]
-      ],
+      "missed_rows": [],
+      "extra_rows": [],
       "invalid": false
      },
      "ML_sn84024207_18700526e1": {
@@ -1243,156 +1233,28 @@
      },
      "ML_sn84027239_18700223e1": {
       "target": 46,
-      "matched": 0,
+      "matched": 40,
       "exact": 0,
-      "label_split": 0,
+      "label_split": 40,
       "differ": 0,
-      "missed": 46,
-      "extra": 47,
+      "missed": 6,
+      "extra": 7,
       "nonlocal_rows": 0,
       "out_of_scope_rows": 0,
       "reader_flag_distant_rows": 0,
       "map_rescue": 0,
       "missed_rows": [
        [
-        "wheat|no1",
-        "72"
-       ],
-       [
-        "wheat|no2",
-        "65"
-       ],
-       [
-        "corn|",
-        "50@55"
-       ],
-       [
-        "barley|",
-        "75"
-       ],
-       [
-        "oats|",
-        "37"
-       ],
-       [
-        "flour|",
-        "5@550"
-       ],
-       [
-        "potatoes|",
-        "40@50"
-       ],
-       [
-        "butter|firkin",
-        "20@25"
-       ],
-       [
-        "butter|roll",
-        "20"
-       ],
-       [
-        "eggs|",
-        "25"
-       ],
-       [
-        "driedapples|",
-        "10121/2"
-       ],
-       [
-        "greenapples|",
-        "300@450"
-       ],
-       [
         "dressedhogs|dividingon200",
         "1000@1040"
-       ],
-       [
-        "portlandsugar|",
-        "12"
-       ],
-       [
-        "cubasugar|com",
-        "121/2@131/2"
-       ],
-       [
-        "no|comtochce",
-        "13@14"
-       ],
-       [
-        "coffeesugar|",
-        "14@15"
-       ],
-       [
-        "powdcrshd|",
-        "16@161/2"
-       ],
-       [
-        "syrup|",
-        "75@110"
-       ],
-       [
-        "molasses|",
-        "65@90"
-       ],
-       [
-        "candy|",
-        "18@19"
-       ],
-       [
-        "raisins|layernew",
-        "550"
-       ],
-       [
-        "alcohol|",
-        "220"
-       ],
-       [
-        "whisky|",
-        "100"
-       ],
-       [
-        "riocoffee|",
-        "21@24"
-       ],
-       [
-        "javacoffee|",
-        "32@34"
-       ],
-       [
-        "crackers|",
-        "7@8"
-       ],
-       [
-        "saleratus|",
-        "9@11"
-       ],
-       [
-        "tobacco|plug",
-        "60@75"
        ],
        [
         "tobacco|smoking",
         "25@30"
        ],
        [
-        "tobacco|finecut",
-        "65@110"
-       ],
-       [
-        "salt|coarse",
-        "325"
-       ],
-       [
-        "salt|fine",
-        "325"
-       ],
-       [
         "salt|dairy",
         "675"
-       ],
-       [
-        "keroseneoil|",
-        "35"
        ],
        [
         "mackerel|1/2bbl1",
@@ -1403,186 +1265,26 @@
         "300"
        ],
        [
-        "trout|1/2bbl",
-        "800"
-       ],
-       [
-        "trout|kitts",
-        "225"
-       ],
-       [
-        "white|1/2bbl",
-        "900"
-       ],
-       [
-        "white|kitts",
-        "275"
-       ],
-       [
-        "cod|summercure",
-        "900"
-       ],
-       [
-        "plasterparis|",
-        "600"
-       ],
-       [
-        "waterlime|",
-        "350"
-       ],
-       [
-        "cement|louisville",
-        "350"
-       ],
-       [
         "hay|",
         "1200"
        ]
       ],
       "extra_rows": [
        [
-        "produce|wheatno1",
-        "72"
-       ],
-       [
-        "produce|wheatno2",
-        "65"
-       ],
-       [
-        "produce|corn",
-        "50@55"
-       ],
-       [
-        "produce|barley",
-        "75"
-       ],
-       [
-        "produce|oats",
-        "37"
-       ],
-       [
-        "produce|flour",
-        "5@550"
-       ],
-       [
         "produce|dressedhogs",
         "1000@1040"
-       ],
-       [
-        "produce|potatoes",
-        "40@50"
-       ],
-       [
-        "produce|butterfirkin",
-        "20@25"
-       ],
-       [
-        "produce|butterroll",
-        "20"
-       ],
-       [
-        "produce|eggs",
-        "25"
-       ],
-       [
-        "produce|driedapples",
-        "10121/2"
-       ],
-       [
-        "produce|greenapples",
-        "300@450"
        ],
        [
         "produce|dressedhogsdividingon200",
         "40"
        ],
        [
-        "groceries|portlandsugar",
-        "12"
-       ],
-       [
-        "groceries|cubasugarcom",
-        "121/2@131/2"
-       ],
-       [
-        "groceries|nocomtochce",
-        "13@14"
-       ],
-       [
-        "groceries|coffeesugar",
-        "14@15"
-       ],
-       [
-        "groceries|powdcrshd",
-        "16@161/2"
-       ],
-       [
-        "groceries|syrup",
-        "75@110"
-       ],
-       [
-        "groceries|molasses",
-        "65@90"
-       ],
-       [
-        "groceries|candy",
-        "18@19"
-       ],
-       [
-        "groceries|raisinslayernew",
-        "550"
-       ],
-       [
-        "groceries|alcohol",
-        "220"
-       ],
-       [
-        "groceries|whisky",
-        "100"
-       ],
-       [
-        "groceries|riocoffee",
-        "21@24"
-       ],
-       [
-        "groceries|javacoffee",
-        "32@34"
-       ],
-       [
-        "groceries|crackers",
-        "7@8"
-       ],
-       [
-        "groceries|saleratus",
-        "9@11"
-       ],
-       [
-        "groceries|tobaccoplug",
-        "60@75"
-       ],
-       [
         "groceries|tobaccosmoking",
         "25@80"
        ],
        [
-        "groceries|tobaccofinecut",
-        "65@110"
-       ],
-       [
-        "groceries|saltcoarse",
-        "325"
-       ],
-       [
-        "groceries|saltfine",
-        "325"
-       ],
-       [
         "groceries|dairysalt",
         "675"
-       ],
-       [
-        "groceries|keroseneoil",
-        "35"
        ],
        [
         "fish|mackerel1/2bblno1",
@@ -1591,38 +1293,6 @@
        [
         "fish|mackerel1/2bblkitts",
         "300"
-       ],
-       [
-        "fish|trout1/2bbl",
-        "800"
-       ],
-       [
-        "fish|troutkitts",
-        "225"
-       ],
-       [
-        "fish|white1/2bbl",
-        "900"
-       ],
-       [
-        "fish|whitekitts",
-        "275"
-       ],
-       [
-        "fish|codsummercure",
-        "900"
-       ],
-       [
-        "miscellaneous|plasterparis",
-        "600"
-       ],
-       [
-        "miscellaneous|waterlime",
-        "350"
-       ],
-       [
-        "miscellaneous|cementlouisville",
-        "350"
        ],
        [
         "miscellaneous|hay",
@@ -1681,12 +1351,12 @@
      },
      "ML_sn87058333_18700825e1": {
       "target": 46,
-      "matched": 25,
+      "matched": 26,
       "exact": 20,
-      "label_split": 5,
+      "label_split": 6,
       "differ": 1,
-      "missed": 20,
-      "extra": 3,
+      "missed": 19,
+      "extra": 2,
       "nonlocal_rows": 0,
       "out_of_scope_rows": 0,
       "reader_flag_distant_rows": 0,
@@ -1767,10 +1437,6 @@
        [
         "shingles|no1shingles",
         "250"
-       ],
-       [
-        "lath|",
-        "370"
        ]
       ],
       "extra_rows": [
@@ -1781,10 +1447,6 @@
        [
         "lumber|no1shingles",
         "250"
-       ],
-       [
-        "lumber|lath",
-        "370"
        ]
       ],
       "invalid": false
@@ -1812,12 +1474,12 @@
    "lumber_out": {
     "totals": {
      "target": 225,
-     "matched": 149,
+     "matched": 190,
      "exact": 140,
-     "label_split": 9,
+     "label_split": 50,
      "differ": 7,
-     "missed": 69,
-     "extra": 53,
+     "missed": 28,
+     "extra": 12,
      "nonlocal_rows": 0,
      "out_of_scope_rows": 17,
      "reader_flag_distant_rows": 0,
@@ -1912,28 +1574,18 @@
      },
      "ML_sn84024207_18700113e1": {
       "target": 18,
-      "matched": 16,
+      "matched": 17,
       "exact": 16,
-      "label_split": 0,
+      "label_split": 1,
       "differ": 1,
-      "missed": 1,
-      "extra": 1,
+      "missed": 0,
+      "extra": 0,
       "nonlocal_rows": 0,
       "out_of_scope_rows": 0,
       "reader_flag_distant_rows": 0,
       "map_rescue": 0,
-      "missed_rows": [
-       [
-        "driedpeaches|",
-        "13"
-       ]
-      ],
-      "extra_rows": [
-       [
-        "peaches|",
-        "13"
-       ]
-      ],
+      "missed_rows": [],
+      "extra_rows": [],
       "invalid": false
      },
      "ML_sn84024207_18700526e1": {
@@ -1970,156 +1622,28 @@
      },
      "ML_sn84027239_18700223e1": {
       "target": 46,
-      "matched": 0,
+      "matched": 40,
       "exact": 0,
-      "label_split": 0,
+      "label_split": 40,
       "differ": 0,
-      "missed": 46,
-      "extra": 47,
+      "missed": 6,
+      "extra": 7,
       "nonlocal_rows": 0,
       "out_of_scope_rows": 0,
       "reader_flag_distant_rows": 0,
       "map_rescue": 0,
       "missed_rows": [
        [
-        "wheat|no1",
-        "72"
-       ],
-       [
-        "wheat|no2",
-        "65"
-       ],
-       [
-        "corn|",
-        "50@55"
-       ],
-       [
-        "barley|",
-        "75"
-       ],
-       [
-        "oats|",
-        "37"
-       ],
-       [
-        "flour|",
-        "5@550"
-       ],
-       [
-        "potatoes|",
-        "40@50"
-       ],
-       [
-        "butter|firkin",
-        "20@25"
-       ],
-       [
-        "butter|roll",
-        "20"
-       ],
-       [
-        "eggs|",
-        "25"
-       ],
-       [
-        "driedapples|",
-        "10121/2"
-       ],
-       [
-        "greenapples|",
-        "300@450"
-       ],
-       [
         "dressedhogs|dividingon200",
         "1000@1040"
-       ],
-       [
-        "portlandsugar|",
-        "12"
-       ],
-       [
-        "cubasugar|com",
-        "121/2@131/2"
-       ],
-       [
-        "no|comtochce",
-        "13@14"
-       ],
-       [
-        "coffeesugar|",
-        "14@15"
-       ],
-       [
-        "powdcrshd|",
-        "16@161/2"
-       ],
-       [
-        "syrup|",
-        "75@110"
-       ],
-       [
-        "molasses|",
-        "65@90"
-       ],
-       [
-        "candy|",
-        "18@19"
-       ],
-       [
-        "raisins|layernew",
-        "550"
-       ],
-       [
-        "alcohol|",
-        "220"
-       ],
-       [
-        "whisky|",
-        "100"
-       ],
-       [
-        "riocoffee|",
-        "21@24"
-       ],
-       [
-        "javacoffee|",
-        "32@34"
-       ],
-       [
-        "crackers|",
-        "7@8"
-       ],
-       [
-        "saleratus|",
-        "9@11"
-       ],
-       [
-        "tobacco|plug",
-        "60@75"
        ],
        [
         "tobacco|smoking",
         "25@30"
        ],
        [
-        "tobacco|finecut",
-        "65@110"
-       ],
-       [
-        "salt|coarse",
-        "325"
-       ],
-       [
-        "salt|fine",
-        "325"
-       ],
-       [
         "salt|dairy",
         "675"
-       ],
-       [
-        "keroseneoil|",
-        "35"
        ],
        [
         "mackerel|1/2bbl1",
@@ -2130,186 +1654,26 @@
         "300"
        ],
        [
-        "trout|1/2bbl",
-        "800"
-       ],
-       [
-        "trout|kitts",
-        "225"
-       ],
-       [
-        "white|1/2bbl",
-        "900"
-       ],
-       [
-        "white|kitts",
-        "275"
-       ],
-       [
-        "cod|summercure",
-        "900"
-       ],
-       [
-        "plasterparis|",
-        "600"
-       ],
-       [
-        "waterlime|",
-        "350"
-       ],
-       [
-        "cement|louisville",
-        "350"
-       ],
-       [
         "hay|",
         "1200"
        ]
       ],
       "extra_rows": [
        [
-        "produce|wheatno1",
-        "72"
-       ],
-       [
-        "produce|wheatno2",
-        "65"
-       ],
-       [
-        "produce|corn",
-        "50@55"
-       ],
-       [
-        "produce|barley",
-        "75"
-       ],
-       [
-        "produce|oats",
-        "37"
-       ],
-       [
-        "produce|flour",
-        "5@550"
-       ],
-       [
         "produce|dressedhogs",
         "1000@1040"
-       ],
-       [
-        "produce|potatoes",
-        "40@50"
-       ],
-       [
-        "produce|butterfirkin",
-        "20@25"
-       ],
-       [
-        "produce|butterroll",
-        "20"
-       ],
-       [
-        "produce|eggs",
-        "25"
-       ],
-       [
-        "produce|driedapples",
-        "10121/2"
-       ],
-       [
-        "produce|greenapples",
-        "300@450"
        ],
        [
         "produce|dressedhogsdividingon200",
         "40"
        ],
        [
-        "groceries|portlandsugar",
-        "12"
-       ],
-       [
-        "groceries|cubasugarcom",
-        "121/2@131/2"
-       ],
-       [
-        "groceries|nocomtochce",
-        "13@14"
-       ],
-       [
-        "groceries|coffeesugar",
-        "14@15"
-       ],
-       [
-        "groceries|powdcrshd",
-        "16@161/2"
-       ],
-       [
-        "groceries|syrup",
-        "75@110"
-       ],
-       [
-        "groceries|molasses",
-        "65@90"
-       ],
-       [
-        "groceries|candy",
-        "18@19"
-       ],
-       [
-        "groceries|raisinslayernew",
-        "550"
-       ],
-       [
-        "groceries|alcohol",
-        "220"
-       ],
-       [
-        "groceries|whisky",
-        "100"
-       ],
-       [
-        "groceries|riocoffee",
-        "21@24"
-       ],
-       [
-        "groceries|javacoffee",
-        "32@34"
-       ],
-       [
-        "groceries|crackers",
-        "7@8"
-       ],
-       [
-        "groceries|saleratus",
-        "9@11"
-       ],
-       [
-        "groceries|tobaccoplug",
-        "60@75"
-       ],
-       [
         "groceries|tobaccosmoking",
         "25@80"
        ],
        [
-        "groceries|tobaccofinecut",
-        "65@110"
-       ],
-       [
-        "groceries|saltcoarse",
-        "325"
-       ],
-       [
-        "groceries|saltfine",
-        "325"
-       ],
-       [
         "groceries|dairysalt",
         "675"
-       ],
-       [
-        "groceries|keroseneoil",
-        "35"
        ],
        [
         "fish|mackerel1/2bblno1",
@@ -2318,38 +1682,6 @@
        [
         "fish|mackerel1/2bblkitts",
         "300"
-       ],
-       [
-        "fish|trout1/2bbl",
-        "800"
-       ],
-       [
-        "fish|troutkitts",
-        "225"
-       ],
-       [
-        "fish|white1/2bbl",
-        "900"
-       ],
-       [
-        "fish|whitekitts",
-        "275"
-       ],
-       [
-        "fish|codsummercure",
-        "900"
-       ],
-       [
-        "miscellaneous|plasterparis",
-        "600"
-       ],
-       [
-        "miscellaneous|waterlime",
-        "350"
-       ],
-       [
-        "miscellaneous|cementlouisville",
-        "350"
        ],
        [
         "miscellaneous|hay",
@@ -4582,12 +3914,12 @@
    "lumber_in": {
     "totals": {
      "target": 247,
-     "matched": 210,
+     "matched": 212,
      "exact": 189,
-     "label_split": 21,
+     "label_split": 23,
      "differ": 8,
-     "missed": 29,
-     "extra": 6,
+     "missed": 27,
+     "extra": 4,
      "nonlocal_rows": 166,
      "out_of_scope_rows": 0,
      "reader_flag_distant_rows": 0,
@@ -4798,12 +4130,12 @@
      },
      "ML_sn84027239_18700223e1": {
       "target": 46,
-      "matched": 44,
+      "matched": 45,
       "exact": 35,
-      "label_split": 9,
+      "label_split": 10,
       "differ": 0,
-      "missed": 2,
-      "extra": 2,
+      "missed": 1,
+      "extra": 1,
       "nonlocal_rows": 0,
       "out_of_scope_rows": 0,
       "reader_flag_distant_rows": 0,
@@ -4812,20 +4144,12 @@
        [
         "tobacco|smoking",
         "25@30"
-       ],
-       [
-        "salt|dairy",
-        "675"
        ]
       ],
       "extra_rows": [
        [
         "tobaccosmoking|",
         "25@80"
-       ],
-       [
-        "dairy|",
-        "675"
        ]
       ],
       "reports": 1,
@@ -4928,12 +4252,12 @@
      },
      "ML_sn87058333_18700825e1": {
       "target": 46,
-      "matched": 41,
+      "matched": 42,
       "exact": 38,
-      "label_split": 3,
+      "label_split": 4,
       "differ": 2,
-      "missed": 3,
-      "extra": 3,
+      "missed": 2,
+      "extra": 2,
       "nonlocal_rows": 0,
       "out_of_scope_rows": 0,
       "reader_flag_distant_rows": 0,
@@ -4946,10 +4270,6 @@
        [
         "shingles|no1shingles",
         "250"
-       ],
-       [
-        "lath|",
-        "370"
        ]
       ],
       "extra_rows": [
@@ -4960,10 +4280,6 @@
        [
         "lumber|no1shingles",
         "250"
-       ],
-       [
-        "lumber|lath",
-        "370"
        ]
       ],
       "reports": 3,
@@ -4998,13 +4314,13 @@
    "lumber_in_lookup": {
     "totals": {
      "target": 247,
-     "matched": 210,
+     "matched": 212,
      "exact": 189,
-     "label_split": 21,
+     "label_split": 23,
      "differ": 8,
-     "missed": 29,
-     "extra": 55,
-     "nonlocal_rows": 117,
+     "missed": 27,
+     "extra": 10,
+     "nonlocal_rows": 160,
      "out_of_scope_rows": 0,
      "reader_flag_distant_rows": 0,
      "map_rescue": 0,
@@ -5040,8 +4356,8 @@
       "label_split": 1,
       "differ": 2,
       "missed": 5,
-      "extra": 20,
-      "nonlocal_rows": 10,
+      "extra": 0,
+      "nonlocal_rows": 30,
       "out_of_scope_rows": 0,
       "reader_flag_distant_rows": 0,
       "map_rescue": 0,
@@ -5067,88 +4383,7 @@
         "10@14"
        ]
       ],
-      "extra_rows": [
-       [
-        "flour|cityxxxwhiteheld",
-        "725@750"
-       ],
-       [
-        "flour|countryxxspringheld",
-        "550@575"
-       ],
-       [
-        "wheat|no1redwinterofferedfromstore",
-        "111"
-       ],
-       [
-        "oats|no1statefromstore",
-        "50c"
-       ],
-       [
-        "pork|no1mess",
-        "2800"
-       ],
-       [
-        "pork|no2do",
-        "2700"
-       ],
-       [
-        "pork|clear",
-        "3000@3100"
-       ],
-       [
-        "lard|cityrenderedtierces",
-        "171/2c"
-       ],
-       [
-        "lard|cityrenderedkegs",
-        "18c"
-       ],
-       [
-        "lard|countryrenderedkegs",
-        "17@171/2c"
-       ],
-       [
-        "butter|westernreserverollandtub",
-        "30@32c"
-       ],
-       [
-        "butter|commontomediumgrades",
-        "24@28c"
-       ],
-       [
-        "cheese|factorylargelots",
-        "18@181/2c"
-       ],
-       [
-        "cheese|smalllotsselected",
-        "19@191/2c"
-       ],
-       [
-        "cheese|dairy",
-        "161/2@171/2c"
-       ],
-       [
-        "eggs|fresh",
-        "30@31c"
-       ],
-       [
-        "potatoes|peachblowsfromstore",
-        "45@50c"
-       ],
-       [
-        "poultry|turkeys",
-        "15@16c"
-       ],
-       [
-        "poultry|chickens",
-        "12@13c"
-       ],
-       [
-        "poultry|ducks",
-        "15@16c"
-       ]
-      ],
+      "extra_rows": [],
       "reports": 3,
       "invalid": false
      },
@@ -5249,8 +4484,8 @@
       "label_split": 0,
       "differ": 0,
       "missed": 0,
-      "extra": 29,
-      "nonlocal_rows": 31,
+      "extra": 6,
+      "nonlocal_rows": 54,
       "out_of_scope_rows": 0,
       "reader_flag_distant_rows": 0,
       "map_rescue": 0,
@@ -5279,98 +4514,6 @@
        [
         "corn|yellowtowhite",
         "88to92"
-       ],
-       [
-        "beefcattle|fairtoprime",
-        "1500@1650"
-       ],
-       [
-        "hogs|live",
-        "9?25@1000"
-       ],
-       [
-        "hogs|dressed",
-        "1200@1225"
-       ],
-       [
-        "sheep|fairtoprime",
-        "775@850"
-       ],
-       [
-        "cotton|middling",
-        "23@23?"
-       ],
-       [
-        "flour|western",
-        "460@545"
-       ],
-       [
-        "wheat|no2spring",
-        "108@118"
-       ],
-       [
-        "rye|western",
-        "98@100"
-       ],
-       [
-        "corn|westernmixednew",
-        "107@109"
-       ],
-       [
-        "oats|western",
-        "58@60"
-       ],
-       [
-        "pork|mess",
-        "2675@2700"
-       ],
-       [
-        "lard|",
-        "141/4@161/2"
-       ],
-       [
-        "beefcattle|",
-        "450@725"
-       ],
-       [
-        "hogs|live",
-        "800@875"
-       ],
-       [
-        "sheep|live",
-        "400@600"
-       ],
-       [
-        "flour|family",
-        "515@540"
-       ],
-       [
-        "wheat|red",
-        "108@115"
-       ],
-       [
-        "corn|shelled",
-        "85@87"
-       ],
-       [
-        "oats|no1",
-        "55@56"
-       ],
-       [
-        "rye|no1",
-        "87@90"
-       ],
-       [
-        "barley|spring",
-        "86@98"
-       ],
-       [
-        "lard|",
-        "15@15?"
-       ],
-       [
-        "pork|mess",
-        "2700@2725"
        ]
       ],
       "reports": 6,
@@ -5378,12 +4521,12 @@
      },
      "ML_sn84027239_18700223e1": {
       "target": 46,
-      "matched": 44,
+      "matched": 45,
       "exact": 35,
-      "label_split": 9,
+      "label_split": 10,
       "differ": 0,
-      "missed": 2,
-      "extra": 2,
+      "missed": 1,
+      "extra": 1,
       "nonlocal_rows": 0,
       "out_of_scope_rows": 0,
       "reader_flag_distant_rows": 0,
@@ -5392,20 +4535,12 @@
        [
         "tobacco|smoking",
         "25@30"
-       ],
-       [
-        "salt|dairy",
-        "675"
        ]
       ],
       "extra_rows": [
        [
         "tobaccosmoking|",
         "25@80"
-       ],
-       [
-        "dairy|",
-        "675"
        ]
       ],
       "reports": 1,
@@ -5464,12 +4599,12 @@
      },
      "ML_sn87058333_18700825e1": {
       "target": 46,
-      "matched": 41,
+      "matched": 42,
       "exact": 38,
-      "label_split": 3,
+      "label_split": 4,
       "differ": 2,
-      "missed": 3,
-      "extra": 3,
+      "missed": 2,
+      "extra": 2,
       "nonlocal_rows": 0,
       "out_of_scope_rows": 0,
       "reader_flag_distant_rows": 0,
@@ -5482,10 +4617,6 @@
        [
         "shingles|no1shingles",
         "250"
-       ],
-       [
-        "lath|",
-        "370"
        ]
       ],
       "extra_rows": [
@@ -5496,10 +4627,6 @@
        [
         "lumber|no1shingles",
         "250"
-       ],
-       [
-        "lumber|lath",
-        "370"
        ]
       ],
       "reports": 3,
@@ -5555,12 +4682,12 @@
    "lumber_out": {
     "totals": {
      "target": 225,
-     "matched": 191,
+     "matched": 192,
      "exact": 170,
-     "label_split": 21,
+     "label_split": 22,
      "differ": 8,
-     "missed": 26,
-     "extra": 3,
+     "missed": 25,
+     "extra": 2,
      "nonlocal_rows": 166,
      "out_of_scope_rows": 22,
      "reader_flag_distant_rows": 0,
@@ -5771,12 +4898,12 @@
      },
      "ML_sn84027239_18700223e1": {
       "target": 46,
-      "matched": 44,
+      "matched": 45,
       "exact": 35,
-      "label_split": 9,
+      "label_split": 10,
       "differ": 0,
-      "missed": 2,
-      "extra": 2,
+      "missed": 1,
+      "extra": 1,
       "nonlocal_rows": 0,
       "out_of_scope_rows": 0,
       "reader_flag_distant_rows": 0,
@@ -5785,20 +4912,12 @@
        [
         "tobacco|smoking",
         "25@30"
-       ],
-       [
-        "salt|dairy",
-        "675"
        ]
       ],
       "extra_rows": [
        [
         "tobaccosmoking|",
         "25@80"
-       ],
-       [
-        "dairy|",
-        "675"
        ]
       ],
       "reports": 1,
@@ -5945,13 +5064,13 @@
    "lumber_out_lookup": {
     "totals": {
      "target": 225,
-     "matched": 191,
+     "matched": 192,
      "exact": 170,
-     "label_split": 21,
+     "label_split": 22,
      "differ": 8,
-     "missed": 26,
-     "extra": 52,
-     "nonlocal_rows": 117,
+     "missed": 25,
+     "extra": 8,
+     "nonlocal_rows": 160,
      "out_of_scope_rows": 22,
      "reader_flag_distant_rows": 0,
      "map_rescue": 0,
@@ -5987,8 +5106,8 @@
       "label_split": 1,
       "differ": 2,
       "missed": 5,
-      "extra": 20,
-      "nonlocal_rows": 10,
+      "extra": 0,
+      "nonlocal_rows": 30,
       "out_of_scope_rows": 0,
       "reader_flag_distant_rows": 0,
       "map_rescue": 0,
@@ -6014,88 +5133,7 @@
         "10@14"
        ]
       ],
-      "extra_rows": [
-       [
-        "flour|cityxxxwhiteheld",
-        "725@750"
-       ],
-       [
-        "flour|countryxxspringheld",
-        "550@575"
-       ],
-       [
-        "wheat|no1redwinterofferedfromstore",
-        "111"
-       ],
-       [
-        "oats|no1statefromstore",
-        "50c"
-       ],
-       [
-        "pork|no1mess",
-        "2800"
-       ],
-       [
-        "pork|no2do",
-        "2700"
-       ],
-       [
-        "pork|clear",
-        "3000@3100"
-       ],
-       [
-        "lard|cityrenderedtierces",
-        "171/2c"
-       ],
-       [
-        "lard|cityrenderedkegs",
-        "18c"
-       ],
-       [
-        "lard|countryrenderedkegs",
-        "17@171/2c"
-       ],
-       [
-        "butter|westernreserverollandtub",
-        "30@32c"
-       ],
-       [
-        "butter|commontomediumgrades",
-        "24@28c"
-       ],
-       [
-        "cheese|factorylargelots",
-        "18@181/2c"
-       ],
-       [
-        "cheese|smalllotsselected",
-        "19@191/2c"
-       ],
-       [
-        "cheese|dairy",
-        "161/2@171/2c"
-       ],
-       [
-        "eggs|fresh",
-        "30@31c"
-       ],
-       [
-        "potatoes|peachblowsfromstore",
-        "45@50c"
-       ],
-       [
-        "poultry|turkeys",
-        "15@16c"
-       ],
-       [
-        "poultry|chickens",
-        "12@13c"
-       ],
-       [
-        "poultry|ducks",
-        "15@16c"
-       ]
-      ],
+      "extra_rows": [],
       "reports": 3,
       "invalid": false
      },
@@ -6196,8 +5234,8 @@
       "label_split": 0,
       "differ": 0,
       "missed": 0,
-      "extra": 29,
-      "nonlocal_rows": 31,
+      "extra": 6,
+      "nonlocal_rows": 54,
       "out_of_scope_rows": 0,
       "reader_flag_distant_rows": 0,
       "map_rescue": 0,
@@ -6226,98 +5264,6 @@
        [
         "corn|yellowtowhite",
         "88to92"
-       ],
-       [
-        "beefcattle|fairtoprime",
-        "1500@1650"
-       ],
-       [
-        "hogs|live",
-        "9?25@1000"
-       ],
-       [
-        "hogs|dressed",
-        "1200@1225"
-       ],
-       [
-        "sheep|fairtoprime",
-        "775@850"
-       ],
-       [
-        "cotton|middling",
-        "23@23?"
-       ],
-       [
-        "flour|western",
-        "460@545"
-       ],
-       [
-        "wheat|no2spring",
-        "108@118"
-       ],
-       [
-        "rye|western",
-        "98@100"
-       ],
-       [
-        "corn|westernmixednew",
-        "107@109"
-       ],
-       [
-        "oats|western",
-        "58@60"
-       ],
-       [
-        "pork|mess",
-        "2675@2700"
-       ],
-       [
-        "lard|",
-        "141/4@161/2"
-       ],
-       [
-        "beefcattle|",
-        "450@725"
-       ],
-       [
-        "hogs|live",
-        "800@875"
-       ],
-       [
-        "sheep|live",
-        "400@600"
-       ],
-       [
-        "flour|family",
-        "515@540"
-       ],
-       [
-        "wheat|red",
-        "108@115"
-       ],
-       [
-        "corn|shelled",
-        "85@87"
-       ],
-       [
-        "oats|no1",
-        "55@56"
-       ],
-       [
-        "rye|no1",
-        "87@90"
-       ],
-       [
-        "barley|spring",
-        "86@98"
-       ],
-       [
-        "lard|",
-        "15@15?"
-       ],
-       [
-        "pork|mess",
-        "2700@2725"
        ]
       ],
       "reports": 6,
@@ -6325,12 +5271,12 @@
      },
      "ML_sn84027239_18700223e1": {
       "target": 46,
-      "matched": 44,
+      "matched": 45,
       "exact": 35,
-      "label_split": 9,
+      "label_split": 10,
       "differ": 0,
-      "missed": 2,
-      "extra": 2,
+      "missed": 1,
+      "extra": 1,
       "nonlocal_rows": 0,
       "out_of_scope_rows": 0,
       "reader_flag_distant_rows": 0,
@@ -6339,20 +5285,12 @@
        [
         "tobacco|smoking",
         "25@30"
-       ],
-       [
-        "salt|dairy",
-        "675"
        ]
       ],
       "extra_rows": [
        [
         "tobaccosmoking|",
         "25@80"
-       ],
-       [
-        "dairy|",
-        "675"
        ]
       ],
       "reports": 1,
@@ -6842,8 +5780,8 @@
      "label_split": 9,
      "differ": 10,
      "missed": 28,
-     "extra": 44,
-     "nonlocal_rows": 176,
+     "extra": 1,
+     "nonlocal_rows": 219,
      "out_of_scope_rows": 0,
      "reader_flag_distant_rows": 0,
      "map_rescue": 0,
@@ -6874,8 +5812,8 @@
       "label_split": 1,
       "differ": 1,
       "missed": 5,
-      "extra": 21,
-      "nonlocal_rows": 10,
+      "extra": 1,
+      "nonlocal_rows": 30,
       "out_of_scope_rows": 0,
       "reader_flag_distant_rows": 0,
       "map_rescue": 0,
@@ -6905,86 +5843,6 @@
        [
         "?|",
         "40"
-       ],
-       [
-        "flour|citymadexxxwhite",
-        "725@750"
-       ],
-       [
-        "flour|countrymadexxspring",
-        "550@575"
-       ],
-       [
-        "wheat|no1redwinter",
-        "111"
-       ],
-       [
-        "oats|no1state",
-        "50c"
-       ],
-       [
-        "pork|no1mess",
-        "2800"
-       ],
-       [
-        "pork|no2",
-        "2700"
-       ],
-       [
-        "pork|clear",
-        "3000@3100"
-       ],
-       [
-        "lard|cityrenderedintierces",
-        "171/2c"
-       ],
-       [
-        "lard|cityrenderedinkegs",
-        "18c"
-       ],
-       [
-        "lard|countryrendered",
-        "17@171/2c"
-       ],
-       [
-        "butter|westernreserverollandtub",
-        "30@32c"
-       ],
-       [
-        "butter|commontomediumgrades",
-        "24@28c"
-       ],
-       [
-        "cheese|factoryinlargelots",
-        "18@181/2c"
-       ],
-       [
-        "cheese|factorysmalllotsselected",
-        "19@191/2c"
-       ],
-       [
-        "cheese|dairy",
-        "161/2@171/2c"
-       ],
-       [
-        "eggs|fresh",
-        "30@31c"
-       ],
-       [
-        "potatoes|peachblows",
-        "45@50c"
-       ],
-       [
-        "poultry|turkeys",
-        "15@16c"
-       ],
-       [
-        "poultry|chickens",
-        "12@13c"
-       ],
-       [
-        "poultry|ducks",
-        "15@16c"
        ]
       ],
       "reports": 3,
@@ -7070,106 +5928,13 @@
       "label_split": 0,
       "differ": 0,
       "missed": 0,
-      "extra": 23,
-      "nonlocal_rows": 37,
+      "extra": 0,
+      "nonlocal_rows": 60,
       "out_of_scope_rows": 0,
       "reader_flag_distant_rows": 0,
       "map_rescue": 0,
       "missed_rows": [],
-      "extra_rows": [
-       [
-        "beefcattle|fairtoprime",
-        "1500@1650"
-       ],
-       [
-        "hogs|live",
-        "925@1000"
-       ],
-       [
-        "hogs|dressed",
-        "1200@1225"
-       ],
-       [
-        "sheep|fairtoprime",
-        "775@850"
-       ],
-       [
-        "cotton|middling",
-        "23@23?"
-       ],
-       [
-        "flour|extrawestern",
-        "460@545"
-       ],
-       [
-        "wheat|no2spring",
-        "106@113"
-       ],
-       [
-        "rye|western",
-        "98@100"
-       ],
-       [
-        "corn|westernmixednew",
-        "107@109"
-       ],
-       [
-        "oats|western",
-        "58@60"
-       ],
-       [
-        "pork|mess",
-        "2675@2700"
-       ],
-       [
-        "lard|",
-        "141/2@161/2"
-       ],
-       [
-        "beefcattle|",
-        "450@725"
-       ],
-       [
-        "hogs|live",
-        "800@875"
-       ],
-       [
-        "sheep|live",
-        "400@600"
-       ],
-       [
-        "flour|family",
-        "515@540"
-       ],
-       [
-        "wheat|red",
-        "108@115"
-       ],
-       [
-        "corn|shelled",
-        "85@87"
-       ],
-       [
-        "oats|no1",
-        "55@56"
-       ],
-       [
-        "rye|no1",
-        "87@90"
-       ],
-       [
-        "barley|spring",
-        "86@98"
-       ],
-       [
-        "lard|",
-        "15@151/2"
-       ],
-       [
-        "pork|mess",
-        "2700@2725"
-       ]
-      ],
+      "extra_rows": [],
       "reports": 6,
       "invalid": false
      },
@@ -7698,8 +6463,8 @@
      "label_split": 9,
      "differ": 10,
      "missed": 6,
-     "extra": 44,
-     "nonlocal_rows": 176,
+     "extra": 1,
+     "nonlocal_rows": 219,
      "out_of_scope_rows": 0,
      "reader_flag_distant_rows": 0,
      "map_rescue": 0,
@@ -7730,8 +6495,8 @@
       "label_split": 1,
       "differ": 1,
       "missed": 5,
-      "extra": 21,
-      "nonlocal_rows": 10,
+      "extra": 1,
+      "nonlocal_rows": 30,
       "out_of_scope_rows": 0,
       "reader_flag_distant_rows": 0,
       "map_rescue": 0,
@@ -7761,86 +6526,6 @@
        [
         "?|",
         "40"
-       ],
-       [
-        "flour|citymadexxxwhite",
-        "725@750"
-       ],
-       [
-        "flour|countrymadexxspring",
-        "550@575"
-       ],
-       [
-        "wheat|no1redwinter",
-        "111"
-       ],
-       [
-        "oats|no1state",
-        "50c"
-       ],
-       [
-        "pork|no1mess",
-        "2800"
-       ],
-       [
-        "pork|no2",
-        "2700"
-       ],
-       [
-        "pork|clear",
-        "3000@3100"
-       ],
-       [
-        "lard|cityrenderedintierces",
-        "171/2c"
-       ],
-       [
-        "lard|cityrenderedinkegs",
-        "18c"
-       ],
-       [
-        "lard|countryrendered",
-        "17@171/2c"
-       ],
-       [
-        "butter|westernreserverollandtub",
-        "30@32c"
-       ],
-       [
-        "butter|commontomediumgrades",
-        "24@28c"
-       ],
-       [
-        "cheese|factoryinlargelots",
-        "18@181/2c"
-       ],
-       [
-        "cheese|factorysmalllotsselected",
-        "19@191/2c"
-       ],
-       [
-        "cheese|dairy",
-        "161/2@171/2c"
-       ],
-       [
-        "eggs|fresh",
-        "30@31c"
-       ],
-       [
-        "potatoes|peachblows",
-        "45@50c"
-       ],
-       [
-        "poultry|turkeys",
-        "15@16c"
-       ],
-       [
-        "poultry|chickens",
-        "12@13c"
-       ],
-       [
-        "poultry|ducks",
-        "15@16c"
        ]
       ],
       "reports": 3,
@@ -7926,106 +6611,13 @@
       "label_split": 0,
       "differ": 0,
       "missed": 0,
-      "extra": 23,
-      "nonlocal_rows": 37,
+      "extra": 0,
+      "nonlocal_rows": 60,
       "out_of_scope_rows": 0,
       "reader_flag_distant_rows": 0,
       "map_rescue": 0,
       "missed_rows": [],
-      "extra_rows": [
-       [
-        "beefcattle|fairtoprime",
-        "1500@1650"
-       ],
-       [
-        "hogs|live",
-        "925@1000"
-       ],
-       [
-        "hogs|dressed",
-        "1200@1225"
-       ],
-       [
-        "sheep|fairtoprime",
-        "775@850"
-       ],
-       [
-        "cotton|middling",
-        "23@23?"
-       ],
-       [
-        "flour|extrawestern",
-        "460@545"
-       ],
-       [
-        "wheat|no2spring",
-        "106@113"
-       ],
-       [
-        "rye|western",
-        "98@100"
-       ],
-       [
-        "corn|westernmixednew",
-        "107@109"
-       ],
-       [
-        "oats|western",
-        "58@60"
-       ],
-       [
-        "pork|mess",
-        "2675@2700"
-       ],
-       [
-        "lard|",
-        "141/2@161/2"
-       ],
-       [
-        "beefcattle|",
-        "450@725"
-       ],
-       [
-        "hogs|live",
-        "800@875"
-       ],
-       [
-        "sheep|live",
-        "400@600"
-       ],
-       [
-        "flour|family",
-        "515@540"
-       ],
-       [
-        "wheat|red",
-        "108@115"
-       ],
-       [
-        "corn|shelled",
-        "85@87"
-       ],
-       [
-        "oats|no1",
-        "55@56"
-       ],
-       [
-        "rye|no1",
-        "87@90"
-       ],
-       [
-        "barley|spring",
-        "86@98"
-       ],
-       [
-        "lard|",
-        "15@151/2"
-       ],
-       [
-        "pork|mess",
-        "2700@2725"
-       ]
-      ],
+      "extra_rows": [],
       "reports": 6,
       "invalid": false
      },
@@ -8613,8 +7205,8 @@
      "label_split": 43,
      "differ": 5,
      "missed": 40,
-     "extra": 45,
-     "nonlocal_rows": 173,
+     "extra": 2,
+     "nonlocal_rows": 216,
      "out_of_scope_rows": 0,
      "reader_flag_distant_rows": 0,
      "map_rescue": 0,
@@ -8645,8 +7237,8 @@
       "label_split": 1,
       "differ": 1,
       "missed": 5,
-      "extra": 20,
-      "nonlocal_rows": 10,
+      "extra": 0,
+      "nonlocal_rows": 30,
       "out_of_scope_rows": 0,
       "reader_flag_distant_rows": 0,
       "map_rescue": 0,
@@ -8672,88 +7264,7 @@
         "10@14"
        ]
       ],
-      "extra_rows": [
-       [
-        "flour|citymadexxxwhite",
-        "725@750"
-       ],
-       [
-        "flour|countrymadexxspring",
-        "550@575"
-       ],
-       [
-        "wheat|no1redwinter",
-        "111"
-       ],
-       [
-        "oats|no1state",
-        "50c"
-       ],
-       [
-        "pork|no1mess",
-        "2800"
-       ],
-       [
-        "pork|no2do",
-        "2700"
-       ],
-       [
-        "pork|clear",
-        "3000@3100"
-       ],
-       [
-        "lard|cityrenderedintierces",
-        "171/2c"
-       ],
-       [
-        "lard|cityrenderedinkegs",
-        "18c"
-       ],
-       [
-        "lard|countryrendered",
-        "17@171/2c"
-       ],
-       [
-        "butter|westernreserverollandtub",
-        "30@32c"
-       ],
-       [
-        "butter|commontomediumgrades",
-        "24@28c"
-       ],
-       [
-        "cheese|factoryinlargelots",
-        "18@181/2c"
-       ],
-       [
-        "cheese|factorysmalllotsselected",
-        "19@191/2c"
-       ],
-       [
-        "cheese|dairy",
-        "161/2@171/2c"
-       ],
-       [
-        "eggs|fresh",
-        "30@31c"
-       ],
-       [
-        "potatoes|peachblows",
-        "45@50c"
-       ],
-       [
-        "poultry|turkeys",
-        "15@16c"
-       ],
-       [
-        "poultry|chickens",
-        "12@13c"
-       ],
-       [
-        "poultry|ducks",
-        "15@16c"
-       ]
-      ],
+      "extra_rows": [],
       "reports": 3,
       "invalid": false
      },
@@ -8831,106 +7342,13 @@
       "label_split": 0,
       "differ": 0,
       "missed": 0,
-      "extra": 23,
-      "nonlocal_rows": 38,
+      "extra": 0,
+      "nonlocal_rows": 61,
       "out_of_scope_rows": 0,
       "reader_flag_distant_rows": 0,
       "map_rescue": 0,
       "missed_rows": [],
-      "extra_rows": [
-       [
-        "beefcattle|fairtoprime",
-        "1500@1650"
-       ],
-       [
-        "hogs|live",
-        "925@1000"
-       ],
-       [
-        "hogs|dressed",
-        "1200@1225"
-       ],
-       [
-        "sheep|fairtoprime",
-        "775@850"
-       ],
-       [
-        "cotton|middling",
-        "23@233/4"
-       ],
-       [
-        "flour|extrawestern",
-        "460@545"
-       ],
-       [
-        "wheat|no2spring",
-        "108@113"
-       ],
-       [
-        "rye|western",
-        "98@100"
-       ],
-       [
-        "corn|westernmixednew",
-        "107@109"
-       ],
-       [
-        "oats|western",
-        "58@60"
-       ],
-       [
-        "pork|mess",
-        "2675@2700"
-       ],
-       [
-        "lard|",
-        "143/4@161/2"
-       ],
-       [
-        "beefcattle|",
-        "450@725"
-       ],
-       [
-        "hogs|live",
-        "800@875"
-       ],
-       [
-        "sheep|live",
-        "400@600"
-       ],
-       [
-        "flour|family",
-        "515@540"
-       ],
-       [
-        "wheat|red",
-        "108@115"
-       ],
-       [
-        "corn|shelled",
-        "85@87"
-       ],
-       [
-        "oats|no1",
-        "55@56"
-       ],
-       [
-        "rye|no1",
-        "87@90"
-       ],
-       [
-        "barley|spring",
-        "86@98"
-       ],
-       [
-        "lard|",
-        "15@151/2"
-       ],
-       [
-        "pork|mess",
-        "2700@2725"
-       ]
-      ],
+      "extra_rows": [],
       "reports": 6,
       "invalid": false
      },
@@ -9560,8 +7978,8 @@
      "label_split": 43,
      "differ": 5,
      "missed": 18,
-     "extra": 45,
-     "nonlocal_rows": 173,
+     "extra": 2,
+     "nonlocal_rows": 216,
      "out_of_scope_rows": 0,
      "reader_flag_distant_rows": 0,
      "map_rescue": 0,
@@ -9592,8 +8010,8 @@
       "label_split": 1,
       "differ": 1,
       "missed": 5,
-      "extra": 20,
-      "nonlocal_rows": 10,
+      "extra": 0,
+      "nonlocal_rows": 30,
       "out_of_scope_rows": 0,
       "reader_flag_distant_rows": 0,
       "map_rescue": 0,
@@ -9619,88 +8037,7 @@
         "10@14"
        ]
       ],
-      "extra_rows": [
-       [
-        "flour|citymadexxxwhite",
-        "725@750"
-       ],
-       [
-        "flour|countrymadexxspring",
-        "550@575"
-       ],
-       [
-        "wheat|no1redwinter",
-        "111"
-       ],
-       [
-        "oats|no1state",
-        "50c"
-       ],
-       [
-        "pork|no1mess",
-        "2800"
-       ],
-       [
-        "pork|no2do",
-        "2700"
-       ],
-       [
-        "pork|clear",
-        "3000@3100"
-       ],
-       [
-        "lard|cityrenderedintierces",
-        "171/2c"
-       ],
-       [
-        "lard|cityrenderedinkegs",
-        "18c"
-       ],
-       [
-        "lard|countryrendered",
-        "17@171/2c"
-       ],
-       [
-        "butter|westernreserverollandtub",
-        "30@32c"
-       ],
-       [
-        "butter|commontomediumgrades",
-        "24@28c"
-       ],
-       [
-        "cheese|factoryinlargelots",
-        "18@181/2c"
-       ],
-       [
-        "cheese|factorysmalllotsselected",
-        "19@191/2c"
-       ],
-       [
-        "cheese|dairy",
-        "161/2@171/2c"
-       ],
-       [
-        "eggs|fresh",
-        "30@31c"
-       ],
-       [
-        "potatoes|peachblows",
-        "45@50c"
-       ],
-       [
-        "poultry|turkeys",
-        "15@16c"
-       ],
-       [
-        "poultry|chickens",
-        "12@13c"
-       ],
-       [
-        "poultry|ducks",
-        "15@16c"
-       ]
-      ],
+      "extra_rows": [],
       "reports": 3,
       "invalid": false
      },
@@ -9778,106 +8115,13 @@
       "label_split": 0,
       "differ": 0,
       "missed": 0,
-      "extra": 23,
-      "nonlocal_rows": 38,
+      "extra": 0,
+      "nonlocal_rows": 61,
       "out_of_scope_rows": 0,
       "reader_flag_distant_rows": 0,
       "map_rescue": 0,
       "missed_rows": [],
-      "extra_rows": [
-       [
-        "beefcattle|fairtoprime",
-        "1500@1650"
-       ],
-       [
-        "hogs|live",
-        "925@1000"
-       ],
-       [
-        "hogs|dressed",
-        "1200@1225"
-       ],
-       [
-        "sheep|fairtoprime",
-        "775@850"
-       ],
-       [
-        "cotton|middling",
-        "23@233/4"
-       ],
-       [
-        "flour|extrawestern",
-        "460@545"
-       ],
-       [
-        "wheat|no2spring",
-        "108@113"
-       ],
-       [
-        "rye|western",
-        "98@100"
-       ],
-       [
-        "corn|westernmixednew",
-        "107@109"
-       ],
-       [
-        "oats|western",
-        "58@60"
-       ],
-       [
-        "pork|mess",
-        "2675@2700"
-       ],
-       [
-        "lard|",
-        "143/4@161/2"
-       ],
-       [
-        "beefcattle|",
-        "450@725"
-       ],
-       [
-        "hogs|live",
-        "800@875"
-       ],
-       [
-        "sheep|live",
-        "400@600"
-       ],
-       [
-        "flour|family",
-        "515@540"
-       ],
-       [
-        "wheat|red",
-        "108@115"
-       ],
-       [
-        "corn|shelled",
-        "85@87"
-       ],
-       [
-        "oats|no1",
-        "55@56"
-       ],
-       [
-        "rye|no1",
-        "87@90"
-       ],
-       [
-        "barley|spring",
-        "86@98"
-       ],
-       [
-        "lard|",
-        "15@151/2"
-       ],
-       [
-        "pork|mess",
-        "2700@2725"
-       ]
-      ],
+      "extra_rows": [],
       "reports": 6,
       "invalid": false
      },
@@ -10008,12 +8252,12 @@
    "lumber_in": {
     "totals": {
      "target": 247,
-     "matched": 213,
+     "matched": 236,
      "exact": 170,
-     "label_split": 43,
+     "label_split": 66,
      "differ": 2,
-     "missed": 32,
-     "extra": 27,
+     "missed": 9,
+     "extra": 4,
      "nonlocal_rows": 219,
      "out_of_scope_rows": 0,
      "reader_flag_distant_rows": 0,
@@ -10238,12 +8482,12 @@
      },
      "ML_sn85038121_18700120e1": {
       "target": 30,
-      "matched": 25,
+      "matched": 27,
       "exact": 8,
-      "label_split": 17,
+      "label_split": 19,
       "differ": 1,
-      "missed": 4,
-      "extra": 4,
+      "missed": 2,
+      "extra": 2,
       "nonlocal_rows": 0,
       "out_of_scope_rows": 0,
       "reader_flag_distant_rows": 0,
@@ -10254,14 +8498,6 @@
         "150160"
        ],
        [
-        "sugar|cuba",
-        "12to131/2"
-       ],
-       [
-        "coffee|rio",
-        "20to24"
-       ],
-       [
         "molasses|nochoice",
         "80to0?"
        ]
@@ -10270,14 +8506,6 @@
        [
         "flaxseed|perbushel",
         "150to160"
-       ],
-       [
-        "sugar|perpoundcuba",
-        "12to131/2"
-       ],
-       [
-        "coffee|perpoundrio",
-        "20to24"
        ],
        [
         "molasses|nochoicepergal",
@@ -10310,188 +8538,18 @@
      },
      "ML_sn87058333_18700825e1": {
       "target": 46,
-      "matched": 25,
+      "matched": 46,
       "exact": 6,
-      "label_split": 19,
+      "label_split": 40,
       "differ": 0,
-      "missed": 21,
-      "extra": 21,
+      "missed": 0,
+      "extra": 0,
       "nonlocal_rows": 0,
       "out_of_scope_rows": 0,
       "reader_flag_distant_rows": 0,
       "map_rescue": 0,
-      "missed_rows": [
-       [
-        "lumber|1stclearallthicknesses",
-        "6300"
-       ],
-       [
-        "lumber|2dclearallthicknesses",
-        "5300"
-       ],
-       [
-        "lumber|3dclearallthicknesses",
-        "3800"
-       ],
-       [
-        "lumber|no1dressedflooring",
-        "4200"
-       ],
-       [
-        "lumber|no2dressedflooring",
-        "3200"
-       ],
-       [
-        "lumber|cleardressedsiding",
-        "2700"
-       ],
-       [
-        "lumber|2dcleardressedsiding",
-        "2100"
-       ],
-       [
-        "lumber|stockboardsdressed",
-        "3100"
-       ],
-       [
-        "lumber|battensdressed",
-        "3200"
-       ],
-       [
-        "lumber|battensogorbeveled",
-        "4300"
-       ],
-       [
-        "lumber|stockboardsandbattensrough",
-        "2800"
-       ],
-       [
-        "lumber|commonboards12and14foot",
-        "2300"
-       ],
-       [
-        "lumber|commonboards16footandover",
-        "2100"
-       ],
-       [
-        "lumber|fencing",
-        "2200"
-       ],
-       [
-        "lumber|joiststuddingandtimber12and14foot",
-        "2300"
-       ],
-       [
-        "lumber|joiststuddingandtimber16foot",
-        "2200"
-       ],
-       [
-        "lumber|foreachaddlfootover16",
-        "100"
-       ],
-       [
-        "shingles|ashingles",
-        "470"
-       ],
-       [
-        "shingles|no1shingles",
-        "250"
-       ],
-       [
-        "lumber|squarepickets",
-        "2600"
-       ],
-       [
-        "lumber|flatpickets",
-        "2100"
-       ]
-      ],
-      "extra_rows": [
-       [
-        "1stclearallthicknesses|",
-        "6300"
-       ],
-       [
-        "2dclearallthicknesses|",
-        "5300"
-       ],
-       [
-        "3dclearallthicknesses|",
-        "3800"
-       ],
-       [
-        "no1dressedflooring|",
-        "4200"
-       ],
-       [
-        "no2dressedflooring|",
-        "3200"
-       ],
-       [
-        "cleardressedsiding|",
-        "2700"
-       ],
-       [
-        "2dcleardressedsiding|",
-        "2100"
-       ],
-       [
-        "stockboardsdressed|",
-        "3100"
-       ],
-       [
-        "battensdressed|",
-        "3200"
-       ],
-       [
-        "battensogorbeveled|",
-        "4300"
-       ],
-       [
-        "stockboardsandbattensrough|",
-        "2800"
-       ],
-       [
-        "commonboards12and14foot|",
-        "2300"
-       ],
-       [
-        "commonboards16footandover|",
-        "2100"
-       ],
-       [
-        "fencing|",
-        "2200"
-       ],
-       [
-        "joiststuddingandtimber12and14foot|",
-        "2300"
-       ],
-       [
-        "joiststuddingandtimber16foot|",
-        "2200"
-       ],
-       [
-        "foreachaddlfootover16|perm",
-        "100"
-       ],
-       [
-        "ashingles|",
-        "470"
-       ],
-       [
-        "no1shingles|",
-        "250"
-       ],
-       [
-        "squarepickets|perm",
-        "2600"
-       ],
-       [
-        "flatpickets|",
-        "2100"
-       ]
-      ],
+      "missed_rows": [],
+      "extra_rows": [],
       "reports": 3,
       "invalid": false,
       "retried": false,
@@ -10521,13 +8579,13 @@
    "lumber_in_lookup": {
     "totals": {
      "target": 247,
-     "matched": 213,
+     "matched": 236,
      "exact": 170,
-     "label_split": 43,
+     "label_split": 66,
      "differ": 2,
-     "missed": 32,
-     "extra": 70,
-     "nonlocal_rows": 176,
+     "missed": 9,
+     "extra": 4,
+     "nonlocal_rows": 219,
      "out_of_scope_rows": 0,
      "reader_flag_distant_rows": 0,
      "map_rescue": 0,
@@ -10558,8 +8616,8 @@
       "label_split": 2,
       "differ": 0,
       "missed": 6,
-      "extra": 21,
-      "nonlocal_rows": 10,
+      "extra": 1,
+      "nonlocal_rows": 30,
       "out_of_scope_rows": 0,
       "reader_flag_distant_rows": 0,
       "map_rescue": 0,
@@ -10593,86 +8651,6 @@
        [
         "?|",
         "40"
-       ],
-       [
-        "flour|citymadexxxwhite",
-        "725@750"
-       ],
-       [
-        "flour|countrymadexxspring",
-        "550@575"
-       ],
-       [
-        "wheat|no1redwinter",
-        "111"
-       ],
-       [
-        "oats|no1state",
-        "50c"
-       ],
-       [
-        "pork|no1mess",
-        "2800"
-       ],
-       [
-        "pork|no2do",
-        "2700"
-       ],
-       [
-        "pork|clear",
-        "3000@3100"
-       ],
-       [
-        "lard|cityrenderedintierces",
-        "171/2c"
-       ],
-       [
-        "lard|inkegs",
-        "18c"
-       ],
-       [
-        "lard|countryrendered",
-        "17@171/2c"
-       ],
-       [
-        "butter|westernreserverollandtub",
-        "30@32c"
-       ],
-       [
-        "butter|commontomediumgrades",
-        "24@28c"
-       ],
-       [
-        "cheese|factoryinlargelots",
-        "18@181/2c"
-       ],
-       [
-        "cheese|smalllotsselected",
-        "19@191/2c"
-       ],
-       [
-        "cheese|dairy",
-        "161/2@171/2c"
-       ],
-       [
-        "eggs|fresh",
-        "30@31c"
-       ],
-       [
-        "potatoes|peachblows",
-        "45@50c"
-       ],
-       [
-        "poultry|turkeys",
-        "15@16c"
-       ],
-       [
-        "poultry|chickens",
-        "12@13c"
-       ],
-       [
-        "poultry|ducks",
-        "15@16c"
        ]
       ],
       "reports": 3,
@@ -10763,106 +8741,13 @@
       "label_split": 0,
       "differ": 0,
       "missed": 0,
-      "extra": 23,
-      "nonlocal_rows": 38,
+      "extra": 0,
+      "nonlocal_rows": 61,
       "out_of_scope_rows": 0,
       "reader_flag_distant_rows": 0,
       "map_rescue": 0,
       "missed_rows": [],
-      "extra_rows": [
-       [
-        "beefcattle|fairtoprime",
-        "1500@1650"
-       ],
-       [
-        "hogs|live",
-        "925@1000"
-       ],
-       [
-        "hogs|dressed",
-        "1200@1225"
-       ],
-       [
-        "sheep|fairtoprime",
-        "775@850"
-       ],
-       [
-        "cotton|middling",
-        "23@23?"
-       ],
-       [
-        "flour|extrawestern",
-        "460@545"
-       ],
-       [
-        "wheat|no2spring",
-        "108@113"
-       ],
-       [
-        "rye|western",
-        "98@100"
-       ],
-       [
-        "corn|westernmixednew",
-        "107@109"
-       ],
-       [
-        "oats|western",
-        "58@60"
-       ],
-       [
-        "pork|mess",
-        "2675@2700"
-       ],
-       [
-        "lard|",
-        "14?@161/2"
-       ],
-       [
-        "beefcattle|",
-        "450@725"
-       ],
-       [
-        "hogs|live",
-        "800@875"
-       ],
-       [
-        "sheep|live",
-        "400@600"
-       ],
-       [
-        "flour|family",
-        "515@540"
-       ],
-       [
-        "wheat|red",
-        "108@115"
-       ],
-       [
-        "corn|shelled",
-        "85@87"
-       ],
-       [
-        "oats|no1",
-        "55@56"
-       ],
-       [
-        "rye|no1",
-        "87@90"
-       ],
-       [
-        "barley|spring",
-        "86@98"
-       ],
-       [
-        "lard|",
-        "15@151/2"
-       ],
-       [
-        "pork|mess",
-        "2700@2725"
-       ]
-      ],
+      "extra_rows": [],
       "reports": 6,
       "invalid": false
      },
@@ -10902,12 +8787,12 @@
      },
      "ML_sn85038121_18700120e1": {
       "target": 30,
-      "matched": 25,
+      "matched": 27,
       "exact": 8,
-      "label_split": 17,
+      "label_split": 19,
       "differ": 1,
-      "missed": 4,
-      "extra": 4,
+      "missed": 2,
+      "extra": 2,
       "nonlocal_rows": 0,
       "out_of_scope_rows": 0,
       "reader_flag_distant_rows": 0,
@@ -10918,14 +8803,6 @@
         "150160"
        ],
        [
-        "sugar|cuba",
-        "12to131/2"
-       ],
-       [
-        "coffee|rio",
-        "20to24"
-       ],
-       [
         "molasses|nochoice",
         "80to0?"
        ]
@@ -10934,14 +8811,6 @@
        [
         "flaxseed|perbushel",
         "150to160"
-       ],
-       [
-        "sugar|perpoundcuba",
-        "12to131/2"
-       ],
-       [
-        "coffee|perpoundrio",
-        "20to24"
        ],
        [
         "molasses|nochoicepergal",
@@ -10970,188 +8839,18 @@
      },
      "ML_sn87058333_18700825e1": {
       "target": 46,
-      "matched": 25,
+      "matched": 46,
       "exact": 6,
-      "label_split": 19,
+      "label_split": 40,
       "differ": 0,
-      "missed": 21,
-      "extra": 21,
+      "missed": 0,
+      "extra": 0,
       "nonlocal_rows": 0,
       "out_of_scope_rows": 0,
       "reader_flag_distant_rows": 0,
       "map_rescue": 0,
-      "missed_rows": [
-       [
-        "lumber|1stclearallthicknesses",
-        "6300"
-       ],
-       [
-        "lumber|2dclearallthicknesses",
-        "5300"
-       ],
-       [
-        "lumber|3dclearallthicknesses",
-        "3800"
-       ],
-       [
-        "lumber|no1dressedflooring",
-        "4200"
-       ],
-       [
-        "lumber|no2dressedflooring",
-        "3200"
-       ],
-       [
-        "lumber|cleardressedsiding",
-        "2700"
-       ],
-       [
-        "lumber|2dcleardressedsiding",
-        "2100"
-       ],
-       [
-        "lumber|stockboardsdressed",
-        "3100"
-       ],
-       [
-        "lumber|battensdressed",
-        "3200"
-       ],
-       [
-        "lumber|battensogorbeveled",
-        "4300"
-       ],
-       [
-        "lumber|stockboardsandbattensrough",
-        "2800"
-       ],
-       [
-        "lumber|commonboards12and14foot",
-        "2300"
-       ],
-       [
-        "lumber|commonboards16footandover",
-        "2100"
-       ],
-       [
-        "lumber|fencing",
-        "2200"
-       ],
-       [
-        "lumber|joiststuddingandtimber12and14foot",
-        "2300"
-       ],
-       [
-        "lumber|joiststuddingandtimber16foot",
-        "2200"
-       ],
-       [
-        "lumber|foreachaddlfootover16",
-        "100"
-       ],
-       [
-        "shingles|ashingles",
-        "470"
-       ],
-       [
-        "shingles|no1shingles",
-        "250"
-       ],
-       [
-        "lumber|squarepickets",
-        "2600"
-       ],
-       [
-        "lumber|flatpickets",
-        "2100"
-       ]
-      ],
-      "extra_rows": [
-       [
-        "1stclearallthicknesses|",
-        "6300"
-       ],
-       [
-        "2dclearallthicknesses|",
-        "5300"
-       ],
-       [
-        "3dclearallthicknesses|",
-        "3800"
-       ],
-       [
-        "no1dressedflooring|",
-        "4200"
-       ],
-       [
-        "no2dressedflooring|",
-        "3200"
-       ],
-       [
-        "cleardressedsiding|",
-        "2700"
-       ],
-       [
-        "2dcleardressedsiding|",
-        "2100"
-       ],
-       [
-        "stockboardsdressed|",
-        "3100"
-       ],
-       [
-        "battensdressed|",
-        "3200"
-       ],
-       [
-        "battensogorbeveled|",
-        "4300"
-       ],
-       [
-        "stockboardsandbattensrough|",
-        "2800"
-       ],
-       [
-        "commonboards12and14foot|",
-        "2300"
-       ],
-       [
-        "commonboards16footandover|",
-        "2100"
-       ],
-       [
-        "fencing|",
-        "2200"
-       ],
-       [
-        "joiststuddingandtimber12and14foot|",
-        "2300"
-       ],
-       [
-        "joiststuddingandtimber16foot|",
-        "2200"
-       ],
-       [
-        "foreachaddlfootover16|perm",
-        "100"
-       ],
-       [
-        "ashingles|",
-        "470"
-       ],
-       [
-        "no1shingles|",
-        "250"
-       ],
-       [
-        "squarepickets|perm",
-        "2600"
-       ],
-       [
-        "flatpickets|",
-        "2100"
-       ]
-      ],
+      "missed_rows": [],
+      "extra_rows": [],
       "reports": 3,
       "invalid": false
      },
@@ -11204,12 +8903,12 @@
    "lumber_out": {
     "totals": {
      "target": 225,
-     "matched": 212,
+     "matched": 214,
      "exact": 169,
-     "label_split": 43,
+     "label_split": 45,
      "differ": 2,
-     "missed": 11,
-     "extra": 6,
+     "missed": 9,
+     "extra": 4,
      "nonlocal_rows": 219,
      "out_of_scope_rows": 22,
      "reader_flag_distant_rows": 0,
@@ -11434,12 +9133,12 @@
      },
      "ML_sn85038121_18700120e1": {
       "target": 30,
-      "matched": 25,
+      "matched": 27,
       "exact": 8,
-      "label_split": 17,
+      "label_split": 19,
       "differ": 1,
-      "missed": 4,
-      "extra": 4,
+      "missed": 2,
+      "extra": 2,
       "nonlocal_rows": 0,
       "out_of_scope_rows": 0,
       "reader_flag_distant_rows": 0,
@@ -11450,14 +9149,6 @@
         "150160"
        ],
        [
-        "sugar|cuba",
-        "12to131/2"
-       ],
-       [
-        "coffee|rio",
-        "20to24"
-       ],
-       [
         "molasses|nochoice",
         "80to0?"
        ]
@@ -11466,14 +9157,6 @@
        [
         "flaxseed|perbushel",
         "150to160"
-       ],
-       [
-        "sugar|perpoundcuba",
-        "12to131/2"
-       ],
-       [
-        "coffee|perpoundrio",
-        "20to24"
        ],
        [
         "molasses|nochoicepergal",
@@ -11547,13 +9230,13 @@
    "lumber_out_lookup": {
     "totals": {
      "target": 225,
-     "matched": 212,
+     "matched": 214,
      "exact": 169,
-     "label_split": 43,
+     "label_split": 45,
      "differ": 2,
-     "missed": 11,
-     "extra": 49,
-     "nonlocal_rows": 176,
+     "missed": 9,
+     "extra": 4,
+     "nonlocal_rows": 219,
      "out_of_scope_rows": 22,
      "reader_flag_distant_rows": 0,
      "map_rescue": 0,
@@ -11584,8 +9267,8 @@
       "label_split": 2,
       "differ": 0,
       "missed": 6,
-      "extra": 21,
-      "nonlocal_rows": 10,
+      "extra": 1,
+      "nonlocal_rows": 30,
       "out_of_scope_rows": 0,
       "reader_flag_distant_rows": 0,
       "map_rescue": 0,
@@ -11619,86 +9302,6 @@
        [
         "?|",
         "40"
-       ],
-       [
-        "flour|citymadexxxwhite",
-        "725@750"
-       ],
-       [
-        "flour|countrymadexxspring",
-        "550@575"
-       ],
-       [
-        "wheat|no1redwinter",
-        "111"
-       ],
-       [
-        "oats|no1state",
-        "50c"
-       ],
-       [
-        "pork|no1mess",
-        "2800"
-       ],
-       [
-        "pork|no2do",
-        "2700"
-       ],
-       [
-        "pork|clear",
-        "3000@3100"
-       ],
-       [
-        "lard|cityrenderedintierces",
-        "171/2c"
-       ],
-       [
-        "lard|inkegs",
-        "18c"
-       ],
-       [
-        "lard|countryrendered",
-        "17@171/2c"
-       ],
-       [
-        "butter|westernreserverollandtub",
-        "30@32c"
-       ],
-       [
-        "butter|commontomediumgrades",
-        "24@28c"
-       ],
-       [
-        "cheese|factoryinlargelots",
-        "18@181/2c"
-       ],
-       [
-        "cheese|smalllotsselected",
-        "19@191/2c"
-       ],
-       [
-        "cheese|dairy",
-        "161/2@171/2c"
-       ],
-       [
-        "eggs|fresh",
-        "30@31c"
-       ],
-       [
-        "potatoes|peachblows",
-        "45@50c"
-       ],
-       [
-        "poultry|turkeys",
-        "15@16c"
-       ],
-       [
-        "poultry|chickens",
-        "12@13c"
-       ],
-       [
-        "poultry|ducks",
-        "15@16c"
        ]
       ],
       "reports": 3,
@@ -11789,106 +9392,13 @@
       "label_split": 0,
       "differ": 0,
       "missed": 0,
-      "extra": 23,
-      "nonlocal_rows": 38,
+      "extra": 0,
+      "nonlocal_rows": 61,
       "out_of_scope_rows": 0,
       "reader_flag_distant_rows": 0,
       "map_rescue": 0,
       "missed_rows": [],
-      "extra_rows": [
-       [
-        "beefcattle|fairtoprime",
-        "1500@1650"
-       ],
-       [
-        "hogs|live",
-        "925@1000"
-       ],
-       [
-        "hogs|dressed",
-        "1200@1225"
-       ],
-       [
-        "sheep|fairtoprime",
-        "775@850"
-       ],
-       [
-        "cotton|middling",
-        "23@23?"
-       ],
-       [
-        "flour|extrawestern",
-        "460@545"
-       ],
-       [
-        "wheat|no2spring",
-        "108@113"
-       ],
-       [
-        "rye|western",
-        "98@100"
-       ],
-       [
-        "corn|westernmixednew",
-        "107@109"
-       ],
-       [
-        "oats|western",
-        "58@60"
-       ],
-       [
-        "pork|mess",
-        "2675@2700"
-       ],
-       [
-        "lard|",
-        "14?@161/2"
-       ],
-       [
-        "beefcattle|",
-        "450@725"
-       ],
-       [
-        "hogs|live",
-        "800@875"
-       ],
-       [
-        "sheep|live",
-        "400@600"
-       ],
-       [
-        "flour|family",
-        "515@540"
-       ],
-       [
-        "wheat|red",
-        "108@115"
-       ],
-       [
-        "corn|shelled",
-        "85@87"
-       ],
-       [
-        "oats|no1",
-        "55@56"
-       ],
-       [
-        "rye|no1",
-        "87@90"
-       ],
-       [
-        "barley|spring",
-        "86@98"
-       ],
-       [
-        "lard|",
-        "15@151/2"
-       ],
-       [
-        "pork|mess",
-        "2700@2725"
-       ]
-      ],
+      "extra_rows": [],
       "reports": 6,
       "invalid": false
      },
@@ -11928,12 +9438,12 @@
      },
      "ML_sn85038121_18700120e1": {
       "target": 30,
-      "matched": 25,
+      "matched": 27,
       "exact": 8,
-      "label_split": 17,
+      "label_split": 19,
       "differ": 1,
-      "missed": 4,
-      "extra": 4,
+      "missed": 2,
+      "extra": 2,
       "nonlocal_rows": 0,
       "out_of_scope_rows": 0,
       "reader_flag_distant_rows": 0,
@@ -11944,14 +9454,6 @@
         "150160"
        ],
        [
-        "sugar|cuba",
-        "12to131/2"
-       ],
-       [
-        "coffee|rio",
-        "20to24"
-       ],
-       [
         "molasses|nochoice",
         "80to0?"
        ]
@@ -11960,14 +9462,6 @@
        [
         "flaxseed|perbushel",
         "150to160"
-       ],
-       [
-        "sugar|perpoundcuba",
-        "12to131/2"
-       ],
-       [
-        "coffee|perpoundrio",
-        "20to24"
        ],
        [
         "molasses|nochoicepergal",
@@ -12035,12 +9529,12 @@
    "lumber_in": {
     "totals": {
      "target": 247,
-     "matched": 195,
+     "matched": 215,
      "exact": 187,
-     "label_split": 8,
+     "label_split": 28,
      "differ": 6,
-     "missed": 46,
-     "extra": 22,
+     "missed": 26,
+     "extra": 2,
      "nonlocal_rows": 238,
      "out_of_scope_rows": 0,
      "reader_flag_distant_rows": 0,
@@ -12358,12 +9852,12 @@
      },
      "ML_sn87058333_18700825e1": {
       "target": 46,
-      "matched": 23,
+      "matched": 43,
       "exact": 21,
-      "label_split": 2,
+      "label_split": 22,
       "differ": 1,
-      "missed": 22,
-      "extra": 22,
+      "missed": 2,
+      "extra": 2,
       "nonlocal_rows": 0,
       "out_of_scope_rows": 0,
       "reader_flag_distant_rows": 0,
@@ -12374,88 +9868,8 @@
         "7c"
        ],
        [
-        "lumber|1stclearallthicknesses",
-        "6300"
-       ],
-       [
-        "lumber|2dclearallthicknesses",
-        "5300"
-       ],
-       [
-        "lumber|3dclearallthicknesses",
-        "3800"
-       ],
-       [
-        "lumber|no1dressedflooring",
-        "4200"
-       ],
-       [
-        "lumber|no2dressedflooring",
-        "3200"
-       ],
-       [
-        "lumber|cleardressedsiding",
-        "2700"
-       ],
-       [
-        "lumber|2dcleardressedsiding",
-        "2100"
-       ],
-       [
-        "lumber|stockboardsdressed",
-        "3100"
-       ],
-       [
-        "lumber|battensdressed",
-        "3200"
-       ],
-       [
-        "lumber|battensogorbeveled",
-        "4300"
-       ],
-       [
-        "lumber|stockboardsandbattensrough",
-        "2800"
-       ],
-       [
-        "lumber|commonboards12and14foot",
-        "2300"
-       ],
-       [
-        "lumber|commonboards16footandover",
-        "2100"
-       ],
-       [
-        "lumber|fencing",
-        "2200"
-       ],
-       [
-        "lumber|joiststuddingandtimber12and14foot",
-        "2300"
-       ],
-       [
         "lumber|joiststuddingandtimber16foot",
         "2200"
-       ],
-       [
-        "lumber|foreachaddlfootover16",
-        "100"
-       ],
-       [
-        "shingles|ashingles",
-        "470"
-       ],
-       [
-        "shingles|no1shingles",
-        "250"
-       ],
-       [
-        "lumber|squarepickets",
-        "2600"
-       ],
-       [
-        "lumber|flatpickets",
-        "2100"
        ]
       ],
       "extra_rows": [
@@ -12464,88 +9878,8 @@
         "7c"
        ],
        [
-        "1stclearallthicknesses|",
-        "6300"
-       ],
-       [
-        "2dclearallthicknesses|",
-        "5300"
-       ],
-       [
-        "3dclearallthicknesses|",
-        "3800"
-       ],
-       [
-        "no1dressedflooring|",
-        "4200"
-       ],
-       [
-        "no2dressedflooring|",
-        "3200"
-       ],
-       [
-        "cleardressedsiding|",
-        "2700"
-       ],
-       [
-        "2dcleardressedsiding|",
-        "2100"
-       ],
-       [
-        "stockboardsdressed|",
-        "3100"
-       ],
-       [
-        "battensdressed|",
-        "3200"
-       ],
-       [
-        "battensogorbeveled|",
-        "4300"
-       ],
-       [
-        "stockboardsandbattensrough|",
-        "2800"
-       ],
-       [
-        "commonboards12and14foot|",
-        "2300"
-       ],
-       [
-        "commonboards16footandover|",
-        "2100"
-       ],
-       [
-        "fencing|",
-        "2200"
-       ],
-       [
-        "joiststuddingandtimber12and14foot|",
-        "2300"
-       ],
-       [
         "joiststuddingandtimber16feet|",
         "2200"
-       ],
-       [
-        "foreachaddlfootover16|perm",
-        "100"
-       ],
-       [
-        "ashingles|",
-        "470"
-       ],
-       [
-        "no1shingles|",
-        "250"
-       ],
-       [
-        "squarepickets|perm",
-        "2600"
-       ],
-       [
-        "flatpickets|",
-        "2100"
        ]
       ],
       "reports": 3,
@@ -12577,13 +9911,13 @@
    "lumber_in_lookup": {
     "totals": {
      "target": 247,
-     "matched": 214,
+     "matched": 234,
      "exact": 204,
-     "label_split": 10,
+     "label_split": 30,
      "differ": 6,
-     "missed": 27,
-     "extra": 65,
-     "nonlocal_rows": 176,
+     "missed": 7,
+     "extra": 2,
+     "nonlocal_rows": 219,
      "out_of_scope_rows": 0,
      "reader_flag_distant_rows": 0,
      "map_rescue": 0,
@@ -12614,8 +9948,8 @@
       "label_split": 2,
       "differ": 0,
       "missed": 5,
-      "extra": 20,
-      "nonlocal_rows": 10,
+      "extra": 0,
+      "nonlocal_rows": 30,
       "out_of_scope_rows": 0,
       "reader_flag_distant_rows": 0,
       "map_rescue": 0,
@@ -12641,88 +9975,7 @@
         "10@14"
        ]
       ],
-      "extra_rows": [
-       [
-        "flour|citymadexxxwhite",
-        "725@750"
-       ],
-       [
-        "flour|countrymadexxspring",
-        "550@575"
-       ],
-       [
-        "wheat|no1redwinter",
-        "111"
-       ],
-       [
-        "oats|no1state",
-        "50c"
-       ],
-       [
-        "pork|no1mess",
-        "2800"
-       ],
-       [
-        "pork|no2do",
-        "2700"
-       ],
-       [
-        "pork|clear",
-        "3000@3100"
-       ],
-       [
-        "lard|cityrendered",
-        "171/2c"
-       ],
-       [
-        "lard|inkegs",
-        "18c"
-       ],
-       [
-        "lard|countryrendered",
-        "17@171/2c"
-       ],
-       [
-        "butter|westernreserverollandtub",
-        "30@32c"
-       ],
-       [
-        "butter|commontomediumgrades",
-        "24@28c"
-       ],
-       [
-        "cheese|factorylargelots",
-        "18@181/2c"
-       ],
-       [
-        "cheese|smalllotsselected",
-        "19@191/2c"
-       ],
-       [
-        "cheese|dairy",
-        "161/2@171/2c"
-       ],
-       [
-        "eggs|fresh",
-        "30@31c"
-       ],
-       [
-        "potatoes|peachblows",
-        "45@50c"
-       ],
-       [
-        "poultry|turkeys",
-        "15@16c"
-       ],
-       [
-        "poultry|chickens",
-        "12@13c"
-       ],
-       [
-        "poultry|ducks",
-        "15@16c"
-       ]
-      ],
+      "extra_rows": [],
       "reports": 3,
       "invalid": false
      },
@@ -12801,106 +10054,13 @@
       "label_split": 0,
       "differ": 0,
       "missed": 0,
-      "extra": 23,
-      "nonlocal_rows": 37,
+      "extra": 0,
+      "nonlocal_rows": 60,
       "out_of_scope_rows": 0,
       "reader_flag_distant_rows": 0,
       "map_rescue": 0,
       "missed_rows": [],
-      "extra_rows": [
-       [
-        "beefcattle|fairtoprime",
-        "1500@1650"
-       ],
-       [
-        "hogs|live",
-        "925@1000"
-       ],
-       [
-        "hogs|dressed",
-        "1200@1225"
-       ],
-       [
-        "sheep|fairtoprime",
-        "775@850"
-       ],
-       [
-        "cotton|middling",
-        "23@231/4"
-       ],
-       [
-        "flour|extrawestern",
-        "460@545"
-       ],
-       [
-        "wheat|no2spring",
-        "108@113"
-       ],
-       [
-        "rye|western",
-        "98@100"
-       ],
-       [
-        "corn|westernmixednew",
-        "107@109"
-       ],
-       [
-        "oats|western",
-        "58@60"
-       ],
-       [
-        "pork|mess",
-        "2675@2700"
-       ],
-       [
-        "lard|",
-        "141/2@161/2"
-       ],
-       [
-        "beefcattle|",
-        "450@725"
-       ],
-       [
-        "hogs|live",
-        "800@875"
-       ],
-       [
-        "sheep|live",
-        "400@600"
-       ],
-       [
-        "flour|family",
-        "515@540"
-       ],
-       [
-        "wheat|red",
-        "108@115"
-       ],
-       [
-        "corn|shelled",
-        "85@87"
-       ],
-       [
-        "oats|no1",
-        "55@56"
-       ],
-       [
-        "rye|no1",
-        "87@90"
-       ],
-       [
-        "barley|spring",
-        "86@98"
-       ],
-       [
-        "lard|",
-        "15@151/2"
-       ],
-       [
-        "pork|mess",
-        "2700@2725"
-       ]
-      ],
+      "extra_rows": [],
       "reports": 6,
       "invalid": false
      },
@@ -12974,12 +10134,12 @@
      },
      "ML_sn87058333_18700825e1": {
       "target": 46,
-      "matched": 23,
+      "matched": 43,
       "exact": 21,
-      "label_split": 2,
+      "label_split": 22,
       "differ": 1,
-      "missed": 22,
-      "extra": 22,
+      "missed": 2,
+      "extra": 2,
       "nonlocal_rows": 0,
       "out_of_scope_rows": 0,
       "reader_flag_distant_rows": 0,
@@ -12990,88 +10150,8 @@
         "7c"
        ],
        [
-        "lumber|1stclearallthicknesses",
-        "6300"
-       ],
-       [
-        "lumber|2dclearallthicknesses",
-        "5300"
-       ],
-       [
-        "lumber|3dclearallthicknesses",
-        "3800"
-       ],
-       [
-        "lumber|no1dressedflooring",
-        "4200"
-       ],
-       [
-        "lumber|no2dressedflooring",
-        "3200"
-       ],
-       [
-        "lumber|cleardressedsiding",
-        "2700"
-       ],
-       [
-        "lumber|2dcleardressedsiding",
-        "2100"
-       ],
-       [
-        "lumber|stockboardsdressed",
-        "3100"
-       ],
-       [
-        "lumber|battensdressed",
-        "3200"
-       ],
-       [
-        "lumber|battensogorbeveled",
-        "4300"
-       ],
-       [
-        "lumber|stockboardsandbattensrough",
-        "2800"
-       ],
-       [
-        "lumber|commonboards12and14foot",
-        "2300"
-       ],
-       [
-        "lumber|commonboards16footandover",
-        "2100"
-       ],
-       [
-        "lumber|fencing",
-        "2200"
-       ],
-       [
-        "lumber|joiststuddingandtimber12and14foot",
-        "2300"
-       ],
-       [
         "lumber|joiststuddingandtimber16foot",
         "2200"
-       ],
-       [
-        "lumber|foreachaddlfootover16",
-        "100"
-       ],
-       [
-        "shingles|ashingles",
-        "470"
-       ],
-       [
-        "shingles|no1shingles",
-        "250"
-       ],
-       [
-        "lumber|squarepickets",
-        "2600"
-       ],
-       [
-        "lumber|flatpickets",
-        "2100"
        ]
       ],
       "extra_rows": [
@@ -13080,88 +10160,8 @@
         "7c"
        ],
        [
-        "1stclearallthicknesses|",
-        "6300"
-       ],
-       [
-        "2dclearallthicknesses|",
-        "5300"
-       ],
-       [
-        "3dclearallthicknesses|",
-        "3800"
-       ],
-       [
-        "no1dressedflooring|",
-        "4200"
-       ],
-       [
-        "no2dressedflooring|",
-        "3200"
-       ],
-       [
-        "cleardressedsiding|",
-        "2700"
-       ],
-       [
-        "2dcleardressedsiding|",
-        "2100"
-       ],
-       [
-        "stockboardsdressed|",
-        "3100"
-       ],
-       [
-        "battensdressed|",
-        "3200"
-       ],
-       [
-        "battensogorbeveled|",
-        "4300"
-       ],
-       [
-        "stockboardsandbattensrough|",
-        "2800"
-       ],
-       [
-        "commonboards12and14foot|",
-        "2300"
-       ],
-       [
-        "commonboards16footandover|",
-        "2100"
-       ],
-       [
-        "fencing|",
-        "2200"
-       ],
-       [
-        "joiststuddingandtimber12and14foot|",
-        "2300"
-       ],
-       [
         "joiststuddingandtimber16feet|",
         "2200"
-       ],
-       [
-        "foreachaddlfootover16|perm",
-        "100"
-       ],
-       [
-        "ashingles|",
-        "470"
-       ],
-       [
-        "no1shingles|",
-        "250"
-       ],
-       [
-        "squarepickets|perm",
-        "2600"
-       ],
-       [
-        "flatpickets|",
-        "2100"
        ]
       ],
       "reports": 3,
@@ -13594,8 +10594,8 @@
      "label_split": 10,
      "differ": 6,
      "missed": 6,
-     "extra": 44,
-     "nonlocal_rows": 176,
+     "extra": 1,
+     "nonlocal_rows": 219,
      "out_of_scope_rows": 22,
      "reader_flag_distant_rows": 0,
      "map_rescue": 0,
@@ -13626,8 +10626,8 @@
       "label_split": 2,
       "differ": 0,
       "missed": 5,
-      "extra": 20,
-      "nonlocal_rows": 10,
+      "extra": 0,
+      "nonlocal_rows": 30,
       "out_of_scope_rows": 0,
       "reader_flag_distant_rows": 0,
       "map_rescue": 0,
@@ -13653,88 +10653,7 @@
         "10@14"
        ]
       ],
-      "extra_rows": [
-       [
-        "flour|citymadexxxwhite",
-        "725@750"
-       ],
-       [
-        "flour|countrymadexxspring",
-        "550@575"
-       ],
-       [
-        "wheat|no1redwinter",
-        "111"
-       ],
-       [
-        "oats|no1state",
-        "50c"
-       ],
-       [
-        "pork|no1mess",
-        "2800"
-       ],
-       [
-        "pork|no2do",
-        "2700"
-       ],
-       [
-        "pork|clear",
-        "3000@3100"
-       ],
-       [
-        "lard|cityrendered",
-        "171/2c"
-       ],
-       [
-        "lard|inkegs",
-        "18c"
-       ],
-       [
-        "lard|countryrendered",
-        "17@171/2c"
-       ],
-       [
-        "butter|westernreserverollandtub",
-        "30@32c"
-       ],
-       [
-        "butter|commontomediumgrades",
-        "24@28c"
-       ],
-       [
-        "cheese|factorylargelots",
-        "18@181/2c"
-       ],
-       [
-        "cheese|smalllotsselected",
-        "19@191/2c"
-       ],
-       [
-        "cheese|dairy",
-        "161/2@171/2c"
-       ],
-       [
-        "eggs|fresh",
-        "30@31c"
-       ],
-       [
-        "potatoes|peachblows",
-        "45@50c"
-       ],
-       [
-        "poultry|turkeys",
-        "15@16c"
-       ],
-       [
-        "poultry|chickens",
-        "12@13c"
-       ],
-       [
-        "poultry|ducks",
-        "15@16c"
-       ]
-      ],
+      "extra_rows": [],
       "reports": 3,
       "invalid": false
      },
@@ -13813,106 +10732,13 @@
       "label_split": 0,
       "differ": 0,
       "missed": 0,
-      "extra": 23,
-      "nonlocal_rows": 37,
+      "extra": 0,
+      "nonlocal_rows": 60,
       "out_of_scope_rows": 0,
       "reader_flag_distant_rows": 0,
       "map_rescue": 0,
       "missed_rows": [],
-      "extra_rows": [
-       [
-        "beefcattle|fairtoprime",
-        "1500@1650"
-       ],
-       [
-        "hogs|live",
-        "925@1000"
-       ],
-       [
-        "hogs|dressed",
-        "1200@1225"
-       ],
-       [
-        "sheep|fairtoprime",
-        "775@850"
-       ],
-       [
-        "cotton|middling",
-        "23@231/4"
-       ],
-       [
-        "flour|extrawestern",
-        "460@545"
-       ],
-       [
-        "wheat|no2spring",
-        "108@113"
-       ],
-       [
-        "rye|western",
-        "98@100"
-       ],
-       [
-        "corn|westernmixednew",
-        "107@109"
-       ],
-       [
-        "oats|western",
-        "58@60"
-       ],
-       [
-        "pork|mess",
-        "2675@2700"
-       ],
-       [
-        "lard|",
-        "141/2@161/2"
-       ],
-       [
-        "beefcattle|",
-        "450@725"
-       ],
-       [
-        "hogs|live",
-        "800@875"
-       ],
-       [
-        "sheep|live",
-        "400@600"
-       ],
-       [
-        "flour|family",
-        "515@540"
-       ],
-       [
-        "wheat|red",
-        "108@115"
-       ],
-       [
-        "corn|shelled",
-        "85@87"
-       ],
-       [
-        "oats|no1",
-        "55@56"
-       ],
-       [
-        "rye|no1",
-        "87@90"
-       ],
-       [
-        "barley|spring",
-        "86@98"
-       ],
-       [
-        "lard|",
-        "15@151/2"
-       ],
-       [
-        "pork|mess",
-        "2700@2725"
-       ]
-      ],
+      "extra_rows": [],
       "reports": 6,
       "invalid": false
      },

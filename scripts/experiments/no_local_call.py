@@ -292,8 +292,20 @@ def reader_rows(reports, tid, lumber, by="oracle"):
                 b = "nonlocal" if m is None or m["kind"] == "distant" else m["kind"]
             rows.append(dict(key=norm(w.get("commodity_text")) + "|" + norm(w.get("grade_text")),
                              val=norm(w.get("price_text")), bucket=b, place=r.get("market_place"),
-                             flag="D" if r.get("distant") else "L"))
+                             flag="D" if r.get("distant") else "L", raw=w.get("price_text"),
+                             label=adj.label_of(w), page=r["page_seq"]))
     return rows
+
+
+PER = re.compile(r"per(pound|lb|bushel|bu|gallon|gal|m|doz|dozen|barrel|bbl|100|hundred|cwt|ton|head|pair|keg|kg|box|"
+                 r"sack|bag|cord|load|ft|foot|feet|yard|yd)\w*$")
+
+
+def canon_label(k):
+    """label without the field split and a trailing per-unit phrase put into the grade (`sugar|perpoundcuba`)"""
+    c, _, g = k.partition("|")
+    g = re.sub(r"^per(pound|lb|bushel|bu|gallon|gal|doz|dozen|barrel|bbl|100|cwt|ton|head)", "", g)
+    return PER.sub("", c + g)
 
 
 def label_same(a, b):
@@ -301,7 +313,9 @@ def label_same(a, b):
     `lumber|fencing` vs `fencing|`)"""
     if adj.label_split(a, b):
         return True
-    x, y = a.replace("|", ""), b.replace("|", "")
+    x, y = canon_label(a), canon_label(b)
+    if x == y or adj.label_split(x, y):
+        return True
     return min(len(x), len(y)) >= 4 and (x.endswith(y) or y.endswith(x))
 
 
