@@ -1,0 +1,130 @@
+{
+ "issue": "ML_sn2006060001_18820706e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 3669,
+   "ocr_real_words": 0.92,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.928,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_alpena_ver01:data:sn2006060001:00202198077:1882070601:0040"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 4577,
+   "ocr_real_words": 0.95,
+   "ocr_clean": 0.996,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.966,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_alpena_ver01:data:sn2006060001:00202198077:1882070601:0041"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5194,
+   "ocr_real_words": 0.445,
+   "ocr_clean": 0.88,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.4,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_alpena_ver01:data:sn2006060001:00202198077:1882070601:0042"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3704,
+   "ocr_real_words": 0.697,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.676,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_alpena_ver01:data:sn2006060001:00202198077:1882070601:0043"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn2006060001_18820706_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.046,
+    0.844,
+    0.207,
+    0.964
+   ],
+   "ocr_hint": "Wheat No 1 51 20\nWheat No 2 1 17\nOats white o0\nOats mixed\nBarley 50 pi 1 \"\"\nBeans 7\") & .! 00\nPotatoes 10 (& 1 15\nButter 10",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn2006060001_18820706_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.047,
+    0.517,
+    0.208,
+    0.629
+   ],
+   "ocr_hint": "PRODUCE, The Highast Prices paid for all",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn2006060001_18820706_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.55,
+    0.006,
+    0.647,
+    0.096
+   ],
+   "ocr_hint": "Live Stock Market,\nCATTLE.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn2006060001_18820706_e1_s02",
+    "box": [
+     0.377,
+     0.649,
+     0.537,
+     0.863
+    ],
+    "ocr_hint": "DETROIT MARKETS.\nTub Pbodcci and Provision maiketls sup sup-piled -\npiled sup-piled at rate as follows: Mess pork, $22.25;\nfamily, $23.00; cleat, 124.50. Lard, ",
+    "distant_cities": [
+     "detroit"
+    ]
+   }
+  ]
+ }
+}
