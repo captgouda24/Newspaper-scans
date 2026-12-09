@@ -1,0 +1,140 @@
+{
+ "issue": "ML_sn87076794_18740205e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 12492,
+   "ocr_real_words": 0.851,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.839,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 8453,
+   "ocr_real_words": 0.912,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.911,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 10582,
+   "ocr_real_words": 0.875,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.873,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7270,
+   "ocr_real_words": 0.817,
+   "ocr_clean": 0.938,
+   "ocr_digits": 0.064,
+   "ocr_q": 0.783,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076794_18740205_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.42,
+    0.515,
+    0.533,
+    0.738
+   ],
+   "ocr_hint": "Flax Bekd -1 tw\nOats 40\nRye... 5\nTlMOTHT SEED- 3 SO.a.3 00\nWheat, red, . . i avi 40\n\" White 1 Ut9l o\nHogs, live.. 4 50 TIFFIN MARKETS.\nCORRECTED WEEKLY BY BUSIN",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076794_18740205_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.423,
+    0.469,
+    0.531,
+    0.612
+   ],
+   "ocr_hint": "MARKETS.\nWheat, 51.40; corn, CO cts. ; oats,\n40 cts. ; timothy seed, $3.00 ; clover\nseed, $5.50; butter, 25 cts. ; eggs, 15\ncts. ; lard, 0 cts. ; feathers, 95 c",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn87076794_18740205_e1_s02",
+    "box": [
+     0.42,
+     0.731,
+     0.533,
+     0.907
+    ],
+    "ocr_hint": "WHEAT Qniet ; Chlcajo. 1 5&1 571;\nMilwaukee Arm, 1 60.\nCORN Firm, 8J9 85.\nOATS-Quiet, 80 3 83.\nGOLD u;.\nCHICAGO, ILL, Feb. 4, 74.\nWHEAT-Steady ; 1 23 cash ; 1 M",
+    "distant_cities": [
+     "milwaukee"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2,
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00561,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

@@ -1,0 +1,131 @@
+{
+ "issue": "ML_sn85038158_18741105e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7498,
+   "ocr_real_words": 0.885,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.193,
+   "ocr_q": 0.865,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 13166,
+   "ocr_real_words": 0.942,
+   "ocr_clean": 0.995,
+   "ocr_digits": 0.008,
+   "ocr_q": 0.957,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 12702,
+   "ocr_real_words": 0.91,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.91,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 7429,
+   "ocr_real_words": 0.893,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.064,
+   "ocr_q": 0.882,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18741105_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.53,
+    0.07,
+    0.653,
+    0.332
+   ],
+   "ocr_hint": "Dealers are paying the following prices for the\nvarious articles named :\nWheat, Bed, bushel, new to 95\n\" \" \" old a\nCorn, a\nOats, oa 45\nTimothy Seed, bushel 1 75",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038158_18741105_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.534,
+    0.254,
+    0.652,
+    0.382
+   ],
+   "ocr_hint": "RETAIL PRICES OF GROCERIES PRODUCE.\nGroceries and other articles retail from stores at\nthe following prices:\nSugar, N. O. Ib 11a U\n\" Refined, Crushed A Powdered",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn85038158_18741105_e1_s03",
+    "box": [
+     0.55,
+     0.618,
+     0.67,
+     0.951
+    ],
+    "ocr_hint": "The Markets.\nNEW YORK.\nBbkves 7M\nFinns dressed.. 8 oA\nCotton 1 lo\nFLOUR Superfine Western, 4 00 4 55\nWHEAT No. 2, Chicago 1 02 (g)\npv. 89 f2) 90\nCorn Western Mi",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
