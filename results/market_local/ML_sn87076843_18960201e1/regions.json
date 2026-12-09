@@ -1,0 +1,104 @@
+{
+ "issue": "ML_sn87076843_18960201e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282784:1896020101:0833"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282784:1896020101:0834"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282784:1896020101:0835"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282784:1896020101:0836"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282784:1896020101:0837"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282784:1896020101:0838"
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282784:1896020101:0839"
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282784:1896020101:0840"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18960201_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.045,
+    0.804,
+    0.212,
+    0.919
+   ],
+   "ocr_hint": "Lard ucr 100 lbs 9a\nHulls 02 to Situ\nSteers -M4\nCows , 02 to .02H c\nCalves (dressed) To\nCalvcB(llvo) 5c\nPork, nor bbi CIS 00\nPork(llvo) 3Uc\nPork rrircssctll 4!.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076843_18960201_e1_s07",
+   "page_seq": 7,
+   "box": [
+    0.205,
+    0.664,
+    0.456,
+    0.982
+   ],
+   "ocr_hint": "CHEESE Stnto large 7; 10'\nEGGS Western 17 (io 1714 LATEST lairg 0\nWOOL Domcstlo llecco 10 22\nOATTLE Good steers 4 10 4 Its BEST if ikLL\nSHEEP Poor to prlmo 3 fi",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
