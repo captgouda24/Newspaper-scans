@@ -1,0 +1,139 @@
+{
+ "issue": "ML_sn87075048_18980901e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5392,
+   "ocr_real_words": 0.83,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.82,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_delta_ver01:data:sn87075048:00237282565:1898090101:0273"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 5848,
+   "ocr_real_words": 0.771,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.76,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_delta_ver01:data:sn87075048:00237282565:1898090101:0274"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5314,
+   "ocr_real_words": 0.812,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.808,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_delta_ver01:data:sn87075048:00237282565:1898090101:0275"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5907,
+   "ocr_real_words": 0.661,
+   "ocr_clean": 0.888,
+   "ocr_digits": 0.062,
+   "ocr_q": 0.599,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_delta_ver01:data:sn87075048:00237282565:1898090101:0276"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87075048_18980901_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.839,
+    0.283,
+    0.981,
+    0.39
+   ],
+   "ocr_hint": "Turkeys, dresscel, per lb W4\nlluylng\nOlUckens, spring, nllvo, per lb 8\nChickens, dressed, por lb .. 7\nOld chickens, nllve, per lb 5\nDucks, dressed, spring, por ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87075048_18980901_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.842,
+    0.412,
+    0.983,
+    0.595
+   ],
+   "ocr_hint": "liny: Timothy, baled, now, $8n8 per ton;\nraltid baled, Jtt per ton. Straw, ryo, (1. Oats:\nhomo We. Corn lie Food- Chopped 90a per\nhundred. Gluten jncal 80c por ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87075048_18980901_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.843,
+    0.015,
+    0.969,
+    0.116
+   ],
+   "ocr_hint": "LOGAN MARKETS.\nCorrettcd weekly by I.ulio Lehmnn",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00669,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
