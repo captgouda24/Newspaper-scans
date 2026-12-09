@@ -1,0 +1,48 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84024501_19000403e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.86,
+    0.06,
+    1.0,
+    0.73
+   ],
+   "distant": true,
+   "heading": "Markedsberetning",
+   "market_place": "Chicago, New York, St. Louis, Duluth, Minneapolis",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 233.2,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "The Markedsberetning column on page 8 is cut off at the right edge. It appears to list big exchanges only (Chicago, New York, St. Louis, Duluth, Minneapolis, Toledo, Detroit and similar), so it is noted only. A Wisconsin Tobaksmarked list at the lower right (about x 0.86-1.0, y 0.76-0.97) is cut off and its prices are unreadable, so it is left out."
+}
