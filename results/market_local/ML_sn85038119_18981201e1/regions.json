@@ -1,0 +1,109 @@
+{
+ "issue": "ML_sn85038119_18981201e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5118,
+   "ocr_real_words": 0.884,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.877,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_delta_ver01:data:sn85038119:00237286418:1898120101:0184"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 9830,
+   "ocr_real_words": 0.93,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.932,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_delta_ver01:data:sn85038119:00237286418:1898120101:0185"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5525,
+   "ocr_real_words": 0.789,
+   "ocr_clean": 0.921,
+   "ocr_digits": 0.073,
+   "ocr_q": 0.742,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_delta_ver01:data:sn85038119:00237286418:1898120101:0186"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038119_18981201_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.7,
+    0.711,
+    0.826,
+    0.804
+   ],
+   "ocr_hint": "numbered 51.335.39S. Of these 9.228.237\nwere cattle. 10.02S.287 sheep. 4GS.199\ncalves and 31.C10.C75 hogs, a total gain",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn85038119_18981201_e1_s02",
+    "box": [
+     0.251,
+     0.693,
+     0.38,
+     0.992
+    ],
+    "ocr_hint": "MARKET REPORTS.\nChicago Cattle, common to prime,\n$3.00 to $0.00; hogs, shipping grade,\n$3.00 to $3.75; sheep, fair to choice, $2.50\nto $-1.50; wheat, Xo. 2 red,",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

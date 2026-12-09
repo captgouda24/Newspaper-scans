@@ -1,0 +1,64 @@
+{
+ "issue": "ML_sn84020107_18990501e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00517014990:1899050101:0072"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00517014990:1899050101:0073"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00517014990:1899050101:0074"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00517014990:1899050101:0075"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_18990501_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.543,
+    0.642,
+    0.684,
+    0.817
+   ],
+   "ocr_hint": "July.. 9.15 9.15 9.02 9.02\nMay.. 8.87 8.90 8.77 8.77\nSept.. 9.30 9.30 9.17 $ 17\nApr .\nOars received at Chicago\u2014Today\u2014Wheat,\n63, corn, 209, oats, 250.\nEstimate t",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

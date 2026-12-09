@@ -1,0 +1,64 @@
+{
+ "issue": "ML_sn84020107_19010208e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00517015027:1901020801:0340"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00517015027:1901020801:0341"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00517015027:1901020801:0342"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00517015027:1901020801:0343"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19010208_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.546,
+    0.592,
+    0.688,
+    0.737
+   ],
+   "ocr_hint": "prices:\nWheat\u2014Feb., 73c; March, , 73%s73%e;\nMay, 75ttc.\nCorn-Feb., SOtfc: March, 37%c; May,\n88T4c.\n; Oats\u2014Feb., 24%e: May, 25%@25%e.\nPork\u2014Feb., $13.80: May.IU.0",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
