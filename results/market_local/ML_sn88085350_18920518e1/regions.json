@@ -1,0 +1,107 @@
+{
+ "issue": "ML_sn88085350_18920518e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5536,
+   "ocr_real_words": 0.938,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.942,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wa:batch_wa_bittern_ver01:data:sn88085350:no_reel:1892051801:0697"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3627,
+   "ocr_real_words": 0.92,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.061,
+   "ocr_q": 0.907,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wa:batch_wa_bittern_ver01:data:sn88085350:no_reel:1892051801:0698"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3583,
+   "ocr_real_words": 0.918,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.065,
+   "ocr_q": 0.9,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wa:batch_wa_bittern_ver01:data:sn88085350:no_reel:1892051801:0699"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5669,
+   "ocr_real_words": 0.934,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.053,
+   "ocr_q": 0.934,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wa:batch_wa_bittern_ver01:data:sn88085350:no_reel:1892051801:0700"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "box": [
+     0.532,
+     0.67,
+     0.659,
+     0.81
+    ],
+    "ocr_hint": "Chicago Produce Market.\nCHICAGO. May 18. Close Wheat\u2014-\nCorn \u2014~ Steady; cash, 44%@55%c; July,\nOats\u2014Steady; cash, 30c; J uly, 29%c.\nPork\u2014Easy; cash, $9.72%; July,",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}

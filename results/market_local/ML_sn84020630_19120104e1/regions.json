@@ -1,0 +1,171 @@
+{
+ "issue": "ML_sn84020630_19120104e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4794,
+   "ocr_real_words": 0.941,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.95,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nmu:batch_nmu_irving_ver01:data:sn84020630:00415620081:1912010401:0022"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3010,
+   "ocr_real_words": 0.92,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.925,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nmu:batch_nmu_irving_ver01:data:sn84020630:00415620081:1912010401:0023"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2873,
+   "ocr_real_words": 0.931,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.929,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nmu:batch_nmu_irving_ver01:data:sn84020630:00415620081:1912010401:0024"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5044,
+   "ocr_real_words": 0.938,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.944,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nmu:batch_nmu_irving_ver01:data:sn84020630:00415620081:1912010401:0025"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2692,
+   "ocr_real_words": 0.887,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.893,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nmu:batch_nmu_irving_ver01:data:sn84020630:00415620081:1912010401:0026"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4175,
+   "ocr_real_words": 0.93,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.087,
+   "ocr_q": 0.933,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nmu:batch_nmu_irving_ver01:data:sn84020630:00415620081:1912010401:0027"
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4046,
+   "ocr_real_words": 0.95,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.961,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nmu:batch_nmu_irving_ver01:data:sn84020630:00415620081:1912010401:0028"
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2251,
+   "ocr_real_words": 0.923,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.054,
+   "ocr_q": 0.918,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nmu:batch_nmu_irving_ver01:data:sn84020630:00415620081:1912010401:0029"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 6,
+    "box": [
+     0.559,
+     0.278,
+     0.788,
+     0.809
+    ],
+    "ocr_hint": "4.371-2; Spelter quiet 6.30.\nChicago 111., Jan. 4. WheaA May\n101; July 95 3-47-8.\nCorn May 63 3-8c; July 63 3-47-8.\nOats May 4S l-43-Sc; July 44 3-8.\nPork Jan. ",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}
