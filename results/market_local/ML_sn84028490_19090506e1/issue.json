@@ -1,0 +1,51 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84028490_19090506e1",
+ "pages_checked": [
+  5
+ ],
+ "reports": [
+  {
+   "page_seq": 5,
+   "bbox": [
+    0.07,
+    0.3,
+    0.22,
+    0.65
+   ],
+   "distant": false,
+   "heading": "WHEAT JUMPS",
+   "market_place": "Canton",
+   "date_text": null,
+   "source_text": "local wheat dealers",
+   "note": "News article; price given in running text",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": null,
+     "price_text": "$1.38",
+     "per_text": null,
+     "side": "buying",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Canton",
+    "state": "OH",
+    "lat": 40.797388,
+    "lon": -81.377036,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "The article's \"up to $1.40\" is a forecast, not a printed market price, so it has no row. Flour is mentioned without prices, and the state crop-prospect percentages are not prices."
+}
