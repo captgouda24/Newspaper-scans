@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85030821_18950201e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5432,
+   "ocr_real_words": 0.863,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.84,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030821:00212472888:1895020101:0056"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5134,
+   "ocr_real_words": 0.945,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.949,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030821:00212472888:1895020101:0057"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4976,
+   "ocr_real_words": 0.896,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.876,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030821:00212472888:1895020101:0058"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5748,
+   "ocr_real_words": 0.9,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.875,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030821:00212472888:1895020101:0059"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85030821_18950201_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.064,
+    0.24,
+    0.227,
+    0.452
+   ],
+   "ocr_hint": "COSU-January, 41c; May, 3c; July,\n(swam.\nOATS-January, 27e; May, 2P&&c;\nJune, 28 jc.\nPOBK-January, 19.77'; May, 10.02.\nLARD January, $i3.S5; May, $3.72..\nBIBS J",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85030821_18950201_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.359,
+    0.671,
+    0.52,
+    0.802
+   ],
+   "ocr_hint": "Wheat 5213. 000,000\nCcrn 592,000,000\nOats iSS,oog,ooo\nRye 14,000,000\nBarley 29,000,000\nPotatoes , 109,000,000\nHay 571,000,000\nTobacco 39,000,000\nCotton . 300,00",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

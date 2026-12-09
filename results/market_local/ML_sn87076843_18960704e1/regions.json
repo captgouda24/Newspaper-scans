@@ -1,0 +1,104 @@
+{
+ "issue": "ML_sn87076843_18960704e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282784:1896070401:1015"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282784:1896070401:1016"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282784:1896070401:1017"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282784:1896070401:1018"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282784:1896070401:1019"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282784:1896070401:1020"
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 3,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282784:1896070401:1021"
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282784:1896070401:1022"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18960704_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.013,
+    0.716,
+    0.198,
+    0.865
+   ],
+   "ocr_hint": "II, V. Kuril Agency Agency-Corrected -\nBed Wheat 69\nWhitu Wheat CO\nWhile Oats Id\nCorn jcllow car per 100 35 II, V. Kuril Agency Agency-Corrected -\nBed Wheat 69\n",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076843_18960704_e1_s07",
+   "page_seq": 7,
+   "box": [
+    0.501,
+    0.665,
+    0.772,
+    0.946
+   ],
+   "ocr_hint": "FLOUR $ 2 W GS 1 55\nWHEAT No. 2 red C0JS& COW\nCOItN-No. 2 83Wr 33\nOATS-No.2 21?i' ,21W EGGS-atatonndPemi 12 13J4\nWOOL Domchtlo lleece 18\nPulled 15 20\nCATTLE -Na",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
