@@ -1,0 +1,103 @@
+{
+ "issue": "ML_sn84020107_19100108e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014916:1910010801:0100"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 5,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014916:1910010801:0101"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014916:1910010801:0102"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014916:1910010801:0103"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014916:1910010801:0104"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014916:1910010801:0105"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19100108_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.555,
+    0.636,
+    0.829,
+    1
+   ],
+   "ocr_hint": "4,000.- Market steady. Beeves! $4.35\n\u00ae8.00l Texas steers, $4.15 06.20;\nwestern, $4.2506.30; Stockers and\nfeeders, $34505.30; cows add hei heifers, -\nfers, heife",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84020107_19100108_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.558,
+    0.525,
+    0.828,
+    0.71
+   ],
+   "ocr_hint": "No. 2 hard wheat.1.10 @1.15\nNo. 3 hard wheat .; .1.09@ 1.13\nNo. 4 hard wheat .. ..- .96@1.08\nNo. 2 white corn ... ... ...65%\nNo. 4 white corn :..64%\nNo. 2 yello",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00985,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
