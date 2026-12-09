@@ -1,0 +1,69 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_2019270502_19010405e1",
+ "pages_checked": [
+  10
+ ],
+ "reports": [
+  {
+   "page_seq": 10,
+   "bbox": [
+    0.26,
+    0.87,
+    0.41,
+    0.97
+   ],
+   "distant": false,
+   "heading": "Markt-Bericht.",
+   "market_place": "Grand Island",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Weizen",
+     "grade_text": null,
+     "price_text": "50-51",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Korn",
+     "grade_text": null,
+     "price_text": "31-32",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Schweine",
+     "grade_text": null,
+     "price_text": "5.50",
+     "per_text": "per 100 Pfd.",
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Grand Island",
+    "state": "NE",
+    "lat": 40.920027,
+    "lon": -98.351412,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "The Grand Island market table on page 10 is small and faint. Only the wheat, corn and hog prices are partly legible. The other rows (oats, rye, hay, straw, eggs, butter, potatoes, cattle) could not be read, so I left them out."
+}
