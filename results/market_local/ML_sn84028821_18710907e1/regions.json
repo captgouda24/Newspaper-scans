@@ -1,0 +1,114 @@
+{
+ "issue": "ML_sn84028821_18710907e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9096,
+   "ocr_real_words": 0.86,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.839,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6516,
+   "ocr_real_words": 0.898,
+   "ocr_clean": 0.972,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.891,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6011,
+   "ocr_real_words": 0.811,
+   "ocr_clean": 0.927,
+   "ocr_digits": 0.046,
+   "ocr_q": 0.768,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5532,
+   "ocr_real_words": 0.779,
+   "ocr_clean": 0.926,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.737,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028821_18710907_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.344,
+    0.513,
+    0.562,
+    0.642
+   ],
+   "ocr_hint": "CORRECTED BY Now -is :irour Chance\nH. & B. HERZER.\nGeneral Produce and Commission Merchants.\nSEPT. 7, 1871.\nFLOUR. blil.. Retail, - - - fuoo\nW11KAT, -NO. 1 V. h",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028821_18710907_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.844,
+    0.864,
+    0.96,
+    0.963
+   ],
+   "ocr_hint": "Produce ami Coruinlsslon Merrhantu,\nFlour, Craln and Mill Stuffs,\nSALT, FISH.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00368,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
