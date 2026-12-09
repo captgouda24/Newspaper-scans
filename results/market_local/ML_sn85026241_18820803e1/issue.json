@@ -1,0 +1,96 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85026241_18820803e1",
+ "pages_checked": [
+  2
+ ],
+ "reports": [
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.17,
+    0.74,
+    0.28,
+    0.89
+   ],
+   "distant": false,
+   "heading": "Wool Notes.",
+   "market_place": null,
+   "date_text": null,
+   "source_text": "Cadiz Republican; Republican; Guernsey Times; Freeport Press",
+   "note": "Wool prices in running text from several places",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wool",
+     "grade_text": "Cadiz township sale, extra nice",
+     "price_text": "42 cents",
+     "per_text": "per pound",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wool",
+     "grade_text": "Harrison county market price",
+     "price_text": "37 to 38 cents",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wool",
+     "grade_text": "Harrison county, farmers deciding to hold for",
+     "price_text": "40 cents",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wool",
+     "grade_text": "Cincinnati, Ohio wool",
+     "price_text": "35 to 40 cents",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wool",
+     "grade_text": "Cambridge buyers paying",
+     "price_text": "37 cents",
+     "per_text": null,
+     "side": "buying",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wool",
+     "grade_text": "Buyers ready to take",
+     "price_text": "35 to 36 cents",
+     "per_text": null,
+     "side": "buying",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Saint Clairsville",
+    "state": "OH",
+    "lat": 40.080494,
+    "lon": -80.90083,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Wool prices are quoted in running text from several places (Cadiz, Harrison county, Cincinnati, Cambridge, Freeport), so market_place is left empty. The Ohio Board of Agriculture crop estimate is a crop statistic and was skipped."
+}
