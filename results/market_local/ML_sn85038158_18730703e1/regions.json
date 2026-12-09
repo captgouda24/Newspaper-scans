@@ -1,0 +1,108 @@
+{
+ "issue": "ML_sn85038158_18730703e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8683,
+   "ocr_real_words": 0.868,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.854,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8689,
+   "ocr_real_words": 0.868,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.055,
+   "ocr_q": 0.855,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 6,
+   "ocr_words": 7201,
+   "ocr_real_words": 0.904,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.073,
+   "ocr_q": 0.898,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9611,
+   "ocr_real_words": 0.833,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.815,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18730703_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.639,
+    0.177,
+    0.758,
+    0.552
+   ],
+   "ocr_hint": "Dealers are paying the following prices for the\nvarious articles named :\nWheat, Red, bushel 1 18a 1 M\n\" White lli\nCorn,. 4.1a 68\nOats, -3.ia 46\nBarley, FaU 70a ",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00731,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
