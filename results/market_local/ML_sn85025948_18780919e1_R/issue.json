@@ -1,0 +1,44 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85025948_18780919e1_R",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.72,
+    0.09,
+    0.99,
+    0.4
+   ],
+   "distant": true,
+   "heading": "Cincinnatier Marktbericht",
+   "market_place": "Cincinnati",
+   "date_text": "16. Sept. 1878",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Cincinnati",
+    "state": "OH",
+    "lat": 39.1034569,
+    "lon": -84.5152726,
+    "miles": 100.4,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 3 also has a Pittsburger Viehmarkt (about 0.72 0.48 0.99 0.60) and a Columbus Marktbericht (about 0.72 0.72 0.99 0.81). Their price rows are too small to read at overview resolution, so both are left out rather than invented. The New Yorker Geldmarkt is a money market and was skipped."
+}
