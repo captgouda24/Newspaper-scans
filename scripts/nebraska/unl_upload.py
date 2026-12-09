@@ -24,7 +24,7 @@ g("commit", "-qm", f"UNL pilot: {l} regions + image manifest (images on HF nebra
   "Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n"
   "Claude-Session: https://claude.ai/code/session_014M8YDkpGyrzd9XGMUy1dak")
 for k in range(4):
-    g("pull", "-q", "--rebase", "origin", "claude/nebraska-sources")
+    g("pull", "-q", "--rebase", "--autostash", "origin", "claude/nebraska-sources")
     if g("push", "-q", "origin", "HEAD:claude/nebraska-sources").returncode == 0:
         break
 shutil.rmtree(W / l / "images")
