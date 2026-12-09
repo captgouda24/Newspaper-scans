@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85030221_18840605e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 13376,
+   "ocr_real_words": 0.891,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.899,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030221:00212473017:1884060501:0151"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9795,
+   "ocr_real_words": 0.888,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.891,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030221:00212473017:1884060501:0152"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 11160,
+   "ocr_real_words": 0.808,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.803,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030221:00212473017:1884060501:0153"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10373,
+   "ocr_real_words": 0.819,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.81,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030221:00212473017:1884060501:0154"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85030221_18840605_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.579,
+    0.805,
+    0.775,
+    0.898
+   ],
+   "ocr_hint": "COUNTRY PRODUCE WANTED.\nMASOIVIC TISMPIiE,,',', - r EJIPOKIA, KAS",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85030221_18840605_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.858,
+    0.426,
+    0.967,
+    0.582
+   ],
+   "ocr_hint": "COUNTRY PRODUCE\nOCR HOTTOi\nBEST GOODS AT BOTTOM PRICES\nAND WARRANTED TO\nEMPORIA. KANSAS.\nF. THEIS,\nc\nBoot and Sboe Maker.\naii kinds of root Wear made to order l",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

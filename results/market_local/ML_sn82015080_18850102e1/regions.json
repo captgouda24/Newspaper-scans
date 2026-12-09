@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn82015080_18850102e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8012,
+   "ocr_real_words": 0.837,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.823,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_harvey_ver03:data:sn82015080:00212473777:1885010201:0583"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5911,
+   "ocr_real_words": 0.852,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.832,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_harvey_ver03:data:sn82015080:00212473777:1885010201:0584"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6922,
+   "ocr_real_words": 0.869,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.853,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_harvey_ver03:data:sn82015080:00212473777:1885010201:0585"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3953,
+   "ocr_real_words": 0.734,
+   "ocr_clean": 0.925,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.694,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_harvey_ver03:data:sn82015080:00212473777:1885010201:0586"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn82015080_18850102_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.152,
+    0.655,
+    0.281,
+    0.864
+   ],
+   "ocr_hint": "are the ruling prices on articles of dally\nconsumption for \"man and beast.\"\nCorn 60 and oats 4.5 cents per bushel:\nbran M cents and chopped feed $1.23 pet\niw po",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
