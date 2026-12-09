@@ -1,0 +1,205 @@
+{
+ "issue": "ML_sn87076601_19210215e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4182,
+   "ocr_real_words": 0.946,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.952,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4618,
+   "ocr_real_words": 0.925,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.935,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4198,
+   "ocr_real_words": 0.916,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.926,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4225,
+   "ocr_real_words": 0.945,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.95,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3614,
+   "ocr_real_words": 0.927,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.932,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3778,
+   "ocr_real_words": 0.908,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.06,
+   "ocr_q": 0.915,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 14,
+   "ocr_words": 3478,
+   "ocr_real_words": 0.896,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.156,
+   "ocr_q": 0.876,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3098,
+   "ocr_real_words": 0.91,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.913,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076601_19210215_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.039,
+    0.839,
+    0.185,
+    0.96
+   ],
+   "ocr_hint": "Climaline. package. . 10c; doz. $1.13\n2 pkgs. Lux 25c; doz. $1.43\nFancy Potatoes pk. 32c; bu. $1.25\nLarge pkg. Jersey or Kellogg Corn\nFlakes . . .. 18c\nShredded",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076601_19210215_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.063,
+    0.805,
+    0.209,
+    0.913
+   ],
+   "ocr_hint": "Fancy Irish Potatoes. only $1.25 bu.\n4 9 lbs. Zeigler's Best Flour. . $2.80 \u0964\nBulk Corn Meal . 10 lbs. SOc 1\nOur Best Head Rico .... 3 lbs. 3Sc\nHom' Grown Onion",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076601_19210215_e1_s07",
+   "page_seq": 7,
+   "box": [
+    0.555,
+    0.747,
+    0.703,
+    0.993
+   ],
+   "ocr_hint": "Market, steady.\nSelected heavies 9.00 \u00a99.25.\nGood mediums 9.50 \u00a910.00.\nHeavy yorkers 10.50 @10.75.\nI\nLight yorkers 10.75.\nGood mixed 10.50\u00a9 10.75.\nBulk of sales",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 7,
+    "page_id": "sn87076601_19210215_e1_s07",
+    "box": [
+     0.554,
+     0.003,
+     0.964,
+     0.766
+    ],
+    "ocr_hint": "NEW YORK HAY MARKET.\nNo. 1\u20141.40 01.60.\nCHICAGO GRAIN CLOSINU.\nWheat\u2014Meh. 1.75 ft 1.73 May\nI\n1.6341.65%.\ni\nCorn \u2014 May 12072%; , July.;\n74*@74%.\nOota\u2014May 47%; Jul",
+    "distant_cities": [
+     "chicago",
+     "new york",
+     "toledo"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

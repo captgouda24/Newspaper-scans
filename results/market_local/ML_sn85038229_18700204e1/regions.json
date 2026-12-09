@@ -1,0 +1,111 @@
+{
+ "issue": "ML_sn85038229_18700204e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7883,
+   "ocr_real_words": 0.921,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.925,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775812:1870020401:0333"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2987,
+   "ocr_real_words": 0.758,
+   "ocr_clean": 0.925,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.716,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775812:1870020401:0334"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 6,
+   "ocr_words": 5566,
+   "ocr_real_words": 0.851,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.053,
+   "ocr_q": 0.834,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775812:1870020401:0335"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3296,
+   "ocr_real_words": 0.899,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.901,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775812:1870020401:0336"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038229_18700204_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.629,
+    0.433,
+    0.751,
+    0.624
+   ],
+   "ocr_hint": "Dressed Chickens... lc I Dressed Dneks per lb 12e\n\" Turkeys.... 12c. Geese per lb.. Re.\nSMOKED MEATS.\nHams per lb 20c I Bacon its\nShoulders 14c I Ained. Oats he",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038229_18700204_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.629,
+    0.238,
+    0.751,
+    0.397
+   ],
+   "ocr_hint": "FREMONT RETAIL MARKET.\nJonas At OrricxIFaxMONT, O.Jan: 27, 1870..\nFORK Per bU .......28.00\nDressed Hogs 9totll\nBEEF Per lb .ScaCe\nPRODUCE.\nButter 20ai2c Onions ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

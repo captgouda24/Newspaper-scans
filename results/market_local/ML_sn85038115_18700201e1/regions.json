@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn85038115_18700201e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7769,
+   "ocr_real_words": 0.9,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.895,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8608,
+   "ocr_real_words": 0.877,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.866,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8254,
+   "ocr_real_words": 0.825,
+   "ocr_clean": 0.93,
+   "ocr_digits": 0.087,
+   "ocr_q": 0.784,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6551,
+   "ocr_real_words": 0.869,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.86,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18700201_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.488,
+    0.403,
+    0.619,
+    0.529
+   ],
+   "ocr_hint": "00; Bacon, shoulders 14.al5c; clear sides,'\n18lc;, hams 20cJ sugar cured breakfast\nper bushel. . , . .\nled wheat is dull at 5 50; fancy at ti 75;\nsuperfiueat4 5",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18700201_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.488,
+    0.065,
+    0.666,
+    0.311
+   ],
+   "ocr_hint": "WQODSFIELD PRODUCE MARKET\nWheat rerbuiihei. ..51,23\nFlour por barrel... 4 6,007,00\nFlour per hundred 3,003,o0\nCorn per buslicl.i...i...i 73\nOats 1C\nBeans \" ...2",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
