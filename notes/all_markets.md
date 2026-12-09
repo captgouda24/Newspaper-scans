@@ -95,6 +95,9 @@ Branch `claude/all-markets`. Two owner decisions, implemented together because t
   - Sonnet writes the IMAGE number as `page_seq` in 17-46% of reports (effort-routing; 8-16 of 30 here).
   - The repair maps the report to the page whose zoom box holds its bbox centre.
   - A page that still is not shown is sent back with the retry.
+- **Large zooms are tiled** (`prefetch_zooms.TILE_MAX` 0.5): see Gate 2.
+- **Cut-off reports are enlarged** (single-shot only: `MORE` lines and cut-off notes; one re-read): see Gate 2.
+- **Rows printed without a price are dropped** before validation (`compact_tsv.PRICE_MARK`): see Gate 2.
 - **Keying does not depend on tight boxes.** The panel keys rows by place, date, product, grade, side, unit and
   price. The bbox is kept only for checking and finding the report again. Page repair uses the box centre only, and
   the padded zoom boxes are wide enough for a loose box.
@@ -107,7 +110,9 @@ Branch `claude/all-markets`. Two owner decisions, implemented together because t
      image in one message, with the v2 rules, the compact output format and the ISSUE block (paper, near cities,
      image list);
   3. checks the reply as `finish` would (parse + bbox/TAB/page repair + `validate_local.py`'s checks), plus
-     "every report's page is one of the pages shown". An invalid reply is sent back once with the list of problems;
+     "every report's page is one of the pages shown". A reply that asks for MORE of an image, or says a report is
+     cut off where its box meets a zoom's edge, is read once more with that zoom enlarged. An invalid reply is sent
+     back once with the list of problems;
   4. writes `issue.tsv` and runs `feeder.py finish --tokens N`.
 - **Where Opus stays** (the Opus lean agent reader, the flags of the old Claude lane):
   - **check readings** (`_R`, the Claude re-reads that clear other models). Production read them with Opus lanes
@@ -152,9 +157,12 @@ become, once local-override is merged:
 | Sonnet single, run 1 | **219** | 190 | 239 | 5 / 1 / 1 | 0 | 0 | 20/20 | 41 | 16 | 0.021 |
 | Sonnet single, run 2 | **218** | 216 | 240 | 7 / 0 / 0 | 0 | 1 | 20/20 | 41 | 16 | 0.012 |
 | Sonnet single, run 3 (production code path: single_reader.read_single) | **219** | 217 | 239 | 6 / 0 / 0 | 0 | 0 | 20/20 | 40 | 16 | 0.023 |
-| Sonnet single, run 4 (final code: padding 0.10/0.10, bridging, page rule) | **216** | 213 | 233 | 7 / 2 / 1 | 0 | 0 | 20/20 | 40 | 19 | 0.023 |
+| Sonnet single, run 4 (padding 0.10/0.10, bridging, page rule) | **216** | 213 | 233 | 7 / 2 / 1 | 0 | 0 | 20/20 | 40 | 19 | 0.023 |
+| Sonnet single, run 5 (final code: + tiling, enlargement on 3 issues, priceless drop) | **214** | 186 | 208 | 8 / 3 / 0 | 0 | 0 | 20/20 | 40 | 21 | 0.028 |
 
-- **Gate 1 (>= 213/225, valid files): passed by every Sonnet run** (216-219 canonical, all files valid). Run 4's 9
+- **Gate 1 (>= 213/225, valid files): passed by every Sonnet run** (214-219 canonical, all files valid). Run 5
+  (final code) has 214, with the misses all single readings plus two dried-fruit rows of an enlarged issue; it
+  skipped the Tama lumber list (as run 1 did) and wrote `@` for Gallipolis's `to` again (strict 186). Run 4's 9
   misses are single readings (`60?` for `600`, `25@80` for `25@30`, `13¼` for `13½`, `95@1 00` as Opus, Tama `7½`)
   and one label split ("No. sugar"); no report lost.
 - **Strict vs canonical.** Run 1's strict 190 is one issue: it wrote Gallipolis's 30 ranges as `1 05@1 10` where
@@ -177,11 +185,80 @@ become, once local-override is merged:
   - 0 wire reports were transcribed where they should not be, and 0 reference local reports were flagged W.
 - The Tama City lumber list (22 rows) was read in 3 of 4 runs.
 
-### Gate: 25 double-read issues, 1880-1919
-GATE2_TABLE
+### Gate 2: 40 double-read issues, 1880-1919, Sonnet single-shot vs Opus production
+- Harness: `scripts/experiments/sonnet_gate.py`. Issues: `output/cost_tests/sonnet_gate_ids.json`, 40 in all:
+  - 25 drawn from the queue's double-read issues (results/market_local, first reading + `_R` check, >= 90%
+    agreement, 1880-1919, one per paper, seed 20261209);
+  - the 15 other issues of effort-routing's validation set (`output/cost_tests/effort_routing_val/`).
+  Results: `output/cost_tests/sonnet_gate_results.json`.
+- **Target**: the rows on which the stored first and check readings agree (same words, same digits; 1,031 rows).
+  Both readings were made by the production readers, mostly Opus. This favours an Opus arm.
+- **Arms**:
+  - "Opus production": the Opus lean agent with main's v1 prompt and main's zooms (0.06 padding, no bridging), able
+    to fetch more zooms;
+  - "Sonnet": `single_reader.read_single` with this branch's v2 rules and zooms.
+- **Scoring**: labels are sorted word sets with plurals folded; a row whose words contain the other's also matches.
+  Prices are compared on their digits, fractions and `?`. A report is "lost" if under half its target rows (of 3 or
+  more) come back. Rows of reports outside the target (regional and terminal under v2) are counted, not scored.
+
+| arm | matched /1031 | % | without `?` target rows | first 25 / effort-routing 15 | differ / missed | invalid | lost reports | rows read | retries / enlarged | $/issue |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Opus production (lean, v1) | 1016 | **98.5** | 98.7 | 97.5 / 99.8 | 7 / 8 | 0 | 1 (Mike's stock sale, 5 rows) | 1054 | 0 / 14 zooms fetched | 0.086 |
+| Sonnet r1 (before tiling, enlargement, priceless drop) | 939 | 91.1 | 91.4 | 91.0 / 91.2 | 20 / 41 | 1 | 1 (Napoleon, 16 rows) | 1185 | 6 / - | 0.031 |
+| **Sonnet r2 (final code)** | 1010 | **98.0** | 98.3 | 96.8 / 99.4 | 13 / 8 | 0 | 0 | 1264 | 1 / 3 issues | **0.032** |
+
+- **Gate 2 passed: Sonnet is 0.5 points below Opus production** (the limit was about 3), with no invalid file and no
+  lost report. It reads 210 more rows, which are the regional and terminal reports v2 asks for.
+- **What r1 lost, and the fix for each:**
+  - **Cut-off reports** (Napoleon, 1884: 16 rows below the zoom; Yale, 1893: the price column past the right edge).
+    The Opus agent fetched another zoom; a single call could not. Sonnet said so in its notes. Now:
+    - a `MORE<TAB>image<TAB>side` line, or a note saying a report is cut off where its box meets a zoom's edge,
+      enlarges that zoom (0.15 up/down, 0.08 sideways, tiled if long);
+    - the issue is then read once more (`single_reader.more_requests` / `enlarge`).
+    It fired on 3 of 40 issues and both reports came back whole.
+  - **Large regions read at low resolution** (Lincoln 1895: one 0.57 x 0.66 page zoom saved at 1500 px; Wichita
+    1884). Zooms longer than half the page are now cut into overlapping tiles (`prefetch_zooms.TILE_MAX` 0.5,
+    `TILE_OVERLAP` 0.03; readers are told to write a row seen in two tiles once).
+  - **An invalid file** (Hillsboro, 1913: rows the paper prints with no price, written with `a` as the price, failed
+    twice). Rows with a commodity and no digit or `?` in the price are now dropped before validation, in
+    `compact_tsv.parse` and `compact_tsv.repair` (so Codex JSON too).
+- **What remains:**
+  - Lincoln's German flour list: 36/42, mostly rows the target marks `?`;
+  - the Lake County Star (Chase, Mich.) 1882 lumber and flour list: 40/46;
+  - two Napoleon rows.
+  Opus loses a 5-row stock-sale item on one issue; Sonnet keeps it.
 
 ## Cost
-COST_TABLE
+| | $/issue | notes |
+|---|---|---|
+| Opus lean, production (v1, gate) | 0.086 | agent turns, 14 extra zooms on 40 issues |
+| Sonnet single-shot (v2, gate r2) | 0.032 | 1 retry, 3 enlargement re-reads on 40 issues; images tiled where large |
+| Sonnet single-shot (13-issue test, runs 1-4) | 0.012-0.023 | 1870 issues are smaller |
+
+- Spend on this branch's tests: about $8.5 of the $10 allowed (13-issue runs about $1.2, gate Opus $3.4, gate
+  Sonnet runs and earlier partial runs about $3.9).
+- **Opus stays for**:
+  - `_R` check readings: clearance of other models is measured against them;
+  - issues without pre-fetched zooms;
+  - replies still invalid after the retry;
+  - FIX NEEDED.
+  The gate's one Sonnet r2 retry was fixed by the retry itself, so the fallback rate on these 40 is 0.
 
 ## Open questions for the owner
-OPEN_QUESTIONS
+1. **The pre-location distant filter and the Haiku page screen must change before regional reports reach readers**
+   (see "Not changed here"). Until then, regions and pages they call distant are dropped before any reader sees them.
+   claude/local-override owns those files.
+2. **Non-wire terminal cities are now transcribed everywhere they are printed** (St. Joseph, Peoria, Indianapolis,
+   Louisville, Pittsburgh, St. Paul, Denver...). The gate's Sonnet run read 77 terminal and 130 regional rows on top
+   of the 1,031 local ones. The panel de-duplicates them across papers, but each paper's copy is still read. If that
+   costs too much, add the biggest of them to `market_place_lookup.WIRE`; the reader's list is generated from it.
+3. **Cleveland and Toledo are on the wire list** (Ohio papers reprint their telegraphed reports), kept in full within
+   50 miles (Ravenna, Painesville, Perrysburg). Ashland at 54 miles loses Cleveland. Change `WIRE_NEAR_MI` or the list
+   if that is wrong.
+4. **The queue's era logic** (`_has_local` / `_has_distant`) reads `distant` flags. Under v2 a regional report with
+   rows counts as local for opening a paper-decade. That is probably wanted, but it is a change.
+5. **Range separators.** Sonnet sometimes writes `1 05@1 10` where the paper prints `1 05 to 1 10` (Gallipolis,
+   13-issue run 1). The panel parses both. Strict-text comparisons (compare_checks) will count these as
+   disagreements.
+6. **The gate's target is Opus agreeing with Opus.** A Sonnet-vs-Opus difference on a hard digit is not
+   adjudicated, so the 0.5-point gap is an upper bound.

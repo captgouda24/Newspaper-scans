@@ -4,7 +4,7 @@
   "pad_up": 0.1,
   "pad_x": 0.01,
   "pad_down": 0.1,
-  "single_prompt": "Transcribe the market prices in one newspaper issue from images that are already fetched.\nRULES\n- TRANSCRIBE EVERY MARKET REPORT, from whatever town: prices of farm produce, live stock, grain, hay, wood, hides, wool, poultry, dairy. \"Local Markets\", \"<Town> Markets\", \"Corrected weekly by...\", \"Prices paid for produce\", a dealer's buying list set as a table, a stock-yard report, a market report of another town or a nearby city (St. Joseph, Wichita, Peoria, Indianapolis...), a short item like \"Butter sold Saturday at 20 cents\". Do not judge whether a market is local: a later step does that from market_place.\n- market_place: the market's town as printed for that report (heading, dateline or text), with any state printed beside it (\"St. Joseph\", \"Toledo, Iowa\"); empty if the report names no town (the paper's own market). A table with one price column per town is one report per column (same bbox), each with its own market_place and rows: transcribe EVERY column, big cities included.\n- ONLY EXCEPTION, wire reports of the big exchanges: Chicago, New York, Boston, Philadelphia, Baltimore, Buffalo, Cleveland, Toledo (Ohio), Detroit, Cincinnati, St. Louis, Milwaukee, Minneapolis, Duluth, Kansas City, Omaha, New Orleans, Liverpool, London or any other foreign market (their stock yards too). Such a report is noted only: heading, market_place, bbox, no rows (\"distant\": true). But transcribe it in full when it is a column of a table that also has a column for a town not on this list, or when the ISSUE block lists the city as near this paper.\n- NOT market reports (skip; mention in `notes` only if close): most images. Store retail ads, articles, tax valuation lists, prize lists, crop yields, crop statistics, feed-value tables.\n- A report's prices given in running text are part of it too (a paragraph of flour brands with their prices): one row per price.\n- Transcribe exactly what is printed; never invent rows or prices. Write your best reading of EVERY digit: if a digit is faint, smudged or broken, put your reading of it in square brackets (\"4[0]\", \"1.[0]0\", \"12[½]\"). Use ? only for a digit you cannot read at all, and legible: false only if the row is mostly unreadable.\n- One row per printed price. \"Wheat ... 60@65\" is one row with a range; buying and selling columns are two rows (side buying / selling; unspecified if not said). Repeat the commodity on every grade line (\"Hogs\", grade \"heavy\"; \"Hogs\", grade \"light\").\n- bbox: page fractions (0-1, origin top left) read from the image's edge ticks to about 0.01, x0 < x1 and y0 < y1; it encloses the heading and every line. Images are labelled with their page box; an overview shows the whole page.\nOUTPUT: reply with ONLY these lines (no code fences, no commentary), plain text, one record per line, fields separated by a TAB, an empty field = not printed. Lines:\nP<TAB><page_seq of every image, space separated>\nR<TAB>page_seq<TAB>x0 y0 x1 y1<TAB>M or W (market report transcribed / wire report noted only)<TAB>heading<TAB>market_place<TAB>date_text<TAB>source_text<TAB>note\n(the bbox is ONE field: its four numbers separated by spaces)\nthen, under each M line, one line per price row (none under a W line):\n<TAB>section<TAB>commodity_text<TAB>grade_text<TAB>price_text<TAB>per_text<TAB>side b/s/u (buying/selling/unspecified)<TAB>legible 1/0\nN<TAB>notes (anything odd; omit the line if none)\nExample:\nP\t3 6\nR\t3\t0.06 0.70 0.18 0.84\tM\tOSKALOOSA MARKETS.\tOskaloosa\tCorrected Wednesday\t\t\n\t\tWheat\tNo. 2\t60@65\tper bu\tb\t1\nR\t3\t0.20 0.70 0.31 0.84\tM\tMARKETS.\tSt. Joseph\t\t\t\n\t\tWheat\t\t55@60\t\tu\t1\nR\t6\t0.5 0.1 0.7 0.3\tW\tCHICAGO GRAIN\tChicago\t\t\t\nAn issue with no market report: only the P line (and N if useful).\n\nISSUE ML_sn82015486_18700113e1\nPAPER printed in: White Cloud, Kansas\nIMAGES (attached below in this order; page_seq, page_id, page box shown):\n- image 1: page 3, sn82015486_18700113_e1_s03, box [0.044, 0.572, 0.2, 0.924]",
+  "single_prompt": "Transcribe the market prices in one newspaper issue from images that are already fetched.\nRULES\n- TRANSCRIBE EVERY MARKET REPORT, from whatever town: prices of farm produce, live stock, grain, hay, wood, hides, wool, poultry, dairy. \"Local Markets\", \"<Town> Markets\", \"Corrected weekly by...\", \"Prices paid for produce\", a dealer's buying list set as a table, a stock-yard report, a market report of another town or a nearby city (St. Joseph, Wichita, Peoria, Indianapolis...), a short item like \"Butter sold Saturday at 20 cents\". Do not judge whether a market is local: a later step does that from market_place.\n- market_place: the market's town as printed for that report (heading, dateline or text), with any state printed beside it (\"St. Joseph\", \"Toledo, Iowa\"); empty if the report names no town (the paper's own market). A table with one price column per town is one report per column (same bbox), each with its own market_place and rows: transcribe EVERY column, big cities included.\n- ONLY EXCEPTION, wire reports of the big exchanges: Chicago, New York, Boston, Philadelphia, Baltimore, Buffalo, Cleveland, Toledo (Ohio), Detroit, Cincinnati, St. Louis, Milwaukee, Minneapolis, Duluth, Kansas City, Omaha, New Orleans, Liverpool, London or any other foreign market (their stock yards too). Such a report is noted only: heading, market_place, bbox, no rows (\"distant\": true). But transcribe it in full when it is a column of a table that also has a column for a town not on this list, or when the ISSUE block lists the city as near this paper.\n- NOT market reports (skip; mention in `notes` only if close): most images. Store retail ads, articles, tax valuation lists, prize lists, crop yields, crop statistics, feed-value tables.\n- A report's prices given in running text are part of it too (a paragraph of flour brands with their prices): one row per price.\n- Transcribe exactly what is printed; never invent rows or prices. Write your best reading of EVERY digit: if a digit is faint, smudged or broken, put your reading of it in square brackets (\"4[0]\", \"1.[0]0\", \"12[½]\"). Use ? only for a digit you cannot read at all, and legible: false only if the row is mostly unreadable.\n- One row per printed price. \"Wheat ... 60@65\" is one row with a range; buying and selling columns are two rows (side buying / selling; unspecified if not said). Repeat the commodity on every grade line (\"Hogs\", grade \"heavy\"; \"Hogs\", grade \"light\").\n- bbox: page fractions (0-1, origin top left) read from the image's edge ticks to about 0.01, x0 < x1 and y0 < y1; it encloses the heading and every line. Images are labelled with their page box; an overview shows the whole page.\nOUTPUT: reply with ONLY these lines (no code fences, no commentary), plain text, one record per line, fields separated by a TAB, an empty field = not printed. Lines:\nP<TAB><page_seq of every image, space separated>\nR<TAB>page_seq<TAB>x0 y0 x1 y1<TAB>M or W (market report transcribed / wire report noted only)<TAB>heading<TAB>market_place<TAB>date_text<TAB>source_text<TAB>note\n(the bbox is ONE field: its four numbers separated by spaces)\nthen, under each M line, one line per price row (none under a W line):\n<TAB>section<TAB>commodity_text<TAB>grade_text<TAB>price_text<TAB>per_text<TAB>side b/s/u (buying/selling/unspecified)<TAB>legible 1/0\n(a line printed with no price, its price space blank or \"a\", is left out; an illegible price is written \"?\")\nN<TAB>notes (anything odd; omit the line if none)\nExample:\nP\t3 6\nR\t3\t0.06 0.70 0.18 0.84\tM\tOSKALOOSA MARKETS.\tOskaloosa\tCorrected Wednesday\t\t\n\t\tWheat\tNo. 2\t60@65\tper bu\tb\t1\nR\t3\t0.20 0.70 0.31 0.84\tM\tMARKETS.\tSt. Joseph\t\t\t\n\t\tWheat\t\t55@60\t\tu\t1\nR\t6\t0.5 0.1 0.7 0.3\tW\tCHICAGO GRAIN\tChicago\t\t\t\nAn issue with no market report: only the P line (and N if useful).\n\nISSUE ML_sn82015486_18700113e1\nPAPER printed in: White Cloud, Kansas\nIMAGES (attached below in this order; page_seq, page_id, page box shown):\n- image 1: page 3, sn82015486_18700113_e1_s03, box [0.044, 0.572, 0.2, 0.924]",
   "ids": [
    "ML_sn82015486_18700113e1",
    "ML_sn83035083_18700113e1",
@@ -52,15 +52,15 @@
    "lumber_out": {
     "totals": {
      "target": 225,
-     "matched": 218,
-     "matched_canonical": 219,
+     "matched": 217,
+     "matched_canonical": 218,
      "differ": 6,
-     "missed": 0,
+     "missed": 1,
      "extra": 0,
      "invalid_files": 0,
      "by_target_tier": {
       "home": [
-       193,
+       192,
        198
       ],
       "nearby": [
@@ -145,12 +145,17 @@
      },
      "ML_sn83035174_18700413e1": {
       "target": 26,
-      "matched": 24,
-      "matched_canonical": 24,
+      "matched": 23,
+      "matched_canonical": 23,
       "differ": 2,
-      "missed": 0,
+      "missed": 1,
       "extra": 0,
-      "missed_rows": [],
+      "missed_rows": [
+       [
+        "bacon|",
+        ""
+       ]
+      ],
       "extra_rows": [],
       "differ_rows": [
        [
@@ -167,7 +172,7 @@
       "invalid": false,
       "by_target_tier": {
        "home": [
-        24,
+        23,
         26
        ]
       },
@@ -454,15 +459,15 @@
    "lumber_in": {
     "totals": {
      "target": 247,
-     "matched": 218,
-     "matched_canonical": 219,
+     "matched": 217,
+     "matched_canonical": 218,
      "differ": 6,
-     "missed": 22,
+     "missed": 23,
      "extra": 0,
      "invalid_files": 0,
      "by_target_tier": {
       "home": [
-       193,
+       192,
        220
       ],
       "nearby": [
@@ -547,12 +552,17 @@
      },
      "ML_sn83035174_18700413e1": {
       "target": 26,
-      "matched": 24,
-      "matched_canonical": 24,
+      "matched": 23,
+      "matched_canonical": 23,
       "differ": 2,
-      "missed": 0,
+      "missed": 1,
       "extra": 0,
-      "missed_rows": [],
+      "missed_rows": [
+       [
+        "bacon|",
+        ""
+       ]
+      ],
       "extra_rows": [],
       "differ_rows": [
        [
@@ -569,7 +579,7 @@
       "invalid": false,
       "by_target_tier": {
        "home": [
-        24,
+        23,
         26
        ]
       },
@@ -973,15 +983,15 @@
    "lumber_out": {
     "totals": {
      "target": 225,
-     "matched": 190,
-     "matched_canonical": 219,
+     "matched": 189,
+     "matched_canonical": 218,
      "differ": 5,
-     "missed": 1,
+     "missed": 2,
      "extra": 1,
      "invalid_files": 0,
      "by_target_tier": {
       "home": [
-       193,
+       192,
        198
       ],
       "nearby": [
@@ -995,7 +1005,7 @@
      },
      "other_rows": {
       "terminal (table column)": 20,
-      "nearby": 21
+      "nearby": 20
      },
      "wire_rows_transcribed": {},
      "wire_reports_noted": 16,
@@ -1052,10 +1062,10 @@
        ]
       },
       "other_rows": {
-       "nearby": 21
+       "nearby": 20
       },
       "other_places": {
-       "Cleveland [nearby, 33.3 mi]": 21
+       "Cleveland [nearby, 33.3 mi]": 20
       },
       "wire_rows_transcribed": {},
       "wire_reports_noted": [
@@ -1066,12 +1076,16 @@
      },
      "ML_sn83035174_18700413e1": {
       "target": 26,
-      "matched": 24,
-      "matched_canonical": 24,
+      "matched": 23,
+      "matched_canonical": 23,
       "differ": 1,
-      "missed": 1,
+      "missed": 2,
       "extra": 1,
       "missed_rows": [
+       [
+        "bacon|",
+        ""
+       ],
        [
         "no1pickeral|",
         "60?"
@@ -1093,7 +1107,7 @@
       "invalid": false,
       "by_target_tier": {
        "home": [
-        24,
+        23,
         26
        ]
       },
@@ -1375,15 +1389,15 @@
    "lumber_in": {
     "totals": {
      "target": 247,
-     "matched": 210,
-     "matched_canonical": 239,
+     "matched": 209,
+     "matched_canonical": 238,
      "differ": 5,
-     "missed": 3,
+     "missed": 4,
      "extra": 3,
      "invalid_files": 0,
      "by_target_tier": {
       "home": [
-       213,
+       212,
        220
       ],
       "nearby": [
@@ -1397,7 +1411,7 @@
      },
      "other_rows": {
       "terminal (table column)": 20,
-      "nearby": 21
+      "nearby": 20
      },
      "wire_rows_transcribed": {},
      "wire_reports_noted": 16,
@@ -1454,10 +1468,10 @@
        ]
       },
       "other_rows": {
-       "nearby": 21
+       "nearby": 20
       },
       "other_places": {
-       "Cleveland [nearby, 33.3 mi]": 21
+       "Cleveland [nearby, 33.3 mi]": 20
       },
       "wire_rows_transcribed": {},
       "wire_reports_noted": [
@@ -1468,12 +1482,16 @@
      },
      "ML_sn83035174_18700413e1": {
       "target": 26,
-      "matched": 24,
-      "matched_canonical": 24,
+      "matched": 23,
+      "matched_canonical": 23,
       "differ": 1,
-      "missed": 1,
+      "missed": 2,
       "extra": 1,
       "missed_rows": [
+       [
+        "bacon|",
+        ""
+       ],
        [
         "no1pickeral|",
         "60?"
@@ -1495,7 +1513,7 @@
       "invalid": false,
       "by_target_tier": {
        "home": [
-        24,
+        23,
         26
        ]
       },
@@ -1886,15 +1904,15 @@
    "lumber_out": {
     "totals": {
      "target": 225,
-     "matched": 216,
-     "matched_canonical": 218,
+     "matched": 215,
+     "matched_canonical": 217,
      "differ": 7,
-     "missed": 0,
+     "missed": 1,
      "extra": 0,
      "invalid_files": 0,
      "by_target_tier": {
       "home": [
-       192,
+       191,
        198
       ],
       "nearby": [
@@ -1908,7 +1926,7 @@
      },
      "other_rows": {
       "terminal (table column)": 20,
-      "nearby": 21
+      "nearby": 20
      },
      "wire_rows_transcribed": {},
      "wire_reports_noted": 16,
@@ -1965,10 +1983,10 @@
        ]
       },
       "other_rows": {
-       "nearby": 21
+       "nearby": 20
       },
       "other_places": {
-       "Cleveland [nearby, 33.3 mi]": 21
+       "Cleveland [nearby, 33.3 mi]": 20
       },
       "wire_rows_transcribed": {},
       "wire_reports_noted": [
@@ -1979,12 +1997,17 @@
      },
      "ML_sn83035174_18700413e1": {
       "target": 26,
-      "matched": 24,
-      "matched_canonical": 24,
+      "matched": 23,
+      "matched_canonical": 23,
       "differ": 2,
-      "missed": 0,
+      "missed": 1,
       "extra": 0,
-      "missed_rows": [],
+      "missed_rows": [
+       [
+        "bacon|",
+        ""
+       ]
+      ],
       "extra_rows": [],
       "differ_rows": [
        [
@@ -2001,7 +2024,7 @@
       "invalid": false,
       "by_target_tier": {
        "home": [
-        24,
+        23,
         26
        ]
       },
@@ -2288,15 +2311,15 @@
    "lumber_in": {
     "totals": {
      "target": 247,
-     "matched": 238,
-     "matched_canonical": 240,
+     "matched": 237,
+     "matched_canonical": 239,
      "differ": 7,
-     "missed": 0,
+     "missed": 1,
      "extra": 0,
      "invalid_files": 0,
      "by_target_tier": {
       "home": [
-       214,
+       213,
        220
       ],
       "nearby": [
@@ -2310,7 +2333,7 @@
      },
      "other_rows": {
       "terminal (table column)": 20,
-      "nearby": 21
+      "nearby": 20
      },
      "wire_rows_transcribed": {},
      "wire_reports_noted": 16,
@@ -2367,10 +2390,10 @@
        ]
       },
       "other_rows": {
-       "nearby": 21
+       "nearby": 20
       },
       "other_places": {
-       "Cleveland [nearby, 33.3 mi]": 21
+       "Cleveland [nearby, 33.3 mi]": 20
       },
       "wire_rows_transcribed": {},
       "wire_reports_noted": [
@@ -2381,12 +2404,17 @@
      },
      "ML_sn83035174_18700413e1": {
       "target": 26,
-      "matched": 24,
-      "matched_canonical": 24,
+      "matched": 23,
+      "matched_canonical": 23,
       "differ": 2,
-      "missed": 0,
+      "missed": 1,
       "extra": 0,
-      "missed_rows": [],
+      "missed_rows": [
+       [
+        "bacon|",
+        ""
+       ]
+      ],
       "extra_rows": [],
       "differ_rows": [
        [
@@ -2403,7 +2431,7 @@
       "invalid": false,
       "by_target_tier": {
        "home": [
-        24,
+        23,
         26
        ]
       },
@@ -2716,15 +2744,15 @@
    "lumber_out": {
     "totals": {
      "target": 225,
-     "matched": 217,
-     "matched_canonical": 219,
+     "matched": 216,
+     "matched_canonical": 218,
      "differ": 6,
-     "missed": 0,
+     "missed": 1,
      "extra": 0,
      "invalid_files": 0,
      "by_target_tier": {
       "home": [
-       193,
+       192,
        198
       ],
       "nearby": [
@@ -2809,12 +2837,17 @@
      },
      "ML_sn83035174_18700413e1": {
       "target": 26,
-      "matched": 24,
-      "matched_canonical": 24,
+      "matched": 23,
+      "matched_canonical": 23,
       "differ": 2,
-      "missed": 0,
+      "missed": 1,
       "extra": 0,
-      "missed_rows": [],
+      "missed_rows": [
+       [
+        "bacon|",
+        ""
+       ]
+      ],
       "extra_rows": [],
       "differ_rows": [
        [
@@ -2831,7 +2864,7 @@
       "invalid": false,
       "by_target_tier": {
        "home": [
-        24,
+        23,
         26
        ]
       },
@@ -3113,15 +3146,15 @@
    "lumber_in": {
     "totals": {
      "target": 247,
-     "matched": 237,
-     "matched_canonical": 239,
+     "matched": 236,
+     "matched_canonical": 238,
      "differ": 6,
-     "missed": 2,
+     "missed": 3,
      "extra": 2,
      "invalid_files": 0,
      "by_target_tier": {
       "home": [
-       213,
+       212,
        220
       ],
       "nearby": [
@@ -3206,12 +3239,17 @@
      },
      "ML_sn83035174_18700413e1": {
       "target": 26,
-      "matched": 24,
-      "matched_canonical": 24,
+      "matched": 23,
+      "matched_canonical": 23,
       "differ": 2,
-      "missed": 0,
+      "missed": 1,
       "extra": 0,
-      "missed_rows": [],
+      "missed_rows": [
+       [
+        "bacon|",
+        ""
+       ]
+      ],
       "extra_rows": [],
       "differ_rows": [
        [
@@ -3228,7 +3266,7 @@
       "invalid": false,
       "by_target_tier": {
        "home": [
-        24,
+        23,
         26
        ]
       },
@@ -4408,6 +4446,886 @@
       ],
       "reference_local_reports_flagged_wire": [],
       "reports": 3
+     }
+    }
+   }
+  },
+  "sonnet_single_r5": {
+   "cost_per_issue": 0.02770473076923077,
+   "retries": 0,
+   "repaired": {
+    "bbox_4_fields": 0,
+    "bbox_swapped": 0
+   },
+   "extra_zooms": 0,
+   "served": [],
+   "texts": {
+    "ML_sn82015486_18700113e1": "P\t3\nR\t3\t0.05 0.70 0.15 0.84\tM\tMARKETS.\tWhite Cloud\t\t\t\n\t\tWheat\t\t50@80\t\tu\t1\n\t\tCorn\t\t35\t\tu\t1\n\t\tOats\t\t25@30\t\tu\t1\n\t\tBarley\t\t65@80\t\tu\t1\n\t\tPotatoes\t\t20\t\tu\t1\n\t\tFlour\t\t2.25@3.00\tper 100\tu\t1\n\t\tLard\t\t20\t\tu\t1\n\t\tButter\t\t25\t\tu\t1\n\t\tEggs\t\t25\tper doz.\tu\t1\n\t\tHides\tflint\t15\tper lb\tu\t1\n\t\tSalt\t\t4.50\tper bbl.\tu\t1\n\t\tSugar\t\t14@20\tper lb\tu\t1\n\t\tCoffee\t\t25@28\t\tu\t1\n\t\tWool\twashed\t35@50\t\tu\t1\n\t\tDried Apples\t\t12½\t\tu\t1\n\t\tDried Peaches\t\t15\t\tu\t1\n\t\tFence Wire\t\t9½\t\tu\t1\n\t\tFence Nails\t\t6.00\tper keg\tu\t1\n\t\tLumber\t\t1.75\tper 100 ft.\tu\t1\n\t\tHogs\tgross\t7.50\tper 100\tu\t1\nR\t3\t0.05 0.70 0.15 0.84\tM\tMARKETS.\tSt. Joseph\t\t\t\n\t\tWheat\t\t50@95\t\tu\t1\n\t\tCorn\t\t50@60\t\tu\t1\n\t\tOats\t\t35\t\tu\t1\n\t\tBarley\t\t40@70\t\tu\t1\n\t\tPotatoes\t\t25@30\t\tu\t1\n\t\tFlour\t\t2.75@3.25\tper 100\tu\t1\n\t\tBacon\t\t18@19\tper lb\tu\t1\n\t\tHams\t\t18@19\t\tu\t1\n\t\tLard\t\t15@16\t\tu\t1\n\t\tButter\t\t25@30\t\tu\t1\n\t\tEggs\t\t23@28\tper doz.\tu\t1\n\t\tHides\tflint\t17\tper lb\tu\t1\n\t\tSalt\t\t3.25\tper bbl.\tu\t1\n\t\tSugar\t\t15@18\tper lb\tu\t1\n\t\tCoffee\t\t21@25\t\tu\t1\n\t\tWool\twashed\t47@50\t\tu\t1\n\t\tDried Apples\t\t8½@9\t\tu\t1\n\t\tDried Peaches\t\t11@12\t\tu\t1\n\t\tFence Nails\t\t5.25\tper keg\tu\t1\n\t\tHogs\tgross\t7.00@8.00\tper 100\tu\t1\nR\t3\t0.05 0.70 0.15 0.84\tM\tMARKETS.\tSt. Louis\t\t\t\n\t\tWheat\t\t85@1.20\t\tu\t1\n\t\tCorn\t\t72@81\t\tu\t1\n\t\tOats\t\t47@48\t\tu\t1\n\t\tBarley\t\t70@1.50\t\tu\t1\n\t\tPotatoes\t\t32@40\t\tu\t1\n\t\tFlour\t\t2.00@3.40\tper 100\tu\t1\n\t\tBacon\t\t14@18\tper lb\tu\t1\n\t\tHams\t\t21\t\tu\t1\n\t\tLard\t\t16½@18\t\tu\t1\n\t\tButter\t\t23@36\t\tu\t1\n\t\tEggs\t\t33@37\tper doz.\tu\t1\n\t\tHides\tflint\t19@20\tper lb\tu\t1\n\t\tSalt\t\t2.75\tper bbl.\tu\t1\n\t\tSugar\t\t11@15½\tper lb\tu\t1\n\t\tCoffee\t\t20@25\t\tu\t1\n\t\tWool\twashed\t51@53\t\tu\t1\n\t\tDried Apples\t\t6@7¾\t\tu\t1\n\t\tDried Peaches\t\t8@9½\t\tu\t1\n\t\tFence Nails\t\t5.25\tper keg\tu\t1\n\t\tHogs\tgross\t8.50@9.00\tper 100\tu\t1\nN\tOne table with three columns (White Cloud, St. Joseph, St. Louis); St. Louis transcribed in full because the table includes St. Joseph. Bacon, Hams and Fence Wire/Lumber have no White Cloud price for some rows.",
+    "ML_sn83035083_18700113e1": "P\t1\nR\t1\t0.50 0.76 0.69 0.83\tM\tRAVENNA MARKET.\tRavenna\t\tBuyers pay the following prices:\t\n\t\tWheat\t\t$1 10\t\tb\t1\n\t\tRye\t\t90\t\tb\t1\n\t\tCorn\t\t70\t\tb\t1\n\t\tOats\t\t40\t\tb\t1\n\t\tBarley\t\t1 00\t\tb\t1\n\t\tFlour\t\t6 00@7 40\t\tb\t1\n\t\tPotatoes\t\t30@35\t\tb\t1\n\t\tWhite Beans\t\t1 50\t\tb\t1\n\t\tGreen Apples\t\t75@1 00\t\tb\t1\n\t\tDried Apples\t\t10\t\tb\t1\n\t\tRags\t\t3\t\tb\t1\n\t\tHay\tper ton\t12 00@15 00\t\tb\t1\n\t\tButter\t\t25@28\t\tb\t1\n\t\tCheese, dull\t\t10@14\t\tb\t1\n\t\tEggs\t\t22@25\t\tb\t1\n\t\tBeef\t\t8@9\t\tb\t1\n\t\tTallow\t\t9\t\tb\t1\n\t\tPork\t\t15@18\t\tb\t1\n\t\tHams\t\t18\t\tb\t1\n\t\tShoulders\t\t14\t\tb\t1\n\t\tSides\t\t16\t\tb\t1\n\t\tLard\t\t18\t\tb\t1\n\t\tHoney\t\t30\t\tb\t1\n\t\tBeeswax\t\t25@30\t\tb\t1\nR\t1\t0.50 0.83 0.69 0.95\tM\tMARKETS.\tCleveland, Ohio\tJan. 10, 1870\t\t\n\t\tFlour\tCity made XXX white\t7.25@7.50\t\tu\t1\n\t\tFlour\tCountry made XX spring\t5.50@5.75\t\tu\t1\n\t\tWheat\tNo. 1 red winter\t1.11\t\tu\t1\n\t\tOats\tNo. 1 State\t50c\t\tu\t1\n\t\tPork\tNo. 1 mess\t28.00\t\tu\t1\n\t\tPork\tNo. 2\t27.00\t\tu\t1\n\t\tPork\tClear\t30.00@31.00\t\tu\t1\n\t\tLard\tCity rendered, in tierces\t17½c\t\tu\t1\n\t\tLard\tin kegs\t18c\t\tu\t1\n\t\tLard\tcountry rendered\t17@17½c\t\tu\t1\n\t\tButter\tWestern Reserve roll and tub\t30@32c\t\tu\t1\n\t\tButter\tcommon to medium grades\t24@28c\t\tu\t1\n\t\tCheese\tFactory, in large lots\t18@18¼c\t\tu\t1\n\t\tCheese\tsmall lots selected\t19@19¼c\t\tu\t1\n\t\tCheese\tDairy\t16¼@17½c\t\tu\t1\n\t\tEggs\tfresh\t30@31c\t\tu\t1\n\t\tPotatoes\tPeachblows\t45@50c\t\tu\t1\n\t\tPoultry\tTurkeys\t15@16c\tper lb.\tu\t1\n\t\tPoultry\tChickens\t12@13c\tper lb.\tu\t1\n\t\tPoultry\tDucks\t15@16c\tper lb.\tu\t1\nR\t1\t0.50 0.93 0.69 0.96\tW\tNEW YORK\tNew York\t\tJan. 11, 1870\t\nN\tCleveland report listed in full as near paper. New York report appears at about y 0.88-0.94 and is noted only; bbox approximate. Image 2 is store advertising only.",
+    "ML_sn83035174_18700413e1": "P\t2 3 4\nR\t3\t0.715 0.17 0.822 0.327\tM\tASHLAND PRICES CURRENT.\tAshland\tCORRECTED WEEKLY BY\tSTOFER & KAGEY, West End of Main Street, Ashland, O.\t\n\t\tFlour\t\t6,00\tper barrel\tu\t1\n\t\tWheat\t\t1,00\tper bushel\tu\t1\n\t\tCorn\t\t70\tper bushel\tu\t1\n\t\tOats\t\t48\tper bushel\tu\t1\n\t\tRye\t\t75\tper bushel\tu\t1\n\t\tBarley\t\t75 to 1,00\tper bushel\tu\t1\n\t\tButter\t\t26\tper pound\tu\t1\n\t\tEggs\t\t15\tper dozen\tu\t1\n\t\tCheese\t\t20\tper pound\tu\t1\n\t\tLard\t\t14\tper pound\tu\t1\n\t\tTallow\t\t7\tper pound\tu\t1\n\t\tBeans\t\t2,00\tper bushel\tu\t1\n\t\tDried apples\t\t9\tper pound\tu\t1\n\t\tDried peaches\t\t12\tper pound\tu\t1\n\t\tDried peaches\tpealed\t15\t\tu\t1\n\t\tClover seed\t\t7,50\tper bushel\tu\t1\n\t\tSalt\t\t2,75\tper barrel\tu\t1\n\t\tTimothy seed\t\t3,00\tper bushel\tu\t1\n\t\tHam\t\t16\tper pound\tu\t1\n\t\tShoulder\t\t12\tper pound\tu\t1\n\t\tNo. 1 white fish\t\t7,00\tper barrel\tu\t1\n\t\tNo. 1 pickeral\t\t6,0[0]\tper half barrel\tu\t1\n\t\tWhite bass\t\t6,25\tper half barrel\tu\t1\n\t\tHerring\t\t6,00\tper half barrel\tu\t1\n\t\tCoal\t\t4,50\tper ton\tu\t1\nR\t3\t0.715 0.335 0.82 0.445\tW\tCINCINNATI MARKET\tCincinnati\t\t\t\nR\t3\t0.715 0.446 0.82 0.546\tW\tCLEVELAND MARKET.\tCleveland\t\t\t\nR\t4\t0.715 0.552 0.82 0.612\tW\tNew York Market.\tNew York\t\t\t\nR\t4\t0.715 0.619 0.82 0.668\tW\tPhiladelphia Market.\tPhiladelphia\t\t\t\nN\tBacon line in Ashland list has a dash for price (no price), omitted. Page 1 meat market items are advertisements only.",
+    "ML_sn83035595_18701230e1": "P\t2 3\nR\t3\t0.19 0.01 0.25 0.10\tM\tWheat, $1,05.\tDelaware\t\t\t\t\n\t\tWheat\t\t$1,05\t\tu\t1\n\t\tCorn\t\t40@45c.\t\tu\t1\n\t\tOats\t\t35c.\t\tu\t1\n\t\tBuckwheat\t\t70c.\t\tu\t1\n\t\tBuckwheat Flour\t\t4@5c.\t\tu\t1\n\t\tMeal\t\t80c.\t\tu\t1\n\t\tFlour\t\t$5,50@$6,50\t\tu\t1\n\t\tClover Seed\t\t$5,50\t\tu\t1\n\t\tTimothy Seed\t\t$4,50\t\tu\t1\n\t\tButter\t\t25c.\t\tu\t1\n\t\tEggs\t\t25c.\t\tu\t1\nN\tPage 3 market list has no heading; the paper's own market assumed (Delaware). The list may continue above the image edge.",
+    "ML_sn84024207_18700113e1": "P\t1 2\nR\t1\t0.48 0.00 0.60 0.18\tW\tNew York Market.\tNew York\tJan. 10\t\t\nR\t1\t0.48 0.14 0.60 0.30\tW\tNew York Cattle Market.\tNew York\tJan. 10\t\t\nR\t2\t0.37 0.67 0.49 0.76\tM\tLancaster Markets.\tLancaster\t\t\t\n\t\tFlour\t\t$6 00@6 50\tbbl\tu\t1\n\t\tWheat\t\t95@1 00\tbu\tu\t1\n\t\tCorn\t\t60@65\tbu\tu\t1\n\t\tRye\t\t65@70\tbu\tu\t1\n\t\tBarley\t\t120@125\tbu\tu\t1\n\t\tOats\t\t40\tbu\tu\t1\n\t\tPotatoes\tnew\t40@50\tbu\tu\t1\n\t\tOnions\t\t60@80\tbu\tu\t1\n\t\tButter\t\t25@28\tlb\tu\t1\n\t\tLard\t\t16@20\tlb\tu\t1\n\t\tHams\t\t18@20\tlb\tu\t1\n\t\tSides\t\t16@12\tlb\tu\t1\n\t\tShoulders\t\t15@10\tlb\tu\t1\n\t\tTallow\t\t8½@9\tlb\tu\t1\n\t\tEggs\t\t20@25\tdoz\tu\t1\n\t\tHay\t\t12@10\tton\tu\t1\n\t\tDried Apples\t\t\tlb\tu\t0\n\t\tPeaches\t\t\tlb\tu\t0\nR\t2\t0.37 0.80 0.49 0.97\tW\tCincinnati Market.\tCincinnati\tJan. 10\t\t\nN\tThe Lancaster table is slightly cropped on the left; Dried Apples and Peaches prices unreadable. The Cincinnati report is a wire report, so it is noted only. Page 4 images are advertisements only (Country Produce wanted, Wool wanted), with no prices.",
+    "ML_sn84024207_18700526e1": "P\t1 2 3\nN\tNo market price reports found. Image 1 has a Reber, Kutz & Ulrick advertisement (wool wanted, country produce taken in exchange for goods) with no prices. Image 2 has a store advertisement for country produce wanted at the highest market price, with no prices. Image 3 has farm articles (Largest Farm in England, oat seed, pruning grapes) with no market prices.",
+    "ML_sn84027183_18700414e1": "P\t1 2\nR\t2\t0.82 0.66 0.97 0.71\tW\tNEW YORK\tNew York\tApril 8, 1870\t\t\nR\t2\t0.82 0.71 0.97 0.795\tW\tCHICAGO\tChicago\t\t\t\nR\t2\t0.82 0.794 0.97 0.838\tW\tCINCINNATI\tCincinnati\t\t\t\nR\t2\t0.82 0.84 0.97 0.885\tW\tST. LOUIS\tSt. Louis\t\t\t\nR\t2\t0.82 0.888 0.97 0.914\tW\tMILWAUKEE\tMilwaukee\t\t\t\nR\t2\t0.82 0.917 0.97 0.944\tW\tCLEVELAND\tCleveland\t\t\t\nR\t1\t0.778 0.52 0.921 0.567\tW\tLatest News: In Chicago market\tChicago\tMonday\t\t\nR\t1\t0.778 0.568 0.921 0.594\tW\tLatest News: In St. Louis market\tSt. Louis\tMonday\t\t",
+    "ML_sn84027239_18700223e1": "P\t2\nR\t2\t0.74 0.35 0.87 0.52\tM\tMcGregor Wholesale Market Report.\tMcGregor, Iowa\tWednesday, Feb. 16, 1870.\tCorrected by Peterson & Larson, Druggists and Grocers\t\n\t\tProduce\tWheat\tNo. 1\t72\t\tu\t1\n\t\tProduce\tWheat\tNo. 2\t65\t\tu\t1\n\t\tProduce\tCorn\t\t50@55\t\tu\t1\n\t\tProduce\tBarley\t\t75\t\tu\t1\n\t\tProduce\tOats\t\t37\t\tu\t1\n\t\tProduce\tFlour\t\t5@5 50\t\tu\t1\n\t\tProduce\tDressed Hogs\t\t10 00@10 40\tdividing on 200\tu\t1\n\t\tProduce\tPotatoes\t\t40@50\t\tu\t1\n\t\tProduce\tButter, firkin\t\t20@25\t\tu\t1\n\t\tProduce\tButter, roll\t\t20\t\tu\t1\n\t\tProduce\tEggs\t\t25\t\tu\t1\n\t\tProduce\tDried Apples\t\t10@12½\t\tu\t1\n\t\tProduce\tGreen Apples\t\t3 00@4 50\t\tu\t1\n\t\tGroceries\tPortland Sugar\t\t12\t\tu\t1\n\t\tGroceries\tCuba sugar, com.\t\t12½@13½\t\tu\t1\n\t\tGroceries\tN.O., com. to ch'ce\t\t13@14\t\tu\t1\n\t\tGroceries\tCoffee Sugar\t\t14@15\t\tu\t1\n\t\tGroceries\tPow'd & Crsh'd\t\t16@16½\t\tu\t1\n\t\tGroceries\tSyrup\t\t75@1 10\t\tu\t1\n\t\tGroceries\tMolasses\t\t65@90\t\tu\t1\n\t\tGroceries\tCandy\t\t18@19\t\tu\t1\n\t\tGroceries\tRaisins, layer, New\t\t5 50\t\tu\t1\n\t\tGroceries\tAlcohol\t\t2 20\t\tu\t1\n\t\tGroceries\tWhisky\t\t1 00\t\tu\t1\n\t\tGroceries\tRio Coffee\t\t21@24\t\tu\t1\n\t\tGroceries\tJava Coffee\t\t32@34\t\tu\t1\n\t\tGroceries\tCrackers\t\t7@8\t\tu\t1\n\t\tGroceries\tSaleratus\t\t9@11\t\tu\t1\n\t\tGroceries\tTobacco, plug\t\t60@75\t\tu\t1\n\t\tGroceries\tTobacco, smoking\t\t25@80\t\tu\t1\n\t\tGroceries\tTobacco, fine cut\t\t65@1 10\t\tu\t1\n\t\tGroceries\tSalt, coarse\t\t3 25\t\tu\t1\n\t\tGroceries\tSalt, fine\t\t3 25\t\tu\t1\n\t\tGroceries\tSalt, Dairy\t\t6 75\t\tu\t1\n\t\tGroceries\tKerosene Oil\t\t35\t\tu\t1\n\t\tFish\tMackerel, ½ bbl., 1\t\t14 00\t\tu\t1\n\t\tFish\tMackerel, Kitts\t\t3 00\t\tu\t1\n\t\tFish\tTrout, ½ bbl.\t\t8 00\t\tu\t1\n\t\tFish\tTrout, Kitts\t\t2 25\t\tu\t1\n\t\tFish\tWhite, ½ bbl.\t\t9 00\t\tu\t1\n\t\tFish\tWhite, Kitts\t\t2 75\t\tu\t1\n\t\tFish\tCod, summercure\t\t9 00\t\tu\t1\n\t\tMiscellaneous\tPlaster Paris\t\t6 00\t\tu\t1\n\t\tMiscellaneous\tWater Lime\t\t3 50\t\tu\t1\n\t\tMiscellaneous\tCement, Louisville\t\t3 50\t\tu\t1\n\t\tMiscellaneous\tHay\t\t12 00\t\tu\t1",
+    "ML_sn84028490_18700713e1": "P\t1\nR\t1\t0.05 0.50 0.16 0.53\tM\tStreet Market.\tCanton\t\t\t\n\t\tWheat\t\t$1,10@1,15\t\tu\t1\n\t\tCorn\t\t75 cts.\t\tu\t1\n\t\tOats\t\t45@50cts.\t\tu\t1\n\t\tRye\t\t80 cts.\t\tu\t1\n\t\tNew Potatoes\t\t$1@1,50\t\tu\t1\n\t\tHay\t\t$7.\t\tu\t1",
+    "ML_sn85038121_18700120e1": "P\t2\nR\t2\t0.605 0.495 0.752 0.648\tM\tWholesale Market.\tGallipolis\tJan. 20, 1870\tCorrected Weekly by HENKING, ALLEMONG & Co\t\n\t\tWheat\tRed\t1 05@1 10\tper bushel\tu\t1\n\t\tWheat\tWhite\t1 10@1 15\tper bushel\tu\t1\n\t\tFlour\t\t5 00@7 00\tper barrel\tu\t1\n\t\tApples\tGreen\t2 00@3 00\tper bushel\tu\t1\n\t\tSugar-cured Hams\t\t29@22\tper pound\tu\t1\n\t\tOnions\t\t0 80@1 00\tper bushel\tu\t1\n\t\tCorn in the car\t\t60@65\t\tu\t1\n\t\tOats\t\t40@45\tper bushel\tu\t1\n\t\tFlax Seed\t\t1 50@1 60\tper bushel\tu\t1\n\t\tTimothy Seed\t\t0 00@5 00\tper bushel\tu\t1\n\t\tClover Seed\t\t9 50@0 00\tper bushel\tu\t1\n\t\tPotatoes\t\t40@50\tper bushel\tu\t1\n\t\tChickens\t\t0 00@2 50\tper dozen\tu\t1\n\t\tBeans\t\t2 00@2 50\tper bushel\tu\t1\n\t\tCorn Meal\t\t70@80\tper bushel\tu\t1\n\t\tSugar\tCuba\t12@13¼\tper pound\tu\t1\n\t\tSugar\tN. O.\t14@15½\tper pound\tu\t1\n\t\tSugar\tRefined\t15¾@17\tper pound\tu\t1\n\t\tCoffee\tRio\t20@24\tper pound\tu\t1\n\t\tTea\t\t85@1 80\tper pound\tu\t1\n\t\tMolasses\tN.O. choice\t80@90\tper gal\tu\t1\n\t\tSyrup\t\t60@1 10\t\tu\t1\n\t\tSorghum\t\t40@60\t\tu\t1\n\t\tBacon\tClear Sides\t00@00\tper lb.\tu\t0\n\t\tShoulders\t\t00@00\t\tu\t0\n\t\tLard\t\t18@20\tper pound\tu\t1\n\t\tCheese\t\t18@19\tper pound\tu\t1\n\t\tButter\t\t25@30\tper pound\tu\t1\n\t\tEggs\t\t25@30\tper dozen\tu\t1\n\t\tSalt\t\t2 40@2 50\tper barrel\tu\t1\nN\tSugar-cured Hams printed 29 to 22; Molasses upper price read as 09/90. Page 1 image holds only ads (Henking, Allemong & Co. wholesale grocers ad) with no prices.",
+    "ML_sn85038121_18700421e1": "P\t1\nN\tImage shows only the masthead and a wholesale grocer advertisement (Henking, Allemong & Co.); no market report or price list visible.",
+    "ML_sn87058333_18700825e1": "P\t1 2\nR\t1\t0.46 0.095 0.60 0.145\tM\tMARKET REPORTS.\tOrford\t\t\t\n\t\tWheat\tNo. 1\t.80\t\tu\t1\n\t\tWheat\tNo. 2\t.78\t\tu\t1\n\t\tWheat\tNo. 3\t.75\t\tu\t1\n\t\tCorn\tin Ear\t.55\t\tu\t1\n\t\tOats\t\t.25\t\tu\t1\n\t\tHogs\tLive\t7to7¼\t\tu\t1\n\t\tCattle\tLive\t4to5\t\tu\t1\nR\t1\t0.46 0.145 0.60 0.265\tM\tTOLEDO.\tToledo\t\t\t\n\t\tFlour\t\t3.50\tper 100 pounds\tu\t1\n\t\tMiddlings\t\t1.25\tper 100 pounds\tu\t1\n\t\tBran\t\t75c\tper 100 pounds\tu\t1\n\t\tBuckwheat\t\t4.00\tper 100\tu\t1\n\t\tCorn Meal\t\t2.00\tper 100\tu\t1\n\t\tOats\t\t30to35\tper bushel\tu\t1\n\t\tCorn\tin ear\t25to30\t\tu\t1\n\t\tPotatoes\t\t70c\t\tu\t1\n\t\tBeans\t\t2.00\t\tu\t1\n\t\tButter\t\t17c\tper pound\tu\t1\n\t\tCheese\t\t15 to 25c\t\tu\t1\n\t\tEggs\t\t8c\tper dozen\tu\t1\n\t\tHogs\tlive\t7c\t\tu\t1\n\t\tPork\tretail\t15c\t\tu\t1\n\t\tBeef\tlive\t$3 to 3½\t\tu\t1\n\t\tBeef\tretail\t8 to 12½c\tper pound\tu\t1\n\t\tChickens\t\t$2.50\tper doz.\tu\t1\nR\t1\t0.46 0.275 0.60 0.40\tM\tPrice Current of Lumber, etc.\tTama City\t\t\t\n\t\tLumber\t1st Clear all thicknesses\t$63 00\t\tu\t1\n\t\tLumber\t2d Clear all thicknesses\t53 00\t\tu\t1\n\t\tLumber\t3d Clear all thicknesses\t38 00\t\tu\t1\n\t\tLumber\tNo. 1 Dressed Flooring\t42 00\t\tu\t1\n\t\tLumber\tNo. 2 Dressed Flooring\t32 00\t\tu\t1\n\t\tLumber\tClear Dressed Siding\t27 00\t\tu\t1\n\t\tLumber\t2d Clear Dressed Siding\t21 00\t\tu\t1\n\t\tLumber\tStock Boards Dressed\t31 00\t\tu\t1\n\t\tLumber\tBattens Dressed\t32 00\t\tu\t1\n\t\tLumber\tBattens O. G. or Beveled\t43 00\t\tu\t1\n\t\tLumber\tStock Boards and Battens Rough\t28 00\t\tu\t1\n\t\tLumber\tCommon Boards 12 and 14 foot\t23 00\t\tu\t1\n\t\tLumber\tCommon Boards 16 foot and over\t21 00\t\tu\t1\n\t\tLumber\tFencing\t22 00\t\tu\t1\n\t\tLumber\tJoist, Studding and Timber 12 and 14 foot\t23 00\t\tu\t1\n\t\tLumber\tJoist, Studding and Timber, 16 foot\t22 00\t\tu\t1\n\t\tLumber\tFor each add'l foot over 16 per M\t1 00\t\tu\t1\n\t\tShingles\t\"A\" Shingles\t4 70\t\tu\t1\n\t\tShingles\tNo. 1 Shingles\t2 50\t\tu\t1\n\t\tLath\t\t3 70\t\tu\t1\n\t\tLumber\tSquare Pickets per M\t26 00\t\tu\t1\n\t\tLumber\tFlat Pickets\t21 00\t\tu\t1\nN\tPage 4 Dennis Beale ad (Orford produce dealer, pays highest market price) has no prices; skipped. Lumber table bbox approximate; section ran slightly beyond 0.40 into Sheriff's notice is not part of it.",
+    "ML_sn87075001_18700114e1": "P\t3\nR\t3\t0.185 0.071 0.303 0.115\tW\tNEW YORK\tNew York\t\t\t\nR\t3\t0.185 0.116 0.303 0.186\tW\tCHICAGO\tChicago\t\t\t\nR\t3\t0.185 0.187 0.303 0.256\tW\tMILWAUKEE\tMilwaukee\t\t\t\nR\t3\t0.185 0.257 0.303 0.291\tW\tCINCINNATI\tCincinnati\t\t\t\nR\t3\t0.185 0.294 0.303 0.339\tW\tST. LOUIS\tSt. Louis\t\t\t"
+   },
+   "first_errors": {},
+   "lumber_out": {
+    "totals": {
+     "target": 225,
+     "matched": 186,
+     "matched_canonical": 214,
+     "differ": 8,
+     "missed": 3,
+     "extra": 0,
+     "invalid_files": 0,
+     "by_target_tier": {
+      "home": [
+       188,
+       198
+      ],
+      "nearby": [
+       20,
+       20
+      ],
+      "unknown": [
+       6,
+       7
+      ]
+     },
+     "other_rows": {
+      "terminal (table column)": 20,
+      "nearby (table column)": 20
+     },
+     "wire_rows_transcribed": {},
+     "wire_reports_noted": 21,
+     "reference_local_reports_flagged_wire": 0
+    },
+    "per_issue": {
+     "ML_sn82015486_18700113e1": {
+      "target": 40,
+      "matched": 40,
+      "matched_canonical": 40,
+      "differ": 0,
+      "missed": 0,
+      "extra": 0,
+      "missed_rows": [],
+      "extra_rows": [],
+      "differ_rows": [],
+      "invalid": false,
+      "by_target_tier": {
+       "home": [
+        20,
+        20
+       ],
+       "nearby": [
+        20,
+        20
+       ]
+      },
+      "other_rows": {
+       "terminal (table column)": 20
+      },
+      "other_places": {
+       "St. Louis [terminal (table column), 288.0 mi]": 20
+      },
+      "wire_rows_transcribed": {},
+      "wire_reports_noted": [],
+      "reference_local_reports_flagged_wire": [],
+      "reports": 3
+     },
+     "ML_sn83035083_18700113e1": {
+      "target": 24,
+      "matched": 24,
+      "matched_canonical": 24,
+      "differ": 0,
+      "missed": 0,
+      "extra": 0,
+      "missed_rows": [],
+      "extra_rows": [],
+      "differ_rows": [],
+      "invalid": false,
+      "by_target_tier": {
+       "home": [
+        24,
+        24
+       ]
+      },
+      "other_rows": {
+       "nearby (table column)": 20
+      },
+      "other_places": {
+       "Cleveland, Ohio [nearby (table column), 33.3 mi]": 20
+      },
+      "wire_rows_transcribed": {},
+      "wire_reports_noted": [
+       "New York"
+      ],
+      "reference_local_reports_flagged_wire": [],
+      "reports": 3
+     },
+     "ML_sn83035174_18700413e1": {
+      "target": 26,
+      "matched": 24,
+      "matched_canonical": 24,
+      "differ": 1,
+      "missed": 1,
+      "extra": 0,
+      "missed_rows": [
+       [
+        "bacon|",
+        ""
+       ]
+      ],
+      "extra_rows": [],
+      "differ_rows": [
+       [
+        "no1pickeral|",
+        "60?",
+        "600"
+       ]
+      ],
+      "invalid": false,
+      "by_target_tier": {
+       "home": [
+        24,
+        26
+       ]
+      },
+      "other_rows": {},
+      "other_places": {},
+      "wire_rows_transcribed": {},
+      "wire_reports_noted": [
+       "Cincinnati",
+       "Cleveland",
+       "New York",
+       "Philadelphia"
+      ],
+      "reference_local_reports_flagged_wire": [],
+      "reports": 5
+     },
+     "ML_sn83035595_18701230e1": {
+      "target": 11,
+      "matched": 11,
+      "matched_canonical": 11,
+      "differ": 0,
+      "missed": 0,
+      "extra": 0,
+      "missed_rows": [],
+      "extra_rows": [],
+      "differ_rows": [],
+      "invalid": false,
+      "by_target_tier": {
+       "home": [
+        11,
+        11
+       ]
+      },
+      "other_rows": {},
+      "other_places": {},
+      "wire_rows_transcribed": {},
+      "wire_reports_noted": [],
+      "reference_local_reports_flagged_wire": [],
+      "reports": 1
+     },
+     "ML_sn84024207_18700113e1": {
+      "target": 18,
+      "matched": 14,
+      "matched_canonical": 15,
+      "differ": 1,
+      "missed": 2,
+      "extra": 0,
+      "missed_rows": [
+       [
+        "driedapples|",
+        "0"
+       ],
+       [
+        "driedpeaches|",
+        "13"
+       ]
+      ],
+      "extra_rows": [],
+      "differ_rows": [
+       [
+        "wheat|",
+        "95@160",
+        "95@100"
+       ]
+      ],
+      "invalid": false,
+      "by_target_tier": {
+       "home": [
+        15,
+        18
+       ]
+      },
+      "other_rows": {},
+      "other_places": {},
+      "wire_rows_transcribed": {},
+      "wire_reports_noted": [
+       "New York",
+       "New York",
+       "Cincinnati"
+      ],
+      "reference_local_reports_flagged_wire": [],
+      "reports": 4
+     },
+     "ML_sn84024207_18700526e1": {
+      "target": 0,
+      "matched": 0,
+      "matched_canonical": 0,
+      "differ": 0,
+      "missed": 0,
+      "extra": 0,
+      "missed_rows": [],
+      "extra_rows": [],
+      "differ_rows": [],
+      "invalid": false,
+      "by_target_tier": {},
+      "other_rows": {},
+      "other_places": {},
+      "wire_rows_transcribed": {},
+      "wire_reports_noted": [],
+      "reference_local_reports_flagged_wire": [],
+      "reports": 0
+     },
+     "ML_sn84027183_18700414e1": {
+      "target": 0,
+      "matched": 0,
+      "matched_canonical": 0,
+      "differ": 0,
+      "missed": 0,
+      "extra": 0,
+      "missed_rows": [],
+      "extra_rows": [],
+      "differ_rows": [],
+      "invalid": false,
+      "by_target_tier": {},
+      "other_rows": {},
+      "other_places": {},
+      "wire_rows_transcribed": {},
+      "wire_reports_noted": [
+       "New York",
+       "Chicago",
+       "Cincinnati",
+       "St. Louis",
+       "Milwaukee",
+       "Cleveland",
+       "Chicago",
+       "St. Louis"
+      ],
+      "reference_local_reports_flagged_wire": [],
+      "reports": 8
+     },
+     "ML_sn84027239_18700223e1": {
+      "target": 46,
+      "matched": 44,
+      "matched_canonical": 45,
+      "differ": 1,
+      "missed": 0,
+      "extra": 0,
+      "missed_rows": [],
+      "extra_rows": [],
+      "differ_rows": [
+       [
+        "tobacco|smoking",
+        "25@30",
+        "25@80"
+       ]
+      ],
+      "invalid": false,
+      "by_target_tier": {
+       "home": [
+        45,
+        46
+       ]
+      },
+      "other_rows": {},
+      "other_places": {},
+      "wire_rows_transcribed": {},
+      "wire_reports_noted": [],
+      "reference_local_reports_flagged_wire": [],
+      "reports": 1
+     },
+     "ML_sn84028490_18700713e1": {
+      "target": 6,
+      "matched": 6,
+      "matched_canonical": 6,
+      "differ": 0,
+      "missed": 0,
+      "extra": 0,
+      "missed_rows": [],
+      "extra_rows": [],
+      "differ_rows": [],
+      "invalid": false,
+      "by_target_tier": {
+       "home": [
+        6,
+        6
+       ]
+      },
+      "other_rows": {},
+      "other_places": {},
+      "wire_rows_transcribed": {},
+      "wire_reports_noted": [],
+      "reference_local_reports_flagged_wire": [],
+      "reports": 1
+     },
+     "ML_sn85038121_18700120e1": {
+      "target": 30,
+      "matched": 0,
+      "matched_canonical": 26,
+      "differ": 4,
+      "missed": 0,
+      "extra": 0,
+      "missed_rows": [],
+      "extra_rows": [],
+      "differ_rows": [
+       [
+        "apples|green",
+        "2?0to300",
+        "200@300"
+       ],
+       [
+        "sugarcuredhams|",
+        "20to22",
+        "29@22"
+       ],
+       [
+        "sugar|cuba",
+        "12to131/2",
+        "12@131/4"
+       ],
+       [
+        "molasses|nochoice",
+        "80to0?",
+        "80@90"
+       ]
+      ],
+      "invalid": false,
+      "by_target_tier": {
+       "home": [
+        26,
+        30
+       ]
+      },
+      "other_rows": {},
+      "other_places": {},
+      "wire_rows_transcribed": {},
+      "wire_reports_noted": [],
+      "reference_local_reports_flagged_wire": [],
+      "reports": 1
+     },
+     "ML_sn85038121_18700421e1": {
+      "target": 0,
+      "matched": 0,
+      "matched_canonical": 0,
+      "differ": 0,
+      "missed": 0,
+      "extra": 0,
+      "missed_rows": [],
+      "extra_rows": [],
+      "differ_rows": [],
+      "invalid": false,
+      "by_target_tier": {},
+      "other_rows": {},
+      "other_places": {},
+      "wire_rows_transcribed": {},
+      "wire_reports_noted": [],
+      "reference_local_reports_flagged_wire": [],
+      "reports": 0
+     },
+     "ML_sn87058333_18700825e1": {
+      "target": 24,
+      "matched": 23,
+      "matched_canonical": 23,
+      "differ": 1,
+      "missed": 0,
+      "extra": 0,
+      "missed_rows": [],
+      "extra_rows": [],
+      "differ_rows": [
+       [
+        "hogs|live",
+        "7to73/4",
+        "7to71/4"
+       ]
+      ],
+      "invalid": false,
+      "by_target_tier": {
+       "unknown": [
+        6,
+        7
+       ],
+       "home": [
+        17,
+        17
+       ]
+      },
+      "other_rows": {},
+      "other_places": {},
+      "wire_rows_transcribed": {},
+      "wire_reports_noted": [],
+      "reference_local_reports_flagged_wire": [],
+      "reports": 3
+     },
+     "ML_sn87075001_18700114e1": {
+      "target": 0,
+      "matched": 0,
+      "matched_canonical": 0,
+      "differ": 0,
+      "missed": 0,
+      "extra": 0,
+      "missed_rows": [],
+      "extra_rows": [],
+      "differ_rows": [],
+      "invalid": false,
+      "by_target_tier": {},
+      "other_rows": {},
+      "other_places": {},
+      "wire_rows_transcribed": {},
+      "wire_reports_noted": [
+       "New York",
+       "Chicago",
+       "Milwaukee",
+       "Cincinnati",
+       "St. Louis"
+      ],
+      "reference_local_reports_flagged_wire": [],
+      "reports": 5
+     }
+    }
+   },
+   "lumber_in": {
+    "totals": {
+     "target": 247,
+     "matched": 208,
+     "matched_canonical": 236,
+     "differ": 8,
+     "missed": 3,
+     "extra": 0,
+     "invalid_files": 0,
+     "by_target_tier": {
+      "home": [
+       210,
+       220
+      ],
+      "nearby": [
+       20,
+       20
+      ],
+      "unknown": [
+       6,
+       7
+      ]
+     },
+     "other_rows": {
+      "terminal (table column)": 20,
+      "nearby (table column)": 20
+     },
+     "wire_rows_transcribed": {},
+     "wire_reports_noted": 21,
+     "reference_local_reports_flagged_wire": 0
+    },
+    "per_issue": {
+     "ML_sn82015486_18700113e1": {
+      "target": 40,
+      "matched": 40,
+      "matched_canonical": 40,
+      "differ": 0,
+      "missed": 0,
+      "extra": 0,
+      "missed_rows": [],
+      "extra_rows": [],
+      "differ_rows": [],
+      "invalid": false,
+      "by_target_tier": {
+       "home": [
+        20,
+        20
+       ],
+       "nearby": [
+        20,
+        20
+       ]
+      },
+      "other_rows": {
+       "terminal (table column)": 20
+      },
+      "other_places": {
+       "St. Louis [terminal (table column), 288.0 mi]": 20
+      },
+      "wire_rows_transcribed": {},
+      "wire_reports_noted": [],
+      "reference_local_reports_flagged_wire": [],
+      "reports": 3
+     },
+     "ML_sn83035083_18700113e1": {
+      "target": 24,
+      "matched": 24,
+      "matched_canonical": 24,
+      "differ": 0,
+      "missed": 0,
+      "extra": 0,
+      "missed_rows": [],
+      "extra_rows": [],
+      "differ_rows": [],
+      "invalid": false,
+      "by_target_tier": {
+       "home": [
+        24,
+        24
+       ]
+      },
+      "other_rows": {
+       "nearby (table column)": 20
+      },
+      "other_places": {
+       "Cleveland, Ohio [nearby (table column), 33.3 mi]": 20
+      },
+      "wire_rows_transcribed": {},
+      "wire_reports_noted": [
+       "New York"
+      ],
+      "reference_local_reports_flagged_wire": [],
+      "reports": 3
+     },
+     "ML_sn83035174_18700413e1": {
+      "target": 26,
+      "matched": 24,
+      "matched_canonical": 24,
+      "differ": 1,
+      "missed": 1,
+      "extra": 0,
+      "missed_rows": [
+       [
+        "bacon|",
+        ""
+       ]
+      ],
+      "extra_rows": [],
+      "differ_rows": [
+       [
+        "no1pickeral|",
+        "60?",
+        "600"
+       ]
+      ],
+      "invalid": false,
+      "by_target_tier": {
+       "home": [
+        24,
+        26
+       ]
+      },
+      "other_rows": {},
+      "other_places": {},
+      "wire_rows_transcribed": {},
+      "wire_reports_noted": [
+       "Cincinnati",
+       "Cleveland",
+       "New York",
+       "Philadelphia"
+      ],
+      "reference_local_reports_flagged_wire": [],
+      "reports": 5
+     },
+     "ML_sn83035595_18701230e1": {
+      "target": 11,
+      "matched": 11,
+      "matched_canonical": 11,
+      "differ": 0,
+      "missed": 0,
+      "extra": 0,
+      "missed_rows": [],
+      "extra_rows": [],
+      "differ_rows": [],
+      "invalid": false,
+      "by_target_tier": {
+       "home": [
+        11,
+        11
+       ]
+      },
+      "other_rows": {},
+      "other_places": {},
+      "wire_rows_transcribed": {},
+      "wire_reports_noted": [],
+      "reference_local_reports_flagged_wire": [],
+      "reports": 1
+     },
+     "ML_sn84024207_18700113e1": {
+      "target": 18,
+      "matched": 14,
+      "matched_canonical": 15,
+      "differ": 1,
+      "missed": 2,
+      "extra": 0,
+      "missed_rows": [
+       [
+        "driedapples|",
+        "0"
+       ],
+       [
+        "driedpeaches|",
+        "13"
+       ]
+      ],
+      "extra_rows": [],
+      "differ_rows": [
+       [
+        "wheat|",
+        "95@160",
+        "95@100"
+       ]
+      ],
+      "invalid": false,
+      "by_target_tier": {
+       "home": [
+        15,
+        18
+       ]
+      },
+      "other_rows": {},
+      "other_places": {},
+      "wire_rows_transcribed": {},
+      "wire_reports_noted": [
+       "New York",
+       "New York",
+       "Cincinnati"
+      ],
+      "reference_local_reports_flagged_wire": [],
+      "reports": 4
+     },
+     "ML_sn84024207_18700526e1": {
+      "target": 0,
+      "matched": 0,
+      "matched_canonical": 0,
+      "differ": 0,
+      "missed": 0,
+      "extra": 0,
+      "missed_rows": [],
+      "extra_rows": [],
+      "differ_rows": [],
+      "invalid": false,
+      "by_target_tier": {},
+      "other_rows": {},
+      "other_places": {},
+      "wire_rows_transcribed": {},
+      "wire_reports_noted": [],
+      "reference_local_reports_flagged_wire": [],
+      "reports": 0
+     },
+     "ML_sn84027183_18700414e1": {
+      "target": 0,
+      "matched": 0,
+      "matched_canonical": 0,
+      "differ": 0,
+      "missed": 0,
+      "extra": 0,
+      "missed_rows": [],
+      "extra_rows": [],
+      "differ_rows": [],
+      "invalid": false,
+      "by_target_tier": {},
+      "other_rows": {},
+      "other_places": {},
+      "wire_rows_transcribed": {},
+      "wire_reports_noted": [
+       "New York",
+       "Chicago",
+       "Cincinnati",
+       "St. Louis",
+       "Milwaukee",
+       "Cleveland",
+       "Chicago",
+       "St. Louis"
+      ],
+      "reference_local_reports_flagged_wire": [],
+      "reports": 8
+     },
+     "ML_sn84027239_18700223e1": {
+      "target": 46,
+      "matched": 44,
+      "matched_canonical": 45,
+      "differ": 1,
+      "missed": 0,
+      "extra": 0,
+      "missed_rows": [],
+      "extra_rows": [],
+      "differ_rows": [
+       [
+        "tobacco|smoking",
+        "25@30",
+        "25@80"
+       ]
+      ],
+      "invalid": false,
+      "by_target_tier": {
+       "home": [
+        45,
+        46
+       ]
+      },
+      "other_rows": {},
+      "other_places": {},
+      "wire_rows_transcribed": {},
+      "wire_reports_noted": [],
+      "reference_local_reports_flagged_wire": [],
+      "reports": 1
+     },
+     "ML_sn84028490_18700713e1": {
+      "target": 6,
+      "matched": 6,
+      "matched_canonical": 6,
+      "differ": 0,
+      "missed": 0,
+      "extra": 0,
+      "missed_rows": [],
+      "extra_rows": [],
+      "differ_rows": [],
+      "invalid": false,
+      "by_target_tier": {
+       "home": [
+        6,
+        6
+       ]
+      },
+      "other_rows": {},
+      "other_places": {},
+      "wire_rows_transcribed": {},
+      "wire_reports_noted": [],
+      "reference_local_reports_flagged_wire": [],
+      "reports": 1
+     },
+     "ML_sn85038121_18700120e1": {
+      "target": 30,
+      "matched": 0,
+      "matched_canonical": 26,
+      "differ": 4,
+      "missed": 0,
+      "extra": 0,
+      "missed_rows": [],
+      "extra_rows": [],
+      "differ_rows": [
+       [
+        "apples|green",
+        "2?0to300",
+        "200@300"
+       ],
+       [
+        "sugarcuredhams|",
+        "20to22",
+        "29@22"
+       ],
+       [
+        "sugar|cuba",
+        "12to131/2",
+        "12@131/4"
+       ],
+       [
+        "molasses|nochoice",
+        "80to0?",
+        "80@90"
+       ]
+      ],
+      "invalid": false,
+      "by_target_tier": {
+       "home": [
+        26,
+        30
+       ]
+      },
+      "other_rows": {},
+      "other_places": {},
+      "wire_rows_transcribed": {},
+      "wire_reports_noted": [],
+      "reference_local_reports_flagged_wire": [],
+      "reports": 1
+     },
+     "ML_sn85038121_18700421e1": {
+      "target": 0,
+      "matched": 0,
+      "matched_canonical": 0,
+      "differ": 0,
+      "missed": 0,
+      "extra": 0,
+      "missed_rows": [],
+      "extra_rows": [],
+      "differ_rows": [],
+      "invalid": false,
+      "by_target_tier": {},
+      "other_rows": {},
+      "other_places": {},
+      "wire_rows_transcribed": {},
+      "wire_reports_noted": [],
+      "reference_local_reports_flagged_wire": [],
+      "reports": 0
+     },
+     "ML_sn87058333_18700825e1": {
+      "target": 46,
+      "matched": 45,
+      "matched_canonical": 45,
+      "differ": 1,
+      "missed": 0,
+      "extra": 0,
+      "missed_rows": [],
+      "extra_rows": [],
+      "differ_rows": [
+       [
+        "hogs|live",
+        "7to73/4",
+        "7to71/4"
+       ]
+      ],
+      "invalid": false,
+      "by_target_tier": {
+       "unknown": [
+        6,
+        7
+       ],
+       "home": [
+        39,
+        39
+       ]
+      },
+      "other_rows": {},
+      "other_places": {},
+      "wire_rows_transcribed": {},
+      "wire_reports_noted": [],
+      "reference_local_reports_flagged_wire": [],
+      "reports": 3
+     },
+     "ML_sn87075001_18700114e1": {
+      "target": 0,
+      "matched": 0,
+      "matched_canonical": 0,
+      "differ": 0,
+      "missed": 0,
+      "extra": 0,
+      "missed_rows": [],
+      "extra_rows": [],
+      "differ_rows": [],
+      "invalid": false,
+      "by_target_tier": {},
+      "other_rows": {},
+      "other_places": {},
+      "wire_rows_transcribed": {},
+      "wire_reports_noted": [
+       "New York",
+       "Chicago",
+       "Milwaukee",
+       "Cincinnati",
+       "St. Louis"
+      ],
+      "reference_local_reports_flagged_wire": [],
+      "reports": 5
      }
     }
    }

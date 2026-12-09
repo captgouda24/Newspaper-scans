@@ -145,10 +145,11 @@ def target(tid):
     return out, R["first"]
 
 
-def score_one(text, tid, L):
+def score_one(text, tid, L, A=None):
     T, first = target(tid)
-    P = str(G / "kit_v2" / tid / "params.json")
-    zs = json.load(open(G / "kit_v2" / tid / "zooms.json"))
+    K = A / tid if A is not None and (A / tid / "zooms.json").exists() else G / "kit_v2" / tid   # the images shown
+    P = str(K / "params.json")
+    zs = json.load(open(K / "zooms.json"))
     errs, got = sr.check(text, tid, P, zs) if text else (["empty"], None)
     if errs:
         return dict(target=len(T), matched=0, target_sure=sum("?" not in y for _, y, _ in T), matched_sure=0, invalid=True, errors=errs)
@@ -207,7 +208,7 @@ def score(a):
         if len(recs) < len(IDS) and not a.partial:
             print("incomplete", A.name, len(recs))
             continue
-        per = {t: score_one(r["text"] if r.get("ok") or "opus" in A.name else "", t, L) for t, r in recs.items()}
+        per = {t: score_one(r["text"] if r.get("ok") or "opus" in A.name else "", t, L, A) for t, r in recs.items()}
         tt = {k: sum(p.get(k, 0) for p in per.values()) for k in ("target", "matched", "target_sure", "matched_sure", "differ", "missed", "rows_read")}
         tiers = collections.Counter()
         for p in per.values():
