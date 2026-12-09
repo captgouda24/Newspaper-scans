@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn95073194_18931101e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11950,
+   "ocr_real_words": 0.889,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.885,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539276:1893110101:0384"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3950,
+   "ocr_real_words": 0.862,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.848,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539276:1893110101:0385"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 2759,
+   "ocr_real_words": 0.942,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.952,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539276:1893110101:0386"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2178,
+   "ocr_real_words": 0.882,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.877,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539276:1893110101:0387"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn95073194_18931101_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.653,
+    0.815,
+    0.736,
+    0.899
+   ],
+   "ocr_hint": "Country produce a spe",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn95073194_18931101_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.668,
+    0.278,
+    0.81,
+    0.371
+   ],
+   "ocr_hint": "NEWMARKETS, etc, Muffs to match. A\ngreat season is promised for medium length\nCoats and Capes in both fur and cloth garments.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn95073194_18931101_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.854,
+    0.769,
+    0.944,
+    0.853
+   ],
+   "ocr_hint": "COLUMBUS MARKETS.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

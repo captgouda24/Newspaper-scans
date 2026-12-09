@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn83040592_18980806e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1868,
+   "ocr_real_words": 0.94,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.947,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_jones_ver01:data:sn83040592:00212473984:1898080601:0239"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7106,
+   "ocr_real_words": 0.901,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.897,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_jones_ver01:data:sn83040592:00212473984:1898080601:0240"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5646,
+   "ocr_real_words": 0.887,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.886,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_jones_ver01:data:sn83040592:00212473984:1898080601:0241"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 0,
+   "ocr_real_words": 0.0,
+   "ocr_clean": 0.0,
+   "ocr_digits": 0.0,
+   "ocr_q": 0.0,
+   "ocr_band": "no_ocr",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_jones_ver01:data:sn83040592:00212473984:1898080601:0242"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83040592_18980806_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.304,
+    0.443,
+    0.445,
+    0.543
+   ],
+   "ocr_hint": "CATTLE Xalivc slvcr 4 J . 5 SS\nHliUS UooU lo choice 4 ti A 4 55\nWHEAT Na t red 72 a n\nCORN Na 8\nOATS Na S - SI ft SI4",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83040592_18980806_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.304,
+    0.244,
+    0.442,
+    0.392
+   ],
+   "ocr_hint": "THE GENERAL MARKETS.\nCATTLK nest boevos t 4 0) O S 13\nMockers\nNative cows\nHOGS Choice to heavy 18 91\nSIIKEP-Falr to choice It) A 1.0\nWHEAT Na S ml\nNa t hard\nCOR",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
