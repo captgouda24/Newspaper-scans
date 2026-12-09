@@ -1,0 +1,142 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85025948_18810407e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.75,
+    0.35,
+    0.89,
+    0.41
+   ],
+   "distant": true,
+   "heading": "Chicago Markt.",
+   "market_place": "Chicago",
+   "date_text": "Montag, 4. April 1881",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 275.7,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.75,
+    0.43,
+    0.89,
+    0.58
+   ],
+   "distant": true,
+   "heading": "Cincinnatier Marktbericht.",
+   "market_place": "Cincinnati",
+   "date_text": "Cincinnati, 4. April 1881",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Cincinnati",
+    "state": "OH",
+    "lat": 39.1034569,
+    "lon": -84.5152726,
+    "miles": 100.4,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.75,
+    0.64,
+    0.89,
+    0.69
+   ],
+   "distant": false,
+   "heading": "Pittsburger Viehmarkt.",
+   "market_place": "Pittsburg",
+   "date_text": "Pittsburg, 4. April 1881",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Rindvieh",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Pittsburgh",
+    "state": "PA",
+    "lat": 40.4406248,
+    "lon": -79.9958864,
+    "miles": 161.7,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.75,
+    0.8,
+    0.89,
+    0.86
+   ],
+   "distant": false,
+   "heading": "Columbus Marktbericht.",
+   "market_place": "Columbus",
+   "date_text": "Columbus, 5. April 1881",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Weizen",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Columbus",
+    "state": "OH",
+    "lat": 39.962762,
+    "lon": -82.996291,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Page images were low-resolution overviews, so the prices in the Pittsburg and Columbus reports were not legible. The row commodities are guesses. The New Yorker Geldmarkt (money market) was skipped as it is not a produce report."
+}
