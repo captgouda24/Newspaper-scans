@@ -1,0 +1,102 @@
+{
+ "issue": "ML_sn84020107_19080808e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014886:1908080801:0192"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014886:1908080801:0193"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014886:1908080801:0194"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014886:1908080801:0195"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19080808_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.295,
+    0.663,
+    0.559,
+    0.967
+   ],
+   "ocr_hint": "L. S. Sage,\nLocal Murkets.\nNew wheat .85\nLocal Agent.\nWhite corn .68\nMixed corn .67\nBell phones 10 and 41.\nYellow corn .66\nHome phones 35 and 19.\nWhite oats .47",
+   "distant_hint": false,
+   "source": "local_override"
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn84020107_19080808_e1_s02",
+    "box": [
+     0.293,
+     0.526,
+     0.549,
+     0.791
+    ],
+    "ocr_hint": "Kansas City Live Stock Market.\nCattle\u2014Receipts, 3,000, including\n2,000 southerns. Market slow, weak.\nNative steers, $4.00@7.25; south southern -\nern southern st",
+    "distant_cities": [
+     "kansas city"
+    ]
+   }
+  ],
+  "local_override": [
+   {
+    "page_seq": 2,
+    "box": [
+     0.295,
+     0.663,
+     0.559,
+     0.967
+    ],
+    "ocr_hint": "L. S. Sage,\nLocal Murkets.\nNew wheat .85\nLocal Agent.\nWhite corn .68\nMixed corn .67\nBell phones 10 and 41.\nYellow corn .66\nHome phones 35 and 19.\nWhite oats .47"
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
