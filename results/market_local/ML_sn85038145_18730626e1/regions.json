@@ -1,0 +1,148 @@
+{
+ "issue": "ML_sn85038145_18730626e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7389,
+   "ocr_real_words": 0.908,
+   "ocr_clean": 0.972,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.901,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_odoric_ver01:data:sn85038145:00415665805:1873062601:0293"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5893,
+   "ocr_real_words": 0.892,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.894,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_odoric_ver01:data:sn85038145:00415665805:1873062601:0294"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 5846,
+   "ocr_real_words": 0.913,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.918,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_odoric_ver01:data:sn85038145:00415665805:1873062601:0295"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 4242,
+   "ocr_real_words": 0.832,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.819,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_odoric_ver01:data:sn85038145:00415665805:1873062601:0296"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038145_18730626_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.394,
+    0.887,
+    0.614,
+    0.988
+   ],
+   "ocr_hint": "For PRODUCE or CASH.\nPlcnse call or send yoar wool, and At 50 Cents a Hundred.\nEncourage Home Industry. ihe\nMay 15. .'ni3 I. C. VAN PK.MAN. ofiii-c lor all kind",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038145_18730626_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.615,
+    0.607,
+    0.739,
+    0.691
+   ],
+   "ocr_hint": "COUNTRY PRODUCE of all kinds.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038145_18730626_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.616,
+    0.825,
+    0.743,
+    0.927
+   ],
+   "ocr_hint": "Country Produce.\nNovember 7th. 1PT4. 51ly.\nSTUCKEY BUO'S",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn85038145_18730626_e1_s03",
+    "box": [
+     0.584,
+     0.611,
+     0.778,
+     0.863
+    ],
+    "ocr_hint": "Cincinnati Live stock .market.\nCattle. 1 he market is easier, with an\nample supply, and moderate demand from\nshippers and butchers. We quote: Ship\nping cattle a",
+    "distant_cities": [
+     "cincinnati"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

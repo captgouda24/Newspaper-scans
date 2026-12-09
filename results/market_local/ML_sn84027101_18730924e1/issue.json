@@ -1,0 +1,110 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84027101_18730924e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.6,
+    0.09,
+    0.75,
+    0.28
+   ],
+   "distant": false,
+   "heading": "Dubuque Wholesale Marktbericht.",
+   "market_place": "Dubuque",
+   "date_text": "Dubuque, den 23. Sept. 1873.",
+   "source_text": null,
+   "note": "Rows too small to read in the overview",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wholesale produce",
+     "grade_text": "Mehl, extra",
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Dubuque",
+    "state": "IA",
+    "lat": 42.505512,
+    "lon": -90.667314,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.27,
+    0.46,
+    0.43,
+    0.57
+   ],
+   "distant": true,
+   "heading": "Chicago Marktbericht. (Per Telegraph.)",
+   "market_place": "Chicago",
+   "date_text": "20. Sept. 1873",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 161.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.27,
+    0.69,
+    0.43,
+    0.77
+   ],
+   "distant": true,
+   "heading": "Milwaukee Marktbericht. (Per Telegraph.)",
+   "market_place": "Milwaukee",
+   "date_text": "19. Sept. 1873",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Milwaukee",
+    "state": "WI",
+    "lat": 43.0389025,
+    "lon": -87.9064736,
+    "miles": 144.8,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "The Dubuque wholesale table on page 8 is too small to read, so its single row is a placeholder with an illegible price. All bboxes are approximate."
+}
