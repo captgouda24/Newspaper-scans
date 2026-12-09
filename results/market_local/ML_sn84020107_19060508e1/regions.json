@@ -1,0 +1,76 @@
+{
+ "issue": "ML_sn84020107_19060508e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00542866342:1906050801:0476"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00542866342:1906050801:0477"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00542866342:1906050801:0478"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00542866342:1906050801:0479"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19060508_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.32,
+    0.541,
+    0.466,
+    0.911
+   ],
+   "ocr_hint": "the local wheat market, final quotations\non the July delivery showing a net loss of\n1 ,c. Corn was down 148%c. Oats were\npractically unchanged. Provisions were ",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84020107_19060508_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.561,
+    0.742,
+    0.701,
+    0.871
+   ],
+   "ocr_hint": "J-. duly IS. 15' 15.27.:. 15 19 15.15-18 15 22\n\u25a0 Sept 115 23 . 15 07 15.07 115 10\nSfo/2hard wheat..... . ....'.. 78 X\u2014M)\nNo. 3 - - ' ...IttriWi.W\nNo. 4\nNo. 2 ye",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
