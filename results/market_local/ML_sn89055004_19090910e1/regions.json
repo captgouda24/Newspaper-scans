@@ -1,0 +1,96 @@
+{
+ "issue": "ML_sn89055004_19090910e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3300,
+   "ocr_real_words": 0.926,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.075,
+   "ocr_q": 0.928,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:idhi:batch_idhi_hillerman_ver01:data:sn89055004:00415666482:1909091001:0056"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5849,
+   "ocr_real_words": 0.889,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.883,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:idhi:batch_idhi_hillerman_ver01:data:sn89055004:00415666482:1909091001:0057"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5559,
+   "ocr_real_words": 0.944,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.949,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:idhi:batch_idhi_hillerman_ver01:data:sn89055004:00415666482:1909091001:0058"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3103,
+   "ocr_real_words": 0.809,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.051,
+   "ocr_q": 0.782,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:idhi:batch_idhi_hillerman_ver01:data:sn89055004:00415666482:1909091001:0059"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn89055004_19090910_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.279,
+    0.716,
+    0.423,
+    0.82
+   ],
+   "ocr_hint": "of a horse, 9 cows, 5 heifers, 5\ncalves, Jersey bull, 27 hogs, 25\npigs, 20 tons alfalfa, 200 bushels of\nwheat, 10 dozen chickens, buggy,",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}
