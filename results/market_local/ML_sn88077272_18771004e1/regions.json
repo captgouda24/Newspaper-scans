@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn88077272_18771004e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6985,
+   "ocr_real_words": 0.873,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.865,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00280774844:1877100401:0536"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5955,
+   "ocr_real_words": 0.931,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.943,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00280774844:1877100401:0537"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5692,
+   "ocr_real_words": 0.472,
+   "ocr_clean": 0.837,
+   "ocr_digits": 0.059,
+   "ocr_q": 0.403,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00280774844:1877100401:0538"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 8691,
+   "ocr_real_words": 0.464,
+   "ocr_clean": 0.848,
+   "ocr_digits": 0.078,
+   "ocr_q": 0.402,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00280774844:1877100401:0539"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88077272_18771004_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.709,
+    0.699,
+    0.837,
+    0.844
+   ],
+   "ocr_hint": "PRODUCE EMPORIUM.\nFT. C. HILL\nINVITES especial utteution to hls\nftoekof FAMILY GKOCKRIES &\nX'KODUCE, of which he keeps a full\nimu complete stock at Ins old stan",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn88077272_18771004_e1_s04",
+    "box": [
+     0.49,
+     0.665,
+     0.622,
+     0.958
+    ],
+    "ocr_hint": "THE MARKETS.\nCINCINNATI. Flour Patent. 17 508 50 ;\nt6 5037 50 ; family, 16 20(86 35 ; spnngL85 756 75\ntra, So oUfttd so: supernne, t outgo; low frraaes,\nfl 504.",
+    "distant_cities": [
+     "cincinnati"
+    ]
+   }
+  ]
+ }
+}
