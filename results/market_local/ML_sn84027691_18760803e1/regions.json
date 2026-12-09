@@ -1,0 +1,150 @@
+{
+ "issue": "ML_sn84027691_18760803e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12999,
+   "ocr_real_words": 0.927,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.007,
+   "ocr_q": 0.936,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11972,
+   "ocr_real_words": 0.88,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.867,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 10693,
+   "ocr_real_words": 0.718,
+   "ocr_clean": 0.899,
+   "ocr_digits": 0.059,
+   "ocr_q": 0.659,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8057,
+   "ocr_real_words": 0.704,
+   "ocr_clean": 0.902,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.649,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 14069,
+   "ocr_real_words": 0.497,
+   "ocr_clean": 0.919,
+   "ocr_digits": 0.354,
+   "ocr_q": 0.467,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 13811,
+   "ocr_real_words": 0.841,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.1,
+   "ocr_q": 0.832,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027691_18760803_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.443,
+    0.28,
+    0.559,
+    0.605
+   ],
+   "ocr_hint": "NewYork Produce M.nrl:et\nFLOca-Goot demand snd Ii iu; low graJes are\n\"Sl'-Ol rmrr; fair demand and cled\nquer,\"J.3olT.l,o,S,tl 03,80. 3 ...ring, S-.\n,i!Bt-Falrr'",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027691_18760803_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.45,
+    0.017,
+    0.625,
+    0.105
+   ],
+   "ocr_hint": "Markets by Telegraph. MEDICAL.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.01007,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
