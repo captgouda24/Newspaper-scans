@@ -16,7 +16,10 @@ for i in $IMGS; do
   for d in ${CROPS_FROM:-}; do
     if [ -e $d/${j}_crops.json ] && [ $(ls $d/${j}_*_c*_s*.jpg 2>/dev/null | wc -l) -ge 30 ]; then cp $d/${j}_* $W/crops/; break; fi
   done
-  [ -e $W/crops/${j}_crops.json ] || python3 scripts/dun/crops.py $VOL $i $W/crops > /dev/null
+  for try in 1 2 3; do   # a dropped LoC download (IncompleteRead) just retries
+    [ -e $W/crops/${j}_crops.json ] && break
+    python3 scripts/dun/crops.py $VOL $i $W/crops > /dev/null 2>>$W/crops_errors.log || sleep 30
+  done
 done
 ONLY=$(python3 -c "
 import csv,json,glob
