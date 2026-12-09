@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn85038115_18760404e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7733,
+   "ocr_real_words": 0.79,
+   "ocr_clean": 0.922,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.744,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8454,
+   "ocr_real_words": 0.738,
+   "ocr_clean": 0.906,
+   "ocr_digits": 0.052,
+   "ocr_q": 0.683,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6931,
+   "ocr_real_words": 0.579,
+   "ocr_clean": 0.884,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.522,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5473,
+   "ocr_real_words": 0.584,
+   "ocr_clean": 0.816,
+   "ocr_digits": 0.078,
+   "ocr_q": 0.487,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18760404_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.614,
+    0.229,
+    0.741,
+    0.337
+   ],
+   "ocr_hint": "Hogs; fat, on foof ;.;;..i.v 6\nHides fereenVper po'ttud.'..'.....'......''....5\n\" , j ,.:...'..::....v..?,......n2i\nOats s7 \"f...1:;...:.;. i.;. 33\nOnions pet b",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18760404_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.615,
+    0.373,
+    0.741,
+    0.574
+   ],
+   "ocr_hint": "March 30. flour 3 20O9 00. .Wheat\n1 Hal 31; Corn 65a67c;,OaU 45a52c.\nRye 02c, ;? Barley 100.,, ';.-. 7 f ,,;\n' j- i. Pniladelptala.\" ' '.V; '\n: March 30 Flour A",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
