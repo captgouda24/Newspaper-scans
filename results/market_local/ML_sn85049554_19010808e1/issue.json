@@ -1,0 +1,14 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85049554_19010808e1",
+ "pages_checked": [
+  2
+ ],
+ "reports": [],
+ "screen": {
+  "regions": 3,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "INCOMPLETE: only the page 2 zoom was pre-fetched. Page 2 region (0.175,0.472,0.319,0.621) is a political speech on Iowa farm-land values, crop totals and butter output - statistics, not a market report; skipped. The two page 8 regions (0.045,0.42,0.409,0.993 with distant_hint, and 0.05,0.296,0.31,0.366) plus the dropped 'Chicago Produce' region could NOT be examined: fetch_page_tiles.py could not be run (Bash permission denied in this session), so no zoom images exist for page 8 and nothing was transcribed from it. Page 8 needs to be re-read once its zooms are available; OCR hints there suggest Chicago live-stock and produce wire reports (distant) and grain option quotations."
+}
