@@ -1,0 +1,118 @@
+{
+ "issue": "ML_sn85038145_18740122e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6955,
+   "ocr_real_words": 0.878,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.874,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8360,
+   "ocr_real_words": 0.818,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.797,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8963,
+   "ocr_real_words": 0.844,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.832,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4384,
+   "ocr_real_words": 0.865,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.861,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038145_18740122_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.594,
+    0.601,
+    0.813,
+    0.748
+   ],
+   "ocr_hint": "New York Live Stock market.\nBeef Cattle The receipts yesterday and\nto-day were 4 380 head, making the . total Li\nlor the week7,J14 head, against 7,580 head i rr",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85038145_18740122_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.451,
+    0.404,
+    0.583,
+    0.492
+   ],
+   "ocr_hint": "Coiantry Produce",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038145_18740122_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.493,
+    0.098,
+    0.622,
+    0.194
+   ],
+   "ocr_hint": "PRODUCE, csG.,",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

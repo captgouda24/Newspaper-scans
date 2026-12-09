@@ -1,0 +1,93 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84027101_19010917e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.57,
+    0.08,
+    0.7,
+    0.4
+   ],
+   "distant": false,
+   "heading": "Marktberichte.",
+   "market_place": "Dubuque",
+   "date_text": "den 14. September",
+   "source_text": null,
+   "note": "Text too small to read reliably; only a few rows are given",
+   "rows": [
+    {
+     "section": "Getreide",
+     "commodity_text": "Gerste",
+     "grade_text": null,
+     "price_text": "40@60",
+     "per_text": "per Bushel",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": "Getreide",
+     "commodity_text": "Roggen",
+     "grade_text": null,
+     "price_text": "45@50",
+     "per_text": "per Bushel",
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Dubuque",
+    "state": "IA",
+    "lat": 42.505512,
+    "lon": -90.667314,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.57,
+    0.39,
+    0.7,
+    0.6
+   ],
+   "distant": true,
+   "heading": "Chicago, den 14. September (Getreide, Viehmarkt)",
+   "market_place": "Chicago",
+   "date_text": "den 14. September",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 161.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 8 market text is very small; Dubuque rows are uncertain. The other pages hold no market reports."
+}

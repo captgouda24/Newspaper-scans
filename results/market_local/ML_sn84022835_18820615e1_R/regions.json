@@ -1,0 +1,94 @@
+{
+ "issue": "ML_sn84022835_18820615e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4885,
+   "ocr_real_words": 0.718,
+   "ocr_clean": 0.886,
+   "ocr_digits": 0.046,
+   "ocr_q": 0.649,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10351,
+   "ocr_real_words": 0.798,
+   "ocr_clean": 0.94,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.766,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9061,
+   "ocr_real_words": 0.701,
+   "ocr_clean": 0.897,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.642,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5369,
+   "ocr_real_words": 0.749,
+   "ocr_clean": 0.92,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.704,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84022835_18820615_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.602,
+    0.798,
+    0.73,
+    0.941
+   ],
+   "ocr_hint": "Country produce bought and sold.\nRED CLOUD, - NEBRASKA.\nWANTED. Aiaaa -& m Ua\nf akaearr t m aeittaai aaaasc ta Irrt is tas\nUaat \"Lya4TtaM9r\nFBEDRICZ DOUGLASS\nwr",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
