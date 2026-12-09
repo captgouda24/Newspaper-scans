@@ -1,0 +1,123 @@
+{
+ "issue": "ML_sn95073194_19010807e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4316,
+   "ocr_real_words": 0.921,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.914,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:0020653929A:1901080701:0665"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 3448,
+   "ocr_real_words": 0.926,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.938,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:0020653929A:1901080701:0666"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4100,
+   "ocr_real_words": 0.954,
+   "ocr_clean": 0.996,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.97,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:0020653929A:1901080701:0667"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2741,
+   "ocr_real_words": 0.913,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.919,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:0020653929A:1901080701:0668"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn95073194_19010807_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.702,
+    0.832,
+    0.838,
+    0.988
+   ],
+   "ocr_hint": "COLUMBUS MARKETS.\nold 54\nnew r.2,\nCorn, shelled r bushel . . . 45\nOats,bushel 30\nRye V bushel 45\nHogs- cwL 4 80 5 00\nFat cattle- cwt 3 00$ 4 50\nPotatoes 1 bushe",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn95073194_19010807_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.818,
+    0.523,
+    0.946,
+    0.68
+   ],
+   "ocr_hint": "flsVHighest market prices paid foi\nHides and Tallow.\nTHIRTEENTH ST..\nCOLUMBUS, NEBRASKA\nBlacksmith and\nWagon Work...",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00477,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   6,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
