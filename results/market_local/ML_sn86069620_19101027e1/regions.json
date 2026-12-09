@@ -1,0 +1,107 @@
+{
+ "issue": "ML_sn86069620_19101027e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3854,
+   "ocr_real_words": 0.833,
+   "ocr_clean": 0.942,
+   "ocr_digits": 0.065,
+   "ocr_q": 0.802,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:kyu:batch_kyu_elvis_ver01:data:sn86069620:00100479436:1910102701:0874"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5881,
+   "ocr_real_words": 0.825,
+   "ocr_clean": 0.931,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.785,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:kyu:batch_kyu_elvis_ver01:data:sn86069620:00100479436:1910102701:0875"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6141,
+   "ocr_real_words": 0.866,
+   "ocr_clean": 0.942,
+   "ocr_digits": 0.058,
+   "ocr_q": 0.834,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:kyu:batch_kyu_elvis_ver01:data:sn86069620:00100479436:1910102701:0876"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4633,
+   "ocr_real_words": 0.791,
+   "ocr_clean": 0.933,
+   "ocr_digits": 0.304,
+   "ocr_q": 0.754,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:kyu:batch_kyu_elvis_ver01:data:sn86069620:00100479436:1910102701:0877"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "box": [
+     0.775,
+     0.074,
+     0.961,
+     0.39
+    ],
+    "ocr_hint": "Cincinnati Live Stock\nCattle Shippers f510a625 butcher >\nsteers extra 550a565 good to choicei\n45a535 heifers extra 465a5\ngood to choice 4a460 cows extra\n435a460",
+    "distant_cities": [
+     "cincinnati"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}
