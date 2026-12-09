@@ -1,0 +1,178 @@
+{
+ "issue": "ML_sn84022835_18850619e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2754,
+   "ocr_real_words": 0.557,
+   "ocr_clean": 0.836,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.476,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7879,
+   "ocr_real_words": 0.808,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.785,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7934,
+   "ocr_real_words": 0.801,
+   "ocr_clean": 0.945,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.773,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2820,
+   "ocr_real_words": 0.796,
+   "ocr_clean": 0.932,
+   "ocr_digits": 0.087,
+   "ocr_q": 0.758,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6466,
+   "ocr_real_words": 0.793,
+   "ocr_clean": 0.941,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.762,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8385,
+   "ocr_real_words": 0.795,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.776,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8378,
+   "ocr_real_words": 0.793,
+   "ocr_clean": 0.937,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.759,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3200,
+   "ocr_real_words": 0.772,
+   "ocr_clean": 0.912,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.72,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84022835_18850619_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.203,
+    0.576,
+    0.348,
+    0.69
+   ],
+   "ocr_hint": "Wheat $ 50\nCorn 25\nOata 20\nBarley 2535\nRye\nCattle 3.003.25\nHogs 3.00",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84022835_18850619_e1_s07",
+   "page_seq": 7,
+   "box": [
+    0.545,
+    0.702,
+    0.687,
+    0.862
+   ],
+   "ocr_hint": "THE GENERAL MARKETS.\nCATILE-5hipiHaaT steers... U TO ft S 10\nHOGS Good to choice heavy IS IS\nWHEAT So. 2 red w 81\nV\"- Riw i O a\nRYB-No. w w 5TJ\nFLO UK -Fancy, p",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84022835_18850619_e1_s08",
+   "page_seq": 8,
+   "box": [
+    0.644,
+    0.453,
+    0.724,
+    0.549
+   ],
+   "ocr_hint": "Produce,",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

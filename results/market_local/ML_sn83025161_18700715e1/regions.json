@@ -1,0 +1,94 @@
+{
+ "issue": "ML_sn83025161_18700715e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6999,
+   "ocr_real_words": 0.836,
+   "ocr_clean": 0.946,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.808,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8933,
+   "ocr_real_words": 0.686,
+   "ocr_clean": 0.878,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.615,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8693,
+   "ocr_real_words": 0.814,
+   "ocr_clean": 0.927,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.77,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3278,
+   "ocr_real_words": 0.812,
+   "ocr_clean": 0.936,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.776,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83025161_18700715_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.672,
+    0.245,
+    0.771,
+    0.33
+   ],
+   "ocr_hint": "EASTERN MARKETS, full and com-",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
