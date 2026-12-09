@@ -1,0 +1,102 @@
+{
+ "issue": "ML_sn83025167_18760107e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6787,
+   "ocr_real_words": 0.463,
+   "ocr_clean": 0.811,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.384,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5288,
+   "ocr_real_words": 0.393,
+   "ocr_clean": 0.787,
+   "ocr_digits": 0.057,
+   "ocr_q": 0.316,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4609,
+   "ocr_real_words": 0.464,
+   "ocr_clean": 0.805,
+   "ocr_digits": 0.068,
+   "ocr_q": 0.382,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6423,
+   "ocr_real_words": 0.334,
+   "ocr_clean": 0.741,
+   "ocr_digits": 0.06,
+   "ocr_q": 0.253,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83025167_18760107_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.372,
+    0.755,
+    0.589,
+    0.894
+   ],
+   "ocr_hint": "(Corrected weekly by)\nUeaill\u00a9 A Ilunttingr*\nWheat, \u00a7,a,,s. MgHA\nCorn .iiioiiiiMit.iiiiiiHH. SWiii 4ft J. HENJUM\nBerlajr 60(910 N6\nOala ..,,.. iiihiii .,.. ,.i i",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00351,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

@@ -1,0 +1,196 @@
+{
+ "issue": "ML_sn84028490_18760504e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6073,
+   "ocr_real_words": 0.85,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.862,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5832,
+   "ocr_real_words": 0.905,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.906,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7985,
+   "ocr_real_words": 0.897,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.108,
+   "ocr_q": 0.889,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 5560,
+   "ocr_real_words": 0.92,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.923,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8057,
+   "ocr_real_words": 0.911,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.919,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5569,
+   "ocr_real_words": 0.903,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.906,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6455,
+   "ocr_real_words": 0.88,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.881,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 4915,
+   "ocr_real_words": 0.86,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.072,
+   "ocr_q": 0.831,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028490_18760504_e1_s08",
+   "page_seq": 8,
+   "box": [
+    0.391,
+    0.607,
+    0.553,
+    0.749
+   ],
+   "ocr_hint": "[CORRECTED BY SEXAUER & MILLER.]\nDEMOCRAT OFFICE.\nCANTON, OHIO, May 4, 1876.\nThe following will be found correct quotations\nthis day of thettetail price to cous",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 8,
+    "page_id": "sn84028490_18760504_e1_s08",
+    "box": [
+     0.533,
+     0.27,
+     0.695,
+     0.503
+    ],
+    "ocr_hint": "PHILADELPHIA PRODUCE MARKET.\nPhiladelphia. May 4.\nFlour-Quiet; Minnesota extra family, 00a\n6 25. Pennsylvania do 86 28. , , .\nWheat-steady; Pennsylvania red, 1 ",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "failed": [],
+  "local_pages": [
+   8
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 3,
+  "regions_added": 0,
+  "cost_usd": 0.01551,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   13
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

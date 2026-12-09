@@ -1,0 +1,127 @@
+{
+ "issue": "ML_sn85038115_18750706e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8076,
+   "ocr_real_words": 0.863,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.84,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 8340,
+   "ocr_real_words": 0.789,
+   "ocr_clean": 0.932,
+   "ocr_digits": 0.079,
+   "ocr_q": 0.751,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8413,
+   "ocr_real_words": 0.832,
+   "ocr_clean": 0.935,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.795,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5984,
+   "ocr_real_words": 0.818,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.793,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18750706_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.578,
+    0.271,
+    0.809,
+    0.58
+   ],
+   "ocr_hint": "Julv 5- Cattle 3Aa5c per: pound.\nSheep 34o per pound. Hogs 6c per\npound. -. \"\" . ' , : - '\nJuly 2. Flour; 5 25a7 5Q. Wheat :1\n27al 80; Corn 81c; , Oats 62a63c;'",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85038115_18750706_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.59,
+    0.029,
+    0.722,
+    0.154
+   ],
+   "ocr_hint": "WO(lDJFIELPROtiUCK MARKET\nC0BB8CTKO WKBKl,r\"BT lfETTEBT'B S WOBRIS.\nWheat er bnaliel. . aX. 1 20\nTflTour per' Barrel...'......... 7,d0\nFlour per hundred 3 50\nCo",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18750706_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.767,
+    0.802,
+    0.824,
+    0.885
+   ],
+   "ocr_hint": "PRODUCE.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2,
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0047,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

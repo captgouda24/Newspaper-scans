@@ -1,0 +1,104 @@
+{
+ "issue": "ML_sn85026034_18750806e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9820,
+   "ocr_real_words": 0.815,
+   "ocr_clean": 0.922,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.767,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11472,
+   "ocr_real_words": 0.814,
+   "ocr_clean": 0.891,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.74,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7697,
+   "ocr_real_words": 0.736,
+   "ocr_clean": 0.9,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.677,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8225,
+   "ocr_real_words": 0.769,
+   "ocr_clean": 0.908,
+   "ocr_digits": 0.063,
+   "ocr_q": 0.713,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026034_18750806_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.434,
+    0.682,
+    0.567,
+    0.83
+   ],
+   "ocr_hint": "Local Produce Market.\nFINDLAY, Ohio, July 29, 1875.\n1:1 cents,\nliuiicr, !\" IflltS. pi.-r\nHides, !rc-n, 5 cents.\nHides, ilrv, 10 ' . t v .\nS'..u-i) ViilA, 1 .ps;",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00496,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
