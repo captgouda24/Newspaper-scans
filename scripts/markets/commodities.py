@@ -4,7 +4,10 @@ Transcribers record exactly what is printed ("Wheat, No. 2 red", "90@$1.00", "pe
 changing any transcribed field:
   product, family, group   which good it is (wheat flour -> product flour_wheat, family wheat, group mill_products)
   variety, form, grade, crop, channel   attributes read from the commodity and grade text
-  unit, unit_qty            the unit the price is for (printed, else the product's usual unit)
+  unit, unit_qty            the unit the price is for (printed, else the product's usual unit; weight classes and
+                            head counts in the grade, "over 200 lbs", "10 head", are not units). Livestock (cattle,
+                            hogs, sheep, calves, lambs) quoted in cents with no printed unit are per lb live weight
+                            and are given per 100 lb (unit cwt, unit_source cents_lb)
   usd_lo, usd_hi, usd       the price in dollars (cents and dollars resolved), price_flag (how it was read) and
                             price_check (ok / high / low: within 8x of the product's typical price in that unit)
   side_std                  buying / selling, from the row, else from the section or heading
@@ -151,11 +154,43 @@ def lb_per_unit(unit, product):
     return None
 
 
-def parse_unit(per_text, grade=None, price_text=None):
-    """Printed unit -> (unit, qty, source) or (None, None, None). Checks per_text, then grade, then price text."""
+# Weight classes and head counts in the grade text are not units: "over 200 lbs", "150 to 200 lbs.", "1000@1200
+# pounds", "test 56 lbs", "200 lbs. and over", "10 head, av. wt. 246". (A unit is "per 100 lbs", "per head".)
+LIVESTOCK = {"cattle", "hogs_live", "hogs_dressed", "sheep", "calves", "lambs"}
+CENTS_LB_MAX = 0.40     # livestock in cents ('5c', '3a3½c', '.03 to .08') under 40 cents: per lb
+_N = r"\d[\d,]*(?:\s*[½¼¾]|\s+\d/\d)?"
+WEIGHT_CLASS = re.compile(
+    r"(?P<pre>\b(?:over|under|above|below|from|about|up to|av(?:g|e|erage)?\.?(?:\s*wt\.?)?|wt\.?|weigh(?:ing|s)?|"
+    r"weights?|test(?:ing)?)\s*)?(?P<num>" + _N + r")\s*(?P<rng>(?:to|@|-|–|—|a)\s*" + _N + r"\s*)?"
+    r"(?:lbs?\b\.?|pounds?\b|℔)(?P<post>\s*(?:and|&|or)\s*(?:over|under|up|upwards?|down|less|more)\b|\s*test\b)?")
+HEAD_COUNT = re.compile(r"(?<!per )(?<!a )\b\d+\s*head\b")
+
+
+def strip_weight_classes(t, product=None):
+    """Remove weight classes and head counts from grade text. A bound ('over', 'under', 'and over', 'test'), a range
+    of weights, or (for livestock, never sold by the package) any 'N lbs' not after 'per' is a weight class."""
+    def sub(m):
+        before = t[:m.start()].rstrip()
+        if re.search(r"(?:\bper|\ba|\bthe)$", before):
+            return m.group(0)
+        if m.group("pre") or m.group("rng") or m.group("post") or product in LIVESTOCK:
+            return " "
+        return m.group(0)
+    t2 = WEIGHT_CLASS.sub(sub, t)
+    # a head count with an average or total weight or dock is a sale priced by weight ('10 head, dock 40, av. wt.
+    # 260', '5 head, 4,500 pounds'); without one it may be a price per head ('yearling steers (19 head)', '$20')
+    return HEAD_COUNT.sub(" ", t2) if re.search(r"\bav(?:g|e|erage)?\b|\bwt\b|\bdock\b|\d\s*(?:lbs?|pounds?)\b",
+                                                t) else t2
+
+
+def parse_unit(per_text, grade=None, price_text=None, product=None):
+    """Printed unit -> (unit, qty, source) or (None, None, None). Checks per_text, then grade (without its weight
+    classes and head counts), then price text."""
     for src, t in (("per", per_text), ("grade", grade), ("price", price_text)):
         t = (t or "").lower()
-        if not t:
+        if src == "grade":
+            t = strip_weight_classes(t, product)
+        if not t.strip():
             continue
         for rx, u, q in UNIT_RX:
             if rx.search(t):
@@ -165,15 +200,19 @@ def parse_unit(per_text, grade=None, price_text=None):
 
 # ---------------------------------------------------------------- prices
 
-SEP = re.compile(r"\s*(?:@|\bto\b|(?<=[\d½¼¾c.])\s*a\s*(?=[$\d.½]|$)|^a\s+|—|–|(?<=\d)\s*-\s*(?=[$\d.]))\s*")
+SEP = re.compile(r"\s*(?:@|\bto\b|(?<=[\dF])to(?=[\s$\d.])|(?<=[\d½¼¾c.])\s*a\s*(?=[$\d.½]|$)|^a\s+|—|–|(?<=\d)\s*-\s*(?=[$\d.]))\s*")
 NOPRICE = re.compile(r"\b(none|no sale|nominal|not quoted|wanted|dull|no market|scarce)\b")
 
 
 def _fracs(s):
     for k, v in FRACS.items():
         s = s.replace(k, " " + f"{v:.4f}"[1:] + "F")
-    s = re.sub(r"(\d+)\s+(\d)[/-](\d+)\b", lambda m: f"{m.group(1)} .{str(int(m.group(2)) / int(m.group(3)))[2:]}F"
+    # '4 1/2c', '3 77 1/2' ((?!\d), not \b: '4 1/2c' has no word boundary before the c)
+    s = re.sub(r"(\d+)\s+(\d)[/-](\d+)(?!\d)", lambda m: f"{m.group(1)} .{str(int(m.group(2)) / int(m.group(3)))[2:]}F"
                if 0 < int(m.group(2)) < int(m.group(3)) else m.group(0), s)
+    # '621/2' -> 62½, '11/2' -> 1½ (a fraction typed against its whole number; halves, quarters, eighths only)
+    s = re.sub(r"(?<![\d/.])(\d+)([1-7])/([248])(?![\d/])", lambda m: f"{m.group(1)} .{str(int(m.group(2)) / int(m.group(3)))[2:]}F"
+               if int(m.group(2)) < int(m.group(3)) else m.group(0), s)
     return s
 
 
@@ -186,6 +225,10 @@ def _side(s):
     cent = bool(re.search(r"\d\s*(?:\.\d+F)?\s*(?:c\b|c\.|cts|cent|¢)", s))
     dollar = "$" in s
     s = s.replace("$", " ").strip()
+    # '3 77½' is $3.77½ (dollars, cents and a fraction of a cent), not 77½ cents
+    m = re.match(r"(\d+)\s+(\d\d)\s*(\.\d+)F", s)
+    if m and not (cent and not dollar):
+        return int(m.group(1)) + (int(m.group(2)) + float(m.group(3))) / 100, "d"
     m = re.search(r"(\d+)\s+(\d\d)(?![\d.])(?!\s*\.\d+F)", s)          # "1 30" -> 1.30 (but not "12 .5F")
     if m and m.start() == re.search(r"\d", s).start():
         s = s[:m.start()] + f"{m.group(1)}.{m.group(2)}" + s[m.end():]
@@ -196,41 +239,88 @@ def _side(s):
     if not m:
         return None
     whole = m.group(1) or "0"
-    v = float(whole) + (float(m.group(2)) if m.group(2) else 0)
+    frac = float(m.group(2)) if m.group(2) else 0
+    if "." in whole:                    # '.12½' is 12½ cents: the fraction is of the last decimal place
+        frac /= 10 ** len(whole.split(".")[1])
+    v = float(whole) + frac
     if v <= 0:
         return None
     if cent:
         return v, "c"
-    if "." in whole and not m.group(2):
+    if "." in whole:
         return v, "d"
     if dollar and v < 50:
         return v, "d"
     return v, "b"
 
 
+# Two numbers with no separator. '25 30c', '1 50 1 60' are two prices; '18 22' is $18.22 or 18@22c, decided by
+# the product's typical price as in price_repair: the range is taken when it is the one reading within BAND of the
+# typical price and the joined reading is at least MARGIN (log10) further away.
+PAIR = re.compile(r"(\d{1,3})\s+([1-9]\d{1,2})(\s*(?:[½¼¾⅛⅜⅝⅞]|\s[1357][/-][248]))?\s*(c\b|c\.|¢|cts?\b\.?)?\.?")
+PAIR4 = re.compile(r"(\d{2})([1-9]\d)")
+PAIR_DC = re.compile(r"\$?(\d{1,2})[ ,.](\d\d)\s+\$?(\d{1,2})[ ,.](\d\d)")
+BAND, MARGIN = math.log10(3), 0.30
+
+
+def _pair_range(t, typical):
+    """-> (lo, hi, flag, kinds) when the text is two prices without a separator, else None."""
+    m = PAIR_DC.fullmatch(t)
+    if m:
+        a, b = int(m.group(1)) + int(m.group(2)) / 100, int(m.group(3)) + int(m.group(4)) / 100
+        return (a, b, "ok", {"d"}) if 0 < a < b <= a * 1.6 else None
+    if "$" in t:
+        return None
+    m, alt = PAIR.fullmatch(t), None
+    if m and 0 < int(m.group(1)) <= int(m.group(2)) <= int(m.group(1)) * 1.6 and (
+            int(m.group(1)) < int(m.group(2)) or m.group(3)):        # '23 23⅛' is 23@23⅛
+        alt = f"{m.group(1)}@{m.group(2)}{m.group(3) or ''}{m.group(4) or ''}"
+        if m.group(4):                  # '25 30c': cents marked, cannot be 25.30 cents
+            return _parse(alt, typical)
+    m4 = PAIR4.fullmatch(t)
+    if m4 and 0 < int(m4.group(1)) < int(m4.group(2)) <= int(m4.group(1)) * 1.6:
+        alt = f"{m4.group(1)}@{m4.group(2)}"
+    if not alt or not typical:
+        return None
+    j, r = _parse(t, typical, pairs=False), _parse(alt, typical)
+    dev = lambda x: abs(math.log10((x[0] + x[1]) / 2 / typical)) if x[0] else float("inf")
+    if dev(r) <= BAND and dev(j) - dev(r) >= MARGIN and dev(j) > BAND:
+        return r[0], r[1], "inferred", r[3]
+    return None
+
+
 def parse_price(text, typical=None):
     """Price text -> (lo, hi, flag), dollars. flag: 'ok' (unit marked or decimal), 'inferred' (a bare number read as
-    cents or dollars by nearness to the other side of the range, else to `typical`), 'guessed' (a digit in [brackets]:
-    the reader's best reading of a faint digit), 'no_price', 'illegible',
-    'unparsed'. Bare numbers with no typical price stay unparsed."""
+    cents or dollars by nearness to the other side of the range, else to `typical`; or two numbers without a
+    separator read as a range by `typical`), 'guessed' (a digit in [brackets]: the reader's best reading of a faint
+    digit), 'no_price', 'illegible', 'unparsed'. Bare numbers with no typical price stay unparsed."""
+    return _parse(text, typical)[:3]
+
+
+def _parse(text, typical=None, pairs=True):
+    """parse_price plus the set of kinds read: 'c' cents marked, 'd' dollars, 'b' bare (resolved by `typical`)."""
     t = (text or "").strip()
     if not t:
-        return None, None, "no_price"
+        return None, None, "no_price", set()
     if "?" in t:
-        return None, None, "illegible"
+        return None, None, "illegible", set()
     if "[" in t or "]" in t:        # reader's best reading of a doubtful digit, e.g. "4[0]": parse it, flag it
-        lo, hi, flag = parse_price(t.replace("[", "").replace("]", ""), typical)
-        return lo, hi, ("guessed" if flag in ("ok", "inferred") else flag)
+        lo, hi, flag, k = _parse(t.replace("[", "").replace("]", ""), typical)
+        return lo, hi, ("guessed" if flag in ("ok", "inferred") else flag), k
     low = t.lower()
     if NOPRICE.search(low) and not re.search(r"\d", low):
-        return None, None, "no_price"
+        return None, None, "no_price", set()
     m = re.match(r"^\s*(\d+)\s+for\s+(.+)$", low)            # "3 for 25c": price of one
     if m and int(m.group(1)) > 1:
-        lo, hi, flag = parse_price(m.group(2), typical * int(m.group(1)) if typical else None)
-        return (lo / int(m.group(1)), hi / int(m.group(1)), flag) if lo is not None else (None, None, flag)
+        lo, hi, flag, k = _parse(m.group(2), typical * int(m.group(1)) if typical else None)
+        return (lo / int(m.group(1)), hi / int(m.group(1)), flag, k) if lo is not None else (None, None, flag, k)
+    if pairs:
+        r = _pair_range(low, typical)
+        if r:
+            return r
     parts = [p for p in (_side(q) for q in SEP.split(_fracs(low))) if p][:2]
     if not parts:
-        return None, None, "unparsed"
+        return None, None, "unparsed", set()
     fixed = [v / 100 if k == "c" else v for v, k in parts if k != "b"]
     out, flag = [], "ok"
     for v, k in parts:
@@ -241,10 +331,10 @@ def parse_price(text, typical=None):
         else:
             ref = fixed[0] if fixed else typical
             if not ref:
-                return None, None, "unparsed"
+                return None, None, "unparsed", set()
             out.append(min((v, v / 100), key=lambda x: abs(math.log(x / ref))))
             flag = "inferred"
-    return min(out), max(out), flag
+    return round(min(out), 6), round(max(out), 6), flag, {k for _, k in parts}
 
 
 # ---------------------------------------------------------------- sides
@@ -308,7 +398,7 @@ def standardize(r, typical=None):
     r.update({k: "" for k in ("variety", "form", "grade", "crop", "channel")})
     if p:
         r.update(attributes(p, r["commodity_text"], r["grade_text"]))
-    u, q, src = parse_unit(r["per_text"], r["grade_text"], r["price_text"])
+    u, q, src = parse_unit(r["per_text"], r["grade_text"], r["price_text"], p)
     if not u and p:
         u, q, src = (PRODUCTS.get(p, {}).get("default_unit") or r.get("default_unit") or None), 1, "default"
     r["unit"], r["unit_qty"], r["unit_source"] = u or "", q or "", src or ""
@@ -321,7 +411,19 @@ def standardize(r, typical=None):
         if u and du and u != du:
             a, b = lb_per_unit(u, p), lb_per_unit(du, p)
             typ = typ * (a / b) * (q or 1) if a and b else None
-    lo, hi, flag = parse_price(r["price_text"], typ)
+    lo, hi, flag, kinds = _parse(r["price_text"], typ)
+    # Livestock: a price in cents ('3a3½c', '5 cents', '.03 to .08') with no printed unit is per lb live weight, not
+    # per head or per 100 lb; standardized here to dollars per 100 lb (unit_source 'cents_lb').
+    # Every side must be under 40 cents: '$2¼@3c.' (a stray '$') or '60c' are not read as per lb.
+    if p in LIVESTOCK and src == "default" and lo is not None and kinds & {"c", "d"} and hi < CENTS_LB_MAX:
+        lo, hi = round(lo * 100, 6), round(hi * 100, 6)
+        u, q = "cwt", 1
+        r["unit"], r["unit_qty"], r["unit_source"] = u, q, "cents_lb"
+        typ = None
+        if p in typical:
+            du = PRODUCTS.get(p, {}).get("default_unit") or r.get("default_unit")
+            a, b = lb_per_unit("cwt", p), lb_per_unit(du, p)
+            typ = typical[p] * a / b if a and b else None
     r["usd_lo"], r["usd_hi"] = lo, hi
     r["usd"] = round((lo + hi) / 2, 5) if lo is not None else None
     r["price_flag"] = flag
@@ -365,7 +467,7 @@ def cmd_build(a):
     for r in rows:
         if r["product"]:
             meta.setdefault(r["product"], {f: r[f] for f in FIELDS})
-            u, q, _ = parse_unit(r["per_text"], r["grade_text"], r["price_text"])
+            u, q, _ = parse_unit(r["per_text"], r["grade_text"], r["price_text"], r["product"])
             if u:
                 printed[r["product"]][(u, q)] += 1
     for p, c in printed.items():
@@ -375,7 +477,7 @@ def cmd_build(a):
     for r in rows:
         if not r["product"]:
             continue
-        u, q, _ = parse_unit(r["per_text"], r["grade_text"], r["price_text"])
+        u, q, _ = parse_unit(r["per_text"], r["grade_text"], r["price_text"], r["product"])
         if u != meta[r["product"]]["default_unit"] or q != 1:   # printed and the usual unit only
             continue
         lo, hi, flag = parse_price(r["price_text"], None)

@@ -154,3 +154,66 @@ as per bushel (the sack is not among the candidate units). The '?' fills are gue
 Re-run: `python3 scripts/markets/commodities.py flatten --results <queue-state results/market_local> --out P.csv.gz`
 then `python3 scripts/markets/price_repair.py --prices P.csv.gz --chicago <rail-price-regs chicago_benchmarks.csv>`
 (about 3 minutes; `--all-rows FILE` writes every row with the repair columns).
+
+## After parser fixes (2026-12-09)
+
+The parser bugs above are now fixed in `scripts/markets/commodities.py` (the transcribed text is untouched; only the
+parse changes; tests with real rows in `scripts/tests/test_commodities.py`):
+
+1. **Fractions after decimals or dollars-and-cents**: the fraction is of the last place. ".12½" = $0.125 (was $0.62),
+   "3 77½" / "3 77 1/2" = $3.775 (was $0.775), "4 22½" = $4.225 (was $22.50), "$4 47½@4 52½" = $4.475-4.525 (was
+   $50). Also "4 1/2c" = 4½c (was 4c: no word boundary before the c), "8 1-3c", "12 1-2c", "621/2" (62½), and "to"
+   right after a digit or fraction ("4½to5c", "15to20" were read as one price).
+2. **Two numbers without a separator**: "25 30c" (cents marked) and "1 50 1 60" / "2.00 2.25" (two dollars-and-cents
+   prices) are ranges; "18 22" (no mark, b > a, b <= 1.6a) is read as 18@22 when the joined reading ($18.22) is more
+   than 3x from the product's typical price, the range is within 3x, and the range is at least 0.3 log10 closer
+   (price_repair's unique-reading rule, with the typical price as reference); otherwise it stays $18.22. Also
+   "10 12 1-2", "23 23⅛".
+3. **Weight classes are not units**: in the grade text "over 200 lbs", "150 to 200 lbs.", "1100@1200 pounds",
+   "200 lbs. and over", "test 56 lbs", any "N lbs" for livestock, and head counts next to a weight or dock
+   ("10 head, dock 40, av. wt. 260", "5 head, 3,830 pounds") are ignored. "per 100 lbs", "per head", "5 lb cans",
+   "yearling steers (19 head)" still give a unit.
+4. **Livestock in cents is per lb**: cattle, hogs (live and dressed), sheep, calves, lambs with no printed unit and
+   a price under 40 cents ("5c", "3a3½c", ".03 to .08", ".12") are per lb and are stored per 100 lb (unit cwt,
+   `unit_source` = `cents_lb`). A printed unit wins; "$2¼@3c." (a stray '$') and "60c" are left alone.
+
+Re-run on the same results snapshot for both parsers (queue-state d15335a0, 345,386 first-reading rows, a little
+more than the 337,828 above; `scripts/markets/parser_fix_compare.py`, `output/price_repair/parser_fix_summary.json`):
+
+| | old parser | new parser |
+|---|---|---|
+| rows in band as parsed (reference band) | 279,629 | 285,448 (+5,819) |
+| repaired (all confidences) | 9,504 | 5,839 |
+| high / medium repairs | 5,258 | 2,046 |
+| unit-mismatch repairs | 5,818 | 3,212 |
+| range repairs | 712 | 16 |
+| fraction repairs | 330 | 0 |
+| ambiguous | 5,073 | 4,223 |
+| benchmarked rows outside 0.2-2x Chicago (dropped by the filter) | 5,360 of 79,194 (6.8%) | 2,193 of 79,229 (2.8%) |
+
+3,723 former repairs are now in band as parsed (2,635 unit, 696 range, 330 fraction, 40 x10, 17 cents/dollars), and
+the new parse equals the old repair in 329/330 fraction, 696/712 range and 2,544/5,818 unit repairs. Benchmarked rows:
+3,202 move into 0.2-2x Chicago (hogs 1,301, cattle 1,247, corn 191, oats 143, wheat 134, butter 106, potatoes 71,
+eggs 9) and **none move out**; 870 more stay inside 0.2-2x with a changed value (fractions 303, two prices 231,
+weight classes 211). In the reference band 6,143 rows move in and 324 move out: 192 of these did not change value
+(their reference moved), 132 did: 103 sheep "chops"/"steak" priced in cents (retail mutton misclassified as live
+sheep, now $16-22/cwt instead of $0.16, out of band either way) and a few odd texts such as ".3½@4c".
+
+On the Chicago-benchmarked products the remaining unit repairs (1,031, was 3,341) are flour per sack/barrel (921 of
+all products), cattle per head ("20 00@30 00 with calves", 487) and fresh beef/pork; livestock quoted per lb are now
+read correctly by the parser. What the 0.2-2x filter still drops: cattle 663 (mostly per head), corn 636, potatoes
+303, wheat 167, hogs 165, butter 119.
+
+Every row whose dollars or unit changed is in `output/price_repair/parser_fix_changes.csv.gz` (9,281 rows, with
+`prev_in_ref_band`, `new_in_ref_band`, `prev_in_02_2`, `new_in_02_2`, `v_changed` and the fix: fraction 1,694, range
+1,678, livestock cents 2,941 incl. combinations, two prices 1,045, weight class 1,095, other 849 = mostly "Nto"
+ranges). 2,494 rows previously inside the reference band change value (two prices 922, "to"/other 690, fraction 450,
+livestock cents 330, range 93) and 870 inside 0.2-2x Chicago. **Images**: 16 of these previously-in-band changed rows
+read on the LoC page images (crops through `scripts/loc_rate.py`, `parser_fix_validation_images.csv`): 16/16 the new
+parse is right (fractions 4, two prices 3, ranges 2, livestock cents 3, weight classes 2, "8 1-3c"/"12 1-2c" 2). One
+nuance: "Calves, dressed .20-.22" is per lb dressed weight, not live; the per-cwt value is right as a unit, but the
+"live weight" label does not apply to dressed rows.
+
+Other outputs in `output/price_repair/` (summary, prevalence, repaired rows) are now from the new parser; the tables
+in the sections above are from the old one. Not done: "per pound gross" in per_text still reads as cwt (the "gross"
+rule); chickens "1½ to 2 lbs each" now get unit each with no typical price (3 rows unparsed).
