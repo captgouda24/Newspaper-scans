@@ -1,0 +1,481 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn88077573_19100215e1",
+ "pages_checked": [
+  3,
+  7
+ ],
+ "reports": [
+  {
+   "page_seq": 7,
+   "bbox": [
+    0.43,
+    0.73,
+    0.57,
+    0.81
+   ],
+   "distant": true,
+   "heading": "CHICAGO LIVE STOCK.",
+   "market_place": "Chicago",
+   "date_text": "Feb. 15",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 250.4,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 7,
+   "bbox": [
+    0.45,
+    0.37,
+    0.57,
+    0.43
+   ],
+   "distant": true,
+   "heading": "CHICAGO GRAIN",
+   "market_place": "Chicago",
+   "date_text": "Feb. 15",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 250.4,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 7,
+   "bbox": [
+    0.45,
+    0.43,
+    0.57,
+    0.48
+   ],
+   "distant": true,
+   "heading": "TOLEDO.",
+   "market_place": "Toledo",
+   "date_text": "Feb. 15",
+   "source_text": null,
+   "note": "bottom edge estimated; report runs past the zoom",
+   "rows": [],
+   "place": {
+    "place": "Toledo",
+    "state": "OH",
+    "lat": 41.6639383,
+    "lon": -83.555212,
+    "miles": 77.5,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 7,
+   "bbox": [
+    0.43,
+    0.81,
+    0.57,
+    0.84
+   ],
+   "distant": false,
+   "heading": "LOCAL GRAIN MARKET.",
+   "market_place": "Marion",
+   "date_text": null,
+   "source_text": "Corrected by the Marion National Milling Company.",
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": null,
+     "price_text": "$1.19",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Oats",
+     "grade_text": null,
+     "price_text": ".44",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Corn",
+     "grade_text": null,
+     "price_text": ".59",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Marion",
+    "state": "OH",
+    "lat": 40.588544,
+    "lon": -83.131845,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 7,
+   "bbox": [
+    0.43,
+    0.81,
+    0.67,
+    0.97
+   ],
+   "distant": false,
+   "heading": "LOCAL PRODUCE MARKETS.",
+   "market_place": "Marion",
+   "date_text": "Corrected Daily",
+   "source_text": "Chas. Turner & Co.",
+   "note": "Flour list continues at top of next column (x 0.57-0.67, y 0.81-0.84), hence wide bbox",
+   "rows": [
+    {
+     "section": "PAYING PRICE.",
+     "commodity_text": "Butter",
+     "grade_text": null,
+     "price_text": "25c",
+     "per_text": "per lb.",
+     "side": "buying",
+     "legible": true
+    },
+    {
+     "section": "PAYING PRICE.",
+     "commodity_text": "Eggs",
+     "grade_text": null,
+     "price_text": "22c",
+     "per_text": "per dozen.",
+     "side": "buying",
+     "legible": true
+    },
+    {
+     "section": "SELLING PRICE.",
+     "commodity_text": "Butter",
+     "grade_text": null,
+     "price_text": "30c",
+     "per_text": "per lb.",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "SELLING PRICE.",
+     "commodity_text": "Eggs",
+     "grade_text": null,
+     "price_text": "26 cents",
+     "per_text": "per doz.",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "SELLING PRICE.",
+     "commodity_text": "Cheese",
+     "grade_text": "N. Y. Cream",
+     "price_text": "25c",
+     "per_text": "per lb.",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "SELLING PRICE.",
+     "commodity_text": "Lard",
+     "grade_text": null,
+     "price_text": "16c",
+     "per_text": "per lb.",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "SELLING PRICE.",
+     "commodity_text": "Syrup",
+     "grade_text": null,
+     "price_text": "40c",
+     "per_text": "per gal.",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "SELLING PRICE.",
+     "commodity_text": "Sugars",
+     "grade_text": null,
+     "price_text": "5c to 6c",
+     "per_text": "per lb.",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "SELLING PRICE.",
+     "commodity_text": "Teas",
+     "grade_text": null,
+     "price_text": "40c to $1.00",
+     "per_text": "per lb.",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "SELLING PRICE.",
+     "commodity_text": "Vinegar",
+     "grade_text": null,
+     "price_text": "25c",
+     "per_text": "per gal.",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "SELLING PRICE.",
+     "commodity_text": "Salt",
+     "grade_text": null,
+     "price_text": "$1.25",
+     "per_text": "per bbl.",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "SELLING PRICE.",
+     "commodity_text": "Navy Beans",
+     "grade_text": "Hand picked",
+     "price_text": "25c",
+     "per_text": "per lb.",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "SELLING PRICE.",
+     "commodity_text": "Rice",
+     "grade_text": "Carolina Head",
+     "price_text": "10c",
+     "per_text": "per lb.",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "SELLING PRICE.",
+     "commodity_text": "Rice",
+     "grade_text": "Carolina Head",
+     "price_text": "25c",
+     "per_text": "3 lbs.",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "SELLING PRICE.",
+     "commodity_text": "Hominy",
+     "grade_text": "Cracked",
+     "price_text": "4c",
+     "per_text": "lb.",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "SELLING PRICE.",
+     "commodity_text": "Hominy",
+     "grade_text": "Cracked",
+     "price_text": "10c",
+     "per_text": "3 lbs.",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "SELLING PRICE.",
+     "commodity_text": "Beans",
+     "grade_text": "Marrowfat",
+     "price_text": "7c",
+     "per_text": "lb.",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "SELLING PRICE.",
+     "commodity_text": "Beans",
+     "grade_text": "Marrowfat",
+     "price_text": "25c",
+     "per_text": "4 lbs.",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "SELLING PRICE.",
+     "commodity_text": "Beans",
+     "grade_text": "Lima",
+     "price_text": "10c",
+     "per_text": "lb.",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "SELLING PRICE.",
+     "commodity_text": "Beans",
+     "grade_text": "Lima",
+     "price_text": "25c",
+     "per_text": "3 lbs.",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "SELLING PRICE.",
+     "commodity_text": "Prunes",
+     "grade_text": null,
+     "price_text": "8 1-3 to 15c",
+     "per_text": "lb.",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "SELLING PRICE.",
+     "commodity_text": "Raisins",
+     "grade_text": "Seeded",
+     "price_text": "10c and 12 1-2c",
+     "per_text": "per lb.",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "SELLING PRICE.",
+     "commodity_text": "Currents",
+     "grade_text": "Cleaned",
+     "price_text": "12 1-2c",
+     "per_text": "per lb.",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "FLOUR.",
+     "commodity_text": "Flour",
+     "grade_text": "Clover Leaf",
+     "price_text": "$1.85",
+     "per_text": "1-4 bbl.",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "FLOUR.",
+     "commodity_text": "Flour",
+     "grade_text": "B. Pride",
+     "price_text": "$1.85",
+     "per_text": "1-4 bbl.",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "FLOUR.",
+     "commodity_text": "Flour",
+     "grade_text": "Carnation",
+     "price_text": "$1.65",
+     "per_text": "1-4",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "FLOUR.",
+     "commodity_text": "Flour",
+     "grade_text": "Golden Flake",
+     "price_text": "$1.70",
+     "per_text": "1-4 bbl.",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "FLOUR.",
+     "commodity_text": "Flour",
+     "grade_text": "Gilt Edge",
+     "price_text": "$1.60",
+     "per_text": "1-4 bbl.",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "FLOUR.",
+     "commodity_text": "Flour",
+     "grade_text": "Whites Best",
+     "price_text": "$1.80",
+     "per_text": "1-4 bbl.",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "FLOUR.",
+     "commodity_text": "Flour",
+     "grade_text": "Gold Medal",
+     "price_text": "$1.75",
+     "per_text": "1-4 bbl.",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "FLOUR.",
+     "commodity_text": "Flour",
+     "grade_text": "Monarch",
+     "price_text": "$1.65",
+     "per_text": "1-4 bbl.",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "FLOUR.",
+     "commodity_text": "Flour",
+     "grade_text": "Knickerbocker",
+     "price_text": "$1.85",
+     "per_text": "1-4 bbl.",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "FLOUR.",
+     "commodity_text": "Graham Flour",
+     "grade_text": null,
+     "price_text": "20c",
+     "per_text": "per sack",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "FLOUR.",
+     "commodity_text": "Corn meal",
+     "grade_text": null,
+     "price_text": "20c",
+     "per_text": "per sack",
+     "side": "selling",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Marion",
+    "state": "OH",
+    "lat": 40.588544,
+    "lon": -83.131845,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 3,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 7 column above Chicago Live Stock ends \"26 12 @ 29\" (likely another distant produce report, not seen). Page 3 region is society news. Selling-price list is mostly groceries, transcribed as part of the local report."
+}
