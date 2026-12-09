@@ -1,0 +1,64 @@
+{
+ "issue": "ML_sn84029696_19010105e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_douglas_ver01:data:sn84029696:00212473157:1901010501:0416"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_douglas_ver01:data:sn84029696:00212473157:1901010501:0417"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_douglas_ver01:data:sn84029696:00212473157:1901010501:0418"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_douglas_ver01:data:sn84029696:00212473157:1901010501:0419"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84029696_19010105_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.295,
+    0.049,
+    0.439,
+    0.277
+   ],
+   "ocr_hint": "BUTTER 8 21\nEGOS... ... it\nWHSAT-No. 3 hard ........ 71 73\nCORN No. 2..\noats no. 2 ;\nSt Lonli Lin Stock.\nBEEVES .. 3 73 5 60\nSTOCKERS & FEEDERS. 2 45\nSOUTHERN S",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

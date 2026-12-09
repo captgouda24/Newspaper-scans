@@ -1,0 +1,93 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84027101_19001204e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.55,
+    0.13,
+    0.69,
+    0.37
+   ],
+   "distant": false,
+   "heading": "Marktberichte. Für den Großverkauf.",
+   "market_place": "Dubuque",
+   "date_text": "1. Dec.",
+   "source_text": null,
+   "note": "Dubuque market; the small overview is hard to read, so only a few rows are given",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Getreide",
+     "grade_text": "Hafer",
+     "price_text": "24@28",
+     "per_text": "per Bushel",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Getreide",
+     "grade_text": "Gerste",
+     "price_text": "38@55",
+     "per_text": "per Bushel",
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Dubuque",
+    "state": "IA",
+    "lat": 42.505512,
+    "lon": -90.667314,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.55,
+    0.37,
+    0.69,
+    0.57
+   ],
+   "distant": true,
+   "heading": "Chicago, den 1. Dez.",
+   "market_place": "Chicago",
+   "date_text": "1. Dez.",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 161.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 8 also has a short item \"In St. Louis, 84.32\" that I did not transcribe. The Dubuque report has many more rows than the overview resolution allowed me to read."
+}
