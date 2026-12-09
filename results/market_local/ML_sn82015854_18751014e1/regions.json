@@ -1,0 +1,204 @@
+{
+ "issue": "ML_sn82015854_18751014e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3619,
+   "ocr_real_words": 0.811,
+   "ocr_clean": 0.873,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.723,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7027,
+   "ocr_real_words": 0.788,
+   "ocr_clean": 0.91,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.733,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7164,
+   "ocr_real_words": 0.941,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.004,
+   "ocr_q": 0.948,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3280,
+   "ocr_real_words": 0.685,
+   "ocr_clean": 0.852,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.596,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3149,
+   "ocr_real_words": 0.813,
+   "ocr_clean": 0.923,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.766,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7300,
+   "ocr_real_words": 0.842,
+   "ocr_clean": 0.942,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.81,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6420,
+   "ocr_real_words": 0.801,
+   "ocr_clean": 0.884,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.723,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4799,
+   "ocr_real_words": 0.775,
+   "ocr_clean": 0.914,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.724,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn82015854_18751014_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.628,
+    0.128,
+    0.798,
+    0.249
+   ],
+   "ocr_hint": "PRODUCE of all ktnda wasted In\nexchange.\nGIVE US A TRIAL.\nHC",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn82015854_18751014_e1_s07",
+   "page_seq": 7,
+   "box": [
+    0.312,
+    0.899,
+    0.479,
+    0.989
+   ],
+   "ocr_hint": "PRODUCE\nSca4 ft\" QSO'.tUufti iv il-.-ji-rM a",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn82015854_18751014_e1_s07",
+   "page_seq": 7,
+   "box": [
+    0.315,
+    0.276,
+    0.508,
+    0.377
+   ],
+   "ocr_hint": "ninety-five pounds rye straw, :{.V$i$ounds (EX 0\noat straw, 230 pounds potatoes, 195\npounds carrots, 280 pounus leets, 34(1\npounds ruta-bagas, 2*2 jKuinds wheat",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn82015854_18751014_e1_s02",
+    "box": [
+     0.19,
+     0.474,
+     0.357,
+     0.613
+    ],
+    "ocr_hint": "1m Chicago, on the flth, spring wheat, No.\n2, ws* ucUvc, closing aHl.lo^'Ml.10% cash.\nCash corn higher closing at 07c for No.2\nand 5ft$H,'e for rejected, (.'ash",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   4,
+   5,
+   8
+  ],
+  "failed": [
+   1,
+   2,
+   3,
+   6,
+   7
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00538,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
