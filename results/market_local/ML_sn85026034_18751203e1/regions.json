@@ -1,0 +1,109 @@
+{
+ "issue": "ML_sn85026034_18751203e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10036,
+   "ocr_real_words": 0.864,
+   "ocr_clean": 0.942,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.832,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774996:1875120301:0008"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8852,
+   "ocr_real_words": 0.826,
+   "ocr_clean": 0.942,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.795,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774996:1875120301:0009"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 7888,
+   "ocr_real_words": 0.84,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.817,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774996:1875120301:0010"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8670,
+   "ocr_real_words": 0.734,
+   "ocr_clean": 0.885,
+   "ocr_digits": 0.086,
+   "ocr_q": 0.664,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774996:1875120301:0011"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026034_18751203_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.444,
+    0.409,
+    0.565,
+    0.794
+   ],
+   "ocr_hint": "Eggs, 20 cents.\nButter, 20 rents.\nHides, green, S cents.\nHides, dry, 10 to 12 ceus.\nSheep Pelts, 2oc$1.25.\nTallow 7 cents.\nTimothy Seed, SI 7.j2 00.\nLard 12 j c",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00508,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
