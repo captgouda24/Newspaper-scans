@@ -1,0 +1,128 @@
+{
+ "issue": "ML_sn87076794_18741001e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 12145,
+   "ocr_real_words": 0.865,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.86,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 8442,
+   "ocr_real_words": 0.818,
+   "ocr_clean": 0.942,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.788,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12706,
+   "ocr_real_words": 0.858,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.856,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7559,
+   "ocr_real_words": 0.814,
+   "ocr_clean": 0.937,
+   "ocr_digits": 0.065,
+   "ocr_q": 0.779,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076794_18741001_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.388,
+    0.251,
+    0.499,
+    0.377
+   ],
+   "ocr_hint": "TIFFIN MARKETS.\nCORRECTED WEEKLY BY BUSINESS MEN.\nAW.KS, dried, per\nArri.ES, green aoaio\nBbeswax ,\nitTTTBB\nOorb M KAI per lb.\nsous, per uoa .\nr iu rHEBS, live g",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn87076794_18741001_e1_s02",
+    "box": [
+     0.387,
+     0.422,
+     0.499,
+     0.665
+    ],
+    "ocr_hint": "TELEGRAPH MARKETS.\nTOLEDO, O., Sept. 30, '71.\nMich, held 1 14, wltb.1 14 bidder sales 1 Xffl-\nber Mloh 1 08 cash ; 1 0 Oct. ; Mo 1 Red\n110V,; KoIRed, lOfalirni;",
+    "distant_cities": [
+     "new york",
+     "toledo"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00409,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

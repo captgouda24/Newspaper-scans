@@ -1,0 +1,133 @@
+{
+ "issue": "ML_sn85038158_18750304e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8021,
+   "ocr_real_words": 0.931,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.939,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 13853,
+   "ocr_real_words": 0.946,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.959,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 7,
+   "ocr_words": 13261,
+   "ocr_real_words": 0.906,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.901,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 6,
+   "ocr_words": 8741,
+   "ocr_real_words": 0.861,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.073,
+   "ocr_q": 0.842,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18750304_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.433,
+    0.489,
+    0.555,
+    0.896
+   ],
+   "ocr_hint": "Dealers are paying the following prices for\nvarious articles namea :\nWheat, Red, buehel, new a 1 CO\nCorn 6fla 60\nOats, a 66\nTimothy Seed, bnshel a 2 To\nFlax See",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn85038158_18750304_e1_s03",
+    "box": [
+     0.664,
+     0.385,
+     0.79,
+     1
+    ],
+    "ocr_hint": "CORN New mixed Western 82 (al 83X\nYellow Western 83 3'A\nOats Mixed Western 68\nWhite 68 (4 71\nPork New 13 25\nNew Mess 18 85 tit)\nLard 13J ;\nBETTER Western 15 24\n",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00755,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

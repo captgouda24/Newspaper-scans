@@ -1,0 +1,115 @@
+{
+ "issue": "ML_sn87076794_18740507e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 13081,
+   "ocr_real_words": 0.867,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.865,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 8149,
+   "ocr_real_words": 0.842,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.826,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 12573,
+   "ocr_real_words": 0.858,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.855,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7064,
+   "ocr_real_words": 0.845,
+   "ocr_clean": 0.946,
+   "ocr_digits": 0.056,
+   "ocr_q": 0.816,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076794_18740507_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.201,
+    0.552,
+    0.319,
+    0.837
+   ],
+   "ocr_hint": "Flax Sees. 1 SO\nOats, 4X\nRye ... JUS\nTimothy Seed. 2 2\"S2 50\nWheat, red,. . 1 :n l 85\n- . wmie 1 4441 v\nHogs, Uve 4 i\nLIVE STOCK MARKETS.\nNew YoJtx. May 4. Beev",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076794_18740507_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.577,
+    0.347,
+    0.69,
+    0.503
+   ],
+   "ocr_hint": "\" \" \", MARKETS. tV,\"\nWbeit,' No. i; $1.30;\",Nb. 2, JL20;\ncorn, 60c; oats,. 4'ie: flax seed, 91J50;\ntimothy seed, $2.00 to, $2,50; clover\nseed, &00; t utter, 25c",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2,
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00393,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
