@@ -1,0 +1,176 @@
+{
+ "schema": "market_local/v1",
+ "issue": "ML_sn85030287_19010815e1",
+ "pages_checked": [
+  2
+ ],
+ "reports": [
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.73,
+    0.06,
+    0.84,
+    0.1
+   ],
+   "distant": true,
+   "heading": "Kansas City.",
+   "market_place": "Kansas City",
+   "rows": [],
+   "place": {
+    "place": "Kansas City",
+    "state": "KS",
+    "lat": 39.1141708,
+    "lon": -94.627457,
+    "miles": 334.8,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.73,
+    0.1,
+    0.84,
+    0.12
+   ],
+   "distant": true,
+   "heading": "Chicago.",
+   "market_place": "Chicago",
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 744.9,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.73,
+    0.12,
+    0.84,
+    0.13
+   ],
+   "distant": true,
+   "heading": "St. Louis Live Stock.",
+   "market_place": "St. Louis",
+   "rows": [],
+   "place": {
+    "place": "Saint Louis",
+    "state": "MO",
+    "lat": 38.6272733,
+    "lon": -90.1978889,
+    "miles": 560.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.73,
+    0.13,
+    0.84,
+    0.15
+   ],
+   "distant": true,
+   "heading": "Cotton.",
+   "market_place": "Liverpool; New York; Galveston",
+   "rows": [],
+   "place": {
+    "place": "Liverpool",
+    "state": null,
+    "lat": null,
+    "lon": null,
+    "miles": null,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.73,
+    0.15,
+    0.84,
+    0.2
+   ],
+   "distant": true,
+   "heading": "Wichita Grain.",
+   "market_place": "Wichita",
+   "rows": [],
+   "place": {
+    "place": "Wichita",
+    "state": "KS",
+    "lat": 37.6922361,
+    "lon": -97.3375448,
+    "miles": 167.0,
+    "tier": "regional",
+    "terminal": false,
+    "cls": "distant"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.73,
+    0.2,
+    0.84,
+    0.21
+   ],
+   "distant": true,
+   "heading": "Wichita Live Stock.",
+   "market_place": "Wichita",
+   "rows": [],
+   "place": {
+    "place": "Wichita",
+    "state": "KS",
+    "lat": 37.6922361,
+    "lon": -97.3375448,
+    "miles": 167.0,
+    "tier": "regional",
+    "terminal": false,
+    "cls": "distant"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.73,
+    0.21,
+    0.84,
+    0.23
+   ],
+   "distant": true,
+   "heading": "Chicago Live Stock.",
+   "market_place": "Chicago",
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 744.9,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Complete Market Reports contains only distant markets. Wichita is a regional city market distant from Meade. Fetched continuation to read bottom of Chicago Live Stock report."
+}
