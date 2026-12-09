@@ -1,0 +1,114 @@
+{
+ "issue": "ML_sn85038115_18781001e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8442,
+   "ocr_real_words": 0.729,
+   "ocr_clean": 0.92,
+   "ocr_digits": 0.083,
+   "ocr_q": 0.685,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8475,
+   "ocr_real_words": 0.749,
+   "ocr_clean": 0.937,
+   "ocr_digits": 0.063,
+   "ocr_q": 0.717,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7157,
+   "ocr_real_words": 0.751,
+   "ocr_clean": 0.922,
+   "ocr_digits": 0.106,
+   "ocr_q": 0.707,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5178,
+   "ocr_real_words": 0.75,
+   "ocr_clean": 0.925,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.709,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18781001_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.484,
+    0.584,
+    0.613,
+    0.688
+   ],
+   "ocr_hint": "Hay. per ton.. 17\nHides (green) per pound............ .....5\nLard, per lb..... - iu\nOats, per bushel 25\nOnions per bushel. 50",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18781001_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.486,
+    0.717,
+    0.697,
+    0.825
+   ],
+   "ocr_hint": "fi: Sheep Market firm at 3 30a4 For'ai n king\nSeptember 24 Cattle-Arrivals 38 head ipalpitatlon and low or help.\"\nsold, cows and bulls z3c ; medium cat. Bitters",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00383,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

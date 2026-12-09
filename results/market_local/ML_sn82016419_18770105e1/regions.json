@@ -1,0 +1,116 @@
+{
+ "issue": "ML_sn82016419_18770105e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10357,
+   "ocr_real_words": 0.873,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.872,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 9964,
+   "ocr_real_words": 0.901,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.903,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10392,
+   "ocr_real_words": 0.872,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.869,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4682,
+   "ocr_real_words": 0.824,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.813,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn82016419_18770105_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.743,
+    0.745,
+    0.861,
+    0.895
+   ],
+   "ocr_hint": "Markets by Telegraph.\nKKW YORK MABKET.\nGold Declined from 107V to I08X : closed\nat 107. Bar silvenaialSl greenbacks 123\naiz3. goia ; coin iuu Dia .\nBonds Govern",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn82016419_18770105_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.845,
+    0.098,
+    0.963,
+    0.271
+   ],
+   "ocr_hint": "Fat cattle are getting scarce, and prices\nmay advance.\nWheat-60 cents to $1 per bushel.\nCorn Old SI cents ; new 90 cents. '\nOat 15 to IT cents.\nBarly 30 to 45 c",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00494,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
