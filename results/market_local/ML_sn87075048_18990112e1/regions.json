@@ -1,0 +1,99 @@
+{
+ "issue": "ML_sn87075048_18990112e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4845,
+   "ocr_real_words": 0.907,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.919,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_delta_ver01:data:sn87075048:00237282565:1899011201:0357"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6160,
+   "ocr_real_words": 0.814,
+   "ocr_clean": 0.948,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.788,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_delta_ver01:data:sn87075048:00237282565:1899011201:0358"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5286,
+   "ocr_real_words": 0.862,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.849,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_delta_ver01:data:sn87075048:00237282565:1899011201:0359"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 6300,
+   "ocr_real_words": 0.788,
+   "ocr_clean": 0.937,
+   "ocr_digits": 0.06,
+   "ocr_q": 0.754,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_delta_ver01:data:sn87075048:00237282565:1899011201:0360"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87075048_18990112_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.21,
+    0.581,
+    0.351,
+    0.908
+   ],
+   "ocr_hint": "The market was quiet, but nominally\nfirmer. A decrease of 62,000 bushels\nreduced visible supply figures to 5,947, 5,947,-000 -\n000 5,947,-000 bushels, against 1",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

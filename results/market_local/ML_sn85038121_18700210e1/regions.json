@@ -1,0 +1,118 @@
+{
+ "issue": "ML_sn85038121_18700210e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5648,
+   "ocr_real_words": 0.886,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.882,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8640,
+   "ocr_real_words": 0.889,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.888,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6296,
+   "ocr_real_words": 0.888,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.88,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3870,
+   "ocr_real_words": 0.832,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.809,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038121_18700210_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.05,
+    0.17,
+    0.177,
+    0.257
+   ],
+   "ocr_hint": "Produce, Provisions,",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038121_18700210_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.492,
+    0.789,
+    0.634,
+    0.947
+   ],
+   "ocr_hint": "Corrected Weekly by HENKING, ALLEMONG & Co\nWheat, per baahel, Red 1 05 to I 10\nWheat, \" \" Whil ; 1 10 to 1 15\nFlour, \" barrel, $ 500 to 700\nAfple3. ' Green 3 00",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038121_18700210_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.047,
+    0.817,
+    0.177,
+    0.984
+   ],
+   "ocr_hint": ". Wanted Live Stock.\nrpHE subscriber will buy Fat Cattle, Hogs\nmarket prices.\nEars Ha -d ware store.\n\" .. .... W. W.MILLS.\nVELOCIPEDE\nBrands for sale by\nChoice ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

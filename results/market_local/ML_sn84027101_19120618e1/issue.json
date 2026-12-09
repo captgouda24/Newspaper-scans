@@ -1,0 +1,106 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84027101_19120618e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12
+ ],
+ "reports": [
+  {
+   "page_seq": 12,
+   "bbox": [
+    0.44,
+    0.7,
+    0.57,
+    0.82
+   ],
+   "distant": false,
+   "heading": "Marktberichte. Für das Großpublikum.",
+   "market_place": "Dubuque",
+   "date_text": "den 17. Juni",
+   "source_text": null,
+   "note": "Printed very small and only partly legible",
+   "rows": [
+    {
+     "section": "Getreide, Heu, Mehl, etc.",
+     "commodity_text": "Korn",
+     "grade_text": null,
+     "price_text": "62-6[4]c",
+     "per_text": "per Bushel",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": "Getreide, Heu, Mehl, etc.",
+     "commodity_text": "Heu",
+     "grade_text": null,
+     "price_text": "$18.00",
+     "per_text": "per Tonne",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": "Eier und Käse",
+     "commodity_text": "Eier",
+     "grade_text": null,
+     "price_text": "15@1[6]c",
+     "per_text": "per Dutzend",
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Dubuque",
+    "state": "IA",
+    "lat": 42.505512,
+    "lon": -90.667314,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 12,
+   "bbox": [
+    0.44,
+    0.82,
+    0.57,
+    0.94
+   ],
+   "distant": true,
+   "heading": "Chicago",
+   "market_place": "Chicago",
+   "date_text": "den 17. Juni",
+   "source_text": null,
+   "note": "Getreide, Viehwaaren, Provisionen",
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 161.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Only page 12 has a market report. The Dubuque report is too small to read reliably, so only a few rows are given and most prices are missing. The Chicago column is a wire report and is noted only."
+}

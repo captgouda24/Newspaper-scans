@@ -1,0 +1,123 @@
+{
+ "issue": "ML_sn85038119_19030115e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5112,
+   "ocr_real_words": 0.784,
+   "ocr_clean": 0.933,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.747,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_delta_ver01:data:sn85038119:00237286431:1903011501:0014"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8412,
+   "ocr_real_words": 0.929,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.054,
+   "ocr_q": 0.921,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_delta_ver01:data:sn85038119:00237286431:1903011501:0015"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6881,
+   "ocr_real_words": 0.917,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.915,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_delta_ver01:data:sn85038119:00237286431:1903011501:0016"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 6218,
+   "ocr_real_words": 0.826,
+   "ocr_clean": 0.926,
+   "ocr_digits": 0.072,
+   "ocr_q": 0.782,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_delta_ver01:data:sn85038119:00237286431:1903011501:0017"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038119_19030115_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.378,
+    0.684,
+    0.503,
+    0.985
+   ],
+   "ocr_hint": "$4.00 to ?3.40; hogs, shipping grades\n4.25 to C80: sheep, fair to choice, ?2.00\nto 4.2o; wheat. No. 2 red, 71c to 72c;\ncom, No. 2, 4oc to 415c; oats. No. 2, 30c",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85038119_19030115_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.387,
+    0.773,
+    0.512,
+    0.977
+   ],
+   "ocr_hint": "Grain and Stock t'rlces For Jan. T.\nClereland Cattle: Choice dry \"red\nteers. 1.100 to 1,250 lbs.. S3 5B3 73: isi isi-S1.000 -\nS1.000 isi-S1.000 to 1,100 lbs., $",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038119_19030115_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.494,
+    0.116,
+    0.62,
+    0.257
+   ],
+   "ocr_hint": "ada Canada lambs, S3 BSSS 75. Calres Veals\na onai !\" moss atate, SB CO&C 7D.\nvmeat ao. j rea, 7955c Corn Xo. 2, 58c.\nOats-Xo. 2. 3814c\nCincinnati Wheat: No. 2 r",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

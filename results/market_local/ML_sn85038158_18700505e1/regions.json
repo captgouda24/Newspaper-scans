@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn85038158_18700505e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7425,
+   "ocr_real_words": 0.896,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.888,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7649,
+   "ocr_real_words": 0.882,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.87,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 7672,
+   "ocr_real_words": 0.864,
+   "ocr_clean": 0.948,
+   "ocr_digits": 0.061,
+   "ocr_q": 0.837,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7044,
+   "ocr_real_words": 0.805,
+   "ocr_clean": 0.943,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.775,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18700505_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.719,
+    0.507,
+    0.844,
+    0.724
+   ],
+   "ocr_hint": "Hay, ton ... .... 10 00al2 CO\nHorghuui Mijlusae.. gal a SO\nWood, cord . ....... 3 60a 4 (JO\nTallow, lb a 9\nWool, lb - 4ua 45\nBeeves, cwr, grosa 4 noa 4 50\nSheep",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038158_18700505_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.723,
+    0.833,
+    0.841,
+    0.932
+   ],
+   "ocr_hint": "Butter, prime Ko'i, ih 3i\"? .15\nKm, doz l\" a 17\nWhite Beans. hnb 1 o\"\" 2 1'5\nF. ather., Ih 7ltt 75\nWool, Ohio and Ind. deece. lb 4'M? 45\nApples, trreen, hbl. 2 ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

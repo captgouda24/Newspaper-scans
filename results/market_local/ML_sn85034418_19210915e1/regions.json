@@ -1,0 +1,178 @@
+{
+ "issue": "ML_sn85034418_19210915e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4449,
+   "ocr_real_words": 0.942,
+   "ocr_clean": 0.995,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.957,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2138,
+   "ocr_real_words": 0.941,
+   "ocr_clean": 0.997,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.958,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3327,
+   "ocr_real_words": 0.965,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.978,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3225,
+   "ocr_real_words": 0.937,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.941,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3201,
+   "ocr_real_words": 0.925,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.937,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 3558,
+   "ocr_real_words": 0.959,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.067,
+   "ocr_q": 0.968,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2772,
+   "ocr_real_words": 0.962,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.973,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1793,
+   "ocr_real_words": 0.927,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.938,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85034418_19210915_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.82,
+    0.338,
+    0.961,
+    0.443
+   ],
+   "ocr_hint": "MARKET REPORT\nEggs per doz. . . .38\nButter. .28-34\nLard . .10",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85034418_19210915_e1_s06",
+   "page_seq": 6,
+   "box": [
+    0.561,
+    0.102,
+    0.704,
+    0.555
+   ],
+   "ocr_hint": "Chicago sheep and lamb prices ad advanced -\nvanced advanced sharply while cattle and hogs de declined -\nclined declined during the past week. Fat lambs\nup $1; f",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85034418_19210915_e1_s07",
+   "page_seq": 7,
+   "box": [
+    0.292,
+    0.426,
+    0.432,
+    0.586
+   ],
+   "ocr_hint": "prices paid to contractors for road\nwork. Gravel roads increased from\n$4,535 to $7,250 per mile; concrete\nfrom $21,165 to upward of $40,000 per\nmile, and brick ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

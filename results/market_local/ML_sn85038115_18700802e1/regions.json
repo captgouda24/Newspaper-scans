@@ -1,0 +1,118 @@
+{
+ "issue": "ML_sn85038115_18700802e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8982,
+   "ocr_real_words": 0.804,
+   "ocr_clean": 0.932,
+   "ocr_digits": 0.06,
+   "ocr_q": 0.765,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9496,
+   "ocr_real_words": 0.844,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.828,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8237,
+   "ocr_real_words": 0.744,
+   "ocr_clean": 0.932,
+   "ocr_digits": 0.076,
+   "ocr_q": 0.708,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6512,
+   "ocr_real_words": 0.728,
+   "ocr_clean": 0.884,
+   "ocr_digits": 0.053,
+   "ocr_q": 0.658,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18700802_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.161,
+    0.193,
+    0.287,
+    0.298
+   ],
+   "ocr_hint": "corn oultivator 1 1-1 3\nwheat drill ................. 3\nreaping machine.. 6' ',\nhorse hay elevator....... 3\nmowing machine. v. . .... , 6 15 :\ncorn shelter 3",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18700802_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.304,
+    0.444,
+    0.397,
+    0.554
+   ],
+   "ocr_hint": "oats, ' :' - 500\nspring barley, ' 1--:\n' fall barley, . ? X ? -1\n: Indian corn, n.l v'V\nbuckwheat, iw'. j 60e\n:flax seed, ,t; -timothy . 1\" .\nseed, -. (. . 1 .",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18700802_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.49,
+    0.547,
+    0.619,
+    0.668
+   ],
+   "ocr_hint": "Wheat m bttrtel ...;;.:i.:i:...l 2dsl 25\nFloor per baFfel.. 6.307.uo\nFlour per hundred...... 3,du4,uu\nCorn per bushel..;;;. ,...... 75\nOats , \" 4t\nScsns - .. ' ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

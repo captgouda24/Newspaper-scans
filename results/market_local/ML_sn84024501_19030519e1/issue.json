@@ -1,0 +1,152 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84024501_19030519e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.72,
+    0.15,
+    0.99,
+    0.3
+   ],
+   "distant": true,
+   "heading": "Minneapolis quotations",
+   "market_place": "Minneapolis",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Minneapolis",
+    "state": "MN",
+    "lat": 44.9799654,
+    "lon": -93.2638361,
+    "miles": 137.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.72,
+    0.3,
+    0.99,
+    0.42
+   ],
+   "distant": true,
+   "heading": "Minneapolis produce",
+   "market_place": "Minneapolis",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Minneapolis",
+    "state": "MN",
+    "lat": 44.9799654,
+    "lon": -93.2638361,
+    "miles": 137.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.72,
+    0.42,
+    0.99,
+    0.62
+   ],
+   "distant": true,
+   "heading": "Chicago grain and produce",
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 233.2,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.72,
+    0.62,
+    0.99,
+    0.73
+   ],
+   "distant": true,
+   "heading": "Kansas City and Chicago live stock",
+   "market_place": "Kansas City",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Kansas City",
+    "state": "MO",
+    "lat": 39.0997266,
+    "lon": -94.5785667,
+    "miles": 324.6,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.72,
+    0.73,
+    0.99,
+    0.82
+   ],
+   "distant": true,
+   "heading": "Omaha and St. Louis live stock",
+   "market_place": "Omaha",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Omaha",
+    "state": "NE",
+    "lat": 41.2586096,
+    "lon": -95.937792,
+    "miles": 254.8,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "The Markedsberetning column on page 8 (about x 0.72-0.99, y 0.06-0.88) is too small in the overview to read any prices. The Decorah quotations at the top and the South St. Paul live stock report at the bottom are therefore left out, since no price row could be read. The other sections are noted as wire reports of big exchanges, with approximate bboxes. Pages 1-7 contain no market reports."
+}
