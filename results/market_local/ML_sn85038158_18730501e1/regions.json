@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn85038158_18730501e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8349,
+   "ocr_real_words": 0.936,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.945,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7607,
+   "ocr_real_words": 0.92,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.922,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 6,
+   "ocr_words": 9773,
+   "ocr_real_words": 0.905,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.054,
+   "ocr_q": 0.9,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9568,
+   "ocr_real_words": 0.866,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.861,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18730501_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.651,
+    0.699,
+    0.769,
+    0.842
+   ],
+   "ocr_hint": "Cincinnati Prices Current.\nFor the Week ending, Tubsdat, April 89, 18T3.\nCarefully Corrected from the City Dallies of Tues\nday, April 89.\nRemarks. quiet, but ar",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85038158_18730501_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.652,
+    0.396,
+    0.769,
+    0.626
+   ],
+   "ocr_hint": "BUYING PRICES FOR COUNTRY PRODUCE.\nDealers are paying '.be fouowtng pekes foe &\nVarious articles named :\nWheat, Red, bushel 1 50a 1 55\nWhits \" a 1 60\nCorn, a 45",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

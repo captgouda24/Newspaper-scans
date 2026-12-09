@@ -1,0 +1,115 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84027101_19140317e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12
+ ],
+ "reports": [
+  {
+   "page_seq": 12,
+   "bbox": [
+    0.57,
+    0.49,
+    0.72,
+    0.97
+   ],
+   "distant": false,
+   "heading": "Marktberichte",
+   "market_place": "Dubuque",
+   "date_text": "Dubuque, den 16. März",
+   "source_text": "Für den Großverkauf",
+   "note": "Getreide, Heu, Mehl, etc.",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Weizen",
+     "grade_text": null,
+     "price_text": "89@95c",
+     "per_text": "per Bushel",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Hafer",
+     "grade_text": null,
+     "price_text": "40@45c",
+     "per_text": "per Bushel",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Gerste",
+     "grade_text": null,
+     "price_text": "50@60c",
+     "per_text": "per Bushel",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Heu",
+     "grade_text": null,
+     "price_text": "$10.00@$15.00",
+     "per_text": "per Tonne",
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Dubuque",
+    "state": "IA",
+    "lat": 42.505512,
+    "lon": -90.667314,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 12,
+   "bbox": [
+    0.57,
+    0.7,
+    0.72,
+    0.97
+   ],
+   "distant": true,
+   "heading": "Chicago, den 16. März. Getreide / Viehmarkt / Provisionen",
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 161.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "The Dubuque market column on page 12 is too small to read reliably at overview size. I read only a few rows, and those with low confidence. I need an enlarged view to transcribe all of the Dubuque lines (grain, hay, flour, fruit, vegetables, cattle, hogs, butter, eggs, cheese, provisions). The Chicago section is a wire report and is noted only. The bboxes are approximate."
+}

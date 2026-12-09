@@ -1,0 +1,131 @@
+{
+ "issue": "ML_sn85038158_18740604e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9696,
+   "ocr_real_words": 0.919,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.926,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12434,
+   "ocr_real_words": 0.952,
+   "ocr_clean": 0.997,
+   "ocr_digits": 0.005,
+   "ocr_q": 0.969,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 13054,
+   "ocr_real_words": 0.937,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.949,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 9940,
+   "ocr_real_words": 0.915,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.046,
+   "ocr_q": 0.913,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18740604_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.532,
+    0.433,
+    0.655,
+    0.701
+   ],
+   "ocr_hint": "and Retail Grocers and Produce Dealers.\nFor the Week ending Tuesday, June 3, 1ST4.\nRemarks. Wheat is 68c. lower. Corn 35c.\nlower. Potatoes 10c higher. Butter is",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038158_18740604_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.538,
+    0.399,
+    0.655,
+    0.535
+   ],
+   "ocr_hint": "and Retail Grocers and Produce Dealers.\nFor the Week ending Tuesday, June 3, 1ST4.\nRemarks. Wheat is 68c. lower. Corn 35c.\nlower. Potatoes 10c higher. Butter is",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn85038158_18740604_e1_s03",
+    "box": [
+     0.854,
+     0.215,
+     0.986,
+     0.557
+    ],
+    "ocr_hint": "The Markets.\nNEW YORK.\nBeeves , 9 u\nHogs dressed 7 T\nrrvi-rnw 18 (54\nFlour Superfine Western, 5 50 5 85\nWhite, extra 6 70 710\nWHEAT No. 2, Chicago p., 46 148\nEt",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

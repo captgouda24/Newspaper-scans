@@ -1,0 +1,111 @@
+{
+ "issue": "ML_sn83035083_18711102e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8535,
+   "ocr_real_words": 0.899,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.896,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027169:1871110201:0176"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7849,
+   "ocr_real_words": 0.875,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.876,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027169:1871110201:0177"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9086,
+   "ocr_real_words": 0.899,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.9,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027169:1871110201:0178"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5894,
+   "ocr_real_words": 0.886,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.874,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027169:1871110201:0179"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83035083_18711102_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.527,
+    0.426,
+    0.653,
+    0.582
+   ],
+   "ocr_hint": "wheat. . .. $1 401 45\nEye 75\n(Jorn, 30c for ear, shelled.. .... ,.... i '; \" CO\nOats, ...'. ,. '.. . 85\nBarley .a ' 00\nFlour -i 7 00? 50\nPotatoes,\nWhite Beans .",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83035083_18711102_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.748,
+    0.054,
+    0.871,
+    0.189
+   ],
+   "ocr_hint": "Produce Price Xiist:\nChoice Tub and Boll Butter .22c p Ik.\nFresh Eggs...,, ttic doz.\nLimed 20c V \"\nChoice Table Lard Wo V Ifc.\nRancid Lard (for cheese grease,) ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

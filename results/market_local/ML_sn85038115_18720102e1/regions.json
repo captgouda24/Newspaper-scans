@@ -1,0 +1,131 @@
+{
+ "issue": "ML_sn85038115_18720102e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7080,
+   "ocr_real_words": 0.867,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.849,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 8424,
+   "ocr_real_words": 0.839,
+   "ocr_clean": 0.93,
+   "ocr_digits": 0.054,
+   "ocr_q": 0.797,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8995,
+   "ocr_real_words": 0.792,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.27,
+   "ocr_q": 0.777,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5594,
+   "ocr_real_words": 0.676,
+   "ocr_clean": 0.895,
+   "ocr_digits": 0.059,
+   "ocr_q": 0.618,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18720102_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.714,
+    0.284,
+    0.845,
+    0.525
+   ],
+   "ocr_hint": "SO and S3 Market street, Wheeling, W.\nVa. dec5.\nCOM M K EG 1 A L.\n'.voon-tFiKLB I'lionm; m.ankwt\nWbent. per bushel ..1 251 50\nFlour per 'barrel 6 5U(aR 0(1\nFlou",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18720102_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.717,
+    0.551,
+    0.845,
+    0.712
+   ],
+   "ocr_hint": "BEEF CATTLE Prices to-day for\nbeef cattle ranged as follows : Best\nbeeves at, 85 50af 50; generally rated\nfirst quality at $5 00af 50; medium or\ngood fair quali",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn85038115_18720102_e1_s02",
+    "box": [
+     0.717,
+     0.758,
+     0.845,
+     0.922
+    ],
+    "ocr_hint": "Cincinnati Live Stock Market.\nBEEF CATTLE The demand has\nbeen less active, and although the re receipts -\nruled easier, and closes dull. We quote\nextra shipping",
+    "distant_cities": [
+     "cincinnati"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

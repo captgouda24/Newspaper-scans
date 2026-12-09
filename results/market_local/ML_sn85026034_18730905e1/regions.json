@@ -1,0 +1,119 @@
+{
+ "issue": "ML_sn85026034_18730905e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12294,
+   "ocr_real_words": 0.88,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.868,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10299,
+   "ocr_real_words": 0.852,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.83,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 9320,
+   "ocr_real_words": 0.793,
+   "ocr_clean": 0.922,
+   "ocr_digits": 0.051,
+   "ocr_q": 0.747,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10283,
+   "ocr_real_words": 0.726,
+   "ocr_clean": 0.926,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.687,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026034_18730905_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.656,
+    0.015,
+    0.766,
+    0.155
+   ],
+   "ocr_hint": "FINDLAY MARKETS.\nJEFFERSONIAN OFFICE.\nFindlay, August 28, 1873.\nTae market is good and fair prices bare\nbeen obtained the past week, with fair proa-\npecu tor t ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn85026034_18730905_e1_s03",
+    "box": [
+     0.654,
+     0.295,
+     0.765,
+     0.439
+    ],
+    "ocr_hint": "LIVE STOCK MARKETS.\nBUFFALO, September 2.\nReeves. lieceiots to-dav. includinir\ncars reponea tor arrive, Z,3j(J\nhead, making the total supply for the\nween m us l",
+    "distant_cities": [
+     "buffalo"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
