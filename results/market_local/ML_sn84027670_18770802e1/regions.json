@@ -1,0 +1,94 @@
+{
+ "issue": "ML_sn84027670_18770802e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6304,
+   "ocr_real_words": 0.792,
+   "ocr_clean": 0.939,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.76,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3512,
+   "ocr_real_words": 0.84,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.827,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6236,
+   "ocr_real_words": 0.849,
+   "ocr_clean": 0.948,
+   "ocr_digits": 0.093,
+   "ocr_q": 0.822,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9329,
+   "ocr_real_words": 0.571,
+   "ocr_clean": 0.929,
+   "ocr_digits": 0.34,
+   "ocr_q": 0.542,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027670_18770802_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.424,
+    0.595,
+    0.567,
+    0.699
+   ],
+   "ocr_hint": "\"Wheat lied winter, Xo2, 90c per Int.; No 3 S0fts5\nSo 4 7075c white winter, No '.', PO;No3 30i\nKo 1 G3&70 SnrnK 30aoo ;\nBarley 20c per bu.\nOats, per bu\nItye, 25",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,94 @@
+{
+ "issue": "ML_sn85038115_18780507e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8995,
+   "ocr_real_words": 0.859,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.844,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8288,
+   "ocr_real_words": 0.736,
+   "ocr_clean": 0.927,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.697,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 6,
+   "ocr_words": 7287,
+   "ocr_real_words": 0.8,
+   "ocr_clean": 0.935,
+   "ocr_digits": 0.062,
+   "ocr_q": 0.764,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5912,
+   "ocr_real_words": 0.806,
+   "ocr_clean": 0.948,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.78,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18780507_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.571,
+    0.289,
+    0.717,
+    0.859
+   ],
+   "ocr_hint": "VYQftDSFIELD PRODUCE MARKET\nODRBSCTin WHKIT IT t. ICBDMACHBB. IR.\nFlour per oarrel... 7 00\nFlour pet hundred................ 3,50\nVVueat per budhel. ...... ....",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

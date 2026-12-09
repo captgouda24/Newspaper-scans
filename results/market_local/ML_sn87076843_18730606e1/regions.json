@@ -1,0 +1,111 @@
+{
+ "issue": "ML_sn87076843_18730606e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5250,
+   "ocr_real_words": 0.825,
+   "ocr_clean": 0.932,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.786,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1873060601:0689"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7025,
+   "ocr_real_words": 0.761,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.744,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1873060601:0690"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5154,
+   "ocr_real_words": 0.922,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.925,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1873060601:0691"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 4563,
+   "ocr_real_words": 0.928,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.061,
+   "ocr_q": 0.939,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1873060601:0692"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18730606_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.483,
+    0.417,
+    0.612,
+    0.544
+   ],
+   "ocr_hint": "CORRECTED WEEKLY BY GILBERT BEACH AND\nJAMES P. AVERILL.\nPERRYSBURG, June 6, 1873.\nWheal 7bn. 1 441 66 Floury bl ..9 00\nCorn V 100 lb .... 46e Oat 30.333\ndo ihel",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076843_18730606_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.607,
+    0.458,
+    0.74,
+    0.816
+   ],
+   "ocr_hint": "BEEF CATTLE $11.00 ffifl-2.75\nH(x;s Lle 5.4S 6a 5.T5\nSiiKKP Live 5.25 Ta 6.50\nCurloN Middling lit 64 .ltd-\nr i.oi n iiiiihi in , mure t.at) (in B id\nWHEAT No. 2",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

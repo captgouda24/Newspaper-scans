@@ -1,0 +1,119 @@
+{
+ "issue": "ML_sn85038158_18771101e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8535,
+   "ocr_real_words": 0.872,
+   "ocr_clean": 0.942,
+   "ocr_digits": 0.154,
+   "ocr_q": 0.839,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11772,
+   "ocr_real_words": 0.928,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.005,
+   "ocr_q": 0.939,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 12941,
+   "ocr_real_words": 0.888,
+   "ocr_clean": 0.948,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.86,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 9347,
+   "ocr_real_words": 0.812,
+   "ocr_clean": 0.941,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.78,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18771101_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.433,
+    0.658,
+    0.555,
+    0.842
+   ],
+   "ocr_hint": "Dealers are pmng the following prices for the\nvarious articles named. :\nWheat, Red, bushel , 1 ).\" 1 'JO\nCorn, a 35\nOath, 2r,a\nTiniothv Seed, bushel 1 25 1 so\nF",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn85038158_18771101_e1_s03",
+    "box": [
+     0.546,
+     0.657,
+     0.663,
+     0.822
+    ],
+    "ocr_hint": "CINCINNATI. Flour Patent, 17 \"AfiS W; fancy,\n1640(37 50; family, Jfi.'a6 IS; spring, fiTSOiBSII; ex extra, -\ntra, extra, .V5 SS: vil-erline, HSO-9-5; low gra.le",
+    "distant_cities": [
+     "cincinnati"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
