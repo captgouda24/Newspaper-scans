@@ -1,0 +1,77 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85026241_18870616e1",
+ "pages_checked": [
+  2
+ ],
+ "reports": [
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.32,
+    0.37,
+    0.4,
+    0.585
+   ],
+   "distant": true,
+   "heading": "Wool",
+   "market_place": "Boston",
+   "date_text": null,
+   "source_text": "Bradstreet's, June 11",
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Boston",
+    "state": "MA",
+    "lat": 42.3584308,
+    "lon": -71.0597732,
+    "miles": 534.8,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.32,
+    0.615,
+    0.4,
+    0.635
+   ],
+   "distant": false,
+   "heading": "COLERAIN (local news item)",
+   "market_place": null,
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wool",
+     "grade_text": null,
+     "price_text": "30 cents",
+     "per_text": "per pound",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Saint Clairsville",
+    "state": "OH",
+    "lat": 40.080494,
+    "lon": -80.90083,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": null
+}
