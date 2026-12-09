@@ -58,6 +58,11 @@ Caveats: runners share ~20 concurrent slots with `loc_prep` (which uses up to 16
 runner IPs are datacenter addresses, and a site that refuses them makes the job stop politely (exit 75 -> warning).
 
 ## Status
+- 2026-12-09 12:45 UTC: inventories complete on Actions: Texas TDNP 1,160,337 newspaper issues, Oklahoma ODNP
+  694,609. Monthly samples 1850-1922 (committed): **Texas 42,715 issues, 1,271 papers** (36,761 in papers not on
+  Chronicling America; layer 1 yearly 5,736); **Oklahoma 56,026 issues, 1,533 papers** (53,279 not on CA; layer 1
+  6,420). At ~30 s an issue, about 15 days (TX) and 19 days (OK) of back-to-back Actions runs. TX fetch running since
+  ~11:30, OK since 11:34. UNL run crashed on a manifest page without an image (fixed, re-dispatched).
 - 2026-12-09 08:00 UTC: Texas and Oklahoma OAI inventories running locally (~390,000 issues each so far, not done);
   samples are built and committed automatically when each finishes, then the hourly Actions runs fetch them.
 - Advantage (`adv`) on Actions since 07:19: runner IPs accepted. First Actions shard (100 title-months): 37 empty
