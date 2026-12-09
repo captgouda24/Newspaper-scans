@@ -1,5 +1,91 @@
 {
   "summary": {
+    "gpt-5.6-luna_low_single_r1": {
+      "issues": 3,
+      "totals": {
+        "lumber_out": {
+          "target": 96,
+          "matched": 38,
+          "exact": 0,
+          "label_split": 0,
+          "differ": 1,
+          "missed": 57,
+          "extra": 0,
+          "nonlocal_rows": 20,
+          "out_of_scope_rows": 0,
+          "reader_flag_distant_rows": 0,
+          "map_rescue": 0,
+          "invalid_files": 2,
+          "input_gap_misses": 0,
+          "doubtful_filled": 0
+        },
+        "lumber_in": {
+          "target": 96,
+          "matched": 38,
+          "exact": 0,
+          "label_split": 0,
+          "differ": 1,
+          "missed": 57,
+          "extra": 0,
+          "nonlocal_rows": 20,
+          "out_of_scope_rows": 0,
+          "reader_flag_distant_rows": 0,
+          "map_rescue": 0,
+          "invalid_files": 2,
+          "input_gap_misses": 0,
+          "doubtful_filled": 0
+        }
+      },
+      "weekly_points": 0.0,
+      "weekly_pct_per_issue": null,
+      "issues_per_week": null,
+      "accuracy_weighted_issues_per_week": null,
+      "matched_rows_per_week": null,
+      "seconds_per_issue": 62.48037483333329
+    },
+    "gpt-6-luna_low_single_r1": {
+      "issues": 3,
+      "totals": {
+        "lumber_out": {
+          "target": 96,
+          "matched": 85,
+          "exact": 0,
+          "label_split": 0,
+          "differ": 11,
+          "missed": 0,
+          "extra": 19,
+          "nonlocal_rows": 56,
+          "out_of_scope_rows": 0,
+          "reader_flag_distant_rows": 0,
+          "map_rescue": 0,
+          "invalid_files": 0,
+          "input_gap_misses": 0,
+          "doubtful_filled": 2
+        },
+        "lumber_in": {
+          "target": 96,
+          "matched": 85,
+          "exact": 0,
+          "label_split": 0,
+          "differ": 11,
+          "missed": 0,
+          "extra": 19,
+          "nonlocal_rows": 56,
+          "out_of_scope_rows": 0,
+          "reader_flag_distant_rows": 0,
+          "map_rescue": 0,
+          "invalid_files": 0,
+          "input_gap_misses": 0,
+          "doubtful_filled": 2
+        }
+      },
+      "weekly_points": 0.0,
+      "weekly_pct_per_issue": null,
+      "issues_per_week": null,
+      "accuracy_weighted_issues_per_week": null,
+      "matched_rows_per_week": null,
+      "seconds_per_issue": 29.16763377366662
+    },
     "gpt-6.1-sol_medium_single_r1": {
       "issues": 3,
       "totals": {
@@ -42,9 +128,2453 @@
       "accuracy_weighted_issues_per_week": null,
       "matched_rows_per_week": null,
       "seconds_per_issue": 35.02315979866663
+    },
+    "gpt-6.2-sol_low_single_r1": {
+      "issues": 3,
+      "totals": {
+        "lumber_out": {
+          "target": 96,
+          "matched": 92,
+          "exact": 0,
+          "label_split": 0,
+          "differ": 4,
+          "missed": 0,
+          "extra": 0,
+          "nonlocal_rows": 76,
+          "out_of_scope_rows": 0,
+          "reader_flag_distant_rows": 0,
+          "map_rescue": 0,
+          "invalid_files": 0,
+          "input_gap_misses": 0,
+          "doubtful_filled": 2
+        },
+        "lumber_in": {
+          "target": 96,
+          "matched": 92,
+          "exact": 0,
+          "label_split": 0,
+          "differ": 4,
+          "missed": 0,
+          "extra": 0,
+          "nonlocal_rows": 76,
+          "out_of_scope_rows": 0,
+          "reader_flag_distant_rows": 0,
+          "map_rescue": 0,
+          "invalid_files": 0,
+          "input_gap_misses": 0,
+          "doubtful_filled": 2
+        }
+      },
+      "weekly_points": 0.0,
+      "weekly_pct_per_issue": null,
+      "issues_per_week": null,
+      "accuracy_weighted_issues_per_week": null,
+      "matched_rows_per_week": null,
+      "seconds_per_issue": 28.752308846999995
+    },
+    "gpt-6.2-sol_medium_single_r1": {
+      "issues": 3,
+      "totals": {
+        "lumber_out": {
+          "target": 96,
+          "matched": 92,
+          "exact": 0,
+          "label_split": 0,
+          "differ": 4,
+          "missed": 0,
+          "extra": 0,
+          "nonlocal_rows": 76,
+          "out_of_scope_rows": 0,
+          "reader_flag_distant_rows": 0,
+          "map_rescue": 0,
+          "invalid_files": 0,
+          "input_gap_misses": 0,
+          "doubtful_filled": 3
+        },
+        "lumber_in": {
+          "target": 96,
+          "matched": 92,
+          "exact": 0,
+          "label_split": 0,
+          "differ": 4,
+          "missed": 0,
+          "extra": 0,
+          "nonlocal_rows": 76,
+          "out_of_scope_rows": 0,
+          "reader_flag_distant_rows": 0,
+          "map_rescue": 0,
+          "invalid_files": 0,
+          "input_gap_misses": 0,
+          "doubtful_filled": 3
+        }
+      },
+      "weekly_points": 0.0,
+      "weekly_pct_per_issue": null,
+      "issues_per_week": null,
+      "accuracy_weighted_issues_per_week": null,
+      "matched_rows_per_week": null,
+      "seconds_per_issue": 37.82941941333335
     }
   },
   "per_issue": {
+    "gpt-5.6-luna_low_single_r1": {
+      "ML_sn82015486_18700113e1": {
+        "id": "ML_sn82015486_18700113e1",
+        "model": "gpt-5.6-luna",
+        "effort": "low",
+        "structure": "single",
+        "rep": 1,
+        "attempts": [
+          {
+            "session_id": "01a2584e-2fba-7052-a9d7-56b2e630317d",
+            "tokens": {
+              "input_tokens": 15261,
+              "cached_input_tokens": 10240,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 2010,
+              "reasoning_output_tokens": 822,
+              "total_tokens": 17271
+            },
+            "returncode": 0,
+            "before": {
+              "at": "2026-12-09T00:57:28.674264+00:00",
+              "source": "codex",
+              "tokens_total": 17134,
+              "seven_day": {
+                "used_pct": 52.0,
+                "resets_at": "2026-12-14T02:01:41+00:00"
+              }
+            },
+            "after": {
+              "at": "2026-12-09T00:58:08.163133+00:00",
+              "source": "codex",
+              "tokens_total": 17271,
+              "seven_day": {
+                "used_pct": 52.0,
+                "resets_at": "2026-12-14T02:01:41+00:00"
+              }
+            },
+            "seconds": 39.49116897499994,
+            "command": [
+              "codex",
+              "-a",
+              "never",
+              "exec",
+              "-m",
+              "gpt-5.6-luna",
+              "-c",
+              "model_reasoning_effort=\"low\"",
+              "--skip-git-repo-check",
+              "--json",
+              "--sandbox",
+              "read-only",
+              "--output-last-message",
+              "/workspace/openai-reader-test/work/cost_tests/openai/gpt-5.6-luna_low_single_r1/ML_sn82015486_18700113e1/reply-1.txt",
+              "-i",
+              "/workspace/openai-reader-test/work/model_tests/market_local/combined_prod/ML_sn82015486_18700113e1/pages/sn82015486_18700113_e1_s03/zoom1.jpg",
+              "--",
+              "-"
+            ]
+          },
+          {
+            "session_id": "01a2584e-e66f-7893-8a8e-6213e34b7f8b",
+            "tokens": {
+              "input_tokens": 16901,
+              "cached_input_tokens": 12800,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 1191,
+              "reasoning_output_tokens": 60,
+              "total_tokens": 18092
+            },
+            "returncode": 0,
+            "before": {
+              "at": "2026-12-09T00:58:15.499986+00:00",
+              "source": "codex",
+              "tokens_total": 19741,
+              "seven_day": {
+                "used_pct": 52.0,
+                "resets_at": "2026-12-14T02:01:41+00:00"
+              }
+            },
+            "after": {
+              "at": "2026-12-09T00:58:39.699023+00:00",
+              "source": "codex",
+              "tokens_total": 18092,
+              "seven_day": {
+                "used_pct": 52.0,
+                "resets_at": "2026-12-14T02:01:41+00:00"
+              }
+            },
+            "seconds": 24.201224010000033,
+            "command": [
+              "codex",
+              "-a",
+              "never",
+              "exec",
+              "-m",
+              "gpt-5.6-luna",
+              "-c",
+              "model_reasoning_effort=\"low\"",
+              "--skip-git-repo-check",
+              "--json",
+              "--sandbox",
+              "read-only",
+              "--output-last-message",
+              "/workspace/openai-reader-test/work/cost_tests/openai/gpt-5.6-luna_low_single_r1/ML_sn82015486_18700113e1/reply-2.txt",
+              "-i",
+              "/workspace/openai-reader-test/work/model_tests/market_local/combined_prod/ML_sn82015486_18700113e1/pages/sn82015486_18700113_e1_s03/zoom1.jpg",
+              "--",
+              "-"
+            ]
+          }
+        ],
+        "errors": [],
+        "invalid": false,
+        "done": true,
+        "meter_batch": "1796777848670079560",
+        "scores": {
+          "lumber_out": {
+            "target": 40,
+            "matched": 38,
+            "differ": 1,
+            "missed": 1,
+            "extra": 0,
+            "differ_rows": [
+              {
+                "reference": {
+                  "key": "hogs|",
+                  "val": "700@800",
+                  "raw": "7.00@8.00",
+                  "rep": 1
+                },
+                "reader": {
+                  "key": "hogsper100gross|",
+                  "val": "700@?300",
+                  "bucket": "local",
+                  "place": "St. Joseph",
+                  "flag": "L",
+                  "raw": "7.00@?3.00",
+                  "label": "Hogs, per 100 gross",
+                  "page": 3
+                }
+              }
+            ],
+            "missed_rows": [
+              {
+                "key": "lard|",
+                "val": "20",
+                "raw": "20",
+                "rep": 0
+              }
+            ],
+            "extra_rows": [],
+            "nonlocal_rows": 20,
+            "doubtful_filled": 0,
+            "input_gap_misses": 0
+          },
+          "lumber_in": {
+            "target": 40,
+            "matched": 38,
+            "differ": 1,
+            "missed": 1,
+            "extra": 0,
+            "differ_rows": [
+              {
+                "reference": {
+                  "key": "hogs|",
+                  "val": "700@800",
+                  "raw": "7.00@8.00",
+                  "rep": 1
+                },
+                "reader": {
+                  "key": "hogsper100gross|",
+                  "val": "700@?300",
+                  "bucket": "local",
+                  "place": "St. Joseph",
+                  "flag": "L",
+                  "raw": "7.00@?3.00",
+                  "label": "Hogs, per 100 gross",
+                  "page": 3
+                }
+              }
+            ],
+            "missed_rows": [
+              {
+                "key": "lard|",
+                "val": "20",
+                "raw": "20",
+                "rep": 0
+              }
+            ],
+            "extra_rows": [],
+            "nonlocal_rows": 20,
+            "doubtful_filled": 0,
+            "input_gap_misses": 0
+          }
+        }
+      },
+      "ML_sn83035174_18700413e1": {
+        "id": "ML_sn83035174_18700413e1",
+        "model": "gpt-5.6-luna",
+        "effort": "low",
+        "structure": "single",
+        "rep": 1,
+        "attempts": [
+          {
+            "session_id": "01a2584e-2f9f-7632-8621-ee142570179b",
+            "tokens": {
+              "input_tokens": 17412,
+              "cached_input_tokens": 10240,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 2329,
+              "reasoning_output_tokens": 876,
+              "total_tokens": 19741
+            },
+            "returncode": 0,
+            "before": {
+              "at": "2026-12-09T00:57:28.674666+00:00",
+              "source": "codex",
+              "tokens_total": 17134,
+              "seven_day": {
+                "used_pct": 52.0,
+                "resets_at": "2026-12-14T02:01:41+00:00"
+              }
+            },
+            "after": {
+              "at": "2026-12-09T00:58:15.494063+00:00",
+              "source": "codex",
+              "tokens_total": 19741,
+              "seven_day": {
+                "used_pct": 52.0,
+                "resets_at": "2026-12-14T02:01:41+00:00"
+              }
+            },
+            "seconds": 46.82165351399999,
+            "command": [
+              "codex",
+              "-a",
+              "never",
+              "exec",
+              "-m",
+              "gpt-5.6-luna",
+              "-c",
+              "model_reasoning_effort=\"low\"",
+              "--skip-git-repo-check",
+              "--json",
+              "--sandbox",
+              "read-only",
+              "--output-last-message",
+              "/workspace/openai-reader-test/work/cost_tests/openai/gpt-5.6-luna_low_single_r1/ML_sn83035174_18700413e1/reply-1.txt",
+              "-i",
+              "/workspace/openai-reader-test/work/model_tests/market_local/combined_prod/ML_sn83035174_18700413e1/pages/sn83035174_18700413_e1_s01/zoom1.jpg",
+              "-i",
+              "/workspace/openai-reader-test/work/model_tests/market_local/combined_prod/ML_sn83035174_18700413e1/pages/sn83035174_18700413_e1_s03/zoom1.jpg",
+              "-i",
+              "/workspace/openai-reader-test/work/model_tests/market_local/combined_prod/ML_sn83035174_18700413e1/pages/sn83035174_18700413_e1_s03/zoom2.jpg",
+              "--",
+              "-"
+            ]
+          },
+          {
+            "session_id": "01a2584f-44fc-7812-8d7f-db49779b3b37",
+            "tokens": {
+              "input_tokens": 19309,
+              "cached_input_tokens": 10240,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 1567,
+              "reasoning_output_tokens": 79,
+              "total_tokens": 20876
+            },
+            "returncode": 0,
+            "before": {
+              "at": "2026-12-09T00:58:39.702527+00:00",
+              "source": "codex",
+              "tokens_total": 18092,
+              "seven_day": {
+                "used_pct": 52.0,
+                "resets_at": "2026-12-14T02:01:41+00:00"
+              }
+            },
+            "after": {
+              "at": "2026-12-09T00:59:11.077852+00:00",
+              "source": "codex",
+              "tokens_total": 20876,
+              "seven_day": {
+                "used_pct": 52.0,
+                "resets_at": "2026-12-14T02:01:41+00:00"
+              }
+            },
+            "seconds": 31.376530683000055,
+            "command": [
+              "codex",
+              "-a",
+              "never",
+              "exec",
+              "-m",
+              "gpt-5.6-luna",
+              "-c",
+              "model_reasoning_effort=\"low\"",
+              "--skip-git-repo-check",
+              "--json",
+              "--sandbox",
+              "read-only",
+              "--output-last-message",
+              "/workspace/openai-reader-test/work/cost_tests/openai/gpt-5.6-luna_low_single_r1/ML_sn83035174_18700413e1/reply-2.txt",
+              "-i",
+              "/workspace/openai-reader-test/work/model_tests/market_local/combined_prod/ML_sn83035174_18700413e1/pages/sn83035174_18700413_e1_s01/zoom1.jpg",
+              "-i",
+              "/workspace/openai-reader-test/work/model_tests/market_local/combined_prod/ML_sn83035174_18700413e1/pages/sn83035174_18700413_e1_s03/zoom1.jpg",
+              "-i",
+              "/workspace/openai-reader-test/work/model_tests/market_local/combined_prod/ML_sn83035174_18700413e1/pages/sn83035174_18700413_e1_s03/zoom2.jpg",
+              "--",
+              "-"
+            ]
+          }
+        ],
+        "errors": [
+          "R line 2 (Cincinnati) row 4: commodity_text and price_text are required",
+          "R line 2 (Cincinnati) row 6: commodity_text and price_text are required",
+          "R line 2 (Cincinnati) row 7: commodity_text and price_text are required",
+          "R line 2 (Cincinnati) row 8: commodity_text and price_text are required",
+          "R line 2 (Cincinnati) row 9: commodity_text and price_text are required",
+          "R line 2 (Cincinnati) row 10: commodity_text and price_text are required",
+          "R line 2 (Cincinnati) row 11: commodity_text and price_text are required",
+          "R line 2 (Cincinnati) row 13: commodity_text and price_text are required",
+          "R line 2 (Cincinnati) row 17: commodity_text and price_text are required",
+          "R line 2 (Cincinnati) row 18: commodity_text and price_text are required",
+          "R line 2 (Cincinnati) row 19: commodity_text and price_text are required",
+          "R line 2 (Cincinnati) row 20: commodity_text and price_text are required",
+          "R line 3 (Cleveland) row 1: commodity_text and price_text are required",
+          "R line 3 (Cleveland) row 2: commodity_text and price_text are required",
+          "R line 3 (Cleveland) row 3: commodity_text and price_text are required",
+          "R line 3 (Cleveland) row 4: commodity_text and price_text are required",
+          "R line 3 (Cleveland) row 5: commodity_text and price_text are required",
+          "R line 3 (Cleveland) row 6: commodity_text and price_text are required",
+          "R line 3 (Cleveland) row 7: commodity_text and price_text are required",
+          "R line 3 (Cleveland) row 8: commodity_text and price_text are required",
+          "R line 3 (Cleveland) row 9: commodity_text and price_text are required",
+          "R line 3 (Cleveland) row 10: commodity_text and price_text are required",
+          "R line 3 (Cleveland) row 12: commodity_text and price_text are required",
+          "R line 3 (Cleveland) row 13: commodity_text and price_text are required",
+          "R line 3 (Cleveland) row 14: commodity_text and price_text are required",
+          "R line 3 (Cleveland) row 15: commodity_text and price_text are required",
+          "R line 3 (Cleveland) row 16: commodity_text and price_text are required",
+          "R line 3 (Cleveland) row 17: commodity_text and price_text are required",
+          "R line 4 (New York) row 1: commodity_text and price_text are required",
+          "R line 4 (New York) row 2: commodity_text and price_text are required",
+          "R line 4 (New York) row 3: commodity_text and price_text are required",
+          "R line 4 (New York) row 4: commodity_text and price_text are required",
+          "R line 4 (New York) row 5: commodity_text and price_text are required",
+          "R line 4 (New York) row 6: commodity_text and price_text are required",
+          "R line 4 (New York) row 7: commodity_text and price_text are required",
+          "R line 4 (New York) row 8: commodity_text and price_text are required",
+          "R line 4 (New York) row 9: commodity_text and price_text are required",
+          "R line 4 (New York) row 10: commodity_text and price_text are required",
+          "R line 5 (Philadelphia) row 1: commodity_text and price_text are required",
+          "R line 5 (Philadelphia) row 2: commodity_text and price_text are required",
+          "R line 5 (Philadelphia) row 3: commodity_text and price_text are required",
+          "R line 5 (Philadelphia) row 4: commodity_text and price_text are required",
+          "R line 5 (Philadelphia) row 5: commodity_text and price_text are required",
+          "R line 5 (Philadelphia) row 6: commodity_text and price_text are required",
+          "R line 5 (Philadelphia) row 7: commodity_text and price_text are required",
+          "R line 5 (Philadelphia) row 8: commodity_text and price_text are required"
+        ],
+        "invalid": true,
+        "done": true,
+        "meter_batch": "1796777848670079560",
+        "scores": {
+          "lumber_out": {
+            "target": 26,
+            "matched": 0,
+            "differ": 0,
+            "missed": 26,
+            "extra": 0,
+            "differ_rows": [],
+            "missed_rows": [
+              {
+                "key": "flour|",
+                "val": "600",
+                "raw": "6,00",
+                "rep": 0
+              },
+              {
+                "key": "wheat|",
+                "val": "100",
+                "raw": "1,00",
+                "rep": 0
+              },
+              {
+                "key": "corn|",
+                "val": "70",
+                "raw": "70",
+                "rep": 0
+              },
+              {
+                "key": "oats|",
+                "val": "48",
+                "raw": "48",
+                "rep": 0
+              },
+              {
+                "key": "rye|",
+                "val": "75",
+                "raw": "75",
+                "rep": 0
+              },
+              {
+                "key": "barley|",
+                "val": "75to100",
+                "raw": "75 to 1,00",
+                "rep": 0
+              },
+              {
+                "key": "butter|",
+                "val": "26",
+                "raw": "26",
+                "rep": 0
+              },
+              {
+                "key": "eggs|",
+                "val": "15",
+                "raw": "15",
+                "rep": 0
+              },
+              {
+                "key": "cheese|",
+                "val": "20",
+                "raw": "20",
+                "rep": 0
+              },
+              {
+                "key": "lard|",
+                "val": "14",
+                "raw": "14",
+                "rep": 0
+              },
+              {
+                "key": "tallow|",
+                "val": "7",
+                "raw": "7",
+                "rep": 0
+              },
+              {
+                "key": "beans|",
+                "val": "200",
+                "raw": "2,00",
+                "rep": 0
+              },
+              {
+                "key": "driedapples|",
+                "val": "9",
+                "raw": "9",
+                "rep": 0
+              },
+              {
+                "key": "driedpeaches|",
+                "val": "12",
+                "raw": "12",
+                "rep": 0
+              },
+              {
+                "key": "driedpeachespealed|",
+                "val": "15",
+                "raw": "15",
+                "rep": 0
+              },
+              {
+                "key": "cloverseed|",
+                "val": "750",
+                "raw": "7,50",
+                "rep": 0
+              },
+              {
+                "key": "salt|",
+                "val": "275",
+                "raw": "2,75",
+                "rep": 0
+              },
+              {
+                "key": "timothyseed|",
+                "val": "300",
+                "raw": "3,00",
+                "rep": 0
+              },
+              {
+                "key": "ham|",
+                "val": "16",
+                "raw": "16",
+                "rep": 0
+              },
+              {
+                "key": "shoulder|",
+                "val": "12",
+                "raw": "12",
+                "rep": 0
+              },
+              {
+                "key": "bacon|",
+                "val": "",
+                "raw": "—",
+                "rep": 0
+              },
+              {
+                "key": "no1whitefish|",
+                "val": "700",
+                "raw": "7,00",
+                "rep": 0
+              },
+              {
+                "key": "no1pickeral|",
+                "val": "60?",
+                "raw": "6,0?",
+                "rep": 0
+              },
+              {
+                "key": "whitebass|",
+                "val": "625",
+                "raw": "6,25",
+                "rep": 0
+              },
+              {
+                "key": "herring|",
+                "val": "600",
+                "raw": "6,00",
+                "rep": 0
+              },
+              {
+                "key": "coal|",
+                "val": "450",
+                "raw": "4,50",
+                "rep": 0
+              }
+            ],
+            "extra_rows": [],
+            "nonlocal_rows": 0,
+            "doubtful_filled": 0,
+            "input_gap_misses": 0
+          },
+          "lumber_in": {
+            "target": 26,
+            "matched": 0,
+            "differ": 0,
+            "missed": 26,
+            "extra": 0,
+            "differ_rows": [],
+            "missed_rows": [
+              {
+                "key": "flour|",
+                "val": "600",
+                "raw": "6,00",
+                "rep": 0
+              },
+              {
+                "key": "wheat|",
+                "val": "100",
+                "raw": "1,00",
+                "rep": 0
+              },
+              {
+                "key": "corn|",
+                "val": "70",
+                "raw": "70",
+                "rep": 0
+              },
+              {
+                "key": "oats|",
+                "val": "48",
+                "raw": "48",
+                "rep": 0
+              },
+              {
+                "key": "rye|",
+                "val": "75",
+                "raw": "75",
+                "rep": 0
+              },
+              {
+                "key": "barley|",
+                "val": "75to100",
+                "raw": "75 to 1,00",
+                "rep": 0
+              },
+              {
+                "key": "butter|",
+                "val": "26",
+                "raw": "26",
+                "rep": 0
+              },
+              {
+                "key": "eggs|",
+                "val": "15",
+                "raw": "15",
+                "rep": 0
+              },
+              {
+                "key": "cheese|",
+                "val": "20",
+                "raw": "20",
+                "rep": 0
+              },
+              {
+                "key": "lard|",
+                "val": "14",
+                "raw": "14",
+                "rep": 0
+              },
+              {
+                "key": "tallow|",
+                "val": "7",
+                "raw": "7",
+                "rep": 0
+              },
+              {
+                "key": "beans|",
+                "val": "200",
+                "raw": "2,00",
+                "rep": 0
+              },
+              {
+                "key": "driedapples|",
+                "val": "9",
+                "raw": "9",
+                "rep": 0
+              },
+              {
+                "key": "driedpeaches|",
+                "val": "12",
+                "raw": "12",
+                "rep": 0
+              },
+              {
+                "key": "driedpeachespealed|",
+                "val": "15",
+                "raw": "15",
+                "rep": 0
+              },
+              {
+                "key": "cloverseed|",
+                "val": "750",
+                "raw": "7,50",
+                "rep": 0
+              },
+              {
+                "key": "salt|",
+                "val": "275",
+                "raw": "2,75",
+                "rep": 0
+              },
+              {
+                "key": "timothyseed|",
+                "val": "300",
+                "raw": "3,00",
+                "rep": 0
+              },
+              {
+                "key": "ham|",
+                "val": "16",
+                "raw": "16",
+                "rep": 0
+              },
+              {
+                "key": "shoulder|",
+                "val": "12",
+                "raw": "12",
+                "rep": 0
+              },
+              {
+                "key": "bacon|",
+                "val": "",
+                "raw": "—",
+                "rep": 0
+              },
+              {
+                "key": "no1whitefish|",
+                "val": "700",
+                "raw": "7,00",
+                "rep": 0
+              },
+              {
+                "key": "no1pickeral|",
+                "val": "60?",
+                "raw": "6,0?",
+                "rep": 0
+              },
+              {
+                "key": "whitebass|",
+                "val": "625",
+                "raw": "6,25",
+                "rep": 0
+              },
+              {
+                "key": "herring|",
+                "val": "600",
+                "raw": "6,00",
+                "rep": 0
+              },
+              {
+                "key": "coal|",
+                "val": "450",
+                "raw": "4,50",
+                "rep": 0
+              }
+            ],
+            "extra_rows": [],
+            "nonlocal_rows": 0,
+            "doubtful_filled": 0,
+            "input_gap_misses": 0
+          }
+        }
+      },
+      "ML_sn85038121_18700120e1": {
+        "id": "ML_sn85038121_18700120e1",
+        "model": "gpt-5.6-luna",
+        "effort": "low",
+        "structure": "single",
+        "rep": 1,
+        "attempts": [
+          {
+            "session_id": "01a2584e-2fc9-7b41-918d-c0fa0ea4a154",
+            "tokens": {
+              "input_tokens": 16096,
+              "cached_input_tokens": 10240,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 1393,
+              "reasoning_output_tokens": 727,
+              "total_tokens": 17489
+            },
+            "returncode": 0,
+            "before": {
+              "at": "2026-12-09T00:57:28.673893+00:00",
+              "source": "codex",
+              "tokens_total": 17134,
+              "seven_day": {
+                "used_pct": 52.0,
+                "resets_at": "2026-12-14T02:01:41+00:00"
+              }
+            },
+            "after": {
+              "at": "2026-12-09T00:57:58.071501+00:00",
+              "source": "codex",
+              "tokens_total": 17489,
+              "seven_day": {
+                "used_pct": 52.0,
+                "resets_at": "2026-12-14T02:01:41+00:00"
+              }
+            },
+            "seconds": 29.39965779399995,
+            "command": [
+              "codex",
+              "-a",
+              "never",
+              "exec",
+              "-m",
+              "gpt-5.6-luna",
+              "-c",
+              "model_reasoning_effort=\"low\"",
+              "--skip-git-repo-check",
+              "--json",
+              "--sandbox",
+              "read-only",
+              "--output-last-message",
+              "/workspace/openai-reader-test/work/cost_tests/openai/gpt-5.6-luna_low_single_r1/ML_sn85038121_18700120e1/reply-1.txt",
+              "-i",
+              "/workspace/openai-reader-test/work/model_tests/market_local/combined_prod/ML_sn85038121_18700120e1/pages/sn85038121_18700120_e1_s01/zoom1.jpg",
+              "-i",
+              "/workspace/openai-reader-test/work/model_tests/market_local/combined_prod/ML_sn85038121_18700120e1/pages/sn85038121_18700120_e1_s02/zoom1.jpg",
+              "--",
+              "-"
+            ]
+          },
+          {
+            "session_id": "01a2584f-bf94-7dc2-8b9f-515836564c3d",
+            "tokens": {
+              "input_tokens": 17211,
+              "cached_input_tokens": 10240,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 738,
+              "reasoning_output_tokens": 74,
+              "total_tokens": 17949
+            },
+            "returncode": 0,
+            "before": {
+              "at": "2026-12-09T00:59:11.084850+00:00",
+              "source": "codex",
+              "tokens_total": 20876,
+              "seven_day": {
+                "used_pct": 52.0,
+                "resets_at": "2026-12-14T02:01:41+00:00"
+              }
+            },
+            "after": {
+              "at": "2026-12-09T00:59:27.232991+00:00",
+              "source": "codex",
+              "tokens_total": 17949,
+              "seven_day": {
+                "used_pct": 52.0,
+                "resets_at": "2026-12-14T02:01:41+00:00"
+              }
+            },
+            "seconds": 16.150889523999922,
+            "command": [
+              "codex",
+              "-a",
+              "never",
+              "exec",
+              "-m",
+              "gpt-5.6-luna",
+              "-c",
+              "model_reasoning_effort=\"low\"",
+              "--skip-git-repo-check",
+              "--json",
+              "--sandbox",
+              "read-only",
+              "--output-last-message",
+              "/workspace/openai-reader-test/work/cost_tests/openai/gpt-5.6-luna_low_single_r1/ML_sn85038121_18700120e1/reply-2.txt",
+              "-i",
+              "/workspace/openai-reader-test/work/model_tests/market_local/combined_prod/ML_sn85038121_18700120e1/pages/sn85038121_18700120_e1_s01/zoom1.jpg",
+              "-i",
+              "/workspace/openai-reader-test/work/model_tests/market_local/combined_prod/ML_sn85038121_18700120e1/pages/sn85038121_18700120_e1_s02/zoom1.jpg",
+              "--",
+              "-"
+            ]
+          }
+        ],
+        "errors": [
+          "R line 1 (Wholesale Market.) row 3: commodity_text and price_text are required",
+          "R line 1 (Wholesale Market.) row 5: commodity_text and price_text are required",
+          "R line 1 (Wholesale Market.) row 6: commodity_text and price_text are required",
+          "R line 1 (Wholesale Market.) row 7: commodity_text and price_text are required",
+          "R line 1 (Wholesale Market.) row 8: commodity_text and price_text are required",
+          "R line 1 (Wholesale Market.) row 9: commodity_text and price_text are required",
+          "R line 1 (Wholesale Market.) row 10: commodity_text and price_text are required",
+          "R line 1 (Wholesale Market.) row 11: commodity_text and price_text are required",
+          "R line 1 (Wholesale Market.) row 12: commodity_text and price_text are required",
+          "R line 1 (Wholesale Market.) row 13: commodity_text and price_text are required",
+          "R line 1 (Wholesale Market.) row 14: commodity_text and price_text are required",
+          "R line 1 (Wholesale Market.) row 15: commodity_text and price_text are required",
+          "R line 1 (Wholesale Market.) row 20: commodity_text and price_text are required",
+          "R line 1 (Wholesale Market.) row 22: commodity_text and price_text are required",
+          "R line 1 (Wholesale Market.) row 23: commodity_text and price_text are required",
+          "R line 1 (Wholesale Market.) row 26: commodity_text and price_text are required",
+          "R line 1 (Wholesale Market.) row 27: commodity_text and price_text are required",
+          "R line 1 (Wholesale Market.) row 28: commodity_text and price_text are required",
+          "R line 1 (Wholesale Market.) row 29: commodity_text and price_text are required",
+          "R line 1 (Wholesale Market.) row 30: commodity_text and price_text are required"
+        ],
+        "invalid": true,
+        "done": true,
+        "meter_batch": "1796777848670079560",
+        "scores": {
+          "lumber_out": {
+            "target": 30,
+            "matched": 0,
+            "differ": 0,
+            "missed": 30,
+            "extra": 0,
+            "differ_rows": [],
+            "missed_rows": [
+              {
+                "key": "wheat|red",
+                "val": "105to110",
+                "raw": "$ 1 05 to 1 10",
+                "rep": 0
+              },
+              {
+                "key": "wheat|white",
+                "val": "110to115",
+                "raw": "1 10 to 1 15",
+                "rep": 0
+              },
+              {
+                "key": "flour|",
+                "val": "500to700",
+                "raw": "$ 5 00 to 7 00",
+                "rep": 0
+              },
+              {
+                "key": "apples|green",
+                "val": "2?0to300",
+                "raw": "2 ?0 to 3 00",
+                "rep": 0
+              },
+              {
+                "key": "sugarcuredhams|",
+                "val": "20to22",
+                "raw": "20 to 22",
+                "rep": 0
+              },
+              {
+                "key": "onions|",
+                "val": "080to100",
+                "raw": "0 80 to 1 00",
+                "rep": 0
+              },
+              {
+                "key": "cornintheear|",
+                "val": "60to65",
+                "raw": "60 to 65",
+                "rep": 0
+              },
+              {
+                "key": "oats|",
+                "val": "40to45",
+                "raw": "40 to 45",
+                "rep": 0
+              },
+              {
+                "key": "flaxseed|",
+                "val": "150160",
+                "raw": "1 50 1 60",
+                "rep": 0
+              },
+              {
+                "key": "timothyseed|",
+                "val": "000to500",
+                "raw": "0 00 to 5 00",
+                "rep": 0
+              },
+              {
+                "key": "cloverseed|",
+                "val": "950to000",
+                "raw": "9 50 to 0 00",
+                "rep": 0
+              },
+              {
+                "key": "potatoes|",
+                "val": "40to50",
+                "raw": "40 to 50",
+                "rep": 0
+              },
+              {
+                "key": "chickens|",
+                "val": "000to250",
+                "raw": "0 00 to 2 50",
+                "rep": 0
+              },
+              {
+                "key": "beans|",
+                "val": "200to250",
+                "raw": "2 00 to 2 50",
+                "rep": 0
+              },
+              {
+                "key": "cornmeal|",
+                "val": "70to80",
+                "raw": "70 to 80",
+                "rep": 0
+              },
+              {
+                "key": "sugar|cuba",
+                "val": "12to131/2",
+                "raw": "12 to 13½",
+                "rep": 0
+              },
+              {
+                "key": "sugar|no",
+                "val": "14to151/2",
+                "raw": "14 to 15½",
+                "rep": 0
+              },
+              {
+                "key": "sugar|refined",
+                "val": "153/4to17",
+                "raw": "15 ¾ to 17",
+                "rep": 0
+              },
+              {
+                "key": "coffee|rio",
+                "val": "20to24",
+                "raw": "20 to 24",
+                "rep": 0
+              },
+              {
+                "key": "tea|",
+                "val": "85to180",
+                "raw": "85 to 1 80",
+                "rep": 0
+              },
+              {
+                "key": "molasses|nochoice",
+                "val": "80to0?",
+                "raw": "80 to 0?",
+                "rep": 0
+              },
+              {
+                "key": "syrup|",
+                "val": "60to110",
+                "raw": "60 to 1 10",
+                "rep": 0
+              },
+              {
+                "key": "sorghum|",
+                "val": "40to60",
+                "raw": "40 to 60",
+                "rep": 0
+              },
+              {
+                "key": "bacon|clearsides",
+                "val": "00to00",
+                "raw": "00 to 00",
+                "rep": 0
+              },
+              {
+                "key": "shoulders|",
+                "val": "00to00",
+                "raw": "00 to 00",
+                "rep": 0
+              },
+              {
+                "key": "lard|",
+                "val": "18to20",
+                "raw": "18 to 20",
+                "rep": 0
+              },
+              {
+                "key": "cheese|",
+                "val": "18to19",
+                "raw": "18 to 19",
+                "rep": 0
+              },
+              {
+                "key": "butter|",
+                "val": "25to30",
+                "raw": "25 to 30",
+                "rep": 0
+              },
+              {
+                "key": "eggs|",
+                "val": "25to30",
+                "raw": "25 to 30",
+                "rep": 0
+              },
+              {
+                "key": "salt|",
+                "val": "240to250",
+                "raw": "2 40 to 2 50",
+                "rep": 0
+              }
+            ],
+            "extra_rows": [],
+            "nonlocal_rows": 0,
+            "doubtful_filled": 0,
+            "input_gap_misses": 0
+          },
+          "lumber_in": {
+            "target": 30,
+            "matched": 0,
+            "differ": 0,
+            "missed": 30,
+            "extra": 0,
+            "differ_rows": [],
+            "missed_rows": [
+              {
+                "key": "wheat|red",
+                "val": "105to110",
+                "raw": "$ 1 05 to 1 10",
+                "rep": 0
+              },
+              {
+                "key": "wheat|white",
+                "val": "110to115",
+                "raw": "1 10 to 1 15",
+                "rep": 0
+              },
+              {
+                "key": "flour|",
+                "val": "500to700",
+                "raw": "$ 5 00 to 7 00",
+                "rep": 0
+              },
+              {
+                "key": "apples|green",
+                "val": "2?0to300",
+                "raw": "2 ?0 to 3 00",
+                "rep": 0
+              },
+              {
+                "key": "sugarcuredhams|",
+                "val": "20to22",
+                "raw": "20 to 22",
+                "rep": 0
+              },
+              {
+                "key": "onions|",
+                "val": "080to100",
+                "raw": "0 80 to 1 00",
+                "rep": 0
+              },
+              {
+                "key": "cornintheear|",
+                "val": "60to65",
+                "raw": "60 to 65",
+                "rep": 0
+              },
+              {
+                "key": "oats|",
+                "val": "40to45",
+                "raw": "40 to 45",
+                "rep": 0
+              },
+              {
+                "key": "flaxseed|",
+                "val": "150160",
+                "raw": "1 50 1 60",
+                "rep": 0
+              },
+              {
+                "key": "timothyseed|",
+                "val": "000to500",
+                "raw": "0 00 to 5 00",
+                "rep": 0
+              },
+              {
+                "key": "cloverseed|",
+                "val": "950to000",
+                "raw": "9 50 to 0 00",
+                "rep": 0
+              },
+              {
+                "key": "potatoes|",
+                "val": "40to50",
+                "raw": "40 to 50",
+                "rep": 0
+              },
+              {
+                "key": "chickens|",
+                "val": "000to250",
+                "raw": "0 00 to 2 50",
+                "rep": 0
+              },
+              {
+                "key": "beans|",
+                "val": "200to250",
+                "raw": "2 00 to 2 50",
+                "rep": 0
+              },
+              {
+                "key": "cornmeal|",
+                "val": "70to80",
+                "raw": "70 to 80",
+                "rep": 0
+              },
+              {
+                "key": "sugar|cuba",
+                "val": "12to131/2",
+                "raw": "12 to 13½",
+                "rep": 0
+              },
+              {
+                "key": "sugar|no",
+                "val": "14to151/2",
+                "raw": "14 to 15½",
+                "rep": 0
+              },
+              {
+                "key": "sugar|refined",
+                "val": "153/4to17",
+                "raw": "15 ¾ to 17",
+                "rep": 0
+              },
+              {
+                "key": "coffee|rio",
+                "val": "20to24",
+                "raw": "20 to 24",
+                "rep": 0
+              },
+              {
+                "key": "tea|",
+                "val": "85to180",
+                "raw": "85 to 1 80",
+                "rep": 0
+              },
+              {
+                "key": "molasses|nochoice",
+                "val": "80to0?",
+                "raw": "80 to 0?",
+                "rep": 0
+              },
+              {
+                "key": "syrup|",
+                "val": "60to110",
+                "raw": "60 to 1 10",
+                "rep": 0
+              },
+              {
+                "key": "sorghum|",
+                "val": "40to60",
+                "raw": "40 to 60",
+                "rep": 0
+              },
+              {
+                "key": "bacon|clearsides",
+                "val": "00to00",
+                "raw": "00 to 00",
+                "rep": 0
+              },
+              {
+                "key": "shoulders|",
+                "val": "00to00",
+                "raw": "00 to 00",
+                "rep": 0
+              },
+              {
+                "key": "lard|",
+                "val": "18to20",
+                "raw": "18 to 20",
+                "rep": 0
+              },
+              {
+                "key": "cheese|",
+                "val": "18to19",
+                "raw": "18 to 19",
+                "rep": 0
+              },
+              {
+                "key": "butter|",
+                "val": "25to30",
+                "raw": "25 to 30",
+                "rep": 0
+              },
+              {
+                "key": "eggs|",
+                "val": "25to30",
+                "raw": "25 to 30",
+                "rep": 0
+              },
+              {
+                "key": "salt|",
+                "val": "240to250",
+                "raw": "2 40 to 2 50",
+                "rep": 0
+              }
+            ],
+            "extra_rows": [],
+            "nonlocal_rows": 0,
+            "doubtful_filled": 0,
+            "input_gap_misses": 0
+          }
+        }
+      }
+    },
+    "gpt-6-luna_low_single_r1": {
+      "ML_sn82015486_18700113e1": {
+        "id": "ML_sn82015486_18700113e1",
+        "model": "gpt-6-luna",
+        "effort": "low",
+        "structure": "single",
+        "rep": 1,
+        "attempts": [
+          {
+            "session_id": "01a2584f-ff31-7820-8e15-f605b9fb9c13",
+            "tokens": {
+              "input_tokens": 17102,
+              "cached_input_tokens": 11648,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 998,
+              "reasoning_output_tokens": 0,
+              "total_tokens": 18100
+            },
+            "returncode": 0,
+            "before": {
+              "at": "2026-12-09T00:59:27.348122+00:00",
+              "source": "codex",
+              "tokens_total": 17949,
+              "seven_day": {
+                "used_pct": 52.0,
+                "resets_at": "2026-12-14T02:01:41+00:00"
+              }
+            },
+            "after": {
+              "at": "2026-12-09T00:59:49.063217+00:00",
+              "source": "codex",
+              "tokens_total": 18100,
+              "seven_day": {
+                "used_pct": 52.0,
+                "resets_at": "2026-12-14T02:01:41+00:00"
+              }
+            },
+            "seconds": 21.717705858000045,
+            "command": [
+              "codex",
+              "-a",
+              "never",
+              "exec",
+              "-m",
+              "gpt-6-luna",
+              "-c",
+              "model_reasoning_effort=\"low\"",
+              "--skip-git-repo-check",
+              "--json",
+              "--sandbox",
+              "read-only",
+              "--output-last-message",
+              "/workspace/openai-reader-test/work/cost_tests/openai/gpt-6-luna_low_single_r1/ML_sn82015486_18700113e1/reply-1.txt",
+              "-i",
+              "/workspace/openai-reader-test/work/model_tests/market_local/combined_prod/ML_sn82015486_18700113e1/pages/sn82015486_18700113_e1_s03/zoom1.jpg",
+              "--",
+              "-"
+            ]
+          },
+          {
+            "session_id": "01a25850-6e7b-7553-b011-a4c53e16b175",
+            "tokens": {
+              "input_tokens": 18714,
+              "cached_input_tokens": 0,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 915,
+              "reasoning_output_tokens": 0,
+              "total_tokens": 19629
+            },
+            "returncode": 0,
+            "before": {
+              "at": "2026-12-09T00:59:55.856478+00:00",
+              "source": "codex",
+              "tokens_total": 20566,
+              "seven_day": {
+                "used_pct": 52.0,
+                "resets_at": "2026-12-14T02:01:41+00:00"
+              }
+            },
+            "after": {
+              "at": "2026-12-09T01:00:16.301957+00:00",
+              "source": "codex",
+              "tokens_total": 19629,
+              "seven_day": {
+                "used_pct": 52.0,
+                "resets_at": "2026-12-14T02:01:41+00:00"
+              }
+            },
+            "seconds": 20.447583262999842,
+            "command": [
+              "codex",
+              "-a",
+              "never",
+              "exec",
+              "-m",
+              "gpt-6-luna",
+              "-c",
+              "model_reasoning_effort=\"low\"",
+              "--skip-git-repo-check",
+              "--json",
+              "--sandbox",
+              "read-only",
+              "--output-last-message",
+              "/workspace/openai-reader-test/work/cost_tests/openai/gpt-6-luna_low_single_r1/ML_sn82015486_18700113e1/reply-2.txt",
+              "-i",
+              "/workspace/openai-reader-test/work/model_tests/market_local/combined_prod/ML_sn82015486_18700113e1/pages/sn82015486_18700113_e1_s03/zoom1.jpg",
+              "--",
+              "-"
+            ]
+          }
+        ],
+        "errors": [],
+        "invalid": false,
+        "done": true,
+        "meter_batch": "1796777967344054802",
+        "scores": {
+          "lumber_out": {
+            "target": 40,
+            "matched": 39,
+            "differ": 1,
+            "missed": 0,
+            "extra": 19,
+            "differ_rows": [
+              {
+                "reference": {
+                  "key": "oats|",
+                  "val": "35",
+                  "raw": "35",
+                  "rep": 1
+                },
+                "reader": {
+                  "key": "oats|",
+                  "val": "47@48",
+                  "bucket": "local",
+                  "place": "White Cloud. St. Joseph. St. Louis.",
+                  "flag": "L",
+                  "raw": "47@48",
+                  "label": "Oats",
+                  "page": 3
+                }
+              }
+            ],
+            "missed_rows": [],
+            "extra_rows": [
+              {
+                "key": "wheat|",
+                "val": "85@120",
+                "bucket": "local",
+                "place": "White Cloud. St. Joseph. St. Louis.",
+                "flag": "L",
+                "raw": "85@1 20",
+                "label": "Wheat",
+                "page": 3
+              },
+              {
+                "key": "corn|",
+                "val": "72@81",
+                "bucket": "local",
+                "place": "White Cloud. St. Joseph. St. Louis.",
+                "flag": "L",
+                "raw": "72@81",
+                "label": "Corn",
+                "page": 3
+              },
+              {
+                "key": "barley|",
+                "val": "70@150",
+                "bucket": "local",
+                "place": "White Cloud. St. Joseph. St. Louis.",
+                "flag": "L",
+                "raw": "70@1.50",
+                "label": "Barley",
+                "page": 3
+              },
+              {
+                "key": "potatoes|",
+                "val": "32@40",
+                "bucket": "local",
+                "place": "White Cloud. St. Joseph. St. Louis.",
+                "flag": "L",
+                "raw": "32@40",
+                "label": "Potatoes",
+                "page": 3
+              },
+              {
+                "key": "flour100|",
+                "val": "200@300",
+                "bucket": "local",
+                "place": "White Cloud. St. Joseph. St. Louis.",
+                "flag": "L",
+                "raw": "2.00@3.00",
+                "label": "Flour, ℔100",
+                "page": 3
+              },
+              {
+                "key": "baconlb|",
+                "val": "14@18",
+                "bucket": "local",
+                "place": "White Cloud. St. Joseph. St. Louis.",
+                "flag": "L",
+                "raw": "14@18",
+                "label": "Bacon, ℔ lb",
+                "page": 3
+              },
+              {
+                "key": "hams|",
+                "val": "21",
+                "bucket": "local",
+                "place": "White Cloud. St. Joseph. St. Louis.",
+                "flag": "L",
+                "raw": "21",
+                "label": "Hams",
+                "page": 3
+              },
+              {
+                "key": "lard|",
+                "val": "161/2@18",
+                "bucket": "local",
+                "place": "White Cloud. St. Joseph. St. Louis.",
+                "flag": "L",
+                "raw": "16½@18",
+                "label": "Lard",
+                "page": 3
+              },
+              {
+                "key": "butter|",
+                "val": "23@36",
+                "bucket": "local",
+                "place": "White Cloud. St. Joseph. St. Louis.",
+                "flag": "L",
+                "raw": "23@36",
+                "label": "Butter",
+                "page": 3
+              },
+              {
+                "key": "eggsdoz|",
+                "val": "33@37",
+                "bucket": "local",
+                "place": "White Cloud. St. Joseph. St. Louis.",
+                "flag": "L",
+                "raw": "33@37",
+                "label": "Eggs, ℔ doz.",
+                "page": 3
+              },
+              {
+                "key": "hidesflintlb|",
+                "val": "19@20",
+                "bucket": "local",
+                "place": "White Cloud. St. Joseph. St. Louis.",
+                "flag": "L",
+                "raw": "19@20",
+                "label": "Hides, Flint, ℔ lb",
+                "page": 3
+              },
+              {
+                "key": "saltbbl|",
+                "val": "275",
+                "bucket": "local",
+                "place": "White Cloud. St. Joseph. St. Louis.",
+                "flag": "L",
+                "raw": "2.75",
+                "label": "Salt, ℔ bbl.",
+                "page": 3
+              },
+              {
+                "key": "sugarlb|",
+                "val": "11@151/4",
+                "bucket": "local",
+                "place": "White Cloud. St. Joseph. St. Louis.",
+                "flag": "L",
+                "raw": "11@15¼",
+                "label": "Sugar, ℔ lb",
+                "page": 3
+              },
+              {
+                "key": "coffee|",
+                "val": "20@25",
+                "bucket": "local",
+                "place": "White Cloud. St. Joseph. St. Louis.",
+                "flag": "L",
+                "raw": "20@25",
+                "label": "Coffee",
+                "page": 3
+              },
+              {
+                "key": "woolwashed|",
+                "val": "51@53",
+                "bucket": "local",
+                "place": "White Cloud. St. Joseph. St. Louis.",
+                "flag": "L",
+                "raw": "51@53",
+                "label": "Wool, washed",
+                "page": 3
+              },
+              {
+                "key": "driedapples|",
+                "val": "6@73/4",
+                "bucket": "local",
+                "place": "White Cloud. St. Joseph. St. Louis.",
+                "flag": "L",
+                "raw": "6@7¾",
+                "label": "Dried Apples",
+                "page": 3
+              },
+              {
+                "key": "driedpeaches|",
+                "val": "8@91/2",
+                "bucket": "local",
+                "place": "White Cloud. St. Joseph. St. Louis.",
+                "flag": "L",
+                "raw": "8@9½",
+                "label": "Dried Peaches",
+                "page": 3
+              },
+              {
+                "key": "fencenailskg|",
+                "val": "525",
+                "bucket": "local",
+                "place": "White Cloud. St. Joseph. St. Louis.",
+                "flag": "L",
+                "raw": "5.25",
+                "label": "Fence Nails, ℔ kg.",
+                "page": 3
+              },
+              {
+                "key": "hogs100gross|",
+                "val": "850@900",
+                "bucket": "local",
+                "place": "White Cloud. St. Joseph. St. Louis.",
+                "flag": "L",
+                "raw": "8.50@9.00",
+                "label": "Hogs, ℔ 100 gross",
+                "page": 3
+              }
+            ],
+            "nonlocal_rows": 0,
+            "doubtful_filled": 0,
+            "input_gap_misses": 0
+          },
+          "lumber_in": {
+            "target": 40,
+            "matched": 39,
+            "differ": 1,
+            "missed": 0,
+            "extra": 19,
+            "differ_rows": [
+              {
+                "reference": {
+                  "key": "oats|",
+                  "val": "35",
+                  "raw": "35",
+                  "rep": 1
+                },
+                "reader": {
+                  "key": "oats|",
+                  "val": "47@48",
+                  "bucket": "local",
+                  "place": "White Cloud. St. Joseph. St. Louis.",
+                  "flag": "L",
+                  "raw": "47@48",
+                  "label": "Oats",
+                  "page": 3
+                }
+              }
+            ],
+            "missed_rows": [],
+            "extra_rows": [
+              {
+                "key": "wheat|",
+                "val": "85@120",
+                "bucket": "local",
+                "place": "White Cloud. St. Joseph. St. Louis.",
+                "flag": "L",
+                "raw": "85@1 20",
+                "label": "Wheat",
+                "page": 3
+              },
+              {
+                "key": "corn|",
+                "val": "72@81",
+                "bucket": "local",
+                "place": "White Cloud. St. Joseph. St. Louis.",
+                "flag": "L",
+                "raw": "72@81",
+                "label": "Corn",
+                "page": 3
+              },
+              {
+                "key": "barley|",
+                "val": "70@150",
+                "bucket": "local",
+                "place": "White Cloud. St. Joseph. St. Louis.",
+                "flag": "L",
+                "raw": "70@1.50",
+                "label": "Barley",
+                "page": 3
+              },
+              {
+                "key": "potatoes|",
+                "val": "32@40",
+                "bucket": "local",
+                "place": "White Cloud. St. Joseph. St. Louis.",
+                "flag": "L",
+                "raw": "32@40",
+                "label": "Potatoes",
+                "page": 3
+              },
+              {
+                "key": "flour100|",
+                "val": "200@300",
+                "bucket": "local",
+                "place": "White Cloud. St. Joseph. St. Louis.",
+                "flag": "L",
+                "raw": "2.00@3.00",
+                "label": "Flour, ℔100",
+                "page": 3
+              },
+              {
+                "key": "baconlb|",
+                "val": "14@18",
+                "bucket": "local",
+                "place": "White Cloud. St. Joseph. St. Louis.",
+                "flag": "L",
+                "raw": "14@18",
+                "label": "Bacon, ℔ lb",
+                "page": 3
+              },
+              {
+                "key": "hams|",
+                "val": "21",
+                "bucket": "local",
+                "place": "White Cloud. St. Joseph. St. Louis.",
+                "flag": "L",
+                "raw": "21",
+                "label": "Hams",
+                "page": 3
+              },
+              {
+                "key": "lard|",
+                "val": "161/2@18",
+                "bucket": "local",
+                "place": "White Cloud. St. Joseph. St. Louis.",
+                "flag": "L",
+                "raw": "16½@18",
+                "label": "Lard",
+                "page": 3
+              },
+              {
+                "key": "butter|",
+                "val": "23@36",
+                "bucket": "local",
+                "place": "White Cloud. St. Joseph. St. Louis.",
+                "flag": "L",
+                "raw": "23@36",
+                "label": "Butter",
+                "page": 3
+              },
+              {
+                "key": "eggsdoz|",
+                "val": "33@37",
+                "bucket": "local",
+                "place": "White Cloud. St. Joseph. St. Louis.",
+                "flag": "L",
+                "raw": "33@37",
+                "label": "Eggs, ℔ doz.",
+                "page": 3
+              },
+              {
+                "key": "hidesflintlb|",
+                "val": "19@20",
+                "bucket": "local",
+                "place": "White Cloud. St. Joseph. St. Louis.",
+                "flag": "L",
+                "raw": "19@20",
+                "label": "Hides, Flint, ℔ lb",
+                "page": 3
+              },
+              {
+                "key": "saltbbl|",
+                "val": "275",
+                "bucket": "local",
+                "place": "White Cloud. St. Joseph. St. Louis.",
+                "flag": "L",
+                "raw": "2.75",
+                "label": "Salt, ℔ bbl.",
+                "page": 3
+              },
+              {
+                "key": "sugarlb|",
+                "val": "11@151/4",
+                "bucket": "local",
+                "place": "White Cloud. St. Joseph. St. Louis.",
+                "flag": "L",
+                "raw": "11@15¼",
+                "label": "Sugar, ℔ lb",
+                "page": 3
+              },
+              {
+                "key": "coffee|",
+                "val": "20@25",
+                "bucket": "local",
+                "place": "White Cloud. St. Joseph. St. Louis.",
+                "flag": "L",
+                "raw": "20@25",
+                "label": "Coffee",
+                "page": 3
+              },
+              {
+                "key": "woolwashed|",
+                "val": "51@53",
+                "bucket": "local",
+                "place": "White Cloud. St. Joseph. St. Louis.",
+                "flag": "L",
+                "raw": "51@53",
+                "label": "Wool, washed",
+                "page": 3
+              },
+              {
+                "key": "driedapples|",
+                "val": "6@73/4",
+                "bucket": "local",
+                "place": "White Cloud. St. Joseph. St. Louis.",
+                "flag": "L",
+                "raw": "6@7¾",
+                "label": "Dried Apples",
+                "page": 3
+              },
+              {
+                "key": "driedpeaches|",
+                "val": "8@91/2",
+                "bucket": "local",
+                "place": "White Cloud. St. Joseph. St. Louis.",
+                "flag": "L",
+                "raw": "8@9½",
+                "label": "Dried Peaches",
+                "page": 3
+              },
+              {
+                "key": "fencenailskg|",
+                "val": "525",
+                "bucket": "local",
+                "place": "White Cloud. St. Joseph. St. Louis.",
+                "flag": "L",
+                "raw": "5.25",
+                "label": "Fence Nails, ℔ kg.",
+                "page": 3
+              },
+              {
+                "key": "hogs100gross|",
+                "val": "850@900",
+                "bucket": "local",
+                "place": "White Cloud. St. Joseph. St. Louis.",
+                "flag": "L",
+                "raw": "8.50@9.00",
+                "label": "Hogs, ℔ 100 gross",
+                "page": 3
+              }
+            ],
+            "nonlocal_rows": 0,
+            "doubtful_filled": 0,
+            "input_gap_misses": 0
+          }
+        }
+      },
+      "ML_sn83035174_18700413e1": {
+        "id": "ML_sn83035174_18700413e1",
+        "model": "gpt-6-luna",
+        "effort": "low",
+        "structure": "single",
+        "rep": 1,
+        "attempts": [
+          {
+            "session_id": "01a2584f-ff49-7942-b8e1-b2dfc77bff1e",
+            "tokens": {
+              "input_tokens": 19243,
+              "cached_input_tokens": 0,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 1323,
+              "reasoning_output_tokens": 0,
+              "total_tokens": 20566
+            },
+            "returncode": 0,
+            "before": {
+              "at": "2026-12-09T00:59:27.350631+00:00",
+              "source": "codex",
+              "tokens_total": 17949,
+              "seven_day": {
+                "used_pct": 52.0,
+                "resets_at": "2026-12-14T02:01:41+00:00"
+              }
+            },
+            "after": {
+              "at": "2026-12-09T00:59:55.850540+00:00",
+              "source": "codex",
+              "tokens_total": 20566,
+              "seven_day": {
+                "used_pct": 52.0,
+                "resets_at": "2026-12-14T02:01:41+00:00"
+              }
+            },
+            "seconds": 28.503663395999865,
+            "command": [
+              "codex",
+              "-a",
+              "never",
+              "exec",
+              "-m",
+              "gpt-6-luna",
+              "-c",
+              "model_reasoning_effort=\"low\"",
+              "--skip-git-repo-check",
+              "--json",
+              "--sandbox",
+              "read-only",
+              "--output-last-message",
+              "/workspace/openai-reader-test/work/cost_tests/openai/gpt-6-luna_low_single_r1/ML_sn83035174_18700413e1/reply-1.txt",
+              "-i",
+              "/workspace/openai-reader-test/work/model_tests/market_local/combined_prod/ML_sn83035174_18700413e1/pages/sn83035174_18700413_e1_s01/zoom1.jpg",
+              "-i",
+              "/workspace/openai-reader-test/work/model_tests/market_local/combined_prod/ML_sn83035174_18700413e1/pages/sn83035174_18700413_e1_s03/zoom1.jpg",
+              "-i",
+              "/workspace/openai-reader-test/work/model_tests/market_local/combined_prod/ML_sn83035174_18700413e1/pages/sn83035174_18700413_e1_s03/zoom2.jpg",
+              "--",
+              "-"
+            ]
+          }
+        ],
+        "errors": [],
+        "invalid": false,
+        "done": true,
+        "meter_batch": "1796777967344054802",
+        "scores": {
+          "lumber_out": {
+            "target": 26,
+            "matched": 24,
+            "differ": 2,
+            "missed": 0,
+            "extra": 0,
+            "differ_rows": [
+              {
+                "reference": {
+                  "key": "oats|",
+                  "val": "48",
+                  "raw": "48",
+                  "rep": 0
+                },
+                "reader": {
+                  "key": "oats|",
+                  "val": "45",
+                  "bucket": "local",
+                  "place": "Ashland",
+                  "flag": "L",
+                  "raw": "45",
+                  "label": "Oats (per bushel)",
+                  "page": 3
+                }
+              },
+              {
+                "reference": {
+                  "key": "bacon|",
+                  "val": "",
+                  "raw": "—",
+                  "rep": 0
+                },
+                "reader": {
+                  "key": "bacon|",
+                  "val": "16",
+                  "bucket": "local",
+                  "place": "Ashland",
+                  "flag": "L",
+                  "raw": "16",
+                  "label": "Bacon (per pound)",
+                  "page": 3
+                }
+              }
+            ],
+            "missed_rows": [],
+            "extra_rows": [],
+            "nonlocal_rows": 56,
+            "doubtful_filled": 0,
+            "input_gap_misses": 0
+          },
+          "lumber_in": {
+            "target": 26,
+            "matched": 24,
+            "differ": 2,
+            "missed": 0,
+            "extra": 0,
+            "differ_rows": [
+              {
+                "reference": {
+                  "key": "oats|",
+                  "val": "48",
+                  "raw": "48",
+                  "rep": 0
+                },
+                "reader": {
+                  "key": "oats|",
+                  "val": "45",
+                  "bucket": "local",
+                  "place": "Ashland",
+                  "flag": "L",
+                  "raw": "45",
+                  "label": "Oats (per bushel)",
+                  "page": 3
+                }
+              },
+              {
+                "reference": {
+                  "key": "bacon|",
+                  "val": "",
+                  "raw": "—",
+                  "rep": 0
+                },
+                "reader": {
+                  "key": "bacon|",
+                  "val": "16",
+                  "bucket": "local",
+                  "place": "Ashland",
+                  "flag": "L",
+                  "raw": "16",
+                  "label": "Bacon (per pound)",
+                  "page": 3
+                }
+              }
+            ],
+            "missed_rows": [],
+            "extra_rows": [],
+            "nonlocal_rows": 56,
+            "doubtful_filled": 0,
+            "input_gap_misses": 0
+          }
+        }
+      },
+      "ML_sn85038121_18700120e1": {
+        "id": "ML_sn85038121_18700120e1",
+        "model": "gpt-6-luna",
+        "effort": "low",
+        "structure": "single",
+        "rep": 1,
+        "attempts": [
+          {
+            "session_id": "01a2584f-ff50-7252-9f06-37ee84b6cd21",
+            "tokens": {
+              "input_tokens": 17933,
+              "cached_input_tokens": 11648,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 583,
+              "reasoning_output_tokens": 0,
+              "total_tokens": 18516
+            },
+            "returncode": 0,
+            "before": {
+              "at": "2026-12-09T00:59:27.352013+00:00",
+              "source": "codex",
+              "tokens_total": 17949,
+              "seven_day": {
+                "used_pct": 52.0,
+                "resets_at": "2026-12-14T02:01:41+00:00"
+              }
+            },
+            "after": {
+              "at": "2026-12-09T00:59:44.179721+00:00",
+              "source": "codex",
+              "tokens_total": 18516,
+              "seven_day": {
+                "used_pct": 52.0,
+                "resets_at": "2026-12-14T02:01:41+00:00"
+              }
+            },
+            "seconds": 16.8339488040001,
+            "command": [
+              "codex",
+              "-a",
+              "never",
+              "exec",
+              "-m",
+              "gpt-6-luna",
+              "-c",
+              "model_reasoning_effort=\"low\"",
+              "--skip-git-repo-check",
+              "--json",
+              "--sandbox",
+              "read-only",
+              "--output-last-message",
+              "/workspace/openai-reader-test/work/cost_tests/openai/gpt-6-luna_low_single_r1/ML_sn85038121_18700120e1/reply-1.txt",
+              "-i",
+              "/workspace/openai-reader-test/work/model_tests/market_local/combined_prod/ML_sn85038121_18700120e1/pages/sn85038121_18700120_e1_s01/zoom1.jpg",
+              "-i",
+              "/workspace/openai-reader-test/work/model_tests/market_local/combined_prod/ML_sn85038121_18700120e1/pages/sn85038121_18700120_e1_s02/zoom1.jpg",
+              "--",
+              "-"
+            ]
+          }
+        ],
+        "errors": [],
+        "invalid": false,
+        "done": true,
+        "meter_batch": "1796777967344054802",
+        "scores": {
+          "lumber_out": {
+            "target": 30,
+            "matched": 22,
+            "differ": 8,
+            "missed": 0,
+            "extra": 0,
+            "differ_rows": [
+              {
+                "reference": {
+                  "key": "apples|green",
+                  "val": "2?0to300",
+                  "raw": "2 ?0 to 3 00",
+                  "rep": 0
+                },
+                "reader": {
+                  "key": "apples|green",
+                  "val": "200@300",
+                  "bucket": "local",
+                  "place": "Gallipolis",
+                  "flag": "L",
+                  "raw": "2 00@3 00",
+                  "label": "Apples, Green",
+                  "page": 2
+                }
+              },
+              {
+                "reference": {
+                  "key": "onions|",
+                  "val": "080to100",
+                  "raw": "0 80 to 1 00",
+                  "rep": 0
+                },
+                "reader": {
+                  "key": "onions|",
+                  "val": "80@90",
+                  "bucket": "local",
+                  "place": "Gallipolis",
+                  "flag": "L",
+                  "raw": "80@90",
+                  "label": "Onions (per bushel)",
+                  "page": 2
+                }
+              },
+              {
+                "reference": {
+                  "key": "timothyseed|",
+                  "val": "000to500",
+                  "raw": "0 00 to 5 00",
+                  "rep": 0
+                },
+                "reader": {
+                  "key": "timothyseed|",
+                  "val": "600@500",
+                  "bucket": "local",
+                  "place": "Gallipolis",
+                  "flag": "L",
+                  "raw": "6 00@5 00",
+                  "label": "Timothy Seed (per bushel)",
+                  "page": 2
+                }
+              },
+              {
+                "reference": {
+                  "key": "cloverseed|",
+                  "val": "950to000",
+                  "raw": "9 50 to 0 00",
+                  "rep": 0
+                },
+                "reader": {
+                  "key": "cloverseed|",
+                  "val": "950@1000",
+                  "bucket": "local",
+                  "place": "Gallipolis",
+                  "flag": "L",
+                  "raw": "9 50@10 00",
+                  "label": "Clover Seed (per bushel)",
+                  "page": 2
+                }
+              },
+              {
+                "reference": {
+                  "key": "chickens|",
+                  "val": "000to250",
+                  "raw": "0 00 to 2 50",
+                  "rep": 0
+                },
+                "reader": {
+                  "key": "chickens|",
+                  "val": "200@300",
+                  "bucket": "local",
+                  "place": "Gallipolis",
+                  "flag": "L",
+                  "raw": "2 00@3 00",
+                  "label": "Chickens (per dozen)",
+                  "page": 2
+                }
+              },
+              {
+                "reference": {
+                  "key": "sugar|refined",
+                  "val": "153/4to17",
+                  "raw": "15 ¾ to 17",
+                  "rep": 0
+                },
+                "reader": {
+                  "key": "sugarperpoundrefined|",
+                  "val": "151/2@17",
+                  "bucket": "local",
+                  "place": "Gallipolis",
+                  "flag": "L",
+                  "raw": "15½@17",
+                  "label": "Sugar per pound Refined",
+                  "page": 2
+                }
+              },
+              {
+                "reference": {
+                  "key": "tea|",
+                  "val": "85to180",
+                  "raw": "85 to 1 80",
+                  "rep": 0
+                },
+                "reader": {
+                  "key": "teaperpound|",
+                  "val": "85@100",
+                  "bucket": "local",
+                  "place": "Gallipolis",
+                  "flag": "L",
+                  "raw": "85@1 00",
+                  "label": "Tea per pound",
+                  "page": 2
+                }
+              },
+              {
+                "reference": {
+                  "key": "molasses|nochoice",
+                  "val": "80to0?",
+                  "raw": "80 to 0?",
+                  "rep": 0
+                },
+                "reader": {
+                  "key": "molassesnochoicepergal|",
+                  "val": "80@90",
+                  "bucket": "local",
+                  "place": "Gallipolis",
+                  "flag": "L",
+                  "raw": "80@90",
+                  "label": "Molasses, N.O. choice per gal",
+                  "page": 2
+                }
+              }
+            ],
+            "missed_rows": [],
+            "extra_rows": [],
+            "nonlocal_rows": 0,
+            "doubtful_filled": 2,
+            "input_gap_misses": 0
+          },
+          "lumber_in": {
+            "target": 30,
+            "matched": 22,
+            "differ": 8,
+            "missed": 0,
+            "extra": 0,
+            "differ_rows": [
+              {
+                "reference": {
+                  "key": "apples|green",
+                  "val": "2?0to300",
+                  "raw": "2 ?0 to 3 00",
+                  "rep": 0
+                },
+                "reader": {
+                  "key": "apples|green",
+                  "val": "200@300",
+                  "bucket": "local",
+                  "place": "Gallipolis",
+                  "flag": "L",
+                  "raw": "2 00@3 00",
+                  "label": "Apples, Green",
+                  "page": 2
+                }
+              },
+              {
+                "reference": {
+                  "key": "onions|",
+                  "val": "080to100",
+                  "raw": "0 80 to 1 00",
+                  "rep": 0
+                },
+                "reader": {
+                  "key": "onions|",
+                  "val": "80@90",
+                  "bucket": "local",
+                  "place": "Gallipolis",
+                  "flag": "L",
+                  "raw": "80@90",
+                  "label": "Onions (per bushel)",
+                  "page": 2
+                }
+              },
+              {
+                "reference": {
+                  "key": "timothyseed|",
+                  "val": "000to500",
+                  "raw": "0 00 to 5 00",
+                  "rep": 0
+                },
+                "reader": {
+                  "key": "timothyseed|",
+                  "val": "600@500",
+                  "bucket": "local",
+                  "place": "Gallipolis",
+                  "flag": "L",
+                  "raw": "6 00@5 00",
+                  "label": "Timothy Seed (per bushel)",
+                  "page": 2
+                }
+              },
+              {
+                "reference": {
+                  "key": "cloverseed|",
+                  "val": "950to000",
+                  "raw": "9 50 to 0 00",
+                  "rep": 0
+                },
+                "reader": {
+                  "key": "cloverseed|",
+                  "val": "950@1000",
+                  "bucket": "local",
+                  "place": "Gallipolis",
+                  "flag": "L",
+                  "raw": "9 50@10 00",
+                  "label": "Clover Seed (per bushel)",
+                  "page": 2
+                }
+              },
+              {
+                "reference": {
+                  "key": "chickens|",
+                  "val": "000to250",
+                  "raw": "0 00 to 2 50",
+                  "rep": 0
+                },
+                "reader": {
+                  "key": "chickens|",
+                  "val": "200@300",
+                  "bucket": "local",
+                  "place": "Gallipolis",
+                  "flag": "L",
+                  "raw": "2 00@3 00",
+                  "label": "Chickens (per dozen)",
+                  "page": 2
+                }
+              },
+              {
+                "reference": {
+                  "key": "sugar|refined",
+                  "val": "153/4to17",
+                  "raw": "15 ¾ to 17",
+                  "rep": 0
+                },
+                "reader": {
+                  "key": "sugarperpoundrefined|",
+                  "val": "151/2@17",
+                  "bucket": "local",
+                  "place": "Gallipolis",
+                  "flag": "L",
+                  "raw": "15½@17",
+                  "label": "Sugar per pound Refined",
+                  "page": 2
+                }
+              },
+              {
+                "reference": {
+                  "key": "tea|",
+                  "val": "85to180",
+                  "raw": "85 to 1 80",
+                  "rep": 0
+                },
+                "reader": {
+                  "key": "teaperpound|",
+                  "val": "85@100",
+                  "bucket": "local",
+                  "place": "Gallipolis",
+                  "flag": "L",
+                  "raw": "85@1 00",
+                  "label": "Tea per pound",
+                  "page": 2
+                }
+              },
+              {
+                "reference": {
+                  "key": "molasses|nochoice",
+                  "val": "80to0?",
+                  "raw": "80 to 0?",
+                  "rep": 0
+                },
+                "reader": {
+                  "key": "molassesnochoicepergal|",
+                  "val": "80@90",
+                  "bucket": "local",
+                  "place": "Gallipolis",
+                  "flag": "L",
+                  "raw": "80@90",
+                  "label": "Molasses, N.O. choice per gal",
+                  "page": 2
+                }
+              }
+            ],
+            "missed_rows": [],
+            "extra_rows": [],
+            "nonlocal_rows": 0,
+            "doubtful_filled": 2,
+            "input_gap_misses": 0
+          }
+        }
+      }
+    },
     "gpt-6.1-sol_medium_single_r1": {
       "ML_sn82015486_18700113e1": {
         "id": "ML_sn82015486_18700113e1",
@@ -545,6 +3075,875 @@
           }
         }
       }
+    },
+    "gpt-6.2-sol_low_single_r1": {
+      "ML_sn82015486_18700113e1": {
+        "id": "ML_sn82015486_18700113e1",
+        "model": "gpt-6.2-sol",
+        "effort": "low",
+        "structure": "single",
+        "rep": 1,
+        "attempts": [
+          {
+            "session_id": "01a25851-7f5c-7bf3-9651-93bdda5b58c5",
+            "tokens": {
+              "input_tokens": 18161,
+              "cached_input_tokens": 7296,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 1188,
+              "reasoning_output_tokens": 170,
+              "total_tokens": 19349
+            },
+            "returncode": 0,
+            "before": {
+              "at": "2026-12-09T01:01:05.660550+00:00",
+              "source": "codex",
+              "tokens_total": 22540,
+              "seven_day": {
+                "used_pct": 52.0,
+                "resets_at": "2026-12-14T02:01:41+00:00"
+              }
+            },
+            "after": {
+              "at": "2026-12-09T01:01:32.844304+00:00",
+              "source": "codex",
+              "tokens_total": 19349,
+              "seven_day": {
+                "used_pct": 52.0,
+                "resets_at": "2026-12-14T02:01:41+00:00"
+              }
+            },
+            "seconds": 27.19547534000003,
+            "command": [
+              "codex",
+              "-a",
+              "never",
+              "exec",
+              "-m",
+              "gpt-6.2-sol",
+              "-c",
+              "model_reasoning_effort=\"low\"",
+              "--skip-git-repo-check",
+              "--json",
+              "--sandbox",
+              "read-only",
+              "--output-last-message",
+              "/workspace/openai-reader-test/work/cost_tests/openai/gpt-6.2-sol_low_single_r1/ML_sn82015486_18700113e1/reply-1.txt",
+              "-i",
+              "/workspace/openai-reader-test/work/model_tests/market_local/combined_prod/ML_sn82015486_18700113e1/pages/sn82015486_18700113_e1_s03/zoom1.jpg",
+              "--",
+              "-"
+            ]
+          }
+        ],
+        "errors": [],
+        "invalid": false,
+        "done": true,
+        "meter_batch": "1796778065646568710",
+        "scores": {
+          "lumber_out": {
+            "target": 40,
+            "matched": 40,
+            "differ": 0,
+            "missed": 0,
+            "extra": 0,
+            "differ_rows": [],
+            "missed_rows": [],
+            "extra_rows": [],
+            "nonlocal_rows": 20,
+            "doubtful_filled": 0,
+            "input_gap_misses": 0
+          },
+          "lumber_in": {
+            "target": 40,
+            "matched": 40,
+            "differ": 0,
+            "missed": 0,
+            "extra": 0,
+            "differ_rows": [],
+            "missed_rows": [],
+            "extra_rows": [],
+            "nonlocal_rows": 20,
+            "doubtful_filled": 0,
+            "input_gap_misses": 0
+          }
+        }
+      },
+      "ML_sn83035174_18700413e1": {
+        "id": "ML_sn83035174_18700413e1",
+        "model": "gpt-6.2-sol",
+        "effort": "low",
+        "structure": "single",
+        "rep": 1,
+        "attempts": [
+          {
+            "session_id": "01a25851-7f38-70f0-ab05-a8213ac02ab5",
+            "tokens": {
+              "input_tokens": 20302,
+              "cached_input_tokens": 12928,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 1681,
+              "reasoning_output_tokens": 245,
+              "total_tokens": 21983
+            },
+            "returncode": 0,
+            "before": {
+              "at": "2026-12-09T01:01:05.654233+00:00",
+              "source": "codex",
+              "tokens_total": 22540,
+              "seven_day": {
+                "used_pct": 52.0,
+                "resets_at": "2026-12-14T02:01:41+00:00"
+              }
+            },
+            "after": {
+              "at": "2026-12-09T01:01:42.490626+00:00",
+              "source": "codex",
+              "tokens_total": 21983,
+              "seven_day": {
+                "used_pct": 52.0,
+                "resets_at": "2026-12-14T02:01:41+00:00"
+              }
+            },
+            "seconds": 36.84148009199998,
+            "command": [
+              "codex",
+              "-a",
+              "never",
+              "exec",
+              "-m",
+              "gpt-6.2-sol",
+              "-c",
+              "model_reasoning_effort=\"low\"",
+              "--skip-git-repo-check",
+              "--json",
+              "--sandbox",
+              "read-only",
+              "--output-last-message",
+              "/workspace/openai-reader-test/work/cost_tests/openai/gpt-6.2-sol_low_single_r1/ML_sn83035174_18700413e1/reply-1.txt",
+              "-i",
+              "/workspace/openai-reader-test/work/model_tests/market_local/combined_prod/ML_sn83035174_18700413e1/pages/sn83035174_18700413_e1_s01/zoom1.jpg",
+              "-i",
+              "/workspace/openai-reader-test/work/model_tests/market_local/combined_prod/ML_sn83035174_18700413e1/pages/sn83035174_18700413_e1_s03/zoom1.jpg",
+              "-i",
+              "/workspace/openai-reader-test/work/model_tests/market_local/combined_prod/ML_sn83035174_18700413e1/pages/sn83035174_18700413_e1_s03/zoom2.jpg",
+              "--",
+              "-"
+            ]
+          }
+        ],
+        "errors": [],
+        "invalid": false,
+        "done": true,
+        "meter_batch": "1796778065646568710",
+        "scores": {
+          "lumber_out": {
+            "target": 26,
+            "matched": 24,
+            "differ": 2,
+            "missed": 0,
+            "extra": 0,
+            "differ_rows": [
+              {
+                "reference": {
+                  "key": "oats|",
+                  "val": "48",
+                  "raw": "48",
+                  "rep": 0
+                },
+                "reader": {
+                  "key": "oats|",
+                  "val": "4?",
+                  "bucket": "local",
+                  "place": "Ashland, O.",
+                  "flag": "L",
+                  "raw": "4?",
+                  "label": "Oats (⅌ bushel)",
+                  "page": 3
+                }
+              },
+              {
+                "reference": {
+                  "key": "no1pickeral|",
+                  "val": "60?",
+                  "raw": "6,0?",
+                  "rep": 0
+                },
+                "reader": {
+                  "key": "pickeral|no1",
+                  "val": "600",
+                  "bucket": "local",
+                  "place": "Ashland, O.",
+                  "flag": "L",
+                  "raw": "6,00",
+                  "label": "pickeral, No. 1 (⅌ half barrel)",
+                  "page": 3
+                }
+              }
+            ],
+            "missed_rows": [],
+            "extra_rows": [],
+            "nonlocal_rows": 56,
+            "doubtful_filled": 1,
+            "input_gap_misses": 0
+          },
+          "lumber_in": {
+            "target": 26,
+            "matched": 24,
+            "differ": 2,
+            "missed": 0,
+            "extra": 0,
+            "differ_rows": [
+              {
+                "reference": {
+                  "key": "oats|",
+                  "val": "48",
+                  "raw": "48",
+                  "rep": 0
+                },
+                "reader": {
+                  "key": "oats|",
+                  "val": "4?",
+                  "bucket": "local",
+                  "place": "Ashland, O.",
+                  "flag": "L",
+                  "raw": "4?",
+                  "label": "Oats (⅌ bushel)",
+                  "page": 3
+                }
+              },
+              {
+                "reference": {
+                  "key": "no1pickeral|",
+                  "val": "60?",
+                  "raw": "6,0?",
+                  "rep": 0
+                },
+                "reader": {
+                  "key": "pickeral|no1",
+                  "val": "600",
+                  "bucket": "local",
+                  "place": "Ashland, O.",
+                  "flag": "L",
+                  "raw": "6,00",
+                  "label": "pickeral, No. 1 (⅌ half barrel)",
+                  "page": 3
+                }
+              }
+            ],
+            "missed_rows": [],
+            "extra_rows": [],
+            "nonlocal_rows": 56,
+            "doubtful_filled": 1,
+            "input_gap_misses": 0
+          }
+        }
+      },
+      "ML_sn85038121_18700120e1": {
+        "id": "ML_sn85038121_18700120e1",
+        "model": "gpt-6.2-sol",
+        "effort": "low",
+        "structure": "single",
+        "rep": 1,
+        "attempts": [
+          {
+            "session_id": "01a25851-7f3a-74b1-96a4-1e3fa52ad9df",
+            "tokens": {
+              "input_tokens": 18988,
+              "cached_input_tokens": 12928,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 878,
+              "reasoning_output_tokens": 272,
+              "total_tokens": 19866
+            },
+            "returncode": 0,
+            "before": {
+              "at": "2026-12-09T01:01:05.657240+00:00",
+              "source": "codex",
+              "tokens_total": 22540,
+              "seven_day": {
+                "used_pct": 52.0,
+                "resets_at": "2026-12-14T02:01:41+00:00"
+              }
+            },
+            "after": {
+              "at": "2026-12-09T01:01:27.869503+00:00",
+              "source": "codex",
+              "tokens_total": 19866,
+              "seven_day": {
+                "used_pct": 52.0,
+                "resets_at": "2026-12-14T02:01:41+00:00"
+              }
+            },
+            "seconds": 22.21997110899997,
+            "command": [
+              "codex",
+              "-a",
+              "never",
+              "exec",
+              "-m",
+              "gpt-6.2-sol",
+              "-c",
+              "model_reasoning_effort=\"low\"",
+              "--skip-git-repo-check",
+              "--json",
+              "--sandbox",
+              "read-only",
+              "--output-last-message",
+              "/workspace/openai-reader-test/work/cost_tests/openai/gpt-6.2-sol_low_single_r1/ML_sn85038121_18700120e1/reply-1.txt",
+              "-i",
+              "/workspace/openai-reader-test/work/model_tests/market_local/combined_prod/ML_sn85038121_18700120e1/pages/sn85038121_18700120_e1_s01/zoom1.jpg",
+              "-i",
+              "/workspace/openai-reader-test/work/model_tests/market_local/combined_prod/ML_sn85038121_18700120e1/pages/sn85038121_18700120_e1_s02/zoom1.jpg",
+              "--",
+              "-"
+            ]
+          }
+        ],
+        "errors": [],
+        "invalid": false,
+        "done": true,
+        "meter_batch": "1796778065646568710",
+        "scores": {
+          "lumber_out": {
+            "target": 30,
+            "matched": 28,
+            "differ": 2,
+            "missed": 0,
+            "extra": 0,
+            "differ_rows": [
+              {
+                "reference": {
+                  "key": "apples|green",
+                  "val": "2?0to300",
+                  "raw": "2 ?0 to 3 00",
+                  "rep": 0
+                },
+                "reader": {
+                  "key": "apples|green",
+                  "val": "200to300",
+                  "bucket": "local",
+                  "place": null,
+                  "flag": "L",
+                  "raw": "2 00 to 3 00",
+                  "label": "Apples, Green (per barrel)",
+                  "page": 2
+                }
+              },
+              {
+                "reference": {
+                  "key": "molasses|nochoice",
+                  "val": "80to0?",
+                  "raw": "80 to 0?",
+                  "rep": 0
+                },
+                "reader": {
+                  "key": "molasses|nochoice",
+                  "val": "80to9?",
+                  "bucket": "local",
+                  "place": null,
+                  "flag": "L",
+                  "raw": "80 to 9?",
+                  "label": "Molasses, N. O. choice (per gal)",
+                  "page": 2
+                }
+              }
+            ],
+            "missed_rows": [],
+            "extra_rows": [],
+            "nonlocal_rows": 0,
+            "doubtful_filled": 1,
+            "input_gap_misses": 0
+          },
+          "lumber_in": {
+            "target": 30,
+            "matched": 28,
+            "differ": 2,
+            "missed": 0,
+            "extra": 0,
+            "differ_rows": [
+              {
+                "reference": {
+                  "key": "apples|green",
+                  "val": "2?0to300",
+                  "raw": "2 ?0 to 3 00",
+                  "rep": 0
+                },
+                "reader": {
+                  "key": "apples|green",
+                  "val": "200to300",
+                  "bucket": "local",
+                  "place": null,
+                  "flag": "L",
+                  "raw": "2 00 to 3 00",
+                  "label": "Apples, Green (per barrel)",
+                  "page": 2
+                }
+              },
+              {
+                "reference": {
+                  "key": "molasses|nochoice",
+                  "val": "80to0?",
+                  "raw": "80 to 0?",
+                  "rep": 0
+                },
+                "reader": {
+                  "key": "molasses|nochoice",
+                  "val": "80to9?",
+                  "bucket": "local",
+                  "place": null,
+                  "flag": "L",
+                  "raw": "80 to 9?",
+                  "label": "Molasses, N. O. choice (per gal)",
+                  "page": 2
+                }
+              }
+            ],
+            "missed_rows": [],
+            "extra_rows": [],
+            "nonlocal_rows": 0,
+            "doubtful_filled": 1,
+            "input_gap_misses": 0
+          }
+        }
+      }
+    },
+    "gpt-6.2-sol_medium_single_r1": {
+      "ML_sn82015486_18700113e1": {
+        "id": "ML_sn82015486_18700113e1",
+        "model": "gpt-6.2-sol",
+        "effort": "medium",
+        "structure": "single",
+        "rep": 1,
+        "attempts": [
+          {
+            "session_id": "01a25850-bef6-70e3-952e-9ff69fc53e48",
+            "tokens": {
+              "input_tokens": 18155,
+              "cached_input_tokens": 0,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 1628,
+              "reasoning_output_tokens": 590,
+              "total_tokens": 19783
+            },
+            "returncode": 0,
+            "before": {
+              "at": "2026-12-09T01:00:16.449384+00:00",
+              "source": "codex",
+              "tokens_total": 19629,
+              "seven_day": {
+                "used_pct": 52.0,
+                "resets_at": "2026-12-14T02:01:41+00:00"
+              }
+            },
+            "after": {
+              "at": "2026-12-09T01:00:52.834932+00:00",
+              "source": "codex",
+              "tokens_total": 19783,
+              "seven_day": {
+                "used_pct": 52.0,
+                "resets_at": "2026-12-14T02:01:41+00:00"
+              }
+            },
+            "seconds": 36.38826015599989,
+            "command": [
+              "codex",
+              "-a",
+              "never",
+              "exec",
+              "-m",
+              "gpt-6.2-sol",
+              "-c",
+              "model_reasoning_effort=\"medium\"",
+              "--skip-git-repo-check",
+              "--json",
+              "--sandbox",
+              "read-only",
+              "--output-last-message",
+              "/workspace/openai-reader-test/work/cost_tests/openai/gpt-6.2-sol_medium_single_r1/ML_sn82015486_18700113e1/reply-1.txt",
+              "-i",
+              "/workspace/openai-reader-test/work/model_tests/market_local/combined_prod/ML_sn82015486_18700113e1/pages/sn82015486_18700113_e1_s03/zoom1.jpg",
+              "--",
+              "-"
+            ]
+          }
+        ],
+        "errors": [],
+        "invalid": false,
+        "done": true,
+        "meter_batch": "1796778016445512691",
+        "scores": {
+          "lumber_out": {
+            "target": 40,
+            "matched": 39,
+            "differ": 1,
+            "missed": 0,
+            "extra": 0,
+            "differ_rows": [
+              {
+                "reference": {
+                  "key": "flour|",
+                  "val": "225@300",
+                  "raw": "2.25@3.00",
+                  "rep": 0
+                },
+                "reader": {
+                  "key": "flour|",
+                  "val": "2?5@300",
+                  "bucket": "local",
+                  "place": "White Cloud",
+                  "flag": "L",
+                  "raw": "2.?5@3.00",
+                  "label": "Flour (ꝑ100)",
+                  "page": 3
+                }
+              }
+            ],
+            "missed_rows": [],
+            "extra_rows": [],
+            "nonlocal_rows": 20,
+            "doubtful_filled": 0,
+            "input_gap_misses": 0
+          },
+          "lumber_in": {
+            "target": 40,
+            "matched": 39,
+            "differ": 1,
+            "missed": 0,
+            "extra": 0,
+            "differ_rows": [
+              {
+                "reference": {
+                  "key": "flour|",
+                  "val": "225@300",
+                  "raw": "2.25@3.00",
+                  "rep": 0
+                },
+                "reader": {
+                  "key": "flour|",
+                  "val": "2?5@300",
+                  "bucket": "local",
+                  "place": "White Cloud",
+                  "flag": "L",
+                  "raw": "2.?5@3.00",
+                  "label": "Flour (ꝑ100)",
+                  "page": 3
+                }
+              }
+            ],
+            "missed_rows": [],
+            "extra_rows": [],
+            "nonlocal_rows": 20,
+            "doubtful_filled": 0,
+            "input_gap_misses": 0
+          }
+        }
+      },
+      "ML_sn83035174_18700413e1": {
+        "id": "ML_sn83035174_18700413e1",
+        "model": "gpt-6.2-sol",
+        "effort": "medium",
+        "structure": "single",
+        "rep": 1,
+        "attempts": [
+          {
+            "session_id": "01a25850-bf10-72d1-ab00-7b7ec683f618",
+            "tokens": {
+              "input_tokens": 20304,
+              "cached_input_tokens": 0,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 2236,
+              "reasoning_output_tokens": 784,
+              "total_tokens": 22540
+            },
+            "returncode": 0,
+            "before": {
+              "at": "2026-12-09T01:00:16.452192+00:00",
+              "source": "codex",
+              "tokens_total": 19629,
+              "seven_day": {
+                "used_pct": 52.0,
+                "resets_at": "2026-12-14T02:01:41+00:00"
+              }
+            },
+            "after": {
+              "at": "2026-12-09T01:01:05.471274+00:00",
+              "source": "codex",
+              "tokens_total": 22540,
+              "seven_day": {
+                "used_pct": 52.0,
+                "resets_at": "2026-12-14T02:01:41+00:00"
+              }
+            },
+            "seconds": 49.02411639900015,
+            "command": [
+              "codex",
+              "-a",
+              "never",
+              "exec",
+              "-m",
+              "gpt-6.2-sol",
+              "-c",
+              "model_reasoning_effort=\"medium\"",
+              "--skip-git-repo-check",
+              "--json",
+              "--sandbox",
+              "read-only",
+              "--output-last-message",
+              "/workspace/openai-reader-test/work/cost_tests/openai/gpt-6.2-sol_medium_single_r1/ML_sn83035174_18700413e1/reply-1.txt",
+              "-i",
+              "/workspace/openai-reader-test/work/model_tests/market_local/combined_prod/ML_sn83035174_18700413e1/pages/sn83035174_18700413_e1_s01/zoom1.jpg",
+              "-i",
+              "/workspace/openai-reader-test/work/model_tests/market_local/combined_prod/ML_sn83035174_18700413e1/pages/sn83035174_18700413_e1_s03/zoom1.jpg",
+              "-i",
+              "/workspace/openai-reader-test/work/model_tests/market_local/combined_prod/ML_sn83035174_18700413e1/pages/sn83035174_18700413_e1_s03/zoom2.jpg",
+              "--",
+              "-"
+            ]
+          }
+        ],
+        "errors": [],
+        "invalid": false,
+        "done": true,
+        "meter_batch": "1796778016445512691",
+        "scores": {
+          "lumber_out": {
+            "target": 26,
+            "matched": 25,
+            "differ": 1,
+            "missed": 0,
+            "extra": 0,
+            "differ_rows": [
+              {
+                "reference": {
+                  "key": "no1pickeral|",
+                  "val": "60?",
+                  "raw": "6,0?",
+                  "rep": 0
+                },
+                "reader": {
+                  "key": "pickeral|no1",
+                  "val": "600",
+                  "bucket": "local",
+                  "place": "Ashland, O.",
+                  "flag": "L",
+                  "raw": "6,00",
+                  "label": "pickeral, No. 1 (⅌ half barrel)",
+                  "page": 3
+                }
+              }
+            ],
+            "missed_rows": [],
+            "extra_rows": [],
+            "nonlocal_rows": 56,
+            "doubtful_filled": 1,
+            "input_gap_misses": 0
+          },
+          "lumber_in": {
+            "target": 26,
+            "matched": 25,
+            "differ": 1,
+            "missed": 0,
+            "extra": 0,
+            "differ_rows": [
+              {
+                "reference": {
+                  "key": "no1pickeral|",
+                  "val": "60?",
+                  "raw": "6,0?",
+                  "rep": 0
+                },
+                "reader": {
+                  "key": "pickeral|no1",
+                  "val": "600",
+                  "bucket": "local",
+                  "place": "Ashland, O.",
+                  "flag": "L",
+                  "raw": "6,00",
+                  "label": "pickeral, No. 1 (⅌ half barrel)",
+                  "page": 3
+                }
+              }
+            ],
+            "missed_rows": [],
+            "extra_rows": [],
+            "nonlocal_rows": 56,
+            "doubtful_filled": 1,
+            "input_gap_misses": 0
+          }
+        }
+      },
+      "ML_sn85038121_18700120e1": {
+        "id": "ML_sn85038121_18700120e1",
+        "model": "gpt-6.2-sol",
+        "effort": "medium",
+        "structure": "single",
+        "rep": 1,
+        "attempts": [
+          {
+            "session_id": "01a25850-bef3-76d1-88c8-dc822e2cd888",
+            "tokens": {
+              "input_tokens": 18988,
+              "cached_input_tokens": 0,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 1123,
+              "reasoning_output_tokens": 516,
+              "total_tokens": 20111
+            },
+            "returncode": 0,
+            "before": {
+              "at": "2026-12-09T01:00:16.451282+00:00",
+              "source": "codex",
+              "tokens_total": 19629,
+              "seven_day": {
+                "used_pct": 52.0,
+                "resets_at": "2026-12-14T02:01:41+00:00"
+              }
+            },
+            "after": {
+              "at": "2026-12-09T01:00:44.523363+00:00",
+              "source": "codex",
+              "tokens_total": 20111,
+              "seven_day": {
+                "used_pct": 52.0,
+                "resets_at": "2026-12-14T02:01:41+00:00"
+              }
+            },
+            "seconds": 28.075881685000013,
+            "command": [
+              "codex",
+              "-a",
+              "never",
+              "exec",
+              "-m",
+              "gpt-6.2-sol",
+              "-c",
+              "model_reasoning_effort=\"medium\"",
+              "--skip-git-repo-check",
+              "--json",
+              "--sandbox",
+              "read-only",
+              "--output-last-message",
+              "/workspace/openai-reader-test/work/cost_tests/openai/gpt-6.2-sol_medium_single_r1/ML_sn85038121_18700120e1/reply-1.txt",
+              "-i",
+              "/workspace/openai-reader-test/work/model_tests/market_local/combined_prod/ML_sn85038121_18700120e1/pages/sn85038121_18700120_e1_s01/zoom1.jpg",
+              "-i",
+              "/workspace/openai-reader-test/work/model_tests/market_local/combined_prod/ML_sn85038121_18700120e1/pages/sn85038121_18700120_e1_s02/zoom1.jpg",
+              "--",
+              "-"
+            ]
+          }
+        ],
+        "errors": [],
+        "invalid": false,
+        "done": true,
+        "meter_batch": "1796778016445512691",
+        "scores": {
+          "lumber_out": {
+            "target": 30,
+            "matched": 28,
+            "differ": 2,
+            "missed": 0,
+            "extra": 0,
+            "differ_rows": [
+              {
+                "reference": {
+                  "key": "apples|green",
+                  "val": "2?0to300",
+                  "raw": "2 ?0 to 3 00",
+                  "rep": 0
+                },
+                "reader": {
+                  "key": "apples|green",
+                  "val": "200to300",
+                  "bucket": "local",
+                  "place": null,
+                  "flag": "L",
+                  "raw": "2 00 to 3 00",
+                  "label": "Apples, Green (per barrel)",
+                  "page": 2
+                }
+              },
+              {
+                "reference": {
+                  "key": "molasses|nochoice",
+                  "val": "80to0?",
+                  "raw": "80 to 0?",
+                  "rep": 0
+                },
+                "reader": {
+                  "key": "molasses|nochoice",
+                  "val": "80to90",
+                  "bucket": "local",
+                  "place": null,
+                  "flag": "L",
+                  "raw": "80 to 90",
+                  "label": "Molasses, N. O. choice (per gal)",
+                  "page": 2
+                }
+              }
+            ],
+            "missed_rows": [],
+            "extra_rows": [],
+            "nonlocal_rows": 0,
+            "doubtful_filled": 2,
+            "input_gap_misses": 0
+          },
+          "lumber_in": {
+            "target": 30,
+            "matched": 28,
+            "differ": 2,
+            "missed": 0,
+            "extra": 0,
+            "differ_rows": [
+              {
+                "reference": {
+                  "key": "apples|green",
+                  "val": "2?0to300",
+                  "raw": "2 ?0 to 3 00",
+                  "rep": 0
+                },
+                "reader": {
+                  "key": "apples|green",
+                  "val": "200to300",
+                  "bucket": "local",
+                  "place": null,
+                  "flag": "L",
+                  "raw": "2 00 to 3 00",
+                  "label": "Apples, Green (per barrel)",
+                  "page": 2
+                }
+              },
+              {
+                "reference": {
+                  "key": "molasses|nochoice",
+                  "val": "80to0?",
+                  "raw": "80 to 0?",
+                  "rep": 0
+                },
+                "reader": {
+                  "key": "molasses|nochoice",
+                  "val": "80to90",
+                  "bucket": "local",
+                  "place": null,
+                  "flag": "L",
+                  "raw": "80 to 90",
+                  "label": "Molasses, N. O. choice (per gal)",
+                  "page": 2
+                }
+              }
+            ],
+            "missed_rows": [],
+            "extra_rows": [],
+            "nonlocal_rows": 0,
+            "doubtful_filled": 2,
+            "input_gap_misses": 0
+          }
+        }
+      }
     }
+  },
+  "blocked_structures": {
+    "lean": "error building bubblewrap command: app-server socket directory must be a user-owned directory with mode 0700"
   }
 }

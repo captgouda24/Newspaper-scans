@@ -32,25 +32,87 @@ def matrix(catalog):
     return [a for a in PRIORITY if a in arms] + [a for a in arms if a not in PRIORITY]
 
 
+def lean_preflight():
+    check = subprocess.run(["codex", "sandbox", "linux", "--", "/bin/true"],
+                           capture_output=True, text=True, timeout=30)
+    if check.returncode:
+        return {"lean": (check.stderr.strip().splitlines() or ["Sandbox tool preflight failed"])[-1]}
+    return {}
+
+
+def run_arm(arm, *, budget, screen=False, rep=1):
+    opts = ["--screen"] if screen else ["--batch-read"]
+    proc = subprocess.run([sys.executable, str(Path(bench.__file__)), "run", *arm,
+                           "--rep", str(rep), "--budget", str(budget), *opts])
+    try:
+        bench.score()
+    except SystemExit as e:
+        print(e, flush=True)
+    return proc.returncode
+
+
+def token_proxy(per):
+    # A routing heuristic only. It does not estimate a plan's actual charge.
+    return sum(max(0, t.get("input_tokens", 0) - t.get("cached_input_tokens", 0))
+               + t.get("output_tokens", 0)
+               for r in per.values() for a in r["attempts"] for t in [a.get("tokens", {})]) / len(per)
+
+
+def pick(rank, limit):
+    """Use real weekly efficiency if measurable, otherwise provisional token proxy."""
+    return sorted(rank, key=lambda r: (r[2] is None, -(r[2] or 0), -r[1] / max(1, r[3]), -r[1]))[:limit]
+
+
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--budget", type=float, default=15)
     p.add_argument("--limit-arms", type=int, help="Stop after this many arms (including previously completed ones)")
+    p.add_argument("--full", action="store_true", help="Continue with the selected full arms and repeats")
     a = p.parse_args()
     home = Path(os.environ.get("CODEX_HOME", Path.home() / ".codex"))
     arms = matrix(json.loads((home / "models_cache.json").read_text()))
-    print(f"{len(arms)} advertised screen arms", flush=True)
+    blocked = lean_preflight()
+    bench.dump(bench.RUNS / "blocked_structures.json", blocked)
+    arms = [arm for arm in arms if arm[2] not in blocked]
+    print(f"{len(arms)} runnable advertised screen arms, blocked={blocked}", flush=True)
     for n, arm in enumerate(arms[:a.limit_arms], 1):
         print(f"[{n}/{len(arms)}]", *arm, flush=True)
-        proc = subprocess.run([sys.executable, str(Path(bench.__file__)), "run", *arm, "--screen",
-                               "--budget", str(a.budget)])
-        # Checkpoint scores after each arm, including any completed issues of a stopped arm.
-        try:
-            bench.score()
-        except SystemExit as e:
-            print(e, flush=True)
-        if proc.returncode:
-            return proc.returncode
+        if rc := run_arm(arm, budget=a.budget, screen=True):
+            return rc
+    if a.full:
+        score = json.loads(bench.OUT.read_text())
+        samples = []
+        for arm in arms[:a.limit_arms]:
+            name = "_".join(arm) + "_r1"
+            if name not in score["summary"]:
+                continue
+            total = score["summary"][name]["totals"]["lumber_out"]
+            per = {k: v for k, v in score["per_issue"][name].items() if k in bench.SCREEN}
+            if len(per) != len(bench.SCREEN):
+                continue
+            hits = sum(r["scores"]["lumber_out"]["matched"] for r in per.values())
+            samples.append((arm, hits, score["summary"][name]["matched_rows_per_week"], token_proxy(per)))
+        if not samples:
+            return 1
+        best = max(r[1] for r in samples)
+        fastest = min(r[3] for r in samples if r[1] >= .9 * best)
+        finalists = [r for r in samples if r[1] >= .9 * best or r[3] < .7 * fastest]
+        for arm, *_ in pick(finalists, len(finalists)):
+            print("Full sample:", *arm, flush=True)
+            if rc := run_arm(arm, budget=a.budget):
+                return rc
+        score = json.loads(bench.OUT.read_text())
+        full = []
+        for arm, *_ in finalists:
+            name = "_".join(arm) + "_r1"
+            metrics = score["summary"][name]
+            full.append((arm, metrics["totals"]["lumber_out"]["matched"],
+                         metrics["matched_rows_per_week"], token_proxy(score["per_issue"][name])))
+        for arm, *_ in pick(full, 2):
+            for rep in (2, 3):
+                print("Full replicate:", *arm, rep, flush=True)
+                if rc := run_arm(arm, budget=a.budget, rep=rep):
+                    return rc
     return 0
 
 

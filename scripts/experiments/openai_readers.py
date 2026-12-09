@@ -1,7 +1,9 @@
 """Run blind Codex arms without touching the production queue. Run --help for usage."""
 import argparse
 import csv
+from concurrent.futures import ThreadPoolExecutor
 import json
+import importlib.util
 import re
 import shutil
 import subprocess
@@ -12,8 +14,10 @@ from pathlib import Path
 
 import no_local_call as nc
 
-sys.path.insert(0, str(nc.ROOT / "scripts"))
-from queue import codex_probe
+_queue_spec = importlib.util.spec_from_file_location("benchmark_queue", nc.ROOT / "scripts/queue.py")
+_queue = importlib.util.module_from_spec(_queue_spec)
+_queue_spec.loader.exec_module(_queue)
+codex_probe = _queue.codex_probe
 
 RUNS = nc.ROOT / "work/cost_tests/openai"
 OUT = nc.OUT.with_name("openai_readers_results.json")
@@ -77,7 +81,7 @@ def errors(text, tid):
     return nc.validate(text, tid)[0]
 
 
-def codex(model, effort, structure, tid, item, attempt, previous="", problems=()):
+def codex(model, effort, structure, tid, item, attempt, previous="", problems=(), feedback=None):
     prompt, images = nc.parts(tid)
     cmd = ["codex", "-a", "never", "exec", "-m", model, "-c", f'model_reasoning_effort="{effort}"',
            "--skip-git-repo-check", "--json"]
@@ -105,6 +109,8 @@ def codex(model, effort, structure, tid, item, attempt, previous="", problems=()
             f"\nWrite ONLY the complete compact TSV to {last}. Do not use the queue or git."
         )
         cwd = nc.ROOT
+    if feedback:
+        prompt += "\n" + feedback
     if problems:
         prompt += "\nYour earlier reply:\n----\n" + previous + "\n----\n" + nc.RETRY.format(
             errs="\n".join("- " + e for e in problems[:20]))
@@ -159,30 +165,69 @@ def run(a):
                 sys.exit("No usable weekly baseline. First run a small Codex probe on the intended ChatGPT plan.")
             dump(base, meter)
         baseline = json.loads(base.read_text())
-        arm = RUNS / f"{a.model}_{a.effort}_{a.structure}_r{a.rep}"
+        prefix = getattr(a, "prefix", "")
+        arm = RUNS / f"{prefix}{a.model}_{a.effort}_{a.structure}_r{a.rep}"
+        pending = []
         for tid in selected:
-            item = arm / tid
-            item.mkdir(parents=True, exist_ok=True)
-            path = item / "result.json"
+            path = arm / tid / "result.json"
             if path.exists():
                 if json.loads(path.read_text())["done"]:
                     continue
                 sys.exit(f"Incomplete attempt exists at {path}. Inspect it before resuming.")
-            text, problems, recs = "", [], []
-            for attempt in (1, 2):
-                if stop := guard(baseline, codex_probe(), a.budget):
-                    sys.exit(stop)
-                text, rec = codex(a.model, a.effort, a.structure, tid, item, attempt, text, problems)
-                recs.append(rec)
-                problems = errors(text, tid)
-                done = not rec["returncode"] and not rec.get("error") and (not problems or attempt == 2)
-                dump(path, dict(id=tid, model=a.model, effort=a.effort, structure=a.structure, rep=a.rep,
-                                text=text, attempts=recs, errors=problems, invalid=bool(problems), done=done))
-                if rec["returncode"] or rec.get("error"):
-                    sys.exit(f"Codex failed. See {item}")
-                if done:
-                    break
-            print(tid, f"attempts={len(recs)} invalid={bool(problems)}", flush=True)
+            pending.append(tid)
+        while pending:
+            before = codex_probe()
+            if stop := guard(baseline, before, a.budget):
+                sys.exit(stop)
+            remaining = a.budget - delta(baseline, before, "seven_day")
+            # Start only one call near the budget. Never mix arms in parallel.
+            short_used = before.get("five_hour", {}).get("used_pct", 0)
+            batch_read = a.screen or getattr(a, "batch_read", False)
+            jobs = min(len(pending), 3) if batch_read and remaining > 2 and short_used < 97 else 1
+            batch, pending = pending[:jobs], pending[jobs:]
+            if jobs == 1:
+                run_item(a, arm, batch[0], baseline)
+                continue
+            batch_id = str(time.time_ns())
+            with ThreadPoolExecutor(max_workers=jobs) as pool:
+                futures = [pool.submit(run_item, a, arm, tid, baseline, batch_id) for tid in batch]
+                for future in futures:
+                    future.result()
+            for tid in batch:
+                path = arm / tid / "result.json"
+                if not json.loads(path.read_text())["done"]:
+                    run_item(a, arm, tid, baseline, batch_id, retry=True)
+            dump(arm / f"meter-{batch_id}.json", dict(before=before, after=codex_probe(), ids=batch))
+
+
+def run_item(a, arm, tid, baseline, batch_id=None, retry=False):
+    item = arm / tid
+    item.mkdir(parents=True, exist_ok=True)
+    path = item / "result.json"
+    text, problems, recs = "", [], []
+    if retry:
+        prior = json.loads(path.read_text())
+        text, problems, recs = prior["text"], prior["errors"], prior["attempts"]
+    attempts = (2,) if retry else (1,) if batch_id else (1, 2)
+    for attempt in attempts:
+        if not batch_id or retry:
+            if stop := guard(baseline, codex_probe(), a.budget):
+                sys.exit(stop)
+        feedback = getattr(a, "feedback", {}).get(tid)
+        kwargs = {"feedback": feedback} if feedback else {}
+        text, rec = codex(a.model, a.effort, a.structure, tid, item, attempt, text, problems, **kwargs)
+        recs.append(rec)
+        problems = errors(text, tid)
+        done = not rec["returncode"] and not rec.get("error") and (not problems or attempt == 2)
+        dump(path, dict(id=tid, model=a.model, effort=a.effort, structure=a.structure, rep=a.rep,
+                        text=text, attempts=recs, errors=problems, invalid=bool(problems), done=done,
+                        meter_batch=batch_id))
+        if rec["returncode"] or rec.get("error"):
+            sys.exit(f"Codex failed. See {item}")
+        if done:
+            break
+    if done:
+        print(tid, f"attempts={len(recs)} invalid={bool(problems)}", flush=True)
 
 
 def canon_price(s):
@@ -192,7 +237,7 @@ def canon_price(s):
 def align(target, rows):
     # Pair exact labels before fuzzy ones, and all matching prices before digit differences.
     t, r = list(target), [w for w in rows if w["bucket"] == "local"]
-    matched, differ = [], []
+    matched, differ, label_split = [], [], 0
     for good, fuzzy in ((True, False), (True, True), (False, False), (False, True)):
         for row in r[:]:
             for i, ref in enumerate(t):
@@ -200,9 +245,13 @@ def align(target, rows):
                 label = nc.label_same(ref["key"], row["key"]) if fuzzy else ref["key"] == row["key"]
                 if label and same == good:
                     (matched if good else differ).append({"reference": t.pop(i), "reader": row})
+                    label_split += bool(good and fuzzy)
                     r.remove(row)
                     break
-    return dict(target=len(target), matched=len(matched), differ=len(differ), missed=len(t), extra=len(r),
+    return dict(target=len(target), matched=len(matched), exact=len(matched) - label_split,
+                label_split=label_split, differ=len(differ), missed=len(t), extra=len(r),
+                out_of_scope_rows=sum(w["bucket"] == "out" for w in rows),
+                reader_flag_distant_rows=sum(w.get("flag") == "D" for w in rows),
                 differ_rows=differ, missed_rows=t, extra_rows=r,
                 nonlocal_rows=sum(w["bucket"] == "nonlocal" for w in rows),
                 doubtful_filled=sum("?" in x["reference"]["val"] and "?" not in x["reader"]["val"]
@@ -243,14 +292,17 @@ def targets():
 
 
 def score():
-    paths = sorted(RUNS.glob("*/*/result.json"))
+    paths = sorted(p for p in RUNS.glob("*/*/result.json")
+                   if not p.parents[1].name.startswith("validation_"))
     records = [json.loads(path.read_text()) for path in paths]
     if not any(r["done"] for r in records):
         sys.exit("No completed reads to score; reference remains unopened.")
     target = targets()
+    blocked_file = RUNS / "blocked_structures.json"
+    blocked = json.loads(blocked_file.read_text()) if blocked_file.exists() else {}
     arms = {}
     for path, r in zip(paths, records):
-        if not r["done"]:
+        if not r["done"] or r["structure"] in blocked:
             continue
         tid = r["id"]
         per = arms.setdefault(path.parents[1].name, {})
@@ -267,7 +319,12 @@ def score():
     summaries = {}
     for name, per in arms.items():
         attempts = [a for r in per.values() for a in r["attempts"]]
-        deltas = [delta(a["before"], a["after"], "seven_day") for a in attempts]
+        deltas = [delta(a["before"], a["after"], "seven_day") for r in per.values()
+                  if not r.get("meter_batch") for a in r["attempts"]]
+        for batch_id in {r["meter_batch"] for r in per.values() if r.get("meter_batch")}:
+            path = RUNS / name / f"meter-{batch_id}.json"
+            snapshot = json.loads(path.read_text()) if path.exists() else {}
+            deltas.append(delta(snapshot.get("before"), snapshot.get("after"), "seven_day"))
         # Only extrapolate several points of measured movement, not a quantized zero.
         points = sum(deltas) if all(d is not None for d in deltas) else None
         rate = points / len(per) if points is not None and points >= 3 else None
@@ -282,7 +339,7 @@ def score():
                                accuracy_weighted_issues_per_week=100 / rate * accuracy if rate else None,
                                matched_rows_per_week=100 / rate * totals["lumber_out"]["matched"] / len(per) if rate else None,
                                seconds_per_issue=sum(a["seconds"] for a in attempts) / len(per))
-    dump(OUT, dict(summary=summaries, per_issue=arms))
+    dump(OUT, dict(summary=summaries, per_issue=arms, blocked_structures=blocked))
 
 
 def main():
@@ -297,6 +354,7 @@ def main():
     subset.add_argument("--only", nargs="+", choices=nc.IDS)
     subset.add_argument("--screen", action="store_true")
     r.add_argument("--budget", type=float, default=15)
+    r.add_argument("--batch-read", action=argparse.BooleanOptionalAction, default=True, help="Read up to three issues in a single arm at once")
     sub.add_parser("score")
     a = p.parse_args()
     if a.action == "run":

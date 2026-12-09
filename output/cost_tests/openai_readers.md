@@ -6,9 +6,15 @@ The fresh ChatGPT device sign-in resolved the HTTP 401. The headless probe and f
 
 | Screen arm | Matched | Differ | Missed | Extra | Invalid | Seconds/issue | Reported weekly change |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| GPT-6.1 Sol medium single | 90/96 | 6 | 0 | 0 | 0 | 35.0 | 0 points |
+| `gpt-5.6-luna_low_single` | 38/96 | 1 | 57 | 0 | 2 | 62.5 | 0.0 points |
+| `gpt-6-luna_low_single` | 85/96 | 11 | 0 | 19 | 0 | 29.2 | 0.0 points |
+| `gpt-6.1-sol_medium_single` | 90/96 | 6 | 0 | 0 | 0 | 35.0 | 0.0 points |
+| `gpt-6.2-sol_low_single` | 92/96 | 4 | 0 | 0 | 0 | 28.8 | 0.0 points |
+| `gpt-6.2-sol_medium_single` | 92/96 | 4 | 0 | 0 | 0 | 37.8 | 0.0 points |
 
-All three issues passed format validation on their first attempt. The weekly meter displayed 52% both before and after the arm. This does not establish a zero usage cost. No 5-hour window was returned for this account and request, so the runner checks the weekly budget and treats a CLI rate-limit response as a stop. The full screen, full-set runs, tuning, and later-year validation were not complete at this checkpoint. No model recommendation yet.
+The GPT-6.1 Sol medium and both GPT-6.2 Sol screens passed format validation on their first attempts. The weekly meter displayed 52% both before and after these arms. This does not establish a zero usage cost. No 5-hour window was returned for this account and request, so the runner checks the weekly budget and treats a CLI rate-limit response as a stop. The full screen, full-set runs, tuning, and later-year validation were not complete at this checkpoint. No model recommendation yet.
+
+The lean preflight fails before inference on this managed executor. Nested Codex's sandbox sees its app-server socket directory masked with permissions `000`. A real lean attempt could not write TSV through either shell or file tools. Those attempts are kept locally as infrastructure diagnostics, not scored as reader errors. Single-shot uses attached crops and does not need nested tools. The sweep tests only one arm at a time, with up to three issues from that arm in flight and a single before/after meter measurement for the batch.
 
 ## Resume on the account being measured
 
@@ -25,12 +31,18 @@ python3 scripts/experiments/openai_readers.py run gpt-6.1-sol medium single --sc
 python3 scripts/experiments/openai_readers.py run gpt-6.1-sol medium lean --screen
 python3 scripts/experiments/openai_readers.py score
 # Or run the full three-issue screen for all advertised vision arms.
-python3 scripts/experiments/openai_sweep.py
+python3 scripts/experiments/openai_sweep.py --full
 ```
 
 The screen is the same three issues as the earlier Opus lean screen. Use a new `--rep` for variance or meter batches. Omit `--screen` to extend the same arm and replicate to all 13 issues without re-reading completed issues. Run one arm at a time and score separately so that readers stay blind. The single arm uses the shared no-local-call prompt, image attachments, a neutral working directory, and a read-only sandbox. It captures JSONL stdout and the final TSV separately. The lean arm uses the production CLI flags with an offline one-issue TSV prompt, workspace access for images and additional zoom fetching, and no queue directory or live work. Thus lean is a test of tool-assisted reading, not a measurement of production lane startup amortized over multiple issues.
 
 Raw attempt records and outputs go under ignored `work/cost_tests/openai/`. A failed CLI call stops the arm. A successful call that produces invalid TSV gets one retry if the meter permits. Inspect incomplete attempts before clearing an item for a retry. The baseline is shared across arms. The runner stops before launching another call when the weekly budget is reached, the weekly meter is missing or has reset, or a reported 5-hour window reaches 99%. If the short window is not reported, the runner continues on the weekly meter and still stops on a CLI rate-limit error. A call already in flight can move the meter past the threshold. The runner records input, cached-input, output, and reasoning counts when available and does not estimate absent counters. It suppresses weekly projections until observed movement reaches three percentage points. For close arms, sum multiple same-window replicates before interpreting rounded meter deltas. The score JSON gives both the brief's accuracy-weighted issues per week and the actual estimate of matched rows per week.
+
+## Tuning and held-out validation
+
+`openai_tuning.py` computes crop pixels and in-crop OCR price-like tokens/lines and compares lower and higher effort on the same full arms when available. `openai_followup.py` applies the completeness reread to the leading two completed full arms and runs held-out confirmation for the leading setting. If the weekly display is below resolution, ranking by uncached-plus-output tokens is only a selection proxy, not a claim about plan charges. The CLI version tested exposes no image-detail setting.
+
+The 25-issue held-out cohort is pinned in `openai_validation_cohort.json` at a read-only queue snapshot. Eligibility requires two stored readings with at least 95% canonical agreement and a local report. The sample spans the 1880s through the 1910s, balances issues above and below 15 rows, and uses distinct titles. Run `openai_validation.py prepare` before the follow-up on a fresh checkout. No reader is given the stored readings.
 
 ## Next measurements
 

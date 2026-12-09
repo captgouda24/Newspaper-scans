@@ -38,6 +38,27 @@ class BenchmarkTest(unittest.TestCase):
         self.assertEqual(score["doubtful_filled"], 1)
         self.assertEqual(score["nonlocal_rows"], 1)
 
+    def test_screen_batch_and_deferred_retry(self):
+        def fake(model, effort, structure, tid, item, attempt, *args):
+            return ("bad" if tid == r.SCREEN[0] and attempt == 1 else "P\t1"), dict(returncode=0)
+
+        args = type("Args", (), dict(only=None, screen=True, model="fake",
+                                     effort="low", structure="single", budget=15, rep=1))
+        with (
+            tempfile.TemporaryDirectory() as d,
+            patch.object(r, "RUNS", Path(d)),
+            patch.object(r.nc, "parts", return_value=("prompt", [])),
+            patch.object(r, "codex_probe", return_value=meter()),
+            patch.object(r, "errors", side_effect=lambda text, _: ["invalid"] if text == "bad" else []),
+            patch.object(r, "codex", side_effect=fake),
+        ):
+            r.run(args)
+            records = [json.loads(p.read_text()) for p in Path(d).glob("*/*/result.json")]
+            self.assertTrue(all(o["done"] and not o["invalid"] for o in records))
+            self.assertEqual(sorted(len(o["attempts"]) for o in records), [1, 1, 2])
+            snapshot, = Path(d).glob("*/meter-*.json")
+            self.assertCountEqual(json.loads(snapshot.read_text())["ids"], r.SCREEN)
+
     def test_retry_and_resume(self):
         calls = []
 
