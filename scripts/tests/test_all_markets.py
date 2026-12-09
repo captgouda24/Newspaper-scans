@@ -325,6 +325,13 @@ def test_more_requests_and_enlarge():
     assert "MORE" in sr.SPEC_REPLY and "MORE" not in sr.clean("MORE\t1\tbottom\nP\t1\n")
 
 
+def test_wire_names_and_market_towns():
+    w, t = mpl.wire_names(), mpl.market_towns()
+    assert {"st louis", "toledo", "cleveland", "liverpool", "south omaha"} <= w
+    assert {"st joseph", "peoria", "wichita", "indianapolis", "pittsburgh"} <= t
+    assert not (w & t) and "superior" not in t and "brooklyn" not in t
+
+
 if __name__ == "__main__":
     fails = 0
     for n, f in list(globals().items()):

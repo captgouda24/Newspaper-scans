@@ -278,6 +278,29 @@ def near_wire(lccn):
     return sorted(out, key=lambda x: x[1])
 
 
+# market towns that are the wire markets themselves (their stock yards or across the river): skipped like them
+WIRE_SUBURBS = {"east st louis", "national stock yards", "south omaha", "south chicago", "union stock yards",
+                "brooklyn", "hoboken", "jersey city", "covington", "newport", "kansas city kansas", "west duluth", "superior"}
+
+
+def _low(s):
+    return re.sub(r"\bsaint\b", "st", re.sub(r"\s+", " ", s.lower().replace(".", "")).strip())
+
+
+def wire_names():
+    """the wire list as lower-case names without dots ("st louis", "liverpool", "south omaha"): what the
+    pre-location filter (distant_filter.py) may skip, because readers only note these"""
+    return {_low(k) for k in WIRE} | {_low(k) for k in WIRE_FOREIGN} | WIRE_SUBURBS
+
+
+def market_towns():
+    """market cities of data/market_cities.csv (tiers A and B) that are NOT on the wire list, lower case: readers
+    transcribe their reports wherever printed (St. Joseph, Peoria, Indianapolis, Pittsburgh...)"""
+    w = wire_names()
+    with open(os.path.join(ROOT, "data/market_cities.csv"), encoding="utf-8") as f:
+        return {_low(r["city"]) for r in csv.DictReader(f)} - w
+
+
 TIERS = ("home", "nearby", "regional", "terminal", "unknown")
 
 
