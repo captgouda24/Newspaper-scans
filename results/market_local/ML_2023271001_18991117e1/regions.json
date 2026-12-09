@@ -1,0 +1,94 @@
+{
+ "issue": "ML_2023271001_18991117e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6246,
+   "ocr_real_words": 0.95,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.945,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "de",
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4912,
+   "ocr_real_words": 0.907,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.899,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "de",
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4206,
+   "ocr_real_words": 0.941,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.949,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "de",
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5562,
+   "ocr_real_words": 0.933,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.068,
+   "ocr_q": 0.921,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "de",
+    "en"
+   ]
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "page_id": "2023271001_18991117_e1_s01",
+    "box": [
+     0.806,
+     0.681,
+     0.949,
+     1
+    ],
+    "ocr_hint": "Omaha, Chicago and New York Market\nButter\u2014Creamery, separator.! 23 ft 21\nButter\u2014Choice fancy country 17 ft IS\nEggs\u2014Fresh, per doz. ft 16\nChickens, live, per pou",
+    "distant_cities": [
+     "chicago",
+     "new york",
+     "omaha"
+    ]
+   }
+  ]
+ }
+}
