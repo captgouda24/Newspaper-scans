@@ -44,6 +44,27 @@ blocked); outputs on this branch, >100 MB only to HF if redistributable; dataset
 | NHGIS county shapefiles | census-year boundaries | polygon | **IPUMS account** | no redistribution | | not needed (AHCB) |
 | Eckert-Gvirtz-Liang-Peters crosswalk | historical -> 2010 counties | | public GitHub CSV | no licence file | 53 MB | alternative to own crosswalk |
 
+
+### Pre-railroad land quality and value (asked by the owner; details `notes/gaez/inventory_landvalue.md`)
+Ranked by coverage x extraction cost:
+1. Census county farm value per acre, 1850-1920: USDA Stat. Bull. 751 (Barnard & Jones 1987), land+buildings $/acre by
+   county every census 1850-1982, public-domain PDF (noisy OCR) https://ageconsearch.umn.edu/record/154628/files/sb751.pdf .
+   1870 census Vol. III Table V: farm value by township (townships >= $100k; IA KS MI OH, not NE), image PDFs.
+   Only after settlement (KS 1870: 55 counties, western ones empty). ICPSR/NHGIS versions need logins.
+2. State assessment tables (annual county acres and assessed land value): NE Auditor 1879-80; OH Auditor Grand
+   Duplicate (annual; 1871/72, 1892, 1907-08 seen); IA Auditor 1849-50; KS Board of Agriculture 1876/1878 county land
+   price ranges; MI Board of Equalization 1871 (listed, not found online). Printed tables, OCR needed.
+3. GLO-survey vegetation maps (IA statewide CC BY, MI circa-1800 MNFI, OH Gordon 1966, PalEON): vegetation only;
+   nothing statewide for KS/NE; no dataset codes the surveyors' soil grades.
+4. Railroad land appraisals/sales: Burlington & Missouri River RR Iowa examiners' reports (Newberry, 40-acre parcels,
+   1859-73) and price lists 1869-78; Nebraska sales ledgers 1870-1903 (History Nebraska RG3508 microfilm); Andreas (1882)
+   county average prices of unsold UP/Burlington land. Archive-only, grant strips only.
+5. Kansas Indian-land appraisals (Commissioner of Indian Affairs reports; Kaw schedule 1877-78 at NARA): eastern/SE KS only.
+6. GLO field-note soil grades: handwritten, scattered across state archives (IA Sec. of State, OH History Connection,
+   Archives of Michigan, KS Historical Society microfilm, NE State Surveyor); only feasible for a sample of townships.
+GLO cash-entry prices are statutory ($1.25; $2.50 inside railroad grants; Graduation Act 1854 down to 12.5 cents), not market values.
+Also on main: `data/national/town_rail_arrival.csv.gz` (rail arrival year by GNIS town) to date "pre-rail".
+
 Notes: NHGIS/ICPSR need the owner's login; nothing was worked around. Decennial county crops for 1870-1900 (and 1910-20
 for OH MI MO) are therefore missing until the owner gets an IPUMS key (free) or we OCR the census volumes.
 
