@@ -33,8 +33,11 @@ def nums(s, spaced_decimal=True):
     if spaced_decimal:
         s = re.sub(r"\b(\d{1,2})\s+(\d{2})\b", r"\1.\2", s)
     out = []
-    for m in re.finditer(r"(\d*\.\d+|\d+)(\+[\d.]+)?", s):
-        v = float(m.group(1)) + (float(m.group(2)[1:]) if m.group(2) else 0)
+    for m in re.finditer(r"(\d*\.\d+|\d+)(\+\d+(?:\.\d+)?)?", s):
+        try:
+            v = float(m.group(1)) + (float(m.group(2)[1:]) if m.group(2) else 0)
+        except ValueError:
+            continue
         out.append(round(v, 3))
     return out
 
@@ -77,6 +80,24 @@ def match(ref, got):
     a2 = collections.Counter((x["c"], x["p"]) for x in ref); b2 = collections.Counter((x["c"], x["p"]) for x in got)
     cc = sum((a2 & b2).values())
     return pc, cc
+
+
+PRICE = re.compile(r"^[\s$.,@\d½¼¾⅛⅜⅝⅞/\-a-z]*\d[\s$.,@\d½¼¾⅛⅜⅝⅞/\-]*(c|cts?|cents)?\.?$", re.I)
+
+
+def rows_from_raw(raw):
+    """Haiku's tab-separated lines -> rows, tolerating a dropped field (it sometimes leaves out grade or unit):
+    the last field is L/D, the price is the first middle field that looks like a price."""
+    out = []
+    for ln in (raw or "").splitlines():
+        f = [x.strip() for x in ln.split("\t")]
+        if len(f) < 3 or f[-1][:1].upper() not in "LD":
+            continue
+        mid = f[1:-1]
+        pr = next((x for x in (mid[1:2] + mid) if x and PRICE.match(x) and not re.fullmatch(r"(per\s.*|-)", x)), None)
+        if pr:
+            out.append(dict(commodity=f[0], grade=mid[0] if len(mid) > 2 else None, price=pr, local=f[-1][:1].upper() == "L"))
+    return out
 
 
 def load_jsonl(p):
@@ -123,7 +144,7 @@ def main():
             if iid not in P:
                 continue
             got = [dict(c=ckey((r["commodity"] or "") + " " + (r.get("grade") or "")), p=pkey(r["price"]), raw=r["price"], comm=r["commodity"])
-                   for r in P[iid]["rows"] if r["local"]]
+                   for r in rows_from_raw(P[iid].get("raw")) if r["local"]]
             got = [g for g in got if g["p"]]
             pc, cc = match(ref, got)
             rec[f"{tag}_rows"] = len(got); rec[f"{tag}_match_price"] = pc; rec[f"{tag}_match_comm_price"] = cc
