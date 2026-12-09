@@ -1,0 +1,41 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn2006060001_18841120e1_R",
+ "pages_checked": [
+  2
+ ],
+ "reports": [
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.434,
+    0.795,
+    0.556,
+    0.982
+   ],
+   "distant": true,
+   "heading": "DETROIT MARKETS.",
+   "market_place": "Detroit",
+   "date_text": null,
+   "source_text": null,
+   "note": "Wire report of a big exchange (Detroit); heading, place and box only, no rows, per rule 5.",
+   "rows": [],
+   "place": {
+    "place": "Detroit",
+    "state": "MI",
+    "lat": 42.331427,
+    "lon": -83.0457538,
+    "miles": 56.6,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Only flagged region (page 2) is a full Detroit market table (grain, produce, dairy, poultry, meats, wood) with a LIVE STOCK paragraph (hogs, cattle, sheep). Detroit is on the rule 5 exception list and no other-town column shares the table, so no rows transcribed. No other market reports in the flagged regions. The paper is published at Brockway Centre (Yale), Mich.; no nearby-city list was supplied with this task."
+}
