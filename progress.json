@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T02:35:21.109503+00:00",
+ "generated": "2026-12-09T02:41:12.865243+00:00",
  "issues": {
   "issues": 135,
   "pages": 586,
@@ -16,38 +16,38 @@
   "printed_pages_per_image": 2
  },
  "local_markets": {
-  "expected_left": 250705,
-  "expected_note": "sample left plus every decade's rest: nothing is skipped, decades with an empty sample are read last; 602 of 659 fully sampled paper-decades print local markets",
+  "expected_left": 250563,
+  "expected_note": "sample left plus every decade's rest: nothing is skipped, decades with an empty sample are read last; 604 of 661 fully sampled paper-decades print local markets",
   "est_share_printing_local": 0.914,
   "screen_total": 24513,
-  "screen_done": 7427,
+  "screen_done": 7435,
   "eras_total": 5720,
-  "eras_open": 670,
+  "eras_open": 671,
   "eras_closed": 57,
   "eras_deprioritised": 227,
   "issues_skipped": 0,
   "issues_deprioritised": 1492,
   "skip_screen": {
    "min_score": 0.55,
-   "issues_prepared_good": 44416,
-   "reads": 12,
-   "reads_without_local": 7,
-   "false_alarm_rate": 0.583,
-   "reads_any_decade": 5407,
-   "reads_any_decade_without_local": 1237,
-   "false_alarm_rate_any_decade": 0.229,
+   "issues_prepared_good": 44535,
+   "reads": 15,
+   "reads_without_local": 10,
+   "false_alarm_rate": 0.667,
+   "reads_any_decade": 5421,
+   "reads_any_decade_without_local": 1245,
+   "false_alarm_rate_any_decade": 0.23,
    "warn_above": 0.35,
    "warning": null,
    "note": "reads: issues claimable only through their bulk score (task row skip_screen); without local = no local price rows. any_decade: every read issue scoring >= min_score, whatever its decade"
   },
   "issues_total": 300501,
   "issues_quarterly": 0,
-  "issues_done": 49796,
-  "issues_with_local": 12706,
-  "price_rows": 352580,
+  "issues_done": 49938,
+  "issues_with_local": 12744,
+  "price_rows": 353375,
   "papers_total": 2872,
-  "papers_seen": 1250,
-  "papers_with_local": 427
+  "papers_seen": 1251,
+  "papers_with_local": 429
  },
  "by_type": {
   "ads_transcribe": {
@@ -71,9 +71,9 @@
    "done": 30
   },
   "market_local": {
-   "open": 247957,
-   "in_progress": 3120,
-   "done": 53805
+   "open": 247785,
+   "in_progress": 3152,
+   "done": 53965
   },
   "market_tables": {
    "open": 0,
@@ -81,6 +81,6 @@
    "done": 119
   }
  },
- "tasks_done_24h": 45292,
+ "tasks_done_24h": 45417,
  "people_active_24h": 17
 }
