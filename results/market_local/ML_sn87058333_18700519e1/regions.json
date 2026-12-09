@@ -1,0 +1,109 @@
+{
+ "issue": "ML_sn87058333_18700519e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6337,
+   "ocr_real_words": 0.771,
+   "ocr_clean": 0.911,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.718,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn87058333:00279528943:1870051901:0079"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6280,
+   "ocr_real_words": 0.846,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.821,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn87058333:00279528943:1870051901:0080"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6351,
+   "ocr_real_words": 0.868,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.069,
+   "ocr_q": 0.849,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn87058333:00279528943:1870051901:0081"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6517,
+   "ocr_real_words": 0.757,
+   "ocr_clean": 0.924,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.714,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn87058333:00279528943:1870051901:0082"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87058333_18700519_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.132,
+    0.752,
+    0.259,
+    0.862
+   ],
+   "ocr_hint": "No 2 wheat is selling at Orford for\nGo to 70 cents, and No. 3,55 to 30\ncents per bushel. Corn, in ear, is\nworth 60 cents, and oats 40 cents.\nLive ITogs bring $7",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00491,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
