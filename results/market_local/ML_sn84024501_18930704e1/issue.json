@@ -1,0 +1,103 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84024501_18930704e1",
+ "pages_checked": [
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.04,
+    0.2,
+    0.16,
+    0.38
+   ],
+   "distant": true,
+   "heading": "Markedsberetninger",
+   "market_place": "Chicago / Minneapolis",
+   "date_text": "4de Juli",
+   "source_text": null,
+   "note": "Two-column table (Chicago, Minneapolis); both are on the distant list and no rows are transcribed",
+   "rows": [],
+   "place": {
+    "place": "Chicago / Minneapolis",
+    "state": null,
+    "lat": null,
+    "lon": null,
+    "miles": null,
+    "tier": "unknown",
+    "terminal": false,
+    "cls": "unknown"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.04,
+    0.38,
+    0.16,
+    0.42
+   ],
+   "distant": true,
+   "heading": "Tylndse Hvedepriser",
+   "market_place": null,
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Decorah",
+    "state": "IA",
+    "lat": 43.3032932,
+    "lon": -91.7883408,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.04,
+    0.42,
+    0.16,
+    0.52
+   ],
+   "distant": false,
+   "heading": "Decorah-Marked",
+   "market_place": "Decorah",
+   "date_text": "Decorah, 4de Juli 1893",
+   "source_text": null,
+   "note": "Small-print list of local prices; digits too small to read",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Decorah-Marked",
+     "grade_text": "?",
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Decorah",
+    "state": "IA",
+    "lat": 43.3032932,
+    "lon": -91.7883408,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Pages 1-7 have no market report. The Decorah-Marked list on page 8 is illegible at this resolution, so only a placeholder row is given."
+}

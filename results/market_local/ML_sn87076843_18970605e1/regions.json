@@ -1,0 +1,104 @@
+{
+ "issue": "ML_sn87076843_18970605e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282772:1897060501:0152"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282772:1897060501:0153"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282772:1897060501:0154"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282772:1897060501:0155"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282772:1897060501:0156"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282772:1897060501:0157"
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282772:1897060501:0158"
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282772:1897060501:0159"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18970605_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.636,
+    0.489,
+    0.799,
+    0.807
+   ],
+   "ocr_hint": "OATS No. 2 SIM -Ui\nBEEF Extra mess TW c 8 00\nPOKIC Family 0 SO 10 50\nLARD Western 3 HO 3 Ki\nBUTTER-Western creamery. II IB I5J4\nCHEESE Large !j J 8U\nEGGS State ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076843_18970605_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.04,
+    0.772,
+    0.201,
+    0.894
+   ],
+   "ocr_hint": "Wheat Ilea 7CV\nWhn&t Whitu 7(X\nCorn '\"llow - 30o\nCom WUlto 80u\nOats 102\nEye - 80C\nDressed Ucol SQGc\nLard per 100 lbs 70\nBalls 02 to 2tfo\nctecri 3tolc\nCows 02 to",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,104 @@
+{
+ "issue": "ML_sn87076843_18920305e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282796:1892030501:0443"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282796:1892030501:0444"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282796:1892030501:0445"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282796:1892030501:0446"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282796:1892030501:0447"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282796:1892030501:0448"
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282796:1892030501:0449"
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282796:1892030501:0450"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18920305_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.507,
+    0.701,
+    0.669,
+    0.831
+   ],
+   "ocr_hint": "Produce Exchange to-day:\nWheat No. 2 soft red opened at GOc\nand closed nt 951c. No. 3 do 9-io.\nRye Cash No. 2 87c; No. 3 81Jc.\nCorn-Cash No. 3 41ci No. 4,89c.\nO",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076843_18920305_e1_s07",
+   "page_seq": 7,
+   "box": [
+    0.338,
+    0.667,
+    0.501,
+    0.984
+   ],
+   "ocr_hint": "FLOUR 3 20 T8$ 5 40\nWHEAT No. Ultcil Winter... 1 03Mft 105\nCORN No. 2 49 & 49?i\nOATS Mixed Western........ 30 Ci 37\nPORK Mess 9 75 10 50\nLARD Prlrao Western 0 7",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

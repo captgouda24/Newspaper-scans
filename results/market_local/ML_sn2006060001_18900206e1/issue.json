@@ -1,0 +1,145 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn2006060001_18900206e1",
+ "pages_checked": [
+  2
+ ],
+ "reports": [
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.808,
+    0.628,
+    0.947,
+    0.645
+   ],
+   "distant": true,
+   "heading": "New York Grain Market",
+   "market_place": "New York",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 481.5,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.808,
+    0.646,
+    0.947,
+    0.664
+   ],
+   "distant": true,
+   "heading": "Chicago Grain Market",
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 262.5,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.808,
+    0.665,
+    0.947,
+    0.681
+   ],
+   "distant": true,
+   "heading": "Toledo Grain Market",
+   "market_place": "Toledo",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Toledo",
+    "state": "OH",
+    "lat": 41.6639383,
+    "lon": -83.555212,
+    "miles": 108.4,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.808,
+    0.683,
+    0.947,
+    0.824
+   ],
+   "distant": true,
+   "heading": "Detroit Markets",
+   "market_place": "Detroit",
+   "date_text": null,
+   "source_text": null,
+   "note": "Table continues onto image 2",
+   "rows": [],
+   "place": {
+    "place": "Detroit",
+    "state": "MI",
+    "lat": 42.331427,
+    "lon": -83.0457538,
+    "miles": 56.6,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.808,
+    0.826,
+    0.947,
+    0.879
+   ],
+   "distant": true,
+   "heading": "LIVE STOCK",
+   "market_place": null,
+   "date_text": null,
+   "source_text": null,
+   "note": "Unlabeled stock-yard report, likely Chicago; distant",
+   "rows": [],
+   "place": {
+    "place": "Yale",
+    "state": "MI",
+    "lat": 43.129961,
+    "lon": -82.798296,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Detroit produce table spans both images; the live stock report has no town named."
+}
