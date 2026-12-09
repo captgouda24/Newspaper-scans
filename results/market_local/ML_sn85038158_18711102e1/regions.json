@@ -1,0 +1,120 @@
+{
+ "issue": "ML_sn85038158_18711102e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7545,
+   "ocr_real_words": 0.852,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.834,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8076,
+   "ocr_real_words": 0.861,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.832,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 6,
+   "ocr_words": 8857,
+   "ocr_real_words": 0.862,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.84,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7767,
+   "ocr_real_words": 0.775,
+   "ocr_clean": 0.933,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.739,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18711102_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.744,
+    0.69,
+    0.872,
+    0.908
+   ],
+   "ocr_hint": "Cheese, factory...... M . ... a 2l\nButter I5 20\nLard .... lo 12\nEns., dos 4 Ti\nFlour,good family brands, cat., 3 ::7 3 6\nCorn Meal, bush a 0 Carefully Corrected",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85038158_18711102_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.746,
+    0.487,
+    0.872,
+    0.653
+   ],
+   "ocr_hint": "Clover Seed, 16...... a\nSanliujz do .\nTimothy Seed bnali . . 2 50j S 73\nFlax 6eii. ..... a 1 40\nFloor, cwt.... a 3 HO\nBuckwheat Flour, cwt.\nCorn MbhI, hti.n a 5",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00694,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

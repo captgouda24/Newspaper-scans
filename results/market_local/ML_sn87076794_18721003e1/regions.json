@@ -1,0 +1,139 @@
+{
+ "issue": "ML_sn87076794_18721003e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10696,
+   "ocr_real_words": 0.849,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.836,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 9929,
+   "ocr_real_words": 0.878,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.867,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7527,
+   "ocr_real_words": 0.896,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.896,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7314,
+   "ocr_real_words": 0.848,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.84,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076794_18721003_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.296,
+    0.33,
+    0.406,
+    0.472
+   ],
+   "ocr_hint": "covers grain and seeds, while exorbi\ntant freights are charged on every\narticle the farmer has to sell for ship\nment He pays the same proportion\nof freight on t",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076794_18721003_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.479,
+    0.71,
+    0.597,
+    0.828
+   ],
+   "ocr_hint": "TIFFIN MARKETS.\nCORRECTED WEEKLY BY BUSINESS MEN.\nppi.cs, dried, per K\nA\nAPfLra, green\nBkkhwax\nBctttkr 115 1\nCorn Dial, perib. '&\nejraa, per uoz .\ns ruERS, live",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn87076794_18721003_e1_s02",
+    "box": [
+     0.476,
+     0.872,
+     0.603,
+     0.993
+    ],
+    "ocr_hint": "TELEGRAPH MARKETS.\nToledo. 12 Wheat dull: So. 1 wlilte\nLttI.Ki. No. I Red 1.44. Corn dull:\nmixed 44'-,: whites. Oats dull and a I\nlower; .No. 1, itP j.M; Ho. 2,",
+    "distant_cities": [
+     "toledo"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00357,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

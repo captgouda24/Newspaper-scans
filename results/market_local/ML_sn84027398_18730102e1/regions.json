@@ -1,0 +1,105 @@
+{
+ "issue": "ML_sn84027398_18730102e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7647,
+   "ocr_real_words": 0.809,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.782,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5770,
+   "ocr_real_words": 0.711,
+   "ocr_clean": 0.899,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.653,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6070,
+   "ocr_real_words": 0.848,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.828,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8703,
+   "ocr_real_words": 0.61,
+   "ocr_clean": 0.848,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.528,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027398_18730102_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.371,
+    0.102,
+    0.502,
+    0.415
+   ],
+   "ocr_hint": "Hogs.... 3 00\nPBODUCB. AND PBOVItlOMS.\nIUCKD VtULT BY W, I. iUW.)\nFlour, at retail, per eack... $1\nCorn meal,\nBuckwheat\"\nButter \u2014\u201e.sss *48\nECfl\nLard\nPotatoes 25",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00545,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4,
+   5
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
