@@ -1,0 +1,125 @@
+{
+ "issue": "ML_sn95077631_18940815e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4164,
+   "ocr_real_words": 0.877,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.056,
+   "ocr_q": 0.874,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_flint_ver01:data:sn95077631:00296023991:1894081501:0867"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6274,
+   "ocr_real_words": 0.905,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.908,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_flint_ver01:data:sn95077631:00296023991:1894081501:0868"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5977,
+   "ocr_real_words": 0.902,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.051,
+   "ocr_q": 0.914,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_flint_ver01:data:sn95077631:00296023991:1894081501:0869"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6748,
+   "ocr_real_words": 0.887,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.888,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_flint_ver01:data:sn95077631:00296023991:1894081501:0870"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn95077631_18940815_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.412,
+    0.877,
+    0.51,
+    0.962
+   ],
+   "ocr_hint": "Farm Produce Bonght.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn95077631_18940815_e1_s02",
+    "box": [
+     0.819,
+     0.079,
+     0.945,
+     0.226
+    ],
+    "ocr_hint": "The following quotations are copied\nfrom the Detroit Free Prose i\nApples. i .60 to 91.75 per luml\nHotter. Mc to 22c per pound,\nFowls, 8c to 9c per pound.\nTurkey",
+    "distant_cities": [
+     "detroit"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

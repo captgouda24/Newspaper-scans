@@ -1,0 +1,76 @@
+{
+ "issue": "ML_sn84020107_18951010e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 3,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00517014138:1895101001:0160"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00517014138:1895101001:0161"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00517014138:1895101001:0162"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00517014138:1895101001:0163"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_18951010_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.424,
+    0.61,
+    0.569,
+    0.968
+   ],
+   "ocr_hint": "WHEAT\u2014October, 59%c; December, 6096c;\nMay, Gi%c.\nCORN\u2014October, 29}\u00a3@2996c; May, 39c.\nOATS\u2014October, 17%c; May. 2jJ^c.\nPORK\u2014October, |8.32>4; January, 19.60; May,",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84020107_18951010_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.429,
+    0.558,
+    0.573,
+    0.684
+   ],
+   "ocr_hint": "ets markets do not show much activity.\n. Cows and butcher\u2019s stuff is quoted at\n2 and 2\u00a3 cents. Stock steers 3, fat\nsteers 3\u00a3 to 4. Hogs $3.25 to $4.\nGrain: Good",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
