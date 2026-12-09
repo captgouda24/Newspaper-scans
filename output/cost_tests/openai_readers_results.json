@@ -6,8 +6,8 @@
         "lumber_out": {
           "target": 96,
           "matched": 38,
-          "exact": 0,
-          "label_split": 0,
+          "exact": 21,
+          "label_split": 17,
           "differ": 1,
           "missed": 57,
           "extra": 0,
@@ -22,8 +22,8 @@
         "lumber_in": {
           "target": 96,
           "matched": 38,
-          "exact": 0,
-          "label_split": 0,
+          "exact": 21,
+          "label_split": 17,
           "differ": 1,
           "missed": 57,
           "extra": 0,
@@ -49,8 +49,8 @@
         "lumber_out": {
           "target": 96,
           "matched": 85,
-          "exact": 0,
-          "label_split": 0,
+          "exact": 55,
+          "label_split": 30,
           "differ": 11,
           "missed": 0,
           "extra": 19,
@@ -65,8 +65,8 @@
         "lumber_in": {
           "target": 96,
           "matched": 85,
-          "exact": 0,
-          "label_split": 0,
+          "exact": 55,
+          "label_split": 30,
           "differ": 11,
           "missed": 0,
           "extra": 19,
@@ -92,8 +92,8 @@
         "lumber_out": {
           "target": 96,
           "matched": 90,
-          "exact": 0,
-          "label_split": 0,
+          "exact": 87,
+          "label_split": 3,
           "differ": 6,
           "missed": 0,
           "extra": 0,
@@ -108,8 +108,8 @@
         "lumber_in": {
           "target": 96,
           "matched": 90,
-          "exact": 0,
-          "label_split": 0,
+          "exact": 87,
+          "label_split": 3,
           "differ": 6,
           "missed": 0,
           "extra": 0,
@@ -129,14 +129,57 @@
       "matched_rows_per_week": null,
       "seconds_per_issue": 35.02315979866663
     },
+    "gpt-6.2-astra_high_single_r1": {
+      "issues": 3,
+      "totals": {
+        "lumber_out": {
+          "target": 96,
+          "matched": 94,
+          "exact": 90,
+          "label_split": 4,
+          "differ": 1,
+          "missed": 1,
+          "extra": 0,
+          "nonlocal_rows": 76,
+          "out_of_scope_rows": 0,
+          "reader_flag_distant_rows": 0,
+          "map_rescue": 0,
+          "invalid_files": 0,
+          "input_gap_misses": 0,
+          "doubtful_filled": 0
+        },
+        "lumber_in": {
+          "target": 96,
+          "matched": 94,
+          "exact": 90,
+          "label_split": 4,
+          "differ": 1,
+          "missed": 1,
+          "extra": 0,
+          "nonlocal_rows": 76,
+          "out_of_scope_rows": 0,
+          "reader_flag_distant_rows": 0,
+          "map_rescue": 0,
+          "invalid_files": 0,
+          "input_gap_misses": 0,
+          "doubtful_filled": 0
+        }
+      },
+      "weekly_points": 0.0,
+      "weekly_pct_per_issue": null,
+      "issues_per_week": null,
+      "accuracy_weighted_issues_per_week": null,
+      "matched_rows_per_week": null,
+      "seconds_per_issue": 50.28876174666675
+    },
     "gpt-6.2-astra_low_single_r1": {
       "issues": 3,
       "totals": {
         "lumber_out": {
           "target": 96,
           "matched": 94,
-          "exact": 0,
-          "label_split": 0,
+          "exact": 90,
+          "label_split": 4,
           "differ": 2,
           "missed": 0,
           "extra": 0,
@@ -151,8 +194,8 @@
         "lumber_in": {
           "target": 96,
           "matched": 94,
-          "exact": 0,
-          "label_split": 0,
+          "exact": 90,
+          "label_split": 4,
           "differ": 2,
           "missed": 0,
           "extra": 0,
@@ -172,14 +215,57 @@
       "matched_rows_per_week": null,
       "seconds_per_issue": 25.883057551333575
     },
-    "gpt-6.2-sol_high_single_r1": {
+    "gpt-6.2-astra_medium_single_r1": {
+      "issues": 3,
+      "totals": {
+        "lumber_out": {
+          "target": 96,
+          "matched": 94,
+          "exact": 90,
+          "label_split": 4,
+          "differ": 2,
+          "missed": 0,
+          "extra": 0,
+          "nonlocal_rows": 76,
+          "out_of_scope_rows": 0,
+          "reader_flag_distant_rows": 0,
+          "map_rescue": 0,
+          "invalid_files": 0,
+          "input_gap_misses": 0,
+          "doubtful_filled": 1
+        },
+        "lumber_in": {
+          "target": 96,
+          "matched": 94,
+          "exact": 90,
+          "label_split": 4,
+          "differ": 2,
+          "missed": 0,
+          "extra": 0,
+          "nonlocal_rows": 76,
+          "out_of_scope_rows": 0,
+          "reader_flag_distant_rows": 0,
+          "map_rescue": 0,
+          "invalid_files": 0,
+          "input_gap_misses": 0,
+          "doubtful_filled": 1
+        }
+      },
+      "weekly_points": 1.0,
+      "weekly_pct_per_issue": null,
+      "issues_per_week": null,
+      "accuracy_weighted_issues_per_week": null,
+      "matched_rows_per_week": null,
+      "seconds_per_issue": 28.21159730499994
+    },
+    "gpt-6.2-astra_xhigh_single_r1": {
       "issues": 3,
       "totals": {
         "lumber_out": {
           "target": 96,
           "matched": 93,
-          "exact": 0,
-          "label_split": 0,
+          "exact": 90,
+          "label_split": 3,
           "differ": 2,
           "missed": 1,
           "extra": 0,
@@ -194,8 +280,51 @@
         "lumber_in": {
           "target": 96,
           "matched": 93,
-          "exact": 0,
-          "label_split": 0,
+          "exact": 90,
+          "label_split": 3,
+          "differ": 2,
+          "missed": 1,
+          "extra": 0,
+          "nonlocal_rows": 76,
+          "out_of_scope_rows": 0,
+          "reader_flag_distant_rows": 0,
+          "map_rescue": 0,
+          "invalid_files": 0,
+          "input_gap_misses": 0,
+          "doubtful_filled": 1
+        }
+      },
+      "weekly_points": 0.0,
+      "weekly_pct_per_issue": null,
+      "issues_per_week": null,
+      "accuracy_weighted_issues_per_week": null,
+      "matched_rows_per_week": null,
+      "seconds_per_issue": 79.53219204566676
+    },
+    "gpt-6.2-sol_high_single_r1": {
+      "issues": 3,
+      "totals": {
+        "lumber_out": {
+          "target": 96,
+          "matched": 93,
+          "exact": 88,
+          "label_split": 5,
+          "differ": 2,
+          "missed": 1,
+          "extra": 0,
+          "nonlocal_rows": 76,
+          "out_of_scope_rows": 0,
+          "reader_flag_distant_rows": 0,
+          "map_rescue": 0,
+          "invalid_files": 0,
+          "input_gap_misses": 0,
+          "doubtful_filled": 1
+        },
+        "lumber_in": {
+          "target": 96,
+          "matched": 93,
+          "exact": 88,
+          "label_split": 5,
           "differ": 2,
           "missed": 1,
           "extra": 0,
@@ -221,8 +350,8 @@
         "lumber_out": {
           "target": 96,
           "matched": 92,
-          "exact": 0,
-          "label_split": 0,
+          "exact": 85,
+          "label_split": 7,
           "differ": 4,
           "missed": 0,
           "extra": 0,
@@ -237,8 +366,8 @@
         "lumber_in": {
           "target": 96,
           "matched": 92,
-          "exact": 0,
-          "label_split": 0,
+          "exact": 85,
+          "label_split": 7,
           "differ": 4,
           "missed": 0,
           "extra": 0,
@@ -264,8 +393,8 @@
         "lumber_out": {
           "target": 96,
           "matched": 92,
-          "exact": 0,
-          "label_split": 0,
+          "exact": 88,
+          "label_split": 4,
           "differ": 4,
           "missed": 0,
           "extra": 0,
@@ -280,8 +409,8 @@
         "lumber_in": {
           "target": 96,
           "matched": 92,
-          "exact": 0,
-          "label_split": 0,
+          "exact": 88,
+          "label_split": 4,
           "differ": 4,
           "missed": 0,
           "extra": 0,
@@ -307,8 +436,8 @@
         "lumber_out": {
           "target": 96,
           "matched": 93,
-          "exact": 0,
-          "label_split": 0,
+          "exact": 90,
+          "label_split": 3,
           "differ": 2,
           "missed": 1,
           "extra": 0,
@@ -323,8 +452,8 @@
         "lumber_in": {
           "target": 96,
           "matched": 93,
-          "exact": 0,
-          "label_split": 0,
+          "exact": 90,
+          "label_split": 3,
           "differ": 2,
           "missed": 1,
           "extra": 0,
@@ -465,9 +594,13 @@
           "lumber_out": {
             "target": 40,
             "matched": 38,
+            "exact": 21,
+            "label_split": 17,
             "differ": 1,
             "missed": 1,
             "extra": 0,
+            "out_of_scope_rows": 0,
+            "reader_flag_distant_rows": 0,
             "differ_rows": [
               {
                 "reference": {
@@ -504,9 +637,13 @@
           "lumber_in": {
             "target": 40,
             "matched": 38,
+            "exact": 21,
+            "label_split": 17,
             "differ": 1,
             "missed": 1,
             "extra": 0,
+            "out_of_scope_rows": 0,
+            "reader_flag_distant_rows": 0,
             "differ_rows": [
               {
                 "reference": {
@@ -715,9 +852,13 @@
           "lumber_out": {
             "target": 26,
             "matched": 0,
+            "exact": 0,
+            "label_split": 0,
             "differ": 0,
             "missed": 26,
             "extra": 0,
+            "out_of_scope_rows": 0,
+            "reader_flag_distant_rows": 0,
             "differ_rows": [],
             "missed_rows": [
               {
@@ -885,9 +1026,13 @@
           "lumber_in": {
             "target": 26,
             "matched": 0,
+            "exact": 0,
+            "label_split": 0,
             "differ": 0,
             "missed": 26,
             "extra": 0,
+            "out_of_scope_rows": 0,
+            "reader_flag_distant_rows": 0,
             "differ_rows": [],
             "missed_rows": [
               {
@@ -1197,9 +1342,13 @@
           "lumber_out": {
             "target": 30,
             "matched": 0,
+            "exact": 0,
+            "label_split": 0,
             "differ": 0,
             "missed": 30,
             "extra": 0,
+            "out_of_scope_rows": 0,
+            "reader_flag_distant_rows": 0,
             "differ_rows": [],
             "missed_rows": [
               {
@@ -1391,9 +1540,13 @@
           "lumber_in": {
             "target": 30,
             "matched": 0,
+            "exact": 0,
+            "label_split": 0,
             "differ": 0,
             "missed": 30,
             "extra": 0,
+            "out_of_scope_rows": 0,
+            "reader_flag_distant_rows": 0,
             "differ_rows": [],
             "missed_rows": [
               {
@@ -1704,9 +1857,13 @@
           "lumber_out": {
             "target": 40,
             "matched": 39,
+            "exact": 21,
+            "label_split": 18,
             "differ": 1,
             "missed": 0,
             "extra": 19,
+            "out_of_scope_rows": 0,
+            "reader_flag_distant_rows": 0,
             "differ_rows": [
               {
                 "reference": {
@@ -1927,9 +2084,13 @@
           "lumber_in": {
             "target": 40,
             "matched": 39,
+            "exact": 21,
+            "label_split": 18,
             "differ": 1,
             "missed": 0,
             "extra": 19,
+            "out_of_scope_rows": 0,
+            "reader_flag_distant_rows": 0,
             "differ_rows": [
               {
                 "reference": {
@@ -2220,9 +2381,13 @@
           "lumber_out": {
             "target": 26,
             "matched": 24,
+            "exact": 22,
+            "label_split": 2,
             "differ": 2,
             "missed": 0,
             "extra": 0,
+            "out_of_scope_rows": 0,
+            "reader_flag_distant_rows": 0,
             "differ_rows": [
               {
                 "reference": {
@@ -2270,9 +2435,13 @@
           "lumber_in": {
             "target": 26,
             "matched": 24,
+            "exact": 22,
+            "label_split": 2,
             "differ": 2,
             "missed": 0,
             "extra": 0,
+            "out_of_scope_rows": 0,
+            "reader_flag_distant_rows": 0,
             "differ_rows": [
               {
                 "reference": {
@@ -2388,9 +2557,13 @@
           "lumber_out": {
             "target": 30,
             "matched": 22,
+            "exact": 12,
+            "label_split": 10,
             "differ": 8,
             "missed": 0,
             "extra": 0,
+            "out_of_scope_rows": 0,
+            "reader_flag_distant_rows": 0,
             "differ_rows": [
               {
                 "reference": {
@@ -2546,9 +2719,13 @@
           "lumber_in": {
             "target": 30,
             "matched": 22,
+            "exact": 12,
+            "label_split": 10,
             "differ": 8,
             "missed": 0,
             "extra": 0,
+            "out_of_scope_rows": 0,
+            "reader_flag_distant_rows": 0,
             "differ_rows": [
               {
                 "reference": {
@@ -2771,9 +2948,13 @@
           "lumber_out": {
             "target": 40,
             "matched": 40,
+            "exact": 40,
+            "label_split": 0,
             "differ": 0,
             "missed": 0,
             "extra": 0,
+            "out_of_scope_rows": 0,
+            "reader_flag_distant_rows": 0,
             "differ_rows": [],
             "missed_rows": [],
             "extra_rows": [],
@@ -2784,9 +2965,13 @@
           "lumber_in": {
             "target": 40,
             "matched": 40,
+            "exact": 40,
+            "label_split": 0,
             "differ": 0,
             "missed": 0,
             "extra": 0,
+            "out_of_scope_rows": 0,
+            "reader_flag_distant_rows": 0,
             "differ_rows": [],
             "missed_rows": [],
             "extra_rows": [],
@@ -2866,9 +3051,13 @@
           "lumber_out": {
             "target": 26,
             "matched": 24,
+            "exact": 22,
+            "label_split": 2,
             "differ": 2,
             "missed": 0,
             "extra": 0,
+            "out_of_scope_rows": 0,
+            "reader_flag_distant_rows": 0,
             "differ_rows": [
               {
                 "reference": {
@@ -2916,9 +3105,13 @@
           "lumber_in": {
             "target": 26,
             "matched": 24,
+            "exact": 22,
+            "label_split": 2,
             "differ": 2,
             "missed": 0,
             "extra": 0,
+            "out_of_scope_rows": 0,
+            "reader_flag_distant_rows": 0,
             "differ_rows": [
               {
                 "reference": {
@@ -3033,9 +3226,13 @@
           "lumber_out": {
             "target": 30,
             "matched": 26,
+            "exact": 25,
+            "label_split": 1,
             "differ": 4,
             "missed": 0,
             "extra": 0,
+            "out_of_scope_rows": 0,
+            "reader_flag_distant_rows": 0,
             "differ_rows": [
               {
                 "reference": {
@@ -3119,9 +3316,13 @@
           "lumber_in": {
             "target": 30,
             "matched": 26,
+            "exact": 25,
+            "label_split": 1,
             "differ": 4,
             "missed": 0,
             "extra": 0,
+            "out_of_scope_rows": 0,
+            "reader_flag_distant_rows": 0,
             "differ_rows": [
               {
                 "reference": {
@@ -3205,6 +3406,366 @@
         }
       }
     },
+    "gpt-6.2-astra_high_single_r1": {
+      "ML_sn82015486_18700113e1": {
+        "id": "ML_sn82015486_18700113e1",
+        "model": "gpt-6.2-astra",
+        "effort": "high",
+        "structure": "single",
+        "rep": 1,
+        "attempts": [
+          {
+            "session_id": "01a25856-ada0-7931-80dc-6f9a1359da65",
+            "tokens": {
+              "input_tokens": 19164,
+              "cached_input_tokens": 13952,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 1476,
+              "reasoning_output_tokens": 470,
+              "total_tokens": 20640
+            },
+            "returncode": 0,
+            "before": {
+              "at": "2026-12-09T01:06:45.216485+00:00",
+              "source": "codex",
+              "tokens_total": 22971,
+              "seven_day": {
+                "used_pct": 53.0,
+                "resets_at": "2026-12-14T02:01:41+00:00"
+              }
+            },
+            "after": {
+              "at": "2026-12-09T01:07:22.613092+00:00",
+              "source": "codex",
+              "tokens_total": 20640,
+              "seven_day": {
+                "used_pct": 53.0,
+                "resets_at": "2026-12-14T02:01:41+00:00"
+              }
+            },
+            "seconds": 37.40089279199992,
+            "command": [
+              "codex",
+              "-a",
+              "never",
+              "exec",
+              "-m",
+              "gpt-6.2-astra",
+              "-c",
+              "model_reasoning_effort=\"high\"",
+              "--skip-git-repo-check",
+              "--json",
+              "--sandbox",
+              "read-only",
+              "--output-last-message",
+              "/workspace/openai-reader-test/work/cost_tests/openai/gpt-6.2-astra_high_single_r1/ML_sn82015486_18700113e1/reply-1.txt",
+              "-i",
+              "/workspace/openai-reader-test/work/model_tests/market_local/combined_prod/ML_sn82015486_18700113e1/pages/sn82015486_18700113_e1_s03/zoom1.jpg",
+              "--",
+              "-"
+            ]
+          }
+        ],
+        "errors": [],
+        "invalid": false,
+        "done": true,
+        "meter_batch": "1796778405210646049",
+        "scores": {
+          "lumber_out": {
+            "target": 40,
+            "matched": 40,
+            "exact": 40,
+            "label_split": 0,
+            "differ": 0,
+            "missed": 0,
+            "extra": 0,
+            "out_of_scope_rows": 0,
+            "reader_flag_distant_rows": 0,
+            "differ_rows": [],
+            "missed_rows": [],
+            "extra_rows": [],
+            "nonlocal_rows": 20,
+            "doubtful_filled": 0,
+            "input_gap_misses": 0
+          },
+          "lumber_in": {
+            "target": 40,
+            "matched": 40,
+            "exact": 40,
+            "label_split": 0,
+            "differ": 0,
+            "missed": 0,
+            "extra": 0,
+            "out_of_scope_rows": 0,
+            "reader_flag_distant_rows": 0,
+            "differ_rows": [],
+            "missed_rows": [],
+            "extra_rows": [],
+            "nonlocal_rows": 20,
+            "doubtful_filled": 0,
+            "input_gap_misses": 0
+          }
+        }
+      },
+      "ML_sn83035174_18700413e1": {
+        "id": "ML_sn83035174_18700413e1",
+        "model": "gpt-6.2-astra",
+        "effort": "high",
+        "structure": "single",
+        "rep": 1,
+        "attempts": [
+          {
+            "session_id": "01a25856-adb6-75d3-ba0b-687148aab214",
+            "tokens": {
+              "input_tokens": 21305,
+              "cached_input_tokens": 7424,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 3486,
+              "reasoning_output_tokens": 2042,
+              "total_tokens": 24791
+            },
+            "returncode": 0,
+            "before": {
+              "at": "2026-12-09T01:06:45.220161+00:00",
+              "source": "codex",
+              "tokens_total": 22971,
+              "seven_day": {
+                "used_pct": 53.0,
+                "resets_at": "2026-12-14T02:01:41+00:00"
+              }
+            },
+            "after": {
+              "at": "2026-12-09T01:08:01.879517+00:00",
+              "source": "codex",
+              "tokens_total": 24791,
+              "seven_day": {
+                "used_pct": 53.0,
+                "resets_at": "2026-12-14T02:01:41+00:00"
+              }
+            },
+            "seconds": 76.66671781000014,
+            "command": [
+              "codex",
+              "-a",
+              "never",
+              "exec",
+              "-m",
+              "gpt-6.2-astra",
+              "-c",
+              "model_reasoning_effort=\"high\"",
+              "--skip-git-repo-check",
+              "--json",
+              "--sandbox",
+              "read-only",
+              "--output-last-message",
+              "/workspace/openai-reader-test/work/cost_tests/openai/gpt-6.2-astra_high_single_r1/ML_sn83035174_18700413e1/reply-1.txt",
+              "-i",
+              "/workspace/openai-reader-test/work/model_tests/market_local/combined_prod/ML_sn83035174_18700413e1/pages/sn83035174_18700413_e1_s01/zoom1.jpg",
+              "-i",
+              "/workspace/openai-reader-test/work/model_tests/market_local/combined_prod/ML_sn83035174_18700413e1/pages/sn83035174_18700413_e1_s03/zoom1.jpg",
+              "-i",
+              "/workspace/openai-reader-test/work/model_tests/market_local/combined_prod/ML_sn83035174_18700413e1/pages/sn83035174_18700413_e1_s03/zoom2.jpg",
+              "--",
+              "-"
+            ]
+          }
+        ],
+        "errors": [],
+        "invalid": false,
+        "done": true,
+        "meter_batch": "1796778405210646049",
+        "scores": {
+          "lumber_out": {
+            "target": 26,
+            "matched": 24,
+            "exact": 21,
+            "label_split": 3,
+            "differ": 1,
+            "missed": 1,
+            "extra": 0,
+            "out_of_scope_rows": 0,
+            "reader_flag_distant_rows": 0,
+            "differ_rows": [
+              {
+                "reference": {
+                  "key": "oats|",
+                  "val": "48",
+                  "raw": "48",
+                  "rep": 0
+                },
+                "reader": {
+                  "key": "oats|",
+                  "val": "43",
+                  "bucket": "local",
+                  "place": "Ashland, O.",
+                  "flag": "L",
+                  "raw": "43",
+                  "label": "Oats (⅌ bushel)",
+                  "page": 3
+                }
+              }
+            ],
+            "missed_rows": [
+              {
+                "key": "bacon|",
+                "val": "",
+                "raw": "—",
+                "rep": 0
+              }
+            ],
+            "extra_rows": [],
+            "nonlocal_rows": 56,
+            "doubtful_filled": 0,
+            "input_gap_misses": 0
+          },
+          "lumber_in": {
+            "target": 26,
+            "matched": 24,
+            "exact": 21,
+            "label_split": 3,
+            "differ": 1,
+            "missed": 1,
+            "extra": 0,
+            "out_of_scope_rows": 0,
+            "reader_flag_distant_rows": 0,
+            "differ_rows": [
+              {
+                "reference": {
+                  "key": "oats|",
+                  "val": "48",
+                  "raw": "48",
+                  "rep": 0
+                },
+                "reader": {
+                  "key": "oats|",
+                  "val": "43",
+                  "bucket": "local",
+                  "place": "Ashland, O.",
+                  "flag": "L",
+                  "raw": "43",
+                  "label": "Oats (⅌ bushel)",
+                  "page": 3
+                }
+              }
+            ],
+            "missed_rows": [
+              {
+                "key": "bacon|",
+                "val": "",
+                "raw": "—",
+                "rep": 0
+              }
+            ],
+            "extra_rows": [],
+            "nonlocal_rows": 56,
+            "doubtful_filled": 0,
+            "input_gap_misses": 0
+          }
+        }
+      },
+      "ML_sn85038121_18700120e1": {
+        "id": "ML_sn85038121_18700120e1",
+        "model": "gpt-6.2-astra",
+        "effort": "high",
+        "structure": "single",
+        "rep": 1,
+        "attempts": [
+          {
+            "session_id": "01a25856-aded-7222-b168-d427563e7df0",
+            "tokens": {
+              "input_tokens": 19993,
+              "cached_input_tokens": 13952,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 1509,
+              "reasoning_output_tokens": 900,
+              "total_tokens": 21502
+            },
+            "returncode": 0,
+            "before": {
+              "at": "2026-12-09T01:06:45.222499+00:00",
+              "source": "codex",
+              "tokens_total": 22971,
+              "seven_day": {
+                "used_pct": 53.0,
+                "resets_at": "2026-12-14T02:01:41+00:00"
+              }
+            },
+            "after": {
+              "at": "2026-12-09T01:07:22.011732+00:00",
+              "source": "codex",
+              "tokens_total": 21502,
+              "seven_day": {
+                "used_pct": 53.0,
+                "resets_at": "2026-12-14T02:01:41+00:00"
+              }
+            },
+            "seconds": 36.79867463800019,
+            "command": [
+              "codex",
+              "-a",
+              "never",
+              "exec",
+              "-m",
+              "gpt-6.2-astra",
+              "-c",
+              "model_reasoning_effort=\"high\"",
+              "--skip-git-repo-check",
+              "--json",
+              "--sandbox",
+              "read-only",
+              "--output-last-message",
+              "/workspace/openai-reader-test/work/cost_tests/openai/gpt-6.2-astra_high_single_r1/ML_sn85038121_18700120e1/reply-1.txt",
+              "-i",
+              "/workspace/openai-reader-test/work/model_tests/market_local/combined_prod/ML_sn85038121_18700120e1/pages/sn85038121_18700120_e1_s01/zoom1.jpg",
+              "-i",
+              "/workspace/openai-reader-test/work/model_tests/market_local/combined_prod/ML_sn85038121_18700120e1/pages/sn85038121_18700120_e1_s02/zoom1.jpg",
+              "--",
+              "-"
+            ]
+          }
+        ],
+        "errors": [],
+        "invalid": false,
+        "done": true,
+        "meter_batch": "1796778405210646049",
+        "scores": {
+          "lumber_out": {
+            "target": 30,
+            "matched": 30,
+            "exact": 29,
+            "label_split": 1,
+            "differ": 0,
+            "missed": 0,
+            "extra": 0,
+            "out_of_scope_rows": 0,
+            "reader_flag_distant_rows": 0,
+            "differ_rows": [],
+            "missed_rows": [],
+            "extra_rows": [],
+            "nonlocal_rows": 0,
+            "doubtful_filled": 0,
+            "input_gap_misses": 0
+          },
+          "lumber_in": {
+            "target": 30,
+            "matched": 30,
+            "exact": 29,
+            "label_split": 1,
+            "differ": 0,
+            "missed": 0,
+            "extra": 0,
+            "out_of_scope_rows": 0,
+            "reader_flag_distant_rows": 0,
+            "differ_rows": [],
+            "missed_rows": [],
+            "extra_rows": [],
+            "nonlocal_rows": 0,
+            "doubtful_filled": 0,
+            "input_gap_misses": 0
+          }
+        }
+      }
+    },
     "gpt-6.2-astra_low_single_r1": {
       "ML_sn82015486_18700113e1": {
         "id": "ML_sn82015486_18700113e1",
@@ -3273,9 +3834,13 @@
           "lumber_out": {
             "target": 40,
             "matched": 40,
+            "exact": 40,
+            "label_split": 0,
             "differ": 0,
             "missed": 0,
             "extra": 0,
+            "out_of_scope_rows": 0,
+            "reader_flag_distant_rows": 0,
             "differ_rows": [],
             "missed_rows": [],
             "extra_rows": [],
@@ -3286,9 +3851,13 @@
           "lumber_in": {
             "target": 40,
             "matched": 40,
+            "exact": 40,
+            "label_split": 0,
             "differ": 0,
             "missed": 0,
             "extra": 0,
+            "out_of_scope_rows": 0,
+            "reader_flag_distant_rows": 0,
             "differ_rows": [],
             "missed_rows": [],
             "extra_rows": [],
@@ -3369,9 +3938,13 @@
           "lumber_out": {
             "target": 26,
             "matched": 25,
+            "exact": 22,
+            "label_split": 3,
             "differ": 1,
             "missed": 0,
             "extra": 0,
+            "out_of_scope_rows": 0,
+            "reader_flag_distant_rows": 0,
             "differ_rows": [
               {
                 "reference": {
@@ -3401,9 +3974,13 @@
           "lumber_in": {
             "target": 26,
             "matched": 25,
+            "exact": 22,
+            "label_split": 3,
             "differ": 1,
             "missed": 0,
             "extra": 0,
+            "out_of_scope_rows": 0,
+            "reader_flag_distant_rows": 0,
             "differ_rows": [
               {
                 "reference": {
@@ -3501,9 +4078,13 @@
           "lumber_out": {
             "target": 30,
             "matched": 29,
+            "exact": 28,
+            "label_split": 1,
             "differ": 1,
             "missed": 0,
             "extra": 0,
+            "out_of_scope_rows": 0,
+            "reader_flag_distant_rows": 0,
             "differ_rows": [
               {
                 "reference": {
@@ -3533,9 +4114,13 @@
           "lumber_in": {
             "target": 30,
             "matched": 29,
+            "exact": 28,
+            "label_split": 1,
             "differ": 1,
             "missed": 0,
             "extra": 0,
+            "out_of_scope_rows": 0,
+            "reader_flag_distant_rows": 0,
             "differ_rows": [
               {
                 "reference": {
@@ -3560,6 +4145,788 @@
             "extra_rows": [],
             "nonlocal_rows": 0,
             "doubtful_filled": 0,
+            "input_gap_misses": 0
+          }
+        }
+      }
+    },
+    "gpt-6.2-astra_medium_single_r1": {
+      "ML_sn82015486_18700113e1": {
+        "id": "ML_sn82015486_18700113e1",
+        "model": "gpt-6.2-astra",
+        "effort": "medium",
+        "structure": "single",
+        "rep": 1,
+        "attempts": [
+          {
+            "session_id": "01a25856-14eb-7811-988c-f313f05886c5",
+            "tokens": {
+              "input_tokens": 19160,
+              "cached_input_tokens": 13952,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 1122,
+              "reasoning_output_tokens": 116,
+              "total_tokens": 20282
+            },
+            "returncode": 0,
+            "before": {
+              "at": "2026-12-09T01:06:06.118089+00:00",
+              "source": "codex",
+              "tokens_total": 22748,
+              "seven_day": {
+                "used_pct": 52.0,
+                "resets_at": "2026-12-14T02:01:41+00:00"
+              }
+            },
+            "after": {
+              "at": "2026-12-09T01:06:33.503076+00:00",
+              "source": "codex",
+              "tokens_total": 20282,
+              "seven_day": {
+                "used_pct": 53.0,
+                "resets_at": "2026-12-14T02:01:41+00:00"
+              }
+            },
+            "seconds": 27.390776060000007,
+            "command": [
+              "codex",
+              "-a",
+              "never",
+              "exec",
+              "-m",
+              "gpt-6.2-astra",
+              "-c",
+              "model_reasoning_effort=\"medium\"",
+              "--skip-git-repo-check",
+              "--json",
+              "--sandbox",
+              "read-only",
+              "--output-last-message",
+              "/workspace/openai-reader-test/work/cost_tests/openai/gpt-6.2-astra_medium_single_r1/ML_sn82015486_18700113e1/reply-1.txt",
+              "-i",
+              "/workspace/openai-reader-test/work/model_tests/market_local/combined_prod/ML_sn82015486_18700113e1/pages/sn82015486_18700113_e1_s03/zoom1.jpg",
+              "--",
+              "-"
+            ]
+          }
+        ],
+        "errors": [],
+        "invalid": false,
+        "done": true,
+        "meter_batch": "1796778366111388529",
+        "scores": {
+          "lumber_out": {
+            "target": 40,
+            "matched": 40,
+            "exact": 40,
+            "label_split": 0,
+            "differ": 0,
+            "missed": 0,
+            "extra": 0,
+            "out_of_scope_rows": 0,
+            "reader_flag_distant_rows": 0,
+            "differ_rows": [],
+            "missed_rows": [],
+            "extra_rows": [],
+            "nonlocal_rows": 20,
+            "doubtful_filled": 0,
+            "input_gap_misses": 0
+          },
+          "lumber_in": {
+            "target": 40,
+            "matched": 40,
+            "exact": 40,
+            "label_split": 0,
+            "differ": 0,
+            "missed": 0,
+            "extra": 0,
+            "out_of_scope_rows": 0,
+            "reader_flag_distant_rows": 0,
+            "differ_rows": [],
+            "missed_rows": [],
+            "extra_rows": [],
+            "nonlocal_rows": 20,
+            "doubtful_filled": 0,
+            "input_gap_misses": 0
+          }
+        }
+      },
+      "ML_sn83035174_18700413e1": {
+        "id": "ML_sn83035174_18700413e1",
+        "model": "gpt-6.2-astra",
+        "effort": "medium",
+        "structure": "single",
+        "rep": 1,
+        "attempts": [
+          {
+            "session_id": "01a25856-14ee-7da1-a7f8-4446327bdb3f",
+            "tokens": {
+              "input_tokens": 21309,
+              "cached_input_tokens": 13952,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 1662,
+              "reasoning_output_tokens": 216,
+              "total_tokens": 22971
+            },
+            "returncode": 0,
+            "before": {
+              "at": "2026-12-09T01:06:06.120230+00:00",
+              "source": "codex",
+              "tokens_total": 22748,
+              "seven_day": {
+                "used_pct": 52.0,
+                "resets_at": "2026-12-14T02:01:41+00:00"
+              }
+            },
+            "after": {
+              "at": "2026-12-09T01:06:45.014572+00:00",
+              "source": "codex",
+              "tokens_total": 22971,
+              "seven_day": {
+                "used_pct": 53.0,
+                "resets_at": "2026-12-14T02:01:41+00:00"
+              }
+            },
+            "seconds": 38.900694910999846,
+            "command": [
+              "codex",
+              "-a",
+              "never",
+              "exec",
+              "-m",
+              "gpt-6.2-astra",
+              "-c",
+              "model_reasoning_effort=\"medium\"",
+              "--skip-git-repo-check",
+              "--json",
+              "--sandbox",
+              "read-only",
+              "--output-last-message",
+              "/workspace/openai-reader-test/work/cost_tests/openai/gpt-6.2-astra_medium_single_r1/ML_sn83035174_18700413e1/reply-1.txt",
+              "-i",
+              "/workspace/openai-reader-test/work/model_tests/market_local/combined_prod/ML_sn83035174_18700413e1/pages/sn83035174_18700413_e1_s01/zoom1.jpg",
+              "-i",
+              "/workspace/openai-reader-test/work/model_tests/market_local/combined_prod/ML_sn83035174_18700413e1/pages/sn83035174_18700413_e1_s03/zoom1.jpg",
+              "-i",
+              "/workspace/openai-reader-test/work/model_tests/market_local/combined_prod/ML_sn83035174_18700413e1/pages/sn83035174_18700413_e1_s03/zoom2.jpg",
+              "--",
+              "-"
+            ]
+          }
+        ],
+        "errors": [],
+        "invalid": false,
+        "done": true,
+        "meter_batch": "1796778366111388529",
+        "scores": {
+          "lumber_out": {
+            "target": 26,
+            "matched": 25,
+            "exact": 22,
+            "label_split": 3,
+            "differ": 1,
+            "missed": 0,
+            "extra": 0,
+            "out_of_scope_rows": 0,
+            "reader_flag_distant_rows": 0,
+            "differ_rows": [
+              {
+                "reference": {
+                  "key": "oats|",
+                  "val": "48",
+                  "raw": "48",
+                  "rep": 0
+                },
+                "reader": {
+                  "key": "oats|",
+                  "val": "43",
+                  "bucket": "local",
+                  "place": "Ashland",
+                  "flag": "L",
+                  "raw": "43",
+                  "label": "Oats (⅌ bushel)",
+                  "page": 3
+                }
+              }
+            ],
+            "missed_rows": [],
+            "extra_rows": [],
+            "nonlocal_rows": 56,
+            "doubtful_filled": 0,
+            "input_gap_misses": 0
+          },
+          "lumber_in": {
+            "target": 26,
+            "matched": 25,
+            "exact": 22,
+            "label_split": 3,
+            "differ": 1,
+            "missed": 0,
+            "extra": 0,
+            "out_of_scope_rows": 0,
+            "reader_flag_distant_rows": 0,
+            "differ_rows": [
+              {
+                "reference": {
+                  "key": "oats|",
+                  "val": "48",
+                  "raw": "48",
+                  "rep": 0
+                },
+                "reader": {
+                  "key": "oats|",
+                  "val": "43",
+                  "bucket": "local",
+                  "place": "Ashland",
+                  "flag": "L",
+                  "raw": "43",
+                  "label": "Oats (⅌ bushel)",
+                  "page": 3
+                }
+              }
+            ],
+            "missed_rows": [],
+            "extra_rows": [],
+            "nonlocal_rows": 56,
+            "doubtful_filled": 0,
+            "input_gap_misses": 0
+          }
+        }
+      },
+      "ML_sn85038121_18700120e1": {
+        "id": "ML_sn85038121_18700120e1",
+        "model": "gpt-6.2-astra",
+        "effort": "medium",
+        "structure": "single",
+        "rep": 1,
+        "attempts": [
+          {
+            "session_id": "01a25856-14ef-7151-820b-29973c798784",
+            "tokens": {
+              "input_tokens": 19993,
+              "cached_input_tokens": 13952,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 684,
+              "reasoning_output_tokens": 77,
+              "total_tokens": 20677
+            },
+            "returncode": 0,
+            "before": {
+              "at": "2026-12-09T01:06:06.122402+00:00",
+              "source": "codex",
+              "tokens_total": 22748,
+              "seven_day": {
+                "used_pct": 52.0,
+                "resets_at": "2026-12-14T02:01:41+00:00"
+              }
+            },
+            "after": {
+              "at": "2026-12-09T01:06:24.457066+00:00",
+              "source": "codex",
+              "tokens_total": 20677,
+              "seven_day": {
+                "used_pct": 53.0,
+                "resets_at": "2026-12-14T02:01:41+00:00"
+              }
+            },
+            "seconds": 18.34332094399997,
+            "command": [
+              "codex",
+              "-a",
+              "never",
+              "exec",
+              "-m",
+              "gpt-6.2-astra",
+              "-c",
+              "model_reasoning_effort=\"medium\"",
+              "--skip-git-repo-check",
+              "--json",
+              "--sandbox",
+              "read-only",
+              "--output-last-message",
+              "/workspace/openai-reader-test/work/cost_tests/openai/gpt-6.2-astra_medium_single_r1/ML_sn85038121_18700120e1/reply-1.txt",
+              "-i",
+              "/workspace/openai-reader-test/work/model_tests/market_local/combined_prod/ML_sn85038121_18700120e1/pages/sn85038121_18700120_e1_s01/zoom1.jpg",
+              "-i",
+              "/workspace/openai-reader-test/work/model_tests/market_local/combined_prod/ML_sn85038121_18700120e1/pages/sn85038121_18700120_e1_s02/zoom1.jpg",
+              "--",
+              "-"
+            ]
+          }
+        ],
+        "errors": [],
+        "invalid": false,
+        "done": true,
+        "meter_batch": "1796778366111388529",
+        "scores": {
+          "lumber_out": {
+            "target": 30,
+            "matched": 29,
+            "exact": 28,
+            "label_split": 1,
+            "differ": 1,
+            "missed": 0,
+            "extra": 0,
+            "out_of_scope_rows": 0,
+            "reader_flag_distant_rows": 0,
+            "differ_rows": [
+              {
+                "reference": {
+                  "key": "apples|green",
+                  "val": "2?0to300",
+                  "raw": "2 ?0 to 3 00",
+                  "rep": 0
+                },
+                "reader": {
+                  "key": "apples|green",
+                  "val": "200to300",
+                  "bucket": "local",
+                  "place": null,
+                  "flag": "L",
+                  "raw": "2 00 to 3 00",
+                  "label": "Apples, Green (per barrel)",
+                  "page": 2
+                }
+              }
+            ],
+            "missed_rows": [],
+            "extra_rows": [],
+            "nonlocal_rows": 0,
+            "doubtful_filled": 1,
+            "input_gap_misses": 0
+          },
+          "lumber_in": {
+            "target": 30,
+            "matched": 29,
+            "exact": 28,
+            "label_split": 1,
+            "differ": 1,
+            "missed": 0,
+            "extra": 0,
+            "out_of_scope_rows": 0,
+            "reader_flag_distant_rows": 0,
+            "differ_rows": [
+              {
+                "reference": {
+                  "key": "apples|green",
+                  "val": "2?0to300",
+                  "raw": "2 ?0 to 3 00",
+                  "rep": 0
+                },
+                "reader": {
+                  "key": "apples|green",
+                  "val": "200to300",
+                  "bucket": "local",
+                  "place": null,
+                  "flag": "L",
+                  "raw": "2 00 to 3 00",
+                  "label": "Apples, Green (per barrel)",
+                  "page": 2
+                }
+              }
+            ],
+            "missed_rows": [],
+            "extra_rows": [],
+            "nonlocal_rows": 0,
+            "doubtful_filled": 1,
+            "input_gap_misses": 0
+          }
+        }
+      }
+    },
+    "gpt-6.2-astra_xhigh_single_r1": {
+      "ML_sn82015486_18700113e1": {
+        "id": "ML_sn82015486_18700113e1",
+        "model": "gpt-6.2-astra",
+        "effort": "xhigh",
+        "structure": "single",
+        "rep": 1,
+        "attempts": [
+          {
+            "session_id": "01a25857-d9e5-7261-942a-de1a5b6c0ba4",
+            "tokens": {
+              "input_tokens": 19162,
+              "cached_input_tokens": 13952,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 2349,
+              "reasoning_output_tokens": 1340,
+              "total_tokens": 21511
+            },
+            "returncode": 0,
+            "before": {
+              "at": "2026-12-09T01:08:02.090620+00:00",
+              "source": "codex",
+              "tokens_total": 24791,
+              "seven_day": {
+                "used_pct": 53.0,
+                "resets_at": "2026-12-14T02:01:41+00:00"
+              }
+            },
+            "after": {
+              "at": "2026-12-09T01:08:54.082610+00:00",
+              "source": "codex",
+              "tokens_total": 21511,
+              "seven_day": {
+                "used_pct": 53.0,
+                "resets_at": "2026-12-14T02:01:41+00:00"
+              }
+            },
+            "seconds": 52.00149360700016,
+            "command": [
+              "codex",
+              "-a",
+              "never",
+              "exec",
+              "-m",
+              "gpt-6.2-astra",
+              "-c",
+              "model_reasoning_effort=\"xhigh\"",
+              "--skip-git-repo-check",
+              "--json",
+              "--sandbox",
+              "read-only",
+              "--output-last-message",
+              "/workspace/openai-reader-test/work/cost_tests/openai/gpt-6.2-astra_xhigh_single_r1/ML_sn82015486_18700113e1/reply-1.txt",
+              "-i",
+              "/workspace/openai-reader-test/work/model_tests/market_local/combined_prod/ML_sn82015486_18700113e1/pages/sn82015486_18700113_e1_s03/zoom1.jpg",
+              "--",
+              "-"
+            ]
+          }
+        ],
+        "errors": [],
+        "invalid": false,
+        "done": true,
+        "meter_batch": "1796778482078217612",
+        "scores": {
+          "lumber_out": {
+            "target": 40,
+            "matched": 40,
+            "exact": 40,
+            "label_split": 0,
+            "differ": 0,
+            "missed": 0,
+            "extra": 0,
+            "out_of_scope_rows": 0,
+            "reader_flag_distant_rows": 0,
+            "differ_rows": [],
+            "missed_rows": [],
+            "extra_rows": [],
+            "nonlocal_rows": 20,
+            "doubtful_filled": 0,
+            "input_gap_misses": 0
+          },
+          "lumber_in": {
+            "target": 40,
+            "matched": 40,
+            "exact": 40,
+            "label_split": 0,
+            "differ": 0,
+            "missed": 0,
+            "extra": 0,
+            "out_of_scope_rows": 0,
+            "reader_flag_distant_rows": 0,
+            "differ_rows": [],
+            "missed_rows": [],
+            "extra_rows": [],
+            "nonlocal_rows": 20,
+            "doubtful_filled": 0,
+            "input_gap_misses": 0
+          }
+        }
+      },
+      "ML_sn83035174_18700413e1": {
+        "id": "ML_sn83035174_18700413e1",
+        "model": "gpt-6.2-astra",
+        "effort": "xhigh",
+        "structure": "single",
+        "rep": 1,
+        "attempts": [
+          {
+            "session_id": "01a25857-d9f9-7d02-ac29-2d67ca7208d5",
+            "tokens": {
+              "input_tokens": 21303,
+              "cached_input_tokens": 13952,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 6022,
+              "reasoning_output_tokens": 4573,
+              "total_tokens": 27325
+            },
+            "returncode": 0,
+            "before": {
+              "at": "2026-12-09T01:08:02.087702+00:00",
+              "source": "codex",
+              "tokens_total": 24791,
+              "seven_day": {
+                "used_pct": 53.0,
+                "resets_at": "2026-12-14T02:01:41+00:00"
+              }
+            },
+            "after": {
+              "at": "2026-12-09T01:10:20.033248+00:00",
+              "source": "codex",
+              "tokens_total": 27325,
+              "seven_day": {
+                "used_pct": 53.0,
+                "resets_at": "2026-12-14T02:01:41+00:00"
+              }
+            },
+            "seconds": 137.95169114500004,
+            "command": [
+              "codex",
+              "-a",
+              "never",
+              "exec",
+              "-m",
+              "gpt-6.2-astra",
+              "-c",
+              "model_reasoning_effort=\"xhigh\"",
+              "--skip-git-repo-check",
+              "--json",
+              "--sandbox",
+              "read-only",
+              "--output-last-message",
+              "/workspace/openai-reader-test/work/cost_tests/openai/gpt-6.2-astra_xhigh_single_r1/ML_sn83035174_18700413e1/reply-1.txt",
+              "-i",
+              "/workspace/openai-reader-test/work/model_tests/market_local/combined_prod/ML_sn83035174_18700413e1/pages/sn83035174_18700413_e1_s01/zoom1.jpg",
+              "-i",
+              "/workspace/openai-reader-test/work/model_tests/market_local/combined_prod/ML_sn83035174_18700413e1/pages/sn83035174_18700413_e1_s03/zoom1.jpg",
+              "-i",
+              "/workspace/openai-reader-test/work/model_tests/market_local/combined_prod/ML_sn83035174_18700413e1/pages/sn83035174_18700413_e1_s03/zoom2.jpg",
+              "--",
+              "-"
+            ]
+          }
+        ],
+        "errors": [],
+        "invalid": false,
+        "done": true,
+        "meter_batch": "1796778482078217612",
+        "scores": {
+          "lumber_out": {
+            "target": 26,
+            "matched": 24,
+            "exact": 21,
+            "label_split": 3,
+            "differ": 1,
+            "missed": 1,
+            "extra": 0,
+            "out_of_scope_rows": 0,
+            "reader_flag_distant_rows": 0,
+            "differ_rows": [
+              {
+                "reference": {
+                  "key": "oats|",
+                  "val": "48",
+                  "raw": "48",
+                  "rep": 0
+                },
+                "reader": {
+                  "key": "oats|",
+                  "val": "43",
+                  "bucket": "local",
+                  "place": "Ashland, O.",
+                  "flag": "L",
+                  "raw": "43",
+                  "label": "Oats (⅌ bushel)",
+                  "page": 3
+                }
+              }
+            ],
+            "missed_rows": [
+              {
+                "key": "bacon|",
+                "val": "",
+                "raw": "—",
+                "rep": 0
+              }
+            ],
+            "extra_rows": [],
+            "nonlocal_rows": 56,
+            "doubtful_filled": 0,
+            "input_gap_misses": 0
+          },
+          "lumber_in": {
+            "target": 26,
+            "matched": 24,
+            "exact": 21,
+            "label_split": 3,
+            "differ": 1,
+            "missed": 1,
+            "extra": 0,
+            "out_of_scope_rows": 0,
+            "reader_flag_distant_rows": 0,
+            "differ_rows": [
+              {
+                "reference": {
+                  "key": "oats|",
+                  "val": "48",
+                  "raw": "48",
+                  "rep": 0
+                },
+                "reader": {
+                  "key": "oats|",
+                  "val": "43",
+                  "bucket": "local",
+                  "place": "Ashland, O.",
+                  "flag": "L",
+                  "raw": "43",
+                  "label": "Oats (⅌ bushel)",
+                  "page": 3
+                }
+              }
+            ],
+            "missed_rows": [
+              {
+                "key": "bacon|",
+                "val": "",
+                "raw": "—",
+                "rep": 0
+              }
+            ],
+            "extra_rows": [],
+            "nonlocal_rows": 56,
+            "doubtful_filled": 0,
+            "input_gap_misses": 0
+          }
+        }
+      },
+      "ML_sn85038121_18700120e1": {
+        "id": "ML_sn85038121_18700120e1",
+        "model": "gpt-6.2-astra",
+        "effort": "xhigh",
+        "structure": "single",
+        "rep": 1,
+        "attempts": [
+          {
+            "session_id": "01a25857-da0c-7e72-89b5-c49802f15471",
+            "tokens": {
+              "input_tokens": 19991,
+              "cached_input_tokens": 13952,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 2023,
+              "reasoning_output_tokens": 1415,
+              "total_tokens": 22014
+            },
+            "returncode": 0,
+            "before": {
+              "at": "2026-12-09T01:08:02.093146+00:00",
+              "source": "codex",
+              "tokens_total": 24791,
+              "seven_day": {
+                "used_pct": 53.0,
+                "resets_at": "2026-12-14T02:01:41+00:00"
+              }
+            },
+            "after": {
+              "at": "2026-12-09T01:08:50.725052+00:00",
+              "source": "codex",
+              "tokens_total": 22014,
+              "seven_day": {
+                "used_pct": 53.0,
+                "resets_at": "2026-12-14T02:01:41+00:00"
+              }
+            },
+            "seconds": 48.643391385000086,
+            "command": [
+              "codex",
+              "-a",
+              "never",
+              "exec",
+              "-m",
+              "gpt-6.2-astra",
+              "-c",
+              "model_reasoning_effort=\"xhigh\"",
+              "--skip-git-repo-check",
+              "--json",
+              "--sandbox",
+              "read-only",
+              "--output-last-message",
+              "/workspace/openai-reader-test/work/cost_tests/openai/gpt-6.2-astra_xhigh_single_r1/ML_sn85038121_18700120e1/reply-1.txt",
+              "-i",
+              "/workspace/openai-reader-test/work/model_tests/market_local/combined_prod/ML_sn85038121_18700120e1/pages/sn85038121_18700120_e1_s01/zoom1.jpg",
+              "-i",
+              "/workspace/openai-reader-test/work/model_tests/market_local/combined_prod/ML_sn85038121_18700120e1/pages/sn85038121_18700120_e1_s02/zoom1.jpg",
+              "--",
+              "-"
+            ]
+          }
+        ],
+        "errors": [],
+        "invalid": false,
+        "done": true,
+        "meter_batch": "1796778482078217612",
+        "scores": {
+          "lumber_out": {
+            "target": 30,
+            "matched": 29,
+            "exact": 29,
+            "label_split": 0,
+            "differ": 1,
+            "missed": 0,
+            "extra": 0,
+            "out_of_scope_rows": 0,
+            "reader_flag_distant_rows": 0,
+            "differ_rows": [
+              {
+                "reference": {
+                  "key": "apples|green",
+                  "val": "2?0to300",
+                  "raw": "2 ?0 to 3 00",
+                  "rep": 0
+                },
+                "reader": {
+                  "key": "apples|green",
+                  "val": "200to300",
+                  "bucket": "local",
+                  "place": null,
+                  "flag": "L",
+                  "raw": "2 00 to 3 00",
+                  "label": "Apples, Green (per barrel)",
+                  "page": 2
+                }
+              }
+            ],
+            "missed_rows": [],
+            "extra_rows": [],
+            "nonlocal_rows": 0,
+            "doubtful_filled": 1,
+            "input_gap_misses": 0
+          },
+          "lumber_in": {
+            "target": 30,
+            "matched": 29,
+            "exact": 29,
+            "label_split": 0,
+            "differ": 1,
+            "missed": 0,
+            "extra": 0,
+            "out_of_scope_rows": 0,
+            "reader_flag_distant_rows": 0,
+            "differ_rows": [
+              {
+                "reference": {
+                  "key": "apples|green",
+                  "val": "2?0to300",
+                  "raw": "2 ?0 to 3 00",
+                  "rep": 0
+                },
+                "reader": {
+                  "key": "apples|green",
+                  "val": "200to300",
+                  "bucket": "local",
+                  "place": null,
+                  "flag": "L",
+                  "raw": "2 00 to 3 00",
+                  "label": "Apples, Green (per barrel)",
+                  "page": 2
+                }
+              }
+            ],
+            "missed_rows": [],
+            "extra_rows": [],
+            "nonlocal_rows": 0,
+            "doubtful_filled": 1,
             "input_gap_misses": 0
           }
         }
@@ -3633,9 +5000,13 @@
           "lumber_out": {
             "target": 40,
             "matched": 40,
+            "exact": 40,
+            "label_split": 0,
             "differ": 0,
             "missed": 0,
             "extra": 0,
+            "out_of_scope_rows": 0,
+            "reader_flag_distant_rows": 0,
             "differ_rows": [],
             "missed_rows": [],
             "extra_rows": [],
@@ -3646,9 +5017,13 @@
           "lumber_in": {
             "target": 40,
             "matched": 40,
+            "exact": 40,
+            "label_split": 0,
             "differ": 0,
             "missed": 0,
             "extra": 0,
+            "out_of_scope_rows": 0,
+            "reader_flag_distant_rows": 0,
             "differ_rows": [],
             "missed_rows": [],
             "extra_rows": [],
@@ -3729,9 +5104,13 @@
           "lumber_out": {
             "target": 26,
             "matched": 25,
+            "exact": 22,
+            "label_split": 3,
             "differ": 0,
             "missed": 1,
             "extra": 0,
+            "out_of_scope_rows": 0,
+            "reader_flag_distant_rows": 0,
             "differ_rows": [],
             "missed_rows": [
               {
@@ -3749,9 +5128,13 @@
           "lumber_in": {
             "target": 26,
             "matched": 25,
+            "exact": 22,
+            "label_split": 3,
             "differ": 0,
             "missed": 1,
             "extra": 0,
+            "out_of_scope_rows": 0,
+            "reader_flag_distant_rows": 0,
             "differ_rows": [],
             "missed_rows": [
               {
@@ -3837,9 +5220,13 @@
           "lumber_out": {
             "target": 30,
             "matched": 28,
+            "exact": 26,
+            "label_split": 2,
             "differ": 2,
             "missed": 0,
             "extra": 0,
+            "out_of_scope_rows": 0,
+            "reader_flag_distant_rows": 0,
             "differ_rows": [
               {
                 "reference": {
@@ -3887,9 +5274,13 @@
           "lumber_in": {
             "target": 30,
             "matched": 28,
+            "exact": 26,
+            "label_split": 2,
             "differ": 2,
             "missed": 0,
             "extra": 0,
+            "out_of_scope_rows": 0,
+            "reader_flag_distant_rows": 0,
             "differ_rows": [
               {
                 "reference": {
@@ -4005,9 +5396,13 @@
           "lumber_out": {
             "target": 40,
             "matched": 40,
+            "exact": 36,
+            "label_split": 4,
             "differ": 0,
             "missed": 0,
             "extra": 0,
+            "out_of_scope_rows": 0,
+            "reader_flag_distant_rows": 0,
             "differ_rows": [],
             "missed_rows": [],
             "extra_rows": [],
@@ -4018,9 +5413,13 @@
           "lumber_in": {
             "target": 40,
             "matched": 40,
+            "exact": 36,
+            "label_split": 4,
             "differ": 0,
             "missed": 0,
             "extra": 0,
+            "out_of_scope_rows": 0,
+            "reader_flag_distant_rows": 0,
             "differ_rows": [],
             "missed_rows": [],
             "extra_rows": [],
@@ -4101,9 +5500,13 @@
           "lumber_out": {
             "target": 26,
             "matched": 24,
+            "exact": 22,
+            "label_split": 2,
             "differ": 2,
             "missed": 0,
             "extra": 0,
+            "out_of_scope_rows": 0,
+            "reader_flag_distant_rows": 0,
             "differ_rows": [
               {
                 "reference": {
@@ -4151,9 +5554,13 @@
           "lumber_in": {
             "target": 26,
             "matched": 24,
+            "exact": 22,
+            "label_split": 2,
             "differ": 2,
             "missed": 0,
             "extra": 0,
+            "out_of_scope_rows": 0,
+            "reader_flag_distant_rows": 0,
             "differ_rows": [
               {
                 "reference": {
@@ -4269,9 +5676,13 @@
           "lumber_out": {
             "target": 30,
             "matched": 28,
+            "exact": 27,
+            "label_split": 1,
             "differ": 2,
             "missed": 0,
             "extra": 0,
+            "out_of_scope_rows": 0,
+            "reader_flag_distant_rows": 0,
             "differ_rows": [
               {
                 "reference": {
@@ -4319,9 +5730,13 @@
           "lumber_in": {
             "target": 30,
             "matched": 28,
+            "exact": 27,
+            "label_split": 1,
             "differ": 2,
             "missed": 0,
             "extra": 0,
+            "out_of_scope_rows": 0,
+            "reader_flag_distant_rows": 0,
             "differ_rows": [
               {
                 "reference": {
@@ -4437,9 +5852,13 @@
           "lumber_out": {
             "target": 40,
             "matched": 39,
+            "exact": 39,
+            "label_split": 0,
             "differ": 1,
             "missed": 0,
             "extra": 0,
+            "out_of_scope_rows": 0,
+            "reader_flag_distant_rows": 0,
             "differ_rows": [
               {
                 "reference": {
@@ -4469,9 +5888,13 @@
           "lumber_in": {
             "target": 40,
             "matched": 39,
+            "exact": 39,
+            "label_split": 0,
             "differ": 1,
             "missed": 0,
             "extra": 0,
+            "out_of_scope_rows": 0,
+            "reader_flag_distant_rows": 0,
             "differ_rows": [
               {
                 "reference": {
@@ -4571,9 +5994,13 @@
           "lumber_out": {
             "target": 26,
             "matched": 25,
+            "exact": 23,
+            "label_split": 2,
             "differ": 1,
             "missed": 0,
             "extra": 0,
+            "out_of_scope_rows": 0,
+            "reader_flag_distant_rows": 0,
             "differ_rows": [
               {
                 "reference": {
@@ -4603,9 +6030,13 @@
           "lumber_in": {
             "target": 26,
             "matched": 25,
+            "exact": 23,
+            "label_split": 2,
             "differ": 1,
             "missed": 0,
             "extra": 0,
+            "out_of_scope_rows": 0,
+            "reader_flag_distant_rows": 0,
             "differ_rows": [
               {
                 "reference": {
@@ -4703,9 +6134,13 @@
           "lumber_out": {
             "target": 30,
             "matched": 28,
+            "exact": 26,
+            "label_split": 2,
             "differ": 2,
             "missed": 0,
             "extra": 0,
+            "out_of_scope_rows": 0,
+            "reader_flag_distant_rows": 0,
             "differ_rows": [
               {
                 "reference": {
@@ -4753,9 +6188,13 @@
           "lumber_in": {
             "target": 30,
             "matched": 28,
+            "exact": 26,
+            "label_split": 2,
             "differ": 2,
             "missed": 0,
             "extra": 0,
+            "out_of_scope_rows": 0,
+            "reader_flag_distant_rows": 0,
             "differ_rows": [
               {
                 "reference": {
@@ -4871,9 +6310,13 @@
           "lumber_out": {
             "target": 40,
             "matched": 40,
+            "exact": 40,
+            "label_split": 0,
             "differ": 0,
             "missed": 0,
             "extra": 0,
+            "out_of_scope_rows": 0,
+            "reader_flag_distant_rows": 0,
             "differ_rows": [],
             "missed_rows": [],
             "extra_rows": [],
@@ -4884,9 +6327,13 @@
           "lumber_in": {
             "target": 40,
             "matched": 40,
+            "exact": 40,
+            "label_split": 0,
             "differ": 0,
             "missed": 0,
             "extra": 0,
+            "out_of_scope_rows": 0,
+            "reader_flag_distant_rows": 0,
             "differ_rows": [],
             "missed_rows": [],
             "extra_rows": [],
@@ -4967,9 +6414,13 @@
           "lumber_out": {
             "target": 26,
             "matched": 24,
+            "exact": 21,
+            "label_split": 3,
             "differ": 1,
             "missed": 1,
             "extra": 0,
+            "out_of_scope_rows": 0,
+            "reader_flag_distant_rows": 0,
             "differ_rows": [
               {
                 "reference": {
@@ -5006,9 +6457,13 @@
           "lumber_in": {
             "target": 26,
             "matched": 24,
+            "exact": 21,
+            "label_split": 3,
             "differ": 1,
             "missed": 1,
             "extra": 0,
+            "out_of_scope_rows": 0,
+            "reader_flag_distant_rows": 0,
             "differ_rows": [
               {
                 "reference": {
@@ -5113,9 +6568,13 @@
           "lumber_out": {
             "target": 30,
             "matched": 29,
+            "exact": 29,
+            "label_split": 0,
             "differ": 1,
             "missed": 0,
             "extra": 0,
+            "out_of_scope_rows": 0,
+            "reader_flag_distant_rows": 0,
             "differ_rows": [
               {
                 "reference": {
@@ -5145,9 +6604,13 @@
           "lumber_in": {
             "target": 30,
             "matched": 29,
+            "exact": 29,
+            "label_split": 0,
             "differ": 1,
             "missed": 0,
             "extra": 0,
+            "out_of_scope_rows": 0,
+            "reader_flag_distant_rows": 0,
             "differ_rows": [
               {
                 "reference": {

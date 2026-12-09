@@ -131,7 +131,10 @@ def score(cohort, arm):
         reply = [] if r["invalid"] else bench.nc.reports_of(r["text"], tid)
         per[tid] = dict(invalid=r["invalid"],
                         by_reading=[compare(issue(cohort["revision"], key), reply) for key in (tid, tid + "_R")])
-    bench.dump(OUT, dict(arm=arm.name, cohort=cohort, completed=len(per), per_issue=per))
+    keys = ("target", "matched", "differ", "missed", "extra", "nonlocal_rows", "local_reports_without_rows")
+    totals = [{k: sum(v["by_reading"][i][k] for v in per.values()) for k in keys} for i in (0, 1)]
+    bench.dump(OUT, dict(arm=arm.name, cohort=cohort, completed=len(per),
+                         invalid=sum(r["invalid"] for r in per.values()), totals_by_reading=totals, per_issue=per))
 
 
 def main():

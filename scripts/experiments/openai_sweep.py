@@ -63,11 +63,30 @@ def pick(rank, limit):
     return sorted(rank, key=lambda r: (r[2] is None, -(r[2] or 0), -r[1] / max(1, r[3]), -r[1]))[:limit]
 
 
+def select_full(samples, limit):
+    best = max(r[1] for r in samples)
+    low_cost = min(r[3] for r in samples if r[1] >= .9 * best)
+    eligible = [r for r in samples if r[1] >= .9 * best or r[3] < .7 * low_cost]
+    best_score = min(eligible, key=lambda r: (-r[1], r[3]))
+    cheapest = min(eligible, key=lambda r: (r[3], -r[1]))
+    priority = [best_score, cheapest]
+    default = next((r for r in eligible if r[0] == PRIORITY[0]), None)
+    if default:
+        priority.append(default)
+    selected = []
+    for r in priority + pick(eligible, len(eligible)):
+        if r not in selected and len(selected) < limit:
+            selected.append(r)
+    return selected
+
+
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--budget", type=float, default=15)
     p.add_argument("--limit-arms", type=int, help="Stop after this many arms (including previously completed ones)")
     p.add_argument("--full", action="store_true", help="Continue with the selected full arms and repeats")
+    p.add_argument("--max-full-arms", type=int, default=6)
+    p.add_argument("--followup", action="store_true", help="Continue with tuning and held-out validation")
     a = p.parse_args()
     home = Path(os.environ.get("CODEX_HOME", Path.home() / ".codex"))
     arms = matrix(json.loads((home / "models_cache.json").read_text()))
@@ -94,9 +113,7 @@ def main():
             samples.append((arm, hits, score["summary"][name]["matched_rows_per_week"], token_proxy(per)))
         if not samples:
             return 1
-        best = max(r[1] for r in samples)
-        fastest = min(r[3] for r in samples if r[1] >= .9 * best)
-        finalists = [r for r in samples if r[1] >= .9 * best or r[3] < .7 * fastest]
+        finalists = select_full(samples, a.max_full_arms)
         for arm, *_ in pick(finalists, len(finalists)):
             print("Full sample:", *arm, flush=True)
             if rc := run_arm(arm, budget=a.budget):
@@ -113,6 +130,9 @@ def main():
                 print("Full replicate:", *arm, rep, flush=True)
                 if rc := run_arm(arm, budget=a.budget, rep=rep):
                     return rc
+        if a.followup:
+            return subprocess.run([sys.executable, str(Path(__file__).with_name("openai_followup.py")),
+                                   "--budget", str(a.budget)]).returncode
     return 0
 
 

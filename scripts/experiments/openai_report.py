@@ -47,6 +47,14 @@ def report():
             rows.append(f"- {name} under matching report alignment and digit rules: "
                         f"{s['screen']['matched']}/96 on the screen, {s['full']['matched']}/225 overall. "
                         f"API cost ${v['api_cost_per_issue']:.3f}/issue, not a ChatGPT meter equivalent.")
+    validation = bench.OUT.with_name("openai_validation_results.json")
+    if validation.exists():
+        held = json.loads(validation.read_text())
+        rows.extend(["", f"Held-out validation for `{held['arm']}` completed {held['completed']} of "
+                     f"{len(held['cohort']['issues'])} issues with {held['invalid']} invalid files."])
+        for i, totals in enumerate(held["totals_by_reading"], 1):
+            rows.append(f"- Stored reading {i}: {totals['matched']}/{totals['target']} price rows matched, "
+                        f"{totals['local_reports_without_rows']} local reports with no mapped rows.")
     rows.extend(["", END])
     rendered = "\n".join(rows)
     if START in doc:
