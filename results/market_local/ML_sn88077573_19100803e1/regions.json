@@ -1,0 +1,180 @@
+{
+ "issue": "ML_sn88077573_19100803e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4768,
+   "ocr_real_words": 0.834,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.832,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4669,
+   "ocr_real_words": 0.807,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.794,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3599,
+   "ocr_real_words": 0.776,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.153,
+   "ocr_q": 0.762,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4961,
+   "ocr_real_words": 0.868,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.875,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2001,
+   "ocr_real_words": 0.85,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.051,
+   "ocr_q": 0.847,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3568,
+   "ocr_real_words": 0.835,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.827,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 4556,
+   "ocr_real_words": 0.792,
+   "ocr_clean": 0.937,
+   "ocr_digits": 0.088,
+   "ocr_q": 0.758,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2867,
+   "ocr_real_words": 0.862,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.854,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88077573_19100803_e1_s07",
+   "page_seq": 7,
+   "box": [
+    0.455,
+    0.52,
+    0.551,
+    0.606
+   ],
+   "ocr_hint": "THE MARKETS",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88077573_19100803_e1_s07",
+   "page_seq": 7,
+   "box": [
+    0.558,
+    0.674,
+    0.701,
+    0.907
+   ],
+   "ocr_hint": "Old wheat 03\nNew wheat \" Da\nOld oats 31\nNew oats 31\nCorn G5 1 ml lei. 25e per lb. Eggs, 20e per\ndi. Ciccbo N. Y. Cream 25c per lb.\nI.Qiil-ibc per lh. Syrup 40c ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88077573_19100803_e1_s07",
+   "page_seq": 7,
+   "box": [
+    0.558,
+    0.541,
+    0.701,
+    0.686
+   ],
+   "ocr_hint": "Coffee Rio No. 7 oil the spot 3 3-1\n(iS 7-S.\nTallow Finn. City 7&7 1-1; country\nG 5-S?(7 1-1.\nHay stronger: pi hue 1 15; No 3 to\nNoN 1. 1 10l 10; clover uiul cl",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
