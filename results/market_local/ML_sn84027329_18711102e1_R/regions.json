@@ -1,0 +1,130 @@
+{
+ "issue": "ML_sn84027329_18711102e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8342,
+   "ocr_real_words": 0.902,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.896,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 12162,
+   "ocr_real_words": 0.909,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.909,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5578,
+   "ocr_real_words": 0.918,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.929,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6875,
+   "ocr_real_words": 0.897,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.894,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027329_18711102_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.358,
+    0.013,
+    0.532,
+    0.12
+   ],
+   "ocr_hint": "of grain shipped from New Sharon by the\nCentral It. R. of lowa, from Ist Mo. 11th,\n1871, to 10th Mo. 30, 1871 : Wheat, 88,-\n850 bushels ; corn, 42.000 bu. ; oat",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027329_18711102_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.751,
+    0,
+    0.865,
+    0.157
+   ],
+   "ocr_hint": "OSKALOOSA PRODUCE MARKET.\nWednesday, 3 p. m. November 1.\nWheat,.. 90\nCorn, 20\nPotatoes, 25 30\nOats, 20\nHogs, 3,25 3,50\nButter, . 15\nEggs, 20\nFlour 3,20 350\nWool",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027329_18711102_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.755,
+    0.872,
+    0.869,
+    0.962
+   ],
+   "ocr_hint": "AllKiilsofConitn Produce",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00505,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

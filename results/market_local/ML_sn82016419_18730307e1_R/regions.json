@@ -1,0 +1,96 @@
+{
+ "issue": "ML_sn82016419_18730307e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10783,
+   "ocr_real_words": 0.857,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.844,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10504,
+   "ocr_real_words": 0.887,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.888,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10936,
+   "ocr_real_words": 0.854,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.843,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5615,
+   "ocr_real_words": 0.694,
+   "ocr_clean": 0.896,
+   "ocr_digits": 0.065,
+   "ocr_q": 0.635,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn82016419_18730307_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.592,
+    0.478,
+    0.702,
+    0.621
+   ],
+   "ocr_hint": "Geese, .08\nCorn Meal, per Th 01 .01 1 2\nOat Meal, \" 08 .10\nPrairie grass, per ton,.... .. .. 6.00\nFlax seed per lb , 80 L10\nBlue grass, per lb 86 .40\nw neat (Sl",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00742,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

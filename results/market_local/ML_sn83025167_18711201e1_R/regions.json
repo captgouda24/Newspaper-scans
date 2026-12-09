@@ -1,0 +1,102 @@
+{
+ "issue": "ML_sn83025167_18711201e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5805,
+   "ocr_real_words": 0.911,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.904,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4373,
+   "ocr_real_words": 0.91,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.906,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5206,
+   "ocr_real_words": 0.773,
+   "ocr_clean": 0.912,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.72,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5462,
+   "ocr_real_words": 0.871,
+   "ocr_clean": 0.942,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.838,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83025167_18711201_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.36,
+    0.698,
+    0.544,
+    0.883
+   ],
+   "ocr_hint": "CRESCO MARKET. 3 o\nWheat, No. 1 94.^ 00 CO.\ndo No. a 00^0 00 Q QCD -\ndo No. 3.,. 80@0 00\nRejected.OOfec 00 CD QCD\nCorn .. 25@0 00 O\nllarlejr 35(^0 45\nOats 25fe0",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00326,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
