@@ -1,0 +1,126 @@
+{
+ "issue": "ML_sn88059319_19020701e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2617,
+   "ocr_real_words": 0.914,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.066,
+   "ocr_q": 0.897,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_frawley_ver01:data:sn88059319:00415622867:1902070101:0879"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4809,
+   "ocr_real_words": 0.883,
+   "ocr_clean": 0.941,
+   "ocr_digits": 0.058,
+   "ocr_q": 0.849,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_frawley_ver01:data:sn88059319:00415622867:1902070101:0880"
+  },
+  {
+   "page_seq": 3,
+   "ocr": false,
+   "note": "OCR unreadable: 'NoneType' object has no attribute 'group'",
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_frawley_ver01:data:sn88059319:00415622867:1902070101:0881"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 6172,
+   "ocr_real_words": 0.889,
+   "ocr_clean": 0.945,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.858,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_frawley_ver01:data:sn88059319:00415622867:1902070101:0882"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88059319_19020701_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.197,
+    0.264,
+    0.435,
+    0.599
+   ],
+   "ocr_hint": "WHEAT\u2014Abou steady. July. T2%@78%c\nSeptember, 72V4\u00aef72%c December, '3\u00a33\n73V4c.\nCORN\u2014Closed higher. July, 69^1170c\nSeptember, December, 47%!MSc.\nOATS\u2014Firm and act",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88059319_19020701_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.199,
+    0.209,
+    0.336,
+    0.323
+   ],
+   "ocr_hint": "WHEAT\u2014Abou steady. July. T2%@78%c\nSeptember, 72V4\u00aef72%c December, '3\u00a33\n73V4c.\nCORN\u2014Closed higher. July, 69^1170c\nSeptember, December, 47%!MSc.\nOATS\u2014Firm and act",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88059319_19020701_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.683,
+    0.349,
+    0.822,
+    0.545
+   ],
+   "ocr_hint": "Barley 50@\nOats 40(345\nShelled Corn 55@\nTimothy seed per cwt ....4.50(a)\nFlax seed ...,li20@1.40\nClover seed per cwt ....-\u00a7,00@7.00\nLive hogs ...6.00@6.7o\nBeef ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [
+  3
+ ],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00476,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
