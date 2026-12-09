@@ -32,4 +32,5 @@ def dd_month(tmin_m, tmax_m, sd, ndays, lo, hi):
     acc = np.zeros(np.broadcast(tmin_m, tmax_m, sd).shape)
     for x, w in zip(_X, _W):
         acc = acc + w * dd_sine(tmin_m + sd * x, tmax_m + sd * x, lo, hi)
+    acc = np.where(np.isfinite(tmin_m) & np.isfinite(tmax_m), acc, np.nan)
     return acc * ndays

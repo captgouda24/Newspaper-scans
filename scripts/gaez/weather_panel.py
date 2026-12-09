@@ -280,7 +280,7 @@ def site_table(a, years=None):
     return a.groupby(["year", "month", "site"]).agg(lat=("lat", "first"), lon=("lon", "first"), anom=("anom", "mean")).reset_index()
 
 cq = xyz(cv.clon.values, cv.clat.values)
-Ccl = {v: wmean(Wc, clim[v if v != "tavg" else "tavg"], valid)[0] for v in ["tmax", "tmin", "tavg", "prcp"]}
+Ccl = {v: wmean(Wc, np.nan_to_num(clim[v]), valid)[0] for v in ["tmax", "tmin", "tavg", "prcp"]}
 
 def station_run(restrict=None, years=range(1870, 1921)):
     """returns dict var -> (n_county_versions x n_years x 12) estimates + diagnostics."""
@@ -369,7 +369,7 @@ say("VALIDATION (1895-1920, station method vs PRISM; corr_within = demeaned by c
 # by state, full network
 st_by = mfull.merge(cv[["key", "state"]], on="key").groupby("state").apply(
     lambda d: pd.Series({v: np.corrcoef(d[v + "_p"], d[v + "_s"])[0, 1] for v in ["gs_tmpc", "gs_pcpn", "edd29"]
-                         if d[[v + "_p", v + "_s"]].notna().all(1).sum() > 10}), include_groups=False)
+                         if d[[v + "_p", v + "_s"]].notna().all(axis=1).sum() > 10}), include_groups=False)
 say("pooled corr by state (full network)\n" + st_by.round(3).to_string())
 cnt = st_gs.groupby("year")[["st_n_t", "st_dist_t_km", "st_n_p", "st_dist_p_km"]].median()
 cnt["share_t_missing"] = st_gs.groupby("year").gs_tmpc.apply(lambda s: s.isna().mean())
@@ -388,6 +388,12 @@ Wl = poly_weights(cv_ll.geometry.values, lon[0] - 0.25, la[0] + 0.25, 0.5, 0.5, 
 Al = A.reshape(-1, A.shape[2])
 lv = np.isfinite(Al).all(1)
 LB, lcov = wmean(Wl, np.nan_to_num(Al), lv)
+# counties with no valid LBDA cell (lake-shore cells are NaN): nearest valid cell to the county centroid
+lr, lc = np.divmod(np.where(lv)[0], len(lon))
+_, nn = cKDTree(np.c_[lon[lc], la[lr]]).query(np.c_[cv.clon, cv.clat])
+miss = ~np.isfinite(LB[:, 0])
+LB[miss] = Al[np.where(lv)[0][nn[miss]]]
+say("LBDA: counties filled from nearest valid cell:", int(miss.sum()))
 lb = pd.DataFrame(LB, columns=tm[it].astype(int)); lb["key"] = cv.key.values
 lb = lb.melt(id_vars="key", var_name="year", value_name="lbda_pdsi")
 lb["year"] = lb.year.astype(int)
@@ -417,13 +423,13 @@ say("panel", out.shape, "missing gs_tmpc by source:", out.groupby("source").gs_t
 # nClimDiv vs PRISM agreement (1895-1920)
 q = out[out.year >= 1895]
 for a, b in [("gs_tmpc", "nc_gs_tmpc"), ("gs_pcpn", "nc_gs_pcpn"), ("gdd_approx", "nc_gdd_approx")]:
-    ok = q[[a, b]].notna().all(1)
+    ok = q[[a, b]].notna().all(axis=1)
     say(f"PRISM vs nClimDiv {a}: corr {np.corrcoef(q[a][ok], q[b][ok])[0, 1]:.3f}, mean diff {(q[a] - q[b])[ok].mean():.3f}")
-ok = out[["lbda_pdsi", "nc_jja_pdsi"]].notna().all(1)
+ok = out[["lbda_pdsi", "nc_jja_pdsi"]].notna().all(axis=1)
 say("LBDA vs nClimDiv JJA PDSI corr (1895-1920): %.3f; 1900-1920: %.3f" % (
     np.corrcoef(out.lbda_pdsi[ok], out.nc_jja_pdsi[ok])[0, 1],
     np.corrcoef(out.lbda_pdsi[ok & (out.year >= 1900)], out.nc_jja_pdsi[ok & (out.year >= 1900)])[0, 1]))
-ok = out[["lbda_pdsi", "gs_pcpn"]].notna().all(1)
+ok = out[["lbda_pdsi", "gs_pcpn"]].notna().all(axis=1)
 for per, sel in [("1870-1894", out.year < 1895), ("1895-1899", out.year.between(1895, 1899)), ("1900-1920", out.year >= 1900)]:
     k = ok & sel
     say(f"LBDA vs gs_pcpn corr {per}: {np.corrcoef(out.lbda_pdsi[k], out.gs_pcpn[k])[0, 1]:.3f}")
