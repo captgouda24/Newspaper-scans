@@ -1,0 +1,125 @@
+{
+ "issue": "ML_sn88077272_18830705e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9899,
+   "ocr_real_words": 0.954,
+   "ocr_clean": 0.995,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.969,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:0029602725A:1883070501:0222"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6963,
+   "ocr_real_words": 0.853,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.081,
+   "ocr_q": 0.836,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:0029602725A:1883070501:0223"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6705,
+   "ocr_real_words": 0.848,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.825,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:0029602725A:1883070501:0224"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 12070,
+   "ocr_real_words": 0.93,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.939,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:0029602725A:1883070501:0225"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88077272_18830705_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.811,
+    0.717,
+    0.937,
+    0.892
+   ],
+   "ocr_hint": "COUNTRY PRODUCE.\nBuilders! Farmers!\nand all others will save money in\nSlattj Hoofing-,\nGalvanized Iron Work, Tin\nor Iron Rooting, Spout'\nine:, Sewer Pipe, Su Su",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn88077272_18830705_e1_s04",
+    "box": [
+     0.501,
+     0.712,
+     0.632,
+     0.994
+    ],
+    "ocr_hint": "THE MARKETS.\nCINCINNATI, June, 30, 1883.\nLIVE STOCK-Cattle-common t2 25 3 60\nChoice butchers 5 00 600\nHOS-Common 8 00 8 TO\nllopd packers 6 TO 1 00\nSHEEP 15 & 5 ",
+    "distant_cities": [
+     "cincinnati"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85032575_18840501e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 0,
+   "ocr_real_words": 0.0,
+   "ocr_clean": 0.0,
+   "ocr_digits": 0.0,
+   "ocr_q": 0.0,
+   "ocr_band": "no_ocr",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn85032575:00237281901:1884050101:0083"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5055,
+   "ocr_real_words": 0.934,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.94,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn85032575:00237281901:1884050101:0084"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2841,
+   "ocr_real_words": 0.916,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.915,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn85032575:00237281901:1884050101:0085"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3614,
+   "ocr_real_words": 0.873,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.851,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn85032575:00237281901:1884050101:0086"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85032575_18840501_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.312,
+    0.256,
+    0.418,
+    0.348
+   ],
+   "ocr_hint": "Shipping wheat C075\nCorn 35\nOats 2fi30\nHogs $4.75?5.00",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85032575_18840501_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.521,
+    0.746,
+    0.637,
+    0.864
+   ],
+   "ocr_hint": "PRODUCE, CASH OR TRADE.\nGROCERY STORE.\nTHE CIT3T.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

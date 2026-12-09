@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn85038115_18820905e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7501,
+   "ocr_real_words": 0.917,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.925,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602739A:1882090501:0191"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6675,
+   "ocr_real_words": 0.862,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.854,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602739A:1882090501:0192"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 6,
+   "ocr_words": 5823,
+   "ocr_real_words": 0.843,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.069,
+   "ocr_q": 0.827,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602739A:1882090501:0193"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6121,
+   "ocr_real_words": 0.845,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.069,
+   "ocr_q": 0.834,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602739A:1882090501:0194"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18820905_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.692,
+    0.478,
+    0.929,
+    0.714
+   ],
+   "ocr_hint": "Woolsfiell Produce Harket.\nOORBBCTBD WEEKLY BT P. 8CBT1!4\".1KR. JB.\nMonday, September 1, 1882\nKlour, per barrel $6 00 75a8 65; skips 5 00a7 60\nFlour per hundred",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18820905_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.694,
+    0.671,
+    0.824,
+    0.972
+   ],
+   "ocr_hint": "Eggs, per dozen 12\nHay, per ton $810\nHides, green, per pound 5 ftooiaeld stock Market.\nSept 1 Cstth 4a6c per pound\nSheep 3a4c per pound, Hogs 4a5 per\npound gros",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85038115_18820905_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.625,
+    0.809,
+    0.861,
+    0.984
+   ],
+   "ocr_hint": "COUNTRY PRODUCE.\nWe will strive to accommodate our customers by giving\nthem GOOD GOODS tor their money, and paying them the\nHIGHEST PRICE for Farm Products.\nHav",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

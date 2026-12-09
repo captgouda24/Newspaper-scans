@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn83035083_18800401e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7593,
+   "ocr_real_words": 0.933,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.94,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027200:1880040101:0094"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8368,
+   "ocr_real_words": 0.905,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.902,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027200:1880040101:0095"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7080,
+   "ocr_real_words": 0.893,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.892,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027200:1880040101:0096"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7735,
+   "ocr_real_words": 0.857,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.059,
+   "ocr_q": 0.83,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027200:1880040101:0097"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83035083_18800401_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.174,
+    0.143,
+    0.3,
+    0.292
+   ],
+   "ocr_hint": "Quotations :\nBest Cottage Bedsteads, (home made).... 3 00\nFine paneled I'.cl (six Hurl panels) - 6 1)0\nBeat borne made breakfast Table (6 hinges) 3 BO\nGood wood",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83035083_18800401_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.61,
+    0.638,
+    0.739,
+    0.783
+   ],
+   "ocr_hint": ".THE MARKETS'\n.. ATLANTIC JJ ILLS KLOUIl 4KB FKD.\n, FLOUR New . Process. $1 00; Patry $1.80\nper sack; l. K.f 1 TO.\nFEE1-Bran. $t per 1W lbs.; Middlings, 1,90\nCh",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

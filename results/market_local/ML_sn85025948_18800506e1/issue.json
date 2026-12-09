@@ -1,0 +1,70 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85025948_18800506e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.86,
+    0.16,
+    1.0,
+    0.26
+   ],
+   "distant": true,
+   "heading": "Chicago Markt.",
+   "market_place": "Chicago",
+   "date_text": "Montag, 3. Mai 1880",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 275.7,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.68,
+    0.55,
+    0.87,
+    0.84
+   ],
+   "distant": true,
+   "heading": "Cincinnatier Marktbericht.",
+   "market_place": "Cincinnati",
+   "date_text": "Cincinnati, 3. Mai 1880",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Cincinnati",
+    "state": "OH",
+    "lat": 39.1034569,
+    "lon": -84.5152726,
+    "miles": 100.4,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "The Pittsburger Viehmarkt (Pittsburg, 3 May 1880) and Columbus Marktbericht (Columbus, 4 May 1880) are on page 3, right column, at about y 0.26-0.34. Their prices are too small to read at overview size, so both are left out until the enlarged view. The New Yorker Geldmarkt (bonds and gold) is not a produce market and is skipped."
+}

@@ -1,0 +1,139 @@
+{
+ "issue": "ML_sn85034457_18730206e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8330,
+   "ocr_real_words": 0.913,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.92,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn85034457:00280774832:1873020601:0366"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7752,
+   "ocr_real_words": 0.859,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.849,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn85034457:00280774832:1873020601:0367"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5859,
+   "ocr_real_words": 0.861,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.842,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn85034457:00280774832:1873020601:0368"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 8765,
+   "ocr_real_words": 0.921,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.931,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn85034457:00280774832:1873020601:0369"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85034457_18730206_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.556,
+    0.412,
+    0.705,
+    0.575
+   ],
+   "ocr_hint": "San Francisco markets are now sup\nplied by the neighboring farmers with\nstring beans, peas, asparagus, green\ncorn, and other productions seasonable\nat New Year'",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn85034457_18730206_e1_s02",
+    "box": [
+     0.446,
+     0.356,
+     0.59,
+     0.497
+    ],
+    "ocr_hint": "CINCINNATI MARKETS.\nFROM DAILY ENQ'R OF WEDNESDAY, DEC. 12TH\nBIJTIKR i3o2a MOI.ASSKS. TOrJfTS\nJIIBK-H&V. 1 iSLl-, -HE FIN IS 1 40il\nt:OF\"KK.. -S.'ftCSt 1'KTKUl.",
+    "distant_cities": [
+     "cincinnati"
+    ]
+   },
+   {
+    "page_seq": 4,
+    "page_id": "sn85034457_18730206_e1_s04",
+    "box": [
+     0.687,
+     0.456,
+     0.83,
+     0.784
+    ],
+    "ocr_hint": "The Markets.\nNEW YORK.\nBbeves Good to Prime 12 J 13\nHoas Dressed 5ia 6\nCotton Middling Upland 20J\nFloub Superfine Western 6 25 7 66\nWheat No. 2 Milwaukee 1 70\nC",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

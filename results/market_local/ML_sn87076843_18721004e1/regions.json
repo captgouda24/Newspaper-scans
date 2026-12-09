@@ -1,0 +1,137 @@
+{
+ "issue": "ML_sn87076843_18721004e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2749,
+   "ocr_real_words": 0.941,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.951,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1872100401:0545"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4061,
+   "ocr_real_words": 0.798,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.786,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1872100401:0546"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4399,
+   "ocr_real_words": 0.619,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.068,
+   "ocr_q": 0.6,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1872100401:0547"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 2654,
+   "ocr_real_words": 0.916,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.92,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1872100401:0548"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18721004_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.341,
+    0.544,
+    0.501,
+    0.682
+   ],
+   "ocr_hint": "WhcnlVhu. 1 311 tT 1 45 Flour V bl.... SS ll\nCorn 100 lbs ic:Oits 21.ii)27r\nilo sliello l .. 3 4 S.t!l-, Ky ttJo\nDressed ltf( ... H tt I Clover Seed If ba\nPork ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076843_18721004_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.503,
+    0.87,
+    0.635,
+    0.994
+   ],
+   "ocr_hint": "WHEAT No. S Bed, New 1.4S ft f 1.45\nCORN 47 t) .48\nOATS-No. 1 Now S3 U .83\nDETROIT.\nWHEAT No. 1 ....tl.60 ns.1.65\nAmber 1.48 (tt J. HI\nCORN No. 1 4 fit ,48\nOATS",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn87076843_18721004_e1_s04",
+    "box": [
+     0.503,
+     0.636,
+     0.635,
+     0.763
+    ],
+    "ocr_hint": "THE MARKETS.\nNEW YORK. September 27, 1872.\nBEEF CATTLE ..7 SO 013 00\nlIUliM Live 6 00\nSHEEP Live 5.00 7.00\nCOT I ON Middling in\nFl.OClt Good to Choice 7.55 a 84",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

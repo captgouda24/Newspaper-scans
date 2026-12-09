@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn95073194_18840806e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6857,
+   "ocr_real_words": 0.892,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.892,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539240:1884080601:0551"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3667,
+   "ocr_real_words": 0.369,
+   "ocr_clean": 0.906,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.342,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539240:1884080601:0552"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 4579,
+   "ocr_real_words": 0.384,
+   "ocr_clean": 0.903,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.354,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539240:1884080601:0553"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2561,
+   "ocr_real_words": 0.918,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.93,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539240:1884080601:0554"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn95073194_18840806_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.702,
+    0.539,
+    0.83,
+    0.856
+   ],
+   "ocr_hint": "colts, G cows, 5 yearling steers, 2\nyearling heifers, 3 spring calves, 1\ngood bull, two years old, 20 shoals,\n20 head of shee).\nTerms: On all sums over $10.00 o",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn95073194_18840806_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.818,
+    0.158,
+    0.947,
+    0.35
+   ],
+   "ocr_hint": "Our quotations of the markets are ob ob-tainedTuesday -\nnd reliable at the time.\nWheat ,rw\nCorn, new 5\nOats new, is\nRye 25\nFlour 250g350\nButter, 8t310\nEggs, 120",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
