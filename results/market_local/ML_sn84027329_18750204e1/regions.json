@@ -1,0 +1,118 @@
+{
+ "issue": "ML_sn84027329_18750204e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10166,
+   "ocr_real_words": 0.886,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.068,
+   "ocr_q": 0.881,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 11563,
+   "ocr_real_words": 0.948,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.953,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8325,
+   "ocr_real_words": 0.943,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.953,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7336,
+   "ocr_real_words": 0.908,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.046,
+   "ocr_q": 0.905,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027329_18750204_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.262,
+    0.13,
+    0.375,
+    0.251
+   ],
+   "ocr_hint": "er farmer friends are busy hauling off corn, some\npaying debts, some sinking the dimes for a\nwet day, but better than all, some are mak making -\ning making them",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027329_18750204_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.36,
+    0.648,
+    0.673,
+    0.958
+   ],
+   "ocr_hint": "made at the same range, the market clos closing -\ning closing firm at the following range: Fancy\ngraded Bteers, 6.75@7.00; choice native\nblood steers 4.75@0.25;",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00509,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
