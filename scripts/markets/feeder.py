@@ -565,10 +565,18 @@ def usual_pages(lccn):
     return _USUAL["pages"].get(lccn)
 
 
+# The page filter on its own (before the Haiku screen) is OFF since 2026-12-08: in the sampling check
+# (notes/sampling_check.md) it dropped the page with the local report in 5 of the 21 missed issues, because reports move
+# between pages (e.g. when an issue grows from 8 to 10 pages). The usual pages now only decide which pages Haiku looks
+# at FIRST (screen_filter): the other pages are dropped only once Haiku has confirmed a local report on a usual page,
+# and screened too when it has not. MARKET_PAGE_FILTER=1 turns the old filter back on (development only).
+PAGE_FILTER = os.environ.get("MARKET_PAGE_FILTER", "0") == "1"
+
+
 def page_filter(tid, reg):
-    """Drop regions on pages where this paper never prints its local market (the owner accepts the few misses: where a
-    report sits on the page is unrelated to its prices). 1 in USUAL_AUDIT issues keeps every page."""
-    up = usual_pages(tid.split("_")[1])
+    """Drop regions on pages where this paper never prints its local market. Off unless MARKET_PAGE_FILTER=1 (see
+    above). 1 in USUAL_AUDIT issues keeps every page."""
+    up = usual_pages(tid.split("_")[1]) if PAGE_FILTER else None
     if not up:
         return reg
     if int(__import__("hashlib").md5(tid.encode()).hexdigest(), 16) % USUAL_AUDIT == 0:
@@ -626,19 +634,64 @@ def distant_filter(tid, reg, prm, W):
 
 
 # ---------------------------------------------------------------- Haiku page screen (scripts/markets/haiku_screen.py)
-# Every page (or, once a paper's usual pages are known, those pages) is looked at by Haiku at low resolution: pages it
-# calls none/distant lose their OCR regions, pages it calls local but where the OCR found nothing get regions on the
-# quarters it names. Screen test (notes/screen_test.md): Haiku 15/16 local pages and 0 false alarms on 224 pages, all 4
-# OCR misses found; about $0.002 a page. 1 in USUAL_AUDIT issues screens every page and drops nothing (audit).
+# Haiku looks at the pages at low resolution: pages it calls none/distant lose their OCR regions, pages it calls local
+# but where the OCR found nothing get regions on the quarters it names. Screen test (notes/screen_test.md): Haiku 15/16
+# local pages and 0 false alarms on 224 pages, all 4 OCR misses found; about $0.002 a page.
+# Which pages (2026-12-08, after the sampling check, notes/sampling_check.md):
+#   - foreign-language papers (any language but English in the LoC title record): the OCR keyword screen is skipped
+#     (its commodity words are English, and Fraktur OCR is poor: 6 of 21 missed reports); Haiku screens every page and
+#     its verdicts alone decide which pages a reader sees;
+#   - English papers whose usual pages are known: those pages first; if Haiku finds no local report there, every
+#     other page too, so no issue is called empty before Haiku has seen all its pages. If it does find one there,
+#     the OCR regions on the unscreened pages are dropped (the old page filter, now only after a confirmed report);
+#   - other English papers, and 1 in USUAL_AUDIT issues (audit: nothing dropped): every page.
+# haiku_screen.all_pages in regions.json records whether every page got a verdict; scripts/queue.py counts those
+# issues before a paper-decade may close as empty (HAIKU_CLOSE_MIN).
 # ON by default; MARKET_HAIKU_SCREEN=0 turns it off, and it is skipped where the claude CLI is not installed.
+def foreign_language(lccn):
+    """True if the paper's LoC title record lists any language other than English (e.g. 'German', 'German,
+    English', 'English, Norwegian': LoC lists the languages alphabetically, so the first is not the main one)."""
+    import ocr_quality
+    langs = [x.strip() for x in (ocr_quality.title_language(lccn) or "").split(",") if x.strip()]
+    return any(x != "English" for x in langs)
+
+
+def _has_local(scr, pages=None):
+    return any(v and v["market_report"] in ("local", "both") and (pages is None or int(s) in pages)
+               for s, v in (scr.get("pages") or {}).items())
+
+
 def screen_filter(tid, reg, P, W):
     if not haiku_screen.available():
         return reg
-    audit = int(__import__("hashlib").md5(tid.encode()).hexdigest(), 16) % USUAL_AUDIT == 0
-    up = None if audit else usual_pages(tid.split("_")[1])
+    lccn = tid.split("_")[1]
+    foreign = foreign_language(lccn)
+    audit = not foreign and int(__import__("hashlib").md5(tid.encode()).hexdigest(), 16) % USUAL_AUDIT == 0
+    up = None if (audit or foreign) else usual_pages(lccn)
     try:
         prm = json.load(open(P, encoding="utf-8"))
-        return haiku_screen.merge(reg, haiku_screen.screen_issue(P, W, pages=up), prm, audit=audit)
+        seqs = [pg["page_seq"] for pg in prm["pages"]]
+        if up and not set(up) & set(seqs):
+            up = None
+        base = reg
+        if foreign:     # skip the keyword screen: no OCR regions; every page stays a candidate until Haiku rules it out
+            base = {**reg, "regions": [], "pages_without_ocr": seqs,
+                    "keyword_screen": {"skipped": "foreign-language paper", "ocr_regions": len(reg.get("regions") or [])}}
+        scr = haiku_screen.screen_issue(P, W, pages=up)
+        stage = "all pages"
+        if up:
+            stage = "usual pages"
+            if not _has_local(scr, up):     # nothing on the usual pages: screen every other page before calling it empty
+                scr = haiku_screen.screen_issue(P, W, pages=None)
+                stage = "usual pages, then all pages"
+        out = haiku_screen.merge(base, scr, prm, audit=audit)
+        if stage == "usual pages":          # local report confirmed on a usual page: the unscreened pages are dropped
+            done = {int(s) for s in scr.get("pages") or {}}
+            kept = [r for r in out["regions"] if r["page_seq"] in done]
+            out = {**out, "regions": kept, "page_filter": {"usual_pages": sorted(up), "dropped": len(out["regions"]) - len(kept),
+                                   "after": "haiku confirmed a local report on a usual page"}}
+        out["haiku_screen"] = {**out["haiku_screen"], "stage": stage, "foreign_language": foreign}
+        return out
     except Exception:
         return reg      # never lose an issue to the screen: the OCR regions stand
 
@@ -763,7 +816,8 @@ def fill(who, notes, d, pre_times, chunk=CLAIM_CHUNK):
                                capture_output=True, text=True, encoding="utf-8", errors="replace")
             if v.returncode == 0:
                 hs = reg.get("haiku_screen")
-                why = (f"0 regions after the Haiku screen ({len(hs['screened'])} pages screened, ${hs['cost_usd']})"
+                why = (f"0 regions after the Haiku screen ({len(hs['screened'])} pages screened"
+                       f"{', all pages' if hs.get('all_pages') else ''}, ${hs['cost_usd']})"
                        if hs else "0 regions") + ": nothing to read (feeder)"
                 empties.append({"id": tid, "results": out, "items": 0, "tokens": 0,
                                 "notes": why + (f"; {notes}" if notes else "")})
