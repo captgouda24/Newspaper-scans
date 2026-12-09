@@ -1,0 +1,93 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84029386_19060705e1",
+ "pages_checked": [
+  5
+ ],
+ "reports": [
+  {
+   "page_seq": 5,
+   "bbox": [
+    0.185,
+    0.703,
+    0.342,
+    0.933
+   ],
+   "distant": true,
+   "heading": "MARKETS BY TELEGRAPH.",
+   "market_place": "Kansas City",
+   "date_text": "July 3",
+   "source_text": null,
+   "note": "Wire report; Live Stock, Grain and Produce paragraphs for Kansas City within the combined telegraph market block.",
+   "rows": [],
+   "place": {
+    "place": "Kansas City",
+    "state": "KS",
+    "lat": 39.1141708,
+    "lon": -94.627457,
+    "miles": 139.5,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 5,
+   "bbox": [
+    0.185,
+    0.703,
+    0.342,
+    0.933
+   ],
+   "distant": true,
+   "heading": "MARKETS BY TELEGRAPH.",
+   "market_place": "Chicago",
+   "date_text": "July 3",
+   "source_text": null,
+   "note": "Wire report; Live Stock and Grain paragraphs for Chicago within the combined telegraph market block.",
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 542.2,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 5,
+   "bbox": [
+    0.185,
+    0.703,
+    0.342,
+    0.933
+   ],
+   "distant": true,
+   "heading": "MARKETS BY TELEGRAPH.",
+   "market_place": "St. Louis",
+   "date_text": "July 3",
+   "source_text": null,
+   "note": "Wire report; Live Stock and Grain paragraphs for St. Louis within the combined telegraph market block.",
+   "rows": [],
+   "place": {
+    "place": "Saint Louis",
+    "state": "MO",
+    "lat": 38.6272733,
+    "lon": -90.1978889,
+    "miles": 378.4,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Only flagged region (p5) is a \"MARKETS BY TELEGRAPH\" wire block with Live Stock, Grain and Produce paragraphs for Kansas City, Chicago and St. Louis only: all on the big-exchange exception list, and Abilene, Kan. is not near any of them, so noted without rows. The block ran past the bottom of the pre-fetched zoom; one extra zoom (0.88-1.00) showed it ends with the Kansas City produce paragraph at about y=0.93. No local (Abilene or other town) market report in this issue."
+}
