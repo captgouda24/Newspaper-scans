@@ -1,0 +1,176 @@
+{
+ "issue": "ML_sn89052197_19090716e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1720,
+   "ocr_real_words": 0.967,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.975,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:cohi:batch_cohi_floresta_ver01:data:sn89052197:00513680922:1909071601:0288"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5220,
+   "ocr_real_words": 0.905,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.915,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:cohi:batch_cohi_floresta_ver01:data:sn89052197:00513680922:1909071601:0289"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 4482,
+   "ocr_real_words": 0.929,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.928,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:cohi:batch_cohi_floresta_ver01:data:sn89052197:00513680922:1909071601:0290"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3708,
+   "ocr_real_words": 0.907,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.911,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:cohi:batch_cohi_floresta_ver01:data:sn89052197:00513680922:1909071601:0291"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3039,
+   "ocr_real_words": 0.905,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.905,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:cohi:batch_cohi_floresta_ver01:data:sn89052197:00513680922:1909071601:0292"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3856,
+   "ocr_real_words": 0.931,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.941,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:cohi:batch_cohi_floresta_ver01:data:sn89052197:00513680922:1909071601:0293"
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3818,
+   "ocr_real_words": 0.935,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.944,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:cohi:batch_cohi_floresta_ver01:data:sn89052197:00513680922:1909071601:0294"
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4260,
+   "ocr_real_words": 0.924,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.932,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:cohi:batch_cohi_floresta_ver01:data:sn89052197:00513680922:1909071601:0295"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn89052197_19090716_e1_s03",
+    "box": [
+     0.621,
+     0.604,
+     0.782,
+     0.735
+    ],
+    "ocr_hint": "eastern markets to be handled through\nthe packing houses at St. Louis and\nChicago and reshipped to Colorado in\nthe finished product:\nCattle . .....395,164 68,60",
+    "distant_cities": [
+     "chicago",
+     "st louis"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 3,
+  "regions_added": 0,
+  "cost_usd": 0.01423,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

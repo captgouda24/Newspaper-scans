@@ -1,0 +1,167 @@
+{
+ "issue": "ML_sn98066406_19100610e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2881,
+   "ocr_real_words": 0.934,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.943,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5695,
+   "ocr_real_words": 0.932,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.932,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4159,
+   "ocr_real_words": 0.925,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.927,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2903,
+   "ocr_real_words": 0.893,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.896,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4170,
+   "ocr_real_words": 0.877,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.868,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7261,
+   "ocr_real_words": 0.953,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.007,
+   "ocr_q": 0.966,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4588,
+   "ocr_real_words": 0.952,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.962,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2912,
+   "ocr_real_words": 0.922,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.923,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn98066406_19100610_e1_s02",
+    "box": [
+     0.296,
+     0.546,
+     0.438,
+     0.913
+    ],
+    "ocr_hint": "Detroit. Cattle Market 15c and :So,\nhlg-hr. We quote choice teer. $iU;\nrood to choice butcher uteera. 1.000 to\n1.200 lba. IC.50''(f 7: light to (food butcher\nBt",
+    "distant_cities": [
+     "chicago",
+     "detroit"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.01281,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
