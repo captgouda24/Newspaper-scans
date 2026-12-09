@@ -1,0 +1,128 @@
+{
+ "issue": "ML_sn82016419_18710303e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10841,
+   "ocr_real_words": 0.909,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.91,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 10629,
+   "ocr_real_words": 0.908,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.912,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 8715,
+   "ocr_real_words": 0.906,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.054,
+   "ocr_q": 0.901,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5023,
+   "ocr_real_words": 0.884,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.876,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn82016419_18710303_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.435,
+    0.357,
+    0.553,
+    0.499
+   ],
+   "ocr_hint": "CORRECTED BY MCMILLAN A COCHRAN.\n.The first column is the price by the package, the\nlost column the retail price. Prices of all articles\nliable to change any da",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn82016419_18710303_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.437,
+    0.695,
+    0.555,
+    0.83
+   ],
+   "ocr_hint": "Butter. Tib ... ... .35 40 40\nLard, T n .... 14 90\nEtrirs.T dor ...:.n 90\nCanvassed Sugar-cured Hams. .... 17 90\nw nite iseans, 1 bu&n ... 8 00 t 60\nWheat, fail",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn82016419_18710303_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.842,
+    0.455,
+    0.96,
+    0.562
+   ],
+   "ocr_hint": "Market Price Paid for Produce.\n23-tf\nDR. J. A. MOORE. NELSON K. WEAVER.\nMOORE & WEAVER",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 2,
+  "regions_added": 0,
+  "cost_usd": 0.00775,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

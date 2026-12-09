@@ -1,0 +1,105 @@
+{
+ "issue": "ML_sn84027186_18750101e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8324,
+   "ocr_real_words": 0.883,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.854,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7759,
+   "ocr_real_words": 0.896,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.878,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7188,
+   "ocr_real_words": 0.873,
+   "ocr_clean": 0.943,
+   "ocr_digits": 0.099,
+   "ocr_q": 0.841,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5396,
+   "ocr_real_words": 0.924,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.912,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027186_18750101_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.759,
+    0.722,
+    0.879,
+    0.844
+   ],
+   "ocr_hint": "CORN .. ,s\u00ae.45 els iH-r TOItn\nOATS 44,iC.45-.\nHAIU.HY roi l.oo\nII YE\nTIMOTHY SEED 4r4.no\ntl.OYlvU SEED 6.00\nWOOL -Fleece Washed aoe.io\n1.1 YE CATTLE -i.ofl(j?.4",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00495,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4,
+   5
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

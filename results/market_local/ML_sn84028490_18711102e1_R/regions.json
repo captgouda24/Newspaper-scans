@@ -1,0 +1,136 @@
+{
+ "issue": "ML_sn84028490_18711102e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9106,
+   "ocr_real_words": 0.857,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.848,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 12652,
+   "ocr_real_words": 0.894,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.054,
+   "ocr_q": 0.89,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9712,
+   "ocr_real_words": 0.804,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.785,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8830,
+   "ocr_real_words": 0.801,
+   "ocr_clean": 0.942,
+   "ocr_digits": 0.064,
+   "ocr_q": 0.771,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028490_18711102_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.652,
+    0.638,
+    0.771,
+    0.739
+   ],
+   "ocr_hint": "Bed Wheat $1 30(3,1 33. Wh\n$1 33 to 1 36. Oats 35. Corn 45c.\nRye 75c. ' Barley G070. Hay per\ntone $10 Potatoes 40(S,45c. Clover\nseed $5 25(5 35. Turnips 2oc. Ch",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn84028490_18711102_e1_s02",
+    "box": [
+     0.643,
+     0.323,
+     0.771,
+     0.508
+    ],
+    "ocr_hint": "CracuWATi. October 81- Floor dull and prices\ndrooping, family $6 606 75. Wheat dull but un unchanged, -\nchanged, unchanged, red SI 3gt to. Corn '.smaBd fair and",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 3,
+  "regions_added": 0,
+  "cost_usd": 0.00687,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   13
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
