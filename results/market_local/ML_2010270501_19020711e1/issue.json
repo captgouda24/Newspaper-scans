@@ -1,0 +1,67 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_2010270501_19020711e1",
+ "pages_checked": [
+  3
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.352,
+    0.472,
+    0.497,
+    0.62
+   ],
+   "distant": true,
+   "heading": "CHICAGO GRAIN AND PROVISIONS",
+   "market_place": "Chicago",
+   "date_text": "Chicago, July 8.",
+   "source_text": null,
+   "note": "Wire report of the Chicago board of trade; no rows per rule 5.",
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 781.2,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.352,
+    0.622,
+    0.497,
+    0.69
+   ],
+   "distant": true,
+   "heading": "South Omaha Live Stock.",
+   "market_place": "South Omaha",
+   "date_text": "South Omaha, July 8.",
+   "source_text": null,
+   "note": "Wire stock-yard report (Omaha); runs past the bottom of the fetched zoom, so the lower bbox edge is approximate. No rows per rule 5.",
+   "rows": [],
+   "place": {
+    "place": "South Omaha",
+    "state": "NE",
+    "lat": 41.2105544,
+    "lon": -95.9625144,
+    "miles": 361.9,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Only flagged region (p3) held two wire market reports, both on the rule-5 exception list (Chicago board of trade, South Omaha live stock), so no price rows were transcribed. No local Alliance market report in the flagged region."
+}

@@ -1,0 +1,81 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn87075213_18990908e1",
+ "pages_checked": [
+  1
+ ],
+ "reports": [
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.175,
+    0.833,
+    0.3,
+    0.952
+   ],
+   "distant": true,
+   "heading": "THE MARKETS.",
+   "market_place": "Cincinnati",
+   "date_text": "Cincinnati, Sept. 7.",
+   "source_text": null,
+   "note": "Wire report of a big exchange (Cincinnati); Marietta is far from it, so no rows.",
+   "rows": [],
+   "place": {
+    "place": "Cincinnati",
+    "state": "OH",
+    "lat": 39.1034569,
+    "lon": -84.5152726,
+    "miles": 165.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.175,
+    0.952,
+    0.3,
+    0.967
+   ],
+   "distant": true,
+   "heading": "THE MARKETS.",
+   "market_place": "Chicago",
+   "date_text": "Chicago, Sept. 7.",
+   "source_text": null,
+   "note": "Wire report of a big exchange (Chicago); no rows.",
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 365.4,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ },
+ "notes": "Only one flagged region (page 1, \"THE MARKETS.\"). It is a two-part wire report: Cincinnati produce/live stock and Chicago grain futures, both big-exchange wire markets, so noted with no rows. The region box was too narrow and short; a wider zoom (0.175-0.360 x, 0.820-1.0 y) showed the full column, which ends with the Chicago oats line. No local Marietta market report in the flagged regions."
+}
