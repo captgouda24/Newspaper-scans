@@ -1,0 +1,170 @@
+{
+ "issue": "ML_sn88077573_19090915e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4113,
+   "ocr_real_words": 0.804,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.808,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5586,
+   "ocr_real_words": 0.854,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.85,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4521,
+   "ocr_real_words": 0.784,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.783,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5084,
+   "ocr_real_words": 0.793,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.792,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3589,
+   "ocr_real_words": 0.819,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.822,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4166,
+   "ocr_real_words": 0.729,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.057,
+   "ocr_q": 0.709,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 5036,
+   "ocr_real_words": 0.787,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.078,
+   "ocr_q": 0.773,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3131,
+   "ocr_real_words": 0.893,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.894,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88077573_19090915_e1_s07",
+   "page_seq": 7,
+   "box": [
+    0.463,
+    0.301,
+    0.58,
+    0.413
+   ],
+   "ocr_hint": "THE MARKETS!\n4 !\nCllipAOO GRAIN.\nSeptember, Wheat-September, open 1.03 3-8. close,",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 7,
+    "box": [
+     0.439,
+     0.731,
+     0.58,
+     0.89
+    ],
+    "ocr_hint": "doubledecks; market steady.\nEast Buffalo, N. Y, Sept. 15 Cat Cattle -\njMi.7G; butchers 3.7fi($5.90t\nVeals Hecolpts. 100f , steady. Com-\nnton to choice 09,G0.\nSh",
+    "distant_cities": [
+     "buffalo"
+    ]
+   },
+   {
+    "page_seq": 7,
+    "box": [
+     0.439,
+     0.478,
+     0.581,
+     0.643
+    ],
+    "ocr_hint": "Chicago. Sept. 15 Cattle 19,000;\nsteady. Beeves 1.108.3l); Texas 4\nR.2G; western lfoo.fiO; stockem and\nfeeders 3(iJ4.!i0; cowh nnd heifers 2 2.)\nflXJ.20; cnlvea",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ }
+}
