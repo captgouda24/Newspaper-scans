@@ -1,0 +1,152 @@
+{
+ "issue": "ML_sn83025182_19100516e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4115,
+   "ocr_real_words": 0.931,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.93,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_allison_ver01:data:sn83025182:00295877297:1910051601:0403"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 335,
+   "ocr_real_words": 0.926,
+   "ocr_clean": 0.934,
+   "ocr_digits": 0.051,
+   "ocr_q": 0.296,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_allison_ver01:data:sn83025182:00295877297:1910051601:0404"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4475,
+   "ocr_real_words": 0.926,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.06,
+   "ocr_q": 0.915,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_allison_ver01:data:sn83025182:00295877297:1910051601:0405"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3024,
+   "ocr_real_words": 0.382,
+   "ocr_clean": 0.703,
+   "ocr_digits": 0.102,
+   "ocr_q": 0.274,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_allison_ver01:data:sn83025182:00295877297:1910051601:0406"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4348,
+   "ocr_real_words": 0.949,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.949,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_allison_ver01:data:sn83025182:00295877297:1910051601:0407"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3001,
+   "ocr_real_words": 0.639,
+   "ocr_clean": 0.797,
+   "ocr_digits": 0.091,
+   "ocr_q": 0.52,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_allison_ver01:data:sn83025182:00295877297:1910051601:0408"
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 4500,
+   "ocr_real_words": 0.933,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.093,
+   "ocr_q": 0.918,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_allison_ver01:data:sn83025182:00295877297:1910051601:0409"
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2471,
+   "ocr_real_words": 0.681,
+   "ocr_clean": 0.843,
+   "ocr_digits": 0.07,
+   "ocr_q": 0.587,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_allison_ver01:data:sn83025182:00295877297:1910051601:0410"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 7,
+    "box": [
+     0.675,
+     0.489,
+     0.891,
+     1
+    ],
+    "ocr_hint": "ST. LOUIS, May 16.\u2014Wheat\u2014No. 2\nred. Jl. 12@1.22 No. 3 red, $1.11\u00ae\n1.15% No. 2 hard, $1.10@1.15 No.\n3 hard, $1,06\u00a9 1.08.\nCorn\u2014No. 3, 63%@64c No. 3 yellow\nG3%@G5c",
+    "distant_cities": [
+     "st louis"
+    ]
+   }
+  ]
+ }
+}
