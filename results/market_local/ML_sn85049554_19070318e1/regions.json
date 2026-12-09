@@ -1,0 +1,204 @@
+{
+ "issue": "ML_sn85049554_19070318e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6321,
+   "ocr_real_words": 0.95,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.952,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5285,
+   "ocr_real_words": 0.918,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.914,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5079,
+   "ocr_real_words": 0.933,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.924,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5032,
+   "ocr_real_words": 0.942,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.942,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5237,
+   "ocr_real_words": 0.932,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.935,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3811,
+   "ocr_real_words": 0.926,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.932,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4783,
+   "ocr_real_words": 0.926,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.92,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 7,
+   "ocr_words": 6324,
+   "ocr_real_words": 0.944,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.157,
+   "ocr_q": 0.92,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85049554_19070318_e1_s08",
+   "page_seq": 8,
+   "box": [
+    0.146,
+    0.464,
+    0.276,
+    0.57
+   ],
+   "ocr_hint": "Butter\u2014 Siteady: creameries, 22\n29 dailies, 20@27.\nEggs\u2014Steady 1\"% 1\"%Poultry\u2014Steady -\nPoultry\u2014Steady 1\"%Poultry\u2014Steady turkeys, 12 chick chickens, -\nens, chick",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85049554_19070318_e1_s08",
+   "page_seq": 8,
+   "box": [
+    0.376,
+    0.218,
+    0.508,
+    0.409
+   ],
+   "ocr_hint": "practically out of the market.\nBecause :of heavy receipts, the mar\u00ad\nket was weak, with poor demand ex except -\ncept except for toppy kinds of lambs.\nCattle\u2014Esti",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85049554_19070318_e1_s08",
+   "page_seq": 8,
+   "box": [
+    0.839,
+    0.567,
+    0.97,
+    0.657
+   ],
+   "ocr_hint": "without irrigation. Wheat, 25 to 50\nbu oats, 40 to 80 bu corn, 30 to 40 bu",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 8,
+    "page_id": "sn85049554_19070318_e1_s08",
+    "box": [
+     0.376,
+     0.509,
+     0.581,
+     0.816
+    ],
+    "ocr_hint": "Kansas City Livestock.\nCattle\u2014Estimated receipts for today\n12,000 steady: native steers, 4.50\n6.35: southerns, 3.8005.50 western?.\n4.00@5.80 native cows and hei",
+    "distant_cities": [
+     "kansas city",
+     "st louis"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
