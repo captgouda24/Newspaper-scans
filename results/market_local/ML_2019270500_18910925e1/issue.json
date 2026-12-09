@@ -1,0 +1,60 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_2019270500_18910925e1",
+ "pages_checked": [
+  5
+ ],
+ "reports": [
+  {
+   "page_seq": 5,
+   "bbox": [
+    0.85,
+    0.45,
+    0.99,
+    0.56
+   ],
+   "distant": false,
+   "heading": "Marktbericht.",
+   "market_place": "Grand Island",
+   "date_text": "Regelmäßig in jeder Nummer korrigirt.",
+   "source_text": null,
+   "note": "Tiny print, mostly unreadable; only the first rows are partly legible",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Weizen",
+     "grade_text": null,
+     "price_text": "0.60@0.6[5]",
+     "per_text": "per Bushel",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Hafer",
+     "grade_text": null,
+     "price_text": "0.[18]",
+     "per_text": "per Bushel",
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Grand Island",
+    "state": "NE",
+    "lat": 40.920027,
+    "lon": -98.351412,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "The Marktbericht box on page 5 is set in very small type; most prices could not be read, so only the first rows are listed with low confidence. No other market reports were found."
+}

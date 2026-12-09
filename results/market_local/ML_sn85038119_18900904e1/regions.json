@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn85038119_18900904e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3669,
+   "ocr_real_words": 0.873,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.866,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_delta_ver01:data:sn85038119:0023728267A:1890090401:0454"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4821,
+   "ocr_real_words": 0.816,
+   "ocr_clean": 0.941,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.785,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_delta_ver01:data:sn85038119:0023728267A:1890090401:0455"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6122,
+   "ocr_real_words": 0.814,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.789,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_delta_ver01:data:sn85038119:0023728267A:1890090401:0456"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7465,
+   "ocr_real_words": 0.771,
+   "ocr_clean": 0.923,
+   "ocr_digits": 0.148,
+   "ocr_q": 0.727,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_delta_ver01:data:sn85038119:0023728267A:1890090401:0457"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038119_18900904_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.332,
+    0.301,
+    0.548,
+    0.468
+   ],
+   "ocr_hint": "Eastern markets, starting in\n1822 with ninety head for\nBaltimore.\nSamuel Lutz, served for\nmany years as Justice of the Ohio for gre.iler cprtJijity. answer on o",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

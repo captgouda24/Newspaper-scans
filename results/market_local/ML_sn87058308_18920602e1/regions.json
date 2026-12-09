@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn87058308_18920602e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10242,
+   "ocr_real_words": 0.907,
+   "ocr_clean": 0.972,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.9,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_ditto_ver02:data:sn87058308:00279529054:1892060201:0240"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 13141,
+   "ocr_real_words": 0.945,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.949,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_ditto_ver02:data:sn87058308:00279529054:1892060201:0241"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12814,
+   "ocr_real_words": 0.905,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.104,
+   "ocr_q": 0.908,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_ditto_ver02:data:sn87058308:00279529054:1892060201:0242"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10810,
+   "ocr_real_words": 0.938,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.942,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_ditto_ver02:data:sn87058308:00279529054:1892060201:0243"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87058308_18920602_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.843,
+    0.131,
+    0.944,
+    0.253
+   ],
+   "ocr_hint": "Markets aboirad. Farmers are all prosparma\nGome and look Use ground over, or write to\nE.J.UNDEB&CO. oHr^'iSSlATr*\nGRGANII WEAKNESS AND MFMATIiM DECAT IN\nMiddle ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87058308_18920602_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.512,
+    0.658,
+    0.672,
+    0.971
+   ],
+   "ocr_hint": "ents, 14.5034.90; Rye, W.65<35.00; Winter wheat\npatents, *4.5034.70; Straights, *4.30(34.40.\nWheat\u2014 Ruled very unsettled. No. 2 cash\nand May, 82(385c; and July,",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

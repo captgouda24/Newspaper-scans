@@ -1,0 +1,76 @@
+{
+ "issue": "ML_sn84020107_18950801e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_crane_ver01:data:sn84020107:00517014114:1895080101:0224"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 4,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_crane_ver01:data:sn84020107:00517014114:1895080101:0225"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_crane_ver01:data:sn84020107:00517014114:1895080101:0226"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_crane_ver01:data:sn84020107:00517014114:1895080101:0227"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_18950801_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.681,
+    0.575,
+    0.825,
+    0.911
+   ],
+   "ocr_hint": "WHEAT\u2014Julr. fl8)j*o: Augiut. fl8%c; Sep September. -\ntember. September. C0%o; Difcmber, 71%c: May. 75%e.\nCORN\u2014July. 4&Va,'.2%<'; August, 4#*.t$429\u00a3e{\nSeptember.",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84020107_18950801_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.551,
+    0.211,
+    0.694,
+    0.319
+   ],
+   "ocr_hint": "059 10,571,059 bushels of wheat, 43,848,040 bushels\nof oats. 1,822,111 bushels of barley,\n1,085,083 bushels of rye, 120,000 bushels\nof buckwheat, 1.401,104 bush",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

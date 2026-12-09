@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn85030821_18960306e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5668,
+   "ocr_real_words": 0.901,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.892,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030821:00212472888:1896030601:0288"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5592,
+   "ocr_real_words": 0.928,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.925,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030821:00212472888:1896030601:0289"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9757,
+   "ocr_real_words": 0.867,
+   "ocr_clean": 0.916,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.812,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030821:00212472888:1896030601:0290"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 5447,
+   "ocr_real_words": 0.902,
+   "ocr_clean": 0.94,
+   "ocr_digits": 0.206,
+   "ocr_q": 0.866,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030821:00212472888:1896030601:0291"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85030821_18960306_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.183,
+    0.314,
+    0.294,
+    0.402
+   ],
+   "ocr_hint": "seed, at 10 cents per bushel.\nOats, barley and corn at 5 cents per",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85030821_18960306_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.443,
+    0.706,
+    0.588,
+    0.94
+   ],
+   "ocr_hint": "Receipts of oats, 21 cars; a year ago, t) cars.\nSales by sample on track: No. 2 mixed, 1 car\n16'4C, 1 car 13c: No. 3, 1 car l?c, 2 cars 14V4c;\nNo. 4, nominally ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85030821_18960306_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.443,
+    0.33,
+    0.588,
+    0.553
+   ],
+   "ocr_hint": "regard to any kind. The market yesterday\nafternoon went to pieces on the best grades,\nand they ranged from $ to $15 lower, with\nlight trading generally. The fol",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

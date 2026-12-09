@@ -1,0 +1,104 @@
+{
+ "issue": "ML_sn87076843_18901004e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282735:1890100401:1055"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282735:1890100401:1056"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282735:1890100401:1057"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282735:1890100401:1058"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282735:1890100401:1059"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282735:1890100401:1060"
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 4,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282735:1890100401:1061"
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282735:1890100401:1062"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18901004_e1_s07",
+   "page_seq": 7,
+   "box": [
+    0.182,
+    0.664,
+    0.343,
+    0.984
+   ],
+   "ocr_hint": "FI.OUK S :135 ra$ 0 00\nWHEAT No. Sited Winter... 11X1 1 W-\nCORN No. a hV,m K'i\nOATS-Mixed Wostcrn 41 Si W\nPORK Mess; 11 M 0 12 21 OATS No. 2 4S 44\nCHEESE Cuoico",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076843_18901004_e1_s08",
+   "page_seq": 8,
+   "box": [
+    0.09,
+    0.822,
+    0.244,
+    0.956
+   ],
+   "ocr_hint": "Produce Exchango to-day:\nWhoat Cash, No. il soft rod, 08c; L.\nRyo Cash, No. 2, 00c.\nCorn Cash No. 2, 50Jc; No. 8. 60c;\nOats Cash No. 8 89c.\nClover Seed Prime, c",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

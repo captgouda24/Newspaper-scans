@@ -1,0 +1,103 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84024501_18931107e1",
+ "pages_checked": [
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.06,
+    0.19,
+    0.2,
+    0.4
+   ],
+   "distant": true,
+   "heading": "Markedsberetninger",
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": null,
+   "note": "Chicago/Minneapolis table, too small to read",
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 233.2,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.06,
+    0.4,
+    0.2,
+    0.43
+   ],
+   "distant": true,
+   "heading": "Seneste Hvedepriser",
+   "market_place": null,
+   "date_text": null,
+   "source_text": null,
+   "note": "Wheat prices, too small to read",
+   "rows": [],
+   "place": {
+    "place": "Decorah",
+    "state": "IA",
+    "lat": 43.3032932,
+    "lon": -91.7883408,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.06,
+    0.43,
+    0.2,
+    0.52
+   ],
+   "distant": false,
+   "heading": "Decorah-Marked",
+   "market_place": "Decorah",
+   "date_text": "Tirsdag, den 7de November 1893",
+   "source_text": null,
+   "note": "Rows too small to read at this scale",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Hvede",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Decorah",
+    "state": "IA",
+    "lat": 43.3032932,
+    "lon": -91.7883408,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 8, left column: the Decorah-Marked rows are unreadable at this scale. The single Hvede row is a placeholder to be replaced from the enlarged view. No other page has market reports."
+}

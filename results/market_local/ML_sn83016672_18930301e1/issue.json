@@ -1,0 +1,147 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn83016672_18930301e1",
+ "pages_checked": [
+  6
+ ],
+ "reports": [
+  {
+   "page_seq": 6,
+   "bbox": [
+    0.19,
+    0.72,
+    0.313,
+    0.768
+   ],
+   "distant": true,
+   "heading": "Closing prices",
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 127.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 6,
+   "bbox": [
+    0.19,
+    0.772,
+    0.313,
+    0.823
+   ],
+   "distant": true,
+   "heading": "Chicago Livestock",
+   "market_place": "Chicago",
+   "date_text": "Feb. 28",
+   "source_text": "Union Stock Yards",
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 127.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 6,
+   "bbox": [
+    0.19,
+    0.828,
+    0.313,
+    0.854
+   ],
+   "distant": true,
+   "heading": "Detroit Grain",
+   "market_place": "Detroit, Mich.",
+   "date_text": "Feb. 28",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Detroit",
+    "state": "MI",
+    "lat": 42.331427,
+    "lon": -83.0457538,
+    "miles": 140.4,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 6,
+   "bbox": [
+    0.19,
+    0.86,
+    0.313,
+    0.973
+   ],
+   "distant": false,
+   "heading": "LOCAL MARKETS.",
+   "market_place": null,
+   "date_text": "yesterday / this morning",
+   "source_text": null,
+   "note": "Prices in running text, followed by Farm Produce list",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Corn",
+     "grade_text": null,
+     "price_text": "43 cents",
+     "per_text": "per bushel",
+     "side": "buying",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Soaps",
+     "grade_text": null,
+     "price_text": "$1",
+     "per_text": "per box",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Quotations to farmers",
+     "commodity_text": "Butter",
+     "grade_text": null,
+     "price_text": "22c",
+     "per_text": "per pound",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Grand Rapids",
+    "state": "MI",
+    "lat": 42.9654617,
+    "lon": -85.6701714,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Running text also mentions ground feed and corn meal declining 50 cents a ton and cloverseed declining 50 cents, with no price levels given; soap advanced from 75 cents to $1 a box (the current price is recorded). Farm Produce list is cut off at the bottom of the image after Butter."
+}

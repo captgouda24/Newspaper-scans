@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn87075048_18950810e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6592,
+   "ocr_real_words": 0.811,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.046,
+   "ocr_q": 0.794,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_delta_ver01:data:sn87075048:00237289535:1895081001:0931"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4180,
+   "ocr_real_words": 0.812,
+   "ocr_clean": 0.918,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.761,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_delta_ver01:data:sn87075048:00237289535:1895081001:0932"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5634,
+   "ocr_real_words": 0.704,
+   "ocr_clean": 0.915,
+   "ocr_digits": 0.055,
+   "ocr_q": 0.658,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_delta_ver01:data:sn87075048:00237289535:1895081001:0933"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5272,
+   "ocr_real_words": 0.754,
+   "ocr_clean": 0.939,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.723,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_delta_ver01:data:sn87075048:00237289535:1895081001:0934"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87075048_18950810_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.326,
+    0.631,
+    0.468,
+    0.789
+   ],
+   "ocr_hint": "Grain and Stock Quotations For Aug. 8,\nstockers and feeders. Si 00 l 00; luixu.i\ncows uud bulls, $1 'ima 75; Texans, J 75\nHogs Light, II 055 80; rough pack pack",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87075048_18950810_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.327,
+    0.842,
+    0.469,
+    0.948
+   ],
+   "ocr_hint": "steers 1.100 to 1.200 unuuds: M1 00fi24 65.\nS 00; best lambs, S3 Will 25. J\n' Clncluiiati.\nt Wheat Xo. 2 red, 70c; Corn No.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
