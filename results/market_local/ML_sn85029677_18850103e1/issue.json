@@ -1,0 +1,105 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85029677_18850103e1",
+ "pages_checked": [
+  6,
+  7
+ ],
+ "reports": [
+  {
+   "page_seq": 6,
+   "bbox": [
+    0.811,
+    0.175,
+    0.955,
+    0.483
+   ],
+   "distant": true,
+   "heading": "Kansas City Produce Market.",
+   "market_place": "Kansas City",
+   "date_text": "Kansas City, December 27, 1884",
+   "source_text": "The Daily Indicator",
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Kansas City",
+    "state": "KS",
+    "lat": 39.1141708,
+    "lon": -94.627457,
+    "miles": 254.4,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 7,
+   "bbox": [
+    0.495,
+    0.121,
+    0.636,
+    0.192
+   ],
+   "distant": false,
+   "heading": "Minneapolis Messenger item",
+   "market_place": "Minneapolis",
+   "date_text": "The Minneapolis Messenger",
+   "source_text": null,
+   "note": "short newspaper item with prices",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": null,
+     "price_text": "45 cents",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Corn",
+     "grade_text": null,
+     "price_text": "15 cents",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Eggs",
+     "grade_text": null,
+     "price_text": "20 cents",
+     "per_text": "per dozen",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Butter",
+     "grade_text": null,
+     "price_text": "20 cents",
+     "per_text": "per pound",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Minneapolis",
+    "state": "MN",
+    "lat": 44.9799654,
+    "lon": -93.2638361,
+    "miles": 475.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": null
+}
