@@ -1,0 +1,99 @@
+{
+ "issue": "ML_sn87076843_18781101e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2479,
+   "ocr_real_words": 0.932,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.008,
+   "ocr_q": 0.945,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1878110101:0797"
+  },
+  {
+   "page_seq": 2,
+   "ocr": false,
+   "note": "OCR unreadable: 'NoneType' object has no attribute 'group'",
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1878110101:0798"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 2460,
+   "ocr_real_words": 0.906,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.917,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1878110101:0799"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 2898,
+   "ocr_real_words": 0.891,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.894,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1878110101:0800"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18781101_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.008,
+    0.287,
+    0.148,
+    0.423
+   ],
+   "ocr_hint": "Wheat. 90a)1j Eggs. 14n\nCrn lOOIiia ....5ilu flour Vbl$5 50rSB 3\ndo aliolle.t-. -31(1 IK- Oala.. 18( lc\nUraiiafl llf.f fl.rCTc Hv. 6Sr\nPork U b'jl .(.'hirer see",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [
+  2
+ ],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn87076843_18781101_e1_s04",
+    "box": [
+     0.613,
+     0.696,
+     0.749,
+     0.825
+    ],
+    "ocr_hint": "THE MARKETS.\nNEW YORK, Oct. 29, 1878.\nrrmnRFxtrm Ohio ti 60 t& 5 01\nWHEAT-No. SiKed Winter... 1 OHM 1\nN...1 White KB! 11)4\nCORN Western Mixed 45 &\nOATH Hixea we",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}
