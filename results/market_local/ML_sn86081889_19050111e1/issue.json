@@ -1,0 +1,48 @@
+{
+ "schema": "market_local/v1",
+ "issue": "ML_sn86081889_19050111e1",
+ "pages_checked": [
+  4,
+  7
+ ],
+ "reports": [
+  {
+   "page_seq": 7,
+   "bbox": [
+    0.56,
+    0.25,
+    0.7,
+    0.55
+   ],
+   "distant": true,
+   "heading": "WHOLESALE MARKETS.",
+   "market_place": "Baltimore",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": []
+  },
+  {
+   "page_seq": 7,
+   "bbox": [
+    0.54,
+    0.55,
+    0.7,
+    0.69
+   ],
+   "distant": true,
+   "heading": "Live Stock.",
+   "market_place": "New York; Chicago",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": []
+  }
+ ],
+ "screen": {
+  "regions": 3,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 4 region is a newspaper's own promo mentioning New York/Baltimore/Philadelphia markets, no prices. Page 7 WHOLESALE MARKETS (Baltimore, etc.) runs past the zoom's bottom edge; its bottom (and whether it joins the Live Stock section) is estimated, not fetched, since it is distant only."
+}

@@ -1,0 +1,117 @@
+{
+ "issue": "ML_sn93067760_19041109e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5115,
+   "ocr_real_words": 0.89,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.885,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:scu:batch_scu_kikideville_ver02:data:sn93067760:00211109932:1904110901:0084"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4917,
+   "ocr_real_words": 0.865,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.852,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:scu:batch_scu_kikideville_ver02:data:sn93067760:00211109932:1904110901:0085"
+  },
+  {
+   "page_seq": 3,
+   "ocr": false,
+   "note": "no OCR in the bulk file",
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:scu:batch_scu_kikideville_ver02:data:sn93067760:00211109932:1904110901:0088"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3504,
+   "ocr_real_words": 0.87,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.856,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:scu:batch_scu_kikideville_ver02:data:sn93067760:00211109932:1904110901:0086"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 772,
+   "ocr_real_words": 0.963,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.74,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:scu:batch_scu_kikideville_ver02:data:sn93067760:00211109932:1904110901:0087"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn93067760_19041109_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.495,
+    0.384,
+    0.623,
+    0.541
+   ],
+   "ocr_hint": "of produce ? chick chickens, -\nens, chickens, butter, eggs,'\netc i'.Tties desir desiring -\ning desiring to buy or sell\nmilk cows will do\nwell lo see me. . . .\nJ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn93067760_19041109_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.73,
+    0.853,
+    0.997,
+    0.996
+   ],
+   "ocr_hint": "diately immediately corrected by our remedy.\nWrite for Lei tare on Dyspepsia, free, ?S. Grover Graham Co.,\nNcwburgh, N. Y.\nRememberl The Grovar Graham Dyspepsia",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [
+  3
+ ],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}
