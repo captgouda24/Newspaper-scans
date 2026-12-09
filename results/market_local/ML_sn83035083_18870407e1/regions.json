@@ -1,0 +1,136 @@
+{
+ "issue": "ML_sn83035083_18870407e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6942,
+   "ocr_real_words": 0.898,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.894,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296026839:1887040701:0061"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6694,
+   "ocr_real_words": 0.873,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.866,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296026839:1887040701:0062"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5626,
+   "ocr_real_words": 0.883,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.879,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296026839:1887040701:0063"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8090,
+   "ocr_real_words": 0.865,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.842,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296026839:1887040701:0064"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83035083_18870407_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.042,
+    0.366,
+    0.168,
+    0.501
+   ],
+   "ocr_hint": "Oat Short s...... $17.00 per Ton\nOat Dust 8.00 \"\nOat Bran t. 4.00 \"\nNo. 1 Cli op ..... . 1 7.00\nCorn Feed Meal) 1 it u\nBarley Meal, KJ.OO\nWe pay 30c for Oats, 7",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83035083_18870407_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.493,
+    0.166,
+    0.8,
+    0.271
+   ],
+   "ocr_hint": "Well, uuiy ;o,000,000 worth of wool\n(price paid faimers) is grown in this\ncountry, to teoo.OOOioOO of corn, $500, $500,-mm,(A - INT PORTAGE COITXTY.\nmm,(A $500,",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83035083_18870407_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.039,
+    0.871,
+    0.164,
+    0.996
+   ],
+   "ocr_hint": "WHEAT 20e\nCORN, Ears- 32c\nOATS 10 12\nHAY, per ton -'\nJ-OTATOES.V-er bu ocks\nAPPLES 20325c\nBETTER, per lb V 8c\n1ARU 12c\nBEEF, per cwt. \"\".; 503S6",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83035083_18870407_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.497,
+    0.838,
+    0.625,
+    1
+   ],
+   "ocr_hint": "Produce and Commission Merchants,\nReference, Ohio National Bank. 9M-2m\nWbils Bro&ze lauseil\nHKADBTONIS, STATUARY.\"\nPORTRAIT BUSTS, and\ngs-More Durabletlian Marb",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
