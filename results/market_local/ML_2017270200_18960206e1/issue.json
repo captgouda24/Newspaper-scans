@@ -1,0 +1,60 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_2017270200_18960206e1",
+ "pages_checked": [
+  5
+ ],
+ "reports": [
+  {
+   "page_seq": 5,
+   "bbox": [
+    0.8,
+    0.71,
+    0.92,
+    0.95
+   ],
+   "distant": false,
+   "heading": "Lincoln Marktbericht",
+   "market_place": "Lincoln, Neb.",
+   "date_text": null,
+   "source_text": null,
+   "note": "Prices too small to read at overview scale",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Kartoffeln",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": "per Bushel",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Mehl",
+     "grade_text": "Patent",
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Lincoln",
+    "state": "NE",
+    "lat": 40.813599,
+    "lon": -96.70261,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 5 has a Lincoln Marktbericht column at lower right (sections for Vieh und Geflügel, Farm- und Gartenproducte, Getreide, Heu und Mehl). The prices cannot be read at this resolution, so the rows above are only the two commodities I could make out, both with illegible prices. The other pages show no market reports."
+}
