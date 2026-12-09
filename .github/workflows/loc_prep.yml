@@ -10,8 +10,11 @@
 # Every hour; each shard and the images job has its own concurrency group, so a shard's next run waits for the running
 # one (runs follow each other back to back; a newer waiting run replaces an older waiting one, so nothing piles up).
 # If any job meets a LoC block it writes block.json on the claims branch and every job backs off until it expires.
+#  - keepalive: when the jobs above are done, dispatches the next run (no LoC block, work left, no other run busy),
+#    so the chain runs continuously even though GitHub has not fired the hourly schedule; the schedule stays as backup.
 #
-# Run by hand: Actions tab -> loc_prep -> Run workflow. Stop: Actions tab -> loc_prep -> "..." -> Disable workflow.
+# Run by hand: Actions tab -> loc_prep -> Run workflow. Stop: Actions tab -> loc_prep -> "..." -> Disable workflow (and
+# cancel the running run: a cancelled run does not dispatch another), or set the repository variable LOC_PREP_CHAIN=0.
 # Needs the repository secret HF_TOKEN (a Hugging Face token with write access to captgouda24/newspaper-ads-data).
 name: loc_prep
 
@@ -32,7 +35,7 @@ on:
         type: boolean
         default: true
       max_minutes:
-        description: "Time budget per job in minutes (no batch is started with less than 45 left)"
+        description: "Time budget per job in minutes, at most 300 (no batch is started with less than 35 left)"
         default: "300"
       max_batches:
         description: "Stop each job after this many batches (0 = no limit)"
@@ -49,7 +52,7 @@ env:
   HF_HUB_DISABLE_PROGRESS_BARS: "1"
   LOC_PREP_GIT_DEPTH: "1"
   LOC_PREP_TRAILER: "\n\nWorkflow run: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
-  MAX_MINUTES: ${{ inputs.max_minutes || '300' }}
+  MAX_MINUTES: ${{ inputs.max_minutes || '300' }}    # capped at 300 in the jobs (timeout 330, GitHub's limit 360)
   MAX_BATCHES: ${{ inputs.max_batches || '0' }}
   DRY_RUN: ${{ inputs.dry_run && '--dry-run' || '' }}
 
@@ -100,8 +103,9 @@ jobs:
         env:
           SHARD: ${{ matrix.shard }}/${{ needs.shards.outputs.n }}
         run: |
+          M=${MAX_MINUTES%%.*}; case "$M" in ''|*[!0-9]*) M=300;; esac; [ "$M" -le 300 ] || M=300
           python -I scripts/markets/loc_prep.py --one-shot --mode prelocate --shard "$SHARD" \
-            --max-minutes "$MAX_MINUTES" --max-batches "$MAX_BATCHES" --reserve-min 35 --min-free-gb 4 $DRY_RUN
+            --max-minutes "$M" --max-batches "$MAX_BATCHES" --reserve-min 35 --min-free-gb 4 $DRY_RUN
       - name: Keep the logs
         if: always()
         uses: actions/upload-artifact@v4
@@ -133,8 +137,9 @@ jobs:
       - uses: ./.github/actions/loc-prep-setup
       - name: Stage page images (one-shot, until the time budget)
         run: |
+          M=${MAX_MINUTES%%.*}; case "$M" in ''|*[!0-9]*) M=300;; esac; [ "$M" -le 300 ] || M=300
           python -I scripts/markets/loc_prep.py --one-shot --mode images \
-            --max-minutes "$MAX_MINUTES" --max-batches "$MAX_BATCHES" --min-free-gb 4 $DRY_RUN
+            --max-minutes "$M" --max-batches "$MAX_BATCHES" --min-free-gb 4 $DRY_RUN
       - name: Keep the logs
         if: always()
         uses: actions/upload-artifact@v4
@@ -147,3 +152,77 @@ jobs:
             work/bulk/images_log.txt
           if-no-files-found: ignore
           retention-days: 14
+
+  # Keeps the chain going: GitHub's hourly schedule has not fired for this workflow (no scheduled run at all since it
+  # was added on 2026-12-08), so when the jobs above are done this job dispatches the next run itself, if LoC is not
+  # blocking us, work is left that nobody holds, and no other loc_prep run is still busy. A run dispatched with the
+  # GITHUB_TOKEN does start a new run (workflow_dispatch is the documented exception to the GITHUB_TOKEN rule).
+  # Not after a cancelled run (cancelling a run stops the chain), not for dry runs, not with the repository variable
+  # LOC_PREP_CHAIN set to 0. The next run gets this run's inputs. Runs start at least 30 minutes apart (a run whose
+  # jobs end quickly, e.g. LoC unreachable, waits here first), so a fault cannot make it spin.
+  keepalive:
+    name: dispatch the next run
+    needs: [shards, prelocate, images]
+    if: ${{ !cancelled() && !inputs.dry_run && vars.LOC_PREP_CHAIN != '0' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    permissions:
+      contents: read
+      actions: write
+    env:
+      HF_TOKEN: ${{ secrets.HF_TOKEN }}
+      GH_TOKEN: ${{ github.token }}
+      LOC_PREP_OWNER: gha:${{ github.run_id }}:keepalive
+      RUN_ID: ${{ github.run_id }}
+      MIN_PERIOD_MIN: "30"
+      DO_PRE: ${{ (github.event_name != 'workflow_dispatch' || inputs.prelocate) && '1' || '0' }}
+      DO_IMG: ${{ (github.event_name != 'workflow_dispatch' || inputs.images) && '1' || '0' }}
+    steps:
+      - name: Wait until the run is at least 30 minutes old
+        run: |
+          started=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$RUN_ID" --jq .run_started_at)
+          wait=$(( $(date -d "$started" +%s) + MIN_PERIOD_MIN * 60 - $(date +%s) ))
+          if [ "$wait" -gt 0 ]; then echo "run started $started; waiting $wait s"; sleep "$wait"; fi
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+      - uses: ./.github/actions/loc-prep-setup
+      - name: Work left and LoC block (read-only)
+        run: python -I scripts/markets/loc_prep.py --status "$RUNNER_TEMP/status.json"
+      - name: Dispatch the next run
+        env:
+          IN_SHARDS: ${{ inputs.shards }}
+          IN_PRELOCATE: ${{ inputs.prelocate }}
+          IN_IMAGES: ${{ inputs.images }}
+          IN_MAX_MINUTES: ${{ inputs.max_minutes }}
+          IN_MAX_BATCHES: ${{ inputs.max_batches }}
+        run: |
+          read -r pre img block < <(jq -r '"\(.prelocate) \(.images) \(.block_left_s)"' "$RUNNER_TEMP/status.json")
+          echo "work left nobody holds: prelocate $pre, images $img; LoC block for $block s more"
+          if [ "$block" -gt 0 ]; then
+            echo "::notice::LoC block active ($((block / 60)) min left); not dispatching. The hourly schedule (if GitHub fires it) or a manual run restarts the chain."
+            exit 0
+          fi
+          if ! { [ "$DO_PRE" = 1 ] && [ "$pre" -gt 0 ]; } && ! { [ "$DO_IMG" = 1 ] && [ "$img" -gt 0 ]; }; then
+            echo "::notice::No work left for this run's jobs; chain ends here."
+            exit 0
+          fi
+          # Another run still working (any job but its own keepalive unfinished) will dispatch when it ends. Of two runs
+          # that are both only in keepalive, the newer one dispatches.
+          for id in $(gh run list -R "$GITHUB_REPOSITORY" --workflow loc_prep.yml --limit 30 --json databaseId,status \
+                      --jq ".[] | select(.status != \"completed\" and .databaseId != $RUN_ID) | .databaseId"); do
+            busy=$(gh run view "$id" -R "$GITHUB_REPOSITORY" --json jobs \
+                   --jq '[.jobs[] | select(.status != "completed" and .name != "dispatch the next run")] | length')
+            if [ "$busy" -gt 0 ] || [ "$id" -gt "$RUN_ID" ]; then
+              echo "::notice::loc_prep run $id is queued or in progress; it carries the chain on. Not dispatching."
+              exit 0
+            fi
+          done
+          args=()     # a dispatched run passes its inputs on; a scheduled one has none (defaults)
+          for kv in "shards=$IN_SHARDS" "prelocate=$IN_PRELOCATE" "images=$IN_IMAGES" \
+                    "max_minutes=$IN_MAX_MINUTES" "max_batches=$IN_MAX_BATCHES"; do
+            if [ -n "${kv#*=}" ]; then args+=(-f "$kv"); fi
+          done
+          gh workflow run loc_prep.yml -R "$GITHUB_REPOSITORY" --ref main "${args[@]}"
+          echo "::notice::Dispatched the next loc_prep run (${args[*]:-defaults})."

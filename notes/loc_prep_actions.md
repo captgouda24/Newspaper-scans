@@ -25,6 +25,23 @@ running one ends (300-minute budget), so the runs follow each other back to back
 per group and cancels the older waiting one when a newer one queues, so hourly runs never pile up; this is why most
 hourly runs show as "cancelled" in the Actions tab. That is expected.
 
+## Keepalive (continuous runs)
+
+GitHub never fired the hourly schedule for this workflow: from its creation (2026-12-08 18:09Z) to 2026-12-09 02:10Z
+there was not one `schedule` run (`actions/runs?event=schedule` total 0), although the workflow is active, on the
+default branch, valid, in a public non-fork repository, and last changed by a push from the owner. GitHub documents
+scheduled runs as best effort (delayed or dropped under load); there is no setting to fix this from our side. So the
+workflow carries itself on: its last job, `keepalive` ("dispatch the next run"), runs after the others (unless the run
+was cancelled, is a dry run, or the repository variable `LOC_PREP_CHAIN` is `0`), waits until the run is at least 30
+minutes old (so a fault that ends every job at once cannot make runs spin), runs `loc_prep.py --status` (read-only:
+work left that no live claim holds, and `block.json`), and then dispatches the next run with `gh workflow run` and
+the `GITHUB_TOKEN` (`actions: write`; `workflow_dispatch` is the documented exception that lets the `GITHUB_TOKEN`
+start a run) if: no LoC block is active, work is left for this run's kinds of job, and no other loc_prep run is still
+busy (of two runs that are both only in keepalive, the newer one dispatches). The next run gets the same inputs.
+Per-job budgets are capped at 300 minutes (timeout 330, GitHub's limit 360). The chain stops by itself when the work
+is done or LoC blocks us; the hourly schedule (if GitHub fires it) or Run workflow starts it again. Each run waits for
+its slowest shard before dispatching, so runners idle for up to ~30 minutes between runs.
+
 ## Matrix size
 
 - Default 16. Change it permanently with the repository variable `LOC_PREP_SHARDS` (Settings -> Secrets and variables
@@ -70,7 +87,8 @@ owner. To lift a marker early, delete `block.json` from the claims branch.
 
 - **Run now:** Actions tab -> `loc_prep` -> Run workflow (branch main). Inputs: shards, prelocate on/off, images on/off,
   time budget, max batches per job, dry run (plan, skip and claim logic only; no downloads).
-- **Stop:** Actions tab -> `loc_prep` -> `...` -> Disable workflow, then cancel running runs from their pages (a job
+- **Stop:** Actions tab -> `loc_prep` -> `...` -> Disable workflow (or set the repository variable `LOC_PREP_CHAIN` to
+  `0`, which stops only the self-dispatching), then cancel running runs from their pages (a job
   that is cancelled leaves a `working` claim, which goes stale after 6 hours, and possibly partial images on HF under
   `_partial/`, which the next images run resumes). Enable again the same way. To stop only the matrix, set
   `LOC_PREP_SHARDS` to 1.

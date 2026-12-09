@@ -4,6 +4,7 @@ Runs no readers. Started and kept alive by scripts/markets/loc_prep_start.sh (su
   python3 -I scripts/markets/loc_prep.py [--no-images] [--min-free-gb 6] [--once]
   python3 -I scripts/markets/loc_prep.py --one-shot --max-minutes 300      # CI: batches until the budget, then exit 0
   python3 -I scripts/markets/loc_prep.py --one-shot --dry-run              # plan, skip and claim logic; no downloads
+  python3 -I scripts/markets/loc_prep.py --status status.json              # read-only: work left and LoC block, as JSON
 
 Order: LoC batches with the most market_local issues the queue would hand out now (not claimed or done, not held
 back by the paper-decade screen: scripts/queue.py _gated on a fresh queue-state checkout) first; recomputed every
@@ -452,6 +453,10 @@ def main():
     ap.add_argument("--dry-run", action="store_true",
                     help="plan, list HF / main / claims / block.json and print what would be done; claims and releases "
                          "the first batch (status released) to exercise the claim; downloads nothing")
+    ap.add_argument("--status", metavar="FILE",
+                    help="read-only: plan, read HF / main / claims / block.json, write {\"prelocate\", \"images\", "
+                         "\"block_left_s\", ...} (work left that nobody holds) as JSON to FILE and exit; claims nothing "
+                         "and does not contact LoC (the keepalive job of .github/workflows/loc_prep.yml uses it)")
     a = ap.parse_args()
     do_pre = a.mode in ("both", "prelocate")
     do_img = a.mode == "images" or (a.mode == "both" and not a.no_images
@@ -515,6 +520,15 @@ def main():
             f"without images; mode {a.mode} (images {'on' if do_img else 'off'}); "
             f"{sum(len(v) for v in claims.values())} claims on {CLAIMS_BRANCH}, {n_held} of these batches held elsewhere "
             f"or given up; {len(todo)} to do here; next: {', '.join(f'{t[0]} ({t[1]})' for t in todo[:8])}")
+        if a.status:            # work left, whatever --mode says, that no live claim holds and was not given up
+            st = {"batches_open": len(order), "not_prelocated": n_pre, "prelocated_without_images": n_img,
+                  "prelocate": sum(1 for b, _, _ in order if b not in pre and b not in main_has
+                                   and not held(claims, "prelocate", b)),
+                  "images": sum(1 for b, _, _ in order if b in pre and b not in img and not held(claims, "images", b)),
+                  "held": n_held, "block_left_s": round(block_left(block)), "block": block}
+            Path(a.status).write_text(json.dumps(st) + "\n")
+            log(f"status: {json.dumps(st)}")
+            return 0
         if block_left(block):
             log(f"block.json: {block}")
             if back_off(block_left(block), f"marker by {block.get('by')}: {block.get('reason')}"):
