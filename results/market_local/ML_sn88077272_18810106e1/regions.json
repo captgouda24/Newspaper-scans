@@ -1,0 +1,148 @@
+{
+ "issue": "ML_sn88077272_18810106e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5024,
+   "ocr_real_words": 0.535,
+   "ocr_clean": 0.89,
+   "ocr_digits": 0.091,
+   "ocr_q": 0.486,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027248:1881010601:0234"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4395,
+   "ocr_real_words": 0.691,
+   "ocr_clean": 0.932,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.658,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027248:1881010601:0235"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 4750,
+   "ocr_real_words": 0.436,
+   "ocr_clean": 0.833,
+   "ocr_digits": 0.056,
+   "ocr_q": 0.371,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027248:1881010601:0237"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 10680,
+   "ocr_real_words": 0.879,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.87,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027248:1881010601:0238"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88077272_18810106_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.57,
+    0.461,
+    0.702,
+    0.681
+   ],
+   "ocr_hint": "PRODUCE.\n$4 90$5\nWheat new per bu\nCorn per bu 30\nOats per bu\nFlax Seed per bu 1 00 1\niay Timothy per ton.. .10 14\nPROVISIONS.\nLard per B O708\nBacon per lib.... ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn88077272_18810106_e1_s04",
+    "box": [
+     0.502,
+     0.631,
+     0.632,
+     0.755
+    ],
+    "ocr_hint": "The Markets.\nCINCINNATI. Flou Fancv. 15 1C( ifi; familv,\n9 6094 85; spring lamtly, sorgo bu. Buckwheat\nNo 2 winter fed, SI 02, and No. 2 amber f 1 02.\nSmall and",
+    "distant_cities": [
+     "cincinnati"
+    ]
+   },
+   {
+    "page_seq": 4,
+    "page_id": "sn88077272_18810106_e1_s04",
+    "box": [
+     0.511,
+     0.86,
+     0.634,
+     0.956
+    ],
+    "ocr_hint": "ST. LOUIS. Hogs Biltimores, 14 10(a)4\nmixed packing grades, 4 30(34 50. Beef Cattle\nChoice native shiDDioa steers, fl 60(35 15: medium\nto fair do , f4(S4 51; fe",
+    "distant_cities": [
+     "st louis"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00493,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
