@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn85038088_18810127e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10890,
+   "ocr_real_words": 0.928,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.94,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7437,
+   "ocr_real_words": 0.914,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.924,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7893,
+   "ocr_real_words": 0.818,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.794,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 10375,
+   "ocr_real_words": 0.884,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.879,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn85038088_18810127_e1_s04",
+    "box": [
+     0.5,
+     0.703,
+     0.627,
+     0.993
+    ],
+    "ocr_hint": "choice Minnesota, .- 70. Orais Wheat Choice\nrtu, at ut; no z do., vi U4(gi u. corn no.\nmixed Shelled, 42c; No. 2 white, 44;c; prime\nmixed ear, it:. Oats Ko 2, 3",
+    "distant_cities": [
+     "st louis"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
