@@ -1,0 +1,131 @@
+{
+ "issue": "ML_sn84027186_18730801e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9085,
+   "ocr_real_words": 0.935,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.936,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8023,
+   "ocr_real_words": 0.927,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.929,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 7682,
+   "ocr_real_words": 0.88,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.869,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8238,
+   "ocr_real_words": 0.914,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.907,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027186_18730801_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.035,
+    0.449,
+    0.154,
+    0.565
+   ],
+   "ocr_hint": "CORRECTED WEEKLY.\nExamine these Goods, Compare\nthem with the following Pri Prices, -\nces, Prices, & act accordingly.\nSUGAR\u2014A. Standard, 8 lls. for $1",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027186_18730801_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.453,
+    0.773,
+    0.573,
+    0.937
+   ],
+   "ocr_hint": "Independence Markets.\nWHKAT\nI1ARLKY\nBKANS\nCIIICKKNS\nBUTTER.\nueacon\nDeacon Sklui..\nGrubby and damaged hides two-thirds price of\ngood.\nINDEPENDENCE LUMBER MAR*\nCO",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027186_18730801_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.66,
+    0.474,
+    0.779,
+    0.649
+   ],
+   "ocr_hint": "FOR PRODUCE.\nlS**l-,o AL'cnt for the Celebrated\nWHtSSILLON EXCELSIOR\nReaping and Mowing Machine.\nJ.W.JOHNSTON.\nAliens! 18th. 1871\nNEW GROCERY!\nCor. of Main and ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 2,
+  "regions_added": 0,
+  "cost_usd": 0.00757,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

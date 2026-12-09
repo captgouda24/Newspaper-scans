@@ -1,0 +1,104 @@
+{
+ "issue": "ML_sn85026034_18760407e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9030,
+   "ocr_real_words": 0.922,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.921,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10251,
+   "ocr_real_words": 0.888,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.874,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10305,
+   "ocr_real_words": 0.832,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.059,
+   "ocr_q": 0.807,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9222,
+   "ocr_real_words": 0.836,
+   "ocr_clean": 0.94,
+   "ocr_digits": 0.068,
+   "ocr_q": 0.803,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026034_18760407_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.32,
+    0.518,
+    0.441,
+    0.692
+   ],
+   "ocr_hint": "Local Produce Market.\nFINDLAY, O., April 7, 1876.\nTurkeys 11 cents.\nDucks 10 cents.\nChickens 9 cents.\nGeose 4 cents.\nEggs, 12 cents.\nButter, 25 cents.\nHides, gr",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00602,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
