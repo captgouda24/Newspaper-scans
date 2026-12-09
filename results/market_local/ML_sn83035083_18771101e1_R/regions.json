@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn83035083_18771101e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7548,
+   "ocr_real_words": 0.898,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.899,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027194:1877110101:0094"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 6877,
+   "ocr_real_words": 0.911,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.901,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027194:1877110101:0095"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6940,
+   "ocr_real_words": 0.896,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.893,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027194:1877110101:0096"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5750,
+   "ocr_real_words": 0.902,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.899,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027194:1877110101:0097"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83035083_18771101_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.08,
+    0.462,
+    0.205,
+    0.58
+   ],
+   "ocr_hint": "qoantity, quality and prices. Save\nyour money, and go to Deerfield to do\nyour trading, go home satisfied, live\nlong aud die happy.\nDeerfield Pricks. Hickory-nut",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83035083_18771101_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.518,
+    0.344,
+    0.733,
+    0.526
+   ],
+   "ocr_hint": "FLOUR. King's Best, $8 00; O. K.. $7 00 8 33S 1\nDemand steady.\nWHEAT No, t ReJ. (1 23; No.l White $1\nCORN Shelled brings 55iaJ Me ears, 93c. RARLEV None In mark",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

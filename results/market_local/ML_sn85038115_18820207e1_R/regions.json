@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn85038115_18820207e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7402,
+   "ocr_real_words": 0.92,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.926,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602739A:1882020701:0067"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7312,
+   "ocr_real_words": 0.883,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.881,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602739A:1882020701:0068"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 7,
+   "ocr_words": 6039,
+   "ocr_real_words": 0.824,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.065,
+   "ocr_q": 0.808,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602739A:1882020701:0069"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6752,
+   "ocr_real_words": 0.813,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.067,
+   "ocr_q": 0.797,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602739A:1882020701:0070"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18820207_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.377,
+    0.465,
+    0.507,
+    0.666
+   ],
+   "ocr_hint": "55a60c Dressed turkeys, 15il6c per\npound; chickens, 1 2 n 1 3 per prud;\nducks 13 illc per pound; geese 9al0c.\nper pound.\nVinegar D mble strength wine vine vineg",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18820207_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.713,
+    0.69,
+    0.841,
+    0.911
+   ],
+   "ocr_hint": "Salt, per barrel 1 7jj\nSoap) country\nWood, perwrd 8 00\nWnnfliield Stork Mortvct.\nFtb. 6 Cattle Salio per pound\naheep 3a4o per pound. Hogs 4n6 pei\npound gross.\nF",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18820207_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.714,
+    0.484,
+    0.953,
+    0.66
+   ],
+   "ocr_hint": "Woodsfield Produce TIarket .\nooaascTSD wsax.i.v sr r. scirwam-ta. ;a\nflour. Der barrel ..17 00\nFlour per hundred 3 50\nWheat, per bushel 1 15ft 1 25\nCorn, 65a75\n",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

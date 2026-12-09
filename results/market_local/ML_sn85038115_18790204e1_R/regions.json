@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85038115_18790204e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8247,
+   "ocr_real_words": 0.832,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.813,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027418:1879020401:0523"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8770,
+   "ocr_real_words": 0.892,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.896,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027418:1879020401:0524"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 8010,
+   "ocr_real_words": 0.863,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.854,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027418:1879020401:0525"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7053,
+   "ocr_real_words": 0.822,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.81,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027418:1879020401:0526"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18790204_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.492,
+    0.39,
+    0.62,
+    0.573
+   ],
+   "ocr_hint": "COMMERCIAL.\nWoorisfivlil Pruduce tlarket.\nOOBBBCTSS WKSKLT BT P SCHVM&CHVB Jtt\nMondaT, February 3, 1879.\nFlour, per barrel...... ....$4 755 00\nFlour, per hundre",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18790204_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.493,
+    0.628,
+    0.623,
+    0.891
+   ],
+   "ocr_hint": "503 85c; light, 3 55(a) 3 60c; mixed,\n303 40?.\nCattle 1015j; lower: shipping\n954 30c ; other grades ateady ateady-Sheep -\nSheep ateady-Sheep 3(34 80c.\nEast LIbe",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,107 @@
+{
+ "issue": "ML_2010270509_18830816e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10367,
+   "ocr_real_words": 0.929,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.932,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7701,
+   "ocr_real_words": 0.921,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.093,
+   "ocr_q": 0.916,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10923,
+   "ocr_real_words": 0.912,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.063,
+   "ocr_q": 0.899,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 11421,
+   "ocr_real_words": 0.928,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.929,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "2010270509_18830816_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.13,
+    0.216,
+    0.247,
+    0.314
+   ],
+   "ocr_hint": "An exchange predicts that the \u2019market*\naill open this summer with flax at a good\nprice, ubout $.95 or $1.00; Oats from\n20 ct* up; rye aliout 80c, and wheat in t",
+   "distant_hint": false
+  },
+  {
+   "page_id": "2010270509_18830816_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.534,
+    0.694,
+    0.653,
+    0.922
+   ],
+   "ocr_hint": "COMMERCIAL.\nWHEAT\u2014NOr 2. 83*\nBarley\u2014jSTo. 2.. 63\nBarley\u2014No. 3.\nItYK\u2014No. 3. 44\nCorn'\u2014No. 2....*.\nOats\u2014No. 2. 27*\nFlour\u2014Wheat Graham.. 2 25\nChop Feed\u2014Per cwt. 90\n",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

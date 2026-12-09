@@ -1,0 +1,107 @@
+{
+ "issue": "ML_sn85038158_18731002e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8514,
+   "ocr_real_words": 0.926,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.933,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11141,
+   "ocr_real_words": 0.926,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.931,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 8178,
+   "ocr_real_words": 0.904,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.902,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7298,
+   "ocr_real_words": 0.892,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.893,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18731002_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.036,
+    0.26,
+    0.154,
+    0.425
+   ],
+   "ocr_hint": "PRODUCE!\nC. B. MILLER,\nW ATE of tbe firm of Amen, Killer Oa, will\na J oeuttnae the Ketail Urocery ana rroa nee trade,\nat tbe-oldetaod High street, opposite the ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038158_18731002_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.639,
+    0.248,
+    0.757,
+    0.644
+   ],
+   "ocr_hint": "Sealers are paying the following prices for the\nvarious articles named :\nWheat, Red, bushel, new 1 SWa 1 30\n\" White \"...\nCorn,..., \"Sa 50\nOats, . ao '\nBarley, F",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
