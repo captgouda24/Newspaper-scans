@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn85038180_18750204e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4426,
+   "ocr_real_words": 0.886,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.877,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_konscak_ver01:data:sn85038180:00296029014:1875020401:0375"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3147,
+   "ocr_real_words": 0.881,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.865,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_konscak_ver01:data:sn85038180:00296029014:1875020401:0376"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6805,
+   "ocr_real_words": 0.931,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.004,
+   "ocr_q": 0.945,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_konscak_ver01:data:sn85038180:00296029014:1875020401:0377"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4214,
+   "ocr_real_words": 0.918,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.925,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_konscak_ver01:data:sn85038180:00296029014:1875020401:0378"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038180_18750204_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.842,
+    0.437,
+    0.927,
+    0.529
+   ],
+   "ocr_hint": "PRODUCE !",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038180_18750204_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.383,
+    0.503,
+    0.512,
+    0.645
+   ],
+   "ocr_hint": "JACKSON MARKETS.\nCORRECTED WEEKLY BY BICE i COLVIJf, MAI'S\nDealers are paying the following prices for the\narticles named :\nWheat. Sbn.. S 1 Mai 15\nCorn, 60a Co",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038180_18750204_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.495,
+    0.698,
+    0.624,
+    0.92
+   ],
+   "ocr_hint": "COUNTKY PRODUCE,\nFAMILY GROCERIES,\nCANNED GOODS,\nBREAKFAST BACON, '\nSUGAR-CURED HAMS,\nFRESH IVT E A. T\n' In their season,\nAIN STREET,\nOpposite Public Square.\nni",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
