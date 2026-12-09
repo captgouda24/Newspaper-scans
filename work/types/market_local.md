@@ -38,7 +38,7 @@ If a zoom could not be pre-fetched, `next` says "no images pre-fetched" and prin
 (Use the real paths, and the repository path of your own checkout.)
 
 ## Worker rules
-1. **Look only at the flagged regions.** Do not fetch page overviews or tiles, except for a page listed in `pages_without_ocr` (see 4). For each region fetch a zoom (the feeder normally fetches these, and the overviews of rule 4, before the reader starts, with the box padded by 0.01 across and 0.10 up and down, small gaps between zooms of a page bridged):
+1. **Look only at the flagged regions.** Do not fetch page overviews or tiles, except for a page listed in `pages_without_ocr` (see 4). For each region fetch a zoom (the feeder normally fetches these, and the overviews of rule 4, before the reader starts, with the box padded by 0.01 across and 0.10 up and down, small gaps between zooms of a page bridged; a region is widened to at least 0.17 of the page, and a continuation zoom covers what lies below it down to 0.40 under its top):
    `python3 -I scripts/ads/fetch_page_tiles.py --zoom <page_id> <x0> <y0> <x1> <y1> $P $W/pages`
    If a report runs past the region's edge (cut off at top or bottom, or continued in the next column), fetch one more zoom to cover the rest. Zoom further on any unclear figure.
 2. Most regions are not market reports: retail ads, articles, crop statistics. Skip those (mention them in `notes` only if they look close).
@@ -49,7 +49,7 @@ If a zoom could not be pre-fetched, `next` says "no images pre-fetched" and prin
    Not market reports: store retail ads (skip), tax valuation lists, prize lists, crop yields, feed-value tables.
 6. **Transcribe exactly what is printed; never invent rows or prices.** Write your best reading of every digit. A faint, smudged or broken digit goes in square brackets with your reading: `4[0]`, `1.[0]0`, `12[½]`. Use `?` only for a digit you cannot read at all (no reasonable reading). A bracketed guess keeps the price and flags the doubt; a `?` loses the price.
 7. One row per printed price, prices in running text included (a paragraph of flour brands with their prices). "Wheat ... 60@65" is one row with a range; buying and selling columns are two rows. Repeat the commodity on every grade line ("Hogs — heavy", "Hogs — light").
-8. If a report, part or column is labelled as buying or selling prices ("Prices paid", "We pay", "Buying", "Selling", "Retail", "Wholesale"), keep that label in the `section` of each of its rows, as printed ("Retail prices", "Buying prices for country produce"), with any other section words. (The panel uses it to separate prices paid to farmers from store prices: `scripts/markets/price_side.py`, notes/price_side.md.)
+8. If a report, part or column is labelled as buying or selling prices ("Prices paid", "We pay", "Buying", "Selling", "Retail", "Wholesale"), keep that label in the `section` of each of its rows, as printed ("Retail prices", "Buying prices for country produce"), with any other section words. If a note under the heading says what the columns mean, give each column its own row with side buying/selling, and put the note's words for that row's column in `section` ('Country produce: merchants paying', 'Wholesale', 'Retail'). Two figures joined by @ or / that the note calls two columns are two rows, not a range (notes/crop_headnote_fix.md). (The panel uses it to separate prices paid to farmers from store prices: `scripts/markets/price_side.py`, notes/price_side.md.)
 
 ## Output (`out/issue.json`)
 ```

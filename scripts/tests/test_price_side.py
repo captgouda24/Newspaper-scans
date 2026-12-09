@@ -249,6 +249,44 @@ def test_reader_rule_keeps_labels_in_section():
                                                                {"pages": [], "task_id": "x"}, [])
 
 
+def test_buying_column_city_packed_and_store_goods():
+    """Lexington, Mo. (notes/headnote_columns.md): left column = wholesale / what merchants pay. A buying-column row
+    of a packer's good ("City S. C. hams", sugar cured) or a store good is a wholesale price, not a farm price"""
+    rows = [dict(side="buying", commodity_text="City S. C. hams", product="ham"),
+            dict(side="buying", commodity_text="Hams", grade_text="sugar cured", product="ham"),
+            dict(side="buying", commodity_text="Shoulders", grade_text="S.C.", product="ham"),
+            dict(side="buying", commodity_text="Salt", product="salt"),
+            dict(side="buying", commodity_text="Hams", product="ham"),
+            dict(side="buying", commodity_text="Wheat", product="wheat"),
+            dict(side="selling", commodity_text="City S. C. hams", product="ham"),
+            dict(side="unspecified", commodity_text="City hams", product="ham")]
+    S.assign_report({"heading": "Lexington Market."}, rows)
+    got = [(r["price_side"], r["price_side_level"], r["price_side_flag"], S.analysis_default(r)) for r in rows]
+    assert got[0] == ("buy", "wholesale", "city_packed_buy", 0)
+    assert got[1] == ("buy", "wholesale", "city_packed_buy", 0)
+    assert got[2] == ("buy", "wholesale", "city_packed_buy", 0)
+    assert got[3] == ("buy", "wholesale", "store_good_buy", 0)
+    assert got[4] == ("buy", "farmgate", "", 1)                  # country hams bought: a farm price
+    assert got[5][:2] == ("buy", "farmgate") and got[5][3] == 1
+    assert got[6][0] == "sell" and got[6][2] == "" and got[6][3] == 0
+    assert got[7][2] != "city_packed_buy"                        # not a buying column: rule not applied
+    assert S.analysis_default(dict(price_side="buy", good_class="dual", price_side_conf="high",
+                                   price_side_flag="city_packed_buy")) == 0
+    assert not S.CITY_PACKED.search("Cityville wheat") and not S.CITY_PACKED.search("Sacks")
+
+
+def test_reader_rule_headnote_columns():
+    """rule 8 (notes/crop_headnote_fix.md): a headnote that defines the columns -> one row per column with side and
+    the note's words in section; 'a@b' or 'a / b' called two columns is two rows, not a range"""
+    import prefetch_zooms as pz
+    import single_reader as sr
+    for text in (pz.RULES_BASE, sr.rules_text()):
+        assert "If a note under the heading says what the columns mean" in text
+        assert '"Country produce: merchants paying"' in text and "two rows, not a range" in text
+    md = (ROOT / "work" / "types" / "market_local.md").read_text(encoding="utf-8")
+    assert "If a note under the heading says what the columns mean" in md and "two rows, not a range" in md
+
+
 if __name__ == "__main__":
     fns = [v for k, v in sorted(globals().items()) if k.startswith("test_") and callable(v)]
     for f in fns:

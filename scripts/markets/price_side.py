@@ -28,7 +28,8 @@ first; selling prices measure store markups. This module labels every row, witho
   price_side_level  farmgate | wholesale | retail (when a cue says so)
   price_side_cue    the cue text that decided it (for checking)
   price_side_flag   contradictions: label_conflict (row label vs section/heading), store_good_buy (coffee, sugar...
-                    under a buying label), farm_good_sell (raw grain under a retail label), wholesale_farm (a farm
+                    under a buying label), city_packed_buy (a buying column's "City", "S. C." or sugar-cured good: level
+                    wholesale, low, out of analysis_default; a store good there gets level wholesale too), farm_good_sell (raw grain under a retail label), wholesale_farm (a farm
                     good under a "wholesale" label only: unknown, because in a country town "wholesale" is often
                     what merchants pay, in a city what jobbers charge)
 
@@ -265,11 +266,21 @@ def assign_report(rep, rows):
                 o = ("unknown", "", "", "", "", "")
         if o[0] == "unknown":
             o = ("unknown", o[1], "", o[3], o[4], o[5])
+        if o[0] == "buy" and o[1] == "column" and (good == "store" or CITY_PACKED.search(
+                " ".join(str(w.get(k) or "") for k in ("commodity_text", "grade_text")))):
+            # a buying column's packer or store good ("City S. C. hams", salt): what merchants pay a packer or
+            # jobber, not a farm price (Lexington, Mo.: left column = wholesale; notes/crop_headnote_fix.md)
+            o = (o[0], o[1], "low", "wholesale", o[4], o[5] or "city_packed_buy")
         (w["price_side"], w["price_side_source"], w["price_side_conf"], w["price_side_level"], w["price_side_cue"],
          w["price_side_flag"]) = o
         for k in ("_weak", "_weakcue", "_mixed"):
             w.pop(k, None)
     return rows
+
+
+# a city-packed good (a packer's product, not a farmer's): "City S. C. hams", "sugar cured", "S.C. shoulders"
+CITY_PACKED = re.compile(r"\bcity\b|\bS\.\s*C\.|\bsugar[\s-]*cur", re.I)
+FLAG_OUT = {"city_packed_buy", "store_good_buy"}      # buying-column rows kept out of analysis_default
 
 
 # sides decided by something printed (a column, the row's words, a section, the heading, a one-sided report)
@@ -290,7 +301,7 @@ def analysis_default(r):
     """1 if the row belongs in the default analysis sample (pass-through, trade costs): a farm or dual good on the
     BUY side at high or medium confidence, plus butter, eggs and potatoes bought in an unlabelled list of farm goods
     (report_goods, low). Store markups use price_side == 'sell' instead."""
-    if r.get("price_side") != "buy" or r.get("good_class") not in ("farm", "dual"):
+    if r.get("price_side") != "buy" or r.get("good_class") not in ("farm", "dual") or r.get("price_side_flag") in FLAG_OUT:
         return 0
     return int(r.get("price_side_conf") in ("high", "medium") or
                (r.get("good_class") == "dual" and r.get("price_side_source") == "report_goods"

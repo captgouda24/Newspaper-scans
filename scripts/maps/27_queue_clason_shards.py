@@ -3,7 +3,7 @@ work/map_shards.csv, skipping tiles already queued. PA tiles that overlap the pi
 more than half are skipped (already read).
 Usage: python scripts/maps/27_queue_clason_shards.py"""
 import glob, os, pandas as pd
-OCR = os.environ.get("OCR_DIR", "/tmp/claude-0/s/458128740077/scratchpad/ocr")
+OCR = os.environ.get("OCR_DIR", "work/maps/ocr")   # set OCR_DIR to the Clason OCR words folder
 CLASSES = "concrete,paved,hard_surfaced,graveled,improved,other_thoroughfare"
 def legend_box(slug):
     """Legend crop from the OCR words: cluster around 'Thoroughfares'/'Graveled'/'LEGEND', padded."""

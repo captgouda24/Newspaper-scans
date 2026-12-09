@@ -281,6 +281,42 @@ def test_tab_realignment():
 
 
 def test_gap_bridging():
+    old_min = pz.MIN_W, pz.MIN_BELOW
+    pz.MIN_W = pz.MIN_BELOW = 0            # the bridging logic alone (minimum zoom size: test_minimum_zoom_size)
+    try:
+        _gap_bridging()
+    finally:
+        pz.MIN_W, pz.MIN_BELOW = old_min
+
+
+def test_minimum_zoom_size():
+    """a region narrower than MIN_W is widened about its centre; below a region whose zooms stop short of MIN_BELOW
+    below its top, a separate continuation zoom (not a taller zoom: resolution) overlapping the one above
+    (Alma 1889: heading-only region; Napoleon 1884 / Wichita 1905: the rest of the report below; crop_headnote_fix)"""
+    R = lambda b, pid="p": dict(page_seq=5, page_id=pid, box=b)
+    alma = [z["box"] for z in pz.plan([R([0.069, 0.01, 0.157, 0.099])])]      # the heading block only
+    assert alma == [[0.018, 0.0, 0.208, 0.199], [0.018, 0.169, 0.208, 0.41]], alma
+    assert alma[0][0] <= 0.04 and alma[0][2] >= 0.19 and alma[1][3] >= 0.20     # the whole report (0.04-0.19, to 0.20)
+    edge = [z["box"] for z in pz.plan([R([0.95, 0.5, 0.98, 0.55])])]           # right edge: shifted onto the page
+    assert edge == [[0.82, 0.4, 1.0, 0.65], [0.82, 0.62, 1.0, 0.9]], edge
+    assert [z["box"] for z in pz.plan([R([0.1, 0.8, 0.4, 0.9])])] == [[0.09, 0.7, 0.41, 1.0]]   # nothing below
+    assert [z["box"] for z in pz.plan([R([0.1, 0.2, 0.4, 0.5])])] == [[0.09, 0.1, 0.41, 0.6]]   # tall enough
+    assert [z["box"] for z in pz.plan([R([0.1, 0.2, 0.4, 0.48])])] == [[0.09, 0.1, 0.41, 0.58]]  # < 0.03 short
+    # stacked regions of one column: the zooms below count as coverage, no duplicate continuations
+    col = [z["box"] for z in pz.plan([R([0.2, 0.1, 0.4, 0.15]), R([0.2, 0.3, 0.4, 0.35])])]
+    assert col == [[0.19, 0.0, 0.41, 0.25], [0.19, 0.2, 0.41, 0.45], [0.19, 0.42, 0.41, 0.7]], col
+    # another column or page does not count
+    two = pz.plan([R([0.2, 0.1, 0.4, 0.15]), R([0.6, 0.1, 0.8, 0.5])])
+    assert [z["box"] for z in two if z["box"][0] < 0.5] == [[0.19, 0.0, 0.41, 0.25], [0.19, 0.22, 0.41, 0.5]], two
+    old = pz.MIN_W, pz.MIN_BELOW
+    pz.MIN_W = pz.MIN_BELOW = 0
+    try:
+        assert [z["box"] for z in pz.plan([R([0.069, 0.01, 0.157, 0.099])])] == [[0.059, 0.0, 0.167, 0.199]]
+    finally:
+        pz.MIN_W, pz.MIN_BELOW = old
+
+
+def _gap_bridging():
     R = lambda y0, y1, x0=0.1, x1=0.3: dict(page_seq=7, page_id="p", box=[x0, y0, x1, y1])
     # padded 0.10 above and below: [0.1, 0.32] and [0.35, 0.58], gap 0.03, union 0.48 high
     assert [z["box"] for z in pz.plan([R(0.2, 0.22), R(0.45, 0.48)])] == [[0.09, 0.1, 0.31, 0.58]]  # merged
@@ -308,7 +344,7 @@ def test_large_regions_are_tiled():
     xs = sorted({tuple(z["box"][0::2]) for z in zs})
     assert xs[0][1] - xs[1][0] >= pz.TILE_OVERLAP - 1e-9           # neighbours overlap
     one = pz.plan([dict(page_seq=5, page_id="p", box=[0.1, 0.2, 0.25, 0.45])])
-    assert len(one) == 1 and "region" not in one[0]
+    assert len(one) == 2 and all("region" not in z for z in one)      # the zoom and its continuation, untiled
     head = sr.head("ML_x_18950418e1", "/nonexistent", [dict(zs[0], kind="zoom", path="a.jpg")])
     assert "tiles overlap" in head
 

@@ -66,6 +66,13 @@ class Sandbox:
     def _origin(self, head_only):
         self.origin = self.base / "origin.git"
         git("clone", "--quiet", "--bare", "--shared", "--branch", "main", str(ROOT), str(self.origin), env=self.genv)
+        # a worktree's local `main` is often stale (it is never checked out there): use GitHub's main as fetched
+        # (origin/main) when this checkout has it, so the sandbox has today's scripts (self_update.py...)
+        # (SMOKE_MAIN_REF=HEAD tests this checkout's commit as main, e.g. a branch before it is merged)
+        ref = os.environ.get("SMOKE_MAIN_REF", "refs/remotes/origin/main")
+        r = sh(["git", "rev-parse", "--verify", "-q", ref], cwd=ROOT, env=self.genv, check=False)
+        if r.returncode == 0 and r.stdout.strip():
+            git("update-ref", "refs/heads/main", r.stdout.strip(), cwd=self.origin, env=self.genv)
         self.stage = self.base / "stage"
         self._sparse_clone(self.origin, self.stage, self.genv)
         changed = []

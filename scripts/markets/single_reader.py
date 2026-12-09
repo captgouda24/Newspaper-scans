@@ -360,6 +360,8 @@ def ask(tid, P, zooms, model, effort, cmd, engine="claude", extra=None):
     return single_call(c, model, effort, cmd)
 
 
+MORE_ROUNDS = 2       # re-reads with enlarged zooms per issue: a second one when the re-read still says a report is
+# cut off (Alma 1889: in 2 of 5 gold runs the one enlargement was not enough; notes/crop_headnote_fix.md)
 EXT = {"top": 0.15, "bottom": 0.15, "left": 0.08, "right": 0.08}   # how far a zoom grows on a MORE request
 CUT = re.compile(r"cut off|cut-off|cuts off|crop|truncat|continues (below|above|beyond|past|off|on)|runs? (off|past|"
                  r"beyond)|beyond the (image|edge|bottom|top)|past the (image|edge|bottom|top)|(bottom|top|right|left) "
@@ -430,7 +432,8 @@ def enlarge(zooms, want, P, W):
 
 def read_single(tid, P, W, zooms, model=MODEL, effort=EFFORT, cmd="claude", engine="claude"):
     """read one issue single-shot (engine "claude": `claude -p`; "codex": `codex exec`). A reply that asks for more of
-    an image (MORE, or a report it says is cut off at a zoom's edge) is read again once with that zoom enlarged; then
+    an image (MORE, or a report it says is cut off at a zoom's edge) is read again with that zoom enlarged (up to
+    MORE_ROUNDS times, while the re-read still asks); then
     one retry on an invalid reply. On success writes W/issue.tsv. Returns a record (with "zooms": the images finally
     shown)."""
     r = ask(tid, P, zooms, model, effort, cmd, engine)
@@ -439,18 +442,20 @@ def read_single(tid, P, W, zooms, model=MODEL, effort=EFFORT, cmd="claude", engi
         return dict(cost=r["cost"], tokens=r["tokens"], retried=False, first_errors=[r.get("error")], enlarged=0,
                     zooms=zooms, ok=False, errors=[r.get("error") or "login failed"], text="", call_failed=True,
                     auth=True, usage=add_usage(r), calls=r.get("calls") or 0, why0=r.get("why0"))
-    enlarged = 0
-    want = more_requests(r["text"], tid, zooms) if r["ok"] and W else {}
-    if want:
-        z2 = enlarge(zooms, want, P, W)
-        if z2:
-            cost, tokens = r["cost"], r["tokens"]
-            zooms, enlarged = z2, len(want)
-            r = ask(tid, P, zooms, model, effort, cmd, engine)
-            calls.append(r)
-            r = {**r, "cost": r["cost"] + cost, "tokens": r["tokens"] + tokens}
+    enlarged = rounds = 0
+    while rounds < MORE_ROUNDS:
+        want = more_requests(r["text"], tid, zooms) if r["ok"] and W else {}
+        z2 = enlarge(zooms, want, P, W) if want else None
+        if not z2 or [z["box"] for z in z2] == [z["box"] for z in zooms]:
+            break                      # nothing asked, a fetch failed, or the zooms cannot grow (page edge)
+        cost, tokens = r["cost"], r["tokens"]
+        zooms, enlarged, rounds = z2, enlarged + len(want), rounds + 1
+        r = ask(tid, P, zooms, model, effort, cmd, engine)
+        calls.append(r)
+        r = {**r, "cost": r["cost"] + cost, "tokens": r["tokens"] + tokens}
     errs = check(r["text"], tid, P, zooms)[0] if r["ok"] else [r.get("error") or "no reply"]
-    rec = dict(cost=r["cost"], tokens=r["tokens"], retried=False, first_errors=errs, enlarged=enlarged, zooms=zooms)
+    rec = dict(cost=r["cost"], tokens=r["tokens"], retried=False, first_errors=errs, enlarged=enlarged, zooms=zooms,
+               more_rounds=rounds)
     if errs and r["ok"]:
         r = ask(tid, P, zooms, model, effort, cmd, engine,
                 "Your earlier reply:\n----\n" + (r["text"] or "").strip() + "\n----\n" +
