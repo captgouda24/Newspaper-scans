@@ -1,0 +1,96 @@
+{
+ "issue": "ML_sn90051081_19050107e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2291,
+   "ocr_real_words": 0.925,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.925,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:cohi:batch_cohi_halfway_ver01:data:sn90051081:00383341541:1905010701:1119"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4221,
+   "ocr_real_words": 0.96,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.006,
+   "ocr_q": 0.971,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:cohi:batch_cohi_halfway_ver01:data:sn90051081:00383341541:1905010701:1120"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3665,
+   "ocr_real_words": 0.962,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.005,
+   "ocr_q": 0.97,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:cohi:batch_cohi_halfway_ver01:data:sn90051081:00383341541:1905010701:1121"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3970,
+   "ocr_real_words": 0.906,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.907,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:cohi:batch_cohi_halfway_ver01:data:sn90051081:00383341541:1905010701:1122"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn90051081_19050107_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.494,
+    0.462,
+    0.654,
+    0.641
+   ],
+   "ocr_hint": "For-O e-Grain and Fsrni Implements\nCash for a ton each of rye and oats.\nAlso riding plow, scraper, lever-tooth\nharrow, blacksmith forge, etc. Ad Address -\ndress",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true
+ }
+}

@@ -1,0 +1,108 @@
+{
+ "issue": "ML_sn85025407_18930915e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4986,
+   "ocr_real_words": 0.834,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.82,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mdu:batch_mdu_easton_ver02:data:sn85025407:00279522102:1893091501:0431"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5710,
+   "ocr_real_words": 0.753,
+   "ocr_clean": 0.903,
+   "ocr_digits": 0.051,
+   "ocr_q": 0.694,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mdu:batch_mdu_easton_ver02:data:sn85025407:00279522102:1893091501:0432"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5947,
+   "ocr_real_words": 0.848,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.835,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mdu:batch_mdu_easton_ver02:data:sn85025407:00279522102:1893091501:0433"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6375,
+   "ocr_real_words": 0.846,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.829,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mdu:batch_mdu_easton_ver02:data:sn85025407:00279522102:1893091501:0434"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85025407_18930915_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.657,
+    0.818,
+    0.7,
+    0.901
+   ],
+   "ocr_hint": "Produce",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85025407_18930915_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.197,
+    0.408,
+    0.435,
+    0.501
+   ],
+   "ocr_hint": "COUNTRY produce.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true
+ }
+}
