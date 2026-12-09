@@ -1,0 +1,136 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_2019270501_18991201e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16
+ ],
+ "reports": [
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.24,
+    0.545,
+    0.37,
+    0.66
+   ],
+   "distant": false,
+   "heading": "Markt-Bericht. Grand Island.",
+   "market_place": "Grand Island",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Weizen",
+     "grade_text": null,
+     "price_text": "46-50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Hafer",
+     "grade_text": null,
+     "price_text": "19[½]",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Korn",
+     "grade_text": "geschält",
+     "price_text": "21-24",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Grand Island",
+    "state": "NE",
+    "lat": 40.920027,
+    "lon": -98.351412,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.24,
+    0.66,
+    0.37,
+    0.78
+   ],
+   "distant": true,
+   "heading": "Chicago.",
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 558.1,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.24,
+    0.78,
+    0.37,
+    0.87
+   ],
+   "distant": true,
+   "heading": "Süd-Omaha.",
+   "market_place": "Omaha",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Omaha",
+    "state": "NE",
+    "lat": 41.2586096,
+    "lon": -95.937792,
+    "miles": 127.8,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "The Grand Island column on page 8 is tiny print and only partly readable. Rows after the first three are unreadable and were omitted."
+}

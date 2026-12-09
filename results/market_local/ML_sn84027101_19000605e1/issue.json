@@ -1,0 +1,86 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84027101_19000605e1",
+ "pages_checked": [
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.5,
+    0.11,
+    0.68,
+    0.28
+   ],
+   "distant": false,
+   "heading": "Marktberichte. Für den Großverkauf.",
+   "market_place": "Dubuque",
+   "date_text": "Dubuque, den 2. Juni.",
+   "source_text": null,
+   "note": "Only the first lines are readable at overview resolution; enlargement requested.",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Hafer",
+     "grade_text": null,
+     "price_text": "2[5]@2[6]c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Korn",
+     "grade_text": "Altes",
+     "price_text": "2[5]@2[6]c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Dubuque",
+    "state": "IA",
+    "lat": 42.505512,
+    "lon": -90.667314,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.5,
+    0.28,
+    0.68,
+    0.35
+   ],
+   "distant": true,
+   "heading": "Chicago, den 2. Juni. Getreide / Provisionen / Viehmarkt",
+   "market_place": "Chicago",
+   "date_text": "Chicago, den 2. Juni.",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 161.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Only page 8 has market reports. Most of the Dubuque wholesale list is too small to read at overview resolution; only the first two rows are given."
+}
