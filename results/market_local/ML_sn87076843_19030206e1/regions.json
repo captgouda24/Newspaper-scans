@@ -1,0 +1,79 @@
+{
+ "issue": "ML_sn87076843_19030206e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282759:1903020601:0041"
+  },
+  {
+   "page_seq": 2,
+   "ocr": false,
+   "note": "no OCR in the bulk file"
+  },
+  {
+   "page_seq": 3,
+   "ocr": false,
+   "note": "no OCR in the bulk file"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282759:1903020601:0042"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282759:1903020601:0043"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282759:1903020601:0044"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_19030206_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.024,
+    0.165,
+    0.245,
+    0.331
+   ],
+   "ocr_hint": "Lard cor 100 tbs lOKtolltfc\nBalls 08 t0 W\nBtcers (live) ZZ'.Vvi i COFFEE.\nCows 02W to 03o\nCalvcstdrcsted) 7 to 8Mo\nCalves (llvo) Vi\";60.? rS\nPork, nor bbi 17l?i",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [
+  2,
+  3
+ ],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
