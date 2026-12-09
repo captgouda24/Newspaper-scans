@@ -1,0 +1,91 @@
+{
+ "issue": "ML_sn84022835_18820720e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4805,
+   "ocr_real_words": 0.663,
+   "ocr_clean": 0.867,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.587,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5282,
+   "ocr_real_words": 0.683,
+   "ocr_clean": 0.872,
+   "ocr_digits": 0.055,
+   "ocr_q": 0.609,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6105,
+   "ocr_real_words": 0.719,
+   "ocr_clean": 0.9,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.661,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84022835_18820720_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.051,
+    0.662,
+    0.178,
+    0.755
+   ],
+   "ocr_hint": "Country produce bought ami sold.\nKEDCLOm, - XE!1KASK..",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84022835_18820720_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.065,
+    0.656,
+    0.19,
+    0.747
+   ],
+   "ocr_hint": "Country produce bought and sold.\nrnrTOrn - XERRVSK- !",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

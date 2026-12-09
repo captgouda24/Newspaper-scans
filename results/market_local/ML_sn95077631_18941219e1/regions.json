@@ -1,0 +1,111 @@
+{
+ "issue": "ML_sn95077631_18941219e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4710,
+   "ocr_real_words": 0.91,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.054,
+   "ocr_q": 0.912,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_flint_ver01:data:sn95077631:00296023991:1894121901:0944"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5165,
+   "ocr_real_words": 0.898,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.076,
+   "ocr_q": 0.903,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_flint_ver01:data:sn95077631:00296023991:1894121901:0945"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5834,
+   "ocr_real_words": 0.865,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.868,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_flint_ver01:data:sn95077631:00296023991:1894121901:0946"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6746,
+   "ocr_real_words": 0.876,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.875,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_flint_ver01:data:sn95077631:00296023991:1894121901:0947"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn95077631_18941219_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.612,
+    0.547,
+    0.735,
+    0.694
+   ],
+   "ocr_hint": "The following quotations are copied\nApples, 2.29 to $3.20 per barrel.\nButter, 15e to 2Bc per pound.\nFowls. 6c to 7c per pound.\nTurkeys. 7c to Be per pound.\nEggs",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn95077631_18941219_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.171,
+    0.784,
+    0.293,
+    0.876
+   ],
+   "ocr_hint": "The Latest Markets and Commercial Agriculture\npondents Correspondents at the Oenaral and Local Market Centers",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

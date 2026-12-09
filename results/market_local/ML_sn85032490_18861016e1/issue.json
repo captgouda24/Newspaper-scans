@@ -1,0 +1,119 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85032490_18861016e1",
+ "pages_checked": [
+  5
+ ],
+ "reports": [
+  {
+   "page_seq": 5,
+   "bbox": [
+    0.43,
+    0.214,
+    0.58,
+    0.262
+   ],
+   "distant": true,
+   "heading": "New York Grain.",
+   "market_place": "New York",
+   "date_text": "October 15.",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 1262.7,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 5,
+   "bbox": [
+    0.43,
+    0.265,
+    0.58,
+    0.4
+   ],
+   "distant": true,
+   "heading": "Chicago Grain and Produce.",
+   "market_place": "Chicago",
+   "date_text": "October 15.",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 588.9,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 5,
+   "bbox": [
+    0.43,
+    0.405,
+    0.58,
+    0.54
+   ],
+   "distant": true,
+   "heading": "Kansas City Grain and Produce.",
+   "market_place": "Kansas City",
+   "date_text": "October 15.",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Kansas City",
+    "state": "KS",
+    "lat": 39.1141708,
+    "lon": -94.627457,
+    "miles": 176.7,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 5,
+   "bbox": [
+    0.43,
+    0.542,
+    0.58,
+    0.565
+   ],
+   "distant": true,
+   "heading": "St. Louis Grain and Produce.",
+   "market_place": "St. Louis",
+   "date_text": "October 15.",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Saint Louis",
+    "state": "MO",
+    "lat": 38.6272733,
+    "lon": -90.1978889,
+    "miles": 393.1,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "The page opens with \"New York Money Markets\" (New York, October 15): money rates, bonds and stock quotations, not a produce market, so it is skipped. The St. Louis report runs past the bottom of image 2, so its bbox is estimated. The bboxes are approximate."
+}
