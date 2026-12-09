@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn85038088_18800429e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10200,
+   "ocr_real_words": 0.894,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.897,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028885:1880042901:0213"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7192,
+   "ocr_real_words": 0.844,
+   "ocr_clean": 0.951,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.82,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028885:1880042901:0214"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5683,
+   "ocr_real_words": 0.724,
+   "ocr_clean": 0.929,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.687,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028885:1880042901:0215"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 11066,
+   "ocr_real_words": 0.801,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.777,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028885:1880042901:0216"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038088_18800429_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.713,
+    0.442,
+    0.84,
+    0.589
+   ],
+   "ocr_hint": "HIGHEST prices paid. Send full description.\nAddress B. A. BETTS, IIS X. Third Ntreet.\nPlutarch's Lives of\nTranslated bv PRT PES. 3 vols. Nearly 1,800 pagei.\nPri",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn85038088_18800429_e1_s04",
+    "box": [
+     0.494,
+     0.692,
+     0.731,
+     0.996
+    ],
+    "ocr_hint": "CTN CINN ATl.-Flour-Wirfler famlljr, 15 00(95 50;\nfancy, $5 65(36 60; patent $6 50(37 60; spring 5 50\n(fr.6 25; extra, $4 6U(a4 60; superfine, tS9U(gi4 25. Rye\n",
+    "distant_cities": [
+     "cincinnati"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

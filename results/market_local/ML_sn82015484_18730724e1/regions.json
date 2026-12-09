@@ -1,0 +1,99 @@
+{
+ "issue": "ML_sn82015484_18730724e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9969,
+   "ocr_real_words": 0.859,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.859,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_allen_ver02:data:sn82015484:0029455564A:1873072401:0699"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8678,
+   "ocr_real_words": 0.763,
+   "ocr_clean": 0.944,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.735,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_allen_ver02:data:sn82015484:0029455564A:1873072401:0700"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6596,
+   "ocr_real_words": 0.635,
+   "ocr_clean": 0.898,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.583,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_allen_ver02:data:sn82015484:0029455564A:1873072401:0701"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7100,
+   "ocr_real_words": 0.814,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.799,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_allen_ver02:data:sn82015484:0029455564A:1873072401:0702"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn82015484_18730724_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.398,
+    0.307,
+    0.544,
+    0.449
+   ],
+   "ocr_hint": "Cattle AcUve: moillum to choice 13 S03 (0, beef cows\nand heifers 13 1033 00- Texana tl 75J 80.\nHogs Lower; 13 534 10.\nFlour Steady.\nWheat-Lower; No. I sprit- 1 ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
