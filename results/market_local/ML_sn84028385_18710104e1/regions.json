@@ -1,0 +1,114 @@
+{
+ "issue": "ML_sn84028385_18710104e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 11719,
+   "ocr_real_words": 0.799,
+   "ocr_clean": 0.943,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.769,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11461,
+   "ocr_real_words": 0.793,
+   "ocr_clean": 0.944,
+   "ocr_digits": 0.062,
+   "ocr_q": 0.765,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 9555,
+   "ocr_real_words": 0.834,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.813,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8396,
+   "ocr_real_words": 0.812,
+   "ocr_clean": 0.941,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.78,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028385_18710104_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.647,
+    0.437,
+    0.767,
+    0.557
+   ],
+   "ocr_hint": "\"badgering,\" even at the low prices I\nprevalent 8ou the closing days of last j\nweek. Among to-day s arrivals were (\nsome very hne cattle ; but they were the i\ne",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028385_18710104_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.751,
+    0.02,
+    0.868,
+    0.105
+   ],
+   "ocr_hint": "Retail Price Current. Corrected Weekly. '.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00484,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3,
+   4
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
