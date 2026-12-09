@@ -1,0 +1,148 @@
+{
+ "issue": "ML_sn85034457_18720905e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8351,
+   "ocr_real_words": 0.93,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.939,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn85034457:00280774832:1872090501:0277"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3295,
+   "ocr_real_words": 0.919,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.918,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn85034457:00280774832:1872090501:0278"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 9195,
+   "ocr_real_words": 0.851,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.056,
+   "ocr_q": 0.846,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn85034457:00280774832:1872090501:0279"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 7896,
+   "ocr_real_words": 0.843,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.827,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn85034457:00280774832:1872090501:0280"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85034457_18720905_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.433,
+    0.607,
+    0.562,
+    0.706
+   ],
+   "ocr_hint": "l;est pair of Turkeys, male and female 51,00\nBc-t liair ot Ducks, male and female, w.\nBest pair of Geese, male and lemale, 50\nCage of Birds\n' Ti;i.!ay of l-'oiv",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85034457_18720905_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.556,
+    0.145,
+    0.82,
+    0.355
+   ],
+   "ocr_hint": "Best half Bushel of White Wheat .:..1 On SO\n44 44 44 Bed Wheat 1.00 SO\n44 \" \" Colore 1 Field Com l,0o SO\n44 Specimen of 1'op Corn so 25\n4 44 Suir-.r Com r,o 25\n",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85034457_18720905_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.851,
+    0.371,
+    0.926,
+    0.455
+   ],
+   "ocr_hint": "Oood Markets.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn85034457_18720905_e1_s04",
+    "box": [
+     0.564,
+     0.599,
+     0.709,
+     0.744
+    ],
+    "ocr_hint": "The Markets.\nNEW YORK.\nBeeves- Prime 13 (S 13i\nHogs Dressed 6 50 6 75\nCotton Middling. 22\nFloub Extra Western 7 00 8 25\nWheat No. 2 Spring 1 60 1 53\nCohn Mixed ",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
