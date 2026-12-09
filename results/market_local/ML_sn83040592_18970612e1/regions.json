@@ -1,0 +1,92 @@
+{
+ "issue": "ML_sn83040592_18970612e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1718,
+   "ocr_real_words": 0.867,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.849,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_jones_ver01:data:sn83040592:00212473972:1897061201:1145"
+  },
+  {
+   "page_seq": 2,
+   "ocr": false,
+   "note": "OCR unreadable: 'NoneType' object has no attribute 'group'",
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_jones_ver01:data:sn83040592:00212473972:1897061201:1147"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 4335,
+   "ocr_real_words": 0.91,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.916,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_jones_ver01:data:sn83040592:00212473972:1897061201:1148"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8057,
+   "ocr_real_words": 0.933,
+   "ocr_clean": 0.996,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.949,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_jones_ver01:data:sn83040592:00212473972:1897061201:1149"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83040592_18970612_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.681,
+    0.351,
+    0.821,
+    0.654
+   ],
+   "ocr_hint": "CATTLE Best beeves 4 16 4\nHOGB-Choice to heavy t 0 I ti\nPIIEEP. 1W\nWHEAT-Natred 78 O W\nCOltN-No. t mixed !0HO 9)\nOATS Ka t mixed 17 t 17\nRYE No. t S\nFLOUK-ratcn",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [
+  2
+ ],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

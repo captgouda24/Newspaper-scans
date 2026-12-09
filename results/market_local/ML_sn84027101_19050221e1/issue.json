@@ -1,0 +1,111 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84027101_19050221e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.4,
+    0.35,
+    0.52,
+    0.5
+   ],
+   "distant": false,
+   "heading": "Marktberichte. Für den Großverkauf",
+   "market_place": "Dubuque",
+   "date_text": "Dubuque, den 20. Feb.",
+   "source_text": null,
+   "note": "Overview resolution too low to read most rows; only a few rows given",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Butter",
+     "grade_text": "Rahm",
+     "price_text": "?",
+     "per_text": "per Pfund",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Eier",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": "per Dutzend",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Rindvieh",
+     "grade_text": "Stiere",
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Schweine",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Dubuque",
+    "state": "IA",
+    "lat": 42.505512,
+    "lon": -90.667314,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.4,
+    0.5,
+    0.52,
+    0.6
+   ],
+   "distant": true,
+   "heading": "Chicago, den 20. Feb. Getreide",
+   "market_place": "Chicago",
+   "date_text": "Chicago, den 20. Feb.",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 161.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Dubuque report rows could not be read from the overview; the Dubuque column also lists grain, hay, flour, groceries, produce and livestock lines."
+}

@@ -1,0 +1,235 @@
+{
+ "issue": "ML_sn98066406_19130515e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2782,
+   "ocr_real_words": 0.89,
+   "ocr_clean": 0.972,
+   "ocr_digits": 0.046,
+   "ocr_q": 0.884,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3115,
+   "ocr_real_words": 0.921,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.92,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 3540,
+   "ocr_real_words": 0.849,
+   "ocr_clean": 0.932,
+   "ocr_digits": 0.087,
+   "ocr_q": 0.808,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3346,
+   "ocr_real_words": 0.867,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.867,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4030,
+   "ocr_real_words": 0.913,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.903,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3127,
+   "ocr_real_words": 0.931,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.939,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3907,
+   "ocr_real_words": 0.932,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.936,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5117,
+   "ocr_real_words": 0.928,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.934,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 9,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5547,
+   "ocr_real_words": 0.928,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.005,
+   "ocr_q": 0.934,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 10,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2917,
+   "ocr_real_words": 0.921,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.921,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn98066406_19130515_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.436,
+    0.356,
+    0.7,
+    0.559
+   ],
+   "ocr_hint": "100; common kind. $4060. Hogs Hogs-Receipts, -\nheavy, $8.75; mixed, $8.75 80; york york-ers. -\nroughs, $7.407.60. Sheep and lambs\nReceipts, 90 cars; market slow",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn98066406_19130515_e1_s06",
+   "page_seq": 6,
+   "box": [
+    0.056,
+    0.055,
+    0.215,
+    0.209
+   ],
+   "ocr_hint": "not strong enough to produce good\npotatoes or corn, nevertheless, profit profitable -\nable profitable bean growing, requires soil well\nadapted to the crop and i",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn98066406_19130515_e1_s03",
+    "box": [
+     0.436,
+     0.753,
+     0.691,
+     0.997
+    ],
+    "ocr_hint": "following prices, f. o. b. Detroit: No. 1\ntimothy, $14.15; No. 2 timothy, $12(0\n13; No. 1 mixed, $1213; light mixed\n$13.50 dS 14; rye straw, $910; wheat\nand oat",
+    "distant_cities": [
+     "detroit"
+    ]
+   },
+   {
+    "page_seq": 3,
+    "page_id": "sn98066406_19130515_e1_s03",
+    "box": [
+     0.437,
+     0.046,
+     0.578,
+     0.286
+    ],
+    "ocr_hint": "Live Stock, Crain and General Farm\nDETUOIT Cattle llecelpts, 1.329.\nMarket KKi 15c lower on all grades.\nChoice Bleers, ?8j8.25; good to\nchoice butcher steers, 1",
+    "distant_cities": [
+     "detroit"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

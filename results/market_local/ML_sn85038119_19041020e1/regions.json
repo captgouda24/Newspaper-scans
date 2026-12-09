@@ -1,0 +1,136 @@
+{
+ "issue": "ML_sn85038119_19041020e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5683,
+   "ocr_real_words": 0.876,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.855,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_delta_ver01:data:sn85038119:00237286431:1904102001:0348"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8018,
+   "ocr_real_words": 0.938,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.947,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_delta_ver01:data:sn85038119:00237286431:1904102001:0349"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7456,
+   "ocr_real_words": 0.936,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.94,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_delta_ver01:data:sn85038119:00237286431:1904102001:0350"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6635,
+   "ocr_real_words": 0.866,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.844,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_delta_ver01:data:sn85038119:00237286431:1904102001:0351"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038119_19041020_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.303,
+    0.502,
+    0.404,
+    0.71
+   ],
+   "ocr_hint": "PRODUCE !\nmade a specialty. J -will\npay the highest frice for\nbutlcry eggs, 'farm pro products -\nducts products and vegetables.\nTHE BEST,\nTHE PUREST.\nwill furni",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038119_19041020_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.707,
+    0.417,
+    0.837,
+    0.728
+   ],
+   "ocr_hint": "$3.00 to $0.00; hogs, shipping grades.\n$5.00 to $5.70; sheep, fair to choice, $2.75\nto $4.00; wheat. No. 2 red, $1.13 to $1.17;\ncorn. No. 2, 51c to 53c: oats, s",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn85038119_19041020_e1_s04",
+    "box": [
+     0.051,
+     0.255,
+     0.175,
+     0.376
+    ],
+    "ocr_hint": "STOCE QUOTATIONS.\nQuotations on all New York and Chlcaco\n-WEDNESDAY'S CXOSR ON GRAIN MABKET.\nWneat Oecmberll'i'i: May.-113J4 Corn.\nDecember. 49J4: M.IV.-J5JJ tl",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
