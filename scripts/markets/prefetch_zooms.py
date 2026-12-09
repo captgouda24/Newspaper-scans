@@ -20,6 +20,8 @@ ROOT = Path(__file__).resolve().parents[2]
 FETCH = ROOT / "scripts" / "ads" / "fetch_page_tiles.py"
 PAD_X, PAD_Y = 0.01, 0.06       # OCR region boxes hug the text: reports run on above (heading) and below; in the
 # 13-issue test a 0.015 margin left 7 of 13 issues needing one more zoom (two more turns each)
+PAD_Y = 0.10                    # below a region too (2026-12-09): single-shot readers cannot fetch another zoom; the
+# 25-issue gate lost a report's last 7 rows (New Lexington, 1883: report 0.046 below the 0.06-padded zoom)
 PAD_UP = 0.10                   # above a region: a report's heading and first lines often lie above the OCR region
 # (Ravenna, 13-issue test: region top 0.817, report top 0.740; 0.06 cut 5 rows off for every single-shot reader;
 # output/cost_tests/adjudication.md, notes/all_markets.md)
@@ -207,6 +209,8 @@ heading, market_place, bbox, no rows ("distant": true). But transcribe it in ful
 that also has a column for a town not on this list, or when the ISSUE block lists the city as near this paper.
 - NOT market reports (skip; mention in `notes` only if close): most images. Store retail ads, articles, tax \
 valuation lists, prize lists, crop yields, crop statistics, feed-value tables.
+- A report's prices given in running text are part of it too (a paragraph of flour brands with their prices): one \
+row per price.
 - Transcribe exactly what is printed; never invent rows or prices. Write your best reading of EVERY digit: if a \
 digit is faint, smudged or broken, put your reading of it in square brackets ("4[0]", "1.[0]0", "12[½]"). Use ? only \
 for a digit you cannot read at all, and legible: false only if the row is mostly unreadable.

@@ -1,8 +1,10 @@
 """Gate for switching the Claude reader lanes to Sonnet single-shot (owner, 2026-12-09; notes/all_markets.md).
 
-25 issues with local market reports, 1880-1919, each read twice in production (first reading and its _R check
+40 issues with local market reports, 1880-1919, each read twice in production (first reading and its _R check
 reading on queue-state results/market_local) with >= 90% of rows agreeing; one issue per paper, at most 7 per decade
-(output/cost_tests/sonnet_gate_ids.json; picked with seed 20261209). Target = the rows the two stored readings agree
+(output/cost_tests/sonnet_gate_ids.json, first 25; picked with seed 20261209), plus the 15 other issues of the
+effort-routing validation set (claude/effort-routing, output/cost_tests/effort_routing_val/: >= 95% agreement, 2 big
++ 2 small per decade). Target = the rows the two stored readings agree
 on (label = letters of commodity + grade; price = digits, fractions and '?').
 
 Arms:
@@ -41,14 +43,14 @@ def show(path):
 
 def prep(a):
     """per issue: params, regions (as the production reader got them) and the two stored readings; zooms fetched twice:
-    kit_v2 with the new padding and gap bridging, kit_v1 as main makes them (0.06 above, no bridging)"""
+    kit_v2 with the new padding (0.10 above and below) and gap bridging, kit_v1 as main makes them (0.06, no bridging)"""
     for tid in IDS:
         P = show(f"tasks/params/{tid}.json")
         reg = show(f"results/market_local/{tid}/regions.json")
         r1, r2 = show(f"results/market_local/{tid}/issue.json"), show(f"results/market_local/{tid}_R/issue.json")
         (G / "readings").mkdir(parents=True, exist_ok=True)
         json.dump({"first": r1, "check": r2}, open(G / "readings" / f"{tid}.json", "w"), indent=1)
-        for kit, up in (("kit_v2", pz.PAD_UP), ("kit_v1", pz.PAD_Y)):
+        for kit, up in (("kit_v2", pz.PAD_UP), ("kit_v1", 0.06)):
             W = G / kit / tid
             if (W / "zooms.json").exists():
                 continue
@@ -57,12 +59,12 @@ def prep(a):
             json.dump(reg, open(W / "regions.json", "w"), indent=1)
             json.dump({"schema": compact_tsv.SCHEMA, "issue": tid, "pages_checked": [], "reports": [],
                        "screen": (r1 or {}).get("screen"), "notes": None}, open(W / "out" / "issue.json", "w"))
-            old = pz.PAD_UP, pz.BRIDGE
-            pz.PAD_UP, pz.BRIDGE = up, kit == "kit_v2"       # main's zooms: 0.06 above, no gap bridging
+            old = pz.PAD_UP, pz.PAD_Y, pz.BRIDGE
+            pz.PAD_UP, pz.PAD_Y, pz.BRIDGE = (up, up, True) if kit == "kit_v2" else (0.06, 0.06, False)   # main: 0.06
             try:
                 z = pz.prefetch(str(W / "params.json"), str(W))
             finally:
-                pz.PAD_UP, pz.BRIDGE = old
+                pz.PAD_UP, pz.PAD_Y, pz.BRIDGE = old
             print(kit, tid, None if z is None else len(z), flush=True)
 
 
@@ -114,7 +116,15 @@ def canon(v):
 
 
 def lab(w):
-    return re.sub(r"[^a-z]", "", ((w.get("commodity_text") or "") + (w.get("grade_text") or "")).lower())
+    """commodity + grade as a sorted word list: 'Wheat | Old' = 'Old Wheat'; the field split does not matter"""
+    t = re.sub(r"[^a-z ]", " ", ((w.get("commodity_text") or "") + " " + (w.get("grade_text") or "")).lower())
+    return " ".join(sorted(t.split()))
+
+
+def lab_near(a, b):
+    """one label's words contain the other's ('hay no 1 timothy loose at owosso' / 'no 1 timothy loose at owosso')"""
+    x, y = set(a.split()), set(b.split())
+    return bool(x and y) and (x <= y or y <= x)
 
 
 def stored_rows(d):
@@ -147,14 +157,28 @@ def score_one(text, tid, L):
     labs = collections.Counter(x for x, _, _ in rows)
     matched, differ, missed = 0, [], []
     per_rep = collections.defaultdict(lambda: [0, 0])
-    for x, y, i in T:
+    rest = []
+    for x, y, i in T:                       # 1. same words, same digits
         per_rep[i][1] += 1
         if left[(x, y)] > 0:
             left[(x, y)] -= 1
             labs[x] -= 1
             matched += 1
             per_rep[i][0] += 1
-        elif labs[x] > 0:
+        else:
+            rest.append((x, y, i))
+    rest2 = []
+    for x, y, i in rest:                    # 2. same digits, one label's words inside the other's
+        k = next((k for k, n in left.items() if n > 0 and k[1] == y and lab_near(k[0], x)), None)
+        if k:
+            left[k] -= 1
+            labs[k[0]] -= 1
+            matched += 1
+            per_rep[i][0] += 1
+        else:
+            rest2.append((x, y, i))
+    for x, y, i in rest2:                   # 3. same label, other digits = differ; else missed
+        if labs[x] > 0:
             labs[x] -= 1
             differ.append((x, y))
         else:
@@ -176,7 +200,7 @@ def score(a):
     res = dict(ids=IDS, arms={})
     for A in sorted((G / "runs").glob("*_r*")):
         recs = {t: json.load(open(A / f"{t}.json")) for t in IDS if (A / f"{t}.json").exists()}
-        if len(recs) < len(IDS):
+        if len(recs) < len(IDS) and not a.partial:
             print("incomplete", A.name, len(recs))
             continue
         per = {t: score_one(r["text"] if r.get("ok") or "opus" in A.name else "", t, L) for t, r in recs.items()}
@@ -202,7 +226,7 @@ def main():
     sp.add_parser("prep")
     r = sp.add_parser("run"); r.add_argument("arm", choices=["sonnet_new", "opus_prod"]); r.add_argument("rep", type=int)
     r.add_argument("--par", type=int, default=3); r.add_argument("--only", nargs="*")
-    sp.add_parser("score")
+    sc = sp.add_parser("score"); sc.add_argument("--partial", action="store_true", help="score the issues read so far")
     a = ap.parse_args()
     {"prep": prep, "run": run, "score": score}[a.cmd](a)
 

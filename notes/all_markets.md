@@ -132,7 +132,32 @@ become, once local-override is merged:
   the same digits under another separator or spacing (`1 05@1 10` for `1 05 to 1 10`; `[4]` for 4). Rows of places
   outside the reference's local reports are counted separately and not penalised.
 
-GATE1_TABLE
+| reader (v2 rules, new zooms) | matched /225, canonical | strict | lumber in /247 (canonical) | differ / missed / extra | invalid | retries | St. Joseph rows (20, nearby) | new rows outside the reference | wire reports noted | $/issue |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Opus lean (production lane flags) | **219** | 218 | 219 | 6 / 0 / 0 | 0 | - | 20/20 | 40: St. Louis table column 20, Cleveland for Ravenna 20 | 21 | 0.078 |
+| Sonnet single, run 1 | **219** | 190 | 239 | 5 / 1 / 1 | 0 | 0 | 20/20 | 41 | 16 | 0.021 |
+| Sonnet single, run 2 | **218** | 216 | 240 | 7 / 0 / 0 | 0 | 1 | 20/20 | 41 | 16 | 0.012 |
+| Sonnet single, run 3 (production code path: single_reader.read_single) | **219** | 217 | 239 | 6 / 0 / 0 | 0 | 0 | 20/20 | 40 | 16 | 0.023 |
+
+- **Strict vs canonical.** Run 1's strict 190 is one issue: it wrote Gallipolis's 30 ranges as `1 05@1 10` where
+  the paper prints `1 05 to 1 10`. Same digits; the panel parses both.
+- **Before these changes:**
+  - Sonnet single-shot scored 202-214 strict (mean 209.7) under the no-local-call prompt (no_local_call.md), and
+    174 with the old prompt.
+  - Opus lean scored 218-219.
+- **Ravenna.** All 5 rows now come back for every reader: the zoom starts at y 0.717, and the report at 0.740.
+- **Sonnet's remaining differences are the same rows Opus gets wrong:**
+  - Ashland Oats `43` (adjudicated `48`), Lancaster Wheat `95@1 00` (`95@1 60`);
+  - Gallipolis `2 00` / `80@00` against the reference's `?`;
+  - Tama Hogs `7 to 7¼`/`7½` (`7¾`).
+- **Page numbers.** Sonnet wrote the image number as page_seq in 16, 11 and 8 of its 30 reports. The page repair
+  fixed every one: no file failed.
+- **The new rule worked as written:**
+  - every reader transcribed St. Joseph (20 rows), the St. Louis column of the White Cloud table (20), and Cleveland
+    for Ravenna (20, 33 mi; the ISSUE block lists it as near);
+  - all 16-21 wire reports were noted without rows;
+  - 0 wire reports were transcribed where they should not be, and 0 reference local reports were flagged W.
+- The Tama City lumber list (22 rows) was read in 3 of 4 runs.
 
 ### Gate: 25 double-read issues, 1880-1919
 GATE2_TABLE

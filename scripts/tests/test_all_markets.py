@@ -115,7 +115,7 @@ def test_paper_lines_and_padding():
         finally:
             pz._run, pz._staged, pz._shrink = old_run, old_staged, old_shrink
         # the Ravenna report starts at 0.740; the old 0.06 padding began the zoom at 0.757
-        assert z[0]["box"] == [0.49, 0.717, 0.699, 0.997], z[0]["box"]
+        assert z[0]["box"] == [0.49, 0.717, 0.699, 1.0], z[0]["box"]
         assert z[0]["box"][1] < 0.740
 
 
@@ -257,14 +257,15 @@ def test_tab_realignment():
 
 def test_gap_bridging():
     R = lambda y0, y1, x0=0.1, x1=0.3: dict(page_seq=7, page_id="p", box=[x0, y0, x1, y1])
-    assert [z["box"] for z in pz.plan([R(0.2, 0.25), R(0.45, 0.5)])] == [[0.09, 0.1, 0.31, 0.56]]   # merged
-    b = [z["box"] for z in pz.plan([R(0.2, 0.3), R(0.5, 0.55)])]                                     # too tall: bridged
-    assert b == [[0.09, 0.1, 0.31, 0.36], [0.09, 0.33, 0.31, 0.43], [0.09, 0.4, 0.31, 0.61]]
-    assert len(pz.plan([R(0.2, 0.25), R(0.45, 0.5, 0.6, 0.8)])) == 2                                 # other column
+    # padded 0.10 above and below: [0.1, 0.32] and [0.35, 0.58], gap 0.03, union 0.48 high
+    assert [z["box"] for z in pz.plan([R(0.2, 0.22), R(0.45, 0.48)])] == [[0.09, 0.1, 0.31, 0.58]]  # merged
+    b = [z["box"] for z in pz.plan([R(0.2, 0.3), R(0.55, 0.6)])]                                     # too tall: bridged
+    assert b == [[0.09, 0.1, 0.31, 0.4], [0.09, 0.37, 0.31, 0.48], [0.09, 0.45, 0.31, 0.7]], b
+    assert len(pz.plan([R(0.2, 0.25), R(0.5, 0.55, 0.6, 0.8)])) == 2                                 # other column
     old = pz.BRIDGE
     pz.BRIDGE = False
     try:
-        assert len(pz.plan([R(0.2, 0.25), R(0.45, 0.5)])) == 2
+        assert len(pz.plan([R(0.2, 0.25), R(0.5, 0.55)])) == 2
     finally:
         pz.BRIDGE = old
 

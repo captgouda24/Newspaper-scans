@@ -32,7 +32,7 @@ MIN_AGREE = 3       # issues that must agree before a paper is pinned (replay at
 AGREE_CD = 0.10     # page fractions between report centres counted as "the same place"
 AGREE_IOU = 0.30
 MARGIN = 0.03       # spot boxes are grown by this before testing overlap with an OCR region
-PAD_X, PAD_Y, PAD_UP = 0.01, 0.06, 0.10   # zoom padding (prefetch_zooms.py): a report counts as seen if it touches a padded zoom
+PAD_X, PAD_Y, PAD_UP = 0.01, 0.10, 0.10   # zoom padding (prefetch_zooms.py): a report counts as seen if it touches a padded zoom
 TOK_PER_ZOOM = 900  # image tokens of a pre-fetched zoom: full-size reader zooms measure ~1,600 (w*h/750); at 75% ~900
 
 

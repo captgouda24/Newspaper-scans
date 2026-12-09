@@ -36,7 +36,7 @@ If a zoom could not be pre-fetched, `next` says "no images pre-fetched" and prin
 (Use the real paths, and the repository path of your own checkout.)
 
 ## Worker rules
-1. **Look only at the flagged regions.** Do not fetch page overviews or tiles, except for a page listed in `pages_without_ocr` (see 4). For each region fetch a zoom (the feeder normally fetches these, and the overviews of rule 4, before the reader starts, with the box padded by 0.01 across, 0.10 up and 0.06 down):
+1. **Look only at the flagged regions.** Do not fetch page overviews or tiles, except for a page listed in `pages_without_ocr` (see 4). For each region fetch a zoom (the feeder normally fetches these, and the overviews of rule 4, before the reader starts, with the box padded by 0.01 across and 0.10 up and down, small gaps between zooms of a page bridged):
    `python3 -I scripts/ads/fetch_page_tiles.py --zoom <page_id> <x0> <y0> <x1> <y1> $P $W/pages`
    If a report runs past the region's edge (cut off at top or bottom, or continued in the next column), fetch one more zoom to cover the rest. Zoom further on any unclear figure.
 2. Most regions are not market reports: retail ads, articles, crop statistics. Skip those (mention them in `notes` only if they look close).
@@ -46,7 +46,7 @@ If a zoom could not be pre-fetched, `next` says "no images pre-fetched" and prin
    **Only exception, wire reports of the big exchanges:** Chicago, New York, Boston, Philadelphia, Baltimore, Buffalo, Cleveland, Toledo (Ohio), Detroit, Cincinnati, St. Louis, Milwaukee, Minneapolis, Duluth, Kansas City, Omaha, New Orleans, Liverpool, London or any other foreign market (their stock yards too) get `"distant": true`, heading, place and box, and **no rows**. Transcribe them in full when the report is a column of a table that also has a column for a town not on this list (White Cloud | St. Joseph | St. Louis: all three), or when the paper is printed within about 50 miles of that city (the compact prompt's ISSUE block lists such cities; e.g. Toledo for Perrysburg, Cleveland for Painesville).
    Not market reports: store retail ads (skip), tax valuation lists, prize lists, crop yields, feed-value tables.
 6. **Transcribe exactly what is printed; never invent rows or prices.** Write your best reading of every digit. A faint, smudged or broken digit goes in square brackets with your reading: `4[0]`, `1.[0]0`, `12[½]`. Use `?` only for a digit you cannot read at all (no reasonable reading). A bracketed guess keeps the price and flags the doubt; a `?` loses the price.
-7. One row per printed price. "Wheat ... 60@65" is one row with a range; buying and selling columns are two rows. Repeat the commodity on every grade line ("Hogs — heavy", "Hogs — light").
+7. One row per printed price, prices in running text included (a paragraph of flour brands with their prices). "Wheat ... 60@65" is one row with a range; buying and selling columns are two rows. Repeat the commodity on every grade line ("Hogs — heavy", "Hogs — light").
 
 ## Output (`out/issue.json`)
 ```
