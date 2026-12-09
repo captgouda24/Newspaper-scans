@@ -1,0 +1,68 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn98066406_19210519e1_R",
+ "pages_checked": [
+  3,
+  7
+ ],
+ "reports": [
+  {
+   "page_seq": 7,
+   "bbox": [
+    0.57,
+    0.07,
+    0.7,
+    0.555
+   ],
+   "distant": true,
+   "heading": "MARKETS. U. S. BUREAU OF MARKETS",
+   "market_place": "Washington, D. C.",
+   "date_text": null,
+   "source_text": null,
+   "note": "national wire summary; prices quoted for Chicago, New York, Kansas City, Minneapolis, Cincinnati, Philadelphia, Boston, Winnipeg etc.",
+   "rows": [],
+   "place": {
+    "place": "Washington",
+    "state": "DC",
+    "lat": 38.8951118,
+    "lon": -77.0363658,
+    "miles": 419.2,
+    "tier": "regional",
+    "terminal": false,
+    "cls": "distant"
+   }
+  },
+  {
+   "page_seq": 7,
+   "bbox": [
+    0.57,
+    0.56,
+    0.7,
+    0.875
+   ],
+   "distant": true,
+   "heading": "DETROIT QUOTATIONS",
+   "market_place": "Detroit",
+   "date_text": null,
+   "source_text": null,
+   "note": "Feed and Grain; Live Stock and Poultry; Farm and Produce",
+   "rows": [],
+   "place": {
+    "place": "Detroit",
+    "state": "MI",
+    "lat": 42.331427,
+    "lon": -83.0457538,
+    "miles": 56.6,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 3,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 3 zoom shows only ad text (\"Company ... Produce\") and blank space, no market report. U.S. Bureau of Markets national summary noted as wire report rather than transcribed."
+}
