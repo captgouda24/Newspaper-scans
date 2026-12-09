@@ -9,6 +9,12 @@
 # notes/portal_unt.md and notes/nebraska_sources.md there. This file only schedules them.
 # Run by hand: Actions -> scrape_portals -> Run workflow (choose sites). Stop: disable the workflow, or set the
 # repository variable SCRAPE_PORTALS=0 (all) or SCRAPE_<SITE>=0 (one site, e.g. SCRAPE_ADV=0).
+#   unl = UNL Nebraska Newspapers pilot (Plattsmouth, Hemingford), one title per run
+# tx/ok: while data/portal/<site>/sample.tsv.gz is not on the branch, the job continues the OAI inventory (checkpoint on
+# HF portal/<site>/_inventory/), and when it completes builds the sample and commits both to the branch, then fetches.
+# Keepalive: each job dispatches the next run for its own site when it ends (GitHub's hourly schedule is not reliable);
+# after a refusal it first waits 55 minutes, so a refusing site is retried about hourly. A site whose work is finished
+# (ALL_DONE) stops dispatching.
 # Needs the repository secret HF_TOKEN (already used by loc_prep).
 name: scrape_portals
 
@@ -18,21 +24,22 @@ on:
   workflow_dispatch:
     inputs:
       sites:
-        description: "Comma-separated sites to run: tx, ok, adv"
-        default: "tx,ok,adv"
+        description: "Comma-separated sites to run: tx, ok, adv, unl"
+        default: "tx,ok,adv,unl"
       hours:
         description: "Time budget per job in hours (at most 5.3)"
         default: "5.3"
 
 permissions:
-  contents: read
+  contents: write
+  actions: write
 
 jobs:
   scrape:
     strategy:
       fail-fast: false
       matrix:
-        site: [tx, ok, adv]
+        site: [tx, ok, adv, unl]
     if: format('{0}', vars.SCRAPE_PORTALS) != '0'
     runs-on: ubuntu-latest
     timeout-minutes: 345
@@ -43,9 +50,10 @@ jobs:
       HF_TOKEN: ${{ secrets.HF_TOKEN }}
       HF_HUB_DISABLE_PROGRESS_BARS: "1"
       SITE: ${{ matrix.site }}
-      SITES: ${{ inputs.sites || 'tx,ok,adv' }}
+      SITES: ${{ inputs.sites || 'tx,ok,adv,unl' }}
+      GH_TOKEN: ${{ github.token }}
       HOURS: ${{ inputs.hours || '5.3' }}
-      OFF: ${{ (matrix.site == 'tx' && vars.SCRAPE_TX) || (matrix.site == 'ok' && vars.SCRAPE_OK) || (matrix.site == 'adv' && vars.SCRAPE_ADV) || '' }}
+      OFF: ${{ (matrix.site == 'tx' && vars.SCRAPE_TX) || (matrix.site == 'ok' && vars.SCRAPE_OK) || (matrix.site == 'adv' && vars.SCRAPE_ADV) || (matrix.site == 'unl' && vars.SCRAPE_UNL) || '' }}
     steps:
       - id: go
         run: |
@@ -66,19 +74,42 @@ jobs:
           pip install -q huggingface_hub
           sudo apt-get install -y -q poppler-utils > /dev/null
       - if: steps.go.outputs.run == '1'
+        id: work
         run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           H=$(python3 -c "print(min(5.3, float('$HOURS')))")
-          if [ "$SITE" = adv ]; then
-            f=data/portal/adv/sample.tsv.gz; cmd="scripts/portal/adv_scrape.py fetch --hours $H"
-          else
-            f=data/portal/$SITE/sample.tsv.gz; cmd="scripts/portal/unt_scrape.py fetch --site $SITE --hours $H"
-          fi
-          if [ ! -f "$f" ]; then echo "::notice::$f not on the branch yet; nothing to do"; exit 0; fi
+          left() { python3 -c "print(max(0.0, $H - $SECONDS/3600))"; }
           set +e
-          python3 -I $cmd
-          rc=$?
+          rc=0
+          case "$SITE" in
+            unl) timeout 19800 scripts/nebraska/unl_gha.sh; rc=$? ;;
+            adv) python3 -I scripts/portal/adv_scrape.py fetch --hours "$(left)"; rc=$? ;;
+            tx|ok)
+              f=data/portal/$SITE/sample.tsv.gz
+              if [ ! -f "$f" ]; then
+                python3 -I scripts/portal/unt_scrape.py inventory --site $SITE --hours "$(left)"; irc=$?
+                if [ $irc = 0 ]; then
+                  python3 -I scripts/portal/unt_scrape.py sample --site $SITE && git add data/portal/$SITE && \
+                  git commit -qm "portal/$SITE: OAI inventory and claim-ordered monthly sample 1850-1922 (Actions)" && \
+                  for k in 1 2 3 4; do git pull -q --rebase origin claude/nebraska-sources && git push -q origin HEAD:claude/nebraska-sources && break; sleep 20; done
+                elif [ $irc = 75 ]; then rc=75; fi
+              fi
+              if [ -f "$f" ] && [ $rc = 0 ]; then
+                python3 -I scripts/portal/unt_scrape.py fetch --site $SITE --hours "$(left)"; rc=$?
+              fi ;;
+          esac
+          echo "rc=$rc" >> "$GITHUB_OUTPUT"
+          if [ -f work/portal/$SITE/ALL_DONE ]; then echo "done=1" >> "$GITHUB_OUTPUT"; fi
           if [ $rc = 75 ]; then echo "::warning::$SITE refused us (403/429/challenge); stopped politely"; exit 0; fi
+          if [ $rc = 124 ]; then echo "::warning::$SITE hit the job time limit"; exit 0; fi
           exit $rc
+      - name: keepalive (dispatch this site's next run)
+        if: always() && steps.go.outputs.run == '1' && steps.work.outputs.done != '1' && format('{0}', vars.SCRAPE_PORTALS) != '0' && env.OFF != '0'
+        run: |
+          if [ "${{ steps.work.outputs.rc }}" = 75 ]; then echo "refused: waiting 55 min before the next try"; sleep 3300; fi
+          gh api -X POST "repos/$GITHUB_REPOSITORY/actions/workflows/scrape_portals.yml/dispatches" \
+            -f ref=main -f "inputs[sites]=$SITE" -f "inputs[hours]=$HOURS" && echo "dispatched the next $SITE run"
       - if: always() && steps.go.outputs.run == '1'
         uses: actions/upload-artifact@v4
         with:
