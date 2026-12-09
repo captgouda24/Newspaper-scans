@@ -1,0 +1,123 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn87075213_18990815e1_R",
+ "pages_checked": [
+  1
+ ],
+ "reports": [
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.66,
+    0.85,
+    0.78,
+    0.91
+   ],
+   "distant": false,
+   "heading": "Oil Market",
+   "market_place": "Tiona",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Oil",
+     "grade_text": "Tiona",
+     "price_text": "1.42",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Oil",
+     "grade_text": "Scio",
+     "price_text": "1.[3]7",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Oil",
+     "grade_text": "Pennsylvania",
+     "price_text": "1.27",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Oil",
+     "grade_text": "Barnesville",
+     "price_text": "1.17",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Oil",
+     "grade_text": "Corning",
+     "price_text": "1.10",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Oil",
+     "grade_text": "Newcastle",
+     "price_text": "1.02",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Oil",
+     "grade_text": "North Lima",
+     "price_text": ".95",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Oil",
+     "grade_text": "South Lima",
+     "price_text": ".88",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Oil",
+     "grade_text": "Indiana",
+     "price_text": ".88",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Tiona",
+    "state": "PA",
+    "lat": 41.7470051,
+    "lon": -79.0672629,
+    "miles": 203.9,
+    "tier": "regional",
+    "terminal": false,
+    "cls": "distant"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Oil Market is a crude petroleum price list with one price per field name; the heading has no single town, so market_place is Tiona (first listed). Scio price is smudged (\"1.5/\" in print), read as 1.[3]7."
+}
