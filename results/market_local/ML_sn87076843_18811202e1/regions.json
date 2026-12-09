@@ -1,0 +1,76 @@
+{
+ "issue": "ML_sn87076843_18811202e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282747:1881120201:0229"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282747:1881120201:0230"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282747:1881120201:0231"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282747:1881120201:0232"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18811202_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.586,
+    0.424,
+    0.716,
+    0.551
+   ],
+   "ocr_hint": "PERRYSBURG MARKET.\nconntCTEn nr k. l. iiNosnnnr.\nl'ork! bbl Clover seedSlbu -J5 00\nnogs 405e;ChlckeneVrb.- 5300\nPotatoes i lurrurscjB in. .7ffl8e\nApples f)bu 70",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076843_18811202_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.592,
+    0.84,
+    0.721,
+    0.981
+   ],
+   "ocr_hint": "Produce l.xchaoge building, nn Madison street,\nIn the City of Toledo, In ssid lll.liict, ou\nnioiiaiiyt Docombor IStlii I88\nAt 2 o'clock r. M., Ihu following des",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
