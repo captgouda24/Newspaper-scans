@@ -1,0 +1,106 @@
+{
+ "issue": "ML_2010270503_18920817e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5040,
+   "ocr_real_words": 0.929,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.93,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_harrison_ver01:data:2010270503:00211102500:1892081701:0409"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5517,
+   "ocr_real_words": 0.88,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.88,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_harrison_ver01:data:2010270503:00211102500:1892081701:0410"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8212,
+   "ocr_real_words": 0.912,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.911,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_harrison_ver01:data:2010270503:00211102500:1892081701:0411"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6295,
+   "ocr_real_words": 0.888,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.878,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_harrison_ver01:data:2010270503:00211102500:1892081701:0412"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "2010270503_18920817_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.816,
+    0.328,
+    0.941,
+    0.482
+   ],
+   "ocr_hint": "Country Produce. Give me a call.\nNOTICE FOR BIDS.\nNotice is hereby given that until Aug August -\nust August 25th, 1892, sealed bids will be received\nby the Boar",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "page_id": "2010270503_18920817_e1_s01",
+    "box": [
+     0.594,
+     0.662,
+     0.719,
+     0.908
+    ],
+    "ocr_hint": "Chicago Grain and Provisions.\nt CnicAao. Aug:. 16.\nWHEAT September. 77Ja\nCORN-89ptember,p-.'HSWc;October, 51c\nOATS-Seotember, 33JSc; Outobor, 33)SQ\n33Kc.\nPORK-B",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ }
+}

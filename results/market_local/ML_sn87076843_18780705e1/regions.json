@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn87076843_18780705e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3572,
+   "ocr_real_words": 0.934,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.094,
+   "ocr_q": 0.946,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1878070501:0728"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6212,
+   "ocr_real_words": 0.953,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.966,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1878070501:0729"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5778,
+   "ocr_real_words": 0.966,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.979,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1878070501:0730"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 4972,
+   "ocr_real_words": 0.914,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.919,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1878070501:0731"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18780705_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.015,
+    0.342,
+    0.156,
+    0.512
+   ],
+   "ocr_hint": "PERRYSBURG MARKETS.\nCORRECTED WEEKLY BY F. R. MILLER & CO.\nCORRECTED WEEKLY BY F. R. MILLER & CO. PERRYSBURG, July 5, 1878.\nC'..rn S 100 lua -...60:,Kl.iur V bl",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn87076843_18780705_e1_s04",
+    "box": [
+     0.498,
+     0.591,
+     0.632,
+     0.829
+    ],
+    "ocr_hint": "THE MARKETS.\nNEW YORK, June 29, 1878.\nFLOUR Extra Ohio i 00 5 75\nWHEAT No. I Ked Winter... 1 Ml 1 14\nNo. 2 Milwaukee... 1 10 1 11\nCORN Western Mixed 44 45\nOATS ",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}
