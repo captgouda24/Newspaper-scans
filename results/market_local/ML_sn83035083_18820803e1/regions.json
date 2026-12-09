@@ -1,0 +1,109 @@
+{
+ "issue": "ML_sn83035083_18820803e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9019,
+   "ocr_real_words": 0.927,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.924,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027212:1882080301:0095"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8329,
+   "ocr_real_words": 0.848,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.833,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027212:1882080301:0096"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7704,
+   "ocr_real_words": 0.875,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.858,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027212:1882080301:0097"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8167,
+   "ocr_real_words": 0.91,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.054,
+   "ocr_q": 0.908,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027212:1882080301:0098"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83035083_18820803_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.595,
+    0.152,
+    0.722,
+    0.272
+   ],
+   "ocr_hint": "FLOUR New Fracas. 11 t: Pantrv 1 70\nper sack ; O. K.$l 55.\nKF.KIi Bran. (IGU per 100 lbs.; Middlings,\n$1,55: chop, fr.so; fJdra.lt eat, $t ko; oil steal.\nNew, T",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00472,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
