@@ -1,0 +1,173 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85025948_18860805e1",
+ "pages_checked": [
+  3
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.89,
+    0.47,
+    0.99,
+    0.69
+   ],
+   "distant": true,
+   "heading": "Cincinnati Marktbericht",
+   "market_place": "Cincinnati",
+   "date_text": "3. August 1886",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Cincinnati",
+    "state": "OH",
+    "lat": 39.1034569,
+    "lon": -84.5152726,
+    "miles": 100.4,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.89,
+    0.69,
+    0.99,
+    0.77
+   ],
+   "distant": true,
+   "heading": "Chicago Markt",
+   "market_place": "Chicago",
+   "date_text": "3. August 1886",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 275.7,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.89,
+    0.79,
+    0.99,
+    0.84
+   ],
+   "distant": true,
+   "heading": "New Yorker Geldmarkt",
+   "market_place": "New York",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 476.1,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.89,
+    0.84,
+    0.99,
+    0.885
+   ],
+   "distant": true,
+   "heading": "Buffalo Viehmarkt",
+   "market_place": "Buffalo",
+   "date_text": "3. August 1886",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Buffalo",
+    "state": "NY",
+    "lat": 42.8864468,
+    "lon": -78.8783689,
+    "miles": 293.7,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.89,
+    0.885,
+    0.99,
+    0.94
+   ],
+   "distant": false,
+   "heading": "Pittsburger Viehmarkt",
+   "market_place": "Pittsburg",
+   "date_text": "3. August 1886",
+   "source_text": null,
+   "note": "stock yard report, print too small to read",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Rindvieh",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Schafe",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Schweine",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Pittsburgh",
+    "state": "PA",
+    "lat": 40.4406248,
+    "lon": -79.9958864,
+    "miles": 161.7,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Pittsburg stock-yard prices could not be read at this resolution; the commodity names are inferred from the heading, so the rows are unreliable. Pages 1, 2 and 4 have no market reports."
+}
