@@ -1,0 +1,180 @@
+{
+ "issue": "ML_sn85038158_18831205e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5253,
+   "ocr_real_words": 0.732,
+   "ocr_clean": 0.911,
+   "ocr_digits": 0.105,
+   "ocr_q": 0.681,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8775,
+   "ocr_real_words": 0.894,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.007,
+   "ocr_q": 0.902,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8091,
+   "ocr_real_words": 0.772,
+   "ocr_clean": 0.92,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.726,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6263,
+   "ocr_real_words": 0.798,
+   "ocr_clean": 0.932,
+   "ocr_digits": 0.084,
+   "ocr_q": 0.76,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8810,
+   "ocr_real_words": 0.836,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.817,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7814,
+   "ocr_real_words": 0.889,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.889,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8147,
+   "ocr_real_words": 0.838,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.817,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6534,
+   "ocr_real_words": 0.859,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.84,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18831205_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.172,
+    0.624,
+    0.316,
+    0.781
+   ],
+   "ocr_hint": "Hillsboro Prices Current\nCorrected Vwkly by Hcmtt & Roads, Wliolc Wliolc-Bale -\nBale Wliolc-Bale airl latiiil Oron-rn ami l'roduce\nHilNlmro, Tuesday, Nut. 27, 1",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn85038158_18831205_e1_s03",
+    "box": [
+     0.432,
+     0.686,
+     0.58,
+     0.823
+    ],
+    "ocr_hint": "THE MARKETS.\nCINCINNATI, NOVEMBER 30, 1883.\nI.IVR H'I'IK'K I'llttle conn it : IO in. i '.!,\ni liou-e luilchei s 4 ml in. 4\nIK JOs- l ..miiiioii :i -,u . 4 .10\nl",
+    "distant_cities": [
+     "cincinnati"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
