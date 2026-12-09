@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn85030821_18960103e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6246,
+   "ocr_real_words": 0.908,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.887,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030821:00212472888:1896010301:0252"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4868,
+   "ocr_real_words": 0.913,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.904,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030821:00212472888:1896010301:0253"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4567,
+   "ocr_real_words": 0.897,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.889,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030821:00212472888:1896010301:0254"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 5832,
+   "ocr_real_words": 0.867,
+   "ocr_clean": 0.933,
+   "ocr_digits": 0.107,
+   "ocr_q": 0.827,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030821:00212472888:1896010301:0255"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85030821_18960103_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.454,
+    0.87,
+    0.526,
+    0.953
+   ],
+   "ocr_hint": "Produce Wanted.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85030821_18960103_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.298,
+    0.754,
+    0.444,
+    0.958
+   ],
+   "ocr_hint": "Draft, 11 head J35.00 5,62.50\nDrivers, C3 head 37.50 j.55.03\nSouthern, 71 head 17.50537.50\nChicago, Dec, 31. Cattle-Receints. 5,000;\nmarket slow and weaker; but",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85030821_18960103_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.427,
+    0.01,
+    0.576,
+    0.173
+   ],
+   "ocr_hint": "23.0j0 bu.; oats, bu. Closing prWs: ,\nWheat Cash, 60c; December, 55c; May, I\nf-Sc Cora C&sb., t:'c; December. 53c; i\nJanuary, 23c; May. 25c. Oats Cash, Ife;\nDec",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

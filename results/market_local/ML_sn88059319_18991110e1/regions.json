@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn88059319_18991110e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3656,
+   "ocr_real_words": 0.932,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.088,
+   "ocr_q": 0.935,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_frawley_ver01:data:sn88059319:00415622855:1899111001:0766"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6350,
+   "ocr_real_words": 0.751,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.069,
+   "ocr_q": 0.739,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_frawley_ver01:data:sn88059319:00415622855:1899111001:0767"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8346,
+   "ocr_real_words": 0.765,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.089,
+   "ocr_q": 0.758,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_frawley_ver01:data:sn88059319:00415622855:1899111001:0768"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 7738,
+   "ocr_real_words": 0.747,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.723,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_frawley_ver01:data:sn88059319:00415622855:1899111001:0769"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88059319_18991110_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.415,
+    0.883,
+    0.561,
+    0.985
+   ],
+   "ocr_hint": "Prices of Floyr and Feed.\n(gffl.OO in cash buys the best sack\nof Flour on earth. Oil Meal, $25.00 per\nton: Shorts. $13.00 per t-vn: Unm, $12",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88059319_18991110_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.162,
+    0.718,
+    0.31,
+    0.966
+   ],
+   "ocr_hint": "and offerings moderate. Prices steadier at\n$4.SO@5.2a for cash according to weight,\nf4.90\u00ae4.92'/4 for December, and J4-97%@5.00\nfor January.\ngood. BurbifnKs, 27",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88059319_18991110_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.558,
+    0.211,
+    0.707,
+    0.343
+   ],
+   "ocr_hint": "Wheat &0SM\nBarley 25 80\nOats 15619\nOorn soi\nTimothy. Seed per bushel 70s .75\nFlax seed.. 41.12\nClover per owl 3.00 \u00ae4.B0\nI.lve lluL'S.,.. 8.00a 8.75 CKESCO MARK",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
