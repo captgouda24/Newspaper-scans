@@ -1,0 +1,104 @@
+{
+ "issue": "ML_sn87076843_18980205e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282772:1898020501:0428"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282772:1898020501:0429"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282772:1898020501:0430"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282772:1898020501:0431"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282772:1898020501:0432"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282772:1898020501:0433"
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282772:1898020501:0434"
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282772:1898020501:0435"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18980205_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.647,
+    0.652,
+    0.808,
+    0.96
+   ],
+   "ocr_hint": "LARD-Wcstern 5 0! 5 07\nUUTTKB Wcsiern creamery. UW 20\nCHEESE Large 8\"V i\nEOGS StutoundPcmi JDrt 50\nWOOL-Doincstlo fleece. 27 4ft 31\nHAY Oood to cnolco 70 4a 75\n",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076843_18980205_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.021,
+    0.556,
+    0.186,
+    0.725
+   ],
+   "ocr_hint": "Lard per 100 Its 7c\nBalls - 02tO2c\n-Btoers ,4c\n'COWS 02 to 020\nCalves (dressed) \"ko\nCalves(livo) ..5jo\nPork, per bbt I'J uO\nPorHUvo) S3 00\nPork (dressed) $4,25 ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

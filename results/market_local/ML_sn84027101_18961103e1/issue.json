@@ -1,0 +1,120 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84027101_18961103e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.82,
+    0.51,
+    0.97,
+    0.67
+   ],
+   "distant": false,
+   "heading": "Marktbericht. Preise für den Großverkauf.",
+   "market_place": "Dubuque",
+   "date_text": "Dubuque, den 31. Oktober 1896",
+   "source_text": null,
+   "note": "Small print, prices not readable at overview scale",
+   "rows": [
+    {
+     "section": "Getreide und Mehl",
+     "commodity_text": "Weizenmehl",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": "per Sack",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": "Farmprodukte",
+     "commodity_text": "Butter",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": "per Pfund",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": "Farmprodukte",
+     "commodity_text": "Eier",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": "per Dutzend",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": "Fleisch, Vieh, etc.",
+     "commodity_text": "Rindvieh",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": "Mineral",
+     "commodity_text": "Kohlen",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Dubuque",
+    "state": "IA",
+    "lat": 42.505512,
+    "lon": -90.667314,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.82,
+    0.67,
+    0.97,
+    0.72
+   ],
+   "distant": true,
+   "heading": "Chicago, 31. Oktober 1896.",
+   "market_place": "Chicago",
+   "date_text": "31. Oktober 1896",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 161.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 8 market column too small to read at overview resolution; commodity names are approximate and all prices illegible."
+}
