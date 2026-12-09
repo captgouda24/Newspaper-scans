@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn95073194_18970106e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12431,
+   "ocr_real_words": 0.886,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.879,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539288:1897010601:0344"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2799,
+   "ocr_real_words": 0.832,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.813,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539288:1897010601:0345"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4741,
+   "ocr_real_words": 0.942,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.949,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539288:1897010601:0346"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10334,
+   "ocr_real_words": 0.809,
+   "ocr_clean": 0.941,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.777,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539288:1897010601:0347"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn95073194_18970106_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.834,
+    0.598,
+    0.964,
+    0.73
+   ],
+   "ocr_hint": "smfHighest market prices paid for\nHides and Tallow.\nCOLUMBUS, NEBRASKA\nUNDERTAKING!\nass il Hall aL-",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn95073194_18970106_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.263,
+    0.368,
+    0.39,
+    0.481
+   ],
+   "ocr_hint": "and June, 1 pounds; Italian rye grass,\nflowering in June, 4 pounds; perennial\nrye grass, flowering in June, 6 pounds;\ntimothy, flowering in June and July, 3\npou",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
