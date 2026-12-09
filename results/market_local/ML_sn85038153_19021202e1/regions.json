@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85038153_19021202e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6022,
+   "ocr_real_words": 0.924,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.934,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_odoric_ver01:data:sn85038153:00415665866:1902120201:0184"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5284,
+   "ocr_real_words": 0.887,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.892,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_odoric_ver01:data:sn85038153:00415665866:1902120201:0185"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5376,
+   "ocr_real_words": 0.896,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.898,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_odoric_ver01:data:sn85038153:00415665866:1902120201:0186"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4479,
+   "ocr_real_words": 0.855,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.852,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_odoric_ver01:data:sn85038153:00415665866:1902120201:0187"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038153_19021202_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.589,
+    0.303,
+    0.716,
+    0.573
+   ],
+   "ocr_hint": "MARKETS December 2.\nBELLZrOItTAB MARKXTt\nCorrected by Carter Brothers.\nBacon, smoked, 120.\nBeeswax. SOc.\nButter, cbolce yellow Itc.\nYounx cotokeaa. lira, per , ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038153_19021202_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.765,
+    0.533,
+    0.896,
+    0.619
+   ],
+   "ocr_hint": "Markets Twice-a-Week!",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

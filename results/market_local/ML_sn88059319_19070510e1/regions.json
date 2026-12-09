@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn88059319_19070510e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2321,
+   "ocr_real_words": 0.926,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.922,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_frawley_ver01:data:sn88059319:00415622880:1907051001:0852"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6558,
+   "ocr_real_words": 0.861,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.855,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_frawley_ver01:data:sn88059319:00415622880:1907051001:0853"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4420,
+   "ocr_real_words": 0.904,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.899,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_frawley_ver01:data:sn88059319:00415622880:1907051001:0854"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2578,
+   "ocr_real_words": 0.884,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.058,
+   "ocr_q": 0.871,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_frawley_ver01:data:sn88059319:00415622880:1907051001:0855"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88059319_19070510_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.843,
+    0.575,
+    0.987,
+    0.718
+   ],
+   "ocr_hint": "Wheat,..... ,6\u00a7\nOats. 85@3?\nShelled Corn 45\nTimothy seed per cwt 3.00@\nBarley 52@60\nFlax seed 1.00@\nClover seed per cwt 9.00@12.00i\nLive hogs 5.75@6.00:\nBeef on",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

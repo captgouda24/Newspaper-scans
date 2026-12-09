@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85038119_19040303e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4127,
+   "ocr_real_words": 0.803,
+   "ocr_clean": 0.934,
+   "ocr_digits": 0.086,
+   "ocr_q": 0.766,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_delta_ver01:data:sn85038119:00237286431:1904030301:0231"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8290,
+   "ocr_real_words": 0.93,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.936,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_delta_ver01:data:sn85038119:00237286431:1904030301:0232"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7713,
+   "ocr_real_words": 0.917,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.918,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_delta_ver01:data:sn85038119:00237286431:1904030301:0233"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4940,
+   "ocr_real_words": 0.846,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.825,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_delta_ver01:data:sn85038119:00237286431:1904030301:0234"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038119_19040303_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.166,
+    0.475,
+    0.37,
+    0.562
+   ],
+   "ocr_hint": "Country Produce always in abundant",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038119_19040303_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.487,
+    0.541,
+    0.615,
+    0.859
+   ],
+   "ocr_hint": "$3.00 to $3.20; hogs, shipping grades.\n$4.00 to $3.70; sheep, fair to choice, $2.23\nto $4.40; wheat, No. 2 red, $1.03 to $1.0S:\ncorn, No. 2, 52c to 53c; oats, s",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

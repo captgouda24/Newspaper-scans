@@ -1,0 +1,104 @@
+{
+ "issue": "ML_sn87076843_19040805e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282759:1904080501:0658"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282759:1904080501:0659"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282759:1904080501:0660"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282759:1904080501:0661"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282759:1904080501:0662"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282759:1904080501:0663"
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282759:1904080501:0664"
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282759:1904080501:0665"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_19040805_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.655,
+    0.497,
+    0.807,
+    0.817
+   ],
+   "ocr_hint": "THE MARKETS.\nFlour. Minnesota patent $5,000\nWheat No. 2 red $1.00.\nCorn No. 2 yellow 57c.\nOats Natural white 454Cc.\nHay Dull.\nBeeves Steers $4.35(30.40. Veals\nS",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076843_19040805_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.033,
+    0.33,
+    0.195,
+    0.499
+   ],
+   "ocr_hint": "Lard tier 100 tbs 9to 10c\nBalls m 2to 8o\nSteers (live) 3Vtorx;\nCows - 02 to 03c\nCalves (dressed) 6c to 7c\nCalves (live) -lo to 5c\nPurls, oer bbi 17 001018 00\nPo",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
