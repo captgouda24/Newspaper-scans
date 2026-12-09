@@ -1,0 +1,111 @@
+{
+ "issue": "ML_sn85026241_18800115e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7362,
+   "ocr_real_words": 0.881,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.059,
+   "ocr_q": 0.874,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775253:1880011501:0445"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9139,
+   "ocr_real_words": 0.869,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.865,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775253:1880011501:0446"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8063,
+   "ocr_real_words": 0.879,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.878,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775253:1880011501:0447"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6427,
+   "ocr_real_words": 0.84,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.055,
+   "ocr_q": 0.825,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775253:1880011501:0448"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026241_18800115_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.499,
+    0.592,
+    0.628,
+    0.695
+   ],
+   "ocr_hint": "East Liberty, Jan. 13 Cattle very\nfew on hand ; best $5 to 5 25; fair to\ngood $4 to 4 85; common $3 25 to 3 65.\nHogs $3 50 to 5 25. ' .\nSheep Active and strong ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026241_18800115_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.384,
+    0.043,
+    0.514,
+    0.201
+   ],
+   "ocr_hint": "rion. Quotations are as follows: Cattle\n3XMe; hogs 4c; sheep 44ic.\nWe call attention to the prospectus of\nGodev's Ladv's Book in this paper. It\nis one of the pi",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

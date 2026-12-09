@@ -1,0 +1,123 @@
+{
+ "issue": "ML_sn87075048_18980915e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5829,
+   "ocr_real_words": 0.888,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.892,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_delta_ver01:data:sn87075048:00237282565:1898091501:0281"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4727,
+   "ocr_real_words": 0.829,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.834,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_delta_ver01:data:sn87075048:00237282565:1898091501:0282"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4813,
+   "ocr_real_words": 0.799,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.8,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_delta_ver01:data:sn87075048:00237282565:1898091501:0283"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 6681,
+   "ocr_real_words": 0.813,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.801,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_delta_ver01:data:sn87075048:00237282565:1898091501:0286"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87075048_18980915_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.168,
+    0.704,
+    0.303,
+    0.914
+   ],
+   "ocr_hint": "Stato Full cream,now, large 7 i 1\nSmall 7i 8\nPotatoes, L. I. V bbl 1 37 a 1 76\nOnions, L. I. V bag 2 00\nTurnips, Russian V bb) 60 76\nFowls, Vlb 0\nChickens, fib ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87075048_18980915_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.572,
+    0.471,
+    0.712,
+    0.721
+   ],
+   "ocr_hint": "RETAIL MARKET.\nSelling\nApples, per peck.., 15\nButter, hucksters\nButter, Jersey 2t\nButter, creamery 20 LOGAN MARKETS.\nCorrected weekly by Luko Lehman.\nWHOLESALE ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87075048_18980915_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.573,
+    0.806,
+    0.713,
+    1
+   ],
+   "ocr_hint": "Corrected weekly by O, O. Pleico.\nCocoatmts ,., 7al0\nWalnuts, greenoblcs, por lb\nCalifornia, per lb\nBiazlls, largo ..,,, ,\nMediums, per lb ,\nFilberts, largo ,,,",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
