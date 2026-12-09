@@ -175,3 +175,6 @@ GitHub: https://github.com/captgouda24/Newspaper-scans (public since 2026-12-05)
 - **Result (finished 2026-12-08):** 937 issues, 7,279 pages screened, 0 pages failed, $12.67 of Haiku; 67 of 240 decades had a local page (high/medium confidence) and are reopened: foreign-language 21 of 33, ordinary 45 of 150, non-commercial 1 of 57; 11 more issues had only low-confidence local pages (not reopened).
 - **Size / checksum:** `rescreen_issues.jsonl` 1.07 MB, sha256 `1fadd555501ad060`; `reopen.json` 9 KB, sha256 `db88d2bdcb99ce31` (at the commit that finished the run).
 - **Location:** this repository, branch `claude/screen-fixes`.
+
+## market_local page-skip study (2026-12-09)
+- **What:** `output/page_skip/pages.csv.gz` (760K, sha256 `49dca9c0aebe973d`): one line per (issue, flagged page) of every first market_local reading on queue-state commit 50c398ce (27,786 issues): images, estimated image tokens, pre-read signals, local rows/products/places found. `output/page_skip/{all,haiku,no_haiku}/rules.csv`, `later_pages.csv`, `summary.csv`, `live_check.csv`: skip rule x page ordering simulation and a 22-issue check on page images (LoC, public domain; images not kept). Built by `scripts/markets/page_skip.py`; write-up notes/page_skip.md. **Branch:** claude/page-skip.
