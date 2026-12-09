@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn85038709_18850807e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6572,
+   "ocr_real_words": 0.898,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.882,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_chelsea_ver01:data:sn85038709:00415669264:1885080701:0038"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4248,
+   "ocr_real_words": 0.875,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.858,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_chelsea_ver01:data:sn85038709:00415669264:1885080701:0039"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5187,
+   "ocr_real_words": 0.904,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.916,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_chelsea_ver01:data:sn85038709:00415669264:1885080701:0040"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5511,
+   "ocr_real_words": 0.691,
+   "ocr_clean": 0.901,
+   "ocr_digits": 0.072,
+   "ocr_q": 0.636,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_chelsea_ver01:data:sn85038709:00415669264:1885080701:0041"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038709_18850807_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.575,
+    0.182,
+    0.718,
+    0.344
+   ],
+   "ocr_hint": "Corrected every Friday inomlnT bv Wrlnht,\nSchneider it MiiUx.tteneral Merchants.\nWmkat 87 Q 90\nOats\npotatoks\nHt'TTKR JO\nEk:s jo\nCOK!\nBUSr.YESS LOCAL.\nYou can ge",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

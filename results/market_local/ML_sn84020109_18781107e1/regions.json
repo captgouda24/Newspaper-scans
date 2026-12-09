@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn84020109_18781107e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6426,
+   "ocr_real_words": 0.694,
+   "ocr_clean": 0.925,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.656,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237285190:1878110701:0503"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6804,
+   "ocr_real_words": 0.898,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.889,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237285190:1878110701:0504"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 6203,
+   "ocr_real_words": 0.897,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.889,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237285190:1878110701:0505"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6434,
+   "ocr_real_words": 0.811,
+   "ocr_clean": 0.94,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.778,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237285190:1878110701:0506"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020109_18781107_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.034,
+    0.363,
+    0.165,
+    0.545
+   ],
+   "ocr_hint": "Country produce-taken iu exchange\nfor goods at lite Grocery ami Provi-\nfon Ptore of T. L. Jones.\nBr;t Stove Pipe 20c a Joint.\nStevenson & Cross are selling\npome",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020109_18781107_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.833,
+    0.446,
+    0.963,
+    0.668
+   ],
+   "ocr_hint": "THE BROWKTHiLE MARKETS.\nFollowing are tlio quotations yesterday\nnoon, tho time of going to preas.\nCORKECTED IIV It. M. 15AILKV, STOCK DHALKU\nHogs ..............",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020109_18781107_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.388,
+    0.447,
+    0.634,
+    0.583
+   ],
+   "ocr_hint": "totally disiegarded my instructions Corn, on cob 70\naud applied a strong one, aud jee the Corn Meal 50\nresult!\"\nA story U abroad that a petrified Malt. Barley..",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
