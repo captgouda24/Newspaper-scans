@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn95073194_18810406e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2462,
+   "ocr_real_words": 0.861,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.845,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:206539239:1881040601:0583"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3212,
+   "ocr_real_words": 0.338,
+   "ocr_clean": 0.855,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.295,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:206539239:1881040601:0584"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 2476,
+   "ocr_real_words": 0.923,
+   "ocr_clean": 0.997,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.94,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:206539239:1881040601:0585"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4891,
+   "ocr_real_words": 0.95,
+   "ocr_clean": 0.996,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.966,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:206539239:1881040601:0586"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn95073194_18810406_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.731,
+    0.411,
+    0.858,
+    0.606
+   ],
+   "ocr_hint": "Fat flogs, S 7.! 10\nFit Cattle\nYearlingh, .11: (Muiir. oo\nCalves . 4 00(0(l\nSheep S2.1\nGood veal, per hundred, .. 4 0M COLUMBUS MARKETS.\nWheat Xo. 1, test. 10 l",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

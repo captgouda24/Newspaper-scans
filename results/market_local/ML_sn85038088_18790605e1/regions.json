@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85038088_18790605e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9667,
+   "ocr_real_words": 0.923,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.935,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028885:1879060501:0037"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6516,
+   "ocr_real_words": 0.869,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.862,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028885:1879060501:0038"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5351,
+   "ocr_real_words": 0.871,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.871,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028885:1879060501:0039"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 9751,
+   "ocr_real_words": 0.886,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.876,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028885:1879060501:0040"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038088_18790605_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.488,
+    0.652,
+    0.614,
+    0.903
+   ],
+   "ocr_hint": "FLOUR Winter family. f 4 40 5 00\nWHEAT 93 a 1 10\nCORN-Shelled 8&ia 43\nRYE S3 S3\nOATS 88 43\nMESS PORK - 9 75 ma 00 SHEEP 2 2$ a 4 26\nCOTTON\nFLOUR Extra family 4 ",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85038088_18790605_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.817,
+    0.862,
+    0.943,
+    0.987
+   ],
+   "ocr_hint": "LEADING MARKETS OF THE WORLD !\nEverywhere recognir.e.1 as lbrmBf 1\noveiTo,ooo\naula, sum! I'. Sew lleeivns sonstaiitly.\n, Utxt work and Lowest I'ru-s.\naasTSand f",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85038180_18850101e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4701,
+   "ocr_real_words": 0.867,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.856,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_konscak_ver01:data:sn85038180:00296029051:1885010101:0423"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4094,
+   "ocr_real_words": 0.9,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.902,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_konscak_ver01:data:sn85038180:00296029051:1885010101:0424"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8643,
+   "ocr_real_words": 0.885,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.885,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_konscak_ver01:data:sn85038180:00296029051:1885010101:0425"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3765,
+   "ocr_real_words": 0.856,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.844,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_konscak_ver01:data:sn85038180:00296029051:1885010101:0426"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038180_18850101_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.128,
+    0.223,
+    0.254,
+    0.31
+   ],
+   "ocr_hint": "Country Produce Bought and",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038180_18850101_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.496,
+    0.867,
+    0.623,
+    0.992
+   ],
+   "ocr_hint": "Country Produce taken in\nexchange for goods.\nCall and see this fine stock\nof Goods. I",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

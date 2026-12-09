@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85026421_18810203e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3785,
+   "ocr_real_words": 0.955,
+   "ocr_clean": 0.996,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.971,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1881020301:0799"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1664,
+   "ocr_real_words": 0.911,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.053,
+   "ocr_q": 0.913,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1881020301:0800"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4635,
+   "ocr_real_words": 0.419,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.007,
+   "ocr_q": 0.405,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1881020301:0801"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3407,
+   "ocr_real_words": 0.29,
+   "ocr_clean": 0.827,
+   "ocr_digits": 0.061,
+   "ocr_q": 0.245,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1881020301:0802"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026421_18810203_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.481,
+    0.679,
+    0.823,
+    0.89
+   ],
+   "ocr_hint": "', 1 (Corrected, weakly.)\nFlour' per bbl;. .......... 6000000\nPork per lb....... . 8) to 0\nOnions 14 ...125to 1 60\nTurnips'1 ' \" 25 to 30c\nRye ' 45 to 55c\nTimot",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026421_18810203_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.378,
+    0.12,
+    0.504,
+    0.284
+   ],
+   "ocr_hint": "FARM PRODUCE\nTaken in\nEXCHANGE FOR GOODS;\nand the hest market price paid.\nDo not full to give roc a cull,\nand\nEXAMINE UUQM AND THICKS;\nfor I am determined to pl",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

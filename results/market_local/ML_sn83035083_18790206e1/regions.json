@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn83035083_18790206e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7184,
+   "ocr_real_words": 0.935,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.944,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027194:1879020601:0363"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 7471,
+   "ocr_real_words": 0.936,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.946,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027194:1879020601:0364"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8128,
+   "ocr_real_words": 0.917,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.926,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027194:1879020601:0365"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7247,
+   "ocr_real_words": 0.894,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.063,
+   "ocr_q": 0.879,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027194:1879020601:0366"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83035083_18790206_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.615,
+    0.309,
+    0.742,
+    0.51
+   ],
+   "ocr_hint": "THE MARKETS\nAtlantic Mills Flock and Feed.\nFLOUR Now Process, $1 65 per sack\nD Uniond street cue. ; O. K. ,.$110.\nFEED Bran, 60c per 100 lbs. ; Middlings. 90c\nC",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83035083_18790206_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.81,
+    0.628,
+    0.935,
+    0.826
+   ],
+   "ocr_hint": "Country Produce!\nJ. H. FURRY,\nNO. S, PHKNIX BLOCK.\nAug. 6, 1878. 530\nAssignee's Notice.\ntake notice that a dividend has been de declared -\nclared declared ami t",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
