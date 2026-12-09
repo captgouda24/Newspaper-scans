@@ -1,0 +1,120 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84027101_18891001e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.4,
+    0.575,
+    0.6,
+    0.99
+   ],
+   "distant": false,
+   "heading": "Marktbericht. Preise für den Großverkauf.",
+   "market_place": "Dubuque",
+   "date_text": "Dubuque, den 30. Sept. 1889",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Brennmaterial",
+     "grade_text": "Eichenholz",
+     "price_text": "5.00-6.00",
+     "per_text": "per Corde",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Brennmaterial",
+     "grade_text": "Steinkohle, Illinois",
+     "price_text": "3.50-3.75",
+     "per_text": "per Tonne",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Brennmaterial",
+     "grade_text": "Lackawanna",
+     "price_text": "7.50-8.25",
+     "per_text": "per Tonne",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Farmprodukte",
+     "grade_text": "Butter",
+     "price_text": ".14-.15",
+     "per_text": "per Pfund",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Farmprodukte",
+     "grade_text": "Heu, Prairie",
+     "price_text": "6.50-7.00",
+     "per_text": "per Tonne",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Dubuque",
+    "state": "IA",
+    "lat": 42.505512,
+    "lon": -90.667314,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.77,
+    0.555,
+    0.97,
+    0.615
+   ],
+   "distant": true,
+   "heading": "Milwaukee Marktbericht.",
+   "market_place": "Milwaukee",
+   "date_text": "30. Sept. 1889",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Milwaukee",
+    "state": "WI",
+    "lat": 43.0389025,
+    "lon": -87.9064736,
+    "miles": 144.8,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 8 market tables were read at low resolution from the overview, so many Dubuque rows (grain, flour, meat, groceries) were left out because they were too small to read reliably."
+}

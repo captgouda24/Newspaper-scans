@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85049838_18911001e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9547,
+   "ocr_real_words": 0.909,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.915,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_gardevoir_ver02:data:sn85049838:00340584399:1891100101:0382"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5776,
+   "ocr_real_words": 0.914,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.907,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_gardevoir_ver02:data:sn85049838:00340584399:1891100101:0383"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5298,
+   "ocr_real_words": 0.927,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.933,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_gardevoir_ver02:data:sn85049838:00340584399:1891100101:0384"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8032,
+   "ocr_real_words": 0.895,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.892,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_gardevoir_ver02:data:sn85049838:00340584399:1891100101:0385"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85049838_18911001_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.581,
+    0.649,
+    0.704,
+    0.799
+   ],
+   "ocr_hint": "THE MARKETS.\n(ii-CAGo. Si-pt. lit \u2014Wheat opened about\n-s<: undiir the Sat unlay |irb-e. 9fi\u2019i<*.\n.oil 91 l-8o null 91 l-2e, mid closed 9i 7-B<-.\nCorn became buo",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85049838_18911001_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.578,
+    0.195,
+    0.704,
+    0.355
+   ],
+   "ocr_hint": "Markets.\u2014Corn 35c., oats 20c., rye\n70c., barley 10 to 25c., flax title., wheat\n75c., hogs 84.50 eggs 12c., butter 8\nto 12c. Markets.\u2014Corn 35c., oats 20c., rye\n7",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

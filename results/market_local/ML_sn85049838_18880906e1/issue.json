@@ -1,0 +1,211 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85049838_18880906e1",
+ "pages_checked": [
+  1,
+  2
+ ],
+ "reports": [
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.488,
+    0.613,
+    0.59,
+    0.648
+   ],
+   "distant": false,
+   "heading": "THE MARKETS.",
+   "market_place": "Des Moines",
+   "date_text": "Corrected weekly from the reports",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": null,
+     "price_text": "70@72",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Corn",
+     "grade_text": null,
+     "price_text": "43@45",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Oats",
+     "grade_text": null,
+     "price_text": "23@25",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Hay",
+     "grade_text": "Prairie",
+     "price_text": "7 00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Hay",
+     "grade_text": "Timothy",
+     "price_text": "8 00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Potatoes",
+     "grade_text": null,
+     "price_text": "25@35",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Butter",
+     "grade_text": null,
+     "price_text": "16@20",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Cattle",
+     "grade_text": null,
+     "price_text": "3 50@4 00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Hogs",
+     "grade_text": null,
+     "price_text": "4 75@5 00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Sheep",
+     "grade_text": null,
+     "price_text": "4 00@5 00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Des Moines",
+    "state": "IA",
+    "lat": 41.6005448,
+    "lon": -93.6091064,
+    "miles": 68.8,
+    "tier": "regional",
+    "terminal": false,
+    "cls": "distant"
+   }
+  },
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.488,
+    0.538,
+    0.59,
+    0.573
+   ],
+   "distant": true,
+   "heading": "CHICAGO",
+   "market_place": "Chicago",
+   "date_text": "Corrected weekly from the reports",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 375.2,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.488,
+    0.573,
+    0.59,
+    0.593
+   ],
+   "distant": true,
+   "heading": "NEW YORK",
+   "market_place": "New York",
+   "date_text": "Corrected weekly from the reports",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 1087.1,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.488,
+    0.593,
+    0.59,
+    0.613
+   ],
+   "distant": true,
+   "heading": "ST. LOUIS",
+   "market_place": "St. Louis",
+   "date_text": "Corrected weekly from the reports",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Saint Louis",
+    "state": "MO",
+    "lat": 38.6272733,
+    "lon": -90.1978889,
+    "miles": 328.6,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Bounding boxes are estimates; image 2 has no market reports (tariff article only)."
+}
