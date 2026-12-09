@@ -1,0 +1,200 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84027101_18790225e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.11,
+    0.555,
+    0.27,
+    0.84
+   ],
+   "distant": false,
+   "heading": "Dubuque Wholesale Marktbericht.",
+   "market_place": "Dubuque",
+   "date_text": "den 24. Feb. 1879.",
+   "source_text": null,
+   "note": "Low-resolution scan; most prices are uncertain readings.",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Mehl",
+     "grade_text": "extra",
+     "price_text": "[3].[5]0@[4].00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Mehl",
+     "grade_text": "doppelt extra",
+     "price_text": "[4].[5]0",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Weizen",
+     "grade_text": "per Bush.",
+     "price_text": ".[4]0@.[8]0",
+     "per_text": "per Bush.",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Mais",
+     "grade_text": null,
+     "price_text": ".[2]0",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Hafer",
+     "grade_text": null,
+     "price_text": ".[2]0",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Gerste",
+     "grade_text": null,
+     "price_text": ".[6]0",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Roggen",
+     "grade_text": null,
+     "price_text": ".[3]5",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Butter",
+     "grade_text": "per Pfd.",
+     "price_text": ".[1]0@.[1]5",
+     "per_text": "per Pfd.",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Eier",
+     "grade_text": "per Dutzend",
+     "price_text": ".[1]5",
+     "per_text": "per Dutzend",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Schweine",
+     "grade_text": "lebend, per 100 Pfd.",
+     "price_text": "[3].00@[3].50",
+     "per_text": "per 100 Pfd.",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Schweine",
+     "grade_text": "geschlachtet",
+     "price_text": "[3].50@[4].00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Dubuque",
+    "state": "IA",
+    "lat": 42.505512,
+    "lon": -90.667314,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.11,
+    0.845,
+    0.27,
+    0.925
+   ],
+   "distant": true,
+   "heading": "Chicago Marktbericht.",
+   "market_place": "Chicago",
+   "date_text": "24. Feb. 1879",
+   "source_text": "Per Telegraph",
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 161.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.63,
+    0.725,
+    0.8,
+    0.785
+   ],
+   "distant": true,
+   "heading": "New-York Marktbericht.",
+   "market_place": "New-York",
+   "date_text": "24. Feb. 1879",
+   "source_text": "Per Telegraph",
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 868.1,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Most rows of the Dubuque wholesale list (page 8) cannot be read at this resolution, so only the legible upper and livestock lines are given. The remaining rows include Kartoffeln, Zwiebeln, Käse, Schinken, Häute, Holz, Heu and others."
+}

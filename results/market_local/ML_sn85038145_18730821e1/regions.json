@@ -1,0 +1,130 @@
+{
+ "issue": "ML_sn85038145_18730821e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7397,
+   "ocr_real_words": 0.914,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.919,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6266,
+   "ocr_real_words": 0.899,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.896,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5681,
+   "ocr_real_words": 0.892,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.895,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 4466,
+   "ocr_real_words": 0.881,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.869,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038145_18730821_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.582,
+    0.153,
+    0.709,
+    0.401
+   ],
+   "ocr_hint": "Cincinnati Live Stock JWarket.\nCattle. The market has been steady\na'.l the week, with a large supply and a\nfair demand. Common at $2 00(n2 oO, lair\nat 2 7t3 25,",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85038145_18730821_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.417,
+    0.387,
+    0.625,
+    0.497
+   ],
+   "ocr_hint": "Country Produce\nTaken in Exchange for Goods or Cash. Give us a call.\nDoor from corner of Fajette St., Washington, O.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038145_18730821_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.612,
+    0.82,
+    0.738,
+    0.922
+   ],
+   "ocr_hint": "Country Produce.\nNovember tth, IPi'J. 511 v.\nSTUCKET BUO'S",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038145_18730821_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.615,
+    0.601,
+    0.735,
+    0.685
+   ],
+   "ocr_hint": "COUNTRY PRODUCE of all kinds",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
