@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn88077272_18801104e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8502,
+   "ocr_real_words": 0.92,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.929,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027248:1880110401:0196"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7652,
+   "ocr_real_words": 0.867,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.856,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027248:1880110401:0197"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6879,
+   "ocr_real_words": 0.785,
+   "ocr_clean": 0.915,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.734,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027248:1880110401:0198"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 10257,
+   "ocr_real_words": 0.889,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.882,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027248:1880110401:0199"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88077272_18801104_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.505,
+    0.848,
+    0.638,
+    1
+   ],
+   "ocr_hint": "latest quotations: Common, tl 75(p2 25; fair\nmedium, t2 503 25; good to choice butcher grades,\n83 50(94 10; common to fair shippers, t3 90(34\nand good to cboiee",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn88077272_18801104_e1_s04",
+    "box": [
+     0.505,
+     0.671,
+     0.637,
+     0.82
+    ],
+    "ocr_hint": "The Markets.\nCTNCINN ATI Flour Patent, $6g7 75; fancy,\n5 2o5 85; winter family is uier at 4 75(35;\nchoice Minnesota spring, $5(S)5 40; Buperflne,\n93 zoras ou uk",
+    "distant_cities": [
+     "cincinnati"
+    ]
+   }
+  ]
+ }
+}
