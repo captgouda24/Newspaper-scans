@@ -6,8 +6,8 @@ readings: each non-distant report with rows, is its box at least 90% inside the 
 reader draws its box from the zooms it saw, so a report cut at a zoom's edge usually gets a box that ends at that
 edge; reports whose box reaches an old zoom's bottom, left or right edge (within 0.015) where the new plan's zoom
 reaches at least 0.03 further (`edge`) are counted too, but listed only with --edge (most reports simply fill their
-zoom: a weak signal). Writes data/markets/rescreen/requeue_crop.txt
-(NOT read by scripts/queue.py: the owner decides whether to requeue) and prints counts and the cost estimate.
+zoom: a weak signal). Writes work/crop_requeue_list.txt (candidates; scripts/markets/crop_requeue.py lists turns them
+into data/markets/rescreen/requeue_crop*.txt, which scripts/queue.py reads) and prints counts and the cost estimate.
 
   python3 scripts/experiments/crop_requeue_list.py [--write] [--edge]
 """
@@ -19,7 +19,7 @@ sys.path.insert(0, str(ROOT / "scripts" / "markets"))
 import prefetch_zooms as pz  # noqa: E402
 
 QS = "origin/queue-state"
-OUT = ROOT / "data" / "markets" / "rescreen" / "requeue_crop.txt"
+OUT = ROOT / "work" / "crop_requeue_list.txt"       # candidates for scripts/markets/crop_requeue.py lists
 HEADNOTE = ["ML_sn87052143_18760527e1", "ML_sn87052143_18850418e1", "ML_sn87052143_18870122e1",
             "ML_sn93060412_18870618e1", "ML_sn82016419_18710505e1"]     # notes/headnote_columns.md
 PER_ISSUE = 0.0313      # $/issue of the new reader on the gold set (crop_headnote_test.py, 3 runs)
@@ -128,8 +128,8 @@ def main():
         OUT.parent.mkdir(parents=True, exist_ok=True)
         with open(OUT, "w") as f:
             f.write("# Single-shot readings to read again with the larger zooms (notes/crop_headnote_fix.md), and the 5\n"
-                    "# headnote-column issues (notes/headnote_columns.md). NOT requeued: the owner decides. Not read by\n"
-                    "# scripts/queue.py. Columns: task id as read (an _R id is a rescue re-read), reason\n"
+                    "# headnote-column issues (notes/headnote_columns.md). Candidates: crop_requeue.py lists makes the\n"
+                    "# requeue lists. Columns: task id as read (an _R id is a rescue re-read), reason\n"
                     f"# (cut: a report < 90% inside the old zooms; edge: a report at an old zoom's edge the new zoom passes;\n"
                     f"# headnote). Made by scripts/experiments/crop_requeue_list.py from {QS}.\n")
             for t in ids:

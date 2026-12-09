@@ -169,6 +169,21 @@ GitHub: https://github.com/captgouda24/Newspaper-scans (public since 2026-12-05)
 - **Size:** 4 KB, our own classification; titles from `data/raw/ca_titles.csv`.
 - **Location:** this repository, branch `claude/screen-fixes`.
 
+## market_local crop requeue lists (2026-12-09)
+- **What:** `data/markets/rescreen/requeue_crop.txt` (571 issues: reason `cut`, a local report < 90% inside the old
+  zooms, or `headnote`, the 5 headnote-column issues) and `requeue_crop_edge.txt` (821 more: reason `edge`, a report at
+  an old zoom's edge that the new zoom passes): finished single-shot market_local readings made with the old, too-small
+  crops (notes/crop_headnote_fix.md), offered for a rescue re-read (`<id>_R`, params `"reread": "rescue"`: the
+  single-shot reader on the current code). The owner approved the re-read (2026-12-09). `# skip` lines are not
+  requeued, with why: `third` (239: the reading is itself a rescue re-read; there is no id for a third reading),
+  `second` (70: the issue already has a finished second reading, an Opus lean check), `newcode` (34: read on code that
+  already has the fix).
+- **Made by:** `scripts/experiments/crop_requeue_list.py` (with and without `--edge`) on queue-state 3ea7acb177,
+  merged with the first 566-reading list, then `scripts/markets/crop_requeue.py lists`; queued by
+  `crop_requeue.py queue` (idempotent). Read by `scripts/queue.py` (reopened_hits) and `single_reader.py` (rescue_ids).
+  In the panel a rescue re-read replaces its issue's first reading (`commodities.superseding_rereads`).
+- **Size:** 60 KB together; our own lists (task ids). **Location:** this repository, `main`.
+
 ## market_local closed-decade Haiku re-screen (2026-12-08)
 - **What:** `data/markets/rescreen/`: the empty first readings of paper-decades whose sample was read with no local market report (era_status "closed" or "extend" on queue-state commit f9e60009, 241 decades, 1,083 issues not yet Haiku-screened on every page), re-screened with the Haiku page screen (`scripts/markets/haiku_screen.py`) on every page by `scripts/markets/rescreen_closed.py`. Foreign-language papers first, non-commercial last; a decade stops at its first local page.
   - `rescreen_issues.jsonl`: one line per issue: `issue`, `era`, `n_pages`, `screened`, `failed`, `local_pages`, `verdicts` per page (`market_report`, `local_quarters`, `confidence`, `cost_usd`, `tokens`), `cost_usd`, `seconds`, `model`, `at`. (An issue may appear twice if a run was restarted after failed pages; the last line counts.)

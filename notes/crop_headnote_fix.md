@@ -131,3 +131,18 @@ Results:
 
 The production runs are in `cost_levers_results.json`, brought over from claude/cost-accuracy with `cost_levers.py`
 and its ids file (unchanged copies).
+
+## Requeue of the old-crop readings (2026-12-09, owner approved)
+
+- Lists: `data/markets/rescreen/requeue_crop.txt` (571: cut + headnote) and `requeue_crop_edge.txt` (821: edge),
+  made by `scripts/markets/crop_requeue.py lists` (see data/MANIFEST.md). Not requeued: 239 readings that are
+  themselves rescue re-reads (`<id>_R`; no id for a third reading), 70 issues with a finished second reading (Opus
+  lean checks), 34 readings already made on the fixed code; at queue time also issues whose `<id>_R` was already a
+  task, claimed or done.
+- Queued by `crop_requeue.py queue` as rescue re-reads (`<id>_R`, `"reread": "rescue"`): the Sonnet single shot on
+  the current code (new crops, second MORE round, rule 8), never an accuracy check. Codex volunteers take no `_R`
+  (queue.py `no_rereads`), so Claude volunteers read them.
+- Panel: `commodities.superseding_rereads` makes a rescue re-read the issue's reading and labels the first reading
+  `superseded` (left out like a check reading), so no issue is counted twice. An empty rescue re-read never
+  replaces a first reading that has rows. This also applies to the earlier failed-screen and reopen rescues, which
+  until now never reached the panel (every `_R` was treated as a check).
