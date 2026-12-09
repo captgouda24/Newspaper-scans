@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85049838_18930302e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8540,
+   "ocr_real_words": 0.905,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.905,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_gardevoir_ver02:data:sn85049838:00340584399:1893030201:0698"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5178,
+   "ocr_real_words": 0.88,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.877,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_gardevoir_ver02:data:sn85049838:00340584399:1893030201:0699"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5612,
+   "ocr_real_words": 0.934,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.941,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_gardevoir_ver02:data:sn85049838:00340584399:1893030201:0700"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7510,
+   "ocr_real_words": 0.88,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.857,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_gardevoir_ver02:data:sn85049838:00340584399:1893030201:0701"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85049838_18930302_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.614,
+    0.802,
+    0.737,
+    0.942
+   ],
+   "ocr_hint": "Closing quotations were\nArticles. High. 1-ow, Feb. 37. Feb. 25.\nWheat, 2.\nFeb ... .73', 12 , .72 . .73 4\nMav.-..' .7tl\\ Js', .WK\nJuly. .75\u2019, It\u2019- .<<s\nCorn. 2\nF",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85049838_18930302_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.6,
+    0.012,
+    0.725,
+    0.175
+   ],
+   "ocr_hint": "Markets To-Day-Corn 27c.. oats\n24c, wheat 60c, hogs $7.00, cattle cattlebutcher\u2019s -\nbutcher\u2019s cattlebutcher\u2019s stock $1.50 to 32 50, steers 84\nto 84.25. Markets ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

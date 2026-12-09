@@ -1,0 +1,89 @@
+{
+ "issue": "ML_sn84020107_18931108e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 3,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_crane_ver01:data:sn84020107:00517014084:1893110801:0591"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_crane_ver01:data:sn84020107:00517014084:1893110801:0592"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_crane_ver01:data:sn84020107:00517014084:1893110801:0593"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_crane_ver01:data:sn84020107:00517014084:1893110801:0594"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_18931108_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.695,
+    0.095,
+    0.837,
+    0.391
+   ],
+   "ocr_hint": "TO-DAV\u2019S CASH MARKETS.\nNo.\nred wheat. 614*\nNo. 58\nhard wheat. 57 %\nNo. 564\nhard wheat. 56 (it\nNo. 554\nred wheat... 55 dt\nNo. 59\nspring wheat. 55 dt\nNo.\ncash cor",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn84020107_18931108_e1_s02",
+    "box": [
+     0.419,
+     0.776,
+     0.563,
+     0.977
+    ],
+    "ocr_hint": "DAILY MARKET REPORT.\nSouth Oraahn Lire Stock.\nBooth Omaha, Nov. 7.\u2014CATTLE\u2014Receipts\n2/jOo head; 13 *i to IStH list., $4,7.505.25; 1100 to\nMM lbs., SLS/jiL&l. OJO",
+    "distant_cities": [
+     "omaha"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
