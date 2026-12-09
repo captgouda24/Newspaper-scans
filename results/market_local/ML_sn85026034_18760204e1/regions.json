@@ -1,0 +1,94 @@
+{
+ "issue": "ML_sn85026034_18760204e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9601,
+   "ocr_real_words": 0.916,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.914,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11501,
+   "ocr_real_words": 0.913,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.911,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8453,
+   "ocr_real_words": 0.877,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.868,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8482,
+   "ocr_real_words": 0.801,
+   "ocr_clean": 0.929,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.76,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026034_18760204_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.445,
+    0.623,
+    0.567,
+    0.811
+   ],
+   "ocr_hint": "Chickens 7 cents.\nQuailsSl.OO per dozen.\nGeese 4 cents.\nPheasants 40 cents per pair.\nEggs, 15 cents.\nButter, 13 cents.\nHides, green, 5 cents.\nHides, dry, 10 to ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

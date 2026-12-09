@@ -1,0 +1,99 @@
+{
+ "issue": "ML_sn82015484_18760504e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9905,
+   "ocr_real_words": 0.895,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.005,
+   "ocr_q": 0.907,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_allen_ver02:data:sn82015484:00294555651:1876050401:0604"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9377,
+   "ocr_real_words": 0.862,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.846,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_allen_ver02:data:sn82015484:00294555651:1876050401:0605"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10107,
+   "ocr_real_words": 0.811,
+   "ocr_clean": 0.944,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.782,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_allen_ver02:data:sn82015484:00294555651:1876050401:0606"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7725,
+   "ocr_real_words": 0.869,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.861,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_allen_ver02:data:sn82015484:00294555651:1876050401:0608"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn82015484_18760504_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.419,
+    0.586,
+    0.562,
+    0.73
+   ],
+   "ocr_hint": "Produce Taken In Exchange for Goods.\nBeing thanMol for pait patronage, I wonld respectfully\nsolicit a continuance ef the same.\nCall and exam ine my goods before",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

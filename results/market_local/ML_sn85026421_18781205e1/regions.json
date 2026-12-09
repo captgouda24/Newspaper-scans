@@ -1,0 +1,136 @@
+{
+ "issue": "ML_sn85026421_18781205e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 4377,
+   "ocr_real_words": 0.447,
+   "ocr_clean": 0.893,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.408,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1878120501:0340"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7555,
+   "ocr_real_words": 0.334,
+   "ocr_clean": 0.883,
+   "ocr_digits": 0.059,
+   "ocr_q": 0.301,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1878120501:0341"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4664,
+   "ocr_real_words": 0.596,
+   "ocr_clean": 0.922,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.561,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1878120501:0342"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6307,
+   "ocr_real_words": 0.737,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.729,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1878120501:0343"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026421_18781205_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.269,
+    0.796,
+    0.397,
+    0.98
+   ],
+   "ocr_hint": "Flour per bbl 5 00, 5 75\nWheat per bushel 70 fi 80o\nPotatoes\" 44 COtoCOc\nPork per lb , 7 to 8o\nApples, Dried per lb 8c\nBeans per bush 1 60 to 2 00\nOnions 44 41 ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026421_18781205_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.621,
+    0.133,
+    0.708,
+    0.225
+   ],
+   "ocr_hint": "READY MARKETS!\nGOOD SCHOOLS!",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "page_id": "sn85026421_18781205_e1_s01",
+    "box": [
+     0.157,
+     0.337,
+     0.285,
+     0.51
+    ],
+    "ocr_hint": "The Chicago market quotations are\nfully and accurately given In the Chi Chicago -\nNewt and tbe Star for $2,25 a year.\nO. O. Townsend, formerly of 'cbb;r\ntownshi",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

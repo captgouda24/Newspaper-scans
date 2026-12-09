@@ -1,0 +1,123 @@
+{
+ "issue": "ML_sn85026421_18760203e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9639,
+   "ocr_real_words": 0.939,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.951,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669203:1876020301:0584"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7525,
+   "ocr_real_words": 0.768,
+   "ocr_clean": 0.929,
+   "ocr_digits": 0.071,
+   "ocr_q": 0.728,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669203:1876020301:0585"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6024,
+   "ocr_real_words": 0.722,
+   "ocr_clean": 0.907,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.668,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669203:1876020301:0586"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 7,
+   "ocr_words": 11265,
+   "ocr_real_words": 0.824,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.8,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669203:1876020301:0587"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026421_18760203_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.5,
+    0.715,
+    0.624,
+    0.909
+   ],
+   "ocr_hint": "Cotton.. . 8(! 13\nFlour S 50 (S V 10\nRye Flour 4 AO C4 4 63\nHnckwheat Flour, ft ( 6 25\nWheat.... no ( 1 50\nOaU MM ... IM M...M M...MM 8t\nItye......M...MM MMM...",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026421_18760203_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.5,
+    0.472,
+    0.625,
+    0.675
+   ],
+   "ocr_hint": "Cotton 13\nFlour 4 W ( 9 00\nUye Hour.. 4 ! ( ft 40\nw neat..,.. - 1 1 0 ( 1 SO\nRye - tiS ( 90\nJturlcy M St 4 IK)\nCorn - to (!i 70 Lard ... 12 tl 12!\nHor 0 50 ?4 7",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85026421_18760203_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.5,
+    0.622,
+    0.623,
+    0.718
+   ],
+   "ocr_hint": "Hogs 6 80 Qi 7 10\nFlour......... 4 00 a 1 60\nWheat 8mi 1 10\nCorn-No 2 mixed 4Hr4",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

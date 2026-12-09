@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn85038115_18730401e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7604,
+   "ocr_real_words": 0.89,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.875,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8680,
+   "ocr_real_words": 0.885,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.876,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7689,
+   "ocr_real_words": 0.854,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.841,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6106,
+   "ocr_real_words": 0.865,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.851,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18730401_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.497,
+    0.341,
+    0.625,
+    0.597
+   ],
+   "ocr_hint": "WOOBSFTELT) PROP170K MARKET\nCORRBCTR! WREKLT BT KRTTGRItrt & MORRIS.\nSaturday, March 29, 1873.\nWheat per bushel 1 75\nFlour per barrel : 10 50\nFlour per hundrftd",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18730401_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.5,
+    0.742,
+    0.627,
+    0.854
+   ],
+   "ocr_hint": "Beeves in fair demand, and market\nfirmer Sales 2,000 head extra State\nand Western steers at 87 758 25;\nfair to good, 86 507; comtnonJ856\nSheep in fair demand. S",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

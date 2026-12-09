@@ -1,0 +1,131 @@
+{
+ "issue": "ML_sn85038121_18751202e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5367,
+   "ocr_real_words": 0.907,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.911,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7309,
+   "ocr_real_words": 0.917,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.923,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5987,
+   "ocr_real_words": 0.88,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.083,
+   "ocr_q": 0.875,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4259,
+   "ocr_real_words": 0.889,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.051,
+   "ocr_q": 0.888,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038121_18751202_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.262,
+    0.793,
+    0.402,
+    0.984
+   ],
+   "ocr_hint": "produce, such as butter, eggs, dried\nfi uits, lard, tallow, Deans, bc, sc.\nStore Second street, between Cedar\nO.\n: and Locust, sign of the Red Flag.\njjec. w, is",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038121_18751202_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.268,
+    0.174,
+    0.398,
+    0.302
+   ],
+   "ocr_hint": "Produce, Provisions,\nand Liquors.\nGALLIPOLIS, OHIO.\nHanufacturer's Agents",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn85038121_18751202_e1_s02",
+    "box": [
+     0.389,
+     0.828,
+     0.522,
+     0.975
+    ],
+    "ocr_hint": "Live Stock Markets.\nCINCINNATI, Nov. 27.\nCATTLE Receipts fair, and vary life-\ntie doing in tne way oi traue. mere are\nyery few good butcher cattle ofiering\nnot ",
+    "distant_cities": [
+     "cincinnati"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

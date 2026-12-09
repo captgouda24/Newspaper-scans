@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn92056106_18750107e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9519,
+   "ocr_real_words": 0.876,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.865,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 10484,
+   "ocr_real_words": 0.905,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.891,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9062,
+   "ocr_real_words": 0.798,
+   "ocr_clean": 0.918,
+   "ocr_digits": 0.054,
+   "ocr_q": 0.748,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6733,
+   "ocr_real_words": 0.712,
+   "ocr_clean": 0.875,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.636,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn92056106_18750107_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.85,
+    0.794,
+    0.972,
+    0.915
+   ],
+   "ocr_hint": "Grain-\nOats, per bnshel ......\nHay\u2014\nTimothy, per ton.,.... 12.00|1*|0\nPrairie, per ton..,.. 19.OO@1O.0O\nSeed\u2014 ,\"1\"-\nTimothy \u2022$*\u2022......... 1.7o@2.lS\nClover 45005",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn92056106_18750107_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.85,
+    0.237,
+    0.971,
+    0.463
+   ],
+   "ocr_hint": "cattle market ruled moderately active\nand a shade firmer\n[By Telegraph\nWheat\u2014Quiet and firm No. 2 Chi Chicago -\ncago Chicago flJllrtM 14 do. Milwaukee $lli\n@1IG",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
