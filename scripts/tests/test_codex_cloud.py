@@ -21,7 +21,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 PY = sys.executable
 STRIP = ("CLAUDECODE", "CLAUDE_CODE_ENTRYPOINT", "QUEUE_METER", "NEWSPAPER_HOST", "GEMINI_CLI", "MARKET_KEEP_CACHE",
-         "LANES_BUDGET_T0", "LANES_BUDGET_N0", "QUEUE_NO_LIMITS", "CODEX_HOME")
+         "LANES_BUDGET_T0", "LANES_BUDGET_N0", "QUEUE_NO_LIMITS", "CODEX_HOME", "QUEUE_CODEX_METER")
 
 
 def clean_env(tmp, **extra):
@@ -119,6 +119,18 @@ def doctor(who, env):
 
 def test_doctor(tmp):
     env = clean_env(tmp)
+    # Codex (default): unmetered, no meter warning, no --no-meter or budget in the commands
+    out = doctor("Jane Roe (GPT-6.1 Terra, xhigh)", dict(env, CODEX_ENV_PYTHON_VERSION="3.12"))
+    assert "Codex Cloud" in out and "ENGINE codex METER None FAILS 0" in out, out
+    assert "Codex runs unmetered" in out and "NOT AVAILABLE" not in out and "--no-meter" not in out, out
+    nxt = out[out.index("NEXT:"):]
+    assert 'feeder.py solo --who "Jane Roe (GPT-6.1 Terra, xhigh)"\n' in nxt and "feeder.py stop" in nxt, nxt
+    assert "Codex's own usage limit" in out or "usage limit is reached" in nxt, out
+    out = doctor("Jane Roe", dict(env, CODEX_THREAD_ID="t"))      # the codex CLI's own machine
+    assert "ENGINE codex METER None" in out and "Codex runs unmetered" in out and "--no-meter" not in out, out
+    assert "--engine codex --auto --every-week --lanes 40\n" in out, out
+    # Codex with the meter turned back on (QUEUE_CODEX_METER=1): the old behaviour
+    env = dict(env, QUEUE_CODEX_METER="1")
     out = doctor("Jane Roe (GPT-6.1 Terra, xhigh)", dict(env, CODEX_ENV_PYTHON_VERSION="3.12"))
     assert "Codex Cloud" in out and "ENGINE codex METER False FAILS 0" in out, out
     assert "WARNING USAGE METER NOT AVAILABLE" in out and "What it means" in out, out
@@ -152,7 +164,7 @@ def feed_state(env, who):
 
 def test_feeder(tmp):
     who = "Jane Roe (GPT-6.1 Terra, xhigh)"
-    env = clean_env(tmp, CODEX_ENV_PYTHON_VERSION="3.12")
+    env = clean_env(tmp, CODEX_ENV_PYTHON_VERSION="3.12", QUEUE_CODEX_METER="1")    # the opt-in metered behaviour
     F = ROOT / "scripts" / "markets" / "feeder.py"
     r = run([F, "solo", "--who", who], env)
     assert r.returncode == 8 and "METER UNAVAILABLE" in r.stdout and "Codex Cloud" in r.stdout, r.stdout + r.stderr
@@ -182,7 +194,7 @@ def test_feeder(tmp):
     r = run([F, "solo", "--who", who], env)
     assert r.returncode == 8 and "METER UNAVAILABLE" in r.stdout, r.stdout + r.stderr
     # a readable meter (codex CLI session log) at the weekly limit the human set: FINISHED
-    env2 = clean_env(Path(tmp) / "m", CODEX_THREAD_ID="t")
+    env2 = clean_env(Path(tmp) / "m", CODEX_THREAD_ID="t", QUEUE_CODEX_METER="1")
     codex_log(env2["HOME"], week=91)
     sf2 = feed_state(env2, who)
     sf2.parent.mkdir(parents=True, exist_ok=True)
@@ -209,7 +221,37 @@ def test_feeder(tmp):
     assert r.returncode == 8 and "METER UNAVAILABLE" in r.stdout and "QUEUE_NO_LIMITS" in r.stdout, r.stdout + r.stderr
     r = run([F, "run", "--who", "Run Roe", "--budget", "10", "--no-meter"], envc)
     assert r.returncode == 2 and "needs a budget" in r.stderr, r.stderr
-    print("4. feeder solo/run: no-meter refusal, budgets, weekly limit: ok")
+    # --meter turns the meter on for a solo session as QUEUE_CODEX_METER=1 does
+    r = run([F, "solo", "--who", who, "--meter"], dict(env, QUEUE_CODEX_METER=""))
+    assert r.returncode == 8 and "METER UNAVAILABLE" in r.stdout, r.stdout + r.stderr
+    # Codex default (unmetered): a weekly meter at 99% stops nothing, the meter is never even read; no budget needed
+    env3 = clean_env(Path(tmp) / "u", CODEX_THREAD_ID="t")
+    codex_log(env3["HOME"], week=99)
+    sf3 = feed_state(env3, who)
+    sf3.parent.mkdir(parents=True, exist_ok=True)
+    sf3.write_text(json.dumps(dict(base, limit={"max_issues": 1, "n0": 0, "until": None})))
+    r = run([F, "solo", "--who", who], env3)      # its budget (not the meter) ends it
+    assert r.returncode == 0 and "FINISHED: issue budget reached" in r.stdout, r.stdout + r.stderr
+    code = ("import importlib.util, json, os, sys, types, argparse\n"
+            f"spec = importlib.util.spec_from_file_location('fm', {str(F)!r})\n"
+            "fm = importlib.util.module_from_spec(spec); spec.loader.exec_module(fm)\n"
+            "qm = fm.queue_mod()\n"
+            "def boom(*x, **k): raise AssertionError('meter read')\n"
+            "qm.meter_reading = boom\n"
+            "s = {'meter_at': 0}\n"
+            "fm.save = lambda d, s: None\n"
+            "a = types.SimpleNamespace(who=sys.argv[1], no_meter=True, max_issues=None, hours=None, meter=False)\n"
+            "fm.check_no_meter_args(argparse.ArgumentParser(), a)\n"     # --no-meter without a budget: accepted
+            "r = [fm.solo_meter_check(a, None, s, qm, 'codex'), qm.meter_off('codex'), qm.meter_off('claude'), "
+            "qm.meter_off('gemini'), fm.engine_for(sys.argv[1], qm)]\n"
+            "a.meter = True\n"
+            "fm.check_no_meter_args(argparse.ArgumentParser(), types.SimpleNamespace(**dict(vars(a), no_meter=False)))\n"
+            "r.append(qm.meter_off('codex'))\n"
+            "print(json.dumps(r))\n")
+    r = subprocess.run([PY, "-c", code, who], cwd=ROOT, env=env3, capture_output=True, text=True, timeout=120)
+    assert r.returncode == 0, r.stdout + r.stderr
+    assert json.loads(r.stdout) == [None, True, False, False, "codex", False], r.stdout
+    print("4. feeder solo/run: no-meter refusal, budgets, weekly limit, Codex unmetered: ok")
 
 
 # ---------------------------------------------------------------- 5, 6
@@ -303,6 +345,73 @@ def test_lanes(tmp):
     log = lanes_log(Path(tmp) / "c")
     assert r.returncode == 0 and "time budget reached" in log and "METER UNAVAILABLE" not in log, r.stderr + log
     print("5. lanes.py: --no-meter budget, issue/time budgets, stop on an unreadable meter: ok")
+    test_lanes_codex_unmetered(tmp)
+
+
+LIMIT_READER = r'''#!/usr/bin/env python3
+import json
+print(json.dumps({"type": "error", "message": "You've hit your usage limit. Upgrade to Pro or try again later."}))
+'''
+
+
+def wait_log(tmp, text, secs):
+    t_end = time.time() + secs
+    while time.time() < t_end:
+        if text in lanes_log(tmp):
+            return True
+        time.sleep(2)
+    return False
+
+
+def test_lanes_codex_unmetered(tmp):
+    """Codex (default): no meter read, no budget needed, a full weekly meter stops nothing, an unreadable meter stops
+    nothing; Codex's own usage-limit error pauses new lanes (lane count kept) instead of failing or spinning."""
+    L = ROOT / "scripts" / "lanes.py"
+    base = ["--who", "Lane Roe", "--engine", "codex", "--reader", "lean", "--pin", "--lanes", "2"]
+    # the weekly meter at 99% (a metered run would stop at once) and no budget at all: it keeps running
+    env, reader = lanes_env(Path(tmp) / "d", {"seven_day": {"used_pct": 99, "resets_at": None}})
+    p = subprocess.Popen([PY, str(L)] + base + ["--cmd", str(reader)], cwd=ROOT, env=env, stdin=subprocess.DEVNULL,
+                         stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    try:
+        assert wait_log(Path(tmp) / "d", "Codex runs unmetered", 60), lanes_log(Path(tmp) / "d")
+        time.sleep(20)          # several meter intervals (2 s) and past the grace (8 s)
+        log = lanes_log(Path(tmp) / "d")
+        assert p.poll() is None, log
+        for bad in ("weekly limit reached", "plan meter not readable", "METER UNAVAILABLE", "needs a budget"):
+            assert bad not in log, (bad, log)
+        r = run([L, "--who", "Lane Roe", "--stop"], env, timeout=300)
+        assert r.returncode == 0 and p.wait(120) == 0, r.stdout + r.stderr
+    finally:
+        if p.poll() is None:
+            p.kill()
+    # Codex's own usage limit: lanes exit at once with the error; lanes.py pauses new lanes and says so clearly
+    env, _ = lanes_env(Path(tmp) / "e", {})
+    lim = Path(tmp) / "e" / "limit_reader.py"
+    lim.write_text(LIMIT_READER); lim.chmod(0o755)
+    p = subprocess.Popen([PY, str(L)] + base + ["--auto", "--min-lanes", "1", "--cmd", str(lim)], cwd=ROOT, env=env,
+                         stdin=subprocess.DEVNULL, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    try:
+        assert wait_log(Path(tmp) / "e", "CODEX USAGE LIMIT reached", 240), lanes_log(Path(tmp) / "e")
+        log = lanes_log(Path(tmp) / "e")
+        assert "hit your usage limit" in log and "tries again" in log and "lanes after errors" not in log, log
+        n = len(list((Path(tmp) / "e" / "lanes").glob("codex-*.log")))
+        time.sleep(35)
+        assert len(list((Path(tmp) / "e" / "lanes").glob("codex-*.log"))) == n, "no new lanes during the pause"
+        assert p.poll() is None, lanes_log(Path(tmp) / "e")
+        r = run([L, "--who", "Lane Roe", "--stop"], env, timeout=300)
+        assert r.returncode == 0 and p.wait(120) == 0, r.stdout + r.stderr
+    finally:
+        if p.poll() is None:
+            p.kill()
+    import sys as _s
+    _s.path.insert(0, str(ROOT / "scripts" / "markets"))
+    import reader_auth as ra
+    f = Path(tmp) / "x.log"
+    f.write_text('{"type": "item.completed", "item": {"text": "rate limit"}}\nrun `codex login`\n')
+    assert ra.log_limit_error(f) is None
+    f.write_text('{"type": "turn.failed", "error": {"message": "Rate limit reached for requests"}}\n')
+    assert "Rate limit" in ra.log_limit_error(f)
+    print("6. lanes.py Codex unmetered: no meter stop, no budget needed, usage-limit pause: ok")
 
 
 def test_keep_cache(tmp):

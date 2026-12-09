@@ -1,5 +1,18 @@
 # Codex Cloud, no usage meter, and cache deletion (2026-12-09)
 
+> **Update (2026-12-09, later): Codex runs unmetered by default.** The owner: "turn off the usage filter on codex
+> models, it's constantly bugging out." The Codex meter exists only in the codex CLI's session logs: it is missing
+> until a reader has answered, missing in Codex Cloud, and missing or stale once the logs age out of the 6-hour
+> window, so Codex runs exited with `METER UNAVAILABLE` (exit 8), refused to start without `--no-meter` and a budget,
+> or drained after the 30-minute grace. Now, for engine codex: no meter is read, nothing stops at a usage percentage,
+> no `--no-meter` or budget is needed (`--max-issues` / `--hours` / `--until` still cap a run), and a missing meter
+> stops nothing. When Codex's own usage limit is hit, the single-shot readers release their issue (NO READING) and
+> lanes.py, seeing a usage-limit error in the quick-exiting lanes' logs (`reader_auth.log_limit_error`), pauses new
+> lanes 15, 30, then 60 minutes and tries again, without shrinking `--auto`'s lane count. The doctor says Codex runs
+> unmetered and prints no `--no-meter` for it (Codex Cloud: `feeder.py solo --who ...`, budget optional). Opt back in
+> with `--meter` (lanes.py, feeder.py run/solo) or `QUEUE_CODEX_METER=1` (`queue.codex_metered()` /
+> `queue.meter_off()`). Claude and Gemini metering is unchanged. The rest of this note describes the metered behaviour.
+
 A collaborator ran this in **Codex Cloud** (a task at chatgpt.com/codex, not the codex CLI on their own computer).
 They reported three things:
 - the doctor printed READY;

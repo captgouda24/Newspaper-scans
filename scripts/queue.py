@@ -1183,6 +1183,28 @@ def codex_cloud():
     return any(os.path.exists(f) for f in CODEX_CLOUD_FILES)
 
 
+# Codex runs are unmetered by default (owner, 2026-12-09: "turn off the usage filter on codex models, it's constantly
+# bugging out"). The Codex plan meter only exists in the codex CLI's session logs: it is missing until a reader has
+# answered, missing in Codex Cloud, and goes stale or vanishes when the logs age out, and the scripts stopped (exit 8,
+# METER UNAVAILABLE after the grace period) or paused on it. Now Codex work runs until Codex's own usage limit, where
+# readers release their issue and lanes.py waits and retries. QUEUE_CODEX_METER=1 (or --meter) restores the old meter.
+def codex_metered():
+    """True when Codex runs should read and stop at the Codex plan meter (opt-in: QUEUE_CODEX_METER=1)."""
+    return (os.environ.get("QUEUE_CODEX_METER") or "").strip().lower() in ("1", "true", "yes", "on")
+
+
+def meter_off(engine):
+    """True when this engine's runs are unmetered by design (Codex unless QUEUE_CODEX_METER=1): no meter reads, no
+    percentage stops, no budget required, no stop when the meter is missing."""
+    return engine == "codex" and not codex_metered()
+
+
+CODEX_UNMETERED = ("Codex runs unmetered: no usage meter is read and nothing stops at a usage percentage; a run "
+                   "stops when Codex's own usage limit is hit (readers release their issue; lanes.py waits and "
+                   "retries). --max-issues N / --hours H still cap a run if given; QUEUE_CODEX_METER=1 (or --meter) "
+                   "turns the old meter back on.")
+
+
 def meter_reading(engine, who=""):
     """The plan meters for this engine as limits_probe returns them ({"five_hour": ..., "seven_day": ...} or
     None), with no tokens-only readings: a reading counts only when it has a percentage."""

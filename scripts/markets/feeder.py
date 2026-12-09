@@ -344,7 +344,10 @@ def no_meter_message(who, engine, reason, cmdname):
 
 
 def check_no_meter_args(ap, a):
-    if getattr(a, "no_meter", False) and getattr(a, "max_issues", None) is None and getattr(a, "hours", None) is None:
+    if getattr(a, "meter", False):
+        os.environ["QUEUE_CODEX_METER"] = "1"         # opt back in to the Codex plan meter (inherited by readers)
+    if (getattr(a, "no_meter", False) and getattr(a, "max_issues", None) is None and getattr(a, "hours", None) is None
+            and not queue_mod().meter_off(engine_for(a.who))):
         ap.error("--no-meter needs a budget: --max-issues N or --hours H (the run stops there by itself)")
     for k in ("max_issues", "hours"):
         v = getattr(a, k, None)
@@ -471,6 +474,12 @@ def cmd_run(a):
     elif getattr(a, "no_meter", False):
         s.update({"fixed": False, "width": min(MAX_WIDTH, START_WIDTH),
                   "pace_note": f"no meter (--no-meter): width {min(MAX_WIDTH, START_WIDTH)}, budget {budget_note(s['limit'])}"})
+        lim = None
+    elif queue_mod().meter_off(engine_for(a.who)):
+        # Codex: unmetered by default (queue.CODEX_UNMETERED); no meter reads, no percentage stops
+        s.update({"fixed": False, "no_meter": True, "width": min(MAX_WIDTH, START_WIDTH),
+                  "pace_note": f"Codex unmetered: width {min(MAX_WIDTH, START_WIDTH)}; stops at Codex's own usage limit"
+                               + (f", budget {budget_note(s['limit'])}" if s.get("limit") else "")})
         lim = None
     else:
         s["fixed"] = False
@@ -1180,8 +1189,8 @@ def solo_end(a, d, s, why):
 def solo_meter_check(a, d, s, qm, eng):
     """None if the meters allow another issue (or --no-meter was given); else why not. Exits EXIT_NO_METER when the
     meter can't be read and the session has no explicit budget. Reads the meter at most every 5 minutes."""
-    if s.get("no_meter"):
-        return None
+    if s.get("no_meter") or qm.meter_off(eng):
+        return None                       # --no-meter, or Codex (unmetered unless QUEUE_CODEX_METER=1)
     if time.time() - s.get("meter_at", 0) >= 300 or not s.get("meter_at"):
         lim = qm.meter_reading(eng, a.who)
         s["meter_at"] = time.time()
@@ -1206,8 +1215,10 @@ def cmd_solo(a):
     """One issue at a time, for a single agent that reads issues itself (Codex, Gemini, or any tool without Claude
     subagents). Runs in the foreground and returns within a few minutes: no background process.
     Limits: the plan meter where it can be read (--week-stop-at, default 97%; --stop-at for the 5-hour window, default
-    95%), and --max-issues / --hours. Where the meter can't be read (Codex Cloud, Gemini) it refuses to start
-    (EXIT_NO_METER) unless --no-meter is given with --max-issues or --hours. The first call of a session sets the
+    95%), and --max-issues / --hours. Codex is unmetered by default (no meter read, no budget needed; it stops at
+    Codex's own usage limit; --meter or QUEUE_CODEX_METER=1 turns the meter back on). Where the meter can't be read
+    otherwise (Gemini, Claude without a reading) it refuses to start (EXIT_NO_METER) unless --no-meter is given with
+    --max-issues or --hours. The first call of a session sets the
     budget; later calls (`solo --who ...` alone) keep it."""
     qm = queue_mod()
     g = qm.model_gate(a.who, "market_local")
@@ -1230,7 +1241,11 @@ def cmd_solo(a):
              "flag_rate": 3.0, "reader_min": READER_MIN, "pace_note": "solo: one issue at a time"}
     if s.get("done"):                     # a new solo session: its budget and limits come from this call
         s.update({"done": False, "started": now().isoformat(), "limit": None, "no_meter": False, "week_stop_at": None,
-                  "stop_at": None, "meter_at": 0, "meter_ok_at": 0, "meter": None})
+                  "stop_at": None, "meter_at": 0, "meter_ok_at": 0, "meter": None, "codex_meter": False})
+    if getattr(a, "meter", False):
+        s["codex_meter"] = True           # --meter: this session reads the Codex plan meter (kept between calls)
+    if s.get("codex_meter"):
+        os.environ["QUEUE_CODEX_METER"] = "1"
     if getattr(a, "max_issues", None) is not None or getattr(a, "hours", None) is not None:
         s["limit"] = budget_from_args(s, a)
     if getattr(a, "no_meter", False):
@@ -1266,7 +1281,8 @@ def cmd_solo(a):
             b = s.get("limit")
             print(f"read {len(s['finished'])} | empty issues finished {s['empty_done']} | ready {len(s['ready'])}"
                   + (f" | budget: {budget_note(b)} ({len(s['finished']) - int(b.get('n0') or 0)} read so far)" if b else "")
-                  + (" | NO METER: watch your plan's usage yourself" if s.get("no_meter") else "") + "\n")
+                  + (" | Codex unmetered: stop when Codex says its usage limit is reached" if qm.meter_off(eng) else
+                     " | NO METER: watch your plan's usage yourself" if s.get("no_meter") else "") + "\n")
             print(solo_text(it, a.who))
             return
         if time.time() >= t_end:
@@ -1513,8 +1529,11 @@ def main():
             p.add_argument("--max-issues", type=int, default=None, help="read at most this many issues, then stop "
                            "(empty issues finished automatically don't count)")
             p.add_argument("--hours", type=float, default=None, help="stop handing out issues after this many hours")
-            p.add_argument("--no-meter", action="store_true", help="run without a readable plan usage meter (Codex "
-                           "Cloud, Gemini); needs --max-issues or --hours")
+            p.add_argument("--no-meter", action="store_true", help="run without a readable plan usage meter "
+                           "(Gemini, Claude without a reading); needs --max-issues or --hours. Codex runs unmetered "
+                           "anyway and needs neither")
+            p.add_argument("--meter", action="store_true", help="Codex: read the Codex plan meter and stop at "
+                           "--week-stop-at / --stop-at as before (same as QUEUE_CODEX_METER=1; default: unmetered)")
         if n == "run":
             p.add_argument("--keep-cache", action="store_true", help="never delete cached page images, OCR or lane "
                            "logs under work/ (same as MARKET_KEEP_CACHE=1); watch the free disk space yourself")
