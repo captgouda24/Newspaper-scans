@@ -1,0 +1,113 @@
+{
+ "issue": "ML_sn84028271_18810602e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9199,
+   "ocr_real_words": 0.943,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.956,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cousteau_ver02:data:sn84028271:00296027339:1881060201:0009"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5088,
+   "ocr_real_words": 0.832,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.809,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cousteau_ver02:data:sn84028271:00296027339:1881060201:0010"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 7527,
+   "ocr_real_words": 0.846,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.829,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cousteau_ver02:data:sn84028271:00296027339:1881060201:0011"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10144,
+   "ocr_real_words": 0.872,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.869,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cousteau_ver02:data:sn84028271:00296027339:1881060201:0012"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028271_18810602_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.051,
+    0.507,
+    0.177,
+    0.658
+   ],
+   "ocr_hint": "nest markets.\nEO. FI LLER, Dealer in Fresh and Salt\nMeats. Bologna and Pork Sausage. Highest\nmarket price paid fur beeves. Sheep, Hogs, Hides,\nsen. Market, sout",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028271_18810602_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.26,
+    0.27,
+    0.62,
+    0.493
+   ],
+   "ocr_hint": "nish furnish per week. A. WlKNER & CO., Oil Meal, per cwt 1.25\n36-13 . Cleveland, O. Timothy Seed, per bush. 2.60\nRenew Your Lease. Corn, in ear, per bush. . 0.",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00825,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

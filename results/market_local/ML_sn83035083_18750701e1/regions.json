@@ -1,0 +1,109 @@
+{
+ "issue": "ML_sn83035083_18750701e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7268,
+   "ocr_real_words": 0.899,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.887,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027182:1875070101:0110"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6520,
+   "ocr_real_words": 0.82,
+   "ocr_clean": 0.938,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.786,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027182:1875070101:0111"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8149,
+   "ocr_real_words": 0.84,
+   "ocr_clean": 0.943,
+   "ocr_digits": 0.065,
+   "ocr_q": 0.809,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027182:1875070101:0112"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7323,
+   "ocr_real_words": 0.85,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.826,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027182:1875070101:0113"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83035083_18750701_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.507,
+    0.089,
+    0.632,
+    0.223
+   ],
+   "ocr_hint": "FLOUR KaiifcCs from (6 ), lor XX Ked\n10 t7 00 lor XXX White. Demand steady.\nWHEAT 1 00 $1 10.\n; !IN --Shelled 1.) ilif s '.WoOsift.OO.eiirs, 4045c.\nOATfS-BUe. 5",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00504,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

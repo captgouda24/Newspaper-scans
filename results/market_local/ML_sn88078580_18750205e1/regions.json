@@ -1,0 +1,190 @@
+{
+ "issue": "ML_sn88078580_18750205e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8632,
+   "ocr_real_words": 0.883,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.08,
+   "ocr_q": 0.879,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6975,
+   "ocr_real_words": 0.883,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.878,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 8,
+   "ocr_words": 9936,
+   "ocr_real_words": 0.911,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.92,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5325,
+   "ocr_real_words": 0.901,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.901,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 477,
+   "ocr_real_words": 0.901,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.073,
+   "ocr_q": 0.432,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88078580_18750205_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.395,
+    0.167,
+    0.513,
+    0.345
+   ],
+   "ocr_hint": "Wheat, bushels 230\nOals, -do 376\nCorn, do 1,320\nPotatoes, do 700\nDo Sweet do 25\nBeans, do 18 Onions, do 54\nHay, tons 30\nCabbage heads 800\nSquashes. 200\nGrapes, ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88078580_18750205_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.818,
+    0.766,
+    0.942,
+    0.952
+   ],
+   "ocr_hint": "PROVISIONS PRODUCE !\nThis department will be arranged and perfected\nas soon as possible.\nAs I expect to make a change in my bullae ra\nMay neat, I will offer my ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88078580_18750205_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.821,
+    0.051,
+    0.962,
+    0.186
+   ],
+   "ocr_hint": "THE MARKETS.\nAshtabula Market.\nASHTABULA, Feb. 4, 1875.\nDealers Pay the following Prices.\nWhat-No. 1, White $1.15 to 1. SO.\nDo No, 1, Red 11.10 to 115\nCoRif She",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88078580_18750205_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.823,
+    0.177,
+    0.96,
+    0.352
+   ],
+   "ocr_hint": "Cleveland Market.\nTHURSDAY, FEB. 4.\nWholesale selling prices. The report of the\nsales of grain always Indicates the prices from\nstore unless otherwise designate",
+   "distant_hint": false,
+   "source": "local_override"
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn88078580_18750205_e1_s03",
+    "box": [
+     0.821,
+     0.173,
+     0.962,
+     0.444
+    ],
+    "ocr_hint": "Flour. The market is Heady bat doll. We\nquote as follows :\nCITY BRANDS.\nWhite, XXX $.75 No. 1 Red XXX $6.60\n. ,\nAmber, XX 6.00 1 Akron City Mills.. 7.00\nrr,t , ",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ],
+  "local_override": [
+   {
+    "page_seq": 3,
+    "box": [
+     0.823,
+     0.177,
+     0.96,
+     0.352
+    ],
+    "ocr_hint": "Cleveland Market.\nTHURSDAY, FEB. 4.\nWholesale selling prices. The report of the\nsales of grain always Indicates the prices from\nstore unless otherwise designate"
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00354,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

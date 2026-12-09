@@ -1,0 +1,116 @@
+{
+ "issue": "ML_sn88078580_18741205e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9031,
+   "ocr_real_words": 0.855,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.083,
+   "ocr_q": 0.842,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5405,
+   "ocr_real_words": 0.899,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.89,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 7793,
+   "ocr_real_words": 0.905,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.909,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4819,
+   "ocr_real_words": 0.817,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.795,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3089,
+   "ocr_real_words": 0.826,
+   "ocr_clean": 0.946,
+   "ocr_digits": 0.064,
+   "ocr_q": 0.798,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88078580_18741205_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.477,
+    0.661,
+    0.607,
+    0.826
+   ],
+   "ocr_hint": "Ashtabula Market.\nASHTABULA Dec. 4, 1874.\nWheat No. 1, White tl.U to 1..17\ndo No, 1, Bed (1.08 to 114\nCobx Shelled 74\ndo In the ear 86\nOats new 52 Hams 11 tol3\n",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00372,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

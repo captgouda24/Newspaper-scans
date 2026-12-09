@@ -1,0 +1,102 @@
+{
+ "issue": "ML_sn85038115_18760606e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8129,
+   "ocr_real_words": 0.847,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.825,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8621,
+   "ocr_real_words": 0.749,
+   "ocr_clean": 0.923,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.706,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 8550,
+   "ocr_real_words": 0.789,
+   "ocr_clean": 0.919,
+   "ocr_digits": 0.072,
+   "ocr_q": 0.741,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5017,
+   "ocr_real_words": 0.653,
+   "ocr_clean": 0.908,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.606,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18760606_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.586,
+    0.229,
+    0.713,
+    0.667
+   ],
+   "ocr_hint": "WOODSFIELD PRODCCK MARKET\n. . coaaaoTBO wiiklt bt t.. hoffisr.\n- m HV,, Mowdat,. June 5, 1876., :\nWheat \"per bushel. ............ M......l 23\nFlour per barrel..",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0039,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

@@ -1,0 +1,119 @@
+{
+ "issue": "ML_sn84028194_18791101e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11821,
+   "ocr_real_words": 0.935,
+   "ocr_clean": 0.996,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.951,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:00296029002:1879110101:0419"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 9244,
+   "ocr_real_words": 0.916,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.096,
+   "ocr_q": 0.907,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:00296029002:1879110101:0420"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10333,
+   "ocr_real_words": 0.868,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.863,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:00296029002:1879110101:0421"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12664,
+   "ocr_real_words": 0.926,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.929,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:00296029002:1879110101:0422"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028194_18791101_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.348,
+    0.425,
+    0.461,
+    0.594
+   ],
+   "ocr_hint": "XiX White Wheat . 7 50\nRve 7o\nGraham Flour per bbl 7 00\nCorn Meal, per cwt 1 10\nShorts per cwt 1 10\nChop Feed per cwt 110\nSalt, per bbl 1 25 White Wheat 1 15 ..",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028194_18791101_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.352,
+    0.766,
+    0.461,
+    0.861
+   ],
+   "ocr_hint": "Chickens.live weight 7 (4 7\n\" dressed C4\nDucks, live weight t (4 7\ndressed , .\nTurkeys, live weight. ....... . 7 .8",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00363,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

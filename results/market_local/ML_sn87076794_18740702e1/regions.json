@@ -1,0 +1,152 @@
+{
+ "issue": "ML_sn87076794_18740702e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12621,
+   "ocr_real_words": 0.864,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.861,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 8409,
+   "ocr_real_words": 0.861,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.842,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 12814,
+   "ocr_real_words": 0.841,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.824,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7660,
+   "ocr_real_words": 0.867,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.858,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076794_18740702_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.312,
+    0.116,
+    0.428,
+    0.246
+   ],
+   "ocr_hint": "TIFFIN MARKETS.\nTIFFIN MARKETS. CORRECTED WEEKLY BY BUSINESS MEN.\nAFFi.es, dried, per a .\napti.es, green.\nKlESWAX\nCobs Mkai per lu.\nper aos . 1!\nru rjixita, liv",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076794_18740702_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.312,
+    0.609,
+    0.428,
+    0.748
+   ],
+   "ocr_hint": "LIVE STOCK MARKETS.\nNew Yoke June 29. Beeves Kccelpts, 5, 5,-100 -\n100 5,-100 head, making 10,400 for the week against\n9,090 same time last week; quality mixed\n",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076794_18740702_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.416,
+    0.843,
+    0.53,
+    1
+   ],
+   "ocr_hint": "MARKETS.\n.Wheat,' .51 JO; Corn, G5o.; Wool,\nto 45c ; Butter, 15c : Eggs, 12c. : MARKETS.\n.Wheat,' .51 JO; Corn, G5o.; Wool,\nto 45c ; Butter, 15c : Eggs, 12c. :\n",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn87076794_18740702_e1_s02",
+    "box": [
+     0.312,
+     0.29,
+     0.428,
+     0.426
+    ],
+    "ocr_hint": "TELEGRAPH MARKETS.\nTOLEDO, July 1, '73.\nWbeot-lc. lower ; No. I, White Michigan\nill.\nCora Dull, lc lower ; High mixed Ct ;\nCash and July Cl,'4 ; August 65; Whit",
+    "distant_cities": [
+     "toledo"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2,
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0041,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
