@@ -1,0 +1,110 @@
+{
+ "issue": "ML_2010270509_18870303e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4691,
+   "ocr_real_words": 0.946,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.946,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_americanrobin_ver01:data:2010270509:00517013882:1887030301:0228"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6057,
+   "ocr_real_words": 0.93,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.935,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_americanrobin_ver01:data:2010270509:00517013882:1887030301:0229"
+  },
+  {
+   "page_seq": 3,
+   "ocr": false,
+   "note": "no OCR in the bulk file"
+  },
+  {
+   "page_seq": 4,
+   "ocr": false,
+   "note": "no OCR in the bulk file"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "2010270509_18870303_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.177,
+    0.17,
+    0.317,
+    0.328
+   ],
+   "ocr_hint": "O\u2019Neill Market Report.\nRye 25 cts.\nEggs 20 cts\nWheat 50 cts.\nCorn, ear, 22cts.\nFlax, 60 to 70 cts. '\nNew oats 20 to 22c.\nBariev 20 to 30 cts. \u2019\nHogs $4.80 to $4",
+   "distant_hint": false
+  },
+  {
+   "page_id": "2010270509_18870303_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.788,
+    0.176,
+    0.964,
+    0.288
+   ],
+   "ocr_hint": "13: Fifteen young cows. B stoers, %\nthroe-year-old colts, 15 brood sows, 1 ,\nwagon, 100 bushels seed wheat, 109\nbushels seed oats, 500 bushels corn, 80\nbushels ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [
+  3,
+  4
+ ],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2
+  ],
+  "failed": [
+   3
+  ],
+  "local_pages": [
+   1
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00344,
+  "audit": false,
+  "fail_reason": "page image not fetched (Hugging Face and loc.gov)",
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   5,
+   6,
+   7,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
