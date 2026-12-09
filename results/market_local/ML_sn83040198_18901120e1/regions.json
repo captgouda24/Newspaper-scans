@@ -1,0 +1,156 @@
+{
+ "issue": "ML_sn83040198_18901120e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6268,
+   "ocr_real_words": 0.956,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.971,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_finney_ver02:data:sn83040198:00212473479:1890112001:0148"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5649,
+   "ocr_real_words": 0.901,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.899,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_finney_ver02:data:sn83040198:00212473479:1890112001:0149"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7922,
+   "ocr_real_words": 0.954,
+   "ocr_clean": 0.997,
+   "ocr_digits": 0.003,
+   "ocr_q": 0.971,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_finney_ver02:data:sn83040198:00212473479:1890112001:0150"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3833,
+   "ocr_real_words": 0.924,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.925,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_finney_ver02:data:sn83040198:00212473479:1890112001:0151"
+  },
+  {
+   "page_seq": 5,
+   "ocr": false,
+   "note": "OCR unreadable: 'NoneType' object has no attribute 'group'",
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_finney_ver02:data:sn83040198:00212473479:1890112001:0152"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7033,
+   "ocr_real_words": 0.957,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.967,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_finney_ver02:data:sn83040198:00212473479:1890112001:0153"
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 7085,
+   "ocr_real_words": 0.896,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.891,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_finney_ver02:data:sn83040198:00212473479:1890112001:0154"
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3301,
+   "ocr_real_words": 0.9,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.897,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_finney_ver02:data:sn83040198:00212473479:1890112001:0155"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83040198_18901120_e1_s07",
+   "page_seq": 7,
+   "box": [
+    0.431,
+    0.691,
+    0.572,
+    0.993
+   ],
+   "ocr_hint": "CHEESE Euli cream 0 91\nEGGS Choice. 19Mt3 20\nBACON Hams. 10 . 0 U\nLARD 6ti9 6\ntOTATOliss. . 63 0 75\nCATTLE Shipping steers.... 4 00 0 4 10\nHOGS racking. 8 63 0 ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [
+  5
+ ],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

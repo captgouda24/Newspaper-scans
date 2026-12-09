@@ -1,0 +1,111 @@
+{
+ "issue": "ML_sn87075048_18980125e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4951,
+   "ocr_real_words": 0.821,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.826,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_delta_ver01:data:sn87075048:00237282565:1898012501:0067"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 4961,
+   "ocr_real_words": 0.873,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.068,
+   "ocr_q": 0.863,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_delta_ver01:data:sn87075048:00237282565:1898012501:0068"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6146,
+   "ocr_real_words": 0.798,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.781,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_delta_ver01:data:sn87075048:00237282565:1898012501:0069"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6896,
+   "ocr_real_words": 0.857,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.84,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_delta_ver01:data:sn87075048:00237282565:1898012501:0070"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87075048_18980125_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.792,
+    0.356,
+    0.932,
+    0.537
+   ],
+   "ocr_hint": "Quotations Miss A. Mauey.\nBook Review \"House of Seven\nGables\" Miss B. Beery.\nOration \"Vork,\"Mr. T. Kintzj\nMusic Piano Solo, Miss F. Hem Hem-pie. -\npie. Hem-pie.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87075048_18980125_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.332,
+    0.475,
+    0.469,
+    0.911
+   ],
+   "ocr_hint": "Grain and Stock Quotations For Jan, 10.\nrjoef Family, 10 0OQ11 SO; extra mess,\n(9 OOS SO; packed, IS SOQO CO. Cut meats\nPickled belllea, EflGe: pickled shoulder",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
