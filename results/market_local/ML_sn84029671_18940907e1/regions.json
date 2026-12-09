@@ -1,0 +1,76 @@
+{
+ "issue": "ML_sn84029671_18940907e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_douglas_ver01:data:sn84029671:00212473285:1894090701:0316"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_douglas_ver01:data:sn84029671:00212473285:1894090701:0317"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_douglas_ver01:data:sn84029671:00212473285:1894090701:0318"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_douglas_ver01:data:sn84029671:00212473285:1894090701:0319"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84029671_18940907_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.573,
+    0.255,
+    0.714,
+    0.407
+   ],
+   "ocr_hint": "produce great crops of Wheat, oats,\nbarley and hay and such fruits as ap\nples and grapes. The settlers of this\ncountry at present do not believe in\nirrigation a",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84029671_18940907_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.693,
+    0.336,
+    0.958,
+    0.641
+   ],
+   "ocr_hint": "THE GENERAL MARKETS.\nCATTLE Best beeves t 3 70 4 15\nStockers 3 00 & 3 75\nNative cows 2 20 8 42V4\nHOfiS Hnnri to choice hcavv.. 4 30 6 00\nWHEAT So. 2 red & 46H\nN",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
