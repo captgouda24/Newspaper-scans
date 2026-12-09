@@ -1,0 +1,138 @@
+{
+ "issue": "ML_sn85038158_18801202e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8650,
+   "ocr_real_words": 0.859,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.062,
+   "ocr_q": 0.838,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 8505,
+   "ocr_real_words": 0.914,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.128,
+   "ocr_q": 0.904,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 10114,
+   "ocr_real_words": 0.886,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.877,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6124,
+   "ocr_real_words": 0.899,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.887,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18801202_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.341,
+    0.65,
+    0.464,
+    0.983
+   ],
+   "ocr_hint": "Mesa pork, S14; old, SIS. Lard 1 iercea, 8.4UO Su-rar-cured\nhama, 101oc; break'ast bacon, 9Q\nPc, and ahoulder, 6 a6Jic. KiCKi l-'reah, 2&iij\nS\"c, and fruit hous",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85038158_18801202_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.442,
+    0.128,
+    0.559,
+    0.31
+   ],
+   "ocr_hint": "PRICES OF GRAIN AND PORK.\nHOW THE PORK \"CORNER\" INJURED\nFARMERS.\nTHE AGRICULTURAL OUTLOOK\nFAVORABLE.\nTuo election over, ati I political ex\ncitement having so fa",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038158_18801202_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.751,
+    0.694,
+    0.962,
+    0.764
+   ],
+   "ocr_hint": "THE OHIO FARMER,\nCorrected Weekly by 8cott & Roads, Wholesale\nnov!8w2eow CLEVELAND, O.\nand Iletaii Grocers and rroduce ueaiere.\nTO OWIIBS 01 HiCHUiRI.\nFor the W",
+   "distant_hint": false,
+   "source": "local_override"
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn85038158_18801202_e1_s03",
+    "box": [
+     0.752,
+     0.7,
+     0.961,
+     0.917
+    ],
+    "ocr_hint": "Tiinotiiy Seed, buhel. .2 z a 2 5-1\nFiax Seed . 'a 1\nFlour, cwt 2 3: S W\nCorn Meal, bushel 4 -a so\nPotatoes . SJA.-1\nHwM-t I'litatrtea hilar) 6 -a TO\nWcite Bean",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ],
+  "local_override": [
+   {
+    "page_seq": 3,
+    "box": [
+     0.751,
+     0.694,
+     0.962,
+     0.764
+    ],
+    "ocr_hint": "THE OHIO FARMER,\nCorrected Weekly by 8cott & Roads, Wholesale\nnov!8w2eow CLEVELAND, O.\nand Iletaii Grocers and rroduce ueaiere.\nTO OWIIBS 01 HiCHUiRI.\nFor the W"
+   }
+  ]
+ }
+}
