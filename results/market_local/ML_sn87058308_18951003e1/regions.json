@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn87058308_18951003e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10130,
+   "ocr_real_words": 0.935,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.938,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_ditto_ver02:data:sn87058308:00279529066:1895100301:0490"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 9637,
+   "ocr_real_words": 0.902,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.894,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_ditto_ver02:data:sn87058308:00279529066:1895100301:0491"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10087,
+   "ocr_real_words": 0.923,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.925,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_ditto_ver02:data:sn87058308:00279529066:1895100301:0492"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10157,
+   "ocr_real_words": 0.918,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.917,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_ditto_ver02:data:sn87058308:00279529066:1895100301:0493"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87058308_18951003_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.269,
+    0.541,
+    0.434,
+    0.653
+   ],
+   "ocr_hint": "and siring wheat, 732,000 acres; esti\nmared yield. 14,500,000 bushels.\n\u201cOats\u2014Acreage, 4,150.610 acres; esti estimated - Horn with His Store.\nmated estimated yie",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87058308_18951003_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.439,
+    0.593,
+    0.54,
+    0.708
+   ],
+   "ocr_hint": "Corn crop, acres 7,500,000\nCoro, bushels 300,000.000\nWheat, acres 732 000\nWheat, bushels 14 500,000\nOats, acres 4,150,610\nDate, bushels 207,000,000\nRye, bushels",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

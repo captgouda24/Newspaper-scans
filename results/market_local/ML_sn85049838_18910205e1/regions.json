@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85049838_18910205e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8101,
+   "ocr_real_words": 0.922,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.929,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_gardevoir_ver02:data:sn85049838:00340584399:1891020501:0230"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8153,
+   "ocr_real_words": 0.92,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.92,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_gardevoir_ver02:data:sn85049838:00340584399:1891020501:0231"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5501,
+   "ocr_real_words": 0.926,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.928,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_gardevoir_ver02:data:sn85049838:00340584399:1891020501:0232"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9110,
+   "ocr_real_words": 0.923,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.92,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_gardevoir_ver02:data:sn85049838:00340584399:1891020501:0233"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85049838_18910205_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.577,
+    0.765,
+    0.788,
+    1
+   ],
+   "ocr_hint": "TIMOTHY 1 M\n11.A.X 1-5\nPORK II .5\nLAHO 5\n111 IT'EK\u2014Creaiiierv 10 c? 21\nEGGS .'. -JI </4 JJ HE DIDN\u2019t FIGHT,\nCATTLE\u2014Beeves 3 )s$ <<< 3 55\nH< <GS 3 5J w 3 iis\ntil",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85049838_18910205_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.38,
+    0.699,
+    0.596,
+    0.844
+   ],
+   "ocr_hint": "Audubon Markets Today. Remarkable Facta\nConi OGe'Hog* S 3.70\nYl'. nt. tVe'uJ'Oi- t -.-ti ' Steers..3.oiMW.4.oo\noats - | Butch's!.aair-MfO\nBariev . Eggs 15c\nH ..",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
