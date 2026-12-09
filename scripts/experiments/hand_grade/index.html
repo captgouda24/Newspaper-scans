@@ -23,8 +23,10 @@ main{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(300px,1fr);gap:16
 #imgs{height:calc(100vh - 150px);min-height:420px;overflow:auto;border:1px solid var(--line);background:#888;position:relative}
 #imgs .z{position:relative;margin:0 auto 6px;width:100%}
 #imgs.big .z{width:180%}
+#imgs.whole .z{width:300%}#imgs.whole.big .z{width:100%}
 #imgs img{display:block;width:100%;height:auto}
 .box{position:absolute;border:2px dashed #e5007e;pointer-events:none}
+.crop{position:absolute;border:2px solid #1e88e5;pointer-events:none}
 .ln{position:absolute;background:rgba(255,212,0,.38);outline:3px solid var(--mark);pointer-events:none}
 .card{background:var(--card);border-radius:8px;padding:14px}
 .kv{display:grid;grid-template-columns:7.5em 1fr;gap:3px 10px;margin:10px 0}
@@ -61,7 +63,7 @@ textarea{width:100%;font:16px/1.4 inherit;min-height:56px;margin-top:8px;padding
 <span id="msg">Loading items…</span></header>
 <main>
 <section><div id="imgs" aria-label="Page crop"></div>
-<p class="mut" style="font-size:13px;margin:6px 0 0">Pink dashed: the report's box. Yellow: the OCR line most like this row (approximate; absent when the OCR could not place it). Z toggles enlarged view.</p></section>
+<p class="mut" style="font-size:13px;margin:6px 0 0">Pink dashed: the report's box. Yellow: the OCR line most like this row (approximate; absent when the OCR could not place it). <button class="hb" id="wbtn">Whole page (W)</button> shows the full page, with the reader's crops outlined in blue. Z enlarges.</p></section>
 <aside><div class="card" id="card"></div>
 <div class="card" id="tally" style="margin-top:12px" hidden></div></aside>
 <div id="dlg" hidden><div class="card"><p><b>Show the results?</b></p><p>Seeing the running tally while grading can bias the grades. It stays visible until you hide it.</p>
@@ -80,7 +82,7 @@ const goldVal=it=>it.type==="extra"?"":it.gold;
 const TYPE={digit:"Digits wrong",missed:"Row missed",extra:"Extra row (reader only)"};
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const $=id=>document.getElementById(id);
-let items=[],meta={},grades={},pos=0,filt="all",db=null,dl=null;
+let items=[],meta={},grades={},pos=0,filt="all",db=null,dl=null,whole=false;
 const LS="hand-grade-v1";
 try{grades=JSON.parse(localStorage.getItem(LS)||"{}")}catch(e){}
 function saveLocal(){try{localStorage.setItem(LS,JSON.stringify(grades))}catch(e){}}
@@ -90,11 +92,14 @@ function render(){
   const V=view();if(!V.length){$("card").innerHTML="<p>No items in this view.</p>";$("imgs").innerHTML="";return}
   pos=Math.max(0,Math.min(pos,V.length-1));const it=V[pos],g=grades[it.id]||{};
   const im=$("imgs");
-  im.innerHTML=it.imgs.map(z=>{const[b0,b1,b2,b3]=z.box,w=b2-b0,h=b3-b1;
+  const wv=whole&&it.whole,src=wv?[{src:it.whole,box:[0,0,1,1]}]:it.imgs;im.classList.toggle("whole",!!wv);
+  im.innerHTML=src.map(z=>{const[b0,b1,b2,b3]=z.box,w=b2-b0,h=b3-b1;
     const r=(b,c)=>{if(!b)return"";const x0=Math.max(b[0],b0),y0=Math.max(b[1],b1),x1=Math.min(b[2],b2),y1=Math.min(b[3],b3);
       if(x1<=x0||y1<=y0)return"";return`<div class="${c}" style="left:${(x0-b0)/w*100}%;top:${(y0-b1)/h*100}%;width:${(x1-x0)/w*100}%;height:${(y1-y0)/h*100}%"></div>`};
-    return`<div class="z"><img src="${esc(z.src)}" alt="Page ${esc(it.page)} crop">${r(it.bbox,"box")}${r(it.line&&[it.line[0]-.004,it.line[1]-.003,it.line[2]+.004,it.line[3]+.003],"ln")}</div>`}).join("");
-  const sc=()=>{const l=im.querySelector(".ln");if(l)im.scrollTop=Math.max(0,l.offsetTop+l.parentElement.offsetTop-im.clientHeight/2);else im.scrollTop=0};
+    return`<div class="z"><img src="${esc(z.src)}" alt="Page ${esc(it.page)} crop">${wv?(it.crops||[]).map(c=>r(c,"crop")).join(""):""}${r(it.bbox,"box")}${r(it.line&&[it.line[0]-.004,it.line[1]-.003,it.line[2]+.004,it.line[3]+.003],"ln")}</div>`}).join("");
+  const sc=()=>{const l=im.querySelector(".ln")||im.querySelector(".box");if(!l){im.scrollTop=0;return}
+    const top=l.offsetTop+l.parentElement.offsetTop;im.scrollTop=Math.max(0,l.classList.contains("ln")?top-im.clientHeight/2:top-40);
+    im.scrollLeft=Math.max(0,l.offsetLeft+l.parentElement.offsetLeft-im.clientWidth/2+l.offsetWidth/2)};
   im.querySelectorAll("img").forEach(i=>i.complete?sc():i.addEventListener("load",sc));sc();
   const sv=toShown(it,g.grade),va=aIs(it)==="gold"?goldVal(it):readerVal(it),vb=aIs(it)==="gold"?readerVal(it):goldVal(it);
   const show=v=>v?esc(v):'<span class="mut">(nothing)</span>';
@@ -145,14 +150,17 @@ function csvText(){const cols=["id","issue","type","run_count","runs","weight","
 async function exportCsv(){const t=csvText();
   if(dl){try{await dl.save({filename:"hand_grades.csv",data:t});$("msg").textContent="CSV saved.";return}catch(e){}}
   try{await navigator.clipboard.writeText(t);$("msg").textContent="CSV copied to the clipboard ("+items.length+" rows)."}catch(e){$("msg").textContent="Could not save or copy the CSV here."}}
+function toggleWhole(){whole=!whole;$("wbtn").textContent=whole?"Crop view (W)":"Whole page (W)";render()}
+$("wbtn").onclick=toggleWhole;
 $("showres").onclick=()=>{$("dlg").hidden=false;$("dlgyes").focus()};
 $("dlgno").onclick=()=>{$("dlg").hidden=true};$("dlgyes").onclick=()=>{$("dlg").hidden=true;$("tally").hidden=false;tally()};
 document.addEventListener("keydown",e=>{if(!$("dlg").hidden){if(e.key==="Escape")$("dlg").hidden=true;return}if(e.target.tagName==="TEXTAREA"||e.target.tagName==="SELECT"||e.metaKey||e.ctrlKey||e.altKey)return;
   if(/^[1-5]$/.test(e.key)){grade(G[+e.key-1][0]);e.preventDefault()}
   else if(e.key==="ArrowRight"){pos++;render();e.preventDefault()}else if(e.key==="ArrowLeft"){pos--;render();e.preventDefault()}
   else if(e.key==="z"||e.key==="Z"){$("imgs").classList.toggle("big");e.preventDefault()}
+  else if(e.key==="w"||e.key==="W"){toggleWhole();e.preventDefault()}
   else if(e.key==="n"){$("note")?.focus();e.preventDefault()}});
-fetch("items.json").then(r=>r.json()).then(d=>{items=d.items.slice().sort((x,y)=>fnv("order:"+x.id)-fnv("order:"+y.id));meta=d.meta;$("msg").textContent="Keys: 1–5 grade and advance, ← → move, N note, Z enlarge.";
+fetch("items.json").then(r=>r.json()).then(d=>{items=d.items.slice().sort((x,y)=>fnv("order:"+x.id)-fnv("order:"+y.id));meta=d.meta;$("msg").textContent="Keys: 1–5 grade and advance, ← → move, N note, W whole page, Z enlarge.";
   const i=items.findIndex(it=>!grades[it.id]?.grade);pos=i<0?0:i;render()}).catch(e=>{$("msg").textContent="Could not load items.json"});
 (async()=>{try{dl=await window.claude?.use?.("downloads")}catch(e){}
   try{db=await window.claude?.use?.("db")}catch(e){db=null}

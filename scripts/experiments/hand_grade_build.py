@@ -303,6 +303,33 @@ def items(a):
     print("items:", len(keep), meta["sampled"])
 
 
+# ---------------------------------------------------------------- whole pages (the page's W view)
+def page_img(tid, seq):
+    return kit(tid) / "whole" / f"{seq}.jpg"
+
+
+def pages(a):
+    """each item page in full (long side 2000 px, from LoC's IIIF service), for the W view"""
+    sys.path.insert(0, str(ROOT / "scripts" / "ads"))
+    import fetch_page_tiles as fpt
+    D = json.load(open(OUTD / "items.json"))
+    for tid, seq in sorted({(it["issue"], it["page"]) for it in D["items"]}):
+        f = page_img(tid, seq)
+        if f.exists():
+            continue
+        P = json.load(open(kit(tid) / "params.json"))
+        pid = next(p["page_id"] for p in P["pages"] if p["page_seq"] == seq)
+        sv = kit(tid) / "pages" / pid / "service.json"
+        if not sv.exists():
+            print("no service", tid, seq, flush=True)
+            continue
+        b = fpt.get(json.load(open(sv))["service"] + "/full/!2000,2000/0/default.jpg")
+        if b:
+            f.parent.mkdir(exist_ok=True)
+            f.write_bytes(b)
+        print(tid, seq, "ok" if b else "FAILED", flush=True)
+
+
 # ---------------------------------------------------------------- the page
 def alto_lines(f):
     """[(x0, y0, x1, y1 page fractions, text)] of an ALTO file"""
@@ -363,6 +390,7 @@ def _inter(a, b):
 def site(a):
     from PIL import Image
     S = H / "site"
+    shutil.rmtree(S / "img", ignore_errors=True)
     (S / "img").mkdir(parents=True, exist_ok=True)
     D = json.load(open(OUTD / "items.json"))
     alto, imgs, found = {}, {}, 0
@@ -394,6 +422,18 @@ def site(a):
                     im = im.resize((round(im.width * f), round(im.height * f)), Image.LANCZOS)
                 im.save(S / name, quality=72, optimize=True, progressive=True)
             it["imgs"].append({"src": name, "box": z["box"]})
+        wp = page_img(tid, seq)
+        if wp.exists():
+            name = imgs.get(str(wp))
+            if not name:
+                name = imgs[str(wp)] = f"img/page_{tid}_{seq}.jpg"
+                im = Image.open(wp).convert("L")
+                f = min(1.0, 2000 / max(im.size))
+                if f < 1:
+                    im = im.resize((round(im.width * f), round(im.height * f)), Image.LANCZOS)
+                im.save(S / name, quality=70, optimize=True, progressive=True)
+            it["whole"] = name
+        it["crops"] = [z["box"] for z in on]
         it["line"] = [round(v, 4) for v in loc[0]] if loc else None
         it["line_score"] = loc[1] if loc else None
     json.dump(D, open(S / "items.json", "w"), ensure_ascii=False)
@@ -407,6 +447,7 @@ def main():
     sp = ap.add_subparsers(dest="cmd", required=True)
     p = sp.add_parser("prep"); p.add_argument("--par", type=int, default=3); p.set_defaults(f=prep)
     p = sp.add_parser("items"); p.set_defaults(f=items)
+    p = sp.add_parser("pages"); p.set_defaults(f=pages)
     p = sp.add_parser("site"); p.set_defaults(f=site)
     a = ap.parse_args()
     a.f(a)
