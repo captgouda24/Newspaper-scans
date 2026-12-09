@@ -1,0 +1,111 @@
+{
+ "issue": "ML_sn87075213_18970118e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4526,
+   "ocr_real_words": 0.902,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.901,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_charlie_ver01:data:sn87075213:00237283818:1897011801:0181"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4159,
+   "ocr_real_words": 0.878,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.871,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_charlie_ver01:data:sn87075213:00237283818:1897011801:0182"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3226,
+   "ocr_real_words": 0.855,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.841,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_charlie_ver01:data:sn87075213:00237283818:1897011801:0183"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 5085,
+   "ocr_real_words": 0.823,
+   "ocr_clean": 0.932,
+   "ocr_digits": 0.146,
+   "ocr_q": 0.784,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_charlie_ver01:data:sn87075213:00237283818:1897011801:0184"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87075213_18970118_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.353,
+    0.636,
+    0.51,
+    0.782
+   ],
+   "ocr_hint": "Wheat No. 2red nominalat03c.\nCohn Sales: Yellow oar, track, 23c; No. 2\nmixed, track, 2J!Jc: No. 2 white, mixed, track,\n2'c: wlilte oar. track 21c.\nOats Sale4 No",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn87075213_18970118_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.355,
+    0.86,
+    0.511,
+    0.975
+   ],
+   "ocr_hint": "SHEEP Prime, 183aiM, fair, t3.20a3 50;\ncommon, $2.40aaC0; choice lambs, 15.0305.25.\nVEAL CALVES J0.5037.O1\nWHEAT No. 2 red, March, WJKBOOXo:\nMay. satMeaeo&c: ju",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

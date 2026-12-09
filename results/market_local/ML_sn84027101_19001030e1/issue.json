@@ -1,0 +1,127 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84027101_19001030e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.33,
+    0.15,
+    0.55,
+    0.42
+   ],
+   "distant": false,
+   "heading": "Marktpreise. Für den Großverkauf.",
+   "market_place": "Dubuque, Iowa",
+   "date_text": "Dubuque, den 27. Okt.",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Hafer",
+     "grade_text": null,
+     "price_text": "24@27",
+     "per_text": "per Bushel",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Gerste",
+     "grade_text": null,
+     "price_text": "30@40",
+     "per_text": "per Bushel",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Kleie",
+     "grade_text": null,
+     "price_text": "14.00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Dubuque",
+    "state": "IA",
+    "lat": 42.505512,
+    "lon": -90.667314,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.33,
+    0.42,
+    0.55,
+    0.5
+   ],
+   "distant": true,
+   "heading": "Getreide",
+   "market_place": "Chicago",
+   "date_text": "Chicago, den 28. Okt.",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 161.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.33,
+    0.5,
+    0.55,
+    0.63
+   ],
+   "distant": true,
+   "heading": "Schweine, Rindvieh (Chicago live stock)",
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 161.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": []
+ },
+ "notes": "The Dubuque \"Marktpreise\" report on page 8 is printed in very small type and the overview was not legible enough to read every row. The rows listed are tentative readings of a few lines only, so most rows are missing (butter, eggs, groceries, meats, poultry, provisions and others). Chicago grain and live stock appear beneath it and are noted as wire reports."
+}
