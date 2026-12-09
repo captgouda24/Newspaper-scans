@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn83040592_19070606e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2136,
+   "ocr_real_words": 0.908,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.91,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_jones_ver01:data:sn83040592:00212474009:1907060601:0653"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2618,
+   "ocr_real_words": 0.917,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.922,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_jones_ver01:data:sn83040592:00212474009:1907060601:0654"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 0,
+   "ocr_real_words": 0.0,
+   "ocr_clean": 0.0,
+   "ocr_digits": 0.0,
+   "ocr_q": 0.0,
+   "ocr_band": "no_ocr",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_jones_ver01:data:sn83040592:00212474009:1907060601:0655"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2999,
+   "ocr_real_words": 0.936,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.932,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_jones_ver01:data:sn83040592:00212474009:1907060601:0656"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83040592_19070606_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.043,
+    0.549,
+    0.242,
+    0.735
+   ],
+   "ocr_hint": "Prices? If not, there is fames.\nSomethin'\n9 pounds sugar for .' . . 50c\n5 cans good sugar corn for . .25c\n2 cans good pumplihfor . ... 15c\n7 pounds navy beans f",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83040592_19070606_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.055,
+    0.332,
+    0.218,
+    0.457
+   ],
+   "ocr_hint": "Broilers, to 2 lbs., per lb 15 c\nRoosters, old, each ; 15 c\nRooatera, young, each 15 c\nHen Turkeys, per lb 07 c\nYoung gobblers, per lb 07 c\nOld gobblera, per lb",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
