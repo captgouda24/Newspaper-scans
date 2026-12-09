@@ -1,0 +1,139 @@
+"""Tests of the weekly fill of the focus states (scope_order.py --weekly, queue.py WEEK_FILL_LAYERS; owner 2026-12-09:
+thick data from the five focus states before anything national), on a small fake queue worktree. No network.
+
+  python3 scripts/tests/test_weekly_fill.py
+
+1. Without --weekly, scope_order.py writes the same index as the version on origin/main, and queue.py gives the same
+   candidates in the same order as origin/main's queue.py: nothing changes until --weekly is run.
+2. With --weekly: one fill issue per focus paper-week with no monthly issue; layer 4 (nearest the 1st of the month)
+   before layer 5; none outside the focus state.
+3. Claim order: a fill issue is held while its paper-decade is pending (source_candidates, screen_blocked); once the
+   decade is open, fill issues follow every open monthly issue of the focus state and come before every other state's
+   issues; the monthly candidates keep their order (old queue.py's list = new list minus fill issues).
+"""
+import collections, datetime as dt, gzip, importlib.util, json, os, subprocess, sys, tempfile
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(ROOT / "scripts" / "tests"))
+os.environ["QUEUE_NO_LIMITS"] = "1"
+from test_screen_runs import make_wt, read, index_rows  # noqa: E402
+
+
+def git_show(path, dest):
+    dest.write_bytes(subprocess.run(["git", "-C", str(ROOT), "show", f"origin/main:{path}"], check=True,
+                                    capture_output=True).stdout)
+    return dest
+
+
+def load(wt, path, name):
+    os.environ["QUEUE_WORKTREE"] = str(wt)
+    spec = importlib.util.spec_from_file_location(name, path)
+    m = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(m)
+    m.WT = wt
+    m.ROOT = ROOT          # an old copy outside the repo still reads the repo's data files
+    m.RESCREEN = ROOT / "data" / "markets" / "rescreen"
+    m.NONCOMMERCIAL = ROOT / "data" / "markets" / "noncommercial_papers.csv"
+    m.BULK_REGIONS = wt / "no_bulk"
+    m.BULK_SCORE_CACHE = wt / "scores.json"
+    return m
+
+
+def scope(script, wt, weekly=False):
+    subprocess.run([sys.executable, str(script), "--states", "Ohio", "--wt", str(wt)] + (["--weekly"] if weekly else []),
+                   check=True, capture_output=True)
+
+
+def unzip(p):
+    with gzip.open(p, "rt") as fh:
+        return fh.read()
+
+
+def cands(q, src):
+    q._LATER.clear()
+    return [c[0] for c in q.source_candidates(src, set(), set(), 10 ** 6)]
+
+
+def setup(t, weekly):
+    t = Path(t)
+    wt = make_wt(t)
+    old_scope, old_queue = git_show("scripts/markets/scope_order.py", t / "old_scope.py"), git_show("scripts/queue.py", t / "old_queue.py")
+    scope(ROOT / "scripts/markets/scope_order.py", wt, weekly)
+    src = json.loads((wt / "tasks/sources/markets_local.json").read_text())
+    return wt, src, old_scope, old_queue
+
+
+def test_unchanged_without_weekly():
+    with tempfile.TemporaryDirectory() as t:
+        wt, src, old_scope, old_queue = setup(t, weekly=False)
+        new_idx = unzip(wt / src["index"])
+        wt2 = make_wt(Path(t) / "b")
+        scope(old_scope, wt2)
+        assert unzip(wt2 / src["index"]) == new_idx, "scope_order.py without --weekly must match origin/main"
+        rows = index_rows(wt)
+        assert not any(r["layer"] in ("4", "5") for r in rows)
+        qn, qo = load(wt, ROOT / "scripts/queue.py", "q_new_a"), load(wt, old_queue, "q_old_a")
+        sid = lambda r: qn._source_tid(r, 1, src)
+        for state in ("pending", "open"):
+            if state == "open":
+                for e in ("sn1:1880", "sn2:1890"):
+                    read(wt, next(sid(r) for r in rows if r["era"] == e and r["screen"] == "1"), local=True)
+            a, b = cands(qn, src), cands(qo, src)
+            assert a == b and a, (state, len(a), len(b))
+            assert qn.screen_split(a[:300]) == qo.screen_split(a[:300])
+
+
+def test_fill_layers():
+    with tempfile.TemporaryDirectory() as t:
+        wt, src, _, _ = setup(t, weekly=True)
+        rows = index_rows(wt)
+        wk = lambda r: (r["lccn"],) + dt.date.fromisoformat(r["date"]).isocalendar()[:2]
+        fill = [r for r in rows if r["layer"] in ("4", "5")]
+        assert fill and all(r["lccn"] == "sn1" for r in fill), "fill only in the focus state (sn1, Ohio)"
+        monthly_weeks = {wk(r) for r in rows if r["lccn"] == "sn1" and (r["screen"] == "1" or r["month_rank"] == "0")}
+        fw = [wk(r) for r in fill]
+        assert len(fw) == len(set(fw)) and not set(fw) & monthly_weeks
+        all_weeks = {wk(r) for r in rows if r["lccn"] == "sn1"}
+        assert set(fw) | monthly_weeks == all_weeks, "every week of the weekly paper is covered"
+        per_month = collections.Counter(r["dateed"][:6] for r in fill if r["layer"] == "4")
+        assert set(per_month.values()) == {1}
+        pos = {id(r): i for i, r in enumerate(rows)}
+        assert max(pos[id(r)] for r in fill if r["layer"] == "4") < min(pos[id(r)] for r in fill if r["layer"] == "5")
+        lay3 = [pos[id(r)] for r in rows if r["layer"] == "3"]
+        assert max(lay3) < min(pos[id(r)] for r in fill)
+        meta = json.loads((wt / "tasks/sources/markets_local.json").read_text())["focus"]
+        assert meta["weekly"] and meta["n_by_layer"]["4"] + meta["n_by_layer"]["5"] == len(fill)
+
+
+def test_claim_order():
+    with tempfile.TemporaryDirectory() as t:
+        wt, src, _, old_queue = setup(t, weekly=True)
+        rows = index_rows(wt)
+        qn, qo = load(wt, ROOT / "scripts/queue.py", "q_new_c"), load(wt, old_queue, "q_old_c")
+        sid = lambda r: qn._source_tid(r, 1, src)
+        fill = {sid(r) for r in rows if r["layer"] in ("4", "5")}
+        # pending decade: no fill issue offered or let through
+        a = cands(qn, src)
+        assert not fill & set(a) and a == cands(qo, src)
+        assert qn.screen_blocked(sorted(fill)[:40]) == set(sorted(fill)[:40])
+        # both decades open
+        for e in ("sn1:1880", "sn2:1890"):
+            read(wt, next(sid(r) for r in rows if r["era"] == e and r["screen"] == "1"), local=True)
+        a, b = cands(qn, src), cands(qo, src)
+        got = [x for x in a if x in fill]
+        assert got and set(got) == fill - {x[:-2] for x in a if x.endswith("_R")}
+        assert [x for x in a if x not in fill] == b, "the monthly candidates keep their order"
+        ohio_m = [i for i, x in enumerate(a) if x.startswith("ML_sn1_") and x not in fill]
+        iowa = [i for i, x in enumerate(a) if x.startswith("ML_sn2_")]
+        fpos = [i for i, x in enumerate(a) if x in fill]
+        assert max(ohio_m) < min(fpos) and max(fpos) < min(iowa), "focus monthly, then fill, then other states"
+        assert not qn.screen_blocked(sorted(fill)[:40])
+        # a fill issue already materialised (released back to tasks.csv) is also let through by screen_split
+        assert qo.screen_blocked(sorted(fill)[:40]) == set(sorted(fill)[:40])
+
+
+if __name__ == "__main__":
+    for f in (test_unchanged_without_weekly, test_fill_layers, test_claim_order):
+        f()
+        print("ok", f.__name__)

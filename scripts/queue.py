@@ -712,9 +712,12 @@ def _month_plan(src):
         era_rest, era_sample = collections.defaultdict(list), collections.Counter()
         import array
         era_days = collections.defaultdict(lambda: array.array("q"))   # era -> dateed of every issue
+        fill = set()                                                   # weekly-fill issues (WEEK_FILL_LAYERS)
         for r in _source_rows(src):
             era = r["era"].removeprefix("m:")
             era_days[era].append(int(r["dateed"]))
+            if r.get("layer") in WEEK_FILL_LAYERS:
+                fill.add(_source_tid(r, 1, src))
             rk = r.get("month_rank")
             if rk is None:
                 continue
@@ -728,7 +731,7 @@ def _month_plan(src):
                 if rk == "0" and r.get("screen") != "1":
                     era_rest[era].append(t)
         _PLAN[k] = {"tid": tid, "month": {key: [v[i] for i in sorted(v)] for key, v in month.items()},
-                    "era_rest": era_rest, "era_sample": era_sample,
+                    "era_rest": era_rest, "era_sample": era_sample, "fill": fill,
                     "era_days": {e: array.array("q", sorted(v)) for e, v in era_days.items()}}
     return _PLAN[k]
 
@@ -764,6 +767,13 @@ def _done_with_prefix(pfx):
     return out
 
 
+# Weekly fill (owner, 2026-12-09: thick data from the five focus states before anything national;
+# notes/weekly_thickening.md): scripts/markets/scope_order.py --weekly puts one issue per paper-week of the focus states
+# that the monthly sample leaves unread in index layers 4 (twice a month) and 5 (every other week), after the focus
+# states' monthly layers and before every other state. Such an issue is read only once its paper-decade is open.
+WEEK_FILL_LAYERS = ("4", "5")
+
+
 def screen_state(r, eras, tid, src=None):
     """What the paper-decade screen does with this row now: None (read in the source's order), "later"
     (deprioritised: the decade's sample and extra runs showed no local market; read after all open work) or "gate"
@@ -774,6 +784,8 @@ def screen_state(r, eras, tid, src=None):
     era = r.get("era") or ""
     if src is not None and eras.get(era.removeprefix("m:")) == "extend" and tid in extension_ids(src, era.removeprefix("m:")):
         return None                   # a closing era's next run (in the monthly sample or not): read before skipping it
+    if r.get("layer") in WEEK_FILL_LAYERS and eras.get(era.removeprefix("m:")) == "open":
+        return None                   # weekly fill of a focus state (scope_order.py --weekly) in an open decade
     if era.startswith("m:"):          # not the month's issue (monthly sample: scope, not the screen)
         if r.get("month_rank") not in ("1", "2") or not (src and _fallback_due(src, tid)):
             return "gate"
@@ -818,6 +830,8 @@ def screen_split(tids):
             era = f"{parts[1]}:{int(parts[2][:4]) // 10 * 10}"
             row = {"screen": "0", "era": era}
             plan = _month_plan(src)
+            if base in plan.get("fill", ()) and eras.get(era) == "open":
+                continue                # weekly fill in an open decade (WEEK_FILL_LAYERS)
             if plan["tid"]:
                 if base not in plan["tid"]:
                     if not (eras.get(era) == "extend" and base in extension_ids(src, era)):

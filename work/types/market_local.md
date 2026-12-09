@@ -16,6 +16,8 @@ A paper either prints a local market report regularly or not at all, and that ca
 
 **Monthly sample (since 2026-12-07).** Within an open decade only one issue per paper per month is read: the month's screen sample issue if it has one, else the first issue dated on or after the 15th (else the month's last issue before the 15th). If that issue is read and has no local market report, the next candidate of the month is offered, up to 2 more. Every other issue is never read. We study prices across towns and months, not weeks, and assume which issue is read is unrelated to price. `scripts/markets/month_sample.py` marks the issues (`month_rank` in the queue's index). This is automatic: just claim (or run the feeder).
 
+**Weekly in the five focus states (since 2026-12-09).** In Kansas, Nebraska, Iowa, Ohio and Michigan, once the monthly issues are read, one issue per paper per week is read in every paper-decade already shown to print a local market: first a second issue each month, then the other weeks (`scripts/markets/scope_order.py --weekly`, `notes/weekly_thickening.md`). Other states follow afterwards. Nothing changes for you: read the issue you are given as usual.
+
 ## Steps (the coordinating session never opens images)
 Use the **feeder**, which keeps the right number of readers running at once: as many as the person's usage budget and the clock allow, no more and no fewer.
 1. **Start the feeder in the background** (Bash `run_in_background`), with the budget the human chose:
