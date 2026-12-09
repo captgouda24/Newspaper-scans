@@ -1,0 +1,120 @@
+{
+ "issue": "ML_sn84022553_18801030e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5930,
+   "ocr_real_words": 0.859,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.861,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vtu:batch_vtu_kirby_ver02:data:sn84022553:00202197255:1880103001:0041"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4405,
+   "ocr_real_words": 0.789,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.766,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vtu:batch_vtu_kirby_ver02:data:sn84022553:00202197255:1880103001:0042"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7552,
+   "ocr_real_words": 0.809,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.805,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vtu:batch_vtu_kirby_ver02:data:sn84022553:00202197255:1880103001:0043"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1087,
+   "ocr_real_words": 0.936,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.95,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vtu:batch_vtu_kirby_ver02:data:sn84022553:00202197255:1880103001:0044"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84022553_18801030_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.051,
+    0.314,
+    0.137,
+    0.406
+   ],
+   "ocr_hint": "Country Produce,\nAND POULTttY,",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84022553_18801030_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.057,
+    0.51,
+    0.135,
+    0.603
+   ],
+   "ocr_hint": "Country Produce,\nOpposite Depot,",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84022553_18801030_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.282,
+    0.225,
+    0.405,
+    0.319
+   ],
+   "ocr_hint": "at 912 a ton, wheat $1.25 ft bushel\ncorn 60 to 75 cents a bushel, and\npotatoes 37$ to 40 cents.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}
