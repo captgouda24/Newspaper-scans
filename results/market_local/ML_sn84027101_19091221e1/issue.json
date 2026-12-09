@@ -1,0 +1,95 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84027101_19091221e1",
+ "pages_checked": [
+  10
+ ],
+ "reports": [
+  {
+   "page_seq": 10,
+   "bbox": [
+    0.57,
+    0.5,
+    0.7,
+    0.69
+   ],
+   "distant": false,
+   "heading": "Marktberichte. Für den Grossverkauf.",
+   "market_place": "Dubuque",
+   "date_text": "Dubuque, 20. Dezember",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Hafer",
+     "grade_text": null,
+     "price_text": "3[6]",
+     "per_text": "per Bushel",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Weizen",
+     "grade_text": null,
+     "price_text": "[85]@[90]",
+     "per_text": "per Bushel",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Heu",
+     "grade_text": null,
+     "price_text": "10.00@12.50",
+     "per_text": "per Tonne",
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Dubuque",
+    "state": "IA",
+    "lat": 42.505512,
+    "lon": -90.667314,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 10,
+   "bbox": [
+    0.57,
+    0.69,
+    0.7,
+    0.8
+   ],
+   "distant": true,
+   "heading": "Chicago, 20. Dezember (Getreide, Viehmarkt, Provisionen)",
+   "market_place": "Chicago",
+   "date_text": "20. Dezember",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 161.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Marktberichte column on page 10 is very small and blurred; Dubuque rows are partial best readings, with the butter, eggs, groceries, hog and provisions lines not read. The Chicago block is a wire report, noted only."
+}

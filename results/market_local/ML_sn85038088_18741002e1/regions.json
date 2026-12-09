@@ -1,0 +1,111 @@
+{
+ "issue": "ML_sn85038088_18741002e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9872,
+   "ocr_real_words": 0.959,
+   "ocr_clean": 0.997,
+   "ocr_digits": 0.002,
+   "ocr_q": 0.977,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028903:1874100201:0215"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9346,
+   "ocr_real_words": 0.902,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.891,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028903:1874100201:0216"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8581,
+   "ocr_real_words": 0.88,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.862,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028903:1874100201:0217"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6439,
+   "ocr_real_words": 0.765,
+   "ocr_clean": 0.93,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.726,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028903:1874100201:0218"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038088_18741002_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.268,
+    0.872,
+    0.33,
+    0.954
+   ],
+   "ocr_hint": "Stock Markets.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038088_18741002_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.436,
+    0.371,
+    0.555,
+    0.491
+   ],
+   "ocr_hint": "Sides 13\nCORRECTED BY ARNOLD A HELSER. '\nWheat B bush 90 :\nCork bush 75\nBye W bosh 70\nOats 1 bash so\nTimothy Seed 3.00\nFlax Seed i.us\nClover Seed 5 00 ;",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

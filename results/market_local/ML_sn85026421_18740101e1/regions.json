@@ -1,0 +1,99 @@
+{
+ "issue": "ML_sn85026421_18740101e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5607,
+   "ocr_real_words": 0.705,
+   "ocr_clean": 0.906,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.652,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669203:1874010101:0149"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7361,
+   "ocr_real_words": 0.617,
+   "ocr_clean": 0.895,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.564,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669203:1874010101:0150"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3650,
+   "ocr_real_words": 0.671,
+   "ocr_clean": 0.914,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.626,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669203:1874010101:0151"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8460,
+   "ocr_real_words": 0.478,
+   "ocr_clean": 0.849,
+   "ocr_digits": 0.095,
+   "ocr_q": 0.414,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669203:1874010101:0152"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026421_18740101_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.38,
+    0.214,
+    0.503,
+    0.477
+   ],
+   "ocr_hint": "MARKETS.\n. .\nCuask, Micu., Jan. 1, 1871.\nFlour. t $3 60\nWheat....' 1 30\nCorn. 70\nBsrley ;.. 8090\nKyo 80\nOats 45\nPotatoes 15\nClover Seed CG 25\nTimothy 8eed 4 50\n",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

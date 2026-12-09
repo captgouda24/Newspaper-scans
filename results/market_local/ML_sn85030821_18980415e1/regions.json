@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn85030821_18980415e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8579,
+   "ocr_real_words": 0.926,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.924,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7594,
+   "ocr_real_words": 0.877,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.231,
+   "ocr_q": 0.865,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5114,
+   "ocr_real_words": 0.939,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.945,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6666,
+   "ocr_real_words": 0.887,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.877,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85030821_18980415_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.438,
+    0.851,
+    0.563,
+    0.961
+   ],
+   "ocr_hint": "TTiV pay the highest market\nprice for Wheat, 22 cents per\nbushel for Corn in trade, and\nwill give from 24 to 32 pounds\ncf Flour for 1 bushel of wheat wheat-Corn",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85030821_18980415_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.423,
+    0.438,
+    0.566,
+    0.742
+   ],
+   "ocr_hint": "THE GENERAL MARKETS.\nCATTLE Best beeves 4 15 5 13\nlockers S 4J & 4 50\nNative cows 2 79 4 15\nBOGS Choice to heavy 2 5) 3 T74\nSHEEP Fair to choice 4 10 & 4 55\nWHE",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

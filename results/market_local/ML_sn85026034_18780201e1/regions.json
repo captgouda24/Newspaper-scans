@@ -1,0 +1,111 @@
+{
+ "issue": "ML_sn85026034_18780201e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12632,
+   "ocr_real_words": 0.779,
+   "ocr_clean": 0.943,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.751,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774996:1878020101:0463"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10985,
+   "ocr_real_words": 0.777,
+   "ocr_clean": 0.937,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.744,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774996:1878020101:0464"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 10181,
+   "ocr_real_words": 0.817,
+   "ocr_clean": 0.945,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.789,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774996:1878020101:0465"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9065,
+   "ocr_real_words": 0.768,
+   "ocr_clean": 0.934,
+   "ocr_digits": 0.054,
+   "ocr_q": 0.732,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774996:1878020101:0466"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026034_18780201_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.657,
+    0.36,
+    0.774,
+    0.497
+   ],
+   "ocr_hint": "Married. Live Stock Markets.\nChicago. January 29. Cattle Receipts\nto-day 2X00 head. S'lipments 1700 head\nThe market is fairly aciive, closing quiet.\nSales of ch",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85026034_18780201_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.609,
+    0.459,
+    0.728,
+    0.659
+   ],
+   "ocr_hint": "Hides, green, 6 cents,\nilides, dry, 10 cents.\nCalf, green, Scents.\nSheep Pelts, 25c75c.\nTallow ti cents.\nLardSf&'.leent\"'.\nFlas seed, 13.\nliags, 1 cent.\nIJoeswa",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

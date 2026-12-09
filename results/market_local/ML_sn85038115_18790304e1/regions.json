@@ -1,0 +1,123 @@
+{
+ "issue": "ML_sn85038115_18790304e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8773,
+   "ocr_real_words": 0.797,
+   "ocr_clean": 0.944,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.768,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027406:1879030401:0018"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9139,
+   "ocr_real_words": 0.849,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.841,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027406:1879030401:0019"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 8194,
+   "ocr_real_words": 0.814,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.061,
+   "ocr_q": 0.789,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027406:1879030401:0020"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7522,
+   "ocr_real_words": 0.683,
+   "ocr_clean": 0.878,
+   "ocr_digits": 0.062,
+   "ocr_q": 0.613,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027406:1879030401:0021"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18790304_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.497,
+    0.69,
+    0.622,
+    0.882
+   ],
+   "ocr_hint": "COMMERCIAL.\nWoodsfield Prodne tlstrket.\n. COBBBCm WStKLV BY r . SCBBItaCBIB IK\nr J il.. ' Monday, March- 3, 1879.\nFlour.: per barrel.. ...; s. ..14 7i5 00\nFlour",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18790304_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.602,
+    0.022,
+    0.727,
+    0.231
+   ],
+   "ocr_hint": "March 3 Cattle 2a3s per pound;\nSheep 3ao per pound; Hog isic per\npound gross. .' ,\nFeb \"28-Flour 3 85i5 33; Wheat t\nI3al 13; Cornslaiici Oats30a33c;\nRye &7s59o.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18790304_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.604,
+    0.262,
+    0.729,
+    0.408
+   ],
+   "ocr_hint": "' St. LottlH-February 27. Cattle\nS'eers. 55 15c; good to choice heavy,\n4 654 90c f native \" botchers steers,\n34: cows and heifers, 2 654c; corn corn-fed -\n4 10c",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
