@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn85030821_19010906e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5077,
+   "ocr_real_words": 0.944,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.951,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030821:00212472906:1901090601:0112"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3374,
+   "ocr_real_words": 0.926,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.926,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030821:00212472906:1901090601:0113"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3456,
+   "ocr_real_words": 0.941,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.938,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030821:00212472906:1901090601:0114"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4707,
+   "ocr_real_words": 0.909,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.068,
+   "ocr_q": 0.894,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030821:00212472906:1901090601:0115"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85030821_19010906_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.19,
+    0.04,
+    0.349,
+    0.407
+   ],
+   "ocr_hint": "Kar.ta3 -City, Sept. 3. Cattle Market\nsteady to strong; beef steers, $l.L-: i:3.S5;\nnative cows. ?2.CCSo; native stockers.\n5.000 a. CO. Hogs llarket weak at 53.",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

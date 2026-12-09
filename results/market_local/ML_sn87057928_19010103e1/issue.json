@@ -1,0 +1,133 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn87057928_19010103e1",
+ "pages_checked": [
+  4,
+  5,
+  6
+ ],
+ "reports": [
+  {
+   "page_seq": 5,
+   "bbox": [
+    0.055,
+    0.146,
+    0.18,
+    0.209
+   ],
+   "distant": false,
+   "heading": "Audubon Markets,",
+   "market_place": "Audubon",
+   "date_text": "Corrected every Thursday.",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": null,
+     "price_text": "57c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Corn new",
+     "grade_text": null,
+     "price_text": "25c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Oats",
+     "grade_text": null,
+     "price_text": "18c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Butter",
+     "grade_text": null,
+     "price_text": "15c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Eggs",
+     "grade_text": null,
+     "price_text": "15c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Potatoes",
+     "grade_text": null,
+     "price_text": "25c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Hogs",
+     "grade_text": null,
+     "price_text": "$4.60",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Audubon",
+    "state": "IA",
+    "lat": 41.71697,
+    "lon": -94.93186,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 6,
+   "bbox": [
+    0.576,
+    0.498,
+    0.713,
+    0.649
+   ],
+   "distant": true,
+   "heading": "Chicago Board of Trade.",
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": null,
+   "note": "Wire report of a big exchange; not transcribed.",
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 375.2,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 4,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Both page-4 regions are public sale (auction) notices listing livestock, not market reports: skipped. The page-5 region zoom was cut off at the right edge, so a wider zoom was fetched to read the price column. Wheat figure is faint but reads 57c in two zooms."
+}
