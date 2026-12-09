@@ -1,0 +1,148 @@
+{
+ "issue": "ML_sn85038158_18731204e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8382,
+   "ocr_real_words": 0.946,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.956,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8822,
+   "ocr_real_words": 0.922,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.932,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 6,
+   "ocr_words": 9741,
+   "ocr_real_words": 0.903,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.071,
+   "ocr_q": 0.892,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7933,
+   "ocr_real_words": 0.86,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.847,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18731204_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.745,
+    0.002,
+    0.866,
+    0.334
+   ],
+   "ocr_hint": "Lard 8\nllay, ton , OualO 00\nSorghnm Molasses, gal . Sua 39\nWood, cord, 3 (ma 3 Ml\nTallow, lb a s\nWool, fleece, lb .\", . 3.1a 40\n\" tub-washed and picked 4ua\n\" un",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038158_18731204_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.752,
+    0.299,
+    0.887,
+    0.362
+   ],
+   "ocr_hint": "Kits a 1 75\nduring 1874.\nMolasses, N.O 7.7.7.\" sua 85\n\" Sorghum soa\nGulden Syrup 6,,,\nLar-i Oil a 1 00\nCoal Oil .\"..\".\".7.7.7 . a SO\nsubscriber.\nHominy, lb 7.7T",
+   "distant_hint": false,
+   "narrowed_from": [
+    0.746,
+    0.314,
+    0.864,
+    0.448
+   ]
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "local_override": [],
+  "narrowed": [
+   {
+    "page_seq": 3,
+    "box": [
+     0.746,
+     0.314,
+     0.864,
+     0.448
+    ],
+    "crops": [
+     [
+      0.752,
+      0.299,
+      0.887,
+      0.362
+     ]
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00702,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
