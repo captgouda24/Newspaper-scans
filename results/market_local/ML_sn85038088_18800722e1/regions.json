@@ -1,0 +1,88 @@
+{
+ "issue": "ML_sn85038088_18800722e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9928,
+   "ocr_real_words": 0.916,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.929,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6877,
+   "ocr_real_words": 0.824,
+   "ocr_clean": 0.936,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.788,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5844,
+   "ocr_real_words": 0.723,
+   "ocr_clean": 0.929,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.687,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 10768,
+   "ocr_real_words": 0.805,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.783,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn85038088_18800722_e1_s04",
+    "box": [
+     0.495,
+     0.181,
+     0.689,
+     0.478
+    ],
+    "ocr_hint": "IM 7S Grain. Wheat Sir i red soM t 9S\nv anil Nil 3 mhn- at Wtw Corn. No. 2\nhelled B9H34 e Bve. Ho. 2 is h!d In elevate at\nTSc, tlatSwIto. firlwl afe itelUmt st ",
+    "distant_cities": [
+     "cincinnati"
+    ]
+   }
+  ]
+ }
+}
