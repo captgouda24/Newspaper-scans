@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn2006060001_18860603e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6196,
+   "ocr_real_words": 0.807,
+   "ocr_clean": 0.938,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.773,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_alpena_ver01:data:sn2006060001:00202198077:1886060301:0877"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 4055,
+   "ocr_real_words": 0.432,
+   "ocr_clean": 0.837,
+   "ocr_digits": 0.046,
+   "ocr_q": 0.369,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_alpena_ver01:data:sn2006060001:00202198077:1886060301:0878"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5753,
+   "ocr_real_words": 0.878,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.871,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_alpena_ver01:data:sn2006060001:00202198077:1886060301:0880"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4433,
+   "ocr_real_words": 0.847,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.844,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_alpena_ver01:data:sn2006060001:00202198077:1886060301:0881"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn2006060001_18860603_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.566,
+    0.586,
+    0.708,
+    0.847
+   ],
+   "ocr_hint": "timothy,$ 3053 10.\nMichigan patents $5 005 25; Michigan\nroller, $4 MX'i4 65; Michigan superfine,\n$2 75C1 75; Minnesota patents $5 255 50:\nMinnesota bakers' $4 3",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

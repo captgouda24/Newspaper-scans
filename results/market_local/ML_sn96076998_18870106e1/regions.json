@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn96076998_18870106e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2788,
+   "ocr_real_words": 0.907,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.918,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_douglas_ver01:data:sn96076998:00415669240:1887010601:0453"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2938,
+   "ocr_real_words": 0.856,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.844,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_douglas_ver01:data:sn96076998:00415669240:1887010601:0454"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4738,
+   "ocr_real_words": 0.8,
+   "ocr_clean": 0.934,
+   "ocr_digits": 0.081,
+   "ocr_q": 0.763,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_douglas_ver01:data:sn96076998:00415669240:1887010601:0455"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8816,
+   "ocr_real_words": 0.927,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.932,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_douglas_ver01:data:sn96076998:00415669240:1887010601:0456"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn96076998_18870106_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.051,
+    0.058,
+    0.186,
+    0.206
+   ],
+   "ocr_hint": "I Corrected. Weeklv.l\nOat No. SJ white, ptr biuthrl, II cent.\nHay, No 1 timothy, per ton, f 1.\"IK).\nStraw, per ton, li 00\nJUw feed, No. 3, per ton. ' -\nllrn, to",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn96076998_18870106_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.319,
+    0.677,
+    0.461,
+    0.995
+   ],
+   "ocr_hint": "Beeves.. $4.23 ft 5.73\nHoas 4.!i5 et 8.00\nWheat No. 1 White VI\nCork No. 2 48 .49\nOats White 37 (5 .41\nPork Mess .. 12.23 (91X73\nBeeves Choice to Prime fctoors 6",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
