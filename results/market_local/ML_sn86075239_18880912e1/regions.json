@@ -1,0 +1,118 @@
+{
+ "issue": "ML_sn86075239_18880912e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4323,
+   "ocr_real_words": 0.924,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.914,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mthi:batch_mthi_nuthatch_ver01:data:sn86075239:0021247650A:1888091201:0257"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4154,
+   "ocr_real_words": 0.912,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.007,
+   "ocr_q": 0.911,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mthi:batch_mthi_nuthatch_ver01:data:sn86075239:0021247650A:1888091201:0258"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 2963,
+   "ocr_real_words": 0.882,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.868,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mthi:batch_mthi_nuthatch_ver01:data:sn86075239:0021247650A:1888091201:0259"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3940,
+   "ocr_real_words": 0.871,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.868,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mthi:batch_mthi_nuthatch_ver01:data:sn86075239:0021247650A:1888091201:0260"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn86075239_18880912_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.575,
+    0.86,
+    0.719,
+    1
+   ],
+   "ocr_hint": "Grain and Commission.\nOATS ANDaBALED HAY\nAt the lwneint maiet pme d,\nPQTATOiES AT A BARGOAIN\nButter and E{s biso on'iHat i'\nConsignmnt bolIIolted,",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "box": [
+     0.136,
+     0.538,
+     0.28,
+     0.693
+    ],
+    "ocr_hint": "Cattle Market Hglher.\nCtICAGO, Sept. 8.-Cattle-Receipts,\n4,000 head. The market is 10 cents\nhigher for good cattle. Others are\nweaker; beeves, $6.20@6.40; steer",
+    "distant_cities": [
+     "chicago"
+    ]
+   },
+   {
+    "page_seq": 3,
+    "box": [
+     0.261,
+     0.123,
+     0.404,
+     0.275
+    ],
+    "ocr_hint": "CHICAGO, Sept. 10.-Cattle - Receipts,\n13,000 head. The market is strong and\nhigher for good cattle. Others are\nweaker; beeves, $6.20@6.40; steers, $3.50\n@6.00; ",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ }
+}
