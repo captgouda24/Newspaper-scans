@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn83035083_18820406e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9568,
+   "ocr_real_words": 0.916,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.914,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027212:1882040601:0028"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8025,
+   "ocr_real_words": 0.883,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.875,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027212:1882040601:0029"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6141,
+   "ocr_real_words": 0.894,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.889,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027212:1882040601:0030"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9109,
+   "ocr_real_words": 0.838,
+   "ocr_clean": 0.942,
+   "ocr_digits": 0.07,
+   "ocr_q": 0.806,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027212:1882040601:0031"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83035083_18820406_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.595,
+    0.044,
+    0.721,
+    0.164
+   ],
+   "ocr_hint": "FEED Bran, 10 per 100 Ins.; Middlings,\n$1,50; t;nop, fl.70; Corn Men!, tl B0; Oil Meal.\nKow, Process, $l.:!o, OM. 1ft. Vi; CotMa Seed\nMeal, $1.75\nWW SAT 51.35 &",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,143 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn87076872_18860204e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4
+ ],
+ "reports": [
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.26,
+    0.5,
+    0.37,
+    0.58
+   ],
+   "distant": false,
+   "heading": "Marktbericht.",
+   "market_place": "New Bremen",
+   "date_text": "Februar 5, 1886",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Corn",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Oats",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Potatoes",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "New Bremen",
+    "state": "OH",
+    "lat": 40.393023,
+    "lon": -84.37667,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.26,
+    0.58,
+    0.37,
+    0.67
+   ],
+   "distant": true,
+   "heading": "Cincinnati Marktbericht.",
+   "market_place": "Cincinnati",
+   "date_text": "Februar 4, 1886",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Cincinnati",
+    "state": "OH",
+    "lat": 39.1034569,
+    "lon": -84.5152726,
+    "miles": 89.4,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.26,
+    0.74,
+    0.37,
+    0.81
+   ],
+   "distant": false,
+   "heading": "Minster Marktbericht.",
+   "market_place": "Minster",
+   "date_text": "Februar 4, 1886",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Flour",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "New Bremen",
+    "state": "OH",
+    "lat": 40.393023,
+    "lon": -84.37667,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 4 prices are too small to read at overview resolution; rows are placeholders with illegible prices and commodity names are best guesses. The Marktbericht and Minster Marktbericht need the enlarged image."
+}
