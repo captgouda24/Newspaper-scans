@@ -1,0 +1,99 @@
+{
+ "issue": "ML_sn85038119_18880726e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7209,
+   "ocr_real_words": 0.836,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.809,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_echo_ver01:data:sn85038119:00237282668:1888072601:0497"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6791,
+   "ocr_real_words": 0.826,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.806,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_echo_ver01:data:sn85038119:00237282668:1888072601:0498"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6496,
+   "ocr_real_words": 0.793,
+   "ocr_clean": 0.942,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.763,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_echo_ver01:data:sn85038119:00237282668:1888072601:0499"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8260,
+   "ocr_real_words": 0.694,
+   "ocr_clean": 0.874,
+   "ocr_digits": 0.106,
+   "ocr_q": 0.62,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_echo_ver01:data:sn85038119:00237282668:1888072601:0500"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038119_18880726_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.538,
+    0.669,
+    0.652,
+    0.832
+   ],
+   "ocr_hint": "Philadelphia markets after thirtv thirtv-tivo -\ntivo thirtv-tivo years ui free wool on nn aver average -\nage average of 29\"; cents more per pound\nthan it did in",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
