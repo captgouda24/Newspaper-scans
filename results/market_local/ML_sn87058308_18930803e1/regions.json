@@ -1,0 +1,155 @@
+{
+ "issue": "ML_sn87058308_18930803e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10585,
+   "ocr_real_words": 0.955,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.962,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_ditto_ver02:data:sn87058308:00279529054:1893080301:0531"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 13089,
+   "ocr_real_words": 0.949,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.958,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_ditto_ver02:data:sn87058308:00279529054:1893080301:0532"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 9641,
+   "ocr_real_words": 0.949,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.953,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_ditto_ver02:data:sn87058308:00279529054:1893080301:0533"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9718,
+   "ocr_real_words": 0.93,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.927,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_ditto_ver02:data:sn87058308:00279529054:1893080301:0534"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87058308_18930803_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.409,
+    0.5,
+    0.509,
+    0.611
+   ],
+   "ocr_hint": "Butter 1?@20 fair supply.\nEggs 10 cts. fairly plenty. \u2022\nP0u1try\u20142254025c., abundant.\nPotatoes 45@50e., supply coming in.\nCorn firm at 40@42c.\n(>ats steady, 2s@2",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn87058308_18930803_e1_s02",
+    "box": [
+     0.77,
+     0.764,
+     0.874,
+     0.87
+    ],
+    "ocr_hint": "March 1 wheat sold in Chicago cash\n73c.; August lit sold at s*H\u00a3c\u2014a loss\nof 17 cents on the bushel. Oats sold at\n30c.; are now 22c\u2014loss of Bc. Corn was\n40c.; is",
+    "distant_cities": [
+     "chicago"
+    ]
+   },
+   {
+    "page_seq": 3,
+    "page_id": "sn87058308_18930803_e1_s03",
+    "box": [
+     0.411,
+     0.108,
+     0.511,
+     0.243
+    ],
+    "ocr_hint": "Produce Markets.\nChicago, July 31.\u2014Close: Flour-\nWheat \u2014Firm; cash,s6)4c; September\nCorn\u2014Lower; cash. 36)^c; September\nOats\u2014Steady; No. 2 white, new, 25@\nA larg",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00677,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
