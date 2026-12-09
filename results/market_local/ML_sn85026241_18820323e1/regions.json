@@ -1,0 +1,99 @@
+{
+ "issue": "ML_sn85026241_18820323e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8208,
+   "ocr_real_words": 0.908,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.906,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775265:1882032301:0412"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7819,
+   "ocr_real_words": 0.856,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.851,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775265:1882032301:0413"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9519,
+   "ocr_real_words": 0.833,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.052,
+   "ocr_q": 0.813,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775265:1882032301:0414"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8752,
+   "ocr_real_words": 0.766,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.112,
+   "ocr_q": 0.746,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775265:1882032301:0415"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026241_18820323_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.475,
+    0.393,
+    0.605,
+    0.591
+   ],
+   "ocr_hint": "Philadelphia, Mar. 21 Wool dull\nand unsettled ; Ohio, Pennsylvania and\nWest Virginia XX and above 42a44c; X\n42a43c; medium 45a47c; Xew York,\nMichigan and Indian",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
