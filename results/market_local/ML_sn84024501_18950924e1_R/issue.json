@@ -1,0 +1,70 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84024501_18950924e1_R",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4
+ ],
+ "reports": [
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.06,
+    0.19,
+    0.19,
+    0.41
+   ],
+   "distant": true,
+   "heading": "Markedsberetninger.",
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 233.2,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.06,
+    0.19,
+    0.19,
+    0.41
+   ],
+   "distant": true,
+   "heading": "Markedsberetninger.",
+   "market_place": "Minneapolis",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Minneapolis",
+    "state": "MN",
+    "lat": 44.9799654,
+    "lon": -93.2638361,
+    "miles": 137.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 4 has a small local price table headed \"Decorah-Marked\" (about x 0.06-0.19, y 0.47-0.62). Its prices are too small to read, so it is left out rather than guessed. The \"Tulaths Hovedpriser\" block (about y 0.41-0.46) is also unreadable at this size."
+}

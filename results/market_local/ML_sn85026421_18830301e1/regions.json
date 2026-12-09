@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn85026421_18830301e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2954,
+   "ocr_real_words": 0.659,
+   "ocr_clean": 0.907,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.61,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669227:1883030101:0199"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3458,
+   "ocr_real_words": 0.886,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.875,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669227:1883030101:0200"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2845,
+   "ocr_real_words": 0.295,
+   "ocr_clean": 0.773,
+   "ocr_digits": 0.104,
+   "ocr_q": 0.233,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669227:1883030101:0201"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5246,
+   "ocr_real_words": 0.365,
+   "ocr_clean": 0.876,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.327,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669227:1883030101:0202"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026421_18830301_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.375,
+    0.775,
+    0.615,
+    0.916
+   ],
+   "ocr_hint": ". (Corrected, waskly.V\nBaldwin, Mich., Mar. 1, 18S3.\nFlour per bul 0 (Ktfe7 00\nWheat per bushel 85 00\nPntatoen. . & t Wc\nPork per lb..... 12 14\nDrcssetl Hogs...",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026421_18830301_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.385,
+    0.809,
+    0.507,
+    0.911
+   ],
+   "ocr_hint": "Wheat, No. 1 white $ 75 1 08\nFlour 4 0A Q 4 75\nBuckwhsat 5 25 (A 5 60\nCorn 00 ' C3\nOat.;... 4 fa 45\nClover Seed, l bu 7 00 fa",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026421_18830301_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.261,
+    0.651,
+    0.388,
+    0.803
+   ],
+   "ocr_hint": "etc Its Market Quotations are oonu\nplete, and to be relied upon.\n- It Is unsurpassed as an Enterprise\nf Inr, Pure and Trustworthy GESkRAL\nFA MIL T XEWSPA PER. O",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

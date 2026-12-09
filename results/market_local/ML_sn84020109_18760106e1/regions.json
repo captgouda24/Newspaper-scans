@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn84020109_18760106e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6312,
+   "ocr_real_words": 0.935,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.938,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237280532:1876010601:0550"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6832,
+   "ocr_real_words": 0.92,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.919,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237280532:1876010601:0551"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6729,
+   "ocr_real_words": 0.899,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.889,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237280532:1876010601:0552"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5760,
+   "ocr_real_words": 0.9,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.887,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237280532:1876010601:0553"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020109_18760106_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.07,
+    0.26,
+    0.154,
+    0.347
+   ],
+   "ocr_hint": "PRODUCE",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020109_18760106_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.688,
+    0.702,
+    0.818,
+    0.866
+   ],
+   "ocr_hint": "CORRECTED WEEKLY BTW A. JCnKINS. DEAL DEAL-IS -\nIlliHtJ ! 12 15\nOnIon8.J............ 1 25\nCorn ileal per 100 1 00\nPotatoes..... ...-. & 25\nFlour Spring... Si 75",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn88077272_18820907e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7562,
+   "ocr_real_words": 0.929,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.936,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:0029602725A:1882090701:0048"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6395,
+   "ocr_real_words": 0.897,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.901,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:0029602725A:1882090701:0049"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5770,
+   "ocr_real_words": 0.882,
+   "ocr_clean": 0.924,
+   "ocr_digits": 0.1,
+   "ocr_q": 0.833,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:0029602725A:1882090701:0050"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6799,
+   "ocr_real_words": 0.872,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.865,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:0029602725A:1882090701:0051"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88077272_18820907_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.509,
+    0.388,
+    0.631,
+    0.537
+   ],
+   "ocr_hint": "COUNTRY PRODUCE.\nNotice of Sale of Corporalion\nXTOTICE IS HEREBY GIVEN that\nyi there will bo sold at public out\ncry to the highest and best bidder, on\nSaturday,",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88077272_18820907_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.602,
+    0.699,
+    0.736,
+    0.973
+   ],
+   "ocr_hint": "lift K iJCK. Cattle Couiuion...t2 25 f3 00\nChoice butchers - 4 a\nFair to good shippers 4 75 m 5 \"s\nHOGS Common 00 & 7 70\nUood packers 00 m 8 GO\nSHEEP ? 75 a 4 7",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
