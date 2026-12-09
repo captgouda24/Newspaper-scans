@@ -277,7 +277,7 @@ def region_blocks(alto_path, box, _cache={}):
 # those are WEAK, trusted only in a sub-block whose own heading names no big city. OCR-garbled spellings allowed.
 _L = r"[l1I|][o0c][c(e][a@][l1I|]"
 STRONG_CUE = re.compile(
-    r"\b" + _L + r"\b|\bhome\s+m\W?[a-z]?rk|\bour\s+m\W?[a-z]?rk|\bbuying\s+pric|\bpaying\s+(pric|for)|\bwe\s+(are\s+)?"
+    r"\b" + _L + r"\b(?!\W{0,2}(manager|office|agent|correspondent|butchers?|buyers?|option|traders?)\b)|\bhome\s+m\W?[a-z]?rk|\bour\s+m\W?[a-z]?rk|\bbuying\s+pric|\bpaying\s+(pric|for)|\bwe\s+(are\s+)?"
     r"(pay|paying|buy)\b|\bwhat\s+we\s+(pay|are)|\bstreet\s+(pric|quot|m\W?rk)|\bon\s+our\s+streets?|"
     r"\bdelivered\s+(here|at\s+the\s+(elevator|mill|depot|station))|\bat\s+the\s+(elevator|mill)s?\b|\bfarmers'?\s*(pric|m\W?rk)|\bin\s+exchange\b",
     re.I)
