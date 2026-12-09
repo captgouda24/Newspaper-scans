@@ -1,0 +1,146 @@
+{
+ "issue": "ML_sn85038158_18770104e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7276,
+   "ocr_real_words": 0.896,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.893,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11003,
+   "ocr_real_words": 0.937,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.947,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 6,
+   "ocr_words": 13732,
+   "ocr_real_words": 0.897,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.891,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 9961,
+   "ocr_real_words": 0.86,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.058,
+   "ocr_q": 0.849,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18770104_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.646,
+    0.619,
+    0.762,
+    0.749
+   ],
+   "ocr_hint": "Western, tl20. Provisions-Pork is steady;\nnew mesa, tlo. Lard is firm; in tierce, 11c per\nlb.; in kegs, 12c Bulk Meats are firm; shoulders,\n6?ic per lb.; clear ",
+   "distant_hint": false,
+   "narrowed_from": [
+    0.644,
+    0.364,
+    0.764,
+    0.75
+   ]
+  },
+  {
+   "page_id": "sn85038158_18770104_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.338,
+    0.635,
+    0.461,
+    0.88
+   ],
+   "ocr_hint": "Dealers are paying the following prices for the\nvarious articles named :\nWheat,;Red, bushel.... 1 2-\"a 1 SS\ntorn,.... 0a i3\nOata,. 22a V\nTimothy Seed, bushel a ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038158_18770104_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.339,
+    0.809,
+    0.457,
+    0.993
+   ],
+   "ocr_hint": "Live chickens, dox , 1 50a 2 40\nDresaed Chickens doz (Kla 2 7\nPoultry, Dressed\nHoner. fi 20a\nBeeves, cwt, gross . 3 50a 4 00\n\" shipping..... . 3 4 00\nSheep, per",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "local_override": [],
+  "narrowed": [
+   {
+    "page_seq": 3,
+    "box": [
+     0.644,
+     0.364,
+     0.764,
+     0.75
+    ],
+    "crops": [
+     [
+      0.646,
+      0.619,
+      0.762,
+      0.749
+     ]
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
