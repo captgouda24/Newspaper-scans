@@ -1,0 +1,76 @@
+{
+ "issue": "ML_sn84020107_18970408e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00517014953:1897040801:0168"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00517014953:1897040801:0169"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00517014953:1897040801:0170"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00517014953:1897040801:0171"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_18970408_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.308,
+    0.678,
+    0.454,
+    0.92
+   ],
+   "ocr_hint": "clines declines ranging from 3e to 1-Hc. Closing prices:\nWHEAT\u2014Bay, 6d9\u00a3c: July, Oa^c.\nCORN\u2014May, sSMOSMKe; July, 24H3*5He.\nOATS-May, 16H318Hc; July, 17He.\nPORK\u2014",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_18970408_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.423,
+    0.289,
+    0.568,
+    0.462
+   ],
+   "ocr_hint": "week. The lire stock markets are\nfrom 5 to 10 cents lower and grain has\nadvanced.a notch.\nCows and t utcher\u2019s stuff is quoted\ntoday at #2 25 t$ S3; Stockers and",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
