@@ -1,0 +1,118 @@
+{
+ "issue": "ML_sn83040198_18940118e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 5042,
+   "ocr_real_words": 0.904,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.908,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_finney_ver02:data:sn83040198:00212473480:1894011801:0670"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5175,
+   "ocr_real_words": 0.902,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.902,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_finney_ver02:data:sn83040198:00212473480:1894011801:0671"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4190,
+   "ocr_real_words": 0.901,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.052,
+   "ocr_q": 0.886,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_finney_ver02:data:sn83040198:00212473480:1894011801:0672"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5629,
+   "ocr_real_words": 0.913,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.918,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_finney_ver02:data:sn83040198:00212473480:1894011801:0673"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83040198_18940118_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.662,
+    0.652,
+    0.804,
+    0.918
+   ],
+   "ocr_hint": "3J'ic Mississippi river for No. - corn.\nOats were in better demand ; ban for soma\ndays past, but prices were not chang-.d.\nReceipts of oats to-day were 19 cars ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83040198_18940118_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.702,
+    0.721,
+    0.843,
+    0.861
+   ],
+   "ocr_hint": "PRODUCE\nBomglvt Sc Sold-\nM. C. Beye,\nFourth Door West of First National Bank.\nGREAT BEND. KAN8AS\nBEATTY'S ORGANS catalogue Etc Addaeas",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "page_id": "sn83040198_18940118_e1_s01",
+    "box": [
+     0.662,
+     0.15,
+     0.802,
+     0.283
+    ],
+    "ocr_hint": "Kansas City Live Stock.\nKaxsas City Jan. 16 Cattle Receipt\nsince Saturdiy, 4,577: calves. S3: shipped Sat Saturday, -\nurday, Saturday, 3.403. calves, 101. The m",
+    "distant_cities": [
+     "kansas city"
+    ]
+   }
+  ]
+ }
+}
