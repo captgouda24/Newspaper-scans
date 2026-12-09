@@ -1,0 +1,160 @@
+{
+ "issue": "ML_sn84020107_19210615e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4823,
+   "ocr_real_words": 0.956,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.965,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014680:1921061501:0408"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2782,
+   "ocr_real_words": 0.96,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.968,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014680:1921061501:0409"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 2239,
+   "ocr_real_words": 0.941,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.949,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014680:1921061501:0410"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2831,
+   "ocr_real_words": 0.83,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.132,
+   "ocr_q": 0.816,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014680:1921061501:0411"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 2919,
+   "ocr_real_words": 0.947,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.112,
+   "ocr_q": 0.924,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014680:1921061501:0412"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 854,
+   "ocr_real_words": 0.926,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.158,
+   "ocr_q": 0.776,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014680:1921061501:0413"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19210615_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.584,
+    0.088,
+    0.708,
+    0.19
+   ],
+   "ocr_hint": "PRODUCE, FEED, FLOUR,\nPhone 93X, Blue Springs",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19210615_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.183,
+    0.177,
+    0.328,
+    0.421
+   ],
+   "ocr_hint": "BEATRICE MARKETS\n(Furnished bj tfwift * Co.)\nHens . 17c\nEggs . 17c\nBroilers, 1 % to 2 pounds.25c\nOld roosters . 7c\nDucks . 7c\nGeese . 3c\nTurkeys . 18c Hens . 18",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "box": [
+     0.589,
+     0.386,
+     0.698,
+     0.485
+    ],
+    "ocr_hint": "Live Stock Market, write:\nChamber of Commerce, Omaha\nSend for \u201cA-B-C Book of Omaha\u201d",
+    "distant_cities": [
+     "omaha"
+    ]
+   },
+   {
+    "page_seq": 5,
+    "box": [
+     0.184,
+     0.483,
+     0.328,
+     0.762
+    ],
+    "ocr_hint": "Omaha. June 15.\u2014Wheat, No. 1\nhard. $1.36@>1.38; No. 2 hard, $1.33\n@1.37; No. 3 hard. $1.30@ 1.35;\nNo. 4 hard, $1.28@ 1.30; No. 5 hard,\n$1.23 @ 1.24.\nCorn, No. 1",
+    "distant_cities": [
+     "omaha"
+    ]
+   }
+  ]
+ }
+}
