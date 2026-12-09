@@ -1,0 +1,99 @@
+{
+ "issue": "ML_sn84022835_18831130e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4028,
+   "ocr_real_words": 0.566,
+   "ocr_clean": 0.853,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.493,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dunning_ver01:data:sn84022835:00237285025:1883113001:0313"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10205,
+   "ocr_real_words": 0.751,
+   "ocr_clean": 0.92,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.706,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dunning_ver01:data:sn84022835:00237285025:1883113001:0314"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9129,
+   "ocr_real_words": 0.729,
+   "ocr_clean": 0.901,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.671,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dunning_ver01:data:sn84022835:00237285025:1883113001:0315"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4777,
+   "ocr_real_words": 0.699,
+   "ocr_clean": 0.882,
+   "ocr_digits": 0.051,
+   "ocr_q": 0.63,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dunning_ver01:data:sn84022835:00237285025:1883113001:0316"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84022835_18831130_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.274,
+    0.232,
+    0.433,
+    0.372
+   ],
+   "ocr_hint": "Wheat-65 & 70 eta.\nOnU MIKcta.\nCorn 20 25 cts.\nrotatoe 2025 ct.\nFat Cattle $3 00 $3 50 per cnt. in\nFat Hogs-$4.00\nSheep 3\nButter I015cta.\nEggs 25 cfc.\nChickens ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
