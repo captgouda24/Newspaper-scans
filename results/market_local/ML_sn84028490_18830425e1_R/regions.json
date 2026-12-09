@@ -1,0 +1,101 @@
+{
+ "issue": "ML_sn84028490_18830425e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7003,
+   "ocr_real_words": 0.924,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.935,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6883,
+   "ocr_real_words": 0.78,
+   "ocr_clean": 0.946,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.754,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6821,
+   "ocr_real_words": 0.794,
+   "ocr_clean": 0.944,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.766,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4325,
+   "ocr_real_words": 0.837,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.82,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "box": [
+     0.307,
+     0.656,
+     0.45,
+     0.793
+    ],
+    "ocr_hint": "MARKETS.\nCOMMERCIAL MARKETS.\nNEW YORK, April 24. 1883.\nLOOS SIBH. ooaM nan\niuperWmwrn.W 76i4 IS Ungraded 6t)ao74ie\nOouimou.. .... 4 lbv4 oo I1UJ ODEIDVC\n(jb)Hce",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}
