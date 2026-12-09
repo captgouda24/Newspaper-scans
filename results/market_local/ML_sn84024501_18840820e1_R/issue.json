@@ -1,0 +1,106 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84024501_18840820e1_R",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4
+ ],
+ "reports": [
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.15,
+    0.3,
+    0.29,
+    0.375
+   ],
+   "distant": true,
+   "heading": "Markeds-Beretninger",
+   "market_place": "Chicago",
+   "date_text": "18de Aug. 1884",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 233.2,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.15,
+    0.378,
+    0.29,
+    0.415
+   ],
+   "distant": true,
+   "heading": "Milwaukee",
+   "market_place": "Milwaukee",
+   "date_text": "18de Aug. 1884",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Milwaukee",
+    "state": "WI",
+    "lat": 43.0389025,
+    "lon": -87.9064736,
+    "miles": 196.4,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.15,
+    0.418,
+    0.29,
+    0.455
+   ],
+   "distant": false,
+   "heading": "St. Paul",
+   "market_place": "St. Paul",
+   "date_text": "18de Aug. 1884",
+   "source_text": null,
+   "note": "Grain report (Hvede, Mais, Havre, Byg, Rug, Smør); print too small to read prices",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Hvede",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Saint Paul",
+    "state": "MN",
+    "lat": 44.9444101,
+    "lon": -93.0932742,
+    "miles": 130.6,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 1 Markeds-Beretninger column is very small and mostly illegible. The Chicago block seems to include produce (butter, eggs, hogs, cattle) under the same dateline. St. Paul rows could not be read; only one illegible placeholder row is given. Pages 2-4 have no market reports (ads, stories)."
+}

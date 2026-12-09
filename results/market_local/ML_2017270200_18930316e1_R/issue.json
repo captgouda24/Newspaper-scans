@@ -1,0 +1,129 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_2017270200_18930316e1_R",
+ "pages_checked": [
+  4
+ ],
+ "reports": [
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.58,
+    0.065,
+    0.74,
+    0.37
+   ],
+   "distant": false,
+   "heading": "Lincoln Marktbericht.",
+   "market_place": "Lincoln",
+   "date_text": "16 März 1893",
+   "source_text": null,
+   "note": "Text too small to read digit by digit; rows are best guesses",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Fette Schweine",
+     "grade_text": null,
+     "price_text": "4.[5]0-7.75",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Fette Kühe",
+     "grade_text": null,
+     "price_text": "1.50-2.75",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Schlacht-Stiere",
+     "grade_text": null,
+     "price_text": "2.00-3.50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Kälber",
+     "grade_text": null,
+     "price_text": "2.00-4.00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Lincoln",
+    "state": "NE",
+    "lat": 40.813599,
+    "lon": -96.70261,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.58,
+    0.375,
+    0.74,
+    0.465
+   ],
+   "distant": true,
+   "heading": "Chicago Produkten-Markt.",
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 474.9,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.58,
+    0.475,
+    0.74,
+    0.58
+   ],
+   "distant": true,
+   "heading": "Chicago Vieh-Markt.",
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 474.9,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": []
+ },
+ "notes": "Page 4 market text is tiny in the overview. Lincoln rows are partly guessed and the remaining Lincoln lines (poultry, farm produce, grain, hay, flour) are not transcribed."
+}
