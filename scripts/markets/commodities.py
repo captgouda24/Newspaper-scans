@@ -376,6 +376,73 @@ def iter_results(results):
             continue
 
 
+RESCREEN = ROOT / "data" / "markets" / "rescreen"
+# the lists whose second readings (<id>_R) are rescue re-reads (scripts/queue.py reopened_hits, reread_kind)
+RESCUE_LISTS = ("requeue_failed_screen.txt", "requeue_crop.txt", "requeue_crop_edge.txt")
+
+
+def rescue_list_ids(rescreen=None):
+    """Issues whose second reading is a rescue re-read by the lists (first field of each non-comment line; and
+    reopen.json's issues). Used only for _R tasks whose params predate the "reread" field."""
+    d, ids = Path(rescreen or RESCREEN), set()
+    for f in RESCUE_LISTS:
+        try:
+            ids |= {l.split()[0] for l in (d / f).read_text(encoding="utf-8").splitlines()
+                    if l.strip() and not l.lstrip().startswith("#")}
+        except OSError:
+            pass
+    try:
+        ids |= {t for v in json.loads((d / "reopen.json").read_text(encoding="utf-8")).values()
+                for t in v.get("issues") or []}
+    except (OSError, ValueError, AttributeError):
+        pass
+    return ids
+
+
+def _local_rows(d):
+    return sum(len(r.get("rows") or []) for r in (d or {}).get("reports") or [] if not r.get("distant"))
+
+
+def superseding_rereads(results, rescreen=None):
+    """{<id>_R: <id>} for the second readings that REPLACE their issue's first reading in the panel (the first reading
+    is then labelled "superseded"; the re-read "first").
+    Only rescue re-reads replace: a re-read of a first reading that failed, came back empty, or was read with the old,
+    too-small crops (params "reread": "rescue", stamped by queue.py reread_kind; for an _R task made before that field,
+    the rescue lists, with checks/ winning, as in queue.py). Check readings (_R that clear or measure another reading)
+    never replace: they stay "check" and the first reading stands.
+    A rescue re-read with no local rows never replaces a first reading that has some: an empty or failed re-read
+    (a screen failure, every model call failed) must not erase rows."""
+    rd = Path(results)
+    wt = rd.parents[1] if len(rd.parents) > 1 else rd
+    lists, out = None, {}
+    for p in sorted(rd.glob("*_R/issue.json")):
+        tid = p.parent.name
+        base = tid[:-2]
+        try:
+            kind = json.loads((wt / "tasks" / "params" / f"{tid}.json").read_text(encoding="utf-8")).get("reread")
+        except (OSError, ValueError, AttributeError):
+            kind = None
+        if kind not in ("check", "rescue"):
+            if (wt / "checks" / base).exists():
+                kind = "check"
+            else:
+                lists = rescue_list_ids(rescreen) if lists is None else lists
+                kind = "rescue" if base in lists else "check"
+        if kind != "rescue":
+            continue
+        try:
+            new = json.loads(p.read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            continue
+        try:
+            old = json.loads((rd / base / "issue.json").read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            old = None
+        if _local_rows(new) or not _local_rows(old):
+            out[tid] = base
+    return out
+
+
 _PLACES = {}
 
 
@@ -403,9 +470,15 @@ def place_key(pl, market_place, lccn):
 def iter_rows(results):
     """Every transcribed price row (market_local/v1: local reports; v2: every report except wire reports of the big
     exchanges) with the standard fields and its resolved market place added. Dittos take the product of the row
-    above."""
+    above. reading: "first" (the issue's reading in the panel: its first reading, or the rescue re-read that replaced
+    it), "superseded" (a first reading a rescue re-read replaced) or "check" (a second reading that checks it):
+    superseding_rereads."""
+    sup = superseding_rereads(results)
+    replaced = set(sup.values())
     for tid, d in iter_results(results):
         base = tid[:-2] if tid.endswith("_R") else tid
+        reading = ("first" if tid in sup else "superseded" if tid in replaced
+                   else "check" if tid.endswith("_R") else "first")
         m = re.match(r"ML_(\w+?)_(\d{8})e(\d+)", base)
         if not m:
             continue
@@ -426,7 +499,7 @@ def iter_rows(results):
                     c = {**{f: prev[f] for f in FIELDS}, "matched_by": "ditto"}
                 if c["product"]:
                     prev = c
-                out.append({"task_id": tid, "issue": base, "reading": "check" if tid.endswith("_R") else "first",
+                out.append({"task_id": tid, "issue": base, "reading": reading,
                        "lccn": lccn, "date": f"{date[:4]}-{date[4:6]}-{date[6:]}", "page_seq": rep.get("page_seq"),
                        "report": ri, "row": k, "heading": rep.get("heading"), "market_place": rep.get("market_place"),
                        "section": w.get("section"), "commodity_text": w.get("commodity_text"),
@@ -583,8 +656,10 @@ PANEL_COLS = ["place_key", "place_tier", "place_lat", "place_lon", "place_termin
 def panel_rows(rows):
     """The price panel: one row per quote of a MARKET PLACE (not per paper). Rows are keyed by resolved place, date,
     product, grade, side, unit and price; identical quotes of the same place and date printed by several papers (the
-    same St. Joseph wire in three Kansas papers) become one row with n_papers and the papers listed. Check readings
-    (_R) are left out (the first reading stands for the issue). Rows without a product or a price are left out."""
+    same St. Joseph wire in three Kansas papers) become one row with n_papers and the papers listed. Only each issue's
+    "first" reading is used: check readings (_R) are left out, and a first reading a rescue re-read replaced
+    ("superseded", superseding_rereads) gives way to it, so no issue is counted twice. Rows without a product or a
+    price are left out."""
     out = {}
     for r in rows:
         if r["reading"] != "first" or not r.get("product") or r.get("usd") is None:

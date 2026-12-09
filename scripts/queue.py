@@ -492,19 +492,30 @@ def haiku_all_pages(type_, tid):
 
 
 REQUEUE_FAILED_SCREEN = RESCREEN / "requeue_failed_screen.txt"   # scripts/markets/failed_screen_requeue.py
+# single-shot readings made with the old, too-small crops (notes/crop_headnote_fix.md; scripts/markets/crop_requeue.py)
+REQUEUE_CROP = ("requeue_crop.txt", "requeue_crop_edge.txt")      # in RESCREEN
+
+
+def list_ids(path):
+    """The task ids of a requeue list: the first field of each line that is not blank or a # comment."""
+    try:
+        return {l.split()[0] for l in Path(path).read_text(encoding="utf-8").splitlines()
+                if l.strip() and not l.lstrip().startswith("#")}
+    except OSError:
+        return set()
 
 
 def reopened_hits():
     """Issues the re-screen found a local page in: offered for a second reading (<id>_R), like checks/. Also the
     issues finished empty on the OCR alone while the Haiku screen was failing on the reader's machine
     (requeue_failed_screen.txt, 2026-12-09: OCR-only empties held a local report in 21% of cases where the screen
-    worked): their second reading is screened again, on a machine where the screen works."""
+    worked): their second reading is screened again, on a machine where the screen works. Also the single-shot
+    readings made with the old, too-small crops (REQUEUE_CROP, owner 2026-12-09): read again on the current code."""
     rs = rescreen_data()          # fills _RS first (it loads only while _RS is empty)
     if "requeue" not in _RS:
-        ids = set()
-        if REQUEUE_FAILED_SCREEN.exists():
-            ids = {l.strip() for l in REQUEUE_FAILED_SCREEN.read_text(encoding="utf-8").splitlines()
-                   if l.strip() and not l.startswith("#")}
+        ids = list_ids(REQUEUE_FAILED_SCREEN)
+        for f in REQUEUE_CROP:
+            ids |= list_ids(RESCREEN / f)
         _RS["requeue"] = ids
     return {t for v in rs["reopen"].values() for t in v.get("issues") or []} | _RS["requeue"]
 
@@ -877,8 +888,10 @@ def reread_kind(tid):
                lean reader (single_reader.py), so clearance stays measured against Opus.
       "rescue" a re-read of a first reading that failed or came back empty: requeue_failed_screen.txt (empty on the
                OCR alone while the Haiku screen failed, or submitted as read but never read) and reopen.json (empty
-               issues of closed decades where the all-page re-screen found a local page). Read like a first
-               reading (the single-shot reader: Sonnet, or Codex's single shot). checks/ wins when both apply."""
+               issues of closed decades where the all-page re-screen found a local page); or of a single-shot
+               reading made with the old crops (REQUEUE_CROP). Read like a first reading (the single-shot reader:
+               Sonnet, or Codex's single shot), and it replaces the first reading in the panel
+               (commodities.superseding_rereads). checks/ wins when both apply."""
     if not tid.endswith("_R"):
         return None
     base = tid[:-2]

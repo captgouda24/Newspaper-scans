@@ -17,7 +17,8 @@ the problems; then `feeder.py finish` submits it. Opus is kept where the single 
     replicates; params "reread": "check") are read by the Opus lean reader (the agent lane: it can fetch more zooms),
     as before (Codex: its agent reader, as before);
   - rescue re-reads (_R of a first reading that failed or came back empty: data/markets/rescreen/
-    requeue_failed_screen.txt and reopen.json; params "reread": "rescue", owner 2026-12-09) are read like first
+    requeue_failed_screen.txt and reopen.json; or of a single-shot reading made with the old crops:
+    requeue_crop*.txt; params "reread": "rescue", owner 2026-12-09) are read like first
     readings, by the single shot (Sonnet; Codex: its single shot);
   - an issue whose zooms could not be pre-fetched, or whose reply is still invalid after the retry, goes to the Opus
     lean reader too.
@@ -624,11 +625,13 @@ def rescue_ids():
     """Issues whose second reading is a rescue re-read (the lists queue.py reopened_hits offers as <id>_R)."""
     if "s" not in _RESCUE:
         ids = set()
-        try:
-            ids = {l.strip() for l in (RESCREEN / "requeue_failed_screen.txt").read_text(encoding="utf-8").splitlines()
-                   if l.strip() and not l.startswith("#")}
-        except OSError:
-            pass
+        # the first field of each line; requeue_crop*.txt: single-shot readings made with the old crops
+        for f in ("requeue_failed_screen.txt", "requeue_crop.txt", "requeue_crop_edge.txt"):
+            try:
+                ids |= {l.split()[0] for l in (RESCREEN / f).read_text(encoding="utf-8").splitlines()
+                        if l.strip() and not l.lstrip().startswith("#")}
+            except OSError:
+                pass
         try:
             ro = json.loads((RESCREEN / "reopen.json").read_text(encoding="utf-8"))
             ids |= {t for v in ro.values() for t in v.get("issues") or []}
