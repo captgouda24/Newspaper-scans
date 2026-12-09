@@ -1,0 +1,94 @@
+{
+ "issue": "ML_sn85038222_18740205e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3847,
+   "ocr_real_words": 0.845,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.825,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6032,
+   "ocr_real_words": 0.752,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.73,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4220,
+   "ocr_real_words": 0.772,
+   "ocr_clean": 0.932,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.735,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6271,
+   "ocr_real_words": 0.79,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.764,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038222_18740205_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.435,
+    0.714,
+    0.581,
+    0.918
+   ],
+   "ocr_hint": "McArthur Market.\nFlour, per sacK .......12.00\nCorn Meal per bush , .GO\nCorn ;., , 60\nOats 40\nWheat ...l.SOaUO\nBeans ..2.0U2.B0\nPotatoes . . . G073\nDried Apples ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,99 @@
+{
+ "issue": "ML_sn88078580_18761201e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": false,
+   "note": "issue lookup on loc.gov failed, so the page image could not be identified; wait a few minutes and fetch again (do not guess the image address)"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7167,
+   "ocr_real_words": 0.93,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.939,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7908,
+   "ocr_real_words": 0.886,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.887,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5628,
+   "ocr_real_words": 0.83,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.812,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88078580_18761201_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.263,
+    0.859,
+    0.387,
+    1
+   ],
+   "ocr_hint": "Produce is moyjhg soinewfjat though not\nvery lively, Means i Clark are shipping\nan occasional car load of potatoes, In that\nvicinity f hey are said to be very g",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88078580_18761201_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.596,
+    0.045,
+    0.727,
+    0.152
+   ],
+   "ocr_hint": "Ashtabula Market.\nASHTABULA. Nov. 30th 1876.\nWHEAT, NO. I, W niU', .... si.isia i.2\ndo No. 1, Red, 1.10 1.15\nCorn, shelled, 58\nOats,\nCors Meal . 24.ll1",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [
+  1
+ ],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
