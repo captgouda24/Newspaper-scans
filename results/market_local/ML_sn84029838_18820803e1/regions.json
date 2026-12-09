@@ -1,0 +1,164 @@
+{
+ "issue": "ML_sn84029838_18820803e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2136,
+   "ocr_real_words": 0.916,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.918,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_cessna_ver01:data:sn84029838:00237283089:1882080301:2149"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2961,
+   "ocr_real_words": 0.867,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.008,
+   "ocr_q": 0.854,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_cessna_ver01:data:sn84029838:00237283089:1882080301:2152"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3276,
+   "ocr_real_words": 0.899,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.907,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_cessna_ver01:data:sn84029838:00237283089:1882080301:2153"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1876,
+   "ocr_real_words": 0.766,
+   "ocr_clean": 0.936,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.732,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_cessna_ver01:data:sn84029838:00237283089:1882080301:2154"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2609,
+   "ocr_real_words": 0.908,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.904,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_cessna_ver01:data:sn84029838:00237283089:1882080301:2155"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3228,
+   "ocr_real_words": 0.801,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.776,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_cessna_ver01:data:sn84029838:00237283089:1882080301:2156"
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2669,
+   "ocr_real_words": 0.622,
+   "ocr_clean": 0.848,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.538,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_cessna_ver01:data:sn84029838:00237283089:1882080301:2157"
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1645,
+   "ocr_real_words": 0.711,
+   "ocr_clean": 0.901,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.654,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_cessna_ver01:data:sn84029838:00237283089:1882080301:2158"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84029838_18820803_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.698,
+    0.356,
+    0.914,
+    0.451
+   ],
+   "ocr_hint": "up. Cattle higher. Cows worth $20 aod\nup. Cows and calves $30. 2 year olds con.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

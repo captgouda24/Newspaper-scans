@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn84020109_18790605e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6596,
+   "ocr_real_words": 0.897,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.884,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237285190:1879060501:0625"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5935,
+   "ocr_real_words": 0.921,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.92,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237285190:1879060501:0626"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5409,
+   "ocr_real_words": 0.852,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.827,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237285190:1879060501:0627"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7395,
+   "ocr_real_words": 0.827,
+   "ocr_clean": 0.934,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.789,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237285190:1879060501:0628"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020109_18790605_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.053,
+    0.346,
+    0.176,
+    0.479
+   ],
+   "ocr_hint": "ChlcEgo- markets, 3d Inst. Hogs\nCattle lower; shipping grades,\nWheat and corn Qrm and. a shade\nAt Bakerfield, Gal., last week, a",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020109_18790605_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.825,
+    0.129,
+    0.956,
+    0.28
+   ],
+   "ocr_hint": "CORRECTED WEEKLY 3T g. C EKTHBgATnTR\nXX DRUGS. GKSCEKZES A5B PROTBOS.\nCorn Meal,? Mil S Si4 80\nButter MeK3\nLard &\nPotatoes , '. 25\nApples, , 1 WiSt 25 CORRECTED",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
