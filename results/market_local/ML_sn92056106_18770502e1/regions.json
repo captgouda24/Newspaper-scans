@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn92056106_18770502e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 13187,
+   "ocr_real_words": 0.93,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.935,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 12811,
+   "ocr_real_words": 0.871,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.853,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9756,
+   "ocr_real_words": 0.858,
+   "ocr_clean": 0.948,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.83,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9977,
+   "ocr_real_words": 0.878,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.856,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn92056106_18770502_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.301,
+    0.178,
+    0.479,
+    0.321
+   ],
+   "ocr_hint": "agement. management. ought to produce annually\nsome 20,000,000 bushels of wheat,\nsome 40,000,000 bushels of corn, and\nsome 400,000 head of cattle or swine\n--mak",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn92056106_18770502_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.76,
+    0.488,
+    0.869,
+    0.586
+   ],
+   "ocr_hint": "Our grocery market was corrected\nby Messrs Moriary & McLaughlin,\nand were the prevailin gprioes yester yesterday -\nday yesterday evening. We quote:",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,94 @@
+{
+ "issue": "ML_sn88078580_18780405e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10933,
+   "ocr_real_words": 0.917,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.056,
+   "ocr_q": 0.919,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8784,
+   "ocr_real_words": 0.884,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.071,
+   "ocr_q": 0.88,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9010,
+   "ocr_real_words": 0.893,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.895,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7175,
+   "ocr_real_words": 0.839,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.825,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88078580_18780405_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.374,
+    0.764,
+    0.504,
+    0.941
+   ],
+   "ocr_hint": "DEALERS PAY THE FOLLOWING PRICES.\nApples, dried, per B) $.03 to .07\nButter, per S 18 to .18\nBeans, per bu tH to S.00\nCheese, per lb II to .14\nCorn, shelled, per",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

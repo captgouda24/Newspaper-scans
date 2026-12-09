@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn85038115_18770206e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8309,
+   "ocr_real_words": 0.869,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.845,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 9362,
+   "ocr_real_words": 0.865,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.85,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8000,
+   "ocr_real_words": 0.851,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.836,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5851,
+   "ocr_real_words": 0.795,
+   "ocr_clean": 0.935,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.759,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18770206_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.597,
+    0.079,
+    0.83,
+    0.28
+   ],
+   "ocr_hint": "Beans ' .....\"...$ll 25\nRnttn nc 'V U I\nCorn meal per bushel;.'..;....;. 60 ,TBP\" town8,uP five f wnge fire;\n,f c, . r . I thence north eighty-two rod and two l",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18770206_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.599,
+    0.339,
+    0.725,
+    0.487
+   ],
+   "ocr_hint": "Wheeling Live Stock Market.\nCATTLE-Arrivals about 90 head ;\nsold at 84f ' Demand fair -:!\nHOGS The arrivals from an sources\nwill probably reach 450 head. Prices",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

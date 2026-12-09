@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn92056106_18780703e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 13021,
+   "ocr_real_words": 0.925,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.929,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 13719,
+   "ocr_real_words": 0.942,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.948,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 11317,
+   "ocr_real_words": 0.888,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.863,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10641,
+   "ocr_real_words": 0.874,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.847,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn92056106_18780703_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.322,
+    0.923,
+    0.521,
+    1
+   ],
+   "ocr_hint": "light otit. Now he's busted his crust, 50,000 sheep and hogs, '28,000 chiek chiek1.000 -\naud I don't care a chip. That's all ens, ducks and gee^e, and 1.000 chi",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn92056106_18780703_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.5,
+    0.145,
+    0.608,
+    0.268
+   ],
+   "ocr_hint": "Wheat\u2014strong, higher, 89\u00a3 bid\nbid July, Aug.\nCorn\u2014firm, higher, 36ss cash and\nJuly, :17'4 Aug.\nOats\u2014firmer, steady. 23^ cash.\n22*, Aug.\nLard\u201410c lower, $6 72^ c",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
