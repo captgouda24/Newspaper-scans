@@ -1,0 +1,111 @@
+{
+ "issue": "ML_sn85033549_18850916e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5304,
+   "ocr_real_words": 0.852,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.057,
+   "ocr_q": 0.838,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_flint_ver01:data:sn85033549:0029602398A:1885091601:0014"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6995,
+   "ocr_real_words": 0.877,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.084,
+   "ocr_q": 0.878,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_flint_ver01:data:sn85033549:0029602398A:1885091601:0015"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 5023,
+   "ocr_real_words": 0.906,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.916,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_flint_ver01:data:sn85033549:0029602398A:1885091601:0016"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6277,
+   "ocr_real_words": 0.9,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.905,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_flint_ver01:data:sn85033549:0029602398A:1885091601:0017"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85033549_18850916_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.492,
+    0.84,
+    0.623,
+    1
+   ],
+   "ocr_hint": "The following market quotations\nare copied irom the Asetroit free\nPress. .\nApples, f 1.75 to f 2.23 per barrel.\nBatter, 15 to 24 per pound.\nFlour per barrel, $4",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85033549_18850916_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.804,
+    0.664,
+    0.935,
+    0.772
+   ],
+   "ocr_hint": "Markets and paying\nDOWJST",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

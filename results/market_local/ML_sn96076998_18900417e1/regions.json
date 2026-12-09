@@ -1,0 +1,99 @@
+{
+ "issue": "ML_sn96076998_18900417e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 0,
+   "ocr_real_words": 0.0,
+   "ocr_clean": 0.0,
+   "ocr_digits": 0.0,
+   "ocr_q": 0.0,
+   "ocr_band": "no_ocr",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_douglas_ver01:data:sn96076998:00415669252:1890041701:0058"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2511,
+   "ocr_real_words": 0.909,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.916,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_douglas_ver01:data:sn96076998:00415669252:1890041701:0059"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2951,
+   "ocr_real_words": 0.863,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.863,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_douglas_ver01:data:sn96076998:00415669252:1890041701:0060"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6975,
+   "ocr_real_words": 0.837,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.82,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_douglas_ver01:data:sn96076998:00415669252:1890041701:0061"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn96076998_18900417_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.439,
+    0.689,
+    0.701,
+    1
+   ],
+   "ocr_hint": "Cattle rrlme 4.75\nFIoos Shipping Gradea... ....... 3.75 4.50\nShf.f.f 4.00 r 6.75\nWheat No, 2 Ked .81 (ft .a\nConx No. 2 .80 V .9Vi\nOats No. 2 .24\nRtk No. 2 .43'i",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
