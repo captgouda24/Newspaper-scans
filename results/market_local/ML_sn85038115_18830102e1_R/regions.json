@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85038115_18830102e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7739,
+   "ocr_real_words": 0.848,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.133,
+   "ocr_q": 0.841,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602739A:1883010201:0254"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7151,
+   "ocr_real_words": 0.821,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.117,
+   "ocr_q": 0.81,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602739A:1883010201:0255"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 7,
+   "ocr_words": 6880,
+   "ocr_real_words": 0.826,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.054,
+   "ocr_q": 0.808,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602739A:1883010201:0256"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6755,
+   "ocr_real_words": 0.712,
+   "ocr_clean": 0.919,
+   "ocr_digits": 0.081,
+   "ocr_q": 0.668,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602739A:1883010201:0257"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18830102_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.694,
+    0.483,
+    0.931,
+    0.947
+   ],
+   "ocr_hint": "CORRECTED WBBKIT BT P. SCHr4r.i'SB. JR.\nMonday, January 1, 1883\nKlnnr. ner barrel 85 0Ha5 50\nFlour pei hundred 2 50a 2 75\nWhoat. per bushel 8590\nCorn, new, 50\nC",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85038115_18830102_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.696,
+    0.478,
+    0.822,
+    0.624
+   ],
+   "ocr_hint": "CORRECTED WBBKIT BT P. SCHr4r.i'SB. JR.\nMonday, January 1, 1883\nKlnnr. ner barrel 85 0Ha5 50\nFlour pei hundred 2 50a 2 75\nWhoat. per bushel 8590\nCorn, new, 50\nC",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
