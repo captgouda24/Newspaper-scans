@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85038115_18800224e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8395,
+   "ocr_real_words": 0.829,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.811,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027406:1880022401:0220"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8611,
+   "ocr_real_words": 0.798,
+   "ocr_clean": 0.937,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.764,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027406:1880022401:0221"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 6821,
+   "ocr_real_words": 0.8,
+   "ocr_clean": 0.932,
+   "ocr_digits": 0.059,
+   "ocr_q": 0.761,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027406:1880022401:0222"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6473,
+   "ocr_real_words": 0.712,
+   "ocr_clean": 0.913,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.664,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027406:1880022401:0223"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18800224_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.604,
+    0.136,
+    0.839,
+    0.551
+   ],
+   "ocr_hint": "Woodsfielil Produce Uarket.\nCORBKCTCD WSCKLT BT P. SCHVHAOnia. t.\nFlour, per barrel S6 507 00\nFlour, per hundred 3 25 3 5Q\nWheat, per bushel 1 10(1 20\nCorn, \" '",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18800224_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.612,
+    0.582,
+    0.733,
+    0.666
+   ],
+   "ocr_hint": "Sheep quotations 4J6i rents a lot",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
