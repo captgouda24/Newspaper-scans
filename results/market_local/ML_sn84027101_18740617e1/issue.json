@@ -1,0 +1,110 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84027101_18740617e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.42,
+    0.665,
+    0.62,
+    0.86
+   ],
+   "distant": false,
+   "heading": "Dubuque Wholesale Marktbericht.",
+   "market_place": "Dubuque",
+   "date_text": "Dubuque, den 16. Juni 1874.",
+   "source_text": null,
+   "note": "price table too small to read reliably at overview resolution",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Mehl",
+     "grade_text": "extra",
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Dubuque",
+    "state": "IA",
+    "lat": 42.505512,
+    "lon": -90.667314,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.42,
+    0.855,
+    0.62,
+    0.925
+   ],
+   "distant": true,
+   "heading": "Chicago Marktbericht.",
+   "market_place": "Chicago",
+   "date_text": "13. Juni, 1874.",
+   "source_text": "Per Telegraph",
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 161.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.62,
+    0.195,
+    0.82,
+    0.245
+   ],
+   "distant": true,
+   "heading": "Milwaukee Marktbericht.",
+   "market_place": "Milwaukee",
+   "date_text": "13. Juni, 1874.",
+   "source_text": "Per Telegraph",
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Milwaukee",
+    "state": "WI",
+    "lat": 43.0389025,
+    "lon": -87.9064736,
+    "miles": 144.8,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Dubuque wholesale table on page 8 has about 50 commodity lines, but the overview scan is too small to read them, so only its first line is entered and marked illegible. Page 8 also has \"Gold in New York $1.10[?]\". The \"Viehmarkt\" item on page 6 (about 0.62 0.875 0.82 0.92) appears to be a notice of a livestock fair at New Trier, not a price report."
+}

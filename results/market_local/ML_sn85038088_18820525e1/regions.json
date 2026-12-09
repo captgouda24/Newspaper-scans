@@ -1,0 +1,111 @@
+{
+ "issue": "ML_sn85038088_18820525e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10258,
+   "ocr_real_words": 0.889,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.894,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028885:1882052501:0553"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7207,
+   "ocr_real_words": 0.778,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.759,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028885:1882052501:0554"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4558,
+   "ocr_real_words": 0.754,
+   "ocr_clean": 0.942,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.725,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028885:1882052501:0555"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 8884,
+   "ocr_real_words": 0.866,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.851,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028885:1882052501:0556"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038088_18820525_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.611,
+    0.68,
+    0.737,
+    0.8
+   ],
+   "ocr_hint": "fancy, 6 75(87 SO. Gbaix Wheat No. 2 winter\nred, SI S7l 38. Corn No. S yellow. 77V&.: No. 2\ni, n S7l SS\nmixed, 77c. ; ear corn, 787c., on tiacf. Oata\nxed, 77J4C",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038088_18820525_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.611,
+    0.895,
+    0.736,
+    0.996
+   ],
+   "ocr_hint": "NEW YORK. Cattle, 12$18He. per lb. Sheep\nUnshorn, IB 60$ 8 76; clipped, (4 2SS87kL Spring\nlambs, 17 SOfJI 75. Ilogs Good lire, 17 I0tS7 70\nper 108 lbs. t -.i-. ",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,111 @@
+{
+ "issue": "ML_sn83040198_18940125e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4736,
+   "ocr_real_words": 0.705,
+   "ocr_clean": 0.917,
+   "ocr_digits": 0.065,
+   "ocr_q": 0.66,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_finney_ver02:data:sn83040198:00212473480:1894012501:0674"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5626,
+   "ocr_real_words": 0.914,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.915,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_finney_ver02:data:sn83040198:00212473480:1894012501:0675"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3941,
+   "ocr_real_words": 0.886,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.053,
+   "ocr_q": 0.872,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_finney_ver02:data:sn83040198:00212473480:1894012501:0676"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4613,
+   "ocr_real_words": 0.916,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.919,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_finney_ver02:data:sn83040198:00212473480:1894012501:0677"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83040198_18940125_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.669,
+    0.669,
+    0.809,
+    0.812
+   ],
+   "ocr_hint": "Ha Recelpts,27cars market weak and dull\nTimoth -. choice. o 1, $-.00ji5t low\ngrade $5.0 7. i mm prairte, 3 In g o 1 to\nchoice. 8x2\". .5 75 common to meli im, C ",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn83040198_18940125_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.698,
+    0.744,
+    0.84,
+    0.89
+   ],
+   "ocr_hint": "PRODUCE\nBouLglvt Sc Sold-\nM. C. Beye,\nFourth Door West of First National Bank.\nGREAT BEND. KANSAS\nBERTH'S BKAIS sjj\n11 \" Wa&hington, N. J.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,171 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85030687_18970318e1",
+ "pages_checked": [
+  2,
+  5
+ ],
+ "reports": [
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.21,
+    0.38,
+    0.355,
+    0.535
+   ],
+   "distant": true,
+   "heading": "GRAIN MARKETS.",
+   "market_place": "Kansas City, Mo.",
+   "date_text": "March 15",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Kansas City",
+    "state": "KS",
+    "lat": 39.1141708,
+    "lon": -94.627457,
+    "miles": 191.5,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.21,
+    0.54,
+    0.355,
+    0.606
+   ],
+   "distant": true,
+   "heading": "Chicago Board of Trade.",
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 602.5,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.21,
+    0.606,
+    0.355,
+    0.825
+   ],
+   "distant": true,
+   "heading": "LIVE STOCK",
+   "market_place": "Kansas City",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Kansas City",
+    "state": "KS",
+    "lat": 39.1141708,
+    "lon": -94.627457,
+    "miles": 191.5,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.21,
+    0.828,
+    0.352,
+    0.903
+   ],
+   "distant": true,
+   "heading": "Eggs, Butter and Poultry.",
+   "market_place": "Kansas City",
+   "date_text": "March 15",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Kansas City",
+    "state": "KS",
+    "lat": 39.1141708,
+    "lon": -94.627457,
+    "miles": 191.5,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.21,
+    0.906,
+    0.352,
+    0.948
+   ],
+   "distant": true,
+   "heading": "Chicago Live Stock.",
+   "market_place": "Chicago",
+   "date_text": "March 15",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 602.5,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 5,
+   "bbox": [
+    0.494,
+    0.457,
+    0.637,
+    0.591
+   ],
+   "distant": true,
+   "heading": "Kansas City Live Stock Market",
+   "market_place": "Kansas City",
+   "date_text": null,
+   "source_text": "Compiled and furnished weekly by Wright & Hannah, live stock commission merchants, Kansas City",
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Kansas City",
+    "state": "KS",
+    "lat": 39.1141708,
+    "lon": -94.627457,
+    "miles": 191.5,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 3,
+  "pages_without_ocr": []
+ },
+ "notes": "The page 2 LIVE STOCK report starts at the bottom of image 1 and continues at the top of image 2. Its bbox spans the gap between the two images, so the bbox is approximate. All reports in this issue are Kansas City or Chicago wire reports. The page 5 item \"All the Year Santa Fe Tourist Rates\" is not a market report."
+}
