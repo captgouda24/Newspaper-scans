@@ -29,6 +29,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import compact_tsv  # noqa: E402
+import page_skip  # noqa: E402  MARKET_PAGE_SKIP (off by default): read the Haiku-local page first, maybe alone
 import prefetch_zooms as pz  # noqa: E402
 
 PY = sys.executable
@@ -367,6 +368,56 @@ def read_single(tid, P, W, zooms, model=MODEL, effort=EFFORT, cmd="claude", engi
     return rec
 
 
+def read_issue(tid, P, W, zooms, model=MODEL, effort=EFFORT, cmd="claude", engine="claude", skip=None):
+    """read_single, or with MARKET_PAGE_SKIP=1 (page_skip.py, notes/page_skip.md) a two-stage read: the page the
+    Haiku screen called local, alone; the other pages only if that reading has no local report with at least
+    page_skip.MIN_PRODUCTS products. The record gains "page_skip": {"first", "skipped", "second_call"}."""
+    if not (page_skip.ENABLED if skip is None else skip) or not W:
+        return read_single(tid, P, W, zooms, model, effort, cmd, engine)
+    try:
+        reg = json.load(open(os.path.join(W, "regions.json"), encoding="utf-8"))
+    except Exception:
+        reg = {}
+    first = page_skip.first_page(zooms, reg)
+    if first is None:
+        return read_single(tid, P, W, zooms, model, effort, cmd, engine)
+    z1 = [z for z in zooms if z["page_seq"] == first]
+    z2 = [z for z in zooms if z["page_seq"] != first]
+    r1 = read_single(tid, P, W, z1, model, effort, cmd, engine)
+    if not r1["ok"]:        # the first page alone failed: read the issue whole, as without the setting
+        r = read_single(tid, P, W, zooms, model, effort, cmd, engine)
+        return {**r, "cost": r["cost"] + r1["cost"], "tokens": r["tokens"] + r1["tokens"],
+                "page_skip": {"first": first, "skipped": [], "second_call": False, "fallback": "whole issue"}}
+    d1 = check(r1["text"], tid, P, r1["zooms"])[1]
+    lccn = tid.split("_")[1]
+    skipped = sorted({z["page_seq"] for z in z2})
+    if page_skip.definitely_local(d1, lccn):
+        d1["notes"] = "; ".join(x for x in (d1.get("notes"), f"page skip: page {first} read first; pages "
+                                f"{', '.join(map(str, skipped))} not read (local report on page {first})") if x)
+        _write_reading(W, d1, r1["zooms"])
+        return {**r1, "page_skip": {"first": first, "skipped": skipped, "second_call": False}}
+    r2 = read_single(tid, P, W, z2, model, effort, cmd, engine)
+    rec = {**r2, "cost": r2["cost"] + r1["cost"], "tokens": r2["tokens"] + r1["tokens"],
+           "retried": r1["retried"] or r2["retried"], "enlarged": r1["enlarged"] + r2["enlarged"],
+           "zooms": r1["zooms"] + r2["zooms"], "page_skip": {"first": first, "skipped": [], "second_call": True}}
+    if r2["ok"]:
+        d = page_skip.merge_readings(d1, check(r2["text"], tid, P, r2["zooms"])[1])
+        _write_reading(W, d, rec["zooms"])
+    return rec
+
+
+def _write_reading(W, d, zooms):
+    """W/issue.tsv from a parsed reading, and W/zooms.json = the images actually shown (feeder.py finish repairs page
+    numbers against it)"""
+    tmp = os.path.join(W, compact_tsv.TSV_NAME + ".tmp")
+    open(tmp, "w", encoding="utf-8").write(to_tsv(d))
+    os.replace(tmp, os.path.join(W, compact_tsv.TSV_NAME))
+    try:
+        json.dump(zooms, open(os.path.join(W, "zooms.json"), "w", encoding="utf-8"), indent=1)
+    except Exception:
+        pass
+
+
 def read_lean(it, model=LEAN_MODEL, effort=EFFORT, cmd="claude", fix=None, timeout=1800, engine="claude",
               codex_args=None):
     """the lean (agent) reader for one handed-out issue: Claude: Opus with the compact prompt (it writes W/issue.tsv
@@ -474,9 +525,11 @@ def one_issue(a, it):
     lean = tid.endswith("_R") or not it.get("zooms")
     tok, how = 0, "lean (check reading)" if tid.endswith("_R") else "lean (no images pre-fetched)"
     if not lean:
-        r = read_single(tid, P, W, it["zooms"], a.model, a.effort, a.cmd, engine)
+        r = read_issue(tid, P, W, it["zooms"], a.model, a.effort, a.cmd, engine)
         tok = r["tokens"]
-        how = (f"single {a.model}" + (" + retry" if r["retried"] else "") + (f" + enlarged" if r["enlarged"] else "")
+        ps = r.get("page_skip")
+        how = (f"single {a.model}" + (f" page-skip(first {ps['first']}, skipped {ps['skipped'] or 'none'}"
+                                      f"{', 2 calls' if ps.get('second_call') else ''})" if ps else "") + (" + retry" if r["retried"] else "") + (f" + enlarged" if r["enlarged"] else "")
                + (f" ${r['cost']:.4f}" if engine == "claude" else f" {r['tokens']} tokens"))
         if engine == "codex" and record_health(r.get("call_failed"), (r.get("errors") or [None])[0]):
             log(f"single-shot codex calls failed on {HEALTH_FAILS} issues in a row ({r['errors'][0]}): Codex lanes use "
