@@ -1,0 +1,126 @@
+{
+ "issue": "ML_sn96076998_18890207e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4826,
+   "ocr_real_words": 0.96,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.971,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_douglas_ver01:data:sn96076998:00415669240:1889020701:0906"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3565,
+   "ocr_real_words": 0.878,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.874,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_douglas_ver01:data:sn96076998:00415669240:1889020701:0907"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5929,
+   "ocr_real_words": 0.947,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.956,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_douglas_ver01:data:sn96076998:00415669240:1889020701:0908"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4583,
+   "ocr_real_words": 0.889,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.891,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_douglas_ver01:data:sn96076998:00415669240:1889020701:0909"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn96076998_18890207_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.057,
+    0.071,
+    0.186,
+    0.237
+   ],
+   "ocr_hint": "Corrected Weeltlv.l\nOata No. t white pr bushel, 7 ct\nITT. ?. t timothy. pr tn. 9 18.05. .\nKw feed, M. . Vr ton. f l,0O. , ,\nBran, per ton, $18 00.\nMay flour, ro",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn96076998_18890207_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.814,
+    0.741,
+    0.955,
+    0.898
+   ],
+   "ocr_hint": "AnylfcicJ Produce! i ,om\nI THAT LINE. i\nAsk J'OUr lllPr to BUOW\nour ri. ics.\nIliUHirnrM CntalriinivNcnt\nKli.Ii oiiu:Mi!i,\"tl.it\nAddiesa\nI1ARLIN FIRE ARMS CO.\nIT",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00652,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   6,
+   7,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
