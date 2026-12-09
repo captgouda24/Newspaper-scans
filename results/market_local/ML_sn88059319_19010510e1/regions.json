@@ -1,0 +1,121 @@
+{
+ "issue": "ML_sn88059319_19010510e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3721,
+   "ocr_real_words": 0.923,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.923,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_frawley_ver01:data:sn88059319:00415622867:1901051001:0411"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5812,
+   "ocr_real_words": 0.878,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.858,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_frawley_ver01:data:sn88059319:00415622867:1901051001:0412"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5004,
+   "ocr_real_words": 0.899,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.89,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_frawley_ver01:data:sn88059319:00415622867:1901051001:0413"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 7,
+   "ocr_words": 6394,
+   "ocr_real_words": 0.933,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.046,
+   "ocr_q": 0.919,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_frawley_ver01:data:sn88059319:00415622867:1901051001:0414"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88059319_19010510_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.434,
+    0.352,
+    0.571,
+    0.743
+   ],
+   "ocr_hint": "16V4@16%c seconds. 14c dairies, 14@16c.\nLIVE POULTRY\u2014Steady. Turkeys, 5\u00ae\n3c per pound chlokens, 9c ducks, 9c geese,\nM-00@fl.00 per doxen.\nFLOUR\u2014Steadier and fai",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88059319_19010510_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.435,
+    0.255,
+    0.675,
+    0.533
+   ],
+   "ocr_hint": "Prices steady. Spring wheat patents, spe special -\ncial special brands, W.\u00a90\u00ae4.10 straights, $3.00@3.10\nbakers', $2.16\u00ae2.30 winter .patents, 33.803\nISO clears. ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00508,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
