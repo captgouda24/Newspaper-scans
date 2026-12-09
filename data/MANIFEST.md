@@ -174,3 +174,12 @@ GitHub: https://github.com/captgouda24/Newspaper-scans (public since 2026-12-05)
 - **Result (finished 2026-12-08):** 937 issues, 7,279 pages screened, 0 pages failed, $12.67 of Haiku; 67 of 240 decades had a local page (high/medium confidence) and are reopened: foreign-language 21 of 33, ordinary 45 of 150, non-commercial 1 of 57; 11 more issues had only low-confidence local pages (not reopened).
 - **Size / checksum:** `rescreen_issues.jsonl` 1.07 MB, sha256 `1fadd555501ad060`; `reopen.json` 9 KB, sha256 `db88d2bdcb99ce31` (at the commit that finished the run).
 - **Location:** this repository, branch `claude/screen-fixes`.
+
+## State newspaper portals and Advantage Nebraska sites (branch `claude/nebraska-sources`, 2026-12-09-)
+| Location | What | Source / licence | How produced |
+|---|---|---|---|
+| `data/portal/{tx,ok}/inventory.tsv.gz` (git) | Every newspaper issue in the Texas (TDNP) / Oklahoma (ODNP) portal sets: ark, date, serial, LCCN, county, town, pages, language, rights, partner | OAI-PMH of texashistory.unt.edu / gateway.okhistory.org (UNT Libraries); metadata | `scripts/portal/unt_scrape.py inventory` |
+| `data/portal/{tx,ok,adv}/sample.tsv.gz`, `data/portal/adv/titles.tsv` (git) | Claim-ordered monthly samples 1850-1922 | ours | `unt_scrape.py sample`, `adv_scrape.py inventory/sample` |
+| HF `portal/{tx,ok}/page_images/<shard>.tar` + `.manifest.jsonl`, `ocr/`, `regions/`, `done/` | Market-page JPEGs (largest the portal serves, ~2000 px), word OCR of every page, candidate regions | Page images and OCR from UNT's portals; newspapers in our period are rightsstatements.org NoC-US; credit the partner (in inventory) and the portal | `unt_scrape.py fetch` on GitHub Actions (`scrape_portals`) |
+| HF `portal/adv/pages/<shard>.tar` + `.manifest.jsonl`, `ocr/`, `regions/`, `done/` | Market-page PDFs (1-bit 300 ppi + text layer), words of every page, regions | Advantage Archives' older Nebraska sites (public-domain pages, owner-approved scrape) | `adv_scrape.py fetch` on GitHub Actions |
+| HF `nebraska/unl/{page_images,text,regions}/<lccn>.*`, git `data/nebraska/unl/` | UNL pilot: Plattsmouth + Hemingford monthly sample, market-page JPEGs (75%), ALTO-derived text, regions | nebnewspapers.unl.edu (Open ONI), public domain | `scripts/nebraska/unl_pilot.py` |

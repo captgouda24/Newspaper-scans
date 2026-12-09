@@ -17,7 +17,7 @@ under both. Paper-years = titles in the gap town-year, split evenly across its p
 | platform (software) | hosts | entries | towns | gap town-years (with a run) | gap paper-years | access verdict |
 |---|---|---|---|---|---|---|
 | Community History Archive, `*.historyarchives.online` (Advantage Archives, React app + `api.historyarchives.online`, viewer streams page PDFs) | 38 | 525 | 184 | 2,393 (2,044) | ~3,370 | **blocked / ask permission**: search and viewer sit behind a Cloudflare Turnstile check "to protect search and the viewer from automated abuse" (the site's own cookie notice) |
-| Advantage Archives, `*.advantage-preservation.com` (older ASP.NET platform, same company; viewer `/viewer/GetPdfFile?<id>` = one page as PDF) | 29 | 376 | 131 | 1,467 (1,193) | ~1,860 | **ask permission**: openly served today, but terms are silent on automated use and the owner put its successor platform behind a bot check |
+| Advantage Archives, `*.advantage-preservation.com` (older ASP.NET platform, same company; viewer `/viewer/GetPdfFile?<id>` = one page as PDF) | 29 | 376 | 131 | 1,467 (1,193) | ~1,860 | **allowed (owner's decision, 2026-12-09)**: openly served, no bot check, robots.txt names only Twitterbot. Being scraped: `scripts/portal/adv_scrape.py` on GitHub Actions (`scrape_portals`), HF `portal/adv/` |
 | UNL Nebraska Newspapers, `nebnewspapers.unl.edu` (Open ONI, IIIF Presentation + Image API, ALTO per page) | 1 | 93 | 34 | 115 (115) | ~160 | **open** (polite limits); courtesy note to UNL before anything big |
 | Ord Township Library, `ordlibrary.org` (WordPress page linking monthly PDFs) | 1 | 1 | 1 | 28 (listed 1895-1922; files exist for 1895-1900, 1907-12, 1919-21) | ~15 | **ask permission** (terms silent; robots allows; small) |
 | City of Wayne, `newspapers.cityofwayne.org:8443` | 1 | 9 | 1 | 38 (1876-1922) | ~90 | **unreachable from here** (port 8443 refused by this environment's proxy); ask the city or fetch from another machine |
@@ -140,6 +140,15 @@ Gap: 3,784 town-years, ~5,500 paper-years -> **~66,000 sample issues** (12 per p
 At one request every 2 s, the Advantage share is ~10 days of fetching from one machine; that is why the permission
 emails ask about a bulk route (an export of page PDFs + OCR for named titles and years) as well as a crawl rate.
 If we keep Advantage pages as their native 1-bit PDFs, the store is ~5x smaller per page than CA JPEGs.
+
+## Advantage older platform: scrape (2026-12-09)
+The owner decided the older Advantage sites may be scraped. `scripts/portal/adv_scrape.py`: titles from each of the 29
+hosts' home pages (323 titles; `data/portal/adv/titles.tsv`), sample = one issue per title per month 1850-1922 for
+titles with >= 100 pages and >= 50 pages a year (19,284 title-months; `data/portal/adv/sample.tsv.gz`), gap town-years
+first, yearly then quarterly then monthly. Per issue: month browse (1-3 requests), first/last page viewer (2), every
+page's PDF; text layer via `pdftotext -bbox-layout` (letter-spaced fragments merged) -> the project's region finder;
+PDFs of market pages kept. ~25 s per title-month at 3 s a request: ~5-6 days in all. Runs on GitHub Actions (see
+`notes/portal_unt.md`). Draft 1 below now concerns only the Community History Archive (bot-checked).
 
 ## Permission-request drafts (not sent)
 

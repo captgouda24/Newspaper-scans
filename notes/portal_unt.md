@@ -39,5 +39,14 @@ Branch `claude/nebraska-sources`; script `scripts/portal/unt_scrape.py`, runner 
    (bulk_regions schema), `portal/<site>/done/<shard>.txt` (resume list). Shards of 200 issues; local files are
    deleted after each upload. Restarting the runner resumes from the `done/` lists on HF.
 
+## Where it runs: GitHub Actions
+Workflow `.github/workflows/scrape_portals.yml` on `main` (only that file is on main; it checks out
+`claude/nebraska-sources` for the code and samples, so no pipeline path changes and no volunteer restarts). Hourly
+schedule; a matrix job per site (`tx`, `ok`, `adv`), each in its own concurrency group, so one client per host at a
+time; ~5.3 h per job, then the next queued run resumes from the HF `done/` lists. Stop all: repository variable
+`SCRAPE_PORTALS=0`; one site: `SCRAPE_TX=0` / `SCRAPE_OK=0` / `SCRAPE_ADV=0`; or disable the workflow.
+Caveats: runners share ~20 concurrent slots with `loc_prep` (which uses up to 16-19), so these may queue; GitHub's
+runner IPs are datacenter addresses, and a site that refuses them makes the job stop politely (exit 75 -> warning).
+
 ## Status
 STATUS_PLACEHOLDER
