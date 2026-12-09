@@ -1,0 +1,93 @@
+{
+ "issue": "ML_sn85030821_19001005e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5339,
+   "ocr_real_words": 0.877,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.86,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030821:0021247289A:1900100501:0622"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4334,
+   "ocr_real_words": 0.908,
+   "ocr_clean": 0.951,
+   "ocr_digits": 0.062,
+   "ocr_q": 0.882,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030821:0021247289A:1900100501:0623"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5020,
+   "ocr_real_words": 0.915,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.915,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030821:0021247289A:1900100501:0624"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6298,
+   "ocr_real_words": 0.877,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.864,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030821:0021247289A:1900100501:0625"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn85030821_19001005_e1_s02",
+    "box": [
+     0.545,
+     0.485,
+     0.846,
+     0.865
+    ],
+    "ocr_hint": "MARKETS BY TELEGRAPH. 1\nsi\n0\nV\nMs\nKansas City. Oct. 2. Cattle Market\n!\nslow and weak to 10c lower: shipping and\nw\ndressed beef steers, J4.W55.50; western\nsteers",
+    "distant_cities": [
+     "kansas city"
+    ]
+   }
+  ]
+ }
+}
