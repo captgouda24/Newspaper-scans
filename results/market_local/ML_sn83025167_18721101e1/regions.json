@@ -1,0 +1,167 @@
+{
+ "issue": "ML_sn83025167_18721101e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5844,
+   "ocr_real_words": 0.863,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.842,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5441,
+   "ocr_real_words": 0.857,
+   "ocr_clean": 0.943,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.825,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5537,
+   "ocr_real_words": 0.853,
+   "ocr_clean": 0.941,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.82,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4625,
+   "ocr_real_words": 0.758,
+   "ocr_clean": 0.899,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.696,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4640,
+   "ocr_real_words": 0.767,
+   "ocr_clean": 0.894,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.7,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5197,
+   "ocr_real_words": 0.758,
+   "ocr_clean": 0.92,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.712,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83025167_18721101_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.402,
+    0.417,
+    0.53,
+    0.569
+   ],
+   "ocr_hint": "CRESCO MARKET.\nWheatt No 1 .^O 00\ndo No. 2... 1 8 8 I .- O\nRye, it* .. .0 G5frt 0 00\nBeans... ....1 60(a*2 00\nFlourper w 8 2 5 0 00\nPork per Cwt S $r($0 00\nBeef",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83025167_18721101_e1_s06",
+   "page_seq": 6,
+   "box": [
+    0.13,
+    0.826,
+    0.261,
+    0.952
+   ],
+   "ocr_hint": "Produce Dealtn.\nHL'.NTTIKW, BEIV. Bed Warek-.wsa\u2014\nlit all litmls of Pis\u00a3 crs, f|$|\nHIUm, Fella a$$d Furs$\nCRADLE SLICE. Elevator oAet wttk\n$WA?f( E. B. See card",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83025167_18721101_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.0,
+    0.0,
+    0.56,
+    0.56
+   ],
+   "ocr_hint": "haiku screen: r1c1",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  },
+  {
+   "page_id": "sn83025167_18721101_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.0,
+    0.44,
+    0.56,
+    1.0
+   ],
+   "ocr_hint": "haiku screen: r2c1",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  3
+ ],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "failed": [],
+  "local_pages": [
+   2,
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 2,
+  "cost_usd": 0.01124,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
