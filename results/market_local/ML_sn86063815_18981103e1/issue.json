@@ -1,0 +1,41 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn86063815_18981103e1",
+ "pages_checked": [
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.5,
+    0.91,
+    0.65,
+    0.97
+   ],
+   "distant": true,
+   "heading": "Chicago Getreidemarkt.",
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 336.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 8 also has a \"Marktbericht, New Philadelphia Produkten Markt\" (corrected 27 Okt. 1898, bbox about 0.50 0.70 0.65 0.85) and a \"Pittsburg\" market list (bbox about 0.50 0.85 0.65 0.91). Their commodities and prices are too small to read at this resolution, so they are left out. No market reports were found on pages 1-7."
+}
