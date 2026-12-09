@@ -1,0 +1,123 @@
+{
+ "issue": "ML_sn85032575_18840905e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4729,
+   "ocr_real_words": 0.729,
+   "ocr_clean": 0.911,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.679,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn85032575:00237281901:1884090501:0162"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2319,
+   "ocr_real_words": 0.91,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.917,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn85032575:00237281901:1884090501:0163"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 3758,
+   "ocr_real_words": 0.921,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.928,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn85032575:00237281901:1884090501:0164"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9300,
+   "ocr_real_words": 0.879,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.885,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn85032575:00237281901:1884090501:0165"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85032575_18840905_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.489,
+    0.02,
+    0.596,
+    0.221
+   ],
+   "ocr_hint": "Shipping steers u 385 GO\nBatchers' tteen . . . 3 0004 90\nFateoweand heirert J WwU 00\nFat shipping hojs, be.t 3 3445 55\nStock and feedloc hoc... 4 00 40\nSheep ..",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85032575_18840905_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.492,
+    0.433,
+    0.596,
+    0.54
+   ],
+   "ocr_hint": "Oats Market dull, normlly and unchanged;\nRicxim Flour, 8.000 barrels; wheat, !;, !;,-000 -\n000 !;,-000 boshela ; corn. 240,000 bushels ; oatt, 143,000\nSmrmxTS F",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00643,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
