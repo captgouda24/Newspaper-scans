@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn84028194_18720907e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12872,
+   "ocr_real_words": 0.918,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.93,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:00296028988:1872090701:0251"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10894,
+   "ocr_real_words": 0.876,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.873,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:00296028988:1872090701:0252"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 12926,
+   "ocr_real_words": 0.894,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.888,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:00296028988:1872090701:0253"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9158,
+   "ocr_real_words": 0.901,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.902,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:00296028988:1872090701:0254"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028194_18720907_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.836,
+    0.045,
+    0.947,
+    0.264
+   ],
+   "ocr_hint": "White Wheat 1 i 1 0\nRed Wheat .1 36 1 46\nRve ta .\nCorn, shelled 65\nCorn, ear, New N\nOld Oats, , 86 46\nNew \" , 82 40\nButter si 35\n,ard A 19\nCheese.. 11 15 -8\nTal",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn84028194_18720907_e1_s03",
+    "box": [
+     0.858,
+     0.734,
+     0.935,
+     0.817
+    ],
+    "ocr_hint": "CHICAOO MARKETS,",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ }
+}
