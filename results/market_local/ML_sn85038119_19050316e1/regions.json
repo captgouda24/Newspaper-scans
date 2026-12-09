@@ -1,0 +1,99 @@
+{
+ "issue": "ML_sn85038119_19050316e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4755,
+   "ocr_real_words": 0.793,
+   "ocr_clean": 0.903,
+   "ocr_digits": 0.057,
+   "ocr_q": 0.731,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_delta_ver01:data:sn85038119:00237286443:1905031601:0046"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7156,
+   "ocr_real_words": 0.941,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.948,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_delta_ver01:data:sn85038119:00237286443:1905031601:0047"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6973,
+   "ocr_real_words": 0.904,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.896,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_delta_ver01:data:sn85038119:00237286443:1905031601:0048"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6001,
+   "ocr_real_words": 0.793,
+   "ocr_clean": 0.929,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.752,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_delta_ver01:data:sn85038119:00237286443:1905031601:0049"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038119_19050316_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.714,
+    0.603,
+    0.84,
+    0.915
+   ],
+   "ocr_hint": "$4.00 to 55.00; hogs, shipping grades,\n!4.00 to $5.20; sheep, fair to choice, $3.00\nto ?J.00: wheat. No. 2, ?1.15 to $1.17;\ncorn. No. 2, 44c to 4Gc; oats, stand",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
