@@ -1,0 +1,1294 @@
+{
+ "note": "Adjudicated reference of the 13-issue market_local test (output/cost_tests/adjudication.md): target rows per issue; rep = index of the reference report in output/market_local_model_test_reference/<id>.json, or 'lumber' (the Tama City lumber list, scored only 'lumber in'). Exported from scripts/experiments/no_local_call.py adjudicated() on branch claude/adjudicate-cheap.",
+ "changes": [
+  [
+   "ML_sn82015486_18700113e1",
+   "flour|",
+   "2?75@325",
+   "275@325"
+  ],
+  [
+   "ML_sn83035174_18700413e1",
+   "oats|",
+   "4?",
+   "48"
+  ],
+  [
+   "ML_sn84024207_18700113e1",
+   "wheat|",
+   "95@1?0",
+   "95@160"
+  ],
+  [
+   "ML_sn87058333_18700825e1",
+   "oats|",
+   "30to?5",
+   "30to35"
+  ]
+ ],
+ "lumber_box": [
+  0.479,
+  0.249,
+  0.584,
+  0.362
+ ],
+ "targets": {
+  "ML_sn82015486_18700113e1": [
+   {
+    "key": "wheat|",
+    "val": "50@80",
+    "rep": 0
+   },
+   {
+    "key": "corn|",
+    "val": "35",
+    "rep": 0
+   },
+   {
+    "key": "oats|",
+    "val": "25@30",
+    "rep": 0
+   },
+   {
+    "key": "barley|",
+    "val": "65@80",
+    "rep": 0
+   },
+   {
+    "key": "potatoes|",
+    "val": "20",
+    "rep": 0
+   },
+   {
+    "key": "flour|",
+    "val": "225@300",
+    "rep": 0
+   },
+   {
+    "key": "lard|",
+    "val": "20",
+    "rep": 0
+   },
+   {
+    "key": "butter|",
+    "val": "25",
+    "rep": 0
+   },
+   {
+    "key": "eggs|",
+    "val": "25",
+    "rep": 0
+   },
+   {
+    "key": "hides|flint",
+    "val": "15",
+    "rep": 0
+   },
+   {
+    "key": "salt|",
+    "val": "450",
+    "rep": 0
+   },
+   {
+    "key": "sugar|",
+    "val": "14@20",
+    "rep": 0
+   },
+   {
+    "key": "coffee|",
+    "val": "25@28",
+    "rep": 0
+   },
+   {
+    "key": "wool|washed",
+    "val": "35@50",
+    "rep": 0
+   },
+   {
+    "key": "driedapples|",
+    "val": "121/2",
+    "rep": 0
+   },
+   {
+    "key": "driedpeaches|",
+    "val": "15",
+    "rep": 0
+   },
+   {
+    "key": "fencewire|",
+    "val": "91/2",
+    "rep": 0
+   },
+   {
+    "key": "fencenails|",
+    "val": "600",
+    "rep": 0
+   },
+   {
+    "key": "lumber|",
+    "val": "175",
+    "rep": 0
+   },
+   {
+    "key": "hogs|",
+    "val": "750",
+    "rep": 0
+   },
+   {
+    "key": "wheat|",
+    "val": "50@95",
+    "rep": 1
+   },
+   {
+    "key": "corn|",
+    "val": "50@60",
+    "rep": 1
+   },
+   {
+    "key": "oats|",
+    "val": "35",
+    "rep": 1
+   },
+   {
+    "key": "barley|",
+    "val": "40@70",
+    "rep": 1
+   },
+   {
+    "key": "potatoes|",
+    "val": "25@30",
+    "rep": 1
+   },
+   {
+    "key": "flour|",
+    "val": "275@325",
+    "rep": 1
+   },
+   {
+    "key": "bacon|",
+    "val": "18@19",
+    "rep": 1
+   },
+   {
+    "key": "hams|",
+    "val": "18@19",
+    "rep": 1
+   },
+   {
+    "key": "lard|",
+    "val": "15@16",
+    "rep": 1
+   },
+   {
+    "key": "butter|",
+    "val": "25@30",
+    "rep": 1
+   },
+   {
+    "key": "eggs|",
+    "val": "23@28",
+    "rep": 1
+   },
+   {
+    "key": "hides|flint",
+    "val": "17",
+    "rep": 1
+   },
+   {
+    "key": "salt|",
+    "val": "325",
+    "rep": 1
+   },
+   {
+    "key": "sugar|",
+    "val": "15@18",
+    "rep": 1
+   },
+   {
+    "key": "coffee|",
+    "val": "21@25",
+    "rep": 1
+   },
+   {
+    "key": "wool|washed",
+    "val": "47@50",
+    "rep": 1
+   },
+   {
+    "key": "driedapples|",
+    "val": "81/2@9",
+    "rep": 1
+   },
+   {
+    "key": "driedpeaches|",
+    "val": "11@12",
+    "rep": 1
+   },
+   {
+    "key": "fencenails|",
+    "val": "525",
+    "rep": 1
+   },
+   {
+    "key": "hogs|",
+    "val": "700@800",
+    "rep": 1
+   }
+  ],
+  "ML_sn83035083_18700113e1": [
+   {
+    "key": "wheat|",
+    "val": "110",
+    "rep": 0
+   },
+   {
+    "key": "rye|",
+    "val": "90",
+    "rep": 0
+   },
+   {
+    "key": "corn|",
+    "val": "70",
+    "rep": 0
+   },
+   {
+    "key": "oats|",
+    "val": "40",
+    "rep": 0
+   },
+   {
+    "key": "barley|",
+    "val": "100",
+    "rep": 0
+   },
+   {
+    "key": "flour|",
+    "val": "600@740",
+    "rep": 0
+   },
+   {
+    "key": "potatoes|",
+    "val": "30@35",
+    "rep": 0
+   },
+   {
+    "key": "whitebeans|",
+    "val": "150",
+    "rep": 0
+   },
+   {
+    "key": "greenapples|",
+    "val": "75@100",
+    "rep": 0
+   },
+   {
+    "key": "driedapples|",
+    "val": "10",
+    "rep": 0
+   },
+   {
+    "key": "rags|",
+    "val": "3",
+    "rep": 0
+   },
+   {
+    "key": "hay|",
+    "val": "1200@1500",
+    "rep": 0
+   },
+   {
+    "key": "butter|",
+    "val": "25@28",
+    "rep": 0
+   },
+   {
+    "key": "cheesedull|",
+    "val": "10@14",
+    "rep": 0
+   },
+   {
+    "key": "eggs|",
+    "val": "22@25",
+    "rep": 0
+   },
+   {
+    "key": "beef|",
+    "val": "8@9",
+    "rep": 0
+   },
+   {
+    "key": "tallow|",
+    "val": "9",
+    "rep": 0
+   },
+   {
+    "key": "pork|",
+    "val": "15@18",
+    "rep": 0
+   },
+   {
+    "key": "hams|",
+    "val": "18",
+    "rep": 0
+   },
+   {
+    "key": "shoulders|",
+    "val": "14",
+    "rep": 0
+   },
+   {
+    "key": "sides|",
+    "val": "16",
+    "rep": 0
+   },
+   {
+    "key": "lard|",
+    "val": "18",
+    "rep": 0
+   },
+   {
+    "key": "honev|",
+    "val": "30",
+    "rep": 0
+   },
+   {
+    "key": "beeswax|",
+    "val": "25@30",
+    "rep": 0
+   }
+  ],
+  "ML_sn83035174_18700413e1": [
+   {
+    "key": "flour|",
+    "val": "600",
+    "rep": 0
+   },
+   {
+    "key": "wheat|",
+    "val": "100",
+    "rep": 0
+   },
+   {
+    "key": "corn|",
+    "val": "70",
+    "rep": 0
+   },
+   {
+    "key": "oats|",
+    "val": "48",
+    "rep": 0
+   },
+   {
+    "key": "rye|",
+    "val": "75",
+    "rep": 0
+   },
+   {
+    "key": "barley|",
+    "val": "75to100",
+    "rep": 0
+   },
+   {
+    "key": "butter|",
+    "val": "26",
+    "rep": 0
+   },
+   {
+    "key": "eggs|",
+    "val": "15",
+    "rep": 0
+   },
+   {
+    "key": "cheese|",
+    "val": "20",
+    "rep": 0
+   },
+   {
+    "key": "lard|",
+    "val": "14",
+    "rep": 0
+   },
+   {
+    "key": "tallow|",
+    "val": "7",
+    "rep": 0
+   },
+   {
+    "key": "beans|",
+    "val": "200",
+    "rep": 0
+   },
+   {
+    "key": "driedapples|",
+    "val": "9",
+    "rep": 0
+   },
+   {
+    "key": "driedpeaches|",
+    "val": "12",
+    "rep": 0
+   },
+   {
+    "key": "driedpeachespealed|",
+    "val": "15",
+    "rep": 0
+   },
+   {
+    "key": "cloverseed|",
+    "val": "750",
+    "rep": 0
+   },
+   {
+    "key": "salt|",
+    "val": "275",
+    "rep": 0
+   },
+   {
+    "key": "timothyseed|",
+    "val": "300",
+    "rep": 0
+   },
+   {
+    "key": "ham|",
+    "val": "16",
+    "rep": 0
+   },
+   {
+    "key": "shoulder|",
+    "val": "12",
+    "rep": 0
+   },
+   {
+    "key": "bacon|",
+    "val": "",
+    "rep": 0
+   },
+   {
+    "key": "no1whitefish|",
+    "val": "700",
+    "rep": 0
+   },
+   {
+    "key": "no1pickeral|",
+    "val": "60?",
+    "rep": 0
+   },
+   {
+    "key": "whitebass|",
+    "val": "625",
+    "rep": 0
+   },
+   {
+    "key": "herring|",
+    "val": "600",
+    "rep": 0
+   },
+   {
+    "key": "coal|",
+    "val": "450",
+    "rep": 0
+   }
+  ],
+  "ML_sn83035595_18701230e1": [
+   {
+    "key": "wheat|",
+    "val": "105",
+    "rep": 0
+   },
+   {
+    "key": "corn|",
+    "val": "40@45c",
+    "rep": 0
+   },
+   {
+    "key": "oats|",
+    "val": "35c",
+    "rep": 0
+   },
+   {
+    "key": "buckwheat|",
+    "val": "70c",
+    "rep": 0
+   },
+   {
+    "key": "buckwheatflour|",
+    "val": "4@5c",
+    "rep": 0
+   },
+   {
+    "key": "meal|",
+    "val": "80c",
+    "rep": 0
+   },
+   {
+    "key": "flour|",
+    "val": "550@650",
+    "rep": 0
+   },
+   {
+    "key": "cloverseed|",
+    "val": "550",
+    "rep": 0
+   },
+   {
+    "key": "timothyseed|",
+    "val": "450",
+    "rep": 0
+   },
+   {
+    "key": "butter|",
+    "val": "25c",
+    "rep": 0
+   },
+   {
+    "key": "eggs|",
+    "val": "25c",
+    "rep": 0
+   }
+  ],
+  "ML_sn84024207_18700113e1": [
+   {
+    "key": "flour|",
+    "val": "600@650",
+    "rep": 0
+   },
+   {
+    "key": "wheat|",
+    "val": "95@160",
+    "rep": 0
+   },
+   {
+    "key": "corn|",
+    "val": "60@65",
+    "rep": 0
+   },
+   {
+    "key": "rye|",
+    "val": "65@70",
+    "rep": 0
+   },
+   {
+    "key": "barley|",
+    "val": "120@125",
+    "rep": 0
+   },
+   {
+    "key": "oats|",
+    "val": "40",
+    "rep": 0
+   },
+   {
+    "key": "potatoes|new",
+    "val": "40@50",
+    "rep": 0
+   },
+   {
+    "key": "onions|",
+    "val": "60a80",
+    "rep": 0
+   },
+   {
+    "key": "butter|",
+    "val": "25@28",
+    "rep": 0
+   },
+   {
+    "key": "lard|",
+    "val": "16@20",
+    "rep": 0
+   },
+   {
+    "key": "hams|",
+    "val": "18@20",
+    "rep": 0
+   },
+   {
+    "key": "sides|",
+    "val": "16@12",
+    "rep": 0
+   },
+   {
+    "key": "shoulders|",
+    "val": "15@10",
+    "rep": 0
+   },
+   {
+    "key": "tallow|",
+    "val": "81/2@9",
+    "rep": 0
+   },
+   {
+    "key": "eggs|",
+    "val": "20@25",
+    "rep": 0
+   },
+   {
+    "key": "hay|",
+    "val": "12@10",
+    "rep": 0
+   },
+   {
+    "key": "driedapples|",
+    "val": "0",
+    "rep": 0
+   },
+   {
+    "key": "driedpeaches|",
+    "val": "13",
+    "rep": 0
+   }
+  ],
+  "ML_sn84024207_18700526e1": [],
+  "ML_sn84027183_18700414e1": [],
+  "ML_sn84027239_18700223e1": [
+   {
+    "key": "wheat|no1",
+    "val": "72",
+    "rep": 0
+   },
+   {
+    "key": "wheat|no2",
+    "val": "65",
+    "rep": 0
+   },
+   {
+    "key": "corn|",
+    "val": "50@55",
+    "rep": 0
+   },
+   {
+    "key": "barley|",
+    "val": "75",
+    "rep": 0
+   },
+   {
+    "key": "oats|",
+    "val": "37",
+    "rep": 0
+   },
+   {
+    "key": "flour|",
+    "val": "5@550",
+    "rep": 0
+   },
+   {
+    "key": "potatoes|",
+    "val": "40@50",
+    "rep": 0
+   },
+   {
+    "key": "butter|firkin",
+    "val": "20@25",
+    "rep": 0
+   },
+   {
+    "key": "butter|roll",
+    "val": "20",
+    "rep": 0
+   },
+   {
+    "key": "eggs|",
+    "val": "25",
+    "rep": 0
+   },
+   {
+    "key": "driedapples|",
+    "val": "10121/2",
+    "rep": 0
+   },
+   {
+    "key": "greenapples|",
+    "val": "300@450",
+    "rep": 0
+   },
+   {
+    "key": "dressedhogs|dividingon200",
+    "val": "1000@1040",
+    "rep": 0
+   },
+   {
+    "key": "portlandsugar|",
+    "val": "12",
+    "rep": 0
+   },
+   {
+    "key": "cubasugar|com",
+    "val": "121/2@131/2",
+    "rep": 0
+   },
+   {
+    "key": "no|comtochce",
+    "val": "13@14",
+    "rep": 0
+   },
+   {
+    "key": "coffeesugar|",
+    "val": "14@15",
+    "rep": 0
+   },
+   {
+    "key": "powdcrshd|",
+    "val": "16@161/2",
+    "rep": 0
+   },
+   {
+    "key": "syrup|",
+    "val": "75@110",
+    "rep": 0
+   },
+   {
+    "key": "molasses|",
+    "val": "65@90",
+    "rep": 0
+   },
+   {
+    "key": "candy|",
+    "val": "18@19",
+    "rep": 0
+   },
+   {
+    "key": "raisins|layernew",
+    "val": "550",
+    "rep": 0
+   },
+   {
+    "key": "alcohol|",
+    "val": "220",
+    "rep": 0
+   },
+   {
+    "key": "whisky|",
+    "val": "100",
+    "rep": 0
+   },
+   {
+    "key": "riocoffee|",
+    "val": "21@24",
+    "rep": 0
+   },
+   {
+    "key": "javacoffee|",
+    "val": "32@34",
+    "rep": 0
+   },
+   {
+    "key": "crackers|",
+    "val": "7@8",
+    "rep": 0
+   },
+   {
+    "key": "saleratus|",
+    "val": "9@11",
+    "rep": 0
+   },
+   {
+    "key": "tobacco|plug",
+    "val": "60@75",
+    "rep": 0
+   },
+   {
+    "key": "tobacco|smoking",
+    "val": "25@30",
+    "rep": 0
+   },
+   {
+    "key": "tobacco|finecut",
+    "val": "65@110",
+    "rep": 0
+   },
+   {
+    "key": "salt|coarse",
+    "val": "325",
+    "rep": 0
+   },
+   {
+    "key": "salt|fine",
+    "val": "325",
+    "rep": 0
+   },
+   {
+    "key": "salt|dairy",
+    "val": "675",
+    "rep": 0
+   },
+   {
+    "key": "keroseneoil|",
+    "val": "35",
+    "rep": 0
+   },
+   {
+    "key": "mackerel|1/2bbl1",
+    "val": "1400",
+    "rep": 0
+   },
+   {
+    "key": "mackerel|kitts",
+    "val": "300",
+    "rep": 0
+   },
+   {
+    "key": "trout|1/2bbl",
+    "val": "800",
+    "rep": 0
+   },
+   {
+    "key": "trout|kitts",
+    "val": "225",
+    "rep": 0
+   },
+   {
+    "key": "white|1/2bbl",
+    "val": "900",
+    "rep": 0
+   },
+   {
+    "key": "white|kitts",
+    "val": "275",
+    "rep": 0
+   },
+   {
+    "key": "cod|summercure",
+    "val": "900",
+    "rep": 0
+   },
+   {
+    "key": "plasterparis|",
+    "val": "600",
+    "rep": 0
+   },
+   {
+    "key": "waterlime|",
+    "val": "350",
+    "rep": 0
+   },
+   {
+    "key": "cement|louisville",
+    "val": "350",
+    "rep": 0
+   },
+   {
+    "key": "hay|",
+    "val": "1200",
+    "rep": 0
+   }
+  ],
+  "ML_sn84028490_18700713e1": [
+   {
+    "key": "wheat|",
+    "val": "110@115",
+    "rep": 0
+   },
+   {
+    "key": "corn|",
+    "val": "75cts",
+    "rep": 0
+   },
+   {
+    "key": "oats|",
+    "val": "45@50cts",
+    "rep": 0
+   },
+   {
+    "key": "rye|",
+    "val": "80cts",
+    "rep": 0
+   },
+   {
+    "key": "newpotatoes|",
+    "val": "1@150",
+    "rep": 0
+   },
+   {
+    "key": "hay|",
+    "val": "7",
+    "rep": 0
+   }
+  ],
+  "ML_sn85038121_18700120e1": [
+   {
+    "key": "wheat|red",
+    "val": "105to110",
+    "rep": 0
+   },
+   {
+    "key": "wheat|white",
+    "val": "110to115",
+    "rep": 0
+   },
+   {
+    "key": "flour|",
+    "val": "500to700",
+    "rep": 0
+   },
+   {
+    "key": "apples|green",
+    "val": "2?0to300",
+    "rep": 0
+   },
+   {
+    "key": "sugarcuredhams|",
+    "val": "20to22",
+    "rep": 0
+   },
+   {
+    "key": "onions|",
+    "val": "080to100",
+    "rep": 0
+   },
+   {
+    "key": "cornintheear|",
+    "val": "60to65",
+    "rep": 0
+   },
+   {
+    "key": "oats|",
+    "val": "40to45",
+    "rep": 0
+   },
+   {
+    "key": "flaxseed|",
+    "val": "150160",
+    "rep": 0
+   },
+   {
+    "key": "timothyseed|",
+    "val": "000to500",
+    "rep": 0
+   },
+   {
+    "key": "cloverseed|",
+    "val": "950to000",
+    "rep": 0
+   },
+   {
+    "key": "potatoes|",
+    "val": "40to50",
+    "rep": 0
+   },
+   {
+    "key": "chickens|",
+    "val": "000to250",
+    "rep": 0
+   },
+   {
+    "key": "beans|",
+    "val": "200to250",
+    "rep": 0
+   },
+   {
+    "key": "cornmeal|",
+    "val": "70to80",
+    "rep": 0
+   },
+   {
+    "key": "sugar|cuba",
+    "val": "12to131/2",
+    "rep": 0
+   },
+   {
+    "key": "sugar|no",
+    "val": "14to151/2",
+    "rep": 0
+   },
+   {
+    "key": "sugar|refined",
+    "val": "153/4to17",
+    "rep": 0
+   },
+   {
+    "key": "coffee|rio",
+    "val": "20to24",
+    "rep": 0
+   },
+   {
+    "key": "tea|",
+    "val": "85to180",
+    "rep": 0
+   },
+   {
+    "key": "molasses|nochoice",
+    "val": "80to0?",
+    "rep": 0
+   },
+   {
+    "key": "syrup|",
+    "val": "60to110",
+    "rep": 0
+   },
+   {
+    "key": "sorghum|",
+    "val": "40to60",
+    "rep": 0
+   },
+   {
+    "key": "bacon|clearsides",
+    "val": "00to00",
+    "rep": 0
+   },
+   {
+    "key": "shoulders|",
+    "val": "00to00",
+    "rep": 0
+   },
+   {
+    "key": "lard|",
+    "val": "18to20",
+    "rep": 0
+   },
+   {
+    "key": "cheese|",
+    "val": "18to19",
+    "rep": 0
+   },
+   {
+    "key": "butter|",
+    "val": "25to30",
+    "rep": 0
+   },
+   {
+    "key": "eggs|",
+    "val": "25to30",
+    "rep": 0
+   },
+   {
+    "key": "salt|",
+    "val": "240to250",
+    "rep": 0
+   }
+  ],
+  "ML_sn85038121_18700421e1": [],
+  "ML_sn87058333_18700825e1": [
+   {
+    "key": "wheat|no1",
+    "val": "80",
+    "rep": 0
+   },
+   {
+    "key": "wheat|2",
+    "val": "78",
+    "rep": 0
+   },
+   {
+    "key": "wheat|3",
+    "val": "75",
+    "rep": 0
+   },
+   {
+    "key": "corn|inear",
+    "val": "55",
+    "rep": 0
+   },
+   {
+    "key": "oats|",
+    "val": "25",
+    "rep": 0
+   },
+   {
+    "key": "hogs|live",
+    "val": "7to73/4",
+    "rep": 0
+   },
+   {
+    "key": "cattle|live",
+    "val": "4to5",
+    "rep": 0
+   },
+   {
+    "key": "flour|",
+    "val": "350",
+    "rep": 1
+   },
+   {
+    "key": "middlings|",
+    "val": "125",
+    "rep": 1
+   },
+   {
+    "key": "bran|",
+    "val": "75c",
+    "rep": 1
+   },
+   {
+    "key": "buckwheat|",
+    "val": "400",
+    "rep": 1
+   },
+   {
+    "key": "cornmeal|",
+    "val": "200",
+    "rep": 1
+   },
+   {
+    "key": "oats|",
+    "val": "30to35",
+    "rep": 1
+   },
+   {
+    "key": "corn|inear",
+    "val": "25to30",
+    "rep": 1
+   },
+   {
+    "key": "potatoes|",
+    "val": "70c",
+    "rep": 1
+   },
+   {
+    "key": "beans|",
+    "val": "200",
+    "rep": 1
+   },
+   {
+    "key": "butter|",
+    "val": "17c",
+    "rep": 1
+   },
+   {
+    "key": "cheese|",
+    "val": "15to25c",
+    "rep": 1
+   },
+   {
+    "key": "eggs|",
+    "val": "8c",
+    "rep": 1
+   },
+   {
+    "key": "hogs|live",
+    "val": "7c",
+    "rep": 1
+   },
+   {
+    "key": "pork|retail",
+    "val": "15c",
+    "rep": 1
+   },
+   {
+    "key": "beef|live",
+    "val": "3to31/2",
+    "rep": 1
+   },
+   {
+    "key": "beef|retail",
+    "val": "8to121/2c",
+    "rep": 1
+   },
+   {
+    "key": "chickens|",
+    "val": "250",
+    "rep": 1
+   },
+   {
+    "key": "lumber|1stclearallthicknesses",
+    "val": "6300",
+    "rep": "lumber"
+   },
+   {
+    "key": "lumber|2dclearallthicknesses",
+    "val": "5300",
+    "rep": "lumber"
+   },
+   {
+    "key": "lumber|3dclearallthicknesses",
+    "val": "3800",
+    "rep": "lumber"
+   },
+   {
+    "key": "lumber|no1dressedflooring",
+    "val": "4200",
+    "rep": "lumber"
+   },
+   {
+    "key": "lumber|no2dressedflooring",
+    "val": "3200",
+    "rep": "lumber"
+   },
+   {
+    "key": "lumber|cleardressedsiding",
+    "val": "2700",
+    "rep": "lumber"
+   },
+   {
+    "key": "lumber|2dcleardressedsiding",
+    "val": "2100",
+    "rep": "lumber"
+   },
+   {
+    "key": "lumber|stockboardsdressed",
+    "val": "3100",
+    "rep": "lumber"
+   },
+   {
+    "key": "lumber|battensdressed",
+    "val": "3200",
+    "rep": "lumber"
+   },
+   {
+    "key": "lumber|battensogorbeveled",
+    "val": "4300",
+    "rep": "lumber"
+   },
+   {
+    "key": "lumber|stockboardsandbattensrough",
+    "val": "2800",
+    "rep": "lumber"
+   },
+   {
+    "key": "lumber|commonboards12and14foot",
+    "val": "2300",
+    "rep": "lumber"
+   },
+   {
+    "key": "lumber|commonboards16footandover",
+    "val": "2100",
+    "rep": "lumber"
+   },
+   {
+    "key": "lumber|fencing",
+    "val": "2200",
+    "rep": "lumber"
+   },
+   {
+    "key": "lumber|joiststuddingandtimber12and14foot",
+    "val": "2300",
+    "rep": "lumber"
+   },
+   {
+    "key": "lumber|joiststuddingandtimber16foot",
+    "val": "2200",
+    "rep": "lumber"
+   },
+   {
+    "key": "lumber|foreachaddlfootover16",
+    "val": "100",
+    "rep": "lumber"
+   },
+   {
+    "key": "shingles|ashingles",
+    "val": "470",
+    "rep": "lumber"
+   },
+   {
+    "key": "shingles|no1shingles",
+    "val": "250",
+    "rep": "lumber"
+   },
+   {
+    "key": "lath|",
+    "val": "370",
+    "rep": "lumber"
+   },
+   {
+    "key": "lumber|squarepickets",
+    "val": "2600",
+    "rep": "lumber"
+   },
+   {
+    "key": "lumber|flatpickets",
+    "val": "2100",
+    "rep": "lumber"
+   }
+  ],
+  "ML_sn87075001_18700114e1": []
+ }
+}

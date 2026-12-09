@@ -101,7 +101,7 @@ def main():
     json.dump(dict(issue=iid, pages=pages, regions=regions, pages_without_ocr=no_ocr), open(os.path.join(W, "regions.json"), "w"), indent=1)
     out = os.path.join(W, "out", "issue.json")
     if not os.path.exists(out):
-        json.dump({"schema": "market_local/v1", "issue": iid, "pages_checked": [], "reports": [],
+        json.dump({"schema": "market_local/v2", "issue": iid, "pages_checked": [], "reports": [],
                    "screen": {"regions": len(regions), "pages_without_ocr": no_ocr}, "notes": None}, open(out, "w"), indent=1)
     print(f"{iid}: {len(regions)} regions on pages {sorted({r['page_seq'] for r in regions})}; pages without OCR: {no_ocr or 'none'}"
           + ("  -> nothing to read: validate and finish" if not regions and not no_ocr else ""))
