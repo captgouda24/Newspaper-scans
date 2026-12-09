@@ -10,7 +10,7 @@ with out="tsv" (Claude lanes) for the compact WORKDIR/issue.tsv (scripts/markets
 threads) and scripts/models/market_local_test.py. If any fetch fails, prefetch() returns None and the issue is read
 the old way (the reader fetches its own zooms).
 """
-import importlib.util, io, json, os, re, shutil, subprocess, sys
+import math, importlib.util, io, json, os, re, shutil, subprocess, sys
 from pathlib import Path
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import compact_tsv  # noqa: E402  the compact (TSV) output Claude readers write
@@ -20,6 +20,11 @@ ROOT = Path(__file__).resolve().parents[2]
 FETCH = ROOT / "scripts" / "ads" / "fetch_page_tiles.py"
 PAD_X, PAD_Y = 0.01, 0.06       # OCR region boxes hug the text: reports run on above (heading) and below; in the
 # 13-issue test a 0.015 margin left 7 of 13 issues needing one more zoom (two more turns each)
+PAD_Y = 0.10                    # below a region too (2026-12-09): single-shot readers cannot fetch another zoom; the
+# 25-issue gate lost a report's last 7 rows (New Lexington, 1883: report 0.046 below the 0.06-padded zoom)
+PAD_UP = 0.10                   # above a region: a report's heading and first lines often lie above the OCR region
+# (Ravenna, 13-issue test: region top 0.817, report top 0.740; 0.06 cut 5 rows off for every single-shot reader;
+# output/cost_tests/adjudication.md, notes/all_markets.md)
 SCALE = 0.75                    # pre-fetched images are saved at 75% linear size: image tokens scale with area, and
 # at 75% the 13-issue test lost no rows (cost -9%; 50% lost some). Zooms a reader fetches itself stay full size.
 SCALED = b"prefetch_zooms scale 0.75"
@@ -91,6 +96,84 @@ def _staged(page, box, pages):
     return path
 
 
+BRIDGE_GAP = 0.08     # two zooms of one page, one above the other and sharing most of their width, with a gap up to
+# this between them: the gap is read too (effort_routing.md: Canton's "Retail Prices" head sat in such a gap)
+MERGE_MAX_H = 0.5     # ... by one zoom covering both when the union is no taller than this, else by a zoom of the gap
+BRIDGE = True         # (tests of main's old zooms turn it off)
+TILE_MAX = 0.5        # (= MERGE_MAX_H) a zoom longer than this (fraction of the page) is cut into overlapping
+# tiles: a zoom is saved at most MAX_PX (1500 staged) on its long side, so a large region (Lincoln 1895: 0.57 x 0.66
+# of the page) came out at a third of the resolution of a column zoom, and a single-shot reader, which cannot fetch
+# a closer zoom, misread digits
+TILE_OVERLAP = 0.03   # tiles overlap this much, so a row cut by one tile's edge is whole in the next
+
+
+def _pad(b):
+    x0, y0, x1, y1 = b
+    return [round(max(0.0, x0 - PAD_X), 3), round(max(0.0, y0 - PAD_UP), 3),
+            round(min(1.0, x1 + PAD_X), 3), round(min(1.0, y1 + PAD_Y), 3)]
+
+
+def plan(regions):
+    """The zooms to fetch: each region's box padded (PAD_X across, PAD_UP above, PAD_Y below), then small vertical
+    gaps between zooms of a page bridged (BRIDGE_GAP, MERGE_MAX_H). Returns [{"page_seq", "page_id", "box"}]."""
+    zs = [{"page_seq": r["page_seq"], "page_id": r["page_id"], "box": _pad(r["box"])} for r in regions]
+    if not BRIDGE:
+        return zs
+    def gap_pairs():
+        for i, a in enumerate(zs):
+            for b in zs[i + 1:]:
+                if a["page_id"] != b["page_id"]:
+                    continue
+                top, bot = (a, b) if a["box"][1] <= b["box"][1] else (b, a)
+                ta, tb = top["box"], bot["box"]
+                if min(ta[2], tb[2]) - max(ta[0], tb[0]) < 0.5 * min(ta[2] - ta[0], tb[2] - tb[0]):
+                    continue
+                if 0 < tb[1] - ta[3] <= BRIDGE_GAP:
+                    yield top, bot, [min(ta[0], tb[0]), ta[1], max(ta[2], tb[2]), max(ta[3], tb[3])]
+    merged = True
+    while merged:            # first merge pairs whose union is small enough
+        merged = False
+        for top, bot, u in gap_pairs():
+            if u[3] - u[1] <= MERGE_MAX_H:
+                zs = [z for z in zs if z is not top and z is not bot] + [dict(top, box=[round(v, 3) for v in u])]
+                merged = True
+                break
+    for top, bot, u in list(gap_pairs()):      # then a zoom of each remaining gap, overlapping both a little
+        zs.append(dict(top, box=[u[0], round(max(0.0, top["box"][3] - 0.03), 3), u[2],
+                                 round(min(1.0, bot["box"][1] + 0.03), 3)]))
+    return sorted([t for z in zs for t in _tiles_of(z)], key=lambda z: (z["page_seq"], z["box"][1], z["box"][0]))
+
+
+def _cuts(a, b):
+    """[a, b] cut into equal overlapping pieces no longer than TILE_MAX (one piece if it already fits)"""
+    n = max(1, math.ceil((b - a - TILE_OVERLAP) / (TILE_MAX - TILE_OVERLAP) - 1e-9))
+    step = (b - a - TILE_OVERLAP) / n
+    return [(round(a + k * step, 3), round(a + (k + 1) * step + TILE_OVERLAP, 3)) for k in range(n)] if n > 1 \
+        else [(a, b)]
+
+
+def _tiles_of(z):
+    """a zoom, or its tiles (each with "region": the zoom's box) when it is longer than TILE_MAX either way"""
+    x0, y0, x1, y1 = z["box"]
+    xs, ys = _cuts(x0, x1), _cuts(y0, y1)
+    if len(xs) == 1 and len(ys) == 1:
+        return [z]
+    return [dict(z, box=[a, c, b, d], region=z["box"]) for (c, d) in ys for (a, b) in xs]
+
+
+def fetch_box(page, page_id, box, P, pages):
+    """one zoom of a page (staged on Hugging Face, else from LoC), shrunk to SCALE; its path or None"""
+    zp = _staged(page, box, pages) if page else None
+    if not zp:
+        line = _run(["--zoom", page_id, *map(str, box), str(P), pages])
+        m = re.match(r"(\S+\.jpg)\s+\(scale", line)
+        zp = m.group(1) if m else None
+    if not zp or not os.path.exists(zp):
+        return None
+    _shrink(zp)
+    return os.path.abspath(zp)
+
+
 def prefetch(P, W):
     """Fetch the zooms (and overviews of pages without OCR) for one issue. Returns the list
     [{"path", "page_seq", "page_id", "box", "kind"}] (also saved to W/zooms.json), or None if a fetch failed."""
@@ -111,20 +194,13 @@ def prefetch(P, W):
         shutil.copy(os.path.join(W, "_issues.json"), pages)     # the issue lookup prelocate made: no second loc.gov call
     out = []
     by_id = {p["page_id"]: p for p in prm["pages"]}
-    for r in reg.get("regions") or []:
-        x0, y0, x1, y1 = r["box"]
-        box = [round(max(0.0, x0 - PAD_X), 3), round(max(0.0, y0 - PAD_Y), 3),
-               round(min(1.0, x1 + PAD_X), 3), round(min(1.0, y1 + PAD_Y), 3)]
-        zp = _staged(by_id[r["page_id"]], box, pages) if r["page_id"] in by_id else None
+    for r in plan(reg.get("regions") or []):
+        box = r["box"]
+        zp = fetch_box(by_id.get(r["page_id"]), r["page_id"], box, P, pages)
         if not zp:
-            line = _run(["--zoom", r["page_id"], *map(str, box), str(P), pages])
-            m = re.match(r"(\S+\.jpg)\s+\(scale", line)
-            zp = m.group(1) if m else None
-        if not zp or not os.path.exists(zp):
             return None
-        _shrink(zp)
-        out.append({"path": os.path.abspath(zp), "page_seq": r["page_seq"], "page_id": r["page_id"],
-                    "box": box, "kind": "zoom"})
+        out.append(dict({"path": os.path.abspath(zp), "page_seq": r["page_seq"], "page_id": r["page_id"],
+                         "box": box, "kind": "zoom"}, **({"region": r["region"]} if "region" in r else {})))
     by_seq = {p["page_seq"]: p["page_id"] for p in prm["pages"]}
     for seq in reg.get("pages_without_ocr") or []:
         pid = by_seq.get(seq)
@@ -141,35 +217,50 @@ def prefetch(P, W):
     return out
 
 
-RULES_BASE = """Transcribe the local market prices in one newspaper issue from images that are already fetched.
+RULES_VERSION = "market_local/v2 (2026-12-09): every market report, wire reports of the big exchanges noted only"
+# Bump RULES_VERSION and compact_tsv.SCHEMA together whenever the rules below change what a reader transcribes:
+# readings made under different rules are not comparable (compare_checks.py, model clearance, the panel).
+
+RULES_BASE = """Transcribe the market prices in one newspaper issue from images that are already fetched.
 RULES
-- LOCAL (transcribe): prices in the paper's own town or nearby towns for farm produce, live stock, grain, hay, wood, \
-hides, wool, poultry, dairy: "Local Markets", "Home Markets", "<Town> Markets", "Corrected weekly by...", "Prices paid \
-for produce", a dealer's buying list set as a table, a local stock-yard report in a stock-yard town, a short item like \
-"Butter sold Saturday at 20 cents". If unsure whether a market is local, record it as local and say why in `note`.
-- DISTANT (note only): a market in a big city (Chicago, New York, St. Louis, Kansas City, Omaha, Minneapolis, \
-Cincinnati, Toledo, Detroit, Milwaukee, Buffalo...): one report with "distant": true, its heading, market_place and \
-bbox, and "rows": []. A region's distant hint only means the OCR saw a city name: check it yourself.
+- TRANSCRIBE EVERY MARKET REPORT, from whatever town: prices of farm produce, live stock, grain, hay, wood, hides, \
+wool, poultry, dairy. "Local Markets", "<Town> Markets", "Corrected weekly by...", "Prices paid for produce", a \
+dealer's buying list set as a table, a stock-yard report, a market report of another town or a nearby city (St. \
+Joseph, Wichita, Peoria, Indianapolis...), a short item like "Butter sold Saturday at 20 cents". Do not judge whether \
+a market is local: a later step does that from market_place.
+- market_place: the market's town as printed for that report (heading, dateline or text), with any state printed \
+beside it ("St. Joseph", "Toledo, Iowa"); empty if the report names no town (the paper's own market). A table with \
+one price column per town is one report per column (same bbox), each with its own market_place and rows: transcribe \
+EVERY column, big cities included.
+- ONLY EXCEPTION, wire reports of the big exchanges: Chicago, New York, Boston, Philadelphia, Baltimore, Buffalo, \
+Cleveland, Toledo (Ohio), Detroit, Cincinnati, St. Louis, Milwaukee, Minneapolis, Duluth, Kansas City, Omaha, New \
+Orleans, Liverpool, London or any other foreign market (their stock yards too). Such a report is noted only: \
+heading, market_place, bbox, no rows ("distant": true). But transcribe it in full when it is a column of a table \
+that also has a column for a town not on this list, or when the ISSUE block lists the city as near this paper.
 - NOT market reports (skip; mention in `notes` only if close): most images. Store retail ads, articles, tax \
 valuation lists, prize lists, crop yields, crop statistics, feed-value tables.
+- A report's prices given in running text are part of it too (a paragraph of flour brands with their prices): one \
+row per price.
 - Transcribe exactly what is printed; never invent rows or prices. Write your best reading of EVERY digit: if a \
 digit is faint, smudged or broken, put your reading of it in square brackets ("4[0]", "1.[0]0", "12[½]"). Use ? only \
 for a digit you cannot read at all, and legible: false only if the row is mostly unreadable.
 - One row per printed price. "Wheat ... 60@65" is one row with a range; buying and selling columns are two rows \
 (side buying / selling; unspecified if not said). Repeat the commodity on every grade line ("Hogs", grade "heavy"; \
 "Hogs", grade "light").
-- bbox: page fractions (0-1, origin top left) read from the image's edge ticks to about 0.01; it encloses the \
-heading and every line. Images are labelled with their page box; an overview shows the whole page."""
+- bbox: page fractions (0-1, origin top left) read from the image's edge ticks to about 0.01, x0 < x1 and y0 < y1; \
+it encloses the heading and every line. Images are labelled with their page box; an overview shows the whole page."""
 
 OUTPUT_JSON = """OUTPUT: issue.json, exactly this shape (null where not printed):
-{"schema": "market_local/v1", "issue": "<id>", "pages_checked": [<page_seq of every image>],
+{"schema": "market_local/v2", "issue": "<id>", "pages_checked": [<page_seq of every image>],
  "reports": [{"page_seq": 3, "bbox": [x0,y0,x1,y1], "distant": false, "heading": "OSKALOOSA MARKETS.",
    "market_place": "Oskaloosa", "date_text": "Corrected Wednesday", "source_text": "Corrected by ...", "note": null,
    "rows": [{"section": null, "commodity_text": "Wheat", "grade_text": "No. 2", "price_text": "60@65",
      "per_text": "per bu", "side": "buying", "legible": true}]},
+  {"page_seq": 3, "bbox": [...], "distant": false, "heading": "MARKETS.", "market_place": "St. Joseph", ...,
+   "rows": [...]},
   {"page_seq": 6, "bbox": [...], "distant": true, "heading": "CHICAGO GRAIN", "market_place": "Chicago", "rows": []}],
  "screen": <copy the SCREEN value given below>, "notes": "anything odd" or null}
-An issue with no market report gets "reports": []."""
+"distant": true only for a wire report of the exceptions above. An issue with no market report gets "reports": []."""
 
 RULES = RULES_BASE + "\n" + OUTPUT_JSON                 # issue.json output (non-Claude readers, scan-worker subagents)
 RULES_TSV = RULES_BASE + "\n" + compact_tsv.SPEC       # compact output (Claude lanes): feeder.py finish converts it
@@ -204,12 +295,14 @@ def issue_block(tid, P, W, zooms, out="json"):
     hints = {(r["page_seq"], tuple(r["box"])): r.get("distant_hint") for r in regs}
     # regions from the Haiku page screen (haiku_screen.py) are quarter pages: too coarse to transcribe from
     located = [(r["page_seq"], r["box"]) for r in regs if r.get("source") == "haiku_screen"]
-    lines = [f"ISSUE {tid}", "IMAGES (page_seq, page_id, page box shown):"]
+    lines = [f"ISSUE {tid}"] + paper_lines(P) + ["IMAGES (page_seq, page_id, page box shown):"]
     for z in zooms:
         h = " (distant hint)" if z["kind"] == "zoom" and any(v and k[0] == z["page_seq"] for k, v in hints.items()
-                                                               if _inside(k[1], z["box"])) else ""
+                                                               if _inside(k[1], z.get("region", z["box"]))) else ""
         what = "overview of a page without OCR" if z["kind"] == "overview" else f"box {z['box']}"
-        if z["kind"] == "zoom" and any(sq == z["page_seq"] and _inside(b, z["box"]) for sq, b in located):
+        if "region" in z:
+            what += " (a tile of a large region; tiles overlap: write a row seen in two tiles once)"
+        elif z["kind"] == "zoom" and any(sq == z["page_seq"] and _inside(b, z["box"]) for sq, b in located):
             what += (" (LOCATOR ONLY: a quarter page where a screen saw a local market report; too small to read "
                      "prices from: find the report here or on the overview and fetch a zoom of it, step 2)")
         lines.append(f"- {z['path']}  page {z['page_seq']}, {z['page_id']}, {what}{h}")
@@ -219,6 +312,27 @@ def issue_block(tid, P, W, zooms, out="json"):
     return "\n".join(lines)
 
 
+def paper_lines(P):
+    """PAPER: the paper's town (the reader's market_place is compared with it later), and the wire-list exchanges
+    within market_place_lookup.WIRE_NEAR_MI of it, whose reports this paper's reader transcribes in full"""
+    try:
+        pg = json.load(open(P, encoding="utf-8"))["pages"][0]
+    except Exception:
+        return []
+    out = []
+    if pg.get("place"):
+        out.append(f"PAPER printed in: {pg['place'].split(';')[0].strip().title()}, {pg.get('state') or ''}".strip(", "))
+    try:
+        import market_place_lookup as mpl
+        near = mpl.near_wire(pg.get("lccn") or "")
+    except Exception:
+        near = []
+    if near:
+        out.append("NEAR THIS PAPER (not wire for it: transcribe their reports in full): " +
+                   ", ".join(f"{c} ({m} mi)" for c, m in near))
+    return out
+
+
 def _inside(b, z):
     return z[0] <= b[0] + 1e-6 and z[1] <= b[1] + 1e-6 and b[2] <= z[2] + 1e-6 and b[3] <= z[3] + 1e-6
 
@@ -226,7 +340,7 @@ def _inside(b, z):
 def reader_prompt(tid, P, W, zooms, reply=True, out="json"):
     """The whole compact prompt for one reader (subagent): rules, output shape, images, steps."""
     return (rules(out) + "\n\n" + issue_block(tid, P, W, zooms, out) +
-            ("\nReply with one line: local reports, local price rows, distant reports." if reply else ""))
+            ("\nReply with one line: market reports, price rows, wire reports noted." if reply else ""))
 
 
 def main():
