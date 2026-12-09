@@ -1,0 +1,86 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_2010270500_19080724e1",
+ "pages_checked": [
+  1
+ ],
+ "reports": [
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.13,
+    0.82,
+    0.19,
+    0.86
+   ],
+   "distant": true,
+   "heading": "Sioux City Live Stock Market.",
+   "market_place": "Sioux City",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Sioux City",
+    "state": "IA",
+    "lat": 42.4999942,
+    "lon": -96.4003069,
+    "miles": 5.9,
+    "tier": "nearby",
+    "terminal": true,
+    "cls": "terminal_near"
+   }
+  },
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.13,
+    0.82,
+    0.19,
+    0.86
+   ],
+   "distant": false,
+   "heading": "Sioux City Live Stock Market.",
+   "market_place": "Sioux City",
+   "date_text": "Wednesday",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Beeves",
+     "grade_text": "Top",
+     "price_text": "6.50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Hogs",
+     "grade_text": "Top",
+     "price_text": "6.40",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Sioux City",
+    "state": "IA",
+    "lat": 42.4999942,
+    "lon": -96.4003069,
+    "miles": 5.9,
+    "tier": "nearby",
+    "terminal": true,
+    "cls": "terminal_near"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Only market item is a brief Sioux City top-price note (Sioux City is not on the big-exchange list, so transcribed below instead)."
+}
