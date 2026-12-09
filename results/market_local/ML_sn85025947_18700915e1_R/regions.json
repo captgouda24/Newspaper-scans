@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85025947_18700915e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7910,
+   "ocr_real_words": 0.814,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.83,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "de",
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_gatsby_ver01:data:sn85025947:00279555661:1870091501:0353"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7102,
+   "ocr_real_words": 0.89,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.909,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "de",
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_gatsby_ver01:data:sn85025947:00279555661:1870091501:0354"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7618,
+   "ocr_real_words": 0.857,
+   "ocr_clean": 0.944,
+   "ocr_digits": 0.061,
+   "ocr_q": 0.851,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "de",
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_gatsby_ver01:data:sn85025947:00279555661:1870091501:0355"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7211,
+   "ocr_real_words": 0.791,
+   "ocr_clean": 0.935,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.779,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "de",
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_gatsby_ver01:data:sn85025947:00279555661:1870091501:0356"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85025947_18700915_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.44,
+    0.44,
+    1.0,
+    1.0
+   ],
+   "ocr_hint": "haiku screen: r2c2",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  3
+ ],
+ "source": "bulk OCR",
+ "keyword_screen": {
+  "skipped": "foreign-language paper",
+  "ocr_regions": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 1,
+  "cost_usd": 0.00682,
+  "audit": false,
+  "stage": "all pages",
+  "foreign_language": true
+ }
+}
