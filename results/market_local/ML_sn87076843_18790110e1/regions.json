@@ -1,0 +1,125 @@
+{
+ "issue": "ML_sn87076843_18790110e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5033,
+   "ocr_real_words": 0.946,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.958,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1879011001:0833"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2753,
+   "ocr_real_words": 0.931,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.945,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1879011001:0834"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2619,
+   "ocr_real_words": 0.925,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.936,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1879011001:0835"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6330,
+   "ocr_real_words": 0.955,
+   "ocr_clean": 0.996,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.971,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1879011001:0836"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18790110_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.024,
+    0.315,
+    0.161,
+    0.467
+   ],
+   "ocr_hint": "PERRYSBURG MARKETS.\nCORRECTED BY KINGSBURY & WILSON.\nPERRYSBURG O. January 10 1879.\nWheal. 90;,'J1 F.tt ISr\nCora V 100 Ins .14,: f lour V blf4 MlSi SO\ndo shelle",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn87076843_18790110_e1_s04",
+    "box": [
+     0.716,
+     0.577,
+     0.847,
+     0.715
+    ],
+    "ocr_hint": "THE MARKETS.\nNEW YORK, Jan. 7, 1879.\nFLOUR Extra Ohio. . 3 Ht & f 3 00\nWHEAT No. 2 Ked Winter... 110 U 1 V\"\nCOltN-No. 2 7!,2 47J,\nOAT3-M.ixed Western 29 O Sli-\n",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

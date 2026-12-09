@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85038088_18751001e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9758,
+   "ocr_real_words": 0.95,
+   "ocr_clean": 0.998,
+   "ocr_digits": 0.006,
+   "ocr_q": 0.968,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028903:1875100101:0419"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 10033,
+   "ocr_real_words": 0.878,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.866,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028903:1875100101:0420"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7322,
+   "ocr_real_words": 0.865,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.093,
+   "ocr_q": 0.852,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028903:1875100101:0422"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5836,
+   "ocr_real_words": 0.819,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.803,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028903:1875100101:0423"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038088_18751001_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.64,
+    0.211,
+    0.755,
+    0.356
+   ],
+   "ocr_hint": "CORRECTED by ashbrook & CO.\nWuzat bush 1 :\nCorn i bush no\nKvk bufh IM\nold OATsr bush 4tl to (HI\nN EW \" 2.i to :i.\"\nTiMornr Seed 3 n\nFlax Skki , 1 M\nCloveh iseed",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038088_18751001_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.642,
+    0.854,
+    0.756,
+    0.956
+   ],
+   "ocr_hint": "Country Produce\nTaken in exchange for gooda at the highest\nmarket value. Call al llie (iallugher Koouu, lie lie-fore -\nSept. lu, 187S. -",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
