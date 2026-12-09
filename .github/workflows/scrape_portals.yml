@@ -1,0 +1,88 @@
+# Polite newspaper scrapers on GitHub's runners (free for public repositories), so they do not depend on a cloud session
+# staying awake. One job per source; each source's jobs run strictly one at a time (concurrency group per site), so
+# each host sees a single client at its crawl delay. Each job runs ~5 h and ships 100-200-issue shards to Hugging Face
+# (captgouda24/newspaper-ads-data, portal/<site>/); the next scheduled run resumes from the done/ lists there.
+#   tx  = Portal to Texas History (texashistory.unt.edu), robots Crawl-delay 3
+#   ok  = Gateway to Oklahoma History (gateway.okhistory.org), robots Crawl-delay 3
+#   adv = Advantage Archives' older Nebraska sites (*.advantage-preservation.com), 3 s between requests
+# The code and the claim-ordered samples live on branch claude/nebraska-sources (scripts/portal/, data/portal/); see
+# notes/portal_unt.md and notes/nebraska_sources.md there. This file only schedules them.
+# Run by hand: Actions -> scrape_portals -> Run workflow (choose sites). Stop: disable the workflow, or set the
+# repository variable SCRAPE_PORTALS=0 (all) or SCRAPE_<SITE>=0 (one site, e.g. SCRAPE_ADV=0).
+# Needs the repository secret HF_TOKEN (already used by loc_prep).
+name: scrape_portals
+
+on:
+  schedule:
+    - cron: "41 * * * *"
+  workflow_dispatch:
+    inputs:
+      sites:
+        description: "Comma-separated sites to run: tx, ok, adv"
+        default: "tx,ok,adv"
+      hours:
+        description: "Time budget per job in hours (at most 5.3)"
+        default: "5.3"
+
+permissions:
+  contents: read
+
+jobs:
+  scrape:
+    strategy:
+      fail-fast: false
+      matrix:
+        site: [tx, ok, adv]
+    if: vars.SCRAPE_PORTALS != '0'
+    runs-on: ubuntu-latest
+    timeout-minutes: 345
+    concurrency:
+      group: scrape-${{ matrix.site }}
+      cancel-in-progress: false
+    env:
+      HF_TOKEN: ${{ secrets.HF_TOKEN }}
+      HF_HUB_DISABLE_PROGRESS_BARS: "1"
+      SITE: ${{ matrix.site }}
+      SITES: ${{ inputs.sites || 'tx,ok,adv' }}
+      HOURS: ${{ inputs.hours || '5.3' }}
+      OFF: ${{ (matrix.site == 'tx' && vars.SCRAPE_TX) || (matrix.site == 'ok' && vars.SCRAPE_OK) || (matrix.site == 'adv' && vars.SCRAPE_ADV) || '' }}
+    steps:
+      - id: go
+        run: |
+          case ",$SITES," in *",$SITE,"*) ;; *) echo "run=0" >> "$GITHUB_OUTPUT"; exit 0;; esac
+          if [ "$OFF" = "0" ]; then echo "SCRAPE_${SITE^^}=0: skipped"; echo "run=0" >> "$GITHUB_OUTPUT"; exit 0; fi
+          echo "run=1" >> "$GITHUB_OUTPUT"
+      - if: steps.go.outputs.run == '1'
+        uses: actions/checkout@v4
+        with:
+          ref: claude/nebraska-sources
+          fetch-depth: 1
+      - if: steps.go.outputs.run == '1'
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - if: steps.go.outputs.run == '1'
+        run: |
+          pip install -q huggingface_hub
+          sudo apt-get install -y -q poppler-utils > /dev/null
+      - if: steps.go.outputs.run == '1'
+        run: |
+          H=$(python3 -c "print(min(5.3, float('$HOURS')))")
+          if [ "$SITE" = adv ]; then
+            f=data/portal/adv/sample.tsv.gz; cmd="scripts/portal/adv_scrape.py fetch --hours $H"
+          else
+            f=data/portal/$SITE/sample.tsv.gz; cmd="scripts/portal/unt_scrape.py fetch --site $SITE --hours $H"
+          fi
+          if [ ! -f "$f" ]; then echo "::notice::$f not on the branch yet; nothing to do"; exit 0; fi
+          set +e
+          python3 -I $cmd
+          rc=$?
+          if [ $rc = 75 ]; then echo "::warning::$SITE refused us (403/429/challenge); stopped politely"; exit 0; fi
+          exit $rc
+      - if: always() && steps.go.outputs.run == '1'
+        uses: actions/upload-artifact@v4
+        with:
+          name: log-${{ matrix.site }}
+          path: work/portal/${{ matrix.site }}/log.txt
+          if-no-files-found: ignore
+          retention-days: 7
