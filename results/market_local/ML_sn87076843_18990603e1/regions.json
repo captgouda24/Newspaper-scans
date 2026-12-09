@@ -1,0 +1,116 @@
+{
+ "issue": "ML_sn87076843_18990603e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282772:1899060301:0991"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282772:1899060301:0992"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282772:1899060301:0993"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282772:1899060301:0994"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 4,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282772:1899060301:0995"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282772:1899060301:0996"
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 3,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282772:1899060301:0997"
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282772:1899060301:0998"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18990603_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.183,
+    0.493,
+    0.348,
+    0.715
+   ],
+   "ocr_hint": "vaUir. ele-vaUir. Market corrected every week by 13. L. Maudy.\nWheat Ited 71c\nWheat White 72c\nNew Kar Corn -43c\nMixed Corn - 42c\nOats 25c Lard per 100 lbs Gc\nBa",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076843_18990603_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.657,
+    0.088,
+    0.759,
+    0.176
+   ],
+   "ocr_hint": "Country Produce.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076843_18990603_e1_s07",
+   "page_seq": 7,
+   "box": [
+    0.329,
+    0.387,
+    0.917,
+    0.705
+   ],
+   "ocr_hint": "CHEESE Largo white. 9H'8 K\nEGGS-r-Western 15 10\nW'OOr-Domestlo fleece 18 Q 19\nCATTLE Steers. 4 SO 5 00\nSHEEP Common to extra... 4 00 5 25\nHOGS 4 10 4 25\nFLOUR W",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

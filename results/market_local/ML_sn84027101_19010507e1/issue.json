@@ -1,0 +1,111 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84027101_19010507e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.56,
+    0.09,
+    0.69,
+    0.39
+   ],
+   "distant": false,
+   "heading": "Marktberichte. Für den Großverkauf.",
+   "market_place": "Dubuque, Iowa",
+   "date_text": "den 4. Mai",
+   "source_text": null,
+   "note": "Text too small to read reliably; only a few rows are given, and some are uncertain",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Getreide",
+     "grade_text": "Hafer",
+     "price_text": "25@2[7]c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Getreide",
+     "grade_text": "Corn",
+     "price_text": "3[1]@3[5]c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": "Getreide",
+     "commodity_text": "Heu",
+     "grade_text": null,
+     "price_text": "$11.00@1[3].00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Butter, Eier und Käse",
+     "grade_text": "Butter, Dairy",
+     "price_text": "15@18c",
+     "per_text": "per Pfund",
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Dubuque",
+    "state": "IA",
+    "lat": 42.505512,
+    "lon": -90.667314,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.56,
+    0.39,
+    0.69,
+    0.58
+   ],
+   "distant": true,
+   "heading": "Chicago",
+   "market_place": "Chicago",
+   "date_text": "den 4. Mai",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 161.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 8 market column: the Dubuque list (grain, hay, flour, butter, eggs, poultry, vegetables, live stock, provisions) is very small print and mostly unreadable at this resolution, so most of its rows are left out. The Chicago grain and live stock report below it is noted as a wire report only."
+}
