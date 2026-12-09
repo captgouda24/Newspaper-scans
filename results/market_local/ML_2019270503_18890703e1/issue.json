@@ -1,0 +1,58 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_2019270503_18890703e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.0,
+    0.54,
+    0.13,
+    0.86
+   ],
+   "distant": false,
+   "heading": "MARKEDS-TIDENDE",
+   "market_place": "Dannebrog",
+   "date_text": "Den 2den Juli",
+   "source_text": null,
+   "note": "Column cut off at the left edge of page 1; Kornmarkedet, Kvæg og Svin and Produkt-Markedet sections not legible",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Corn",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Dannebrog",
+    "state": "NE",
+    "lat": 41.214337,
+    "lon": -98.45145,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "The Markeds-Tidende column on the far left edge of page 1 is cut off and mostly illegible. It appears to hold Chicago grain and livestock quotes and a Dannebrog produce market. The paper's other pages have no market reports; the Rasmussen price list on page 8 is a store retail ad."
+}
