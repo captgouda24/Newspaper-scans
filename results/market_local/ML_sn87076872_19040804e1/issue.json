@@ -1,0 +1,165 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn87076872_19040804e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.76,
+    0.44,
+    1.0,
+    0.6
+   ],
+   "distant": false,
+   "heading": "Marktberichte. Getreide=Markt.",
+   "market_place": "New Bremen",
+   "date_text": "4. August, 1904",
+   "source_text": "Vorrichtet von The Bracht Co.",
+   "note": "numeric table partly illegible",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Kaffee",
+     "grade_text": "Shoice",
+     "price_text": "10@35",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Butter",
+     "grade_text": null,
+     "price_text": "16-18",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Weizenmehl",
+     "grade_text": null,
+     "price_text": "1.45",
+     "per_text": "per Sack",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Roggenmehl",
+     "grade_text": null,
+     "price_text": "18.00",
+     "per_text": "per Tonne",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Mittlings",
+     "grade_text": null,
+     "price_text": "21.00",
+     "per_text": "per Tonne",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "New Bremen",
+    "state": "OH",
+    "lat": 40.393023,
+    "lon": -84.37667,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.76,
+    0.6,
+    1.0,
+    0.64
+   ],
+   "distant": true,
+   "heading": "Vieh=Bericht.",
+   "market_place": "Cincinnati",
+   "date_text": "3. August",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Cincinnati",
+    "state": "OH",
+    "lat": 39.1034569,
+    "lon": -84.5152726,
+    "miles": 89.4,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.76,
+    0.64,
+    1.0,
+    0.68
+   ],
+   "distant": false,
+   "heading": "Cel=Bericht.",
+   "market_place": null,
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Sellerie",
+     "grade_text": "Nord-Ohio",
+     "price_text": "1.00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Sellerie",
+     "grade_text": "Süd-Ohio",
+     "price_text": "1.90",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "New Bremen",
+    "state": "OH",
+    "lat": 40.393023,
+    "lon": -84.37667,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Numeric grain-price rows in the \"Getreide=Markt\" table (rows of bare numbers, apparently wheat/corn grades by elevator) are too smudged/garbled to confidently assign commodity and bushel price; only the clearly legible lines (Kaffee, Butter, flour/mill prices) were transcribed. No other market reports found in this issue."
+}

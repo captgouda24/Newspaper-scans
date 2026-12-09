@@ -1,0 +1,67 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn86061215_19050801e1",
+ "pages_checked": [
+  4
+ ],
+ "reports": [
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.049,
+    0.06,
+    0.174,
+    0.202
+   ],
+   "distant": true,
+   "heading": "KANSAS CITY MARKET.",
+   "market_place": "Kansas City, Mo.",
+   "date_text": null,
+   "source_text": "This market is furnished by the Moe-Fisher Commission Co., members National Board of Trade, Kansas City, Mo., local office rooms 18 and 19, Leighton bldg., W. M. Clifford, local manager.",
+   "note": "Wire report of a big exchange (grain/provision futures, open-high-low-close); rows not transcribed per rule 5.",
+   "rows": [],
+   "place": {
+    "place": "Kansas City",
+    "state": "MO",
+    "lat": 39.0997266,
+    "lon": -94.5785667,
+    "miles": 175.4,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.049,
+    0.206,
+    0.174,
+    0.411
+   ],
+   "distant": true,
+   "heading": "CHICAGO MARKET.",
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": "This market is furnished by the Cassidy Commission company, members Chicago Board of Trade, local office, rooms 28 and 30, Hofmann block, E. C. French, local manager.",
+   "note": "Wire report of a big exchange (futures table plus Northwestern/primary receipts and shipments); rows not transcribed per rule 5. Report continues below the bottom of the fetched zoom.",
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 253.2,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 6,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "INCOMPLETE: only the page 4 zooms had been pre-fetched. The four flagged regions on page 5 (boxes [0.156,0.692,0.518,0.993] live stock price list; [0.284,0.49,0.429,0.672] feed/grain price list; [0.411,0.238,0.661,0.412] receipts totals; [0.674,0.336,0.812,0.45] auction notice) could not be read: the fetch_page_tiles.py zoom commands were denied by the sandbox (permission denied, 'don't ask' mode), so no images exist for page 5. The first two of those regions look like genuine market price lists (hogs, calves, heifers; corn chop, bran, shelled corn, wheat, oats) and still need transcribing. Page 1 box [0.811,0.543,0.957,0.966] was dropped by the distant filter as a Chicago Live Stock Market wire report."
+}
