@@ -1,0 +1,104 @@
+{
+ "issue": "ML_sn85038229_18711006e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": false,
+   "note": "OCR unreadable: 'NoneType' object has no attribute 'group'",
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775800:1871100601:0165"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9317,
+   "ocr_real_words": 0.771,
+   "ocr_clean": 0.922,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.727,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775800:1871100601:0166"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 3217,
+   "ocr_real_words": 0.783,
+   "ocr_clean": 0.901,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.721,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775800:1871100601:0167"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6254,
+   "ocr_real_words": 0.815,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.788,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775800:1871100601:0168"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038229_18711006_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.852,
+    0.924,
+    0.963,
+    1
+   ],
+   "ocr_hint": "Produce. d. GARVIN & CO,\nFremont, 0., Sept 27, 1871,",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038229_18711006_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.649,
+    0.706,
+    0.772,
+    0.955
+   ],
+   "ocr_hint": "Cheese ...lie i Potatoes new...... .50\nTallow perlb sc Feathers per lb 75c\nOats 30aJ2c\n...81.50 i\nTimothysced.. $3.004.00 Hay per ton iH.OtaJl 0.00\nSpring Wheat",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [
+  1
+ ],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

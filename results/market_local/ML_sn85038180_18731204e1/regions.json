@@ -1,0 +1,99 @@
+{
+ "issue": "ML_sn85038180_18731204e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5351,
+   "ocr_real_words": 0.88,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.876,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_konscak_ver01:data:sn85038180:00296029014:1873120401:0109"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3445,
+   "ocr_real_words": 0.877,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.877,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_konscak_ver01:data:sn85038180:00296029014:1873120401:0110"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3937,
+   "ocr_real_words": 0.915,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.925,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_konscak_ver01:data:sn85038180:00296029014:1873120401:0111"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7855,
+   "ocr_real_words": 0.84,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.813,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_konscak_ver01:data:sn85038180:00296029014:1873120401:0112"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038180_18731204_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.378,
+    0.592,
+    0.505,
+    0.803
+   ],
+   "ocr_hint": "COUNTRY PRODUCE,\nFAMILY GROCERIES,\nCANNED GOODS,\nBREAKFAST BACON,\nSUGAR-CURED HAMS,\nFRESH MEATS\nMAIN STREET,\nOpposite Pixfolio Square.\nmarch20,'7S tf.\nE. J. PAY",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
