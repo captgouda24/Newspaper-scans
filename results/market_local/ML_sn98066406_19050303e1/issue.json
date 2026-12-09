@@ -1,0 +1,41 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn98066406_19050303e1",
+ "pages_checked": [
+  5
+ ],
+ "reports": [
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.511,
+    0.63,
+    0.755,
+    1.0
+   ],
+   "distant": true,
+   "heading": "DETROIT.",
+   "market_place": "Detroit",
+   "date_text": null,
+   "source_text": null,
+   "note": "Wire grain/produce market report; noted from the pre-locate OCR (region dropped by the distant filter, no zoom fetched). Yale is about 55 miles from Detroit, so no rows transcribed.",
+   "rows": [],
+   "place": {
+    "place": "Detroit",
+    "state": "MI",
+    "lat": 42.331427,
+    "lon": -83.0457538,
+    "miles": 56.6,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "The single flagged region (page 5, 0.188/0.572-0.351/0.723) is a news item, \"NEW BUSINESS STARTED\", about the Empire Produce Co. of Port Huron opening a Yale branch that will buy butter, cream, eggs, poultry, hides, pelts, furs and wool; it names no prices, so it is not a market report. No local market report in this issue. The only market matter is the Detroit wire report on page 2, recorded as distant with no rows."
+}
