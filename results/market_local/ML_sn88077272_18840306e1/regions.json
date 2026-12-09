@@ -1,0 +1,121 @@
+{
+ "issue": "ML_sn88077272_18840306e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7823,
+   "ocr_real_words": 0.851,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.829,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:0029602725A:1884030601:0363"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 9648,
+   "ocr_real_words": 0.809,
+   "ocr_clean": 0.934,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.771,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:0029602725A:1884030601:0364"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7461,
+   "ocr_real_words": 0.928,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.936,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:0029602725A:1884030601:0365"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 10570,
+   "ocr_real_words": 0.912,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.917,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:0029602725A:1884030601:0366"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88077272_18840306_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.618,
+    0.21,
+    0.745,
+    0.378
+   ],
+   "ocr_hint": "PRODUCE\ntaken in exchange for groceries. Give\nme a call, and try my prices and goods.\nEaton, Dec. 20, '83-ly\nFITS CANBE CURED.\nREAD the following testimonials\na",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88077272_18840306_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.388,
+    0.68,
+    0.514,
+    0.862
+   ],
+   "ocr_hint": "Prices of Eaton Dealers.\nWheat, 95c.\nCorn, old, 45c.\nCorn, new, 35c.\nBuckwheat, 6c.\nRye, per bushel, 65c.\nEgg, per dozen, 18c.\nLard, per pound, 12ic.\nSalt, per ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 2,
+  "regions_added": 0,
+  "cost_usd": 0.00501,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
