@@ -1,0 +1,224 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85049554_19090301e1",
+ "pages_checked": [
+  1,
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.03,
+    0.05,
+    0.14,
+    0.3
+   ],
+   "distant": true,
+   "heading": "SHARP WHEAT SLUMP",
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 270.7,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.14,
+    0.05,
+    0.25,
+    0.08
+   ],
+   "distant": true,
+   "heading": "Eggs—Poultry (New York produce, end of report)",
+   "market_place": "New York",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 982.5,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.14,
+    0.08,
+    0.25,
+    0.12
+   ],
+   "distant": true,
+   "heading": "Liverpool Grain.",
+   "market_place": "Liverpool",
+   "date_text": "March 1",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Liverpool",
+    "state": null,
+    "lat": null,
+    "lon": null,
+    "miles": null,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.25,
+    0.05,
+    0.37,
+    0.7
+   ],
+   "distant": true,
+   "heading": "CATTLE STRONG",
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 270.7,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.36,
+    0.26,
+    0.48,
+    0.34
+   ],
+   "distant": true,
+   "heading": "Chicago Horse Market.",
+   "market_place": "Chicago",
+   "date_text": "March 1",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 270.7,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.36,
+    0.34,
+    0.48,
+    0.43
+   ],
+   "distant": true,
+   "heading": "Kansas City Livestock.",
+   "market_place": "Kansas City",
+   "date_text": "March 1",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Kansas City",
+    "state": "MO",
+    "lat": 39.0997266,
+    "lon": -94.5785667,
+    "miles": 220.9,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.36,
+    0.43,
+    0.48,
+    0.51
+   ],
+   "distant": true,
+   "heading": "St. Louis Livestock.",
+   "market_place": "St. Louis",
+   "date_text": "March 1",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Saint Louis",
+    "state": "MO",
+    "lat": 38.6272733,
+    "lon": -90.1978889,
+    "miles": 275.5,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.36,
+    0.51,
+    0.48,
+    0.6
+   ],
+   "distant": true,
+   "heading": "South Omaha Livestock.",
+   "market_place": "South Omaha",
+   "date_text": "March 1",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "South Omaha",
+    "state": "NE",
+    "lat": 41.2105544,
+    "lon": -95.9625144,
+    "miles": 167.5,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 6,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "All market reports seen are big-exchange wire reports. The grain and cattle reports on page 8 are only partly shown, so their bboxes are estimates. The money market and New York exchange items were skipped. Page 1 has only a contents index."
+}
