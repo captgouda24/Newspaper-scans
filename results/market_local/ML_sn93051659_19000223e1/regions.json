@@ -1,0 +1,108 @@
+{
+ "issue": "ML_sn93051659_19000223e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7429,
+   "ocr_real_words": 0.937,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.95,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:oru:batch_oru_pearsoll_ver01:data:sn93051659:00295868788:1900022301:0218"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5016,
+   "ocr_real_words": 0.901,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.902,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:oru:batch_oru_pearsoll_ver01:data:sn93051659:00295868788:1900022301:0219"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5956,
+   "ocr_real_words": 0.936,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.949,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:oru:batch_oru_pearsoll_ver01:data:sn93051659:00295868788:1900022301:0220"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8455,
+   "ocr_real_words": 0.952,
+   "ocr_clean": 0.996,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.968,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:oru:batch_oru_pearsoll_ver01:data:sn93051659:00295868788:1900022301:0221"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn93051659_19000223_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.821,
+    0.411,
+    0.95,
+    0.969
+   ],
+   "ocr_hint": "Eggs 20c.\nCheese Native, 16o.\nPoultry 13 14c; dressed, 1415c.\nHay Puget Sound timothy, $12.00;\nchoice Eastern Washington timothy,\n$18.0019.00\nCorn Whole, $23.00",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn93051659_19000223_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.734,
+    0.146,
+    0.858,
+    0.291
+   ],
+   "ocr_hint": "Just been corrected by an Imperial\nedict Our own Is forced to dropfa\nleap year in 1900 to be with the sun.\nMr. Bundy 's solution of the vexed\nproblem Is tbe int",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}

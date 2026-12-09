@@ -1,0 +1,96 @@
+{
+ "issue": "ML_sn83025797_19000113e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6466,
+   "ocr_real_words": 0.927,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.923,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:scu:batch_scu_kikideville_ver02:data:sn83025797:00294558524:1900011301:0001"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3135,
+   "ocr_real_words": 0.623,
+   "ocr_clean": 0.851,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.541,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:scu:batch_scu_kikideville_ver02:data:sn83025797:00294558524:1900011301:0002"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3285,
+   "ocr_real_words": 0.628,
+   "ocr_clean": 0.823,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.528,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:scu:batch_scu_kikideville_ver02:data:sn83025797:00294558524:1900011301:0003"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5828,
+   "ocr_real_words": 0.912,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.901,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:scu:batch_scu_kikideville_ver02:data:sn83025797:00294558524:1900011301:0004"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83025797_19000113_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.395,
+    0.56,
+    0.693,
+    0.739
+   ],
+   "ocr_hint": "Prevailing Prices otf Golton, Grain and\nniARI^OTTE COTTON MARKET. A. L. announces that they have __e\nThese figures represent prices paid to\nwagons:\nStrict good ",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}

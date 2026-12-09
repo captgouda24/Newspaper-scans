@@ -1,0 +1,108 @@
+{
+ "issue": "ML_sn90051300_18990525e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 3940,
+   "ocr_real_words": 0.891,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.887,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:cohi:batch_cohi_jasper_ver01:data:sn90051300:00340586104:1899052501:0229"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9632,
+   "ocr_real_words": 0.843,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.822,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:cohi:batch_cohi_jasper_ver01:data:sn90051300:00340586104:1899052501:0230"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6905,
+   "ocr_real_words": 0.845,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.819,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:cohi:batch_cohi_jasper_ver01:data:sn90051300:00340586104:1899052501:0231"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4116,
+   "ocr_real_words": 0.858,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.845,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:cohi:batch_cohi_jasper_ver01:data:sn90051300:00340586104:1899052501:0232"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn90051300_18990525_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.473,
+    0.257,
+    0.607,
+    0.448
+   ],
+   "ocr_hint": "the range of prices on the Denver\nmVket:\nGood to choice steers, corn\nted $4.50(44.75\nGood to choice cows and\nheifers, corn fed 3.50(44.00\nChoice steers, 1,100 t",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn90051300_18990525_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.736,
+    0.792,
+    0.953,
+    0.888
+   ],
+   "ocr_hint": "i Highest Prices Paid 1",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}
