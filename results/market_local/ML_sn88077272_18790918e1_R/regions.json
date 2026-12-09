@@ -1,0 +1,125 @@
+{
+ "issue": "ML_sn88077272_18790918e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4885,
+   "ocr_real_words": 0.672,
+   "ocr_clean": 0.93,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.638,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027236:1879091801:0383"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6918,
+   "ocr_real_words": 0.604,
+   "ocr_clean": 0.876,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.54,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027236:1879091801:0384"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5604,
+   "ocr_real_words": 0.425,
+   "ocr_clean": 0.851,
+   "ocr_digits": 0.071,
+   "ocr_q": 0.369,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027236:1879091801:0385"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 8203,
+   "ocr_real_words": 0.924,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.929,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027236:1879091801:0386"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn88077272_18790918_e1_s04",
+    "box": [
+     0.503,
+     0.549,
+     0.64,
+     0.834
+    ],
+    "ocr_hint": "The Markets.\nCINCINNATI. Floor Winter family, 4 50(9\n4 80; fancy, ti(k6 50; patent, M 756 60; spring,\nS 50; extra, f4t 23; superfine, (3(33 50. Rre\ndour. S3 15V",
+    "distant_cities": [
+     "cincinnati"
+    ]
+   },
+   {
+    "page_seq": 4,
+    "page_id": "sn88077272_18790918_e1_s04",
+    "box": [
+     0.505,
+     0.492,
+     0.638,
+     0.617
+    ],
+    "ocr_hint": "The Markets.\nCINCINNATI. Floor Winter family, 4 50(9\n4 80; fancy, ti(k6 50; patent, M 756 60; spring,\nS 50; extra, f4t 23; superfine, (3(33 50. Rre\ndour. S3 15V",
+    "distant_cities": [
+     "cincinnati"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00639,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
