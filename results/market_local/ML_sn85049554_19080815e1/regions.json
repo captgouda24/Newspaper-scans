@@ -1,0 +1,198 @@
+{
+ "issue": "ML_sn85049554_19080815e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6047,
+   "ocr_real_words": 0.948,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.952,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4919,
+   "ocr_real_words": 0.946,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.94,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5933,
+   "ocr_real_words": 0.954,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.955,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6086,
+   "ocr_real_words": 0.935,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.932,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5719,
+   "ocr_real_words": 0.944,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.067,
+   "ocr_q": 0.944,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5411,
+   "ocr_real_words": 0.946,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.954,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5159,
+   "ocr_real_words": 0.934,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.938,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 6,
+   "ocr_words": 6417,
+   "ocr_real_words": 0.945,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.127,
+   "ocr_q": 0.922,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85049554_19080815_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.731,
+    0.419,
+    0.865,
+    0.576
+   ],
+   "ocr_hint": "Markets and Genaral Nawot\nC\u201e R. I. & P. Rumor Scares Mar Market. -\nket. Market.\nWheat Market Easy.\nCorn Active But WealU ',\n0 Cattle Market Fair.\nHogs a Nickel ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85049554_19080815_e1_s08",
+   "page_seq": 8,
+   "box": [
+    0.015,
+    0.121,
+    0.149,
+    0.303
+   ],
+   "ocr_hint": "Report\u2014Oats Markets Too, Was Ac\u00ad\ntive and Weak\u2014Dullness in Provis\u00ad\nions, But Prices Were Firm.\nChicago, Aug. 15.\u2014Wheat was active\nand easy at the opening today,",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85049554_19080815_e1_s08",
+   "page_seq": 8,
+   "box": [
+    0.372,
+    0.625,
+    0.499,
+    0.873
+   ],
+   "ocr_hint": "Marshalltown prices on livestock\nGood cows and heifers\u20142.50 to 3.00.\nFair cows and heifers\u20142.00 to 2.25.\nPoor cows and heifers\u20141.00 to 1.75.\nBulls\u20142.00 to 3.00.",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 8,
+    "page_id": "sn85049554_19080815_e1_s08",
+    "box": [
+     0.011,
+     0.397,
+     0.237,
+     0.596
+    ],
+    "ocr_hint": "Chicago Produce.\nPork\u2014Sept., 15.07%. A'\nLard\u20149.30. 7\nRibs\u20148.70@8 72%. v'\nRye\u2014Cash, 78 *-V\nBarley\u201462@65.\nTimonthy\u2014Sept., 3.G0@3.75.\nPoultry\u2014'Weak turkeys, 14 chi",
+    "distant_cities": [
+     "chicago"
+    ]
+   },
+   {
+    "page_seq": 8,
+    "page_id": "sn85049554_19080815_e1_s08",
+    "box": [
+     0.012,
+     0.742,
+     0.235,
+     0.994
+    ],
+    "ocr_hint": "Kansas City Grain.\nWheat\u2014September, 87% No. 2 hard\n$9 @97.\niCorn\u2014(September, 69% No. 2 mixed,\n$%\u2022'.\"\nOats\u2014(No. 2 white, 47@48.\nSt. Louib Grain.*\nWheat\u2014ISeptembe",
+    "distant_cities": [
+     "kansas city",
+     "liverpool",
+     "new york",
+     "st louis"
+    ]
+   }
+  ]
+ }
+}
