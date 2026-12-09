@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn84029838_18910206e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8902,
+   "ocr_real_words": 0.915,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.919,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_cessna_ver01:data:sn84029838:00237283120:1891020601:0021"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7973,
+   "ocr_real_words": 0.854,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.83,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_cessna_ver01:data:sn84029838:00237283120:1891020601:0022"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5293,
+   "ocr_real_words": 0.891,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.885,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_cessna_ver01:data:sn84029838:00237283120:1891020601:0023"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 8783,
+   "ocr_real_words": 0.888,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.88,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_cessna_ver01:data:sn84029838:00237283120:1891020601:0024"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84029838_18910206_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.289,
+    0.91,
+    0.418,
+    0.999
+   ],
+   "ocr_hint": "proofs, market quotations, there exists\nno doubt. George E. .Newell, in Prairie",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84029838_18910206_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.507,
+    0.717,
+    0.634,
+    0.916
+   ],
+   "ocr_hint": "BUTTER Choice creamery.. a 23\nCnEESE Full cream. '-'l 10\nEGGS Choice. I'M 19\nBACON Hams - 10 11\nLABI) P-sa 6\"i\nPOTATOES.. K a 100\nCATTLE Chipping steers.... 4 0",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

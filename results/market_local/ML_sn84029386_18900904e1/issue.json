@@ -1,0 +1,17 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84029386_18900904e1",
+ "pages_checked": [
+  1
+ ],
+ "reports": [],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [
+   3,
+   4
+  ],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 1 region (0.305,0.357-0.445,0.515) is a prose weekly trade review (Dun-style: Boston, Philadelphia, Chicago, etc. business conditions and money rates), not a market report; skipped. Page 2 had no flagged regions. Pages 3 and 4 have no OCR and need overviews per rule 4, but no overviews were pre-fetched and the fetch command could not be run (Bash permission denied in this session), so pages 3 and 4 were NOT checked; this issue should be re-read for those pages."
+}
