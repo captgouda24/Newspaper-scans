@@ -1,0 +1,104 @@
+{
+ "issue": "ML_sn85026034_18750507e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9315,
+   "ocr_real_words": 0.877,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.861,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11507,
+   "ocr_real_words": 0.791,
+   "ocr_clean": 0.892,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.721,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9212,
+   "ocr_real_words": 0.784,
+   "ocr_clean": 0.914,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.732,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8023,
+   "ocr_real_words": 0.686,
+   "ocr_clean": 0.869,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.609,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026034_18750507_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.421,
+    0.675,
+    0.538,
+    0.828
+   ],
+   "ocr_hint": "Local Produce Market.\nFINDLAY, Ohio, May 6, 1875.\nButter, 12 to 10 cents.\nClover Seed 10c. per pound.\nTimothy Seed, $2.00(2...'.-,.\ns\niiiies, grceu. o cents.\nHi",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00503,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
