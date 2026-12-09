@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn85026309_18700803e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9772,
+   "ocr_real_words": 0.809,
+   "ocr_clean": 0.942,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.778,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7967,
+   "ocr_real_words": 0.854,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.839,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7835,
+   "ocr_real_words": 0.895,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.887,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7560,
+   "ocr_real_words": 0.817,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.796,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026309_18700803_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.808,
+    0.107,
+    0.932,
+    0.225
+   ],
+   "ocr_hint": "Cheese lsntxs Bran 20\nFirm 11(15 Shorts 3D\nFlour (saperflnei ti.nr Middlings, per 100.. . . 2.00\nFish (mackerel) 15 -.fn Tallow sln\nDried beef y,j,.i.l Meal 1.1",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00174,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

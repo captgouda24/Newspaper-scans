@@ -1,0 +1,126 @@
+{
+ "issue": "ML_sn85038115_18700705e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8285,
+   "ocr_real_words": 0.876,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.868,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8893,
+   "ocr_real_words": 0.83,
+   "ocr_clean": 0.939,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.796,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 7994,
+   "ocr_real_words": 0.753,
+   "ocr_clean": 0.916,
+   "ocr_digits": 0.086,
+   "ocr_q": 0.704,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7775,
+   "ocr_real_words": 0.792,
+   "ocr_clean": 0.933,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.755,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18700705_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.037,
+    0.744,
+    0.169,
+    0.852
+   ],
+   "ocr_hint": "tonsof hay 15,510; clover 1,801 acres,!, -25\n'. 8 J acres plowed under for manure ; flax\n11 acres, . 61 :; bushels of seed , and 513\n. pounds of fiber, potatoes",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18700705_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.377,
+    0.692,
+    0.506,
+    0.897
+   ],
+   "ocr_hint": "WOODSFIELD PRODUCE MARKET\nCOBBSCTFn WRBITtiT ' -\n, S4Tca'rAT. July 2, 1870.-\nWheat .!per buahel. 90at 15\nFlour per barrel 6,006,50\nFloor per hundred.; 3,003,25\n",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18700705_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.493,
+    0.046,
+    0.622,
+    0.208
+   ],
+   "ocr_hint": "lacky atl 40. Corn a shade firm-\nor; suies ai OJ2,.mostly tie! J at Sjc. U.its\ndull and 10 lower:\"' 54a60c for' TfiffttBil\nmixpd .to choice white. Rye steadvat\n",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00403,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

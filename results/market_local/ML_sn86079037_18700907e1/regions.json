@@ -1,0 +1,94 @@
+{
+ "issue": "ML_sn86079037_18700907e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5536,
+   "ocr_real_words": 0.742,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.725,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5131,
+   "ocr_real_words": 0.835,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.827,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5442,
+   "ocr_real_words": 0.766,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.744,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5472,
+   "ocr_real_words": 0.711,
+   "ocr_clean": 0.922,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.669,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn86079037_18700907_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.441,
+    0.463,
+    0.584,
+    0.672
+   ],
+   "ocr_hint": "can only be corrected by the\npeople the voters and at the\nnext election in this State is\nthe most proper time to correct\na great portion of it. The Con Congress",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00696,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
