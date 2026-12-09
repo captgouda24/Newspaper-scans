@@ -1,0 +1,104 @@
+{
+ "issue": "ML_sn87076843_18931202e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282796:1893120201:1173"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282796:1893120201:1174"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282796:1893120201:1175"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282796:1893120201:1176"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282796:1893120201:1177"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282796:1893120201:1178"
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282796:1893120201:1179"
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282796:1893120201:1180"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18931202_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.033,
+    0.816,
+    0.2,
+    0.947
+   ],
+   "ocr_hint": "Lard Dor 100 Its ............. JOo\nBulla 0r.t\"2K.c\nSteers .-into c\nCows...... , 02 to 02KO\nCalves (dressod)i 6)4 to7o\nCalvcs(livis). x-.-J?\nf'Attln... 2to8M\nPor",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076843_18931202_e1_s07",
+   "page_seq": 7,
+   "box": [
+    0.479,
+    0.527,
+    0.731,
+    0.845
+   ],
+   "ocr_hint": "FLOUR 8 2 31 ffl 4 BO\nWHEAT No. 2 Ked Winter... L7Ji \"i 09'4\nCORN-No. 2. 4Vi3 4514\ni rt . n.. -.IT. 1 ... . 'J-. . art\ni jiLa ixc-u ni'biuru -w \"\nRYE WCBtCm ra ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

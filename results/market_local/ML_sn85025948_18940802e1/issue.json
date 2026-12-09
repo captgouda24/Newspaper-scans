@@ -1,0 +1,155 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85025948_18940802e1",
+ "pages_checked": [
+  10
+ ],
+ "reports": [
+  {
+   "page_seq": 10,
+   "bbox": [
+    0.64,
+    0.3,
+    0.8,
+    0.88
+   ],
+   "distant": false,
+   "heading": "Columbus Marktbericht",
+   "market_place": "Columbus, O.",
+   "date_text": "31. Juli 1894",
+   "source_text": "Berichtet fuer den \"Westboten\" von P. Theodo & Co.",
+   "note": "prices too small to read at this scale",
+   "rows": [
+    {
+     "section": "Mehl",
+     "commodity_text": "Weizenmehl",
+     "grade_text": "per Sack",
+     "price_text": "?",
+     "per_text": "per Sack",
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Columbus",
+    "state": "OH",
+    "lat": 39.962762,
+    "lon": -82.996291,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 10,
+   "bbox": [
+    0.81,
+    0.13,
+    0.99,
+    0.62
+   ],
+   "distant": true,
+   "heading": "Cincinnati Marktbericht",
+   "market_place": "Cincinnati",
+   "date_text": "31. Juli 1894",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Cincinnati",
+    "state": "OH",
+    "lat": 39.1034569,
+    "lon": -84.5152726,
+    "miles": 100.4,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 10,
+   "bbox": [
+    0.81,
+    0.63,
+    0.99,
+    0.76
+   ],
+   "distant": true,
+   "heading": "Auswaertige Maerkte (Chicago)",
+   "market_place": "Chicago",
+   "date_text": "31. Juli 1894",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 275.7,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 10,
+   "bbox": [
+    0.81,
+    0.76,
+    0.99,
+    0.85
+   ],
+   "distant": true,
+   "heading": "Auswaertige Maerkte (Buffalo)",
+   "market_place": "Buffalo",
+   "date_text": "31. Juli 1894",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Buffalo",
+    "state": "NY",
+    "lat": 42.8864468,
+    "lon": -78.8783689,
+    "miles": 293.7,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 10,
+   "bbox": [
+    0.81,
+    0.85,
+    0.99,
+    0.99
+   ],
+   "distant": true,
+   "heading": "Auswaertige Maerkte (Toledo)",
+   "market_place": "Toledo",
+   "date_text": "31. Juli 1894",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Toledo",
+    "state": "OH",
+    "lat": 41.6639383,
+    "lon": -83.555212,
+    "miles": 121.1,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Prices on page 10 are too small to read at this scale. The Columbus report has a single placeholder row. A Pittsburg section under Auswaertige Maerkte is not transcribed. Bboxes are estimates."
+}
