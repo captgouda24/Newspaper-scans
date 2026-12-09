@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85038153_19010510e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5955,
+   "ocr_real_words": 0.935,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.949,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_odoric_ver01:data:sn85038153:00415665854:1901051001:0051"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 7444,
+   "ocr_real_words": 0.886,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.884,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_odoric_ver01:data:sn85038153:00415665854:1901051001:0052"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5718,
+   "ocr_real_words": 0.905,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.902,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_odoric_ver01:data:sn85038153:00415665854:1901051001:0053"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4730,
+   "ocr_real_words": 0.902,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.898,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_odoric_ver01:data:sn85038153:00415665854:1901051001:0054"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038153_19010510_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.389,
+    0.701,
+    0.586,
+    0.97
+   ],
+   "ocr_hint": "Corrected by Carter Brothers, -; '\n. Bacon, smoked, 8c\nBeeswax. 20c , .\nButter, choice yellow 139tc.'\nYoung chickens, live, per t, .c\nEggs, per dosen, 10c\nHoney",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85038153_19010510_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.422,
+    0.556,
+    0.554,
+    0.642
+   ],
+   "ocr_hint": "Markets Twice-a-Weekl",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
