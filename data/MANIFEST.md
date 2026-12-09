@@ -182,3 +182,11 @@ GitHub: https://github.com/captgouda24/Newspaper-scans (public since 2026-12-05)
 | `output/analysis_panel/panel.csv.gz` | 3.3M | `8edc0227038d288a` | `commodities.py panel`: 329,402 place-date quotes (identical quotes printed by several papers merged), 666 places. | claude/analysis-panel |
 | `output/analysis_panel/rows_summary.json` | 5K | n/a | Counts by schema, product, place tier, decade, state, repair outcome, side. | claude/analysis-panel |
 | `output/analysis_panel/typos/` | 12M | n/a | Reader- and printer-typo analysis of the panel: first/check reading pairs, spike flags, leading-zero tests, compositor-error tests, cross-paper reprints, scripts in `code/`; see `notes/typos.md`. Our output. | claude/analysis-panel |
+
+## Population and transport cost for the price panel (2026-12-09)
+| File | Size | SHA-256 (16) | Source / how produced | Branch |
+|---|---|---|---|---|
+| `data/raw/population/county2010_hist_pops.xlsx` | 9.2M | see `sha256sum` (md5 `73ceb2443b00e0d2`) | County population 1790-2010 on fixed 2010 boundaries, Schroeder (2016), CC BY 4.0, doi:10.13020/D6XW2H (U. Minnesota Conservancy); `Schroeder_HistPopEst_1790-2010.pdf` is its documentation | claude/analysis-panel |
+| `data/raw/population/cesta_1790-2010_MASTER.csv` | 2.2M | md5 `ad9c9b6304efd70e` | Historical US city populations 1790-2010, Stanford CESTA (github.com/cestastanford/historical-us-city-populations), public domain per its README; mostly places reaching 2,500 | claude/analysis-panel |
+| `output/analysis_panel/population/dh_cost_to_markets.csv` (+ `_ids.csv`) | 11M | n/a | Least-cost freight ($/ton, 1890 counties, 1890 rates) from every county to 23 market counties, each decade network 1830-1920, extracted from Donaldson & Hornbeck (2016) `NSFtranspCost.dta` (HF `maps/nber/DH2015.rar`) | claude/analysis-panel |
+| `output/analysis_panel/population/` (README, script, results.csv, panel, spreads, papers, coverage) | 3M | n/a | Exploratory regressions of local prices on county/town population and freight cost to Chicago; see its README. Our output. | claude/analysis-panel |
