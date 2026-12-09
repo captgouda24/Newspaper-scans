@@ -1,0 +1,129 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_2010270504_19150302e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.5,
+    0.69,
+    0.65,
+    0.73
+   ],
+   "distant": true,
+   "heading": "Wheat dropped five cents on the Chicago market",
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 679.9,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 5,
+   "bbox": [
+    0.5,
+    0.92,
+    0.65,
+    0.96
+   ],
+   "distant": false,
+   "heading": "FOR CATTLE HIDES",
+   "market_place": null,
+   "date_text": null,
+   "source_text": "NORTH PLATTE JUNK CO.",
+   "note": null,
+   "rows": [
+    {
+     "section": "we pay",
+     "commodity_text": "CATTLE HIDES",
+     "grade_text": "Not Frozen",
+     "price_text": "12½ Cents Up.",
+     "per_text": null,
+     "side": "buying",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "North Platte",
+    "state": "NE",
+    "lat": 41.132507,
+    "lon": -100.763969,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.52,
+    0.77,
+    0.66,
+    0.81
+   ],
+   "distant": false,
+   "heading": "WE PAY",
+   "market_place": null,
+   "date_text": null,
+   "source_text": "NORTH PLATTE JUNK CO.",
+   "note": null,
+   "rows": [
+    {
+     "section": "WE PAY",
+     "commodity_text": "DRY BONES",
+     "grade_text": null,
+     "price_text": "$10",
+     "per_text": "PER TON",
+     "side": "buying",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "North Platte",
+    "state": "NE",
+    "lat": 41.132507,
+    "lon": -100.763969,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "source": "bulk OCR"
+ },
+ "notes": "Skipped as retail ads: R. N. Lamb flour/apples/feed prices (p5) and G. A. Baylies apples (p8). Skipped local items on individual sales (p4: A. Samelson's eight hogs for $347.20; G. Shoup's steers bought at $82.50 per head)."
+}
