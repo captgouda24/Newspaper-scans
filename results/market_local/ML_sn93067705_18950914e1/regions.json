@@ -1,0 +1,134 @@
+{
+ "issue": "ML_sn93067705_18950914e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6366,
+   "ocr_real_words": 0.938,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.944,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:scu:batch_scu_drinksmall_ver01:data:sn93067705:00237280829:1895091401:0284"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3654,
+   "ocr_real_words": 0.831,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.808,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:scu:batch_scu_drinksmall_ver01:data:sn93067705:00237280829:1895091401:0285"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3788,
+   "ocr_real_words": 0.835,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.808,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:scu:batch_scu_drinksmall_ver01:data:sn93067705:00237280829:1895091401:0286"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 6,
+   "ocr_words": 8159,
+   "ocr_real_words": 0.844,
+   "ocr_clean": 0.941,
+   "ocr_digits": 0.058,
+   "ocr_q": 0.811,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:scu:batch_scu_drinksmall_ver01:data:sn93067705:00237280829:1895091401:0287"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn93067705_18950914_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.556,
+    0.3,
+    0.714,
+    0.476
+   ],
+   "ocr_hint": "- corn 40; do yellow corn 11.\n1 Oats-Firm; No. white western 26 1-2@27;\ne No. 2 mixed western 24@24%.\ny Rye-Dull; No. 2, 44@45.\n- -5.00.\nn CHARLOTTE PRODUCE MAR",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn93067705_18950914_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.561,
+    0.512,
+    0.715,
+    0.805
+   ],
+   "ocr_hint": "s The quotations are: Prime 5 a5);; Good\n4 a AM:~ Fair 3y1a3%: Common 2%a3.\neFRIET4 AND v-E'GETAILLEs.\nn Lemons.. 36;0'. per box 4.50. Ratisins.loose.\ne per box",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "box": [
+     0.588,
+     0.094,
+     0.689,
+     0.189
+    ],
+    "ocr_hint": "THE MARKETS.\nNEW YORE COTTON FUTURES.",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.0078,
+  "audit": false
+ }
+}
