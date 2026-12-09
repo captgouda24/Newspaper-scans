@@ -1,0 +1,76 @@
+{
+ "issue": "ML_sn84029671_18950201e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_douglas_ver01:data:sn84029671:00212473285:1895020101:0402"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_douglas_ver01:data:sn84029671:00212473285:1895020101:0403"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_douglas_ver01:data:sn84029671:00212473285:1895020101:0404"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_douglas_ver01:data:sn84029671:00212473285:1895020101:0405"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84029671_18950201_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.816,
+    0.037,
+    0.956,
+    0.187
+   ],
+   "ocr_hint": "bnt they produce enormously. Had I\nplanted a few acres more of his -oats,\nwheat, corn, potatoes, grass and clover\nseeds, I would have had to double the\ncapacity",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84029671_18950201_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.415,
+    0.689,
+    0.796,
+    0.982
+   ],
+   "ocr_hint": "THE GENERAL MARKETS.\nCATTLE Best beeves t 3 70 & 4 80\nStochers 2 00 3 25\nNative cows 2 20 3 45\nHOGS Good to choice heavy... 4 90 4 17V4\nWHEAT No. 2 red 50 51\nNo",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
