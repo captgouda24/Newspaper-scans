@@ -1,0 +1,171 @@
+{
+ "issue": "ML_sn84027183_18710105e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4116,
+   "ocr_real_words": 0.847,
+   "ocr_clean": 0.923,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.798,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6419,
+   "ocr_real_words": 0.901,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.887,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6362,
+   "ocr_real_words": 0.877,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.866,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2785,
+   "ocr_real_words": 0.832,
+   "ocr_clean": 0.945,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.803,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4808,
+   "ocr_real_words": 0.781,
+   "ocr_clean": 0.899,
+   "ocr_digits": 0.058,
+   "ocr_q": 0.717,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6948,
+   "ocr_real_words": 0.878,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.854,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7393,
+   "ocr_real_words": 0.804,
+   "ocr_clean": 0.923,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.758,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4735,
+   "ocr_real_words": 0.913,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.902,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027183_18710105_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.819,
+    0.859,
+    0.98,
+    0.971
+   ],
+   "ocr_hint": "OATS-No. 1 .42 $ .*i\nRYE\u2014No. 1 U... .70 A .71\nBARLEY-Ho.$. 19 S l.tt .00\nHOGtt\u2014Dressed. 7.00 8\nFLOUB-XX Spring M.s O W\nWHEAT\u2014No. lRed Wtnter.. *i $4 S 1$",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "page_id": "sn84027183_18710105_e1_s01",
+    "box": [
+     0.776,
+     0.589,
+     0.941,
+     0.736
+    ],
+    "ocr_hint": "In Chicago market, day before j*)} j*)}terday, -\nterday, j*)}terday, wheat active and higuef,\n#1.1 (i^sh eurnb^^ckmPTfstiTng,\n41 ct*. bid on some qualities eats",
+    "distant_cities": [
+     "chicago"
+    ]
+   },
+   {
+    "page_seq": 2,
+    "page_id": "sn84027183_18710105_e1_s02",
+    "box": [
+     0.821,
+     0.567,
+     0.951,
+     0.708
+    ],
+    "ocr_hint": ".VU THE MARKETS*\n.? NEW YORK, Dee.\nBKHTCATTLK\u2014ifai* to Fciw$414 8\u00b0\nIlOCiS\u2014Live\nDressed..\n8HEEP\nCOTTON\u2014Middling\nFLOUtt\u2014Extra .v..\nWHEAT\u2014No. 1 Spring, MW.\nRYE\u2014Wes",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}

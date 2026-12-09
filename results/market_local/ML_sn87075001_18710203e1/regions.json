@@ -1,0 +1,101 @@
+{
+ "issue": "ML_sn87075001_18710203e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9768,
+   "ocr_real_words": 0.932,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.945,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7179,
+   "ocr_real_words": 0.823,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.807,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7408,
+   "ocr_real_words": 0.759,
+   "ocr_clean": 0.935,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.725,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 10598,
+   "ocr_real_words": 0.761,
+   "ocr_clean": 0.938,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.729,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87075001_18710203_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.406,
+    0.659,
+    0.53,
+    0.771
+   ],
+   "ocr_hint": "Sheep Live Good to Choic. .... 1 so a s os\nBnTTEB Choic. .... ... 11 w s\nFoiSi-Fresh.. ..... i f4 il\nFlour White Winter Extra., on 3 T 00\nWheat Spring, No. l 1 ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn87075001_18710203_e1_s04",
+    "box": [
+     0.403,
+     0.467,
+     0.531,
+     0.594
+    ],
+    "ocr_hint": "MARKETS.\nNEW YORK.\nBete Cattle Fair to Prim....... ..an lain\nHoos-rLive.. ... a oo ( s it\nSHKKp-r-'r to Prime ... ID AiU\nCottow Viddlinr\nFLorraKvtrs Western ...",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}

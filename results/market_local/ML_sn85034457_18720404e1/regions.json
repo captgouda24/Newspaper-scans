@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn85034457_18720404e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7974,
+   "ocr_real_words": 0.948,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.959,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn85034457:00280774832:1872040401:0187"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 0,
+   "ocr_real_words": 0.0,
+   "ocr_clean": 0.0,
+   "ocr_digits": 0.0,
+   "ocr_q": 0.0,
+   "ocr_band": "no_ocr",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn85034457:00280774832:1872040401:0188"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5526,
+   "ocr_real_words": 0.82,
+   "ocr_clean": 0.936,
+   "ocr_digits": 0.061,
+   "ocr_q": 0.784,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn85034457:00280774832:1872040401:0189"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9301,
+   "ocr_real_words": 0.855,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.846,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn85034457:00280774832:1872040401:0190"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85034457_18720404_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.433,
+    0.262,
+    0.574,
+    0.393
+   ],
+   "ocr_hint": "Best 5 acres of .Corn 1st Premium, $20,00\n2nd Premium, - . lu.OO\nBest 1 acres of Wheat 1st Prem. 10,00\n2nd Premium, ' 5.00\nBest 1 acre of Barley 1st Prem. 6,00\n",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn85034457_18720404_e1_s04",
+    "box": [
+     0.305,
+     0.404,
+     0.452,
+     0.749
+    ],
+    "ocr_hint": "The Markets.\nNEW YORK.\nBeevesPrime...'....\".., 4 12 13\nCommon.. ...... 10\nHogs Drtssed.-.......i....\";...'..'. 53a 574\nCotton Middling...\nf osr iSitrs W astern ",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}
