@@ -1,0 +1,181 @@
+{
+ "issue": "ML_sn85032490_18861116e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5616,
+   "ocr_real_words": 0.803,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.779,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4235,
+   "ocr_real_words": 0.926,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.921,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3240,
+   "ocr_real_words": 0.781,
+   "ocr_clean": 0.934,
+   "ocr_digits": 0.052,
+   "ocr_q": 0.745,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5876,
+   "ocr_real_words": 0.883,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.874,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 6475,
+   "ocr_real_words": 0.67,
+   "ocr_clean": 0.864,
+   "ocr_digits": 0.103,
+   "ocr_q": 0.591,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2749,
+   "ocr_real_words": 0.884,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.87,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5511,
+   "ocr_real_words": 0.889,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.88,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3914,
+   "ocr_real_words": 0.886,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.071,
+   "ocr_q": 0.864,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85032490_18861116_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.175,
+    0.854,
+    0.325,
+    0.95
+   ],
+   "ocr_hint": "Newmarkets",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85032490_18861116_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.311,
+    0.393,
+    0.434,
+    0.477
+   ],
+   "ocr_hint": "MARKETS 15 Y TELEGRAPH.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85032490_18861116_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.431,
+    0.195,
+    0.576,
+    0.313
+   ],
+   "ocr_hint": "rpci)ts Flour. 1C.CO0; wheat. SS.lhO: corn,\n15i CO-1; oats, 113 X0;re 7,043; ba-ley, GI,0\nShirment I:lonr.l70.0.0.vrhet,23,i0..corn,\nIG. 0c0; cats, 13..000, rje",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 5,
+    "page_id": "sn85032490_18861116_e1_s05",
+    "box": [
+     0.299,
+     0.512,
+     0.445,
+     0.651
+    ],
+    "ocr_hint": "N'cw Yoik Grain and Provision-.\nWhe it Firmer, ungraded red, T7-u!; No. 2 red,\n\"lif. elevator, \"iifiS-\"!1, alioat. No. 2 red, Novemter,\n\" Decmber, s4,i5-5.\ncorn",
+    "distant_cities": [
+     "kansas city"
+    ]
+   }
+  ]
+ }
+}
