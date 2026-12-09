@@ -1,0 +1,119 @@
+{
+ "issue": "ML_sn84028194_18730104e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11431,
+   "ocr_real_words": 0.919,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.931,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:00296028988:1873010401:0322"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10052,
+   "ocr_real_words": 0.894,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.895,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:00296028988:1873010401:0323"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 12103,
+   "ocr_real_words": 0.856,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.098,
+   "ocr_q": 0.838,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:00296028988:1873010401:0324"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11990,
+   "ocr_real_words": 0.842,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.832,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:00296028988:1873010401:0325"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028194_18730104_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.539,
+    0.326,
+    0.645,
+    0.437
+   ],
+   "ocr_hint": "potatoes, .. 53\nWhite Wheat. 1 00 1 80\nRed Wheat 1 50 1 70\nBuckwheat 90 1 00\nRvc .. 05\nCorn, shelled 50 60\nButter .. 25 2S\nCheese .. 14 Hi",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028194_18730104_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.54,
+    0.639,
+    0.743,
+    0.857
+   ],
+   "ocr_hint": "and prices are linn. Wc quote: Shorts' 18 00;\ncoarse middlings 20 00: second line do. 84 00: fine\n20 00.\nWheat Market firm. No. 1 red winter nomi nominally -\nna",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00448,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
