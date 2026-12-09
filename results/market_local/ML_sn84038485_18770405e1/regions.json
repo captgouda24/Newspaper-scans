@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn84038485_18770405e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 10522,
+   "ocr_real_words": 0.906,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.9,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9335,
+   "ocr_real_words": 0.744,
+   "ocr_clean": 0.901,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.685,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10748,
+   "ocr_real_words": 0.846,
+   "ocr_clean": 0.951,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.822,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 13374,
+   "ocr_real_words": 0.887,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.87,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "page_id": "sn84038485_18770405_e1_s01",
+    "box": [
+     0.836,
+     0.751,
+     0.975,
+     0.9
+    ],
+    "ocr_hint": "LIVE STOCK\u2014Cattle $9.60 @$10.50\nFLOUR\u2014Oood to Choice.... 6.35\nWHEAT\u2014No. Chicago 1.44\nCORN\u2014Western Mixed 54\nOATS\u2014Weatern and State.. .38 LIVE STOCK\u2014Cattle $9.60 ",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
