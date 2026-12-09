@@ -1,0 +1,85 @@
+{
+ "schema": "market_local/v1",
+ "issue": "ML_sn97058449_19010411e1",
+ "pages_checked": [
+  2,
+  4
+ ],
+ "reports": [
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.45,
+    0.69,
+    0.645,
+    0.95
+   ],
+   "distant": true,
+   "heading": "PORTLAND MARKETS.",
+   "market_place": "Portland",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": []
+  },
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.305,
+    0.47,
+    0.495,
+    0.55
+   ],
+   "distant": false,
+   "heading": "Do You Know That the Seattle Fruit & Produce Company, of Eugene",
+   "market_place": "Eugene",
+   "date_text": "Prices this week",
+   "source_text": null,
+   "note": "Dealer ad with buying prices for poultry and veal; Eugene is near Junction City",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Chickens",
+     "grade_text": null,
+     "price_text": "7c",
+     "per_text": "per pound",
+     "side": "buying",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "veal",
+     "grade_text": null,
+     "price_text": "7c",
+     "per_text": null,
+     "side": "buying",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "geese",
+     "grade_text": null,
+     "price_text": "6c",
+     "per_text": null,
+     "side": "buying",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "ducks",
+     "grade_text": null,
+     "price_text": "7c",
+     "per_text": null,
+     "side": "buying",
+     "legible": true
+    }
+   ]
+  }
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Portland Markets (p2) treated as distant: Portland is the big regional city market, ~100 miles from Junction City; full produce list printed but not transcribed."
+}
