@@ -68,6 +68,24 @@ python3 scripts/lanes.py --who "Your Name" --engine claude --lanes 20
 ```
 This runs 20 headless Claude readers side by side, fed by one feeder, with no permission prompts. It pauses at the usage limit and goes on after the reset. Add `--until 07:30` to stop at a time. One machine can supply about 15 issues a minute (the Library of Congress limit), which keeps about 20-30 Claude readers busy.
 
+**A large Codex plan: use the whole week.** For a big OpenAI plan (Pro tier or larger), on your own computer, from the repository folder (after `python3 scripts/doctor.py --who "Your Name (GPT-6.1 Sol, medium)"` says READY, Codex is installed and you are logged in):
+```
+# Linux / Mac (runs detached: the terminal may be closed). On a Mac write `nohup caffeinate -is python3 ...` to keep it awake.
+nohup python3 scripts/lanes.py --who "Your Name (GPT-6.1 Sol, medium)" --engine codex --auto --every-week --lanes 40 > /dev/null 2>&1 &
+# Windows (Command Prompt; leave the window open, minimized; set Power & sleep to "never" while plugged in)
+start "lanes" /b py scripts\lanes.py --who "Your Name (GPT-6.1 Sol, medium)" --engine codex --auto --every-week --lanes 40
+# to stop it gently, from any terminal (Windows: py scripts\lanes.py ...)
+python3 scripts/lanes.py --who "Your Name (GPT-6.1 Sol, medium)" --stop
+```
+What it does, with nobody watching:
+- **Lane count, `--auto`:** starts at 40 lanes. Every 30 minutes it compares the weekly meter's burn rate with the pace that would reach 97% (`--week-stop-at`) exactly at the weekly reset (percent left / hours left), and moves the count towards it: at most x1.5 or x2/3 a step. It never goes above `--max-lanes` (default: what the computer's memory and cores allow, about 250 MB a lane: about 50 lanes on a 16 GB laptop, 120 on 32 GB, 250 on 64 GB) and starts no lane while memory is short. It raises the count only while the lanes are the limit; when the feed of ready issues is the limit, more lanes would only wait. On repeated errors it drops by a third.
+- **Limits:** a full 5-hour window (if your plan has one) pauses new lanes until it resets. At 97% of the week it lets running readers finish, releases unread issues and, with `--every-week`, sleeps until the weekly reset and starts again. Without `--every-week` it exits.
+- **No exits on a hiccup:** if no work is open, it looks again every 30 minutes. If the feeder crashes, it restarts it (up to 5 times an hour).
+- **Feed:** issues already prepared in bulk (`market_local/bulk_regions` on Hugging Face, made on the project's machines) are claimed first and need no Library of Congress lookup. Only their zooms touch loc.gov, within its published image-service limit, so one computer feeds about 30-60 issues to read a minute. Issues not prepared yet need one lookup each at 15 a minute, which feeds about 9 to read a minute (about 40 Codex lanes busy).
+- **Measured on one Codex account (2026-12-07/08):** 25 lanes read up to 360 issues an hour, using 2.5-3 points of that plan's weekly meter an hour (about 0.008 points an issue). That plan's week is about 12,000 read issues, used up in about 35 hours at that pace. A plan k times larger needs about 1.25 x k issues read a minute, all week. Issues not prepared yet cover up to about 7x; beyond that the week is used up only while prepared issues last. The log says when the feed, not the lane count, is the limit (`work/lanes/<date>.log`, lines starting `--auto:`).
+
+Check it with `tail work/lanes/$(date +%F).log` (Windows: open the newest file in `work\lanes\`). Send the owner the `--auto:` lines if the weekly meter is far from 97% near the reset.
+
 **Easiest: the overnight runner on your own computer.** In a terminal, from the repository folder, after installing Claude Code and logging in once:
 ```
 python3 scripts/overnight.py --who "Your Name" --until 07:30

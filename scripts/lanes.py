@@ -32,8 +32,17 @@ Only one lanes.py may run per --who (a lock in work/lanes/); a second one exits 
 Logs: work/lanes/. Each lane's output is in work/lanes/<engine>-<lane>-<time>.log.
 
 The Library of Congress allows about 15 issue lookups a minute from one address, so one machine can pre-locate about
-15 issues a minute however many lanes run. Codex readers (several minutes an issue) can use about 40 lanes; Claude
-readers (1-2 minutes an issue) are held by that feed at about 20-30 lanes.
+15 issues not yet prepared a minute (about 9 to read; the rest are empty) however many lanes run. Issues of batches
+prepared in bulk (market_local/bulk_regions on Hugging Face, scripts/markets/bulk_prelocate.py) need no lookup: the
+feeder claims them first and only their zooms touch loc.gov (image service, 120 a minute), so the feed rises to
+about 30-60 issues to read a minute while they last. lanes.py never starts more lanes than the feed keeps busy.
+
+A big plan, all week (--auto): `--auto --every-week` starts at --lanes and every 30 minutes moves the lane count
+towards the pace that uses the weekly allowance up to --week-stop-at exactly by the weekly reset (remaining percent /
+remaining hours), between --min-lanes and --max-lanes (default: what the computer's memory and cores allow); fewer
+lanes when lanes keep failing; it waits out a full 5-hour window, a feeder crash or an empty queue instead of exiting,
+and with --every-week sleeps through a used-up week and goes on after the reset.
+  python3 scripts/lanes.py --who "Jane Doe (GPT-6.1 Sol, medium)" --engine codex --auto --every-week --lanes 40
 """
 import argparse, datetime as dt, importlib.util, json, os, shutil, signal, subprocess, sys, time
 from pathlib import Path
@@ -134,10 +143,14 @@ def lane_cmd(a, lane):
             "--skip-git-repo-check", "--json", *extra, p]
 
 
-def feeder_state(who):
-    f = Path(os.environ.get("MARKET_FEED_DIR", str(ROOT / "work" / "market-feed")))
+def feed_dir(who):
     import re
-    f = f / re.sub(r"[^a-z0-9]+", "-", who.lower()).strip("-") / "state.json"
+    return Path(os.environ.get("MARKET_FEED_DIR", str(ROOT / "work" / "market-feed"))) / \
+        (re.sub(r"[^a-z0-9]+", "-", who.lower()).strip("-") or "anon")
+
+
+def feeder_state(who):
+    f = feed_dir(who) / "state.json"
     try:
         return json.loads(f.read_text(encoding="utf-8"))
     except Exception:
@@ -247,8 +260,12 @@ def meter_verdict(lim, stop_at, week_stop_at, now=None):
     POSIX seconds. An unknown meter never stops anything."""
     now = time.time() if now is None else now
     five, week = (lim or {}).get("five_hour") or {}, (lim or {}).get("seven_day") or {}
-    if week.get("used_pct") is not None and week["used_pct"] >= week_stop_at:
-        return "week", None
+    try:
+        week_over = dt.datetime.fromisoformat(week["resets_at"]).timestamp() < now
+    except Exception:
+        week_over = False
+    if week.get("used_pct") is not None and week["used_pct"] >= week_stop_at and not week_over:
+        return "week", None       # (a reading from before the weekly reset is stale: the new week has begun)
     if stop_at is not None and five.get("used_pct") is not None and five["used_pct"] >= stop_at:
         try:
             t = dt.datetime.fromisoformat(five["resets_at"]).timestamp() + 60
@@ -261,6 +278,108 @@ def meter_verdict(lim, stop_at, week_stop_at, now=None):
 def meter_note(lim):
     five, week = (lim or {}).get("five_hour") or {}, (lim or {}).get("seven_day") or {}
     return f"5-hour {five.get('used_pct', '?')}%, weekly {week.get('used_pct', '?')}%"
+
+
+# ---------------------------------------------------------------- --auto: as many lanes as the week's allowance needs
+LANE_MB = int(os.environ.get("LANES_LANE_MB", "250"))   # memory a lane takes, with room: a `codex exec` process, its
+# shell and the short `feeder.py` commands it runs (an estimate, not measured on every OS; LANES_LANE_MB changes it)
+MIN_FREE_MB = 1500        # start no lane while less memory than this is free (where the OS reports it)
+AUTO_EVERY = int(os.environ.get("LANES_AUTO_EVERY", "1800"))   # seconds between --auto lane-count changes
+# the weekly burn rate is measured over the readings of the last AUTO_SPAN seconds, once they span AUTO_MIN_SPAN (the
+# Codex meter moves in whole percent, so a short span says little)
+AUTO_SPAN = int(os.environ.get("LANES_AUTO_SPAN", "7200"))
+AUTO_MIN_SPAN = int(os.environ.get("LANES_AUTO_MIN_SPAN", "2700"))
+
+
+def memory_mb():
+    """(total, available) memory in MB; either may be None where the OS does not say."""
+    try:
+        if sys.platform.startswith("linux"):
+            m = {l.split(":")[0]: int(l.split()[1]) // 1024 for l in open("/proc/meminfo") if ":" in l}
+            return m.get("MemTotal"), m.get("MemAvailable")
+        if sys.platform == "darwin":
+            tot = int(subprocess.run(["sysctl", "-n", "hw.memsize"], capture_output=True, text=True).stdout) // 2**20
+            return tot, None
+        if os.name == "nt":
+            import ctypes
+
+            class MS(ctypes.Structure):
+                _fields_ = [("dwLength", ctypes.c_ulong), ("dwMemoryLoad", ctypes.c_ulong),
+                            ("ullTotalPhys", ctypes.c_ulonglong), ("ullAvailPhys", ctypes.c_ulonglong),
+                            ("ullTotalPageFile", ctypes.c_ulonglong), ("ullAvailPageFile", ctypes.c_ulonglong),
+                            ("ullTotalVirtual", ctypes.c_ulonglong), ("ullAvailVirtual", ctypes.c_ulonglong),
+                            ("ullAvailExtendedVirtual", ctypes.c_ulonglong)]
+            ms = MS(); ms.dwLength = ctypes.sizeof(MS)
+            ctypes.windll.kernel32.GlobalMemoryStatusEx(ctypes.byref(ms))
+            return ms.ullTotalPhys // 2**20, ms.ullAvailPhys // 2**20
+    except Exception:
+        pass
+    return None, None
+
+
+def machine_max_lanes(total_mb=None, cpus=None):
+    """The most lanes this computer should run: its memory less 3 GB for the system, the feeder and the browser,
+    divided by LANE_MB; and 25 a CPU core (lanes mostly wait on the model; their short commands need some CPU)."""
+    if total_mb is None:
+        total_mb = memory_mb()[0]
+    cpus = cpus or os.cpu_count() or 4
+    by_mem = (total_mb - 3072) // LANE_MB if total_mb else 40
+    return int(max(4, min(400, by_mem, 25 * cpus)))
+
+
+def machine_busy():
+    """Why no new lane should start now (memory or CPU short), or None."""
+    _, avail = memory_mb()
+    if avail is not None and avail < MIN_FREE_MB:
+        return f"only {avail} MB of memory free"
+    try:
+        load, cpus = os.getloadavg()[0], os.cpu_count() or 4
+        if load > 3 * cpus:
+            return f"CPU load {load:.0f} on {cpus} cores"
+    except (AttributeError, OSError):
+        pass                           # Windows: no load average
+    return None
+
+
+def same_reset(r1, r2):
+    """True if two reset times are the same window (within 10 minutes: a reset computed from "resets in N seconds"
+    moves by a second or two between readings)."""
+    try:
+        return abs(dt.datetime.fromisoformat(r1).timestamp() - dt.datetime.fromisoformat(r2).timestamp()) < 600
+    except Exception:
+        return r1 == r2
+
+
+def week_pace(hist, week_stop_at, now=None):
+    """(want, got) in weekly-meter percent an hour: want = what is left up to week_stop_at divided by the hours to the
+    weekly reset (the pace that uses the whole allowance exactly by then); got = the burn rate measured over the
+    readings in hist [(time, used_pct, resets_at)] of the last AUTO_SPAN seconds (None until they span AUTO_MIN_SPAN).
+    want is None when the meter or its reset time is unknown."""
+    now = time.time() if now is None else now
+    if not hist:
+        return None, None
+    t1, u1, rs = hist[-1]
+    try:
+        hours = max((dt.datetime.fromisoformat(rs).timestamp() - now) / 3600, 0.25)
+    except Exception:
+        return None, None
+    want = max(0.0, week_stop_at - u1) / hours
+    span = [h for h in hist if now - h[0] <= AUTO_SPAN and same_reset(h[2], rs)]
+    if len(span) < 2 or span[-1][0] - span[0][0] < AUTO_MIN_SPAN:
+        return want, None
+    return want, max(0.0, span[-1][1] - span[0][1]) / ((span[-1][0] - span[0][0]) / 3600)
+
+
+def auto_lanes(cap, want, got, busy, lo, hi):
+    """The new --auto lane count. Ratio want/got moves the count (at most x1.5 or x2/3 a step; x1.5 when the meter has
+    not moved at all). It rises only while the lanes are the limit (busy: most allowed lanes were running), not when
+    the feed of ready issues is (more lanes would only wait); it falls when the week would be used up early."""
+    if want is None or got is None:
+        return cap
+    f = 1.5 if got <= 0 else min(1.5, max(2 / 3, want / got))
+    if f > 1 and not busy:
+        return cap
+    return int(max(lo, min(hi, round(cap * f))))
 
 
 def main():
@@ -279,11 +398,24 @@ def main():
                     "no 5-hour limit; at the plan's own limit readers fail fast and lanes.py waits and retries)")
     ap.add_argument("--week-stop-at", type=float, default=97.0, help="stop for good when the weekly meter reaches this "
                     "percent: running readers finish, unread issues are released (default 97)")
+    ap.add_argument("--auto", action="store_true", help="choose the lane count itself: start at --lanes and every 30 "
+                    "min move it towards the pace that uses the weekly allowance (up to --week-stop-at) exactly by the "
+                    "weekly reset, never above --max-lanes or what the feed keeps busy; fewer lanes on errors. Also "
+                    "implies --wait-for-work 30 and keeps going after a feeder crash")
+    ap.add_argument("--max-lanes", type=int, default=None, help="--auto: never more lanes than this (default: what "
+                    "this computer's memory and cores allow, see machine_max_lanes)")
+    ap.add_argument("--min-lanes", type=int, default=4, help="--auto: never fewer lanes than this (default 4)")
+    ap.add_argument("--wait-for-work", type=float, default=None, help="when no market_local work is open, wait this "
+                    "many minutes and look again instead of exiting (default 0: exit; 30 with --auto)")
+    ap.add_argument("--every-week", action="store_true", help="at --week-stop-at, sleep until the weekly meter resets "
+                    "and go on, instead of exiting")
     ap.add_argument("--cmd", default=None, help="path of the claude or codex command")
     ap.add_argument("--codex-args", default=None, help="replace the default Codex sandbox flags (quoted string)")
     a = ap.parse_args()
     if a.engine == "codex":
         a.stop_at = None      # Codex plans may have no 5-hour window (or report it oddly): only the weekly limit applies
+    if a.wait_for_work is None:
+        a.wait_for_work = 30.0 if a.auto else 0.0
     LOGS.mkdir(parents=True, exist_ok=True)
     if a.stop:
         request_stop(a.who)
@@ -310,10 +442,20 @@ def main():
     stop = until_dt(a.until)
     lanes = {}            # lane -> (Popen, start time)
     fd = {"p": None}      # the running feeder
+    hi = (a.max_lanes or machine_max_lanes()) if a.auto else a.lanes      # lane numbers 1..hi
+    au = {"cap": min(a.lanes, hi), "changed": time.time(), "peak": 0, "hist": [], "crashes": []}
+
+    def set_width():
+        """Tell the feeder how many lanes may run (it keeps 2x that many issues pre-located ahead)."""
+        f = feed_dir(a.who) / "lanes_width.txt"
+        f.parent.mkdir(parents=True, exist_ok=True)
+        f.write_text(str(au["cap"]), encoding="utf-8")
 
     def start_feeder():
+        set_width()
         fd["p"] = subprocess.Popen([PY, str(FEEDER), "run", "--who", a.who, "--budget",
-                                    "fixed", "--fixed-width", str(a.lanes), "--notes", f"lanes.py {a.engine} x{a.lanes}"],
+                                    "fixed", "--fixed-width", str(au["cap"]), "--notes",
+                                    f"lanes.py {a.engine} x{au['cap']}" + (" auto" if a.auto else "")],
                                    cwd=ROOT, stdin=subprocess.DEVNULL, stdout=open(LOGS / "feeder.log", "a", encoding="utf-8"),
                                    stderr=subprocess.STDOUT)
 
@@ -377,7 +519,8 @@ def main():
             time.sleep(min(15, max(1, t - time.time())))
         return True
 
-    log(f"lanes started: {a.engine}, {a.lanes} lanes, for {a.who}" + (f", until {stop:%H:%M}" if stop else "") +
+    log(f"lanes started: {a.engine}, " + (f"--auto from {au['cap']} lanes (between {a.min_lanes} and {hi})"
+                                         if a.auto else f"{a.lanes} lanes") + f", for {a.who}" + (f", until {stop:%H:%M}" if stop else "") +
         (f"; stops at {a.stop_at:g}% of each 5-hour window, " if a.stop_at is not None else "; ") +
         f"stops for good at {a.week_stop_at:g}% of the week")
     quick = []            # times of lanes that exited within 90 s
@@ -394,13 +537,27 @@ def main():
             stop_path(a.who).unlink(missing_ok=True)
             log("stopped on request")
             break
-        if time.time() - last_meter >= METER_EVERY or (quick and len(quick) >= max(5, a.lanes // 4)):
+        if time.time() - last_meter >= METER_EVERY or (quick and len(quick) >= max(5, au["cap"] // 4)):
             lim = read_meters(a.engine, q)
             last_meter = time.time()
             v, t = meter_verdict(lim, a.stop_at, a.week_stop_at)
+            wk = (lim or {}).get("seven_day") or {}
+            if wk.get("used_pct") is not None:
+                au["hist"] = [h for h in au["hist"] if time.time() - h[0] <= AUTO_SPAN and same_reset(h[2], wk.get("resets_at"))]
+                au["hist"].append((time.time(), wk["used_pct"], wk.get("resets_at")))
             if v == "week":
                 if fd["p"]:
                     drain(f"weekly meter at {meter_note(lim)} (limit {a.week_stop_at:g}%)")
+                if a.every_week:
+                    try:
+                        t = dt.datetime.fromisoformat(wk["resets_at"]).timestamp() + 120
+                    except Exception:
+                        t = time.time() + 6 * 3600
+                    quick, au["hist"] = [], []
+                    if not sleep_until(max(t, time.time() + 600), f"weekly limit reached ({meter_note(lim)})"):
+                        break
+                    last_meter = 0.0
+                    continue
                 log(f"weekly limit reached ({meter_note(lim)}): done for this week")
                 break
             if v == "pause":
@@ -411,18 +568,54 @@ def main():
                     break
                 last_meter = 0.0          # read again before starting anything
                 continue
-            if quick and len(quick) >= max(5, a.lanes // 4) and time.time() >= pause_until:
-                # lanes keep exiting at once but the meters look fine: some other error; don't spin
-                pause_until = time.time() + 900
-                log(f"lanes keep exiting at once ({meter_note(lim)}): pausing new lanes for 15 min; see the newest "
-                    f"work/lanes/{a.engine}-*.log for why")
-            quick = []
+            if len(quick) >= max(5, au["cap"] // 4):
+                quick = [] if time.time() < pause_until else quick     # already paused for them
+            if quick and len(quick) >= max(5, au["cap"] // 4):
+                quick = []        # acted on here; fewer quick exits than that are kept (they age out after 5 min)
+                five = (lim or {}).get("five_hour") or {}
+                if five.get("used_pct") is not None and five["used_pct"] >= 98 and five.get("resets_at"):
+                    # the plan's short (5-hour) window is full: lanes fail at once until it resets; wait for that
+                    try:
+                        pause_until = max(time.time() + 120, dt.datetime.fromisoformat(five["resets_at"]).timestamp() + 60)
+                    except ValueError:
+                        pause_until = time.time() + 900
+                    log(f"lanes keep exiting at once and the 5-hour window is full ({meter_note(lim)}): no new lanes "
+                        f"until {dt.datetime.fromtimestamp(pause_until):%H:%M}")
+                else:
+                    # lanes keep exiting at once but the meters look fine: some other error; don't spin
+                    pause_until = time.time() + 900
+                    log(f"lanes keep exiting at once ({meter_note(lim)}): pausing new lanes for 15 min; see the newest "
+                        f"work/lanes/{a.engine}-*.log for why")
+                    if a.auto and au["cap"] > a.min_lanes:
+                        au.update(cap=max(a.min_lanes, int(au["cap"] * 0.7)), changed=time.time(), peak=0)
+                        set_width()
+                        log(f"--auto: {au['cap']} lanes after errors")
+            if a.auto and time.time() - au["changed"] >= AUTO_EVERY:
+                want, got = week_pace(au["hist"], a.week_stop_at)
+                busy = au["peak"] >= 0.8 * au["cap"]
+                new = auto_lanes(au["cap"], want, got, busy, a.min_lanes, hi)
+                log(f"--auto: weekly {wk.get('used_pct', '?')}%, want {want if want is None else round(want, 2)}%/h, "
+                    f"got {got if got is None else round(got, 2)}%/h, up to {au['peak']} of {au['cap']} lanes ran"
+                    + (f": {new} lanes" if new != au["cap"] else ": lanes kept" +
+                       ("" if busy or got is None or want is None or got >= want else
+                        " (the feed of ready issues, not the lane count, is the limit)")))
+                au.update(cap=new, changed=time.time(), peak=0)
+                set_width()
         if fd["p"] is None:
             start_feeder()
             time.sleep(20)        # let the feeder queue its first issues
         feeder = fd["p"]
         st = feeder_state(a.who)
         if feeder.poll() not in (None, 0):
+            au["crashes"] = [t for t in au["crashes"] if time.time() - t < 3600] + [time.time()]
+            if feeder.returncode != 9 and (a.auto or a.wait_for_work) and len(au["crashes"]) <= 5:
+                # unattended: a crash (network, a full queue branch) is retried; exit 9 (model or code check) is not
+                log(f"the feeder stopped with an error (exit {feeder.returncode}): see work/lanes/feeder.log; "
+                    f"starting it again in 2 minutes ({len(au['crashes'])} in the last hour)")
+                fd["p"] = None
+                if not sleep_until(time.time() + 120, "feeder restart"):
+                    break
+                continue
             log(f"the feeder stopped with an error (exit {feeder.returncode}): see work/lanes/feeder.log. Stopping.")
             shutdown()
             break
@@ -430,7 +623,16 @@ def main():
             if not any(p.poll() is None for p, _ in lanes.values()):
                 log(f"feeder finished and every lane is done: {len(st.get('finished', []))} issues read, "
                     f"{st.get('empty_done', 0)} empty issues finished")
+                if feeder.poll() is None:
+                    feeder.terminate()
                 fd["p"] = None
+                if a.wait_for_work > 0:
+                    # no market_local work was open (the feeder waits 15 min for it first): more opens as paper-decade
+                    # samples are read and issues are prepared; look again later instead of ending the week's run
+                    if not sleep_until(time.time() + a.wait_for_work * 60, "no market_local work open"):
+                        break
+                    last_meter = 0.0
+                    continue
                 break
         for lane, (p, t0) in list(lanes.items()):
             if p.poll() is not None:
@@ -445,8 +647,13 @@ def main():
             # (starting up, or between issues in `finish --next`) will take ready issues first.
             alive = sum(1 for p, _ in lanes.values() if p.poll() is None)
             idle = max(0, alive - len(st.get("handed", {})))
-            want = min(a.lanes - len(lanes), len(st.get("ready", [])) - idle)
-            for lane in range(1, a.lanes + 1):
+            want = min(au["cap"] - len(lanes), len(st.get("ready", [])) - idle)
+            why = machine_busy() if want > 0 else None
+            if why:
+                if int(time.time()) % 300 < 15:
+                    log(f"no new lanes for now: {why}")
+                want = 0
+            for lane in range(1, hi + 1):
                 if want <= 0:
                     break
                 if lane in lanes:
@@ -458,6 +665,7 @@ def main():
                 time.sleep(2)     # stagger the starts
         time.sleep(15)
         running = sum(1 for p, _ in lanes.values() if p.poll() is None)
+        au["peak"] = max(au["peak"], running)
         if int(time.time()) % 300 < 15:
             log(f"{running} lanes running; read {len(st.get('finished', []))}, empty {st.get('empty_done', 0)}, "
                 f"ready {len(st.get('ready', []))}, reading {len(st.get('handed', {}))}")

@@ -962,44 +962,85 @@ def _find(o, key):
     return None
 
 
+def _codex_windows(rl, at):
+    """{"five_hour": {...}, "seven_day": {...}} from one Codex `rate_limits` object. A window is the 5-hour one when
+    its window_minutes is at most 600, the weekly one when longer; with no window_minutes (some plans and CLI
+    versions leave it out) the CLI's own names decide: "primary" is the short window, "secondary" the weekly one.
+    (Before, a window without window_minutes was always taken as weekly, so a full 5-hour window read as a full
+    week and lanes.py stopped for good.) resets_in_seconds counts from the event's own time `at`, not from now."""
+    out = {}
+    for name, w in rl.items():
+        if not isinstance(w, dict) or w.get("used_percent") is None:
+            continue
+        mins = w.get("window_minutes") or 0
+        if mins:
+            k = "five_hour" if mins <= 600 else "seven_day"
+        elif name in ("primary", "five_hour", "short"):
+            k = "five_hour"
+        elif name in ("secondary", "seven_day", "weekly", "long"):
+            k = "seven_day"
+        else:
+            continue
+        if k in out:
+            continue
+        rs = w.get("resets_at") or (at + float(w["resets_in_seconds"]) if w.get("resets_in_seconds") is not None else None)
+        try:
+            rs = dt.datetime.fromtimestamp(float(rs), dt.timezone.utc).isoformat() if rs else None
+        except (TypeError, ValueError):
+            rs = str(rs)                  # already an ISO time
+        out[k] = {"used_pct": round(float(w["used_percent"]), 1), "resets_at": rs}
+    return out
+
+
+CODEX_LOGS = 12       # newest Codex session logs searched for a plan-meter reading
+
+
 def codex_probe():
-    """Codex (OpenAI) usage, read from the newest Codex session log (~/.codex/sessions/**/rollout-*.jsonl): its
+    """Codex (OpenAI) usage, read from the Codex session logs (~/.codex/sessions/**/rollout-*.jsonl): their
     `token_count` events carry the session's total tokens and the plan's rate limits (percent used of the short and
-    weekly windows). Returns the same shape as limits_probe plus tokens_total and source "codex", or None."""
+    weekly windows). Returns the same shape as limits_probe plus tokens_total (of the newest session) and source
+    "codex", or None. The meters are account-wide, so they come from the newest reading in the CODEX_LOGS newest logs:
+    with many lanes the newest log is often a lane that has just started and has no reading yet."""
     home = Path(os.environ.get("CODEX_HOME", str(Path.home() / ".codex"))) / "sessions"
     try:
-        files = sorted(home.rglob("rollout-*.jsonl"), key=lambda p: p.stat().st_mtime)
+        files = sorted(((p.stat().st_mtime, p) for p in home.rglob("rollout-*.jsonl")), key=lambda x: x[0])
     except Exception:
         return None
-    if not files or now().timestamp() - files[-1].stat().st_mtime > 6 * 3600:
+    files = [p for m, p in files[-CODEX_LOGS:] if now().timestamp() - m <= 6 * 3600]
+    if not files:
         return None
-    try:
-        lines = files[-1].read_text(errors="replace").splitlines()
-    except Exception:
-        return None
-    out = {}
-    for line in reversed(lines):
-        if "token_count" not in line and "rate_limits" not in line:
-            continue
+    out, best = {}, None
+    for i, f in enumerate(reversed(files)):          # newest log first
         try:
-            e = json.loads(line)
-        except ValueError:
+            lines, mtime = f.read_text(errors="replace").splitlines(), f.stat().st_mtime
+        except Exception:
             continue
-        tu = _find(e, "total_token_usage")
-        if tu and "tokens_total" not in out:
-            out["tokens_total"] = int(tu.get("total_tokens") or (tu.get("input_tokens", 0) + tu.get("output_tokens", 0)))
-        rl = _find(e, "rate_limits")
-        if isinstance(rl, dict) and "five_hour" not in out and "seven_day" not in out:
-            for w in rl.values():
-                if not isinstance(w, dict) or w.get("used_percent") is None:
-                    continue
-                mins = w.get("window_minutes") or 0
-                k = "five_hour" if mins and mins <= 600 else "seven_day"
-                rs = w.get("resets_at") or (now().timestamp() + w["resets_in_seconds"] if w.get("resets_in_seconds") else None)
-                out[k] = {"used_pct": round(float(w["used_percent"]), 1),
-                          "resets_at": dt.datetime.fromtimestamp(float(rs), dt.timezone.utc).isoformat() if rs else None}
-        if "tokens_total" in out and ("five_hour" in out or "seven_day" in out):
+        for line in reversed(lines):
+            if "token_count" not in line and "rate_limits" not in line:
+                continue
+            try:
+                e = json.loads(line)
+            except ValueError:
+                continue
+            tu = _find(e, "total_token_usage")
+            if i == 0 and tu and "tokens_total" not in out:
+                out["tokens_total"] = int(tu.get("total_tokens") or (tu.get("input_tokens", 0) + tu.get("output_tokens", 0)))
+            rl = _find(e, "rate_limits")
+            w = None
+            if isinstance(rl, dict):
+                try:
+                    at = dt.datetime.fromisoformat(str(e.get("timestamp")).replace("Z", "+00:00")).timestamp()
+                except ValueError:
+                    at = mtime
+                w = _codex_windows(rl, at)
+            if w and best is None:
+                best = w                   # this log's newest reading
+            if best and (i > 0 or "tokens_total" in out):
+                break
+        if best:
             break
+    if best:
+        out.update(best)
     return {"at": now().isoformat(), "source": "codex", **out} if out else None
 
 

@@ -341,6 +341,18 @@ def pace(s, lim):
     s["pace_note"] = "; ".join(notes) + f"; width {w0} -> {s['width']} (session cap {MAX_WIDTH}, feed cap {feed_cap})"
 
 
+def lanes_width(d):
+    """The lane count scripts/lanes.py --auto wants now (it writes WIDTH_FILE in the feeder's folder), or None. Sets
+    how many issues the feeder keeps claimed and pre-located ahead (2 x width)."""
+    try:
+        return max(1, int((d / WIDTH_FILE).read_text(encoding="utf-8").strip()))
+    except (OSError, ValueError):
+        return None
+
+
+WIDTH_FILE = "lanes_width.txt"
+
+
 # ---------------------------------------------------------------- background loop
 def cmd_run(a):
     d = sdir(a.who)
@@ -483,6 +495,11 @@ def cmd_run(a):
                         s = load(d); s["stopping"] = True; save(d, s)
             else:
                 no_work_since = None
+        if s.get("fixed"):
+            w = lanes_width(d)
+            if w and w != s["width"]:          # lanes.py --auto changed how many lanes may run
+                with locked(d):
+                    s = load(d); s["width"] = w; s["pace_note"] = f"width {w} (scripts/lanes.py --auto)"; save(d, s)
         lookahead = max(4, 2 * s["width"])
         if len(s["ready"]) >= lookahead:
             if s.get("empties_pending") and not fills:
@@ -533,6 +550,46 @@ def _bulk_download(batch):
         print(f"bulk OCR for {batch}: no download after {BULK_TIMEOUT:.0f} s (blocked host?); using live OCR for "
               f"{BULK_RETRY // 60} min", file=sys.stderr)
     return box.get("recs")
+
+
+# Batches prepared on Hugging Face (market_local/bulk_regions/, kept up to date by bulk_prelocate.py on another
+# machine): listed every BULK_LIST_EVERY seconds, so `claim --prefer` asks for their issues first and a batch that
+# appears there is downloaded at once, before the repo copy (data/markets/bulk_regions/) has it.
+# Every issue of such a batch pre-locates with no loc.gov request (no issue lookup, no OCR file): the one-machine
+# limit of about 15 issue lookups a minute (scripts/loc_rate.py) applies only to issues not prepared yet.
+BULK_HF = os.environ.get("MARKET_BULK_HF", "1") != "0"
+BULK_LIST_EVERY = float(os.environ.get("MARKET_BULK_LIST_EVERY", "900"))
+_HF_LIST = {"at": 0.0, "batches": frozenset()}
+
+
+def hf_bulk_batches():
+    """The batch names with a bulk_regions file on Hugging Face (cached; empty when the listing fails or is off)."""
+    if not BULK_HF:
+        return frozenset()
+    with _BULK_LOCK:
+        if time.time() - _HF_LIST["at"] < BULK_LIST_EVERY:
+            return _HF_LIST["batches"]
+        _HF_LIST["at"] = time.time()          # one listing at a time; a failed one is retried after BULK_LIST_EVERY
+    box = {}
+
+    def get():
+        try:
+            from huggingface_hub import HfApi
+            fs = HfApi().list_repo_files(BULK_REPO, repo_type="dataset")
+            box["b"] = frozenset(f.rsplit("/", 1)[1].removesuffix(".jsonl.gz") for f in fs
+                                 if f.startswith("market_local/bulk_regions/") and f.endswith(".jsonl.gz"))
+        except Exception:
+            pass
+    t = __import__("threading").Thread(target=get, daemon=True)
+    t.start(); t.join(BULK_TIMEOUT)
+    if "b" in box:
+        with _BULK_LOCK:
+            new = box["b"] - _HF_LIST["batches"]
+            _HF_LIST["batches"] = box["b"]
+            for b in new:                     # newly prepared: look it up again now, not after BULK_RETRY
+                if _BULK.get(b, (0, None))[1] is None:
+                    _BULK.pop(b, None)
+    return _HF_LIST["batches"]
 
 
 def bulk_record(tid, batch):
@@ -702,6 +759,7 @@ def prefer_file(d):
     feeder), for `claim --prefer`: their issues pre-locate without LoC lookups or ALTO fetches, so they go first."""
     names = {p.name.removesuffix(".jsonl.gz") for p in (ROOT / "data" / "markets" / "bulk_regions").glob("*.jsonl.gz")}
     names |= {b for b, (_, recs) in list(_BULK.items()) if recs}
+    names |= hf_bulk_batches()
     if not names:
         return None
     f = d / "prefer_batches.txt"
