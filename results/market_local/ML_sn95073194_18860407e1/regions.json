@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn95073194_18860407e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7437,
+   "ocr_real_words": 0.892,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.891,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539252:1886040701:0194"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4254,
+   "ocr_real_words": 0.925,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.007,
+   "ocr_q": 0.93,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539252:1886040701:0195"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 3982,
+   "ocr_real_words": 0.856,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.847,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539252:1886040701:0196"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5923,
+   "ocr_real_words": 0.928,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.942,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539252:1886040701:0197"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn95073194_18860407_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.493,
+    0.837,
+    0.621,
+    0.935
+   ],
+   "ocr_hint": "tle, cattle, each 10c.\nLoose hogs or sheep, each - 5c.\nFootmen -10c.\nParcels of each, per bundle 5 to 10c.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn95073194_18860407_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.816,
+    0.353,
+    0.946,
+    0.529
+   ],
+   "ocr_hint": "Our quotations of tho markets arc ob obtained -\ntained obtained Tuesday afternoon, and are correct\nand reliablo at the time.\nWheat CO\nCorn in car 16\nCornshellcd",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

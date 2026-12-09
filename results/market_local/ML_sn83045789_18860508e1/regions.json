@@ -1,0 +1,144 @@
+{
+ "issue": "ML_sn83045789_18860508e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 3521,
+   "ocr_real_words": 0.937,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.944,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn83045789:00237281949:1886050801:0401"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11720,
+   "ocr_real_words": 0.871,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.869,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn83045789:00237281949:1886050801:0402"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3758,
+   "ocr_real_words": 0.612,
+   "ocr_clean": 0.823,
+   "ocr_digits": 0.076,
+   "ocr_q": 0.514,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn83045789:00237281949:1886050801:0404"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3485,
+   "ocr_real_words": 0.888,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.891,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn83045789:00237281949:1886050801:0405"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3618,
+   "ocr_real_words": 0.919,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.918,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn83045789:00237281949:1886050801:0406"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4321,
+   "ocr_real_words": 0.948,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.961,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn83045789:00237281949:1886050801:0407"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83045789_18860508_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.432,
+    0.828,
+    0.552,
+    0.981
+   ],
+   "ocr_hint": "MARKETS BY TELEGRAPH.\nMosct-Ob call eT at 13 per oect.\nprlsu atercactUe paper at 45.\nSfzllnc exehasre cnlrt indabect sUadjr at\ntl SXS sV for flajs, I 5 dcaaad.\n",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83045789_18860508_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.537,
+    0.585,
+    0.658,
+    0.762
+   ],
+   "ocr_hint": "Butchers' steers 3 553 73\nFat cows and heifers 1UpW\"\nShipping steers 4 Ui4 73\nlSXto 14 hands, ita 7 years old t r.Vt 73\n14 to 15 hands, 4 to 7 years old '.xm\n15",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

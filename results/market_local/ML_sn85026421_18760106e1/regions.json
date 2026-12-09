@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn85026421_18760106e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9757,
+   "ocr_real_words": 0.927,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.007,
+   "ocr_q": 0.94,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669203:1876010601:0568"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7713,
+   "ocr_real_words": 0.679,
+   "ocr_clean": 0.905,
+   "ocr_digits": 0.092,
+   "ocr_q": 0.628,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669203:1876010601:0569"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5698,
+   "ocr_real_words": 0.782,
+   "ocr_clean": 0.939,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.75,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669203:1876010601:0570"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 7,
+   "ocr_words": 11663,
+   "ocr_real_words": 0.856,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.842,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669203:1876010601:0571"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026421_18760106_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.384,
+    0.343,
+    0.512,
+    0.514
+   ],
+   "ocr_hint": "prices e;ui at J. 11. ( irotf '.\nBust brand of Prints lOcts at\nA l.AlJKstoek of Ready Mude Cloth\ning ut J. J I. rV'oT.\nFlour per btl 0 our. 7 r\nWheat per bushel",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026421_18760106_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.719,
+    0.445,
+    0.848,
+    0.571
+   ],
+   "ocr_hint": "LOW PRICES!\nExtra Yellow C Sugar per lbr101c\nGood Younj Hyson Tea ' 50c\nGood Smoking Tobacco ' 40c\n3lbs No. 1 Butter Crackers 25c",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026421_18760106_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.613,
+    0.422,
+    0.753,
+    0.966
+   ],
+   "ocr_hint": "84344c. for common Western aud 4ig8c. for Ken Kentucky -\ntucky Kentucky good tothoirej Kentucky clothing, uowaxtied\nshorts, 87;(440.; Western unwanbed Hue, ;t0(",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
