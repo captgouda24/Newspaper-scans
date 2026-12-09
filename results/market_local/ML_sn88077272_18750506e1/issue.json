@@ -1,0 +1,204 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn88077272_18750506e1",
+ "pages_checked": [
+  3,
+  4
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.3,
+    0.28,
+    0.47,
+    0.43
+   ],
+   "distant": false,
+   "heading": "EATON MARKETS.",
+   "market_place": "Eaton",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": "Produce",
+     "commodity_text": "Butter, per lb",
+     "grade_text": null,
+     "price_text": "25@30",
+     "per_text": "per lb",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Produce",
+     "commodity_text": "Potatoes, per bus",
+     "grade_text": null,
+     "price_text": "1 00@1 25",
+     "per_text": "per bus",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Produce",
+     "commodity_text": "Eggs, per doz",
+     "grade_text": null,
+     "price_text": "10@12",
+     "per_text": "per doz",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Produce",
+     "commodity_text": "Lard, per lb",
+     "grade_text": null,
+     "price_text": "14@16",
+     "per_text": "per lb",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Produce",
+     "commodity_text": "Flour, per bbl",
+     "grade_text": null,
+     "price_text": "5 50",
+     "per_text": "per bbl",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Produce",
+     "commodity_text": "Onions, per bus",
+     "grade_text": null,
+     "price_text": "1 50@2 00",
+     "per_text": "per bus",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Produce",
+     "commodity_text": "Bacon, Clear Sides",
+     "grade_text": null,
+     "price_text": "11@12",
+     "per_text": "per lb",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Produce",
+     "commodity_text": "Shoulders",
+     "grade_text": null,
+     "price_text": "9 1-2@11",
+     "per_text": "per lb",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Grain",
+     "commodity_text": "Wheat, per bus",
+     "grade_text": null,
+     "price_text": "1 20",
+     "per_text": "per bus",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Grain",
+     "commodity_text": "Corn, per bus",
+     "grade_text": null,
+     "price_text": "65",
+     "per_text": "per bus",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Grain",
+     "commodity_text": "Barley, per bus",
+     "grade_text": null,
+     "price_text": "1 35",
+     "per_text": "per bus",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Grain",
+     "commodity_text": "Oats, per bus",
+     "grade_text": null,
+     "price_text": "50",
+     "per_text": "per bus",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Grain",
+     "commodity_text": "Rye, per bus",
+     "grade_text": null,
+     "price_text": "90",
+     "per_text": "per bus",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Grain",
+     "commodity_text": "Timothy-seed, per bus",
+     "grade_text": null,
+     "price_text": "2 00",
+     "per_text": "per bus",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Grain",
+     "commodity_text": "Flax-seed, per bus",
+     "grade_text": null,
+     "price_text": "1 50",
+     "per_text": "per bus",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Eaton",
+    "state": "OH",
+    "lat": 39.747897,
+    "lon": -84.636411,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.31,
+    0.15,
+    0.58,
+    0.28
+   ],
+   "distant": true,
+   "heading": "Weekly Review of the Chicago Market",
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 214.3,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 5,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Eaton Markets columns headed Buying and Selling; price columns are hard to align, so the buying/selling split is approximate (values shown as printed range). Page 4 text continues with a Provisions section cut off at the bottom of image 2."
+}
