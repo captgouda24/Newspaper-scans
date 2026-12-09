@@ -143,6 +143,61 @@ def check_login_live(a, engine, exe):
     return True
 
 
+SCREEN_CACHE_TTL = 6 * 3600     # a passed Haiku-screen self-test is not repeated for this long
+
+
+def check_haiku_screen(a):
+    """WARNING check (never a blocker): one Haiku screen call on the bundled test page, cut into views exactly as the
+    feeder cuts a real page (scripts/markets/haiku_screen.py --self-test, about $0.0015; a pass is remembered for 6
+    hours). The feeder runs this screen on every issue wherever the claude CLI is installed; when it fails, issues are
+    screened by the OCR alone, readers get more images, and empty issues are less safe (2026-12-09: it failed on every
+    issue on two volunteers' machines for a day, unseen)."""
+    if a.skip_network or os.environ.get("MARKET_HAIKU_SCREEN", "1") == "0" or os.environ.get("DOCTOR_SCREEN_PROBE") == "0":
+        return
+    exe = shutil.which("claude")
+    if not exe:
+        note("no `claude` command here, so the feeder's Haiku page screen is off (issues are screened by the OCR "
+             "alone). Fine for Codex/Gemini; with Claude Code installed and logged in it runs by itself.")
+        return
+    cache = ROOT / "work" / "haiku-selftest.json"
+    try:
+        c = json.loads(cache.read_text(encoding="utf-8"))
+        if c.get("ok") and time.time() - c.get("at", 0) < SCREEN_CACHE_TTL:
+            ok(f"the Haiku page screen works here [checked in the last {SCREEN_CACHE_TTL // 3600} hours]")
+            return
+    except Exception:
+        pass
+    try:
+        spec = importlib.util.spec_from_file_location("haiku_screen_doc", ROOT / "scripts" / "markets" / "haiku_screen.py")
+        hs = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(hs)
+        good, why = hs.self_test(exe=exe)
+    except Exception as e:
+        good, why = False, f"{type(e).__name__}: {e}"
+    if good:
+        ok(f"the Haiku page screen works here (test page: {why})")
+        try:
+            cache.parent.mkdir(parents=True, exist_ok=True)
+            cache.write_text(json.dumps({"ok": True, "at": time.time(), "detail": why}), encoding="utf-8")
+        except OSError:
+            pass
+        return
+    fix = "run `python3 scripts/markets/haiku_screen.py --self-test` after fixing it, and send its line to the owner."
+    low = why.lower()
+    if "pil" in low or "pillow" in low:
+        fix = f"install Pillow: `{'py' if os.name == 'nt' else 'python3'} -m pip install pillow`, then " + fix
+    elif load_reader_auth().is_auth_error(why):
+        fix = "sign in again: `claude /login`, then " + fix
+    elif "timeout" in low:
+        fix = "check the network (or a usage limit), then " + fix
+    elif "cannot run" in low:
+        fix = "reinstall Claude Code or put `claude` on PATH, then " + fix
+    elif "model" in low or "not found" in low or "not available" in low:
+        fix = "this account may not offer the `haiku` model alias (try `claude -p hi --model haiku`), then " + fix
+    warn(f"the Haiku page screen FAILED here ({why}). Issues would be screened by the OCR alone: readers get more "
+         "images and empty issues are less safe. Not a blocker.", fix)
+
+
 def load_queue():
     """scripts/queue.py loaded by path (putting scripts/ on sys.path would shadow Python's own `queue` module)."""
     spec = importlib.util.spec_from_file_location("newspaper_queue", ROOT / "scripts" / "queue.py")
@@ -633,6 +688,8 @@ def main():
     check_network(a)
     engine = guess_engine(q, a)
     check_agent(q, a, engine)
+    if engine in ("claude", "codex") and not q.codex_cloud():
+        check_haiku_screen(a)
     who_ok = check_who(q, a, engine, have_queue)
     check_meter(q, a, engine)
     if have_queue and who_ok and not FAILS:

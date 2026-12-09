@@ -12,6 +12,11 @@ attached, no tools, one turn: about 16,500 input tokens, $0.002 a page at API pr
 is never repeated, so a cache write would only cost more).
 
   python3 -I scripts/markets/haiku_screen.py PARAMS.json WORKDIR [--pages 1,3]   (screens and prints the result)
+  python3 -I scripts/markets/haiku_screen.py --self-test        (one call on the bundled test page; doctor.py runs it)
+
+A failed page (no image, the CLI missing or failing, a timeout, a reply not understood) is never silent any more: its
+reason goes into haiku_screen.json ("errors") and regions.json ("haiku_screen.fail_reason"), and from there into the
+issue's finish notes (2026-12-09: the screen had failed on every page on some volunteers' machines for a day, unseen).
 
 Used by scripts/markets/feeder.py (pre-locate threads): screen_issue() then merge().
 """
@@ -73,10 +78,37 @@ def quarter_box(name, overlap=OVERLAP):
             round(min(1.0, (c + 1) * 0.5 + overlap), 3), round(min(1.0, (r + 1) * 0.5 + overlap), 3)]
 
 
+_LAST = threading.local()     # why the last classify() in this thread returned None (screen_issue records it)
+
+
+def _fail(reason):
+    _LAST.reason = (reason or "no verdict")[:300]
+    return None
+
+
+def cut_views(page_im, paths):
+    """Write the overview (with a light page-fraction grid) and the four overlapping quarters of a grayscale page."""
+    from PIL import Image, ImageDraw
+    W, H = page_im.size
+    ov = page_im.convert("RGB")
+    ov.thumbnail((OVERVIEW_PX, OVERVIEW_PX), Image.LANCZOS)
+    w, h = ov.size
+    dr = ImageDraw.Draw(ov)
+    for k in range(1, 20):          # light page-fraction grid, as on the overviews used in the test
+        v = k / 20
+        dr.line([(v * w, 0), (v * w, h)], fill=(160, 205, 255), width=1)
+        dr.line([(0, v * h), (w, v * h)], fill=(160, 205, 255), width=1)
+    ov.save(paths[0], quality=85)
+    for q, p in zip(QUARTERS, paths[1:]):
+        x0, y0, x1, y1 = quarter_box(q)
+        page_im.crop((int(x0 * W), int(y0 * H), int(x1 * W), int(y1 * H))).save(p, quality=88)
+    return paths
+
+
 def page_views(page, pages_dir):
     """Fetch the page at WIDTH px (one request) and write overview.jpg-like and quarter views into
     pages_dir/<page_id>/screen/. Returns the five image paths, or None if the page could not be fetched."""
-    from PIL import Image, ImageDraw
+    from PIL import Image
     Image.MAX_IMAGE_PIXELS = None
     d = os.path.join(pages_dir, page["page_id"], "screen")
     names = ["overview.jpg"] + [f"q_{q}.jpg" for q in QUARTERS]
@@ -101,27 +133,15 @@ def page_views(page, pages_dir):
         if b is None:
             return None
         open(raw, "wb").write(b)
-    page_im = Image.open(raw).convert("L")
-    W, H = page_im.size
-    ov = page_im.convert("RGB")
-    ov.thumbnail((OVERVIEW_PX, OVERVIEW_PX), Image.LANCZOS)
-    w, h = ov.size
-    dr = ImageDraw.Draw(ov)
-    for k in range(1, 20):          # light page-fraction grid, as on the overviews used in the test
-        v = k / 20
-        dr.line([(v * w, 0), (v * w, h)], fill=(160, 205, 255), width=1)
-        dr.line([(0, v * h), (w, v * h)], fill=(160, 205, 255), width=1)
-    ov.save(paths[0], quality=85)
-    for q, p in zip(QUARTERS, paths[1:]):
-        x0, y0, x1, y1 = quarter_box(q)
-        page_im.crop((int(x0 * W), int(y0 * H), int(x1 * W), int(y1 * H))).save(p, quality=88)
+    cut_views(Image.open(raw).convert("L"), paths)
     os.remove(raw)
     return paths
 
 
-def classify(paths, page, timeout=240):
+def classify(paths, page, timeout=240, exe=None):
     """One Haiku call on the five views. Returns {"market_report", "local_quarters", "confidence", "cost_usd",
-    "tokens"} or None if the call failed or the reply was not understood."""
+    "tokens"} or None if the call failed or the reply was not understood (the reason: last_failure())."""
+    _LAST.reason = None
     labels = ["whole page", "top-left quarter (r1c1)", "top-right quarter (r1c2)", "bottom-left quarter (r2c1)",
               "bottom-right quarter (r2c2)"]
     content = []
@@ -132,39 +152,62 @@ def classify(paths, page, timeout=240):
     content.append({"type": "text", "text": QUESTION.format(paper=page.get("paper", ""), date=page.get("pub_date", ""),
                                                             seq=page["page_seq"])})
     msg = json.dumps({"type": "user", "message": {"role": "user", "content": content}}) + "\n"
-    cmd = [CLAUDE, "-p", "--input-format", "stream-json", "--output-format", "stream-json", "--verbose",
+    # the full path of the CLI: on Windows `claude` is often a claude.cmd shim, which CreateProcess does not find by
+    # its bare name
+    exe = exe or shutil.which(CLAUDE) or CLAUDE
+    cmd = [exe, "-p", "--input-format", "stream-json", "--output-format", "stream-json", "--verbose",
            "--system-prompt", SYSTEM, "--tools", "", "--setting-sources", "", "--strict-mcp-config",
            "--disable-slash-commands", "--no-session-persistence", "--model", MODEL]
     env = dict(os.environ, DISABLE_PROMPT_CACHING="1")
+    env.pop("FORCE_PROMPT_CACHING_5M", None)       # set by lanes.py for its readers; a one-off call never re-reads
     with CALLS:
         try:
             r = subprocess.run(cmd, input=msg, capture_output=True, text=True, encoding="utf-8", errors="replace",
-                               timeout=timeout, env=env)
-        except (subprocess.TimeoutExpired, OSError):
-            return None
+                               timeout=timeout, env=env, cwd=_neutral())
+        except subprocess.TimeoutExpired:
+            return _fail(f"timeout: no answer from `{os.path.basename(exe)} --model {MODEL}` in {timeout} s")
+        except OSError as e:
+            return _fail(f"cannot run {exe}: {type(e).__name__}: {e}")
     res = None
     for line in r.stdout.splitlines():
         try:
             x = json.loads(line)
         except ValueError:
             continue
-        if x.get("type") == "result":
+        if isinstance(x, dict) and x.get("type") == "result":
             res = x
-    if not res or res.get("is_error"):
-        return None
+    if not res:
+        err = [l.strip() for l in (r.stderr or "").splitlines() if l.strip()]
+        return _fail(f"claude exited {r.returncode} without a result" + (f": {err[-1]}" if err else
+                     (f": {r.stdout.strip()[-200:]}" if r.stdout.strip() else "")))
+    if res.get("is_error"):
+        return _fail(f"claude error ({res.get('subtype') or 'is_error'}): {str(res.get('result') or '')[:200]}")
     m = re.search(r"\{.*\}", res.get("result") or "", re.S)
     try:
         v = json.loads(m.group(0)) if m else None
     except ValueError:
         v = None
     if not isinstance(v, dict) or v.get("market_report") not in ("none", "local", "distant", "both"):
-        return None
+        return _fail(f"reply not understood: {str(res.get('result') or '')[:120]!r}")
     u = res.get("usage") or {}
     return {"market_report": v["market_report"],
             "local_quarters": [q for q in (v.get("local_quarters") or []) if q in QUARTERS],
             "confidence": v.get("confidence"), "cost_usd": round(res.get("total_cost_usd") or 0.0, 5),
             "tokens": sum(u.get(k) or 0 for k in ("input_tokens", "cache_creation_input_tokens",
                                                   "cache_read_input_tokens", "output_tokens"))}
+
+
+def last_failure():
+    """why the last classify() in this thread returned None (None after a verdict)"""
+    return getattr(_LAST, "reason", None)
+
+
+def _neutral():
+    """an empty working directory for the call: no project CLAUDE.md or settings reach it (as single_reader.py)"""
+    import tempfile
+    d = os.path.join(tempfile.gettempdir(), "haiku_screen_cwd")
+    os.makedirs(d, exist_ok=True)
+    return d
 
 
 def screen_issue(P, W, pages=None, jobs=4):
@@ -192,17 +235,29 @@ def screen_issue(P, W, pages=None, jobs=4):
     have = {int(s) for s, v in (old.get("pages") or {}).items() if v}      # a failed page (None) is tried again
     todo = [pg for pg in prm["pages"] if pg["page_seq"] in want and pg["page_seq"] not in have]
 
+    errors = {}
+
     def one(pg):
         try:
             paths = page_views(pg, pages_dir)
-            return pg["page_seq"], (classify(paths, pg) if paths else None)
-        except Exception:
+            if not paths:
+                errors[pg["page_seq"]] = "page image not fetched (Hugging Face and loc.gov)"
+                return pg["page_seq"], None
+            _LAST.reason = None
+            v = classify(paths, pg)
+            if not v:
+                errors[pg["page_seq"]] = last_failure() or "no verdict"
+            return pg["page_seq"], v
+        except Exception as e:      # e.g. no PIL (Pillow) on this machine
+            errors[pg["page_seq"]] = f"{type(e).__name__}: {e}"[:300]
             return pg["page_seq"], None
 
     with concurrent.futures.ThreadPoolExecutor(max(1, jobs)) as ex:
         got = dict(ex.map(one, todo))
     got.update({int(s): v for s, v in (old.get("pages") or {}).items() if v or int(s) not in got})
+    errors = {s: e for s, e in errors.items() if not got.get(s)}
     out = {"model": MODEL, "pages": {str(s): v for s, v in sorted(got.items())},
+           "errors": {str(s): e for s, e in sorted(errors.items())},
            "cost_usd": round(sum((v or {}).get("cost_usd", 0) for v in got.values()), 5),
            "tokens": sum((v or {}).get("tokens", 0) for v in got.values()),
            "seconds": round(time.time() - t0 + (old.get("seconds") or 0), 1)}
@@ -245,11 +300,66 @@ def merge(reg, scr, prm, audit=False):
                # paper-decade may close as empty (HAIKU_CLOSE_MIN)
                "all_pages": set(by_seq) <= set(verdict), "ocr_regions_dropped": len(reg.get("regions") or []) - len(regions),
                "regions_added": len(added), "cost_usd": scr.get("cost_usd"), "audit": bool(audit)}
+    reason = fail_reason(scr)
+    if reason:
+        summary["fail_reason"] = reason
     return {**reg, "regions": regions + added, "pages_without_ocr": nwo, "haiku_screen": summary}
+
+
+def fail_reason(scr):
+    """the most common reason the screen failed on a page of this issue (with the count when pages differ), or None"""
+    errs = [e for s, e in (scr.get("errors") or {}).items() if not (scr.get("pages") or {}).get(s)]
+    if not errs:
+        n = sum(1 for v in (scr.get("pages") or {}).values() if not v)
+        return "no reason recorded (an older screen)" if n else None
+    top, k = __import__("collections").Counter(errs).most_common(1)[0]
+    return top if k == len(errs) else f"{top} (and {len(errs) - k} other)"
+
+
+def outcome(hs):
+    """one line for finish notes from regions.json's haiku_screen summary (None: the screen did not run)"""
+    if not hs:
+        return None
+    sc, fl = hs.get("screened") or [], hs.get("failed") or []
+    if fl and not sc:
+        return f"screen FAILED on all {len(fl)} pages ({hs.get('fail_reason') or 'no reason recorded'})"
+    s = (f"screen {len(sc)} pages{' (all)' if hs.get('all_pages') else ''}, {len(hs.get('local_pages') or [])} local, "
+         f"${hs.get('cost_usd') or 0}")
+    if fl:
+        s += f"; failed on {len(fl)} pages ({hs.get('fail_reason') or 'no reason recorded'})"
+    return s
+
+
+TEST_PAGE = ROOT / "scripts" / "markets" / "fixtures" / "haiku_test_page.jpg"   # a page with a local market (Paw Paw, 1903)
+
+
+def self_test(exe=None, timeout=180):
+    """One screen call on the bundled test page (views cut locally, as on a real page): (ok, detail). doctor.py runs it
+    as a warning check: the screen failing here means every issue is screened by OCR alone."""
+    import tempfile
+    try:
+        from PIL import Image
+    except ImportError as e:
+        return False, f"Pillow (PIL) is not installed ({e}): `python3 -m pip install pillow`"
+    with tempfile.TemporaryDirectory(prefix="haiku_selftest_") as d:
+        paths = [os.path.join(d, n) for n in ["overview.jpg"] + [f"q_{q}.jpg" for q in QUARTERS]]
+        try:
+            cut_views(Image.open(TEST_PAGE).convert("L"), paths)
+        except Exception as e:
+            return False, f"cannot cut the page views: {type(e).__name__}: {e}"
+        v = classify(paths, {"page_seq": 8, "paper": "The True Northerner (Paw Paw, Mich.)", "pub_date": "1903-10-16"},
+                     timeout=timeout, exe=exe)
+    if not v:
+        return False, last_failure() or "no verdict"
+    return True, f"{v['market_report']} ({v['confidence']}), ${v['cost_usd']}"
 
 
 def main():
     import argparse
+    if "--self-test" in sys.argv:
+        ok, why = self_test()
+        print(("OK " if ok else "FAILED ") + why)
+        sys.exit(0 if ok else 1)
     ap = argparse.ArgumentParser()
     ap.add_argument("params"); ap.add_argument("workdir"); ap.add_argument("--pages")
     a = ap.parse_args()

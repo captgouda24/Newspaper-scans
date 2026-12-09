@@ -491,9 +491,22 @@ def haiku_all_pages(type_, tid):
     return bool(n) and not h.get("failed") and len(h.get("screened") or []) >= n
 
 
+REQUEUE_FAILED_SCREEN = RESCREEN / "requeue_failed_screen.txt"   # scripts/markets/failed_screen_requeue.py
+
+
 def reopened_hits():
-    """Issues the re-screen found a local page in: offered for a second reading (<id>_R), like checks/."""
-    return {t for v in rescreen_data()["reopen"].values() for t in v.get("issues") or []}
+    """Issues the re-screen found a local page in: offered for a second reading (<id>_R), like checks/. Also the
+    issues finished empty on the OCR alone while the Haiku screen was failing on the reader's machine
+    (requeue_failed_screen.txt, 2026-12-09: OCR-only empties held a local report in 21% of cases where the screen
+    worked): their second reading is screened again, on a machine where the screen works."""
+    rs = rescreen_data()          # fills _RS first (it loads only while _RS is empty)
+    if "requeue" not in _RS:
+        ids = set()
+        if REQUEUE_FAILED_SCREEN.exists():
+            ids = {l.strip() for l in REQUEUE_FAILED_SCREEN.read_text(encoding="utf-8").splitlines()
+                   if l.strip() and not l.startswith("#")}
+        _RS["requeue"] = ids
+    return {t for v in rs["reopen"].values() for t in v.get("issues") or []} | _RS["requeue"]
 
 
 _NC = {}
@@ -2003,6 +2016,12 @@ def _later_key(key, later):
     return (LATER_PRIORITY + key[0], 2, key[2], max(key[3], 0)) if later else key
 
 
+def no_rereads(a):
+    """No second readings (<id>_R) for this claim: non-Claude models never get them, and `claim --no-rereads` (a
+    feeder whose Haiku screen keeps failing: a re-read there would only repeat the OCR-only verdict) asks for none."""
+    return non_claude(a.who) or bool(getattr(a, "no_rereads", False))
+
+
 def _claim_pool(a, n, wide):
     """Every candidate a batch claim may pick from, sorted: open tasks, then each source's first `wide` candidates."""
     tasks = [t for t in load_tasks() if (not a.type or t["type"] == a.type)]
@@ -2010,12 +2029,12 @@ def _claim_pool(a, n, wide):
              and calibrated(a.who, t["type"])]
     blocked, later = screen_split([t["task_id"] for t in open_])
     open_ = [t for t in open_ if t["task_id"] not in blocked]
-    if non_claude(a.who):
+    if no_rereads(a):
         open_ = [t for t in open_ if not t["task_id"].endswith("_R")]
     open_ = [t for t in open_ if not _own_first_reading(t["task_id"], a.who)]
     taken = {p.stem for d in ("claims", "done") for p in (WT / d).glob("*.json")} | {t["task_id"] for t in tasks}
     done_ids = {p.stem for p in (WT / "done").glob("*.json")}
-    nc, chk = non_claude(a.who), check_ids()
+    nc, chk = no_rereads(a), check_ids()
     cands, pref = [], prefer_batches(a)
     for name, src in load_sources():
         if src.get("status", "ready") == "ready" and (not a.type or src["type"] == a.type) and calibrated(a.who, src["type"]):
@@ -2147,14 +2166,14 @@ def claim_one(a, quiet_empty=False):
         if not a.pilot:
             sb, sl = screen_split([t["task_id"] for t in open_])
             open_ = [t for t in open_ if t["task_id"] not in sb]
-            if non_claude(a.who):
+            if no_rereads(a):
                 open_ = [t for t in open_ if not t["task_id"].endswith("_R")]
         open_ = [t for t in open_ if not _own_first_reading(t["task_id"], a.who)]
         cands = []  # (name, src, cand) from task sources, in source order
         if not a.pilot:
             taken = {p.stem for d in ("claims", "done") for p in (WT / d).glob("*.json")} | {t["task_id"] for t in tasks}
             done_ids = {p.stem for p in (WT / "done").glob("*.json")}
-            nc, chk = non_claude(a.who), check_ids()
+            nc, chk = no_rereads(a), check_ids()
             for name, src in load_sources():
                 if src.get("status", "ready") == "ready" and (not a.type or src["type"] == a.type) \
                         and calibrated(a.who, src["type"]):
@@ -2510,6 +2529,8 @@ if __name__ == "__main__":
             q.add_argument("--prefer", default=None,
                            help="LoC batch names (comma separated, or a file of them): claim issues of these batches "
                                 "first (with --batch), then the usual order")
+            q.add_argument("--no-rereads", action="store_true",
+                           help="claim no second readings (<id>_R): the feeder asks for this while its Haiku screen fails")
             q.add_argument("--unattended", action="store_true",
                            help="scheduled run: resume your own unfinished claim first; stop (exit 6) if another session of yours is active")
         if name == "done":

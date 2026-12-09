@@ -911,6 +911,31 @@ def prefer_file(d):
     return f
 
 
+SCREEN_ALARM = int(os.environ.get("MARKET_SCREEN_ALARM", "3"))     # issues in a row with every screen call failed
+_SCREEN_RUN = {"fails": 0, "said": 0.0}
+
+
+def screen_health(d, hs):
+    """Count issues in a row whose Haiku screen failed on every page; from SCREEN_ALARM on, log a loud line with the
+    reason and the fix (again every 30 min while it lasts). Before 2026-12-09 this failure was silent: on two
+    volunteers' machines every issue was screened by OCR alone for a day."""
+    if not hs:
+        return
+    if hs.get("screened") or not hs.get("failed"):
+        if _SCREEN_RUN["fails"] >= SCREEN_ALARM:
+            log(d, f"Haiku screen works again (after {_SCREEN_RUN['fails']} issues in a row without it)")
+        _SCREEN_RUN.update(fails=0, said=0.0)
+        return
+    _SCREEN_RUN["fails"] += 1
+    if _SCREEN_RUN["fails"] >= SCREEN_ALARM and time.time() - _SCREEN_RUN["said"] > 1800:
+        _SCREEN_RUN["said"] = time.time()
+        msg = (f"WARNING HAIKU SCREEN FAILING: every page failed on {_SCREEN_RUN['fails']} issues in a row "
+               f"({hs.get('fail_reason') or 'no reason recorded'}). Issues are screened by the OCR alone (as before "
+               f"the screen): readers get more images and empty issues are less safe. Check with "
+               f"`python3 scripts/markets/haiku_screen.py --self-test` (doctor.py runs it too).")
+        log(d, msg)
+
+
 def fill(who, notes, d, pre_times, chunk=CLAIM_CHUNK):
     """Claim `chunk` issues (one commit), pre-locate them from the OCR, finish the empty ones (one commit) and
     add the flagged ones to the ready list. Returns the number claimed (0: no market_local work open).
@@ -918,8 +943,11 @@ def fill(who, notes, d, pre_times, chunk=CLAIM_CHUNK):
     pf = prefer_file(d)
     # timeout: a claim waits for the machine's queue lock (another fill round's claim, up to QUEUE_CLAIM_SECONDS) before
     # its own 420 s start; killing it at 600 s cut queued claims off mid-git (2026-12-08 report)
+    # while this machine's Haiku screen keeps failing, take no second readings: many are re-reads of issues called empty
+    # on the OCR alone (queue.py reopened_hits), and here they would get the same OCR-only verdict again
+    nrr = ("--no-rereads",) if _SCREEN_RUN["fails"] >= SCREEN_ALARM else ()
     r = q("claim", "--who", who, "--type", "market_local", "--batch", str(chunk), *(("--prefer", str(pf)) if pf else ()),
-          timeout=CLAIM_TIMEOUT)
+          *nrr, timeout=CLAIM_TIMEOUT)
     for line in (r.stderr or "").splitlines():
         if line.startswith("SKIP-SCREEN WARNING"):      # queue.py: too many skip-screen reads find no local prices
             log(d, line.strip())
@@ -936,7 +964,7 @@ def fill(who, notes, d, pre_times, chunk=CLAIM_CHUNK):
             return 0
         log(d, f"claim got nothing (push contention or a network error?), retrying: {(r.stdout + r.stderr).strip()[-200:]}")
         return -1
-    empties = []
+    empties, give_back = [], []
 
     def pre(t):
         t0 = time.time()
@@ -1003,6 +1031,7 @@ def fill(who, notes, d, pre_times, chunk=CLAIM_CHUNK):
             continue
         reg = json.load(open(os.path.join(W, "regions.json"), encoding="utf-8"))     # page_filter already applied in pre()
         scost += (reg.get("haiku_screen") or {}).get("cost_usd") or 0.0
+        screen_health(d, reg.get("haiku_screen"))
         if reg["regions"] or reg.get("pages_without_ocr"):
             if zooms is None:
                 log(d, f"zoom pre-fetch failed for {tid}: its reader fetches its own zooms")
@@ -1018,23 +1047,36 @@ def fill(who, notes, d, pre_times, chunk=CLAIM_CHUNK):
             shutil.copy(os.path.join(W, "regions.json"), out)
             v = subprocess.run([sys.executable, "-I", str(ROOT / "scripts/markets/validate_local.py"), P, out],
                                capture_output=True, text=True, encoding="utf-8", errors="replace")
+            hs = reg.get("haiku_screen")
+            if hs and hs.get("failed") and not hs.get("screened") and tid.endswith("_R"):
+                # a second reading whose screen failed on every page would repeat an OCR-only verdict: give it back
+                log(d, f"{tid}: Haiku screen failed on every page ({hs.get('fail_reason')}); a re-read is not finished "
+                       f"on the OCR alone: releasing")
+                give_back.append(t)
+                continue
             if v.returncode == 0:
-                hs = reg.get("haiku_screen")
                 why = (f"0 regions after the Haiku screen ({len(hs['screened'])} pages screened"
                        f"{', all pages' if hs.get('all_pages') else ''}, ${hs['cost_usd']})"
                        if hs else "0 regions") + ": nothing to read (feeder)"
+                if hs and hs.get("failed"):
+                    # the screen failed on some or all pages: this empty verdict rests on the OCR alone there (as
+                    # before the screen existed); say so, with why (2026-12-09: unseen for a day on some machines)
+                    why += (f"; OCR ONLY on {len(hs['failed'])} pages: Haiku screen failed "
+                            f"({hs.get('fail_reason') or 'no reason recorded'})")
                 empties.append({"id": tid, "results": out, "items": 0, "tokens": 0,
                                 "notes": why + (f"; {notes}" if notes else "")})
             else:
                 log(d, f"validate failed for empty {tid}; releasing")
                 q("release", "--who", who, "--id", tid, "--notes", "validate failed")
     ex.shutdown()
+    if give_back:
+        release_many(who, [{"task_id": t["claimed"]} for t in give_back], "haiku screen failed: re-read released")
     pre_times.append((time.time() - t_batch) / max(len(tasks), 1)); del pre_times[:-30]
     submit_empties(who, d, empties)
     with locked(d):
         s = load(d)
         s["screen_cost_usd"] = round(s.get("screen_cost_usd", 0.0) + scost, 4)
-        flagged = len(tasks) - len(empties)
+        flagged = len(tasks) - len(empties) - len(give_back)
         per_issue = sum(pre_times) / max(len(pre_times), 1)
         # flagged issues produced per minute by the feed (smoothed)
         fr = (flagged / max(len(tasks), 1)) * (60.0 / max(per_issue, 1.0))
@@ -1282,6 +1324,20 @@ def cmd_finish(a):
         except Exception as e:
             print(f"cannot convert {os.path.join(W, compact_tsv.TSV_NAME)}: {e}")
             sys.exit(f"FIX NEEDED: {fix}")
+    if compact_tsv.no_reading(W):
+        # nobody read it (every model call failed, or the reader wrote nothing): never submit the untouched
+        # placeholder as a read, empty issue; give the issue back so it is read later
+        left = release_many(a.who, [it], "no reading: the reader produced nothing (model calls failed?)")
+        with locked(d):
+            s = load(d)
+            s["handed"].pop(a.id, None)
+            if left:        # the queue branch was busy: it stays ours and is handed out again later
+                s["ready"].extend({k: v for k, v in x.items() if k not in ("at", "tok0")} for x in left)
+            save(d, s)
+        print(f"NO READING {a.id}: no issue.tsv was written and out/issue.json is untouched, so nothing was submitted; "
+              + ("the issue is released (open for others again)." if not left else "the release failed (the queue "
+                 "branch was busy): it goes back to this feeder's ready list."))
+        sys.exit(4)
     shutil.copy(os.path.join(W, "regions.json"), os.path.join(W, "out"))
     place_and_repair(os.path.join(W, "out", "issue.json"), a.id)
     v = subprocess.run([sys.executable, "-I", str(ROOT / "scripts/markets/validate_local.py"), P, os.path.join(W, "out")],
@@ -1297,8 +1353,17 @@ def cmd_finish(a):
     rows = sum(len(r.get("rows") or []) for r in json.load(open(os.path.join(W, "out", "issue.json"), encoding="utf-8")).get("reports", [])
                if not r.get("distant"))
     took = (now() - dt.datetime.fromisoformat(it["at"])).total_seconds() / 60
+    extra = []
+    try:        # the Haiku screen's outcome for this issue (regions.json), so cost maps can measure it
+        so = haiku_screen.outcome(json.load(open(os.path.join(W, "regions.json"), encoding="utf-8")).get("haiku_screen"))
+    except Exception:
+        so = None
+    extra.append(so or "no screen")
+    if not a.tokens and "tokens=0" not in (a.notes or ""):
+        extra.append("tokens=0 (not reported: a reader that runs finish itself, e.g. an agent lane or solo, counts none)")
     notes = (f"{it['regions']} regions; reader {took:.0f} min; width {s['width']}; feeder"
-             + (f"; {a.notes}" if a.notes else "") + (f"; {s['notes']}" if s.get("notes") else ""))
+             + (f"; {a.notes}" if a.notes else "") + "".join(f"; {x}" for x in extra)
+             + (f"; {s['notes']}" if s.get("notes") else ""))
     entry = {"id": a.id, "results": os.path.join(W, "out"), "items": rows, "tokens": a.tokens, "notes": notes}
     queued = False
     with locked(d):

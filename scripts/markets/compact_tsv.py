@@ -227,6 +227,20 @@ def to_json(W):
     return out
 
 
+def no_reading(W):
+    """True when W/out/issue.json is still the placeholder pre-locate wrote (no reports, no pages checked, no notes) and
+    no issue.tsv is waiting: nobody read the issue (e.g. every model call failed). `feeder.py finish` then releases
+    the issue instead of submitting it as read and empty (2026-12-09: 154 issues were lost that way in bursts of
+    failing calls)."""
+    if pending(W):
+        return False
+    try:
+        d = json.load(open(os.path.join(W, "out", "issue.json"), encoding="utf-8"))
+    except Exception:
+        return False        # unreadable: validation reports it
+    return not d.get("reports") and not d.get("pages_checked") and d.get("notes") in (None, "")
+
+
 def pending(W):
     """True when W/issue.tsv exists and is newer than out/issue.json (i.e. it holds the reader's latest answer)."""
     t, j = os.path.join(W, TSV_NAME), os.path.join(W, "out", "issue.json")

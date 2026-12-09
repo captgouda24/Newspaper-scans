@@ -56,8 +56,28 @@ LEAN_SYS = ("You are a careful transcriber of historical newspaper scans, runnin
             "commands the user gives, exactly as written. Follow the user's rules exactly; never ask questions. Be brief.")
 
 
-def _env():
-    return dict(os.environ, FORCE_PROMPT_CACHING_5M="1")
+# Prompt caching of the single-shot call (notes/cost_map.md, 2026-12-09). The CLI puts its only cache marker at the end
+# of the message, after the images, so every issue wrote its whole message to the cache at 1.25x the input price and
+# no issue ever read another's. Now the fixed rules block (the first text block, identical for every issue) carries
+# its own cache_control marker, so each call after the first in 5 minutes reads it at 0.1x. CACHE_MODE:
+#   "rules"   (default) the rules marker only: DISABLE_PROMPT_CACHING=1 stops the CLI's own end-of-message marker, so
+#             the images and the issue's text are sent at 1x instead of being written at 1.25x; a retry or MORE
+#             re-read then pays its images again at 1x (about 8% of issues).
+#   "force5m" the rules marker plus the CLI's end-of-message 5-minute write (FORCE_PROMPT_CACHING_5M=1), as before:
+#             a retry reads the earlier message at 0.1x, every first call writes it at 1.25x.
+CACHE_MODE = os.environ.get("SINGLE_CACHE_MODE", "rules")
+
+
+def _env(lean=False):
+    """the CLI's environment: the lean (agent) reader re-sends its context every turn and keeps the 5-minute cache"""
+    e = dict(os.environ)
+    if lean or CACHE_MODE != "rules":
+        e.pop("DISABLE_PROMPT_CACHING", None)
+        e["FORCE_PROMPT_CACHING_5M"] = "1"
+    else:
+        e.pop("FORCE_PROMPT_CACHING_5M", None)      # lanes.py sets it for every lane
+        e["DISABLE_PROMPT_CACHING"] = "1"
+    return e
 
 
 # ---------------------------------------------------------------- the prompt
@@ -74,8 +94,17 @@ def head(tid, P, zooms, engine="claude"):
     return "\n".join(lines)
 
 
+def rules_text():
+    """the fixed start of every single-shot prompt (rules and output format), cached across issues"""
+    return pz.RULES_BASE + "\n" + SPEC_REPLY
+
+
 def content(tid, P, zooms):
-    c = [{"type": "text", "text": head(tid, P, zooms)}]
+    """the user message: the rules block (with its own cache marker), the issue block, then each image. The model sees
+    the same text as head() + images: the rules block ends where the issue block ("\n\nISSUE ...") begins."""
+    h, fixed = head(tid, P, zooms), rules_text()
+    assert h.startswith(fixed)
+    c = [{"type": "text", "text": fixed, "cache_control": {"type": "ephemeral"}}, {"type": "text", "text": h[len(fixed):]}]
     for k, z in enumerate(zooms, 1):
         c += [{"type": "text", "text": f"image {k}: page {z['page_seq']}, box {z['box']}"},
               {"type": "image", "source": {"type": "base64", "media_type": "image/jpeg",
@@ -162,14 +191,41 @@ def _stream(out, err_text=""):
     if res and res.get("result"):
         text = res["result"]
     u = (res or {}).get("usage") or {}
-    tok = sum(u.get(k) or 0 for k in ("input_tokens", "output_tokens", "cache_read_input_tokens",
-                                      "cache_creation_input_tokens"))
+    use = usage_of(u)
+    tok = use["in"] + use["out"] + use["cache_read"] + use["cache_write"]
     error = (res or {}).get("result") if res and res.get("is_error") else None
     if not res and (err_text or "").strip():      # no result event: the CLI failed before the call (e.g. not logged in)
         error = (err_text.strip().splitlines() or [""])[-1][:300]
     auth = reader_auth.is_auth_error(error) or (not res and reader_auth.is_auth_error(err_text))
+    why0 = None
+    if not tok:
+        why0 = ("no result event from the CLI" if not res else "the CLI's result carried no usage" if not u
+                else "the CLI reported 0 tokens")
     return dict(text=text, ok=bool(res) and not res.get("is_error"), cost=(res or {}).get("total_cost_usd") or 0,
-                tokens=tok, error=error, auth=bool(auth) and not (res and not res.get("is_error")))
+                tokens=tok, error=error, auth=bool(auth) and not (res and not res.get("is_error")), usage=use,
+                calls=(res.get("num_turns") or 1) if res else 0, why0=why0)
+
+
+USAGE_KEYS = ("in", "cache_read", "cache_write", "out", "think")
+
+
+def usage_of(u):
+    """the usage split of one result event: input (uncached), cache read, cache write, output (thinking included), thinking"""
+    u = u or {}
+    return {"in": u.get("input_tokens") or 0, "cache_read": u.get("cache_read_input_tokens") or 0,
+            "cache_write": u.get("cache_creation_input_tokens") or 0, "out": u.get("output_tokens") or 0,
+            "think": (u.get("output_tokens_details") or {}).get("thinking_tokens") or 0}
+
+
+def add_usage(*rs):
+    """the summed usage of several call records (each may lack it)"""
+    return {k: sum(((r or {}).get("usage") or {}).get(k) or 0 for r in rs) for k in USAGE_KEYS}
+
+
+def usage_note(use, calls=None, cost=None):
+    """the usage part of the finish notes: measured, so cost maps need not infer it"""
+    s = " ".join(f"{k}={(use or {}).get(k) or 0}" for k in USAGE_KEYS)
+    return s + (f" calls={calls}" if calls is not None else "") + (f" cost=${cost:.4f}" if cost else "")
 
 
 def _neutral():
@@ -192,8 +248,11 @@ def single_call(c, model=MODEL, effort=EFFORT, cmd="claude", timeout=900):
                                encoding="utf-8", errors="replace", timeout=timeout)
             r2 = _stream(p.stdout, p.stderr)
         except subprocess.TimeoutExpired:
-            r2 = dict(text="", ok=False, cost=0, tokens=0, error="timeout")
-        r = {**r2, "cost": r2["cost"] + r.get("cost", 0), "tokens": r2["tokens"] + r.get("tokens", 0)}
+            r2 = dict(text="", ok=False, cost=0, tokens=0, error="timeout", why0="the call timed out")
+        except OSError as e:
+            r2 = dict(text="", ok=False, cost=0, tokens=0, error=f"cannot run {cmd}: {e}", why0="the CLI did not start")
+        r = {**r2, "cost": r2["cost"] + r.get("cost", 0), "tokens": r2["tokens"] + r.get("tokens", 0),
+             "usage": add_usage(r, r2), "calls": (r.get("calls") or 0) + (r2.get("calls") or 0)}
         if r2["ok"] or r2.get("auth"):      # a dead login fails again at once: no retry
             break
     return r
@@ -222,6 +281,24 @@ def _codex_events(out):
             m = e.get("error") if t == "turn.failed" else e
             err = (m or {}).get("message") if isinstance(m, dict) else str(m)
     return text, tok, err, done
+
+
+def _codex_usage(out):
+    """the usage split of `codex exec --json` events (input includes cached input: in = input - cached)"""
+    use = dict.fromkeys(USAGE_KEYS, 0)
+    for line in (out or "").splitlines():
+        try:
+            e = json.loads(line)
+        except ValueError:
+            continue
+        if isinstance(e, dict) and e.get("type") == "turn.completed":
+            u = e.get("usage") or {}
+            c = u.get("cached_input_tokens") or 0
+            use["in"] += max(0, (u.get("input_tokens") or 0) - c)
+            use["cache_read"] += c
+            use["out"] += u.get("output_tokens") or 0
+            use["think"] += u.get("reasoning_output_tokens") or 0
+    return use
 
 
 def codex_argv(model, effort, images, last, cmd="codex"):
@@ -256,12 +333,15 @@ def codex_call(prompt, images, model=CODEX_MODEL, effort=CODEX_EFFORT, cmd="code
                 auth = not ok and (reader_auth.is_auth_error(err) or reader_auth.is_auth_error(p.stderr))
                 if auth and not reader_auth.is_auth_error(err):
                     err = next(l.strip() for l in (p.stderr or "").splitlines() if reader_auth.is_auth_error(l))[:300]
-                r2 = dict(text=text, ok=ok, cost=0, tokens=tok, error=None if ok else (err or "no reply"), auth=auth)
+                r2 = dict(text=text, ok=ok, cost=0, tokens=tok, error=None if ok else (err or "no reply"), auth=auth,
+                          usage=_codex_usage(p.stdout), calls=1 if done else 0,
+                          why0=None if tok else ("no turn.completed event" if not done else "codex reported 0 tokens"))
             except subprocess.TimeoutExpired:
-                r2 = dict(text="", ok=False, cost=0, tokens=0, error="timeout")
+                r2 = dict(text="", ok=False, cost=0, tokens=0, error="timeout", why0="the call timed out")
             except OSError as e:
-                r2 = dict(text="", ok=False, cost=0, tokens=0, error=f"cannot run {cmd}: {e}")
-        r = {**r2, "tokens": r2["tokens"] + r.get("tokens", 0)}
+                r2 = dict(text="", ok=False, cost=0, tokens=0, error=f"cannot run {cmd}: {e}", why0="codex did not start")
+        r = {**r2, "tokens": r2["tokens"] + r.get("tokens", 0), "usage": add_usage(r, r2),
+             "calls": (r.get("calls") or 0) + (r2.get("calls") or 0)}
         if r2["ok"] or r2.get("auth"):      # a dead login fails again at once: no retry
             break
     return r
@@ -350,10 +430,11 @@ def read_single(tid, P, W, zooms, model=MODEL, effort=EFFORT, cmd="claude", engi
     one retry on an invalid reply. On success writes W/issue.tsv. Returns a record (with "zooms": the images finally
     shown)."""
     r = ask(tid, P, zooms, model, effort, cmd, engine)
+    calls = [r]
     if r.get("auth"):          # the CLI's login is dead: no MORE re-read, no retry
         return dict(cost=r["cost"], tokens=r["tokens"], retried=False, first_errors=[r.get("error")], enlarged=0,
                     zooms=zooms, ok=False, errors=[r.get("error") or "login failed"], text="", call_failed=True,
-                    auth=True)
+                    auth=True, usage=add_usage(r), calls=r.get("calls") or 0, why0=r.get("why0"))
     enlarged = 0
     want = more_requests(r["text"], tid, zooms) if r["ok"] and W else {}
     if want:
@@ -362,6 +443,7 @@ def read_single(tid, P, W, zooms, model=MODEL, effort=EFFORT, cmd="claude", engi
             cost, tokens = r["cost"], r["tokens"]
             zooms, enlarged = z2, len(want)
             r = ask(tid, P, zooms, model, effort, cmd, engine)
+            calls.append(r)
             r = {**r, "cost": r["cost"] + cost, "tokens": r["tokens"] + tokens}
     errs = check(r["text"], tid, P, zooms)[0] if r["ok"] else [r.get("error") or "no reply"]
     rec = dict(cost=r["cost"], tokens=r["tokens"], retried=False, first_errors=errs, enlarged=enlarged, zooms=zooms)
@@ -369,10 +451,12 @@ def read_single(tid, P, W, zooms, model=MODEL, effort=EFFORT, cmd="claude", engi
         r = ask(tid, P, zooms, model, effort, cmd, engine,
                 "Your earlier reply:\n----\n" + (r["text"] or "").strip() + "\n----\n" +
                 RETRY.format(errs="\n".join("- " + e for e in errs[:20])))
+        calls.append(r)
         errs = check(r["text"], tid, P, zooms)[0] if r["ok"] else [r.get("error") or "no reply"]
         rec["auth"] = bool(r.get("auth"))
         rec.update(retried=True, cost=rec["cost"] + r["cost"], tokens=rec["tokens"] + r["tokens"])
-    rec.update(ok=not errs, errors=errs, text=r["text"], call_failed=not r["ok"])
+    rec.update(ok=not errs, errors=errs, text=r["text"], call_failed=not r["ok"], usage=add_usage(*calls),
+               calls=sum(c.get("calls") or 0 for c in calls), why0=next((c.get("why0") for c in calls if c.get("why0")), None))
     if not errs and W:
         tmp = os.path.join(W, compact_tsv.TSV_NAME + ".tmp")
         open(tmp, "w", encoding="utf-8").write(to_tsv(check(r["text"], tid, P, zooms)[1]))
@@ -410,18 +494,25 @@ def read_lean(it, model=LEAN_MODEL, effort=EFFORT, cmd="claude", fix=None, timeo
         text, tok, err, done = _codex_events(out)
         ok = done and not err
         auth = not ok and (reader_auth.is_auth_error(err) or reader_auth.is_auth_error(errout))
-        return dict(text=text, ok=ok, cost=0, tokens=tok, error=err, auth=auth)
+        return dict(text=text, ok=ok, cost=0, tokens=tok, error=err, auth=auth, usage=_codex_usage(out),
+                    calls=sum(1 for l in out.splitlines() if '"turn.completed"' in l),
+                    why0=None if tok else ("no turn.completed event (timeout or crash)" if not done else "0 tokens"))
     argv = [cmd, "-p", p, "--system-prompt", LEAN_SYS, "--tools", "Read,Write,Bash", "--setting-sources", "",
             "--strict-mcp-config", "--disable-slash-commands", "--no-session-persistence", "--permission-mode",
             "dontAsk", "--settings", str(ROOT / ".claude" / "headless-settings.json"), "--model", model,
             "--effort", effort, "--output-format", "stream-json", "--verbose"]
     try:
-        proc = subprocess.run(argv, cwd=ROOT, env=_env(), stdin=subprocess.DEVNULL, capture_output=True, text=True,
-                              encoding="utf-8", errors="replace", timeout=timeout)
+        proc = subprocess.run(argv, cwd=ROOT, env=_env(lean=True), stdin=subprocess.DEVNULL, capture_output=True,
+                              text=True, encoding="utf-8", errors="replace", timeout=timeout)
         out, errout = proc.stdout, proc.stderr
-    except subprocess.TimeoutExpired:
-        out, errout = "", ""
-    return _stream(out, errout)
+    except subprocess.TimeoutExpired as e:
+        # killed at the timeout: the turns it made are not reported (no result event); its file may be written
+        out = e.stdout.decode("utf-8", "replace") if isinstance(e.stdout, bytes) else (e.stdout or "")
+        errout = "timeout"
+    r = _stream(out, errout)
+    if errout == "timeout" and not r["tokens"]:
+        r["why0"] = f"the lean reader was stopped at the {timeout} s timeout before its result"
+    return r
 
 
 # ---------------------------------------------------------------- the lane loop
@@ -502,6 +593,20 @@ def login_failed(a, engine, tid, error):
     a.issues = 0
 
 
+def issue_notes(how, recs, tok):
+    """the reader's part of `finish --notes`: the path taken, the measured usage split, and why tokens are 0 if they
+    are (2026-12-09: cost maps had to infer all three from token totals)"""
+    recs = [r for r in recs if r]
+    cost = sum(r.get("cost") or 0 for r in recs)
+    n = f"path={how}; usage {usage_note(add_usage(*recs), sum(r.get('calls') or 0 for r in recs), cost)}"
+    if not tok:
+        why = next((r.get("why0") for r in recs if r.get("why0")), None) or "no call reported usage"
+        err = next((r.get("error") or (r.get("errors") or [None])[0] for r in recs
+                    if r.get("error") or r.get("errors")), None)
+        n += f"; tokens=0 ({why}" + (f": {str(err)[:120]}" if err else "") + ")"
+    return n
+
+
 def one_issue(a, it):
     tid, P, W = it["task_id"], it["params_file"], it["workdir"]
     engine = getattr(a, "engine", "claude") or "claude"
@@ -509,13 +614,14 @@ def one_issue(a, it):
     codex_args = getattr(a, "codex_args", None)
     lean = tid.endswith("_R") or not it.get("zooms")
     tok, how = 0, "lean (check reading)" if tid.endswith("_R") else "lean (no images pre-fetched)"
+    recs = []
     if not lean:
         r = read_single(tid, P, W, it["zooms"], a.model, a.effort, a.cmd, engine)
+        recs.append(r)
         if r.get("auth"):
             return login_failed(a, engine, tid, (r.get("errors") or [None])[0])
         tok = r["tokens"]
-        how = (f"single {a.model}" + (" + retry" if r["retried"] else "") + (f" + enlarged" if r["enlarged"] else "")
-               + (f" ${r['cost']:.4f}" if engine == "claude" else f" {r['tokens']} tokens"))
+        how = f"single {a.model}" + (" + retry" if r["retried"] else "") + (f" + enlarged" if r["enlarged"] else "")
         if engine == "codex" and record_health(r.get("call_failed"), (r.get("errors") or [None])[0]):
             log(f"single-shot codex calls failed on {HEALTH_FAILS} issues in a row ({r['errors'][0]}): Codex lanes use "
                 f"the agent reader for a while (scripts/lanes.py single_disabled); this lane stops after this issue")
@@ -524,28 +630,42 @@ def one_issue(a, it):
             log(f"{tid}: single-shot reply invalid after the retry ({'; '.join(r['errors'][:3])}): "
                 f"{lean_model} lean reads it")
             lean = True
-            how += " -> lean"
+            how += f" -> lean {lean_model}"
+    elif engine == "claude":
+        how += f" {lean_model}"
     if lean:
         try:
             os.remove(os.path.join(W, compact_tsv.TSV_NAME))
         except OSError:
             pass
         r = read_lean(it, lean_model, a.effort, a.cmd, engine=engine, codex_args=codex_args)
+        recs.append(r)
         if r.get("auth"):
             return login_failed(a, engine, tid, r.get("error"))
         tok += r["tokens"]
-    rc, out = feeder("finish", tid, "--who", a.who, "--tokens", str(tok))
+    rc, out = feeder("finish", tid, "--who", a.who, "--tokens", str(tok), "--notes", issue_notes(how, recs, tok))
     if "FIX NEEDED" in out:
         try:
             os.remove(os.path.join(W, compact_tsv.TSV_NAME))     # the lean reader writes its own file
         except OSError:
             pass
         r = read_lean(it, lean_model, a.effort, a.cmd, fix=out[-1500:], engine=engine, codex_args=codex_args)
+        recs.append(r)
         if r.get("auth"):
             return login_failed(a, engine, tid, r.get("error"))
         tok += r["tokens"]
-        rc, out = feeder("finish", tid, "--who", a.who, "--tokens", str(tok))
-    log(f"{tid}: {how}; " + (out.strip().splitlines() or ["?"])[-1])
+        how += " + fix (lean)"
+        rc, out = feeder("finish", tid, "--who", a.who, "--tokens", str(tok), "--notes", issue_notes(how, recs, tok))
+    if "NO READING" in out:
+        # every call failed and nothing was written: the feeder released the issue instead of submitting it as read
+        # and empty. Calls failing like this (a usage limit, the network) fail again for the next issue: stop this
+        # lane; lanes.py pauses when lanes keep exiting at once
+        errs = "; ".join(str(r.get("error") or (r.get("errors") or [""])[0])[:120] for r in recs if r)
+        log(f"{tid}: {how}; no reading ({errs or 'no error reported'}); released, this lane stops")
+        a.issues = 0
+        return
+    log(f"{tid}: {how}" + (f" ${sum(r.get('cost') or 0 for r in recs):.4f}" if engine == "claude" else f" {tok} tokens")
+        + "; " + (out.strip().splitlines() or ["?"])[-1])
 
 
 def lane(a):
