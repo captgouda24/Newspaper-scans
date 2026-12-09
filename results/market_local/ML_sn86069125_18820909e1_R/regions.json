@@ -1,0 +1,101 @@
+{
+ "issue": "ML_sn86069125_18820909e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2057,
+   "ocr_real_words": 0.904,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.902,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:kyu:batch_kyu_ishtar_ver01:data:sn86069125:00206534242:1882090901:0981"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2536,
+   "ocr_real_words": 0.905,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.073,
+   "ocr_q": 0.893,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:kyu:batch_kyu_ishtar_ver01:data:sn86069125:00206534242:1882090901:0982"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2402,
+   "ocr_real_words": 0.92,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.919,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:kyu:batch_kyu_ishtar_ver01:data:sn86069125:00206534242:1882090901:0983"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2288,
+   "ocr_real_words": 0.852,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.837,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:kyu:batch_kyu_ishtar_ver01:data:sn86069125:00206534242:1882090901:0984"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn86069125_18820909_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.698,
+    0.263,
+    0.928,
+    0.387
+   ],
+   "ocr_hint": "Butter, Hi lb 30\nLard, to 15\nEggs, doz 15\nMealD) peck M\nChickens 30\nCoal Oil, & gnlw ft..T. '20\nSugar, granulated'?, to 11",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 1
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   2,
+   3
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}
