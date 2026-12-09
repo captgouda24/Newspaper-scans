@@ -1,0 +1,126 @@
+{
+ "issue": "ML_sn84028385_18700202e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11489,
+   "ocr_real_words": 0.943,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.954,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12001,
+   "ocr_real_words": 0.855,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.839,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 8743,
+   "ocr_real_words": 0.882,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.867,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 10075,
+   "ocr_real_words": 0.89,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.883,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028385_18700202_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.527,
+    0.693,
+    0.645,
+    0.84
+   ],
+   "ocr_hint": "Pittsburgh Live Stock Market.\nMONDAY EVENING, Jan. 31, 1870.\nand Tuesday of last week was middllcg\nlight, and prices werea little brisk, but since\nthat time the",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84028385_18700202_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.533,
+    0.296,
+    0.642,
+    0.431
+   ],
+   "ocr_hint": "DRESsED HOGS The market la very\nBUTTER Quiet and unchanged. West Western -\nern Western Reserve roll and tub 29aiuc; common 10\nCHEESE The movement Is moderate.\nE",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028385_18700202_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.533,
+    0.036,
+    0.642,
+    0.202
+   ],
+   "ocr_hint": "BEANS White &50tot3,00 per bushel.\nFLOUR $6 JO to fT.OO\nHAY-412CO.I15.\nOATS-OatsV34fe.\nCORN Corn 11.00.\nDRIED APPLES 10c\nBUTTER Fresh Roll SOc,\nTALLOW 9Jic\nCHEE",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 2,
+  "regions_added": 0,
+  "cost_usd": 0.00371,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
