@@ -1,0 +1,88 @@
+{
+ "issue": "ML_sn84020107_19020708e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00542866275:1902070801:0140"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00542866275:1902070801:0141"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00542866275:1902070801:0142"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00542866275:1902070801:0143"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19020708_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.425,
+    0.496,
+    0.57,
+    0.967
+   ],
+   "ocr_hint": "corn for their pains. Provisions closed 10\n(\u00a712%c higher. Closing prices:\nWheat-July, 75%; Sept., 78%; Dec., 74%.\nI Corn\u2014July, 84c; Sept., 82y*c; Dee., 4Sc.\nOat",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84020107_19020708_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.182,
+    0.578,
+    0.322,
+    0.731
+   ],
+   "ocr_hint": "Winter wheat, acres. 73,000\nCorn, acres. 155.000\nOats, acres. 42,000\nPotatoes, acres. 1,000\nWinter wheat, bushels rained in\n1901. 1,370,000\nCorn, bushels raised",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19020708_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.433,
+    0.852,
+    0.572,
+    0.977
+   ],
+   "ocr_hint": "Steers..4.S0to7.00\nHookers and feeders. 2 50084.90\nbattle, butcher's stock, grass fed.... 2.5003.50\nBogs . a.75\u00ae7.$5\nEggs ... 13\nButter. 16-18\nBens. 0\nSpring ch",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

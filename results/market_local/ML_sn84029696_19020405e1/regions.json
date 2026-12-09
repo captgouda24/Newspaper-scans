@@ -1,0 +1,64 @@
+{
+ "issue": "ML_sn84029696_19020405e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_douglas_ver01:data:sn84029696:00212473169:1902040501:0002"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_douglas_ver01:data:sn84029696:00212473169:1902040501:0003"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_douglas_ver01:data:sn84029696:00212473169:1902040501:0004"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_douglas_ver01:data:sn84029696:00212473169:1902040501:0005"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84029696_19020405_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.685,
+    0.028,
+    0.825,
+    0.18
+   ],
+   "ocr_hint": "MARKETS CORRECTED DAILY.\nCATTLE- $ .i (XI Cf.SH &t\nHOGS Choice toheavv. C U5 Ch\nWHEAT No a hard. ....\nCORN -No 2 Mixed 5 h\nHAY Choice Timothy .. 13 .VI\nBUTTKR t",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
