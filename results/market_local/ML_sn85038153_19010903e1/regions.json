@@ -1,0 +1,170 @@
+{
+ "issue": "ML_sn85038153_19010903e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6163,
+   "ocr_real_words": 0.946,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.96,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_odoric_ver01:data:sn85038153:00415665854:1901090301:0184"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 6334,
+   "ocr_real_words": 0.942,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.951,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_odoric_ver01:data:sn85038153:00415665854:1901090301:0185"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5625,
+   "ocr_real_words": 0.938,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.948,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_odoric_ver01:data:sn85038153:00415665854:1901090301:0186"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4717,
+   "ocr_real_words": 0.913,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.913,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_odoric_ver01:data:sn85038153:00415665854:1901090301:0187"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038153_19010903_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.827,
+    0.537,
+    0.949,
+    0.603
+   ],
+   "ocr_hint": "MARKETS August 31.\nBELLEFONTAINE MARKETS.\nCorrected Weekly by Keller & DowelL\nWheat '. J65\nCorn so\nOatt 32\nCloverseed 5.00\nTimothy seed 2.30",
+   "distant_hint": false,
+   "source": "local_override"
+  },
+  {
+   "page_id": "sn85038153_19010903_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.826,
+    0.628,
+    0.954,
+    0.755
+   ],
+   "ocr_hint": "BELLEFONTAINE MARKETS\nCorrected by Carter Brothers.\nRETAIL BUYING FRICBS.\nBacon, smoked, 9c\nBeeswax, 20c\nButter, choice yellow T7(S 18c\nYoung chickens, live, pe",
+   "distant_hint": false,
+   "source": "local_override"
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn85038153_19010903_e1_s02",
+    "box": [
+     0.824,
+     0.509,
+     0.951,
+     0.746
+    ],
+    "ocr_hint": "BUFFALO LIVE STOCK.\nEast Buffalo. August. August 31. Catt'e\nReceipts Hi cars. Steady to firm for good\ngrades, others s'ow. Medium steers 9a0 to l.\n100 pounds M.",
+    "distant_cities": [
+     "buffalo"
+    ]
+   }
+  ],
+  "local_override": [
+   {
+    "page_seq": 2,
+    "box": [
+     0.827,
+     0.537,
+     0.949,
+     0.603
+    ],
+    "ocr_hint": "MARKETS August 31.\nBELLEFONTAINE MARKETS.\nCorrected Weekly by Keller & DowelL\nWheat '. J65\nCorn so\nOatt 32\nCloverseed 5.00\nTimothy seed 2.30"
+   },
+   {
+    "page_seq": 2,
+    "box": [
+     0.826,
+     0.628,
+     0.954,
+     0.755
+    ],
+    "ocr_hint": "BELLEFONTAINE MARKETS\nCorrected by Carter Brothers.\nRETAIL BUYING FRICBS.\nBacon, smoked, 9c\nBeeswax, 20c\nButter, choice yellow T7(S 18c\nYoung chickens, live, pe"
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00451,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
