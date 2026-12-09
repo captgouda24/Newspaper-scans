@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn95073194_18870406e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2149,
+   "ocr_real_words": 0.938,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.947,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539252:1887040601:0410"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4025,
+   "ocr_real_words": 0.834,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.839,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539252:1887040601:0411"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 7331,
+   "ocr_real_words": 0.797,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.795,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539252:1887040601:0412"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5439,
+   "ocr_real_words": 0.856,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.847,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539252:1887040601:0413"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn95073194_18870406_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.48,
+    0.738,
+    0.605,
+    0.859
+   ],
+   "ocr_hint": "Cattle,4head S 70 00\nFlax, 68 bu.85c per bu..s 57 80\nHogs,34head 204 00\nHay, about 35 tons 96 00\nOats, 250 bu.18c per bu 45 00\nWheat, 80 bu.50c \" 15 00\nPotatoes",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn95073194_18870406_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.701,
+    0.372,
+    0.922,
+    0.503
+   ],
+   "ocr_hint": "Eggs 8 Furnishing Goods !\nPotatoes . STiQlO\nHams 1.1 BOOTS & SHOES,\nShoulders . S&15\nSides 7612K\nFat hoes 4 80\nFat cattle $1 00&425 6reatlv-:-Redieed-:-Prices !",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

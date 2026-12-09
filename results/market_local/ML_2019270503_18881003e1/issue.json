@@ -1,0 +1,110 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_2019270503_18881003e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.0,
+    0.17,
+    0.13,
+    0.3
+   ],
+   "distant": true,
+   "heading": "Korn",
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": null,
+   "note": "Cut off at the left edge of the page",
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 560.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.0,
+    0.3,
+    0.13,
+    0.52
+   ],
+   "distant": true,
+   "heading": "Kvæg og Svin",
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": null,
+   "note": "Cut off at the left edge of the page; stock yards report",
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 560.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.0,
+    0.52,
+    0.13,
+    0.62
+   ],
+   "distant": false,
+   "heading": "Smør-Markedet",
+   "market_place": null,
+   "date_text": null,
+   "source_text": null,
+   "note": "Cut off at the left edge of the page; town not visible",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Butter",
+     "grade_text": "Creamery, fastere",
+     "price_text": "15",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Dannebrog",
+    "state": "NE",
+    "lat": 41.214337,
+    "lon": -98.45145,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Only the right edge of the Korn, Kvæg og Svin and Smør-Markedet reports is on page 1. The market town and most prices are cut off."
+}

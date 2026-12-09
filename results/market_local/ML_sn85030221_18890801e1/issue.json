@@ -1,0 +1,112 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85030221_18890801e1",
+ "pages_checked": [
+  1
+ ],
+ "reports": [
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.773,
+    0.743,
+    0.867,
+    0.757
+   ],
+   "distant": false,
+   "heading": "Corn is selling for 12½ wheat at 60 cents a bushel at Stockton Kansas",
+   "market_place": "Stockton, Kansas",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Corn",
+     "grade_text": null,
+     "price_text": "12½",
+     "per_text": "per bu",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": null,
+     "price_text": "60 cents",
+     "per_text": "per bu",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Stockton",
+    "state": "KS",
+    "lat": 39.4380656,
+    "lon": -99.2650967,
+    "miles": 179.3,
+    "tier": "regional",
+    "terminal": false,
+    "cls": "distant"
+   }
+  },
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.765,
+    0.783,
+    0.866,
+    0.875
+   ],
+   "distant": true,
+   "heading": "At Kansas City",
+   "market_place": "Kansas City, Mo.",
+   "date_text": "July 31, 1889",
+   "source_text": "The Live Stock Indicator reports",
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Kansas City",
+    "state": "MO",
+    "lat": 39.0997266,
+    "lon": -94.5785667,
+    "miles": 99.4,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.765,
+    0.878,
+    0.866,
+    0.976
+   ],
+   "distant": true,
+   "heading": "At Chicago",
+   "market_place": "Chicago, Ill.",
+   "date_text": "July 31, 1889",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 510.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Santa Fe Stocks quotation (New York) is not a produce market report; skipped."
+}
