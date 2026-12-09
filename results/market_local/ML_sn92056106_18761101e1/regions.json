@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn92056106_18761101e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 14254,
+   "ocr_real_words": 0.957,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.966,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_jigglypuff_ver01:data:sn92056106:00279528761:1876110101:0094"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 13110,
+   "ocr_real_words": 0.907,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.891,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_jigglypuff_ver01:data:sn92056106:00279528761:1876110101:0095"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10586,
+   "ocr_real_words": 0.865,
+   "ocr_clean": 0.945,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.835,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_jigglypuff_ver01:data:sn92056106:00279528761:1876110101:0096"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8981,
+   "ocr_real_words": 0.811,
+   "ocr_clean": 0.919,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.761,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_jigglypuff_ver01:data:sn92056106:00279528761:1876110101:0097"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn92056106_18761101_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.672,
+    0.843,
+    0.87,
+    0.953
+   ],
+   "ocr_hint": "er power can compel the disclosure either Ottumwa Produce Mark*!.\nof their truth or falsity, and with Wliolevisle i'rlcea.\nth is threat aiuldctiaiicc tiicv fall",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn92056106_18761101_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.77,
+    0.569,
+    0.965,
+    0.672
+   ],
+   "ocr_hint": "Corn\u2014better at 41c cash.\nOats\u2014lower at 30'^c.\nRye\u2014iiSc. Barley\u2014dull. (K&10 in block twenty u I iot tunntv\"\nWhisky\u2014$1 09.\nPork\u2014dull at $17 0a\nLard\u2014quiet new lots",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn92056106_18761101_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.417,
+    0.123,
+    0.526,
+    0.215
+   ],
+   "ocr_hint": "their taxes when hogs sola for $1.40\nper hundred lbs., wheat sold for 75\nand 50 cents per bushel, corn and oth other -",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

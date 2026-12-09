@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn83025167_18870407e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9701,
+   "ocr_real_words": 0.85,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.828,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn83025167:00279528414:1887040701:0512"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6100,
+   "ocr_real_words": 0.802,
+   "ocr_clean": 0.913,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.748,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn83025167:00279528414:1887040701:0513"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4603,
+   "ocr_real_words": 0.84,
+   "ocr_clean": 0.946,
+   "ocr_digits": 0.057,
+   "ocr_q": 0.812,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn83025167:00279528414:1887040701:0514"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6948,
+   "ocr_real_words": 0.869,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.852,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn83025167:00279528414:1887040701:0515"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83025167_18870407_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.515,
+    0.176,
+    0.751,
+    0.307
+   ],
+   "ocr_hint": "Eastern Markets.\nWe .'.ok oi I.adv ftletid? for tli*lr kind nod\nlircral patronnge, thanking them lor their pa W.\nfavors, we hope to merit a continuance.\nDress M",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83025167_18870407_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.075,
+    0.333,
+    0.2,
+    0.545
+   ],
+   "ocr_hint": "Wheat No. 2,60c. Wheat No. 1,6ft,\nBarley, 85c to 40c.\nOats, 23c to 25c.\nCorn, 40c.\nHay. tame, $5 00 to #5.50 Wild $4.00\nTimothy seed, $1.65,\nFlax, 90c.\nClover, ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
