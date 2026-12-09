@@ -1,0 +1,123 @@
+{
+ "issue": "ML_sn84027691_18730306e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5320,
+   "ocr_real_words": 0.884,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.866,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_earhart_ver01:data:sn84027691:00237283338:1873030601:0402"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 0,
+   "ocr_real_words": 0.0,
+   "ocr_clean": 0.0,
+   "ocr_digits": 0.0,
+   "ocr_q": 0.0,
+   "ocr_band": "no_ocr",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_earhart_ver01:data:sn84027691:00237283338:1873030601:0403"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7487,
+   "ocr_real_words": 0.916,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.908,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_earhart_ver01:data:sn84027691:00237283338:1873030601:0404"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 3938,
+   "ocr_real_words": 0.911,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.922,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_earhart_ver01:data:sn84027691:00237283338:1873030601:0405"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027691_18730306_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.031,
+    0.876,
+    0.146,
+    0.969
+   ],
+   "ocr_hint": "-Oats, per bushel 20\nHst, timothy 8 21,410 50\nnay, prainc (t 723\nPotatoes, per bushel . tttitt 43",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027691_18730306_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.532,
+    0.9,
+    0.646,
+    1
+   ],
+   "ocr_hint": "PRODUCE DEAI.HBS.\nCaah. forall kindsof COUSTKV PLODCCE.\nJust received, a large quantity of ONION SETS,\ntSS Del-ware Street,\nLEAYENWOBTfl, KAN.i",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027691_18730306_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.873,
+    0.72,
+    0.914,
+    0.803
+   ],
+   "ocr_hint": "Markets.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

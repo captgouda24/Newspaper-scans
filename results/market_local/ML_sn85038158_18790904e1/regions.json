@@ -1,0 +1,94 @@
+{
+ "issue": "ML_sn85038158_18790904e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7553,
+   "ocr_real_words": 0.835,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.808,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9262,
+   "ocr_real_words": 0.828,
+   "ocr_clean": 0.93,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.787,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 10120,
+   "ocr_real_words": 0.914,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.92,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10254,
+   "ocr_real_words": 0.807,
+   "ocr_clean": 0.919,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.757,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18790904_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.843,
+    0.416,
+    0.962,
+    0.601
+   ],
+   "ocr_hint": "Lard 6 6\nHay, ton S Oiia 7i\nSorghum Xol&aiH.'S, gai t6a 3U\nWood, cord, 2 5os 3 UO\nTajlow, b s A\nWool, fleece, lb Ma 35 Illll-sboro Prices Current.\nCorrected Wee",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

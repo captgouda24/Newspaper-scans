@@ -1,0 +1,179 @@
+{
+ "issue": "ML_sn88078581_18800305e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7921,
+   "ocr_real_words": 0.863,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.075,
+   "ocr_q": 0.852,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8362,
+   "ocr_real_words": 0.894,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.9,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8631,
+   "ocr_real_words": 0.949,
+   "ocr_clean": 0.997,
+   "ocr_digits": 0.002,
+   "ocr_q": 0.966,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7448,
+   "ocr_real_words": 0.719,
+   "ocr_clean": 0.937,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.688,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7613,
+   "ocr_real_words": 0.888,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.892,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8442,
+   "ocr_real_words": 0.935,
+   "ocr_clean": 0.998,
+   "ocr_digits": 0.003,
+   "ocr_q": 0.953,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7660,
+   "ocr_real_words": 0.791,
+   "ocr_clean": 0.941,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.76,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4651,
+   "ocr_real_words": 0.778,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.754,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88078581_18800305_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.286,
+    0.157,
+    0.43,
+    0.298
+   ],
+   "ocr_hint": "ASHTABULA MARKETS.\nTELEGRAPH OFFIC MARCH. 6th, 1880.\nDEALERS PAY THE FOLLOWING PRICES:\nApple, ilrli'il, per Eta f .1\nHotter, per tt 2(1 to :\nHeans. per Im I.tt)",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 7,
+    "page_id": "sn88078581_18800305_e1_s07",
+    "box": [
+     0.409,
+     0.687,
+     0.555,
+     0.78
+    ],
+    "ocr_hint": "THE MARKETS.\nNEW YORK, February 23, 1880.",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

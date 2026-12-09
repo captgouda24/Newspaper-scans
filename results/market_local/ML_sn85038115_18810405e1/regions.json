@@ -1,0 +1,111 @@
+{
+ "issue": "ML_sn85038115_18810405e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8361,
+   "ocr_real_words": 0.846,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.828,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027406:1881040501:0445"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8102,
+   "ocr_real_words": 0.716,
+   "ocr_clean": 0.929,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.679,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027406:1881040501:0446"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7555,
+   "ocr_real_words": 0.687,
+   "ocr_clean": 0.923,
+   "ocr_digits": 0.063,
+   "ocr_q": 0.648,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027406:1881040501:0447"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6999,
+   "ocr_real_words": 0.745,
+   "ocr_clean": 0.923,
+   "ocr_digits": 0.07,
+   "ocr_q": 0.702,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027406:1881040501:0448"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18810405_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.39,
+    0.778,
+    0.545,
+    0.947
+   ],
+   "ocr_hint": "Gloi8 7 50. Jobbing quotations are as\nfollows: White wheat family 5 25a5 75; tkaaa a call.\nry flour 6 25 \"\nGrain We quote prime red wln'er.\nshipping and milling",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18810405_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.603,
+    0.601,
+    0.852,
+    0.749
+   ],
+   "ocr_hint": "Sheep 3a4u per pound. Hogs 4-5 pei L-c,. ' ':-\npound gross. ' '''\" ' '\n21; Corn 55c; Oan 44a47c: Rye 1 12\nlin; G.m 47c ; Oats 38i; Ryeyl 13 :\nBarley iw\nv - :' C",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
