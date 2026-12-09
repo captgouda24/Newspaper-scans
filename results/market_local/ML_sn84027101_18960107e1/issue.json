@@ -1,0 +1,95 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84027101_18960107e1",
+ "pages_checked": [
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.77,
+    0.62,
+    0.97,
+    0.7
+   ],
+   "distant": false,
+   "heading": "Marktbericht. Preise für den Großverkauf.",
+   "market_place": "Dubuque",
+   "date_text": "Dubuque, den 4. Januar 1896.",
+   "source_text": null,
+   "note": "Price digits too small to read in the overview",
+   "rows": [
+    {
+     "section": "Preise für den Großverkauf",
+     "commodity_text": "Hafer",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": "per Bushel",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": "Preise für den Großverkauf",
+     "commodity_text": "Kleie",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": "per Tonne",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": "Farmprodukte",
+     "commodity_text": "Butter",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": "per Pfund",
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Dubuque",
+    "state": "IA",
+    "lat": 42.505512,
+    "lon": -90.667314,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.77,
+    0.7,
+    0.97,
+    0.74
+   ],
+   "distant": true,
+   "heading": "Chicago, 4. Jan. 1896.",
+   "market_place": "Chicago",
+   "date_text": "Chicago, 4. Jan. 1896.",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 161.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Only page 8 has market reports. The Dubuque price digits are unreadable at this size, so they are marked ? until an enlarged view is available. The Dubuque section also has headings for Fleisch, Vieh etc. and Mineral, and a line for Veal, St. Louis."
+}

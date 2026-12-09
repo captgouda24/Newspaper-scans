@@ -1,0 +1,112 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84027101_18910901e1",
+ "pages_checked": [
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.57,
+    0.4,
+    0.82,
+    0.7
+   ],
+   "distant": false,
+   "heading": "Marktbericht. Preise für den Großverkauf.",
+   "market_place": "Dubuque",
+   "date_text": "Dubuque, 31. August 1891",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": "Brennmaterial",
+     "commodity_text": "Eichenholz",
+     "grade_text": "per Kord",
+     "price_text": "4.2[5]@4.50",
+     "per_text": "per Kord",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": "Farmprodukte",
+     "commodity_text": "Bohnen",
+     "grade_text": "per Bushel",
+     "price_text": "2.50@2.[7]5",
+     "per_text": "per Bushel",
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Dubuque",
+    "state": "IA",
+    "lat": 42.505512,
+    "lon": -90.667314,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.57,
+    0.64,
+    0.82,
+    0.7
+   ],
+   "distant": true,
+   "heading": "Milwaukee Marktbericht",
+   "market_place": "Milwaukee",
+   "date_text": "31. Aug. 1891",
+   "source_text": "Telegraph",
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Milwaukee",
+    "state": "WI",
+    "lat": 43.0389025,
+    "lon": -87.9064736,
+    "miles": 144.8,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.57,
+    0.7,
+    0.82,
+    0.76
+   ],
+   "distant": true,
+   "heading": "Chicago Marktbericht",
+   "market_place": "Chicago",
+   "date_text": "31. Aug. 1891",
+   "source_text": "Telegraph",
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 161.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "The Dubuque Marktbericht on page 8 is set in small type in a narrow column, and only a couple of rows could be read from the overview. Bboxes are rough estimates."
+}
