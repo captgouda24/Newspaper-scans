@@ -1,0 +1,164 @@
+{
+ "issue": "ML_sn86071101_19040922e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4831,
+   "ocr_real_words": 0.791,
+   "ocr_clean": 0.936,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.756,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:txdn:batch_txdn_jaguar_ver01:data:sn86071101:00200296965:1904092201:0631"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4729,
+   "ocr_real_words": 0.734,
+   "ocr_clean": 0.902,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.676,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:txdn:batch_txdn_jaguar_ver01:data:sn86071101:00200296965:1904092201:0632"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2603,
+   "ocr_real_words": 0.773,
+   "ocr_clean": 0.91,
+   "ocr_digits": 0.089,
+   "ocr_q": 0.719,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:txdn:batch_txdn_jaguar_ver01:data:sn86071101:00200296965:1904092201:0633"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5613,
+   "ocr_real_words": 0.737,
+   "ocr_clean": 0.915,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.689,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:txdn:batch_txdn_jaguar_ver01:data:sn86071101:00200296965:1904092201:0634"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4803,
+   "ocr_real_words": 0.754,
+   "ocr_clean": 0.902,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.695,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:txdn:batch_txdn_jaguar_ver01:data:sn86071101:00200296965:1904092201:0635"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3717,
+   "ocr_real_words": 0.796,
+   "ocr_clean": 0.946,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.769,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:txdn:batch_txdn_jaguar_ver01:data:sn86071101:00200296965:1904092201:0636"
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 6,
+   "ocr_words": 4138,
+   "ocr_real_words": 0.831,
+   "ocr_clean": 0.911,
+   "ocr_digits": 0.135,
+   "ocr_q": 0.773,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:txdn:batch_txdn_jaguar_ver01:data:sn86071101:00200296965:1904092201:0637"
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2148,
+   "ocr_real_words": 0.836,
+   "ocr_clean": 0.942,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.804,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:txdn:batch_txdn_jaguar_ver01:data:sn86071101:00200296965:1904092201:0638"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 7,
+    "box": [
+     0.055,
+     0.378,
+     0.571,
+     0.753
+    ],
+    "ocr_hint": "Kansas City, Sopt. 21. Cattle re receipts -\nceipts receipts 14,400, including 0,100 southerns.\nMarket for cornfed cattle 1015c low-\nr.r ntliprs stronc. Cboice e",
+    "distant_cities": [
+     "kansas city"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   7
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}
