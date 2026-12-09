@@ -1,0 +1,137 @@
+{
+ "issue": "ML_sn88077272_18860107e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6113,
+   "ocr_real_words": 0.453,
+   "ocr_clean": 0.824,
+   "ocr_digits": 0.072,
+   "ocr_q": 0.382,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027261:1886010701:0227"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8992,
+   "ocr_real_words": 0.88,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.877,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027261:1886010701:0228"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7412,
+   "ocr_real_words": 0.802,
+   "ocr_clean": 0.941,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.771,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027261:1886010701:0229"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8507,
+   "ocr_real_words": 0.844,
+   "ocr_clean": 0.943,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.813,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027261:1886010701:0230"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88077272_18860107_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.27,
+    0.707,
+    0.394,
+    0.828
+   ],
+   "ocr_hint": "Corn, 1,936,000.000; wheat, 857,000,000; oats,\n629,000,000. The area of corn is 73,000,000\nacres, of wheat 84,000,000, of oats 23,000,000.\nThe value of corn ave",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88077272_18860107_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.83,
+    0.578,
+    0.957,
+    0.767
+   ],
+   "ocr_hint": "COUNTRY PRODUCE\nWest Jflain Street\nWEST END GROCERY\nIs located, where you will alwaysnd\nsold at: low prices, for cash or country\nproauce. can ana see. -\naug8'78",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn88077272_18860107_e1_s04",
+    "box": [
+     0.715,
+     0.171,
+     0.846,
+     0.453
+    ],
+    "ocr_hint": "THE MARKETS.\nCINCINNATI, January 4, 1886.\nLIVE STOCK Cattle Commonll 75 8\nChoice Butchers s 73 & 4 40\nHOGS Common... -. 8 80\nGood Packers 8 80 3 93\nSHEEP Good t",
+    "distant_cities": [
+     "cincinnati"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

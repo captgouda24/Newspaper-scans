@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85030221_18821102e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 12098,
+   "ocr_real_words": 0.904,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.053,
+   "ocr_q": 0.906,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030221:00212473005:1882110201:0505"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 12582,
+   "ocr_real_words": 0.908,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.915,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030221:00212473005:1882110201:0506"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12476,
+   "ocr_real_words": 0.916,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.926,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030221:00212473005:1882110201:0507"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10673,
+   "ocr_real_words": 0.886,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.884,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030221:00212473005:1882110201:0508"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85030221_18821102_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.222,
+    0.637,
+    0.331,
+    0.777
+   ],
+   "ocr_hint": "at the eight principal primary markets\nat the west in the wee ending October\n14 were 2,711,431 bushels of wheat, 232,.\n707 barrels of flour, aud 558,731 bush bu",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85030221_18821102_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.863,
+    0.52,
+    0.972,
+    0.656
+   ],
+   "ocr_hint": "lower; light, $6 07 OS; mixed peeking, $0 40\nC.7 00; heavy packing and shipping, IT lajfcS 00.\nCattle ReceipU. 0,000; very dnlt ; good to\nchoice, 15 lo&S 00; co",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

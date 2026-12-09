@@ -1,0 +1,136 @@
+{
+ "issue": "ML_sn85032573_18811103e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7432,
+   "ocr_real_words": 0.831,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.829,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn85032573:00237281895:1881110301:0026"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2776,
+   "ocr_real_words": 0.895,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.868,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn85032573:00237281895:1881110301:0027"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 3645,
+   "ocr_real_words": 0.936,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.94,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn85032573:00237281895:1881110301:0028"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2168,
+   "ocr_real_words": 0.93,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.924,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn85032573:00237281895:1881110301:0029"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85032573_18811103_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.431,
+    0.61,
+    0.548,
+    0.771
+   ],
+   "ocr_hint": "\"Winter wheat 2,215,937 1,974,093\nRypo '. 54,743 00,440\nSpriug wheat 228,497 203,197\nCora 2,555,390 4,171,554\nBarley 17.121 0,300\nOats. 477.827 383,180\nBuckwhea",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85032573_18811103_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.437,
+    0.145,
+    0.555,
+    0.251
+   ],
+   "ocr_hint": "The produce sold from market gardens, for\nthe year ending March 1, last, brought $490, $490,-083 -\n083 $490,-083 ; the poultry and eggs marketed, ? 091,593;\nand",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85032573_18811103_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.13,
+    0.313,
+    0.248,
+    0.41
+   ],
+   "ocr_hint": "Other cattle 11,710\nHog 25,274\nDogs j 2,031\nSheep (not correct) 7,656\nPounds or butter mado 537,615",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85032573_18811103_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.231,
+    0.479,
+    0.348,
+    0.575
+   ],
+   "ocr_hint": "Wheat 75 to 81.15\nCorn 60 to 54\nOats 40to CITT MARKETS.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

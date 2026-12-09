@@ -1,0 +1,180 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84027101_18851201e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.51,
+    0.575,
+    0.64,
+    0.78
+   ],
+   "distant": false,
+   "heading": "Marktbericht. Preise für den Großverkauf.",
+   "market_place": "Dubuque",
+   "date_text": "Dubuque, den 30. November 1885",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": "Brennmaterial",
+     "commodity_text": "Eichenholz",
+     "grade_text": "per Korde",
+     "price_text": "4.50-5.00",
+     "per_text": "per Korde",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Brennmaterial",
+     "commodity_text": "Steinkohlen, Lehigh",
+     "grade_text": null,
+     "price_text": "9.75-10.25",
+     "per_text": "per Tonne",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": "Brennmaterial",
+     "commodity_text": "Steinkohlen, Lackawanna",
+     "grade_text": null,
+     "price_text": "8.75",
+     "per_text": "per Tonne",
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Dubuque",
+    "state": "IA",
+    "lat": 42.505512,
+    "lon": -90.667314,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.79,
+    0.52,
+    0.89,
+    0.57
+   ],
+   "distant": true,
+   "heading": "Milwaukee Marktbericht",
+   "market_place": "Milwaukee",
+   "date_text": "30. Nov. 1885",
+   "source_text": "Per Telegraph",
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Milwaukee",
+    "state": "WI",
+    "lat": 43.0389025,
+    "lon": -87.9064736,
+    "miles": 144.8,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.51,
+    0.78,
+    0.64,
+    0.82
+   ],
+   "distant": true,
+   "heading": "St. Louis Marktbericht",
+   "market_place": "St. Louis",
+   "date_text": null,
+   "source_text": "Per Telegraph",
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Saint Louis",
+    "state": "MO",
+    "lat": 38.6272733,
+    "lon": -90.1978889,
+    "miles": 269.1,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.51,
+    0.82,
+    0.64,
+    0.87
+   ],
+   "distant": true,
+   "heading": "New-York Marktbericht",
+   "market_place": "New York",
+   "date_text": "30. Nov. 1885",
+   "source_text": "Per Telegraph",
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 868.1,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.51,
+    0.87,
+    0.64,
+    0.93
+   ],
+   "distant": true,
+   "heading": "Chicago Marktbericht",
+   "market_place": "Chicago",
+   "date_text": "30. Nov. 1885",
+   "source_text": "Per Telegraph",
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 161.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 8 is low resolution; most Dubuque rows (farm produce, grain, meat, groceries) were too small to read reliably and are left out. Rows given are partial."
+}

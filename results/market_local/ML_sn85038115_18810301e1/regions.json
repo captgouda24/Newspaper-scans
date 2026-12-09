@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn85038115_18810301e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8147,
+   "ocr_real_words": 0.731,
+   "ocr_clean": 0.915,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.684,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027406:1881030101:0423"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8756,
+   "ocr_real_words": 0.827,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.818,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027406:1881030101:0424"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 10,
+   "ocr_words": 7072,
+   "ocr_real_words": 0.819,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.798,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027406:1881030101:0425"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7223,
+   "ocr_real_words": 0.706,
+   "ocr_clean": 0.896,
+   "ocr_digits": 0.076,
+   "ocr_q": 0.646,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027406:1881030101:0426"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18810301_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.856,
+    0.593,
+    0.958,
+    0.678
+   ],
+   "ocr_hint": "Xrbcluce Markets",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18810301_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.273,
+    0.29,
+    0.401,
+    0.541
+   ],
+   "ocr_hint": "Gloss $7 50 Jobhing quotations are\nas follows: White wheat family .95 25a\n5 SO; rye fl-ur $5. . , :\nGfh We quote prime red winter,\nshipping and milling new whea",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18810301_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.597,
+    0.434,
+    0.734,
+    0.901
+   ],
+   "ocr_hint": "Woodsfield Produce ttarket.\nFlonr, per barrel IS 00(5 50\nFlonr . per hundred ....... . ........S .75\nWheat. per husbel. .....M... ........ 90\nCorn, ' 4045\nCorn ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

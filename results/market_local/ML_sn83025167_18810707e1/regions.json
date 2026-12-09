@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn83025167_18810707e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8171,
+   "ocr_real_words": 0.878,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.871,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn83025167:00279528402:1881070701:0120"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6600,
+   "ocr_real_words": 0.734,
+   "ocr_clean": 0.899,
+   "ocr_digits": 0.09,
+   "ocr_q": 0.674,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn83025167:00279528402:1881070701:0121"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1810,
+   "ocr_real_words": 0.468,
+   "ocr_clean": 0.72,
+   "ocr_digits": 0.063,
+   "ocr_q": 0.344,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn83025167:00279528402:1881070701:0122"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8152,
+   "ocr_real_words": 0.733,
+   "ocr_clean": 0.903,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.676,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn83025167:00279528402:1881070701:0123"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83025167_18810707_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.251,
+    0.069,
+    0.489,
+    0.187
+   ],
+   "ocr_hint": "|Cli\"t exhlblto|Cli\"t $s,? display oi potatoes, UK in 6 001\ntrue to nunc 0 90 Sci'Eriktkkdent\u2014MRS.\nrjy, eorn, barley, tlmoth and BC6t butter by girl under lfl y",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

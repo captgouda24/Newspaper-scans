@@ -1,0 +1,125 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85025948_18840103e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.75,
+    0.255,
+    0.87,
+    0.28
+   ],
+   "distant": true,
+   "heading": "Cincinnati Markt",
+   "market_place": "Cincinnati",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Cincinnati",
+    "state": "OH",
+    "lat": 39.1034569,
+    "lon": -84.5152726,
+    "miles": 100.4,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.75,
+    0.28,
+    0.87,
+    0.44
+   ],
+   "distant": false,
+   "heading": "Columbus Grocery- und Produkten-Markt.",
+   "market_place": "Columbus, O.",
+   "date_text": "Columbus, O., 31 Dez. 1883",
+   "source_text": "J. B. Hartwell & Co.",
+   "note": "Wholesale and retail tables; digits unreadable at this resolution",
+   "rows": [
+    {
+     "section": "Wholesale Preise",
+     "commodity_text": "Kaffee (Java)",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": null,
+     "side": "selling",
+     "legible": false
+    },
+    {
+     "section": "Retail Preise",
+     "commodity_text": "Kaffee (Java)",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": null,
+     "side": "selling",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Columbus",
+    "state": "OH",
+    "lat": 39.962762,
+    "lon": -82.996291,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.75,
+    0.44,
+    0.87,
+    0.52
+   ],
+   "distant": false,
+   "heading": "Columbus Getreide-Markt.",
+   "market_place": "Columbus, O.",
+   "date_text": "Columbus, O., 31 Dez. 1883",
+   "source_text": null,
+   "note": "Wholesale grain table; digits unreadable at this resolution",
+   "rows": [
+    {
+     "section": "Wholesale Preise",
+     "commodity_text": "Getreide",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": null,
+     "side": "selling",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Columbus",
+    "state": "OH",
+    "lat": 39.962762,
+    "lon": -82.996291,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Pages 1, 2 and 4 have no market reports. The Columbus tables could not be read at overview resolution; one placeholder row per section was given with illegible prices."
+}

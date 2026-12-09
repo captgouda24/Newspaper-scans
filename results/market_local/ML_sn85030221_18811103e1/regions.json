@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn85030221_18811103e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 12895,
+   "ocr_real_words": 0.89,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.892,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030221:00212473005:1881110301:0288"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 13780,
+   "ocr_real_words": 0.913,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.924,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030221:00212473005:1881110301:0289"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10230,
+   "ocr_real_words": 0.867,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.082,
+   "ocr_q": 0.856,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030221:00212473005:1881110301:0290"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10301,
+   "ocr_real_words": 0.862,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.85,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030221:00212473005:1881110301:0291"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85030221_18811103_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.226,
+    0.423,
+    0.334,
+    0.528
+   ],
+   "ocr_hint": "reduce sold from market gardens,\nor the year ending Alarcu 1st, last.\nbrought $49G,0S3; the poultry and eggs\nmarketed, $691203; and the animals\nslaughtered or s",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85030221_18811103_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.496,
+    0.699,
+    0.604,
+    0.828
+   ],
+   "ocr_hint": "KMPOUIA MARKETS.\nBeviaed every dav br the dealers whose\nantes are at the bead ot each department,\nand who will be held responsible tor the quo quo-initons -\nini",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85030221_18811103_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.575,
+    0.527,
+    0.779,
+    0.706
+   ],
+   "ocr_hint": "COUNTRY PRODUCE\nOUR MOTTO I\nBEST GOODS AT BOTTOM PRICES\n; : AND WARRANTED TO\nPLEASE.\nEMPORIA, KANSAS.\nNEW GROCERY! ior woou anu coal\nCorner of 4th Avenue and Co",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
