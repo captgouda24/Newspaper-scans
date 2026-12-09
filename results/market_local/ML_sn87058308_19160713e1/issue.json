@@ -1,0 +1,95 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn87058308_19160713e1",
+ "pages_checked": [
+  2,
+  4,
+  6
+ ],
+ "reports": [
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.29,
+    0.11,
+    0.42,
+    0.29
+   ],
+   "distant": true,
+   "heading": "Chicago Grain Market",
+   "market_place": "Chicago",
+   "date_text": "July 12",
+   "source_text": null,
+   "note": "Chicago futures and cash quotations",
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 261.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.29,
+    0.29,
+    0.42,
+    0.46
+   ],
+   "distant": true,
+   "heading": "CHICAGO LIVE STOCK",
+   "market_place": "Chicago",
+   "date_text": "July 12",
+   "source_text": null,
+   "note": "U. S. Yards, includes Closing Prices",
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 261.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.29,
+    0.46,
+    0.42,
+    0.69
+   ],
+   "distant": true,
+   "heading": "To-day's Markets",
+   "market_place": "Chicago",
+   "date_text": "July 12",
+   "source_text": null,
+   "note": "Chicago Union Stock Yards",
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 261.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 5,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "\"Receipts at Western Markets\" (Chicago, Kansas City, Omaha, St. Louis, St. Joseph, Sioux City) gives receipt counts only, no prices, so it is skipped. Images 5 and 6 (page 4 and page 6) hold only an Iowa crop bulletin and condition figures, no market prices."
+}
