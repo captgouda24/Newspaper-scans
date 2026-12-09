@@ -214,6 +214,51 @@ def words_to_alto(words, W, H):
     return "".join(out)
 
 
+BLOCK_HOURS = 3.0    # after a refusal (403/429/challenge) every run skips the site this long, then tries again
+
+
+def block_until(site):
+    """Unix time until which the site is backed off (HF portal/<site>/block.json), or 0."""
+    from huggingface_hub import hf_hub_download
+    try:
+        p = hf_hub_download(REPO, f"portal/{site}/block.json", repo_type="dataset", force_download=True)
+        return float(json.loads(Path(p).read_text()).get("until", 0))
+    except Exception:
+        return 0.0
+
+
+def set_block(site, reason):
+    """Record a refusal: back off BLOCK_HOURS (doubling while refusals continue, at most 24 h)."""
+    from huggingface_hub import HfApi, hf_hub_download
+    prev = {}
+    try:
+        prev = json.loads(Path(hf_hub_download(REPO, f"portal/{site}/block.json", repo_type="dataset",
+                                               force_download=True)).read_text())
+    except Exception:
+        pass
+    streak = prev.get("streak", 0) + 1 if prev.get("until", 0) > time.time() - 6 * 3600 else 1
+    hours = min(24.0, BLOCK_HOURS * 2 ** (streak - 1))
+    rec = {"until": time.time() + hours * 3600, "until_utc": time.strftime("%Y-%m-%d %H:%M:%S", time.gmtime(time.time() + hours * 3600)),
+           "reason": reason, "streak": streak, "at": time.strftime("%Y-%m-%d %H:%M:%S", time.gmtime())}
+    try:
+        HfApi().upload_file(path_or_fileobj=json.dumps(rec).encode(), path_in_repo=f"portal/{site}/block.json",
+                            repo_id=REPO, repo_type="dataset", commit_message=f"portal/{site}: backing off {hours:g} h")
+    except Exception as e:
+        print(f"could not record the block: {e}", flush=True)
+    return hours
+
+
+def clear_block(site):
+    """After a run that fetched without refusal, reset the streak (keeps the file, until=0)."""
+    from huggingface_hub import HfApi
+    try:
+        HfApi().upload_file(path_or_fileobj=json.dumps({"until": 0, "streak": 0}).encode(),
+                            path_in_repo=f"portal/{site}/block.json", repo_id=REPO, repo_type="dataset",
+                            commit_message=f"portal/{site}: no block")
+    except Exception:
+        pass
+
+
 def hf_done(site):
     from huggingface_hub import HfApi
     done = set()
@@ -233,6 +278,11 @@ def fetch(site, hours, shard_size, max_issues):
     import prelocate  # noqa  (read-only use of the project's region finder)
     base, _ = SITES[site]
     t_end = time.time() + hours * 3600 if hours else None
+    bu = block_until(site)
+    if bu > time.time():
+        log(site, f"backing off after a refusal until {time.strftime('%Y-%m-%d %H:%M', time.gmtime(bu))} UTC; not fetching")
+        return
+    blocked_before = bu > 0
     done, n_shards = hf_done(site)
     w = ROOT / "work" / "portal" / site / "fetch"
     w.mkdir(parents=True, exist_ok=True)
@@ -249,7 +299,8 @@ def fetch(site, hours, shard_size, max_issues):
         try:
             rec = fetch_issue(site, base, r, w, prelocate)
         except Blocked as e:
-            log(site, f"STOPPED: {e}")
+            h = set_block(site, str(e))
+            log(site, f"STOPPED: {e}; backing off {h:g} h")
             ship(site, w, n_shards, final=True)
             sys.exit(75)
         if rec is None:
@@ -261,6 +312,8 @@ def fetch(site, hours, shard_size, max_issues):
         if sum(1 for _ in open(local_done)) >= shard_size:
             n_shards = ship(site, w, n_shards)
     ship(site, w, n_shards, final=True)
+    if blocked_before and n:
+        clear_block(site)
     log(site, f"fetch: stopped after {n} issues this run")
 
 
