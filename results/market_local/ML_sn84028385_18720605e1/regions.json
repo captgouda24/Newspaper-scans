@@ -1,0 +1,101 @@
+{
+ "issue": "ML_sn84028385_18720605e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11183,
+   "ocr_real_words": 0.885,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.882,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7906,
+   "ocr_real_words": 0.896,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.892,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 9704,
+   "ocr_real_words": 0.89,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.876,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8451,
+   "ocr_real_words": 0.802,
+   "ocr_clean": 0.946,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.775,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028385_18720605_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.639,
+    0.017,
+    0.853,
+    0.189
+   ],
+   "ocr_hint": "THE MARKET REPORT.\nOmciTurmts reswrvr CBaosicx-.!\nBEANS 12.00 per bushel.\nFLOUR ss.75 to.0S\nHAY 11. 2u\nOAiS tOC\nCORN (old) Ear J5e ; Shelled 8Sc\nDRIED APPLES-S ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn84028385_18720605_e1_s03",
+    "box": [
+     0.638,
+     0.602,
+     0.756,
+     0.745
+    ],
+    "ocr_hint": "Philadelphia Live Stock Market.\nPHILADELPHIA, June 3.\nBeevf.s In fair demand and bieher.\nSales 1,800 extra Pennsylvania and west.\nern steers st Basic ; fair to ",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ }
+}

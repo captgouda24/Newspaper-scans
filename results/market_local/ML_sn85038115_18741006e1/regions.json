@@ -1,0 +1,101 @@
+{
+ "issue": "ML_sn85038115_18741006e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6344,
+   "ocr_real_words": 0.572,
+   "ocr_clean": 0.797,
+   "ocr_digits": 0.08,
+   "ocr_q": 0.465,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 7908,
+   "ocr_real_words": 0.863,
+   "ocr_clean": 0.946,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.834,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7241,
+   "ocr_real_words": 0.672,
+   "ocr_clean": 0.866,
+   "ocr_digits": 0.105,
+   "ocr_q": 0.594,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4995,
+   "ocr_real_words": 0.547,
+   "ocr_clean": 0.806,
+   "ocr_digits": 0.082,
+   "ocr_q": 0.451,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18741006_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.615,
+    0.427,
+    0.744,
+    0.599
+   ],
+   "ocr_hint": "Beans ( \" . a...'..........15\nFlax-seed , \" '.......i........... 1.50\nBarley , \" .,M.......,-.....f. J.OQ '\nButter pet mhii ,t.l5j Coffee ;; 30\nTimothy seed,. .",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn85038115_18741006_e1_s02",
+    "box": [
+     0.616,
+     0.831,
+     0.744,
+     0.982
+    ],
+    "ocr_hint": "Chicago Cattle Market; J J :\nCHiCAao0iXf-CATrtE Fair to\nchoice beeves selling ;at 8 4a6 ' Texans, 2,\na3: Blockers: 2 25a3 '60 . . 'J;. ',J '':'.'\nHOGS Common ' ",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ }
+}
