@@ -1,0 +1,123 @@
+{
+ "issue": "ML_sn88077573_19111109e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4020,
+   "ocr_real_words": 0.804,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.793,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4506,
+   "ocr_real_words": 0.743,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.73,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 4073,
+   "ocr_real_words": 0.756,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.079,
+   "ocr_q": 0.74,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": false,
+   "note": "no OCR in the bulk file"
+  },
+  {
+   "page_seq": 5,
+   "ocr": false,
+   "note": "no OCR in the bulk file"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3109,
+   "ocr_real_words": 0.801,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.793,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [
+  4,
+  5
+ ],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn88077573_19111109_e1_s03",
+    "box": [
+     0.067,
+     0.191,
+     0.338,
+     0.761
+    ],
+    "ocr_hint": "EAST BUFFALO LIVE STOCK. Oats December up 1-8; May tip\nCant Burfalo, N. Y Nov. 0. Cat Cattle; - 1-4.\ntle; Cattle; receipts 17 Bhcad; market slow Provisions high",
+    "distant_cities": [
+     "buffalo"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
