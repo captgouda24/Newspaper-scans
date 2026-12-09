@@ -1,0 +1,119 @@
+{
+ "issue": "ML_sn84028193_18711104e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12652,
+   "ocr_real_words": 0.933,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.944,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028193:00296028988:1871110401:0070"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12134,
+   "ocr_real_words": 0.913,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.916,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028193:00296028988:1871110401:0071"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 12738,
+   "ocr_real_words": 0.885,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.877,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028193:00296028988:1871110401:0072"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9877,
+   "ocr_real_words": 0.872,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.872,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028193:00296028988:1871110401:0073"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028193_18711104_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.747,
+    0.708,
+    0.866,
+    0.961
+   ],
+   "ocr_hint": "Potatoes, car 4.1 store (HI\nW hite W heat, new 1 40.n l 4.\"\nRed Wheat 1 au(nl\nRve\nCorn, shelled , . 05 75\nCorn, ear . W ' 70\nBuckwheat ? '\nOats, 45\nButter....' ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028193_18711104_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.851,
+    0,
+    0.967,
+    0.231
+   ],
+   "ocr_hint": "Onions At 2,23(t,2.50 for Silver Skins.\nPoultry Live chickens at tkfflQc r pound ;\nCken ArrLEs At 8 XS DO per barrel.\nSwkf.t Potatoes At S 003 SS for Jerseys;\nC",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00377,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

@@ -1,0 +1,114 @@
+{
+ "issue": "ML_sn85038115_18720305e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7728,
+   "ocr_real_words": 0.872,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.859,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8394,
+   "ocr_real_words": 0.886,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.877,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7327,
+   "ocr_real_words": 0.776,
+   "ocr_clean": 0.927,
+   "ocr_digits": 0.053,
+   "ocr_q": 0.735,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7041,
+   "ocr_real_words": 0.76,
+   "ocr_clean": 0.938,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.728,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18720305_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.491,
+    0.128,
+    0.622,
+    0.237
+   ],
+   "ocr_hint": "WOOUSFIELD PRODUCE MARK KT\nCORERCTSn WKfBl.T ,\nSatlrpat. March \"2. 1872.\n'Vricat per buohc: 1 60\nFlour per barrel c nn\nI lour per hundred...; .4 00",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18720305_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.492,
+    0.546,
+    0.621,
+    0.703
+   ],
+   "ocr_hint": ", Cincinnati Live Stock iflatket.\nGREAT \"WESTERN STOCK TARDS.\nThe receipts at these yards for the\nweek ending . Monday, February . 2C,\nwere as follows :\nHogs, .",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00516,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
