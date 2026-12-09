@@ -1,0 +1,166 @@
+{
+ "issue": "ML_sn88078581_18800319e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7292,
+   "ocr_real_words": 0.799,
+   "ocr_clean": 0.944,
+   "ocr_digits": 0.083,
+   "ocr_q": 0.77,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8738,
+   "ocr_real_words": 0.854,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.85,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8531,
+   "ocr_real_words": 0.93,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.007,
+   "ocr_q": 0.943,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5648,
+   "ocr_real_words": 0.734,
+   "ocr_clean": 0.936,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.702,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7781,
+   "ocr_real_words": 0.822,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.805,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8335,
+   "ocr_real_words": 0.913,
+   "ocr_clean": 0.995,
+   "ocr_digits": 0.005,
+   "ocr_q": 0.928,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7544,
+   "ocr_real_words": 0.784,
+   "ocr_clean": 0.932,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.747,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4439,
+   "ocr_real_words": 0.709,
+   "ocr_clean": 0.914,
+   "ocr_digits": 0.08,
+   "ocr_q": 0.662,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 7,
+    "page_id": "sn88078581_18800319_e1_s07",
+    "box": [
+     0.516,
+     0.035,
+     0.657,
+     0.171
+    ],
+    "ocr_hint": "THE MARKETS.\nNEW YORK, March 13, 1880.\nI.I vP, KTfH.'K-Ottlf! . It m frail) 71\nKhei p iu (it. - in\nHogs 4 lift 6A ft LI\nfl.OI II licKKl 111 Ihllllll r.\nWIIKAT-N",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
