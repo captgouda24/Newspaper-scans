@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn83035595_18700401e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11329,
+   "ocr_real_words": 0.9,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.904,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9895,
+   "ocr_real_words": 0.831,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.807,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 9656,
+   "ocr_real_words": 0.799,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.778,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8032,
+   "ocr_real_words": 0.814,
+   "ocr_clean": 0.945,
+   "ocr_digits": 0.068,
+   "ocr_q": 0.785,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83035595_18700401_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.447,
+    0.369,
+    0.566,
+    0.651
+   ],
+   "ocr_hint": "Corrected weekly by Donavin & Potwin\nFlour, best brands, t bbl JCG 00\nBuckwheat Flour 5 cwL 6 50\nCorn Meal cwt 175\nHard-refined Sugar., ... S 18\nCoffee A Sugar.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00306,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3
+  ],
+  "dropped": 2,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
