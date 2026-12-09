@@ -1,0 +1,136 @@
+{
+ "issue": "ML_sn83040340_18791107e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5296,
+   "ocr_real_words": 0.923,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.931,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_dole_ver01:data:sn83040340:00237283156:1879110701:0172"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3207,
+   "ocr_real_words": 0.942,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.953,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_dole_ver01:data:sn83040340:00237283156:1879110701:0173"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6195,
+   "ocr_real_words": 0.946,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.96,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_dole_ver01:data:sn83040340:00237283156:1879110701:0174"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4656,
+   "ocr_real_words": 0.922,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.052,
+   "ocr_q": 0.92,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_dole_ver01:data:sn83040340:00237283156:1879110701:0175"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5609,
+   "ocr_real_words": 0.925,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.927,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_dole_ver01:data:sn83040340:00237283156:1879110701:0176"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 7958,
+   "ocr_real_words": 0.875,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.873,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_dole_ver01:data:sn83040340:00237283156:1879110701:0177"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83040340_18791107_e1_s06",
+   "page_seq": 6,
+   "box": [
+    0.448,
+    0.128,
+    0.658,
+    0.406
+   ],
+   "ocr_hint": "CATTLE Native Steers SR.75 esiO.00\nSHEET-Common to Choice. 4JH a 5.75\nHOGS Live 3.75 0 4.2S\nCOTTON' Middling. O lltf\nruuutt unoutounoice o.sw a i.,a\nWHEAT T0.2E",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "page_id": "sn83040340_18791107_e1_s01",
+    "box": [
+     0.694,
+     0.776,
+     0.839,
+     0.916
+    ],
+    "ocr_hint": "Kaasas City Markets.\nKaxsas Cmr, Mo., November 4.\nCattle Nat it e Feeders, sales at 42.75QX33;\nNative Cows, ?!.23i75.\nHogs Sales at! O.0MKU0,\nWheat-No. 2, fl.0S",
+    "distant_cities": [
+     "kansas city"
+    ]
+   }
+  ]
+ }
+}
