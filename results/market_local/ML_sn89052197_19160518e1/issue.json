@@ -1,0 +1,42 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn89052197_19160518e1",
+ "pages_checked": [
+  6,
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.67,
+    0.05,
+    0.82,
+    0.6
+   ],
+   "distant": true,
+   "heading": "LIVE STOCK PRICES AT SOUTH OMAHA",
+   "market_place": "South Omaha, Nebr.",
+   "date_text": "May 16, 1916",
+   "source_text": "Union Stock Yards",
+   "note": "Cattle, hog and sheep report",
+   "rows": [],
+   "place": {
+    "place": "South Omaha",
+    "state": "NE",
+    "lat": 41.2105544,
+    "lon": -95.9625144,
+    "miles": 318.2,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 4,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Image 1 (page 6) has only a crop-condition report with May 1 average farm prices for Nebraska and the US. I treated it as crop statistics and not a market report, so it is skipped."
+}

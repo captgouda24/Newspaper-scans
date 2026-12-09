@@ -1,0 +1,124 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84027101_19101115e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12
+ ],
+ "reports": [
+  {
+   "page_seq": 12,
+   "bbox": [
+    0.57,
+    0.43,
+    0.7,
+    0.58
+   ],
+   "distant": false,
+   "heading": "Marktberichte.",
+   "market_place": "Dubuque",
+   "date_text": "Dubuque, den 14. November",
+   "source_text": "Für den Großverkauf",
+   "note": "Prices partly unclear at this scale; only the clearest rows are given",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Hafer",
+     "grade_text": null,
+     "price_text": "34-38",
+     "per_text": "per Bushel",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Korn",
+     "grade_text": null,
+     "price_text": "43-45",
+     "per_text": "per Bushel",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Weizen",
+     "grade_text": null,
+     "price_text": "85-91",
+     "per_text": "per Bushel",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Roggen",
+     "grade_text": null,
+     "price_text": "57-64",
+     "per_text": "per Bushel",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Heu",
+     "grade_text": null,
+     "price_text": "15.50-16.00",
+     "per_text": "per Tonne",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Dubuque",
+    "state": "IA",
+    "lat": 42.505512,
+    "lon": -90.667314,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 12,
+   "bbox": [
+    0.57,
+    0.58,
+    0.7,
+    0.74
+   ],
+   "distant": true,
+   "heading": "Chicago, den 14. November. Getreide.",
+   "market_place": "Chicago",
+   "date_text": "den 14. November",
+   "source_text": null,
+   "note": "Wire report of a big exchange, noted only",
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 161.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "The Dubuque list's other columns (Butter, Eier, Käse, Gemüse, Vieh, Geflügel, Provisionen) are too small to read reliably in the overview. They are not transcribed."
+}

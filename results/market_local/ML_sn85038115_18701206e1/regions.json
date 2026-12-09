@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn85038115_18701206e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8674,
+   "ocr_real_words": 0.842,
+   "ocr_clean": 0.945,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.813,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8833,
+   "ocr_real_words": 0.789,
+   "ocr_clean": 0.944,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.761,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 7886,
+   "ocr_real_words": 0.778,
+   "ocr_clean": 0.912,
+   "ocr_digits": 0.078,
+   "ocr_q": 0.725,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6943,
+   "ocr_real_words": 0.771,
+   "ocr_clean": 0.933,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.735,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18701206_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.276,
+    0.537,
+    0.517,
+    0.908
+   ],
+   "ocr_hint": "WOODSFIELD PRODUCE MARKET\niv: i-' ' .?. cORBSCtiin .vikklt : '\n\" iV StTURDAT, Deeember 3,' 1870. -Wheat\nFlour tor barrel. ..i. 6,50(3,7,00\nFlour per hundred..i.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18701206_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.391,
+    0.128,
+    0.52,
+    0.262
+   ],
+   "ocr_hint": "FLOUR- Red winter i 5 756 00;\nwhite wheat family at 6 50; regrindingi\nat 4 755 00. V . S. - ; ',\nGRAIN Wheat dull; white at 1 15\n1 20 for choice No. 1; re d at ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

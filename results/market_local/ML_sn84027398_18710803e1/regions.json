@@ -1,0 +1,94 @@
+{
+ "issue": "ML_sn84027398_18710803e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7457,
+   "ocr_real_words": 0.867,
+   "ocr_clean": 0.951,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.843,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7603,
+   "ocr_real_words": 0.823,
+   "ocr_clean": 0.936,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.787,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6176,
+   "ocr_real_words": 0.874,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.852,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6746,
+   "ocr_real_words": 0.724,
+   "ocr_clean": 0.896,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.663,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027398_18710803_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.499,
+    0.348,
+    0.631,
+    0.459
+   ],
+   "ocr_hint": "THE MARKETS.\nWheat, new 1.13fa l.lfl\nCorn, 38(s$40\nOats, new and old, 41foi4o\nHurley, 55(j58",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

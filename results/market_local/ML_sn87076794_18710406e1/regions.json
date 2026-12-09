@@ -1,0 +1,131 @@
+{
+ "issue": "ML_sn87076794_18710406e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12622,
+   "ocr_real_words": 0.843,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.821,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 9760,
+   "ocr_real_words": 0.878,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.868,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7536,
+   "ocr_real_words": 0.894,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.889,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7375,
+   "ocr_real_words": 0.768,
+   "ocr_clean": 0.943,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.739,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076794_18710406_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.393,
+    0.015,
+    0.507,
+    0.14
+   ],
+   "ocr_hint": "TIFFIN MARKETS.\nCORRECTED WEEKLY BY BUSINESS MEN.\nAPTLES.reen per bush.. Jj) to Su\nAppi.es. dried, per !. 4e\nKf.u-wax\nBctter 111 In JU\nI CRS Meal, per lh.\nKois,",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076794_18710406_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.669,
+    0.889,
+    0.777,
+    1
+   ],
+   "ocr_hint": "COUNTRY PRODUCE\nX.IM BCB4 AID SWIM CHEESE.\nwhich I eaB supply saloons at rea rea-enable -\nenable rea-enable rates. 1\nRomember the place. No. I Gross Block, j\nO.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn87076794_18710406_e1_s02",
+    "box": [
+     0.296,
+     0.807,
+     0.413,
+     0.941
+    ],
+    "ocr_hint": "FOREIGN MARKETS.\neiscixw ATI. Butter atSSB. Cheese 1657.\nEggs\n14. Feathers 7u Apples C 0ag7 00. Dried\nApples .yas. Flour 5 Vrf7 (W. Wheat Red\n1\n1 3: White. I s.",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,118 @@
+{
+ "issue": "ML_sn85038121_18700303e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5709,
+   "ocr_real_words": 0.912,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.916,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7854,
+   "ocr_real_words": 0.873,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.863,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6329,
+   "ocr_real_words": 0.865,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.054,
+   "ocr_q": 0.857,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3596,
+   "ocr_real_words": 0.851,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.844,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038121_18700303_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.035,
+    0.171,
+    0.162,
+    0.258
+   ],
+   "ocr_hint": "Produce, Provisions",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038121_18700303_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.486,
+    0.445,
+    0.622,
+    0.643
+   ],
+   "ocr_hint": "Corrected Weekly by HENKING, ALLEMONG & Co\nWheat, per bushel, Red $ 1 05 1 10\nWheat, \" \" White 1 1U 1 15\nFlonr, \" -barrel, $ 4 50 700\nApples, ' Green 2 (10 300\n",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038121_18700303_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.598,
+    0.729,
+    0.727,
+    0.907
+   ],
+   "ocr_hint": "COUNTRY PRODUCE of an kinda want\ned, for which the highest market price will\nbe paid. C. SEMOX.\nJan. 20. 1S70. ly.\nLARD QIL, CARBON OIL, Ac, together\nGroceries,",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

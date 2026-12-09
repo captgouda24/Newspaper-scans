@@ -1,0 +1,209 @@
+{
+ "issue": "ML_sn85049554_19200216e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4681,
+   "ocr_real_words": 0.851,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.829,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3235,
+   "ocr_real_words": 0.879,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.862,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4624,
+   "ocr_real_words": 0.859,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.845,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3861,
+   "ocr_real_words": 0.86,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.847,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6029,
+   "ocr_real_words": 0.88,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.869,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5035,
+   "ocr_real_words": 0.899,
+   "ocr_clean": 0.938,
+   "ocr_digits": 0.061,
+   "ocr_q": 0.861,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2561,
+   "ocr_real_words": 0.765,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.744,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3822,
+   "ocr_real_words": 0.856,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.845,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 9,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2719,
+   "ocr_real_words": 0.818,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.8,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 10,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 4933,
+   "ocr_real_words": 0.855,
+   "ocr_clean": 0.927,
+   "ocr_digits": 0.18,
+   "ocr_q": 0.809,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85049554_19200216_e1_s10",
+   "page_seq": 10,
+   "box": [
+    0.381,
+    0.181,
+    0.514,
+    0.396
+   ],
+   "ocr_hint": "May .... |35. 0H36. S2!$5\u2022 00186. 8i| 3 5.00\nJuly ...,i*.00|35.ss134.$0|85.s0jJ4.65\nLarcM$ I I I\nMay .... |21.66|tt .00(21,60121.81)21.4?\nJuly ....|M.0^22.40JM.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 10,
+    "page_id": "sn85049554_19200216_e1_s10",
+    "box": [
+     0.381,
+     0.279,
+     0.63,
+     0.665
+    ],
+    "ocr_hint": "day, today, 7,000 market higher.\nBeef steers, medium\nand heavy weight\nchoice and prime .......18.76 015.00\nMedium and .good ........11.00018.75\nCommon \u201e.... 9.0",
+    "distant_cities": [
+     "buffalo"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
