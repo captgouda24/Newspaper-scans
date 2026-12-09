@@ -1,0 +1,111 @@
+{
+ "issue": "ML_sn85038145_18741126e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8360,
+   "ocr_real_words": 0.894,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.883,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_odoric_ver01:data:sn85038145:00415665805:1874112601:0520"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7285,
+   "ocr_real_words": 0.904,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.058,
+   "ocr_q": 0.895,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_odoric_ver01:data:sn85038145:00415665805:1874112601:0521"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6561,
+   "ocr_real_words": 0.883,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.055,
+   "ocr_q": 0.875,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_odoric_ver01:data:sn85038145:00415665805:1874112601:0522"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5652,
+   "ocr_real_words": 0.785,
+   "ocr_clean": 0.919,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.737,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_odoric_ver01:data:sn85038145:00415665805:1874112601:0523"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038145_18741126_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.482,
+    0.024,
+    0.724,
+    0.298
+   ],
+   "ocr_hint": "and Cherakee cattle ranged from 7c. to 10\nc., to dress 555G lbs.\nSheep and Lambs The receipts were 9.800\nhead, making 29,240 head for the week. The SPECIAL NOTI",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00517,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   5,
+   7
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
