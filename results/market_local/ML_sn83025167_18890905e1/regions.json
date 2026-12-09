@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn83025167_18890905e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9652,
+   "ocr_real_words": 0.91,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.908,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn83025167:00279528426:1889090501:0152"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7066,
+   "ocr_real_words": 0.84,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.079,
+   "ocr_q": 0.818,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn83025167:00279528426:1889090501:0153"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4844,
+   "ocr_real_words": 0.846,
+   "ocr_clean": 0.938,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.81,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn83025167:00279528426:1889090501:0154"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9112,
+   "ocr_real_words": 0.892,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.875,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn83025167:00279528426:1889090501:0155"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83025167_18890905_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.384,
+    0.856,
+    0.509,
+    0.995
+   ],
+   "ocr_hint": "Highest Prices Paid for Fine Tuble\nButter and Freshly laid Eggs.\nCome and examine pur stock, learn\nour prices and try our goods.\nHAIR BALSAM\nHair to rta VmHMM C",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83025167_18890905_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.047,
+    0.572,
+    0.172,
+    0.785
+   ],
+   "ocr_hint": "Wheat. No. 2, 90c Wkeat No. 8,80.\nBarley, 30 to 45\nOats, 14c to 16c.\nCorn, 20 to 25\nHay. tame *5.00 Wild |8\nTime thy seed. ?1.25\nFlax $1.00\nClover, $3 50 to $4\n",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

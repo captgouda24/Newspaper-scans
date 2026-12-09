@@ -1,0 +1,67 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn83045789_18860302e1",
+ "pages_checked": [
+  1
+ ],
+ "reports": [
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.66,
+    0.455,
+    0.762,
+    0.64
+   ],
+   "distant": true,
+   "heading": "Chicago Grain and Produce",
+   "market_place": "Chicago",
+   "date_text": "March 1",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 588.9,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.66,
+    0.643,
+    0.762,
+    0.689
+   ],
+   "distant": true,
+   "heading": "Kansas City Grain and Produce",
+   "market_place": "Kansas City",
+   "date_text": "March 1",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Kansas City",
+    "state": "KS",
+    "lat": 39.1141708,
+    "lon": -94.627457,
+    "miles": 176.7,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "New York market (money, bonds, stocks) skipped as not a produce report. Kansas City report is cut off at the bottom of the image."
+}

@@ -1,0 +1,76 @@
+{
+ "issue": "ML_sn87076843_18801203e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282747:1880120301:0011"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282747:1880120301:0012"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282747:1880120301:0013"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282747:1880120301:0014"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18801203_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.469,
+    0.689,
+    0.597,
+    0.821
+   ],
+   "ocr_hint": "PERRYSBURG MARKET.\ncoitnrcTiD Br k. I.. i:i(.o-bcrt.\nWheat new 83c Kegs 20c\nCorn t) 100 lbs SOo Plonrtlbl.JO.SOQI! tp\ndo s leneu iwaia, , .juc\nDressed cer 63 li",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076843_18801203_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.628,
+    0.624,
+    0.757,
+    0.839
+   ],
+   "ocr_hint": "SHEEP 5S 5G0\nPLOfllt-X Whlto ...l... i (I f 0 BO\nWHEAT- 1 12\n.no, 1 iteii ,\ncons ra\nOATS-No. 1 40\nCHLHSn-Uholcornctory... 13ii\nnuTrnn- ouoieo ..' 27\nHOGS 81 2d ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

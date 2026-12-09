@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn95073194_18880704e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6489,
+   "ocr_real_words": 0.916,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.926,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539252:1888070401:0677"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6692,
+   "ocr_real_words": 0.916,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.928,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539252:1888070401:0678"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6907,
+   "ocr_real_words": 0.927,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.941,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539252:1888070401:0679"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4469,
+   "ocr_real_words": 0.874,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.875,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539252:1888070401:0680"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn95073194_18880704_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.029,
+    0.738,
+    0.155,
+    0.836
+   ],
+   "ocr_hint": "Butter 15; eggs 10; potatoes 65;\nwheat 58; corn 31; oats 23; fat hogs 4.50\nto 4.80; fat steers 4.00 to 4.75; fat cows\n2.50 to 3.25; fat sheep 3.50 to 4.00.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn95073194_18880704_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.812,
+    0.008,
+    0.942,
+    0.148
+   ],
+   "ocr_hint": "COLUMBUS MARKETS.\n3S'OuTUota!iinhoI tliomnrketHiireobtained\nTuesday uf tercoun, and r.rw correct and reliable\nnt the time.\nWheat\nCorn linear)...\nCorn (shelled) ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

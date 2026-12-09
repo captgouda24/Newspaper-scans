@@ -1,0 +1,200 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn87076872_18870804e1",
+ "pages_checked": [
+  4
+ ],
+ "reports": [
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.04,
+    0.06,
+    0.15,
+    0.1
+   ],
+   "distant": true,
+   "heading": "Marktberichte. New York.",
+   "market_place": "New York",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 544.6,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.04,
+    0.1,
+    0.15,
+    0.13
+   ],
+   "distant": true,
+   "heading": "Chicago.",
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 197.9,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.04,
+    0.13,
+    0.15,
+    0.16
+   ],
+   "distant": true,
+   "heading": "Toledo.",
+   "market_place": "Toledo, Ohio",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Toledo",
+    "state": "OH",
+    "lat": 41.6639383,
+    "lon": -83.555212,
+    "miles": 97.7,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.04,
+    0.16,
+    0.15,
+    0.33
+   ],
+   "distant": true,
+   "heading": "Cincinnati.",
+   "market_place": "Cincinnati",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Cincinnati",
+    "state": "OH",
+    "lat": 39.1034569,
+    "lon": -84.5152726,
+    "miles": 89.4,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.04,
+    0.33,
+    0.15,
+    0.38
+   ],
+   "distant": false,
+   "heading": "Minster.",
+   "market_place": "Minster",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Choice Kaffee",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": "per Pfund",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Butter",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "New Bremen",
+    "state": "OH",
+    "lat": 40.393023,
+    "lon": -84.37667,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.04,
+    0.38,
+    0.15,
+    0.46
+   ],
+   "distant": false,
+   "heading": "New Bremen.",
+   "market_place": "New Bremen",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Weizen",
+     "grade_text": "No. 2",
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "New Bremen",
+    "state": "OH",
+    "lat": 40.393023,
+    "lon": -84.37667,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 4 market column is very small; prices in the Minster and New Bremen lists could not be read, so rows are partial and incomplete."
+}
