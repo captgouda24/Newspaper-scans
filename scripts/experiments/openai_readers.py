@@ -132,12 +132,11 @@ def codex(model, effort, structure, tid, item, attempt, previous="", problems=()
 
 def guard(baseline, now, budget):
     weekly = delta(baseline, now, "seven_day")
-    short = delta(baseline, now, "five_hour")
-    if weekly is None or short is None:
-        return "Missing meter, reset, or account change"
+    if weekly is None:
+        return "Missing weekly meter, reset, or account change"
     if weekly >= budget or now["seven_day"]["used_pct"] >= 99:
         return "Weekly budget reached"
-    if now["five_hour"]["used_pct"] >= 99:
+    if now.get("five_hour", {}).get("used_pct", 0) >= 99:
         return "5-hour limit reached"
     return None
 
@@ -157,7 +156,7 @@ def run(a):
         if not base.exists():
             meter = codex_probe()
             if guard(meter, meter, a.budget):
-                sys.exit("No usable baseline. First run a small Codex probe on the intended ChatGPT plan.")
+                sys.exit("No usable weekly baseline. First run a small Codex probe on the intended ChatGPT plan.")
             dump(base, meter)
         baseline = json.loads(base.read_text())
         arm = RUNS / f"{a.model}_{a.effort}_{a.structure}_r{a.rep}"

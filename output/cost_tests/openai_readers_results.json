@@ -1,8 +1,550 @@
 {
-  "status": "blocked_before_first_read",
-  "blocker": "Headless ChatGPT authentication rejected (HTTP 401); no usable plan-meter baseline.",
-  "prepared_issues": 13,
-  "completed_openai_issues": 0,
-  "summary": {},
-  "per_issue": {}
+  "summary": {
+    "gpt-6.1-sol_medium_single_r1": {
+      "issues": 3,
+      "totals": {
+        "lumber_out": {
+          "target": 96,
+          "matched": 90,
+          "exact": 0,
+          "label_split": 0,
+          "differ": 6,
+          "missed": 0,
+          "extra": 0,
+          "nonlocal_rows": 76,
+          "out_of_scope_rows": 0,
+          "reader_flag_distant_rows": 0,
+          "map_rescue": 0,
+          "invalid_files": 0,
+          "input_gap_misses": 0,
+          "doubtful_filled": 3
+        },
+        "lumber_in": {
+          "target": 96,
+          "matched": 90,
+          "exact": 0,
+          "label_split": 0,
+          "differ": 6,
+          "missed": 0,
+          "extra": 0,
+          "nonlocal_rows": 76,
+          "out_of_scope_rows": 0,
+          "reader_flag_distant_rows": 0,
+          "map_rescue": 0,
+          "invalid_files": 0,
+          "input_gap_misses": 0,
+          "doubtful_filled": 3
+        }
+      },
+      "weekly_points": 0.0,
+      "weekly_pct_per_issue": null,
+      "issues_per_week": null,
+      "accuracy_weighted_issues_per_week": null,
+      "matched_rows_per_week": null,
+      "seconds_per_issue": 35.02315979866663
+    }
+  },
+  "per_issue": {
+    "gpt-6.1-sol_medium_single_r1": {
+      "ML_sn82015486_18700113e1": {
+        "id": "ML_sn82015486_18700113e1",
+        "model": "gpt-6.1-sol",
+        "effort": "medium",
+        "structure": "single",
+        "rep": 1,
+        "attempts": [
+          {
+            "session_id": "01a25849-356e-7551-a28f-ceec3647b0e8",
+            "tokens": {
+              "input_tokens": 17793,
+              "cached_input_tokens": 12416,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 1533,
+              "reasoning_output_tokens": 516,
+              "total_tokens": 19326
+            },
+            "returncode": 0,
+            "before": {
+              "at": "2026-12-09T00:52:02.498520+00:00",
+              "source": "codex",
+              "tokens_total": 14129,
+              "seven_day": {
+                "used_pct": 52.0,
+                "resets_at": "2026-12-14T02:01:41+00:00"
+              }
+            },
+            "after": {
+              "at": "2026-12-09T00:52:37.395798+00:00",
+              "source": "codex",
+              "tokens_total": 19326,
+              "seven_day": {
+                "used_pct": 52.0,
+                "resets_at": "2026-12-14T02:01:41+00:00"
+              }
+            },
+            "seconds": 34.89789938700005,
+            "command": [
+              "codex",
+              "-a",
+              "never",
+              "exec",
+              "-m",
+              "gpt-6.1-sol",
+              "-c",
+              "model_reasoning_effort=\"medium\"",
+              "--skip-git-repo-check",
+              "--json",
+              "--sandbox",
+              "read-only",
+              "--output-last-message",
+              "/workspace/openai-reader-test/work/cost_tests/openai/gpt-6.1-sol_medium_single_r1/ML_sn82015486_18700113e1/reply-1.txt",
+              "-i",
+              "/workspace/openai-reader-test/work/model_tests/market_local/combined_prod/ML_sn82015486_18700113e1/pages/sn82015486_18700113_e1_s03/zoom1.jpg",
+              "--",
+              "-"
+            ]
+          }
+        ],
+        "errors": [],
+        "invalid": false,
+        "done": true,
+        "scores": {
+          "lumber_out": {
+            "target": 40,
+            "matched": 40,
+            "differ": 0,
+            "missed": 0,
+            "extra": 0,
+            "differ_rows": [],
+            "missed_rows": [],
+            "extra_rows": [],
+            "nonlocal_rows": 20,
+            "doubtful_filled": 0,
+            "input_gap_misses": 0
+          },
+          "lumber_in": {
+            "target": 40,
+            "matched": 40,
+            "differ": 0,
+            "missed": 0,
+            "extra": 0,
+            "differ_rows": [],
+            "missed_rows": [],
+            "extra_rows": [],
+            "nonlocal_rows": 20,
+            "doubtful_filled": 0,
+            "input_gap_misses": 0
+          }
+        }
+      },
+      "ML_sn83035174_18700413e1": {
+        "id": "ML_sn83035174_18700413e1",
+        "model": "gpt-6.1-sol",
+        "effort": "medium",
+        "structure": "single",
+        "rep": 1,
+        "attempts": [
+          {
+            "session_id": "01a25849-bdbc-74b2-9820-570f81e0b0d6",
+            "tokens": {
+              "input_tokens": 19936,
+              "cached_input_tokens": 12416,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 1892,
+              "reasoning_output_tokens": 516,
+              "total_tokens": 21828
+            },
+            "returncode": 0,
+            "before": {
+              "at": "2026-12-09T00:52:37.399542+00:00",
+              "source": "codex",
+              "tokens_total": 19326,
+              "seven_day": {
+                "used_pct": 52.0,
+                "resets_at": "2026-12-14T02:01:41+00:00"
+              }
+            },
+            "after": {
+              "at": "2026-12-09T00:53:19.410923+00:00",
+              "source": "codex",
+              "tokens_total": 21828,
+              "seven_day": {
+                "used_pct": 52.0,
+                "resets_at": "2026-12-14T02:01:41+00:00"
+              }
+            },
+            "seconds": 42.01261810799997,
+            "command": [
+              "codex",
+              "-a",
+              "never",
+              "exec",
+              "-m",
+              "gpt-6.1-sol",
+              "-c",
+              "model_reasoning_effort=\"medium\"",
+              "--skip-git-repo-check",
+              "--json",
+              "--sandbox",
+              "read-only",
+              "--output-last-message",
+              "/workspace/openai-reader-test/work/cost_tests/openai/gpt-6.1-sol_medium_single_r1/ML_sn83035174_18700413e1/reply-1.txt",
+              "-i",
+              "/workspace/openai-reader-test/work/model_tests/market_local/combined_prod/ML_sn83035174_18700413e1/pages/sn83035174_18700413_e1_s01/zoom1.jpg",
+              "-i",
+              "/workspace/openai-reader-test/work/model_tests/market_local/combined_prod/ML_sn83035174_18700413e1/pages/sn83035174_18700413_e1_s03/zoom1.jpg",
+              "-i",
+              "/workspace/openai-reader-test/work/model_tests/market_local/combined_prod/ML_sn83035174_18700413e1/pages/sn83035174_18700413_e1_s03/zoom2.jpg",
+              "--",
+              "-"
+            ]
+          }
+        ],
+        "errors": [],
+        "invalid": false,
+        "done": true,
+        "scores": {
+          "lumber_out": {
+            "target": 26,
+            "matched": 24,
+            "differ": 2,
+            "missed": 0,
+            "extra": 0,
+            "differ_rows": [
+              {
+                "reference": {
+                  "key": "oats|",
+                  "val": "48",
+                  "raw": "48",
+                  "rep": 0
+                },
+                "reader": {
+                  "key": "oats|",
+                  "val": "43",
+                  "bucket": "local",
+                  "place": "ASHLAND",
+                  "flag": "L",
+                  "raw": "43",
+                  "label": "Oats (bushel)",
+                  "page": 3
+                }
+              },
+              {
+                "reference": {
+                  "key": "no1pickeral|",
+                  "val": "60?",
+                  "raw": "6,0?",
+                  "rep": 0
+                },
+                "reader": {
+                  "key": "pickeral|no1",
+                  "val": "600",
+                  "bucket": "local",
+                  "place": "ASHLAND",
+                  "flag": "L",
+                  "raw": "6,00",
+                  "label": "pickeral, No. 1 (half barrel)",
+                  "page": 3
+                }
+              }
+            ],
+            "missed_rows": [],
+            "extra_rows": [],
+            "nonlocal_rows": 56,
+            "doubtful_filled": 1,
+            "input_gap_misses": 0
+          },
+          "lumber_in": {
+            "target": 26,
+            "matched": 24,
+            "differ": 2,
+            "missed": 0,
+            "extra": 0,
+            "differ_rows": [
+              {
+                "reference": {
+                  "key": "oats|",
+                  "val": "48",
+                  "raw": "48",
+                  "rep": 0
+                },
+                "reader": {
+                  "key": "oats|",
+                  "val": "43",
+                  "bucket": "local",
+                  "place": "ASHLAND",
+                  "flag": "L",
+                  "raw": "43",
+                  "label": "Oats (bushel)",
+                  "page": 3
+                }
+              },
+              {
+                "reference": {
+                  "key": "no1pickeral|",
+                  "val": "60?",
+                  "raw": "6,0?",
+                  "rep": 0
+                },
+                "reader": {
+                  "key": "pickeral|no1",
+                  "val": "600",
+                  "bucket": "local",
+                  "place": "ASHLAND",
+                  "flag": "L",
+                  "raw": "6,00",
+                  "label": "pickeral, No. 1 (half barrel)",
+                  "page": 3
+                }
+              }
+            ],
+            "missed_rows": [],
+            "extra_rows": [],
+            "nonlocal_rows": 56,
+            "doubtful_filled": 1,
+            "input_gap_misses": 0
+          }
+        }
+      },
+      "ML_sn85038121_18700120e1": {
+        "id": "ML_sn85038121_18700120e1",
+        "model": "gpt-6.1-sol",
+        "effort": "medium",
+        "structure": "single",
+        "rep": 1,
+        "attempts": [
+          {
+            "session_id": "01a2584a-61dc-7062-8c77-18c98fb92c14",
+            "tokens": {
+              "input_tokens": 18622,
+              "cached_input_tokens": 12416,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 1137,
+              "reasoning_output_tokens": 516,
+              "total_tokens": 19759
+            },
+            "returncode": 0,
+            "before": {
+              "at": "2026-12-09T00:53:19.416600+00:00",
+              "source": "codex",
+              "tokens_total": 21828,
+              "seven_day": {
+                "used_pct": 52.0,
+                "resets_at": "2026-12-14T02:01:41+00:00"
+              }
+            },
+            "after": {
+              "at": "2026-12-09T00:53:47.573057+00:00",
+              "source": "codex",
+              "tokens_total": 19759,
+              "seven_day": {
+                "used_pct": 52.0,
+                "resets_at": "2026-12-14T02:01:41+00:00"
+              }
+            },
+            "seconds": 28.158961900999884,
+            "command": [
+              "codex",
+              "-a",
+              "never",
+              "exec",
+              "-m",
+              "gpt-6.1-sol",
+              "-c",
+              "model_reasoning_effort=\"medium\"",
+              "--skip-git-repo-check",
+              "--json",
+              "--sandbox",
+              "read-only",
+              "--output-last-message",
+              "/workspace/openai-reader-test/work/cost_tests/openai/gpt-6.1-sol_medium_single_r1/ML_sn85038121_18700120e1/reply-1.txt",
+              "-i",
+              "/workspace/openai-reader-test/work/model_tests/market_local/combined_prod/ML_sn85038121_18700120e1/pages/sn85038121_18700120_e1_s01/zoom1.jpg",
+              "-i",
+              "/workspace/openai-reader-test/work/model_tests/market_local/combined_prod/ML_sn85038121_18700120e1/pages/sn85038121_18700120_e1_s02/zoom1.jpg",
+              "--",
+              "-"
+            ]
+          }
+        ],
+        "errors": [],
+        "invalid": false,
+        "done": true,
+        "scores": {
+          "lumber_out": {
+            "target": 30,
+            "matched": 26,
+            "differ": 4,
+            "missed": 0,
+            "extra": 0,
+            "differ_rows": [
+              {
+                "reference": {
+                  "key": "apples|green",
+                  "val": "2?0to300",
+                  "raw": "2 ?0 to 3 00",
+                  "rep": 0
+                },
+                "reader": {
+                  "key": "apples|green",
+                  "val": "200to300",
+                  "bucket": "local",
+                  "place": null,
+                  "flag": "L",
+                  "raw": "2 00 to 3 00",
+                  "label": "Apples, Green (per barrel)",
+                  "page": 2
+                }
+              },
+              {
+                "reference": {
+                  "key": "cloverseed|",
+                  "val": "950to000",
+                  "raw": "9 50 to 0 00",
+                  "rep": 0
+                },
+                "reader": {
+                  "key": "cloverseed|",
+                  "val": "950to1000",
+                  "bucket": "local",
+                  "place": null,
+                  "flag": "L",
+                  "raw": "9 50 to 10 00",
+                  "label": "Clover Seed (per bushel)",
+                  "page": 2
+                }
+              },
+              {
+                "reference": {
+                  "key": "sugar|refined",
+                  "val": "153/4to17",
+                  "raw": "15 ¾ to 17",
+                  "rep": 0
+                },
+                "reader": {
+                  "key": "sugar|refined",
+                  "val": "153/4to17?",
+                  "bucket": "local",
+                  "place": null,
+                  "flag": "L",
+                  "raw": "15¾ to 17?",
+                  "label": "Sugar, Refined (per pound)",
+                  "page": 2
+                }
+              },
+              {
+                "reference": {
+                  "key": "molasses|nochoice",
+                  "val": "80to0?",
+                  "raw": "80 to 0?",
+                  "rep": 0
+                },
+                "reader": {
+                  "key": "molasses|nochoice",
+                  "val": "80to90",
+                  "bucket": "local",
+                  "place": null,
+                  "flag": "L",
+                  "raw": "80 to 90",
+                  "label": "Molasses, N. O. choice (per gal)",
+                  "page": 2
+                }
+              }
+            ],
+            "missed_rows": [],
+            "extra_rows": [],
+            "nonlocal_rows": 0,
+            "doubtful_filled": 2,
+            "input_gap_misses": 0
+          },
+          "lumber_in": {
+            "target": 30,
+            "matched": 26,
+            "differ": 4,
+            "missed": 0,
+            "extra": 0,
+            "differ_rows": [
+              {
+                "reference": {
+                  "key": "apples|green",
+                  "val": "2?0to300",
+                  "raw": "2 ?0 to 3 00",
+                  "rep": 0
+                },
+                "reader": {
+                  "key": "apples|green",
+                  "val": "200to300",
+                  "bucket": "local",
+                  "place": null,
+                  "flag": "L",
+                  "raw": "2 00 to 3 00",
+                  "label": "Apples, Green (per barrel)",
+                  "page": 2
+                }
+              },
+              {
+                "reference": {
+                  "key": "cloverseed|",
+                  "val": "950to000",
+                  "raw": "9 50 to 0 00",
+                  "rep": 0
+                },
+                "reader": {
+                  "key": "cloverseed|",
+                  "val": "950to1000",
+                  "bucket": "local",
+                  "place": null,
+                  "flag": "L",
+                  "raw": "9 50 to 10 00",
+                  "label": "Clover Seed (per bushel)",
+                  "page": 2
+                }
+              },
+              {
+                "reference": {
+                  "key": "sugar|refined",
+                  "val": "153/4to17",
+                  "raw": "15 ¾ to 17",
+                  "rep": 0
+                },
+                "reader": {
+                  "key": "sugar|refined",
+                  "val": "153/4to17?",
+                  "bucket": "local",
+                  "place": null,
+                  "flag": "L",
+                  "raw": "15¾ to 17?",
+                  "label": "Sugar, Refined (per pound)",
+                  "page": 2
+                }
+              },
+              {
+                "reference": {
+                  "key": "molasses|nochoice",
+                  "val": "80to0?",
+                  "raw": "80 to 0?",
+                  "rep": 0
+                },
+                "reader": {
+                  "key": "molasses|nochoice",
+                  "val": "80to90",
+                  "bucket": "local",
+                  "place": null,
+                  "flag": "L",
+                  "raw": "80 to 90",
+                  "label": "Molasses, N. O. choice (per gal)",
+                  "page": 2
+                }
+              }
+            ],
+            "missed_rows": [],
+            "extra_rows": [],
+            "nonlocal_rows": 0,
+            "doubtful_filled": 2,
+            "input_gap_misses": 0
+          }
+        }
+      }
+    }
+  }
 }

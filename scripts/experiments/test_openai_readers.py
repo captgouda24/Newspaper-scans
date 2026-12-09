@@ -21,6 +21,12 @@ class BenchmarkTest(unittest.TestCase):
         self.assertIsNotNone(r.guard(meter(), meter(reset="changed"), 15))
         self.assertIsNotNone(r.guard(meter(), None, 15))
 
+    def test_weekly_only_meter(self):
+        before = {"seven_day": meter()["seven_day"]}
+        after = {"seven_day": meter(20, 31)["seven_day"]}
+        self.assertIsNone(r.guard(before, after, 15))
+        self.assertIsNone(r.guard(meter(), after, 15))
+
     def test_alignment(self):
         targets = [{"key": "wheat|spring", "val": "1 1/2 to 2 c"},
                    {"key": "eggs|", "val": "2?"}]

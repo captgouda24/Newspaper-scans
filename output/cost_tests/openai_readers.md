@@ -2,13 +2,17 @@
 
 ## Status
 
-The harness is ready for a signed-in CLI run. No Codex newspaper reads succeeded, so there is no measured accuracy, variance, weekly usage, or model recommendation. The screen, full sweep, tuning trials, and 1880s–1910s validation remain unrun. Do not use this checkpoint to change production defaults.
+The fresh ChatGPT device sign-in resolved the HTTP 401. The headless probe and first real arm completed on Codex CLI 0.172.0-alpha.2 and Python 3.12.14, based on `claude/adjudicate-cheap` at `5ccd1d5a023157d1b415bd7a328f237e161729dd`. All 13 input manifests and crops were prepared with the repository helpers. No paid API or production queue was used.
 
-The Cloud checkout used Python 3.12.14 and Codex CLI 0.172.0-alpha.2, based on `claude/adjudicate-cheap` at `5ccd1d5a023157d1b415bd7a328f237e161729dd`. All 13 input manifests and crops were prepared using the repository's image helpers. The standard CLI home was read-only. With runtime state in a writable directory, the ChatGPT backend returned HTTP 401 on a text-only GPT-6.1 Sol medium probe. The CLI reported that the access token could not be refreshed. `codex login status` alone had reported “Logged in using ChatGPT.” There was no readable 5-hour or weekly baseline. No paid API or production queue was used.
+| Screen arm | Matched | Differ | Missed | Extra | Invalid | Seconds/issue | Reported weekly change |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| GPT-6.1 Sol medium single | 90/96 | 6 | 0 | 0 | 0 | 35.0 | 0 points |
+
+All three issues passed format validation on their first attempt. The weekly meter displayed 52% both before and after the arm. This does not establish a zero usage cost. No 5-hour window was returned for this account and request, so the runner checks the weekly budget and treats a CLI rate-limit response as a stop. The full screen, full-set runs, tuning, and later-year validation were not complete at this checkpoint. No model recommendation yet.
 
 ## Resume on the account being measured
 
-Use a normal writable Codex CLI home and a dedicated ChatGPT plan session. Finish other activity on that account before measuring. Run a tiny headless text probe first to verify authentication and create a fresh session log with both limit windows. Record the advertised vision model IDs and supported effort settings from that login. The CLI tested here did not advertise an image-detail flag in `codex exec --help`.
+Use a normal writable Codex CLI home and a dedicated ChatGPT plan session. Finish other activity on that account before measuring. Run a tiny headless text probe first to verify authentication and create a fresh session log with the weekly limit window. Record the 5-hour window when the CLI reports it. Record the advertised vision model IDs and supported effort settings from that login. The CLI tested here did not advertise an image-detail flag in `codex exec --help`.
 
 ```sh
 codex --version
@@ -20,11 +24,13 @@ python3 scripts/models/market_local_test.py prepare --compact --tsv \
 python3 scripts/experiments/openai_readers.py run gpt-6.1-sol medium single --screen
 python3 scripts/experiments/openai_readers.py run gpt-6.1-sol medium lean --screen
 python3 scripts/experiments/openai_readers.py score
+# Or run the full three-issue screen for all advertised vision arms.
+python3 scripts/experiments/openai_sweep.py
 ```
 
 The screen is the same three issues as the earlier Opus lean screen. Use a new `--rep` for variance or meter batches. Omit `--screen` to extend the same arm and replicate to all 13 issues without re-reading completed issues. Run one arm at a time and score separately so that readers stay blind. The single arm uses the shared no-local-call prompt, image attachments, a neutral working directory, and a read-only sandbox. It captures JSONL stdout and the final TSV separately. The lean arm uses the production CLI flags with an offline one-issue TSV prompt, workspace access for images and additional zoom fetching, and no queue directory or live work. Thus lean is a test of tool-assisted reading, not a measurement of production lane startup amortized over multiple issues.
 
-Raw attempt records and outputs go under ignored `work/cost_tests/openai/`. A failed CLI call stops the arm. A successful call that produces invalid TSV gets one retry if the meter permits. Inspect incomplete attempts before clearing an item for a retry. The baseline is shared across arms and the runner checks both windows before each call. It stops before launching another call when the weekly budget is reached, either meter is missing or has reset, or the 5-hour window reaches 99%. A call already in flight can move the meter past the threshold. The runner records input, cached-input, output, and reasoning counts when available and does not estimate absent counters. It suppresses weekly projections until observed movement reaches three percentage points. For close arms, sum multiple same-window replicates before interpreting rounded meter deltas. The score JSON gives both the brief's accuracy-weighted issues per week and the actual estimate of matched rows per week.
+Raw attempt records and outputs go under ignored `work/cost_tests/openai/`. A failed CLI call stops the arm. A successful call that produces invalid TSV gets one retry if the meter permits. Inspect incomplete attempts before clearing an item for a retry. The baseline is shared across arms. The runner stops before launching another call when the weekly budget is reached, the weekly meter is missing or has reset, or a reported 5-hour window reaches 99%. If the short window is not reported, the runner continues on the weekly meter and still stops on a CLI rate-limit error. A call already in flight can move the meter past the threshold. The runner records input, cached-input, output, and reasoning counts when available and does not estimate absent counters. It suppresses weekly projections until observed movement reaches three percentage points. For close arms, sum multiple same-window replicates before interpreting rounded meter deltas. The score JSON gives both the brief's accuracy-weighted issues per week and the actual estimate of matched rows per week.
 
 ## Next measurements
 
