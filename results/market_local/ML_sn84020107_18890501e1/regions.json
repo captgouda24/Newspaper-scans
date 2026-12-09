@@ -1,0 +1,89 @@
+{
+ "issue": "ML_sn84020107_18890501e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_crane_ver01:data:sn84020107:00517014023:1889050101:0151"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_crane_ver01:data:sn84020107:00517014023:1889050101:0152"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_crane_ver01:data:sn84020107:00517014023:1889050101:0153"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_crane_ver01:data:sn84020107:00517014023:1889050101:0154"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_18890501_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.115,
+    0.849,
+    0.249,
+    0.991
+   ],
+   "ocr_hint": "Market ateady. Uneven, 3.7&&4.AO; Stockers and\nfowlers. $st.4^3.fAf; cows, bulls aud imXed, $1.00\n<&'6. j r>; Texans, steers. $3.15<a.3.fi6.\nH OGB\u2014Eat* mated re",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "page_id": "sn84020107_18890501_e1_s01",
+    "box": [
+     0.541,
+     0.869,
+     0.675,
+     0.998
+    ],
+    "ocr_hint": "Bally Chicago,Markets,\nemesoo Liva STOCK MSMIB1W.\nV. 8. Stork Yard*. Chicago, Hay tat.\nHogs, receipts, 18.000.\nCattle, receipts, 0,000.\nHogs opened S cents lowe",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

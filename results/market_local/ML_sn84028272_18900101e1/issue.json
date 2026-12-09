@@ -1,0 +1,18 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84028272_18900101e1",
+ "pages_checked": [
+  1,
+  4
+ ],
+ "reports": [],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   2,
+   3
+  ],
+  "source": "bulk OCR"
+ },
+ "notes": "INCOMPLETE: pages 1 and 4 have OCR and no flagged regions, so they count as checked with no market report. Pages 2 and 3 have no OCR, and rule 4 says to fetch their overviews, but the fetch command was denied (Bash permission). So pages 2 and 3 were NOT looked at, and a market report there could have been missed. This issue needs a re-read of pages 2 and 3."
+}
