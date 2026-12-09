@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn85030821_18970402e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6882,
+   "ocr_real_words": 0.914,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.916,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030821:00212472888:1897040201:0528"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7979,
+   "ocr_real_words": 0.87,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.324,
+   "ocr_q": 0.857,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030821:00212472888:1897040201:0529"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6376,
+   "ocr_real_words": 0.913,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.908,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030821:00212472888:1897040201:0530"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6171,
+   "ocr_real_words": 0.891,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.883,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030821:00212472888:1897040201:0531"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85030821_18970402_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.563,
+    0.685,
+    0.702,
+    0.914
+   ],
+   "ocr_hint": "CATTLE Best beeves. S 3 4J &4 v:4\nEOGS C'lioice to heavy S 10 c, 60\nSKEEP 3 W a, 4 15\nWHEAT No. 2 red Co W\nCOEN No. 2 mixed. lv!i'i 20\nOATS No. 2 nilsed 19 ii \"",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

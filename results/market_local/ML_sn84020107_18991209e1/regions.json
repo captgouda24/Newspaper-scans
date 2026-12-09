@@ -1,0 +1,76 @@
+{
+ "issue": "ML_sn84020107_18991209e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 3,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00517015003:1899120901:0180"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00517015003:1899120901:0181"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00517015003:1899120901:0182"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00517015003:1899120901:0183"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_18991209_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.57,
+    0.614,
+    0.712,
+    0.947
+   ],
+   "ocr_hint": "lard and ribs and 20c higher for May pork.\nClosing prices:\nWheat\u2014May, 70y8r470%c; July, 70%@70%c.\nCorn\u2014Dec., 80$\u00a3c: May, 83c.\nOats\u2014Dec., 22%c; May, 24Vgc.\nPork\u2014",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84020107_18991209_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.281,
+    0.594,
+    0.422,
+    0.712
+   ],
+   "ocr_hint": "May. 10.05 10 05 7.97* 10.05\nJan... 9.30 9.82 9.75 9.82\nDec.. 8.70\nOars received at Chicago\u2014Today\u2014Wheat,\n66: corn, 225: oats, 149.\nEstimate tomorrow\u2014Wheat. 50; ",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

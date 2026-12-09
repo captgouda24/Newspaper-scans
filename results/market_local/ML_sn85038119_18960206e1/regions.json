@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn85038119_18960206e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7038,
+   "ocr_real_words": 0.797,
+   "ocr_clean": 0.946,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.77,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_echo_ver01:data:sn85038119:00237286406:1896020601:0135"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5334,
+   "ocr_real_words": 0.752,
+   "ocr_clean": 0.9,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.691,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_echo_ver01:data:sn85038119:00237286406:1896020601:0136"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5025,
+   "ocr_real_words": 0.745,
+   "ocr_clean": 0.937,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.713,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_echo_ver01:data:sn85038119:00237286406:1896020601:0137"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4325,
+   "ocr_real_words": 0.798,
+   "ocr_clean": 0.918,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.748,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_echo_ver01:data:sn85038119:00237286406:1896020601:0138"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038119_18960206_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.379,
+    0.09,
+    0.51,
+    0.255
+   ],
+   "ocr_hint": "Highest prices paid for\nCOUntl'V pi'OlltiCe. L'YOO do.\nHverv to 'ill Dfil'ts of the\n-.' . '\n\"5 ,\nGive me a call and be con\nvinced.\n-The Ladies Home Jo-iinal is ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
