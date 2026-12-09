@@ -1,0 +1,120 @@
+{
+ "issue": "ML_sn91068084_18950118e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9510,
+   "ocr_real_words": 0.901,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.898,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ncu:batch_ncu_elk_ver01:data:sn91068084:00296023231:1895011801:0013"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5307,
+   "ocr_real_words": 0.917,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.086,
+   "ocr_q": 0.917,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ncu:batch_ncu_elk_ver01:data:sn91068084:00296023231:1895011801:0014"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4774,
+   "ocr_real_words": 0.888,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.884,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ncu:batch_ncu_elk_ver01:data:sn91068084:00296023231:1895011801:0015"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 8465,
+   "ocr_real_words": 0.929,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.931,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ncu:batch_ncu_elk_ver01:data:sn91068084:00296023231:1895011801:0016"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn91068084_18950118_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.383,
+    0.695,
+    0.512,
+    1
+   ],
+   "ocr_hint": "Hay Prime, ? 100 lb G 7 5\nClover mixed 50 6J\nStraw Long rye........ ... 4J 55\nOat 30 40\nFowls,? lb .. 103 U\nChickens, lb 8\nRoosters, old, V lb 7\nTurkeys, i lb 7",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "box": [
+     0.383,
+     0.431,
+     0.512,
+     0.58
+    ],
+    "ocr_hint": "THE MARKETS.\nLate Wholesale Prices of Country\nProduce Quoted in New York.\n2 MILK AND CREAM.\nThe platform surplus sold during the pist\nweek at an average of $1.5",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}

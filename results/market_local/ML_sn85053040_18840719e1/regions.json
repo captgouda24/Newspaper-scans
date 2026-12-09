@@ -1,0 +1,108 @@
+{
+ "issue": "ML_sn85053040_18840719e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5968,
+   "ocr_real_words": 0.896,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.881,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mthi:batch_mthi_indigobunting_ver02:data:sn85053040:00295860455:1884071901:0058"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3889,
+   "ocr_real_words": 0.903,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.898,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mthi:batch_mthi_indigobunting_ver02:data:sn85053040:00295860455:1884071901:0059"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2874,
+   "ocr_real_words": 0.794,
+   "ocr_clean": 0.904,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.733,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mthi:batch_mthi_indigobunting_ver02:data:sn85053040:00295860455:1884071901:0060"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6319,
+   "ocr_real_words": 0.903,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.904,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mthi:batch_mthi_indigobunting_ver02:data:sn85053040:00295860455:1884071901:0061"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85053040_18840719_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.456,
+    0.359,
+    0.583,
+    0.459
+   ],
+   "ocr_hint": "IHLLON PRODUCE MARKET.\n[Corrected Weekly by T. W. Poindexter.]\nWHOLESALE I'KICKS.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85053040_18840719_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.687,
+    0.604,
+    0.761,
+    0.692
+   ],
+   "ocr_hint": "Produce.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}

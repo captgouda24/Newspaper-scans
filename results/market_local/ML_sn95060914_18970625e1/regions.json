@@ -1,0 +1,96 @@
+{
+ "issue": "ML_sn95060914_18970625e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4941,
+   "ocr_real_words": 0.788,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.781,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:az:batch_az_agave_ver01:data:sn95060914:0021110501A:1897062501:0086"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3640,
+   "ocr_real_words": 0.79,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.784,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:az:batch_az_agave_ver01:data:sn95060914:0021110501A:1897062501:0087"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3264,
+   "ocr_real_words": 0.79,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.774,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:az:batch_az_agave_ver01:data:sn95060914:0021110501A:1897062501:0088"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3685,
+   "ocr_real_words": 0.745,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.731,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:az:batch_az_agave_ver01:data:sn95060914:0021110501A:1897062501:0089"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn95060914_18970625_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.503,
+    0.463,
+    0.675,
+    0.606
+   ],
+   "ocr_hint": "Wheat - 8185 percental\nBarley - - 125\nCorn - - 100\n1 1\nHay - COO to 88 per\nHogs - - 4 cts por pound\nApples - - 5\nPotatoes - - 8\nCattle from - 811 to 818 de\nMilk",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}
