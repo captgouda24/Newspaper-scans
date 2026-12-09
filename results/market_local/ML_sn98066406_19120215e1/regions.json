@@ -1,0 +1,169 @@
+{
+ "issue": "ML_sn98066406_19120215e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2850,
+   "ocr_real_words": 0.856,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.83,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3536,
+   "ocr_real_words": 0.925,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.923,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5252,
+   "ocr_real_words": 0.942,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.948,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3297,
+   "ocr_real_words": 0.896,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.051,
+   "ocr_q": 0.874,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3308,
+   "ocr_real_words": 0.877,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.075,
+   "ocr_q": 0.857,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 5849,
+   "ocr_real_words": 0.933,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.932,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5573,
+   "ocr_real_words": 0.954,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.966,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3110,
+   "ocr_real_words": 0.914,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.915,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn98066406_19120215_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.666,
+    0.876,
+    0.804,
+    0.985
+   ],
+   "ocr_hint": "Highest market prices paid at all\ntimes. Those wishing price lists send a\nfostal card and you will receive same.\nI. P. Ohmer, Yale. 31-\nA good time to subscribe",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn98066406_19120215_e1_s06",
+   "page_seq": 6,
+   "box": [
+    0.68,
+    0.314,
+    0.819,
+    0.485
+   ],
+   "ocr_hint": "butcher steers and heifers, 1,000 to\nI.L'UO lbs, $5.50(110; light, to good\nbutcher Mteers and heifers, Too to ttOU\nlbs, .$! 5. :!.\": mixed butcher's fat\ncows, $",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 6,
+    "page_id": "sn98066406_19120215_e1_s06",
+    "box": [
+     0.679,
+     0.783,
+     0.817,
+     0.881
+    ],
+    "ocr_hint": "following prices for baled hay In car\nlots, f. o. b. Detroit: No. 1 timothy,\n$21; No. 2 timothy, $20: clover mixed,\n$l!ft'20: rve str\"vr. ti 0 ft 1 0. 5\"\nnnd oa",
+    "distant_cities": [
+     "detroit"
+    ]
+   }
+  ]
+ }
+}

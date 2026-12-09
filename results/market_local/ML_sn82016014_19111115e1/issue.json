@@ -1,0 +1,977 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn82016014_19111115e1",
+ "pages_checked": [
+  2,
+  7
+ ],
+ "reports": [
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.56,
+    0.05,
+    0.82,
+    0.42
+   ],
+   "distant": true,
+   "heading": "Back to a Dollar",
+   "market_place": "Chicago",
+   "date_text": "Nov. 15",
+   "source_text": null,
+   "note": "Includes Chicago Grain Market table.",
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 463.7,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.69,
+    0.23,
+    0.82,
+    0.33
+   ],
+   "distant": true,
+   "heading": "Kansas City Produce Market",
+   "market_place": "Kansas City",
+   "date_text": "Nov. 15",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Kansas City",
+    "state": "KS",
+    "lat": 39.1141708,
+    "lon": -94.627457,
+    "miles": 56.1,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.69,
+    0.33,
+    0.82,
+    0.4
+   ],
+   "distant": true,
+   "heading": "Chicago Produce Market",
+   "market_place": "Chicago",
+   "date_text": "Nov. 15",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 463.7,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.69,
+    0.4,
+    0.82,
+    0.5
+   ],
+   "distant": true,
+   "heading": "New York Produce Market",
+   "market_place": "New York",
+   "date_text": "Nov. 15",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 1151.4,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.82,
+    0.2,
+    0.95,
+    0.27
+   ],
+   "distant": true,
+   "heading": "Chicago Live Stock Market",
+   "market_place": "Chicago",
+   "date_text": "Nov. 15",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 463.7,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.82,
+    0.31,
+    0.95,
+    0.52
+   ],
+   "distant": true,
+   "heading": "Kansas City Live Stock Sales",
+   "market_place": "Kansas City",
+   "date_text": "Nov. 15",
+   "source_text": "Clay, Robinson & Co.",
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Kansas City",
+    "state": "KS",
+    "lat": 39.1141708,
+    "lon": -94.627457,
+    "miles": 56.1,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.82,
+    0.52,
+    0.95,
+    0.69
+   ],
+   "distant": false,
+   "heading": "Topeka Markets",
+   "market_place": "Topeka, Kan.",
+   "date_text": "Nov. 15",
+   "source_text": "Chas. Wolff Packing Co.",
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Hogs",
+     "grade_text": "Mixed and butchers",
+     "price_text": "$5.75@6.00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Hogs",
+     "grade_text": "Heavy",
+     "price_text": "5.75@6.10",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Hogs",
+     "grade_text": "Light",
+     "price_text": "5.50@5.90",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Steers",
+     "grade_text": "Grass cows and heifers",
+     "price_text": "$2.50@4.00",
+     "per_text": "cwt.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Steers",
+     "grade_text": "Prime corn fed",
+     "price_text": "5.30@5.65",
+     "per_text": "cwt.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Steers",
+     "grade_text": "Good to choice corn fed",
+     "price_text": "4.75@5.30",
+     "per_text": "cwt.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Steers",
+     "grade_text": "Grass corn fed, short feed",
+     "price_text": "4.15@5.50",
+     "per_text": "cwt.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Steers",
+     "grade_text": "Common to fair killers",
+     "price_text": "3.65@4.15",
+     "per_text": "cwt.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Steers",
+     "grade_text": "Yearlings",
+     "price_text": "4.85@5.40",
+     "per_text": "cwt.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Cows",
+     "grade_text": "Prime",
+     "price_text": "$4.00@4.50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Cows",
+     "grade_text": "Good to choice",
+     "price_text": "3.35@4.00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Heifers",
+     "grade_text": "Fair to good",
+     "price_text": "$2.75@3.00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Heifers",
+     "grade_text": "Prime",
+     "price_text": "5.15@5.50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Heifers",
+     "grade_text": "Good to choice",
+     "price_text": "4.40@5.00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Bulls",
+     "grade_text": "Killing",
+     "price_text": "3.75@4.25",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Topeka",
+    "state": "KS",
+    "lat": 39.050976,
+    "lon": -95.670433,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.82,
+    0.69,
+    0.95,
+    0.73
+   ],
+   "distant": false,
+   "heading": "Butter and Eggs",
+   "market_place": "Topeka, Kan.",
+   "date_text": "Nov. 15",
+   "source_text": "The Continental Creamery Co., Topeka, Kan.",
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Eggs",
+     "grade_text": "Chicago",
+     "price_text": "22@28c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Eggs",
+     "grade_text": "N. Y.",
+     "price_text": "31@33c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Creamery butter",
+     "grade_text": "Chicago",
+     "price_text": "33c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Creamery butter",
+     "grade_text": "N. Y.",
+     "price_text": "33½c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Creamery butter",
+     "grade_text": "Elgin",
+     "price_text": "32c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Topeka",
+    "state": "KS",
+    "lat": 39.050976,
+    "lon": -95.670433,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.82,
+    0.73,
+    0.95,
+    0.78
+   ],
+   "distant": false,
+   "heading": "Topeka Butter, Eggs and Poultry",
+   "market_place": "Topeka, Kan.",
+   "date_text": "Nov. 15",
+   "source_text": "Topeka Packing Co.",
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Eggs",
+     "grade_text": "Fresh country",
+     "price_text": "24c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Butter",
+     "grade_text": "Packing stock",
+     "price_text": "17c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Poultry",
+     "grade_text": "Hens, 4 lbs. and over",
+     "price_text": "8c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Poultry",
+     "grade_text": "Hens, under 4 lbs.",
+     "price_text": "6½c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Poultry",
+     "grade_text": "Springs",
+     "price_text": "8½c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Poultry",
+     "grade_text": "Broilers, 1½ to 2 lbs.",
+     "price_text": "12c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Poultry",
+     "grade_text": "Stags",
+     "price_text": "7c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Poultry",
+     "grade_text": "Old cocks",
+     "price_text": "4c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Poultry",
+     "grade_text": "Ducks",
+     "price_text": "8c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Poultry",
+     "grade_text": "Geese",
+     "price_text": "6c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Poultry",
+     "grade_text": "Fat young turkeys",
+     "price_text": "15c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Poultry",
+     "grade_text": "Old turkeys",
+     "price_text": "12c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Topeka",
+    "state": "KS",
+    "lat": 39.050976,
+    "lon": -95.670433,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.82,
+    0.78,
+    0.95,
+    0.88
+   ],
+   "distant": false,
+   "heading": "Topeka Fruit Market",
+   "market_place": "Topeka, Kan.",
+   "date_text": "Nov. 15",
+   "source_text": "Sam’l E. Lux, Commission Merchant",
+   "note": null,
+   "rows": [
+    {
+     "section": "Wholesale Fruit and Produce Market",
+     "commodity_text": "Apples",
+     "grade_text": "Barreled, Jonathans",
+     "price_text": "$4.75",
+     "per_text": "per bbl.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Wholesale Fruit and Produce Market",
+     "commodity_text": "Apples",
+     "grade_text": "Barreled, Grimes Golden",
+     "price_text": "$4.75",
+     "per_text": "per standard 3 bushel bbl.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Wholesale Fruit and Produce Market",
+     "commodity_text": "Apples",
+     "grade_text": "Box, Winesaps",
+     "price_text": "$1.65",
+     "per_text": "per box",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Wholesale Fruit and Produce Market",
+     "commodity_text": "Apples",
+     "grade_text": "Box, Jonathan",
+     "price_text": "$1.65",
+     "per_text": "per box",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Wholesale Fruit and Produce Market",
+     "commodity_text": "Apples",
+     "grade_text": "Box, Ben Davis",
+     "price_text": "$1.40",
+     "per_text": "per box",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Wholesale Fruit and Produce Market",
+     "commodity_text": "Apples",
+     "grade_text": "Box, Mo. Pippins",
+     "price_text": "$1.40",
+     "per_text": "per box",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Wholesale Fruit and Produce Market",
+     "commodity_text": "Apples",
+     "grade_text": "Box, York Imperials",
+     "price_text": "$1.40",
+     "per_text": "per box",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Wholesale Fruit and Produce Market",
+     "commodity_text": "Apples",
+     "grade_text": "Winter, Winesaps",
+     "price_text": "$4.75",
+     "per_text": "per bbl.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Wholesale Fruit and Produce Market",
+     "commodity_text": "Apples",
+     "grade_text": "Winter, Ben Davis",
+     "price_text": "$3.75",
+     "per_text": "per bbl.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Wholesale Fruit and Produce Market",
+     "commodity_text": "Apples",
+     "grade_text": "Winter, Gano",
+     "price_text": "$3.75",
+     "per_text": "per bbl.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Wholesale Fruit and Produce Market",
+     "commodity_text": "Apples",
+     "grade_text": "Winter, York Imperials",
+     "price_text": "$4.00",
+     "per_text": "per bbl.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Wholesale Fruit and Produce Market",
+     "commodity_text": "Apples",
+     "grade_text": "Winter, Lauver",
+     "price_text": "$4.25",
+     "per_text": "per bbl.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Wholesale Fruit and Produce Market",
+     "commodity_text": "Apples",
+     "grade_text": "Winter, Iowa Blush",
+     "price_text": "$4.00",
+     "per_text": "per bbl.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Wholesale Fruit and Produce Market",
+     "commodity_text": "Bananas",
+     "grade_text": "Medium sized bunches",
+     "price_text": "$2.00@2.25",
+     "per_text": "per bunch",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Wholesale Fruit and Produce Market",
+     "commodity_text": "Bananas",
+     "grade_text": "Large bunches",
+     "price_text": "$2.50@3.50",
+     "per_text": "per bunch",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Wholesale Fruit and Produce Market",
+     "commodity_text": "Bananas",
+     "grade_text": "Fort Limon",
+     "price_text": "3½c",
+     "per_text": "per lb.",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Topeka",
+    "state": "KS",
+    "lat": 39.050976,
+    "lon": -95.670433,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.82,
+    0.88,
+    0.95,
+    0.91
+   ],
+   "distant": false,
+   "heading": "Topeka Grain Market",
+   "market_place": "Topeka, Kan.",
+   "date_text": "Nov. 15",
+   "source_text": "J. B. Billard, corner Kansas ave. and Curtis st.",
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Kaffir corn",
+     "grade_text": null,
+     "price_text": "$1.10@1.20",
+     "per_text": "per cwt.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": null,
+     "price_text": "88@92c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Oats",
+     "grade_text": null,
+     "price_text": "40@45c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Old corn",
+     "grade_text": null,
+     "price_text": "68c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "New corn",
+     "grade_text": null,
+     "price_text": "60c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Topeka",
+    "state": "KS",
+    "lat": 39.050976,
+    "lon": -95.670433,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.82,
+    0.91,
+    0.95,
+    0.96
+   ],
+   "distant": false,
+   "heading": "Topeka Wool Market",
+   "market_place": "Topeka, Kan.",
+   "date_text": "Nov. 15",
+   "source_text": "James C. Smith Hide Co., 108 East Third st.",
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wool",
+     "grade_text": "Kansas, Nebraska and Oklahoma, bright medium",
+     "price_text": "15@13c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wool",
+     "grade_text": "Kansas, Nebraska and Oklahoma, dark medium",
+     "price_text": "10@12c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wool",
+     "grade_text": "Kansas, Nebraska and Oklahoma, light fine",
+     "price_text": "14@11c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wool",
+     "grade_text": "Kansas, Nebraska and Oklahoma, heavy fine",
+     "price_text": "11@10c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wool",
+     "grade_text": "Colorado, New Mexico and Texas, light medium",
+     "price_text": "15@13c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wool",
+     "grade_text": "Colorado, New Mexico and Texas, light fine",
+     "price_text": "14@11c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wool",
+     "grade_text": "Colorado, New Mexico and Texas, heavy fine",
+     "price_text": "12@10c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Topeka",
+    "state": "KS",
+    "lat": 39.050976,
+    "lon": -95.670433,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.72,
+    0.85,
+    0.82,
+    0.88
+   ],
+   "distant": true,
+   "heading": "New York Sugar Market",
+   "market_place": "New York",
+   "date_text": "Nov. 15",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 1151.4,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.72,
+    0.88,
+    0.82,
+    0.9
+   ],
+   "distant": true,
+   "heading": "Cotton Market",
+   "market_place": "New York",
+   "date_text": "Nov. 15",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 1151.4,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.72,
+    0.9,
+    0.82,
+    0.94
+   ],
+   "distant": true,
+   "heading": "Live Stock Market",
+   "market_place": null,
+   "date_text": "Nov. 15",
+   "source_text": null,
+   "note": "Heading and dateline cut off at left.",
+   "rows": [],
+   "place": {
+    "place": "Topeka",
+    "state": "KS",
+    "lat": 39.050976,
+    "lon": -95.670433,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.72,
+    0.94,
+    0.82,
+    0.96
+   ],
+   "distant": true,
+   "heading": "Live Stock Market",
+   "market_place": null,
+   "date_text": "Nov. 14",
+   "source_text": null,
+   "note": "Heading and dateline cut off at left; report continues at the top of the next column.",
+   "rows": [],
+   "place": {
+    "place": "Topeka",
+    "state": "KS",
+    "lat": 39.050976,
+    "lon": -95.670433,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 5,
+  "pages_without_ocr": []
+ },
+ "notes": "Image 8 contains crop yields in a real estate advertisement, not a market report."
+}
