@@ -1,0 +1,86 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85026241_18880301e1",
+ "pages_checked": [
+  3
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.15,
+    0.808,
+    0.26,
+    0.824
+   ],
+   "distant": false,
+   "heading": "No. 1 WHEAT is quoted in Wheeling",
+   "market_place": "Wheeling",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": "No. 1",
+     "price_text": "85c.",
+     "per_text": "per bushel",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Flour",
+     "grade_text": "Choice family",
+     "price_text": "$4.50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Wheeling",
+    "state": "WV",
+    "lat": 40.0639616,
+    "lon": -80.7209149,
+    "miles": 9.6,
+    "tier": "nearby",
+    "terminal": false,
+    "cls": "local"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.15,
+    0.913,
+    0.26,
+    0.926
+   ],
+   "distant": true,
+   "heading": "Ohio XX wool was quoted in Philadelphia",
+   "market_place": "Philadelphia",
+   "date_text": "Tuesday",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Philadelphia",
+    "state": "PA",
+    "lat": 39.952335,
+    "lon": -75.163789,
+    "miles": 303.7,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "The Philadelphia wool item (31 to 32 cents) is noted only as a distant exchange report."
+}
