@@ -1,0 +1,111 @@
+{
+ "issue": "ML_sn85030821_18930421e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4877,
+   "ocr_real_words": 0.953,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.959,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030821:00212472876:1893042101:0491"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4778,
+   "ocr_real_words": 0.92,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.93,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030821:00212472876:1893042101:0492"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4819,
+   "ocr_real_words": 0.88,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.877,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030821:00212472876:1893042101:0493"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5740,
+   "ocr_real_words": 0.918,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.929,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030821:00212472876:1893042101:0494"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "page_id": "sn85030821_18930421_e1_s01",
+    "box": [
+     0.301,
+     0.74,
+     0.444,
+     0.985
+    ],
+    "ocr_hint": "booth Omaha Live Stock.\nCATTLE Receipts, 4,100 head: 1303 to 1500\nlbs., S4.755.40; 1100 to 1300 lbs., $Lrx4.75: 900\nto 1100 lbs., $3.50SL25; choice cows, S3.50L",
+    "distant_cities": [
+     "omaha"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00624,
+  "audit": false,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
