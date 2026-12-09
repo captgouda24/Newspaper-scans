@@ -1,0 +1,130 @@
+{
+ "issue": "ML_sn84028194_18720803e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12691,
+   "ocr_real_words": 0.915,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.928,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:00296028988:1872080301:0230"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9821,
+   "ocr_real_words": 0.879,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.878,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:00296028988:1872080301:0231"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 13071,
+   "ocr_real_words": 0.907,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.902,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:00296028988:1872080301:0232"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9274,
+   "ocr_real_words": 0.874,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.866,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:00296028988:1872080301:0233"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028194_18720803_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.138,
+    0.554,
+    0.256,
+    0.698
+   ],
+   "ocr_hint": "Markets, Home and Foreign\nFourth Paox.\nJennicSs Visit to her Grandmother\nPatter of Little Feet\nAow I Lay Me Down to sleep.\nAgricultural\nPractical Hints\nReligiou",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028194_18720803_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.546,
+    0.855,
+    0.663,
+    0.989
+   ],
+   "ocr_hint": "stqok-oattle, $20 and $40 a hail; milk\ncows, $40 to $100 a head, according V0\nquality; sheep, $2.50 a head: hogs average most important and nearest markets,\nwhi",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028194_18720803_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.743,
+    0.549,
+    0.849,
+    0.684
+   ],
+   "ocr_hint": "Potatoes, 50 80\nWhiteWheat. 1 B0 1 60\nRed Wheat 1 40 1 50\nRye 60\nCorn, shelled 65 to\nCorn, ear. New 5-1 70\nOats, 30 40\nButter 18 9\nLard. 13i\nCheese 11 15\nFallow",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn84028194_18720803_e1_s03",
+    "box": [
+     0.863,
+     0.388,
+     0.955,
+     0.478
+    ],
+    "ocr_hint": "CHICACO MARKETS.\nChicago, Augusts, 1873.",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ }
+}
