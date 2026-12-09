@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85038158_18730410e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8475,
+   "ocr_real_words": 0.872,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.869,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283624:1873041001:0247"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7648,
+   "ocr_real_words": 0.866,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.854,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283624:1873041001:0249"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 9695,
+   "ocr_real_words": 0.867,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.059,
+   "ocr_q": 0.854,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283624:1873041001:0250"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11381,
+   "ocr_real_words": 0.834,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.822,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283624:1873041001:0251"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18730410_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.637,
+    0.345,
+    0.754,
+    0.644
+   ],
+   "ocr_hint": "Dealers are Daving the following prices for the\nvarious articles named :\nWheat, Bed, bushel 1 55a 1 60\n\" White \" a 1 TO\nCorn, 33a 40\nOats, 30a 35\nBarley, Fall 1",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038158_18730410_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.642,
+    0.78,
+    0.756,
+    0.872
+   ],
+   "ocr_hint": ", Cotton, lb . isc4 X\nPoultry, Dressed\nTurkeys, lb 15 A 18\nChickens, doz 4 09 (4 4 75",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

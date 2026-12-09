@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn84028821_18720808e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8438,
+   "ocr_real_words": 0.908,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.895,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn84028821:00280775484:1872080801:0507"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7253,
+   "ocr_real_words": 0.835,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.823,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn84028821:00280775484:1872080801:0508"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8868,
+   "ocr_real_words": 0.858,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.846,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn84028821:00280775484:1872080801:0510"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6831,
+   "ocr_real_words": 0.82,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.802,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn84028821:00280775484:1872080801:0511"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028821_18720808_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.135,
+    0.348,
+    0.253,
+    0.437
+   ],
+   "ocr_hint": "Produce, Produce !",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028821_18720808_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.745,
+    0.41,
+    0.945,
+    0.625
+   ],
+   "ocr_hint": "PRODUCE.\nApril 53,1875.\nWholesale & Retail\nMILLINERY\nESTABLISHMENT.\nMRS. TJHLERJ\nHas just returned from the Eastern cities with\nMILLINERY & FANCY GO ODS\nEver br",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028821_18720808_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.745,
+    0.826,
+    0.862,
+    0.962
+   ],
+   "ocr_hint": "Produce and Commission Merchants,\nFlour, Craln and Mill Stuffs,\nSALT, FISH.\nWHITE A WATER\nLIME AC,\nAnd Purchaser of\nCORX. OATS,",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

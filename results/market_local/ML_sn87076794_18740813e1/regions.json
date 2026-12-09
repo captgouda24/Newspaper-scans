@@ -1,0 +1,163 @@
+{
+ "issue": "ML_sn87076794_18740813e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11850,
+   "ocr_real_words": 0.862,
+   "ocr_clean": 0.972,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.855,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775137:1874081301:0267"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 8079,
+   "ocr_real_words": 0.848,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.829,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775137:1874081301:0268"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12142,
+   "ocr_real_words": 0.871,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.862,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775137:1874081301:0269"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7523,
+   "ocr_real_words": 0.868,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.859,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775137:1874081301:0270"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076794_18740813_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.308,
+    0.589,
+    0.42,
+    0.717
+   ],
+   "ocr_hint": "TIFFIN MARKETS.\nCORRECTED WEEKLY BY BUSINESS MEN.\nAPPI.BX, dried, per t\nA pplkh, green . Site 0\nllKESWAX i\ndUTTKB 1 Its IS\nUnR!l Mkal, per lb.\nkook. per uos .\nF",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076794_18740813_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.308,
+    0.258,
+    0.42,
+    0.407
+   ],
+   "ocr_hint": "MARKETS.\nWheat, SI. 00 ; corn. 50 els. ; oats,\n3o cts. ; potatoes, 50 eta.; peaches, $1 '\nper bushel; butter, 14; eggs, 14.\nX2D.\nWEST LODI NEWS.\nRev. Raudebaugh",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076794_18740813_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.307,
+    0.947,
+    0.504,
+    0.993
+   ],
+   "ocr_hint": "Produce.\n7 ewt at III SO to 11 73; 10 ears do G cwt\ndo\n- Give us;a trial and get i\ntlO 30; ears do ( ewt at $10; 3 cars do ewt\nat\n9 to 9 50; cars Texans 6 cwt a",
+   "distant_hint": false,
+   "source": "local_override"
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn87076794_18740813_e1_s02",
+    "box": [
+     0.305,
+     0.762,
+     0.506,
+     1
+    ],
+    "ocr_hint": "TELEGRAPH MARKETS.\nNEW YORK, Aug. 12. '74.\nWheat Dull aud lower ; Chicago 1 iU\nMilwaukee 131.\nCorn Quiet ; 7879 ; choice SO.\nOats Dull and lower, 0073.\nUold\nCHI",
+    "distant_cities": [
+     "chicago",
+     "new york"
+    ]
+   }
+  ],
+  "local_override": [
+   {
+    "page_seq": 2,
+    "box": [
+     0.307,
+     0.947,
+     0.504,
+     0.993
+    ],
+    "ocr_hint": "Produce.\n7 ewt at III SO to 11 73; 10 ears do G cwt\ndo\n- Give us;a trial and get i\ntlO 30; ears do ( ewt at $10; 3 cars do ewt\nat\n9 to 9 50; cars Texans 6 cwt a"
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

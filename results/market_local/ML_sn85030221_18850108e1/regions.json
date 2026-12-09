@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn85030221_18850108e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 13231,
+   "ocr_real_words": 0.881,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.885,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030221:00212473017:1885010801:0280"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 13117,
+   "ocr_real_words": 0.892,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.896,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030221:00212473017:1885010801:0281"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9639,
+   "ocr_real_words": 0.841,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.836,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030221:00212473017:1885010801:0282"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 12422,
+   "ocr_real_words": 0.824,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.056,
+   "ocr_q": 0.816,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030221:00212473017:1885010801:0283"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85030221_18850108_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.874,
+    0.147,
+    0.984,
+    0.295
+   ],
+   "ocr_hint": "PRODUCE MARKETS,\nThe condition of money, column, of miacel-\nlaneour reading, poetry, special neveieue\nwit and humor, both aocial and political\nporting new, popu",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85030221_18850108_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.877,
+    0.515,
+    0.988,
+    0.721
+   ],
+   "ocr_hint": "The highest prices paid lorBehoo!,Townabl\nItiBCCTou. p. B. Plumb, W.T. Baden. I.T\nHeritage, I-ewts I.uti, C. Hood, Daniel Hitler\nA. (J. EdmUton.kl. W. Phillip. ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85030221_18850108_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.698,
+    0.597,
+    0.792,
+    0.69
+   ],
+   "ocr_hint": "EMPORIA MARKETS.\nEKrOniA. Kans . Jn. 7.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
