@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn84027329_18791106e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10493,
+   "ocr_real_words": 0.898,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.057,
+   "ocr_q": 0.9,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528992:1879110601:0470"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 9200,
+   "ocr_real_words": 0.945,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.951,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528992:1879110601:0471"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10289,
+   "ocr_real_words": 0.922,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.93,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528992:1879110601:0472"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8255,
+   "ocr_real_words": 0.891,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.882,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528992:1879110601:0473"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027329_18791106_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.853,
+    0.766,
+    0.98,
+    0.95
+   ],
+   "ocr_hint": "Country Produce\nOf all kinds wanted, for which we always\npay the highest market price.\nRemember we have re reduced -\nduced reduced everything\nCASH BASIS. I\nCome",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027329_18791106_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.494,
+    0.657,
+    0.683,
+    0.877
+   ],
+   "ocr_hint": "Produce Vegetables and Fruit\nEooe- per do* 12018\nButter \u2014 \u201c t> 18\u00ae20\nCHEESE\u2014 ** \u25a0> 12i\u00ae16\nPotatoes \u2014 perbu 25a35\nOniows\u2014 ** \u201c *6*6o\nAPPLES\u2014 ** ** 800100 \u201c Mahas",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

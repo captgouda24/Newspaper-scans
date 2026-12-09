@@ -1,0 +1,129 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn86063815_18970818e1_R",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.51,
+    0.675,
+    0.67,
+    0.775
+   ],
+   "distant": false,
+   "heading": "Marktbericht. New Philadelphia Produkten Markt.",
+   "market_place": "New Philadelphia, Ohio",
+   "date_text": "Corrigirt am 18. August 1897.",
+   "source_text": null,
+   "note": "prices too small to read",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Butter",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": "Pfund",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Eier",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "New Philadelphia",
+    "state": "OH",
+    "lat": 40.489626,
+    "lon": -81.445585,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.51,
+    0.775,
+    0.67,
+    0.865
+   ],
+   "distant": false,
+   "heading": "Pittsburg.",
+   "market_place": "Pittsburg",
+   "date_text": null,
+   "source_text": null,
+   "note": "prices too small to read",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Weizen",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": "Bushel",
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Pittsburgh",
+    "state": "PA",
+    "lat": 40.4406248,
+    "lon": -79.9958864,
+    "miles": 76.3,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.51,
+    0.865,
+    0.67,
+    0.93
+   ],
+   "distant": true,
+   "heading": "Chicago Getreidemarkt.",
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 336.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 8 market tables are printed too small in the overview to read. The rows above are placeholders with illegible prices. No other pages have market reports."
+}
