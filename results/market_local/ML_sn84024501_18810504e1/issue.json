@@ -1,0 +1,107 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84024501_18810504e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4
+ ],
+ "reports": [
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.06,
+    0.115,
+    0.17,
+    0.225
+   ],
+   "distant": false,
+   "heading": "Markedet.",
+   "market_place": "Decorah",
+   "date_text": "Decorah 4de Mai 1881",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Hvede",
+     "grade_text": "No. 1",
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Hvede",
+     "grade_text": "No. 2",
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Hvede",
+     "grade_text": "No. 3",
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Hvede",
+     "grade_text": "Rejected",
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Decorah",
+    "state": "IA",
+    "lat": 43.3032932,
+    "lon": -91.7883408,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.06,
+    0.225,
+    0.17,
+    0.285
+   ],
+   "distant": true,
+   "heading": "Milwaukee 3die Mai 1881",
+   "market_place": "Milwaukee",
+   "date_text": "Milwaukee 3die Mai 1881",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Milwaukee",
+    "state": "WI",
+    "lat": 43.0389025,
+    "lon": -87.9064736,
+    "miles": 196.4,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "The market table on page 4 (left column) is too small in the overview to read the prices or all the commodity lines. Only the first few commodity lines are listed, with prices marked as unreadable. The Milwaukee table is a wire report and is noted only."
+}

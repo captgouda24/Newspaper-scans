@@ -1,0 +1,99 @@
+{
+ "issue": "ML_sn83035083_18810203e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9433,
+   "ocr_real_words": 0.927,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.931,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027200:1881020301:0280"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7955,
+   "ocr_real_words": 0.879,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.877,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027200:1881020301:0281"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6588,
+   "ocr_real_words": 0.892,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.896,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027200:1881020301:0282"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7649,
+   "ocr_real_words": 0.863,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.053,
+   "ocr_q": 0.837,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027200:1881020301:0283"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83035083_18810203_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.606,
+    0.627,
+    0.734,
+    0.875
+   ],
+   "ocr_hint": "HOGS Dressed, $6 00. per cwt,\nselling at lto; Country 9c\nShoulders, City cured selling at 8o. Dried\nBeef selling at 15.-..\nPOULTRY Small supply in the market-\nC",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

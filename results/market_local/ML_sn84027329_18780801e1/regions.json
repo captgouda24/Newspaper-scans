@@ -1,0 +1,123 @@
+{
+ "issue": "ML_sn84027329_18780801e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10895,
+   "ocr_real_words": 0.895,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.892,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528992:1878080101:0138"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 12291,
+   "ocr_real_words": 0.931,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.935,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528992:1878080101:0139"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12959,
+   "ocr_real_words": 0.922,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.921,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528992:1878080101:0140"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8365,
+   "ocr_real_words": 0.871,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.854,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528992:1878080101:0141"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027329_18780801_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.669,
+    0.788,
+    0.773,
+    0.885
+   ],
+   "ocr_hint": "Country Produce\nTaken at the highest market price.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027329_18780801_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.707,
+    0.002,
+    0.947,
+    0.205
+   ],
+   "ocr_hint": "Timothy heed\u2014 *\u2022 \u201c HOal (0\nCloveh Seed - \u2022\u2022 \u201c rAXiatt (xi\nCattle\u2014Butcher\u2019s stock, best perewt 2 00*3 60\nHoos - \u201c\u2022 \u2022* \u201cJoo4i;iis\nSheep - \u2022\u2022 \u2022\u2022 1 50*2 00\nHides\u2014Gr",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84027329_18780801_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.765,
+    0.202,
+    0.87,
+    0.309
+   ],
+   "ocr_hint": "Hogs\u2014 Receipts 10.60 c head; market btenly and\nactive. All sold. Choice heavy ranged from Ihi\n@1 60; 4 2r&l 85; mixed 4 UK&4 30.\nCattle--Receipts 6400 head. Pri",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

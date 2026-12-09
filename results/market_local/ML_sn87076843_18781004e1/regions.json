@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn87076843_18781004e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2851,
+   "ocr_real_words": 0.977,
+   "ocr_clean": 0.999,
+   "ocr_digits": 0.004,
+   "ocr_q": 0.997,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1878100401:0781"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7344,
+   "ocr_real_words": 0.85,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.847,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1878100401:0782"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6199,
+   "ocr_real_words": 0.947,
+   "ocr_clean": 0.995,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.962,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1878100401:0783"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3458,
+   "ocr_real_words": 0.946,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.96,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1878100401:0784"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18781004_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.481,
+    0.439,
+    0.612,
+    0.576
+   ],
+   "ocr_hint": "\"PERRYSBURG MARKETS.\nCOHIIBCTin WKKKl.T BY f. R. U1LLKB k CO.\nWheat. 90:,iVl Bugs. 10c\nCorn $ 100 lbs illu Floor TP bl5 50(38 09\ndo shelled- -;t7(i?4ile O.ita l",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn87076843_18781004_e1_s04",
+    "box": [
+     0.602,
+     0.636,
+     0.736,
+     0.772
+    ],
+    "ocr_hint": "THE MARKETS.\nTHE MARKETS. NEW YORK, OCT. 1, 1878.\nFTHJR-Eitra Ohio 4 1(1 & i\nWHEAT No. i Med Winter.. . 107 Q\nOOIiN-Wwtern Mixed iH'i\nOATS Mixed Western 26!, a\n",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
