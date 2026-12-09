@@ -1,0 +1,102 @@
+{
+ "issue": "ML_sn84027398_18710105e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7168,
+   "ocr_real_words": 0.848,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.825,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7849,
+   "ocr_real_words": 0.789,
+   "ocr_clean": 0.922,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.743,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4983,
+   "ocr_real_words": 0.86,
+   "ocr_clean": 0.948,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.832,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6691,
+   "ocr_real_words": 0.758,
+   "ocr_clean": 0.917,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.71,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027398_18710105_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.383,
+    0.563,
+    0.516,
+    0.661
+   ],
+   "ocr_hint": "Wheat, WHT e0fs94\nCorn, 4% 43\nOats, new and dd. 8fi(V.'{7\nBarley, .y N -V 80c",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00407,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
