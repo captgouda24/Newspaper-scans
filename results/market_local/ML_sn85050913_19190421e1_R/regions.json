@@ -1,0 +1,193 @@
+{
+ "issue": "ML_sn85050913_19190421e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3609,
+   "ocr_real_words": 0.901,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.881,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_imogene_ver01:data:sn85050913:00295875641:1919042101:0923"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4933,
+   "ocr_real_words": 0.882,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.861,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_imogene_ver01:data:sn85050913:00295875641:1919042101:0924"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4456,
+   "ocr_real_words": 0.913,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.909,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_imogene_ver01:data:sn85050913:00295875641:1919042101:0925"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5158,
+   "ocr_real_words": 0.884,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.87,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_imogene_ver01:data:sn85050913:00295875641:1919042101:0926"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4593,
+   "ocr_real_words": 0.897,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.886,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_imogene_ver01:data:sn85050913:00295875641:1919042101:0927"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 4540,
+   "ocr_real_words": 0.938,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.926,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_imogene_ver01:data:sn85050913:00295875641:1919042101:0928"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85050913_19190421_e1_s06",
+   "page_seq": 6,
+   "box": [
+    0.432,
+    0.473,
+    0.574,
+    0.576
+   ],
+   "ocr_hint": "DAILY MARKETS\nFurnished by E. W. Wagner & Co.\nOfln In Bossert Bldg. Phone 31ft.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85050913_19190421_e1_s06",
+   "page_seq": 6,
+   "box": [
+    0.432,
+    0.892,
+    0.572,
+    0.96
+   ],
+   "ocr_hint": "LOCAL MARKET.\nCorn \u2014\u2014$1.50\nOats 62c\nBarley 90c\nWheat\n35c\nJO to .40",
+   "distant_hint": false,
+   "source": "local_override"
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 6,
+    "page_id": "sn85050913_19190421_e1_s06",
+    "box": [
+     0.43,
+     0.649,
+     0.575,
+     0.97
+    ],
+    "ocr_hint": "CHICAGO LIVESTOCK MARKET.\nHogs 32,000. Market mostly 20 to $5\nhigher. Top $20.80.\n\\Cattle 14,000. Market slow. Top\n$20.25.\nSheep 14,000. tyarket slow. Top\n$19.8",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ],
+  "local_override": [
+   {
+    "page_seq": 6,
+    "box": [
+     0.432,
+     0.892,
+     0.572,
+     0.96
+    ],
+    "ocr_hint": "LOCAL MARKET.\nCorn \u2014\u2014$1.50\nOats 62c\nBarley 90c\nWheat\n35c\nJO to .40"
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3,
+   4,
+   5,
+   6
+  ],
+  "failed": [],
+  "local_pages": [
+   6
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00734,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
