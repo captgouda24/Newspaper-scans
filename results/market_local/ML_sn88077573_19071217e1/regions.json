@@ -1,0 +1,157 @@
+{
+ "issue": "ML_sn88077573_19071217e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2737,
+   "ocr_real_words": 0.812,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.796,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5114,
+   "ocr_real_words": 0.807,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.799,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2955,
+   "ocr_real_words": 0.749,
+   "ocr_clean": 0.935,
+   "ocr_digits": 0.051,
+   "ocr_q": 0.715,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3053,
+   "ocr_real_words": 0.784,
+   "ocr_clean": 0.918,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.735,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3053,
+   "ocr_real_words": 0.778,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.758,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4264,
+   "ocr_real_words": 0.759,
+   "ocr_clean": 0.937,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.726,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4589,
+   "ocr_real_words": 0.777,
+   "ocr_clean": 0.934,
+   "ocr_digits": 0.076,
+   "ocr_q": 0.742,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3563,
+   "ocr_real_words": 0.857,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.841,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88077573_19071217_e1_s07",
+   "page_seq": 7,
+   "box": [
+    0.537,
+    0.232,
+    0.685,
+    0.431
+   ],
+   "ocr_hint": "for tomorrow, 20,000; market opened\nsteady, later 10 to 23c lower. Natlvo\nsheep, 1.75 4.40; \"western sheep,\n1.75 4.23; native lambs, 3. CO .\n0.113; western lamb",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 7,
+    "box": [
+     0.546,
+     0.65,
+     0.687,
+     0.796
+    ],
+    "ocr_hint": "CHICAGO PRODUCE\nChicago, Dec. I7.i:ggs Extras\n27; firsts 2,'J; prlmo firsts 2,'j. hoc.\nonds 10 and 12.\nButtor'Extra creamory 2S 1-2;\nfirsts 24 2,\") 1-2; secouss",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ }
+}
