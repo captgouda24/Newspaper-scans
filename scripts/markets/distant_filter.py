@@ -366,8 +366,14 @@ def split_subblocks(col):
 
 # Wire reports from the big terminal markets are what the filter skips (owner, 2026-12-09; notes/all_markets.md);
 # a regional market's report printed in a paper near it (St. Joseph for White Cloud, Wichita for Dodge City) is read.
-TERMINAL = set(CORE) | {"duluth", "philadelphia", "baltimore", "boston", "elgin", "london", "new orleans",
-                        "san francisco", "pittsburg", "cleveland", "st paul"}
+# The wire list is market_place_lookup's (the readers' own list, notes/all_markets.md): one list for both.
+def _mpl():
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import market_place_lookup
+    return market_place_lookup
+
+
+TERMINAL = _mpl().wire_names()
 REGIONAL_HEAD = re.compile(r"^\W{0,4}([A-Z][A-Za-z.' ]{2,30}?)[,.]?\s+(?:(?:produce|grain|live\s*stock|cattle|hog|poultry)\s+)?"
                            r"(?:m\W?[a-z]?\W?rk\W?[a-z]?\W?ts?|quotations|prices|live\s*stock|grain)\b", re.I)
 NOT_PLACE = GENERIC | set("""and or for at on from with potato potatoes vegetable vegetables horse mule mules apple apples fish
@@ -377,12 +383,14 @@ current wire telegraphic""".split())
 
 # Regional market towns whose reports papers near them print (an explicit list: a "<Word> Market" heading is too often
 # "Pork market", "Tallow market" or a garbled terminal name: 13 of 62 crops in the first try held only wire reports).
-REGIONAL = ["st joseph", "south st joseph", "denver", "peoria", "indianapolis", "louisville", "wichita", "topeka",
+REGIONAL_LIST = ["st joseph", "south st joseph", "denver", "peoria", "indianapolis", "louisville", "wichita", "topeka",
             "sioux city", "lincoln", "des moines", "fort worth", "oklahoma city", "springfield", "quincy", "dubuque",
             "davenport", "cedar rapids", "hutchinson", "atchison", "leavenworth", "sedalia", "joplin", "salina",
             "grand rapids", "fort wayne", "terre haute", "evansville", "nashville", "memphis", "richmond", "columbus",
             "dayton", "lancaster", "albany", "rochester", "syracuse", "portland", "spokane", "salt lake", "galveston",
             "houston", "dallas", "atlanta", "savannah", "charleston", "norfolk", "wheeling", "lafayette", "bloomington"]
+# ... plus the market cities (tiers A and B of data/market_cities.csv) that are not on the wire list
+REGIONAL = sorted((set(REGIONAL_LIST) | _mpl().market_towns()) - TERMINAL)
 
 
 def regional_head(line):
