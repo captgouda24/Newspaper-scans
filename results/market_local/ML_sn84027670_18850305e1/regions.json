@@ -1,0 +1,119 @@
+{
+ "issue": "ML_sn84027670_18850305e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8098,
+   "ocr_real_words": 0.781,
+   "ocr_clean": 0.926,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.739,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_ingalls_ver02:data:sn84027670:00237283405:1885030501:0346"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6284,
+   "ocr_real_words": 0.603,
+   "ocr_clean": 0.858,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.529,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_ingalls_ver02:data:sn84027670:00237283405:1885030501:0347"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5522,
+   "ocr_real_words": 0.794,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.77,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_ingalls_ver02:data:sn84027670:00237283405:1885030501:0348"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8767,
+   "ocr_real_words": 0.596,
+   "ocr_clean": 0.892,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.543,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_ingalls_ver02:data:sn84027670:00237283405:1885030501:0349"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027670_18850305_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.089,
+    0.634,
+    0.166,
+    0.719
+   ],
+   "ocr_hint": "Coastry Produce,",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027670_18850305_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.491,
+    0.015,
+    0.619,
+    0.163
+   ],
+   "ocr_hint": "Quotations from Milton at Roll\nCall.\nReading Mrs. Geo. White.\nSelection from Eple Poetry War Warren -\nren Warren Knans.\nIsVay C. B. Qnlncy.\nMusic.\nRecitation Mi",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00432,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
