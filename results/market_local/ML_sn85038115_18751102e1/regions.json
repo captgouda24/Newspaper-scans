@@ -1,0 +1,114 @@
+{
+ "issue": "ML_sn85038115_18751102e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8189,
+   "ocr_real_words": 0.899,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.89,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 8780,
+   "ocr_real_words": 0.876,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.854,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6725,
+   "ocr_real_words": 0.824,
+   "ocr_clean": 0.933,
+   "ocr_digits": 0.1,
+   "ocr_q": 0.786,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5187,
+   "ocr_real_words": 0.831,
+   "ocr_clean": 0.951,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.807,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18751102_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.717,
+    0.654,
+    0.844,
+    0.896
+   ],
+   "ocr_hint": "WOODSFJELD PRODUCJfi MARKET\nCOIESCTIO THHLlt L HOUTWJlB.--,\nWheat, per .busheL.... 1 25\nFlour per cb&T\"8lf-eea w m.\nFlour per hundred...,..'...\".;.'..'.'......4",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18751102_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.822,
+    0.025,
+    0.952,
+    0.23
+   ],
+   "ocr_hint": "Oct-29. Flour-8 008 5h Wheat i\n27si;38: Cprn74c Oats 39a44c;\nRye;75a80c id f tt\nOci 29 our 5 00a8 60. Wheat\n1 -85ah SOHDorn 72 iTScrOats 38a39c\nRye 75a85c.\n. '.",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00353,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

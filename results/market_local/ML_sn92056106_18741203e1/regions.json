@@ -1,0 +1,118 @@
+{
+ "issue": "ML_sn92056106_18741203e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9108,
+   "ocr_real_words": 0.8,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.783,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10336,
+   "ocr_real_words": 0.834,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.817,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7359,
+   "ocr_real_words": 0.619,
+   "ocr_clean": 0.892,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.564,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5508,
+   "ocr_real_words": 0.722,
+   "ocr_clean": 0.907,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.668,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn92056106_18741203_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.865,
+    0.478,
+    0.986,
+    0.603
+   ],
+   "ocr_hint": "Wheat\u2014Dull No. 3 fall |1 (M_\nCorn\u2014New at 67c.\nOats\u2014^Higher at 58c.\nRye\u2014Better at (1,0091,03. r1\u00ae\nBarley\u2014Unchanged,\nWhiskey\u2014t^alat at (4,00.\nPork\u2014Dull at (20.25 ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn92056106_18741203_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.0,
+    0.44,
+    0.56,
+    1.0
+   ],
+   "ocr_hint": "haiku screen: r2c1",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  3
+ ],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2,
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 1,
+  "cost_usd": 0.00414,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
