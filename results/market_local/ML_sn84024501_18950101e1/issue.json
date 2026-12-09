@@ -1,0 +1,70 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84024501_18950101e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4
+ ],
+ "reports": [
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.05,
+    0.05,
+    0.19,
+    0.24
+   ],
+   "distant": true,
+   "heading": "Markedsberetninger.",
+   "market_place": "Chicago",
+   "date_text": "Dec. 1894",
+   "source_text": null,
+   "note": "Table with Chicago and Minneapolis columns",
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 233.2,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.05,
+    0.05,
+    0.19,
+    0.24
+   ],
+   "distant": true,
+   "heading": "Markedsberetninger.",
+   "market_place": "Minneapolis",
+   "date_text": "Dec. 1894",
+   "source_text": null,
+   "note": "Minneapolis column of the same table",
+   "rows": [],
+   "place": {
+    "place": "Minneapolis",
+    "state": "MN",
+    "lat": 44.9799654,
+    "lon": -93.2638361,
+    "miles": 137.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "The \"Decorah-Markted\" report on page 4 (about x 0.05-0.19, y 0.27-0.36, dated Decorah, 31 December 1894) has price rows too small to read at this resolution. It is left out because no price could be read. A small block headed \"...Hovedpriser\" just above it was also unreadable and is not transcribed."
+}
