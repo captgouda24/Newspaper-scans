@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn84020107_19181016e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1585,
+   "ocr_real_words": 0.913,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.91,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014837:1918101601:1288"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4037,
+   "ocr_real_words": 0.747,
+   "ocr_clean": 0.901,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.687,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014837:1918101601:1289"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3169,
+   "ocr_real_words": 0.832,
+   "ocr_clean": 0.942,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.801,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014837:1918101601:1290"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 3144,
+   "ocr_real_words": 0.903,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.893,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014837:1918101601:1291"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn84020107_19181016_e1_s04",
+    "box": [
+     0.661,
+     0.671,
+     0.831,
+     0.819
+    ],
+    "ocr_hint": "South Omaha. Oct. 16.\u2014Cattle\u2014Re 16.\u2014Cattle\u2014Receipts -\nceipts 16.\u2014Cattle\u2014Receipts 11,700; market slow to 15c to 25c\nlower: steers 9.00@18.25; cows & heif heifers",
+    "distant_cities": [
+     "omaha"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
