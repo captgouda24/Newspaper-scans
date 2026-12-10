@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn85026421_18781010e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5041,
+   "ocr_real_words": 0.375,
+   "ocr_clean": 0.925,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.354,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1878101001:0308"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4328,
+   "ocr_real_words": 0.595,
+   "ocr_clean": 0.934,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.568,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1878101001:0309"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3287,
+   "ocr_real_words": 0.813,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.06,
+   "ocr_q": 0.792,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1878101001:0310"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4492,
+   "ocr_real_words": 0.876,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.064,
+   "ocr_q": 0.874,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1878101001:0311"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026421_18781010_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.38,
+    0.69,
+    0.509,
+    0.906
+   ],
+   "ocr_hint": ". (Corrected, weakly.) .. .\ni Baldwin, Mich., Oct. 10. 1878.\nFlour per bbl 5 60,000\nWheat per bushel 7a Ml 00\nPotatoes\" \" 40to50u\nFork per lb ; 7 to 8o\nApples, ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

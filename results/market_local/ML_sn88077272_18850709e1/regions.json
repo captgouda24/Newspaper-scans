@@ -1,0 +1,125 @@
+{
+ "issue": "ML_sn88077272_18850709e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10050,
+   "ocr_real_words": 0.926,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.938,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027261:1885070901:0120"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6370,
+   "ocr_real_words": 0.886,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.885,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027261:1885070901:0121"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5865,
+   "ocr_real_words": 0.796,
+   "ocr_clean": 0.929,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.755,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027261:1885070901:0122"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 4997,
+   "ocr_real_words": 0.545,
+   "ocr_clean": 0.888,
+   "ocr_digits": 0.053,
+   "ocr_q": 0.495,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027261:1885070901:0123"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88077272_18850709_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.7,
+    0.593,
+    0.939,
+    0.874
+   ],
+   "ocr_hint": "PRODUCE\ntaken In exchange for groceries: Give\nme a call, and try my prices and goods.\nEaton, Dec. 20, '83-ly\nTAKE THE\nCincinnati, Hamilton & Dayton\nCincinnati, ",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn88077272_18850709_e1_s04",
+    "box": [
+     0.835,
+     0.101,
+     0.983,
+     0.384
+    ],
+    "ocr_hint": "THE MARKETS.\nCINCINNATI, July 6, 1885.\nUVB STOCK Cattle-CommonSS 00 & 8 00\nChoice Butchers 4 hS 8 '\nHOGS Common S 40 & 8 85\nGood packers 8 90 (4 t ari\nSHEEP Goo",
+    "distant_cities": [
+     "cincinnati"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,61 @@
+{
+ "issue": "ML_sn84027186_18771228e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": false,
+   "note": "no OCR in the bulk file",
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84027186:00279528918:1877122801:0424"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 9151,
+   "ocr_real_words": 0.951,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.058,
+   "ocr_q": 0.955,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84027186:00279528918:1877122801:0423"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027186_18771228_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.042,
+    0.298,
+    0.266,
+    0.559
+   ],
+   "ocr_hint": "INDEPENDENCE MARKETS.\nWheat if\nCorn- NO lbs.New IS\u00a9 20\noats-32 lbs mm 18 OR,\nBarley 25(fn 35\nTimothy \u00a3eed, @1 oO\nClover Seed, 11 50\u00ae\nFlax 1 00\u00ae 1 10\nWool-Fleece",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [
+  1
+ ],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

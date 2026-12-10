@@ -1,0 +1,137 @@
+{
+ "issue": "ML_sn84028194_18740131e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11347,
+   "ocr_real_words": 0.892,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.903,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:00296028988:1874013101:0573"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10809,
+   "ocr_real_words": 0.844,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.836,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:00296028988:1874013101:0574"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 9577,
+   "ocr_real_words": 0.858,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.069,
+   "ocr_q": 0.838,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:00296028988:1874013101:0575"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8348,
+   "ocr_real_words": 0.829,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.825,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:00296028988:1874013101:0576"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028194_18740131_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.532,
+    0.211,
+    0.663,
+    0.439
+   ],
+   "ocr_hint": "Rye. do .. 7 00\nGraham Flour per bbl. . . . . 10 00\nCorn ileal. .98.00 ton 1 50\nShorts S4.0o5.ton 1 90\nChop Feed. 30.00 fiton 1 60\nSalt, per bbl 9 95 -16 White ",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84028194_18740131_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.546,
+    0.491,
+    0.663,
+    0.621
+   ],
+   "ocr_hint": "Clover I..5 155 0\nPea vine ....60ft, 6 00 95\nTimothy ...45tt, 8 35s3 60\nGame\nDucks, caavass back. . . .. doz. 3 00(33 50 Chickens, live weight. ......... S 10\nT",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn84028194_18740131_e1_s02",
+    "box": [
+     0.842,
+     0.244,
+     0.963,
+     0.379
+    ],
+    "ocr_hint": "Country Produce, General Produce of every\nkind, and of Money, Stocks, and Freight in\n. New York and Eurooe.\nI. The Farmers' Page, with aU th doing of\nthe Farmer",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85026421_18810428e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3179,
+   "ocr_real_words": 0.894,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.886,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1881042801:0848"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4759,
+   "ocr_real_words": 0.382,
+   "ocr_clean": 0.867,
+   "ocr_digits": 0.071,
+   "ocr_q": 0.338,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1881042801:0849"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3409,
+   "ocr_real_words": 0.902,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.909,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1881042801:0850"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4150,
+   "ocr_real_words": 0.914,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.922,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1881042801:0851"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026421_18810428_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.02,
+    0.507,
+    0.214,
+    0.63
+   ],
+   "ocr_hint": "KKADY MARKETS,\nGOOD SCHOOLS. county seat, this week.\nSend for Pamphlet English or\nGerman. Title perfect.\nAddress, . .\nW.O.HUGH ART.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026421_18810428_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.284,
+    0.623,
+    0.412,
+    0.726
+   ],
+   "ocr_hint": "Receipts of live stock at the central stock\nyards the past week were as follows: Cattle,\n1,1)08; hogs, 2,301); sheep, 2,040; hones 44.\nPrices were as follows:\nC",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
