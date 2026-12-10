@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn85033637_18760411e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8855,
+   "ocr_real_words": 0.819,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.804,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85033637:00415668168:1876041101:0769"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8536,
+   "ocr_real_words": 0.636,
+   "ocr_clean": 0.907,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.59,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85033637:00415668168:1876041101:0770"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8936,
+   "ocr_real_words": 0.56,
+   "ocr_clean": 0.853,
+   "ocr_digits": 0.057,
+   "ocr_q": 0.488,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85033637:00415668168:1876041101:0771"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8564,
+   "ocr_real_words": 0.611,
+   "ocr_clean": 0.914,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.57,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85033637:00415668168:1876041101:0772"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85033637_18760411_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.656,
+    0.114,
+    0.773,
+    0.296
+   ],
+   "ocr_hint": "MARKETS.\nIV lc J . l Jl ll, I '.lt.lt .t S..IUI.\nLcu U r. In lriliw u.td ?t H n\ns ' ka'Jv p Alrt Dl\"''l . . 1 rvA i w\nVA UK t, o. \"n Ull I '4 I \"ft\n0TS m\n11K. C",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

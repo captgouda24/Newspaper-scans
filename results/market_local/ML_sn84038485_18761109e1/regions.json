@@ -1,0 +1,165 @@
+{
+ "issue": "ML_sn84038485_18761109e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 9677,
+   "ocr_real_words": 0.913,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.906,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84038485:00279528967:1876110901:0352"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 9769,
+   "ocr_real_words": 0.913,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.901,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84038485:00279528967:1876110901:0353"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6371,
+   "ocr_real_words": 0.867,
+   "ocr_clean": 0.945,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.837,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84038485:00279528967:1876110901:0354"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5533,
+   "ocr_real_words": 0.822,
+   "ocr_clean": 0.928,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.78,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84038485:00279528967:1876110901:0355"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9231,
+   "ocr_real_words": 0.953,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.952,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84038485:00279528967:1876110901:0356"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84038485_18761109_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.202,
+    0.701,
+    0.325,
+    0.811
+   ],
+   "ocr_hint": "the following as the current prices for lead leading -\ning leading staples: Flour\u2014XXX. .frail. ^5.00(3^.00\nWheat\u2014No. 2Red Fall, $1\n3 Red Winter, $1.13&1.13>\u00a3c C",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84038485_18761109_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.212,
+    0.701,
+    0.333,
+    0.813
+   ],
+   "ocr_hint": "the following as the current prices for lead leading -\ning leading staples: t-lour-XXX. Fall. t5.U0@8.tM\nWheat\u2014Xo. 2 Red Fall, \u2022l.i!2(ftl.23i No.\n3 Red Winter, ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84038485_18761109_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.834,
+    0.785,
+    0.997,
+    0.995
+   ],
+   "ocr_hint": "Heavy 5.50 tb 5.75\nBUTTER\u2014Choiro Yellow ,2ti .81\nEGGS\u2014Fresh .21\nFLOUR\u2014Choice Wintt-r 6.50 a tsi\nCorn, No. 2 .as*\u00ae .ass\nBarley, No. 2\nLUMBER^-Common aud FENC-G S",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "page_id": "sn84038485_18761109_e1_s01",
+    "box": [
+     0.836,
+     0.804,
+     0.951,
+     0.911
+    ],
+    "ocr_hint": "FLOUR\u2014Good to Choice. .. .. 5-J\" 6.65\nWHEAT-No. 2Chicago (New) l.s 1-M\nCORN-Western Mixed\no \\XS\u2014We.-tani and State 3^ &\nrW(-- 16.85 0 17.00\nWOOL\u2014Domestic Fleece",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
