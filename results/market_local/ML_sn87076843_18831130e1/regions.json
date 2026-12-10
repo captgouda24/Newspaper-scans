@@ -1,0 +1,76 @@
+{
+ "issue": "ML_sn87076843_18831130e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282747:1883113001:0664"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282747:1883113001:0665"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282747:1883113001:0666"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282747:1883113001:0667"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18831130_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.28,
+    0.128,
+    0.407,
+    0.267
+   ],
+   "ocr_hint": "Wo produce below the program which\ngives an oullino ol the prucliblllly ol the\nweeks' work:\nlltOO-Arlthmetlc, J. W. Hleppoy.\nI0.O0-U.9. History, W. 8. ItosVcll.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076843_18831130_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.36,
+    0.867,
+    0.49,
+    0.984
+   ],
+   "ocr_hint": "Wheat (tJlOO.EKta 23o\nCorn 100 lbs-. 50c Flour V bbltO 00O7 0b\nduahelled.5 el 50o Uati 30u\nDressed Ueaf. &Uu20ojlt 60u\nForklbbl till 00' Clover seed ) bu fa 00\n",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

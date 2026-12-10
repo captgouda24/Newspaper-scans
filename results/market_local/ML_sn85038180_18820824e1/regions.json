@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn85038180_18820824e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4250,
+   "ocr_real_words": 0.887,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.004,
+   "ocr_q": 0.9,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_konscak_ver01:data:sn85038180:0029602904A:1882082401:0452"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8987,
+   "ocr_real_words": 0.906,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.911,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_konscak_ver01:data:sn85038180:0029602904A:1882082401:0453"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6978,
+   "ocr_real_words": 0.911,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.913,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_konscak_ver01:data:sn85038180:0029602904A:1882082401:0454"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4343,
+   "ocr_real_words": 0.876,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.873,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_konscak_ver01:data:sn85038180:0029602904A:1882082401:0455"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038180_18820824_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.167,
+    0.349,
+    0.234,
+    0.432
+   ],
+   "ocr_hint": "COUNTRY PRODUCE.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038180_18820824_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.278,
+    0.233,
+    0.405,
+    0.388
+   ],
+   "ocr_hint": "corrected by taking Simmons Liver Regulator.\nSimmons Liver Regulator soon eradicates this dis disease -\nfrom all Impurities.\nlief when Simmons Liver Regulator i",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038180_18820824_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.818,
+    0.808,
+    0.929,
+    0.895
+   ],
+   "ocr_hint": "JACKSOtf MARKETS.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn85038115_18830109e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7117,
+   "ocr_real_words": 0.852,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.188,
+   "ocr_q": 0.847,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602739A:1883010901:0258"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7088,
+   "ocr_real_words": 0.824,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.817,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602739A:1883010901:0259"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 7,
+   "ocr_words": 6431,
+   "ocr_real_words": 0.827,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.078,
+   "ocr_q": 0.804,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602739A:1883010901:0260"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6816,
+   "ocr_real_words": 0.848,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.075,
+   "ocr_q": 0.83,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602739A:1883010901:0261"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18830109_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.714,
+    0.487,
+    0.955,
+    0.925
+   ],
+   "ocr_hint": "W'MHlsfielil Produce flarket.\nCORBBCTED WEEKLY BT V. SCHrWAniB JB.\nKlour, per barrel. ......S 00a5 50\nFlour per hundred 2 50a2 75\nWheat,\" per bushel 8590\nCorn, ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn82016419_18771109e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10523,
+   "ocr_real_words": 0.864,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.86,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472980:1877110901:0215"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 10060,
+   "ocr_real_words": 0.884,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.882,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472980:1877110901:0216"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9874,
+   "ocr_real_words": 0.868,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.062,
+   "ocr_q": 0.867,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472980:1877110901:0217"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6948,
+   "ocr_real_words": 0.822,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.07,
+   "ocr_q": 0.806,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472980:1877110901:0218"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn82016419_18771109_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.652,
+    0.635,
+    0.771,
+    0.87
+   ],
+   "ocr_hint": "Emporia Market.\nEmpobia, Ks., November 9. 1S77.\nWHOLES ALB.\nFall wheat ft 05 to 1 10 for No. 3.\nSpring wheat-75 to 90 cents.\nCorn 6hi ppers pay 18 cents.\nOats S",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn82016419_18771109_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.786,
+    0.041,
+    0.833,
+    0.123
+   ],
+   "ocr_hint": "QUOTATIONS.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn82016419_18771109_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.756,
+    0.876,
+    0.872,
+    0.964
+   ],
+   "ocr_hint": "Country Produce!",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
