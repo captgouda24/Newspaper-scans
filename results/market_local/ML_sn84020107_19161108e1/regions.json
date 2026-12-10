@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn84020107_19161108e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3358,
+   "ocr_real_words": 0.944,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.09,
+   "ocr_q": 0.939,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014813:1916110801:0410"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 4123,
+   "ocr_real_words": 0.912,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.077,
+   "ocr_q": 0.884,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014813:1916110801:0411"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4329,
+   "ocr_real_words": 0.873,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.854,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014813:1916110801:0412"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3340,
+   "ocr_real_words": 0.866,
+   "ocr_clean": 0.948,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.839,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014813:1916110801:0413"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19161108_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.484,
+    0.47,
+    0.652,
+    0.675
+   ],
+   "ocr_hint": "Wheat .. ..$1.75\n\u2022White corn .8s.'\nYellow corn . gfic\nMixed corn. S6e\nOats.. ....45 c Hens, per pound .. 13c\nSprings, per pound ..12\nTurkeys, first grade.17c\nOl",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19161108_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.485,
+    0.095,
+    0.653,
+    0.264
+   ],
+   "ocr_hint": "receipts-2,700; market strong to\n10c higher; steers $6.30 to 11.10;\ncows auu heifers $4.00 to 7.23;\nstockers and feeders $5.75 to 8.15;\ncalves $8.00 to 10.00.\ns",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

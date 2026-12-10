@@ -1,0 +1,144 @@
+{
+ "issue": "ML_sn88078751_19181203e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3400,
+   "ocr_real_words": 0.859,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.855,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_echo_ver01:data:sn88078751:00237282590:1918120301:0475"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3074,
+   "ocr_real_words": 0.753,
+   "ocr_clean": 0.942,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.724,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_echo_ver01:data:sn88078751:00237282590:1918120301:0476"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2899,
+   "ocr_real_words": 0.852,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.853,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_echo_ver01:data:sn88078751:00237282590:1918120301:0477"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4095,
+   "ocr_real_words": 0.78,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.764,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_echo_ver01:data:sn88078751:00237282590:1918120301:0478"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2474,
+   "ocr_real_words": 0.824,
+   "ocr_clean": 0.945,
+   "ocr_digits": 0.075,
+   "ocr_q": 0.796,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_echo_ver01:data:sn88078751:00237282590:1918120301:0479"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 3373,
+   "ocr_real_words": 0.76,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.058,
+   "ocr_q": 0.742,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_echo_ver01:data:sn88078751:00237282590:1918120301:0480"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88078751_19181203_e1_s06",
+   "page_seq": 6,
+   "box": [
+    0.179,
+    0.432,
+    0.323,
+    0.61
+   ],
+   "ocr_hint": "Hlcheat prices paid for -wool. All\nklndu ot (arm products at old McCon McCon-noil -\nnoil McCon-noil waroUouoo. Levering Dros.\nMr. Lew Ik riutcuer und boh return",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88078751_19181203_e1_s06",
+   "page_seq": 6,
+   "box": [
+    0.435,
+    0.356,
+    0.638,
+    0.604
+   ],
+   "ocr_hint": "Cattle Receipts 2,400; market act act-ivo; -\n12.50; eowa 'HfM.\nHogs Receipts: 7,300; market act active; -\n17.80017.85; lights 17.2517.40.\nSheep and lambs Receip",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
