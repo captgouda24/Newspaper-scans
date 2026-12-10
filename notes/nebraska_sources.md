@@ -122,7 +122,27 @@ First issues (test): Hemingford 1895-07-26, -08-02, -09-06, -10-04 each had a ma
 ("Wheat No. 2 red winter...", "Quotations from New York, Chicago, St. Louis, Omaha..."), 1 page (3.2 MB) each.
 Note many such columns are *distant* (Omaha/Chicago) quotations; the `distant_hint` flag is set on those regions.
 
-PILOT_RESULTS_PLACEHOLDER
+### Pilot results (finished 2026-12-09, on GitHub Actions)
+| title | lccn | years | sample issues | pages | issues with a candidate region | of which only distant (Omaha/Chicago...) | market-page images | MB |
+|---|---|---|---|---|---|---|---|---|
+| Nebraska Herald (Plattsmouth) | sn84022825 | 1865-1882 | 204 | 831 | 162 (79%) | 26 | 233 | 1072 |
+| Plattsmouth Weekly Herald | 2016270200 | 1882-1892 | 53 | 414 | 17 (32%) | 4 | 20 | 66 |
+| Plattsmouth Daily Herald | 2016270201 | 1883-1892 | 57 | 229 | 4 (7%) | 0 | 4 | 13 |
+| Plattsmouth Herald | 2016270202 | 1892-1893 | 9 | 74 | 4 (44%) | 1 | 4 | 9 |
+| Plattsmouth Weekly Journal | 2016270207 | 1890-1901 | 45 | 310 | 27 (60%) | 11 | 31 | 123 |
+| Semi-weekly News-Herald | 2016270204 | 1894-1909 | 62 | 254 | 10 (16%) | 2 | 10 | 38 |
+| The News-Herald | 2016270205 | 1909-1910 | 19 | 152 | 4 (21%) | 0 | 6 | 15 |
+| The Plattsmouth Journal | 2016270206 | 1901-1922 | 245 | 1714 | 113 (46%) | 10 | 139 | 450 |
+| Hemingford Herald | sn94055309 | 1895-1898 | 26 | 198 | 18 (69%) | 3 | 28 | 84 |
+| **total** | | 1865-1922 | **720** | 4176 | **359** (50%) | 57 | 475 | 1870 |
+
+- 720 of 728 sample issues fetched (a few months had no issue or a manifest UNL could not serve; they are logged and
+  skipped). 50% of issues have a candidate market region; 57 of those 359 have only distant (Omaha/Chicago/...)
+  quotations, so ~300 issues carry a likely local market report. The early Nebraska Herald (1865-1882, pre-rail
+  Plattsmouth) is the richest: 79% of issues.
+- Storage: 475 market-page JPEGs, 1.87 GB on HF `nebraska/unl/page_images/<lccn>.tar` (+ text and regions there);
+  the regions and image manifests are in git, `data/nebraska/unl/`.
+- Not yet run: the three Czech UNL titles (Wahoo, Wilber, Clarkson; ~220 issues).
 
 ## Size estimates (monthly sample, all gap town-years)
 
