@@ -1,0 +1,116 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85025948_18780214e1_R",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.76,
+    0.06,
+    0.88,
+    0.84
+   ],
+   "distant": true,
+   "heading": "Cincinnatier Marktbericht.",
+   "market_place": "Cincinnati",
+   "date_text": "11. Febr. 1878",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Cincinnati",
+    "state": "OH",
+    "lat": 39.1034569,
+    "lon": -84.5152726,
+    "miles": 100.4,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.76,
+    0.91,
+    0.88,
+    0.96
+   ],
+   "distant": false,
+   "heading": "Columbus Marktbericht.",
+   "market_place": null,
+   "date_text": "12. Febr. 1878",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Salz",
+     "grade_text": null,
+     "price_text": "[1.50]",
+     "per_text": "[Faß]",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Columbus",
+    "state": "OH",
+    "lat": 39.962762,
+    "lon": -82.996291,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.65,
+    0.93,
+    0.77,
+    0.98
+   ],
+   "distant": false,
+   "heading": "Pittsburger Viehmarkt.",
+   "market_place": "Pittsburg",
+   "date_text": "11. Febr. 1878",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Schafe",
+     "grade_text": null,
+     "price_text": "$[4].00—[4].50",
+     "per_text": "per Centner",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Pittsburgh",
+    "state": "PA",
+    "lat": 40.4406248,
+    "lon": -79.9958864,
+    "miles": 161.7,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Most rows of the Columbus and Pittsburg reports on page 3 are too small to read in the overview; an enlargement of the bottom of image 3 is needed. The New Yorker Geldmarkt (bond and gold quotations) is skipped as not a produce market report."
+}
