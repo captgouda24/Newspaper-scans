@@ -1,0 +1,110 @@
+{
+ "issue": "ML_sn84020109_18700310e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7469,
+   "ocr_real_words": 0.886,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.059,
+   "ocr_q": 0.872,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8467,
+   "ocr_real_words": 0.837,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.81,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6932,
+   "ocr_real_words": 0.829,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.046,
+   "ocr_q": 0.804,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8521,
+   "ocr_real_words": 0.818,
+   "ocr_clean": 0.944,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.789,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020109_18700310_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.486,
+    0.089,
+    0.616,
+    0.197
+   ],
+   "ocr_hint": "Barley VS, ciO !0\nHprina: W 1 .\"do.\"' -10\nJ-all W Jr lour.. N 3',-lcts\nApples. ereen... v..7.00 T.-'O\nPotatoes.. ' 8.75\nIrd\nB:on Hams 1 7f .;.( 7\nWool 1Tnwiathd",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00681,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
