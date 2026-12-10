@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn84027239_18700608e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8530,
+   "ocr_real_words": 0.902,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.115,
+   "ocr_q": 0.881,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_charizard_ver01:data:sn84027239:00279529443:1870060801:0952"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8536,
+   "ocr_real_words": 0.915,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.911,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_charizard_ver01:data:sn84027239:00279529443:1870060801:0953"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5397,
+   "ocr_real_words": 0.885,
+   "ocr_clean": 0.945,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.854,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_charizard_ver01:data:sn84027239:00279529443:1870060801:0954"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4497,
+   "ocr_real_words": 0.902,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.89,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_charizard_ver01:data:sn84027239:00279529443:1870060801:0955"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027239_18700608_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.142,
+    0.771,
+    0.389,
+    0.908
+   ],
+   "ocr_hint": "behave tolerably well for a few days after CORRECTED BY\nreading Exodus XX. But let this pass.\nWe have good rigd for fishing. A young youngster -\nster youngster ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027239_18700608_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.618,
+    0.783,
+    0.849,
+    0.976
+   ],
+   "ocr_hint": "Country Produce\nWill be welcome at the eoBBterand good prices paid. Of every kind needed by the citizens\nThe object In view,is\nLZVB An fc*8V 1ZV1!\nBr honorable,",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
