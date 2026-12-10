@@ -1,0 +1,137 @@
+{
+ "issue": "ML_sn87058308_18860128e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9910,
+   "ocr_real_words": 0.921,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.927,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_ditto_ver02:data:sn87058308:00279529029:1886012801:0126"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 13138,
+   "ocr_real_words": 0.948,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.957,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_ditto_ver02:data:sn87058308:00279529029:1886012801:0127"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10275,
+   "ocr_real_words": 0.955,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.961,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_ditto_ver02:data:sn87058308:00279529029:1886012801:0128"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 13347,
+   "ocr_real_words": 0.953,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.963,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_ditto_ver02:data:sn87058308:00279529029:1886012801:0129"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87058308_18860128_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.578,
+    0.56,
+    0.744,
+    0.695
+   ],
+   "ocr_hint": "Local Markets.\nArPLKS ? so\u00ae 75\nPOTATOES 40\u00ae 60\nCORN, \u00ae 30\nOATS 25\nBUTTER, 16\u00ae 18\nEGGS 16\u00ae 18 NOTICE!\nCHICKENS, live, per doz \u00ae2.00\nCHICKENS, dressed, V OS\u00ae 06 S",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87058308_18860128_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.137,
+    0.52,
+    0.241,
+    0.649
+   ],
+   "ocr_hint": "The quotations of about 200 articles\nsince 1850 have been compared and the\namount of money ascertained which\nwould purchase at different dates, of\nthese various",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn87058308_18860128_e1_s03",
+    "box": [
+     0.579,
+     0.878,
+     0.677,
+     0.999
+    ],
+    "ocr_hint": "Chicago Markets.\nLIVE STOCK.\nCATTlJE\u2014Receipts. T.OTO head; shlpptn\nstockers and feeders, 2.a0\u00ae4.10.\nhAkkF.\u2014Receipts. 5,00 u head; uatlves, 2.l",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

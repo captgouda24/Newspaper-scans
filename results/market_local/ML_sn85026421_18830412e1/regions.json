@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85026421_18830412e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3051,
+   "ocr_real_words": 0.371,
+   "ocr_clean": 0.829,
+   "ocr_digits": 0.052,
+   "ocr_q": 0.314,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669227:1883041201:0223"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3833,
+   "ocr_real_words": 0.356,
+   "ocr_clean": 0.833,
+   "ocr_digits": 0.051,
+   "ocr_q": 0.303,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669227:1883041201:0224"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4447,
+   "ocr_real_words": 0.945,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.956,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669227:1883041201:0225"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3116,
+   "ocr_real_words": 0.658,
+   "ocr_clean": 0.897,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.603,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669227:1883041201:0226"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026421_18830412_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.374,
+    0.806,
+    0.503,
+    0.953
+   ],
+   "ocr_hint": "Wheat-No. t, white. . . . . . ,$ 75 (A 1 05\nFkrai .. 5 80 6 00\nBuckwheat . 5 50 3000\nCorn. ,. 53 (3 54\nOats .. 42 44\nClover SeedWbu 8 10 & 8 85\nApples, bbl. 8 5",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026421_18830412_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.156,
+    0.346,
+    0.284,
+    0.534
+   ],
+   "ocr_hint": "Flour per bbl 6 0(X$ 7 00\nWheat pr bushel 85 00\nPotatoes. CO to 70c\nPork per lb It 12\nDressed Hos 7 to 8c\nAimlea. Dried Der lb 8 to 10c\nBeans per bush 2 25 to 2",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85038180_18821109e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5182,
+   "ocr_real_words": 0.888,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.066,
+   "ocr_q": 0.895,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_konscak_ver01:data:sn85038180:0029602904A:1882110901:0497"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7750,
+   "ocr_real_words": 0.908,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.911,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_konscak_ver01:data:sn85038180:0029602904A:1882110901:0498"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4483,
+   "ocr_real_words": 0.897,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.897,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_konscak_ver01:data:sn85038180:0029602904A:1882110901:0499"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5152,
+   "ocr_real_words": 0.861,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.846,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_konscak_ver01:data:sn85038180:0029602904A:1882110901:0500"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038180_18821109_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.154,
+    0.326,
+    0.223,
+    0.426
+   ],
+   "ocr_hint": "COUNTRY PRODUCE.\nCOUNTRY PRODUCE.\nCOUNTRY PRODUCE.\nCOUNTRY PRODUCE.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038180_18821109_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.268,
+    0.227,
+    0.396,
+    0.367
+   ],
+   "ocr_hint": "corrected by taking Simmons Liver Regulator.\nSimmons Liver Regulator soon eradicates this dis disease -\nease disease from the system, leaving the skin clear and",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

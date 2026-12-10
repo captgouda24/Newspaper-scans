@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn85032575_18850123e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 1481,
+   "ocr_real_words": 0.843,
+   "ocr_clean": 0.923,
+   "ocr_digits": 0.078,
+   "ocr_q": 0.795,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn85032575:00237281901:1885012301:0243"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4791,
+   "ocr_real_words": 0.966,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.981,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn85032575:00237281901:1885012301:0244"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 5645,
+   "ocr_real_words": 0.879,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.875,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn85032575:00237281901:1885012301:0245"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4760,
+   "ocr_real_words": 0.861,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.133,
+   "ocr_q": 0.861,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn85032575:00237281901:1885012301:0246"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85032575_18850123_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.852,
+    0.721,
+    0.999,
+    0.864
+   ],
+   "ocr_hint": "Many want the latest market quotations,\nand others the freshest reports of the associ associated - K-l\nated associated press while still others want a live and ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85032575_18850123_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.405,
+    0.774,
+    0.513,
+    0.975
+   ],
+   "ocr_hint": "Leal Market dullat3 45\nIlutter Market atea ly; dairy, l'J&i3; cream creamery, -\ni ggi Market higher; 25\nrlaxtcel-teady; 91 I5l 4g\nHay Urm; prairie, 810 UXAII V)",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85032575_18850123_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.411,
+    0.496,
+    0.603,
+    0.703
+   ],
+   "ocr_hint": "liulk Moata Market steady; Bnouiuera, ai. ai.-nv4 -\nnv4 ai.-nv4 \"O, short ribs, i Wi, clear, sides,\n96 5i 15\ntthlsk- -Market steady; 81.13\nlttcairT Hour, j-2 no",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

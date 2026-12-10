@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn85026421_18790109e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3449,
+   "ocr_real_words": 0.318,
+   "ocr_clean": 0.822,
+   "ocr_digits": 0.057,
+   "ocr_q": 0.267,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1879010901:0361"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5268,
+   "ocr_real_words": 0.61,
+   "ocr_clean": 0.948,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.591,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1879010901:0362"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4969,
+   "ocr_real_words": 0.593,
+   "ocr_clean": 0.935,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.567,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1879010901:0363"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3459,
+   "ocr_real_words": 0.827,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.81,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1879010901:0364"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026421_18790109_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.355,
+    0.795,
+    0.481,
+    0.92
+   ],
+   "ocr_hint": "Flour per bbL. .......... 5 00, 5 75\nWheat per bushel 70 0 80c\nPotatoes' \" WtoGOc\nTorkper lb 7 to 8o\nApples, Dried per lb. ....... 8c\nBeans per bush 1 60 to 2 0",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026421_18790109_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.705,
+    0.417,
+    0.83,
+    0.59
+   ],
+   "ocr_hint": "FaasH Faurrs Apples (1 201 40 per bbL;\nHops New crop selling at 910 eta. per lb.\nHat f 7 00U 00 per ton.\nHides Green 66cj cured, T&7X&\nHomrr ll13c\nPoTATOKS 065o",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026421_18790109_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.615,
+    0.141,
+    0.7,
+    0.225
+   ],
+   "ocr_hint": "READY MARKETS!",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
