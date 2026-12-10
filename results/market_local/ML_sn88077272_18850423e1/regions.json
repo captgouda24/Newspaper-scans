@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn88077272_18850423e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8594,
+   "ocr_real_words": 0.943,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.955,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027261:1885042301:0075"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 5957,
+   "ocr_real_words": 0.87,
+   "ocr_clean": 0.972,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.864,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027261:1885042301:0076"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9329,
+   "ocr_real_words": 0.845,
+   "ocr_clean": 0.942,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.813,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027261:1885042301:0077"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 6518,
+   "ocr_real_words": 0.417,
+   "ocr_clean": 0.832,
+   "ocr_digits": 0.065,
+   "ocr_q": 0.354,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027261:1885042301:0078"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88077272_18850423_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.606,
+    0.576,
+    0.73,
+    0.78
+   ],
+   "ocr_hint": "COUNTRY PRODUCE. PRODUCE\n8. B. COOVER.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88077272_18850423_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.827,
+    0.765,
+    0.953,
+    0.893
+   ],
+   "ocr_hint": "PRODUCE\ntaken In exchange for Groceries. Give\nme a call. -\nEaton, Jan. 3,1884.\nCome and See the New\nJEWELRY STORE!",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88077272_18850423_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.605,
+    0.556,
+    0.738,
+    0.836
+   ],
+   "ocr_hint": "XJVE STOCK Cattle-Commonia 25 3 -?a\nChoice Uutcners ou ja\nHOGS Common. - 3 50 id a IS\nGood packers - a j\nSHEEP Good to choice i 00 & 4 60\nFLOUR Family 4 10 4 50",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn87076794_18781219e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 15748,
+   "ocr_real_words": 0.774,
+   "ocr_clean": 0.926,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.732,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775149:1878121901:0584"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 11208,
+   "ocr_real_words": 0.824,
+   "ocr_clean": 0.943,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.794,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775149:1878121901:0585"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10413,
+   "ocr_real_words": 0.825,
+   "ocr_clean": 0.944,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.796,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775149:1878121901:0586"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9768,
+   "ocr_real_words": 0.8,
+   "ocr_clean": 0.941,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.769,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775149:1878121901:0587"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076794_18781219_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.496,
+    0.136,
+    0.608,
+    0.307
+   ],
+   "ocr_hint": "TIFFIN MARKETS.\nCORRECTED WEEKLY BY BUSINESS MEN.\nGrain and Soedt.\nill.) choice\nWheat\nNe-\nNo. 1.\nNo. .\nOats\norn Shelled.\nKar\nRy .a :ft.. T.v\nve\nlover Seeit. . .",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076794_18781219_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.496,
+    0.3,
+    0.608,
+    0.44
+   ],
+   "ocr_hint": "LIVE STOCK MARKETS.\nEast I.n:Kr.fy. Pa.. Iee. i.-CatlW He\neeints since Friday head thronen ;\nlocal ; elliiiK a shade off from last week ; none\nhot loenl hover h",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "issue": "ML_sn87076843_18810325e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282747:1881032501:0077"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282747:1881032501:0078"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282747:1881032501:0079"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282747:1881032501:0080"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18810325_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.05,
+    0.609,
+    0.182,
+    0.716
+   ],
+   "ocr_hint": "\"b'een produced 20,131,471 bales of cotton,\n014,500,000 pounds of wool 1,713,022,809\nusheh) of wheat, 5,810,214,440 bushels of\ncorn, $10,409,662 tons of pig iro",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076843_18810325_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.479,
+    0.386,
+    0.61,
+    0.518
+   ],
+   "ocr_hint": "PERRYSBURG MARKET.\nWheat, new DSe'Eggs lie\nCornfllOOlbi---- 5dc.FlouiVhbl-$S 20(30 -to\ndu shrlled 35cOats ?0c\nDressed Usef 607c Rye 10c\nP.,rl V \"Ol Clovfrseed5h",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
