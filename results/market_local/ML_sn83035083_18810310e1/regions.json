@@ -1,0 +1,109 @@
+{
+ "issue": "ML_sn83035083_18810310e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9267,
+   "ocr_real_words": 0.906,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.906,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027200:1881031001:0302"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 7961,
+   "ocr_real_words": 0.898,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.896,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027200:1881031001:0303"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6615,
+   "ocr_real_words": 0.835,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.826,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027200:1881031001:0304"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7532,
+   "ocr_real_words": 0.845,
+   "ocr_clean": 0.94,
+   "ocr_digits": 0.058,
+   "ocr_q": 0.811,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027200:1881031001:0305"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83035083_18810310_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.625,
+    0.333,
+    0.753,
+    0.54
+   ],
+   "ocr_hint": "THE MARKETS-\nAtlantic Mills Flock and Feed.\nFLOUR Jfew Process, ft SB; Pastry fl.GO\nper Hack; O. K.$l 40.\nFK1CD Bran, S5 per 100 lbs.; Middlings, 1,09\nChop, $1.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0051,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

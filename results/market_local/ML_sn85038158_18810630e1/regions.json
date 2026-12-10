@@ -1,0 +1,127 @@
+{
+ "issue": "ML_sn85038158_18810630e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6261,
+   "ocr_real_words": 0.886,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.868,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:0028077585A:1881063001:0455"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9356,
+   "ocr_real_words": 0.85,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.832,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:0028077585A:1881063001:0456"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 9909,
+   "ocr_real_words": 0.9,
+   "ocr_clean": 0.972,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.893,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:0028077585A:1881063001:0457"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10256,
+   "ocr_real_words": 0.726,
+   "ocr_clean": 0.909,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.674,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:0028077585A:1881063001:0458"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18810630_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.86,
+    0.679,
+    0.978,
+    0.874
+   ],
+   "ocr_hint": "White Beans, bu 1 0i a 3 '\nFeather. Ib 1 ';!\nWool, Ohio aud Itnl. fleece-washed., a'a 3s\nApples, L'reen, bbi i\" 4 eo\nApples, dried. 2) 3'-;a 4\nPeaches, dried - ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038158_18810630_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.861,
+    0.396,
+    0.977,
+    0.525
+   ],
+   "ocr_hint": "Flour, ct ZilllZli e-'a 2\nCorn Meal, busnel j M\nPotatoes,- ( r a 41,\nbweet Totatoes, busu......\".7Z a\nw kite Beans, Dusaei I f, a \"1 aou Kctau Grocer? and Produ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00649,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
