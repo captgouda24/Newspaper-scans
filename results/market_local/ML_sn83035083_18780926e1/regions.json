@@ -1,0 +1,121 @@
+{
+ "issue": "ML_sn83035083_18780926e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7873,
+   "ocr_real_words": 0.826,
+   "ocr_clean": 0.951,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.803,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027194:1878092601:0284"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7655,
+   "ocr_real_words": 0.895,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.892,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027194:1878092601:0286"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7793,
+   "ocr_real_words": 0.9,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.899,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027194:1878092601:0287"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8070,
+   "ocr_real_words": 0.864,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.052,
+   "ocr_q": 0.838,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027194:1878092601:0288"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83035083_18780926_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.631,
+    0.264,
+    0.758,
+    0.43
+   ],
+   "ocr_hint": "PEED Bran. 75c. ior 1(:0 lbs.: Middling a\nWHEAT No, 1 New. 86c; oM,S5e. DaU.\nCO UN Shelled hriiiK.s SSc; ear, :.\":.\nOATS 96 St STcte.\nEYE No. 1 brings fiOe\nBARL",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83035083_18780926_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.825,
+    0.628,
+    0.947,
+    0.761
+   ],
+   "ocr_hint": "Country Produce! .\nIn exchange for goods.\nJ. H. FURRY,\nNO. 6, PHENIX BLOCK.\nAug. 6, 1878. 590\nOperative and Mechanical",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0048,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
