@@ -1,0 +1,148 @@
+{
+ "issue": "ML_sn85038115_18731209e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8164,
+   "ocr_real_words": 0.878,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.855,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027431:1873120901:0566"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8423,
+   "ocr_real_words": 0.913,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.916,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027431:1873120901:0567"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7701,
+   "ocr_real_words": 0.859,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.844,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027431:1873120901:0568"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5456,
+   "ocr_real_words": 0.87,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.851,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027431:1873120901:0569"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18731209_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.718,
+    0.163,
+    0.846,
+    0.421
+   ],
+   "ocr_hint": "WOODSFIELD PRODUCK MARKET\nCOBBBCTRn VIRKLT IT KBTTERIR & MORRIS.\nWheat per budhel 1 30\nFloor per barrel... 9,00\nFlour per hundred .iJ4.4.5,00\nCorn per bushel...",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18731209_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.722,
+    0.721,
+    0.848,
+    0.877
+   ],
+   "ocr_hint": "Hew York Live Stock Market.\nBEEVES Receipts, 820 head. Mar\nket firm, and wholesale slaughterers\npaying an advance of fully ic per lb\nfrom Monday for ordinary to",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18731209_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.384,
+    0.834,
+    0.511,
+    0.978
+   ],
+   "ocr_hint": "prices are higher; very best on sale to today, -\nday, today, 56Ac ; that generally fated first\nquality, 4(Sj5Jc; medium or good to\nfair quality, 34c. Receipt?, ",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85038115_18731209_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.054,
+    0.115,
+    0.255,
+    0.221
+   ],
+   "ocr_hint": "molasses ; 1 cup butter ; 1 cup cream ; I\ncup hot water ; 1 teaspoon salerath; . 1\ntablespoon ginger ; 5 cups sifted flour; 4\neggs. \" .f . . - Keeps on hand\nTcM",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18731209_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.168,
+    0.711,
+    0.289,
+    0.794
+   ],
+   "ocr_hint": "Produce - JOHN GATCHELL.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

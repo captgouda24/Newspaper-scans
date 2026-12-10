@@ -1,0 +1,144 @@
+{
+ "issue": "ML_sn84038485_18730130e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4431,
+   "ocr_real_words": 0.864,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.853,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84038485:00279528955:1873013001:0032"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4076,
+   "ocr_real_words": 0.736,
+   "ocr_clean": 0.931,
+   "ocr_digits": 0.138,
+   "ocr_q": 0.7,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84038485:00279528955:1873013001:0033"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5779,
+   "ocr_real_words": 0.788,
+   "ocr_clean": 0.936,
+   "ocr_digits": 0.051,
+   "ocr_q": 0.753,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84038485:00279528955:1873013001:0034"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4013,
+   "ocr_real_words": 0.697,
+   "ocr_clean": 0.915,
+   "ocr_digits": 0.133,
+   "ocr_q": 0.651,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84038485:00279528955:1873013001:0035"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5753,
+   "ocr_real_words": 0.747,
+   "ocr_clean": 0.936,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.714,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84038485:00279528955:1873013001:0036"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6025,
+   "ocr_real_words": 0.689,
+   "ocr_clean": 0.889,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.626,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84038485:00279528955:1873013001:0037"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84038485_18730130_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.273,
+    0.791,
+    0.512,
+    0.928
+   ],
+   "ocr_hint": "shall have it. The firm referred to Market Reports.\nis that ol M. J. Powers A Co. Harn Harners -\ners Harners Makers, oh Broadyay east ot the Wheat\u201475 to 1,00\nCo",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84038485_18730130_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.273,
+    0.838,
+    0.499,
+    0.936
+   ],
+   "ocr_hint": "it is quite generally understood that Corn Meal\u2014$1 20 per tw4\nthey hive concluded to do one ot Live Turkeys 7c per lb.\ntliaae things. The ymust either quil Live",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

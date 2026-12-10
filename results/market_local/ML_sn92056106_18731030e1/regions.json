@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn92056106_18731030e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9804,
+   "ocr_real_words": 0.891,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.889,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_jigglypuff_ver01:data:sn92056106:0027952875A:1873103001:0403"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 7873,
+   "ocr_real_words": 0.712,
+   "ocr_clean": 0.884,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.643,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_jigglypuff_ver01:data:sn92056106:0027952875A:1873103001:0404"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10114,
+   "ocr_real_words": 0.775,
+   "ocr_clean": 0.907,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.718,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_jigglypuff_ver01:data:sn92056106:0027952875A:1873103001:0405"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7039,
+   "ocr_real_words": 0.551,
+   "ocr_clean": 0.831,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.468,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_jigglypuff_ver01:data:sn92056106:0027952875A:1873103001:0406"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn92056106_18731030_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.433,
+    0.354,
+    0.638,
+    0.585
+   ],
+   "ocr_hint": "The Eastern markets are reported in\na condition equally as bad as our own, The\nand shippers are not at all anxious to\npurchase, preferring to remain idle.\nPrice",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn92056106_18731030_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.433,
+    0.625,
+    0.628,
+    0.73
+   ],
+   "ocr_hint": "PELTS... 10@75\nVEAL HIDES 4 n\nBEANS-Navy ... .1.76\nCHICKENS, pir doaen. .L... .L76@8.00\nPOTATOES... 50$66 Willi the New ratent",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn92056106_18731030_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.546,
+    0.415,
+    0.748,
+    0.504
+   ],
+   "ocr_hint": "PRODUCE OF ALL KINDS WANTED.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

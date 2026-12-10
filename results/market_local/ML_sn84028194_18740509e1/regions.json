@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn84028194_18740509e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 11993,
+   "ocr_real_words": 0.937,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.95,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:00296028988:1874050901:0631"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8549,
+   "ocr_real_words": 0.825,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.81,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:00296028988:1874050901:0632"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 11043,
+   "ocr_real_words": 0.92,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.921,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:00296028988:1874050901:0633"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12953,
+   "ocr_real_words": 0.952,
+   "ocr_clean": 0.997,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.969,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:00296028988:1874050901:0634"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028194_18740509_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.623,
+    0.205,
+    0.739,
+    0.354
+   ],
+   "ocr_hint": "States produce annually $8,000,000\nworth of honey. .\nDr. Schmidt, of the University of\nAthens, after 34 years of labor, has\ncompleted a map of the moon.\nIt has ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028194_18740509_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.748,
+    0.592,
+    0.857,
+    0.754
+   ],
+   "ocr_hint": "Rye do 7 00\nGraham Flour per bbl 9 00\nCorn Meal. 84.00 ton 1 70\nsnorts 3N.U0? ton 1 40\nChop Feed.. 84.00 tHon\nSalt, per bbl z Z3 Potatoes.new 1 oo\nWhite Wheat. ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn85038229_18740410e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11624,
+   "ocr_real_words": 0.787,
+   "ocr_clean": 0.926,
+   "ocr_digits": 0.057,
+   "ocr_q": 0.745,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775794:1874041001:0169"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4194,
+   "ocr_real_words": 0.965,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.008,
+   "ocr_q": 0.978,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775794:1874041001:0170"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 4515,
+   "ocr_real_words": 0.911,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.917,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775794:1874041001:0171"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5089,
+   "ocr_real_words": 0.851,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.053,
+   "ocr_q": 0.832,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775794:1874041001:0172"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038229_18740410_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.527,
+    0.685,
+    0.651,
+    0.842
+   ],
+   "ocr_hint": "PRODUCE.\nCheese 80c Potatoes 75.3S0\nButter S0iS32c Onions $1.35 il.M\nEfrg 12c;firo,-n Apples 4mi80c\nLard bv the ken.. 7iascl)rled Apples per lb 8\nTallow, wholes",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

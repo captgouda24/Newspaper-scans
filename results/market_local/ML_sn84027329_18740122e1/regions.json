@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn84027329_18740122e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8198,
+   "ocr_real_words": 0.911,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.906,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528876:1874012201:0350"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 12126,
+   "ocr_real_words": 0.925,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.926,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528876:1874012201:0351"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9388,
+   "ocr_real_words": 0.929,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.94,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528876:1874012201:0352"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4821,
+   "ocr_real_words": 0.907,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.058,
+   "ocr_q": 0.905,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528876:1874012201:0353"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027329_18740122_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.359,
+    0.246,
+    0.444,
+    0.33
+   ],
+   "ocr_hint": "PRODUCE DEALERS.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027329_18740122_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.654,
+    0.711,
+    0.769,
+    0.806
+   ],
+   "ocr_hint": "No - spring wheat fi *\u00a3% fi *354\nNoSeoru 56/,\nNo 2 oitu . 41 25\nNo 2 rye 77@79 s8\nNo 2 barley 1 45 79",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027329_18740122_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.655,
+    0.524,
+    0.769,
+    0.646
+   ],
+   "ocr_hint": "CORN.\u20144Sc.\nOATS.\u20143Sc for good.\nRYE\u2014GOc.\nBARLEY.\u2014Ranging from 50@75c.\nCATTLE.\u2014Shippers are paying $3.00\nper cwt for good.\nEGGS.\u2014-Still hold their own at 20c.\u2014\nSu",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

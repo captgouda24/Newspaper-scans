@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn84027352_18720808e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9554,
+   "ocr_real_words": 0.924,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.93,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_jigglypuff_ver01:data:sn84027352:0027952875A:1872080801:0151"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 9198,
+   "ocr_real_words": 0.93,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.929,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_jigglypuff_ver01:data:sn84027352:0027952875A:1872080801:0152"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6744,
+   "ocr_real_words": 0.711,
+   "ocr_clean": 0.884,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.642,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_jigglypuff_ver01:data:sn84027352:0027952875A:1872080801:0153"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8217,
+   "ocr_real_words": 0.801,
+   "ocr_clean": 0.941,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.77,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_jigglypuff_ver01:data:sn84027352:0027952875A:1872080801:0154"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027352_18720808_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.442,
+    0.618,
+    0.561,
+    0.779
+   ],
+   "ocr_hint": "market prices. Wheat, 75feSH)c per\nbushel Barley. 48\u00a970c Cows, $35@\n$60 per head Sheep, $2,50@$4 llogs, pasture is made to produce excellent\ncrops of wheat and ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027352_18720808_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.749,
+    0.43,
+    0.97,
+    0.711
+   ],
+   "ocr_hint": "EDITORS COURIER The Republicans Rye\u2014Firm, 72c western\nof Agency and vicinity met at Xorn\u2014Dull, 60@64.\nWheaton & Smith's Hall on Friday Barley\u2014Quiet, unchanged^\n",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
