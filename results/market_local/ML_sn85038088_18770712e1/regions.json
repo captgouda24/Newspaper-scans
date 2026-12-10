@@ -1,0 +1,118 @@
+{
+ "issue": "ML_sn85038088_18770712e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9262,
+   "ocr_real_words": 0.943,
+   "ocr_clean": 0.995,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.958,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028897:1877071201:0220"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7939,
+   "ocr_real_words": 0.909,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.907,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028897:1877071201:0221"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8109,
+   "ocr_real_words": 0.806,
+   "ocr_clean": 0.921,
+   "ocr_digits": 0.046,
+   "ocr_q": 0.758,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028897:1877071201:0222"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 10692,
+   "ocr_real_words": 0.903,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.898,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028897:1877071201:0223"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038088_18770712_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.053,
+    0.88,
+    0.177,
+    0.991
+   ],
+   "ocr_hint": "English markets that English butchers\nare in vain trying to compete with it,\nand are resorting to all sorts of argu arguments -\nments arguments to get their cus",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038088_18770712_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.381,
+    0.323,
+    0.494,
+    0.424
+   ],
+   "ocr_hint": "THOKNYILLE MARKETS.\n;'oki;fa'Ti:i by yost, kovk & co.\nF.'OOos ..\nWiieat....",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn85038088_18770712_e1_s04",
+    "box": [
+     0.62,
+     0.667,
+     0.842,
+     0.967
+    ],
+    "ocr_hint": "CINCINNATI. Flour Patent. 10ffll0 50: fancy. KAIU RE'S REM \"ja\n9 40a9 75: family. 9a9 25: spring. 8 25(88 75:\nextra, 8S50: superfine, f 6 2.V36 75; low (Trades,",
+    "distant_cities": [
+     "cincinnati"
+    ]
+   }
+  ]
+ }
+}

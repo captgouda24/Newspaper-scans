@@ -1,0 +1,118 @@
+{
+ "issue": "ML_sn85026421_18810113e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3337,
+   "ocr_real_words": 0.366,
+   "ocr_clean": 0.906,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.339,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1881011301:0787"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3772,
+   "ocr_real_words": 0.761,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.748,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1881011301:0788"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5137,
+   "ocr_real_words": 0.63,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.619,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1881011301:0789"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2688,
+   "ocr_real_words": 0.926,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.937,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1881011301:0790"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026421_18810113_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.05,
+    0.66,
+    0.169,
+    0.76
+   ],
+   "ocr_hint": "READY MARKETS,\nGOOD SCHOOLS.\nSend for PamphletEnglish or",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026421_18810113_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.494,
+    0.126,
+    0.62,
+    0.287
+   ],
+   "ocr_hint": "FARM PRODUCE\nTaken in\nEXCHANGE FOR GOODS;\nand the best market price paid.\nDo not fail to give mo a call,\nand\nEXAMINE GOODS AND PRICES;\nfori am determined to ple",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn85026421_18810113_e1_s02",
+    "box": [
+     0.29,
+     0.3,
+     0.394,
+     0.454
+    ],
+    "ocr_hint": "DETROIT MARKETS.\nState brands 4 81 9 5 00\nBeconds 4 25 (ft 4 6)\nMinnesota patents.. 7 25 8 19\nLow grades 3 P0 fcO 8 71\nRye.. 5(0\nBnckw :ent 6 35 5 75\nHeller Jan",
+    "distant_cities": [
+     "detroit"
+    ]
+   }
+  ]
+ }
+}
