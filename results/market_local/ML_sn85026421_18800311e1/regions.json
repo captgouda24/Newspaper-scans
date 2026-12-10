@@ -1,0 +1,118 @@
+{
+ "issue": "ML_sn85026421_18800311e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 7347,
+   "ocr_real_words": 0.727,
+   "ocr_clean": 0.899,
+   "ocr_digits": 0.059,
+   "ocr_q": 0.668,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1880031101:0607"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3698,
+   "ocr_real_words": 0.837,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.823,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1880031101:0608"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2733,
+   "ocr_real_words": 0.764,
+   "ocr_clean": 0.937,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.731,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1880031101:0609"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3775,
+   "ocr_real_words": 0.944,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.952,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1880031101:0610"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026421_18800311_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.376,
+    0.544,
+    0.505,
+    0.756
+   ],
+   "ocr_hint": "(Corrected, weekly.)\nBaldwin, Mich., March ll, 18STV. .\nFlour per bbl . 7 00 7 60\nWheat per bushel 1 25 ( 1 40\nPotatoes, new 50 to 60\nPork per lb 8 to 0c\nApples",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026421_18800311_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.617,
+    0.247,
+    0.817,
+    0.341
+   ],
+   "ocr_hint": "READY MARKETS! :v\nGOOD SCHOOLS! ' ' gle copies, ten cents. .Hold by i an r",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn85026421_18800311_e1_s02",
+    "box": [
+     0.384,
+     0.55,
+     0.619,
+     0.684
+    ],
+    "ocr_hint": "DETROIT MARKETS\nruwn--Clty pastry brands..... M..S 1666 25\nState brands ,6 00 10 ENGINE.\nSeconds 4 Vx&l 75\nLow grades 8 SS\nBye 4 K5 00 narucuisrsof rotir wants ",
+    "distant_cities": [
+     "detroit"
+    ]
+   }
+  ]
+ }
+}

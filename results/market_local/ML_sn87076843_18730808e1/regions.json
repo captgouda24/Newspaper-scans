@@ -1,0 +1,118 @@
+{
+ "issue": "ML_sn87076843_18730808e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4453,
+   "ocr_real_words": 0.89,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.883,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1873080801:0726"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4449,
+   "ocr_real_words": 0.759,
+   "ocr_clean": 0.935,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.725,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1873080801:0727"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6581,
+   "ocr_real_words": 0.904,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.904,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1873080801:0728"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 4333,
+   "ocr_real_words": 0.929,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.938,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1873080801:0729"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18730808_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.466,
+    0.142,
+    0.596,
+    0.279
+   ],
+   "ocr_hint": "CORRECTED WEEKLY BY GILBERT BEACH AND\nJAMES P. AVERILL.\nPERRYSBURG, August 7, 1873.\nWheat (old) 81 20 91 40 Flour Vubl $8 40\ndo (new) l I4rl 21 Date 7fi:aMc\nCor",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076843_18730808_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.497,
+    0.845,
+    0.625,
+    0.969
+   ],
+   "ocr_hint": "Fair to Extra. ..$ 4.00. $5.75\nHOGS Live 4.00 44 4.40\nFI.OUH-Katl XX C.75 8.50\nWHEAT No. 4 Ked Fall 1.38 f t.88'4\nl OUN-No. Mixed SWya .40\nOATS-No. i 81 kt .SIV",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn87076843_18730808_e1_s04",
+    "box": [
+     0.497,
+     0.644,
+     0.625,
+     0.909
+    ],
+    "ocr_hint": "THE MARKETS.\nNEW YORK, July 31. 1873.\nBEEP CATTLE $U.0O W, 50\nHO(J8 Dressed b.itt & 7.\nSHEEP Live 4.4o b\nCOTTON Middling ta .XI\nFLOUK Good to Choice A 1. M0\nWHE",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}
