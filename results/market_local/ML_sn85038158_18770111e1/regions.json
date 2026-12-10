@@ -1,0 +1,137 @@
+{
+ "issue": "ML_sn85038158_18770111e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8896,
+   "ocr_real_words": 0.838,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.826,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283612:1877011101:0443"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12156,
+   "ocr_real_words": 0.935,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.054,
+   "ocr_q": 0.943,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283612:1877011101:0444"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 14224,
+   "ocr_real_words": 0.891,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.881,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283612:1877011101:0445"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8166,
+   "ocr_real_words": 0.768,
+   "ocr_clean": 0.934,
+   "ocr_digits": 0.077,
+   "ocr_q": 0.732,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283612:1877011101:0446"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18770111_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.763,
+    0.51,
+    0.882,
+    0.632
+   ],
+   "ocr_hint": "ouble extra, $7 60a(9 50. Bye flour, S4 355 10\nlor Kpernne. uiain w neat, pt ni su; rye,\n8083c; barley, 68cll OS; corn, 53a61c; oata,\n33058c. Meat pork, new, SI",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038158_18770111_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.413,
+    0.64,
+    0.555,
+    0.886
+   ],
+   "ocr_hint": "Live chickens, dor 1 50a 2 40\nIlreseed Chickens dox 2 Oua 2 '.0\nPonltrv, Dressed\nTurkeys, lb , 8\nHolier. E, 0a 25\nBeeves, cwt, gross 8 5Pa 4 00\n\" shipping 8 6\"a",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn85038158_18770111_e1_s03",
+    "box": [
+     0.76,
+     0.298,
+     0.883,
+     0.666
+    ],
+    "ocr_hint": "CINCINNATI flour Quotations ranm as fol\nlows: Patent, (7 908 2.1; fancy, 16 507 50; family,\nt6 156 86 ; spring, 5 70(56 25; extra, $5 75$; su superfine, -\nH 404",
+    "distant_cities": [
+     "cincinnati"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

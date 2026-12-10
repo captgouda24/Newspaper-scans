@@ -1,0 +1,116 @@
+{
+ "issue": "ML_sn84038485_18751209e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10995,
+   "ocr_real_words": 0.889,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.873,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84038485:00279528967:1875120901:0146"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6924,
+   "ocr_real_words": 0.876,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.051,
+   "ocr_q": 0.855,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84038485:00279528967:1875120901:0147"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7082,
+   "ocr_real_words": 0.877,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.053,
+   "ocr_q": 0.857,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84038485:00279528967:1875120901:0148"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7610,
+   "ocr_real_words": 0.828,
+   "ocr_clean": 0.939,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.794,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84038485:00279528967:1875120901:0149"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10559,
+   "ocr_real_words": 0.886,
+   "ocr_clean": 0.941,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.852,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84038485:00279528967:1875120901:0150"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84038485_18751209_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.201,
+    0.468,
+    0.424,
+    0.646
+   ],
+   "ocr_hint": "L,VK S TOCK.\u2014Beef Cattle -$10.00\u00a9l:J.^O.. Hogs\n1,-v S',.h0^7.s5. Sheep\u2014Live, $ 51'\u00ae6.S0.\niiuKM.sTfFrs. -Flour-Jos$d to choice, $5.55^ nap' dice! musir. pl|o \u2022rl",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

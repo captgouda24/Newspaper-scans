@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn84028194_18760129e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 13598,
+   "ocr_real_words": 0.938,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.95,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:0029602899A:1876012901:0341"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11995,
+   "ocr_real_words": 0.873,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.855,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:0029602899A:1876012901:0342"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 10823,
+   "ocr_real_words": 0.882,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.065,
+   "ocr_q": 0.872,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:0029602899A:1876012901:0343"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 14632,
+   "ocr_real_words": 0.937,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.946,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:0029602899A:1876012901:0344"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028194_18760129_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.552,
+    0.121,
+    0.763,
+    0.399
+   ],
+   "ocr_hint": "willing to buy in large quantities at quotations.\nA concession is necessary to effect a sale.\nBeiw we give whatever changes have taken\nplace\nXX wring Wheat Flou",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84028194_18760129_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.557,
+    0.716,
+    0.673,
+    0.826
+   ],
+   "ocr_hint": "Ducks\". , 10 11\nDressed chickens , 125 IS\nLive geese .... .. 05 70\nOILS\nLinseed, boiled ... 11\nLard. Extra W.\" S. . . .V. . .. .'.'.'.\". - . 84",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,132 @@
+{
+ "issue": "ML_sn84027186_18760908e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12798,
+   "ocr_real_words": 0.666,
+   "ocr_clean": 0.941,
+   "ocr_digits": 0.646,
+   "ocr_q": 0.64,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84027186:00279528918:1876090801:0144"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7069,
+   "ocr_real_words": 0.904,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.885,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84027186:00279528918:1876090801:0145"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 6583,
+   "ocr_real_words": 0.896,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.879,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84027186:00279528918:1876090801:0146"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 16467,
+   "ocr_real_words": 0.714,
+   "ocr_clean": 0.943,
+   "ocr_digits": 0.605,
+   "ocr_q": 0.687,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84027186:00279528918:1876090801:0147"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3401,
+   "ocr_real_words": 0.764,
+   "ocr_clean": 0.905,
+   "ocr_digits": 0.317,
+   "ocr_q": 0.706,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84027186:00279528918:1876090801:0148"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1,
+   "ocr_real_words": 1.0,
+   "ocr_clean": 1.0,
+   "ocr_digits": 0.0,
+   "ocr_q": 0.001,
+   "ocr_band": "no_ocr",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84027186:00279528918:1876090801:0149"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027186_18760908_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.017,
+    0.273,
+    0.222,
+    0.495
+   ],
+   "ocr_hint": "GRAIN AXJ) JSiXDii.\nWHEAT\u2014MILLING .SO\nWHEAT W\u00a9 115\nCORN 85 per 70 frs\nOATS lfifc.20\nBARLEY 25@.35\nRYE (ft .00\nTIMOTHY SEED C?.3.*l J. L. CROSS sells the Althous",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

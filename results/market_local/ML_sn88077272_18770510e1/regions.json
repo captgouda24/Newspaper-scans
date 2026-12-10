@@ -1,0 +1,125 @@
+{
+ "issue": "ML_sn88077272_18770510e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9488,
+   "ocr_real_words": 0.792,
+   "ocr_clean": 0.922,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.746,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00280774844:1877051001:0450"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7526,
+   "ocr_real_words": 0.871,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.864,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00280774844:1877051001:0451"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8069,
+   "ocr_real_words": 0.816,
+   "ocr_clean": 0.935,
+   "ocr_digits": 0.077,
+   "ocr_q": 0.78,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00280774844:1877051001:0452"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 9989,
+   "ocr_real_words": 0.806,
+   "ocr_clean": 0.94,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.774,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00280774844:1877051001:0453"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88077272_18770510_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.497,
+    0.661,
+    0.637,
+    0.865
+   ],
+   "ocr_hint": "cboice white wheat Western extra. 18 25(8,865; fancy\nwhite wheat Western extra, 18 70910 50; common\nto good aln ohl0j j7 . ,,, t,, choice\nBt louia, 7 86io 75; M",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn88077272_18770510_e1_s04",
+    "box": [
+     0.499,
+     0.569,
+     0.635,
+     0.722
+    ],
+    "ocr_hint": "crNCrNNATI Flour Quotations ran ire as fol\nlows : Patent. 110 S0911: Is dot. 110(910 60: family,\n19 30(39 60; SPTVQK. I9$950: extra. 8 50(38\nof\nsuDerfna. S7 60(",
+    "distant_cities": [
+     "cincinnati"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

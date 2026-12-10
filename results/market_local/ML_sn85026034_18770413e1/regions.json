@@ -1,0 +1,125 @@
+{
+ "issue": "ML_sn85026034_18770413e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9666,
+   "ocr_real_words": 0.834,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.813,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774996:1877041301:0292"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10441,
+   "ocr_real_words": 0.829,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.814,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774996:1877041301:0293"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 8447,
+   "ocr_real_words": 0.846,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.833,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774996:1877041301:0294"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7869,
+   "ocr_real_words": 0.736,
+   "ocr_clean": 0.896,
+   "ocr_digits": 0.078,
+   "ocr_q": 0.674,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774996:1877041301:0295"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026034_18770413_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.023,
+    0.313,
+    0.152,
+    0.631
+   ],
+   "ocr_hint": "Local Produce Market.\nFINDLAY, O. April 15, 1877.\nChicken. $3.00 peloE.\nEgga, 10 cent. i , .\nButter. 10;5cents. - ,-,.\n' Hides, green, 65i cents.' ' ''\nHides, d",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn85026034_18770413_e1_s03",
+    "box": [
+     0.023,
+     0.668,
+     0.152,
+     0.833
+    ],
+    "ocr_hint": "Grain Market.\nTOLEDO, April 10.\nWheat No 1 Red $1 64; No 2 $1 31\nCorn- -Demand fair at $-17.\nOats White 40c.\nClover Seed $8 408 50.\nCLEVELAND, April 10.\nWheat N",
+    "distant_cities": [
+     "toledo"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,138 @@
+{
+ "issue": "ML_sn84027352_18720822e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 13232,
+   "ocr_real_words": 0.509,
+   "ocr_clean": 0.886,
+   "ocr_digits": 0.493,
+   "ocr_q": 0.461,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_jigglypuff_ver01:data:sn84027352:0027952875A:1872082201:0159"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 9179,
+   "ocr_real_words": 0.902,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.892,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_jigglypuff_ver01:data:sn84027352:0027952875A:1872082201:0160"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8041,
+   "ocr_real_words": 0.824,
+   "ocr_clean": 0.944,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.795,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_jigglypuff_ver01:data:sn84027352:0027952875A:1872082201:0161"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7544,
+   "ocr_real_words": 0.617,
+   "ocr_clean": 0.832,
+   "ocr_digits": 0.057,
+   "ocr_q": 0.524,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_jigglypuff_ver01:data:sn84027352:0027952875A:1872082201:0162"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027352_18720822_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.853,
+    0.67,
+    0.961,
+    0.802
+   ],
+   "ocr_hint": "Corrected by Gray Smltli, Prodoee\nSubject to dally fluctuations.\nGRAIN AND GENERAL MAKKET.\n,, White\nOAtB\nBYE-Black\nWhite\nBARLEY\nV\u2014 Timothy\nI'ralrte\nTIMOTHY",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027352_18720822_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.859,
+    0.284,
+    0.961,
+    0.387
+   ],
+   "ocr_hint": ",Rye\u2014Steady at 54c.\nBarley\u2014Higher,\nProvisions\u2014Dull,\nPork\u2014Lower, $1'\nLard\u2014Steadier,8#t/oir winter",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn84027352_18720822_e1_s02",
+    "box": [
+     0.856,
+     0.464,
+     0.975,
+     0.561
+    ],
+    "ocr_hint": "Rye\u2014Firm, Chicago $1J0 Milwaan\nkee 1.52(93.\nCorn\u2014Quiet 60\u00ae61. ,, ,,.\nBarley\u2014Quiet, unchanged^ 4.,",
+    "distant_cities": [
+     "chicago",
+     "milwaukee"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
