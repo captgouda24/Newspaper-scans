@@ -57,11 +57,11 @@ ALL_STATES = ["ALABAMA", "ARIZONA", "ARKANSAS", "CALIFORNIA", "COLORADO", "CONNE
 
 TABLES = {
     "t1930": {"pdfs": [f"1930v1/03815512v1ch{i:02d}.pdf" for i in range(2, 12)],
-              "cols": ["name", "county", "p1930", "p1920"]},
+              "cols": ["name", "county", "p1930", "p1920"], "nrules": 7},
     "t1920": {"pdfs": ["1920v1/41084484v1ch2.pdf", "1920v1/41084484v1ch3.pdf"],
-              "cols": ["name", "county", "p1920", "p1910", "p1900"]},
-    "t1900": {"pdfs": ["1900v1/volume-1-p9.pdf"], "cols": ["name", "p1900", "p1890"]},
-    "t1890": {"pdfs": ["1890v1/1890a_v1-12.pdf"], "cols": ["name", "p1890", "p1880"]},
+              "cols": ["name", "county", "p1920", "p1910", "p1900"], "nrules": 9},
+    "t1900": {"pdfs": ["1900v1/volume-1-p9.pdf"], "cols": ["name", "p1900", "p1890"], "nrules": 8},
+    "t1890": {"pdfs": ["1890v1/1890a_v1-12.pdf"], "cols": ["name", "p1890", "p1880"], "nrules": 8},
 }
 
 
@@ -171,6 +171,84 @@ def vertical_rules(img, band=300, thr=0.8):
     return merged
 
 
+def skew_slope(img, max_slope=0.025, step=0.0008):
+    """Slope a (dx/dy) of the page's vertical rules, by maximising the sharpness of the column profile."""
+    d = img < 170
+    ys, xs = np.nonzero(d[::2])
+    ys = ys * 2
+    H, W = d.shape
+    best = (0, -1)
+    for a in np.arange(-max_slope, max_slope + 1e-9, step):
+        xx = np.round(xs - a * (ys - H / 2)).astype(int)
+        ok = (xx >= 0) & (xx < W)
+        h = np.bincount(xx[ok], minlength=W).astype(float)
+        sc = (h ** 2).sum()
+        if sc > best[1]:
+            best = (a, sc)
+    return float(best[0])
+
+
+def deskew_rows(img, a):
+    """Shift each row so that lines of slope a become vertical: out[y, x] = img[y, x + a*(y-H/2)]."""
+    H, W = img.shape
+    out = np.full_like(img, 255)
+    for y in range(H):
+        s = int(round(a * (y - H / 2)))
+        if s >= 0:
+            out[y, : W - s] = img[y, s:]
+        else:
+            out[y, -s:] = img[y, : W + s]
+    return out
+
+
+def find_rules(img, want):
+    """Rules of a table zone: deskew, then band-wise detection with a relaxing threshold."""
+    H = img.shape[0]
+    a0 = skew_slope(img)
+    ds = deskew_rows(img, a0)
+    best = None
+    for thr in (0.8, 0.68, 0.56, 0.45, 0.36):
+        rules = vertical_rules(ds, band=min(300, max(100, H // 4)), thr=thr)
+        rules = [r for r in rules if r["y1"] - r["y0"] > max(0.3 * H, 140)]
+        if rules:
+            mx = max(r["n"] for r in rules)
+            rules = [r for r in rules if r["n"] >= 0.6 * mx]
+        if best is None or (abs(len(rules) - want) < abs(len(best) - want) and len(rules) <= want + 1):
+            best = rules
+        if len(rules) >= want:
+            break
+    out = []
+    for r in best or []:
+        out.append(dict(r, a=r["a"] + a0, b=r["b"] - a0 * H / 2))
+    return out
+
+
+def fill_separators(rules, H, n_num=2):
+    """Panel separators (double rules) are sometimes missed. When a gap is far wider than a number column and
+    the strip before it is number-column wide, insert a rule one number-column further on."""
+    rules = sorted(rules, key=lambda r: rx(r, H / 2))
+    for _ in range(4):
+        xs = [rx(r, H / 2) for r in rules]
+        gaps = np.diff(xs)
+        if len(gaps) < 2:
+            return rules
+        w = max(60, float(np.min(gaps)))
+        done = True
+        for i in range(1, len(gaps)):
+            run = 0  # narrow (number-column) gaps just before this one
+            j = i - 1
+            while j >= 0 and 0.8 * w <= gaps[j] <= 1.3 * w:
+                run += 1; j -= 1
+            if gaps[i] > 2.4 * w and 1 <= run < n_num:
+                r = dict(rules[i]); r["b"] = r["b"] + gaps[i - 1]
+                rules = rules[: i + 1] + [r] + rules[i + 1:]
+                done = False
+                break
+        if done:
+            break
+    return rules
+
+
 def rx(rule, y):
     return rule["a"] * y + rule["b"]
 
@@ -247,8 +325,8 @@ def page_job(args):
     H, W = img.shape
     if H < 150:
         return []
-    rules = vertical_rules(img, band=min(300, max(100, H // 4)))
-    rules = [r for r in rules if r["y1"] - r["y0"] > max(0.3 * H, 140)]
+    rules = find_rules(img, cfg["nrules"])
+    rules = fill_separators(rules, H, sum(1 for c in cfg["cols"] if c.startswith("p")))
     if len(rules) < 2:
         return []
     y0 = max(0, int(np.median([r["y0"] for r in rules])))
@@ -259,10 +337,14 @@ def page_job(args):
     left_edge, right_edge = int(cols.min()), int(cols.max())
     # boundaries: page content left edge, rules, right content edge (all as functions of y)
     first, last = rules[0], rules[-1]
+    mids = [rx(r, (y0 + y1) / 2) for r in rules]
+    gaps = np.diff(mids)
     lw = rx(first, (y0 + y1) / 2) - left_edge
+    lw = min(lw, 1.1 * float(gaps.max()))  # gutter shadows / page edges: cap at the widest column
     bounds = [lambda y, f=first, lw=lw: rx(f, y) - lw - 2]
     bounds += [lambda y, r=r: rx(r, y) for r in rules]
     rw = right_edge - rx(last, (y0 + y1) / 2)
+    rw = min(rw, 1.4 * float(gaps.min()) if len(gaps) else rw)
     bounds += [lambda y, l=last, rw=rw: rx(l, y) + rw + 3]
     strips = []
     for L, R in zip(bounds[:-1], bounds[1:]):
@@ -272,6 +354,8 @@ def page_job(args):
         crop = shear_strip(img, L, R, y0, y1)
         lines = tess_tsv(crop, psm=6, scale=2)
         isnum = numeric_share(lines) > 0.5
+        if not isnum and numeric_share(lines) > 0.2:  # noisy edge strips: decide on a native-resolution reading
+            isnum = numeric_share(tess_tsv(crop, psm=6, scale=1)) > 0.4
         alt = []
         if isnum:
             # two readings of number columns: native resolution, and 3x with a digit whitelist
@@ -279,7 +363,10 @@ def page_job(args):
             alt = tess_tsv(crop, psm=6, scale=3, extra=("-c", "tessedit_char_whitelist=0123456789,"))
         for l in lines + alt:
             l["yc"] += y0
-        strips.append({"x0": int(L(ym)), "x1": int(R(ym)), "lines": lines, "alt": alt, "num": isnum})
+        strips.append({"x0": int(L(ym)), "x1": int(R(ym)), "lines": lines, "alt": alt, "num": isnum, "crop": crop,
+                       "y0": y0})
+        if os.environ.get("CDI_DEBUG"):
+            print("strip", int(L(ym)), int(R(ym)), isnum, len(lines), [l["text"][:12] for l in lines[:4]], file=sys.stderr)
     # group strips into panels: [text]{ntext} + [num]{ncols-ntext}
     rows = []
     i = 0
@@ -289,6 +376,20 @@ def page_job(args):
         seq = strips[i:i + ncols]
         pattern = [not s["num"] for s in seq]
         want = [not c.startswith("p") for c in cfg["cols"]]
+        if pattern != want and len(seq) == ncols and \
+                all(p == w or (p and not w) for p, w in zip(pattern, want)) and pattern[0] and \
+                sum(p != w for p, w in zip(pattern, want)) == 1:
+            # one expected number column read as text (noisy page edge): re-read it as numbers
+            for j, (p, w) in enumerate(zip(pattern, want)):
+                if p != w:
+                    st_ = seq[j]
+                    st_["lines"] = tess_tsv(st_["crop"], psm=6, scale=1)
+                    st_["alt"] = tess_tsv(st_["crop"], psm=6, scale=3,
+                                          extra=("-c", "tessedit_char_whitelist=0123456789,"))
+                    for l in st_["lines"] + st_["alt"]:
+                        l["yc"] += st_["y0"]
+                    st_["num"] = True
+            pattern = want
         if pattern != want:
             i += 1; continue
         name = seq[0]["lines"]

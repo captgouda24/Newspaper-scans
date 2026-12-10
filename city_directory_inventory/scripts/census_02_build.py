@@ -129,6 +129,7 @@ class Gaz:
                 self.idx[(st, key(r["name"]))].append(r)
                 if r["county"]:
                     self.counties[st][key(r["county"])] = r["county"]
+        self.county_keys = {}
         self.keys = defaultdict(list)
         for (st, k) in self.idx:
             self.keys[st].append(k)
@@ -144,6 +145,25 @@ class Gaz:
         return self.counties[st][c[0]] if c else ""
 
     def snap(self, st, name, county=""):
+        """Snap an OCR'd place name to a GNIS name; on failure retry without trailing OCR junk tokens."""
+        toks = name.split()
+        for n in range(len(toks), 0, -1):  # exact match of the name or of a leading part of it
+            hits = self.idx.get((st, key(" ".join(toks[:n]))))
+            if hits and (n == len(toks) or n >= 1 and len(" ".join(toks[:n])) >= 4):
+                h = [r for r in hits if county and r["county"] == county] or hits
+                if n == len(toks) or not county or h[0]["county"] == county:
+                    return h[0]["name"], h[0], 1.0
+        res = self._snap(st, name, county)
+        while res[1] is None and len(toks) > 1:
+            toks = toks[:-1]
+            r2 = self._snap(st, " ".join(toks), county)
+            if r2[1] is not None:
+                return r2
+        if res[1] is None and len(toks) == 1 and len(name.split()) > 1:
+            return " ".join(t for t in name.split() if len(t) > 2 or t[0].isupper()), None, 0
+        return res
+
+    def _snap(self, st, name, county=""):
         """Snap an OCR'd place name to a GNIS name in the state. Returns (name, gnis_row or None, score)."""
         k = key(name)
         if not k:
@@ -152,6 +172,16 @@ class Gaz:
         if hits:
             h = [r for r in hits if county and r["county"] == county] or hits
             return h[0]["name"], h[0], 1.0
+        if county:  # OCR'd names: first look among the county's own places, with a looser cutoff
+            ck = self.county_keys.get((st, county))
+            if ck is None:
+                ck = sorted({key(r["name"]) for r in self.by_state[st] if r["county"] == county})
+                self.county_keys[(st, county)] = ck
+            c = difflib.get_close_matches(k, ck, 1, 0.75)
+            if c:
+                h = [r for r in self.idx[(st, c[0])] if r["county"] == county]
+                if h:
+                    return h[0]["name"], h[0], difflib.SequenceMatcher(None, k, c[0]).ratio()
         cands = difflib.get_close_matches(k, self.keys[st], 5, 0.80)
         best = None
         for c in cands:
@@ -159,20 +189,26 @@ class Gaz:
                 sc = difflib.SequenceMatcher(None, k, c).ratio() + (0.08 if county and r["county"] == county else 0)
                 if best is None or sc > best[2]:
                     best = (r["name"], r, sc)
-        if best and (best[2] >= 0.88 or (best[2] >= 0.84 and county and best[1]["county"] == county)):
+        if best and best[2] >= 0.85:
             return best
         return name, None, 0
 
 
 # ------------------------------------------------------------------ OCR row cleaning
-TYPE_RE = re.compile(r"\b(c[il1|][tfbl][yvj]|clty|cily|cit|t[o0][wvy][nlmi]|towl|tow|v[il1|]{1,3}[l1]?age|"
+TYPE_RE = re.compile(r"\b(c[il1|][tfbl][yvj]|clty|cily|cit|t[o0][wvy][nlmid]|towl|tow|v[il1|]{1,3}[l1]?age|"
                      r"vil|borough)\b\W*[\d¹²³'\"}\]\)!?*]*\W*$", re.I)
 HEADER_RE = re.compile(r"CITY OR|COUNTY|CITIES, TOWNS|VILLAGE[S]?\s*$|BOROUGHS|POPULATION|WARD|TOWN\.$", re.I)
 
 
+def _upper_share(raw):
+    head = re.split(r"[—-]", raw)[0]
+    letters = [c for c in head if c.isalpha()]
+    return sum(c.isupper() for c in letters) / len(letters) if letters else 0
+
+
 def norm_type(t):
     t = t.lower()
-    if t.startswith("c"):
+    if t.startswith("c") or t.startswith("g"):
         return "city"
     if t.startswith("t"):
         return "town"
@@ -193,25 +229,33 @@ def clean_name(raw):
     s = re.split(r"\s*(?:[.\-_,·•:~'\"]\s*){2,}|\s+(?:[a-z]{0,2}[ec][ec][a-z]*\s*){2,}$", s)[0]
     s = re.sub(r"[.,;:]+$", "", s).strip()
     typ = ""
-    m = re.search(r"^(.*\S)\s+(c[il1|][tfbl][yvj]|clty|cily|cify|t[o0][wvy][nlmi]|towl|tow|v[il1|]{1,3}[l1]?age|borough)"
+    m = re.search(r"^(.*\S)\s+([cg][il1|][tfbl][yvj]|clty|cily|cify|t[o0][wvy][nlmid]|towl|tow|v[il1|]{1,3}[l1]?age|borough)"
                   r"\b.*$", s, re.I)
-    if m and not re.search(r"\b(gas|michigan|hartford|iowa|sioux|mason|kansas|oklahoma|jefferson|bay|"
-                           r"carson|webster|traverse|boyne|charles|rapid|garden|union|cedar|forest|lake|"
-                           r"junction|falls|grove|park|osage|ponca|enid|arkansas|elk|dodge|missouri|nebraska|"
-                           r"siou?x|ohio|indiana|illinois|imlay|marine|yale|ely|valley|bonner|sauk|plain|"
-                           r"oil|rock|creek|beach|river|springs?)\s*$", m.group(1), re.I) is None:
+    if m:
         s, typ = m.group(1), norm_type(m.group(2))
-    elif m:
-        # "X City" where City is part of the name (Gas City, Michigan City) -- keep, unless followed by type
-        s = m.group(1) + " " + ("City" if m.group(2).lower().startswith("c") else m.group(2))
-        if not m.group(2).lower().startswith("c"):
-            typ = norm_type(m.group(2)); s = m.group(1)
+    s = re.sub(r"\b(?!(?:St|Mt|Ft|Pt|Ste|Jct)\b)([A-Za-z]{2,})\.\s+(?=[A-Z])", r"\1 ", s)
     s = re.sub(r"\s*[\d¹²³'\"}\]\)!?*]+$", "", s).strip(" .,'")
-    s = re.sub(r"\s+", " ", s)
+    s = re.sub(r"[^A-Za-z .'\-]", "", s)
+    s = re.sub(r"\s+", " ", s).strip(" .'-")
     # fix all-caps / odd casing
     if s.isupper() or not s[:1].isupper():
         s = s.title()
     return s, typ, paren
+
+
+def resolve_city(gaz, st, name, typ, county):
+    """Table names drop a trailing 'City' into the type column ('Michigan City.' -> Michigan + city). Put it back
+    when GNIS knows 'X City' in the state (preferring the one in the row's county)."""
+    if typ != "city" or name.lower().endswith(" city"):
+        return name
+    with_city = gaz.idx.get((st, key(name + " City")), [])
+    plain = gaz.idx.get((st, key(name)), [])
+    if with_city and not plain:
+        return name + " City"
+    if with_city and plain and county:
+        if any(r["county"] == county for r in with_city) and not any(r["county"] == county for r in plain):
+            return name + " City"
+    return name
 
 
 def parse_nums(raw):
@@ -253,6 +297,7 @@ class Place:
         self.sources = set()
         self.names = Counter()
         self.gnis = None
+        self.ocr_names = set()
         self.incorporated = False
         self.notes = []
 
@@ -295,10 +340,20 @@ def main():
             p = places.get((st, k, county))
             if p:
                 return p
+            L = by_name[(st, k)]
             # same name, place known without county yet
-            for q in by_name[(st, k)]:
+            for q in L:
                 if not q.counties:
                     q.counties[county] += 1
+                    places[(st, k, county)] = q
+                    return q
+            # same name elsewhere in the state: a second place only if GNIS has this name in this county too
+            # (otherwise the OCR'd county is misaligned by a row, or the place spans counties)
+            if L:
+                gn = [r for r in gaz.idx.get((st, k), [])]
+                if not any(r["county"] == county for r in gn) or \
+                        all(any(r["county"] in q.counties for r in gn if r["county"] == county) for q in L):
+                    q = max(L, key=lambda q: sum(q.counties.values()))
                     places[(st, k, county)] = q
                     return q
         else:
@@ -317,7 +372,8 @@ def main():
 
     stats = Counter()
     # ---- 1920 Table 51 and 1930 Table 5 (have county)
-    for table, cols in (("t1920", (1920, 1910, 1900)), ("t1930", (1930, 1920))):
+    by_state_places = defaultdict(list)
+    for table, cols in (("t1930", (1930, 1920)), ("t1920", (1920, 1910, 1900))):
         path = os.path.join(OCR, f"{table}_rows.csv")
         if not os.path.exists(path):
             print("missing", path, file=sys.stderr); continue
@@ -329,18 +385,38 @@ def main():
                 continue
             name, typ, paren = clean_name(r["name_raw"])
             vals = {y: nums(r, f"p{y}") for y in cols}
+            if any(y in vals[y] for y in cols):  # column header row (1930 | 1920 ...)
+                continue
             if len(re.sub(r"[^A-Za-z]", "", name)) < 3 or not any(vals.values()):
                 stats[f"{table}_skipped"] += 1
                 continue
             counties = [gaz.county(st, c) for c in (r.get("county_raw") or "").split(" | ")]
             counties = [c for c in counties if c]
             county = counties[0] if counties else ""
+            name = resolve_city(gaz, st, name, typ, county)
             sname, grow, sc = gaz.snap(st, name, county)
             if grow is not None and not county:
                 county = grow["county"]
-            p = get_place(st, sname, county)
+            p = None
+            if grow is None and table == "t1920" and vals.get(1920):
+                # garbled name: find the 1930-table place with the same 1920 figure (same county, or similar name)
+                best = None
+                for q in by_state_places[st]:
+                    if not any(q.votes[1920].get(v) for v in vals[1920]):
+                        continue
+                    sim = difflib.SequenceMatcher(None, key(name), key(q.name)).ratio()
+                    ok = (county and county in q.counties and sim >= 0.3) or sim >= 0.45
+                    if ok and (best is None or sim > best[0]):
+                        best = (sim, q)
+                if best:
+                    p = best[1]
+                    stats["t1920_linked_by_value"] += 1
+            if p is None:
+                p = get_place(st, sname, county)
             if p is None:
                 continue
+            if table == "t1930" and p not in by_state_places[st]:
+                by_state_places[st].append(p)
             for c in counties[1:]:
                 p.counties[c] += 0.5
             if county:
@@ -352,6 +428,7 @@ def main():
                 p.types[typ] += 1
             p.incorporated = True
             p.sources.add({"t1920": "1920T51", "t1930": "1930T5"}[table])
+            p.ocr_names.add(name)
             for y, v in vals.items():
                 p.add(y, v, table)
             stats[f"{table}_rows"] += 1
@@ -360,8 +437,38 @@ def main():
     path = os.path.join(OCR, "t1900_rows.csv")
     if os.path.exists(path):
         cur = None
-        for r in rd(path):  # rows are in reading order (pdf, page, panel x, y)
+        order = ["ALABAMA", "ALASKA", "ARIZONA", "ARKANSAS", "CALIFORNIA", "COLORADO", "CONNECTICUT", "DELAWARE",
+                 "DISTRICT OF COLUMBIA", "FLORIDA", "GEORGIA", "HAWAII", "IDAHO", "ILLINOIS", "INDIANA",
+                 "INDIAN TERRITORY", "IOWA", "KANSAS", "KENTUCKY", "LOUISIANA", "MAINE", "MARYLAND",
+                 "MASSACHUSETTS", "MICHIGAN", "MINNESOTA", "MISSISSIPPI", "MISSOURI", "MONTANA", "NEBRASKA",
+                 "NEVADA", "NEW HAMPSHIRE", "NEW JERSEY", "NEW MEXICO", "NEW YORK", "NORTH CAROLINA",
+                 "NORTH DAKOTA", "OHIO", "OKLAHOMA", "OREGON", "PENNSYLVANIA", "RHODE ISLAND", "SOUTH CAROLINA",
+                 "SOUTH DAKOTA", "TENNESSEE", "TEXAS", "UTAH", "VERMONT", "VIRGINIA", "WASHINGTON",
+                 "WEST VIRGINIA", "WISCONSIN", "WYOMING"]
+        code_of = {v: k for k, v in STATE_NAMES.items()}
+        rows1900 = rd(path)
+        cur_name = None
+        def _first(r):  # first letter of a well-read entry (has its type word), else "?"
+            n, t, _ = clean_name(r["name_raw"])
+            return (key(n) or "?")[0] if t and len(n) >= 3 else "?"
+        firsts = [_first(r) for r in rows1900]
+        typed = [i for i, f in enumerate(firsts) if f != "?"]
+        nxt = {}
+        for a_, i in enumerate(typed):
+            nxt[i] = [firsts[j] for j in typed[a_ + 1:a_ + 3]]
+        prev_first = "a"
+        for i, r in enumerate(rows1900):  # rows are in reading order (pdf, page, panel x, y)
             raw = r["name_raw"]
+            # a new state's heading is sometimes lost in OCR: detect the alphabetical restart (W... -> A...)
+            f0 = firsts[i]
+            if cur_name in order and prev_first >= "s" and f0 == "a" and \
+                    len(nxt.get(i, [])) == 2 and all(f == "a" for f in nxt[i]):
+                j = order.index(cur_name)
+                if j + 1 < len(order):
+                    cur_name = order[j + 1]
+                    cur = code_of.get(cur_name, "OTHER")
+            if f0.isalpha():
+                prev_first = f0
             u = re.sub(r"[^A-Z ]", " ", raw.upper())
             u = re.sub(r"\s+", " ", u).strip()
             u2 = re.sub(r" ?CONT\w*$", "", u).strip()
@@ -371,9 +478,13 @@ def main():
                 "MISSISSIPPI", "NEVADA", "NEW HAMPSHIRE", "NEW JERSEY", "NEW MEXICO", "NEW YORK",
                 "NORTH CAROLINA", "OREGON", "PENNSYLVANIA", "RHODE ISLAND", "SOUTH CAROLINA", "TENNESSEE",
                 "TEXAS", "UTAH", "VERMONT", "VIRGINIA", "WASHINGTON", "WEST VIRGINIA", "HAWAII", "ALASKA"],
-                1, 0.85) if (raw.strip().isupper() or "ontinued" in raw or "CONT" in raw) and len(u2) >= 4 else []
+                1, 0.6 if re.search(r"ontin|CONT", raw) else 0.85) \
+                if (_upper_share(raw) >= 0.6 or "ontinued" in raw or "CONT" in raw or
+                    not (nums(r, "p1900") or nums(r, "p1890"))) and len(u2) >= 3 else []
             if stname:
-                cur = {v: k for k, v in STATE_NAMES.items()}.get(stname[0], "OTHER")
+                cur = code_of.get(stname[0], "OTHER")
+                cur_name = stname[0]
+                prev_first = "a"
                 continue
             st = cur
             if st == "IT":
@@ -388,6 +499,7 @@ def main():
             m = re.match(r"(.+?) county", paren, re.I)
             if m:
                 county = gaz.county(st, m.group(1))
+            name = resolve_city(gaz, st, name, typ, county)
             sname, grow, sc = gaz.snap(st, name, county)
             p = get_place(st, sname, county, create=False)
             if p is None:
@@ -441,6 +553,7 @@ def main():
             v1890, v1880 = nums(r, "p1890"), nums(r, "p1880")
             if len(re.sub(r"[^A-Za-z]", "", name)) < 3 or not (v1890 or v1880):
                 continue
+            name = resolve_city(gaz, st, name, typ, "")
             sname, grow, sc = gaz.snap(st, name)
             p = get_place(st, sname, "", create=False)
             if p is None:
@@ -534,14 +647,19 @@ def main():
                 continue
             # a place seen in only one OCR row with no corroboration and no GNIS match is likely OCR junk
             nobs = sum(sum(c.values()) for c in p.votes.values())
-            if p.gnis is None and "CESTA" not in p.sources and nobs < 3:
+            nm0 = p.names.most_common(1)[0][0] if p.names else p.name
+            plausible = bool(re.fullmatch(r"(?:(?:Mc|Mac|De|La|Le|O')?[A-Z][a-z]+\.?)(?: (?:[A-Z][a-z]+\.?|de|du|la|of))*", nm0)) \
+                and sum(p.counties.values()) > 0
+            if p.gnis is None and "CESTA" not in p.sources and (nobs < 3 or (len(p.sources) < 2 and not plausible)):
                 stats["dropped_weak"] += 1
                 continue
             name = p.names.most_common(1)[0][0] if p.names else p.name
+            gname = name
+            name = re.sub(r"\bSainte\b", "Ste.", re.sub(r"\bSaint\b", "St.", name))  # census spelling
             counties = [c for c, _ in p.counties.most_common() if c]
             if not counties and p.gnis is not None:
                 counties = [p.gnis["county"]]
-            variants = []
+            variants = [gname] if gname != name else []
             for old, yr in merges_by_target.get((p.st, key(name)), []):
                 variants.append(old)
             if p.gnis is not None:
@@ -553,7 +671,7 @@ def main():
                     variants.append(nm)
             notes = []
             mo = merges_by_old.get((p.st, key(name)))
-            if mo and key(mo[0]) != key(name):
+            if mo and key(mo[0]) != key(name) and not (mo[1] and any(pops[y] for y in YEARS if y > mo[1] + 5)):
                 notes.append(f"merged into/renamed {mo[0]}" + (f" {mo[1]}" if mo[1] else ""))
             if p.types:
                 notes.append("type=" + p.types.most_common(1)[0][0])
@@ -562,9 +680,12 @@ def main():
                 notes.append("check:" + ",".join(check))
             if len(counties) > 1:
                 notes.append("multi-county")
+            if p.gnis is None and "CESTA" not in p.sources:
+                notes.append("name not in GNIS (OCR spelling unverified)")
             notes += p.notes
             maxpop = max(v for v in pops.values() if v)
-            inc = "Y" if p.incorporated else ("unknown" if "1890T8" in p.sources else "N")
+            cesta_inc = any("Incorporated City" in n for n in p.notes)
+            inc = "Y" if p.incorporated else ("unknown" if ("1890T8" in p.sources or cesta_inc) else "N")
             if inc != "Y" and maxpop < 1000:
                 continue
             rows.append({"state": p.st, "place": name, "county": "|".join(counties[:3]),
