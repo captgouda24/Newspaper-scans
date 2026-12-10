@@ -1,0 +1,123 @@
+{
+ "issue": "ML_sn88059319_18980128e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2783,
+   "ocr_real_words": 0.92,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.916,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_frawley_ver01:data:sn88059319:00415622855:1898012801:0032"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8720,
+   "ocr_real_words": 0.943,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.954,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_frawley_ver01:data:sn88059319:00415622855:1898012801:0033"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4980,
+   "ocr_real_words": 0.925,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.924,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_frawley_ver01:data:sn88059319:00415622855:1898012801:0034"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 8460,
+   "ocr_real_words": 0.923,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.932,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_frawley_ver01:data:sn88059319:00415622855:1898012801:0035"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88059319_18980128_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.294,
+    0.673,
+    0.44,
+    0.883
+   ],
+   "ocr_hint": "CORN\u2014Spot firm No. 2, 46%c options\nclosed Vic net higher May, 84@S4jic closed\nOATS-Spot dull No. 2, 28%c options\nclosed unchanged May closed 28tfc.\nWOOL\u2014Firm fl",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88059319_18980128_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.817,
+    0.722,
+    0.964,
+    0.873
+   ],
+   "ocr_hint": "(Corrected eaoh issue.)\nWheat\nBarley mgas\nOats nffl 19\nCom 25\nTimothy Seed per bushel a 00\nFlax seed ai.15\nClover per cwt 4.00 \u00ae5.00\nLive Hogs... 8.80\nBeef on f",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00496,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   4,
+   5,
+   6
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

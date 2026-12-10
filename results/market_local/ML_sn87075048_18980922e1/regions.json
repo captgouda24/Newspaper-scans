@@ -1,0 +1,128 @@
+{
+ "issue": "ML_sn87075048_18980922e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3921,
+   "ocr_real_words": 0.858,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.862,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_delta_ver01:data:sn87075048:00237282565:1898092201:0287"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4300,
+   "ocr_real_words": 0.847,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.849,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_delta_ver01:data:sn87075048:00237282565:1898092201:0288"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2323,
+   "ocr_real_words": 0.824,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.053,
+   "ocr_q": 0.804,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_delta_ver01:data:sn87075048:00237282565:1898092201:0289"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 6092,
+   "ocr_real_words": 0.772,
+   "ocr_clean": 0.944,
+   "ocr_digits": 0.064,
+   "ocr_q": 0.745,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_delta_ver01:data:sn87075048:00237282565:1898092201:0290"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87075048_18980922_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.57,
+    0.8,
+    0.711,
+    0.996
+   ],
+   "ocr_hint": "Corrected weekly by O. C. Pleict\nCoconnuls , ,,, 7lll0\nWllllllltfi l,(n.Wlit.,o .-in.. II.\nCalifornia, perlb 18\njiinziig, largo 10\nMpdllllilu ,0i IK\nJHlbortH, l",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87075048_18980922_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.572,
+    0.469,
+    0.711,
+    0.621
+   ],
+   "ocr_hint": "LOGAN MARKETS.\nCorrected weekly by Luko Lehman.\nWHOLESALE MAKKET.\nlluylng\nApples, now, nor bl $1 25aS CO\nOranges, Italy, per box ... .\nOranges, Jamaica, per box",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00641,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
