@@ -160,7 +160,9 @@ def classify(paths, page, timeout=240, exe=None):
            "--disable-slash-commands", "--no-session-persistence", "--model", MODEL]
     env = dict(os.environ, DISABLE_PROMPT_CACHING="1")
     env.pop("FORCE_PROMPT_CACHING_5M", None)       # set by lanes.py for its readers; a one-off call never re-reads
+    t_q = time.time()
     with CALLS:
+        t_c = time.time()
         try:
             r = subprocess.run(cmd, input=msg, capture_output=True, text=True, encoding="utf-8", errors="replace",
                                timeout=timeout, env=env, cwd=_neutral())
@@ -168,6 +170,8 @@ def classify(paths, page, timeout=240, exe=None):
             return _fail(f"timeout: no answer from `{os.path.basename(exe)} --model {MODEL}` in {timeout} s")
         except OSError as e:
             return _fail(f"cannot run {exe}: {type(e).__name__}: {e}")
+        finally:
+            _stat("haiku", queued=round(t_c - t_q, 2), call=round(time.time() - t_c, 2), page=page.get("page_seq"))
     res = None
     for line in r.stdout.splitlines():
         try:
@@ -195,6 +199,14 @@ def classify(paths, page, timeout=240, exe=None):
             "confidence": v.get("confidence"), "cost_usd": round(res.get("total_cost_usd") or 0.0, 5),
             "tokens": sum(u.get(k) or 0 for k in ("input_tokens", "cache_creation_input_tokens",
                                                   "cache_read_input_tokens", "output_tokens"))}
+
+
+def _stat(kind, **kw):
+    """preparation profiling (off unless LOC_RATE_STATS is set): through loc_rate.stat, loaded with the fetcher"""
+    try:
+        _fetcher().loc_rate.stat(kind, **kw)
+    except Exception:
+        pass
 
 
 def last_failure():
@@ -236,10 +248,14 @@ def screen_issue(P, W, pages=None, jobs=4):
     todo = [pg for pg in prm["pages"] if pg["page_seq"] in want and pg["page_seq"] not in have]
 
     errors = {}
+    ptag = getattr(threading.current_thread(), "prep_tag", None)
 
     def one(pg):
+        threading.current_thread().prep_tag = ptag      # the issue being prepared (profiling, loc_rate.stat)
         try:
+            t0 = time.time()
             paths = page_views(pg, pages_dir)
+            _stat("screen_image", s=round(time.time() - t0, 2), ok=bool(paths), page=pg["page_seq"])
             if not paths:
                 errors[pg["page_seq"]] = "page image not fetched (Hugging Face and loc.gov)"
                 return pg["page_seq"], None

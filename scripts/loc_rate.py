@@ -82,9 +82,32 @@ def _reserve(k, gap, min_start=0.0):
     return slot - now
 
 
+# ---------------------------------------------------------------- preparation profiling (feeder.py)
+# With LOC_RATE_STATS=<file> every LoC request reserved here (and the other events the feeder's preparation reports
+# through stat(): staged-image hits, Haiku calls, stage times) is appended to that file as one JSON line, tagged with
+# the issue being prepared: the thread's `prep_tag` (feeder.py pre() sets it) or LOC_RATE_TAG (its subprocesses).
+# Off unless set (feeder.py `run --profile` sets it); scripts/markets/prep_profile.py sums the file up.
+def tag():
+    import threading
+    return getattr(threading.current_thread(), "prep_tag", None) or os.environ.get("LOC_RATE_TAG") or None
+
+
+def stat(kind, **kw):
+    f = os.environ.get("LOC_RATE_STATS")
+    if not f:
+        return
+    try:
+        line = json.dumps({"t": round(time.time(), 3), "k": kind, "tag": tag(), "pid": os.getpid(), **kw}) + "\n"
+        with open(f, "a", encoding="utf-8") as fh:
+            fh.write(line)
+    except Exception:
+        pass
+
+
 def wait(url):
     k = service(url)
     d = _reserve(k, GAP[k])
+    stat("loc", svc=k, wait=round(max(0.0, d), 3))
     if d > 0:
         time.sleep(d)
 

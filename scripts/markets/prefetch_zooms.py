@@ -51,8 +51,23 @@ def _shrink(path):
         pass        # a full-size image is still fine
 
 
+def _env():
+    """the subprocess's environment, with the issue being prepared (profiling: loc_rate.stat, LOC_RATE_TAG)"""
+    import threading
+    t = getattr(threading.current_thread(), "prep_tag", None)
+    return dict(os.environ, LOC_RATE_TAG=t) if t else None
+
+
+def _stat(kind, **kw):
+    try:
+        _tiles().loc_rate.stat(kind, **kw)
+    except Exception:
+        pass
+
+
 def _run(args):
-    r = subprocess.run([sys.executable, "-I", str(FETCH), *args], capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=900)
+    r = subprocess.run([sys.executable, "-I", str(FETCH), *args], capture_output=True, text=True, encoding="utf-8",
+                       errors="replace", timeout=900, env=_env())
     return r.stdout.strip().splitlines()[-1] if r.returncode == 0 and r.stdout.strip() else ""
 
 
@@ -204,11 +219,16 @@ def _tiles_of(z):
 
 def fetch_box(page, page_id, box, P, pages):
     """one zoom of a page (staged on Hugging Face, else from LoC), shrunk to SCALE; its path or None"""
+    import time
+    t0 = time.time()
     zp = _staged(page, box, pages) if page else None
+    src = "staged"
     if not zp:
+        src = "loc"
         line = _run(["--zoom", page_id, *map(str, box), str(P), pages])
         m = re.match(r"(\S+\.jpg)\s+\(scale", line)
         zp = m.group(1) if m else None
+    _stat("zoom", src=src, s=round(time.time() - t0, 2), ok=bool(zp))
     if not zp or not os.path.exists(zp):
         return None
     _shrink(zp)
@@ -248,8 +268,12 @@ def prefetch(P, W):
         if not pid:
             return None
         ov = os.path.join(pages, pid, "overview.jpg")
+        import time
+        t0, src = time.time(), "cached" if os.path.exists(ov) else "staged"
         if not (os.path.exists(ov) or _staged(by_id[pid], None, pages)):
+            src = "loc"
             _run(["--overview-only", "--only", pid, str(P), pages])
+        _stat("overview", src=src, s=round(time.time() - t0, 2), ok=os.path.exists(ov))
         if not os.path.exists(ov):
             return None
         _shrink(ov)

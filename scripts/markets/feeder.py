@@ -27,7 +27,7 @@ How the coordinating Claude session uses it (from the repository root):
      that stopped); scripts/lanes.py runs it when it ends its lanes, and a lane runs it when its CLI's login failed.
 State lives in work/market-feed/<name>/ in the repository (state.json, log.txt; not committed).
 """
-import argparse, collections, concurrent.futures, contextlib, datetime as dt, json, os, random, re, shutil, subprocess, sys, time
+import argparse, collections, concurrent.futures, contextlib, datetime as dt, json, os, random, re, shutil, subprocess, sys, threading, time
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import prefetch_zooms  # noqa: E402  pre-fetched zooms and the compact reader prompt
@@ -75,6 +75,7 @@ SUBMIT_EVERY = float(os.environ.get("MARKET_SUBMIT_EVERY", "150"))   # else when
 # re-writes the lane's whole context (~13k tokens) on the next turn; measured on 2026-12-08, 376 of 449 turns after
 # a wait of 300 s or more missed the cache, none after a wait under 300 s. 240 s leaves room for the turn itself.
 WAIT_CAP = int(os.environ.get("MARKET_WAIT_CAP", "240"))
+LOOKAHEAD = int(os.environ.get("MARKET_LOOKAHEAD", "0"))   # issues kept ready at least (default 2 x width; profiling)
 T0 = time.time()         # when this command started
 STATUS_CHECK_EVERY = 60  # seconds between `queue.py status` runs (they rebuild the dashboard when it is 5 minutes old)
 
@@ -110,6 +111,43 @@ def _loc_rate():
         spec.loader.exec_module(m)
         _LR["m"] = m
     return _LR["m"]
+
+
+def stat(kind, **kw):
+    """one profiling event (feeder `run` with MARKET_PREP_PROFILE=1; scripts/loc_rate.py stat(), prep_profile.py)"""
+    _loc_rate().stat(kind, **kw)
+
+
+def profile_on(d):
+    """MARKET_PREP_PROFILE=1: every process of this feeder (run, next/finish, prelocate, zoom fetches) appends its
+    profiling events to <feeder dir>/prep_stats.jsonl (scripts/markets/prep_profile.py sums it up)"""
+    if os.environ.get("MARKET_PREP_PROFILE") == "1" and not os.environ.get("LOC_RATE_STATS"):
+        os.environ["LOC_RATE_STATS"] = str(d / "prep_stats.jsonl")
+    return bool(os.environ.get("LOC_RATE_STATS"))
+
+
+class Stages:
+    """Seconds spent in each preparation stage of one issue (profiling): `with st("screen"): ...`, then st.done()."""
+    ACTIVE = collections.Counter()      # stage -> issues in it right now (the profiling sampler reads it)
+    _L = threading.Lock()
+
+    def __init__(self, tid):
+        self.tid, self.t0, self.s = tid, time.time(), {}
+
+    @contextlib.contextmanager
+    def __call__(self, name):
+        t = time.time()
+        with Stages._L:
+            Stages.ACTIVE[name] += 1
+        try:
+            yield
+        finally:
+            with Stages._L:
+                Stages.ACTIVE[name] -= 1
+            self.s[name] = round(self.s.get(name, 0.0) + time.time() - t, 2)
+
+    def done(self, **kw):
+        stat("issue", issue=self.tid, total=round(time.time() - self.t0, 2), stages=self.s, **kw)
 
 
 def _lock_file(f):
@@ -522,6 +560,19 @@ def cmd_run(a):
     s["start_meter"] = lim
     s.pop("idle_stop", None)
     save(d, s)
+    if profile_on(d):
+        def sampler():      # every 5 s: issues ready / handed out, issues in each stage, Haiku calls running
+            while True:
+                try:
+                    x = load(d) or {}
+                    with Stages._L:
+                        act = {k: v for k, v in Stages.ACTIVE.items() if v}
+                    stat("sample", ready=len(x.get("ready") or []), handed=len(x.get("handed") or {}), stages=act,
+                         haiku=int(os.environ.get("MARKET_SCREEN_CALLS", "12")) - haiku_screen.CALLS._value)
+                except Exception:
+                    pass
+                time.sleep(5)
+        threading.Thread(target=sampler, daemon=True).start()
     log(d, f"feeder started: budget {a.budget}" + (f"; run budget {budget_note(s['limit'])}" if s.get("limit") else "")
            + f"; {s.get('pace_note')}")
     if disk_guard.keep_cache():
@@ -666,7 +717,7 @@ def cmd_run(a):
             if w and w != s["width"]:          # lanes.py --auto changed how many lanes may run
                 with locked(d):
                     s = load(d); s["width"] = w; s["pace_note"] = f"width {w} (scripts/lanes.py --auto)"; save(d, s)
-        lookahead = max(4, 2 * s["width"])
+        lookahead = max(4, 2 * s["width"], LOOKAHEAD)
         if len(s["ready"]) >= lookahead:
             if s.get("empties_pending") and not fills:
                 submit_readings(a.who, d)
@@ -978,8 +1029,11 @@ def fill(who, notes, d, pre_times, chunk=CLAIM_CHUNK):
     # while this machine's Haiku screen keeps failing, take no second readings: many are re-reads of issues called empty
     # on the OCR alone (queue.py reopened_hits), and here they would get the same OCR-only verdict again
     nrr = ("--no-rereads",) if _SCREEN_RUN["fails"] >= SCREEN_ALARM else ()
+    t_claim = time.time()
     r = q("claim", "--who", who, "--type", "market_local", "--batch", str(chunk), *(("--prefer", str(pf)) if pf else ()),
           *nrr, timeout=CLAIM_TIMEOUT)
+    stat("claim", s=round(time.time() - t_claim, 1), asked=chunk, rc=r.returncode,
+         got=len(re.findall(r'"claimed":', r.stdout or "")))
     for line in (r.stderr or "").splitlines():
         if line.startswith("SKIP-SCREEN WARNING"):      # queue.py: too many skip-screen reads find no local prices
             log(d, line.strip())
@@ -1001,10 +1055,13 @@ def fill(who, notes, d, pre_times, chunk=CLAIM_CHUNK):
 
     def pre(t):
         t0 = time.time()
+        threading.current_thread().prep_tag = t["claimed"]     # profiling: LoC requests are counted per issue
+        st = Stages(t["claimed"])
         P, W = t["params"]["params_file"], t["params"]["workdir"]
         try:
             prm = json.load(open(P, encoding="utf-8"))
-            rec = bulk_record(t["claimed"].removesuffix("_R"), prm["pages"][0].get("batch", ""))
+            with st("bulk"):
+                rec = bulk_record(t["claimed"].removesuffix("_R"), prm["pages"][0].get("batch", ""))
         except Exception:
             rec = None
         if rec:      # pre-located from the bulk OCR: no loc.gov request at all; zooms use the IIIF address directly
@@ -1028,21 +1085,32 @@ def fill(who, notes, d, pre_times, chunk=CLAIM_CHUNK):
                                       "source": "bulk OCR"}, "notes": None}, open(out, "w", encoding="utf-8"), indent=1)
             pr = subprocess.CompletedProcess([], 0, "bulk", "")
         else:
-            pr = subprocess.run([sys.executable, "-I", str(ROOT / "scripts/markets/prelocate.py"), P, W],
-                                capture_output=True, text=True, encoding="utf-8", errors="replace")
+            with st("live_ocr"):
+                pr = subprocess.run([sys.executable, "-I", str(ROOT / "scripts/markets/prelocate.py"), P, W],
+                                    capture_output=True, text=True, encoding="utf-8", errors="replace",
+                                    env=dict(os.environ, LOC_RATE_TAG=t["claimed"]))
         zooms = None
         if pr.returncode == 0:
-            reg = page_filter(t["claimed"], json.load(open(os.path.join(W, "regions.json"), encoding="utf-8")))
-            reg = spot_filter(t["claimed"], reg, json.load(open(P, encoding="utf-8")))
-            reg = distant_filter(t["claimed"], reg, json.load(open(P, encoding="utf-8")), W)
-            reg = screen_filter(t["claimed"], reg, P, W)
+            with st("filters"):
+                reg = page_filter(t["claimed"], json.load(open(os.path.join(W, "regions.json"), encoding="utf-8")))
+                reg = spot_filter(t["claimed"], reg, json.load(open(P, encoding="utf-8")))
+                reg = distant_filter(t["claimed"], reg, json.load(open(P, encoding="utf-8")), W)
+            with st("screen"):
+                reg = screen_filter(t["claimed"], reg, P, W)
             json.dump(reg, open(os.path.join(W, "regions.json"), "w", encoding="utf-8"), indent=1)
             if reg["regions"] or reg.get("pages_without_ocr"):
                 # every zoom the reader needs, fetched now at no model cost; None: the reader fetches its own
-                try:
-                    zooms = prefetch_zooms.prefetch(P, W)
-                except Exception:
-                    zooms = None
+                with st("zooms"):
+                    try:
+                        zooms = prefetch_zooms.prefetch(P, W)
+                    except Exception:
+                        zooms = None
+        try:
+            st.done(source="bulk" if rec else "live", ok=pr.returncode == 0, zooms=len(zooms or []),
+                    flagged=bool(pr.returncode == 0 and (reg["regions"] or reg.get("pages_without_ocr"))),
+                    pages=len(prm["pages"]))
+        except Exception:
+            pass
         return t, pr, time.time() - t0, zooms
 
     # several issues at once: the shared limiter (scripts/loc_rate.py) keeps the whole machine under loc.gov's limits
@@ -1072,6 +1140,7 @@ def fill(who, notes, d, pre_times, chunk=CLAIM_CHUNK):
             with locked(d):
                 s = load(d)
                 s["ready"].append({"task_id": tid, "params_file": P, "workdir": W, "regions": len(reg["regions"]),
+                                   "ready_at": round(time.time(), 1),
                                    "pages_without_ocr": reg.get("pages_without_ocr") or [],
                                    "zooms": [{k: z[k] for k in ("path", "page_seq", "page_id", "box", "kind")}
                                              for z in zooms] if zooms else None})
@@ -1175,6 +1244,12 @@ def cmd_next(a):
         for it in give:
             s["handed"][it["task_id"]] = {**it, "at": now().isoformat()}
         save(d, s)
+    if profile_on(d):
+        for it in give:      # how long the issue waited for a lane; how long this lane waited for an issue
+            stat("handoff", issue=it["task_id"], ready_wait=round(time.time() - it.get("ready_at", time.time()), 1),
+                 lane_wait=round(time.time() - T0, 1))
+        if not give:
+            stat("handoff", issue=None, lane_wait=round(time.time() - T0, 1))
     print(f"WIDTH {s['width']} | running {running} | starting {len(give)} | ready {len(s['ready'])} | "
           f"read {len(s['finished'])} | empty {s['empty_done']} | {s.get('pace_note', '')}")
     for it in give:

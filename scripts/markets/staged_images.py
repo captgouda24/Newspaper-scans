@@ -15,6 +15,8 @@ downloads in a background thread into the Hugging Face cache; until it is comple
 straight out of the tar (an index of member offsets per shard), nothing is extracted. MARKET_STAGED_IMAGES=0 turns it off.
 """
 import io, json, os, sys, tarfile, threading, time
+sys.path.append(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))  # appended: scripts/queue.py must not shadow Python's queue
+import loc_rate  # noqa: E402  only its stat() (preparation profiling, off unless LOC_RATE_STATS is set)
 
 REPO = "captgouda24/newspaper-ads-data"
 PREFIX = "market_local/page_images/"
@@ -60,7 +62,9 @@ def _manifests(batch):
 def _fetch_tar(shard):
     """Download the shard's tar (background thread) and index its members."""
     try:
+        t0 = time.time()
         path = _dl(shard + ".tar")
+        loc_rate.stat("hf_tar", shard=shard, s=round(time.time() - t0, 1), mb=round(os.path.getsize(path) / 1e6, 1))
         with tarfile.open(path) as t:
             index = {m.name: (m.offset_data, m.size) for m in t.getmembers() if m.isfile()}
         _TAR[shard] = {"path": path, "index": index}
@@ -83,6 +87,7 @@ def page_image(page):
             _BATCH[batch] = (time.time(), pages)
         hit = (pages or {}).get((page["lccn"], page["pub_date"], int(page.get("edition") or 1), int(page["page_seq"])))
         if not hit:
+            loc_rate.stat("staged", hit=False, why="not staged" if pages else "no manifest")
             return None
         shard, name = hit
         if shard not in _TAR:
@@ -90,6 +95,7 @@ def page_image(page):
             threading.Thread(target=_fetch_tar, args=(shard,), daemon=True).start()
         tar = _TAR[shard]
     if name not in (tar.get("index") or {}):
+        loc_rate.stat("staged", hit=False, why="tar downloading")
         return None
     off, size = tar["index"][name]
     try:
@@ -99,6 +105,7 @@ def page_image(page):
             f.seek(off)
             im = Image.open(io.BytesIO(f.read(size)))
             im.load()
+        loc_rate.stat("staged", hit=True)
         return im
     except Exception:
         return None
