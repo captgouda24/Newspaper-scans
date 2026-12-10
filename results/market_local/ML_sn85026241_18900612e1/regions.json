@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn85026241_18900612e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7758,
+   "ocr_real_words": 0.913,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.914,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775307:1890061201:0138"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 9092,
+   "ocr_real_words": 0.926,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.921,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775307:1890061201:0139"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6659,
+   "ocr_real_words": 0.91,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.913,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775307:1890061201:0140"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8692,
+   "ocr_real_words": 0.912,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.057,
+   "ocr_q": 0.916,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775307:1890061201:0141"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026241_18900612_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.489,
+    0.753,
+    0.619,
+    0.918
+   ],
+   "ocr_hint": "duck eggs, 17c; goose eggs, 30c.\nFKL'ITS-Strawberries, 1015c per box;\ngooseberries, 1.00 per bushel box.\nPOl'LTRY Live chickens, 5Ui&1jc per pair;\ndressed, 14tt",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn85026241_18900612_e1_s02",
+    "box": [
+     0.489,
+     0.563,
+     0.619,
+     0.659
+    ],
+    "ocr_hint": "THE MARKETS.\nNew York Money Market.\nNEW YORK, June 10.",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}
