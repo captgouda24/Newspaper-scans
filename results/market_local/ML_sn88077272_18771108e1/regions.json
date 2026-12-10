@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn88077272_18771108e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8194,
+   "ocr_real_words": 0.406,
+   "ocr_clean": 0.862,
+   "ocr_digits": 0.09,
+   "ocr_q": 0.358,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00280774844:1877110801:0556"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6731,
+   "ocr_real_words": 0.884,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.88,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00280774844:1877110801:0557"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7296,
+   "ocr_real_words": 0.452,
+   "ocr_clean": 0.836,
+   "ocr_digits": 0.079,
+   "ocr_q": 0.386,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00280774844:1877110801:0558"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 8511,
+   "ocr_real_words": 0.85,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.84,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00280774844:1877110801:0559"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88077272_18771108_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.853,
+    0.851,
+    0.959,
+    0.936
+   ],
+   "ocr_hint": "Countiv Produce, ;",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88077272_18771108_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.496,
+    0,
+    0.627,
+    0.338
+   ],
+   "ocr_hint": "ter, II 31ai 23. Corn, western mixed,\nBye, ajsaijtc. uau, mixed, 22 e 26c Bulk meats:\nShoulders, 64'c; clear rib sides, 7c. 8weet-pickled\nnams, uguc. ura, prime",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn88077272_18771108_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.496,
+    0.189,
+    0.626,
+    0.318
+   ],
+   "ocr_hint": "ordinary to fair steers, 88c ; common cattle.\n7(38!e. : Texas. Cherokee and Colorado steers. 7(38c.\nHogs Philadelphia hogs, quotable at t logs 25\n100 lbs.; Bost",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn84027670_18760727e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4964,
+   "ocr_real_words": 0.762,
+   "ocr_clean": 0.933,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.726,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_funston_ver01:data:sn84027670:00237283375:1876072701:0399"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4570,
+   "ocr_real_words": 0.796,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.772,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_funston_ver01:data:sn84027670:00237283375:1876072701:0400"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5520,
+   "ocr_real_words": 0.854,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.835,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_funston_ver01:data:sn84027670:00237283375:1876072701:0401"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9864,
+   "ocr_real_words": 0.401,
+   "ocr_clean": 0.913,
+   "ocr_digits": 0.406,
+   "ocr_q": 0.374,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_funston_ver01:data:sn84027670:00237283375:1876072701:0402"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027670_18760727_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.179,
+    0.342,
+    0.367,
+    0.446
+   ],
+   "ocr_hint": "TnE EN0EM0DS WASTAGE of grain, so innUabU nciir 5\ntcith other styles of Threshers, can bo SAVED by this eh! nwqr 5 13 3\nImproved Slachino, titJTicicr.t, on ever",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

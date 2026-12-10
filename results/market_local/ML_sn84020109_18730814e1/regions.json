@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn84020109_18730814e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7610,
+   "ocr_real_words": 0.885,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.865,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237280532:1873081401:0041"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7860,
+   "ocr_real_words": 0.898,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.885,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237280532:1873081401:0042"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 6452,
+   "ocr_real_words": 0.872,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.846,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237280532:1873081401:0043"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10907,
+   "ocr_real_words": 0.894,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.883,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237280532:1873081401:0044"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020109_18730814_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.01,
+    0.622,
+    0.136,
+    0.845
+   ],
+   "ocr_hint": "Dried Apples, 810 cUs.\nRice,1012cts.\nChocse, N. Y. Factory, 20 cts.\nNaw York Salt, 3,50.\nOhio ltlvci Salt, 33,25. t\nSyrup, golden, S1.00.\nCoal Oil. 3.5 els.\nMac",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020109_18730814_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.711,
+    0.616,
+    0.844,
+    0.795
+   ],
+   "ocr_hint": "Produce niid vegetables wanted by\nStevenson & Cross.\nH.S. Carter's8patent bed lounges at\nJ. It. Roy's.\nBY THE KIT OR BARREL.\nCodfish,\nWbltefieb,\nMackerel,\nTrout",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020109_18730814_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.525,
+    0.556,
+    0.66,
+    0.702
+   ],
+   "ocr_hint": "done and prices paid.\nand grounds :\nthousand dollars.\nbridge, seven thousand dollars.\nfifteen thousand dollars; for refurnishing same,\nten thousand dollars ; fo",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

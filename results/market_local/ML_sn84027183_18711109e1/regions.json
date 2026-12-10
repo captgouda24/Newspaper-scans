@@ -1,0 +1,125 @@
+{
+ "issue": "ML_sn84027183_18711109e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 4393,
+   "ocr_real_words": 0.828,
+   "ocr_clean": 0.923,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.781,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_flareon_ver02:data:sn84027183:00279528979:1871110901:0952"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3994,
+   "ocr_real_words": 0.79,
+   "ocr_clean": 0.886,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.715,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_flareon_ver02:data:sn84027183:00279528979:1871110901:0953"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3914,
+   "ocr_real_words": 0.78,
+   "ocr_clean": 0.899,
+   "ocr_digits": 0.052,
+   "ocr_q": 0.717,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_flareon_ver02:data:sn84027183:00279528979:1871110901:0954"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4204,
+   "ocr_real_words": 0.847,
+   "ocr_clean": 0.937,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.811,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_flareon_ver02:data:sn84027183:00279528979:1871110901:0955"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027183_18711109_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.603,
+    0.131,
+    0.77,
+    0.248
+   ],
+   "ocr_hint": "Wheat, G2S,IX)0 bushels corn, 394,500\nbu. oats, ,231,900 bu. rye, 115,000\nbu. barley, 260,100. total of grain,\n1,I$:U,3ik bu. Pork, 6,000 bbls lanl,\n4.00(1 tier",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "page_id": "sn84027183_18711109_e1_s01",
+    "box": [
+     0.152,
+     0.511,
+     0.468,
+     0.702
+    ],
+    "ocr_hint": "In Chicago market on Gfh Inst., OT\nper iMily Register's report, hogs:t|ie Greets one night, was halted\nfairly active, $3.7o (/, for fair toi jjy youljg student ",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

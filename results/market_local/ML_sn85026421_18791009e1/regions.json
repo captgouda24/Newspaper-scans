@@ -1,0 +1,125 @@
+{
+ "issue": "ML_sn85026421_18791009e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4851,
+   "ocr_real_words": 0.383,
+   "ocr_clean": 0.899,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.352,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1879100901:0518"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3107,
+   "ocr_real_words": 0.84,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.825,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1879100901:0519"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9155,
+   "ocr_real_words": 0.889,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.888,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1879100901:0520"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3493,
+   "ocr_real_words": 0.77,
+   "ocr_clean": 0.938,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.738,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1879100901:0521"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026421_18791009_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.374,
+    0.02,
+    0.594,
+    0.158
+   ],
+   "ocr_hint": ".'\"'.' (Corrected. wk!y.)\n\" ' Baldwin, Mich... Oct 0, 1879.\nFlour per bbi;.... ' 4 60 ($600\nWheat per bushel.......... Hi (S WU3\nrotutoes, new ........... ; au ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn85026421_18791009_e1_s02",
+    "box": [
+     0.855,
+     0.524,
+     0.965,
+     0.64
+    ],
+    "ocr_hint": "DETROIT MARKETS\nbUU branda .5 25(85 W\nPatenta. 008 W\nLow zradea 2 7503 25\nRy. ..8 75 25\nNo. 1 whiU 1 1041 IT\nAmber 1 05 VI 16",
+    "distant_cities": [
+     "detroit"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
