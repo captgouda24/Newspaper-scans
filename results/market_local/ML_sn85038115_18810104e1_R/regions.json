@@ -1,0 +1,119 @@
+{
+ "issue": "ML_sn85038115_18810104e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7515,
+   "ocr_real_words": 0.67,
+   "ocr_clean": 0.948,
+   "ocr_digits": 0.324,
+   "ocr_q": 0.648,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027406:1881010401:0388"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8309,
+   "ocr_real_words": 0.806,
+   "ocr_clean": 0.944,
+   "ocr_digits": 0.069,
+   "ocr_q": 0.777,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027406:1881010401:0389"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 6542,
+   "ocr_real_words": 0.823,
+   "ocr_clean": 0.942,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.792,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027406:1881010401:0390"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6165,
+   "ocr_real_words": 0.702,
+   "ocr_clean": 0.936,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.671,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027406:1881010401:0391"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18810104_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.493,
+    0.536,
+    0.619,
+    0.702
+   ],
+   "ocr_hint": "WoolsfiIil Produce rlaritet.\nCOBBBCTCD WEEKLY BT V. 8CHVIIiC\"BB. JB.\nMonday, Jan. 3, 1880 ,\nFlour, per barrel...... ... ..$5 005 50\nFlour pei hundred 2 75\nWheat",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18810104_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.494,
+    0.752,
+    0.624,
+    0.983
+   ],
+   "ocr_hint": "Jan. 3. Cattle 2a3o per pound;\nSheep 3a4o per pound. Hogs 3fd4o per\npound gross.\n. CinclunaCI.\nDc 30 Flotir 4 60a6 00 ; Wheat\n00a! 05 ; Corn 43c ; Oats 36c ; By",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00349,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
