@@ -1,0 +1,121 @@
+{
+ "issue": "ML_sn85038088_18750312e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9672,
+   "ocr_real_words": 0.949,
+   "ocr_clean": 0.999,
+   "ocr_digits": 0.003,
+   "ocr_q": 0.968,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028903:1875031201:0305"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 9418,
+   "ocr_real_words": 0.926,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.933,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028903:1875031201:0306"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6731,
+   "ocr_real_words": 0.881,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.878,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028903:1875031201:0307"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6662,
+   "ocr_real_words": 0.877,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.874,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028903:1875031201:0308"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038088_18750312_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.646,
+    0.687,
+    0.761,
+    0.813
+   ],
+   "ocr_hint": "at 77c on track. Holders firm on Grain.\nReceipts of cattle including 25 cars re reported -\nactive and weak at yesterday's price.\nRece:pts Sheep and Lamb 4,200 h",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038088_18750312_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.646,
+    0.436,
+    0.762,
+    0.646
+   ],
+   "ocr_hint": "Timothy Bkkd 8.00\nFlax Seed 1.25\nClover 6eed . . 00\nof Cattle for four days past, is 233 cars\nagainst 119 cars, for the same time last\nweek, an increase of 113 ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00465,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

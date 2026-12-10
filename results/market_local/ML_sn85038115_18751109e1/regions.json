@@ -1,0 +1,119 @@
+{
+ "issue": "ML_sn85038115_18751109e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7748,
+   "ocr_real_words": 0.882,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.869,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602742A:1875110901:0404"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 8676,
+   "ocr_real_words": 0.849,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.053,
+   "ocr_q": 0.825,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602742A:1875110901:0405"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7480,
+   "ocr_real_words": 0.767,
+   "ocr_clean": 0.94,
+   "ocr_digits": 0.052,
+   "ocr_q": 0.736,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602742A:1875110901:0406"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5167,
+   "ocr_real_words": 0.839,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.818,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602742A:1875110901:0407"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18751109_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.692,
+    0.507,
+    0.966,
+    0.988
+   ],
+   "ocr_hint": "WOODSFIELD PRODoCW MARKET\nWheat per budhel.'.,... ,.. 25\nFlout per barrel.\".: v.;ii...i.i....;.... 8,50\nand betore\nFlour per hundred: 4,25\nBarley 1 \" ;- 1,00 Co",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18751109_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.827,
+    0.112,
+    0.955,
+    0.241
+   ],
+   "ocr_hint": "Keir York Cattle Market X\ni BEEVES Ordinary to strictly prime\nnative steers QCic: a few, extras'..\n13e; dry cows l7c;' ordinary 'trf\ngood Texans and laerokee ca",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00382,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
