@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn86079037_18720124e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5340,
+   "ocr_real_words": 0.809,
+   "ocr_clean": 0.946,
+   "ocr_digits": 0.056,
+   "ocr_q": 0.781,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_kent_ver02:data:sn86079037:00280774893:1872012401:0648"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5421,
+   "ocr_real_words": 0.807,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.782,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_kent_ver02:data:sn86079037:00280774893:1872012401:0649"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6475,
+   "ocr_real_words": 0.714,
+   "ocr_clean": 0.933,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.68,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_kent_ver02:data:sn86079037:00280774893:1872012401:0650"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4962,
+   "ocr_real_words": 0.642,
+   "ocr_clean": 0.904,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.593,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_kent_ver02:data:sn86079037:00280774893:1872012401:0651"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn86079037_18720124_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.272,
+    0.739,
+    0.417,
+    0.993
+   ],
+   "ocr_hint": "Tea, Imperial . . . .$1,251,80\n4\n\" Jpan ....$1,40\nCandles, hard prossod 20\nFlour, per bbl $7,00\nButter.. ......... 20\nLard 8\nEggs ,.r 20\nCheese 20 Bacon, aide v",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

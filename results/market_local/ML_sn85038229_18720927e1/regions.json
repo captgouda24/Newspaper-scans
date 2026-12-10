@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn85038229_18720927e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8043,
+   "ocr_real_words": 0.894,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.888,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775800:1872092701:0373"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2731,
+   "ocr_real_words": 0.799,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.78,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775800:1872092701:0374"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4721,
+   "ocr_real_words": 0.789,
+   "ocr_clean": 0.937,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.755,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775800:1872092701:0375"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8335,
+   "ocr_real_words": 0.72,
+   "ocr_clean": 0.889,
+   "ocr_digits": 0.056,
+   "ocr_q": 0.653,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775800:1872092701:0376"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038229_18720927_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.742,
+    0.15,
+    0.865,
+    0.281
+   ],
+   "ocr_hint": "Tallow perib it j ieathers per lb.. ...,74c\nKetau 9c Beeswasperlb ......30\nWholesale, 7a Wool perib He\nGRAIN.\ni\nCorn 3M I Bys 60c\nOats, 2ba2M\nSEEDS and HAY.\nTim",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn87076794_18710427e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12057,
+   "ocr_real_words": 0.858,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.843,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775125:1871042701:0164"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 10158,
+   "ocr_real_words": 0.883,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.876,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775125:1871042701:0165"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8398,
+   "ocr_real_words": 0.888,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.884,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775125:1871042701:0166"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7193,
+   "ocr_real_words": 0.813,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.79,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775125:1871042701:0167"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076794_18710427_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.482,
+    0,
+    0.592,
+    0.278
+   ],
+   "ocr_hint": "TIFFIN MARKETS.\nCORRECTED WEEKLY BY BUSINESS MEN.\nAPPLES-grpn per btuh 75 to so\nApples, dried, per\nBkeswax\nBCTTER Iu lo\nCor Mui, per lb.\nyjam. per aox .\nFeather",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076794_18710427_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.662,
+    0.655,
+    0.772,
+    0.781
+   ],
+   "ocr_hint": "COUNTRY PRODUCE\nLIXBl KU AST B1TIM OIEESE.\nWith whleh I eaa, supply saloons at raa,\nsonable rates.\nRemember the place, No. 3 Gross' Block,\n1M ii ina vr i nanti'",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076794_18710427_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.03,
+    0.567,
+    0.137,
+    0.707
+   ],
+   "ocr_hint": "Produce da finest Cookery known to\nScience J mates all articles taon, tender,\nIl;ht and dollcionj ; saves cao-tiird the\nfehartcning; takes less to Co tha wort; ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

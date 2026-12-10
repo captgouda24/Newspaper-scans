@@ -1,0 +1,150 @@
+{
+ "issue": "ML_sn87076794_18710112e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11473,
+   "ocr_real_words": 0.883,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.873,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775125:1871011201:0106"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 8,
+   "ocr_words": 12229,
+   "ocr_real_words": 0.902,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.898,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775125:1871011201:0107"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8446,
+   "ocr_real_words": 0.857,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.06,
+   "ocr_q": 0.836,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775125:1871011201:0108"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7707,
+   "ocr_real_words": 0.874,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.872,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775125:1871011201:0109"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076794_18710112_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.574,
+    0.286,
+    0.681,
+    0.392
+   ],
+   "ocr_hint": "Country Produce I\nRemember the place.\nMA RTIN A NEGELE,\nNo. 1 National Block. Tiffin.\nCHEAP GROCERIES !",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076794_18710112_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.592,
+    0.41,
+    0.71,
+    0.779
+   ],
+   "ocr_hint": "TIFFIN MARKETS.\nCORRECTED WEEKLY BY BUSINESS MEN.\nA ppi.es, green per bosh. 40 to 60\nApples, dried, per ft . 3C\nBeeswax ... 25(&2S\nButter 10 to 20\nCors Meal, pe",
+   "distant_hint": false,
+   "source": "local_override"
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn87076794_18710112_e1_s02",
+    "box": [
+     0.59,
+     0.272,
+     0.701,
+     0.621
+    ],
+    "ocr_hint": "FOREIGN MARKETS.\nCincinnati. Butter 20.328. Eggs 25. Ap Apples -\nples Apples 8 004 00. Dried Appfes 7S. Flour 4 25\n$(100. Wheat, Red 1 lo.o,l IS ; White 1 2U.3\n",
+    "distant_cities": [
+     "cincinnati"
+    ]
+   }
+  ],
+  "local_override": [
+   {
+    "page_seq": 2,
+    "box": [
+     0.592,
+     0.41,
+     0.71,
+     0.779
+    ],
+    "ocr_hint": "TIFFIN MARKETS.\nCORRECTED WEEKLY BY BUSINESS MEN.\nA ppi.es, green per bosh. 40 to 60\nApples, dried, per ft . 3C\nBeeswax ... 25(&2S\nButter 10 to 20\nCors Meal, pe"
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

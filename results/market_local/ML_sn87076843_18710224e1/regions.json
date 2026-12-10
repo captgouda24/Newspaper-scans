@@ -1,0 +1,125 @@
+{
+ "issue": "ML_sn87076843_18710224e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6534,
+   "ocr_real_words": 0.904,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.905,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1871022401:0204"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2804,
+   "ocr_real_words": 0.874,
+   "ocr_clean": 0.946,
+   "ocr_digits": 0.058,
+   "ocr_q": 0.845,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1871022401:0205"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5803,
+   "ocr_real_words": 0.707,
+   "ocr_clean": 0.906,
+   "ocr_digits": 0.052,
+   "ocr_q": 0.654,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1871022401:0206"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5575,
+   "ocr_real_words": 0.909,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.916,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1871022401:0207"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18710224_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.25,
+    0.836,
+    0.387,
+    0.954
+   ],
+   "ocr_hint": "Wheat V bn. I J01 3) Flour V bl.O 58a)7 50\nCorn V 100 IU 00c UU ..3(oiH)o\ndo shelled 60s Rye 70e\nBuckwheat Flour 00 Clover Seed V ba\nPork V bbl ....J(VJ'-'J\nHog",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn87076843_18710224_e1_s04",
+    "box": [
+     0.596,
+     0.106,
+     0.728,
+     0.239
+    ],
+    "ocr_hint": "THE MARKETS.\nNEW YORK, Feb. 17, 1871.\nBTtffiPCATTLBI-rl'ilr to Prime J13 so ll m\nUOU8 I.lva S.SH S 75\niTHtK\" '500 & 7 as\nOOTTON-'-MkMltaw .ISflO .i!4\nFIX)DR-axt",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

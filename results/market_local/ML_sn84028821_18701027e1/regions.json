@@ -1,0 +1,160 @@
+{
+ "issue": "ML_sn84028821_18701027e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8845,
+   "ocr_real_words": 0.927,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.924,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn84028821:00280775484:1870102701:0112"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 7496,
+   "ocr_real_words": 0.9,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.061,
+   "ocr_q": 0.894,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn84028821:00280775484:1870102701:0113"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6740,
+   "ocr_real_words": 0.892,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.881,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn84028821:00280775484:1870102701:0115"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5418,
+   "ocr_real_words": 0.837,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.816,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn84028821:00280775484:1870102701:0116"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028821_18701027_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.632,
+    0.351,
+    0.748,
+    0.485
+   ],
+   "ocr_hint": "COUNTRY PRODUCE !\nDeals largely in FKESH FISH, and always\nfceeps the best.\nKeeps a wagon in readiness to deliver what whatever -\never whatever is ordered. \"\n\"Qu",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028821_18701027_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.729,
+    0.754,
+    0.784,
+    0.837
+   ],
+   "ocr_hint": "Conntrv Produce.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028821_18701027_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.828,
+    0.738,
+    0.943,
+    0.841
+   ],
+   "ocr_hint": "Produce ami Commission Merchants,\nFlour, Grain and Mill Stuffs,\nSALT, rin.\nWHITE WATER",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028821_18701027_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.455,
+    0.009,
+    0.572,
+    0.141
+   ],
+   "ocr_hint": "CORRECTED BY\nH. & B. HERZER.\nGeneral Produce and Commission Merchants.\nGeneral Produce and Commission Merchants. OCTOBER 24 1870.\nFLOUR. -bcI- Reti. J6 00\nWHEAT",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028821_18701027_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.76,
+    0.155,
+    0.867,
+    0.245
+   ],
+   "ocr_hint": "COUNTRY PRODUCE.\nFeb. 1 1, otr. a J. SCHULKR.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028821_18701027_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.534,
+    0.355,
+    0.655,
+    0.544
+   ],
+   "ocr_hint": "Country Produce.\nA full assortment of FAMILY OROCERIES\n! very low rates.\nconstantly kept on hand and sold at\nDOTY W ASH TXG JfACJII2TJi\nThe Ilcst Washing Machih",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

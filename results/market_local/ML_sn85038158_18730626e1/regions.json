@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85038158_18730626e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8929,
+   "ocr_real_words": 0.831,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.808,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283624:1873062601:0293"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8869,
+   "ocr_real_words": 0.836,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.819,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283624:1873062601:0294"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 7,
+   "ocr_words": 7942,
+   "ocr_real_words": 0.873,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.866,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283624:1873062601:0295"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9821,
+   "ocr_real_words": 0.771,
+   "ocr_clean": 0.942,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.742,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283624:1873062601:0296"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18730626_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.633,
+    0.167,
+    0.752,
+    0.505
+   ],
+   "ocr_hint": "Flour, ewt S Sua t 15\nBnckwhest Flour, cwt... a\nCom Meal, bushel , sna as\nPotatoes, \" , Kt 13\nWhite Beans, bushel , 1 Sa t 00 Lard lis 1\nHay, ton .10 OOall 00\nS",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85038158_18730626_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.634,
+    0.064,
+    0.754,
+    0.345
+   ],
+   "ocr_hint": "Flour, ewt S Sua t 15\nBnckwhest Flour, cwt... a\nCom Meal, bushel , sna as\nPotatoes, \" , Kt 13\nWhite Beans, bushel , 1 Sa t 00 Lard lis 1\nHay, ton .10 OOall 00\nS",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

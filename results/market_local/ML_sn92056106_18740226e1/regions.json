@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn92056106_18740226e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9233,
+   "ocr_real_words": 0.725,
+   "ocr_clean": 0.928,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.688,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_jigglypuff_ver01:data:sn92056106:0027952875A:1874022601:0474"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7751,
+   "ocr_real_words": 0.819,
+   "ocr_clean": 0.94,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.787,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_jigglypuff_ver01:data:sn92056106:0027952875A:1874022601:0475"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8541,
+   "ocr_real_words": 0.65,
+   "ocr_clean": 0.884,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.587,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_jigglypuff_ver01:data:sn92056106:0027952875A:1874022601:0476"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5978,
+   "ocr_real_words": 0.661,
+   "ocr_clean": 0.891,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.601,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_jigglypuff_ver01:data:sn92056106:0027952875A:1874022601:0477"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn92056106_18740226_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.03,
+    0.358,
+    0.15,
+    0.47
+   ],
+   "ocr_hint": "cents 4th class, 1s? CCDU flour and\nmeal por barrel por cat load, 2t5.P5\noentn all grain, exoopt wheat, per\nIW pounds, per car load, 10.78 edits\nwheat, per 100 ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn92056106_18740226_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.548,
+    0.15,
+    0.668,
+    0.287
+   ],
+   "ocr_hint": "HOGS\u2014Receipts 12000 head market\nsteady 5.70(^5.90 fair to good 5.70\u00ae\n0.30 choice to extra.\nFlour\u2014Unchanged.\nWheat\u2014Quiet^No. 3 red fall, 1.43-5.\nCorn\u2014Quiet f\u00aeX@0",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

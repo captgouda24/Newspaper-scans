@@ -1,0 +1,125 @@
+{
+ "issue": "ML_sn82015484_18720808e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10415,
+   "ocr_real_words": 0.861,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.006,
+   "ocr_q": 0.864,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_allen_ver02:data:sn82015484:0029455564A:1872080801:0491"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 9581,
+   "ocr_real_words": 0.826,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.813,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_allen_ver02:data:sn82015484:0029455564A:1872080801:0492"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8373,
+   "ocr_real_words": 0.709,
+   "ocr_clean": 0.922,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.668,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_allen_ver02:data:sn82015484:0029455564A:1872080801:0493"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8646,
+   "ocr_real_words": 0.814,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.803,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_allen_ver02:data:sn82015484:0029455564A:1872080801:0494"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn82015484_18720808_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.692,
+    0.245,
+    0.836,
+    0.445
+   ],
+   "ocr_hint": "Best sample white Fall Wheat, i eallon tl 00\nBest sample red Fall Wheat. , eallun :- I 00\nBest ssmple Spring Wheat, 1 gallon 1 00\nBest sample Spring Barley , ga",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn82015484_18720808_e1_s03",
+    "box": [
+     0.297,
+     0.562,
+     0.442,
+     0.692
+    ],
+    "ocr_hint": "Hogs Higher st ft 353 4 65.\nCHICAGO MARKET.\nFloor St cadv ; extra 7 00 37 5a\nWheat Active, excited and higher; Ne. 3 spring tl 44\ncash or Angnat; tl 19 Septembe",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

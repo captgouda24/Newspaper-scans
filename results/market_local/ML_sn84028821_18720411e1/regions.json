@@ -1,0 +1,136 @@
+{
+ "issue": "ML_sn84028821_18720411e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8758,
+   "ocr_real_words": 0.884,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.86,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn84028821:00280775484:1872041101:0440"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6914,
+   "ocr_real_words": 0.877,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.868,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn84028821:00280775484:1872041101:0441"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 7456,
+   "ocr_real_words": 0.784,
+   "ocr_clean": 0.927,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.743,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn84028821:00280775484:1872041101:0442"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6193,
+   "ocr_real_words": 0.766,
+   "ocr_clean": 0.938,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.734,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn84028821:00280775484:1872041101:0443"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028821_18720411_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.537,
+    0.007,
+    0.659,
+    0.149
+   ],
+   "ocr_hint": "Millersburg Market.\nApril 10, 1872.\nFLOUU, ft bbl. Retail. -7S5 CO\nWHEAT, White cl bush, 1 60\nWHEAT. Bed. bush. 1 60\nCORX, per bush (new) -\nRTE. ' - -BARLEY,\" 6",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028821_18720411_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.251,
+    0.063,
+    0.36,
+    0.161
+   ],
+   "ocr_hint": "Home markets make prosperous farmers.\nIt has rained two ef these seven Sundays.\nt'ish hooks and garden seeds are in order;\nMoving days are nearly over. Xo one t",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028821_18720411_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.54,
+    0.809,
+    0.65,
+    0.903
+   ],
+   "ocr_hint": "Produce, Furs.Je Sheep J'elts.\nFeb. . isn.-c-.tr J. P. LARIMER.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028821_18720411_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.736,
+    0.827,
+    0.855,
+    1
+   ],
+   "ocr_hint": "Produce, Produce!\nED. BARTON &. CO.,\nGreen Front, I door East, of J. & G.\nMILLERSBUKG. Ot\nFARMERS are hereby notlOed that the uu-dei-slgned\nare rJlBt CAMI for\nl",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

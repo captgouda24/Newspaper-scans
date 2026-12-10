@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn85026241_18700428e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9450,
+   "ocr_real_words": 0.92,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.921,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775411:1870042801:0309"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11015,
+   "ocr_real_words": 0.844,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.829,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775411:1870042801:0310"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 9529,
+   "ocr_real_words": 0.818,
+   "ocr_clean": 0.943,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.788,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775411:1870042801:0311"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7897,
+   "ocr_real_words": 0.869,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.852,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775411:1870042801:0312"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026241_18700428_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.359,
+    0.54,
+    0.497,
+    0.667
+   ],
+   "ocr_hint": "Pittsburgh Produce Market.\nFrom the Pittsburgh papers of Tuesday.\n! 'ri;Jc in general laerebaadife umttnoe tairly\n!\nactive, aud wbiie Uieru a ooatfjitMal ateajy",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85026241_18700428_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.359,
+    0.743,
+    0.497,
+    0.93
+   ],
+   "ocr_hint": "FLOUli The market is exceedingly quiet,\nwesleru brands si 2b& 60 1(,r spring, and :j fill\n. : i \", ' for winter; iti 2S0tt T.i It r Deal white.\nHAY. Loose on wa",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026241_18700428_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.611,
+    0.438,
+    0.701,
+    0.547
+   ],
+   "ocr_hint": "PRODUCE,\nlUi'EENSWARE,\nNOTIONS,\nTRY US.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

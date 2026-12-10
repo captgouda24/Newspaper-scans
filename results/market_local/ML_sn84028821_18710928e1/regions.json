@@ -1,0 +1,136 @@
+{
+ "issue": "ML_sn84028821_18710928e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7963,
+   "ocr_real_words": 0.87,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.85,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn84028821:00280775484:1871092801:0321"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6286,
+   "ocr_real_words": 0.788,
+   "ocr_clean": 0.9,
+   "ocr_digits": 0.052,
+   "ocr_q": 0.725,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn84028821:00280775484:1871092801:0322"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 7960,
+   "ocr_real_words": 0.853,
+   "ocr_clean": 0.943,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.821,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn84028821:00280775484:1871092801:0323"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4043,
+   "ocr_real_words": 0.801,
+   "ocr_clean": 0.936,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.766,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn84028821:00280775484:1871092801:0324"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028821_18710928_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.142,
+    0.44,
+    0.258,
+    0.607
+   ],
+   "ocr_hint": "Produce, Furs & Sheep I'elts.\nFeb.9.l871.-25if J, p. LARIMER.\nRobebt C Maxwell. Jobs T. Maxwell.\nR.C.&J. T.MAXWELL,\nr. \"RETAILERS OF- -\nI '.Jv' W : II '\nCLOTHII",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028821_18710928_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.847,
+    0.43,
+    0.957,
+    0.529
+   ],
+   "ocr_hint": "Country Produce I\n, ..Wholf,.Tniler & Co.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028821_18710928_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.54,
+    0.025,
+    0.658,
+    0.176
+   ],
+   "ocr_hint": "TIMOTHY SEED, \" - i 50\nWHITE 11EAXS, 1 40\nPOTATOES, \" 3340\nnAV, ton, -S 009 00\nEGGS, dot, - 15\nBUTTER, (in roll) M lb. 14\nCHEESE, .- 13\nL.AK11, - ' - '\nHAMS. 10",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028821_18710928_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.54,
+    0.213,
+    0.658,
+    0.444
+   ],
+   "ocr_hint": "WHEAT So. 1 lied Winter 1,40\nXo. 2 \" 1.36\nCORN Shelled 60c\n\" Ears, on track- 53c\nOATS Xo. 1 State A . .S .89c\nRYE Xo. 2 a... . , 65c\n1I1KLEY- , I B5CWHJ\nPORK No",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

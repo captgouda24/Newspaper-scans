@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn84038485_18740709e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10120,
+   "ocr_real_words": 0.947,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.943,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84038485:00279528955:1874070901:0327"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7919,
+   "ocr_real_words": 0.936,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.94,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84038485:00279528955:1874070901:0328"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8987,
+   "ocr_real_words": 0.863,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.137,
+   "ocr_q": 0.848,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84038485:00279528955:1874070901:0329"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11633,
+   "ocr_real_words": 0.924,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.922,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84038485:00279528955:1874070901:0330"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84038485_18740709_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.229,
+    0.206,
+    0.448,
+    0.5
+   ],
+   "ocr_hint": "Liv* STOCK.\u2014Beef Cattle\u2014$11.50@12.50. Hog*\n\u2014Dressed, $7.75@7.8TH- Sheep\u2014Live\u2014$4.00\u00ae\n5.75.\nmnsAirn i choice. far.9)\nwhile wheat extra, $6.60\u00aet.90. Wheat\n\u2014No. 2 C",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84038485_18740709_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.436,
+    0.239,
+    0.553,
+    0.373
+   ],
+   "ocr_hint": "corresponding prices paid here, we quote\nthe following from the same paper:\nJapan teas were sold in caddies for |5. |5.25, -\n25, |5.25, that were never sold for",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

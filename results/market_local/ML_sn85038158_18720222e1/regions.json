@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85038158_18720222e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8462,
+   "ocr_real_words": 0.915,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.919,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283636:1872022201:0527"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8199,
+   "ocr_real_words": 0.879,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.87,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283636:1872022201:0528"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 9452,
+   "ocr_real_words": 0.784,
+   "ocr_clean": 0.937,
+   "ocr_digits": 0.118,
+   "ocr_q": 0.751,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283636:1872022201:0529"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8208,
+   "ocr_real_words": 0.775,
+   "ocr_clean": 0.934,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.74,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283636:1872022201:0530"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18720222_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.631,
+    0.787,
+    0.752,
+    0.922
+   ],
+   "ocr_hint": "Cincinnati Prices Current.\nFor tht Wek ending, TcESnat, Feb. 2o, 1872\nCarefallj Corrected froin tlu-Cltj iJallies of Tucs-\nWlieat Wliite, wiDter. tut.li. . 1 fo",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85038158_18720222_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.632,
+    0.5,
+    0.752,
+    0.635
+   ],
+   "ocr_hint": "Hillsboro Prices Current.\nCorrected Weekly by Scott A Boads, Wholesale and\nItetaii iroCers and Produce Dealers.\nFor the Week ending Wednesday, Feh. 21, 1872\nBBV",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

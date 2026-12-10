@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn83035216_18730524e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8217,
+   "ocr_real_words": 0.811,
+   "ocr_clean": 0.945,
+   "ocr_digits": 0.052,
+   "ocr_q": 0.782,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_guildenstern_ver01:data:sn83035216:00280775186:1873052401:0928"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6551,
+   "ocr_real_words": 0.657,
+   "ocr_clean": 0.902,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.605,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_guildenstern_ver01:data:sn83035216:00280775186:1873052401:0929"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7994,
+   "ocr_real_words": 0.775,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.756,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_guildenstern_ver01:data:sn83035216:00280775186:1873052401:0930"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7694,
+   "ocr_real_words": 0.638,
+   "ocr_clean": 0.904,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.589,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_guildenstern_ver01:data:sn83035216:00280775186:1873052401:0931"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83035216_18730524_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.67,
+    0.763,
+    0.823,
+    0.901
+   ],
+   "ocr_hint": "THE MARKETS.\nAshtabula Market.\nASHTABULA, May 24th 873.\nWheat-No. 1 White , I no to 8 00\n1o No. t ltvd.. 1 80 to 1 85\nConn Shelled. - M\nuo In the ear S\nOath, nu",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
