@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85026421_18851210e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4282,
+   "ocr_real_words": 0.748,
+   "ocr_clean": 0.936,
+   "ocr_digits": 0.052,
+   "ocr_q": 0.715,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669227:1885121001:0746"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 10245,
+   "ocr_real_words": 0.926,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.927,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669227:1885121001:0747"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3594,
+   "ocr_real_words": 0.361,
+   "ocr_clean": 0.933,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.344,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669227:1885121001:0748"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4193,
+   "ocr_real_words": 0.311,
+   "ocr_clean": 0.864,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.275,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669227:1885121001:0749"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026421_18851210_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.714,
+    0.83,
+    0.841,
+    0.952
+   ],
+   "ocr_hint": "still In market and dealers will take what tbcj\ncsn get for it Fresa chickens would bring 6Q\n7c; turkeys, lOQllo, and ducks and geese, 9(3\n10c per lb. No live s",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026421_18851210_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.714,
+    0.517,
+    0.842,
+    0.748
+   ],
+   "ocr_hint": "Wheat No. 1 white, spot 90c bid, 9lo\nasked ; December, 90c bid, Wc asked; May,\n98c bid, 98Wc asked; No. 2 red spot, 91c bid,\n92)ic asked; November. 91c bid, 93c",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,202 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84029385_18860211e1",
+ "pages_checked": [
+  3,
+  4,
+  5
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.57,
+    0.74,
+    0.69,
+    0.83
+   ],
+   "distant": true,
+   "heading": "THE GENERAL MARKETS.",
+   "market_place": "Kansas City",
+   "date_text": "Feb. 8.",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Kansas City",
+    "state": "KS",
+    "lat": 39.1141708,
+    "lon": -94.627457,
+    "miles": 139.5,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.57,
+    0.83,
+    0.69,
+    0.87
+   ],
+   "distant": true,
+   "heading": "ST. LOUIS.",
+   "market_place": "St. Louis",
+   "date_text": "Feb. 8.",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Saint Louis",
+    "state": "MO",
+    "lat": 38.6272733,
+    "lon": -90.1978889,
+    "miles": 378.4,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.57,
+    0.87,
+    0.69,
+    0.92
+   ],
+   "distant": true,
+   "heading": "CHICAGO.",
+   "market_place": "Chicago",
+   "date_text": "Feb. 8.",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 542.2,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.57,
+    0.92,
+    0.69,
+    0.96
+   ],
+   "distant": true,
+   "heading": "NEW YORK.",
+   "market_place": "New York",
+   "date_text": "Feb. 8.",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 1234.3,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 5,
+   "bbox": [
+    0.44,
+    0.38,
+    0.56,
+    0.42
+   ],
+   "distant": false,
+   "heading": null,
+   "market_place": null,
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": "our market",
+     "commodity_text": "butter",
+     "grade_text": "Good",
+     "price_text": "15c",
+     "per_text": "per pound",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "our market",
+     "commodity_text": "potatoes",
+     "grade_text": null,
+     "price_text": "75c to $1.",
+     "per_text": "per bushel",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "our market",
+     "commodity_text": "apples",
+     "grade_text": "nice",
+     "price_text": "40c",
+     "per_text": "a peck",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "our market",
+     "commodity_text": "eggs",
+     "grade_text": null,
+     "price_text": "15c",
+     "per_text": "per dozen",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "our market",
+     "commodity_text": "corn",
+     "grade_text": null,
+     "price_text": "18c",
+     "per_text": "per bushel",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "our market",
+     "commodity_text": "corn meal",
+     "grade_text": null,
+     "price_text": "25c",
+     "per_text": "for 24 pounds",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Abilene",
+    "state": "KS",
+    "lat": 38.9173235,
+    "lon": -97.2139196,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 3,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "The page 5 price paragraph is running text in what appears to be a country correspondent's letter. Its heading and town are not visible in the images, so market_place is left empty. The Bert & Martin ad on page 4 asks for country produce but prints no prices."
+}
