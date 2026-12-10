@@ -1,0 +1,3992 @@
+{
+ "a_title_blue_book_register_1875_1935": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "a_title_blue_book_register_1875_1935.json.gz",
+  "kind": "title",
+  "n_docs": 2711,
+  "num_found": 2711,
+  "query": "mediatype:texts AND title:(\"blue book\" OR \"business guide\" OR \"city guide\" OR \"street guide\" OR \"householders\" OR \"business register\" OR \"residents\") AND year:[1875 TO 1935]"
+ },
+ "a_title_dir_1875_1935": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "a_title_dir_1875_1935.json.gz",
+  "kind": "title",
+  "n_docs": 11678,
+  "num_found": 11678,
+  "query": "mediatype:texts AND title:(directory OR directories OR gazetteer OR gazeteer OR gazetteers) AND year:[1875 TO 1935]"
+ },
+ "a_title_dir_noyear": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "a_title_dir_noyear.json.gz",
+  "kind": "title",
+  "n_docs": 3481,
+  "num_found": 3481,
+  "query": "mediatype:texts AND title:(directory OR directories OR gazetteer OR gazeteer OR gazetteers) AND NOT year:[* TO *]"
+ },
+ "b_subject_city_directories": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "b_subject_city_directories.json.gz",
+  "kind": "subject",
+  "n_docs": 1683,
+  "num_found": 1683,
+  "query": "mediatype:texts AND subject:(\"city directories\" OR \"city directory\" OR \"county directories\")"
+ },
+ "b_subject_directories_1875_1935": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "b_subject_directories_1875_1935.json.gz",
+  "kind": "subject",
+  "n_docs": 7038,
+  "num_found": 7038,
+  "query": "mediatype:texts AND subject:(directories OR directory OR gazetteers) AND year:[1875 TO 1935]"
+ },
+ "b_subject_directories_noyear": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "b_subject_directories_noyear.json.gz",
+  "kind": "subject",
+  "n_docs": 2064,
+  "num_found": 2064,
+  "query": "mediatype:texts AND subject:(directories OR directory OR gazetteers) AND NOT year:[* TO *]"
+ },
+ "c_state_IA": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "c_state_ia.json.gz",
+  "kind": "state",
+  "n_docs": 313,
+  "num_found": 313,
+  "query": "mediatype:texts AND (title:(\"Iowa\" OR \"Ia.\") OR subject:(\"Iowa\" OR \"Ia.\") OR coverage:(\"Iowa\" OR \"Ia.\") OR publisher:(\"Iowa\" OR \"Ia.\")) AND (title:(directory OR directories OR gazetteer OR gazeteer OR gazetteers) OR subject:(directories OR gazetteers))"
+ },
+ "c_state_IL": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "c_state_il.json.gz",
+  "kind": "state",
+  "n_docs": 1224,
+  "num_found": 1224,
+  "query": "mediatype:texts AND (title:(\"Illinois\" OR \"Ill.\" OR \"Ill\" OR \"Ills.\") OR subject:(\"Illinois\" OR \"Ill.\" OR \"Ill\" OR \"Ills.\") OR coverage:(\"Illinois\" OR \"Ill.\" OR \"Ill\" OR \"Ills.\") OR publisher:(\"Illinois\" OR \"Ill.\" OR \"Ill\" OR \"Ills.\")) AND (title:(directory OR directories OR gazetteer OR gazeteer OR gazetteers) OR subject:(directories OR gazetteers))"
+ },
+ "c_state_IN": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "c_state_in.json.gz",
+  "kind": "state",
+  "n_docs": 1408,
+  "num_found": 1408,
+  "query": "mediatype:texts AND (title:(\"Indiana\" OR \"Ind.\" OR \"Ind\") OR subject:(\"Indiana\" OR \"Ind.\" OR \"Ind\") OR coverage:(\"Indiana\" OR \"Ind.\" OR \"Ind\") OR publisher:(\"Indiana\" OR \"Ind.\" OR \"Ind\")) AND (title:(directory OR directories OR gazetteer OR gazeteer OR gazetteers) OR subject:(directories OR gazetteers))"
+ },
+ "c_state_KS": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "c_state_ks.json.gz",
+  "kind": "state",
+  "n_docs": 158,
+  "num_found": 158,
+  "query": "mediatype:texts AND (title:(\"Kansas\" OR \"Kan.\" OR \"Kans.\" OR \"Kas.\") OR subject:(\"Kansas\" OR \"Kan.\" OR \"Kans.\" OR \"Kas.\") OR coverage:(\"Kansas\" OR \"Kan.\" OR \"Kans.\" OR \"Kas.\") OR publisher:(\"Kansas\" OR \"Kan.\" OR \"Kans.\" OR \"Kas.\")) AND (title:(directory OR directories OR gazetteer OR gazeteer OR gazetteers) OR subject:(directories OR gazetteers))"
+ },
+ "c_state_MI": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "c_state_mi.json.gz",
+  "kind": "state",
+  "n_docs": 1079,
+  "num_found": 1079,
+  "query": "mediatype:texts AND (title:(\"Michigan\" OR \"Mich.\" OR \"Mich\") OR subject:(\"Michigan\" OR \"Mich.\" OR \"Mich\") OR coverage:(\"Michigan\" OR \"Mich.\" OR \"Mich\") OR publisher:(\"Michigan\" OR \"Mich.\" OR \"Mich\")) AND (title:(directory OR directories OR gazetteer OR gazeteer OR gazetteers) OR subject:(directories OR gazetteers))"
+ },
+ "c_state_MN": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "c_state_mn.json.gz",
+  "kind": "state",
+  "n_docs": 152,
+  "num_found": 152,
+  "query": "mediatype:texts AND (title:(\"Minnesota\" OR \"Minn.\" OR \"Minn\") OR subject:(\"Minnesota\" OR \"Minn.\" OR \"Minn\") OR coverage:(\"Minnesota\" OR \"Minn.\" OR \"Minn\") OR publisher:(\"Minnesota\" OR \"Minn.\" OR \"Minn\")) AND (title:(directory OR directories OR gazetteer OR gazeteer OR gazetteers) OR subject:(directories OR gazetteers))"
+ },
+ "c_state_MO": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "c_state_mo.json.gz",
+  "kind": "state",
+  "n_docs": 453,
+  "num_found": 453,
+  "query": "mediatype:texts AND (title:(\"Missouri\" OR \"Mo.\") OR subject:(\"Missouri\" OR \"Mo.\") OR coverage:(\"Missouri\" OR \"Mo.\") OR publisher:(\"Missouri\" OR \"Mo.\")) AND (title:(directory OR directories OR gazetteer OR gazeteer OR gazetteers) OR subject:(directories OR gazetteers))"
+ },
+ "c_state_ND": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "c_state_nd.json.gz",
+  "kind": "state",
+  "n_docs": 46,
+  "num_found": 46,
+  "query": "mediatype:texts AND (title:(\"North Dakota\" OR \"N.D.\" OR \"N. D.\" OR \"N. Dak.\" OR \"No. Dak.\") OR subject:(\"North Dakota\" OR \"N.D.\" OR \"N. D.\" OR \"N. Dak.\" OR \"No. Dak.\") OR coverage:(\"North Dakota\" OR \"N.D.\" OR \"N. D.\" OR \"N. Dak.\" OR \"No. Dak.\") OR publisher:(\"North Dakota\" OR \"N.D.\" OR \"N. D.\" OR \"N. Dak.\" OR \"No. Dak.\")) AND (title:(directory OR directories OR gazetteer OR gazeteer OR gazetteers) OR subject:(directories OR gazetteers))"
+ },
+ "c_state_NE": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "c_state_ne.json.gz",
+  "kind": "state",
+  "n_docs": 47,
+  "num_found": 47,
+  "query": "mediatype:texts AND (title:(\"Nebraska\" OR \"Neb.\" OR \"Nebr.\") OR subject:(\"Nebraska\" OR \"Neb.\" OR \"Nebr.\") OR coverage:(\"Nebraska\" OR \"Neb.\" OR \"Nebr.\") OR publisher:(\"Nebraska\" OR \"Neb.\" OR \"Nebr.\")) AND (title:(directory OR directories OR gazetteer OR gazeteer OR gazetteers) OR subject:(directories OR gazetteers))"
+ },
+ "c_state_OH": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "c_state_oh.json.gz",
+  "kind": "state",
+  "n_docs": 669,
+  "num_found": 669,
+  "query": "mediatype:texts AND (title:(\"Ohio\") OR subject:(\"Ohio\") OR coverage:(\"Ohio\") OR publisher:(\"Ohio\")) AND (title:(directory OR directories OR gazetteer OR gazeteer OR gazetteers) OR subject:(directories OR gazetteers))"
+ },
+ "c_state_OK": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "c_state_ok.json.gz",
+  "kind": "state",
+  "n_docs": 39,
+  "num_found": 39,
+  "query": "mediatype:texts AND (title:(\"Oklahoma\" OR \"Okla.\" OR \"Ok.\" OR \"Ind. T.\" OR \"Indian Territory\" OR \"Okla. Ter.\") OR subject:(\"Oklahoma\" OR \"Okla.\" OR \"Ok.\" OR \"Ind. T.\" OR \"Indian Territory\" OR \"Okla. Ter.\") OR coverage:(\"Oklahoma\" OR \"Okla.\" OR \"Ok.\" OR \"Ind. T.\" OR \"Indian Territory\" OR \"Okla. Ter.\") OR publisher:(\"Oklahoma\" OR \"Okla.\" OR \"Ok.\" OR \"Ind. T.\" OR \"Indian Territory\" OR \"Okla. Ter.\")) AND (title:(directory OR directories OR gazetteer OR gazeteer OR gazetteers) OR subject:(directories OR gazetteers))"
+ },
+ "c_state_SD": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "c_state_sd.json.gz",
+  "kind": "state",
+  "n_docs": 55,
+  "num_found": 55,
+  "query": "mediatype:texts AND (title:(\"South Dakota\" OR \"S.D.\" OR \"S. D.\" OR \"S. Dak.\" OR \"So. Dak.\") OR subject:(\"South Dakota\" OR \"S.D.\" OR \"S. D.\" OR \"S. Dak.\" OR \"So. Dak.\") OR coverage:(\"South Dakota\" OR \"S.D.\" OR \"S. D.\" OR \"S. Dak.\" OR \"So. Dak.\") OR publisher:(\"South Dakota\" OR \"S.D.\" OR \"S. D.\" OR \"S. Dak.\" OR \"So. Dak.\")) AND (title:(directory OR directories OR gazetteer OR gazeteer OR gazetteers) OR subject:(directories OR gazetteers))"
+ },
+ "c_state_WI": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "c_state_wi.json.gz",
+  "kind": "state",
+  "n_docs": 216,
+  "num_found": 216,
+  "query": "mediatype:texts AND (title:(\"Wisconsin\" OR \"Wis.\" OR \"Wisc.\") OR subject:(\"Wisconsin\" OR \"Wis.\" OR \"Wisc.\") OR coverage:(\"Wisconsin\" OR \"Wis.\" OR \"Wisc.\") OR publisher:(\"Wisconsin\" OR \"Wis.\" OR \"Wisc.\")) AND (title:(directory OR directories OR gazetteer OR gazeteer OR gazetteers) OR subject:(directories OR gazetteers))"
+ },
+ "d_city_IA_Ames": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_ia_ames.json.gz",
+  "kind": "city",
+  "n_docs": 214,
+  "num_found": 214,
+  "query": "mediatype:texts AND (title:(\"Ames\") OR subject:(\"Ames\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_IA_Boone": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_ia_boone.json.gz",
+  "kind": "city",
+  "n_docs": 20,
+  "num_found": 20,
+  "query": "mediatype:texts AND (title:(\"Boone\") OR subject:(\"Boone\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_IA_Burlington": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_ia_burlington.json.gz",
+  "kind": "city",
+  "n_docs": 119,
+  "num_found": 119,
+  "query": "mediatype:texts AND (title:(\"Burlington\") OR subject:(\"Burlington\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_IA_Cedar Falls": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_ia_cedar_falls.json.gz",
+  "kind": "city",
+  "n_docs": 0,
+  "num_found": 0,
+  "query": "mediatype:texts AND (title:(\"Cedar Falls\") OR subject:(\"Cedar Falls\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_IA_Cedar Rapids": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_ia_cedar_rapids.json.gz",
+  "kind": "city",
+  "n_docs": 2,
+  "num_found": 2,
+  "query": "mediatype:texts AND (title:(\"Cedar Rapids\") OR subject:(\"Cedar Rapids\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_IA_Charles City": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_ia_charles_city.json.gz",
+  "kind": "city",
+  "n_docs": 5,
+  "num_found": 5,
+  "query": "mediatype:texts AND (title:(\"Charles City\") OR subject:(\"Charles City\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_IA_Clinton": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_ia_clinton.json.gz",
+  "kind": "city",
+  "n_docs": 56,
+  "num_found": 56,
+  "query": "mediatype:texts AND (title:(\"Clinton\") OR subject:(\"Clinton\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_IA_Council Bluffs": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_ia_council_bluffs.json.gz",
+  "kind": "city",
+  "n_docs": 9,
+  "num_found": 9,
+  "query": "mediatype:texts AND (title:(\"Council Bluffs\") OR subject:(\"Council Bluffs\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_IA_Creston": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_ia_creston.json.gz",
+  "kind": "city",
+  "n_docs": 8,
+  "num_found": 8,
+  "query": "mediatype:texts AND (title:(\"Creston\") OR subject:(\"Creston\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_IA_Davenport": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_ia_davenport.json.gz",
+  "kind": "city",
+  "n_docs": 11,
+  "num_found": 11,
+  "query": "mediatype:texts AND (title:(\"Davenport\") OR subject:(\"Davenport\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_IA_Des Moines": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_ia_des_moines.json.gz",
+  "kind": "city",
+  "n_docs": 76,
+  "num_found": 76,
+  "query": "mediatype:texts AND (title:(\"Des Moines\") OR subject:(\"Des Moines\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_IA_Dubuque": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_ia_dubuque.json.gz",
+  "kind": "city",
+  "n_docs": 5,
+  "num_found": 5,
+  "query": "mediatype:texts AND (title:(\"Dubuque\") OR subject:(\"Dubuque\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_IA_Fort Dodge": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_ia_fort_dodge.json.gz",
+  "kind": "city",
+  "n_docs": 1,
+  "num_found": 1,
+  "query": "mediatype:texts AND (title:(\"Fort Dodge\") OR subject:(\"Fort Dodge\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_IA_Fort Madison": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_ia_fort_madison.json.gz",
+  "kind": "city",
+  "n_docs": 2,
+  "num_found": 2,
+  "query": "mediatype:texts AND (title:(\"Fort Madison\") OR subject:(\"Fort Madison\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_IA_Iowa City": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_ia_iowa_city.json.gz",
+  "kind": "city",
+  "n_docs": 49,
+  "num_found": 49,
+  "query": "mediatype:texts AND (title:(\"Iowa City\") OR subject:(\"Iowa City\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_IA_Keokuk": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_ia_keokuk.json.gz",
+  "kind": "city",
+  "n_docs": 6,
+  "num_found": 6,
+  "query": "mediatype:texts AND (title:(\"Keokuk\") OR subject:(\"Keokuk\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_IA_Marshalltown": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_ia_marshalltown.json.gz",
+  "kind": "city",
+  "n_docs": 8,
+  "num_found": 8,
+  "query": "mediatype:texts AND (title:(\"Marshalltown\") OR subject:(\"Marshalltown\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_IA_Mason City": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_ia_mason_city.json.gz",
+  "kind": "city",
+  "n_docs": 3,
+  "num_found": 3,
+  "query": "mediatype:texts AND (title:(\"Mason City\") OR subject:(\"Mason City\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_IA_Muscatine": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_ia_muscatine.json.gz",
+  "kind": "city",
+  "n_docs": 10,
+  "num_found": 10,
+  "query": "mediatype:texts AND (title:(\"Muscatine\") OR subject:(\"Muscatine\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_IA_Newton": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_ia_newton.json.gz",
+  "kind": "city",
+  "n_docs": 168,
+  "num_found": 168,
+  "query": "mediatype:texts AND (title:(\"Newton\") OR subject:(\"Newton\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_IA_Oskaloosa": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_ia_oskaloosa.json.gz",
+  "kind": "city",
+  "n_docs": 0,
+  "num_found": 0,
+  "query": "mediatype:texts AND (title:(\"Oskaloosa\") OR subject:(\"Oskaloosa\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_IA_Ottumwa": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_ia_ottumwa.json.gz",
+  "kind": "city",
+  "n_docs": 0,
+  "num_found": 0,
+  "query": "mediatype:texts AND (title:(\"Ottumwa\") OR subject:(\"Ottumwa\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_IA_Sioux City": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_ia_sioux_city.json.gz",
+  "kind": "city",
+  "n_docs": 5,
+  "num_found": 5,
+  "query": "mediatype:texts AND (title:(\"Sioux City\") OR subject:(\"Sioux City\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_IA_Waterloo": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_ia_waterloo.json.gz",
+  "kind": "city",
+  "n_docs": 33,
+  "num_found": 33,
+  "query": "mediatype:texts AND (title:(\"Waterloo\") OR subject:(\"Waterloo\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_IL_Alton": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_il_alton.json.gz",
+  "kind": "city",
+  "n_docs": 34,
+  "num_found": 34,
+  "query": "mediatype:texts AND (title:(\"Alton\") OR subject:(\"Alton\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_IL_Aurora": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_il_aurora.json.gz",
+  "kind": "city",
+  "n_docs": 95,
+  "num_found": 95,
+  "query": "mediatype:texts AND (title:(\"Aurora\") OR subject:(\"Aurora\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_IL_Belleville": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_il_belleville.json.gz",
+  "kind": "city",
+  "n_docs": 5,
+  "num_found": 5,
+  "query": "mediatype:texts AND (title:(\"Belleville\") OR subject:(\"Belleville\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_IL_Bloomington": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_il_bloomington.json.gz",
+  "kind": "city",
+  "n_docs": 45,
+  "num_found": 45,
+  "query": "mediatype:texts AND (title:(\"Bloomington\") OR subject:(\"Bloomington\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_IL_Cairo": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_il_cairo.json.gz",
+  "kind": "city",
+  "n_docs": 67,
+  "num_found": 67,
+  "query": "mediatype:texts AND (title:(\"Cairo\") OR subject:(\"Cairo\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_IL_Champaign": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_il_champaign.json.gz",
+  "kind": "city",
+  "n_docs": 278,
+  "num_found": 278,
+  "query": "mediatype:texts AND (title:(\"Champaign\") OR subject:(\"Champaign\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_IL_Chicago": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_il_chicago.json.gz",
+  "kind": "city",
+  "n_docs": 1841,
+  "num_found": 1841,
+  "query": "mediatype:texts AND (title:(\"Chicago\") OR subject:(\"Chicago\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_IL_Cicero": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_il_cicero.json.gz",
+  "kind": "city",
+  "n_docs": 8,
+  "num_found": 8,
+  "query": "mediatype:texts AND (title:(\"Cicero\") OR subject:(\"Cicero\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_IL_Danville": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_il_danville.json.gz",
+  "kind": "city",
+  "n_docs": 8,
+  "num_found": 8,
+  "query": "mediatype:texts AND (title:(\"Danville\") OR subject:(\"Danville\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_IL_Decatur": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_il_decatur.json.gz",
+  "kind": "city",
+  "n_docs": 12,
+  "num_found": 12,
+  "query": "mediatype:texts AND (title:(\"Decatur\") OR subject:(\"Decatur\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_IL_Dixon": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_il_dixon.json.gz",
+  "kind": "city",
+  "n_docs": 189,
+  "num_found": 189,
+  "query": "mediatype:texts AND (title:(\"Dixon\") OR subject:(\"Dixon\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_IL_East St. Louis": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_il_east_st_louis.json.gz",
+  "kind": "city",
+  "n_docs": 2,
+  "num_found": 2,
+  "query": "mediatype:texts AND (title:(\"East St Louis\") OR subject:(\"East St Louis\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_IL_Elgin": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_il_elgin.json.gz",
+  "kind": "city",
+  "n_docs": 15,
+  "num_found": 15,
+  "query": "mediatype:texts AND (title:(\"Elgin\") OR subject:(\"Elgin\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_IL_Evanston": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_il_evanston.json.gz",
+  "kind": "city",
+  "n_docs": 36,
+  "num_found": 36,
+  "query": "mediatype:texts AND (title:(\"Evanston\") OR subject:(\"Evanston\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_IL_Freeport": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_il_freeport.json.gz",
+  "kind": "city",
+  "n_docs": 8,
+  "num_found": 8,
+  "query": "mediatype:texts AND (title:(\"Freeport\") OR subject:(\"Freeport\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_IL_Galesburg": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_il_galesburg.json.gz",
+  "kind": "city",
+  "n_docs": 9,
+  "num_found": 9,
+  "query": "mediatype:texts AND (title:(\"Galesburg\") OR subject:(\"Galesburg\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_IL_Granite City": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_il_granite_city.json.gz",
+  "kind": "city",
+  "n_docs": 0,
+  "num_found": 0,
+  "query": "mediatype:texts AND (title:(\"Granite City\") OR subject:(\"Granite City\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_IL_Jacksonville": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_il_jacksonville.json.gz",
+  "kind": "city",
+  "n_docs": 88,
+  "num_found": 88,
+  "query": "mediatype:texts AND (title:(\"Jacksonville\") OR subject:(\"Jacksonville\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_IL_Joliet": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_il_joliet.json.gz",
+  "kind": "city",
+  "n_docs": 7,
+  "num_found": 7,
+  "query": "mediatype:texts AND (title:(\"Joliet\") OR subject:(\"Joliet\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_IL_Kankakee": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_il_kankakee.json.gz",
+  "kind": "city",
+  "n_docs": 5,
+  "num_found": 5,
+  "query": "mediatype:texts AND (title:(\"Kankakee\") OR subject:(\"Kankakee\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_IL_La Salle": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_il_la_salle.json.gz",
+  "kind": "city",
+  "n_docs": 35,
+  "num_found": 35,
+  "query": "mediatype:texts AND (title:(\"La Salle\") OR subject:(\"La Salle\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_IL_Lincoln": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_il_lincoln.json.gz",
+  "kind": "city",
+  "n_docs": 726,
+  "num_found": 726,
+  "query": "mediatype:texts AND (title:(\"Lincoln\") OR subject:(\"Lincoln\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_IL_Mattoon": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_il_mattoon.json.gz",
+  "kind": "city",
+  "n_docs": 0,
+  "num_found": 0,
+  "query": "mediatype:texts AND (title:(\"Mattoon\") OR subject:(\"Mattoon\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_IL_Moline": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_il_moline.json.gz",
+  "kind": "city",
+  "n_docs": 3,
+  "num_found": 3,
+  "query": "mediatype:texts AND (title:(\"Moline\") OR subject:(\"Moline\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_IL_Oak Park": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_il_oak_park.json.gz",
+  "kind": "city",
+  "n_docs": 3,
+  "num_found": 3,
+  "query": "mediatype:texts AND (title:(\"Oak Park\") OR subject:(\"Oak Park\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_IL_Ottawa": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_il_ottawa.json.gz",
+  "kind": "city",
+  "n_docs": 196,
+  "num_found": 196,
+  "query": "mediatype:texts AND (title:(\"Ottawa\") OR subject:(\"Ottawa\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_IL_Peoria": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_il_peoria.json.gz",
+  "kind": "city",
+  "n_docs": 19,
+  "num_found": 19,
+  "query": "mediatype:texts AND (title:(\"Peoria\") OR subject:(\"Peoria\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_IL_Quincy": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_il_quincy.json.gz",
+  "kind": "city",
+  "n_docs": 179,
+  "num_found": 179,
+  "query": "mediatype:texts AND (title:(\"Quincy\") OR subject:(\"Quincy\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_IL_Rock Island": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_il_rock_island.json.gz",
+  "kind": "city",
+  "n_docs": 11,
+  "num_found": 11,
+  "query": "mediatype:texts AND (title:(\"Rock Island\") OR subject:(\"Rock Island\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_IL_Rockford": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_il_rockford.json.gz",
+  "kind": "city",
+  "n_docs": 164,
+  "num_found": 164,
+  "query": "mediatype:texts AND (title:(\"Rockford\") OR subject:(\"Rockford\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_IL_Springfield": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_il_springfield.json.gz",
+  "kind": "city",
+  "n_docs": 167,
+  "num_found": 167,
+  "query": "mediatype:texts AND (title:(\"Springfield\") OR subject:(\"Springfield\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_IL_Sterling": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_il_sterling.json.gz",
+  "kind": "city",
+  "n_docs": 415,
+  "num_found": 415,
+  "query": "mediatype:texts AND (title:(\"Sterling\") OR subject:(\"Sterling\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_IL_Streator": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_il_streator.json.gz",
+  "kind": "city",
+  "n_docs": 2,
+  "num_found": 2,
+  "query": "mediatype:texts AND (title:(\"Streator\") OR subject:(\"Streator\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_IL_Urbana": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_il_urbana.json.gz",
+  "kind": "city",
+  "n_docs": 114,
+  "num_found": 114,
+  "query": "mediatype:texts AND (title:(\"Urbana\") OR subject:(\"Urbana\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_IL_Waukegan": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_il_waukegan.json.gz",
+  "kind": "city",
+  "n_docs": 1,
+  "num_found": 1,
+  "query": "mediatype:texts AND (title:(\"Waukegan\") OR subject:(\"Waukegan\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_IN_Anderson": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_in_anderson.json.gz",
+  "kind": "city",
+  "n_docs": 99,
+  "num_found": 99,
+  "query": "mediatype:texts AND (title:(\"Anderson\") OR subject:(\"Anderson\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_IN_Bloomington": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_in_bloomington.json.gz",
+  "kind": "city",
+  "n_docs": 45,
+  "num_found": 45,
+  "query": "mediatype:texts AND (title:(\"Bloomington\") OR subject:(\"Bloomington\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_IN_Crawfordsville": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_in_crawfordsville.json.gz",
+  "kind": "city",
+  "n_docs": 0,
+  "num_found": 0,
+  "query": "mediatype:texts AND (title:(\"Crawfordsville\") OR subject:(\"Crawfordsville\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_IN_East Chicago": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_in_east_chicago.json.gz",
+  "kind": "city",
+  "n_docs": 50,
+  "num_found": 50,
+  "query": "mediatype:texts AND (title:(\"East Chicago\") OR subject:(\"East Chicago\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_IN_Elkhart": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_in_elkhart.json.gz",
+  "kind": "city",
+  "n_docs": 14,
+  "num_found": 14,
+  "query": "mediatype:texts AND (title:(\"Elkhart\") OR subject:(\"Elkhart\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_IN_Elwood": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_in_elwood.json.gz",
+  "kind": "city",
+  "n_docs": 9,
+  "num_found": 9,
+  "query": "mediatype:texts AND (title:(\"Elwood\") OR subject:(\"Elwood\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_IN_Evansville": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_in_evansville.json.gz",
+  "kind": "city",
+  "n_docs": 5,
+  "num_found": 5,
+  "query": "mediatype:texts AND (title:(\"Evansville\") OR subject:(\"Evansville\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_IN_Fort Wayne": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_in_fort_wayne.json.gz",
+  "kind": "city",
+  "n_docs": 245,
+  "num_found": 245,
+  "query": "mediatype:texts AND (title:(\"Fort Wayne\") OR subject:(\"Fort Wayne\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_IN_Frankfort": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_in_frankfort.json.gz",
+  "kind": "city",
+  "n_docs": 8,
+  "num_found": 8,
+  "query": "mediatype:texts AND (title:(\"Frankfort\") OR subject:(\"Frankfort\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_IN_Gary": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_in_gary.json.gz",
+  "kind": "city",
+  "n_docs": 132,
+  "num_found": 132,
+  "query": "mediatype:texts AND (title:(\"Gary\") OR subject:(\"Gary\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_IN_Goshen": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_in_goshen.json.gz",
+  "kind": "city",
+  "n_docs": 13,
+  "num_found": 13,
+  "query": "mediatype:texts AND (title:(\"Goshen\") OR subject:(\"Goshen\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_IN_Hammond": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_in_hammond.json.gz",
+  "kind": "city",
+  "n_docs": 146,
+  "num_found": 146,
+  "query": "mediatype:texts AND (title:(\"Hammond\") OR subject:(\"Hammond\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_IN_Huntington": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_in_huntington.json.gz",
+  "kind": "city",
+  "n_docs": 66,
+  "num_found": 66,
+  "query": "mediatype:texts AND (title:(\"Huntington\") OR subject:(\"Huntington\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_IN_Indianapolis": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_in_indianapolis.json.gz",
+  "kind": "city",
+  "n_docs": 373,
+  "num_found": 373,
+  "query": "mediatype:texts AND (title:(\"Indianapolis\") OR subject:(\"Indianapolis\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_IN_Jeffersonville": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_in_jeffersonville.json.gz",
+  "kind": "city",
+  "n_docs": 17,
+  "num_found": 17,
+  "query": "mediatype:texts AND (title:(\"Jeffersonville\") OR subject:(\"Jeffersonville\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_IN_Kokomo": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_in_kokomo.json.gz",
+  "kind": "city",
+  "n_docs": 3,
+  "num_found": 3,
+  "query": "mediatype:texts AND (title:(\"Kokomo\") OR subject:(\"Kokomo\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_IN_La Porte": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_in_la_porte.json.gz",
+  "kind": "city",
+  "n_docs": 5,
+  "num_found": 5,
+  "query": "mediatype:texts AND (title:(\"La Porte\") OR subject:(\"La Porte\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_IN_Lafayette": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_in_lafayette.json.gz",
+  "kind": "city",
+  "n_docs": 57,
+  "num_found": 57,
+  "query": "mediatype:texts AND (title:(\"Lafayette\") OR subject:(\"Lafayette\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_IN_Logansport": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_in_logansport.json.gz",
+  "kind": "city",
+  "n_docs": 7,
+  "num_found": 7,
+  "query": "mediatype:texts AND (title:(\"Logansport\") OR subject:(\"Logansport\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_IN_Marion": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_in_marion.json.gz",
+  "kind": "city",
+  "n_docs": 210,
+  "num_found": 210,
+  "query": "mediatype:texts AND (title:(\"Marion\") OR subject:(\"Marion\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_IN_Michigan City": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_in_michigan_city.json.gz",
+  "kind": "city",
+  "n_docs": 12,
+  "num_found": 12,
+  "query": "mediatype:texts AND (title:(\"Michigan City\") OR subject:(\"Michigan City\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_IN_Mishawaka": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_in_mishawaka.json.gz",
+  "kind": "city",
+  "n_docs": 7,
+  "num_found": 7,
+  "query": "mediatype:texts AND (title:(\"Mishawaka\") OR subject:(\"Mishawaka\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_IN_Muncie": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_in_muncie.json.gz",
+  "kind": "city",
+  "n_docs": 7,
+  "num_found": 7,
+  "query": "mediatype:texts AND (title:(\"Muncie\") OR subject:(\"Muncie\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_IN_New Albany": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_in_new_albany.json.gz",
+  "kind": "city",
+  "n_docs": 37,
+  "num_found": 37,
+  "query": "mediatype:texts AND (title:(\"New Albany\") OR subject:(\"New Albany\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_IN_Peru": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_in_peru.json.gz",
+  "kind": "city",
+  "n_docs": 61,
+  "num_found": 61,
+  "query": "mediatype:texts AND (title:(\"Peru\") OR subject:(\"Peru\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_IN_Richmond": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_in_richmond.json.gz",
+  "kind": "city",
+  "n_docs": 1448,
+  "num_found": 1448,
+  "query": "mediatype:texts AND (title:(\"Richmond\") OR subject:(\"Richmond\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_IN_South Bend": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_in_south_bend.json.gz",
+  "kind": "city",
+  "n_docs": 21,
+  "num_found": 21,
+  "query": "mediatype:texts AND (title:(\"South Bend\") OR subject:(\"South Bend\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_IN_Terre Haute": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_in_terre_haute.json.gz",
+  "kind": "city",
+  "n_docs": 20,
+  "num_found": 20,
+  "query": "mediatype:texts AND (title:(\"Terre Haute\") OR subject:(\"Terre Haute\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_IN_Vincennes": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_in_vincennes.json.gz",
+  "kind": "city",
+  "n_docs": 4,
+  "num_found": 4,
+  "query": "mediatype:texts AND (title:(\"Vincennes\") OR subject:(\"Vincennes\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_IN_Wabash": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_in_wabash.json.gz",
+  "kind": "city",
+  "n_docs": 14,
+  "num_found": 14,
+  "query": "mediatype:texts AND (title:(\"Wabash\") OR subject:(\"Wabash\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_KS_Arkansas City": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_ks_arkansas_city.json.gz",
+  "kind": "city",
+  "n_docs": 4,
+  "num_found": 4,
+  "query": "mediatype:texts AND (title:(\"Arkansas City\") OR subject:(\"Arkansas City\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_KS_Atchison": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_ks_atchison.json.gz",
+  "kind": "city",
+  "n_docs": 7,
+  "num_found": 7,
+  "query": "mediatype:texts AND (title:(\"Atchison\") OR subject:(\"Atchison\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_KS_Chanute": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_ks_chanute.json.gz",
+  "kind": "city",
+  "n_docs": 0,
+  "num_found": 0,
+  "query": "mediatype:texts AND (title:(\"Chanute\") OR subject:(\"Chanute\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_KS_Coffeyville": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_ks_coffeyville.json.gz",
+  "kind": "city",
+  "n_docs": 0,
+  "num_found": 0,
+  "query": "mediatype:texts AND (title:(\"Coffeyville\") OR subject:(\"Coffeyville\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_KS_Emporia": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_ks_emporia.json.gz",
+  "kind": "city",
+  "n_docs": 10,
+  "num_found": 10,
+  "query": "mediatype:texts AND (title:(\"Emporia\") OR subject:(\"Emporia\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_KS_Fort Scott": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_ks_fort_scott.json.gz",
+  "kind": "city",
+  "n_docs": 1,
+  "num_found": 1,
+  "query": "mediatype:texts AND (title:(\"Fort Scott\") OR subject:(\"Fort Scott\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_KS_Hutchinson": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_ks_hutchinson.json.gz",
+  "kind": "city",
+  "n_docs": 18,
+  "num_found": 18,
+  "query": "mediatype:texts AND (title:(\"Hutchinson\") OR subject:(\"Hutchinson\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_KS_Independence": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_ks_independence.json.gz",
+  "kind": "city",
+  "n_docs": 233,
+  "num_found": 233,
+  "query": "mediatype:texts AND (title:(\"Independence\") OR subject:(\"Independence\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_KS_Junction City": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_ks_junction_city.json.gz",
+  "kind": "city",
+  "n_docs": 2,
+  "num_found": 2,
+  "query": "mediatype:texts AND (title:(\"Junction City\") OR subject:(\"Junction City\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_KS_Kansas City": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_ks_kansas_city.json.gz",
+  "kind": "city",
+  "n_docs": 235,
+  "num_found": 235,
+  "query": "mediatype:texts AND (title:(\"Kansas City\") OR subject:(\"Kansas City\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_KS_Lawrence": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_ks_lawrence.json.gz",
+  "kind": "city",
+  "n_docs": 233,
+  "num_found": 233,
+  "query": "mediatype:texts AND (title:(\"Lawrence\") OR subject:(\"Lawrence\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_KS_Leavenworth": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_ks_leavenworth.json.gz",
+  "kind": "city",
+  "n_docs": 16,
+  "num_found": 16,
+  "query": "mediatype:texts AND (title:(\"Leavenworth\") OR subject:(\"Leavenworth\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_KS_Manhattan": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_ks_manhattan.json.gz",
+  "kind": "city",
+  "n_docs": 251,
+  "num_found": 251,
+  "query": "mediatype:texts AND (title:(\"Manhattan\") OR subject:(\"Manhattan\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_KS_Newton": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_ks_newton.json.gz",
+  "kind": "city",
+  "n_docs": 168,
+  "num_found": 168,
+  "query": "mediatype:texts AND (title:(\"Newton\") OR subject:(\"Newton\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_KS_Ottawa": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_ks_ottawa.json.gz",
+  "kind": "city",
+  "n_docs": 196,
+  "num_found": 196,
+  "query": "mediatype:texts AND (title:(\"Ottawa\") OR subject:(\"Ottawa\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_KS_Parsons": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_ks_parsons.json.gz",
+  "kind": "city",
+  "n_docs": 23,
+  "num_found": 23,
+  "query": "mediatype:texts AND (title:(\"Parsons\") OR subject:(\"Parsons\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_KS_Pittsburg": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_ks_pittsburg.json.gz",
+  "kind": "city",
+  "n_docs": 12,
+  "num_found": 12,
+  "query": "mediatype:texts AND (title:(\"Pittsburg\") OR subject:(\"Pittsburg\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_KS_Salina": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_ks_salina.json.gz",
+  "kind": "city",
+  "n_docs": 5,
+  "num_found": 5,
+  "query": "mediatype:texts AND (title:(\"Salina\") OR subject:(\"Salina\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_KS_Topeka": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_ks_topeka.json.gz",
+  "kind": "city",
+  "n_docs": 25,
+  "num_found": 25,
+  "query": "mediatype:texts AND (title:(\"Topeka\") OR subject:(\"Topeka\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_KS_Wichita": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_ks_wichita.json.gz",
+  "kind": "city",
+  "n_docs": 14,
+  "num_found": 14,
+  "query": "mediatype:texts AND (title:(\"Wichita\") OR subject:(\"Wichita\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_KS_Winfield": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_ks_winfield.json.gz",
+  "kind": "city",
+  "n_docs": 6,
+  "num_found": 6,
+  "query": "mediatype:texts AND (title:(\"Winfield\") OR subject:(\"Winfield\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_MI_Adrian": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_mi_adrian.json.gz",
+  "kind": "city",
+  "n_docs": 17,
+  "num_found": 17,
+  "query": "mediatype:texts AND (title:(\"Adrian\") OR subject:(\"Adrian\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_MI_Alpena": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_mi_alpena.json.gz",
+  "kind": "city",
+  "n_docs": 0,
+  "num_found": 0,
+  "query": "mediatype:texts AND (title:(\"Alpena\") OR subject:(\"Alpena\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_MI_Ann Arbor": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_mi_ann_arbor.json.gz",
+  "kind": "city",
+  "n_docs": 105,
+  "num_found": 105,
+  "query": "mediatype:texts AND (title:(\"Ann Arbor\") OR subject:(\"Ann Arbor\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_MI_Battle Creek": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_mi_battle_creek.json.gz",
+  "kind": "city",
+  "n_docs": 14,
+  "num_found": 14,
+  "query": "mediatype:texts AND (title:(\"Battle Creek\") OR subject:(\"Battle Creek\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_MI_Bay City": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_mi_bay_city.json.gz",
+  "kind": "city",
+  "n_docs": 28,
+  "num_found": 28,
+  "query": "mediatype:texts AND (title:(\"Bay City\") OR subject:(\"Bay City\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_MI_Benton Harbor": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_mi_benton_harbor.json.gz",
+  "kind": "city",
+  "n_docs": 11,
+  "num_found": 11,
+  "query": "mediatype:texts AND (title:(\"Benton Harbor\") OR subject:(\"Benton Harbor\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_MI_Cadillac": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_mi_cadillac.json.gz",
+  "kind": "city",
+  "n_docs": 114,
+  "num_found": 114,
+  "query": "mediatype:texts AND (title:(\"Cadillac\") OR subject:(\"Cadillac\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_MI_Calumet": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_mi_calumet.json.gz",
+  "kind": "city",
+  "n_docs": 97,
+  "num_found": 97,
+  "query": "mediatype:texts AND (title:(\"Calumet\") OR subject:(\"Calumet\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_MI_Detroit": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_mi_detroit.json.gz",
+  "kind": "city",
+  "n_docs": 354,
+  "num_found": 354,
+  "query": "mediatype:texts AND (title:(\"Detroit\") OR subject:(\"Detroit\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_MI_Escanaba": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_mi_escanaba.json.gz",
+  "kind": "city",
+  "n_docs": 0,
+  "num_found": 0,
+  "query": "mediatype:texts AND (title:(\"Escanaba\") OR subject:(\"Escanaba\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_MI_Flint": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_mi_flint.json.gz",
+  "kind": "city",
+  "n_docs": 16,
+  "num_found": 16,
+  "query": "mediatype:texts AND (title:(\"Flint\") OR subject:(\"Flint\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_MI_Grand Rapids": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_mi_grand_rapids.json.gz",
+  "kind": "city",
+  "n_docs": 6,
+  "num_found": 6,
+  "query": "mediatype:texts AND (title:(\"Grand Rapids\") OR subject:(\"Grand Rapids\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_MI_Hamtramck": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_mi_hamtramck.json.gz",
+  "kind": "city",
+  "n_docs": 0,
+  "num_found": 0,
+  "query": "mediatype:texts AND (title:(\"Hamtramck\") OR subject:(\"Hamtramck\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_MI_Hancock": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_mi_hancock.json.gz",
+  "kind": "city",
+  "n_docs": 17,
+  "num_found": 17,
+  "query": "mediatype:texts AND (title:(\"Hancock\") OR subject:(\"Hancock\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_MI_Highland Park": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_mi_highland_park.json.gz",
+  "kind": "city",
+  "n_docs": 16,
+  "num_found": 16,
+  "query": "mediatype:texts AND (title:(\"Highland Park\") OR subject:(\"Highland Park\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_MI_Ironwood": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_mi_ironwood.json.gz",
+  "kind": "city",
+  "n_docs": 1,
+  "num_found": 1,
+  "query": "mediatype:texts AND (title:(\"Ironwood\") OR subject:(\"Ironwood\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_MI_Jackson": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_mi_jackson.json.gz",
+  "kind": "city",
+  "n_docs": 273,
+  "num_found": 273,
+  "query": "mediatype:texts AND (title:(\"Jackson\") OR subject:(\"Jackson\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_MI_Kalamazoo": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_mi_kalamazoo.json.gz",
+  "kind": "city",
+  "n_docs": 62,
+  "num_found": 62,
+  "query": "mediatype:texts AND (title:(\"Kalamazoo\") OR subject:(\"Kalamazoo\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_MI_Lansing": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_mi_lansing.json.gz",
+  "kind": "city",
+  "n_docs": 258,
+  "num_found": 258,
+  "query": "mediatype:texts AND (title:(\"Lansing\") OR subject:(\"Lansing\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_MI_Ludington": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_mi_ludington.json.gz",
+  "kind": "city",
+  "n_docs": 0,
+  "num_found": 0,
+  "query": "mediatype:texts AND (title:(\"Ludington\") OR subject:(\"Ludington\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_MI_Manistee": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_mi_manistee.json.gz",
+  "kind": "city",
+  "n_docs": 2,
+  "num_found": 2,
+  "query": "mediatype:texts AND (title:(\"Manistee\") OR subject:(\"Manistee\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_MI_Marquette": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_mi_marquette.json.gz",
+  "kind": "city",
+  "n_docs": 12,
+  "num_found": 12,
+  "query": "mediatype:texts AND (title:(\"Marquette\") OR subject:(\"Marquette\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_MI_Menominee": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_mi_menominee.json.gz",
+  "kind": "city",
+  "n_docs": 1,
+  "num_found": 1,
+  "query": "mediatype:texts AND (title:(\"Menominee\") OR subject:(\"Menominee\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_MI_Monroe": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_mi_monroe.json.gz",
+  "kind": "city",
+  "n_docs": 55,
+  "num_found": 55,
+  "query": "mediatype:texts AND (title:(\"Monroe\") OR subject:(\"Monroe\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_MI_Muskegon": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_mi_muskegon.json.gz",
+  "kind": "city",
+  "n_docs": 17,
+  "num_found": 17,
+  "query": "mediatype:texts AND (title:(\"Muskegon\") OR subject:(\"Muskegon\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_MI_Owosso": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_mi_owosso.json.gz",
+  "kind": "city",
+  "n_docs": 0,
+  "num_found": 0,
+  "query": "mediatype:texts AND (title:(\"Owosso\") OR subject:(\"Owosso\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_MI_Pontiac": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_mi_pontiac.json.gz",
+  "kind": "city",
+  "n_docs": 60,
+  "num_found": 60,
+  "query": "mediatype:texts AND (title:(\"Pontiac\") OR subject:(\"Pontiac\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_MI_Port Huron": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_mi_port_huron.json.gz",
+  "kind": "city",
+  "n_docs": 0,
+  "num_found": 0,
+  "query": "mediatype:texts AND (title:(\"Port Huron\") OR subject:(\"Port Huron\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_MI_Saginaw": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_mi_saginaw.json.gz",
+  "kind": "city",
+  "n_docs": 91,
+  "num_found": 91,
+  "query": "mediatype:texts AND (title:(\"Saginaw\") OR subject:(\"Saginaw\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_MI_Sault Ste. Marie": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_mi_sault_ste_marie.json.gz",
+  "kind": "city",
+  "n_docs": 5,
+  "num_found": 5,
+  "query": "mediatype:texts AND (title:(\"Sault Ste. Marie\") OR subject:(\"Sault Ste. Marie\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_MI_Traverse City": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_mi_traverse_city.json.gz",
+  "kind": "city",
+  "n_docs": 4,
+  "num_found": 4,
+  "query": "mediatype:texts AND (title:(\"Traverse City\") OR subject:(\"Traverse City\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_MI_Ypsilanti": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_mi_ypsilanti.json.gz",
+  "kind": "city",
+  "n_docs": 112,
+  "num_found": 112,
+  "query": "mediatype:texts AND (title:(\"Ypsilanti\") OR subject:(\"Ypsilanti\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_MN_Albert Lea": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_mn_albert_lea.json.gz",
+  "kind": "city",
+  "n_docs": 6,
+  "num_found": 6,
+  "query": "mediatype:texts AND (title:(\"Albert Lea\") OR subject:(\"Albert Lea\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_MN_Austin": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_mn_austin.json.gz",
+  "kind": "city",
+  "n_docs": 116,
+  "num_found": 116,
+  "query": "mediatype:texts AND (title:(\"Austin\") OR subject:(\"Austin\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_MN_Brainerd": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_mn_brainerd.json.gz",
+  "kind": "city",
+  "n_docs": 3,
+  "num_found": 3,
+  "query": "mediatype:texts AND (title:(\"Brainerd\") OR subject:(\"Brainerd\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_MN_Crookston": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_mn_crookston.json.gz",
+  "kind": "city",
+  "n_docs": 0,
+  "num_found": 0,
+  "query": "mediatype:texts AND (title:(\"Crookston\") OR subject:(\"Crookston\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_MN_Duluth": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_mn_duluth.json.gz",
+  "kind": "city",
+  "n_docs": 10,
+  "num_found": 10,
+  "query": "mediatype:texts AND (title:(\"Duluth\") OR subject:(\"Duluth\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_MN_Faribault": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_mn_faribault.json.gz",
+  "kind": "city",
+  "n_docs": 3,
+  "num_found": 3,
+  "query": "mediatype:texts AND (title:(\"Faribault\") OR subject:(\"Faribault\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_MN_Fergus Falls": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_mn_fergus_falls.json.gz",
+  "kind": "city",
+  "n_docs": 0,
+  "num_found": 0,
+  "query": "mediatype:texts AND (title:(\"Fergus Falls\") OR subject:(\"Fergus Falls\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_MN_Hibbing": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_mn_hibbing.json.gz",
+  "kind": "city",
+  "n_docs": 0,
+  "num_found": 0,
+  "query": "mediatype:texts AND (title:(\"Hibbing\") OR subject:(\"Hibbing\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_MN_Mankato": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_mn_mankato.json.gz",
+  "kind": "city",
+  "n_docs": 1,
+  "num_found": 1,
+  "query": "mediatype:texts AND (title:(\"Mankato\") OR subject:(\"Mankato\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_MN_Minneapolis": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_mn_minneapolis.json.gz",
+  "kind": "city",
+  "n_docs": 77,
+  "num_found": 77,
+  "query": "mediatype:texts AND (title:(\"Minneapolis\") OR subject:(\"Minneapolis\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_MN_New Ulm": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_mn_new_ulm.json.gz",
+  "kind": "city",
+  "n_docs": 0,
+  "num_found": 0,
+  "query": "mediatype:texts AND (title:(\"New Ulm\") OR subject:(\"New Ulm\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_MN_Owatonna": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_mn_owatonna.json.gz",
+  "kind": "city",
+  "n_docs": 0,
+  "num_found": 0,
+  "query": "mediatype:texts AND (title:(\"Owatonna\") OR subject:(\"Owatonna\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_MN_Red Wing": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_mn_red_wing.json.gz",
+  "kind": "city",
+  "n_docs": 4,
+  "num_found": 4,
+  "query": "mediatype:texts AND (title:(\"Red Wing\") OR subject:(\"Red Wing\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_MN_Rochester": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_mn_rochester.json.gz",
+  "kind": "city",
+  "n_docs": 107,
+  "num_found": 107,
+  "query": "mediatype:texts AND (title:(\"Rochester\") OR subject:(\"Rochester\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_MN_St. Cloud": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_mn_st_cloud.json.gz",
+  "kind": "city",
+  "n_docs": 5,
+  "num_found": 5,
+  "query": "mediatype:texts AND (title:(\"Saint Cloud\" OR \"St Cloud\") OR subject:(\"Saint Cloud\" OR \"St Cloud\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_MN_St. Paul": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_mn_st_paul.json.gz",
+  "kind": "city",
+  "n_docs": 79,
+  "num_found": 79,
+  "query": "mediatype:texts AND (title:(\"Saint Paul\" OR \"St Paul\") OR subject:(\"Saint Paul\" OR \"St Paul\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_MN_Stillwater": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_mn_stillwater.json.gz",
+  "kind": "city",
+  "n_docs": 23,
+  "num_found": 23,
+  "query": "mediatype:texts AND (title:(\"Stillwater\") OR subject:(\"Stillwater\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_MN_Virginia": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_mn_virginia.json.gz",
+  "kind": "city",
+  "n_docs": 1598,
+  "num_found": 1598,
+  "query": "mediatype:texts AND (title:(\"Virginia\") OR subject:(\"Virginia\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_MN_Winona": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_mn_winona.json.gz",
+  "kind": "city",
+  "n_docs": 1,
+  "num_found": 1,
+  "query": "mediatype:texts AND (title:(\"Winona\") OR subject:(\"Winona\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_MO_Boonville": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_mo_boonville.json.gz",
+  "kind": "city",
+  "n_docs": 0,
+  "num_found": 0,
+  "query": "mediatype:texts AND (title:(\"Boonville\") OR subject:(\"Boonville\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_MO_Cape Girardeau": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_mo_cape_girardeau.json.gz",
+  "kind": "city",
+  "n_docs": 2,
+  "num_found": 2,
+  "query": "mediatype:texts AND (title:(\"Cape Girardeau\") OR subject:(\"Cape Girardeau\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_MO_Carthage": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_mo_carthage.json.gz",
+  "kind": "city",
+  "n_docs": 10,
+  "num_found": 10,
+  "query": "mediatype:texts AND (title:(\"Carthage\") OR subject:(\"Carthage\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_MO_Chillicothe": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_mo_chillicothe.json.gz",
+  "kind": "city",
+  "n_docs": 0,
+  "num_found": 0,
+  "query": "mediatype:texts AND (title:(\"Chillicothe\") OR subject:(\"Chillicothe\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_MO_Clinton": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_mo_clinton.json.gz",
+  "kind": "city",
+  "n_docs": 56,
+  "num_found": 56,
+  "query": "mediatype:texts AND (title:(\"Clinton\") OR subject:(\"Clinton\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_MO_Columbia": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_mo_columbia.json.gz",
+  "kind": "city",
+  "n_docs": 979,
+  "num_found": 979,
+  "query": "mediatype:texts AND (title:(\"Columbia\") OR subject:(\"Columbia\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_MO_Fulton": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_mo_fulton.json.gz",
+  "kind": "city",
+  "n_docs": 31,
+  "num_found": 31,
+  "query": "mediatype:texts AND (title:(\"Fulton\") OR subject:(\"Fulton\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_MO_Hannibal": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_mo_hannibal.json.gz",
+  "kind": "city",
+  "n_docs": 7,
+  "num_found": 7,
+  "query": "mediatype:texts AND (title:(\"Hannibal\") OR subject:(\"Hannibal\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_MO_Independence": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_mo_independence.json.gz",
+  "kind": "city",
+  "n_docs": 233,
+  "num_found": 233,
+  "query": "mediatype:texts AND (title:(\"Independence\") OR subject:(\"Independence\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_MO_Jefferson City": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_mo_jefferson_city.json.gz",
+  "kind": "city",
+  "n_docs": 2,
+  "num_found": 2,
+  "query": "mediatype:texts AND (title:(\"Jefferson City\") OR subject:(\"Jefferson City\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_MO_Joplin": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_mo_joplin.json.gz",
+  "kind": "city",
+  "n_docs": 1,
+  "num_found": 1,
+  "query": "mediatype:texts AND (title:(\"Joplin\") OR subject:(\"Joplin\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_MO_Kansas City": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_mo_kansas_city.json.gz",
+  "kind": "city",
+  "n_docs": 235,
+  "num_found": 235,
+  "query": "mediatype:texts AND (title:(\"Kansas City\") OR subject:(\"Kansas City\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_MO_Kirksville": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_mo_kirksville.json.gz",
+  "kind": "city",
+  "n_docs": 0,
+  "num_found": 0,
+  "query": "mediatype:texts AND (title:(\"Kirksville\") OR subject:(\"Kirksville\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_MO_Marshall": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_mo_marshall.json.gz",
+  "kind": "city",
+  "n_docs": 320,
+  "num_found": 320,
+  "query": "mediatype:texts AND (title:(\"Marshall\") OR subject:(\"Marshall\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_MO_Maryville": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_mo_maryville.json.gz",
+  "kind": "city",
+  "n_docs": 2,
+  "num_found": 2,
+  "query": "mediatype:texts AND (title:(\"Maryville\") OR subject:(\"Maryville\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_MO_Mexico": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_mo_mexico.json.gz",
+  "kind": "city",
+  "n_docs": 909,
+  "num_found": 909,
+  "query": "mediatype:texts AND (title:(\"Mexico\") OR subject:(\"Mexico\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_MO_Moberly": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_mo_moberly.json.gz",
+  "kind": "city",
+  "n_docs": 0,
+  "num_found": 0,
+  "query": "mediatype:texts AND (title:(\"Moberly\") OR subject:(\"Moberly\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_MO_Nevada": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_mo_nevada.json.gz",
+  "kind": "city",
+  "n_docs": 283,
+  "num_found": 283,
+  "query": "mediatype:texts AND (title:(\"Nevada\") OR subject:(\"Nevada\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_MO_Poplar Bluff": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_mo_poplar_bluff.json.gz",
+  "kind": "city",
+  "n_docs": 0,
+  "num_found": 0,
+  "query": "mediatype:texts AND (title:(\"Poplar Bluff\") OR subject:(\"Poplar Bluff\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_MO_Sedalia": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_mo_sedalia.json.gz",
+  "kind": "city",
+  "n_docs": 1,
+  "num_found": 1,
+  "query": "mediatype:texts AND (title:(\"Sedalia\") OR subject:(\"Sedalia\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_MO_Springfield": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_mo_springfield.json.gz",
+  "kind": "city",
+  "n_docs": 167,
+  "num_found": 167,
+  "query": "mediatype:texts AND (title:(\"Springfield\") OR subject:(\"Springfield\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_MO_St. Joseph": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_mo_st_joseph.json.gz",
+  "kind": "city",
+  "n_docs": 28,
+  "num_found": 28,
+  "query": "mediatype:texts AND (title:(\"Saint Joseph\" OR \"St Joseph\") OR subject:(\"Saint Joseph\" OR \"St Joseph\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_MO_St. Louis": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_mo_st_louis.json.gz",
+  "kind": "city",
+  "n_docs": 301,
+  "num_found": 301,
+  "query": "mediatype:texts AND (title:(\"Saint Louis\" OR \"St Louis\") OR subject:(\"Saint Louis\" OR \"St Louis\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_MO_Webb City": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_mo_webb_city.json.gz",
+  "kind": "city",
+  "n_docs": 0,
+  "num_found": 0,
+  "query": "mediatype:texts AND (title:(\"Webb City\") OR subject:(\"Webb City\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_ND_Bismarck": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_nd_bismarck.json.gz",
+  "kind": "city",
+  "n_docs": 10,
+  "num_found": 10,
+  "query": "mediatype:texts AND (title:(\"Bismarck\") OR subject:(\"Bismarck\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_ND_Devils Lake": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_nd_devils_lake.json.gz",
+  "kind": "city",
+  "n_docs": 1,
+  "num_found": 1,
+  "query": "mediatype:texts AND (title:(\"Devils Lake\") OR subject:(\"Devils Lake\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_ND_Dickinson": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_nd_dickinson.json.gz",
+  "kind": "city",
+  "n_docs": 34,
+  "num_found": 34,
+  "query": "mediatype:texts AND (title:(\"Dickinson\") OR subject:(\"Dickinson\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_ND_Fargo": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_nd_fargo.json.gz",
+  "kind": "city",
+  "n_docs": 43,
+  "num_found": 43,
+  "query": "mediatype:texts AND (title:(\"Fargo\") OR subject:(\"Fargo\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_ND_Grand Forks": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_nd_grand_forks.json.gz",
+  "kind": "city",
+  "n_docs": 4,
+  "num_found": 4,
+  "query": "mediatype:texts AND (title:(\"Grand Forks\") OR subject:(\"Grand Forks\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_ND_Jamestown": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_nd_jamestown.json.gz",
+  "kind": "city",
+  "n_docs": 18,
+  "num_found": 18,
+  "query": "mediatype:texts AND (title:(\"Jamestown\") OR subject:(\"Jamestown\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_ND_Mandan": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_nd_mandan.json.gz",
+  "kind": "city",
+  "n_docs": 1,
+  "num_found": 1,
+  "query": "mediatype:texts AND (title:(\"Mandan\") OR subject:(\"Mandan\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_ND_Minot": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_nd_minot.json.gz",
+  "kind": "city",
+  "n_docs": 0,
+  "num_found": 0,
+  "query": "mediatype:texts AND (title:(\"Minot\") OR subject:(\"Minot\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_ND_Valley City": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_nd_valley_city.json.gz",
+  "kind": "city",
+  "n_docs": 2,
+  "num_found": 2,
+  "query": "mediatype:texts AND (title:(\"Valley City\") OR subject:(\"Valley City\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_ND_Wahpeton": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_nd_wahpeton.json.gz",
+  "kind": "city",
+  "n_docs": 0,
+  "num_found": 0,
+  "query": "mediatype:texts AND (title:(\"Wahpeton\") OR subject:(\"Wahpeton\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_ND_Williston": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_nd_williston.json.gz",
+  "kind": "city",
+  "n_docs": 8,
+  "num_found": 8,
+  "query": "mediatype:texts AND (title:(\"Williston\") OR subject:(\"Williston\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_NE_Beatrice": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_ne_beatrice.json.gz",
+  "kind": "city",
+  "n_docs": 8,
+  "num_found": 8,
+  "query": "mediatype:texts AND (title:(\"Beatrice\") OR subject:(\"Beatrice\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_NE_Columbus": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_ne_columbus.json.gz",
+  "kind": "city",
+  "n_docs": 109,
+  "num_found": 109,
+  "query": "mediatype:texts AND (title:(\"Columbus\") OR subject:(\"Columbus\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_NE_Falls City": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_ne_falls_city.json.gz",
+  "kind": "city",
+  "n_docs": 2,
+  "num_found": 2,
+  "query": "mediatype:texts AND (title:(\"Falls City\") OR subject:(\"Falls City\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_NE_Fremont": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_ne_fremont.json.gz",
+  "kind": "city",
+  "n_docs": 10,
+  "num_found": 10,
+  "query": "mediatype:texts AND (title:(\"Fremont\") OR subject:(\"Fremont\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_NE_Grand Island": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_ne_grand_island.json.gz",
+  "kind": "city",
+  "n_docs": 1,
+  "num_found": 1,
+  "query": "mediatype:texts AND (title:(\"Grand Island\") OR subject:(\"Grand Island\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_NE_Hastings": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_ne_hastings.json.gz",
+  "kind": "city",
+  "n_docs": 22,
+  "num_found": 22,
+  "query": "mediatype:texts AND (title:(\"Hastings\") OR subject:(\"Hastings\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_NE_Kearney": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_ne_kearney.json.gz",
+  "kind": "city",
+  "n_docs": 0,
+  "num_found": 0,
+  "query": "mediatype:texts AND (title:(\"Kearney\") OR subject:(\"Kearney\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_NE_Lincoln": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_ne_lincoln.json.gz",
+  "kind": "city",
+  "n_docs": 726,
+  "num_found": 726,
+  "query": "mediatype:texts AND (title:(\"Lincoln\") OR subject:(\"Lincoln\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_NE_Nebraska City": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_ne_nebraska_city.json.gz",
+  "kind": "city",
+  "n_docs": 6,
+  "num_found": 6,
+  "query": "mediatype:texts AND (title:(\"Nebraska City\") OR subject:(\"Nebraska City\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_NE_Norfolk": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_ne_norfolk.json.gz",
+  "kind": "city",
+  "n_docs": 156,
+  "num_found": 156,
+  "query": "mediatype:texts AND (title:(\"Norfolk\") OR subject:(\"Norfolk\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_NE_North Platte": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_ne_north_platte.json.gz",
+  "kind": "city",
+  "n_docs": 1,
+  "num_found": 1,
+  "query": "mediatype:texts AND (title:(\"North Platte\") OR subject:(\"North Platte\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_NE_Omaha": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_ne_omaha.json.gz",
+  "kind": "city",
+  "n_docs": 26,
+  "num_found": 26,
+  "query": "mediatype:texts AND (title:(\"Omaha\") OR subject:(\"Omaha\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_NE_Plattsmouth": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_ne_plattsmouth.json.gz",
+  "kind": "city",
+  "n_docs": 1,
+  "num_found": 1,
+  "query": "mediatype:texts AND (title:(\"Plattsmouth\") OR subject:(\"Plattsmouth\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_NE_Scottsbluff": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_ne_scottsbluff.json.gz",
+  "kind": "city",
+  "n_docs": 0,
+  "num_found": 0,
+  "query": "mediatype:texts AND (title:(\"Scottsbluff\") OR subject:(\"Scottsbluff\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_NE_South Omaha": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_ne_south_omaha.json.gz",
+  "kind": "city",
+  "n_docs": 1,
+  "num_found": 1,
+  "query": "mediatype:texts AND (title:(\"South Omaha\") OR subject:(\"South Omaha\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_NE_York": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_ne_york.json.gz",
+  "kind": "city",
+  "n_docs": 3492,
+  "num_found": 3492,
+  "query": "mediatype:texts AND (title:(\"York\") OR subject:(\"York\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_OH_Akron": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_oh_akron.json.gz",
+  "kind": "city",
+  "n_docs": 91,
+  "num_found": 91,
+  "query": "mediatype:texts AND (title:(\"Akron\") OR subject:(\"Akron\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_OH_Alliance": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_oh_alliance.json.gz",
+  "kind": "city",
+  "n_docs": 227,
+  "num_found": 227,
+  "query": "mediatype:texts AND (title:(\"Alliance\") OR subject:(\"Alliance\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_OH_Ashtabula": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_oh_ashtabula.json.gz",
+  "kind": "city",
+  "n_docs": 2,
+  "num_found": 2,
+  "query": "mediatype:texts AND (title:(\"Ashtabula\") OR subject:(\"Ashtabula\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_OH_Barberton": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_oh_barberton.json.gz",
+  "kind": "city",
+  "n_docs": 1,
+  "num_found": 1,
+  "query": "mediatype:texts AND (title:(\"Barberton\") OR subject:(\"Barberton\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_OH_Bellaire": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_oh_bellaire.json.gz",
+  "kind": "city",
+  "n_docs": 1,
+  "num_found": 1,
+  "query": "mediatype:texts AND (title:(\"Bellaire\") OR subject:(\"Bellaire\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_OH_Cambridge": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_oh_cambridge.json.gz",
+  "kind": "city",
+  "n_docs": 832,
+  "num_found": 832,
+  "query": "mediatype:texts AND (title:(\"Cambridge\") OR subject:(\"Cambridge\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_OH_Canton": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_oh_canton.json.gz",
+  "kind": "city",
+  "n_docs": 86,
+  "num_found": 86,
+  "query": "mediatype:texts AND (title:(\"Canton\") OR subject:(\"Canton\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_OH_Chillicothe": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_oh_chillicothe.json.gz",
+  "kind": "city",
+  "n_docs": 0,
+  "num_found": 0,
+  "query": "mediatype:texts AND (title:(\"Chillicothe\") OR subject:(\"Chillicothe\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_OH_Cincinnati": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_oh_cincinnati.json.gz",
+  "kind": "city",
+  "n_docs": 278,
+  "num_found": 278,
+  "query": "mediatype:texts AND (title:(\"Cincinnati\") OR subject:(\"Cincinnati\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_OH_Cleveland": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_oh_cleveland.json.gz",
+  "kind": "city",
+  "n_docs": 508,
+  "num_found": 508,
+  "query": "mediatype:texts AND (title:(\"Cleveland\") OR subject:(\"Cleveland\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_OH_Columbus": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_oh_columbus.json.gz",
+  "kind": "city",
+  "n_docs": 109,
+  "num_found": 109,
+  "query": "mediatype:texts AND (title:(\"Columbus\") OR subject:(\"Columbus\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_OH_Dayton": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_oh_dayton.json.gz",
+  "kind": "city",
+  "n_docs": 185,
+  "num_found": 185,
+  "query": "mediatype:texts AND (title:(\"Dayton\") OR subject:(\"Dayton\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_OH_Delaware": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_oh_delaware.json.gz",
+  "kind": "city",
+  "n_docs": 173,
+  "num_found": 173,
+  "query": "mediatype:texts AND (title:(\"Delaware\") OR subject:(\"Delaware\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_OH_East Cleveland": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_oh_east_cleveland.json.gz",
+  "kind": "city",
+  "n_docs": 0,
+  "num_found": 0,
+  "query": "mediatype:texts AND (title:(\"East Cleveland\") OR subject:(\"East Cleveland\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_OH_East Liverpool": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_oh_east_liverpool.json.gz",
+  "kind": "city",
+  "n_docs": 1,
+  "num_found": 1,
+  "query": "mediatype:texts AND (title:(\"East Liverpool\") OR subject:(\"East Liverpool\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_OH_Elyria": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_oh_elyria.json.gz",
+  "kind": "city",
+  "n_docs": 2,
+  "num_found": 2,
+  "query": "mediatype:texts AND (title:(\"Elyria\") OR subject:(\"Elyria\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_OH_Findlay": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_oh_findlay.json.gz",
+  "kind": "city",
+  "n_docs": 3,
+  "num_found": 3,
+  "query": "mediatype:texts AND (title:(\"Findlay\") OR subject:(\"Findlay\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_OH_Fostoria": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_oh_fostoria.json.gz",
+  "kind": "city",
+  "n_docs": 4,
+  "num_found": 4,
+  "query": "mediatype:texts AND (title:(\"Fostoria\") OR subject:(\"Fostoria\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_OH_Fremont": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_oh_fremont.json.gz",
+  "kind": "city",
+  "n_docs": 10,
+  "num_found": 10,
+  "query": "mediatype:texts AND (title:(\"Fremont\") OR subject:(\"Fremont\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_OH_Hamilton": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_oh_hamilton.json.gz",
+  "kind": "city",
+  "n_docs": 899,
+  "num_found": 899,
+  "query": "mediatype:texts AND (title:(\"Hamilton\") OR subject:(\"Hamilton\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_OH_Ironton": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_oh_ironton.json.gz",
+  "kind": "city",
+  "n_docs": 1,
+  "num_found": 1,
+  "query": "mediatype:texts AND (title:(\"Ironton\") OR subject:(\"Ironton\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_OH_Lakewood": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_oh_lakewood.json.gz",
+  "kind": "city",
+  "n_docs": 1,
+  "num_found": 1,
+  "query": "mediatype:texts AND (title:(\"Lakewood\") OR subject:(\"Lakewood\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_OH_Lancaster": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_oh_lancaster.json.gz",
+  "kind": "city",
+  "n_docs": 61,
+  "num_found": 61,
+  "query": "mediatype:texts AND (title:(\"Lancaster\") OR subject:(\"Lancaster\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_OH_Lima": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_oh_lima.json.gz",
+  "kind": "city",
+  "n_docs": 17,
+  "num_found": 17,
+  "query": "mediatype:texts AND (title:(\"Lima\") OR subject:(\"Lima\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_OH_Lorain": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_oh_lorain.json.gz",
+  "kind": "city",
+  "n_docs": 24,
+  "num_found": 24,
+  "query": "mediatype:texts AND (title:(\"Lorain\") OR subject:(\"Lorain\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_OH_Mansfield": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_oh_mansfield.json.gz",
+  "kind": "city",
+  "n_docs": 37,
+  "num_found": 37,
+  "query": "mediatype:texts AND (title:(\"Mansfield\") OR subject:(\"Mansfield\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_OH_Marietta": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_oh_marietta.json.gz",
+  "kind": "city",
+  "n_docs": 11,
+  "num_found": 11,
+  "query": "mediatype:texts AND (title:(\"Marietta\") OR subject:(\"Marietta\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_OH_Marion": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_oh_marion.json.gz",
+  "kind": "city",
+  "n_docs": 210,
+  "num_found": 210,
+  "query": "mediatype:texts AND (title:(\"Marion\") OR subject:(\"Marion\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_OH_Massillon": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_oh_massillon.json.gz",
+  "kind": "city",
+  "n_docs": 0,
+  "num_found": 0,
+  "query": "mediatype:texts AND (title:(\"Massillon\") OR subject:(\"Massillon\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_OH_Middletown": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_oh_middletown.json.gz",
+  "kind": "city",
+  "n_docs": 11,
+  "num_found": 11,
+  "query": "mediatype:texts AND (title:(\"Middletown\") OR subject:(\"Middletown\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_OH_Mount Vernon": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_oh_mount_vernon.json.gz",
+  "kind": "city",
+  "n_docs": 28,
+  "num_found": 28,
+  "query": "mediatype:texts AND (title:(\"Mount Vernon\") OR subject:(\"Mount Vernon\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_OH_Newark": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_oh_newark.json.gz",
+  "kind": "city",
+  "n_docs": 206,
+  "num_found": 206,
+  "query": "mediatype:texts AND (title:(\"Newark\") OR subject:(\"Newark\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_OH_Norwood": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_oh_norwood.json.gz",
+  "kind": "city",
+  "n_docs": 17,
+  "num_found": 17,
+  "query": "mediatype:texts AND (title:(\"Norwood\") OR subject:(\"Norwood\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_OH_Piqua": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_oh_piqua.json.gz",
+  "kind": "city",
+  "n_docs": 2,
+  "num_found": 2,
+  "query": "mediatype:texts AND (title:(\"Piqua\") OR subject:(\"Piqua\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_OH_Portsmouth": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_oh_portsmouth.json.gz",
+  "kind": "city",
+  "n_docs": 126,
+  "num_found": 126,
+  "query": "mediatype:texts AND (title:(\"Portsmouth\") OR subject:(\"Portsmouth\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_OH_Sandusky": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_oh_sandusky.json.gz",
+  "kind": "city",
+  "n_docs": 8,
+  "num_found": 8,
+  "query": "mediatype:texts AND (title:(\"Sandusky\") OR subject:(\"Sandusky\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_OH_Sidney": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_oh_sidney.json.gz",
+  "kind": "city",
+  "n_docs": 21,
+  "num_found": 21,
+  "query": "mediatype:texts AND (title:(\"Sidney\") OR subject:(\"Sidney\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_OH_Springfield": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_oh_springfield.json.gz",
+  "kind": "city",
+  "n_docs": 167,
+  "num_found": 167,
+  "query": "mediatype:texts AND (title:(\"Springfield\") OR subject:(\"Springfield\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_OH_Steubenville": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_oh_steubenville.json.gz",
+  "kind": "city",
+  "n_docs": 1,
+  "num_found": 1,
+  "query": "mediatype:texts AND (title:(\"Steubenville\") OR subject:(\"Steubenville\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_OH_Tiffin": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_oh_tiffin.json.gz",
+  "kind": "city",
+  "n_docs": 1,
+  "num_found": 1,
+  "query": "mediatype:texts AND (title:(\"Tiffin\") OR subject:(\"Tiffin\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_OH_Toledo": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_oh_toledo.json.gz",
+  "kind": "city",
+  "n_docs": 87,
+  "num_found": 87,
+  "query": "mediatype:texts AND (title:(\"Toledo\") OR subject:(\"Toledo\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_OH_Warren": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_oh_warren.json.gz",
+  "kind": "city",
+  "n_docs": 101,
+  "num_found": 101,
+  "query": "mediatype:texts AND (title:(\"Warren\") OR subject:(\"Warren\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_OH_Wooster": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_oh_wooster.json.gz",
+  "kind": "city",
+  "n_docs": 11,
+  "num_found": 11,
+  "query": "mediatype:texts AND (title:(\"Wooster\") OR subject:(\"Wooster\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_OH_Xenia": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_oh_xenia.json.gz",
+  "kind": "city",
+  "n_docs": 2,
+  "num_found": 2,
+  "query": "mediatype:texts AND (title:(\"Xenia\") OR subject:(\"Xenia\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_OH_Youngstown": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_oh_youngstown.json.gz",
+  "kind": "city",
+  "n_docs": 3,
+  "num_found": 3,
+  "query": "mediatype:texts AND (title:(\"Youngstown\") OR subject:(\"Youngstown\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_OH_Zanesville": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_oh_zanesville.json.gz",
+  "kind": "city",
+  "n_docs": 15,
+  "num_found": 15,
+  "query": "mediatype:texts AND (title:(\"Zanesville\") OR subject:(\"Zanesville\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_OK_Ada": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_ok_ada.json.gz",
+  "kind": "city",
+  "n_docs": 153,
+  "num_found": 153,
+  "query": "mediatype:texts AND (title:(\"Ada\") OR subject:(\"Ada\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_OK_Ardmore": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_ok_ardmore.json.gz",
+  "kind": "city",
+  "n_docs": 0,
+  "num_found": 0,
+  "query": "mediatype:texts AND (title:(\"Ardmore\") OR subject:(\"Ardmore\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_OK_Bartlesville": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_ok_bartlesville.json.gz",
+  "kind": "city",
+  "n_docs": 0,
+  "num_found": 0,
+  "query": "mediatype:texts AND (title:(\"Bartlesville\") OR subject:(\"Bartlesville\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_OK_Blackwell": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_ok_blackwell.json.gz",
+  "kind": "city",
+  "n_docs": 55,
+  "num_found": 55,
+  "query": "mediatype:texts AND (title:(\"Blackwell\") OR subject:(\"Blackwell\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_OK_Chickasha": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_ok_chickasha.json.gz",
+  "kind": "city",
+  "n_docs": 0,
+  "num_found": 0,
+  "query": "mediatype:texts AND (title:(\"Chickasha\") OR subject:(\"Chickasha\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_OK_Durant": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_ok_durant.json.gz",
+  "kind": "city",
+  "n_docs": 1,
+  "num_found": 1,
+  "query": "mediatype:texts AND (title:(\"Durant\") OR subject:(\"Durant\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_OK_El Reno": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_ok_el_reno.json.gz",
+  "kind": "city",
+  "n_docs": 0,
+  "num_found": 0,
+  "query": "mediatype:texts AND (title:(\"El Reno\") OR subject:(\"El Reno\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_OK_Enid": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_ok_enid.json.gz",
+  "kind": "city",
+  "n_docs": 4,
+  "num_found": 4,
+  "query": "mediatype:texts AND (title:(\"Enid\") OR subject:(\"Enid\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_OK_Guthrie": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_ok_guthrie.json.gz",
+  "kind": "city",
+  "n_docs": 3,
+  "num_found": 3,
+  "query": "mediatype:texts AND (title:(\"Guthrie\") OR subject:(\"Guthrie\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_OK_Lawton": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_ok_lawton.json.gz",
+  "kind": "city",
+  "n_docs": 5,
+  "num_found": 5,
+  "query": "mediatype:texts AND (title:(\"Lawton\") OR subject:(\"Lawton\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_OK_McAlester": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_ok_mcalester.json.gz",
+  "kind": "city",
+  "n_docs": 0,
+  "num_found": 0,
+  "query": "mediatype:texts AND (title:(\"McAlester\") OR subject:(\"McAlester\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_OK_Muskogee": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_ok_muskogee.json.gz",
+  "kind": "city",
+  "n_docs": 0,
+  "num_found": 0,
+  "query": "mediatype:texts AND (title:(\"Muskogee\") OR subject:(\"Muskogee\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_OK_Norman": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_ok_norman.json.gz",
+  "kind": "city",
+  "n_docs": 53,
+  "num_found": 53,
+  "query": "mediatype:texts AND (title:(\"Norman\") OR subject:(\"Norman\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_OK_Oklahoma City": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_ok_oklahoma_city.json.gz",
+  "kind": "city",
+  "n_docs": 29,
+  "num_found": 29,
+  "query": "mediatype:texts AND (title:(\"Oklahoma City\") OR subject:(\"Oklahoma City\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_OK_Okmulgee": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_ok_okmulgee.json.gz",
+  "kind": "city",
+  "n_docs": 0,
+  "num_found": 0,
+  "query": "mediatype:texts AND (title:(\"Okmulgee\") OR subject:(\"Okmulgee\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_OK_Perry": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_ok_perry.json.gz",
+  "kind": "city",
+  "n_docs": 75,
+  "num_found": 75,
+  "query": "mediatype:texts AND (title:(\"Perry\") OR subject:(\"Perry\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_OK_Ponca City": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_ok_ponca_city.json.gz",
+  "kind": "city",
+  "n_docs": 0,
+  "num_found": 0,
+  "query": "mediatype:texts AND (title:(\"Ponca City\") OR subject:(\"Ponca City\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_OK_Sapulpa": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_ok_sapulpa.json.gz",
+  "kind": "city",
+  "n_docs": 0,
+  "num_found": 0,
+  "query": "mediatype:texts AND (title:(\"Sapulpa\") OR subject:(\"Sapulpa\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_OK_Shawnee": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_ok_shawnee.json.gz",
+  "kind": "city",
+  "n_docs": 29,
+  "num_found": 29,
+  "query": "mediatype:texts AND (title:(\"Shawnee\") OR subject:(\"Shawnee\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_OK_Tulsa": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_ok_tulsa.json.gz",
+  "kind": "city",
+  "n_docs": 21,
+  "num_found": 21,
+  "query": "mediatype:texts AND (title:(\"Tulsa\") OR subject:(\"Tulsa\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_SD_Aberdeen": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_sd_aberdeen.json.gz",
+  "kind": "city",
+  "n_docs": 247,
+  "num_found": 247,
+  "query": "mediatype:texts AND (title:(\"Aberdeen\") OR subject:(\"Aberdeen\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_SD_Brookings": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_sd_brookings.json.gz",
+  "kind": "city",
+  "n_docs": 2,
+  "num_found": 2,
+  "query": "mediatype:texts AND (title:(\"Brookings\") OR subject:(\"Brookings\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_SD_Deadwood": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_sd_deadwood.json.gz",
+  "kind": "city",
+  "n_docs": 0,
+  "num_found": 0,
+  "query": "mediatype:texts AND (title:(\"Deadwood\") OR subject:(\"Deadwood\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_SD_Huron": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_sd_huron.json.gz",
+  "kind": "city",
+  "n_docs": 23,
+  "num_found": 23,
+  "query": "mediatype:texts AND (title:(\"Huron\") OR subject:(\"Huron\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_SD_Lead": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_sd_lead.json.gz",
+  "kind": "city",
+  "n_docs": 216,
+  "num_found": 216,
+  "query": "mediatype:texts AND (title:(\"Lead\") OR subject:(\"Lead\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_SD_Madison": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_sd_madison.json.gz",
+  "kind": "city",
+  "n_docs": 1358,
+  "num_found": 1358,
+  "query": "mediatype:texts AND (title:(\"Madison\") OR subject:(\"Madison\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_SD_Mitchell": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_sd_mitchell.json.gz",
+  "kind": "city",
+  "n_docs": 76,
+  "num_found": 76,
+  "query": "mediatype:texts AND (title:(\"Mitchell\") OR subject:(\"Mitchell\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_SD_Pierre": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_sd_pierre.json.gz",
+  "kind": "city",
+  "n_docs": 46,
+  "num_found": 46,
+  "query": "mediatype:texts AND (title:(\"Pierre\") OR subject:(\"Pierre\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_SD_Rapid City": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_sd_rapid_city.json.gz",
+  "kind": "city",
+  "n_docs": 4,
+  "num_found": 4,
+  "query": "mediatype:texts AND (title:(\"Rapid City\") OR subject:(\"Rapid City\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_SD_Sioux Falls": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_sd_sioux_falls.json.gz",
+  "kind": "city",
+  "n_docs": 4,
+  "num_found": 4,
+  "query": "mediatype:texts AND (title:(\"Sioux Falls\") OR subject:(\"Sioux Falls\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_SD_Vermillion": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_sd_vermillion.json.gz",
+  "kind": "city",
+  "n_docs": 7,
+  "num_found": 7,
+  "query": "mediatype:texts AND (title:(\"Vermillion\") OR subject:(\"Vermillion\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_SD_Watertown": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_sd_watertown.json.gz",
+  "kind": "city",
+  "n_docs": 42,
+  "num_found": 42,
+  "query": "mediatype:texts AND (title:(\"Watertown\") OR subject:(\"Watertown\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_SD_Yankton": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_sd_yankton.json.gz",
+  "kind": "city",
+  "n_docs": 2,
+  "num_found": 2,
+  "query": "mediatype:texts AND (title:(\"Yankton\") OR subject:(\"Yankton\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_WI_Appleton": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_wi_appleton.json.gz",
+  "kind": "city",
+  "n_docs": 6,
+  "num_found": 6,
+  "query": "mediatype:texts AND (title:(\"Appleton\") OR subject:(\"Appleton\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_WI_Ashland": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_wi_ashland.json.gz",
+  "kind": "city",
+  "n_docs": 16,
+  "num_found": 16,
+  "query": "mediatype:texts AND (title:(\"Ashland\") OR subject:(\"Ashland\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_WI_Beloit": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_wi_beloit.json.gz",
+  "kind": "city",
+  "n_docs": 8,
+  "num_found": 8,
+  "query": "mediatype:texts AND (title:(\"Beloit\") OR subject:(\"Beloit\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_WI_Chippewa Falls": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_wi_chippewa_falls.json.gz",
+  "kind": "city",
+  "n_docs": 1,
+  "num_found": 1,
+  "query": "mediatype:texts AND (title:(\"Chippewa Falls\") OR subject:(\"Chippewa Falls\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_WI_Eau Claire": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_wi_eau_claire.json.gz",
+  "kind": "city",
+  "n_docs": 7,
+  "num_found": 7,
+  "query": "mediatype:texts AND (title:(\"Eau Claire\") OR subject:(\"Eau Claire\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_WI_Fond du Lac": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_wi_fond_du_lac.json.gz",
+  "kind": "city",
+  "n_docs": 0,
+  "num_found": 0,
+  "query": "mediatype:texts AND (title:(\"Fond du Lac\") OR subject:(\"Fond du Lac\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_WI_Green Bay": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_wi_green_bay.json.gz",
+  "kind": "city",
+  "n_docs": 109,
+  "num_found": 109,
+  "query": "mediatype:texts AND (title:(\"Green Bay\") OR subject:(\"Green Bay\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_WI_Janesville": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_wi_janesville.json.gz",
+  "kind": "city",
+  "n_docs": 2,
+  "num_found": 2,
+  "query": "mediatype:texts AND (title:(\"Janesville\") OR subject:(\"Janesville\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_WI_Kenosha": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_wi_kenosha.json.gz",
+  "kind": "city",
+  "n_docs": 0,
+  "num_found": 0,
+  "query": "mediatype:texts AND (title:(\"Kenosha\") OR subject:(\"Kenosha\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_WI_La Crosse": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_wi_la_crosse.json.gz",
+  "kind": "city",
+  "n_docs": 273,
+  "num_found": 273,
+  "query": "mediatype:texts AND (title:(\"La Crosse\") OR subject:(\"La Crosse\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_WI_Madison": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_wi_madison.json.gz",
+  "kind": "city",
+  "n_docs": 1358,
+  "num_found": 1358,
+  "query": "mediatype:texts AND (title:(\"Madison\") OR subject:(\"Madison\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_WI_Manitowoc": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_wi_manitowoc.json.gz",
+  "kind": "city",
+  "n_docs": 176,
+  "num_found": 176,
+  "query": "mediatype:texts AND (title:(\"Manitowoc\") OR subject:(\"Manitowoc\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_WI_Marinette": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_wi_marinette.json.gz",
+  "kind": "city",
+  "n_docs": 0,
+  "num_found": 0,
+  "query": "mediatype:texts AND (title:(\"Marinette\") OR subject:(\"Marinette\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_WI_Marshfield": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_wi_marshfield.json.gz",
+  "kind": "city",
+  "n_docs": 6,
+  "num_found": 6,
+  "query": "mediatype:texts AND (title:(\"Marshfield\") OR subject:(\"Marshfield\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_WI_Menasha": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_wi_menasha.json.gz",
+  "kind": "city",
+  "n_docs": 0,
+  "num_found": 0,
+  "query": "mediatype:texts AND (title:(\"Menasha\") OR subject:(\"Menasha\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_WI_Merrill": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_wi_merrill.json.gz",
+  "kind": "city",
+  "n_docs": 19,
+  "num_found": 19,
+  "query": "mediatype:texts AND (title:(\"Merrill\") OR subject:(\"Merrill\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_WI_Milwaukee": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_wi_milwaukee.json.gz",
+  "kind": "city",
+  "n_docs": 524,
+  "num_found": 524,
+  "query": "mediatype:texts AND (title:(\"Milwaukee\") OR subject:(\"Milwaukee\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_WI_Neenah": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_wi_neenah.json.gz",
+  "kind": "city",
+  "n_docs": 2,
+  "num_found": 2,
+  "query": "mediatype:texts AND (title:(\"Neenah\") OR subject:(\"Neenah\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_WI_Oshkosh": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_wi_oshkosh.json.gz",
+  "kind": "city",
+  "n_docs": 0,
+  "num_found": 0,
+  "query": "mediatype:texts AND (title:(\"Oshkosh\") OR subject:(\"Oshkosh\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_WI_Racine": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_wi_racine.json.gz",
+  "kind": "city",
+  "n_docs": 22,
+  "num_found": 22,
+  "query": "mediatype:texts AND (title:(\"Racine\") OR subject:(\"Racine\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_WI_Sheboygan": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_wi_sheboygan.json.gz",
+  "kind": "city",
+  "n_docs": 2,
+  "num_found": 2,
+  "query": "mediatype:texts AND (title:(\"Sheboygan\") OR subject:(\"Sheboygan\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_WI_Stevens Point": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_wi_stevens_point.json.gz",
+  "kind": "city",
+  "n_docs": 0,
+  "num_found": 0,
+  "query": "mediatype:texts AND (title:(\"Stevens Point\") OR subject:(\"Stevens Point\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_WI_Superior": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_wi_superior.json.gz",
+  "kind": "city",
+  "n_docs": 158,
+  "num_found": 158,
+  "query": "mediatype:texts AND (title:(\"Superior\") OR subject:(\"Superior\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_WI_Watertown": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_wi_watertown.json.gz",
+  "kind": "city",
+  "n_docs": 42,
+  "num_found": 42,
+  "query": "mediatype:texts AND (title:(\"Watertown\") OR subject:(\"Watertown\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_WI_Waukesha": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_wi_waukesha.json.gz",
+  "kind": "city",
+  "n_docs": 3,
+  "num_found": 3,
+  "query": "mediatype:texts AND (title:(\"Waukesha\") OR subject:(\"Waukesha\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_WI_Wausau": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_wi_wausau.json.gz",
+  "kind": "city",
+  "n_docs": 2,
+  "num_found": 2,
+  "query": "mediatype:texts AND (title:(\"Wausau\") OR subject:(\"Wausau\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "d_city_WI_West Allis": {
+  "collection": "",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "d_city_wi_west_allis.json.gz",
+  "kind": "city",
+  "n_docs": 1,
+  "num_found": 1,
+  "query": "mediatype:texts AND (title:(\"West Allis\") OR subject:(\"West Allis\")) AND (title:(directory OR directories OR \"blue book\" OR gazetteer OR register OR guide) OR subject:(directories))"
+ },
+ "e_coll_Ames-History-Archives": {
+  "collection": "Ames-History-Archives",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "e_coll_ames_history_archives.json.gz",
+  "kind": "collection",
+  "n_docs": 936,
+  "num_found": 936,
+  "query": "collection:Ames-History-Archives"
+ },
+ "e_coll_LakeCoDirectories": {
+  "collection": "LakeCoDirectories",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "e_coll_lakecodirectories.json.gz",
+  "kind": "collection",
+  "n_docs": 318,
+  "num_found": 318,
+  "query": "collection:LakeCoDirectories"
+ },
+ "e_coll_akron-summit-directories": {
+  "collection": "akron-summit-directories",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "e_coll_akron_summit_directories.json.gz",
+  "kind": "collection",
+  "n_docs": 72,
+  "num_found": 72,
+  "query": "collection:akron-summit-directories"
+ },
+ "e_coll_anabaptistmennonitedigitallibrary": {
+  "collection": "anabaptistmennonitedigitallibrary",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "e_coll_anabaptistmennonitedigitallibrary.json.gz",
+  "kind": "collection",
+  "n_docs": 2688,
+  "num_found": 2688,
+  "query": "collection:anabaptistmennonitedigitallibrary"
+ },
+ "e_coll_boonecountypubliclibrary": {
+  "collection": "boonecountypubliclibrary",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "e_coll_boonecountypubliclibrary.json.gz",
+  "kind": "collection",
+  "n_docs": 119,
+  "num_found": 119,
+  "query": "collection:boonecountypubliclibrary"
+ },
+ "e_coll_boonvillepubliclibrary": {
+  "collection": "boonvillepubliclibrary",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "e_coll_boonvillepubliclibrary.json.gz",
+  "kind": "collection",
+  "n_docs": 22,
+  "num_found": 22,
+  "query": "collection:boonvillepubliclibrary"
+ },
+ "e_coll_cantonpubliclibrary": {
+  "collection": "cantonpubliclibrary",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "e_coll_cantonpubliclibrary.json.gz",
+  "kind": "collection",
+  "n_docs": 125,
+  "num_found": 125,
+  "query": "collection:cantonpubliclibrary"
+ },
+ "e_coll_chicagoheightspubliclibrary": {
+  "collection": "chicagoheightspubliclibrary",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "e_coll_chicagoheightspubliclibrary.json.gz",
+  "kind": "collection",
+  "n_docs": 3765,
+  "num_found": 3765,
+  "query": "collection:chicagoheightspubliclibrary"
+ },
+ "e_coll_clevelandpubliclibrary": {
+  "collection": "clevelandpubliclibrary",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "e_coll_clevelandpubliclibrary.json.gz",
+  "kind": "collection",
+  "n_docs": 1213,
+  "num_found": 1213,
+  "query": "collection:clevelandpubliclibrary"
+ },
+ "e_coll_clevelandpubliclibrarymicrofilm": {
+  "collection": "clevelandpubliclibrarymicrofilm",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "e_coll_clevelandpubliclibrarymicrofilm.json.gz",
+  "kind": "collection",
+  "n_docs": 1212,
+  "num_found": 1212,
+  "query": "collection:clevelandpubliclibrarymicrofilm"
+ },
+ "e_coll_desmoinesandpolkcountycitydirectories": {
+  "collection": "desmoinesandpolkcountycitydirectories",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "e_coll_desmoinesandpolkcountycitydirectories.json.gz",
+  "kind": "collection",
+  "n_docs": 43,
+  "num_found": 43,
+  "query": "collection:desmoinesandpolkcountycitydirectories"
+ },
+ "e_coll_dixonpubliclibrary": {
+  "collection": "dixonpubliclibrary",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "e_coll_dixonpubliclibrary.json.gz",
+  "kind": "collection",
+  "n_docs": 49,
+  "num_found": 49,
+  "query": "collection:dixonpubliclibrary"
+ },
+ "e_coll_dunncountydirectories": {
+  "collection": "dunncountydirectories",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "e_coll_dunncountydirectories.json.gz",
+  "kind": "collection",
+  "n_docs": 39,
+  "num_found": 39,
+  "query": "collection:dunncountydirectories"
+ },
+ "e_coll_flintmemoriallibrary": {
+  "collection": "flintmemoriallibrary",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "e_coll_flintmemoriallibrary.json.gz",
+  "kind": "collection",
+  "n_docs": 106,
+  "num_found": 106,
+  "query": "collection:flintmemoriallibrary"
+ },
+ "e_coll_flintpubliclibrary": {
+  "collection": "flintpubliclibrary",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "e_coll_flintpubliclibrary.json.gz",
+  "kind": "collection",
+  "n_docs": 206,
+  "num_found": 206,
+  "query": "collection:flintpubliclibrary"
+ },
+ "e_coll_gosheninpubliclibrary": {
+  "collection": "gosheninpubliclibrary",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "e_coll_gosheninpubliclibrary.json.gz",
+  "kind": "collection",
+  "n_docs": 100,
+  "num_found": 100,
+  "query": "collection:gosheninpubliclibrary"
+ },
+ "e_coll_highlandparkpubliclibrary": {
+  "collection": "highlandparkpubliclibrary",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "e_coll_highlandparkpubliclibrary.json.gz",
+  "kind": "collection",
+  "n_docs": 22,
+  "num_found": 22,
+  "query": "collection:highlandparkpubliclibrary"
+ },
+ "e_coll_illinois_state_lib": {
+  "collection": "illinois_state_lib",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "e_coll_illinois_state_lib.json.gz",
+  "kind": "collection",
+  "n_docs": 1233,
+  "num_found": 1233,
+  "query": "collection:illinois_state_lib"
+ },
+ "e_coll_indiana-room": {
+  "collection": "indiana-room",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "e_coll_indiana_room.json.gz",
+  "kind": "collection",
+  "n_docs": 1178,
+  "num_found": 1178,
+  "query": "collection:indiana-room"
+ },
+ "e_coll_indiana-state-archives": {
+  "collection": "indiana-state-archives",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "e_coll_indiana_state_archives.json.gz",
+  "kind": "collection",
+  "n_docs": 50,
+  "num_found": 50,
+  "query": "collection:indiana-state-archives"
+ },
+ "e_coll_indianapolispubliclibrary": {
+  "collection": "indianapolispubliclibrary",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "e_coll_indianapolispubliclibrary.json.gz",
+  "kind": "collection",
+  "n_docs": 802,
+  "num_found": 802,
+  "query": "collection:indianapolispubliclibrary"
+ },
+ "e_coll_indianapolispubliclibrarycitydirectories": {
+  "collection": "indianapolispubliclibrarycitydirectories",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "e_coll_indianapolispubliclibrarycitydirectories.json.gz",
+  "kind": "collection",
+  "n_docs": 149,
+  "num_found": 149,
+  "query": "collection:indianapolispubliclibrarycitydirectories"
+ },
+ "e_coll_indianastatelibrary": {
+  "collection": "indianastatelibrary",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "e_coll_indianastatelibrary.json.gz",
+  "kind": "collection",
+  "n_docs": 492,
+  "num_found": 492,
+  "query": "collection:indianastatelibrary"
+ },
+ "e_coll_kalamazoopubliclibrary": {
+  "collection": "kalamazoopubliclibrary",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "e_coll_kalamazoopubliclibrary.json.gz",
+  "kind": "collection",
+  "n_docs": 152,
+  "num_found": 152,
+  "query": "collection:kalamazoopubliclibrary"
+ },
+ "e_coll_kckplks": {
+  "collection": "kckplks",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "e_coll_kckplks.json.gz",
+  "kind": "collection",
+  "n_docs": 606,
+  "num_found": 606,
+  "query": "collection:kckplks"
+ },
+ "e_coll_lickingcountylibrary": {
+  "collection": "lickingcountylibrary",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "e_coll_lickingcountylibrary.json.gz",
+  "kind": "collection",
+  "n_docs": 79,
+  "num_found": 79,
+  "query": "collection:lickingcountylibrary"
+ },
+ "e_coll_mansfieldpubliclibrary": {
+  "collection": "mansfieldpubliclibrary",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "e_coll_mansfieldpubliclibrary.json.gz",
+  "kind": "collection",
+  "n_docs": 177,
+  "num_found": 177,
+  "query": "collection:mansfieldpubliclibrary"
+ },
+ "e_coll_mennonitehistoricallibrarygoshen": {
+  "collection": "mennonitehistoricallibrarygoshen",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "e_coll_mennonitehistoricallibrarygoshen.json.gz",
+  "kind": "collection",
+  "n_docs": 542,
+  "num_found": 542,
+  "query": "collection:mennonitehistoricallibrarygoshen"
+ },
+ "e_coll_minnesotahistoricalsociety": {
+  "collection": "minnesotahistoricalsociety",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "e_coll_minnesotahistoricalsociety.json.gz",
+  "kind": "collection",
+  "n_docs": 2661,
+  "num_found": 2661,
+  "query": "collection:minnesotahistoricalsociety"
+ },
+ "e_coll_momence-Illinois-history-and-genealogy-resources": {
+  "collection": "momence-Illinois-history-and-genealogy-resources",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "e_coll_momence_illinois_history_and_genealogy_resources.json.gz",
+  "kind": "collection",
+  "n_docs": 103,
+  "num_found": 103,
+  "query": "collection:momence-Illinois-history-and-genealogy-resources"
+ },
+ "e_coll_nafcpubliclibrary": {
+  "collection": "nafcpubliclibrary",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "e_coll_nafcpubliclibrary.json.gz",
+  "kind": "collection",
+  "n_docs": 58,
+  "num_found": 58,
+  "query": "collection:nafcpubliclibrary"
+ },
+ "e_coll_niulibrarydigitalinitiatives": {
+  "collection": "niulibrarydigitalinitiatives",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "e_coll_niulibrarydigitalinitiatives.json.gz",
+  "kind": "collection",
+  "n_docs": 82,
+  "num_found": 82,
+  "query": "collection:niulibrarydigitalinitiatives"
+ },
+ "e_coll_northfieldpubliclibrary": {
+  "collection": "northfieldpubliclibrary",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "e_coll_northfieldpubliclibrary.json.gz",
+  "kind": "collection",
+  "n_docs": 1108,
+  "num_found": 1108,
+  "query": "collection:northfieldpubliclibrary"
+ },
+ "e_coll_northwesternuniversity": {
+  "collection": "northwesternuniversity",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "e_coll_northwesternuniversity.json.gz",
+  "kind": "collection",
+  "n_docs": 845,
+  "num_found": 845,
+  "query": "collection:northwesternuniversity"
+ },
+ "e_coll_phonebooks_and_directories": {
+  "collection": "phonebooks_and_directories",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "e_coll_phonebooks_and_directories.json.gz",
+  "kind": "collection",
+  "n_docs": 53,
+  "num_found": 53,
+  "query": "collection:phonebooks_and_directories"
+ },
+ "e_coll_poplar-bluff-library": {
+  "collection": "poplar-bluff-library",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "e_coll_poplar_bluff_library.json.gz",
+  "kind": "collection",
+  "n_docs": 78,
+  "num_found": 78,
+  "query": "collection:poplar-bluff-library"
+ },
+ "e_coll_reference": {
+  "collection": "reference",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "e_coll_reference.json.gz",
+  "kind": "collection",
+  "n_docs": 4522,
+  "num_found": 4522,
+  "query": "collection:reference"
+ },
+ "e_coll_saginaw-city-directories": {
+  "collection": "saginaw-city-directories",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "e_coll_saginaw_city_directories.json.gz",
+  "kind": "collection",
+  "n_docs": 80,
+  "num_found": 80,
+  "query": "collection:saginaw-city-directories"
+ },
+ "e_coll_sschlibrary": {
+  "collection": "sschlibrary",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "e_coll_sschlibrary.json.gz",
+  "kind": "collection",
+  "n_docs": 39,
+  "num_found": 39,
+  "query": "collection:sschlibrary"
+ },
+ "e_coll_statelibraryofohio": {
+  "collection": "statelibraryofohio",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "e_coll_statelibraryofohio.json.gz",
+  "kind": "collection",
+  "n_docs": 7,
+  "num_found": 7,
+  "query": "collection:statelibraryofohio"
+ },
+ "e_coll_toledolucascountypubliclibrary": {
+  "collection": "toledolucascountypubliclibrary",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "e_coll_toledolucascountypubliclibrary.json.gz",
+  "kind": "collection",
+  "n_docs": 102,
+  "num_found": 102,
+  "query": "collection:toledolucascountypubliclibrary"
+ },
+ "e_coll_toronto_public_library": {
+  "collection": "toronto_public_library",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "e_coll_toronto_public_library.json.gz",
+  "kind": "collection",
+  "n_docs": 604,
+  "num_found": 604,
+  "query": "collection:toronto_public_library"
+ },
+ "e_coll_tulplok": {
+  "collection": "tulplok",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "e_coll_tulplok.json.gz",
+  "kind": "collection",
+  "n_docs": 1568,
+  "num_found": 1568,
+  "query": "collection:tulplok"
+ },
+ "e_coll_universityofwisconsinstoutarchives": {
+  "collection": "universityofwisconsinstoutarchives",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "e_coll_universityofwisconsinstoutarchives.json.gz",
+  "kind": "collection",
+  "n_docs": 551,
+  "num_found": 551,
+  "query": "collection:universityofwisconsinstoutarchives"
+ },
+ "e_coll_vigo-library": {
+  "collection": "vigo-library",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "e_coll_vigo_library.json.gz",
+  "kind": "collection",
+  "n_docs": 2852,
+  "num_found": 2852,
+  "query": "collection:vigo-library"
+ },
+ "e_coll_ypsilantihistoricalsociety": {
+  "collection": "ypsilantihistoricalsociety",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "e_coll_ypsilantihistoricalsociety.json.gz",
+  "kind": "collection",
+  "n_docs": 3079,
+  "num_found": 3079,
+  "query": "collection:ypsilantihistoricalsociety"
+ },
+ "e_colldir_Princeton": {
+  "collection": "Princeton",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "e_colldir_princeton.json.gz",
+  "kind": "collection-dir",
+  "n_docs": 105,
+  "num_found": 105,
+  "query": "collection:Princeton AND (title:(directory OR directories OR gazetteer OR gazeteer OR gazetteers) OR subject:(directories OR gazetteers) OR title:(\"blue book\" OR \"business guide\"))"
+ },
+ "e_colldir_allen_county": {
+  "collection": "allen_county",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "e_colldir_allen_county.json.gz",
+  "kind": "collection-dir",
+  "n_docs": 2100,
+  "num_found": 2100,
+  "query": "collection:allen_county AND (title:(directory OR directories OR gazetteer OR gazeteer OR gazetteers) OR subject:(directories OR gazetteers) OR title:(\"blue book\" OR \"business guide\"))"
+ },
+ "e_colldir_brigham_young_university": {
+  "collection": "brigham_young_university",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "e_colldir_brigham_young_university.json.gz",
+  "kind": "collection-dir",
+  "n_docs": 118,
+  "num_found": 118,
+  "query": "collection:brigham_young_university AND (title:(directory OR directories OR gazetteer OR gazeteer OR gazetteers) OR subject:(directories OR gazetteers) OR title:(\"blue book\" OR \"business guide\"))"
+ },
+ "e_colldir_carli_lib": {
+  "collection": "carli_lib",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "e_colldir_carli_lib.json.gz",
+  "kind": "collection-dir",
+  "n_docs": 132,
+  "num_found": 132,
+  "query": "collection:carli_lib AND (title:(directory OR directories OR gazetteer OR gazeteer OR gazetteers) OR subject:(directories OR gazetteers) OR title:(\"blue book\" OR \"business guide\"))"
+ },
+ "e_colldir_delawarecountydistrictlibrary": {
+  "collection": "delawarecountydistrictlibrary",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "e_colldir_delawarecountydistrictlibrary.json.gz",
+  "kind": "collection-dir",
+  "n_docs": 16,
+  "num_found": 16,
+  "query": "collection:delawarecountydistrictlibrary AND (title:(directory OR directories OR gazetteer OR gazeteer OR gazetteers) OR subject:(directories OR gazetteers) OR title:(\"blue book\" OR \"business guide\"))"
+ },
+ "e_colldir_eckhartpubliclibrary": {
+  "collection": "eckhartpubliclibrary",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "e_colldir_eckhartpubliclibrary.json.gz",
+  "kind": "collection-dir",
+  "n_docs": 81,
+  "num_found": 81,
+  "query": "collection:eckhartpubliclibrary AND (title:(directory OR directories OR gazetteer OR gazeteer OR gazetteers) OR subject:(directories OR gazetteers) OR title:(\"blue book\" OR \"business guide\"))"
+ },
+ "e_colldir_fedlink": {
+  "collection": "fedlink",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "e_colldir_fedlink.json.gz",
+  "kind": "collection-dir",
+  "n_docs": 1905,
+  "num_found": 1905,
+  "query": "collection:fedlink AND (title:(directory OR directories OR gazetteer OR gazeteer OR gazetteers) OR subject:(directories OR gazetteers) OR title:(\"blue book\" OR \"business guide\"))"
+ },
+ "e_colldir_folkscanomy_miscellaneous": {
+  "collection": "folkscanomy_miscellaneous",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "e_colldir_folkscanomy_miscellaneous.json.gz",
+  "kind": "collection-dir",
+  "n_docs": 118,
+  "num_found": 118,
+  "query": "collection:folkscanomy_miscellaneous AND (title:(directory OR directories OR gazetteer OR gazeteer OR gazetteers) OR subject:(directories OR gazetteers) OR title:(\"blue book\" OR \"business guide\"))"
+ },
+ "e_colldir_globallibraries": {
+  "collection": "globallibraries",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "e_colldir_globallibraries.json.gz",
+  "kind": "collection-dir",
+  "n_docs": 257,
+  "num_found": 257,
+  "query": "collection:globallibraries AND (title:(directory OR directories OR gazetteer OR gazeteer OR gazetteers) OR subject:(directories OR gazetteers) OR title:(\"blue book\" OR \"business guide\"))"
+ },
+ "e_colldir_michigan_books": {
+  "collection": "michigan_books",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "e_colldir_michigan_books.json.gz",
+  "kind": "collection-dir",
+  "n_docs": 88,
+  "num_found": 88,
+  "query": "collection:michigan_books AND (title:(directory OR directories OR gazetteer OR gazeteer OR gazetteers) OR subject:(directories OR gazetteers) OR title:(\"blue book\" OR \"business guide\"))"
+ },
+ "e_colldir_newberry": {
+  "collection": "newberry",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "e_colldir_newberry.json.gz",
+  "kind": "collection-dir",
+  "n_docs": 103,
+  "num_found": 103,
+  "query": "collection:newberry AND (title:(directory OR directories OR gazetteer OR gazeteer OR gazetteers) OR subject:(directories OR gazetteers) OR title:(\"blue book\" OR \"business guide\"))"
+ },
+ "e_colldir_newyorkpubliclibrary": {
+  "collection": "newyorkpubliclibrary",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "e_colldir_newyorkpubliclibrary.json.gz",
+  "kind": "collection-dir",
+  "n_docs": 80,
+  "num_found": 80,
+  "query": "collection:newyorkpubliclibrary AND (title:(directory OR directories OR gazetteer OR gazeteer OR gazetteers) OR subject:(directories OR gazetteers) OR title:(\"blue book\" OR \"business guide\"))"
+ },
+ "e_colldir_patron-library-collection": {
+  "collection": "patron-library-collection",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "e_colldir_patron_library_collection.json.gz",
+  "kind": "collection-dir",
+  "n_docs": 943,
+  "num_found": 943,
+  "query": "collection:patron-library-collection AND (title:(directory OR directories OR gazetteer OR gazeteer OR gazetteers) OR subject:(directories OR gazetteers) OR title:(\"blue book\" OR \"business guide\"))"
+ },
+ "e_colldir_university_of_illinois_urbana-champaign": {
+  "collection": "university_of_illinois_urbana-champaign",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "e_colldir_university_of_illinois_urbana_champaign.json.gz",
+  "kind": "collection-dir",
+  "n_docs": 758,
+  "num_found": 758,
+  "query": "collection:university_of_illinois_urbana-champaign AND (title:(directory OR directories OR gazetteer OR gazeteer OR gazetteers) OR subject:(directories OR gazetteers) OR title:(\"blue book\" OR \"business guide\"))"
+ },
+ "e_colldir_usda-nurseryandseedcatalog": {
+  "collection": "usda-nurseryandseedcatalog",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "e_colldir_usda_nurseryandseedcatalog.json.gz",
+  "kind": "collection-dir",
+  "n_docs": 117,
+  "num_found": 117,
+  "query": "collection:usda-nurseryandseedcatalog AND (title:(directory OR directories OR gazetteer OR gazeteer OR gazetteers) OR subject:(directories OR gazetteers) OR title:(\"blue book\" OR \"business guide\"))"
+ },
+ "e_colldir_usdanationalagriculturallibrary": {
+  "collection": "usdanationalagriculturallibrary",
+  "complete": "Y",
+  "date": "2026-12-10",
+  "file": "e_colldir_usdanationalagriculturallibrary.json.gz",
+  "kind": "collection-dir",
+  "n_docs": 1434,
+  "num_found": 1434,
+  "query": "collection:usdanationalagriculturallibrary AND (title:(directory OR directories OR gazetteer OR gazeteer OR gazetteers) OR subject:(directories OR gazetteers) OR title:(\"blue book\" OR \"business guide\"))"
+ }
+}
