@@ -1,0 +1,119 @@
+{
+ "issue": "ML_sn85038115_18770508e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7514,
+   "ocr_real_words": 0.8,
+   "ocr_clean": 0.934,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.763,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027418:1877050801:0155"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 8,
+   "ocr_words": 8164,
+   "ocr_real_words": 0.849,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.055,
+   "ocr_q": 0.827,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027418:1877050801:0156"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8830,
+   "ocr_real_words": 0.743,
+   "ocr_clean": 0.915,
+   "ocr_digits": 0.046,
+   "ocr_q": 0.694,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027418:1877050801:0157"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6889,
+   "ocr_real_words": 0.79,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.767,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027418:1877050801:0158"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18770508_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.512,
+    0.035,
+    0.641,
+    0.571
+   ],
+   "ocr_hint": "WOQDSFIELD PRODUCE MARK NT\nOOBBIOTItl WBBKLT T OEOROB XITTEHBR,'\nWheat, per budhel. 7$\nfllour per barrel... '. 10.J00\nFlour pet hundred ...5,00\nBarley \" , 1.0l\n",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85038115_18770508_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.516,
+    0.602,
+    0.64,
+    0.756
+   ],
+   "ocr_hint": "were 300 head. Tbe prices are4i5ic\nMost of the sales were at 5c. Bulk\nsales to packers at 5o for good hogs. -:\n-SHEEP The arrivals were 20 head.\nPrices, 4i5Ac, ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00349,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
