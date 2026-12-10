@@ -192,3 +192,25 @@ GitHub: https://github.com/captgouda24/Newspaper-scans (public since 2026-12-05)
 - **Result (finished 2026-12-08):** 937 issues, 7,279 pages screened, 0 pages failed, $12.67 of Haiku; 67 of 240 decades had a local page (high/medium confidence) and are reopened: foreign-language 21 of 33, ordinary 45 of 150, non-commercial 1 of 57; 11 more issues had only low-confidence local pages (not reopened).
 - **Size / checksum:** `rescreen_issues.jsonl` 1.07 MB, sha256 `1fadd555501ad060`; `reopen.json` 9 KB, sha256 `db88d2bdcb99ce31` (at the commit that finished the run).
 - **Location:** this repository, branch `claude/screen-fixes`.
+
+## Sanborn fire insurance maps: sheet manifest and staged images (2026-12-10)
+- **What:** one row per online Library of Congress Sanborn map sheet (state, county, city, LoC place terms, date,
+  title, item id, sheet, IIIF service and jp2 URL derived from sheet 1, S3 bulk JPEG name/size/md5, lat/lon, the town's
+  market_local issues, claim order); and the staged sheet images, one tar per atlas, JPEG at 50% of full linear size,
+  quality 85, with a staged index per shard. See `notes/sanborn_staging.md`.
+- **Source:** LoC Labs "Sanborn Maps data package" (https://data.labs.loc.gov/sanborn/, s3://loc-sanborn-maps, 2024)
+  for the manifest; LoC jp2 masters (tile.loc.gov storage-services) and item records (loc.gov JSON API) for the images.
+  **Licence:** public domain ("The content of the Library of Congress online Sanborn Maps Collection is in the public
+  domain and is free to use and reuse."); credit line "Library of Congress, Geography and Map Division, Sanborn Maps
+  Collection". `scripts/sanborn/build_manifest.py`, `scripts/sanborn/stage_images.py`.
+- **Files and location:**
+  - `data/sanborn/manifest/manifest_{kansas,nebraska,iowa,ohio,michigan}.csv.gz` (2.8 MB; 66,554 sheets) and
+    `SUMMARY.csv`: this repository, branch `main`. sha256 (first 16): kansas `e05c1d2e340d5ace`, nebraska
+    `28f33842afdaa3b9`, iowa `3cdce8a259179f65`, ohio `580eb8f370ab23d2`, michigan `e614d04c6452a3b0`, SUMMARY
+    `2f1c946cf04b3444`.
+  - All 59 states and regions (440,152 sheets, 19 MB): HF dataset `captgouda24/newspaper-ads-data`, `sanborn/manifest/`.
+  - `data/sanborn/market_towns.csv` (1,391 towns; sha256 `f769aa787fa00118`): market_local issues per (state, town),
+    from queue-state's index and `data/ads/issue_index/ca_titles.json`; branch `main`.
+  - Images: HF `sanborn/images/<state>/<item>.tar` + `<item>.index.jsonl` (markers `.failed.json`, `.rights.json`),
+    written by `.github/workflows/sanborn_images.yml`; about 1.5 MB a sheet, about 100 GB for the five focus states
+    when done. Growing; the HF folder is the record of what is staged.
