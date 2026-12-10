@@ -1,0 +1,143 @@
+{
+ "issue": "ML_sn85049838_18910514e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7627,
+   "ocr_real_words": 0.938,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.95,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_gardevoir_ver02:data:sn85049838:00340584399:1891051401:0290"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5573,
+   "ocr_real_words": 0.897,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.901,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_gardevoir_ver02:data:sn85049838:00340584399:1891051401:0291"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5659,
+   "ocr_real_words": 0.913,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.918,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_gardevoir_ver02:data:sn85049838:00340584399:1891051401:0292"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9001,
+   "ocr_real_words": 0.906,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.895,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_gardevoir_ver02:data:sn85049838:00340584399:1891051401:0293"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85049838_18910514_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.589,
+    0.773,
+    0.806,
+    0.996
+   ],
+   "ocr_hint": "WHEAT 1 Ot\nCOKN to\nOATS 51\nRYE S\u201d>\nTIMOTHY 1 I*7 EGGS 13 W II Il<* Vllghl Ha IP Known.\nCATTLE\u2014Beeves Mu i$ fi 25\nHOGS 4 81 (<t 4\nSHEEP 5 '\u2022\u201d> Vt \u2022\u2019> 50\nWHEAT\u2014Re",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85049838_18910514_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.496,
+    0.347,
+    0.622,
+    0.443
+   ],
+   "ocr_hint": "prices at Weighton's lumber yard.\nMakkets. Corn 50c, oats 40c, hogs\n1.25, hay 810, eggs 12c, butter 14c.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85049838_18910514_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.0,
+    0.44,
+    0.56,
+    1.0
+   ],
+   "ocr_hint": "haiku screen: r2c1",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  2
+ ],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   1,
+   2,
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 1,
+  "cost_usd": 0.00687,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   7,
+   9
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
