@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85038158_18761228e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7514,
+   "ocr_real_words": 0.908,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.91,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283612:1876122801:0434"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12625,
+   "ocr_real_words": 0.946,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.959,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283612:1876122801:0435"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 10,
+   "ocr_words": 13624,
+   "ocr_real_words": 0.894,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.888,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283612:1876122801:0436"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 9886,
+   "ocr_real_words": 0.86,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.051,
+   "ocr_q": 0.845,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283612:1876122801:0437"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18761228_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.65,
+    0.549,
+    0.772,
+    1
+   ],
+   "ocr_hint": "82c Oats, prime to choice white, 8438e. Malt,\neity family, $6 256 50; country family, $6(5(6 50;\n19310. Lard, tne market is strong at 10 'c for prime\nsteam. Woo",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85038158_18761228_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.332,
+    0.644,
+    0.452,
+    0.944
+   ],
+   "ocr_hint": "Dealers are paying the following prices for the\nvarious aiuuca luuim\nWhcat,;Red, bushel,... . 1 Ma I IS\ncorn,.. . so :j3\nOats, . 22a to\nTinioiliy Seed, bushel..",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
