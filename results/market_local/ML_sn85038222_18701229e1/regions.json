@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn85038222_18701229e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4508,
+   "ocr_real_words": 0.819,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.799,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_kent_ver02:data:sn85038222:00280774923:1870122901:1041"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5159,
+   "ocr_real_words": 0.785,
+   "ocr_clean": 0.943,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.756,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_kent_ver02:data:sn85038222:00280774923:1870122901:1042"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5834,
+   "ocr_real_words": 0.72,
+   "ocr_clean": 0.913,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.671,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_kent_ver02:data:sn85038222:00280774923:1870122901:1043"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5711,
+   "ocr_real_words": 0.736,
+   "ocr_clean": 0.929,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.699,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_kent_ver02:data:sn85038222:00280774923:1870122901:1044"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038222_18701229_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.413,
+    0.738,
+    0.679,
+    0.894
+   ],
+   "ocr_hint": "McArthur Market.\nFlou r, per sack $1.30\nWheat., .-. ., $1.00al .20\nsnsrar curca .ii KOYAL HAVANA LOTTEll Y\nHocking salt per bM. 250\nSacks . . ..'\" laitfO 1\nuutt",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

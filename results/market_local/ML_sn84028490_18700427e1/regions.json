@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn84028490_18700427e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12034,
+   "ocr_real_words": 0.835,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.82,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_jaques_ver01:data:sn84028490:00280775009:1870042701:0382"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7811,
+   "ocr_real_words": 0.878,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.869,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_jaques_ver01:data:sn84028490:00280775009:1870042701:0383"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 11033,
+   "ocr_real_words": 0.849,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.086,
+   "ocr_q": 0.836,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_jaques_ver01:data:sn84028490:00280775009:1870042701:0384"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6782,
+   "ocr_real_words": 0.77,
+   "ocr_clean": 0.946,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.745,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_jaques_ver01:data:sn84028490:00280775009:1870042701:0385"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028490_18700427_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.544,
+    0.225,
+    0.665,
+    0.359
+   ],
+   "ocr_hint": "MARKETS.\nCANTON, OHIO, April 27, 1870.\nFlour, extra 5 T5\nn li Pat, white . 05(1 10\nCorn 6o70\nRva\nOats 45\nBarley 8ft\nFlsx Seed 2 S!5\nHay per toa , 10 15 W\nOaiion",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

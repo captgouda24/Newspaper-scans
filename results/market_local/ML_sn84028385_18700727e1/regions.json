@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn84028385_18700727e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11875,
+   "ocr_real_words": 0.922,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.929,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn84028385:00237286868:1870072701:0598"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10735,
+   "ocr_real_words": 0.912,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.916,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn84028385:00237286868:1870072701:0599"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 9273,
+   "ocr_real_words": 0.879,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.108,
+   "ocr_q": 0.858,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn84028385:00237286868:1870072701:0600"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6743,
+   "ocr_real_words": 0.889,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.879,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn84028385:00237286868:1870072701:0601"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028385_18700727_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.632,
+    0.003,
+    0.851,
+    0.184
+   ],
+   "ocr_hint": "WHOLESALE MARKET.\nOrricjc WFSTiBjt Risa-Bva-CBROsin.B.'l\nBEANS 12,00 per bushel.\nFLOUR H.uO to 17.50\nHAY JxmJIO.\nOATS & lc\nCORN 41.00\nDRIED APPLES-8'4a9e.\nBUTTE",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028385_18700727_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.635,
+    0.525,
+    0.75,
+    0.657
+   ],
+   "ocr_hint": "the market was about as dull as it well\ncould be. Sales of native stock were\nat 8ri.50a4.75 for inferior mixed lots, em-\noracmg poor cows, scrawny steers, stags",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028385_18700727_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.635,
+    0.203,
+    0.751,
+    0.321
+   ],
+   "ocr_hint": "Wheat Market a shade firmer with\na fair deuiand. Sales G00O bushels and 7\ncars Xo. 1 red winter from store at $1,4.;\n1 car No, 2 do do at 81.43.\nCorn Inactive a",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

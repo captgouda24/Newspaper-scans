@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn84028385_18710426e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11962,
+   "ocr_real_words": 0.867,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.856,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn84028385:00237286947:1871042601:0175"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8928,
+   "ocr_real_words": 0.858,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.844,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn84028385:00237286947:1871042601:0176"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 9295,
+   "ocr_real_words": 0.831,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.812,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn84028385:00237286947:1871042601:0177"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9423,
+   "ocr_real_words": 0.76,
+   "ocr_clean": 0.931,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.722,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn84028385:00237286947:1871042601:0178"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028385_18710426_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.135,
+    0.855,
+    0.259,
+    0.979
+   ],
+   "ocr_hint": "tract work upon prices paid ppder\nthe three dollars rate basis of 1&69.\nof\nII you prefer the baws system we\nto\nwill be willing to submit in writing\nto the decis",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028385_18710426_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.643,
+    0.014,
+    0.866,
+    0.324
+   ],
+   "ocr_hint": "Cleveland Wholesale Market.\nMONDAY EVENING April 24, 1871.\nare quotably unchanged, though In lavor\nof buyers. We quote ss follows:\n19.25; XX do 8.750.0O; XX Amb",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

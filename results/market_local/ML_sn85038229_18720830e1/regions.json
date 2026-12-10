@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85038229_18720830e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3726,
+   "ocr_real_words": 0.937,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.946,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775800:1872083001:0357"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6722,
+   "ocr_real_words": 0.968,
+   "ocr_clean": 0.995,
+   "ocr_digits": 0.006,
+   "ocr_q": 0.984,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775800:1872083001:0358"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7286,
+   "ocr_real_words": 0.9,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.898,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775800:1872083001:0359"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2698,
+   "ocr_real_words": 0.886,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.886,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775800:1872083001:0360"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038229_18720830_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.742,
+    0.585,
+    0.864,
+    0.716
+   ],
+   "ocr_hint": "PRODUCE.\nCheese, V: I TZT\" \". I ..i. ...Ji\nEgg lot I UreeaApples 1.25\nUrd.by'the keg Be i lrtieuAppipeilb....se\n\" at retail..?. t I Dnedl-caches lac\nTallow perl",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038229_18720830_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.66,
+    0.204,
+    0.748,
+    0.292
+   ],
+   "ocr_hint": "PRODUCE,",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

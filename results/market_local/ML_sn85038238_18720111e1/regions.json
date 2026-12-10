@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85038238_18720111e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 10395,
+   "ocr_real_words": 0.942,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.952,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038238:00296028812:1872011101:0311"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6912,
+   "ocr_real_words": 0.913,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.919,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038238:00296028812:1872011101:0312"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 9288,
+   "ocr_real_words": 0.785,
+   "ocr_clean": 0.937,
+   "ocr_digits": 0.063,
+   "ocr_q": 0.751,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038238:00296028812:1872011101:0313"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11926,
+   "ocr_real_words": 0.886,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.881,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038238:00296028812:1872011101:0314"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038238_18720111_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.808,
+    0.617,
+    0.934,
+    0.979
+   ],
+   "ocr_hint": "BEEF CATTLE . $S.7S B$11.75\nUOUS Live . 5 45 h 5.37\nSHEEP Live .. 6.00 6b 7.50\nCOTTOX Middlins\nFLOUR Good to Choice 6.75 & 7.30\nWHEAT Sprine No. 1.. iu 1 58\nCOR",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038238_18720111_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.356,
+    0.261,
+    0.484,
+    0.522
+   ],
+   "ocr_hint": "Fish, White . $8.50 pel . 150\nMeat, Hams ....15 to 18e-e\nButter , jao.\nEggs 25.. iloz.\nLa rd... 6o. It.\nWheat $1 20\nCorn. ...\nOats (new)\nFlour ( Extra), ...'.\".",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
