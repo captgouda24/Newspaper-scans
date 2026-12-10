@@ -281,6 +281,18 @@ COLLECTION_STATE = {
 }
 
 
+_ALL_STATE_WORDS = {n.lower() for v in list(HT_STATE_NAMES.values()) + list(OTHER_STATES.values()) for n in v}
+_NONPLACE = re.compile(r"\b(church|society|company|club|school|college|lodge|association|hall|building|"
+                       r"congregation|parish|hospital|bank|union|league|guard|exchange)\b", re.I)
+
+
+def _plausible_place(p):
+    """A parsed place string that is not a state name and not an institution ("England Church Chicago")."""
+    if p.lower() in _ALL_STATE_WORDS or _NONPLACE.search(p):
+        return False
+    return p.lower() in CITY_IDX or len(p.split()) <= 2
+
+
 def detect(doc):
     """Return dict(states=Counter, places=[(state, place, how)], counties=[(state, county)], other=set)."""
     title = j(doc.get("title"))
@@ -332,7 +344,7 @@ def detect(doc):
         if c in COLLECTION_STATE:
             add_state(COLLECTION_STATE[c][0], 1, "collection")
     # 2. title / coverage patterns
-    for txt, w, src in ((title, 3, "title"), (cov, 3, "coverage")):
+    for txt, masked, w, src in ((titlec, title, 3, "title"), (cov, cov, 3, "coverage")):
         for m in PAREN_PLACE_RE.finditer(txt):
             st = state_of(m.group(3))
             if st:
@@ -358,12 +370,12 @@ def detect(doc):
             p = clean_place(g1)
             if st in STATES and g1.lower().endswith(" county"):
                 counties.append((st, norm_place(m.group(1)[:-7])))
-            elif st in STATES and p and p.lower() not in FULLNAME and not re.search(
-                    r"director|gazet|county|business|township", g1, re.I):
+            elif st in STATES and p and p.lower() not in FULLNAME and _plausible_place(p) and not re.search(
+                    r"director|gazet|count(y|ies)|business|township", g1, re.I):
                 places.append((st, p, src + "-comma"))
-        for m in INSCOPE_RE.finditer(txt):
+        for m in INSCOPE_RE.finditer(masked):
             add_state(state_of(m.group(1)), 2, src)
-        for m in OTHER_RE.finditer(txt):
+        for m in OTHER_RE.finditer(masked):
             st = state_of(m.group(1))
             if st and st not in STATES and m.group(1) not in ("Washington", "Georgia", "Columbia"):
                 other.add(st)
@@ -429,11 +441,11 @@ def detect(doc):
     # 4. publisher imprint place ("Indianapolis : R.L. Polk"): refines the place only when the
     #    title/subject/coverage already put the item in that state.
     m = re.match(r"\s*\[?([A-Z][A-Za-z. ]{2,30}?)(?:,\s*\[?([A-Za-z. ]{2,15})\]?)?\s*:", pub)
-    if m and states and not places:
+    if m and states and not places and not counties:
         st = state_of(m.group(2)) if m.group(2) else None
         key = m.group(1).strip().lower()
-        if st is None and key in CITY_IDX:
-            sts = CITY_IDX[key] & set(states)
+        if st is None and key in MAJOR_KEYS:
+            sts = MAJOR_KEYS[key] & set(states)
             st = next(iter(sts)) if len(sts) == 1 else None
         if st in states:
             places.append((st, norm_place(m.group(1)), "publisher-place"))
@@ -579,7 +591,8 @@ def classify(doc, labels):
     # exclusions / flags
     low = title.lower()
     if re.search(r"little blue book|who'?s who|\bwhos who|price list|dahlia|florist|nurser(y|ies)|\bseeds?\b|"
-                 r"mall directory|historical directory|^catalog|\[catalog\]|egg catalogue|biographical (directory|"
+                 r"mall directory|historical directory|automobile|road guide|national guard|regiment|"
+                 r"^catalog|\[catalog\]|egg catalogue|biographical (directory|"
                  r"album|dictionary)|biographies of|portraits and biographies|current biography|book of biography|"
                  r"catalogue of (the )?(alumni|graduates|officers)", title, re.I) and not re.search(
                  r"atlas|plat|freeholders|patrons", title, re.I):
