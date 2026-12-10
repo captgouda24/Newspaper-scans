@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn84038485_18760330e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 10519,
+   "ocr_real_words": 0.929,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.925,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84038485:00279528967:1876033001:0218"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5921,
+   "ocr_real_words": 0.843,
+   "ocr_clean": 0.936,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.806,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84038485:00279528967:1876033001:0219"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8078,
+   "ocr_real_words": 0.747,
+   "ocr_clean": 0.894,
+   "ocr_digits": 0.061,
+   "ocr_q": 0.682,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84038485:00279528967:1876033001:0220"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10245,
+   "ocr_real_words": 0.929,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.921,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84038485:00279528967:1876033001:0221"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84038485_18760330_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.202,
+    0.763,
+    0.322,
+    0.887
+   ],
+   "ocr_hint": "following as the current prices for leading\nstaples: Flour\u2014XXX.Fall, jo.00@5.50 Wheat\nNo.2 Red Winter, \u00a31.50.Cs'1.51 No. 3Rs1\nWinter, *!.35%a 1.3C Corn\u2014No. 2 Mi",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84038485_18760330_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.72,
+    0.785,
+    0.941,
+    1
+   ],
+   "ocr_hint": "boys who had made fortunes at the West, GRAIN\u2014Wheat, No. 2, Spring,\nand were writing back to their old Corn, No. S\nfriends.\n\"Go West, young man!\" whispers our B",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

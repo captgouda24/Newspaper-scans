@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85026034_18730523e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11890,
+   "ocr_real_words": 0.852,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.84,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774984:1873052301:0146"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 10059,
+   "ocr_real_words": 0.871,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.859,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774984:1873052301:0147"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7825,
+   "ocr_real_words": 0.739,
+   "ocr_clean": 0.922,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.696,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774984:1873052301:0148"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10882,
+   "ocr_real_words": 0.747,
+   "ocr_clean": 0.925,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.706,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774984:1873052301:0149"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026034_18730523_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.675,
+    0.022,
+    0.786,
+    0.256
+   ],
+   "ocr_hint": "FINDLAY MARKETS.\nFINDLAY MARKETS. JEFFERSONIAN OFFICE.\nFindlay, May 13, 1873.\nV.'n L a r -In g-Nl der; -.nil at il 5\".,$'.m).\nCats-- \".rtiri anils.-:. -:ai'.'e'",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85026034_18730523_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.117,
+    0.366,
+    0.233,
+    0.512
+   ],
+   "ocr_hint": "MARKETS on second page.\nOca Catholic friends are building\nvery neat residence for Father\na\nYouhg, on West Main Cross Street,\nnear their church edifice.\nWood I W",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

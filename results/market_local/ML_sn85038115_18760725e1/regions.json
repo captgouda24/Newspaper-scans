@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85038115_18760725e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7967,
+   "ocr_real_words": 0.871,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.859,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602742A:1876072501:0565"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9359,
+   "ocr_real_words": 0.846,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.832,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602742A:1876072501:0566"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 6,
+   "ocr_words": 8222,
+   "ocr_real_words": 0.829,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.058,
+   "ocr_q": 0.809,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602742A:1876072501:0567"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5271,
+   "ocr_real_words": 0.793,
+   "ocr_clean": 0.937,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.759,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602742A:1876072501:0568"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18760725_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.36,
+    0.723,
+    0.487,
+    0.976
+   ],
+   "ocr_hint": "Hogs, fat, on foot...... 6\nHides (green) per pound........\nLard. ,A2\nOats \" 33\nOnions pet bushel ..1,00\nPotatoes 25 Wood per eord 3,00\nJulv 24 Cattle 3a3c per p",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18760725_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.468,
+    0.022,
+    0.592,
+    0.364
+   ],
+   "ocr_hint": "Julv 21 Flour 5 00s6 50. Wlfeat\n80al 04; Corn 55 Jc; Oati 36439c;\nRye65a70c.\nJulv 21 Flour 5 62a6 75 ; Wheat 1 80\nal 83; .Corn 54ao9c; Oats 30a40c;\nRye 78c. ' E",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

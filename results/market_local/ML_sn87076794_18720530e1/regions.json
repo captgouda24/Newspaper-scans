@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn87076794_18720530e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 11553,
+   "ocr_real_words": 0.87,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.861,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775125:1872053001:0421"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 9765,
+   "ocr_real_words": 0.892,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.884,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775125:1872053001:0422"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7979,
+   "ocr_real_words": 0.896,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.894,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775125:1872053001:0423"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6878,
+   "ocr_real_words": 0.768,
+   "ocr_clean": 0.937,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.735,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775125:1872053001:0424"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076794_18720530_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.146,
+    0.518,
+    0.291,
+    0.611
+   ],
+   "ocr_hint": "PRODUCE WANTED!\nThe Highest Market Price paid for Country Produce.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076794_18720530_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.403,
+    0.756,
+    0.515,
+    0.981
+   ],
+   "ocr_hint": "GRAIN each-GRAIN Barlet..\nClover Seed, per bush- -4 4 50\nCorx\nFlax Seed ...\nOats\nTimothy Seed 2 n--j2 25\nWheat, red 1 7ill 75\n\" White 1 75. 1 1 X)\nHogs, live -3",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076794_18720530_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.495,
+    0,
+    0.61,
+    0.086
+   ],
+   "ocr_hint": "TELEGRAPH MARKETS.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
