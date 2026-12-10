@@ -1,0 +1,29 @@
+# Temporary probe (branch claude/sanborn-probe only): can a GitHub runner read the loc.gov JSON API for the Sanborn
+# collection? Three requests, 6 s apart, honest User-Agent. Deleted with the branch.
+name: sanborn_probe
+on:
+  push:
+    branches: [claude/sanborn-probe]
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - run: |
+          UA="newspaper-scans-research (Sanborn maps manifest, paced to LoC limits; github.com/captgouda24/Newspaper-scans)"
+          for u in "https://www.loc.gov/collections/sanborn-maps/?fo=json&c=2&fa=location_state:kansas&at=pagination,results" \
+                   "https://www.loc.gov/item/sanborn02829_001/?fo=json&at=item.rights,item.rights_advisory,resources" \
+                   "https://www.loc.gov/collections/sanborn-maps/about-this-collection/rights-and-access/?fo=json"; do
+            python3 - "$u" "$UA" <<'PY'
+          import sys, urllib.request, json
+          u, ua = sys.argv[1], sys.argv[2]
+          try:
+              r = urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": ua}), timeout=60)
+              b = r.read(); print(r.status, r.headers.get("content-type"), len(b)); print(b[:6000].decode("utf-8", "replace"))
+          except Exception as e:
+              print("ERR", e, getattr(e, "read", lambda: b"")()[:300])
+          PY
+            sleep 6
+          done
