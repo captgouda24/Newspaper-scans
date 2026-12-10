@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn82016419_18710929e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 10799,
+   "ocr_real_words": 0.87,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.857,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472967:1871092901:0292"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9029,
+   "ocr_real_words": 0.894,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.897,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472967:1871092901:0293"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 11181,
+   "ocr_real_words": 0.808,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.79,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472967:1871092901:0294"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5667,
+   "ocr_real_words": 0.757,
+   "ocr_clean": 0.927,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.717,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472967:1871092901:0295"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn82016419_18710929_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.749,
+    0.629,
+    0.865,
+    0.732
+   ],
+   "ocr_hint": "Market Price Paid for Produce.\nWholesale and Be tall !",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn82016419_18710929_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.755,
+    0.399,
+    0.861,
+    0.496
+   ],
+   "ocr_hint": "Country produce bought and sold.\nw9-tr\nGEO. TV. FREDERICK,",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn82016419_18710929_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.533,
+    0.422,
+    0.666,
+    0.736
+   ],
+   "ocr_hint": "Corrected by the Emporia Bank.\nEICHAKGE-Vtw Tork and St LonU oar bnv.\nsaaClty, Ac. par buying; 1-5 premium selling,\nForeign governed by ' Tork rates.\nCOIN Gold ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85038229_18721011e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6907,
+   "ocr_real_words": 0.957,
+   "ocr_clean": 0.998,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.976,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775800:1872101101:0381"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3797,
+   "ocr_real_words": 0.931,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.941,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775800:1872101101:0382"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 15046,
+   "ocr_real_words": 0.905,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.905,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775800:1872101101:0383"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8171,
+   "ocr_real_words": 0.849,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.827,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775800:1872101101:0384"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038229_18721011_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.645,
+    0.48,
+    0.767,
+    0.611
+   ],
+   "ocr_hint": "PRODUCE.\nCk4Sjaa ...1M . Potatoes set\nnutter... iul5c j Onionsperbash 76\naggs IM breuApples fl.25\nLard,by the keg be i UrledAyplespeilb....6c\n\" at cetail JK I t",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038229_18721011_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.748,
+    0,
+    0.864,
+    0.104
+   ],
+   "ocr_hint": "PRODUCE,\nGE0CERY",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

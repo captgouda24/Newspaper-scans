@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn84028490_18731211e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10022,
+   "ocr_real_words": 0.864,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.852,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_jaques_ver01:data:sn84028490:00280775010:1873121101:0305"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 9389,
+   "ocr_real_words": 0.864,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.856,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_jaques_ver01:data:sn84028490:00280775010:1873121101:0306"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11717,
+   "ocr_real_words": 0.85,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.838,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_jaques_ver01:data:sn84028490:00280775010:1873121101:0307"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9982,
+   "ocr_real_words": 0.797,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.066,
+   "ocr_q": 0.772,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_jaques_ver01:data:sn84028490:00280775010:1873121101:0308"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028490_18731211_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.452,
+    0.55,
+    0.57,
+    0.772
+   ],
+   "ocr_hint": "CuvxLAirs, December 9. Wheat firm and hieh\nen held at SI for No 1 red and $1 45 lor Ha 3\ndo. Corn better; high mixed 64c; low mired U3c.\nOats firm and better; N",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

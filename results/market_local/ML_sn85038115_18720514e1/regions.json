@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn85038115_18720514e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7124,
+   "ocr_real_words": 0.895,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.885,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027431:1872051401:0228"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9004,
+   "ocr_real_words": 0.862,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.848,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027431:1872051401:0229"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6778,
+   "ocr_real_words": 0.817,
+   "ocr_clean": 0.943,
+   "ocr_digits": 0.056,
+   "ocr_q": 0.787,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027431:1872051401:0230"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5560,
+   "ocr_real_words": 0.848,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.829,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027431:1872051401:0231"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18720514_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.175,
+    0.755,
+    0.303,
+    0.922
+   ],
+   "ocr_hint": "Produce Commission Merchants,\nNo. 2Q7 Liberty ilrect,\nTWe handle all kinds of Country Pro\nduce, acd aim at prompt and satisfactory\nsales. Correspondence invitei",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18720514_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.376,
+    0.593,
+    0.508,
+    0.777
+   ],
+   "ocr_hint": "Wheat per bushel :......l 50\nFlour per barrel... .10.00\nFlour per. hundred 5 00\no v,vr .... 60\n; \"\nj Beans \" ....1,50\nJ Flax-seed \" . 1.50\n- Barley \" . 1,00\nBut",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18720514_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.486,
+    0.008,
+    0.724,
+    0.119
+   ],
+   "ocr_hint": "follows: Rest beeves S 75a7 73; that\ngenerally rated first quality So 62a6 75;\nmedium or good fair quality &4 75a3\nC2 ; ordinary thin steers, oxen and cows Dire",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

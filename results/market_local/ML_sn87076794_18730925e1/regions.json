@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn87076794_18730925e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 11767,
+   "ocr_real_words": 0.853,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.841,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775137:1873092501:0076"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10350,
+   "ocr_real_words": 0.85,
+   "ocr_clean": 0.948,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.823,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775137:1873092501:0077"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10016,
+   "ocr_real_words": 0.884,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.88,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775137:1873092501:0078"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5863,
+   "ocr_real_words": 0.855,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.838,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775137:1873092501:0079"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076794_18730925_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.685,
+    0.281,
+    0.794,
+    0.393
+   ],
+   "ocr_hint": "farmer's bristles. And to oQset the\nother articles tbat should be ineutiou ineutiou-ed, -\nwheat of which Canada raises a fine\narticle ; of one cent a pound on p",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076794_18730925_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.389,
+    0.139,
+    0.501,
+    0.265
+   ],
+   "ocr_hint": "TIFFIN MARKETS.\nCORRECTED WEEKLY BY BUSINESS MEN.\nAPT-LX, dried, per\nApnea, ereeu\nBkmwax\n3amu . 18A2Q\nConn Meal, per lb.\nwuoB,peraos .\nFt IHI18, live geeae\nZ-ou",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

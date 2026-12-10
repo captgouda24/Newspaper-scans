@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn87076843_18730131e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6711,
+   "ocr_real_words": 0.951,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.965,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1873013101:0615"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2215,
+   "ocr_real_words": 0.855,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.846,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1873013101:0616"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5395,
+   "ocr_real_words": 0.928,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.939,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1873013101:0617"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 4674,
+   "ocr_real_words": 0.89,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.06,
+   "ocr_q": 0.88,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1873013101:0618"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18730131_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.366,
+    0.848,
+    0.505,
+    0.954
+   ],
+   "ocr_hint": "CORRECTED WEEKLY BY GILBERT BEACH AND\nJAMES P. AVERILL.\nPERRYSBURG, Jan 31, 1873.\nil\nto",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076843_18730131_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.597,
+    0.56,
+    0.734,
+    0.875
+   ],
+   "ocr_hint": "BEEVES Choice , I5.T5 OfSCO\nHOOS Llv. S.70 4.06\n8UKEP Good to Choice.. ceo 6.75\nBUTTER Choice .XX .X6\nKOOH Fresh .! .30\nFLOUR White Winter Extra... 7 60 S.75\nGR",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

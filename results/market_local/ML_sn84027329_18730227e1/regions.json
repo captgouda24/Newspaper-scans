@@ -1,0 +1,136 @@
+{
+ "issue": "ML_sn84027329_18730227e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8922,
+   "ocr_real_words": 0.896,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.893,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528876:1873022701:0137"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 12168,
+   "ocr_real_words": 0.929,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.931,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528876:1873022701:0138"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7010,
+   "ocr_real_words": 0.937,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.946,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528876:1873022701:0139"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6369,
+   "ocr_real_words": 0.921,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.931,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528876:1873022701:0140"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027329_18730227_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.346,
+    0.608,
+    0.461,
+    0.721
+   ],
+   "ocr_hint": "Cash or Produce,\nwhich enables us to sell at the very lowest pricea.\nOur facilities for handling\nEggs, Butter, Hides, Bap,",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027329_18730227_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.355,
+    0.901,
+    0.461,
+    1
+   ],
+   "ocr_hint": "Butter, Eggs, Lard and other produce.\nGIVE US A CALL.\nq 9 North of Siebel's MiU.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027329_18730227_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.349,
+    0.23,
+    0.463,
+    0.322
+   ],
+   "ocr_hint": "Forty hogs 9400\nFi\\e head of cattle 150\nOne hundred bnshela of wheat 100\nBatter, poaltry, and eggs 100",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027329_18730227_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.646,
+    0.606,
+    0.824,
+    0.744
+   ],
+   "ocr_hint": "OSKALOOSA PRODUCE MARKET.\nWednesday, February 26, 5 o\u2019clock p. m.\nWheat 65 100\nCorn, 16 18\nPotatoes, 20 30\nOats, 16 18\nHogs, 8,00 359\nButter, 15 18\nEggs 15 18\nF",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

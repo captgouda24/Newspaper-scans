@@ -1,0 +1,125 @@
+{
+ "issue": "ML_sn85034457_18720725e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7808,
+   "ocr_real_words": 0.911,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.91,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn85034457:00280774832:1872072501:0253"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9710,
+   "ocr_real_words": 0.909,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.008,
+   "ocr_q": 0.912,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn85034457:00280774832:1872072501:0254"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5402,
+   "ocr_real_words": 0.755,
+   "ocr_clean": 0.915,
+   "ocr_digits": 0.059,
+   "ocr_q": 0.705,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn85034457:00280774832:1872072501:0255"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 9007,
+   "ocr_real_words": 0.875,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.868,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn85034457:00280774832:1872072501:0256"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85034457_18720725_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.686,
+    0.228,
+    0.835,
+    0.417
+   ],
+   "ocr_hint": "Wheat No. 2 Spring. . -. .-. I 61 . . & 1 53\nCorn Mixed -Western 60 & ,. 61K\nOats Western. ; .\nBtr Western ........ . i ., -78 ; ' 79 79-90 -\nBarley State 90 79",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn85034457_18720725_e1_s02",
+    "box": [
+     0.564,
+     0.294,
+     0.707,
+     0.432
+    ],
+    "ocr_hint": "CINCINNATI MARKETS.\nFROM DAI1.T KNQ'B OF WEDJB8DAT, DIC. 1STH\nBtTTTKR... ,..A 1820 STOT.ASSKS ,..K-5\nrHKKSE.. ...HXiaUS SMVl..-i..., wtif-m\nIXJU'BB... Hn.2Z PKi",
+    "distant_cities": [
+     "cincinnati"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

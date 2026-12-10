@@ -1,0 +1,148 @@
+{
+ "issue": "ML_sn84027398_18720725e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8175,
+   "ocr_real_words": 0.878,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.862,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn84027398:00279528438:1872072501:0123"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7635,
+   "ocr_real_words": 0.891,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.867,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn84027398:00279528438:1872072501:0124"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 6820,
+   "ocr_real_words": 0.915,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.913,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn84027398:00279528438:1872072501:0125"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10093,
+   "ocr_real_words": 0.793,
+   "ocr_clean": 0.903,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.731,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn84027398:00279528438:1872072501:0126"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027398_18720725_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.052,
+    0.835,
+    0.152,
+    0.946
+   ],
+   "ocr_hint": "Meat Markets\nA E A W A Y S K E A\nill i iilljerUon A Jat k s store. He",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027398_18720725_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.237,
+    0.713,
+    0.458,
+    0.897
+   ],
+   "ocr_hint": "Grain and Stock.\nM. *1 blfMt\nCIVE STOCK, BOOTS! 8H0ES!\nTimothy and Clover\nOffice at ttle West Elevator,\ntf Htanwood. lews.\nTipton City Hills.\nThe Kiibscrlliei s",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027398_18720725_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.621,
+    0.706,
+    0.758,
+    0.831
+   ],
+   "ocr_hint": "Highest Prices Paid fer Produce.\nGive us u call mid we will deal\nUMBER!\n\u2022TU.$JIRA",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027398_18720725_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.232,
+    0.154,
+    0.351,
+    0.249
+   ],
+   "ocr_hint": "The market is still on the decline.\nWheat is quoted at 85c. to $1. Oats,\n18c. Corn, 26c.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027398_18720725_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.54,
+    0.002,
+    0.745,
+    0.26
+   ],
+   "ocr_hint": "Barley 53(S\nButter .......... 32 16\nCattle 00@6 70\nHogs, lire, S 90@4 1s Wheat, new, $90fsl\nCorn 25@27\nRye, 48\nOats 25\nBarley, 85\nLard, 1% 8\nPotatoes,new SO\nHog",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn92056106_18730410e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10340,
+   "ocr_real_words": 0.917,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.923,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_jigglypuff_ver01:data:sn92056106:0027952875A:1873041001:0294"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 10385,
+   "ocr_real_words": 0.908,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.898,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_jigglypuff_ver01:data:sn92056106:0027952875A:1873041001:0295"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8115,
+   "ocr_real_words": 0.689,
+   "ocr_clean": 0.882,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.621,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_jigglypuff_ver01:data:sn92056106:0027952875A:1873041001:0296"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8847,
+   "ocr_real_words": 0.715,
+   "ocr_clean": 0.879,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.642,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_jigglypuff_ver01:data:sn92056106:0027952875A:1873041001:0297"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn92056106_18730410_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.657,
+    0.764,
+    0.777,
+    0.915
+   ],
+   "ocr_hint": "The Produce Exchange will adjourn\nover Good Friday.\nJacob Young, one of the three per persons -\nsons persons stabbed by rowdies in a 3rd Ave.\nstore, on Rt. Patr",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn92056106_18730410_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.851,
+    0.813,
+    0.986,
+    0.988
+   ],
+   "ocr_hint": "Corrected by Gmy A Smith, riodww\nBubjw-t to dally fluctuations.\nOBAIN ANDOK.NKK.U. MARKET,\nWHEAT\u2014Winter\nJOBW\u2014^Yellow S .rlH t.w\nWhlt$... .._ IS\nsATS-._\nI'rulr',",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn92056106_18730410_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.865,
+    0.327,
+    0.991,
+    0.53
+   ],
+   "ocr_hint": "CH ICISO LIVE STOCK HAUIV\nCATTLE\u2014Receipts1275 doll, weak,\nnominally lower. \"t\nHOGS\u2014Receipts 8756, quiet $5@40.\ntf|$ LOCfS MAHKBT.\nFLOUli\u2014Unchanged.\nWHEAT\u2014More d",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
