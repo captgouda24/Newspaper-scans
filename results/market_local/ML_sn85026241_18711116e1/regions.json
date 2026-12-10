@@ -1,0 +1,123 @@
+{
+ "issue": "ML_sn85026241_18711116e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9229,
+   "ocr_real_words": 0.775,
+   "ocr_clean": 0.939,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.744,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775423:1871111601:0108"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8546,
+   "ocr_real_words": 0.713,
+   "ocr_clean": 0.923,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.672,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775423:1871111601:0110"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 9629,
+   "ocr_real_words": 0.699,
+   "ocr_clean": 0.913,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.652,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775423:1871111601:0111"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6888,
+   "ocr_real_words": 0.654,
+   "ocr_clean": 0.913,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.61,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775423:1871111601:0112"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026241_18711116_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.385,
+    0.26,
+    0.519,
+    0.535
+   ],
+   "ocr_hint": "fEEDS-Clover, tfl7f7; Timothy, $6 50(38 7\nSt. Clairsville Retail Market.\nCorrected by Carroll & Gima.\nApples 250 per bbl.\nWbtie wheat flour ft bbl 87 25.\nWheat ",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85026241_18711116_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.386,
+    0.46,
+    0.455,
+    0.56
+   ],
+   "ocr_hint": "Butter ft ft 18c\nEggs f dnz. 18c\nLard ft ft Vi'je,\nCheese. J ft 18c. 5\ntallow t 8eti 4",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00781,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

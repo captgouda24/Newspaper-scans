@@ -1,0 +1,159 @@
+{
+ "issue": "ML_sn84028821_18711214e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8107,
+   "ocr_real_words": 0.756,
+   "ocr_clean": 0.924,
+   "ocr_digits": 0.062,
+   "ocr_q": 0.713,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn84028821:00280775484:1871121401:0368"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6837,
+   "ocr_real_words": 0.827,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.808,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn84028821:00280775484:1871121401:0369"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 8430,
+   "ocr_real_words": 0.84,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.814,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn84028821:00280775484:1871121401:0370"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6572,
+   "ocr_real_words": 0.768,
+   "ocr_clean": 0.941,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.738,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn84028821:00280775484:1871121401:0371"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028821_18711214_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.542,
+    0.089,
+    0.665,
+    0.233
+   ],
+   "ocr_hint": "General Produce and Commission Merchants.\nDec, 14, 1871.\nTln a bl)l , Retail. . -6 CO 7 00\nii I.. ousn. 1 25\nOOE.1i per bush (new) - - 4J\nRVK, \" - -BARLEY,\" 65\n",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028821_18711214_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.544,
+    0.46,
+    0.663,
+    0.556
+   ],
+   "ocr_hint": "Pittsburg Market.\nPITTSBURG, Dec. 14, 1871.\nWHEAT White Il,t5al,50\n' . Red Winter.;.., - 1.40al.50\n(XJiur Ln ear.. .i....i.. satux\nOATS ..'...!. .- 45a47c\nRYE K",
+   "distant_hint": false,
+   "source": "local_override"
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn84028821_18711214_e1_s03",
+    "box": [
+     0.542,
+     0.366,
+     0.665,
+     0.581
+    ],
+    "ocr_hint": "New York Market.\nNEW YORK, Dec. 14, 1871.\nCOTTON Middlings 20t\nfAAJUll -.vestern ,,uao,o\nOhio 0,00a7,25\nWHEAT-Sprins ...J. . p,50al,M\nRed amber .. , l,2al,ia\nBA",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ],
+  "local_override": [
+   {
+    "page_seq": 3,
+    "box": [
+     0.544,
+     0.46,
+     0.663,
+     0.556
+    ],
+    "ocr_hint": "Pittsburg Market.\nPITTSBURG, Dec. 14, 1871.\nWHEAT White Il,t5al,50\n' . Red Winter.;.., - 1.40al.50\n(XJiur Ln ear.. .i....i.. satux\nOATS ..'...!. .- 45a47c\nRYE K"
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00517,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
