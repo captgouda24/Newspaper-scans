@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85026241_18720229e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9009,
+   "ocr_real_words": 0.758,
+   "ocr_clean": 0.911,
+   "ocr_digits": 0.053,
+   "ocr_q": 0.705,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775423:1872022901:0170"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9328,
+   "ocr_real_words": 0.78,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.76,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775423:1872022901:0171"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 7916,
+   "ocr_real_words": 0.77,
+   "ocr_clean": 0.951,
+   "ocr_digits": 0.046,
+   "ocr_q": 0.748,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775423:1872022901:0172"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7847,
+   "ocr_real_words": 0.666,
+   "ocr_clean": 0.894,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.608,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775423:1872022901:0173"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026241_18720229_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.268,
+    0.742,
+    0.364,
+    0.832
+   ],
+   "ocr_hint": "Highest prices paid in exenange.\ntltaf inouiu awwu\nSt, Clairsvllle, Ohio,",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026241_18720229_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.375,
+    0.374,
+    0.508,
+    0.667
+   ],
+   "ocr_hint": "iSSO; Rye 5 60. Buckwheat tl SO ewt.\naGRAIN Wheat Red f 1,6001,62;: White; tl 50\n1 K; Corn. AOs)65( OaU, 3c; Rye, tS. ; , i\nHAT $Z7 ton, - \"\nPOULTRY Live Chicke",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

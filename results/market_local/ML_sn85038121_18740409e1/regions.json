@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn85038121_18740409e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5726,
+   "ocr_real_words": 0.916,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.924,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn85038121:00280775356:1874040901:0265"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 6914,
+   "ocr_real_words": 0.881,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.057,
+   "ocr_q": 0.883,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn85038121:00280775356:1874040901:0266"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6983,
+   "ocr_real_words": 0.876,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.874,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn85038121:00280775356:1874040901:0267"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5105,
+   "ocr_real_words": 0.856,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.85,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn85038121:00280775356:1874040901:0268"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038121_18740409_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.05,
+    0.178,
+    0.176,
+    0.281
+   ],
+   "ocr_hint": "Produce, ProVisions\nand Liquors.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038121_18740409_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.275,
+    0.813,
+    0.402,
+    0.911
+   ],
+   "ocr_hint": "Countrv Produce always taken in ex\nchange for Goods and the highest prices\nallowed. vn-ao. oiava.\nOct. 2, 1873.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038121_18740409_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.614,
+    0.106,
+    0.746,
+    0.412
+   ],
+   "ocr_hint": "ces prices for the various articles named :\nWheat, red, per bushel, $1 40(30 00\n\" white 1 500 00\nCorn. Wa5\nRve 6O(A70\nBarley 6.\"a70\nSugar Cane Seed, per bush, 2",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

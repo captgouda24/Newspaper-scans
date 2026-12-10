@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn85038158_18741231e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9512,
+   "ocr_real_words": 0.863,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.063,
+   "ocr_q": 0.854,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283624:1874123101:0630"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12684,
+   "ocr_real_words": 0.942,
+   "ocr_clean": 0.995,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.957,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283624:1874123101:0631"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12200,
+   "ocr_real_words": 0.889,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.886,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283624:1874123101:0632"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 7586,
+   "ocr_real_words": 0.857,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.058,
+   "ocr_q": 0.844,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283624:1874123101:0633"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18741231_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.437,
+    0.201,
+    0.559,
+    0.48
+   ],
+   "ocr_hint": "Wood, cord, 00s 8 80\nTallow. B. a 7\nWool, fleece, B 4!is 46\n\" tub-washed and picked 6ns 61\nLive chickens, dnz S 00 f 60\nPoultry, Dressed\nTurkeys, lb a 9\nHonev.I",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

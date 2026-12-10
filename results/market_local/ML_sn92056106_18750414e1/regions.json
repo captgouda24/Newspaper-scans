@@ -1,0 +1,136 @@
+{
+ "issue": "ML_sn92056106_18750414e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9941,
+   "ocr_real_words": 0.883,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.881,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_jigglypuff_ver01:data:sn92056106:0027952875A:1875041401:0712"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 10896,
+   "ocr_real_words": 0.878,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.862,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_jigglypuff_ver01:data:sn92056106:0027952875A:1875041401:0713"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7685,
+   "ocr_real_words": 0.755,
+   "ocr_clean": 0.948,
+   "ocr_digits": 0.124,
+   "ocr_q": 0.731,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_jigglypuff_ver01:data:sn92056106:0027952875A:1875041401:0714"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6653,
+   "ocr_real_words": 0.758,
+   "ocr_clean": 0.912,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.706,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_jigglypuff_ver01:data:sn92056106:0027952875A:1875041401:0715"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn92056106_18750414_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.652,
+    0.541,
+    0.766,
+    0.683
+   ],
+   "ocr_hint": "Wheat\u2014Lower. No. 2 fall offered\nCorn\u2014Dull at 73@75 cash.\nOats\u2014l/uii at C5@tCc on.treck.\nRye\u2014Better at $1 07.\nBarley\u2014Unchanged.\nWhiskey\u2014Dull at $111.\nPork\u2014Dull *",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn92056106_18750414_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.653,
+    0.334,
+    0.767,
+    0.464
+   ],
+   "ocr_hint": "TVheat-Tho wheat market ruled fair fairly -\nCorn\u2014Corn lias undergone a de\nKye\u2014Rye remains quiet at $110.\nBarley\u2014$110 cash 9108 April.\nPork\u2014Active and higher at ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn92056106_18750414_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.657,
+    0,
+    0.965,
+    0.222
+   ],
+   "ocr_hint": "Ottnmwa Produce Market. Kstray Notice.\nWheat WheatWinter, -\nWinter, WheatWinter, per buahel...., DO01.OO\nOats, per bushel .....\nnay nayTimothy, -\nTimothy, nayTi",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn92056106_18750414_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.336,
+    0.546,
+    0.386,
+    0.632
+   ],
+   "ocr_hint": "Produce.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

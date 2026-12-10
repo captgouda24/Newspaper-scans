@@ -1,0 +1,148 @@
+{
+ "issue": "ML_sn87076794_18750325e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 11405,
+   "ocr_real_words": 0.872,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.868,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775137:1875032501:0403"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 8062,
+   "ocr_real_words": 0.896,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.89,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775137:1875032501:0404"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 10824,
+   "ocr_real_words": 0.893,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.892,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775137:1875032501:0405"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10759,
+   "ocr_real_words": 0.871,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.064,
+   "ocr_q": 0.847,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775137:1875032501:0406"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076794_18750325_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.789,
+    0.424,
+    0.897,
+    0.514
+   ],
+   "ocr_hint": "GENERAL PRODUCE.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076794_18750325_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.289,
+    0.689,
+    0.401,
+    1
+   ],
+   "ocr_hint": "TIFFIN MARKETS.\nCORRECTED WEEKLY BY BUSINESS MEN.\nCoftx Mcau, per lb.\nFkatheiu, live geese geese-Klopr, - avstio\nH AT, per ton Lakd antrimmed-Lakd . 10 IK) to 1",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn87076794_18750325_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.381,
+    0.306,
+    0.495,
+    0.536
+   ],
+   "ocr_hint": "2,550 ; total forjweek 7,(83. Market slow and\nstrong at lip. advance. Bales of 200 Ohio\nsteers ranging from 951 to 1,332 lbs, at $5 40(4\n6 10 ; 150 Illinois ste",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn87076794_18750325_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.497,
+    0.629,
+    0.61,
+    0.784
+   ],
+   "ocr_hint": "MARKETS.\nButter 14 cts. per pound ; eggs 15 ;\ntallow 6 ; lard 10 ; dried apples 6 ; tur turkeys -\nkeys turkeys 9 ; chickens 7 ; ducks 9 ; geese\n5 ; wheat $1.00 ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076794_18750325_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.205,
+    0.666,
+    0.303,
+    0.752
+   ],
+   "ocr_hint": "Country Produce,",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85026241_18740122e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8733,
+   "ocr_real_words": 0.849,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.829,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775435:1874012201:0236"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 8248,
+   "ocr_real_words": 0.786,
+   "ocr_clean": 0.942,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.756,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775435:1874012201:0237"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9791,
+   "ocr_real_words": 0.821,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.051,
+   "ocr_q": 0.804,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775435:1874012201:0238"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7788,
+   "ocr_real_words": 0.789,
+   "ocr_clean": 0.944,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.761,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775435:1874012201:0239"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026241_18740122_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.477,
+    0.174,
+    0.609,
+    0.426
+   ],
+   "ocr_hint": "Hams, sugar cured .. 124c\nShoulders \" S-Xc\nBhcou, \" . fiWlUC-\nLard, V l\"!4ai2c\nl:hee e, !b. ... 12Mli\nCarb in oil, V gallon...... . : ..ll-fcjc\nCorn Meal, fi cW",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85026241_18740122_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.477,
+    0.476,
+    0.609,
+    0.695
+   ],
+   "ocr_hint": "Hogs Higher; sales tflUO head at tT 3TiS ot'.\nSt. Clairsville Retail Market.\nFlour, per bbl ...:, 38 25\nCorn, bush.... ... DOC\nOats, ft bush-..., toe\nHay, ton 1",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn85026034_18760225e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9653,
+   "ocr_real_words": 0.943,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.95,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774996:1876022501:0057"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10221,
+   "ocr_real_words": 0.884,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.87,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774996:1876022501:0058"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 6,
+   "ocr_words": 8342,
+   "ocr_real_words": 0.885,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.875,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774996:1876022501:0059"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8354,
+   "ocr_real_words": 0.812,
+   "ocr_clean": 0.941,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.78,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774996:1876022501:0060"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026034_18760225_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.442,
+    0.375,
+    0.564,
+    0.642
+   ],
+   "ocr_hint": "Local Produce Market.\nFINDLAY. O., Feb. 18, 1876.\nTurkeys 10 cents.\nDucks 9 cents.\nChickens 7 cents.\nQuails tl.00 per dozen.\nGeese 4 cents.\nEggs, 15 cents. Butt",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85026034_18760225_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.442,
+    0.663,
+    0.569,
+    0.822
+   ],
+   "ocr_hint": "Wheat Xo. 1 red. dull, at 1 25. Xo.\ntorn L nchantred and steady. Xew hitrli\nOats Steadv. Xo. 1 at 41c. Xo. 2.30c\n1C.\nXo. 2 white at SI 40. Xo. 1\nCorn Inactive. ",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85026034_18760225_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.647,
+    0.333,
+    0.761,
+    0.427
+   ],
+   "ocr_hint": "Country Produce.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
