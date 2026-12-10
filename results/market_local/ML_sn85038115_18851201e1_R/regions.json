@@ -1,0 +1,119 @@
+{
+ "issue": "ML_sn85038115_18851201e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8138,
+   "ocr_real_words": 0.823,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.816,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027388:1885120101:0314"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8402,
+   "ocr_real_words": 0.813,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.804,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027388:1885120101:0315"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 7515,
+   "ocr_real_words": 0.774,
+   "ocr_clean": 0.948,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.75,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027388:1885120101:0316"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8158,
+   "ocr_real_words": 0.78,
+   "ocr_clean": 0.951,
+   "ocr_digits": 0.215,
+   "ocr_q": 0.758,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027388:1885120101:0317"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18851201_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.494,
+    0.667,
+    0.622,
+    0.983
+   ],
+   "ocr_hint": "Bacon Bog round.perlB 7 B\nHams ' 8 Id\nSide ..... 8\nEUonlder ..... S 7\nButter par lb i 13\nBggs per doien.. 18 ' Ik\nGreen Apples per rashel 40 - So\nBeans; navy, p",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18851201_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.495,
+    0.486,
+    0.622,
+    0.631
+   ],
+   "ocr_hint": "COMMERCIAL.\nGROCERY M.lllKF.T,\nCOSaECTID VIUIT ST P. SCBrwtri-aB, ia ft BKO\nMosdat, Kovamber 30, 188.\nFlonr. per bbl, ohoioa $5 00\nPattnd i sack 70\nWheat, per b",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00379,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
