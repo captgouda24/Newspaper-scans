@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn92056106_18771031e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12560,
+   "ocr_real_words": 0.919,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.917,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_jigglypuff_ver01:data:sn92056106:00279528761:1877103101:0304"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 12841,
+   "ocr_real_words": 0.927,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.925,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_jigglypuff_ver01:data:sn92056106:00279528761:1877103101:0305"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 11255,
+   "ocr_real_words": 0.83,
+   "ocr_clean": 0.944,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.801,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_jigglypuff_ver01:data:sn92056106:00279528761:1877103101:0306"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9217,
+   "ocr_real_words": 0.838,
+   "ocr_clean": 0.943,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.807,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_jigglypuff_ver01:data:sn92056106:00279528761:1877103101:0307"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn92056106_18771031_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.772,
+    0.52,
+    0.967,
+    0.643
+   ],
+   "ocr_hint": "commerce Commercial exchanges,\nit must be remembered, involve mu mutuality. - 8s. Loon, Oct. 60.\ntuality. mutuality. We must refolrm and mod moderate -\nerate mo",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn92056106_18771031_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.417,
+    0.628,
+    0.71,
+    0.82
+   ],
+   "ocr_hint": "quotations. In grain there is uo\nchange. Hay is about $1.00 per ton\nhigher, Chickens are lower\u20142.1c per\ndozen, and butter, owing perhaps to\nthe warm soft weathe",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn92056106_18771031_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.654,
+    0.194,
+    0.789,
+    0.309
+   ],
+   "ocr_hint": "The Highest Prices Paid for\nBranch HOttaea BS High St. Boston, i. and tai\nOttumwa Carbonated\nVotary Pub-",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
