@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85026241_18711109e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 9282,
+   "ocr_real_words": 0.648,
+   "ocr_clean": 0.884,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.585,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775423:1871110901:0103"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8689,
+   "ocr_real_words": 0.738,
+   "ocr_clean": 0.934,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.704,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775423:1871110901:0104"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 8624,
+   "ocr_real_words": 0.716,
+   "ocr_clean": 0.926,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.677,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775423:1871110901:0105"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5478,
+   "ocr_real_words": 0.676,
+   "ocr_clean": 0.892,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.616,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775423:1871110901:0107"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026241_18711109_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.03,
+    0.667,
+    0.271,
+    0.903
+   ],
+   "ocr_hint": "GROCERIES PRODUCE. niMiinvLami.npoD tbe moat. liberal\nI KPSOS J -v'l -TTei\ni ARROl.I. A OIFFIX, Dealers In OroceH\ntTl rT-j9wr jtinf rS BardJvara. aOi A.\nNotlout",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026241_18711109_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.496,
+    0.267,
+    0.63,
+    0.526
+   ],
+   "ocr_hint": "Pittsburgh Produce Market.\nFrom the Pittsburgh papers of Mouday.\nAP. L&4 Prime U 25; g Kxl t75 V bbL\nBlirrER IHaiic.\nEGQH Fresh 282c V doc.\nFLOUR Red winter. P ",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

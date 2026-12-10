@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn85026309_18701214e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9542,
+   "ocr_real_words": 0.894,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.887,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85026309:00280775927:1870121401:0064"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 10543,
+   "ocr_real_words": 0.806,
+   "ocr_clean": 0.943,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.776,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85026309:00280775927:1870121401:0065"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6357,
+   "ocr_real_words": 0.885,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.874,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85026309:00280775927:1870121401:0066"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7172,
+   "ocr_real_words": 0.738,
+   "ocr_clean": 0.902,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.68,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85026309:00280775927:1870121401:0067"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026309_18701214_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.516,
+    0.632,
+    0.633,
+    0.785
+   ],
+   "ocr_hint": "The highest market prices paid for\nConntry Produce.\nWe respectfully Invite the public to aiva ns 1 call\nlesrn our tot prices. J. . LU.tti dc CO.\nSPECIAL NOTICES",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026309_18701214_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.83,
+    0.418,
+    0.952,
+    0.551
+   ],
+   "ocr_hint": "Markets and are offered at LOVTEK\nprices tlian similar qaafities '\nhave been sold lor, aiioa\ns\nAu examination of\nSTOCIv and PEICn\nis respectfully solicited.\nROB",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026309_18701214_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.693,
+    0.139,
+    0.817,
+    0.277
+   ],
+   "ocr_hint": "CAKCIr't'LLT CORRECTED EVERT WEK By\n. L. P. STONE,\nROCK! AND PROVISION DEALER,\nunn OIVA, o.\nt\"S3A5A BET AIL MAHKETS.\nBarley . JSSftMHam. 17ITJ18\nOats , iniiVi S",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

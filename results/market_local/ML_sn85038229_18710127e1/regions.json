@@ -1,0 +1,93 @@
+{
+ "issue": "ML_sn85038229_18710127e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": false,
+   "note": "OCR unreadable: 'NoneType' object has no attribute 'group'",
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775800:1871012701:0019"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4607,
+   "ocr_real_words": 0.848,
+   "ocr_clean": 0.92,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.797,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775800:1871012701:0020"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2625,
+   "ocr_real_words": 0.907,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.888,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775800:1871012701:0021"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2817,
+   "ocr_real_words": 0.888,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.878,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775800:1871012701:0022"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038229_18710127_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.444,
+    0.641,
+    0.565,
+    0.793
+   ],
+   "ocr_hint": "FREMONT RETAIL MARKET.\nJOURNAL OFFICE, FREMONT O. Jan. 19, 1870.\nPOBK Per bU - i.0J\nDressed Hogs ...4..; ,,l'a;'3U\nCease\nPRODUCE.\nCheese lttalsc 1 ?otatoeioia..",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [
+  1
+ ],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

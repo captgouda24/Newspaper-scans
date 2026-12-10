@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn84028385_18711011e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12274,
+   "ocr_real_words": 0.906,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.91,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn84028385:00237286856:1871101101:0054"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10491,
+   "ocr_real_words": 0.867,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.1,
+   "ocr_q": 0.851,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn84028385:00237286856:1871101101:0055"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 9671,
+   "ocr_real_words": 0.88,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.054,
+   "ocr_q": 0.864,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn84028385:00237286856:1871101101:0056"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5750,
+   "ocr_real_words": 0.837,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.815,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn84028385:00237286856:1871101101:0057"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028385_18711011_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.639,
+    0,
+    0.758,
+    0.219
+   ],
+   "ocr_hint": "THE MARKET REPORT.\nOrnct Westb-bh itMKVcBkoieT.x.i\nBEANSt2,W per busbl.\nFLOUR 16.00 to 18.00\nHAY SHa,lL \"\nOAT3 )c ' -'\" '\nCORN Ear 35c; Shelled 82c\nDR1KD APPLE3",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028385_18711011_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.639,
+    0.59,
+    0.758,
+    0.736
+   ],
+   "ocr_hint": "droves go slowly at lo lower. Market\nthe hardest yet, much of tbe western\nstock selling at 9a81c and some Illinois\nsteers at c. We give a range of 6a7c ;\nmost s",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84028385_18711011_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.642,
+    0.315,
+    0.756,
+    0.455
+   ],
+   "ocr_hint": "Cheesx Market steady, hut\" demand\nmodera'e. Choice factory, in large lota,\n12c ; In a small way 12al3c.\npotatoes in iair reonestand steady\nat 55a60c by car lots",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

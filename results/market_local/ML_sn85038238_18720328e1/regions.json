@@ -1,0 +1,136 @@
+{
+ "issue": "ML_sn85038238_18720328e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11364,
+   "ocr_real_words": 0.92,
+   "ocr_clean": 0.995,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.935,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038238:00296028812:1872032801:0355"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 7151,
+   "ocr_real_words": 0.891,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.135,
+   "ocr_q": 0.895,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038238:00296028812:1872032801:0356"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8259,
+   "ocr_real_words": 0.837,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.069,
+   "ocr_q": 0.825,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038238:00296028812:1872032801:0357"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11533,
+   "ocr_real_words": 0.871,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.867,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038238:00296028812:1872032801:0358"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038238_18720328_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.411,
+    0.735,
+    0.521,
+    0.878
+   ],
+   "ocr_hint": "Class U Grain and Seeds.\ndo Red Wheat 200\ndo Orange Wheat 200\ndo Spring Wheat 200\ndo W inter Barley 100\ndo Spring Barley 1 00\ndo Rye 1 00\ndo Oats 1 00\ndo Buckwh",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038238_18720328_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.501,
+    0.054,
+    0.63,
+    0.191
+   ],
+   "ocr_hint": "best two egg plants 1 00\nbest hair peck dried corn 1 00\nbeat half peck ot peppers 100\nClass W Provisions.\nBest 2 loaves of wheat bread 2 00\n2d do 1 00\nbest 2 lo",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038238_18720328_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.615,
+    0.578,
+    0.737,
+    0.703
+   ],
+   "ocr_hint": "best grain drill 4\nbest horse power 4\nbast threshing machine and\nstraw carrier 5\nbest combined reaper & mower 5\nbest mower 3\nbest hay and straw cutter 2\nbest ha",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038238_18720328_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.266,
+    0.536,
+    0.504,
+    0.689
+   ],
+   "ocr_hint": "ty property to-wit: 6 horses, 2 mules, 5 cows, 1\nbull, 15 young cattle. 175 good sheep, 2\nyoke of oxen, 20 hogs, 35 fat steers,\nwheat in the ground antl by the ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85038229_18720524e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1,
+   "ocr_real_words": 0.0,
+   "ocr_clean": 0.0,
+   "ocr_digits": 0.0,
+   "ocr_q": 0.0,
+   "ocr_band": "no_ocr",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775800:1872052401:0301"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5423,
+   "ocr_real_words": 0.964,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.979,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775800:1872052401:0302"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 3703,
+   "ocr_real_words": 0.831,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.816,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775800:1872052401:0303"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4120,
+   "ocr_real_words": 0.941,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.953,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775800:1872052401:0304"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038229_18720524_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.555,
+    0.839,
+    0.675,
+    0.986
+   ],
+   "ocr_hint": "Chickens per 8c j Duckipcrlb 6c\nTurkeys perlb toe Geese perlb ..6c\nDressed Chickens.... 10c I Dressed Ducks per lb 12c\n\" Turkeys.. ..12X \" Oeeseperlb...6c Toled",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85038229_18720524_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.556,
+    0.689,
+    0.675,
+    0.818
+   ],
+   "ocr_hint": "PRODUCE.\nCheese 1.1c , Potatoes 65\nduller 18c Onioneper bush.\nSggs 12;it UreenApples fl.25\nLard, by the kog 0c Dried Applesper lb. . . .8c\n\" at r.t.:lil 8C Drie",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

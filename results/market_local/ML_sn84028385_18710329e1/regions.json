@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn84028385_18710329e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12010,
+   "ocr_real_words": 0.87,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.865,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn84028385:00237286947:1871032901:0158"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10404,
+   "ocr_real_words": 0.762,
+   "ocr_clean": 0.936,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.728,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn84028385:00237286947:1871032901:0160"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 9836,
+   "ocr_real_words": 0.819,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.798,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn84028385:00237286947:1871032901:0161"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8409,
+   "ocr_real_words": 0.709,
+   "ocr_clean": 0.925,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.67,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn84028385:00237286947:1871032901:0162"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028385_18710329_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.638,
+    0.635,
+    0.766,
+    0.801
+   ],
+   "ocr_hint": "Plttabargh Live Stock KarkeU\nmarket cloaed Krone and firm with\nupward tendency. Tbe receipt ail\nweek\nly merely nominal : Extra, 1,200 to 1.M0,\nsteers,\ncows,\n800",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028385_18710329_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.752,
+    0.014,
+    0.867,
+    0.149
+   ],
+   "ocr_hint": "Retail Price Current. Corrected Wseklj.\nWJieet, White 11J6441JO\ndo Amber\ndo No. I Bed\ndo Ko. 1 do\nBye, Ko. I\nao\nCorn, shelled. No. I.\ndo do daa,\nOats, nw3i;\n2Lc",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

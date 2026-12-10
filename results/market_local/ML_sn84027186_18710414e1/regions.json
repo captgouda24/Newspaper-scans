@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn84027186_18710414e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8326,
+   "ocr_real_words": 0.913,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.902,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84027186:0027952889A:1871041401:0291"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8948,
+   "ocr_real_words": 0.843,
+   "ocr_clean": 0.94,
+   "ocr_digits": 0.057,
+   "ocr_q": 0.809,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84027186:0027952889A:1871041401:0292"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6617,
+   "ocr_real_words": 0.803,
+   "ocr_clean": 0.913,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.749,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84027186:0027952889A:1871041401:0293"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7478,
+   "ocr_real_words": 0.871,
+   "ocr_clean": 0.951,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.846,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84027186:0027952889A:1871041401:0294"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027186_18710414_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.014,
+    0.448,
+    0.351,
+    0.729
+   ],
+   "ocr_hint": "Coantrv Produce.\nZ3F~ A always in attendance to Deliver\nGood- Kr-3'j T'\"\"iar 'e.\nInilaoefl-1 I'm.\nR-t VSIEV\nCarriage & Wagon Makers H:is just opened his\nManufac",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027186_18710414_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.13,
+    0.457,
+    0.251,
+    0.621
+   ],
+   "ocr_hint": "to market. We quote ruling priccs to today: -\nday: today: Wheat, 12}^ corn, 35$88\noats, 43@44e dry hides, IOiuOOc, green,\n7c potatoes, 40@50c: butter, 15@18c\neg",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

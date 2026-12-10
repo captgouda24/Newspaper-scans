@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn85038222_18700908e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3944,
+   "ocr_real_words": 0.731,
+   "ocr_clean": 0.892,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.666,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_kent_ver02:data:sn85038222:00280774923:1870090801:0973"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5071,
+   "ocr_real_words": 0.769,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.748,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_kent_ver02:data:sn85038222:00280774923:1870090801:0974"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 4484,
+   "ocr_real_words": 0.774,
+   "ocr_clean": 0.948,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.75,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_kent_ver02:data:sn85038222:00280774923:1870090801:0975"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12150,
+   "ocr_real_words": 0.639,
+   "ocr_clean": 0.882,
+   "ocr_digits": 0.052,
+   "ocr_q": 0.576,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_kent_ver02:data:sn85038222:00280774923:1870090801:0976"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038222_18700908_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.032,
+    0.572,
+    0.178,
+    0.745
+   ],
+   "ocr_hint": "PRODUCE GRAY HAIR AND IIALDKE&S\nSICILIAN If AIU ttENEWEtl\nwill rcetora it to lla natural color and pio\nnote tie growth.\n. Our treatiae on the Hair lent free by ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038222_18700908_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.414,
+    0.755,
+    0.563,
+    0.92
+   ],
+   "ocr_hint": "McArthur Market.\nFlour, per tack.... ,$1.60\nWill. .85\nOats.....; ... 40\nWheat $1.00al.30\nHams, country. '. .'. . , .... ' .20\n\" sugar cured. . 28a30\nMnonea siue",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038222_18700908_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.672,
+    0.606,
+    0.813,
+    0.803
+   ],
+   "ocr_hint": "Country Produce.\nWe propose with a ftill stock and low prices\nto command tba trade aenerally.\nOeo t lt WaiicaviUe, Ohio.\nJAMES A. STRONG,\nFASHIONABLE\nBOOT AND S",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn87075001_18700429e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12073,
+   "ocr_real_words": 0.909,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.916,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn87075001:00237286935:1870042901:0803"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6341,
+   "ocr_real_words": 0.865,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.053,
+   "ocr_q": 0.862,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn87075001:00237286935:1870042901:0804"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 5289,
+   "ocr_real_words": 0.87,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.063,
+   "ocr_q": 0.85,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn87075001:00237286935:1870042901:0805"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12515,
+   "ocr_real_words": 0.82,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.804,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn87075001:00237286935:1870042901:0806"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87075001_18700429_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.371,
+    0.288,
+    0.503,
+    0.449
+   ],
+   "ocr_hint": "M'CONNELSVILLE MARKET.\nMcCONNELSVILLE, April 29, 1870.\nFLOUR- Best family\nWHEAT SI ,00 per battel.\nCORN MKAL 0,8O per bushel.\nCORN 3 per bushel, wholesale.\nBARL",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87075001_18700429_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.371,
+    0.58,
+    0.503,
+    0.797
+   ],
+   "ocr_hint": "Philadelphia Market.\nPHiLADEirsiA, April 23 Flour dul ;\nnor-hwestern extra family at S5a5 75.\nWheat dull; rrd, fl 23&130; white\n$1 35. Rye SI 05 Corn unsettled ",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
