@@ -1,0 +1,116 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84024501_18770510e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4
+ ],
+ "reports": [
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.16,
+    0.84,
+    0.27,
+    0.89
+   ],
+   "distant": false,
+   "heading": null,
+   "market_place": "Blooming Prairie, Minn.",
+   "date_text": null,
+   "source_text": null,
+   "note": "Item in a correspondent's letter",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Hveden",
+     "grade_text": null,
+     "price_text": "$1.65",
+     "per_text": "pr. Bushel",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Blooming Prairie",
+    "state": "MN",
+    "lat": 43.8666294,
+    "lon": -93.0510314,
+    "miles": 74.2,
+    "tier": "regional",
+    "terminal": false,
+    "cls": "distant"
+   }
+  },
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.06,
+    0.32,
+    0.18,
+    0.37
+   ],
+   "distant": true,
+   "heading": null,
+   "market_place": "Milwaukee",
+   "date_text": null,
+   "source_text": null,
+   "note": "Wheat prices in a local news item",
+   "rows": [],
+   "place": {
+    "place": "Milwaukee",
+    "state": "WI",
+    "lat": 43.0389025,
+    "lon": -87.9064736,
+    "miles": 196.4,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.06,
+    0.32,
+    0.18,
+    0.37
+   ],
+   "distant": false,
+   "heading": null,
+   "market_place": null,
+   "date_text": "Den 9de Mai.",
+   "source_text": null,
+   "note": "Local sentence following the Milwaukee wheat prices",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Hveden",
+     "grade_text": null,
+     "price_text": "fra $1.45 til $1.65",
+     "per_text": "pr. Bushel",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Decorah",
+    "state": "IA",
+    "lat": 43.3032932,
+    "lon": -91.7883408,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "The page images are small overviews, so the digits in the wheat items are read at low resolution."
+}
