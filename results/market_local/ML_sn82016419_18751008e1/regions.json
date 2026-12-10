@@ -1,0 +1,164 @@
+{
+ "issue": "ML_sn82016419_18751008e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10358,
+   "ocr_real_words": 0.867,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.865,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472979:1875100801:0461"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 9243,
+   "ocr_real_words": 0.811,
+   "ocr_clean": 0.951,
+   "ocr_digits": 0.072,
+   "ocr_q": 0.787,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472979:1875100801:0462"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9346,
+   "ocr_real_words": 0.897,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.9,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472979:1875100801:0463"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5284,
+   "ocr_real_words": 0.776,
+   "ocr_clean": 0.94,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.745,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472979:1875100801:0464"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn82016419_18751008_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.247,
+    0.634,
+    0.362,
+    0.742
+   ],
+   "ocr_hint": "September $3,323,024.16 Riot at\nStockholm, Sweden, between the mili\ntia and public, and the royal troops\nhad to interfere. Xo. 2 wheat in St.\nLouis, $1J3: Xo. 3",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn82016419_18751008_e1_s02",
+    "box": [
+     0.242,
+     0.163,
+     0.459,
+     0.273
+    ],
+    "ocr_hint": "2 wheat in St. Louis $1.64 ; No.3, $1.27.\nCorn 52c. Oats 37c. Prairie hay $9.50. exvept in cattle department, and 15,-\n000 school children attend it. No. 2\nwhea",
+    "distant_cities": [
+     "st louis"
+    ]
+   },
+   {
+    "page_seq": 2,
+    "page_id": "sn82016419_18751008_e1_s02",
+    "box": [
+     0.245,
+     0.454,
+     0.361,
+     0.547
+    ],
+    "ocr_hint": "audited claims. No. 2 wheat in St.\nLouis 1,65 to $ 1.85c No. 3 $1.2ft\nCorn 57c. Oats $37c.",
+    "distant_cities": [
+     "st louis"
+    ]
+   },
+   {
+    "page_seq": 2,
+    "page_id": "sn82016419_18751008_e1_s02",
+    "box": [
+     0.248,
+     0.884,
+     0.363,
+     0.973
+    ],
+    "ocr_hint": "No. 2 wheat In St. Louts $1,57; Xo. 3\n$l,27,,. Corn 60c. Oats 36c.",
+    "distant_cities": [
+     "st louis"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0072,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
