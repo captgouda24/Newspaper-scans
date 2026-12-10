@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn87076794_18770809e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 13595,
+   "ocr_real_words": 0.835,
+   "ocr_clean": 0.944,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.805,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775149:1877080901:0278"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 10805,
+   "ocr_real_words": 0.874,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.876,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775149:1877080901:0280"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12019,
+   "ocr_real_words": 0.906,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.913,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775149:1877080901:0281"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8312,
+   "ocr_real_words": 0.874,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.856,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775149:1877080901:0282"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076794_18770809_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.499,
+    0,
+    0.611,
+    0.129
+   ],
+   "ocr_hint": "COMMERCIAL. TIFFIN MARKETS.\nCORRECTED WEEKLY BY BUSINESS MEN.\nGRAIN\nWheal Old choice.\n\" New \" JL\nNo 1\n\" No 3\n' No grade\nOATS - J\nCults isbeUed..\ntr\nRll.\nClover ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn87076794_18770809_e1_s02",
+    "box": [
+     0.499,
+     0.159,
+     0.61,
+     0.296
+    ],
+    "ocr_hint": "LIVE STOCK MARKETS.\nNew York, August 6.\nBeeves-The receipts to-day bave been 5, 5,-730 -\n730 5,-730 head, making 12,820 head for tne previ previous -\nous previo",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}

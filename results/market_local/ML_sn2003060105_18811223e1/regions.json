@@ -1,0 +1,118 @@
+{
+ "issue": "ML_sn2003060105_18811223e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7159,
+   "ocr_real_words": 0.942,
+   "ocr_clean": 0.995,
+   "ocr_digits": 0.005,
+   "ocr_q": 0.957,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_detroit_ver02:data:sn2003060105:00296023553:1881122301:0104"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5061,
+   "ocr_real_words": 0.901,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.058,
+   "ocr_q": 0.899,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_detroit_ver02:data:sn2003060105:00296023553:1881122301:0105"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5004,
+   "ocr_real_words": 0.915,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.921,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_detroit_ver02:data:sn2003060105:00296023553:1881122301:0106"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7627,
+   "ocr_real_words": 0.851,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.842,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_detroit_ver02:data:sn2003060105:00296023553:1881122301:0107"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn2003060105_18811223_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.059,
+    0.61,
+    0.197,
+    0.729
+   ],
+   "ocr_hint": "prices paid here brings dressed hogs from\nlong a distance, despite the awful roads.\nAs we go to press pork is worth $6. 75 to\n$6.85 per hundred ; beef, 4 to 5 c",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn2003060105_18811223_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.183,
+    0.803,
+    0.323,
+    0.932
+   ],
+   "ocr_hint": "Friday Mr. J. II. Copas bought 90 hogs\nweighing 23,373 lbs., and paid for same\n$1,677.88, besides buying a large quantity\nof poultry for New York market.\nMr. A.",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn2003060105_18811223_e1_s04",
+    "box": [
+     0.348,
+     0.611,
+     0.46,
+     0.704
+    ],
+    "ocr_hint": "DETROIT MARKETS.\ncommon . . l oo a 2 oo",
+    "distant_cities": [
+     "detroit"
+    ]
+   }
+  ]
+ }
+}
