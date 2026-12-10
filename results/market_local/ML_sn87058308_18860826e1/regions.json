@@ -1,0 +1,145 @@
+{
+ "issue": "ML_sn87058308_18860826e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10869,
+   "ocr_real_words": 0.931,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.932,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_ditto_ver02:data:sn87058308:00279529029:1886082601:0266"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10455,
+   "ocr_real_words": 0.931,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.94,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_ditto_ver02:data:sn87058308:00279529029:1886082601:0267"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 11037,
+   "ocr_real_words": 0.939,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.94,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_ditto_ver02:data:sn87058308:00279529029:1886082601:0268"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10230,
+   "ocr_real_words": 0.942,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.952,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_ditto_ver02:data:sn87058308:00279529029:1886082601:0269"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10229,
+   "ocr_real_words": 0.941,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.951,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_ditto_ver02:data:sn87058308:00279529029:1886082601:0270"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87058308_18860826_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.563,
+    0.287,
+    0.755,
+    0.51
+   ],
+   "ocr_hint": "so will make the lowest prices I ever have. Do not forget this, Remember\nto get a vehicle at such LOW FIGURES for years to come, as all kinds of hug\nand keep a ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87058308_18860826_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.599,
+    0.323,
+    0.786,
+    0.412
+   ],
+   "ocr_hint": "Highest Market Prices Paid for Produce",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87058308_18860826_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.577,
+    0.313,
+    0.769,
+    0.402
+   ],
+   "ocr_hint": "Highest Market Prices Paid for Produce",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn87058308_18860826_e1_s03",
+    "box": [
+     0.557,
+     0.294,
+     0.661,
+     0.442
+    ],
+    "ocr_hint": "ment: statement: \u201cThe following were the prices\nin Chicago on dates named for the fol following -\nlowing following articles:\nNo. 2 Wheat .. 75 70 S 78 864 884 *",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ }
+}
