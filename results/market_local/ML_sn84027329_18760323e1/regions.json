@@ -1,0 +1,152 @@
+{
+ "issue": "ML_sn84027329_18760323e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 9474,
+   "ocr_real_words": 0.934,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.942,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528888:1876032301:0185"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 11097,
+   "ocr_real_words": 0.943,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.072,
+   "ocr_q": 0.949,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528888:1876032301:0186"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10223,
+   "ocr_real_words": 0.946,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.061,
+   "ocr_q": 0.954,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528888:1876032301:0187"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6672,
+   "ocr_real_words": 0.935,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.058,
+   "ocr_q": 0.941,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528888:1876032301:0188"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027329_18760323_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.638,
+    0.788,
+    0.823,
+    0.938
+   ],
+   "ocr_hint": "Other stocks, bonds, and mortgages. 4,500 00 WHEAT\u2014New 50@75\nDue from approved reserve agents... 1T,169 96 CORN\u2014Steady atLs@3o\nDue from other National Banks 14,",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn84027329_18760323_e1_s02",
+    "box": [
+     0.83,
+     0.046,
+     0.943,
+     0.183
+    ],
+    "ocr_hint": "Chicago Live Stock Markets.\nCATTLE\u2014Receipts for two days, 6,000;\nmarket slow; price easier, with a down downward -\nward downward tendency. Sales of butchers\u2019 ca",
+    "distant_cities": [
+     "chicago"
+    ]
+   },
+   {
+    "page_seq": 4,
+    "page_id": "sn84027329_18760323_e1_s04",
+    "box": [
+     0.649,
+     0.519,
+     0.762,
+     0.678
+    ],
+    "ocr_hint": "palatable truths.\u2014 St. Louis Live Stock\nRecord.\na tablespoonful of sulphur in the nest, as\nsoon as the hens and turkeys are set. \u2014\nThe heat of the fowls causes ",
+    "distant_cities": [
+     "st louis"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00483,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   11
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

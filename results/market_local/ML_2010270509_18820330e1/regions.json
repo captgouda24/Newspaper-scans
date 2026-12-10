@@ -1,0 +1,128 @@
+{
+ "issue": "ML_2010270509_18820330e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9636,
+   "ocr_real_words": 0.909,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.008,
+   "ocr_q": 0.914,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_americanrobin_ver01:data:2010270509:00517013869:1882033001:0086"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5317,
+   "ocr_real_words": 0.908,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.904,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_americanrobin_ver01:data:2010270509:00517013869:1882033001:0087"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7169,
+   "ocr_real_words": 0.891,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.055,
+   "ocr_q": 0.873,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_americanrobin_ver01:data:2010270509:00517013869:1882033001:0088"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9562,
+   "ocr_real_words": 0.864,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.847,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_americanrobin_ver01:data:2010270509:00517013869:1882033001:0089"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "2010270509_18820330_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.029,
+    0.538,
+    0.16,
+    0.671
+   ],
+   "ocr_hint": "Wheat.\u2014 \u2014 \u2014\u20141 50\nFlour per 100 lbs... 8 f;*t4 50\nMeal par I'M) lb*---\u2014 . 1 40\nBarley per 50 lbs.\u2014\u2014 ..v.\u2014 50\nKy#prr4)lbn.\u2014 40\nCorn ear per 70 lbs...\u2014 45\nHay per ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "2010270509_18820330_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.711,
+    0.469,
+    0.955,
+    0.638
+   ],
+   "ocr_hint": "Prices Reasonable.. - Produce Taken.\n-- . . .. .=== \u25a0 -\u2014 \u25a0--,\u25a0\u25a0\u25a0\u2022.- s= g r=ssggg\nApple Creek Store of J. C. Anderson\n.Full Line! of General Merchandise!\nA compl",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00659,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   10
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
