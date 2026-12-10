@@ -1,0 +1,109 @@
+{
+ "issue": "ML_sn83035083_18801028e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7425,
+   "ocr_real_words": 0.893,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.89,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027200:1880102801:0220"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7100,
+   "ocr_real_words": 0.895,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.893,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027200:1880102801:0221"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6647,
+   "ocr_real_words": 0.891,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.886,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027200:1880102801:0223"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8633,
+   "ocr_real_words": 0.869,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.052,
+   "ocr_q": 0.847,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027200:1880102801:0224"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83035083_18801028_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.598,
+    0.167,
+    0.793,
+    0.391
+   ],
+   "ocr_hint": "FEED Bran. 80 per 100 fts.?' Middlings, IJ\nCboa, 1.1U van Meal, fl 10; OH Meal. Hmw\nProcess. $1 SS. Old. 3 00.\nWHEAT 85c. & 80.\nCORN Shel led brings 6S ; ears, ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00469,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
