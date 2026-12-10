@@ -1,0 +1,111 @@
+{
+ "issue": "ML_sn85026034_18780712e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9627,
+   "ocr_real_words": 0.86,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.837,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774996:1878071201:0558"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9677,
+   "ocr_real_words": 0.861,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.847,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774996:1878071201:0559"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 9306,
+   "ocr_real_words": 0.867,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.046,
+   "ocr_q": 0.847,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774996:1878071201:0560"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9163,
+   "ocr_real_words": 0.793,
+   "ocr_clean": 0.905,
+   "ocr_digits": 0.087,
+   "ocr_q": 0.733,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774996:1878071201:0561"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026034_18780712_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.615,
+    0.549,
+    0.732,
+    0.973
+   ],
+   "ocr_hint": "Local Produce Market.\nFINDLAY, O., July 11, 1878.\nBacon. 5(i cts. per lb.\nShoulders, 45c per lb.\nHams, G(aj,$c.\nEgjrs, 8 cents.\nButter, 4 .Scents.\nI liiles, gre",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00646,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

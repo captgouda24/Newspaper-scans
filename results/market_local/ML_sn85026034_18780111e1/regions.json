@@ -1,0 +1,111 @@
+{
+ "issue": "ML_sn85026034_18780111e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9780,
+   "ocr_real_words": 0.794,
+   "ocr_clean": 0.944,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.766,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774996:1878011101:0451"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 13550,
+   "ocr_real_words": 0.719,
+   "ocr_clean": 0.931,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.683,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774996:1878011101:0452"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 9528,
+   "ocr_real_words": 0.824,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.813,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774996:1878011101:0453"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9541,
+   "ocr_real_words": 0.683,
+   "ocr_clean": 0.901,
+   "ocr_digits": 0.07,
+   "ocr_q": 0.629,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774996:1878011101:0454"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026034_18780111_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.005,
+    0.337,
+    0.138,
+    0.475
+   ],
+   "ocr_hint": "Chicken. 4 ct per lb.\nTurkey. 7\"c per tb.\nDucks, 6c.\nEggs, 18 cent.\nButter. 16 cent.\nHides, green, 6 cent.\nHides, dry, 10 cent.\nCalf, green, Scents.\nSheep Pelts",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00656,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

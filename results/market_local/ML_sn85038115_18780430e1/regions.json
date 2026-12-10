@@ -1,0 +1,119 @@
+{
+ "issue": "ML_sn85038115_18780430e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8380,
+   "ocr_real_words": 0.874,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.869,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027418:1878043001:0362"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8047,
+   "ocr_real_words": 0.788,
+   "ocr_clean": 0.935,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.753,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027418:1878043001:0363"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8076,
+   "ocr_real_words": 0.771,
+   "ocr_clean": 0.922,
+   "ocr_digits": 0.06,
+   "ocr_q": 0.727,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027418:1878043001:0364"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5263,
+   "ocr_real_words": 0.83,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.817,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027418:1878043001:0365"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18780430_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.605,
+    0.632,
+    0.73,
+    0.806
+   ],
+   "ocr_hint": ".Wood per eord.V-.-v\" 3,00\nvrt vTilflel4 SKkMrKt;V-;\nSheep 3a4o -per, pouud. llogs sc. pei\npound. t ad ;.n.\nHal 13; Cora 4la42c.' Oats2627c; 1\nRye oSaeOc'; Barl",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18780430_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.606,
+    0.829,
+    0.731,
+    0.979
+   ],
+   "ocr_hint": ".' Sheep-Market steady and unchanged,\nsales at 83 50a5 00 '\"' ' '' .V\nApril 29 Cattle 106 sold; , cows and\nbulls 83s3 50; medium steers or hciTers\n3 p0a4 OOjo'i",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0035,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
