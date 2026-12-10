@@ -1,0 +1,172 @@
+{
+ "issue": "ML_sn88077573_19091222e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5079,
+   "ocr_real_words": 0.789,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.793,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4419,
+   "ocr_real_words": 0.831,
+   "ocr_clean": 0.972,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.825,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1731,
+   "ocr_real_words": 0.792,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.059,
+   "ocr_q": 0.773,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3751,
+   "ocr_real_words": 0.848,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.849,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2346,
+   "ocr_real_words": 0.813,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.063,
+   "ocr_q": 0.806,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2939,
+   "ocr_real_words": 0.833,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.833,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 6,
+   "ocr_words": 4208,
+   "ocr_real_words": 0.814,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.098,
+   "ocr_q": 0.801,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2684,
+   "ocr_real_words": 0.868,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.867,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88077573_19091222_e1_s07",
+   "page_seq": 7,
+   "box": [
+    0.051,
+    0.455,
+    0.185,
+    0.608
+   ],
+   "ocr_hint": "Fresh country produce our specialty\nCountry butter per lb. 28c\nFresh country eggs per doz 33c.\nCountry lard per lb 15c Fresh country produce our specialty\nCount",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 7,
+    "page_id": "sn88077573_19091222_e1_s07",
+    "box": [
+     0.554,
+     0.576,
+     0.823,
+     0.999
+    ],
+    "ocr_hint": "East Buffalo, N. Y., Dec. 22. Cat Cattle -\ntle Cattle Receipts 150; firm. Primo, 0.30\nft 7; butchers, 3. CO C.\nVenls Rocelpts 220; strong; com common -\nSheep an",
+    "distant_cities": [
+     "buffalo"
+    ]
+   },
+   {
+    "page_seq": 7,
+    "page_id": "sn88077573_19091222_e1_s07",
+    "box": [
+     0.577,
+     0.359,
+     0.674,
+     0.458
+    ],
+    "ocr_hint": "THE MARKETS\nCHICAGO GRAIN",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ }
+}

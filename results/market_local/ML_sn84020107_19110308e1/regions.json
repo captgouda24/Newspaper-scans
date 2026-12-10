@@ -1,0 +1,96 @@
+{
+ "issue": "ML_sn84020107_19110308e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:0051701493A:1911030801:0254"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 5,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:0051701493A:1911030801:0255"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:0051701493A:1911030801:0256"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:0051701493A:1911030801:0257"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:0051701493A:1911030801:0258"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:0051701493A:1911030801:0259"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19110308_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.182,
+    0.003,
+    0.495,
+    0.789
+   ],
+   "ocr_hint": "Quotations on cattle \u2014Rood to\nchoice beef steers $6.00 to 6.30:\nfair to good beef steers $5.60 to\n6.00; common to fair beef steers\n$3.00 to 5.65; good to choice",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84020107_19110308_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.861,
+    0.593,
+    0.922,
+    0.697
+   ],
+   "ocr_hint": "Produce\nResults",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn84020107_19110308_e1_s02",
+    "box": [
+     0.179,
+     0.834,
+     0.35,
+     0.979
+    ],
+    "ocr_hint": "LIVE STOCK RECEIPTS.\nHogs \u2014 Chicago 15.000; Kansas\nCity 3,800. Market 5c lower.\nCattle \u2014 Chicago 4,00; Kansas\n3 City 9,000; Omaha 5,900. Market\nf steady.\nOpen \u2014",
+    "distant_cities": [
+     "chicago",
+     "kansas city",
+     "omaha"
+    ]
+   }
+  ]
+ }
+}
