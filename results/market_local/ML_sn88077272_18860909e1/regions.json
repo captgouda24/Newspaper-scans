@@ -1,0 +1,111 @@
+{
+ "issue": "ML_sn88077272_18860909e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5658,
+   "ocr_real_words": 0.565,
+   "ocr_clean": 0.874,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.504,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027261:1886090901:0372"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4922,
+   "ocr_real_words": 0.771,
+   "ocr_clean": 0.939,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.74,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027261:1886090901:0373"
+  },
+  {
+   "page_seq": 3,
+   "ocr": false,
+   "note": "OCR unreadable: 'NoneType' object has no attribute 'group'",
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027261:1886090901:0374"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 9003,
+   "ocr_real_words": 0.91,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.913,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027261:1886090901:0375"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88077272_18860909_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.051,
+    0.787,
+    0.176,
+    1
+   ],
+   "ocr_hint": "COUNTRY PRODUCE\nNEW GROCERY PRODUCE\ntaken la esobenge for Groceries. Giv\nSM,taail.aM.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88077272_18860909_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.613,
+    0.594,
+    0.721,
+    0.695
+   ],
+   "ocr_hint": "PRODUCE\n8. B. COOVER.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [
+  3
+ ],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn88077272_18860909_e1_s04",
+    "box": [
+     0.48,
+     0.321,
+     0.612,
+     0.601
+    ],
+    "ocr_hint": "THE MARKETS.\nCINCINNATI, Sept. 6.\nlYIVB STOCK Cattle- Common! 60 2 B0\nHOGS Common 3 83 4 25\nSHEEP Good to choice 3 25 & 4 00\nFLOOR Family 3 5 9 4 00\nGKA1N--Whea",
+    "distant_cities": [
+     "cincinnati"
+    ]
+   }
+  ]
+ }
+}
