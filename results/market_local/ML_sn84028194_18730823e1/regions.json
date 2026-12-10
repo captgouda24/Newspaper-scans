@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn84028194_18730823e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 13067,
+   "ocr_real_words": 0.829,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.82,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:00296028988:1873082301:0456"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10673,
+   "ocr_real_words": 0.847,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.836,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:00296028988:1873082301:0457"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9345,
+   "ocr_real_words": 0.821,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.053,
+   "ocr_q": 0.801,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:00296028988:1873082301:0458"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11879,
+   "ocr_real_words": 0.819,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.803,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:00296028988:1873082301:0459"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028194_18730823_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.438,
+    0.459,
+    0.543,
+    0.582
+   ],
+   "ocr_hint": "potatoes new .125 150\nWhite Wheat.. . ..1 411 1 50\nRed Wheat ..1 80 1 40\nBve\nCorn, shelled .\ncorn, ear, pewr,$ J ids . 62 62\nOats,\nButter . 2(1 25\nLard\nCheese .",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

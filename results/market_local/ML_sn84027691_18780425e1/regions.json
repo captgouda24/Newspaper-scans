@@ -1,0 +1,156 @@
+{
+ "issue": "ML_sn84027691_18780425e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12343,
+   "ocr_real_words": 0.915,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.007,
+   "ocr_q": 0.918,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_funston_ver01:data:sn84027691:0023728334A:1878042501:0679"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 13347,
+   "ocr_real_words": 0.896,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.893,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_funston_ver01:data:sn84027691:0023728334A:1878042501:0680"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12920,
+   "ocr_real_words": 0.901,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.902,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_funston_ver01:data:sn84027691:0023728334A:1878042501:0681"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11540,
+   "ocr_real_words": 0.84,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.819,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_funston_ver01:data:sn84027691:0023728334A:1878042501:0682"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 9871,
+   "ocr_real_words": 0.774,
+   "ocr_clean": 0.927,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.733,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_funston_ver01:data:sn84027691:0023728334A:1878042501:0683"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 13268,
+   "ocr_real_words": 0.829,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.805,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_funston_ver01:data:sn84027691:0023728334A:1878042501:0684"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027691_18780425_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.336,
+    0.69,
+    0.448,
+    0.8
+   ],
+   "ocr_hint": "HOME MARKET o\nHAY 13\nBEANm-1 75per bu.\nRYE SSchoIce white. 40c.\nLGGS GjJJc, andpleutler; retail three dezeu\nCHEESE Kansas 12c",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027691_18780425_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.434,
+    0.343,
+    0.55,
+    0.488
+   ],
+   "ocr_hint": "K. C-PRODUCE MARKET.\nWlirAT Quiet; No a.S10;$; No 4, rjc.\nCoics Dull; No 3, .sP,, rejected, .\"IJj.\nOATS Nominal\nUve Nominal.\nBeiil.ti Nominal.\nK. C- UVE STOCK M",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027691_18780425_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.434,
+    0.042,
+    0.555,
+    0.169
+   ],
+   "ocr_hint": "JEW PRODUCE MARKET.\nI ., . , N EW on- APriI i3-\nr Lorn Low grades, fteady: Ixtttr kinds,\nsl,uty lu bayer,. ravor; superfine western\nal,j tate. Si 15Q1 73; comim",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

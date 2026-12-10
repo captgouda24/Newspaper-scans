@@ -1,0 +1,125 @@
+{
+ "issue": "ML_sn84028194_18740228e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10781,
+   "ocr_real_words": 0.947,
+   "ocr_clean": 0.996,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.963,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:00296028988:1874022801:0589"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10478,
+   "ocr_real_words": 0.87,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.866,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:00296028988:1874022801:0590"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8693,
+   "ocr_real_words": 0.905,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.063,
+   "ocr_q": 0.901,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:00296028988:1874022801:0591"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7985,
+   "ocr_real_words": 0.847,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.843,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:00296028988:1874022801:0592"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028194_18740228_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.54,
+    0.667,
+    0.655,
+    0.874
+   ],
+   "ocr_hint": "White Wheat 1 65\nRed Wheat 1 59\nRve ,. 75- - 80\nCorn, shelled ..10 80. i\nCorn, ear, New,S 10 lbs .... .. 08 78\nOats, . 50 55\nButter ,. 38 40\nLard . 10 12.\nChees",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn84028194_18740228_e1_s04",
+    "box": [
+     0.642,
+     0.667,
+     0.763,
+     0.799
+    ],
+    "ocr_hint": "Country Produce, Ueneral Produce of every\nkind, and of Money, Stocks, and Freights in\nNew York and Euroue.\ni. The Farmers' Page, with all the doings of\ntne f ar",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

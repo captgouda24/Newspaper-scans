@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn84020109_18750128e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7548,
+   "ocr_real_words": 0.906,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.89,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237280532:1875012801:0353"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8062,
+   "ocr_real_words": 0.928,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.928,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237280532:1875012801:0354"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6179,
+   "ocr_real_words": 0.882,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.862,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237280532:1875012801:0355"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6479,
+   "ocr_real_words": 0.907,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.893,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237280532:1875012801:0356"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020109_18750128_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.185,
+    0.687,
+    0.294,
+    0.771
+   ],
+   "ocr_hint": "rected corrected by the canvassing committee",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020109_18750128_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.689,
+    0.472,
+    0.822,
+    0.715
+   ],
+   "ocr_hint": "Wheat No. 1 Spring J0 01\nCorn No. 2 mixed - 01 0J\nBarley I 211 25\nCattle - , -1 .7XJC 00\nHogs .... 5 9t)6$7 25 Green Apples.. . 200\nFlour Spring 52 252 .r.O\n- '",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

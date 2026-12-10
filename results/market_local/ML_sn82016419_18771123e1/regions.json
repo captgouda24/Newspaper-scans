@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn82016419_18771123e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10664,
+   "ocr_real_words": 0.871,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.868,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472980:1877112301:0223"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 8964,
+   "ocr_real_words": 0.875,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.057,
+   "ocr_q": 0.864,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472980:1877112301:0224"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9349,
+   "ocr_real_words": 0.863,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.853,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472980:1877112301:0225"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7658,
+   "ocr_real_words": 0.779,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.759,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472980:1877112301:0226"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn82016419_18771123_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.532,
+    0.135,
+    0.747,
+    0.371
+   ],
+   "ocr_hint": "Appropriation bills are discussed QUOTATIONS.\nand amended often when not nearly Extra Nat. steers. 1400 to 1500.\na quorum of members is present. Native feederf.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn82016419_18771123_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.631,
+    0.008,
+    0.826,
+    0.147
+   ],
+   "ocr_hint": "Coal Lyon county and Fort Scots $5.00: NEW\nOsage shaft fS.00; McAllister. $6.50.,,\nCattle oa root Butchers par 3 to for CsS\ncows; Shi to. 2 for fat steers; cxlr",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn82016419_18771123_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.637,
+    0.493,
+    0.758,
+    0.613
+   ],
+   "ocr_hint": "Grain Wheat firmer for medium grades;\nNo. 8 red, $131 cash; $1,2031.26 .December;\n$1 .17 January . No. 4 do., $.10al .11 cash. Corn\nstronger, 43Xa4ac cash; 4lMa",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

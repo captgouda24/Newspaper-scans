@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn85038158_18741112e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6874,
+   "ocr_real_words": 0.907,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.211,
+   "ocr_q": 0.898,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283624:1874111201:0601"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 13111,
+   "ocr_real_words": 0.915,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.918,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283624:1874111201:0602"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 12622,
+   "ocr_real_words": 0.903,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.901,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283624:1874111201:0603"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 7671,
+   "ocr_real_words": 0.901,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.069,
+   "ocr_q": 0.893,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283624:1874111201:0604"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18741112_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.343,
+    0.276,
+    0.468,
+    0.427
+   ],
+   "ocr_hint": "Eastern markets.\nThere are parts of Egypt in which\nrain never falls, other places where it\nfalls lightly about once in four years;\nand there are two great rainl",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038158_18741112_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.65,
+    0.48,
+    0.768,
+    0.86
+   ],
+   "ocr_hint": "Beeves . 8 13\nHOGS dressed 8K\nCotton 14 15\nFloub Superfine Western, 4 10 5 25\nWHEAT No. 2, Chicago 1 05 1 07\nNo. 2, Milwaukee, 1 08i 1 10\nRYK..... 88 g 90\nCORN ",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85038158_18741112_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.439,
+    0.438,
+    0.558,
+    0.842
+   ],
+   "ocr_hint": "Dealers are paying the following prices for the\nvarious articles named :\nWheat, Eed, bushel, new 90s 95\n\" \" . \" old a\nCorn, a \" 45\nOats, 40a 45\nTimothy Seed, bn",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

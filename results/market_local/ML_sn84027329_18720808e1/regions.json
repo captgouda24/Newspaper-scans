@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn84027329_18720808e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9113,
+   "ocr_real_words": 0.938,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.947,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528876:1872080801:0010"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 11885,
+   "ocr_real_words": 0.935,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.94,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528876:1872080801:0011"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8806,
+   "ocr_real_words": 0.939,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.949,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528876:1872080801:0012"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7225,
+   "ocr_real_words": 0.918,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.927,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528876:1872080801:0013"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027329_18720808_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.347,
+    0.702,
+    0.463,
+    0.894
+   ],
+   "ocr_hint": "Butter, Eggs, Lard and other produce.\nGIVE U 8 A CALL.\nn 9 North of Siebel\u2019s Mill.\nMattison & Bro.\nWholesale and Retail Dealers in\nGROCERIES.\nQUEENSWARE,\nGLASS,",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027329_18720808_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.612,
+    0.5,
+    0.764,
+    0.798
+   ],
+   "ocr_hint": "Wheat 90 100\nCorn, 20 25\nC.P. SEARLE.\nPotatoes, 30 40\nOats, 12 15\nHogs, 3,00 315\nButter, 10 12\nEggs, 7\nFlour 300 500\nBeans... 200 260\nWool\u2014Unwashed 35 to 40\nWoo",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

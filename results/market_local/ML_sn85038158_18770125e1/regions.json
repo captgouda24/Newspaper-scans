@@ -1,0 +1,140 @@
+{
+ "issue": "ML_sn85038158_18770125e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9933,
+   "ocr_real_words": 0.904,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.905,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283612:1877012501:0452"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11768,
+   "ocr_real_words": 0.927,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.936,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283612:1877012501:0453"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 13427,
+   "ocr_real_words": 0.894,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.888,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283612:1877012501:0454"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 9664,
+   "ocr_real_words": 0.859,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.056,
+   "ocr_q": 0.847,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283612:1877012501:0455"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18770125_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.427,
+    0.324,
+    0.553,
+    0.628
+   ],
+   "ocr_hint": "Flax Seed..... 1 (Oa 1 'f\nFlour, cwt a\nCorn Meal, bushel a o\nPotatoes, \" 6ia 7S\nSweet Potatoes, bush 6fta 80\nWhite Beans, bushel luua 1 SO\nDried Apples, tb. ...",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn85038158_18770125_e1_s03",
+    "box": [
+     0.542,
+     0.663,
+     0.67,
+     0.826
+    ],
+    "ocr_hint": "CINCINNATI Flour Quotations range as fol follows -\nlows follows : Patent, f 8(S8 60 ; fancy, 17 40ta8 ; family,\n$7( 7 25 ; spring, 6 407 10; extra, 16 406 73;\ns",
+    "distant_cities": [
+     "cincinnati"
+    ]
+   },
+   {
+    "page_seq": 3,
+    "page_id": "sn85038158_18770125_e1_s03",
+    "box": [
+     0.542,
+     0.817,
+     0.67,
+     1
+    ],
+    "ocr_hint": "extra, S7 85(910. Bye flour, $4 60(35 25 for super\nfine. Grain nneat, 91 0191 m; rye, c-tooci\nbarley. 85c$l OS; corn,- 619623.; oats, 43\n65c Mess Pork, new mess",
+    "distant_cities": [
+     "cincinnati",
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
