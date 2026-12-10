@@ -1,0 +1,130 @@
+{
+ "issue": "ML_sn85038158_18750325e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12790,
+   "ocr_real_words": 0.887,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.886,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283612:1875032501:0052"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12702,
+   "ocr_real_words": 0.961,
+   "ocr_clean": 0.995,
+   "ocr_digits": 0.007,
+   "ocr_q": 0.977,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283612:1875032501:0053"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 12866,
+   "ocr_real_words": 0.91,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.907,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283612:1875032501:0054"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 8250,
+   "ocr_real_words": 0.862,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.07,
+   "ocr_q": 0.85,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283612:1875032501:0055"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18750325_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.662,
+    0.559,
+    0.785,
+    0.999
+   ],
+   "ocr_hint": "Rye Canada West. W (9 95\nBarley Prime Canada . 1 40\nCorn New mixed Western 83 84K\nYellow Western\nOats Mixed Western........ 66 M\nWhile 67 70\nMess Pork New 20 63",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85038158_18750325_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.333,
+    0.475,
+    0.451,
+    0.724
+   ],
+   "ocr_hint": "Buckwheat Flour( cwt 4 00a 5 00\nCorn Meal, bushel a 05\nPotatoes, \" 80a 85\nSweet Potatoes, bush al S3\nWhite Beans, bushel 1 33a 1 50\nDried Apples, B 4a 6\n\" Peach",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038158_18750325_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.333,
+    0.762,
+    0.454,
+    0.899
+   ],
+   "ocr_hint": "Cincinnati Prices Current.\nFor the Week ending, TUESDAY, Mar. 23, 1875.\nCarefully Corrected from the City Dailies of Tues Tuesday, -\nWheat White, winter, bush 1",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn85038158_18750325_e1_s03",
+    "box": [
+     0.662,
+     0.5,
+     0.785,
+     0.629
+    ],
+    "ocr_hint": "The Markets.\nNEW YORK.\nCattle Poor to prime steers....... . lO'i 13' i\nHogsCity dresaed -\nWestern dressed ... 9 H\nCotton Middling upland\nFlour Superfine Western",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}
