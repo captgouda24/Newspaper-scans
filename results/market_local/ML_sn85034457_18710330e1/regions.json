@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn85034457_18710330e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4032,
+   "ocr_real_words": 0.486,
+   "ocr_clean": 0.875,
+   "ocr_digits": 0.09,
+   "ocr_q": 0.434,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn85034457:00280774820:1871033001:0214"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3888,
+   "ocr_real_words": 0.452,
+   "ocr_clean": 0.876,
+   "ocr_digits": 0.075,
+   "ocr_q": 0.405,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn85034457:00280774820:1871033001:0215"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 4926,
+   "ocr_real_words": 0.833,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.817,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn85034457:00280774820:1871033001:0216"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9779,
+   "ocr_real_words": 0.454,
+   "ocr_clean": 0.88,
+   "ocr_digits": 0.083,
+   "ocr_q": 0.408,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn85034457:00280774820:1871033001:0217"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85034457_18710330_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.061,
+    0.828,
+    0.197,
+    0.945
+   ],
+   "ocr_hint": "Corn pr bnDei. 50\nClover Seed pr bushel ft, 20 6.75\nGreen Hides pr lb lb-Calf - , 6\nTallow pr lb. 71\nHay pr Ton Ton-Flax - $20,00\nFlax Ton-Flax Straw if clean p",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85034457_18710330_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.544,
+    0.085,
+    0.679,
+    0.216
+   ],
+   "ocr_hint": "Country Produce.\nIn connection with their stock of Gro\nceries they keep a choice lot of\nOld Rye and Bourbon\nat Lowest Rates. One doer South of\nEagle Hotel.\nFeb.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85034457_18710330_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.665,
+    0.275,
+    0.8,
+    0.441
+   ],
+   "ocr_hint": "COUNTRY PRODUCE,\nof all kinds snch aa,\nBacon. Butter\nEgg, Potatoes\nbought at the highest market price, for\nGroceries or Crash.\nThey Batter themselves by artlert",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
