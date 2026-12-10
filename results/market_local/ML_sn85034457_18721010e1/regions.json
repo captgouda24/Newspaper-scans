@@ -1,0 +1,148 @@
+{
+ "issue": "ML_sn85034457_18721010e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8798,
+   "ocr_real_words": 0.883,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.888,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn85034457:00280774832:1872101001:0297"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4637,
+   "ocr_real_words": 0.837,
+   "ocr_clean": 0.951,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.813,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn85034457:00280774832:1872101001:0298"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 7237,
+   "ocr_real_words": 0.784,
+   "ocr_clean": 0.935,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.749,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn85034457:00280774832:1872101001:0299"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 10435,
+   "ocr_real_words": 0.889,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.888,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn85034457:00280774832:1872101001:0300"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85034457_18721010_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.038,
+    0.747,
+    0.303,
+    0.885
+   ],
+   "ocr_hint": "Steers t y r eld and over. Levi Druly Jt 0\nL. F. Druly -..i-.aMn\nows z yr. old and over, Lievi uruly.. ...: no\nWork Cattle, F.ll C-inser. 2 00\nDisplay of Stock,",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85034457_18721010_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.16,
+    0.133,
+    0.305,
+    0.249
+   ],
+   "ocr_hint": "Pair of Ducks, John 8. Williams,\nDisplay of Poultry, Master-Oacob King. ... 75\nVegetables.\nEaiy-Irlsh 9ctatoea. J. E. ArrrJmlth;.l 00\nLate Irish Potatoes. Al' W",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85034457_18721010_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.556,
+    0.672,
+    0.705,
+    0.984
+   ],
+   "ocr_hint": "Wheat No. 2 Sprine; 1 51 a 1 65\nCorn Mixed Western .. . .64 a,, 65\noats western 43 a n\nRye Western 73 a 75 Beeves Choice..' 5 60 a 6 25\nStock Cattle Common 3 00",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85034457_18721010_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.559,
+    0.609,
+    0.707,
+    0.752
+   ],
+   "ocr_hint": "Wheat No. 2 Sprine; 1 51 a 1 65\nCorn Mixed Western .. . .64 a,, 65\noats western 43 a n\nRye Western 73 a 75 The Markets.\nNEW YORK.\nBeeves Prime...,.., ... 13 a 1",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85034457_18721010_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.691,
+    0.334,
+    0.83,
+    0.477
+   ],
+   "ocr_hint": "Good Markets.\nTHE NORTHERN PACIFIC RAILROAD\noffers for sale Lands In Central sued Western\nMinnesota., embracing': 1. The best of Wheat\nLand; 2. Excellent Timber",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
