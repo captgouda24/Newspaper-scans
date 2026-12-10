@@ -1,0 +1,148 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn98066406_19210901e1",
+ "pages_checked": [
+  2
+ ],
+ "reports": [
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.68,
+    0.08,
+    0.81,
+    0.59
+   ],
+   "distant": true,
+   "heading": "MARKETS U. S. BUREAU OF MARKETS",
+   "market_place": "Washington, D. C.",
+   "date_text": null,
+   "source_text": null,
+   "note": "National summary quoting mainly the big exchanges",
+   "rows": [],
+   "place": {
+    "place": "Washington",
+    "state": "DC",
+    "lat": 38.8951118,
+    "lon": -77.0363658,
+    "miles": 419.2,
+    "tier": "regional",
+    "terminal": false,
+    "cls": "distant"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.68,
+    0.17,
+    0.81,
+    0.2
+   ],
+   "distant": false,
+   "heading": "MARKETS U. S. BUREAU OF MARKETS",
+   "market_place": "Atlanta",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": "Hay",
+     "commodity_text": "timothy",
+     "grade_text": "No. 1",
+     "price_text": "$26",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Atlanta",
+    "state": "MI",
+    "lat": 45.0047306,
+    "lon": -84.1438927,
+    "miles": 145.7,
+    "tier": "regional",
+    "terminal": false,
+    "cls": "distant"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.68,
+    0.17,
+    0.81,
+    0.2
+   ],
+   "distant": false,
+   "heading": "MARKETS U. S. BUREAU OF MARKETS",
+   "market_place": "Memphis",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": "Hay",
+     "commodity_text": "timothy",
+     "grade_text": "No. 1",
+     "price_text": "$23.50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Hay",
+     "commodity_text": "alfalfa",
+     "grade_text": "No. 1",
+     "price_text": "$22",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Memphis",
+    "state": "TN",
+    "lat": 35.1495343,
+    "lon": -90.0489801,
+    "miles": 674.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.68,
+    0.59,
+    0.81,
+    0.96
+   ],
+   "distant": true,
+   "heading": "DETROIT QUOTATIONS",
+   "market_place": "Detroit",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Detroit",
+    "state": "MI",
+    "lat": 42.331427,
+    "lon": -83.0457538,
+    "miles": 56.6,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 4,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "The U.S. Bureau of Markets summary is noted as a wire report; only its Atlanta and Memphis hay quotations, which are outside the big-exchange list, are transcribed."
+}

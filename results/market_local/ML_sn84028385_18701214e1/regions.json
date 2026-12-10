@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn84028385_18701214e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11656,
+   "ocr_real_words": 0.883,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.879,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn84028385:00237286947:1870121401:0094"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10465,
+   "ocr_real_words": 0.884,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.879,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn84028385:00237286947:1870121401:0095"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7859,
+   "ocr_real_words": 0.836,
+   "ocr_clean": 0.951,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.812,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn84028385:00237286947:1870121401:0097"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 10006,
+   "ocr_real_words": 0.826,
+   "ocr_clean": 0.946,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.798,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn84028385:00237286947:1870121401:0098"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028385_18701214_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.644,
+    0.545,
+    0.769,
+    0.703
+   ],
+   "ocr_hint": "active one, and prices ruled lower at the\nclose of the week, with a dull prospect\nfor the incomiujr week. There were,\nhowever, but few cattle left over. Fol Fol",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84028385_18701214_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.651,
+    0.043,
+    0.871,
+    0.188
+   ],
+   "ocr_hint": "Further quotations will be seen below.\nnr Wawraan Rests va CHaowri\nWaaaaa Ohio, December U, la\"\nBKANH tC.OO per bnscsl.\nKLOL'R pi.KO to t.t\nHAY IRsa.li\nOATH .\nC",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

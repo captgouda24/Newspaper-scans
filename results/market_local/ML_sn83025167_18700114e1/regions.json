@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn83025167_18700114e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6706,
+   "ocr_real_words": 0.841,
+   "ocr_clean": 0.929,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.798,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_dragonite_ver01:data:sn83025167:00279529352:1870011401:0465"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6456,
+   "ocr_real_words": 0.784,
+   "ocr_clean": 0.915,
+   "ocr_digits": 0.046,
+   "ocr_q": 0.733,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_dragonite_ver01:data:sn83025167:00279529352:1870011401:0466"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4774,
+   "ocr_real_words": 0.813,
+   "ocr_clean": 0.918,
+   "ocr_digits": 0.053,
+   "ocr_q": 0.762,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_dragonite_ver01:data:sn83025167:00279529352:1870011401:0467"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5108,
+   "ocr_real_words": 0.782,
+   "ocr_clean": 0.911,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.728,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_dragonite_ver01:data:sn83025167:00279529352:1870011401:0468"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83025167_18700114_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.255,
+    0.016,
+    0.448,
+    0.201
+   ],
+   "ocr_hint": "I Corrected weekly by\nUeacllo A: 81oes\nWheat, No. 1 ftlrtH) 00\ndo No. 2 4f 0 00\nlo No. 8 00\nBarley\nIt cans .\"\u2022 1 DJfs 0 00\nPork per CWT !i sor-' oo oo:\nLard\nKUP",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83025167_18700114_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.49,
+    0.36,
+    0.723,
+    0.493
+   ],
+   "ocr_hint": "PRODUCE\nMERCHANDISE. By the Metropolitan Gift Co.\nto make it to your interest to call\n28, 1869,",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83025167_18700114_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.177,
+    0.797,
+    0.375,
+    0.899
+   ],
+   "ocr_hint": "Produce Dealers. Cheese, Fresh crackers\ni ievstwr oJleewltb",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

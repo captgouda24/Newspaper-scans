@@ -1,0 +1,125 @@
+{
+ "issue": "ML_sn87076843_18710908e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4440,
+   "ocr_real_words": 0.774,
+   "ocr_clean": 0.911,
+   "ocr_digits": 0.051,
+   "ocr_q": 0.721,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1871090801:0318"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6492,
+   "ocr_real_words": 0.845,
+   "ocr_clean": 0.951,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.821,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1871090801:0319"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4916,
+   "ocr_real_words": 0.949,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.96,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1871090801:0320"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 6162,
+   "ocr_real_words": 0.937,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.061,
+   "ocr_q": 0.948,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1871090801:0321"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18710908_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.476,
+    0.44,
+    0.62,
+    0.633
+   ],
+   "ocr_hint": "TOLEDO MARKET.\nTOLEDO, Sept, 7, 1871.\nWheal V bu I27e2UJ Flour S bbl. 4.007.50\nCom \"j) 11)1) III ..OUe\nto Data 3Se\nPork, iiijs ...f Ii IIU Clover Seed V bu. 5 5",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn87076843_18710908_e1_s04",
+    "box": [
+     0.585,
+     0.261,
+     0.72,
+     0.609
+    ],
+    "ocr_hint": "THE MARKETS.\nNEW YORK, September. 1, 1871.\nBBRf CATTLiBr Poor to Choice 0\nHOU8-Live So\nDressed 6.1B 0 ss\nSHEEP Live 6.SA 44 6 Ml\nCOTTON altddllnK .HIS\nFLOUK Ext",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
