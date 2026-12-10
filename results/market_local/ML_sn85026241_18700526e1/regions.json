@@ -1,0 +1,136 @@
+{
+ "issue": "ML_sn85026241_18700526e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8993,
+   "ocr_real_words": 0.888,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.876,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775411:1870052601:0325"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9509,
+   "ocr_real_words": 0.857,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.843,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775411:1870052601:0326"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 9080,
+   "ocr_real_words": 0.885,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.863,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775411:1870052601:0327"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8663,
+   "ocr_real_words": 0.869,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.859,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775411:1870052601:0328"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026241_18700526_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.253,
+    0.746,
+    0.386,
+    0.876
+   ],
+   "ocr_hint": "Pittsburgh Produce Market.\nFrom the Pittsburgh papers of Tuesday.\nThe market hi a general way present bu lit little -\ntle little that is new or isapoi tarn. Bus",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85026241_18700526_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.366,
+    0.209,
+    0.502,
+    0.41
+   ],
+   "ocr_hint": "Produce Markets.\nI leading Wholesale Grocery and Produce linn\nj expressly for the Chronicle.\nWHEELING, May 25, 1879.\nfirm Willi advancing tendency.\nPRODUCE.\ncho",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026241_18700526_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.369,
+    0.135,
+    0.501,
+    0.245
+   ],
+   "ocr_hint": "products is as follows: Cotton, S3)3.7i).', S3)3.7i).',-000; -\n000; oats, $137,000,000; wool, $73,325,000; I\ntobacco, S37,125,0uU; barley. $30,000,000; i\nhay, $",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026241_18700526_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.618,
+    0.444,
+    0.707,
+    0.553
+   ],
+   "ocr_hint": "PRODUCE,\nTQUEENSWARE,\nNOTIONS,\nTKY US.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

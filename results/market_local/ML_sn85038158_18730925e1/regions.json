@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85038158_18730925e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8216,
+   "ocr_real_words": 0.932,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.941,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283624:1873092501:0348"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10524,
+   "ocr_real_words": 0.908,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.909,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283624:1873092501:0349"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 8944,
+   "ocr_real_words": 0.901,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.051,
+   "ocr_q": 0.899,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283624:1873092501:0350"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7316,
+   "ocr_real_words": 0.879,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.877,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283624:1873092501:0351"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18730925_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.633,
+    0.275,
+    0.75,
+    0.532
+   ],
+   "ocr_hint": "Bacou Hams, lb 10a\n\" \" Sides 8a 8.\n\" Shoulders ... 8a 6\nLard 7a 8\nHay, ton 3 00a 3 00\nSorghum Molasses, gal 3a 35\nWood, cord, 3 00a i SO\nTallow, lb a 7\nWool, fl",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038158_18730925_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.635,
+    0.562,
+    0.752,
+    0.783
+   ],
+   "ocr_hint": "Wheat White, winter, new, bosh. 1 43 1 49\n\" Red, winter, new 1 30 0 1 ST\nCorn, 55\nOats 3 (j4 - 45\nBarley, fall i- 1 30 (4 1 50\nKay, billed, ton... .'. -13 00 80",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn84027186_18740828e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8260,
+   "ocr_real_words": 0.918,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.91,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84027186:00279528906:1874082801:0282"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6922,
+   "ocr_real_words": 0.901,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.887,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84027186:00279528906:1874082801:0283"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7385,
+   "ocr_real_words": 0.878,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.051,
+   "ocr_q": 0.852,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84027186:00279528906:1874082801:0284"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4193,
+   "ocr_real_words": 0.925,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.923,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84027186:00279528906:1874082801:0285"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027186_18740828_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.236,
+    0.747,
+    0.354,
+    0.869
+   ],
+   "ocr_hint": "Country Produce.\n(Joods, Free of Charge.\nIndeoeudeuce June 1866. 51-tf\nNew Grocery,",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027186_18740828_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.13,
+    0.645,
+    0.252,
+    1
+   ],
+   "ocr_hint": "i Doors and Sa^li at Dubuquu prices.\ni undoubted Wood, are invited to (all and examine\n1 care as if-parties were present to select,\nJOHN WSLEY.\nWHKAT $ .68\u00ae .78",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

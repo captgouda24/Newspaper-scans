@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn92056106_18740409e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7283,
+   "ocr_real_words": 0.757,
+   "ocr_clean": 0.922,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.713,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_jigglypuff_ver01:data:sn92056106:0027952875A:1874040901:0498"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7260,
+   "ocr_real_words": 0.863,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.842,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_jigglypuff_ver01:data:sn92056106:0027952875A:1874040901:0499"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6278,
+   "ocr_real_words": 0.657,
+   "ocr_clean": 0.919,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.617,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_jigglypuff_ver01:data:sn92056106:0027952875A:1874040901:0500"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6594,
+   "ocr_real_words": 0.795,
+   "ocr_clean": 0.942,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.765,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_jigglypuff_ver01:data:sn92056106:0027952875A:1874040901:0501"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn92056106_18740409_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.663,
+    0.106,
+    0.782,
+    0.209
+   ],
+   "ocr_hint": "Wheat\u2014Steady with No. 2 Spring\nquoted at $1.23 No. 3 Fall 131.\nCorn\u2014'Higher at 64 cents per bushel\non track.\nOats\u2014Lower at 49c bu. on track.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn92056106_18740409_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.663,
+    0.527,
+    0.783,
+    0.626
+   ],
+   "ocr_hint": "Veal hides, per lb *. 10\nSheep peita, per piece, v. 10#2.00\nChickens\u2014\nLive, per down L60@1.75",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn92056106_18740409_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.76,
+    0.296,
+    0.998,
+    0.429
+   ],
+   "ocr_hint": "Produce Wanted for Cadi or Ooods.\nV. A. JORDAN K sr-*003l",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
