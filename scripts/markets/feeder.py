@@ -762,6 +762,9 @@ BULK_REPO = "captgouda24/newspaper-ads-data"
 _BULK = {}          # batch -> (time looked up, {issue id: record} or None if that batch had no bulk file then)
 _BULK_LOCK = __import__("threading").Lock()
 BULK_RETRY = 1800   # seconds before a batch with no bulk file is looked up again (bulk_prelocate.py keeps adding batches)
+BULK_KEEP = int(os.environ.get("MARKET_BULK_KEEP", "24"))   # batches' records kept in memory, the last loaded (one
+# batch is ~15 MB as Python objects; kept for ever, a feeder grew to 3.5 GB within minutes of claims spread over
+# many batches, 2026-12-10 profiling run). A batch dropped is read again from the repo / Hugging Face cache if needed.
 _USUAL = {"at": 0, "pages": {}}
 USUAL_MIN = 3       # a paper's usual pages are known once this many of its issues had a local report
 USUAL_AUDIT = 10    # 1 issue in 10 still keeps every page's regions, to measure what the page filter misses
@@ -854,6 +857,10 @@ def bulk_record(tid, batch):
         if recs is None and time.time() - at > BULK_RETRY:
             recs = _bulk_download(batch)
             _BULK[batch] = (time.time(), recs)
+            with _BULK_LOCK:    # at most BULK_KEEP batches in memory (~15 MB each): see BULK_KEEP
+                held = [b for b, (_, r) in _BULK.items() if r]
+                for b in held[:max(0, len(held) - BULK_KEEP)]:
+                    _BULK.pop(b, None)
     return (recs or {}).get(tid)
 
 
