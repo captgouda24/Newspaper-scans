@@ -1,0 +1,119 @@
+{
+ "issue": "ML_sn85038115_18750831e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8229,
+   "ocr_real_words": 0.885,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.871,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602742A:1875083101:0363"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8143,
+   "ocr_real_words": 0.907,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.899,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602742A:1875083101:0364"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 7072,
+   "ocr_real_words": 0.867,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.07,
+   "ocr_q": 0.842,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602742A:1875083101:0365"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5576,
+   "ocr_real_words": 0.86,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.843,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602742A:1875083101:0366"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18750831_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.59,
+    0.335,
+    0.717,
+    0.535
+   ],
+   "ocr_hint": "WOODSFIELD PROPUCE MARKET\nOOBBRCTUn WEBKLT BT KKTTER'B & WOBRT8.\nWheat per- budhel. 1 25\nFlour per barrel 8 00\nlour per hundred .....4,00\nBarley . \" . . 1.00 Be",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18750831_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.593,
+    0.732,
+    0.722,
+    0.993
+   ],
+   "ocr_hint": "fle trifle easier fpr 6heep,' and closing prices\nalont $0 lower; sheep ' ranged 4a6t\nIambs 6n8Jc. ' . : - t \"\nSWINE Live hogs in demand at 81\nftSic with a small",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00453,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

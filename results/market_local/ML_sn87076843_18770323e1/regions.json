@@ -1,0 +1,141 @@
+{
+ "issue": "ML_sn87076843_18770323e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2236,
+   "ocr_real_words": 0.945,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.046,
+   "ocr_q": 0.957,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1877032301:0456"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3152,
+   "ocr_real_words": 0.913,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.917,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1877032301:0457"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3044,
+   "ocr_real_words": 0.921,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.931,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1877032301:0458"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3682,
+   "ocr_real_words": 0.903,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.894,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1877032301:0459"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18770323_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.01,
+    0.394,
+    0.151,
+    0.547
+   ],
+   "ocr_hint": "PERRYSBURG MARKETS.\nfljaaauraD rialLT IT F. a.vn.i.rn CO.\nPERRYSBURG, March 23 1877.\nWkaal-. $1 00 SI I 40 Floor) bl 7 00(S8 25\nCora Y 100 lb . 00- ta 32e\n4. ah",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn87076843_18770323_e1_s04",
+    "box": [
+     0.72,
+     0.086,
+     0.845,
+     0.225
+    ],
+    "ocr_hint": "THE MARKETS.\nNEW YORK, March 20, 1877.\nFttTR-Hira Ohio.\nW 11 u AT Ked We-tern 1 ii\nCORNWestern Mixed MH\nOATH Ml led Western\nUYtC-Westrrii. ...... .,...v.\nPOKK- ",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00681,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   10
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

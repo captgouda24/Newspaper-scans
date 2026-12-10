@@ -1,0 +1,146 @@
+{
+ "issue": "ML_sn85038088_18770510e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7078,
+   "ocr_real_words": 0.906,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.914,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028897:1877051001:0183"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7386,
+   "ocr_real_words": 0.912,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.916,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028897:1877051001:0184"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 7329,
+   "ocr_real_words": 0.843,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.071,
+   "ocr_q": 0.82,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028897:1877051001:0185"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 10122,
+   "ocr_real_words": 0.858,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.835,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028897:1877051001:0186"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038088_18770510_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.27,
+    0.622,
+    0.396,
+    0.847
+   ],
+   "ocr_hint": "CORRECTED BY A. P. ASITDROOK.\nWheat bush S2 00\nCobs 1 bush 40\nBye 1 bush 50\nOats K bush 30\nJliddiling per bush 50 cts. perTon 22 00\nS. S. ' \" \" 30 cts \" '' IS 0",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038088_18770510_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.558,
+    0.264,
+    0.713,
+    0.412
+   ],
+   "ocr_hint": "HIGHEST PRICES PAID AT ALL TIMES.\nBohIH-'q Parlor Organs\nESTABLISAEi) IX ISoO.\nIiolieyiut; it to be i.y fur the best ParL-ranu Ov-\niin'sn.u uigua lurilutiit-tur",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn85038088_18770510_e1_s04",
+    "box": [
+     0.509,
+     0.583,
+     0.742,
+     0.882
+    ],
+    "ocr_hint": "CINCINNATI. Flour Quotations range as fol\nlows : Patent, J10 80ll: fsnry, 10iufu; lanmy,\n9 3D.S9 BO: unrine. 9(5.50: extra. S8 60(88 70:\nsuperfine, $7 60S 75. P",
+    "distant_cities": [
+     "cincinnati"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00489,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
