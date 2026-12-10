@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn85032573_18730109e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3490,
+   "ocr_real_words": 0.73,
+   "ocr_clean": 0.926,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.691,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn85032573:0023728186A:1873010901:0158"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5206,
+   "ocr_real_words": 0.923,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.932,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn85032573:0023728186A:1873010901:0159"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2688,
+   "ocr_real_words": 0.907,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.914,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn85032573:0023728186A:1873010901:0160"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5143,
+   "ocr_real_words": 0.94,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.949,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn85032573:0023728186A:1873010901:0161"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85032573_18730109_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.389,
+    0.091,
+    0.517,
+    0.177
+   ],
+   "ocr_hint": "Country Produce ud Agricnltail Impltnentg,",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

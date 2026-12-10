@@ -1,0 +1,149 @@
+{
+ "issue": "ML_sn87076843_18730314e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1333,
+   "ocr_real_words": 0.958,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.969,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1873031401:0639"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6740,
+   "ocr_real_words": 0.962,
+   "ocr_clean": 0.996,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.979,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1873031401:0640"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5980,
+   "ocr_real_words": 0.954,
+   "ocr_clean": 0.997,
+   "ocr_digits": 0.008,
+   "ocr_q": 0.971,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1873031401:0641"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 11185,
+   "ocr_real_words": 0.829,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.807,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1873031401:0642"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18730314_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.481,
+    0.385,
+    0.609,
+    0.534
+   ],
+   "ocr_hint": "Pork ff bbl SI 2 00 Chiekent V !b....8\nHots S4 TS2 00 Turkeys y n..l J n\nPotatoes t(370 Beans, Navy.. $2 50\nDried Apples OcjBeans, common 1 50 CORRECTED WEEKLY ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076843_18730314_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.616,
+    0.266,
+    0.75,
+    0.451
+   ],
+   "ocr_hint": "BEEF CATTLB Choice. 10.00 7.00\nBOOS Live 440 2 4.10\nFLOUR Fell XX, & 7.00\nWHEAT No. SSprlng... .. l.0 t 1.S5\nCORN No. S Mixea .. .81 it .81\nOATS No. .27\nRYU No.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076843_18730314_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.861,
+    0.432,
+    0.972,
+    0.536
+   ],
+   "ocr_hint": "GOOD MARKETS\nTHE NORTHERN PACIFIC ItAlT, ItAlT,-ROAD -\nROAD ItAlT,-ROAD oflvrs forsaleits l.nntls in Central and",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn87076843_18730314_e1_s04",
+    "box": [
+     0.616,
+     0.103,
+     0.75,
+     0.234
+    ],
+    "ocr_hint": "THE MARKETS.\nTHE MARKETS. NEW YORK, March. 6, 1873.\nBRRF CATTLB. . ,, se.no of in no.\nHUGH-Lire 6.f)0 ft fi.00\n811 RKP Live 6.50 O 7.00\nCOTTON Middling n 0XO .S",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

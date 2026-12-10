@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn84027691_18740212e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8722,
+   "ocr_real_words": 0.893,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.067,
+   "ocr_q": 0.878,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_earhart_ver01:data:sn84027691:00237283338:1874021201:0615"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2099,
+   "ocr_real_words": 0.954,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.968,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_earhart_ver01:data:sn84027691:00237283338:1874021201:0616"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6107,
+   "ocr_real_words": 0.81,
+   "ocr_clean": 0.948,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.784,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_earhart_ver01:data:sn84027691:00237283338:1874021201:0617"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4939,
+   "ocr_real_words": 0.911,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.912,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_earhart_ver01:data:sn84027691:00237283338:1874021201:0618"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027691_18740212_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.236,
+    0.733,
+    0.354,
+    0.891
+   ],
+   "ocr_hint": "Markets by Telegraph.\nIr Vasai Bane nrbel.\n1S31 -IIS lieS\niwi,. lafiS,.\nlis Mf. .117 3Io.Cs. CurrsDcT,-3Io.Cs. 1 1 . iRft\n1S(. UMOJ.\nCurrsDcT, CurrsDcT,-3Io.Cs.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

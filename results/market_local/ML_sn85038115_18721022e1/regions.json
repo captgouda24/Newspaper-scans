@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85038115_18721022e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7391,
+   "ocr_real_words": 0.85,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.827,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027431:1872102201:0322"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7802,
+   "ocr_real_words": 0.919,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.916,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027431:1872102201:0323"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 6,
+   "ocr_words": 7119,
+   "ocr_real_words": 0.856,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.066,
+   "ocr_q": 0.835,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027431:1872102201:0324"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6613,
+   "ocr_real_words": 0.846,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.826,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027431:1872102201:0325"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18721022_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.621,
+    0.747,
+    0.751,
+    1
+   ],
+   "ocr_hint": "Cattle: Receipts, 2,000 head. Market\nextremely dull, and sales very light.\nCows, 83 60a4 50. A 'ot of extra Tex\nans, averaging' 1,000 lbs.,' brought 84\n25, and ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18721022_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.621,
+    0.382,
+    0.859,
+    0.714
+   ],
+   "ocr_hint": "WOODSFIELD PRODUCE MARKKT\nCORSSCTXO WBKKLT BT KBTTRRER & WOBRIS. ;\nWheat per bushel 1 60\nFlonr per barrel !0,00\nFlour per hundred.. ..6,00\nCorn per busheL.... 5",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

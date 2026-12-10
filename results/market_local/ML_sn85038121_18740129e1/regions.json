@@ -1,0 +1,136 @@
+{
+ "issue": "ML_sn85038121_18740129e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6075,
+   "ocr_real_words": 0.924,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.934,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn85038121:00280775356:1874012901:0222"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 7667,
+   "ocr_real_words": 0.909,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.909,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn85038121:00280775356:1874012901:0223"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7554,
+   "ocr_real_words": 0.834,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.819,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn85038121:00280775356:1874012901:0224"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 5497,
+   "ocr_real_words": 0.904,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.909,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn85038121:00280775356:1874012901:0225"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038121_18740129_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.268,
+    0.174,
+    0.396,
+    0.302
+   ],
+   "ocr_hint": "Produce, Provisions,\nand Liquors.\nGALLIPOLIS, OHIO.\nManufacturer's Agents",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038121_18740129_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.492,
+    0.653,
+    0.627,
+    0.957
+   ],
+   "ocr_hint": "BUYING PRICES FOR COUNTRY PRODUCE.\nDealers are paying the following pri\nces for the vartnusarticles named\nWheat, red, per bushel, $1 40(30 00\nwhite 50(e0 00\nCor",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038121_18740129_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.495,
+    0.671,
+    0.624,
+    0.793
+   ],
+   "ocr_hint": "Country Produce taken in\nexchange tor Goods.\nApril 17, 1873\nBUILDERS.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038121_18740129_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.721,
+    0.501,
+    0.85,
+    0.685
+   ],
+   "ocr_hint": "COUNTRY PRODUCE WANTED,\nfor which the highest market price will\nbe paid.\nAlso, Agents for the Wheeler A Wil Wilson -\nFebruary 6, 1873.\nF. M. HOLLOWAY,\nKTAlLli:A",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

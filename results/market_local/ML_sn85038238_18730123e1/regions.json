@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn85038238_18730123e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11549,
+   "ocr_real_words": 0.94,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.948,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038238:00296028812:1873012301:0532"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7143,
+   "ocr_real_words": 0.865,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.861,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038238:00296028812:1873012301:0533"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 6,
+   "ocr_words": 6398,
+   "ocr_real_words": 0.806,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.071,
+   "ocr_q": 0.788,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038238:00296028812:1873012301:0534"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 11629,
+   "ocr_real_words": 0.87,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.861,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038238:00296028812:1873012301:0535"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038238_18730123_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.486,
+    0.175,
+    0.617,
+    0.499
+   ],
+   "ocr_hint": "for country produce:\nWheat, $1 50\nCorn, okf, 35\nClover seed, 4 75 Cleveland Wholesale Market.\nFlour White XXX 10.25; Amber\nBuckwheat Flour 8,75a8,50.\nRye Flour ",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85038238_18730123_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.486,
+    0.345,
+    0.617,
+    0.572
+   ],
+   "ocr_hint": "pects prospects slow. Sheep market firm ; arnv arnv-alsllght; -\nalsllght; arnv-alsllght; best $6,00(960; mdiumj5. mdiumj5.-6OQ5.00; -\n6OQ5.00; mdiumj5.-6OQ5.00;",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85038238_18730123_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.616,
+    0.364,
+    0.746,
+    0.69
+   ],
+   "ocr_hint": "6HEKP Live 6.50 O 7.75\nCOTTON Middling X9\nFLOUR Good to Choice 7.65 Q 800\nWHEAT No. 1 8pring 1.61 Q 1.65\nCORN Western Mixed 64 Q .tri\nOATS Western, New (0 O .5\n",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
