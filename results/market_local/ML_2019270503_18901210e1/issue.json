@@ -1,0 +1,200 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_2019270503_18901210e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.01,
+    0.4,
+    0.16,
+    0.56
+   ],
+   "distant": true,
+   "heading": "MARKEDS-TIDENDE.",
+   "market_place": "Chicago",
+   "date_text": "8. December",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 560.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.01,
+    0.56,
+    0.16,
+    0.61
+   ],
+   "distant": true,
+   "heading": "MARKEDS-TIDENDE.",
+   "market_place": "Omaha",
+   "date_text": "8. December",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Omaha",
+    "state": "NE",
+    "lat": 41.2586096,
+    "lon": -95.937792,
+    "miles": 130.6,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.01,
+    0.61,
+    0.16,
+    0.65
+   ],
+   "distant": false,
+   "heading": "MARKEDS-TIDENDE.",
+   "market_place": "Dannebrog",
+   "date_text": "9. December",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Hvede",
+     "grade_text": null,
+     "price_text": "[65] Cts.",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Majs",
+     "grade_text": null,
+     "price_text": "4[0]@50 Cts.",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Havre",
+     "grade_text": null,
+     "price_text": "[35] Cts.",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Svin",
+     "grade_text": null,
+     "price_text": "$[2].[5]0@[3].00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Æg",
+     "grade_text": null,
+     "price_text": "2[1] Cts.",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Smør",
+     "grade_text": null,
+     "price_text": "1[5]@[20] Cts.",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Dannebrog",
+    "state": "NE",
+    "lat": 41.214337,
+    "lon": -98.45145,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.39,
+    0.88,
+    0.52,
+    0.91
+   ],
+   "distant": false,
+   "heading": "Vi betaler",
+   "market_place": null,
+   "date_text": null,
+   "source_text": "Jepson, Klindt & Co.",
+   "note": "Buying prices at the foot of a store advertisement",
+   "rows": [
+    {
+     "section": "Vi betaler",
+     "commodity_text": "Smør",
+     "grade_text": null,
+     "price_text": "fra 15 til [2]1 Cts.",
+     "per_text": null,
+     "side": "buying",
+     "legible": true
+    },
+    {
+     "section": "Vi betaler",
+     "commodity_text": "Æg",
+     "grade_text": null,
+     "price_text": "[3]1 Cts.",
+     "per_text": null,
+     "side": "buying",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Dannebrog",
+    "state": "NE",
+    "lat": 41.214337,
+    "lon": -98.45145,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "The page images are small overviews, so the digits in the Dannebrog report are uncertain. Page 4 has a Marquette, Nebr. letter that mentions corn and hog prices in running prose, and an article on grain prices (\"Kornpriserne\"); neither is treated as a market report. The grocery price list on page 8 is a store's retail ad and is skipped."
+}
