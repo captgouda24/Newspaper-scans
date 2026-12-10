@@ -1,0 +1,119 @@
+{
+ "issue": "ML_sn84028821_18730123e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7600,
+   "ocr_real_words": 0.893,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.046,
+   "ocr_q": 0.892,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn84028821:00280775496:1873012301:0020"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7722,
+   "ocr_real_words": 0.807,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.78,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn84028821:00280775496:1873012301:0021"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 6,
+   "ocr_words": 8994,
+   "ocr_real_words": 0.901,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.046,
+   "ocr_q": 0.895,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn84028821:00280775496:1873012301:0022"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7318,
+   "ocr_real_words": 0.821,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.806,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn84028821:00280775496:1873012301:0023"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028821_18730123_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.549,
+    0.017,
+    0.671,
+    0.15
+   ],
+   "ocr_hint": "Millersburg Market.\nJan. 22. 1873.\nFLOUR, bbl. Retail. S3 80a9 00\nWHEAT, White W bush. - Jal.\nWHEAT, Red, ft bush, 1,30 CLOVER SEED. bush- 5 tsl\nTIMOTHY SEED, S",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028821_18730123_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.549,
+    0.207,
+    0.671,
+    0.506
+   ],
+   "ocr_hint": "WHEAT No. 1 Red 1,70\n\" No. 1.60\nCORN Shelled : 47c\n1 Ears, on track . 42c\nOATS No. 1 State 87c\nRYE No.2 65c SMOKED MEATS Hams 14c\n' Shoulders tic\nDRESSED HOGS E",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00348,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 2,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
