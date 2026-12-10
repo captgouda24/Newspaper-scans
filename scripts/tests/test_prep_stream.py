@@ -224,6 +224,27 @@ def test_profile_summary():
         assert sm["stages"]["screen"]["share_of_issue_time"] == 0.8 and sm["haiku"]["calls"] == 1
 
 
+def test_broken_screen_releases_and_stops():
+    """Pillow guard through the streaming feed: an issue whose screen failed for a local reason (no Pillow) is
+    released, not closed as empty nor made ready, and the feeder is told to stop (STOP marker, screen_broken)."""
+    with tempfile.TemporaryDirectory() as td:
+        F = load_feeder(Path(td) / "feed")
+        d = state(F, "Ann")
+        F.pre_one = lambda t: (t, subprocess.CompletedProcess([], 0, "", ""), 1.0, [])
+        F.after_one = lambda d_, notes, t, pr, zooms: ("broken", "No module named 'PIL'", 0.0)
+        F.claim_tasks = lambda who, d_, n: [task(i) for i in range(1, n + 1)]
+        feed = F.Feed("Ann", "", d, workers=2)
+        F.claim_into(feed, 2)
+        t0 = time.time()
+        while feed.inflight() and time.time() - t0 < 5:
+            time.sleep(0.02)
+        s = F.load(d)
+        assert not s["ready"] and not s["empties_pending"], s
+        assert s.get("screen_broken") and (d / "STOP").exists()
+        assert sorted(x[0]["task_id"] for x in feed.to_release) == ["ML_t001", "ML_t002"]
+        assert {x[1] for x in feed.to_release} == {F.BROKEN_RELEASE}
+
+
 if __name__ == "__main__":
     for name, fn in list(globals().items()):
         if name.startswith("test_"):

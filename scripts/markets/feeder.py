@@ -1316,30 +1316,28 @@ class Feed:
             save(self.d, s)
 
     def _one(self, t):
-        kind = None
+        # the issue's outcome is recorded before it leaves `jobs`, so a stopping run (which waits for inflight() == 0)
+        # never misses an issue given back or a broken screen
         try:
             t, pr, secs, zooms = pre_one(t)
             kind, x, c = after_one(self.d, self.notes, t, pr, zooms)
+            if kind == "empty":
+                queue_empty(self.d, x)
+            elif kind in ("release", "broken"):
+                with self.lock:
+                    self.to_release.append(({"task_id": t["claimed"]}, x if kind == "release" else BROKEN_RELEASE,
+                                            time.time()))
+                if kind == "broken":
+                    screen_broken(self.d, x)
+            with self.lock:
+                self.scost += c
+                self.recent.append((secs, kind == "ready"))
         except Exception as e:
             log(self.d, f"pre-locate crashed ({type(e).__name__}: {e}); its issue stays claimed until the claim expires")
         finally:
             with self.lock:
                 self.jobs.pop(t["claimed"], None)
             self._forget({t["claimed"]})
-        if kind is None:
-            return
-        if kind == "empty":
-            queue_empty(self.d, x)
-        elif kind == "release":
-            with self.lock:
-                self.to_release.append(({"task_id": t["claimed"]}, x, time.time()))
-        elif kind == "broken":
-            with self.lock:
-                self.to_release.append(({"task_id": t["claimed"]}, BROKEN_RELEASE, time.time()))
-            screen_broken(self.d, x)
-        with self.lock:
-            self.scost += c
-            self.recent.append((secs, kind == "ready"))
 
     def cancel_pending(self):
         """Take back the issues not started yet (stopping): returns them, for release."""
