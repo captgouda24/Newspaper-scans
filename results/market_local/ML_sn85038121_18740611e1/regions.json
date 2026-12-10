@@ -1,0 +1,111 @@
+{
+ "issue": "ML_sn85038121_18740611e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5415,
+   "ocr_real_words": 0.931,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.936,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn85038121:00280775356:1874061101:0302"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6308,
+   "ocr_real_words": 0.9,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.905,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn85038121:00280775356:1874061101:0303"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7225,
+   "ocr_real_words": 0.884,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.88,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn85038121:00280775356:1874061101:0304"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5057,
+   "ocr_real_words": 0.878,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.878,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn85038121:00280775356:1874061101:0305"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038121_18740611_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.708,
+    0.628,
+    0.837,
+    0.743
+   ],
+   "ocr_hint": "COUNTRY PRODUCE of all kinds\ntaken in exchange for ;ooils.\n1 shall aim to do a straightforward busi business, -\nness, business, selling to my customers to-day i",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038121_18740611_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.277,
+    0.818,
+    0.404,
+    0.92
+   ],
+   "ocr_hint": "Country Produce taken in\nexchange lor Goods.\nAprii 23,1874",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00637,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
