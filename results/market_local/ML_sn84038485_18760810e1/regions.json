@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn84038485_18760810e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 10076,
+   "ocr_real_words": 0.884,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.862,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84038485:00279528967:1876081001:0299"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7025,
+   "ocr_real_words": 0.852,
+   "ocr_clean": 0.946,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.823,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84038485:00279528967:1876081001:0300"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5925,
+   "ocr_real_words": 0.756,
+   "ocr_clean": 0.892,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.689,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84038485:00279528967:1876081001:0301"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9867,
+   "ocr_real_words": 0.874,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.85,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84038485:00279528967:1876081001:0302"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84038485_18760810_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.413,
+    0.694,
+    0.532,
+    0.801
+   ],
+   "ocr_hint": "the following as the current prices for lead\u00ad\ning staples: Flour\u2014XXJC. Fall, $4.50(^5.25\nWheal\u2014No. 2 Bed Winter. $1.15(01 17\nNo. UKcd Winter, 95^.15l^e Corn\u2014No.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84038485_18760810_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.725,
+    0.858,
+    0.944,
+    0.992
+   ],
+   "ocr_hint": "the perfect work of the advisory coun council, - GRAIN\u2014Wheat. N. 2, Sprin*.\ncil, council, when his hair stood up so straight Corn, No.\noil his head that it push",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

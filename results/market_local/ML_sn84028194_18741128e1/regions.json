@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn84028194_18741128e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12765,
+   "ocr_real_words": 0.949,
+   "ocr_clean": 0.997,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.966,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:0029602899A:1874112801:0091"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12178,
+   "ocr_real_words": 0.875,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.872,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:0029602899A:1874112801:0092"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 10362,
+   "ocr_real_words": 0.911,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.06,
+   "ocr_q": 0.909,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:0029602899A:1874112801:0093"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 14026,
+   "ocr_real_words": 0.937,
+   "ocr_clean": 0.995,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.952,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:0029602899A:1874112801:0094"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028194_18741128_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.644,
+    0.456,
+    0.753,
+    0.625
+   ],
+   "ocr_hint": "XXX Pastry Flour do . . . 6 50\nXXXX White Wheat 7 00\nRye do . . . 6 00\nGraham Flour per bhl 8 00\nCorn Meal, Si TO ton 1 70\nShorts 23.onfUon 1 25\nChop Feed,.. 31",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028194_18741128_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.644,
+    0.745,
+    0.76,
+    0.856
+   ],
+   "ocr_hint": "Sweet Potatoes per bbl 5 00\nPoultry Prices firm and active.\nOld Chickens, live weight fW? 9\nSpring Chickens per. pd !Vfi\nTurkeys 10(as II\nDucks 9(g 10\nDressed c",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028194_18741128_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.348,
+    0.689,
+    0.464,
+    0.823
+   ],
+   "ocr_hint": "market quotations, which to the farmers\nand the tradesman in the country is of\nprimary importance, matters of local\nconsideration wherein tney are interest\ned, ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

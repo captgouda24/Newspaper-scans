@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn82016419_18770209e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11234,
+   "ocr_real_words": 0.907,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.912,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472980:1877020901:0057"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 10282,
+   "ocr_real_words": 0.9,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.902,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472980:1877020901:0058"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9329,
+   "ocr_real_words": 0.87,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.869,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472980:1877020901:0059"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7018,
+   "ocr_real_words": 0.831,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.815,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472980:1877020901:0060"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn82016419_18770209_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.742,
+    0.668,
+    0.862,
+    0.964
+   ],
+   "ocr_hint": "Grain same as last week, reads bad, and bo\nbusiness doing. Hogs do not bring over $4.75\ngross.\nWe quote to-day as follows :\nWbeat-No.t,110; Ko.3,100; No. 4, 95c",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn82016419_18770209_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.227,
+    0.334,
+    0.344,
+    0.533
+   ],
+   "ocr_hint": "Country Produce.\noun AT OTTO a\n\"Best Gooda at liottom Trice\nAND WlBtlNTID TO FUiU\nEMPORIA, - - KANSAS.\nWICKS & BENNETT\nGroceries\nProvisions\nand: Produce,",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn82016419_18770209_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.429,
+    0.681,
+    0.547,
+    0.787
+   ],
+   "ocr_hint": "COUNTRY PRODUCE\nO-f alt kinds taken in exchange\nCommercial St. IS Doors above",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

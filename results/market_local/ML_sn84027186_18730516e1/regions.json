@@ -1,0 +1,136 @@
+{
+ "issue": "ML_sn84027186_18730516e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8804,
+   "ocr_real_words": 0.927,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.925,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84027186:00279528906:1873051601:0074"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8719,
+   "ocr_real_words": 0.93,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.939,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84027186:00279528906:1873051601:0075"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 7848,
+   "ocr_real_words": 0.877,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.071,
+   "ocr_q": 0.851,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84027186:00279528906:1873051601:0076"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8779,
+   "ocr_real_words": 0.907,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.886,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84027186:00279528906:1873051601:0077"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027186_18730516_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.146,
+    0.292,
+    0.269,
+    0.384
+   ],
+   "ocr_hint": "Country Produce.\nWagon always iu attendance to Deliver\nGoods Free of Charce.\nIndependence .Tune 1^9#. 51-tf",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027186_18730516_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.054,
+    0.431,
+    0.147,
+    0.516
+   ],
+   "ocr_hint": "CORRECTED WEEKLY.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027186_18730516_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.459,
+    0,
+    0.655,
+    0.125
+   ],
+   "ocr_hint": "Independence Markets.\nWHEAT\nCORN ao@.as\nOATS SO\u00ae.AS\nTIMOTHY SEED 50@TFL.00\nPOTATOES ,2B\u00ae.30 SPECIAL TAX,\nBKANS\nTALLOW 07\nCHICKENS\nBIJTTKR 14\u00ae. 1R\nEGGS ,10\u00ae.\nHID",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027186_18730516_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.694,
+    0.509,
+    0.762,
+    0.593
+   ],
+   "ocr_hint": "FOR PRODUCE.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn85038158_18751111e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7187,
+   "ocr_real_words": 0.897,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.139,
+   "ocr_q": 0.884,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283612:1875111101:0191"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10437,
+   "ocr_real_words": 0.938,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.948,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283612:1875111101:0192"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 12754,
+   "ocr_real_words": 0.889,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.88,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283612:1875111101:0193"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 6,
+   "ocr_words": 7578,
+   "ocr_real_words": 0.914,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.064,
+   "ocr_q": 0.912,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283612:1875111101:0194"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18751111_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.553,
+    0.508,
+    0.676,
+    1
+   ],
+   "ocr_hint": "Flour 5 10 ct 9 0j\nRye Flour.. - 4 25 3 5 50\nW beau. 1 US m 1\nRre .. 80 9 90\nBarley.. 90 9 1 10 Lard.. 13V 9 1.V1\nCattle ll-,\nSheep.\nLambs \"'4\nST. LOUIS\nGotten ",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85038158_18751111_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.533,
+    0.658,
+    0.655,
+    0.881
+   ],
+   "ocr_hint": "Dealers are paying the following prices for\nvarious articles named :\nWheat, Red, bushel.old a 1 23\nWheat, Red, new, 1 00a 1 10\nCorn, a 4S\nOats, new a 35\nTimothy",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038158_18751111_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.533,
+    0.832,
+    0.65,
+    0.96
+   ],
+   "ocr_hint": "RETAIL PRICES OF GROCERIES & PRODUCE.\nGroceries and other articles retail from stores\nthe following prices:\nSugar, N. O. Ib a 10\n\" Kenned, Crushed Jt Powdered. ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

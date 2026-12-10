@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85038158_18740226e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7794,
+   "ocr_real_words": 0.919,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.924,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283624:1874022601:0440"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10520,
+   "ocr_real_words": 0.903,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.904,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283624:1874022601:0441"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 9,
+   "ocr_words": 9296,
+   "ocr_real_words": 0.911,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.91,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283624:1874022601:0442"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9467,
+   "ocr_real_words": 0.879,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.878,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283624:1874022601:0443"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18740226_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.535,
+    0.167,
+    0.654,
+    0.34
+   ],
+   "ocr_hint": "corrected by appealing to the higher\ncourts, where any injuries done them\nmay be fully redressed.\nProceedings of the Highland\nCo. Medical Society.\nHILLSBORO, O.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038158_18740226_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.734,
+    0.412,
+    0.853,
+    0.933
+   ],
+   "ocr_hint": "Timothy Seed, bushel S 75a S 00\nFlaxseed\nFlour, ewt 3 '?\nBuckwheat Flour, ewt a 4 SO\nCorn Meal, bushel J\"\nPotatoes, - , W\nSweet Potatoes, bush. 1 !\nWhite Beans,",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
