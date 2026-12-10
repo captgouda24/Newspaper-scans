@@ -1,0 +1,142 @@
+{
+ "issue": "ML_sn87076843_18800730e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2843,
+   "ocr_real_words": 0.896,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.902,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1880073001:1114"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7531,
+   "ocr_real_words": 0.785,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.765,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1880073001:1115"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3788,
+   "ocr_real_words": 0.943,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.953,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1880073001:1116"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2444,
+   "ocr_real_words": 0.88,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.884,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1880073001:1117"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18800730_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.691,
+    0.326,
+    0.82,
+    0.436
+   ],
+   "ocr_hint": "Corn 10(1 lbs 50c Klnurljtbl.JS 2fl30 40\ndo shulled.. .- ..Sic Oats 311a\nDreaeed !leef. 8(0810 Rve ..40c\nPork bbl .. .Clover avert bu . 50\nII iga 4.3! U Clrcken",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn87076843_18800730_e1_s04",
+    "box": [
+     0.509,
+     0.705,
+     0.643,
+     0.844
+    ],
+    "ocr_hint": "THE MARKETS.\nNEW YORK, July 27, 1880.\nFf.OUIl Extra Ohio ( 3 HI r i 1 00\nWHEAT ltcd Winter No. 3 1 IHV 1\nCOHN No. 2 47t 47K\nOATS Mixed Western :t:i a '.f!\nI'OKK",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00645,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

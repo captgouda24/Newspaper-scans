@@ -1,0 +1,116 @@
+{
+ "issue": "ML_sn84027398_18750708e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7416,
+   "ocr_real_words": 0.894,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.879,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn84027398:00279528438:1875070801:0740"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6600,
+   "ocr_real_words": 0.597,
+   "ocr_clean": 0.812,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.495,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn84027398:00279528438:1875070801:0741"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6135,
+   "ocr_real_words": 0.879,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.866,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn84027398:00279528438:1875070801:0742"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5189,
+   "ocr_real_words": 0.46,
+   "ocr_clean": 0.748,
+   "ocr_digits": 0.066,
+   "ocr_q": 0.352,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn84027398:00279528438:1875070801:0743"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027398_18750708_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.25,
+    0.098,
+    0.381,
+    0.248
+   ],
+   "ocr_hint": "Meat Markets\nMEAT MARKET!\nKEPT BY\nWILLIAM BAGLEY,\nOLD PORTER STAND, TIPTON.\nMiscellaneous.\nBITCKKYK\nShaving & Hair cutting",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027398_18750708_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.44,
+    0.0,
+    1.0,
+    0.56
+   ],
+   "ocr_hint": "haiku screen: r1c2",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  2
+ ],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 1,
+  "cost_usd": 0.00678,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
