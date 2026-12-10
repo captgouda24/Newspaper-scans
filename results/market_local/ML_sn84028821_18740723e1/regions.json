@@ -1,0 +1,142 @@
+{
+ "issue": "ML_sn84028821_18740723e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9240,
+   "ocr_real_words": 0.904,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.887,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn84028821:00280775496:1874072301:0344"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7741,
+   "ocr_real_words": 0.901,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.903,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn84028821:00280775496:1874072301:0345"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 8954,
+   "ocr_real_words": 0.904,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.902,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn84028821:00280775496:1874072301:0346"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5585,
+   "ocr_real_words": 0.83,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.809,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn84028821:00280775496:1874072301:0347"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028821_18740723_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.544,
+    0.123,
+    0.665,
+    0.29
+   ],
+   "ocr_hint": "FLAX SKEU. - I 60\nWHITE BEANS. \" 1 7S\nPOTATOES, LOO\nHAY, ft ton, -EGGS,doz - - IS 00\nBUTTER, (in roll) B lb. is\nCHEESE, \" . is\nLARD, \" 8\nHAMS, 10\nSHOULDERS, lb.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028821_18740723_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.852,
+    0.866,
+    0.969,
+    1.0
+   ],
+   "ocr_hint": "PRODUCE :\nThe Highest Market Price paid for all kinds.,,\nMillersburg, April IS\". A\nceipt receipt of 10 cents. Two now ohronwa, Smllea\nness business we have tho ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028821_18740723_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.231,
+    0.696,
+    0.348,
+    0.807
+   ],
+   "ocr_hint": "Produce and Commission Merchants,\nFlour, Grain and Mill Stuffs\nSALT, FISH,",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028821_18740723_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.636,
+    0.686,
+    0.747,
+    0.774
+   ],
+   "ocr_hint": "PRODUCE",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn84028821_18740723_e1_s03",
+    "box": [
+     0.543,
+     0.443,
+     0.665,
+     0.561
+    ],
+    "ocr_hint": "Potatoes pcrbbl 1 OOal 35\nNew York Market.\nNew York Market. NEW YORK, July 13, 1874.\nWheat White 11 52\nKCd 1 43\nFlour Choice 4 80a5SS\n\" SuDerflne Western..... 5",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}
