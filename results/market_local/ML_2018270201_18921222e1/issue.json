@@ -1,0 +1,81 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_2018270201_18921222e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6
+ ],
+ "reports": [
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.05,
+    0.2,
+    0.21,
+    0.29
+   ],
+   "distant": false,
+   "heading": "HARRISON MARKET.",
+   "market_place": "Harrison",
+   "date_text": null,
+   "source_text": null,
+   "note": "Prices and most rows are too small to read reliably.",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": "per bushel",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Oats",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": "per bushel",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Corn",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": "per bushel",
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Harrison",
+    "state": "NE",
+    "lat": 42.39459,
+    "lon": -103.8318,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "source": "bulk OCR"
+ },
+ "notes": "The Harrison market report contains additional rows that could not be transcribed reliably from the overview."
+}
