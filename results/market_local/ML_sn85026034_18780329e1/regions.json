@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn85026034_18780329e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9996,
+   "ocr_real_words": 0.892,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.886,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774996:1878032901:0496"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9522,
+   "ocr_real_words": 0.865,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.058,
+   "ocr_q": 0.853,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774996:1878032901:0498"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 9155,
+   "ocr_real_words": 0.903,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.905,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774996:1878032901:0499"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9245,
+   "ocr_real_words": 0.816,
+   "ocr_clean": 0.94,
+   "ocr_digits": 0.098,
+   "ocr_q": 0.784,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774996:1878032901:0500"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026034_18780329_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.616,
+    0.796,
+    0.709,
+    0.977
+   ],
+   "ocr_hint": "Chickens, 5a8 eta. per lb.\nTurkeys, 7c per lb.\nDucks, 6c.\nEggs, 8 cents.\nButter, 1018 cents.\nHides, green, 4r.5 cents.\nHides, dry, 10 cents.\nCalf, green, 63 cen",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn85026034_18780329_e1_s03",
+    "box": [
+     0.706,
+     0.156,
+     0.826,
+     0.404
+    ],
+    "ocr_hint": "Live Stock Markets.\n.Chicago, March 26. Hogs Receipts\nto-day 20,000 head; shipments 5,500 head;\nmarket 1013c lower for all grades; mix mixed -\ned mixed rough pa",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ }
+}

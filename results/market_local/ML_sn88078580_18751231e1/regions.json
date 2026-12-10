@@ -1,0 +1,93 @@
+{
+ "issue": "ML_sn88078580_18751231e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7914,
+   "ocr_real_words": 0.854,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.07,
+   "ocr_q": 0.841,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_guildenstern_ver01:data:sn88078580:00280775198:1875123101:0458"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4249,
+   "ocr_real_words": 0.855,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.837,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_guildenstern_ver01:data:sn88078580:00280775198:1875123101:0459"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9372,
+   "ocr_real_words": 0.847,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.843,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_guildenstern_ver01:data:sn88078580:00280775198:1875123101:0460"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6262,
+   "ocr_real_words": 0.781,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.756,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_guildenstern_ver01:data:sn88078580:00280775198:1875123101:0461"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn88078580_18751231_e1_s03",
+    "box": [
+     0.161,
+     0.889,
+     0.287,
+     1
+    ],
+    "ocr_hint": "Ths Chicago produce marksts wars alroa\nTuesday. Men pork wa active and 102.10. on\nbri. lower, eloaingat f 11 90 cash. Lard was actlv\nsod ees-ler. closing st su.",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ }
+}
