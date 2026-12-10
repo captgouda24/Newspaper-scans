@@ -1,0 +1,89 @@
+{
+ "issue": "ML_sn84020107_18990216e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00517014989:1899021601:0472"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00517014989:1899021601:0473"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00517014989:1899021601:0474"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00517014989:1899021601:0475"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_18990216_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.558,
+    0.081,
+    0.701,
+    0.294
+   ],
+   "ocr_hint": "declining prices in tUe wheat pit. After an\nearly slump of May wheat left off un unchanged. -\nchanged. unchanged. Corn closed with a loea of !$c and\noats V- $ni",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn84020107_18990216_e1_s03",
+    "box": [
+     0.813,
+     0.652,
+     0.954,
+     0.763
+    ],
+    "ocr_hint": "May... 10.00 10.02 9.90 0.92\nCara received at Chicago\u2014Today\u2014Wheat,\nEstimate tomorrow\u2014Wheat, 70; corn, 450;\nHogs\u2014Chicago, 40,000: Kansas City, -i\nCattle\u2014Chicago.",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "claude error (success): You've hit your 5-hour limit \u00b7 resets 11:30am (UTC)",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,104 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn86063815_18970623e1_R",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10
+ ],
+ "reports": [
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.5,
+    0.37,
+    0.6,
+    0.47
+   ],
+   "distant": false,
+   "heading": "Pittsburg.",
+   "market_place": "Pittsburg",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Weizenmehl",
+     "grade_text": null,
+     "price_text": "$3 65-4 40",
+     "per_text": "per Faß",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "?",
+     "grade_text": null,
+     "price_text": "79-80",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "?",
+     "grade_text": null,
+     "price_text": "28-31",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Pittsburgh",
+    "state": "PA",
+    "lat": 40.4406248,
+    "lon": -79.9958864,
+    "miles": 76.3,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.5,
+    0.47,
+    0.6,
+    0.5
+   ],
+   "distant": true,
+   "heading": "Chicago Getreidemarkt",
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 336.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "The New Philadelphia Produkten-Markt on page 8 (about 0.50 0.24 0.60 0.37) is too small to read at overview scale, so it is left out. The Pittsburg rows come from the repeated strip at the top of page 10. The commodity names for the last two rows are unread."
+}
