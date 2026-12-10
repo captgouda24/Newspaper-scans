@@ -1,0 +1,137 @@
+{
+ "issue": "ML_sn87076794_18711123e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 13236,
+   "ocr_real_words": 0.902,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.901,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775125:1871112301:0293"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 11483,
+   "ocr_real_words": 0.882,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.861,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775125:1871112301:0294"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9283,
+   "ocr_real_words": 0.877,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.863,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775125:1871112301:0295"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7542,
+   "ocr_real_words": 0.846,
+   "ocr_clean": 0.951,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.822,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775125:1871112301:0296"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076794_18711123_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.591,
+    0.26,
+    0.701,
+    0.531
+   ],
+   "ocr_hint": "TIFFIN MARKETS.\nCORRECTED WEEKLY BY BUSINESS MEN.\nAppiiS.iirreen per bush.. .. 2i lr \"\nApples, drieU, per tt\nBeeswax -\nButter .\nCobx .Meal, per lb.\nF.gos, per U",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076794_18711123_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.5,
+    0.597,
+    0.61,
+    0.747
+   ],
+   "ocr_hint": "Produce, Apples, Potatoes, Butter,\nEggs, Lard &c.\nThe finest brands of Smoking and\nChewing Tobacco are kept by Shin-\nness.\nRemoved. Bowman fe Bowlus have\nremove",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn87076794_18711123_e1_s02",
+    "box": [
+     0.59,
+     0.559,
+     0.701,
+     0.695
+    ],
+    "ocr_hint": "MARKETS BY TELEGRAPH.\nNEW YORK, November 23, 1871.\nWheat steady nnd at fair demand, CM\"i CM\"i-co -\nco CM\"i-co Jl \"jn-nl M'i; Michigan I&Valjii; Export\n55 freely",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

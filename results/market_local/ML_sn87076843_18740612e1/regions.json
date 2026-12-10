@@ -1,0 +1,130 @@
+{
+ "issue": "ML_sn87076843_18740612e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4828,
+   "ocr_real_words": 0.91,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.071,
+   "ocr_q": 0.922,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1874061201:0907"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3377,
+   "ocr_real_words": 0.941,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.952,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1874061201:0908"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4954,
+   "ocr_real_words": 0.91,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.908,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1874061201:0909"
+  },
+  {
+   "page_seq": 4,
+   "ocr": false,
+   "note": "OCR unreadable: 'NoneType' object has no attribute 'group'",
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1874061201:0910"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18740612_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.039,
+    0.434,
+    0.166,
+    0.536
+   ],
+   "ocr_hint": "Country produce taken in ex..\nChange for goods.\nWjj.jjAijs Bros. &.Finkbeiner.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076843_18740612_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.595,
+    0.838,
+    0.726,
+    0.981
+   ],
+   "ocr_hint": "PERRYSBURG MARKETS.\nCORRECTED WEEKLY BY GILBERT BEACH AND\nJAMES P. AVERILL.\nPERRYSBURG, June 12. 1874.\nWheat--xTiiS'lla.l SSiFlour i'bbl (8 flO\nt:orn V ltlb-0.'",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [
+  4
+ ],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "page_id": "sn87076843_18740612_e1_s01",
+    "box": [
+     0.165,
+     0.166,
+     0.297,
+     0.563
+    ],
+    "ocr_hint": "THE MARKETS.\nNEW YORK.\nJUNE 9, 1874.\nCottow. Middling upland, 18Viai8Sc\nLive Stock. Beef Cattle flO.MX313.00. Hogs\nDressed, $7.25T.M. Sheep live (clipped),\n$.',",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

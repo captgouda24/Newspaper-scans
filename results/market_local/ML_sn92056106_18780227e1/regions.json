@@ -1,0 +1,136 @@
+{
+ "issue": "ML_sn92056106_18780227e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12332,
+   "ocr_real_words": 0.937,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.945,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_jigglypuff_ver01:data:sn92056106:00279528761:1878022701:0377"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 13014,
+   "ocr_real_words": 0.922,
+   "ocr_clean": 0.972,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.916,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_jigglypuff_ver01:data:sn92056106:00279528761:1878022701:0378"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10889,
+   "ocr_real_words": 0.852,
+   "ocr_clean": 0.937,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.815,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_jigglypuff_ver01:data:sn92056106:00279528761:1878022701:0379"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9324,
+   "ocr_real_words": 0.854,
+   "ocr_clean": 0.939,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.819,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_jigglypuff_ver01:data:sn92056106:00279528761:1878022701:0380"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn92056106_18780227_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.753,
+    0.634,
+    0.944,
+    0.847
+   ],
+   "ocr_hint": "Wheat\u2014dull heatyj l@2o lower: At Wholesale or Betatl.\nCanada spring $1.22.\nRye\u2014quiet.\nCorn\u2014shade easier 51\u00a3@57\u00a3.\nBarley\u2014quiet.\nOats\u2014dull 33@37 for western mix m",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn92056106_18780227_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.753,
+    0.573,
+    0.952,
+    0.688
+   ],
+   "ocr_hint": "Corn\u2014easier 42casb, 42'^ March,\n42@43 May.\nOats\u2014steady, shade lower 24% For XcrvousiiesM and Sleep-\nregular cash, 24% March, 24% April\nRye\u201455c.\nBarley\u201445c.\nPork",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn92056106_18780227_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.493,
+    0.692,
+    0.601,
+    0.84
+   ],
+   "ocr_hint": "Our local markets arc without any\nchnnge whatever, that is, of any con consequence. -\nsequence. consequence. Commencing at the top\naud following down through th",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn92056106_18780227_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.388,
+    0.026,
+    0.497,
+    0.128
+   ],
+   "ocr_hint": "l,7(r corn, 2,0.\"of wheat, ,742 of\ncoal, 2,010 of lumber. 720 of cattlc,\n1,275 of hogs, 3,fr:$ of stone, liine salt\nand miscellaneous freight. Total\nreiglit enr",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

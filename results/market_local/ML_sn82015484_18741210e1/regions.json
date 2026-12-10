@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn82015484_18741210e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10553,
+   "ocr_real_words": 0.869,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.005,
+   "ocr_q": 0.87,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_allen_ver02:data:sn82015484:00294555651:1874121001:0293"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10370,
+   "ocr_real_words": 0.811,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.184,
+   "ocr_q": 0.794,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_allen_ver02:data:sn82015484:00294555651:1874121001:0294"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8101,
+   "ocr_real_words": 0.791,
+   "ocr_clean": 0.945,
+   "ocr_digits": 0.058,
+   "ocr_q": 0.764,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_allen_ver02:data:sn82015484:00294555651:1874121001:0295"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8604,
+   "ocr_real_words": 0.831,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.817,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_allen_ver02:data:sn82015484:00294555651:1874121001:0296"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn82015484_18741210_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.433,
+    0.561,
+    0.576,
+    0.747
+   ],
+   "ocr_hint": "Wheat Firm; No. 3 ml fl ttltst 04: No. 1 tl03,M 09.\nCorn Easier; No. 2 new mixed fi83c.\nOats Firmer; o.2 mixed M2S6.\nBarley Steady and unchanged.\nIt ye No recei",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

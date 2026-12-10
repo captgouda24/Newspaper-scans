@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn85026034_18751224e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9723,
+   "ocr_real_words": 0.878,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.852,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774996:1875122401:0021"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9093,
+   "ocr_real_words": 0.834,
+   "ocr_clean": 0.936,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.797,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774996:1875122401:0022"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 8562,
+   "ocr_real_words": 0.854,
+   "ocr_clean": 0.948,
+   "ocr_digits": 0.052,
+   "ocr_q": 0.827,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774996:1875122401:0023"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8067,
+   "ocr_real_words": 0.781,
+   "ocr_clean": 0.913,
+   "ocr_digits": 0.052,
+   "ocr_q": 0.729,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774996:1875122401:0024"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026034_18751224_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.447,
+    0.737,
+    0.57,
+    0.89
+   ],
+   "ocr_hint": "Ducks 8 cenU.\nChickens 7 cents.\ni'iailsil.00 per dozen.\nGeese 4 cents.\nPheasants 40 rents per pair.\nF.'-'L's, 23 cents.\nButter, 2(Kj5-2 cents.\nHides, green. 5 c",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85026034_18751224_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.447,
+    0.857,
+    0.57,
+    0.948
+   ],
+   "ocr_hint": "Produce Market.\nCLEVELAND, December 22.",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85026034_18751224_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.554,
+    0.138,
+    0.669,
+    0.248
+   ],
+   "ocr_hint": "week 5,'M7 head. 1 he market was dull and\nslow and many cattle were shipped east in\nfirst bands. Indiana steers of from 1007 to\n1202 pounds, $4 50a4 75: Kentuck",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

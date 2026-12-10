@@ -1,0 +1,140 @@
+{
+ "issue": "ML_sn82016419_18780726e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11445,
+   "ocr_real_words": 0.899,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.901,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472980:1878072601:0366"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 11444,
+   "ocr_real_words": 0.893,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.055,
+   "ocr_q": 0.894,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472980:1878072601:0367"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 9707,
+   "ocr_real_words": 0.902,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.902,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472980:1878072601:0368"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6287,
+   "ocr_real_words": 0.847,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.829,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472980:1878072601:0369"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn82016419_18780726_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.549,
+    0.472,
+    0.663,
+    0.577
+   ],
+   "ocr_hint": "COUNTRY PRODUCE\nin exchange for goods. Next door north of\nir. J. A. Moore's drug store.\nJ. O. TBAYLOB, Agrfc.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn82016419_18780726_e1_s02",
+    "box": [
+     0.738,
+     0.213,
+     0.855,
+     0.34
+    ],
+    "ocr_hint": "ST. LOUIS MARKETS.\nFLOtrn Best extra and family scarce and\nArm; XX, 3.&U3.75; XXX, 4-104.25; faml\nly. 4804.85.\nGbain Wheat, active and higher: No. 2\nred. 84 wo ",
+    "distant_cities": [
+     "st louis"
+    ]
+   },
+   {
+    "page_seq": 3,
+    "page_id": "sn82016419_18780726_e1_s03",
+    "box": [
+     0.351,
+     0.127,
+     0.565,
+     0.28
+    ],
+    "ocr_hint": "load of grain are as follows:\nCorn to Kansas City, 13 eta. per 100 lbs.\nCorn to St. Louis, 33 ets. per 100 lbs.\nCorn to Chicago, 33 eta. per 100 lbs.\nCorn to Ba",
+    "distant_cities": [
+     "kansas city",
+     "st louis"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

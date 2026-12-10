@@ -1,0 +1,151 @@
+{
+ "issue": "ML_sn85026421_18761123e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3236,
+   "ocr_real_words": 0.369,
+   "ocr_clean": 0.869,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.328,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669203:1876112301:0757"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4393,
+   "ocr_real_words": 0.358,
+   "ocr_clean": 0.857,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.314,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669203:1876112301:0758"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6998,
+   "ocr_real_words": 0.917,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.918,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669203:1876112301:0759"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 6,
+   "ocr_words": 4365,
+   "ocr_real_words": 0.898,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.897,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669203:1876112301:0760"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026421_18761123_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.486,
+    0.486,
+    0.613,
+    0.64
+   ],
+   "ocr_hint": "ewe, will produce abundant and rich\nmilk. Keep lambs where they will have\nlenty of sumhtne. l ick oil ticks by\nand : this may be done very rapidly by\npart the w",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026421_18761123_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.276,
+    0.644,
+    0.403,
+    0.775
+   ],
+   "ocr_hint": "onions 44 \" 1 00 to 1 a\nTurnips\" 41 KOe\nlive \" \" c\nTimothy 44 2M\nClover 44 14 10 00\nH tekwheat 44 Toetol 00\nOanlierrles per quart V2u\nHliingles perM 1 25 to 2- ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn85026421_18761123_e1_s04",
+    "box": [
+     0.497,
+     0.614,
+     0.623,
+     0.934
+    ],
+    "ocr_hint": "CINCINNATI f lour Quotations range as fol follows: -\nlows: follows: Patent, S77 75 j fancy, S67 25; family,\n10 25(725; spring, tf60iG20; extra, J55 25 ; su supe",
+    "distant_cities": [
+     "cincinnati"
+    ]
+   },
+   {
+    "page_seq": 4,
+    "page_id": "sn85026421_18761123_e1_s04",
+    "box": [
+     0.498,
+     0.569,
+     0.623,
+     0.684
+    ],
+    "ocr_hint": "CINCINNATI f lour Quotations range as fol follows: -\nlows: follows: Patent, S77 75 j fancy, S67 25; family,\n10 25(725; spring, tf60iG20; extra, J55 25 ; su supe",
+    "distant_cities": [
+     "cincinnati"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,137 @@
+{
+ "issue": "ML_sn85038158_18761026e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7412,
+   "ocr_real_words": 0.925,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.925,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283612:1876102601:0397"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11615,
+   "ocr_real_words": 0.929,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.937,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283612:1876102601:0398"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 8,
+   "ocr_words": 13310,
+   "ocr_real_words": 0.873,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.857,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283612:1876102601:0399"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 7999,
+   "ocr_real_words": 0.884,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.875,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283612:1876102601:0400"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18761026_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.328,
+    0.648,
+    0.449,
+    0.905
+   ],
+   "ocr_hint": "nealers are Daring the following prices for the\nWheat, Red, bushel , 95a 100\nCorn,... 2a i\nOats, 8a n\nTimothy Seed, bushel 1 90a I on\nFlax Seed 9ca 100\nFlour, c",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038158_18761026_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.328,
+    0.828,
+    0.449,
+    0.919
+   ],
+   "ocr_hint": "Live chickens, doz 2 00a 60\nPoultry, Dressed\nBeeves, cwt, grots 8 80a 4 00\n\" shipping 8 5a 4 00\nSheep, per cwt 4 00a 4 60\nHogs, cwt gross a\nStock Hogs \" .. . 5 ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn85038158_18761026_e1_s03",
+    "box": [
+     0.553,
+     0.597,
+     0.678,
+     0.982
+    ],
+    "ocr_hint": "CINCINNATI Flour Quotations ranee as fol follows: -\nlows: follows: Patent, 177 75; fancy, 16 25(j7; family,\n75,36; spring, 15 606 25; extra, 15 256 65;\nsuperfin",
+    "distant_cities": [
+     "cincinnati"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

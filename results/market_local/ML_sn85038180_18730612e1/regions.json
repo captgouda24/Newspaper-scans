@@ -1,0 +1,136 @@
+{
+ "issue": "ML_sn85038180_18730612e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3807,
+   "ocr_real_words": 0.837,
+   "ocr_clean": 0.929,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.794,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_konscak_ver01:data:sn85038180:00296026724:1873061201:0987"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4229,
+   "ocr_real_words": 0.91,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.919,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_konscak_ver01:data:sn85038180:00296026724:1873061201:0988"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 7025,
+   "ocr_real_words": 0.769,
+   "ocr_clean": 0.915,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.718,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_konscak_ver01:data:sn85038180:00296026724:1873061201:0989"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6495,
+   "ocr_real_words": 0.921,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.923,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_konscak_ver01:data:sn85038180:00296026724:1873061201:0990"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038180_18730612_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.178,
+    0.745,
+    0.305,
+    0.969
+   ],
+   "ocr_hint": "COUNTRY PRODUCE,\nFAMILY GROCERIES,\nCANNED GOODS,\nBREAKFAST BACON,\nSUG Alt - C U 1 i EI ) IIA3IS,\nFRESH MEATS\nTVIVIiV STREET,\nOppoHito J?tiIlio Square.\nmarch20,7",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038180_18730612_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.509,
+    0.02,
+    0.636,
+    0.21
+   ],
+   "ocr_hint": "Wheat, bu. H si\"0\nCorn,\nOats, 40a .\nFlax Seed,\nPotatoes, - Ja ..\nWhite Beans, 2 ;i0a .\nAm.lps ttOa .\nCoal 10 \" Shoulders, 7a ....\nLard, a 10\nTallow, - Oria ....",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038180_18730612_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.054,
+    0.328,
+    0.166,
+    0.438
+   ],
+   "ocr_hint": "COUNTRY PRODUCE,\nIncluding\nBUTTER,\nEGGS,",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038180_18730612_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.499,
+    0.297,
+    0.604,
+    0.383
+   ],
+   "ocr_hint": "PRODUCE.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

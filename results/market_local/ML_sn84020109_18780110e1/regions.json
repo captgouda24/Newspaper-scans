@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn84020109_18780110e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7004,
+   "ocr_real_words": 0.616,
+   "ocr_clean": 0.889,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.559,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237285190:1878011001:0329"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6892,
+   "ocr_real_words": 0.932,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.935,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237285190:1878011001:0330"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 6712,
+   "ocr_real_words": 0.878,
+   "ocr_clean": 0.944,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.847,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237285190:1878011001:0331"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8160,
+   "ocr_real_words": 0.845,
+   "ocr_clean": 0.946,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.816,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237285190:1878011001:0332"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020109_18780110_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.03,
+    0.39,
+    0.164,
+    0.547
+   ],
+   "ocr_hint": "Produce wanted, by Steven-on &\nCross.\nFull line of sample piece goods at j\nm ar 11 .\nApple Cider, by Stevenson &.\nCross.\nA Inrge supply of rubber goods at\nItobi",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020109_18780110_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.713,
+    0.157,
+    0.957,
+    0.367
+   ],
+   "ocr_hint": "CORRECTED BTI.n. WILCOX, PRODUCE AND\nWheat, cholco fall.. .$ 80&1 00 Complete Abstract of TitleB\n\" spring... - ?6 SO\nRye ... . 25 S5 to all Real Estate In Nemah",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020109_18780110_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.714,
+    0.473,
+    0.949,
+    0.607
+   ],
+   "ocr_hint": "Apples, dried 24 Peach es.. 3\nBarley.- 43 Potatoes, Irish 68\nBeans, castor 48 Potatoes, sweet 59 ran eii (ofMRUI\nBeans, white SO Peas. ...... ...CO\nBran 30 Rye ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

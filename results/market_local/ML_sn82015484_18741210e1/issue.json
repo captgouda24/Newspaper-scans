@@ -1,0 +1,139 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn82015484_18741210e1",
+ "pages_checked": [
+  3
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.44,
+    0.585,
+    0.57,
+    0.647
+   ],
+   "distant": true,
+   "heading": "ST. LOUIS MARKET.",
+   "market_place": "St. Louis",
+   "date_text": "December 7.",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Saint Louis",
+    "state": "MO",
+    "lat": 38.6272733,
+    "lon": -90.1978889,
+    "miles": 273.9,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.44,
+    0.649,
+    0.57,
+    0.714
+   ],
+   "distant": true,
+   "heading": "CHICAGO MARKET.",
+   "market_place": "Chicago",
+   "date_text": "December 7.",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 414.1,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.33,
+    0.908,
+    0.44,
+    0.923
+   ],
+   "distant": false,
+   "heading": null,
+   "market_place": "Junction",
+   "date_text": null,
+   "source_text": "The Junction Union",
+   "note": "Short editorial item",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "wood",
+     "grade_text": null,
+     "price_text": "$2.50",
+     "per_text": "a cord",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Junction",
+    "state": "AR",
+    "lat": 36.4364593,
+    "lon": -93.7065815,
+    "miles": 243.6,
+    "tier": "regional",
+    "terminal": false,
+    "cls": "distant"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.33,
+    0.908,
+    0.44,
+    0.923
+   ],
+   "distant": false,
+   "heading": null,
+   "market_place": null,
+   "date_text": null,
+   "source_text": null,
+   "note": "Same item; price the paper's own writers pay",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "wood",
+     "grade_text": null,
+     "price_text": "$5",
+     "per_text": "per cord",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Troy",
+    "state": "KS",
+    "lat": 39.789898,
+    "lon": -95.089646,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "The wood item is a short editorial remark; \"Junction\" is taken from the name of the Junction Union."
+}
