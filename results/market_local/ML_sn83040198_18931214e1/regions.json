@@ -1,0 +1,118 @@
+{
+ "issue": "ML_sn83040198_18931214e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 4579,
+   "ocr_real_words": 0.718,
+   "ocr_clean": 0.919,
+   "ocr_digits": 0.064,
+   "ocr_q": 0.674,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_finney_ver02:data:sn83040198:00212473480:1893121401:0650"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4751,
+   "ocr_real_words": 0.822,
+   "ocr_clean": 0.938,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.788,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_finney_ver02:data:sn83040198:00212473480:1893121401:0651"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3305,
+   "ocr_real_words": 0.896,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.899,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_finney_ver02:data:sn83040198:00212473480:1893121401:0652"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4352,
+   "ocr_real_words": 0.743,
+   "ocr_clean": 0.926,
+   "ocr_digits": 0.07,
+   "ocr_q": 0.703,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_finney_ver02:data:sn83040198:00212473480:1893121401:0653"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83040198_18931214_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.677,
+    0.724,
+    0.822,
+    0.935
+   ],
+   "ocr_hint": "Hay-Receipts. It cars: market quiet and\nweak, low frrades se'ling very slowly. Timo Timothy, -\n8.5)-. low grades. 8j.tKKr7.5: fauc prairie, tv.75\n7.0-:: good to",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83040198_18931214_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.699,
+    0.731,
+    0.829,
+    0.848
+   ],
+   "ocr_hint": "PRODUCE\nM. C. Beye,\nFourth Door West of First National Bank.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "page_id": "sn83040198_18931214_e1_s01",
+    "box": [
+     0.679,
+     0.205,
+     0.819,
+     0.301
+    ],
+    "ocr_hint": "Kansas City, Dec 12. Cattle Receipts\nsince Saturday, 3.SJ5; calves, 1J7: shipped Sat Sat-day. -\nwith steers strong to 10c higher and cattle",
+    "distant_cities": [
+     "kansas city"
+    ]
+   }
+  ]
+ }
+}
