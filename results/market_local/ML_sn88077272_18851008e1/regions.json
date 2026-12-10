@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn88077272_18851008e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4739,
+   "ocr_real_words": 0.771,
+   "ocr_clean": 0.945,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.745,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027261:1885100801:0172"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5631,
+   "ocr_real_words": 0.471,
+   "ocr_clean": 0.828,
+   "ocr_digits": 0.063,
+   "ocr_q": 0.398,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027261:1885100801:0173"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8848,
+   "ocr_real_words": 0.885,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.887,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027261:1885100801:0174"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 7926,
+   "ocr_real_words": 0.824,
+   "ocr_clean": 0.939,
+   "ocr_digits": 0.055,
+   "ocr_q": 0.791,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027261:1885100801:0175"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88077272_18851008_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.497,
+    0.754,
+    0.621,
+    0.932
+   ],
+   "ocr_hint": "COUNTRY PRODUCE.\nLOOK! LOOK!\nI have In stock a full line of\nCooking and Vapor Stoves\nfor the spring trade, which, in price, I\nwill guarantee to be as low as the",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88077272_18851008_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.608,
+    0.722,
+    0.744,
+    1
+   ],
+   "ocr_hint": "LIVE STOCK Cattle-Commonfl 60 & t 25\nChoice Butchers 3 50 4 25\nHOGS Common 3 25 & 3 70\nGood packers - 8 TO 3 95\nSHEEP Good to choice 3 00 3 50\nKliOUK Family 4 2",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

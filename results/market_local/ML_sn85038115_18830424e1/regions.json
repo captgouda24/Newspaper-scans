@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85038115_18830424e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7613,
+   "ocr_real_words": 0.904,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.912,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602739A:1883042401:0316"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7523,
+   "ocr_real_words": 0.843,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.839,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602739A:1883042401:0317"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 7340,
+   "ocr_real_words": 0.848,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.837,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602739A:1883042401:0318"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6689,
+   "ocr_real_words": 0.789,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.067,
+   "ocr_q": 0.775,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602739A:1883042401:0319"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18830424_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.708,
+    0.656,
+    0.836,
+    0.953
+   ],
+   "ocr_hint": "Wood,, per. oofdj........... ........ 3 00\nWani4el(l \"tocK Market.\nApril 23 Csttte,;s6e per ponnd\nSheep 3aU- per pound. Hogs 4a5 per\nApril SD.Illoar 3 50s6 00; ",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85038115_18830424_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.708,
+    0.472,
+    0.835,
+    0.628
+   ],
+   "ocr_hint": "Hnrn meal .................. 75\nD..I.. 1 15\nV.iwt aMiit \" ..6a6 50\nBeans, 3 00\n0tr . , ...35\nPotatoes, 60\nButter, pet a 23\nBaeswsx, , i .. 20\nBeef, - - . Hl.11 ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,137 @@
+{
+ "issue": "ML_sn88077272_18870414e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5011,
+   "ocr_real_words": 0.626,
+   "ocr_clean": 0.902,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.576,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027261:1887041401:0502"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 5786,
+   "ocr_real_words": 0.918,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.92,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027261:1887041401:0503"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6904,
+   "ocr_real_words": 0.891,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.885,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027261:1887041401:0504"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 9397,
+   "ocr_real_words": 0.902,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.902,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027261:1887041401:0505"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88077272_18870414_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.505,
+    0.138,
+    0.638,
+    0.326
+   ],
+   "ocr_hint": "EATON MARKETS.\nWheat, per bushel 78\nCorn, per bushel ' ..'\nOats, per bushel 33\nKye, per bnshel\nTimothy Seed, per bushel 2 bO\nClover Seed, per lb ' 8\nBarley, per",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88077272_18870414_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.73,
+    0.691,
+    0.836,
+    0.793
+   ],
+   "ocr_hint": "PRODUCE\nS. B. COOVER",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn88077272_18870414_e1_s04",
+    "box": [
+     0.48,
+     0.541,
+     0.612,
+     0.815
+    ],
+    "ocr_hint": "THE MARKETS.\nCINCINNATI. April 11.\nLIVE STOCK Cattle Commonti 75 8 75\nHOGS Common 4 60 & 8 00\nSHEEP Good to choice 4 00 & 4 76\nFLOUR Family. . . .'. S SO S 85\nG",
+    "distant_cities": [
+     "cincinnati"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
