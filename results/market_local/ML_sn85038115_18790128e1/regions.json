@@ -1,0 +1,136 @@
+{
+ "issue": "ML_sn85038115_18790128e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8267,
+   "ocr_real_words": 0.857,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.837,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027418:1879012801:0519"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8910,
+   "ocr_real_words": 0.897,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.899,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027418:1879012801:0520"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 7638,
+   "ocr_real_words": 0.878,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.057,
+   "ocr_q": 0.865,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027418:1879012801:0521"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7009,
+   "ocr_real_words": 0.846,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.831,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027418:1879012801:0522"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18790128_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.154,
+    0.421,
+    0.282,
+    0.543
+   ],
+   "ocr_hint": "Corn, ' from 50 to 70 bushels\nWheat, 20 to 40\nBarley, 40 to 70 \"\nOats, 40 to 80 M\nRve, . 40 to 50\nPotatoes, . \" 100 to 300\nSorghum, '100 to 300 gallons.\nHungari",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18790128_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.576,
+    0.036,
+    0.706,
+    0.206
+   ],
+   "ocr_hint": "Woodsfield Produce Market.\nCOBBSCTtD WEEKLY BY t. SCHCH4CBEB B\nMondaT, January 27, 1879.\nFlour, per barrel 84 7j5 00\nFlour, per hundred 2 50\nWheat, per bushel v",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18790128_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.58,
+    0.233,
+    0.927,
+    0.459
+   ],
+   "ocr_hint": "Wonaifleld Mnck Market.\nJanuary 27 Cattle 2ia3 per pound;\nSheep 3a4u per pound. Hogs 2a2c pet\npound gross.\nJan 24 -Flour 3 00a5 25; Wheat\n90a97c, Corn31a32c; Oa",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18790128_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.694,
+    0.805,
+    0.821,
+    0.971
+   ],
+   "ocr_hint": "THE PRODUCE MARRfir.\nr r-poBVtxo News at h ome and abroad, to together -\ngether together with a t jbt every week, a 8bbmM by\nsome eminent divine, Litbbabt, Moft",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

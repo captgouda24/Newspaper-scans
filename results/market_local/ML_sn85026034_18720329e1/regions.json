@@ -1,0 +1,136 @@
+{
+ "issue": "ML_sn85026034_18720329e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 12719,
+   "ocr_real_words": 0.843,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.827,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774972:1872032901:0523"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 11275,
+   "ocr_real_words": 0.853,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.834,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774972:1872032901:0524"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 11405,
+   "ocr_real_words": 0.843,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.051,
+   "ocr_q": 0.82,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774972:1872032901:0525"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8569,
+   "ocr_real_words": 0.838,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.823,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774972:1872032901:0526"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026034_18720329_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.121,
+    0.523,
+    0.321,
+    0.639
+   ],
+   "ocr_hint": "Produce Merchants. -Sawing Machines, and\nriEXERAL PRODUCE MK.KCIIAVTS Tib.'.\ners In Butler, tgs,L-rd, 1- eathei ers.&3eeds. SAWS, and other purposes requiring s",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026034_18720329_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.839,
+    0.682,
+    0.948,
+    0.81
+   ],
+   "ocr_hint": "Produce of all kinds.\ni;asu paid lor Hides and Fella.\nMay la, IBTu-tr.\nLaw Office in Bluffton.\nHAVING REMOVED TO ELTTKFTOX.\nAllen County, will practice law in H",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026034_18720329_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.378,
+    0.619,
+    0.575,
+    0.745
+   ],
+   "ocr_hint": "FINDLAY MARKETS.\nJEFFERSONIAN OFFICE\nThursday, March 28, 1872.\nEuoh\nH eta. Institutions of the Country.\nactive.\nDnU at 1C cts for choice.\nDried 6c\nBaoom.\nShould",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026034_18720329_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.134,
+    0.565,
+    0.243,
+    0.714
+   ],
+   "ocr_hint": "local markets. . At Milwaukee there\nis a stock ot 1,7S7,G55 bushels against\n2, 467,132 bushels at the same time\nlast year, while at Chicago there are\n1,005, 328",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

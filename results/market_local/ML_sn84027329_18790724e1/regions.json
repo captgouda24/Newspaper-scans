@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn84027329_18790724e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 9599,
+   "ocr_real_words": 0.889,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.875,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528992:1879072401:0383"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12139,
+   "ocr_real_words": 0.945,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.955,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528992:1879072401:0384"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 9782,
+   "ocr_real_words": 0.927,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.932,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528992:1879072401:0385"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8537,
+   "ocr_real_words": 0.885,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.871,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528992:1879072401:0386"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027329_18790724_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.044,
+    0.633,
+    0.148,
+    0.724
+   ],
+   "ocr_hint": "Produce Commission Merchants,\nFlour. Fruit, Vegetables",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027329_18790724_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.762,
+    0.527,
+    0.952,
+    0.728
+   ],
+   "ocr_hint": "Country Produce\nOr all kinds wanted, for which we always\nCASH BASIS.\nCome 111 and see us. Goods delivered\nfree within the city. Satisfaction\nShaw & Loring.\nniW\n",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027329_18790724_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.484,
+    0.349,
+    0.59,
+    0.519
+   ],
+   "ocr_hint": "OATS-White \u2022* 20@22\n** \u2014Mixed \u201c \u201c 23@25\nCorn\u2014 ** \u2022 25 t 027\nBye\u2014 \u201c \u2022* 3f\nBarley\u2014 \u2022* \u2022* 20\u00ae25\nTimothy Seed\u2014 \u2022* \u2022\u2022 soai eo\nClover Seed- ** \u2022< 400a5 00 Potatoes\u2014 p",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

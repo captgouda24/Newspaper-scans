@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn82016419_18780125e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11193,
+   "ocr_real_words": 0.848,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.843,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472980:1878012501:0260"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 8264,
+   "ocr_real_words": 0.89,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.092,
+   "ocr_q": 0.883,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472980:1878012501:0261"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8167,
+   "ocr_real_words": 0.884,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.883,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472980:1878012501:0262"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5992,
+   "ocr_real_words": 0.809,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.793,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472980:1878012501:0263"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn82016419_18780125_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.134,
+    0.53,
+    0.25,
+    0.716
+   ],
+   "ocr_hint": "lon, pound or ton of farm produce,\nfor the year 1877 :\nWinter wheat... .,bu 13.60 $ 0 89 $11 .ST\nRve 31 05 .82 0.73\nSpring wheat..,. 17.00 .78j 13 46\nlorn 40 88",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn82016419_18780125_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.435,
+    0.738,
+    0.552,
+    0.933
+   ],
+   "ocr_hint": "Flour Doll; fall superior. M 0OS4.15; ex extra, -\n13 Oa5.bO. , .\nWheat steady; No. Sred,tU3X; No. 4 do.\n11.04; No. spring, S104K.\nCorn-Higher; 4Se for old, S4Ka",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn82016419_18780125_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.042,
+    0.206,
+    0.159,
+    0.364
+   ],
+   "ocr_hint": "City markets unchanged from last week,\nexcept that live bogs are down to $2.73 lo\nt-3.00 per 100 pounds.\nProceedings Horticultural Society, Cat Cattle -\ncrowded",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

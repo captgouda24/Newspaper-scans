@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn84027329_18760224e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11005,
+   "ocr_real_words": 0.752,
+   "ocr_clean": 0.934,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.717,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528888:1876022401:0169"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7510,
+   "ocr_real_words": 0.951,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.962,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528888:1876022401:0170"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 10906,
+   "ocr_real_words": 0.941,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.948,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528888:1876022401:0171"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6021,
+   "ocr_real_words": 0.934,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.943,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528888:1876022401:0172"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027329_18760224_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.641,
+    0.488,
+    0.814,
+    0.684
+   ],
+   "ocr_hint": "WHEAT\u2014New 50@75\n\u00a3CORN \u2014Steady at3s@3o\nPOTATOES\u2014New 25.\nOATS \u2014new 20@25\nRYE \u201445 to 65.\nBARLEY\u20144Sa9O.\nCATTLE\u2014Steady 3*as.\nBEESWAY\u20142O@2S cts.\nFEATHERS \u2014new 65cts.\n",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027329_18760224_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.247,
+    0.077,
+    0.36,
+    0.215
+   ],
+   "ocr_hint": "erage average prices paid for them. Of corn, the\naverage yield per acre was 35 bushels;\naverage price paid, 27 cents. Wheat av averaged -\neraged averaged 9.7 bu",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

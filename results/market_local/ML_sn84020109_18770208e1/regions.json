@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn84020109_18770208e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6635,
+   "ocr_real_words": 0.854,
+   "ocr_clean": 0.945,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.824,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237285190:1877020801:0134"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7491,
+   "ocr_real_words": 0.921,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.917,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237285190:1877020801:0135"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6052,
+   "ocr_real_words": 0.841,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.813,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237285190:1877020801:0136"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8021,
+   "ocr_real_words": 0.887,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.871,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237285190:1877020801:0137"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020109_18770208_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.242,
+    0.665,
+    0.374,
+    0.804
+   ],
+   "ocr_hint": "$1.00; Benton, $4.40.\nPersonal property as follows: Hor Horses, -\n$5.60 to $12; blooded, $20 to $120;\nbeef cattle. If to2 3-5centsperpound;\nyearlings, $4 to $4 ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020109_18770208_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.483,
+    0.21,
+    0.61,
+    0.394
+   ],
+   "ocr_hint": "Choice fall wheat, $1 00. '\nSpring wbeaf. 0093.\nBarley. 1540c.\nRye,4050c.\nCorn, 2Ic\nCorn Meal,$l 0a1.25 per 100.\nBuckwheat. 45c.\nSteers fat, 3ac.\nCows. fat. 2K3",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85026421_18780411e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3372,
+   "ocr_real_words": 0.345,
+   "ocr_clean": 0.872,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.307,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1878041101:0208"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4929,
+   "ocr_real_words": 0.475,
+   "ocr_clean": 0.864,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.419,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1878041101:0209"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4738,
+   "ocr_real_words": 0.475,
+   "ocr_clean": 0.888,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.431,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1878041101:0210"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3061,
+   "ocr_real_words": 0.928,
+   "ocr_clean": 0.995,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.943,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1878041101:0211"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026421_18780411_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.61,
+    0.456,
+    0.815,
+    0.596
+   ],
+   "ocr_hint": "Hides Green 61 (ados cured..7(7lo!drv a wiiercouga or lung remeuy man\nnint, iz(g)ic;ary salted, 10 (a 12c;\ngreen xip. 7Wci dry kip 130$ 10c;\niz i sneeD sit ins.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026421_18780411_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.272,
+    0.339,
+    0.401,
+    0.461
+   ],
+   "ocr_hint": "Butter oer lb 20 to 24c\nflPMA \" \" 20c\nWood \" cord 1 00 1 25\nFeed per cwt 1 30 to 1 40\nBrick per M 12 00\nI J me \" bbl 1 w\nOats \" bush 40c\nHay \" ton 1400to1600\nSt",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
