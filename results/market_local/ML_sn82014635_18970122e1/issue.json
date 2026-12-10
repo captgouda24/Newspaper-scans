@@ -1,0 +1,658 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn82014635_18970122e1",
+ "pages_checked": [
+  3
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.42,
+    0.06,
+    0.55,
+    0.1
+   ],
+   "distant": true,
+   "heading": "LIVERPOOL.",
+   "market_place": "Liverpool",
+   "date_text": "Jan. 21",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Liverpool",
+    "state": null,
+    "lat": null,
+    "lon": null,
+    "miles": null,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.42,
+    0.1,
+    0.55,
+    0.21
+   ],
+   "distant": true,
+   "heading": "LIVESTOCK MARKETS",
+   "market_place": "Chicago",
+   "date_text": "Jan. 21",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 588.9,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.42,
+    0.21,
+    0.55,
+    0.27
+   ],
+   "distant": true,
+   "heading": "KANSAS CITY.",
+   "market_place": "Kansas City, Mo.",
+   "date_text": "Jan. 21",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Kansas City",
+    "state": "MO",
+    "lat": 39.0997266,
+    "lon": -94.5785667,
+    "miles": 178.4,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.42,
+    0.27,
+    0.55,
+    0.32
+   ],
+   "distant": true,
+   "heading": "ST. LOUIS.",
+   "market_place": "St. Louis, Mo.",
+   "date_text": "Jan. 21",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Saint Louis",
+    "state": "MO",
+    "lat": 38.6272733,
+    "lon": -90.1978889,
+    "miles": 393.1,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.42,
+    0.32,
+    0.55,
+    0.36
+   ],
+   "distant": true,
+   "heading": "NEW YORK.",
+   "market_place": "New York",
+   "date_text": "Jan. 21",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 1262.7,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.42,
+    0.36,
+    0.55,
+    0.48
+   ],
+   "distant": false,
+   "heading": "WICHITA MARKETS",
+   "market_place": "Wichita, Kan.",
+   "date_text": "Jan. 21, 1897",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": "HOGS. REPRESENTATIVE SALES.",
+     "commodity_text": "Hogs",
+     "grade_text": "No. 66; Av. 238",
+     "price_text": "$3.15",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "HOGS. REPRESENTATIVE SALES.",
+     "commodity_text": "Hogs",
+     "grade_text": "No. 14; Av. 139",
+     "price_text": "2.90",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "HOGS. REPRESENTATIVE SALES.",
+     "commodity_text": "Hogs",
+     "grade_text": "No. 6; Av. 285",
+     "price_text": "3.00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "HOGS. REPRESENTATIVE SALES.",
+     "commodity_text": "Hogs",
+     "grade_text": "No. 9; Av. 220",
+     "price_text": "3.00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "HOGS. REPRESENTATIVE SALES.",
+     "commodity_text": "Hogs",
+     "grade_text": "No. 10; Av. 251",
+     "price_text": "3.00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "HOGS. REPRESENTATIVE SALES.",
+     "commodity_text": "Hogs",
+     "grade_text": "No. 8; Av. 318",
+     "price_text": "3.00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "HOGS. REPRESENTATIVE SALES.",
+     "commodity_text": "Hogs",
+     "grade_text": "No. 78; Dock 40; Av. 243",
+     "price_text": "3.15",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "HOGS. REPRESENTATIVE SALES.",
+     "commodity_text": "Hogs",
+     "grade_text": "No. 83; Av. 233",
+     "price_text": "3.17½",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "HOGS. REPRESENTATIVE SALES.",
+     "commodity_text": "Hogs",
+     "grade_text": "No. 66; Av. 233",
+     "price_text": "3.15",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "HOGS. REPRESENTATIVE SALES.",
+     "commodity_text": "Hogs",
+     "grade_text": "No. 58; Av. 237",
+     "price_text": "$3.15",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "HOGS. REPRESENTATIVE SALES.",
+     "commodity_text": "Hogs",
+     "grade_text": "No. 6; Av. 259",
+     "price_text": "3.00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "HOGS. REPRESENTATIVE SALES.",
+     "commodity_text": "Hogs",
+     "grade_text": "No. 5; Av. 260",
+     "price_text": "3.00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "HOGS. REPRESENTATIVE SALES.",
+     "commodity_text": "Hogs",
+     "grade_text": "No. 7; Av. 249",
+     "price_text": "3.00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "HOGS. REPRESENTATIVE SALES.",
+     "commodity_text": "Hogs",
+     "grade_text": "No. 8; Av. 238",
+     "price_text": "3.00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "HOGS. REPRESENTATIVE SALES.",
+     "commodity_text": "Hogs",
+     "grade_text": "No. 74; Av. 237",
+     "price_text": "3.15",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "HOGS. REPRESENTATIVE SALES.",
+     "commodity_text": "Hogs",
+     "grade_text": "No. 72; Av. 264",
+     "price_text": "3.15",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "HOGS. REPRESENTATIVE SALES.",
+     "commodity_text": "Hogs",
+     "grade_text": "No. 97; Av. 222",
+     "price_text": "3.15",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "HOGS. REPRESENTATIVE SALES.",
+     "commodity_text": "Hogs",
+     "grade_text": "No. 64; Av. 277",
+     "price_text": "3.15",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "CATTLE. REPRESENTATIVE SALES.",
+     "commodity_text": "Heifer",
+     "grade_text": "1; Av. Wt. 690",
+     "price_text": "$3.0[0]",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "CATTLE. REPRESENTATIVE SALES.",
+     "commodity_text": "Heifers",
+     "grade_text": "2; Av. Wt. 915",
+     "price_text": "3.65",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "CATTLE. REPRESENTATIVE SALES.",
+     "commodity_text": "Heifers",
+     "grade_text": "10; Av. Wt. 881",
+     "price_text": "3.00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "CATTLE. REPRESENTATIVE SALES.",
+     "commodity_text": "Cow",
+     "grade_text": "1; Av. Wt. 1080",
+     "price_text": "2.25",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "CATTLE. REPRESENTATIVE SALES.",
+     "commodity_text": "Cow",
+     "grade_text": "1; Av. Wt. 1160",
+     "price_text": "2.50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "CATTLE. REPRESENTATIVE SALES.",
+     "commodity_text": "Heifers",
+     "grade_text": "4; Av. Wt. 1060",
+     "price_text": "3.10",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "CATTLE. REPRESENTATIVE SALES.",
+     "commodity_text": "Cows",
+     "grade_text": "3; Av. Wt. 1096",
+     "price_text": "2.75",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "CATTLE. REPRESENTATIVE SALES.",
+     "commodity_text": "Cows",
+     "grade_text": "6; Av. Wt. 1058",
+     "price_text": "2.50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "CATTLE. REPRESENTATIVE SALES.",
+     "commodity_text": "Stocker",
+     "grade_text": "1; Av. Wt. 850",
+     "price_text": "3.00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "CATTLE. REPRESENTATIVE SALES.",
+     "commodity_text": "Bull",
+     "grade_text": "1; Av. Wt. 1410",
+     "price_text": "2.50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Wichita",
+    "state": "KS",
+    "lat": 37.6860234,
+    "lon": -97.335571,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.29,
+    0.61,
+    0.42,
+    0.74
+   ],
+   "distant": true,
+   "heading": "GRAIN AND PRODUCE MARKETS. CHICAGO.",
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 588.9,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.29,
+    0.74,
+    0.42,
+    0.77
+   ],
+   "distant": true,
+   "heading": "KANSAS CITY.",
+   "market_place": "Kansas City, Mo.",
+   "date_text": "Jan. 21",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Kansas City",
+    "state": "MO",
+    "lat": 39.0997266,
+    "lon": -94.5785667,
+    "miles": 178.4,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.29,
+    0.77,
+    0.42,
+    0.85
+   ],
+   "distant": true,
+   "heading": "ST. LOUIS.",
+   "market_place": "St. Louis, Mo.",
+   "date_text": "Jan. 21",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Saint Louis",
+    "state": "MO",
+    "lat": 38.6272733,
+    "lon": -90.1978889,
+    "miles": 393.1,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.29,
+    0.85,
+    0.42,
+    0.95
+   ],
+   "distant": true,
+   "heading": "NEW YORK.",
+   "market_place": "New York",
+   "date_text": "Jan. 21",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 1262.7,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.42,
+    0.56,
+    0.55,
+    0.63
+   ],
+   "distant": true,
+   "heading": "COFFEE AND SUGAR MARKETS",
+   "market_place": "New York",
+   "date_text": "Jan. 21",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 1262.7,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.42,
+    0.63,
+    0.55,
+    0.69
+   ],
+   "distant": true,
+   "heading": "WOOL AND COTTON MARKETS.",
+   "market_place": "London",
+   "date_text": "Jan. 21",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "London",
+    "state": null,
+    "lat": null,
+    "lon": null,
+    "miles": null,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.42,
+    0.69,
+    0.55,
+    0.7
+   ],
+   "distant": true,
+   "heading": "WOOL AND COTTON MARKETS.",
+   "market_place": "St. Louis",
+   "date_text": "Jan. 21",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Saint Louis",
+    "state": "MO",
+    "lat": 38.6272733,
+    "lon": -90.1978889,
+    "miles": 393.1,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.42,
+    0.7,
+    0.55,
+    0.71
+   ],
+   "distant": true,
+   "heading": "WOOL AND COTTON MARKETS.",
+   "market_place": "New Orleans",
+   "date_text": "Jan. 21",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "New Orleans",
+    "state": "LA",
+    "lat": 29.9546482,
+    "lon": -90.075072,
+    "miles": 677.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.42,
+    0.71,
+    0.55,
+    0.72
+   ],
+   "distant": true,
+   "heading": "WOOL AND COTTON MARKETS.",
+   "market_place": "New York",
+   "date_text": "Jan. 21",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 1262.7,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 3,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": null
+}
