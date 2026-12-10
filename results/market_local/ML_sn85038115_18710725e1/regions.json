@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85038115_18710725e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7513,
+   "ocr_real_words": 0.908,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.906,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027431:1871072501:0059"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7370,
+   "ocr_real_words": 0.929,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.936,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027431:1871072501:0060"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8359,
+   "ocr_real_words": 0.885,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.053,
+   "ocr_q": 0.868,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027431:1871072501:0061"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6805,
+   "ocr_real_words": 0.883,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.871,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027431:1871072501:0062"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18710725_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.61,
+    0.245,
+    0.739,
+    0.453
+   ],
+   "ocr_hint": "WOODSFIELD PRODUCE MARKET\nCORRECT!) WKKKI.T\nSaturday. Jdly 22,187i.\nWheat per buihel .1 20al 25\nFlour per barrel 6.508,0t)\nFlour per hundred 3,504,00\nCorn per b",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18710725_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.61,
+    0.578,
+    0.738,
+    0.723
+   ],
+   "ocr_hint": "winter family &t 7 ()0fa7 25: white wheat\nfamily at 7 257 50'; fancy. at S 00; su-\nperbue and extra at o 7o(gio ou. .\nGRAIN Wheat quiet- white at.,1 .30\n1 35 fo",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
