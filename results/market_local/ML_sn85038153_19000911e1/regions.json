@@ -1,0 +1,119 @@
+{
+ "issue": "ML_sn85038153_19000911e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5737,
+   "ocr_real_words": 0.941,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.952,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_odoric_ver01:data:sn85038153:00415665842:1900091101:0276"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6017,
+   "ocr_real_words": 0.948,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.96,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_odoric_ver01:data:sn85038153:00415665842:1900091101:0277"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5461,
+   "ocr_real_words": 0.927,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.935,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_odoric_ver01:data:sn85038153:00415665842:1900091101:0278"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4475,
+   "ocr_real_words": 0.861,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.841,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_odoric_ver01:data:sn85038153:00415665842:1900091101:0279"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038153_19000911_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.589,
+    0.467,
+    0.692,
+    0.588
+   ],
+   "ocr_hint": "THE MARKETS.\nBELLEFONTAINE MARKETS.\nCorrected by Carter Brothers.\nRETAIL BunNO PRICES.\nBacon, smoked, 6c -Beeswax,\n30c.\nButter, choice yellow 15c.\nYoang chicken",
+   "distant_hint": false,
+   "source": "local_override"
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn85038153_19000911_e1_s03",
+    "box": [
+     0.583,
+     0.439,
+     0.709,
+     0.745
+    ],
+    "ocr_hint": "Peaches, per can, 2025c.\nBUFFALO STOCK MARKETS.\nEast Buffalo, Sept 8. Cattle Receipts 8\ncars, mostly Texans. Markets about steady\nfor good to choice fat lots. V",
+    "distant_cities": [
+     "buffalo"
+    ]
+   }
+  ],
+  "local_override": [
+   {
+    "page_seq": 3,
+    "box": [
+     0.589,
+     0.467,
+     0.692,
+     0.588
+    ],
+    "ocr_hint": "THE MARKETS.\nBELLEFONTAINE MARKETS.\nCorrected by Carter Brothers.\nRETAIL BunNO PRICES.\nBacon, smoked, 6c -Beeswax,\n30c.\nButter, choice yellow 15c.\nYoang chicken"
+   }
+  ]
+ }
+}
