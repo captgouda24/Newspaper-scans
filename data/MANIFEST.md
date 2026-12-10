@@ -214,3 +214,15 @@ GitHub: https://github.com/captgouda24/Newspaper-scans (public since 2026-12-05)
   - Images: HF `sanborn/images/<state>/<item>.tar` + `<item>.index.jsonl` (markers `.failed.json`, `.rights.json`),
     written by `.github/workflows/sanborn_images.yml`; about 1.5 MB a sheet, about 100 GB for the five focus states
     when done. Growing; the HF folder is the record of what is staged.
+
+## Illinois / Indiana preparation (2026-12-10; notes/ilin_prep.md)
+| File | Size | SHA-256 (prefix) | Source / how produced | Branch |
+|---|---|---|---|---|
+| `data/markets/ilin_staging/issues.tsv.gz` | 124K | `091588340be6cb3d` | Staging list for Illinois and Indiana CA page images: every monthly-sample issue (group 0) and weekly-fill issue (groups 4/5, the scope_order.py --weekly rule) with batch, paper-decade state and read flag; from queue-state 2026-12-10 11:16 UTC. NOT the queue index (reading order unchanged). `scripts/markets/ilin_stage.py plan` | main |
+| `data/markets/ilin_staging/shards.tsv`, `summary.json` | 9K | `42a58dbc30887a8b` (shards) | Shards to stage (166; issues, market pages measured from bulk_regions or estimated) and totals; same script | main |
+| `data/portal/idnc/titles_listed.tsv`, `data/portal/hsc/titles_listed.tsv` | 15K, 11K | `287189b4cad74f9b`, `33aef7cda9e3a040` | Title lists (town, title, years) of Illinois Digital Newspaper Collections and Hoosier State Chronicles as published on theancestorhunt.com's Illinois / Indiana online-newspaper summaries, read 2026-12-10 (the library sites refuse automated clients with a Cloudflare challenge). Third-party, unverified, no issue counts | main |
+| `data/portal/idnc/titles.tsv`, `data/portal/hsc/titles.tsv` | 30K, 25K | `4049d5156b4287d0`, `92fab743b97df5cf` | The lists above with 1870-1922 overlap, GNIS coordinates, miles to Chicago, CA town / market-city / new-town flags; `scripts/markets/state_archive_titles.py` | main |
+
+Page images staged by `.github/workflows/ilin_images.yml` go to the HF dataset under `market_local/page_images/<batch>.tar`,
+`<batch>.fill4.tar`, `<batch>.fill5.tar` (+ `.manifest.jsonl`), the same format and licence (public-domain LoC scans) as
+the other page_images shards above.

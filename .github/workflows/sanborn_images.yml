@@ -12,6 +12,8 @@
 #    stops while loc_prep's LoC block marker (block.json on loc-prep-claims) is set, and never writes that marker.
 # Keepalive: when the job ends with work left (and no yield, no LoC block, not cancelled, repository variable
 # SANBORN_CHAIN not 0), its last step dispatches the next run; GitHub's schedule (below) is only a backup.
+# Paused while an ilin_images run (Illinois / Indiana newspaper pages, notes/ilin_prep.md) is queued or running: that
+# job takes this job's LoC slot; runs started meanwhile skip, and the schedule resumes Sanborn afterwards.
 # Run by hand: Actions -> sanborn_images -> Run workflow. Stop: set SANBORN_CHAIN=0 or disable the workflow.
 # Needs the repository secret HF_TOKEN (the same Hugging Face write token loc_prep uses).
 name: sanborn_images
@@ -59,12 +61,23 @@ jobs:
       MAX_ITEMS: ${{ inputs.max_items || '0' }}
       PER_MIN: ${{ inputs.per_min || '15' }}
     steps:
-      - uses: actions/checkout@v4
+      # Paused while Illinois / Indiana newspaper pages are staged (ilin_images.yml uses this job's LoC slot of 15 a
+      # minute; notes/ilin_prep.md): skip the run, dispatch nothing; the schedule tries again later.
+      - name: Yield to IL/IN staging
+        id: gate
+        run: |
+          n=$(gh run list -R "$GITHUB_REPOSITORY" --workflow ilin_images.yml --limit 20 --json status \
+              --jq '[.[] | select(.status != "completed")] | length' || echo 0)
+          if [ "$n" -gt 0 ]; then echo "skip=1" >> "$GITHUB_OUTPUT"; echo "::notice::ilin_images is running; Sanborn staging paused (not staging, not dispatching)."; fi
+      - if: steps.gate.outputs.skip != '1'
+        uses: actions/checkout@v4
         with:
           ref: main
           fetch-depth: 1
-      - uses: ./.github/actions/loc-prep-setup
+      - if: steps.gate.outputs.skip != '1'
+        uses: ./.github/actions/loc-prep-setup
       - name: Stage (one-shot, until the time budget)
+        if: steps.gate.outputs.skip != '1'
         id: stage
         run: |
           H=$(python -c "import sys; print(min(5.3, max(0.2, float(sys.argv[1] or 5.3))))" "$HOURS")
@@ -79,7 +92,7 @@ jobs:
           echo "code=$code" >> "$GITHUB_OUTPUT"
           if [ "$code" != 0 ] && [ "$code" != 75 ]; then exit "$code"; fi
       - name: Keep the log
-        if: always()
+        if: always() && steps.gate.outputs.skip != '1'
         uses: actions/upload-artifact@v4
         with:
           name: sanborn-log-${{ github.run_id }}
@@ -87,7 +100,7 @@ jobs:
           if-no-files-found: ignore
           retention-days: 14
       - name: Dispatch the next run
-        if: ${{ success() && vars.SANBORN_CHAIN != '0' && inputs.max_items != '1' }}
+        if: ${{ success() && steps.gate.outputs.skip != '1' && vars.SANBORN_CHAIN != '0' && inputs.max_items != '1' }}
         env:
           CODE: ${{ steps.stage.outputs.code }}
           IN_STATES: ${{ inputs.states }}

@@ -1,0 +1,121 @@
+# Illinois / Indiana page images staged on Hugging Face ahead of reading (scripts/markets/ilin_stage.py;
+# notes/ilin_prep.md). Owner, 2026-12-10: "Start work on preparing Illinois and Indiana. Like scraping images, because
+# our readers greatly outrun scraping." Stages, for the states' Chronicling America batches, the monthly-sample shard
+# <batch> and the weekly-fill shards <batch>.fill4 / .fill5 (the scope_order.py --weekly rule, computed into a separate
+# list: the queue's reading order is NOT changed). Pre-locates a batch first when it has no bulk_regions yet.
+#
+# Sharing with the other LoC jobs:
+#  - ONE job at a time (concurrency group ilin-images), never a matrix: one runner, one LoC client.
+#  - LoC budget: 15 storage/image requests a minute (--per-min; at most 15 here), the slot the Sanborn job had: with
+#    loc_prep's images job (120) the storage service stays at 135 of LoC's published 150 a minute even counted as one
+#    client. So Sanborn staging pauses while this runs: this job cancels a running sanborn_images run at start, and
+#    sanborn_images.yml skips its runs while an ilin_images run is queued or in progress.
+#  - Claims and LoC blocks: loc_prep's claims branch (loc-prep-claims; kinds images / prelocate, owner gha:<run>:ilin)
+#    and its block.json, read before every shard and written on a block.
+# Keepalive: the last step dispatches the next run while shards are left (not after a LoC block, not when cancelled,
+# not with the repository variable ILIN_CHAIN set to 0). The schedule is only a backup.
+# Run: Actions -> ilin_images -> Run workflow. Stop: set ILIN_CHAIN=0 (repository variable) or disable the workflow,
+# and cancel a running run. Needs the repository secret HF_TOKEN.
+name: ilin_images
+
+on:
+  schedule:
+    - cron: "53 */3 * * *"
+  workflow_dispatch:
+    inputs:
+      states:
+        description: "States, comma-separated"
+        default: "Illinois,Indiana"
+      hours:
+        description: "Time budget in hours (at most 5.3)"
+        default: "5.3"
+      per_min:
+        description: "LoC storage/image requests a minute (at most 15; loc_prep's 120 + this under 150)"
+        default: "15"
+      max_shards:
+        description: "Stop after this many shards (0 = no limit)"
+        default: "0"
+
+permissions:
+  contents: write     # claims branch, bulk_regions commits to main
+  actions: write      # dispatch the next run; pause a running sanborn_images run
+
+concurrency:
+  group: ilin-images
+  cancel-in-progress: false
+
+env:
+  HF_HUB_DISABLE_PROGRESS_BARS: "1"
+  LOC_PREP_GIT_DEPTH: "1"
+  LOC_PREP_TRAILER: "\n\nWorkflow run: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+
+jobs:
+  stage:
+    name: stage IL/IN images (one job)
+    if: vars.ILIN_CHAIN != '0' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    env:
+      HF_TOKEN: ${{ secrets.HF_TOKEN }}
+      GH_TOKEN: ${{ github.token }}
+      LOC_PREP_OWNER: gha:${{ github.run_id }}:ilin
+      STATES: ${{ inputs.states || 'Illinois,Indiana' }}
+      HOURS: ${{ inputs.hours || '5.3' }}
+      PER_MIN: ${{ inputs.per_min || '15' }}
+      MAX_SHARDS: ${{ inputs.max_shards || '0' }}
+    steps:
+      - name: Pause Sanborn staging (its LoC slot is used here)
+        run: |
+          for id in $(gh run list -R "$GITHUB_REPOSITORY" --workflow sanborn_images.yml --limit 20 --json databaseId,status \
+                      --jq '.[] | select(.status != "completed") | .databaseId'); do
+            gh run cancel "$id" -R "$GITHUB_REPOSITORY" && echo "::notice::cancelled sanborn_images run $id (paused while IL/IN stages)"
+          done
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+      - uses: ./.github/actions/loc-prep-setup
+      - name: Stage (one-shot, until the time budget)
+        id: stage
+        run: |
+          H=$(python -c "import sys; print(min(5.3, max(0.3, float(sys.argv[1] or 5.3))))" "$HOURS")
+          P=$(python -c "import sys; print(min(15.0, max(1.0, float(sys.argv[1] or 15))))" "$PER_MIN")
+          M=${MAX_SHARDS%%.*}; case "$M" in ''|*[!0-9]*) M=0;; esac
+          set +e
+          python -I scripts/markets/ilin_stage.py run --states "$STATES" --hours "$H" --per-min "$P" --max-shards "$M"
+          code=$?
+          set -e
+          echo "code=$code" >> "$GITHUB_OUTPUT"
+          exit $code
+      - name: Keep the logs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ilin-logs-${{ github.run_id }}
+          path: |
+            work/loc_prep/chain.log
+            work/loc_prep/steps.tsv
+            work/bulk/log.txt
+            work/bulk/images_log.txt
+          if-no-files-found: ignore
+          retention-days: 14
+      - name: Dispatch the next run
+        if: ${{ success() && vars.ILIN_CHAIN != '0' && inputs.max_shards != '1' }}
+        env:
+          IN_STATES: ${{ inputs.states }}
+          IN_HOURS: ${{ inputs.hours }}
+          IN_PER_MIN: ${{ inputs.per_min }}
+        run: |
+          log=work/loc_prep/chain.log
+          if grep -q "LOC BLOCKED\|block.json set" "$log"; then
+            echo "::notice::LoC block; not dispatching. The schedule restarts the chain later."; exit 0; fi
+          if grep -q "nothing left to do" "$log"; then echo "::notice::All staged; chain ends."; exit 0; fi
+          busy=$(gh run list -R "$GITHUB_REPOSITORY" --workflow ilin_images.yml --limit 20 --json databaseId,status \
+                 --jq "[.[] | select(.status != \"completed\" and .databaseId != $GITHUB_RUN_ID)] | length")
+          if [ "$busy" -gt 0 ]; then echo "::notice::Another ilin_images run is queued or running; it carries on."; exit 0; fi
+          args=()
+          for kv in "states=$IN_STATES" "hours=$IN_HOURS" "per_min=$IN_PER_MIN"; do
+            if [ -n "${kv#*=}" ]; then args+=(-f "$kv"); fi
+          done
+          gh workflow run ilin_images.yml -R "$GITHUB_REPOSITORY" --ref main "${args[@]}"
+          echo "::notice::Dispatched the next ilin_images run."
