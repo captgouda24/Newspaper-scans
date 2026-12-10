@@ -1,0 +1,148 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85029677_18921027e1_R",
+ "pages_checked": [
+  2,
+  3
+ ],
+ "reports": [
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.5,
+    0.445,
+    0.675,
+    0.51
+   ],
+   "distant": false,
+   "heading": "Cedar Vale Star:",
+   "market_place": "Cedar Vale",
+   "date_text": null,
+   "source_text": null,
+   "note": "Cedar Vale Star\tnews item; farmer of Cloverdale",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": null,
+     "price_text": "33 cents",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Corn",
+     "grade_text": null,
+     "price_text": "30 to 35 cents",
+     "per_text": null,
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Oats",
+     "grade_text": null,
+     "price_text": "20 to 25 cents",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Cedar Vale",
+    "state": "KS",
+    "lat": 37.1042039,
+    "lon": -96.5000112,
+    "miles": 238.5,
+    "tier": "regional",
+    "terminal": false,
+    "cls": "distant"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.77,
+    0.7,
+    0.95,
+    0.815
+   ],
+   "distant": true,
+   "heading": "GENERAL MARKETS.",
+   "market_place": "Kansas City",
+   "date_text": "October 21.",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Kansas City",
+    "state": "KS",
+    "lat": 39.1141708,
+    "lon": -94.627457,
+    "miles": 254.4,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.77,
+    0.815,
+    0.95,
+    0.872
+   ],
+   "distant": true,
+   "heading": "CHICAGO.",
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 626.8,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.77,
+    0.872,
+    0.95,
+    0.922
+   ],
+   "distant": true,
+   "heading": "ST. LOUIS.",
+   "market_place": "St. Louis",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Saint Louis",
+    "state": "MO",
+    "lat": 38.6272733,
+    "lon": -90.1978889,
+    "miles": 494.5,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Cedar Vale item is a news paragraph (corn \"is selling\"); market town not explicit, Cedar Vale assumed from source paper."
+}
