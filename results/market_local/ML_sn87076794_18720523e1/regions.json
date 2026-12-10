@@ -1,0 +1,121 @@
+{
+ "issue": "ML_sn87076794_18720523e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 11273,
+   "ocr_real_words": 0.87,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.86,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775125:1872052301:0417"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 10520,
+   "ocr_real_words": 0.894,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.882,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775125:1872052301:0418"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8895,
+   "ocr_real_words": 0.889,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.873,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775125:1872052301:0419"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6690,
+   "ocr_real_words": 0.851,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.835,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775125:1872052301:0420"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076794_18720523_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.494,
+    0.051,
+    0.609,
+    0.375
+   ],
+   "ocr_hint": "TIFFIN MARKETS.\nCORRECTED WEEKLY BY BUSINESS MEN.\nApples, preen per bash- ...-Vi\nAi-hles. lined, per tb\n(;i:kswax\nDL'TTER .\nc.irx JIeai per lb.\niuib3,peruoz . l",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn87076794_18720523_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.309,
+    0.721,
+    0.42,
+    0.845
+   ],
+   "ocr_hint": "Wheat .- 2,075 34,5\nRye 4.\nBuckwheat. 20\nOats 1.4S1 oC,S00\nBarley IS\nCorn 2.C7S\nPotatoes . CO', 7,35S\nEutter produced..., ..... 5,144 pounds\nCheese ..... 150 \"\n",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2,
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00446,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   6
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

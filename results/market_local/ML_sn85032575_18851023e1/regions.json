@@ -1,0 +1,138 @@
+{
+ "issue": "ML_sn85032575_18851023e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9836,
+   "ocr_real_words": 0.901,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.899,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn85032575:00237281901:1885102301:0404"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 9,
+   "ocr_words": 4072,
+   "ocr_real_words": 0.762,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.742,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn85032575:00237281901:1885102301:0405"
+  },
+  {
+   "page_seq": 3,
+   "ocr": false,
+   "note": "OCR unreadable: 'NoneType' object has no attribute 'group'",
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn85032575:00237281901:1885102301:0406"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2259,
+   "ocr_real_words": 0.833,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.82,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn85032575:00237281901:1885102301:0407"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85032575_18851023_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.3,
+    0.061,
+    0.408,
+    0.217
+   ],
+   "ocr_hint": "Meat markets Burgener & Bybec,\nungcr & Taylor, H. R. Bisscll.\nMiscellaneous musical instruments,\nJohn Bowman; City Bookstore, S.\nHang; Chicago Tea store, J. N. ",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85032575_18851023_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.573,
+    0.099,
+    0.681,
+    0.237
+   ],
+   "ocr_hint": "The Markets and General News.\nTurKey.\nConstantinople. Oct 21. Tho Turkish\nirigato Iskanden has proceeded to tho Is\nland of Crete with an armed force, in view\nof",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85032575_18851023_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.839,
+    0.639,
+    0.95,
+    0.973
+   ],
+   "ocr_hint": "Rye firm; So. 2, Ct'..\nBarley quiet; So. 2. 67'i.\nFlax Seed easier; No. 2, liis.\nMess Pork Opened steady, sold off- a7io\nand closed tower; eash.$423tt 30; Nov. ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85032575_18851023_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.844,
+    0.153,
+    0.952,
+    0.568
+   ],
+   "ocr_hint": "Onions S0O7S\nApples, Sedgwick county ax;5\nreaches...... l.OOiSO\nCblckens, per doien ...$.0W4J Si\nS. C. Ham 12X01\n8.C. Bk. Bacon 12X1\nBacon sides ...... 10\nD. S.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00689,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

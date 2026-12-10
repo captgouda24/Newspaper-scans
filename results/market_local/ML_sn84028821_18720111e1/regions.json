@@ -1,0 +1,121 @@
+{
+ "issue": "ML_sn84028821_18720111e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8204,
+   "ocr_real_words": 0.884,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.863,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn84028821:00280775484:1872011101:0386"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7648,
+   "ocr_real_words": 0.882,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.874,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn84028821:00280775484:1872011101:0387"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 8035,
+   "ocr_real_words": 0.891,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.883,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn84028821:00280775484:1872011101:0389"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6535,
+   "ocr_real_words": 0.783,
+   "ocr_clean": 0.94,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.752,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn84028821:00280775484:1872011101:0390"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028821_18720111_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.522,
+    0.032,
+    0.645,
+    0.175
+   ],
+   "ocr_hint": "OATS. new. bush. 35\nCLOVEit sEEll. buh 5 -J5\nTIMOTHY SEEU, ' 2 75\nFLAX SEE1, - 1 50\nWHITE IiEAXS, \" 1 50\nPOTATOES, \" 50\nHAY, ton, -8 009 CO\nEGGS, doz 30\nBUTTER,",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028821_18720111_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.522,
+    0.193,
+    0.645,
+    0.514
+   ],
+   "ocr_hint": "Cleveland Market.\nCLEVELAND, Jan. 10, 1872.\nFLOUR White XX, country brands, 7,508,00\nWHEAT No. 1 Red Winter 1,49\nCORX Shelled Me\nOATS Xo. 1 State 45c\nRYE No.2 ,",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 2,
+  "regions_added": 0,
+  "cost_usd": 0.00492,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

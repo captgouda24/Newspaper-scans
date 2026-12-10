@@ -1,0 +1,126 @@
+{
+ "issue": "ML_sn85038229_18740522e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6390,
+   "ocr_real_words": 0.879,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.866,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775794:1874052201:0193"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5438,
+   "ocr_real_words": 0.957,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.969,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775794:1874052201:0194"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 3010,
+   "ocr_real_words": 0.924,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.924,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775794:1874052201:0195"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3802,
+   "ocr_real_words": 0.795,
+   "ocr_clean": 0.898,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.729,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775794:1874052201:0196"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038229_18740522_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.148,
+    0.197,
+    0.265,
+    0.29
+   ],
+   "ocr_hint": "farmers being too but y to drive to town. The\nsupply of butter at 20e. and 22c; eggs 12c.;\nlard 8 l-2c. to 10c. per lb., and chickens Go.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038229_18740522_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.449,
+    0.686,
+    0.569,
+    0.99
+   ],
+   "ocr_hint": "Cheese. ......... ic Potatoes 753S0\nlliiller .30a32c'Onions $1.35 l.50\nEggs . 12fc iirecn Apples.. ...40gauc\nLanl by the keg. . 7(iic Dried Apples per io\nretail",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00665,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
