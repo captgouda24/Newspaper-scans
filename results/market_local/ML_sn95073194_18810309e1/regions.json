@@ -1,0 +1,93 @@
+{
+ "issue": "ML_sn95073194_18810309e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": false,
+   "note": "OCR unreadable: 'NoneType' object has no attribute 'group'",
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:206539239:1881030901:0567"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6904,
+   "ocr_real_words": 0.922,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.93,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:206539239:1881030901:0568"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3832,
+   "ocr_real_words": 0.35,
+   "ocr_clean": 0.927,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.332,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:206539239:1881030901:0569"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5146,
+   "ocr_real_words": 0.914,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.921,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:206539239:1881030901:0570"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn95073194_18810309_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.735,
+    0.83,
+    0.863,
+    0.994
+   ],
+   "ocr_hint": "flour, $2733;0\nGraham, i 60?5o\nMeal, 120\nButter, 124lf,\nEggB 12)3ir,\nPotatoes, 50C5\nHams, 1012K\nShoulders, c7\nSides, sxo\nCorned Beef 6S\nSteak 812J\nFat Hogs, 3 7",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [
+  1
+ ],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

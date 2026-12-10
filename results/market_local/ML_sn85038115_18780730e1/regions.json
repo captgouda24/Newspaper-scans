@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn85038115_18780730e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7774,
+   "ocr_real_words": 0.668,
+   "ocr_clean": 0.886,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.604,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027418:1878073001:0414"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7951,
+   "ocr_real_words": 0.568,
+   "ocr_clean": 0.866,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.502,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027418:1878073001:0415"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6252,
+   "ocr_real_words": 0.565,
+   "ocr_clean": 0.802,
+   "ocr_digits": 0.103,
+   "ocr_q": 0.463,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027418:1878073001:0416"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4523,
+   "ocr_real_words": 0.336,
+   "ocr_clean": 0.776,
+   "ocr_digits": 0.09,
+   "ocr_q": 0.266,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027418:1878073001:0417"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18780730_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.583,
+    0.336,
+    0.711,
+    0.464
+   ],
+   "ocr_hint": "Barley 72iC..; : -\n0K.1 fVO IVnJ4.JI-4 7a\nal Ulf.' Coi\nRye 62a53c ; BarieX.\ni New Torn.\nJuly 26 Fiona, S 4Qar0; Wheat\nSOal 24; Corn 46a53c: ' 0ata32a39c;",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

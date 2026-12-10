@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85033637_18780910e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4303,
+   "ocr_real_words": 0.738,
+   "ocr_clean": 0.942,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.71,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85033637:00415669197:1878091001:0250"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3610,
+   "ocr_real_words": 0.939,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.95,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85033637:00415669197:1878091001:0251"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 1626,
+   "ocr_real_words": 0.873,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.878,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85033637:00415669197:1878091001:0252"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9970,
+   "ocr_real_words": 0.695,
+   "ocr_clean": 0.901,
+   "ocr_digits": 0.061,
+   "ocr_q": 0.64,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85033637:00415669197:1878091001:0253"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85033637_18780910_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.056,
+    0.904,
+    0.153,
+    0.99
+   ],
+   "ocr_hint": "PRODUCE STORE,",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85033637_18780910_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.645,
+    0.631,
+    0.761,
+    0.894
+   ],
+   "ocr_hint": "VEAL CALF, freea IS 4\nnmmw skins to 4 sn\n(1RKKN KIP. S rt) St\nSHEEP PELTS 40 f4 t an\nII AY, tame, ytnn T 00 '4 I (SI\nwool, w Ps A4 SO\nCRACKERS (Hliladale) la ar",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

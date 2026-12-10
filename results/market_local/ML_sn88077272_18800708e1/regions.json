@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn88077272_18800708e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8720,
+   "ocr_real_words": 0.925,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.934,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027248:1880070801:0127"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6022,
+   "ocr_real_words": 0.886,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.882,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027248:1880070801:0128"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8671,
+   "ocr_real_words": 0.83,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.051,
+   "ocr_q": 0.809,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027248:1880070801:0129"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 10264,
+   "ocr_real_words": 0.744,
+   "ocr_clean": 0.92,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.699,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027248:1880070801:0130"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88077272_18800708_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.164,
+    0.687,
+    0.294,
+    0.958
+   ],
+   "ocr_hint": "our. it 65(34 75. OailK. Wheat No. 2 red\nahelled 89v By, Moi S. la held in elevator\nB V Oat. No. 2 mixed are selling at 29S30c\nBarley Fall prime to choice ?583c",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88077272_18800708_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.385,
+    0.38,
+    0.509,
+    0.492
+   ],
+   "ocr_hint": "the statistics? yo I895 the wheat crop;\nwas .l4&O59i0'.fclaiei: hi JT9! 448,\nfse.OOOr corn, hi 1865.' 704,427,000 bush\nels, and in 1879, 1,544,899,000; oats, in",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

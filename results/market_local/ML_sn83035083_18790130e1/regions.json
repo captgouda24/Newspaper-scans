@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn83035083_18790130e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7324,
+   "ocr_real_words": 0.941,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.952,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027194:1879013001:0359"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7303,
+   "ocr_real_words": 0.942,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.95,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027194:1879013001:0360"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7750,
+   "ocr_real_words": 0.93,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.942,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027194:1879013001:0361"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7165,
+   "ocr_real_words": 0.897,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.07,
+   "ocr_q": 0.877,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027194:1879013001:0362"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83035083_18790130_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.61,
+    0.299,
+    0.741,
+    0.501
+   ],
+   "ocr_hint": "FEED Bran. 60c per 100 lbs. ; Middlings, 90c;\n( hop. $1 ; Corn Meal, 1 W;Oit Meal. $3 50.\nwheat aoc.\nCORN Shelled brlnirs B6e; ears, 23 c.\nOATS 26 cts.\nit YE No",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83035083_18790130_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.814,
+    0.638,
+    0.939,
+    0.818
+   ],
+   "ocr_hint": "Country Produce!\nIn exchange for goods.\nJ. H. FURRY,\nNO. 5, PHENIX BLOCK.\nAug. 6, 1878. 520\nAssignee's Notice.\nTHE creditors of Shaffer A Wadtworth will\ntake no",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
