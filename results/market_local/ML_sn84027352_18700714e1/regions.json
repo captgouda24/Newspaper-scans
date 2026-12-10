@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn84027352_18700714e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7495,
+   "ocr_real_words": 0.841,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.834,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_jigglypuff_ver01:data:sn84027352:00279528748:1870071401:0650"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9253,
+   "ocr_real_words": 0.836,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.839,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_jigglypuff_ver01:data:sn84027352:00279528748:1870071401:0651"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 9068,
+   "ocr_real_words": 0.799,
+   "ocr_clean": 0.927,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.756,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_jigglypuff_ver01:data:sn84027352:00279528748:1870071401:0652"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8238,
+   "ocr_real_words": 0.75,
+   "ocr_clean": 0.922,
+   "ocr_digits": 0.065,
+   "ocr_q": 0.706,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_jigglypuff_ver01:data:sn84027352:00279528748:1870071401:0653"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027352_18700714_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.335,
+    0.245,
+    0.559,
+    0.397
+   ],
+   "ocr_hint": "mon common stock tending lowor prices\nranged at 4a5J stockers, cows and 44Cralg\"\nbutchors' cattle 7}a8 prime beeves.\nHogs\u2014Receipts 4630 markot fair fairlyjactiv",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,136 @@
+{
+ "issue": "ML_sn87076794_18730814e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11525,
+   "ocr_real_words": 0.815,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.797,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775137:1873081401:0051"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 11416,
+   "ocr_real_words": 0.817,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.795,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775137:1873081401:0052"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10440,
+   "ocr_real_words": 0.844,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.824,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775137:1873081401:0053"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6964,
+   "ocr_real_words": 0.845,
+   "ocr_clean": 0.941,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.812,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775137:1873081401:0054"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076794_18730814_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.301,
+    0.582,
+    0.41,
+    0.693
+   ],
+   "ocr_hint": "the following market report :\nFlour, per bbl., $3.25; wheat,per bu.,\n50c.; buckwheat 2'Sc.; corn 18c.; corn\nmeal 37c; oat 12c.; rye 37c; hay, per\nton, $2.00; bu",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076794_18730814_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.486,
+    0.536,
+    0.595,
+    0.678
+   ],
+   "ocr_hint": "prices about Jc off on good stock, and\nle on\" common. Bat fow drove of\ngood cattle in the yards. Most of the\narrivals were of an inferior quality.\nAbout I7uu He",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076794_18730814_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.486,
+    0.203,
+    0.597,
+    0.333
+   ],
+   "ocr_hint": "TIFFIN MARKETS.\nCORRECTED WEEKLY BY BUSINESS MEN.\nKrrurx, dried, per t\nAprbKS, green , ., ,,f -\nKKESWAX.\nButter Iflgjll\ncoaie Mfit, per lb.' .\nEsos,perdos ,\nKe ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076794_18730814_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.497,
+    0.424,
+    0.604,
+    0.517
+   ],
+   "ocr_hint": "Wheat Is selling at $1.15 per bushel.\nCorn at 60 cents; Oats at 35 cents.\nWool at 40(J45'cents.....Stepben",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

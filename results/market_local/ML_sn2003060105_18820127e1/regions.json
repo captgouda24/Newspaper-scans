@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn2003060105_18820127e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7183,
+   "ocr_real_words": 0.932,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.945,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_detroit_ver02:data:sn2003060105:00296023553:1882012701:0125"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4879,
+   "ocr_real_words": 0.873,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.859,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_detroit_ver02:data:sn2003060105:00296023553:1882012701:0126"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6126,
+   "ocr_real_words": 0.804,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.072,
+   "ocr_q": 0.782,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_detroit_ver02:data:sn2003060105:00296023553:1882012701:0127"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7775,
+   "ocr_real_words": 0.853,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.848,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_detroit_ver02:data:sn2003060105:00296023553:1882012701:0128"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn2003060105_18820127_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.081,
+    0.629,
+    0.22,
+    0.742
+   ],
+   "ocr_hint": "As we go to preas wheat is worth fl.28;\njit. 40 at 43 cts. ; Barley, $1.75 per\ncentum; corn, 25 at HO cts. pel basket;\nClover seed, $4 75 nt $4.85; pork, $7.25;",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn2003060105_18820127_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.304,
+    0.165,
+    0.441,
+    0.359
+   ],
+   "ocr_hint": "Hides lbcured 8X\nHops lb 20 d 25\nPotatoes w bu 5 (a 1 00\nsheep Pelts each 60 (co 75\nI allow -V lr,\nWood-V cord 4 00 6 50 Detroit Live Stock Market,\nTbe cattle m",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

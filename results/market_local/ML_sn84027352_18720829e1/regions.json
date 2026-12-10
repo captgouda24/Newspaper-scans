@@ -1,0 +1,128 @@
+{
+ "issue": "ML_sn84027352_18720829e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 13303,
+   "ocr_real_words": 0.57,
+   "ocr_clean": 0.879,
+   "ocr_digits": 0.451,
+   "ocr_q": 0.512,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_jigglypuff_ver01:data:sn84027352:0027952875A:1872082901:0163"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 9017,
+   "ocr_real_words": 0.906,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.89,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_jigglypuff_ver01:data:sn84027352:0027952875A:1872082901:0164"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4082,
+   "ocr_real_words": 0.903,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.886,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_jigglypuff_ver01:data:sn84027352:0027952875A:1872082901:0165"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7672,
+   "ocr_real_words": 0.81,
+   "ocr_clean": 0.919,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.76,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_jigglypuff_ver01:data:sn84027352:0027952875A:1872082901:0166"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8393,
+   "ocr_real_words": 0.691,
+   "ocr_clean": 0.875,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.618,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_jigglypuff_ver01:data:sn84027352:0027952875A:1872082901:0167"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027352_18720829_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.851,
+    0.293,
+    0.97,
+    0.557
+   ],
+   "ocr_hint": "Corn\u2014Quiet, easier 38c ctlh Mtd\nAug. 38?,c bid Sept.\n(Mts\u2014Quiet, easier at 27)\u00a3.\nBarley\u2014Irregular, closing 65.\nProvisions\u2014Quiet unchanged.\nPork\u2014Inactive, at $15",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027352_18720829_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.87,
+    0.678,
+    0.947,
+    0.763
+   ],
+   "ocr_hint": "PRODUCE MARKET.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
