@@ -1,0 +1,31 @@
+{
+ "task_id": "ML_sn84027101_18930411e1",
+ "type": "market_local",
+ "who": "Nicholas Decker",
+ "claimed_at": "2026-12-10T09:47:09.238032+00:00",
+ "done_at": "2026-12-10T09:54:43.586752+00:00",
+ "session": "14a9bb39-d9bd-5fa1-b9ba-07437dc25279",
+ "main_commit": "9d3f56bd1b7a32ac4ea2b2c08fc357de3548ecf1",
+ "code_changes": [
+  "scripts/doctor.py",
+  "scripts/lanes.py",
+  "scripts/loc_rate.py",
+  "scripts/markets/feeder.py",
+  "scripts/markets/haiku_screen.py",
+  "scripts/markets/prefetch_zooms.py",
+  "scripts/markets/prep_profile.py",
+  "scripts/markets/staged_images.py",
+  "scripts/queue.py",
+  "scripts/tests/onboarding_smoke.py",
+  "scripts/tests/test_fill_images.py",
+  "scripts/tests/test_pillow_guard.py",
+  "scripts/tests/test_prep_stream.py",
+  "scripts/tests/test_screen_fixes.py",
+  "scripts/tests/test_self_update.py",
+  "scripts/tests/test_staged_images.py"
+ ],
+ "items": 10,
+ "tokens": 12218,
+ "notes": "1 regions; reader 0 min; width 6; feeder; path=single sonnet; usage in=9537 cache_read=2343 cache_write=0 out=338 think=0 calls=1 cost=$0.0227; screen 8 pages (all), 1 local, $0.01419; lanes.py claude x6",
+ "limits": null
+}
