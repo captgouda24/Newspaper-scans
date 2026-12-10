@@ -1,0 +1,128 @@
+{
+ "issue": "ML_sn87076916_18850429e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 7667,
+   "ocr_real_words": 0.891,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.896,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_hotel_ver01:data:sn87076916:00237289262:1885042901:0548"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5756,
+   "ocr_real_words": 0.807,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.789,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_hotel_ver01:data:sn87076916:00237289262:1885042901:0549"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6910,
+   "ocr_real_words": 0.811,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.793,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_hotel_ver01:data:sn87076916:00237289262:1885042901:0550"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5377,
+   "ocr_real_words": 0.82,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.799,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_hotel_ver01:data:sn87076916:00237289262:1885042901:0551"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076916_18850429_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.17,
+    0.498,
+    0.44,
+    0.698
+   ],
+   "ocr_hint": "New Yona, April 29. Wheat 2a3ct.\nhigher, excited, active and feverish on tbe\nwar news; No. 2 red, May, $1.01 ja$1.0.1.\nCorn, la2cts. higher, only moderately act",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn87076916_18850429_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.298,
+    0.335,
+    0.439,
+    0.441
+   ],
+   "ocr_hint": "Floor and Grain at Cincinnati.\nCincinnati, April 29. Flour firmer, family\n$4 30 a $1.60; fancy $4.75 a $5.10. Wheat\nstrong, higher, 2 red $1.05 a $1.07. Corn\nst",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn87076916_18850429_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.44,
+    0.44,
+    1.0,
+    1.0
+   ],
+   "ocr_hint": "haiku screen: r2c2",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  4
+ ],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 1,
+  "cost_usd": 0.00643,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
