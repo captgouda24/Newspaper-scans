@@ -1,0 +1,118 @@
+{
+ "issue": "ML_sn85030821_18960124e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6371,
+   "ocr_real_words": 0.922,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.918,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030821:00212472888:1896012401:0264"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5133,
+   "ocr_real_words": 0.94,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.94,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030821:00212472888:1896012401:0265"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4433,
+   "ocr_real_words": 0.925,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.922,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030821:00212472888:1896012401:0266"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 6833,
+   "ocr_real_words": 0.871,
+   "ocr_clean": 0.926,
+   "ocr_digits": 0.106,
+   "ocr_q": 0.824,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030821:00212472888:1896012401:0267"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85030821_18960124_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.219,
+    0.183,
+    0.291,
+    0.266
+   ],
+   "ocr_hint": "Produce Wanted.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85030821_18960124_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.296,
+    0.277,
+    0.442,
+    0.539
+   ],
+   "ocr_hint": "some. The prices were not materially lower.\nThe following are yesterday's auction sales:\nDraft, 12 head $-.0 . 67.50\nDrivers, 21 head 37.50 52.50\nSouthern, 67 h",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn85030821_18960124_e1_s04",
+    "box": [
+     0.296,
+     0.643,
+     0.442,
+     0.885
+    ],
+    "ocr_hint": "Receipts of oats to-day, 2 cars; a year ago,\n5 cars.\nSaies by sample on track, Kansas City: No.\n2 mixed, nominally 17c No. 3, nominally, 16c:\nNo. 4, nominally 1",
+    "distant_cities": [
+     "kansas city"
+    ]
+   }
+  ]
+ }
+}
