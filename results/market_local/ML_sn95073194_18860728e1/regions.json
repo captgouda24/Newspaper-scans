@@ -1,0 +1,118 @@
+{
+ "issue": "ML_sn95073194_18860728e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2993,
+   "ocr_real_words": 0.844,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.837,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539252:1886072801:0259"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2227,
+   "ocr_real_words": 0.893,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.008,
+   "ocr_q": 0.906,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539252:1886072801:0260"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 1412,
+   "ocr_real_words": 0.866,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.866,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539252:1886072801:0261"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 3014,
+   "ocr_real_words": 0.876,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.888,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539252:1886072801:0262"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn95073194_18860728_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.823,
+    0.33,
+    0.955,
+    0.514
+   ],
+   "ocr_hint": "Flour 2 4083 00\nButter, tiQlo\nJbCCBy \"(9\nPotatoes, new 25\nHams, 12Kltt COLUMBUS MARKETS.\nOur quotations or the markets are ob ob-tainedTucsdayafternoon,and -\nan",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn95073194_18860728_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.04,
+    0.9,
+    0.167,
+    1
+   ],
+   "ocr_hint": "The Produce Exchange, costing with\nland and furniture a grand total of $3, $3,-178,645.14, -\nclades 12,000.000 bricks. 16 miles of iron\ngirders, 13-4 miles of c",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn95073194_18860728_e1_s04",
+    "box": [
+     0.042,
+     0.625,
+     0.168,
+     0.783
+    ],
+    "ocr_hint": "The Produce Exchange of New York\nThe New York Produce Exchange is\none of the most conspicuous buildings\non Manhattan island, the seat of the\nmost influential me",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}
