@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85026034_18760414e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8948,
+   "ocr_real_words": 0.922,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.923,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774996:1876041401:0085"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9050,
+   "ocr_real_words": 0.919,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.917,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774996:1876041401:0086"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7156,
+   "ocr_real_words": 0.861,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.848,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774996:1876041401:0087"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9255,
+   "ocr_real_words": 0.816,
+   "ocr_clean": 0.934,
+   "ocr_digits": 0.064,
+   "ocr_q": 0.779,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774996:1876041401:0088"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026034_18760414_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.309,
+    0.699,
+    0.429,
+    0.838
+   ],
+   "ocr_hint": "Dragging Out Existence. Live Stock Markets.\nBUFFALO, April 12.\nCattle Receipts to-day 1241 head, mak making -\ning making the total for the week thus far 8.133\nb",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85026034_18760414_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.619,
+    0.571,
+    0.735,
+    0.713
+   ],
+   "ocr_hint": "Country Produce.\nIlavin-r unrivaled facilities for haniUin?\nand shipping produce, it will be to the in interest -\nterest interest of country merchants, huckster",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

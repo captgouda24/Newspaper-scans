@@ -1,0 +1,148 @@
+{
+ "issue": "ML_sn82016419_18780628e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10448,
+   "ocr_real_words": 0.882,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.883,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472980:1878062801:0350"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 8936,
+   "ocr_real_words": 0.886,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.881,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472980:1878062801:0351"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10115,
+   "ocr_real_words": 0.888,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.891,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472980:1878062801:0352"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5977,
+   "ocr_real_words": 0.8,
+   "ocr_clean": 0.937,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.766,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472980:1878062801:0353"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn82016419_18780628_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.749,
+    0.463,
+    0.866,
+    0.685
+   ],
+   "ocr_hint": "Country Produce!\nOCR MOTTOI\n\"Best Goods at Bottom Prices\nAJT0 WABBAXTBD TO FLBASB.\nEMPORIA, . - KANSAS.\nJas. B. Hinkle,\nCHOCK EJDELY !\nGLASSWARE.\nLcotiE2 Glasse",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn82016419_18780628_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.534,
+    0.306,
+    0.651,
+    0.542
+   ],
+   "ocr_hint": "steers averaging 1.314 lbs. The following\nwere bue lejtuin\nCATTLE SALE3:\nNo. Av. wt. Price.\n31 native shipping steers...-. 1.334 M .20\n18 f' ....1.218 4.\n31 \" \"",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn82016419_18780628_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.733,
+    0.718,
+    0.849,
+    0.881
+   ],
+   "ocr_hint": "COUNTRY PRODUCE\nin exchange for goods. Next door north of\nlr. 1. A. Moore's drug store.\nJ. O. TBATIOK, Afft.\n- 0-8m\nFarmers aud CitizensI\nTITS TO Cn ATTEST IOW ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn82016419_18780628_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.348,
+    0.681,
+    0.56,
+    0.8
+   ],
+   "ocr_hint": "60 cents,- old 70 cents, corn' steady at 20\ncents, oats 13 cents per bushel. Hogs earl in e83 for 15 or 20 years.\nfirm at $2.50 to $2.75 per 100 lbs. New\nhay se",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn82016419_18780628_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.45,
+    0.485,
+    0.565,
+    0.57
+   ],
+   "ocr_hint": "COUNTRY PRODUCE",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

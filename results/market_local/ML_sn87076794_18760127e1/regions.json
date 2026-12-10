@@ -1,0 +1,149 @@
+{
+ "issue": "ML_sn87076794_18760127e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 12094,
+   "ocr_real_words": 0.81,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.793,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775137:1876012701:0577"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 11928,
+   "ocr_real_words": 0.817,
+   "ocr_clean": 0.939,
+   "ocr_digits": 0.052,
+   "ocr_q": 0.784,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775137:1876012701:0578"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9597,
+   "ocr_real_words": 0.831,
+   "ocr_clean": 0.948,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.805,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775137:1876012701:0580"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11126,
+   "ocr_real_words": 0.803,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.782,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775137:1876012701:0581"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076794_18760127_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.145,
+    0.38,
+    0.23,
+    0.468
+   ],
+   "ocr_hint": "Farn Produce.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076794_18760127_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.577,
+    0.521,
+    0.692,
+    0.648
+   ],
+   "ocr_hint": "TIFFIN MARKETS.\nCORRESPONDENCE WEEKLY BY BUSINESS MEN.\nAppi.ih, dried, per t s L fc-jf\nAppi.cs, green n\"\"1\nHkcswx i .... -is\nriOTTEB . lBia2\nIM Meai., -.rn.. , ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076794_18760127_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.413,
+    0.065,
+    0.526,
+    0.219
+   ],
+   "ocr_hint": "MARKETS.\nWheat, old, L23; new, 1,00.5.1,20;\ncom, . 45c ; oats, 30c : butter, 22e ;\nDETROIT.\nKANSAS NEWS.\nVV e regret to state that Mr. M. Ros Rosen -\nen Rosen b",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn87076794_18760127_e1_s02",
+    "box": [
+     0.577,
+     0.701,
+     0.692,
+     0.912
+    ],
+    "ocr_hint": "TELEGRAPH MARKETS.\nTOLEDO, Jan. 26, '76.\nWheat quiet : ' No 3 white wahawli, 125.\nCorn dull and little dnine : it.\nOataqnict: Mich.SG. 'i i '\nClo vor Socd 8 00.",
+    "distant_cities": [
+     "toledo"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

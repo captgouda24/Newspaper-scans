@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn84027329_18760113e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9516,
+   "ocr_real_words": 0.935,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.943,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528888:1876011301:0145"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8532,
+   "ocr_real_words": 0.947,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.956,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528888:1876011301:0146"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 12306,
+   "ocr_real_words": 0.934,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.932,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528888:1876011301:0147"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5738,
+   "ocr_real_words": 0.938,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.948,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528888:1876011301:0148"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027329_18760113_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.17,
+    0.072,
+    0.255,
+    0.19
+   ],
+   "ocr_hint": "PRODUCE DEALERS.\nE. E. Tucker,\ndealer In\nHides.\nOskaloosa and New Sharon\nbanking.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027329_18760113_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.545,
+    0.418,
+    0.816,
+    0.676
+   ],
+   "ocr_hint": "W. Gifford are requested to call and settle HOME MARKETS.\nat their earliest convenience, and all hav having -\ning having bills against the above will present Os",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027329_18760113_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.641,
+    0.197,
+    0.82,
+    0.366
+   ],
+   "ocr_hint": "ers shoulders 7s, short rib, 10$, short clear, lOf.\nButter \u2014Creamy, 28@30; good to choice\ndairy, 22@27; medium, 17@20.\nEeros \u2014Dull strictly fresh, 21 @22.\nOn Ca",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

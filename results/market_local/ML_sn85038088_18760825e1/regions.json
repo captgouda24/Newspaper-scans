@@ -1,0 +1,148 @@
+{
+ "issue": "ML_sn85038088_18760825e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 9172,
+   "ocr_real_words": 0.922,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.138,
+   "ocr_q": 0.933,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028897:1876082501:0035"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 11169,
+   "ocr_real_words": 0.835,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.815,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028897:1876082501:0036"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6837,
+   "ocr_real_words": 0.871,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.858,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028897:1876082501:0037"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7333,
+   "ocr_real_words": 0.837,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.816,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028897:1876082501:0038"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038088_18760825_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.331,
+    0.42,
+    0.457,
+    0.671
+   ],
+   "ocr_hint": "Best i bushel of red wheat 1 00\nBest J bushel of yellow corn 1 00\nBest i bushel of white corn in ear.. 1 00\nBest i bushel of rye 1 00\niest s Dushel 01 barley 1 ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038088_18760825_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.338,
+    0.339,
+    0.453,
+    0.48
+   ],
+   "ocr_hint": "PRODUCE.\nClass R. Flour, Butter etc.\nBest barrel of floor $1 00\nBest 50 pound sack of flour 50\nBest 50 lb sack of buckwheat flour.. 1 00\nBest bushel of corn mea",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038088_18760825_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.658,
+    0.169,
+    0.713,
+    0.252
+   ],
+   "ocr_hint": "The Markets.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038088_18760825_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.34,
+    0.642,
+    0.551,
+    0.734
+   ],
+   "ocr_hint": "Eastern Markets afford,",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038088_18760825_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.634,
+    0.6,
+    0.748,
+    0.708
+   ],
+   "ocr_hint": "Country Produce\nTaken in exchange for g.ods at the jjlghest\nmarket value. Call at tin- (iaUnglier Kooius be before -\nfore before buying it will pav.\niSept. 10, ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

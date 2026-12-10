@@ -1,0 +1,142 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85025948_18800909e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.74,
+    0.22,
+    0.86,
+    0.76
+   ],
+   "distant": true,
+   "heading": "Cincinnatier Marktbericht.",
+   "market_place": "Cincinnati",
+   "date_text": "6. Sept. 1880.",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Cincinnati",
+    "state": "OH",
+    "lat": 39.1034569,
+    "lon": -84.5152726,
+    "miles": 100.4,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.74,
+    0.76,
+    0.86,
+    0.81
+   ],
+   "distant": false,
+   "heading": "Pittsburger Viehmarkt.",
+   "market_place": "Pittsburg",
+   "date_text": "6. Sept. 1880.",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Rindvieh",
+     "grade_text": "[beste]",
+     "price_text": "$[5.00]—[5.25]",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Rindvieh",
+     "grade_text": "[gute]",
+     "price_text": "$[4.50]—[4.75]",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Schweine",
+     "grade_text": "Yorkers",
+     "price_text": "$[5.00]—[5.20]",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Schweine",
+     "grade_text": "Philadelphias",
+     "price_text": "$[5.50]—[5.65]",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Schafe",
+     "grade_text": null,
+     "price_text": "[4]—[5]c",
+     "per_text": "[per Pfd.]",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Pittsburgh",
+    "state": "PA",
+    "lat": 40.4406248,
+    "lon": -79.9958864,
+    "miles": 161.7,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.74,
+    0.81,
+    0.86,
+    0.85
+   ],
+   "distant": true,
+   "heading": "Chicago Markt.",
+   "market_place": "Chicago",
+   "date_text": "6. Sept. 1880.",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 275.7,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "The Pittsburg livestock report on page 3 is too small to read reliably in the overview; its rows are tentative and need the enlarged image. The New Yorker Geldmarkt (government bond prices) is not a produce market report and was skipped."
+}

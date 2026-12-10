@@ -1,0 +1,136 @@
+{
+ "issue": "ML_sn85038158_18771025e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 9177,
+   "ocr_real_words": 0.846,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.235,
+   "ocr_q": 0.823,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283600:1877102501:0130"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11893,
+   "ocr_real_words": 0.926,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.006,
+   "ocr_q": 0.937,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283600:1877102501:0131"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 13597,
+   "ocr_real_words": 0.871,
+   "ocr_clean": 0.945,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.841,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283600:1877102501:0132"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 8088,
+   "ocr_real_words": 0.879,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.871,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283600:1877102501:0133"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18771025_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.611,
+    0.805,
+    0.765,
+    0.976
+   ],
+   "ocr_hint": "Same. Pekin ducks, 1st, 1\nA L Edgington, common Guineas, 1st, 1\nSame, common geese, 1st, 1\nSime, Poland ducks, 1st, 1\nSame, common ducks, 1st, 1\nSame, black tur",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038158_18771025_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.753,
+    0.119,
+    0.87,
+    0.224
+   ],
+   "ocr_hint": "Maggie F Taylor, five lbs lard 1\nMrs K Slagle, two loaves yeast bread 1\nMaggie Cooper, do salt-rising bread, 1\nN G Morrow, Graham bread 1\nMaggie F Taylor, corn ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038158_18771025_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.551,
+    0.664,
+    0.67,
+    1
+   ],
+   "ocr_hint": "CTNCnrNATT. Flour Patent, 17 5098 50:fncy,\n16 50(97 fO; family.K iXV6t8 40; spring, 5 76(6 75;\nextra, o 60(35 85; superfine, M505; low guides,\nIS SO194. ftye 6o",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85038158_18771025_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.426,
+    0.662,
+    0.546,
+    1
+   ],
+   "ocr_hint": "Dealers are paying the following prices for the\nvarious articles named :\nWheat, Red, bushel , 1 15a 1 20\nCorn, . a 35\nOuts a\nTimothy Seed, bushel 1 SS 1 8\"\nFlax",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

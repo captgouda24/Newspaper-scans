@@ -1,0 +1,148 @@
+{
+ "issue": "ML_sn84020109_18761214e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7102,
+   "ocr_real_words": 0.933,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.935,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237285190:1876121401:0099"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7319,
+   "ocr_real_words": 0.878,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.862,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237285190:1876121401:0100"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 6175,
+   "ocr_real_words": 0.864,
+   "ocr_clean": 0.946,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.835,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237285190:1876121401:0101"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7060,
+   "ocr_real_words": 0.881,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.864,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237285190:1876121401:0102"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020109_18761214_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.138,
+    0.522,
+    0.267,
+    0.7
+   ],
+   "ocr_hint": "quotations, ruling on Friday at $1.20.\nWe quote for Tuesday :\nWheat, lower, closing at Sl.lGJ.\nCorn closed Jc lower, at 40c.\nRye, easier, at 72c.\nBarley closed ",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84020109_18761214_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.14,
+    0.797,
+    0.268,
+    0.99
+   ],
+   "ocr_hint": "The Brownville street markets\non Wednesday were as follows:\nChoice fall wheat. 9095e.\nSpring wheat. 80(5iS2J.\nBarley, i540c.\nRye, 40c.\nCorn, 022c v\nCorn Meal, $",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020109_18761214_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.705,
+    0.377,
+    0.834,
+    0.534
+   ],
+   "ocr_hint": "Eastern markets with a. full\nstock, of Dry-Goods, IVotions,\nBoots. Shoes, Siardivare, ESats,\nCaps, and a. choice stock of\nFurniture, which he assures\nthe public",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020109_18761214_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.532,
+    0.331,
+    0.617,
+    0.418
+   ],
+   "ocr_hint": "PRODUCE",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020109_18761214_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.717,
+    0.589,
+    0.84,
+    0.681
+   ],
+   "ocr_hint": "PRODUCE",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
