@@ -1,0 +1,117 @@
+{
+ "issue": "ML_sn83035174_18700330e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9702,
+   "ocr_real_words": 0.88,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.87,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn83035174:00296027315:1870033001:0342"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7213,
+   "ocr_real_words": 0.683,
+   "ocr_clean": 0.865,
+   "ocr_digits": 0.062,
+   "ocr_q": 0.604,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn83035174:00296027315:1870033001:0343"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 9227,
+   "ocr_real_words": 0.809,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.782,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn83035174:00296027315:1870033001:0344"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6037,
+   "ocr_real_words": 0.775,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.76,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn83035174:00296027315:1870033001:0345"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83035174_18700330_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.705,
+    0.047,
+    0.834,
+    0.23
+   ],
+   "ocr_hint": "Wheat bushel, ...-,1.0.0,\nworn w ousuei iu\nOats .-U-Juehei;.v'.'.'. i.. . .t 43\nPRye'-a bushel,.- - i - 75\nf Barley \"fi'ibflshel- . i - ; ; J-;573 1 ' 1 ,00 Lar",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83035174_18700330_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.706,
+    0.361,
+    0.833,
+    0.499
+   ],
+   "ocr_hint": "Lard ; - v Hj; a '' ;15'\nButW prime' .'\" '-.'\" ;,K: 23\nCheese iVJ i ' -- ' '17\nEggs.-. Jii.'i;; v'J i-- -t -..v...-: . -..23\nPotatoes - - -: ''' '\" '- 45\nOnions",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00159,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

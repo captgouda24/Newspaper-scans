@@ -1,0 +1,140 @@
+{
+ "issue": "ML_sn85038158_18710824e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7884,
+   "ocr_real_words": 0.811,
+   "ocr_clean": 0.939,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.777,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283636:1871082401:0419"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8524,
+   "ocr_real_words": 0.839,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.816,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283636:1871082401:0420"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 6,
+   "ocr_words": 10071,
+   "ocr_real_words": 0.841,
+   "ocr_clean": 0.951,
+   "ocr_digits": 0.062,
+   "ocr_q": 0.817,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283636:1871082401:0421"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5916,
+   "ocr_real_words": 0.692,
+   "ocr_clean": 0.896,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.633,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283636:1871082401:0422"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18710824_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.532,
+    0.036,
+    0.652,
+    0.143
+   ],
+   "ocr_hint": "Fat hogs are selling at $3.75 per\ncwt.\nOld corn is selling at 50 cents in\nthis market.\nFat cattle bring $4 and $4.50 in",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038158_18710824_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.531,
+    0.526,
+    0.757,
+    0.921
+   ],
+   "ocr_hint": "BUYING PRICES FOR COUNTRY PRODUCE.\nDealers are payine the followine rrlcas for the\naitvii (.nicies namea :\nWheat, Bed, bushel. 95 1 00\n\" White, .... a 1 ID\nCorn",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85038158_18710824_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.537,
+    0.496,
+    0.663,
+    0.637
+   ],
+   "ocr_hint": "BUYING PRICES FOR COUNTRY PRODUCE.\nDealers are payine the followine rrlcas for the\naitvii (.nicies namea :\nWheat, Bed, bushel. 95 1 00\n\" White, .... a 1 ID\nCorn",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2,
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00713,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

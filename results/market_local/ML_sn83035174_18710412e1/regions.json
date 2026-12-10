@@ -1,0 +1,117 @@
+{
+ "issue": "ML_sn83035174_18710412e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7910,
+   "ocr_real_words": 0.736,
+   "ocr_clean": 0.896,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.674,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn83035174:00296027327:1871041201:0053"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5733,
+   "ocr_real_words": 0.714,
+   "ocr_clean": 0.876,
+   "ocr_digits": 0.059,
+   "ocr_q": 0.639,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn83035174:00296027327:1871041201:0054"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5730,
+   "ocr_real_words": 0.847,
+   "ocr_clean": 0.943,
+   "ocr_digits": 0.046,
+   "ocr_q": 0.816,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn83035174:00296027327:1871041201:0055"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6262,
+   "ocr_real_words": 0.872,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.87,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn83035174:00296027327:1871041201:0056"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83035174_18710412_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.723,
+    0.229,
+    0.85,
+    0.404
+   ],
+   "ocr_hint": "7,25. Buckwheat flour, 5,50 to 6 00.\nBye flour, 5 25 to 5,55. Wheal -.lull\n$1,4.0. Oats, 57c. Rye, 05c.\n13c. Hams, smoked 10c- shou'.dcr;\n10c. Butter, 30c. Eggs",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83035174_18710412_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.725,
+    0.049,
+    0.853,
+    0.159
+   ],
+   "ocr_hint": "Flour '-) barrel.-: t ,00\nWheat bushel, 1,25\nCorn bushel 0 I\nOats Vushel,,\nBye bushel, \" 70\nBarley bushel, 73 to 8:\".!",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00166,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
