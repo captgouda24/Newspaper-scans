@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn85038119_19010314e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5090,
+   "ocr_real_words": 0.908,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.903,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_delta_ver01:data:sn85038119:0023728642A:1901031401:0234"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 7909,
+   "ocr_real_words": 0.925,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.926,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_delta_ver01:data:sn85038119:0023728642A:1901031401:0235"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6829,
+   "ocr_real_words": 0.884,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.87,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_delta_ver01:data:sn85038119:0023728642A:1901031401:0236"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4994,
+   "ocr_real_words": 0.874,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.055,
+   "ocr_q": 0.857,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_delta_ver01:data:sn85038119:0023728642A:1901031401:0237"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038119_19010314_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.262,
+    0.456,
+    0.391,
+    0.582
+   ],
+   "ocr_hint": "The Highest CashPrices paid.\nWiitv yi v.a hi oince itr .Logan, at\ndepot. .\nIf you want a Monument,\nor Tombstone, Lime. Plastei\nof Paris or Cement, you\nshould ca",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn85038119_19010314_e1_s02",
+    "box": [
+     0.164,
+     0.682,
+     0.405,
+     0.991
+    ],
+    "ocr_hint": "Mrs. Ilaltie Peal, n widow, Imnied dur dur-ins - i to $.1.70; sheep, fair to choice. $S.90 to\nchildren left in charge were liurned to ' New Yoik Cattle. $3.7.1 ",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}
