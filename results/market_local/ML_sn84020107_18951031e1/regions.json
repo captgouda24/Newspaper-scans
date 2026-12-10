@@ -1,0 +1,82 @@
+{
+ "issue": "ML_sn84020107_18951031e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 3,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00517014138:1895103101:0192"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00517014138:1895103101:0193"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00517014138:1895103101:0194"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00517014138:1895103101:0195"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_18951031_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.443,
+    0.64,
+    0.587,
+    0.801
+   ],
+   "ocr_hint": "WHEAT\u2014December, 58%c; May, <8c bid.\nCORN\u2014October, 30c; December, 27%c; Jan January. -\nuary. January. 27^s27?<e: May, l$J4<s.\nOATS\u2014October, 18c}\u00a3; December, 18%c",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84020107_18951031_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.575,
+    0.842,
+    0.716,
+    0.963
+   ],
+   "ocr_hint": "itock and grain markets is a trifle lower\nhan a week ago. Cows and butcher\u2019s\nituff run from 83 to $3.50. Hogs 82.50\no83. _\nWheat 48 to 50 cents; corn 20 cents\n,",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "page_id": "sn84020107_18951031_e1_s01",
+    "box": [
+     0.442,
+     0.83,
+     0.587,
+     0.975
+    ],
+    "ocr_hint": "South Omaha, Oct. 33.\u2014CATTLE\u2014Receipts.\n4J100 head; market steady but slow; all sold;\nnative beef steers, $3.5095.23; western steers,\n$2.7594.10; Texas steers, $",
+    "distant_cities": [
+     "omaha"
+    ]
+   }
+  ]
+ }
+}
