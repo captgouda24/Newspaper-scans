@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn82015484_18790313e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10101,
+   "ocr_real_words": 0.849,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.846,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_allen_ver02:data:sn82015484:00294555663:1879031301:0505"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9050,
+   "ocr_real_words": 0.826,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.806,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_allen_ver02:data:sn82015484:00294555663:1879031301:0506"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10322,
+   "ocr_real_words": 0.88,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.875,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_allen_ver02:data:sn82015484:00294555663:1879031301:0507"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7148,
+   "ocr_real_words": 0.798,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.774,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_allen_ver02:data:sn82015484:00294555663:1879031301:0508"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn82015484_18790313_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.683,
+    0.761,
+    0.826,
+    0.867
+   ],
+   "ocr_hint": "Pork Better; Jobbing, I9 753 ?5.\nBacos Dull: drsrrib.4313; dear 3 33.\nLard Nominally at ffi 35.\nCattle Prices for shippiag steers mAlaUioeloa light\nreceipts, ex",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

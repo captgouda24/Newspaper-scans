@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn85038158_18760511e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9028,
+   "ocr_real_words": 0.909,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.909,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283612:1876051101:0299"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11066,
+   "ocr_real_words": 0.92,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.928,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283612:1876051101:0300"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 9,
+   "ocr_words": 13873,
+   "ocr_real_words": 0.903,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.891,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283612:1876051101:0301"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 8723,
+   "ocr_real_words": 0.904,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.062,
+   "ocr_q": 0.9,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283612:1876051101:0302"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18760511_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.651,
+    0.225,
+    0.77,
+    0.761
+   ],
+   "ocr_hint": "ranges down to 70c.; Dri je Michigan amber is held\nat SI 30l 33, and chb'je at SI 38; Tennessee white\nsold by sample at $1 YrM 40, and choice old amber\nsold at ",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85038158_18760511_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.651,
+    0.197,
+    0.775,
+    0.324
+   ],
+   "ocr_hint": "ranges down to 70c.; Dri je Michigan amber is held\nat SI 30l 33, and chb'je at SI 38; Tennessee white\nsold by sample at $1 YrM 40, and choice old amber\nsold at ",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85038158_18760511_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.544,
+    0.631,
+    0.667,
+    0.843
+   ],
+   "ocr_hint": "Dealeraare paying the following prices for the\nvarious articles nsmea :\nWheat, Red, buehetold 1 25a 1 40\nWheat, Red, new, 90a 1 00\nCorn, oa 65\nOats, 85a 40\nTimo",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

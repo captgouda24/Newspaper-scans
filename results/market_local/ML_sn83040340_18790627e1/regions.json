@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn83040340_18790627e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5489,
+   "ocr_real_words": 0.9,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.888,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_dole_ver01:data:sn83040340:00237283156:1879062701:0066"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7232,
+   "ocr_real_words": 0.859,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.845,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_dole_ver01:data:sn83040340:00237283156:1879062701:0067"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 3776,
+   "ocr_real_words": 0.955,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.961,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_dole_ver01:data:sn83040340:00237283156:1879062701:0068"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 3347,
+   "ocr_real_words": 0.894,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.886,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_dole_ver01:data:sn83040340:00237283156:1879062701:0069"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83040340_18790627_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.548,
+    0.121,
+    0.695,
+    0.364
+   ],
+   "ocr_hint": "Country Produce Butter Cc ; eggs\n7c; new potatoes $1.00; beets 50c; beans,\ngreen $1.00.\nGroceries and Provisions Flour,\nIola Mills, XXXX $275. ; XXX $250;\nGraha",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83040340_18790627_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.315,
+    0.711,
+    0.589,
+    0.962
+   ],
+   "ocr_hint": "Beeves Native Steers, sales at $3.2594.75;\nNative Cows, SJ.O0g3.0O.\nHozs Sales at S3J033.70.\nWheat No. 2, OStfeusxc; No. 3. OlKfiSac.\nCorn No. 2 mixed, 31,'.e31",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
