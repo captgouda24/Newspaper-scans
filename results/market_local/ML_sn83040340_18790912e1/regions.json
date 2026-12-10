@@ -1,0 +1,132 @@
+{
+ "issue": "ML_sn83040340_18790912e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3474,
+   "ocr_real_words": 0.914,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.913,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_dole_ver01:data:sn83040340:00237283156:1879091201:0124"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7755,
+   "ocr_real_words": 0.874,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.862,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_dole_ver01:data:sn83040340:00237283156:1879091201:0125"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5467,
+   "ocr_real_words": 0.92,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.916,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_dole_ver01:data:sn83040340:00237283156:1879091201:0126"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5914,
+   "ocr_real_words": 0.879,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.866,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_dole_ver01:data:sn83040340:00237283156:1879091201:0127"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5026,
+   "ocr_real_words": 0.89,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.887,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_dole_ver01:data:sn83040340:00237283156:1879091201:0128"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7063,
+   "ocr_real_words": 0.889,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.882,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_dole_ver01:data:sn83040340:00237283156:1879091201:0129"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83040340_18790912_e1_s06",
+   "page_seq": 6,
+   "box": [
+    0.296,
+    0.713,
+    0.441,
+    0.971
+   ],
+   "ocr_hint": "CATTLE Xntlve Steers S630 e$10.25\nsllEfcr Common to Choice. 75 W 5.40\nIIOGs-I.lvc 3J0 a 4.00\nCOTTON Miildlins .... O 12,''\nFIjOI'IC Good to Choice iJM CSTi\nWHEA",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

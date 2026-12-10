@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn84028194_18770414e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11839,
+   "ocr_real_words": 0.945,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.959,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:00296029002:1877041401:0097"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10843,
+   "ocr_real_words": 0.872,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.87,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:00296029002:1877041401:0098"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 10437,
+   "ocr_real_words": 0.883,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.08,
+   "ocr_q": 0.874,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:00296029002:1877041401:0099"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12925,
+   "ocr_real_words": 0.926,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.932,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:00296029002:1877041401:0100"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028194_18770414_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.454,
+    0.837,
+    0.57,
+    0.973
+   ],
+   "ocr_hint": "grain markets. In most instances a slight ad\nvance has occured and a tendency to improve is\nyet manifest.\nBeiuw we give what changes have taken\nplace\nXX spring ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028194_18770414_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.554,
+    0.006,
+    0.671,
+    0.136
+   ],
+   "ocr_hint": "Corn, shelled 47\nNew Ear Corn, per 70 lbs 45\nOats 35 40\nButter 25\n7-ard ji 14\nCheese 13 15\nTallow 6 - 8\nChickens, n 10 12f\njiiviii 11 14\nShoulders . 10 12\nDress",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028194_18770414_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.556,
+    0.278,
+    0.665,
+    0.378
+   ],
+   "ocr_hint": "Chickens, live weight . 1011\nDucks, live weight 12\nTurkeys, live weight 1213\n\" dressed (at\nGeese, each .' 60",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85038115_18790114e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8633,
+   "ocr_real_words": 0.856,
+   "ocr_clean": 0.94,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.822,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027418:1879011401:0511"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9261,
+   "ocr_real_words": 0.838,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.823,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027418:1879011401:0512"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 6,
+   "ocr_words": 7774,
+   "ocr_real_words": 0.794,
+   "ocr_clean": 0.935,
+   "ocr_digits": 0.067,
+   "ocr_q": 0.758,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027418:1879011401:0513"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7809,
+   "ocr_real_words": 0.8,
+   "ocr_clean": 0.934,
+   "ocr_digits": 0.055,
+   "ocr_q": 0.763,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027418:1879011401:0514"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18790114_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.484,
+    0.249,
+    0.614,
+    0.67
+   ],
+   "ocr_hint": "Corn meal ........ 48\nBarley, Utl 7C\nBeans, 1 25al 50\nOats, it 25\nOnions, ii 60\nPotatoes, ' ii 75\nButter, per pound.'.,.'.V;r. 10al2\nBeeswax, i 25\nBeef, 6a 8\nBa",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18790114_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.488,
+    0.691,
+    0.616,
+    0.887
+   ],
+   "ocr_hint": "5.10c; butchers steers 3 003 30c,\ngenerally unchanged. . . :; .\n-\nJanuary. 7 Cattle Arrivals, 65 head.\nSelling: cowgand nulls, at22ic;ex'ia\ncows a' 2J3c; medium",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

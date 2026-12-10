@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn87076843_18780712e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2740,
+   "ocr_real_words": 0.938,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.952,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1878071201:0732"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2382,
+   "ocr_real_words": 0.869,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.076,
+   "ocr_q": 0.862,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1878071201:0733"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3323,
+   "ocr_real_words": 0.901,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.899,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1878071201:0734"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 1929,
+   "ocr_real_words": 0.89,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.886,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1878071201:0735"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18780712_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.005,
+    0.388,
+    0.147,
+    0.491
+   ],
+   "ocr_hint": "PERRYSBURG MARKETS.\nPERRYSBURG MARKETS. CORRECTED WEEKLY BY F. R. MILLER & CO.\nPERRYSBURG MARKETS. CORRECTED WEEKLY BY F. R. MILLER & CO. PERRYSBURG, July 12, 1",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076843_18780712_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.728,
+    0,
+    0.864,
+    0.264
+   ],
+   "ocr_hint": "CORN 40 41\nOATS 27 ifll'i\nRYE 515 57\nPUTTER Choice 10 11\nHOaa-Commnn to Liuht. . . . 3 90 4 H5\nWHEAT No. 2 Red Winter.. 1 m HI nr.'i\nNo. i Mpring VJ Wi\nCORN Hiu",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn84027329_18810127e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10394,
+   "ocr_real_words": 0.904,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.903,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279529005:1881012701:0158"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11303,
+   "ocr_real_words": 0.941,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.949,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279529005:1881012701:0159"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 11745,
+   "ocr_real_words": 0.918,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.052,
+   "ocr_q": 0.92,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279529005:1881012701:0160"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8283,
+   "ocr_real_words": 0.903,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.901,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279529005:1881012701:0161"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027329_18810127_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.838,
+    0.79,
+    0.948,
+    0.94
+   ],
+   "ocr_hint": "Barley\u2014 *\u2022 \u2022* 75\nTimothy Sbed\u2014 \u201c *\u2022 210\nClover Meed - \u201c \u2022* 4 25 Produce Veeetables and Fruit\nBoos\u2014 per do* 13%20*\nButter- *\u2022 g> 16\u00ae13\nCheese- \u2022\u2022 tb 12V&IC\nPotat",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027329_18810127_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.84,
+    0.582,
+    0.949,
+    0.711
+   ],
+   "ocr_hint": "Chicago Live Stock Market\nThe Drover's Journal reports:\nHOGS\u2014 Receipts, 29,000; demand good and\nquality first rate; market active, with the ex exception -\ncepti",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn85038115_18800330e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8491,
+   "ocr_real_words": 0.734,
+   "ocr_clean": 0.919,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.689,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027406:1880033001:0237"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8226,
+   "ocr_real_words": 0.714,
+   "ocr_clean": 0.888,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.647,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027406:1880033001:0238"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6003,
+   "ocr_real_words": 0.583,
+   "ocr_clean": 0.82,
+   "ocr_digits": 0.114,
+   "ocr_q": 0.489,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027406:1880033001:0239"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6017,
+   "ocr_real_words": 0.559,
+   "ocr_clean": 0.889,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.508,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027406:1880033001:0240"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18800330_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.499,
+    0.335,
+    0.624,
+    0.495
+   ],
+   "ocr_hint": "Woodsflelil Produce TIarkct;\n.. ooBBiaraa wbiklt bt v. CBfwaGta jb.\n' ! i-l u -tMoRDAT, March 29, 1880.\nlClourtper barrel...w.v6 07 DC\nFlour; 'pef hundred ...f.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
