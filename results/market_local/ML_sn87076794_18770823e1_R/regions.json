@@ -1,0 +1,176 @@
+{
+ "issue": "ML_sn87076794_18770823e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 14270,
+   "ocr_real_words": 0.813,
+   "ocr_clean": 0.93,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.772,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775149:1877082301:0287"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 9602,
+   "ocr_real_words": 0.88,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.882,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775149:1877082301:0288"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12351,
+   "ocr_real_words": 0.905,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.912,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775149:1877082301:0291"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9842,
+   "ocr_real_words": 0.785,
+   "ocr_clean": 0.942,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.755,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775149:1877082301:0292"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11365,
+   "ocr_real_words": 0.808,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.806,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775149:1877082301:0289"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11420,
+   "ocr_real_words": 0.676,
+   "ocr_clean": 0.946,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.654,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775149:1877082301:0290"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076794_18770823_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.495,
+    0.389,
+    0.606,
+    0.517
+   ],
+   "ocr_hint": "TIFFIN MARKETS.\nCORRECTED WEEKLY BY BUSINESS MEN.\nGRAIN\nWheat Old choice. .115\nNew \" . .115\nNo a -110\n\" No 3 100\n\" No grade . .\n(JATSm . 25\nCorn Shelled.. . 42\n",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn87076794_18770823_e1_s02",
+    "box": [
+     0.495,
+     0.66,
+     0.605,
+     0.937
+    ],
+    "ocr_hint": "LIVE STOCK MARKETS.\nNEW YORK, August 20.\nBeeves. The receipts to-day bava been\n4.340 head, making 9,730 head for the week\nagainst 7,570 head for last weekand 92",
+    "distant_cities": [
+     "new york"
+    ]
+   },
+   {
+    "page_seq": 2,
+    "page_id": "sn87076794_18770823_e1_s02",
+    "box": [
+     0.495,
+     0.545,
+     0.605,
+     0.684
+    ],
+    "ocr_hint": "TELEGRAPH MARKETS.\nCHICAGO, Aug. 23, '77.\nWheat-Unsettled ; No. 2, 109 cash ; No. I\n111; 106?i9107 Aug.; tWSOS Sept.; 96 J\nyear.\nCorn-Steady ; 4133 Aug. or Bept",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0039,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
