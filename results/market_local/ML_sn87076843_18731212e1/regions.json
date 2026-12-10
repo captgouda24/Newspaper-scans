@@ -1,0 +1,154 @@
+{
+ "issue": "ML_sn87076843_18731212e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2508,
+   "ocr_real_words": 0.944,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.954,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1873121201:0798"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4781,
+   "ocr_real_words": 0.933,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.935,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1873121201:0799"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 3903,
+   "ocr_real_words": 0.872,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.055,
+   "ocr_q": 0.859,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1873121201:0800"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4427,
+   "ocr_real_words": 0.946,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.953,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1873121201:0801"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18731212_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.015,
+    0.474,
+    0.159,
+    0.644
+   ],
+   "ocr_hint": "Country produce taken in ex\nchange for goods including cord\nwood.\nGoods delivered to all within\nthe Coiporation.\nWilliams Bno. & Finkbei.ner\n... . , 1\nTIME TABL",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn87076843_18731212_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.473,
+    0.301,
+    0.607,
+    0.432
+   ],
+   "ocr_hint": "CORRECTED WEEKLY BY GILBERT BEACH AND\nJAMES P. AVERILL.\nPERRYSBURG, December 12, 1873.\nWheat $12)5)1 :n Flour V bbl So 50\nCorn V lootni a) ;Oala 31.:.6\ndu sli-l",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "page_id": "sn87076843_18731212_e1_s01",
+    "box": [
+     0.712,
+     0.494,
+     0.844,
+     0.861
+    ],
+    "ocr_hint": "THE MARKETS.\nNEW YORK.\nDECEMBER 9, 1873.\nCotton. Middling upland, 15W(\"15?ic.\nLivk Stock. Beef Cattle $9. 001S.00. Hogs-\nLive, $9.O05.25. Sheep Live. 14.50\". 00",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00664,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

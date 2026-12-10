@@ -1,0 +1,121 @@
+{
+ "issue": "ML_sn85026034_18740612e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10574,
+   "ocr_real_words": 0.799,
+   "ocr_clean": 0.911,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.743,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774984:1874061201:0362"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9009,
+   "ocr_real_words": 0.822,
+   "ocr_clean": 0.92,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.773,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774984:1874061201:0363"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6671,
+   "ocr_real_words": 0.753,
+   "ocr_clean": 0.885,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.681,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774984:1874061201:0364"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7445,
+   "ocr_real_words": 0.822,
+   "ocr_clean": 0.948,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.796,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774984:1874061201:0365"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026034_18740612_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.13,
+    0.076,
+    0.215,
+    0.208
+   ],
+   "ocr_hint": "Oats 33 cents.\nKaVH 13 wiits.\nTallow 6 cents.\ni'AntX oil 20 oeiitM.\nSliouldtira 7 cent.'\nCorn 50 to 55 ceDti-.\nliult. r 12 to 10 cents.\nSide meat 7 to 8 cents.\n",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026034_18740612_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.82,
+    0.833,
+    0.933,
+    0.993
+   ],
+   "ocr_hint": "COUNTRY PRODUCE. lll\nCHEAP POR CASE\nRemember the place, Honth end Main Htreel.\nBICKELHAUPT & SONS.\nMay 1, liCi.\nTrees Gran at Hue are tl. Best!\nPURCHASE AT\nlIia",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00492,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

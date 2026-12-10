@@ -1,0 +1,119 @@
+{
+ "issue": "ML_sn85038115_18730826e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7982,
+   "ocr_real_words": 0.842,
+   "ocr_clean": 0.928,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.798,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027431:1873082601:0509"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 6,
+   "ocr_words": 8387,
+   "ocr_real_words": 0.852,
+   "ocr_clean": 0.951,
+   "ocr_digits": 0.058,
+   "ocr_q": 0.827,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027431:1873082601:0510"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8390,
+   "ocr_real_words": 0.805,
+   "ocr_clean": 0.943,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.775,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027431:1873082601:0511"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6755,
+   "ocr_real_words": 0.813,
+   "ocr_clean": 0.925,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.768,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027431:1873082601:0512"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18730826_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.626,
+    0.667,
+    0.756,
+    0.979
+   ],
+   "ocr_hint": "WOODSFIELD PRODUCE MARKET\nCOBBIOTSD WMKLT BT KBTTBBBB & WOBBTS.\n84TTTRDAT. August 23, 1873.\nWheat per bushel. ......I 60\nFlour per barrel... ...................",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18730826_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.732,
+    0.036,
+    0.98,
+    0.565
+   ],
+   "ocr_hint": "Angust 21 Flour 7 25a8 75. Wheat\nJ 40al 45. Corn 38a38fc. Rye 62u65c.\nOats 29c. v Barlev 1 03.\n.Cincinnati. ).\nAugust 22. Flour 6 60a6 75. Wheat\n30. Rje 70a75c.",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00386,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
