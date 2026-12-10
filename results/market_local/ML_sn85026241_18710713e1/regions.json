@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85026241_18710713e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9370,
+   "ocr_real_words": 0.854,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.841,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775423:1871071301:0032"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8076,
+   "ocr_real_words": 0.863,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.851,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775423:1871071301:0033"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8403,
+   "ocr_real_words": 0.818,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.797,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775423:1871071301:0034"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8659,
+   "ocr_real_words": 0.821,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.806,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775423:1871071301:0035"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026241_18710713_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.361,
+    0.892,
+    0.5,
+    0.996
+   ],
+   "ocr_hint": "Pittsburgh Produce Market.\nFrom the Pittsburgh papers of Monday.\n. DRIED FRUIT. Peaohes 10llc; Apples 8Ji\nn",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85026241_18710713_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.477,
+    0.033,
+    0.609,
+    0.244
+   ],
+   "ocr_hint": "aPOUURy-Sprins Chickens 155c; pr; nl\ngrown 75c\ntPKOVISiraJS. Shoulders plain 7i7jc;ribbed\naides. Sc; - aides clear 10c; sugar cared hams\nlc;lard 13c- : , ' . .'",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

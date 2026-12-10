@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn84028821_18701013e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8889,
+   "ocr_real_words": 0.825,
+   "ocr_clean": 0.942,
+   "ocr_digits": 0.054,
+   "ocr_q": 0.794,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn84028821:00280775484:1870101301:0104"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6556,
+   "ocr_real_words": 0.847,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.83,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn84028821:00280775484:1870101301:0105"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7184,
+   "ocr_real_words": 0.883,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.879,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn84028821:00280775484:1870101301:0106"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5941,
+   "ocr_real_words": 0.775,
+   "ocr_clean": 0.925,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.733,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn84028821:00280775484:1870101301:0107"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028821_18701013_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.433,
+    0.573,
+    0.549,
+    0.755
+   ],
+   "ocr_hint": "TIMOTHY SEED, 7 -' - , 4 00\nFLAX SEEP, -WHITE - 1\nPOTATOES, \" - 00\nHAY-. t ton, . r.ixi\nEGGS, V dot, -\" 2-2\nBUTTER, (in roll) t, lb.\nCHEESE, ' ' 1G\nLARD,i ' - -",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028821_18701013_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.45,
+    0.854,
+    0.562,
+    1
+   ],
+   "ocr_hint": "COUNTRY PRODUCE.\nFeb. 1-1, 'TOtr. U. A J. hCHULElt.\nAdministrator's Sale;\nOn Tuesday, October 18, 1870.\nEight Head of Horses,\nTwo Single Buggieti,\nOne Set of Ha",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

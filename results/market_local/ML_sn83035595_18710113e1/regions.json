@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn83035595_18710113e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11493,
+   "ocr_real_words": 0.903,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.9,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_julian_ver02:data:sn83035595:00296026657:1871011301:0527"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8919,
+   "ocr_real_words": 0.907,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.902,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_julian_ver02:data:sn83035595:00296026657:1871011301:0528"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 10260,
+   "ocr_real_words": 0.912,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.91,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_julian_ver02:data:sn83035595:00296026657:1871011301:0529"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 9058,
+   "ocr_real_words": 0.761,
+   "ocr_clean": 0.921,
+   "ocr_digits": 0.053,
+   "ocr_q": 0.716,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_julian_ver02:data:sn83035595:00296026657:1871011301:0530"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83035595_18710113_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.133,
+    0.018,
+    0.313,
+    0.154
+   ],
+   "ocr_hint": "Mr. Milli kax, editor of the Wash Washington - Wheat, $1,05(31,10.\nington Washington (Fayette Co.) Herald, and a Corn, 4o45c.\nformer resident of this county and",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83035595_18710113_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.746,
+    0.481,
+    0.865,
+    0.654
+   ],
+   "ocr_hint": "Corrected weekly by DonaviN 4 POTWIW\nw nouesau a na tuiau Grocers ana aeairrs tn\nCountry Iroduce.\nFlour, best brands, V bbl\nextra r amuy.\nBuckwheat Flour owt.\nC",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83035595_18710113_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.343,
+    0.532,
+    0.462,
+    0.775
+   ],
+   "ocr_hint": "COUNTRY PRODUCE\nRemember the Place :\nCOUfREY & VELCII, '\nWinter Street, 2 doors west of MyatVs comer.\nS. C. COXI1II. B. R. WELCH.\nX&3. R KT H A It H JAS. 5ALISB",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn85038238_18711221e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11924,
+   "ocr_real_words": 0.904,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.912,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038238:00296028812:1871122101:0299"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6846,
+   "ocr_real_words": 0.925,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.93,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038238:00296028812:1871122101:0300"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 9669,
+   "ocr_real_words": 0.794,
+   "ocr_clean": 0.939,
+   "ocr_digits": 0.06,
+   "ocr_q": 0.762,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038238:00296028812:1871122101:0301"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 11276,
+   "ocr_real_words": 0.853,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.839,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038238:00296028812:1871122101:0302"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038238_18711221_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.475,
+    0.466,
+    0.605,
+    0.653
+   ],
+   "ocr_hint": "Heat, Hams ....4.50 bbl-....4.50 13 to lSc-c'\nRutter 15c.\nEggs ...23r. tloz.\nfjird - . ...... Ge. It\nWheat SI 211\nCorn ... - 10\nO.-tts (new) :i3\nFloi-u (Extra),",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85038238_18711221_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.476,
+    0.696,
+    0.604,
+    0.897
+   ],
+   "ocr_hint": "Philadelphia Live Stock Market.\nPhiladelphia Dec. 18. Beef Cattle.\nAre in demand this week, and prices\nhave advanced. Sales were made of 220\"\nhead as follows: E",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85038238_18711221_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.505,
+    0.11,
+    0.636,
+    0.464
+   ],
+   "ocr_hint": "TtEEl CATTLE. tli.oo r4ll.&0\nHOU3 Live s.mi ( o. i\nDrcst-cd 5.75 fcft 6.50\nSHEEP Live 5.30 r 7.00\nCOTTON Middling UV.ft .20\nFLOt H flood to Choice B.fio ft 7.10",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

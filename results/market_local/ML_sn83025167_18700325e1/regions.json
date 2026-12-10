@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn83025167_18700325e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6926,
+   "ocr_real_words": 0.851,
+   "ocr_clean": 0.943,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.819,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_dragonite_ver01:data:sn83025167:00279529352:1870032501:0505"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5979,
+   "ocr_real_words": 0.768,
+   "ocr_clean": 0.909,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.713,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_dragonite_ver01:data:sn83025167:00279529352:1870032501:0506"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4262,
+   "ocr_real_words": 0.795,
+   "ocr_clean": 0.913,
+   "ocr_digits": 0.061,
+   "ocr_q": 0.741,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_dragonite_ver01:data:sn83025167:00279529352:1870032501:0507"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4582,
+   "ocr_real_words": 0.757,
+   "ocr_clean": 0.915,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.707,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_dragonite_ver01:data:sn83025167:00279529352:1870032501:0508"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83025167_18700325_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.251,
+    0.0,
+    0.459,
+    0.187
+   ],
+   "ocr_hint": "(Corrected weekly by)\ne a e & S e e\nWheat, No. 1 57(u^s 00\ndo No. 2 mgj) oc\ndo Jo. 3 .. 47(5 0 00\nRejected,\nOats\nFlour per Cwt 2 0(Ms0 00\nPork per Cwf, ,..,... ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83025167_18700325_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.505,
+    0.35,
+    0.606,
+    0.44
+   ],
+   "ocr_hint": "PRODUCE",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

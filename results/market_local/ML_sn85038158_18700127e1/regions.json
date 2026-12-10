@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn85038158_18700127e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8484,
+   "ocr_real_words": 0.883,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.871,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283636:1870012701:0079"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8158,
+   "ocr_real_words": 0.874,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.855,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283636:1870012701:0080"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 9145,
+   "ocr_real_words": 0.859,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.062,
+   "ocr_q": 0.835,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283636:1870012701:0081"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6700,
+   "ocr_real_words": 0.815,
+   "ocr_clean": 0.943,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.785,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283636:1870012701:0082"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18700127_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.719,
+    0.181,
+    0.847,
+    0.269
+   ],
+   "ocr_hint": "COUNTRY PRODUCE BOUGHT",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038158_18700127_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.822,
+    0.784,
+    0.985,
+    0.974
+   ],
+   "ocr_hint": "Hay, baled, ton.. m. 15 iaiiat (St\nClover seed, lb. . ll'.o. K'f\nTimothy seed 3 7S.it 4 t\nFiai ; ;.'.;. lis 1 so\nFlour, snrerdne, bbl ; 3 7 V 4 4 su\n' fainilv .",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85038158_18700127_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.822,
+    0.506,
+    0.985,
+    0.645
+   ],
+   "ocr_hint": "HILLSBORO PRICES CURRENT\nFor tbe Week endiuft lrdii4eday, Jau. 26. li70\nbctinci pkicks runcorsTiir PKocuci.\nDealers are feying the M',Mtuf pilces for the varl.\n",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

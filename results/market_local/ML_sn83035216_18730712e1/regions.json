@@ -1,0 +1,138 @@
+{
+ "issue": "ML_sn83035216_18730712e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8029,
+   "ocr_real_words": 0.823,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.061,
+   "ocr_q": 0.809,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_guildenstern_ver01:data:sn83035216:00280775186:1873071201:0956"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6786,
+   "ocr_real_words": 0.562,
+   "ocr_clean": 0.887,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.509,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_guildenstern_ver01:data:sn83035216:00280775186:1873071201:0957"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7676,
+   "ocr_real_words": 0.839,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.831,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_guildenstern_ver01:data:sn83035216:00280775186:1873071201:0958"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6967,
+   "ocr_real_words": 0.704,
+   "ocr_clean": 0.938,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.674,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_guildenstern_ver01:data:sn83035216:00280775186:1873071201:0961"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83035216_18730712_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.689,
+    0.54,
+    0.834,
+    0.643
+   ],
+   "ocr_hint": "THE MARKETS.\nAshtabula Market.\nASHTABULA, July 12th, 1873.\nDealers pay tlie following 1'llci-..\nWheat No, 1 White 1 16 to ISO\nuu Ni. 1 Itcd .... IGutoltiS\nCobs ",
+   "distant_hint": false,
+   "source": "local_override"
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn83035216_18730712_e1_s03",
+    "box": [
+     0.687,
+     0.512,
+     0.838,
+     0.726
+    ],
+    "ocr_hint": "The Chicago produce markets were generally strong,\naro i Tuesday, under a frreater demand. Mcaa pork\nwaa moderately active aed cents higher, closing\nat J 14.M4J",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ],
+  "local_override": [
+   {
+    "page_seq": 3,
+    "box": [
+     0.689,
+     0.54,
+     0.834,
+     0.643
+    ],
+    "ocr_hint": "THE MARKETS.\nAshtabula Market.\nASHTABULA, July 12th, 1873.\nDealers pay tlie following 1'llci-..\nWheat No, 1 White 1 16 to ISO\nuu Ni. 1 Itcd .... IGutoltiS\nCobs "
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
