@@ -1,0 +1,138 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_2018270203_19150107e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.18,
+    0.04,
+    0.31,
+    0.07
+   ],
+   "distant": false,
+   "heading": "NEWS OF THE WEEK",
+   "market_place": "Portland",
+   "date_text": null,
+   "source_text": null,
+   "note": "Short news item.",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "wheat",
+     "grade_text": "red fife",
+     "price_text": "$1.23",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "wheat",
+     "grade_text": "red Russian",
+     "price_text": "$1.23",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Portland",
+    "state": "OR",
+    "lat": 45.5234515,
+    "lon": -122.6762071,
+    "miles": 1220.7,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.45,
+    0.13,
+    0.58,
+    0.15
+   ],
+   "distant": false,
+   "heading": "NEBRASKA STATE NEWS",
+   "market_place": "Hastings",
+   "date_text": "Saturday",
+   "source_text": null,
+   "note": "Short news item.",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "wheat",
+     "grade_text": null,
+     "price_text": "$1.08",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Hastings",
+    "state": "NE",
+    "lat": 40.5861246,
+    "lon": -98.388393,
+    "miles": 56.6,
+    "tier": "regional",
+    "terminal": false,
+    "cls": "distant"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.58,
+    0.88,
+    0.71,
+    0.97
+   ],
+   "distant": true,
+   "heading": "College Steers Sell for 11.5 Cents.",
+   "market_place": "South Omaha",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "South Omaha",
+    "state": "NE",
+    "lat": 41.2105544,
+    "lon": -95.9625144,
+    "miles": 156.5,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "source": "bulk OCR"
+ },
+ "notes": "The Portland and Hastings entries are brief price items within news columns. The South Omaha item is a news story about a record steer sale. Other price mentions (store ads, the railroad article on page 4) are not market reports."
+}
