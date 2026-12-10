@@ -1,0 +1,137 @@
+{
+ "issue": "ML_sn85038158_18770329e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8421,
+   "ocr_real_words": 0.889,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.887,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283612:1877032901:0488"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12339,
+   "ocr_real_words": 0.926,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.94,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283612:1877032901:0489"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 7,
+   "ocr_words": 13440,
+   "ocr_real_words": 0.863,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.846,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283612:1877032901:0490"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 9622,
+   "ocr_real_words": 0.886,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.066,
+   "ocr_q": 0.881,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283612:1877032901:0491"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18770329_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.557,
+    0.551,
+    0.683,
+    0.724
+   ],
+   "ocr_hint": "barley, 64368c ; corn, 66195&C.; oats, 39(958c Mess\npork, new, 114 87. Lard, prime steam, 19 923\n10; kettle, 10c. Cotton, 1111C.\nPHILADELPHIA. Flour Extras, 15 ",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85038158_18770329_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.328,
+    0.639,
+    0.447,
+    0.846
+   ],
+   "ocr_hint": "Dealers are paying the following prices for the\nWheat, Red, bushel, , 1 Sia 1 45\nCorn, s 30\nOats, 8.\"a 4'\nTimothy Seed, bushel 1 76a 1 80\nFlax Seed 1 ona 1 z5\nX",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn85038158_18770329_e1_s03",
+    "box": [
+     0.557,
+     0.386,
+     0.683,
+     0.622
+    ],
+    "ocr_hint": "CINCINNATI Flour Quotations range aa fol follows: -\nf 6 907 10; spring, (6 G0(7 10; exua, tti 30196 75; su superfine, -\n(tai 70; prune to cnoice tea is neia at ",
+    "distant_cities": [
+     "cincinnati"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
