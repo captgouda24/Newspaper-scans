@@ -1,0 +1,149 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84027329_18840529e1",
+ "pages_checked": [
+  2
+ ],
+ "reports": [
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.23,
+    0.85,
+    0.32,
+    0.9
+   ],
+   "distant": false,
+   "heading": "The Markets.",
+   "market_place": "Oskaloosa",
+   "date_text": "RETAIL PRICES",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Butter",
+     "grade_text": null,
+     "price_text": ".12@.15",
+     "per_text": "u",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Eggs",
+     "grade_text": null,
+     "price_text": ".12¼",
+     "per_text": "u",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Potatoes",
+     "grade_text": null,
+     "price_text": ".35",
+     "per_text": "u",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Corn",
+     "grade_text": null,
+     "price_text": ".60",
+     "per_text": "u",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Oats",
+     "grade_text": null,
+     "price_text": ".40",
+     "per_text": "u",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Hay",
+     "grade_text": null,
+     "price_text": "$6.50",
+     "per_text": "u",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Hogs",
+     "grade_text": null,
+     "price_text": "$4.50@5.00",
+     "per_text": "u",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Chickens",
+     "grade_text": "hens",
+     "price_text": "$3.50@4.00",
+     "per_text": "per dozen",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Apples",
+     "grade_text": null,
+     "price_text": "$1.75",
+     "per_text": "u",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Oskaloosa",
+    "state": "IA",
+    "lat": 41.296244,
+    "lon": -92.645022,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.23,
+    0.895,
+    0.32,
+    0.935
+   ],
+   "distant": true,
+   "heading": "CHICAGO",
+   "market_place": "Chicago",
+   "date_text": "May 28, 1884",
+   "source_text": "The Drovers' Journal reports",
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 261.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Retail section label printed as \"RETAIL PRICES\"; the section field above omits it. Butter price reading uncertain (possibly .15¼). Rows with price column cut at the image 3/4 boundary were pieced together from both images."
+}
