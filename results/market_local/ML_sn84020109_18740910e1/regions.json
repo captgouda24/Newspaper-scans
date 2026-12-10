@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn84020109_18740910e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7366,
+   "ocr_real_words": 0.934,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.942,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237280532:1874091001:0272"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8109,
+   "ocr_real_words": 0.925,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.932,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237280532:1874091001:0273"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 6008,
+   "ocr_real_words": 0.88,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.86,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237280532:1874091001:0274"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6250,
+   "ocr_real_words": 0.888,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.87,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237280532:1874091001:0275"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020109_18740910_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.84,
+    0.842,
+    0.973,
+    0.953
+   ],
+   "ocr_hint": "Produce, either In cash or goods..\nBROWNVILLE, XERRASKA\nTiff ii\"!lTTi\"T",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020109_18740910_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.842,
+    0.006,
+    0.978,
+    0.253
+   ],
+   "ocr_hint": "$1.051.06; No. S, $1.1301.15, at elo-\nvator;\nCorn- Firm ; No. 2 rnixedr 2Jd:\nOats Firm; No. 2, mixed, 776'.\nBarIjEy Firm for prime to ohdicdi.\nsales df Iowa at ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

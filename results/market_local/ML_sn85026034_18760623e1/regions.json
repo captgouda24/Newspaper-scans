@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85026034_18760623e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10585,
+   "ocr_real_words": 0.906,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.903,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774996:1876062301:0124"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8917,
+   "ocr_real_words": 0.817,
+   "ocr_clean": 0.944,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.788,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774996:1876062301:0125"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8514,
+   "ocr_real_words": 0.897,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.893,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774996:1876062301:0126"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8064,
+   "ocr_real_words": 0.794,
+   "ocr_clean": 0.932,
+   "ocr_digits": 0.071,
+   "ocr_q": 0.756,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774996:1876062301:0127"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026034_18760623_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.224,
+    0.643,
+    0.344,
+    0.852
+   ],
+   "ocr_hint": "Local Produce Market.\nFINDLAY. O., June 22, 1876.\nEggs, 1(1 cents.\nButter, 12 cents.\nHides, green, tiife-l cents. ....\nHides, dry, N cents.\nCalf, green, 7aS cen",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85026034_18760623_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.54,
+    0.869,
+    0.771,
+    0.995
+   ],
+   "ocr_hint": "Country Produce\nHavin? unrivaled facilities fornanflinv\nB.\nand\nshipping produce, it will be to the in interest -\nterest interest of eouutry merchants hueksti-ra",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

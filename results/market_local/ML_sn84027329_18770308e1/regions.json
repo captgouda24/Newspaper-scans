@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn84027329_18770308e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9665,
+   "ocr_real_words": 0.934,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.944,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528888:1877030801:0448"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 11212,
+   "ocr_real_words": 0.934,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.056,
+   "ocr_q": 0.941,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528888:1877030801:0449"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8425,
+   "ocr_real_words": 0.955,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.967,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528888:1877030801:0450"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7604,
+   "ocr_real_words": 0.916,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.916,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528888:1877030801:0451"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027329_18770308_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.052,
+    0.621,
+    0.17,
+    0.776
+   ],
+   "ocr_hint": "PRODUCE DEALERS.\nE. E. Tucker,\ndealer in\nGrain Live Stock and\nHides. -\nOskaloosa and New Sharon. t\nARCHITECT.\nJ. S. BLAKE,\nARCHITECT. is\nRoom No. 14,3 d Floor, ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027329_18770308_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.649,
+    0.557,
+    0.753,
+    0.742
+   ],
+   "ocr_hint": "WHEAT\u2014SOa7S.\nWHEAT\u2014Milling 81,00.\nSEED WHEAT\u2014SI,6O.\nOATS \u2014white 25\nOATS\u2014Mixed 20.\nCORN\u201433@34\nPOTATOES\u20146O\nONIONS\u2014SO cts.\nRYE\u20143S.\nBARLEY\u20142O.\nCATTLE\u2014Butchers stock",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

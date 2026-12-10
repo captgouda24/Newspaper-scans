@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85038158_18760210e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8070,
+   "ocr_real_words": 0.879,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.875,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283612:1876021001:0245"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11242,
+   "ocr_real_words": 0.936,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.945,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283612:1876021001:0246"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 13069,
+   "ocr_real_words": 0.892,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.892,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283612:1876021001:0247"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10158,
+   "ocr_real_words": 0.876,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.869,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283612:1876021001:0248"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18760210_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.549,
+    0.512,
+    0.671,
+    0.993
+   ],
+   "ocr_hint": "Rve Flour . .- 4 00 (a 5 10\nH heat.. i i, 1U (9 1 s\nRye 86 a 90\nBarley 85 O 1 14\ncorn... 86 644\nOats . 45 a 52\nMess Pork 21 25\nLard... 12 62al2 65\nCattle\nSheep ",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85038158_18760210_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.549,
+    0.458,
+    0.671,
+    0.589
+   ],
+   "ocr_hint": "The Markets.\nPHILADELPHIA WOOL.\nOhio Pennsylvania, and West Virginia fleeces,\ndouble extra and above, 4750c: extra, -I6(g.50c..\nmedium, 0ii,54c; coarse, 4649c.;",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
