@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn87076843_18761124e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 0,
+   "ocr_real_words": 0.0,
+   "ocr_clean": 0.0,
+   "ocr_digits": 0.0,
+   "ocr_q": 0.0,
+   "ocr_band": "no_ocr",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1876112401:0388"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2861,
+   "ocr_real_words": 0.937,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.947,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1876112401:0389"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 3193,
+   "ocr_real_words": 0.904,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.906,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1876112401:0390"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 2707,
+   "ocr_real_words": 0.925,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.939,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1876112401:0391"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18761124_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0,
+    0.435,
+    0.139,
+    0.615
+   ],
+   "ocr_hint": "PERRYSBURG MARKETS.\nCORRECTED WEEKLY BY GILBERT BEACH.\nPERRYSBURG. Nov. 24, 1876.\nW',o,t......9i,ll 20 Floor V bl 0 60(37 00\nC-rn k 10 lb-8 03 0U 30\nIi .helled.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076843_18761124_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.843,
+    0.174,
+    1,
+    0.365
+   ],
+   "ocr_hint": "FLOUR-XJC White $7 00 $7 25\nWHEAT No. 1 Red 1 a 1 SO\nCORN High Mixed. 54 St 55\nOATS No. 1 M O , S5\nKYK NO. 8 55 9 SO\nBARLEY Rtate 75 tt S5\nC11EKSB Choice Factor",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

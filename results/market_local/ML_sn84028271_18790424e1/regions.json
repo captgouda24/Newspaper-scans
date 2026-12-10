@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn84028271_18790424e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9741,
+   "ocr_real_words": 0.89,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.899,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cousteau_ver02:data:sn84028271:00296027340:1879042401:0075"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8084,
+   "ocr_real_words": 0.81,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.797,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cousteau_ver02:data:sn84028271:00296027340:1879042401:0076"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 6,
+   "ocr_words": 7840,
+   "ocr_real_words": 0.875,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.872,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cousteau_ver02:data:sn84028271:00296027340:1879042401:0077"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11255,
+   "ocr_real_words": 0.848,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.841,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cousteau_ver02:data:sn84028271:00296027340:1879042401:0078"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028271_18790424_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.484,
+    0.49,
+    0.61,
+    0.739
+   ],
+   "ocr_hint": "Hogs and sheep, (hds.) .... 10,000\nHorses and cattle, (hds.). . ' 1,710\nWheat, (bu.) i,639\nCorn, oats and seed?, (bu.) 677\nFlour, (bbls.) 160\nTotal of freight f",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028271_18790424_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.594,
+    0.201,
+    0.72,
+    0.394
+   ],
+   "ocr_hint": "CORRECTED WEBKLT BY BALDWIN, LA02T-\nApples, dried. f lb 2V Geese dressed. 9 lb oo\nApples, sreen. V ba..2S Har. V- ton 8 00\nBeeawax. V lb. 23 Hams amoked. 9 lb e",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028271_18790424_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.622,
+    0.038,
+    0.715,
+    0.129
+   ],
+   "ocr_hint": "Dairy Markets.\nLittle Falls, April 21.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

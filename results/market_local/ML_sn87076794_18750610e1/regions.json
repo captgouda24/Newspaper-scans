@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn87076794_18750610e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11830,
+   "ocr_real_words": 0.853,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.843,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775137:1875061001:0439"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 10207,
+   "ocr_real_words": 0.855,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.063,
+   "ocr_q": 0.835,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775137:1875061001:0440"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9704,
+   "ocr_real_words": 0.898,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.899,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775137:1875061001:0443"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9605,
+   "ocr_real_words": 0.797,
+   "ocr_clean": 0.922,
+   "ocr_digits": 0.072,
+   "ocr_q": 0.751,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775137:1875061001:0444"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076794_18750610_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.484,
+    0.326,
+    0.599,
+    0.546
+   ],
+   "ocr_hint": "GRAIN\nBAELBr... i-. l on\nClover 8 iced. per bush , 7 00\nuoe sneuea In\nFlax Seed. I Ml\nOats . 60\nRy , , , 70\nTimothy Sebd, isd 2?\") -a 2 50\nWheat, red Hfi4 1 10 ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076794_18750610_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.484,
+    0.502,
+    0.599,
+    0.75
+   ],
+   "ocr_hint": "GRAIN\nBAELBr... i-. l on\nClover 8 iced. per bush , 7 00\nuoe sneuea In\nFlax Seed. I Ml\nOats . 60\nRy , , , 70\nTimothy Sebd, isd 2?\") -a 2 50\nWheat, red Hfi4 1 10 ",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

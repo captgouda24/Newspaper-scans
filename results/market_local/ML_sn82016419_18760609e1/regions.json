@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn82016419_18760609e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10268,
+   "ocr_real_words": 0.885,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.883,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472979:1876060901:0606"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9085,
+   "ocr_real_words": 0.893,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.895,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472979:1876060901:0607"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 9236,
+   "ocr_real_words": 0.855,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.852,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472979:1876060901:0608"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5464,
+   "ocr_real_words": 0.766,
+   "ocr_clean": 0.935,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.731,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472979:1876060901:0609"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn82016419_18760609_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.339,
+    0.721,
+    0.464,
+    0.932
+   ],
+   "ocr_hint": "In 1875, 1,881 ; of rye, 143.\nNumber acres spring wheat sown in\n1876, 481: of corn. 3.577: of bar\nley, 36; of oats, 1,206; of buckwheat,\n13K; ef Irish potatoes,",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn82016419_18760609_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.345,
+    0.349,
+    0.463,
+    0.463
+   ],
+   "ocr_hint": "tent to market cattle and produce to the\nbest advantage. Our readers who may be\nIn doubt as to what Kansas City firm to\nemploy as commission merchants, had\nbett",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

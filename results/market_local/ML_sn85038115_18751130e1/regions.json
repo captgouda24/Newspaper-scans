@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85038115_18751130e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7820,
+   "ocr_real_words": 0.721,
+   "ocr_clean": 0.911,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.67,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602742A:1875113001:0416"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 8566,
+   "ocr_real_words": 0.869,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.852,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602742A:1875113001:0417"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6697,
+   "ocr_real_words": 0.8,
+   "ocr_clean": 0.927,
+   "ocr_digits": 0.063,
+   "ocr_q": 0.757,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602742A:1875113001:0418"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5353,
+   "ocr_real_words": 0.825,
+   "ocr_clean": 0.946,
+   "ocr_digits": 0.054,
+   "ocr_q": 0.797,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602742A:1875113001:0419"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18751130_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.597,
+    0.232,
+    0.726,
+    0.892
+   ],
+   "ocr_hint": "WQODSFIELDPRODCCK MARKKT\nCOBBFCTRn WRBKLV B t. HOIfFLBB. ' '\nWheat per bushel 1 25\nFlour per barrel. 8 50\nFlour per hundred.... 4,25\nBarley . . 1 .UU Beans 75\nB",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18751130_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.248,
+    0.168,
+    0.376,
+    0.332
+   ],
+   "ocr_hint": "prices paid for, tobacco-un Washir.gton\ncounty tX v'i ku. A J i\npaying five dollars a hundred. The\nquality (f tobacco is good but the crop\nis small. \"\ni .\n' \" \"",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

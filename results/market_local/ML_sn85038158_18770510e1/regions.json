@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85038158_18770510e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11208,
+   "ocr_real_words": 0.912,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.911,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283600:1877051001:0027"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10605,
+   "ocr_real_words": 0.912,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.92,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283600:1877051001:0028"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 6,
+   "ocr_words": 13641,
+   "ocr_real_words": 0.851,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.826,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283600:1877051001:0029"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8293,
+   "ocr_real_words": 0.862,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.064,
+   "ocr_q": 0.845,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283600:1877051001:0030"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18770510_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.549,
+    0.669,
+    0.671,
+    0.99
+   ],
+   "ocr_hint": "15; amber, til 05. Corn, 515c. Kye, No. 2. 9'C.\n2\nprime to choice white, 53($5?c Barley.\nCanada spring, glial l'i; Bute fall, S(75c. Hay.\n1 timothy, 1(V12. Mfss",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85038158_18770510_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.328,
+    0.648,
+    0.45,
+    0.812
+   ],
+   "ocr_hint": "Com Meal, bushel 45\nPotatoes, 90\nSweet Potatoes, bush\nWhite Beans, bushel l\"0a : 50\nDried Apples, tb\n' Peaches\nGreen Apples :aia 40\nFeathers, 1L 40\nButter, , 12",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

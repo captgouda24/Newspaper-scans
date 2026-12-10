@@ -1,0 +1,137 @@
+{
+ "issue": "ML_sn87076843_18720209e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5893,
+   "ocr_real_words": 0.958,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.055,
+   "ocr_q": 0.958,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1872020901:0406"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4328,
+   "ocr_real_words": 0.944,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.955,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1872020901:0407"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 3741,
+   "ocr_real_words": 0.918,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.919,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1872020901:0408"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 2466,
+   "ocr_real_words": 0.887,
+   "ocr_clean": 0.972,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.881,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1872020901:0409"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18720209_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.362,
+    0.608,
+    0.501,
+    0.749
+   ],
+   "ocr_hint": "CORRECTED WEEKLY BY GILBERT BEACH AND\nJAMES P. AVERILL.\nWheafj bu. i :)0-rf 1 4D j Flour V blj6 OMfflT 50\nCorn V I\"\" ths ioV'.-Mc\nliuckwheat Flour MS Clover See",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076843_18720209_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.492,
+    0.761,
+    0.617,
+    0.871
+   ],
+   "ocr_hint": "I'OltK Mesa 18.70 CO 1J.76\nWOOL Tub-washed .60 ( .76\n\" unwashed ao ill) .45\nFLOUR Family. .\nWHEAT Ked ibi (TO 1.63\n(OHN-New .411 60 Al\nOATS .SH 60 .46",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn87076843_18720209_e1_s04",
+    "box": [
+     0.484,
+     0.633,
+     0.616,
+     0.729
+    ],
+    "ocr_hint": "THE MARKETS.\nNEW YORK, February 2, 1872.",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
