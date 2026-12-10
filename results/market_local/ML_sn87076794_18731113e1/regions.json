@@ -1,0 +1,133 @@
+{
+ "issue": "ML_sn87076794_18731113e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12826,
+   "ocr_real_words": 0.787,
+   "ocr_clean": 0.944,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.759,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775137:1873111301:0107"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 11112,
+   "ocr_real_words": 0.852,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.833,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775137:1873111301:0108"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10156,
+   "ocr_real_words": 0.789,
+   "ocr_clean": 0.946,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.762,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775137:1873111301:0109"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5681,
+   "ocr_real_words": 0.82,
+   "ocr_clean": 0.951,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.797,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775137:1873111301:0110"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076794_18731113_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.481,
+    0.317,
+    0.595,
+    0.444
+   ],
+   "ocr_hint": "TIFFIN MARKETS.\nCORRECTED WEEKLY BY BUSINESS MEN.\nApples, dried, per a\nApplks, e\"\" i\nBkbmwax\nOTTBB\nUobm Hial, per lu. JS\nboos, per aox .\nK ruBKH, live k\".\nF ook",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn87076794_18731113_e1_s02",
+    "box": [
+     0.481,
+     0.489,
+     0.595,
+     0.757
+    ],
+    "ocr_hint": "TELEGRAPH MARKETS.\nTELEGRAPH MARKETS. TOLEDO,. OHIO, Nov. 12, '73.\nWHEAT lo better, more doing; extra\nwhite Mich., IIS ; amber Mich-133135 ; sel\nler December, U",
+    "distant_cities": [
+     "toledo"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00358,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   6
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

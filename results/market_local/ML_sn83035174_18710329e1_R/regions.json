@@ -1,0 +1,113 @@
+{
+ "issue": "ML_sn83035174_18710329e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6683,
+   "ocr_real_words": 0.452,
+   "ocr_clean": 0.802,
+   "ocr_digits": 0.094,
+   "ocr_q": 0.371,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn83035174:00296027327:1871032901:0045"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7720,
+   "ocr_real_words": 0.895,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.062,
+   "ocr_q": 0.889,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn83035174:00296027327:1871032901:0046"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5970,
+   "ocr_real_words": 0.891,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.046,
+   "ocr_q": 0.889,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn83035174:00296027327:1871032901:0047"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5621,
+   "ocr_real_words": 0.811,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.797,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn83035174:00296027327:1871032901:0048"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83035174_18710329_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.176,
+    0.118,
+    0.304,
+    0.281
+   ],
+   "ocr_hint": "MEAT MARKETS.\nBatchers, and dealers In fresh Beef, Pork,\nVcaL Mutton. Bologna. Meat market op opposite -\nposite opposite First National Bank, Main Street,\nAshla",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83035174_18710329_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.713,
+    0.162,
+    0.906,
+    0.512
+   ],
+   "ocr_hint": "Flour \" barrel - .7,00\nWheat bushel,... 125 s\nCom bushel 50\nOats i Vushel,- ... 45 D\" 2. ft\nRye \"ft bushel, 70\nBarley bushel, . 75 to 85 31 - O ' '\nButter pound",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00612,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

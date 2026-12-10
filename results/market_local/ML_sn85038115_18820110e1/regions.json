@@ -1,0 +1,132 @@
+{
+ "issue": "ML_sn85038115_18820110e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7449,
+   "ocr_real_words": 0.915,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.923,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602739A:1882011001:0051"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7300,
+   "ocr_real_words": 0.839,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.821,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602739A:1882011001:0052"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6419,
+   "ocr_real_words": 0.828,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.813,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602739A:1882011001:0053"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6295,
+   "ocr_real_words": 0.834,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.071,
+   "ocr_q": 0.818,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602739A:1882011001:0054"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18820110_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.601,
+    0.564,
+    0.724,
+    0.652
+   ],
+   "ocr_hint": "Woodsfield Produce Harlcet\nCOBBBCTBD WBBK.1.T BT V. 8CHVM Ar,BB. JB",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18820110_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.604,
+    0.752,
+    0.824,
+    0.969
+   ],
+   "ocr_hint": "Salt, per barrel... -1 75\nSoap, country..... ; 5\nWood, per cord 3 00\nJan. 9 Crttle 3a4ic -per pound\nSheep 3a4c pet pound. Hogs 4a5 per\npound gross.\nJan 6. Flour",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18820110_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.374,
+    0.11,
+    0.495,
+    0.205
+   ],
+   "ocr_hint": "The latest market quotations ir\nGrain This branch of trade has been",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2,
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00352,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
