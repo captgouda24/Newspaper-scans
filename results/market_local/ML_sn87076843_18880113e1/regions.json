@@ -1,0 +1,70 @@
+{
+ "issue": "ML_sn87076843_18880113e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282735:1888011301:0365"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282735:1888011301:0366"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282735:1888011301:0367"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282735:1888011301:0368"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18880113_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.021,
+    0.858,
+    0.153,
+    0.997
+   ],
+   "ocr_hint": "PEBBYSBURG MARKETS.\n00aU0tIt8Y .L,tINOIUET.\nWht 80c KR MJ\nUnrn V lOOIbatOtQOic (lata 300\ndm boiled 35\"\nDmaiod llouf.- 538c Uya 5'o\nlurktbblJll!J17 OliiTerHoed H",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn87076843_18880113_e1_s04",
+    "box": [
+     0.652,
+     0.719,
+     0.753,
+     0.819
+    ],
+    "ocr_hint": "THE MARKETS.\nNewYouk, Jan 0\nNo 1 White, ti3!,r m",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}

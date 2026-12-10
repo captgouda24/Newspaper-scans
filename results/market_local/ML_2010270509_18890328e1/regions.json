@@ -1,0 +1,86 @@
+{
+ "issue": "ML_2010270509_18890328e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5361,
+   "ocr_real_words": 0.926,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.933,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_americanrobin_ver01:data:2010270509:00517013882:1889032801:1028"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 7610,
+   "ocr_real_words": 0.925,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.923,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_americanrobin_ver01:data:2010270509:00517013882:1889032801:1029"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8461,
+   "ocr_real_words": 0.923,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.926,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_americanrobin_ver01:data:2010270509:00517013882:1889032801:1030"
+  },
+  {
+   "page_seq": 4,
+   "ocr": false,
+   "note": "no OCR in the bulk file",
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_americanrobin_ver01:data:2010270509:00517013882:1889032801:1031"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "2010270509_18890328_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.033,
+    0.139,
+    0.18,
+    0.23
+   ],
+   "ocr_hint": "Hogs are worth $4.00, fat cows $2, and\nsteers $2.2.r> to $3 to-day.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "2010270509_18890328_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.832,
+    0.548,
+    0.983,
+    0.935
+   ],
+   "ocr_hint": "Steers. .$3 00 @ 4 80\nTexas cattle. .1 90 @ 3 10\nCows, bulls and mixed .2 10 @ 3 35\nStockers and feeders.. .1 70 (3 2 90\nHOGS\u2014\nHeavy. . 4 65 @ 4 85\nMixed.. . 4 ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [
+  4
+ ],
+ "source": "bulk OCR"
+}
