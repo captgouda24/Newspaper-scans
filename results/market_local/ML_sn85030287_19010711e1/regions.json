@@ -1,0 +1,107 @@
+{
+ "issue": "ML_sn85030287_19010711e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3566,
+   "ocr_real_words": 0.956,
+   "ocr_clean": 0.995,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.972,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_eisenhower_ver01:data:sn85030287:0021247339A:1901071101:0324"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7108,
+   "ocr_real_words": 0.94,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.943,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_eisenhower_ver01:data:sn85030287:0021247339A:1901071101:0325"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5701,
+   "ocr_real_words": 0.947,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.954,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_eisenhower_ver01:data:sn85030287:0021247339A:1901071101:0326"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6070,
+   "ocr_real_words": 0.927,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.053,
+   "ocr_q": 0.938,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_eisenhower_ver01:data:sn85030287:0021247339A:1901071101:0327"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85030287_19010711_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.707,
+    0.018,
+    0.885,
+    0.171
+   ],
+   "ocr_hint": "COMPLETE MARKET REPORTS Klnc (Jeorfa\nCATTLE Heavy I S K 7 5 71 fate. Not long a:\nHOO-J hoice to heavy 5 83 at B2\nWHEAT No. Shard 60 62\nCORN No t Mixed 4S A\nHAY ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00337,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

@@ -1,0 +1,121 @@
+{
+ "issue": "ML_sn83035083_18870210e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7045,
+   "ocr_real_words": 0.892,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.894,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296026839:1887021001:0029"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6018,
+   "ocr_real_words": 0.918,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.926,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296026839:1887021001:0030"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 5874,
+   "ocr_real_words": 0.905,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.064,
+   "ocr_q": 0.891,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296026839:1887021001:0031"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8107,
+   "ocr_real_words": 0.883,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.875,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296026839:1887021001:0032"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83035083_18870210_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.165,
+    0.097,
+    0.287,
+    0.243
+   ],
+   "ocr_hint": "WHEAT 80t.\nCORN, Ears- 25c\nOATS 32c\nHAY, per ton 410S12\nPOTATOES, per bu 40c\nAITLES 40s50c\nBUTTER, per lb l22o\nLARD 8e\nEG US, per doz 18c\nCHICK EES, pi r lb .li",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83035083_18870210_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.596,
+    0.474,
+    0.722,
+    0.744
+   ],
+   "ocr_hint": "At Bottom Prices.\nC. A. MYERS,\nRavenna, Ohio\nFEED LIST.\nOat Shorts $17.00 per Ton\nOat Dust 8.00 -\nOat Bran 4.00 \"\nSo. 1 Chop 17.00\n'-sEf?? Mea,r 16.00\nBarley Me",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00498,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
