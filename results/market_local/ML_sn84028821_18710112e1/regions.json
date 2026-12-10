@@ -1,0 +1,131 @@
+{
+ "issue": "ML_sn84028821_18710112e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9362,
+   "ocr_real_words": 0.879,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.875,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn84028821:00280775484:1871011201:0160"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6488,
+   "ocr_real_words": 0.893,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.89,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn84028821:00280775484:1871011201:0161"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 6,
+   "ocr_words": 7867,
+   "ocr_real_words": 0.904,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.894,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn84028821:00280775484:1871011201:0162"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5367,
+   "ocr_real_words": 0.855,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.843,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn84028821:00280775484:1871011201:0163"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028821_18710112_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.345,
+    0.281,
+    0.462,
+    0.475
+   ],
+   "ocr_hint": "1,311 hogs; 1 car, 211 sheep.\nHolmesville, 2 cr.rs, 206 hogs.\nFredericksburg, 10 cars, 93Shog3; 2\ncars, 401 sheep; 2 cars cattle.\nApple Creek, 1 car, 202 sheep;",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028821_18710112_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.544,
+    0.292,
+    0.663,
+    0.548
+   ],
+   "ocr_hint": "LARD City rendered, in kegs, . 13c\n' Countrr rendered . 12XO\nS1IOKED MEATS Hams .... 160\n\" Breakfast Bacon 15c\n\" Dried Beef 18c\nDRESSED HOGS Extra nice 7,507,35",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84028821_18710112_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.546,
+    0.061,
+    0.664,
+    0.209
+   ],
+   "ocr_hint": "FLAX SEED, - - - - 1 HO\nWHITE BEAN'S. \" - - - 1 50\nPOTATOES, \" - - - CO\nHAY, W ton, - - - - 6 00\nEGGs.fldOi, - - 25\nBUn'EIL(inrollllb. - - SO\nCHEESE, \" - - - - ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00331,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 2,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

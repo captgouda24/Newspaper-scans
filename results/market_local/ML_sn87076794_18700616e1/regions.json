@@ -1,0 +1,145 @@
+{
+ "issue": "ML_sn87076794_18700616e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12514,
+   "ocr_real_words": 0.862,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.853,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775113:1870061601:0812"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 10826,
+   "ocr_real_words": 0.762,
+   "ocr_clean": 0.919,
+   "ocr_digits": 0.054,
+   "ocr_q": 0.715,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775113:1870061601:0813"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8170,
+   "ocr_real_words": 0.832,
+   "ocr_clean": 0.946,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.804,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775113:1870061601:0814"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5897,
+   "ocr_real_words": 0.854,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.835,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775113:1870061601:0815"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076794_18700616_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.305,
+    0.617,
+    0.419,
+    0.748
+   ],
+   "ocr_hint": "TIFFIN MARKETS.\nCORRECTED WEEKLY BY BUSINESS MEN.\nThere has been a slightjadvance in wheal\nsince our last. During the week considera considerable -\nble consider",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076794_18700616_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.399,
+    0,
+    0.513,
+    0.08
+   ],
+   "ocr_hint": "FOREIGN MARKETS.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn87076794_18700616_e1_s02",
+    "box": [
+     0.399,
+     0.245,
+     0.513,
+     0.384
+    ],
+    "ocr_hint": "Wheat, demand active nt full prices. Ch\ncago$l:ii; Milwaukee Amber No. $1 41; hid\nW iut-r tl 4 store. Corn prices have ml\nvaiufd 2 to 4c il (12 lo 1 Mi. Oats st",
+    "distant_cities": [
+     "chicago",
+     "milwaukee"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.0038,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
