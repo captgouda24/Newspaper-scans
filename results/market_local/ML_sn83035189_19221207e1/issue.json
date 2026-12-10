@@ -1,0 +1,105 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn83035189_19221207e1",
+ "pages_checked": [
+  1
+ ],
+ "reports": [
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.31,
+    0.9,
+    0.434,
+    0.97
+   ],
+   "distant": false,
+   "heading": "TOBACCO MARKETS OPEN",
+   "market_place": "Ripley",
+   "date_text": "Friday",
+   "source_text": "At the opening sale of non-pooled tobacco at the Independent Warehouse at Ripley",
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Tobacco, non-pooled",
+     "grade_text": "floor average on 43,945 pounds",
+     "price_text": "$28.86",
+     "per_text": "per lb",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Tobacco, non-pooled",
+     "grade_text": "crop average, high",
+     "price_text": "$36.58",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Ripley",
+    "state": "OH",
+    "lat": 38.7456277,
+    "lon": -83.8449245,
+    "miles": 16.6,
+    "tier": "nearby",
+    "terminal": false,
+    "cls": "nearby"
+   }
+  },
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.31,
+    0.9,
+    0.434,
+    0.97
+   ],
+   "distant": false,
+   "heading": "TOBACCO MARKETS OPEN",
+   "market_place": "Maysville",
+   "date_text": "Tuesday",
+   "source_text": "At the opening sales at Maysville",
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Tobacco",
+     "grade_text": "Liberty warehouse, 44,385 pounds, average",
+     "price_text": "$28.55",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Tobacco",
+     "grade_text": "Gray's Warehouse, 38,785 pounds, average",
+     "price_text": "$24.85",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Maysville",
+    "state": "KY",
+    "lat": 38.6411854,
+    "lon": -83.744365,
+    "miles": 15.1,
+    "tier": "nearby",
+    "terminal": false,
+    "cls": "nearby"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 3,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 5 store ads (Manchester store, Central Savers, The New Store) are retail ads, so I skipped them. The tobacco averages are the only market reports. The tobacco items give no price unit, so per_text is a guess."
+}
