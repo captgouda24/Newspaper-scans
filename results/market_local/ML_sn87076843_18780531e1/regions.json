@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn87076843_18780531e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3234,
+   "ocr_real_words": 0.884,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.886,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1878053101:0708"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2173,
+   "ocr_real_words": 0.93,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.929,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1878053101:0709"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3303,
+   "ocr_real_words": 0.931,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.067,
+   "ocr_q": 0.943,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1878053101:0710"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 2605,
+   "ocr_real_words": 0.947,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.96,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1878053101:0711"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18780531_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.02,
+    0.385,
+    0.156,
+    0.548
+   ],
+   "ocr_hint": "PERRYSBURG MARKETS.\nPERRYSBURG MARKETS. CORRECTED WEEKLY BY F. R. MILLER & CO.\nPERRYSBURG, May 31. 1878.\nWlnat...'..! 10,31 25 Eirea. ' 7e\nC.rn V 1 00 lua .. 5t",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn87076843_18780531_e1_s04",
+    "box": [
+     0.662,
+     0,
+     0.924,
+     0.261
+    ],
+    "ocr_hint": "THE MARKETS.\nNEW YORK, May 28, 1878.\nFtiOOR RTtra Ohio ti 70 a 8 00\nWHEAT No, 2 Ri Winter... 1 123\nNo. 3 Milwaukee... 1 lH'vi 119\nCortN-Wentern Mined ISO (fS M\n",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}
