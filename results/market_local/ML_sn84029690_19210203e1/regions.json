@@ -1,0 +1,129 @@
+{
+ "issue": "ML_sn84029690_19210203e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_douglas_ver01:data:sn84029690:00212473248:1921020301:0594"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_douglas_ver01:data:sn84029690:00212473248:1921020301:0595"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_douglas_ver01:data:sn84029690:00212473248:1921020301:0596"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_douglas_ver01:data:sn84029690:00212473248:1921020301:0597"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_douglas_ver01:data:sn84029690:00212473248:1921020301:0598"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_douglas_ver01:data:sn84029690:00212473248:1921020301:0599"
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_douglas_ver01:data:sn84029690:00212473248:1921020301:0600"
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_douglas_ver01:data:sn84029690:00212473248:1921020301:0601"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84029690_19210203_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.187,
+    0.043,
+    0.327,
+    0.132
+   ],
+   "ocr_hint": "Quotations of Prevailing Prices of\nFarm Products at Various Center",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84029690_19210203_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.172,
+    0.651,
+    0.313,
+    0.811
+   ],
+   "ocr_hint": "Local markets for exchange of feed\ners and, stockers to avoid unneces\nsary freight and handling charges are\nsuggested as the result of a Kansrs\nlivestock survey",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn84029690_19210203_e1_s02",
+    "box": [
+     0.188,
+     0.226,
+     0.329,
+     0.367
+    ],
+    "ocr_hint": "hog sales down 5c to 40c. with a few\nlight weights showing slight advances.\nJanuary 24 Chicago prices: Hogs, bulk of\nsales. $9-$9.50: medium and good beef\nsteer",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
