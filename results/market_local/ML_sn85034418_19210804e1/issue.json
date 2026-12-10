@@ -1,0 +1,96 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85034418_19210804e1",
+ "pages_checked": [
+  5,
+  6
+ ],
+ "reports": [
+  {
+   "page_seq": 5,
+   "bbox": [
+    0.82,
+    0.6,
+    0.95,
+    0.63
+   ],
+   "distant": false,
+   "heading": "MARKET REPORT",
+   "market_place": null,
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Eggs",
+     "grade_text": null,
+     "price_text": ".30",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Butter",
+     "grade_text": null,
+     "price_text": ".28-34",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Lard",
+     "grade_text": null,
+     "price_text": ".10",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Crestline",
+    "state": "OH",
+    "lat": 40.787338,
+    "lon": -82.738032,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 6,
+   "bbox": [
+    0.43,
+    0.43,
+    0.56,
+    0.95
+   ],
+   "distant": true,
+   "heading": "WEEKLY MARKETGRAM",
+   "market_place": "Chicago",
+   "date_text": "week ended July 30",
+   "source_text": "U. S. Bureau of Markets",
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 265.2,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "The Weekly Marketgram (page 6) is a Washington wire summary, mainly of big exchange markets, so it is noted only. It also quotes Wisconsin primary cheese markets, Atlanta and Memphis. Its hay section runs on past the foot of the column shown."
+}
