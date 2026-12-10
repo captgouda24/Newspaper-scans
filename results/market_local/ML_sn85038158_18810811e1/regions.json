@@ -1,0 +1,127 @@
+{
+ "issue": "ML_sn85038158_18810811e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6014,
+   "ocr_real_words": 0.844,
+   "ocr_clean": 0.94,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.81,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:0028077585A:1881081101:0479"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 10378,
+   "ocr_real_words": 0.814,
+   "ocr_clean": 0.951,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.79,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:0028077585A:1881081101:0480"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10673,
+   "ocr_real_words": 0.864,
+   "ocr_clean": 0.943,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.833,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:0028077585A:1881081101:0481"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10615,
+   "ocr_real_words": 0.778,
+   "ocr_clean": 0.904,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.719,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:0028077585A:1881081101:0482"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18810811_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.738,
+    0.241,
+    0.854,
+    0.509
+   ],
+   "ocr_hint": "BUYING PHICES FOR COUNTRY PRODUCE.\nDealer are paying the following price for the\nvarlou article named :\nWheat, Red, busuei,, 1 1 1\nOa:, , 1.'T..'.1111,.,.1 SO\nT",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038158_18810811_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.74,
+    0.07,
+    0.849,
+    0.172
+   ],
+   "ocr_hint": "Hay, haled, Ion . .J nua 16 &\nClover Seed, lb Ty. S\nTimothy Seed ...111711 I Sua S 7t\nFlax Seed jo\nFlour, upertiue, l,W 4 40 4 ti\nFlour, family jj 10\nButter, pr",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00629,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
