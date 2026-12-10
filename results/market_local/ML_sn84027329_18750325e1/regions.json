@@ -1,0 +1,125 @@
+{
+ "issue": "ML_sn84027329_18750325e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9255,
+   "ocr_real_words": 0.94,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.948,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528876:1875032501:0608"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 10398,
+   "ocr_real_words": 0.954,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.96,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528876:1875032501:0609"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9499,
+   "ocr_real_words": 0.936,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.935,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528876:1875032501:0610"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8626,
+   "ocr_real_words": 0.92,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.062,
+   "ocr_q": 0.925,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528876:1875032501:0611"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027329_18750325_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.75,
+    0.503,
+    0.963,
+    0.804
+   ],
+   "ocr_hint": "Side Room of Downing House. HOME MARKETS.\nin large or small amounts. For particu particulars, - Oskaloosa, March 24, 6 p. m.\nlars, particulars, see\nGeneral Agen",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84027329_18750325_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.849,
+    0.711,
+    0.963,
+    0.827
+   ],
+   "ocr_hint": "higher at 944 April, 98} May. Lard, 13 80\nApril.\nFlour 12,000 4 000\nWheat 53,000 26^000\nCora 33,000 12,000\nOats 22,000 17,000\nRye\nBarley 8,000 1,300",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00519,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   11
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
