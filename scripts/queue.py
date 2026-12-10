@@ -1366,17 +1366,28 @@ def prefer_batches(a):
     v = (getattr(a, "prefer", None) or "").strip()
     if v and os.path.isfile(v):
         v = Path(v).read_text(encoding="utf-8")
-    return frozenset(x for x in re.split(r"[\s,]+", v) if x)
+    return frozenset(x.lstrip("!") for x in re.split(r"[\s,]+", v) if x.lstrip("!"))
+
+
+def prefer_first(a):
+    """The --prefer batches marked "!" (the feeder marks those whose page images are staged on Hugging Face): their
+    issues sort before the other preferred ones."""
+    v = (getattr(a, "prefer", None) or "").strip()
+    if v and os.path.isfile(v):
+        v = Path(v).read_text(encoding="utf-8")
+    return frozenset(x[1:] for x in re.split(r"[\s,]+", v) if x.startswith("!") and len(x) > 1)
 
 
 _PREFER_ROWS = {}
 
 
-def _prefer_rows(src, batches):
-    """The index rows of the given batches, in index order (one scan of the index per process, about 6 s)."""
-    key = (src.get("index"), batches)
+def _prefer_rows(src, batches, first=frozenset()):
+    """The index rows of the given batches, in index order (one scan of the index per process, about 6 s); rows of
+    the `first` batches (prefer_first) before the others, each in index order."""
+    key = (src.get("index"), batches, first)
     if key not in _PREFER_ROWS:
-        _PREFER_ROWS[key] = [r for r in _source_rows(src) if r.get("batch") in batches]
+        rows = [r for r in _source_rows(src) if r.get("batch") in batches]
+        _PREFER_ROWS[key] = sorted(rows, key=lambda r: r.get("batch") not in first) if first else rows
     return _PREFER_ROWS[key]
 
 
@@ -2547,7 +2558,7 @@ def _claim_pool(a, n, wide):
     for name, src in load_sources():
         if src.get("status", "ready") == "ready" and (not a.type or src["type"] == a.type) and calibrated(a.who, src["type"]):
             pc = source_candidates(src, taken, done_ids, wide, chk, not nc, a.who,
-                                   rows=_prefer_rows(src, pref)) if pref else []
+                                   rows=_prefer_rows(src, pref, prefer_first(a))) if pref else []
             seen = {c[0] for c in pc}
             cands += [(name, src, c, True) for c in pc]
             cands += [(name, src, c, False) for c in source_candidates(src, taken, done_ids, wide, chk, not nc, a.who)
@@ -2650,7 +2661,8 @@ def claim_many(a, n):
             f.write_text(json.dumps({"task_id": tid, "type": t["type"], "who": a.who, "claimed_at": now().isoformat(),
                                      "session": session_id(), "main_commit": main_commit()}, indent=1))
             recs.append((t, tid))
-        write_status(max_age=ACTION_STATUS_EVERY)
+        if not getattr(a, "no_status", False):      # --no-status: the feeder's own `status` loop keeps it fresh
+            write_status(max_age=ACTION_STATUS_EVERY)
         if push_change(["claims", "tasks", "STATUS.md", "status.json", "progress.json"],
                        f"queue: {a.who} claims {len(recs)} tasks ({recs[0][1]} ...)"):
             return [{"claimed": tid, "type": t["type"], "params": _task_params_out(t, tid), "est_minutes": t.get("est_minutes"),
@@ -2720,7 +2732,8 @@ def claim_one(a, quiet_empty=False):
         rec = {"task_id": tid, "type": t["type"], "who": a.who, "claimed_at": now().isoformat(),
                "session": session_id(), "main_commit": main_commit()}
         (WT / "claims" / f"{tid}.json").write_text(json.dumps(rec, indent=1))
-        write_status(max_age=ACTION_STATUS_EVERY)
+        if not getattr(a, "no_status", False):
+            write_status(max_age=ACTION_STATUS_EVERY)
         if push_change(["claims", "tasks", "STATUS.md", "status.json", "progress.json"], f"queue: {a.who} claims {tid}"):
             instr = ROOT / "work" / "types" / f"{t['type']}.md"
             params = _task_params_out(t, tid)
@@ -2881,7 +2894,8 @@ def cmd_release(a):
         if len(a.id) == 1 and skipped:
             sys.exit(f"Nothing released: {skipped[0]}.")
         return
-    write_status(max_age=ACTION_STATUS_EVERY)
+    if not getattr(a, "no_status", False):
+        write_status(max_age=ACTION_STATUS_EVERY)
     what = done_ids[0] if len(done_ids) == 1 else f"{len(done_ids)} issues"
     if push_change(["claims", "released", "wip", "STATUS.md", "status.json", "progress.json"], f"queue: {a.who} releases {what}"):
         for tid in done_ids:
@@ -3058,6 +3072,9 @@ if __name__ == "__main__":
             q.add_argument("--prefer", default=None,
                            help="LoC batch names (comma separated, or a file of them): claim issues of these batches "
                                 "first (with --batch), then the usual order")
+            q.add_argument("--no-status", action="store_true",
+                           help="do not rebuild the status summaries (STATUS.md, status.json) with this claim: a "
+                                "running feeder refreshes them itself every minute (`status`), off its claims' path")
             q.add_argument("--no-rereads", action="store_true",
                            help="claim no second readings (<id>_R): the feeder asks for this while its Haiku screen fails")
             q.add_argument("--unattended", action="store_true",
@@ -3068,6 +3085,7 @@ if __name__ == "__main__":
         if name == "release":
             q.add_argument("--id", required=True, nargs="+", help="one or more task ids (released in one commit)")
             q.add_argument("--notes", default="")
+            q.add_argument("--no-status", action="store_true", help="do not rebuild the status summaries (as claim)")
         if name == "checkpoint":
             q.add_argument("--id", required=True)
             q.add_argument("--results", required=True)

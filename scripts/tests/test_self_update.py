@@ -253,6 +253,7 @@ import feeder
 feeder.meter = lambda: None
 feeder.pace = lambda s, lim: s.update(pace_note="stub", width=1)
 feeder.fill = lambda *a, **k: (time.sleep(1), 0)[1]
+feeder.claim_tasks = lambda *a, **k: (time.sleep(1), 0)[1]
 feeder.submit_empties = lambda *a, **k: False
 feeder.submit_readings = lambda *a, **k: False
 feeder.release_many = lambda who, items, notes, tries=6: []

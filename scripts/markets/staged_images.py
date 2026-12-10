@@ -10,9 +10,13 @@ None whenever the page is not staged (only market pages are), the shard is not (
 cannot be reached: the caller then fetches the page from LoC as before. The manifests (small) are looked up per batch,
 waited for at most TIMEOUT seconds (Hugging Face downloads need host us.aws.cdn.hf.co, which some machines block;
 pattern of feeder.py _bulk_download), and looked up again after RETRY (shards keep being added; a failed lookup keeps
-what was found before). The tar (0.1-2.5 GB) then
-downloads in a background thread into the Hugging Face cache; until it is complete pages come from LoC. Pages are read
-straight out of the tar (an index of member offsets per shard), nothing is extracted. MARKET_STAGED_IMAGES=0 turns it off.
+what was found before).
+Pages are read with one HTTP range request each out of the shard's tar on Hugging Face (2026-12-10): the member
+offsets follow from the manifest (pack() in bulk_images.py writes manifest.jsonl, then the pages in manifest order,
+each page's "bytes" given), and the tar header in front of each page is checked against its name and size. Before,
+the whole tar (0.1-2.5 GB) was downloaded for the first page wanted: a profiling run downloaded 5.9 GB in 4 minutes
+for 2 pages, and the disk guard stopped claims. A tar already in the Hugging Face cache is read locally. The last
+pages read are kept in memory (the screen and the zooms of a page read it once). MARKET_STAGED_IMAGES=0 turns it off.
 """
 import io, json, os, sys, tarfile, threading, time
 sys.path.append(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))  # appended: scripts/queue.py must not shadow Python's queue
@@ -28,7 +32,12 @@ ON = os.environ.get("MARKET_STAGED_IMAGES", "1") != "0"
 _LOCK = threading.Lock()
 _LOCKS = {}             # batch -> lock: threads wait only for their own batch
 _BATCH = {}             # batch -> (time looked up, {(lccn, date, edition, page_seq): (shard, file)} or None)
-_TAR = {}               # shard -> {"path": tar path, "index": {file: (offset, size)}} once downloaded; {} while downloading
+_SHARD = {}             # shard -> {"man": manifest bytes length, "pages": [(file, bytes)] in tar order, "H": header size}
+_MEM = {}               # file -> JPEG bytes of the pages read last (at most MEM_PAGES)
+MEM_PAGES = int(os.environ.get("MARKET_STAGED_MEM_PAGES", "24"))
+# full-size pages decoded at once by this process (haiku_screen.native_page, prefetch_zooms._native): ~40 MB each
+DECODE = threading.Semaphore(int(os.environ.get("MARKET_NATIVE_DECODES", "6")))
+RANGE_TIMEOUT = float(os.environ.get("MARKET_STAGED_RANGE_TIMEOUT", "60"))
 
 
 def _dl(name):
@@ -47,9 +56,13 @@ def _manifests(batch):
                 f = _dl(shard + ".manifest.jsonl")
             except Exception:
                 continue        # no such shard (or no access): the other may still exist
-            for m in map(json.loads, open(f, encoding="utf-8")):
+            raw = open(f, "rb").read()
+            order = []
+            for m in map(json.loads, raw.decode("utf-8").splitlines()):
                 for p in m["pages"]:
                     pages[(m["lccn"], m["date"], int(m.get("edition") or 1), int(p["page_seq"]))] = (shard, p["file"])
+                    order.append((p["file"], p.get("bytes")))
+            _SHARD[shard] = {"man": len(raw), "pages": order, "H": None}
         box["pages"] = pages or None
     t = threading.Thread(target=get, daemon=True)
     t.start(); t.join(TIMEOUT)
@@ -59,18 +72,86 @@ def _manifests(batch):
     return box.get("pages")
 
 
-def _fetch_tar(shard):
-    """Download the shard's tar (background thread) and index its members."""
+def _cached_tar(shard):
+    """The shard's tar if it is already in the local Hugging Face cache (never downloads it), else None."""
     try:
-        t0 = time.time()
-        path = _dl(shard + ".tar")
-        loc_rate.stat("hf_tar", shard=shard, s=round(time.time() - t0, 1), mb=round(os.path.getsize(path) / 1e6, 1))
-        with tarfile.open(path) as t:
-            index = {m.name: (m.offset_data, m.size) for m in t.getmembers() if m.isfile()}
-        _TAR[shard] = {"path": path, "index": index}
-    except Exception as e:
-        print(f"staged images: {shard}.tar not available ({e}); pages come from LoC", file=sys.stderr)
-        _TAR.pop(shard, None)       # tried again at the next batch lookup
+        from huggingface_hub import try_to_load_from_cache
+        p = try_to_load_from_cache(REPO, PREFIX + shard + ".tar", repo_type="dataset")
+        return p if isinstance(p, str) and os.path.exists(p) else None
+    except Exception:
+        return None
+
+
+def _range(shard, start, n):
+    """n bytes of the shard's tar from offset start: from a cached tar, else one HTTP range request to Hugging Face."""
+    path = _cached_tar(shard)
+    if path:
+        with open(path, "rb") as f:
+            f.seek(start)
+            return f.read(n)
+    from huggingface_hub import hf_hub_url, get_session
+    t0 = time.time()
+    r = get_session().get(hf_hub_url(REPO, PREFIX + shard + ".tar", repo_type="dataset"),
+                          headers={"Range": f"bytes={start}-{start + n - 1}"}, follow_redirects=True,
+                          timeout=RANGE_TIMEOUT)
+    loc_rate.stat("hf_range", shard=shard, kb=round(n / 1024), s=round(time.time() - t0, 2), code=r.status_code)
+    if r.status_code != 206 or len(r.content) != n:
+        raise OSError(f"range request answered {r.status_code} with {len(r.content)} bytes")
+    return r.content
+
+
+def _header_ok(h, name, size):
+    """True if h is the ustar header of member `name` with `size` bytes."""
+    try:
+        return h[:100].split(b"\0")[0].decode() == name and int(h[124:136].split(b"\0")[0].strip() or b"0", 8) == size
+    except Exception:
+        return False
+
+
+def _member(shard, name):
+    """(offset of the member's data, size) in the shard's tar, from the manifest; None if the manifest lacks sizes."""
+    sh = _SHARD.get(shard)
+    if not sh or sh.get("bad") or any(b is None for _, b in sh["pages"]):
+        return None
+    H = sh["H"] or 1536         # Python's default (PAX) tar: a 1024-byte pax header + the 512-byte ustar header
+    off = H + -(-sh["man"] // 512) * 512
+    for f, b in sh["pages"]:
+        off += H
+        if f == name:
+            return off, b
+        off += -(-b // 512) * 512
+    return None
+
+
+def _read_page(shard, name):
+    """The page's JPEG bytes out of the shard's tar (checked against its tar header), or None."""
+    if name in _MEM:
+        return _MEM[name]
+    data = None
+    m = _member(shard, name)
+    if m:
+        for H in ([_SHARD[shard]["H"]] if _SHARD[shard]["H"] else [1536, 512]):
+            _SHARD[shard]["H"] = H
+            off, size = _member(shard, name)
+            blk = _range(shard, off - 512, size + 512)
+            if _header_ok(blk[:512], name, size):
+                data = blk[512:]
+                break
+            _SHARD[shard]["H"] = None        # another layout: try the next
+        if data is None:
+            _SHARD[shard]["bad"] = True      # neither layout: this shard's pages come from LoC
+    else:
+        path = _cached_tar(shard)       # a manifest without page sizes: only a tar already here is read
+        if path:
+            with tarfile.open(path) as t:
+                f = t.extractfile(name)
+                data = f.read() if f else None
+    if data is not None:
+        with _LOCK:
+            _MEM[name] = data
+            while len(_MEM) > MEM_PAGES:
+                _MEM.pop(next(iter(_MEM)))
+    return data
 
 
 def page_image(page):
@@ -90,23 +171,17 @@ def page_image(page):
             loc_rate.stat("staged", hit=False, why="not staged" if pages else "no manifest")
             return None
         shard, name = hit
-        if shard not in _TAR:
-            _TAR[shard] = {}
-            threading.Thread(target=_fetch_tar, args=(shard,), daemon=True).start()
-        tar = _TAR[shard]
-    if name not in (tar.get("index") or {}):
-        loc_rate.stat("staged", hit=False, why="tar downloading")
-        return None
-    off, size = tar["index"][name]
     try:
+        data = _read_page(shard, name)
+        if data is None:
+            loc_rate.stat("staged", hit=False, why="not readable")
+            return None
         from PIL import Image
         Image.MAX_IMAGE_PIXELS = None
-        with open(tar["path"], "rb") as f:
-            f.seek(off)
-            im = Image.open(io.BytesIO(f.read(size)))
-            im.load()
+        im = Image.open(io.BytesIO(data))
+        im.load()
         loc_rate.stat("staged", hit=True)
         return im
-    except Exception:
+    except Exception as e:
+        loc_rate.stat("staged", hit=False, why=f"{type(e).__name__}"[:40])
         return None
-

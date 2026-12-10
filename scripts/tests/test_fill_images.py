@@ -180,8 +180,9 @@ def test_staged_fill_shard():
         return SI.page_image(p)
     with tempfile.TemporaryDirectory() as td:
         d = Path(td)
-        SI._BATCH.clear(); SI._TAR.clear(); SI._LOCKS.clear()
+        SI._BATCH.clear(); SI._SHARD.clear(); SI._MEM.clear(); SI._LOCKS.clear()
         SI._dl = lambda name: (str(d / name) if (d / name).exists() else (_ for _ in ()).throw(FileNotFoundError(name)))
+        SI._cached_tar = lambda shard: str(d / f"{shard}.tar") if (d / f"{shard}.tar").exists() else None
         shard(d, "bb_ver01.fill4", 3)
         assert wait_img(pg(3)).size == (300, 400), "page of a .fill4 shard"
         assert SI.page_image(pg(5)) is None

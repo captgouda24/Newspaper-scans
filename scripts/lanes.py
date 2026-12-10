@@ -572,6 +572,7 @@ SPRINT_MIN_SPAN = int(os.environ.get("LANES_SPRINT_MIN_SPAN", "1200"))  # meter 
 SPRINT_AUTO_HOURS = float(os.environ.get("LANES_SPRINT_AUTO_HOURS", "24"))  # --auto sprints this close to the reset
 SPRINT_SCREEN_CALLS = int(os.environ.get("LANES_SPRINT_SCREEN_CALLS", "24"))   # the feeder's Haiku processes
 SPRINT_FILLERS = int(os.environ.get("LANES_SPRINT_FILLERS", "3"))    # the feeder's claim+pre-locate rounds at once
+SPRINT_PRE_POOL = int(os.environ.get("LANES_SPRINT_PRE_POOL", "32"))   # issues the feeder prepares at once
 SCREEN_MB = 160           # one `claude -p --model haiku` screen process (measured RSS ~145 MB)
 
 
@@ -641,6 +642,7 @@ def sprint_feeder_env():
     calls = SPRINT_SCREEN_CALLS if avail is None or avail >= MIN_FREE_MB + 2 * SPRINT_SCREEN_CALLS * SCREEN_MB else 12
     e.setdefault("MARKET_SCREEN_CALLS", str(calls))
     e.setdefault("MARKET_FILLERS", str(SPRINT_FILLERS))
+    e.setdefault("MARKET_PRE_POOL", str(SPRINT_PRE_POOL))
     return e
 
 
@@ -809,7 +811,7 @@ def main():
         to a lane that was ended, or whose release failed before. Returns the number not released."""
         st = feeder_state(qwho(a))
         if not (st.get("ready") or st.get("handed") or st.get("unreleased") or st.get("submit_pending")
-                or st.get("empties_pending")):    # (release-left also submits finished issues still waiting)
+                or st.get("empties_pending") or st.get("preparing")):    # (release-left also submits finished issues still waiting)
             return 0
         try:
             r = subprocess.run([PY, str(FEEDER), "release-left", "--who", qwho(a), "--why", why], cwd=ROOT,

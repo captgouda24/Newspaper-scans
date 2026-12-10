@@ -10,7 +10,7 @@ with out="tsv" (Claude lanes) for the compact WORKDIR/issue.tsv (scripts/markets
 threads) and scripts/models/market_local_test.py. If any fetch fails, prefetch() returns None and the issue is read
 the old way (the reader fetches its own zooms).
 """
-import math, importlib.util, io, json, os, re, shutil, subprocess, sys
+import collections, math, importlib.util, io, json, os, re, shutil, subprocess, sys
 from pathlib import Path
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import compact_tsv  # noqa: E402  the compact (TSV) output Claude readers write
@@ -86,29 +86,79 @@ def _tiles():
 def _staged(page, box, pages):
     """A zoom (box) or the overview (box None) made from the page staged on Hugging Face as fetch_page_tiles.py makes
     it from LoC: same pixel size, ticks or grid, file name. Returns its path, or None (not staged: fetch from LoC)."""
-    im = staged_images.page_image(page)
-    if im is None:
-        return None
     from PIL import Image
-    F = _tiles()
+    im, scale = staged_images.page_image(page), staged_images.SCALE
     pdir = os.path.join(pages, page["page_id"])
+    if im is None:      # the page at full size, fetched once for its screen (haiku_screen.native_page)
+        im, scale = _native(os.path.join(pdir, "native.jpg")), 1.0
+        if im is None:
+            return None
+    F = _tiles()
     os.makedirs(pdir, exist_ok=True)
     if box is None:
+        im = im.copy()      # (a cached full-size page stays whole)
         im.thumbnail((F.OVERVIEW_PX, F.OVERVIEW_PX), Image.LANCZOS)
         b = io.BytesIO(); im.convert("RGB").save(b, "JPEG", quality=90)
         path = os.path.join(pdir, "overview.jpg")
         return path if F.overview(None, path, b.getvalue()) else None
     x0, y0, x1, y1 = box
-    crop = im.crop((round(x0 * im.width), round(y0 * im.height), round(x1 * im.width), round(y1 * im.height)))
+    if scale == 1.0:    # as LoC's image server cuts a pct: box: from ceil(x0 * W), int(width * W) + 1 pixels wide
+        # (measured 2026-12-10 against LoC's own crops: the same pixels, PSNR ~40 dB, i.e. JPEG noise only)
+        cx, cy = math.ceil(x0 * im.width - 1e-9), math.ceil(y0 * im.height - 1e-9)
+        crop = im.crop((cx, cy, min(im.width, cx + int((x1 - x0) * im.width) + 1),
+                        min(im.height, cy + int((y1 - y0) * im.height) + 1)))
+    else:
+        crop = im.crop((round(x0 * im.width), round(y0 * im.height), round(x1 * im.width), round(y1 * im.height)))
     # LoC sends the box at full size, capped at MAX_PX on the long side; the staged page has SCALE of full size, so
     # below the cap this upsamples by 1/SCALE and _shrink() takes it back to the staged resolution
-    f = min(1.0, F.MAX_PX * staged_images.SCALE / max(crop.size)) / staged_images.SCALE
-    crop = crop.resize((max(1, round(crop.width * f)), max(1, round(crop.height * f))), Image.LANCZOS)
+    f = min(1.0, F.MAX_PX * scale / max(crop.size)) / scale
+    if scale == 1.0:    # LoC's "!2000,2000": each side scaled and truncated (1016 x 2856 -> 711 x 1999)
+        if f < 1.0:
+            crop = crop.resize((max(1, int(crop.width * f)), max(1, int(crop.height * f))), Image.LANCZOS)
+    else:
+        crop = crop.resize((max(1, round(crop.width * f)), max(1, round(crop.height * f))), Image.LANCZOS)
     n = max([int(x[4:-4]) for x in os.listdir(pdir) if re.fullmatch(r"zoom\d+\.jpg", x)], default=0) + 1
     path = os.path.join(pdir, f"zoom{n}.jpg")
     crop.convert("RGB").save(path, quality=90)
     F.annotate(path, box)
     return path
+
+
+_NAT = {}            # native.jpg path -> its decoded image (the few last; several zooms are cut from one page)
+_NAT_LOCK = __import__("threading").Lock()
+
+
+def _native(path):
+    """The page at full size (haiku_screen.native_page) as a grayscale image, or None if not fetched."""
+    if not os.path.exists(path):
+        return None
+    with _NAT_LOCK:
+        if path in _NAT:
+            return _NAT[path]
+    try:
+        from PIL import Image
+        Image.MAX_IMAGE_PIXELS = None
+        with staged_images.DECODE, Image.open(path) as im:
+            im = im.convert("L")
+    except Exception:
+        return None
+    with _NAT_LOCK:
+        _NAT[path] = im
+        while len(_NAT) > 4:
+            _NAT.pop(next(iter(_NAT)))
+    return im
+
+
+def drop_native(W):
+    """Delete the full-size pages of an issue once its zooms are cut (3-8 MB each) and forget them."""
+    import glob
+    for p in glob.glob(os.path.join(W, "pages", "*", "native.jpg")):
+        with _NAT_LOCK:
+            _NAT.pop(p, None)
+        try:
+            os.remove(p)
+        except OSError:
+            pass
 
 
 BRIDGE_GAP = 0.08     # two zooms of one page, one above the other and sharing most of their width, with a gap up to
@@ -222,7 +272,7 @@ def fetch_box(page, page_id, box, P, pages):
     import time
     t0 = time.time()
     zp = _staged(page, box, pages) if page else None
-    src = "staged"
+    src = "local"       # staged on Hugging Face, or cut from the page fetched at full size for the screen
     if not zp:
         src = "loc"
         line = _run(["--zoom", page_id, *map(str, box), str(P), pages])
@@ -233,6 +283,34 @@ def fetch_box(page, page_id, box, P, pages):
         return None
     _shrink(zp)
     return os.path.abspath(zp)
+
+
+def _natives(prm, reg, zplan, pages):
+    """Fetch at full size, once, every page that would otherwise cost LoC two requests or more here (its zooms, its
+    overview, and the info.json in front of them): e.g. a page the Haiku screen flagged without OCR regions (4
+    quarter zooms + an overview + 2 info.json = 7 requests). Its zooms are then cut locally (_staged). One request
+    instead; pages staged on Hugging Face or fetched already (screen) are left alone."""
+    try:
+        import haiku_screen
+        if not haiku_screen.NATIVE:
+            return
+        need = collections.Counter(r["page_id"] for r in zplan)
+        by_seq = {p["page_seq"]: p for p in prm["pages"]}
+        for seq in reg.get("pages_without_ocr") or []:
+            if seq in by_seq:
+                need[by_seq[seq]["page_id"]] += 2       # the overview (and its own info.json)
+        by_id = {p["page_id"]: p for p in prm["pages"]}
+        for pid, n in need.items():
+            pg = by_id.get(pid)
+            if not pg or n + 1 < 2 or os.path.exists(os.path.join(pages, pid, "native.jpg")):
+                continue
+            if os.path.exists(os.path.join(pages, pid, "service.json")) and n < 2:
+                continue        # one zoom of a page whose service is known: one request either way
+            if staged_images.page_image(pg) is not None:
+                continue
+            haiku_screen.native_page(pg, pages)
+    except Exception:
+        pass                    # the zooms are fetched from LoC one by one, as before
 
 
 def prefetch(P, W):
@@ -255,7 +333,9 @@ def prefetch(P, W):
         shutil.copy(os.path.join(W, "_issues.json"), pages)     # the issue lookup prelocate made: no second loc.gov call
     out = []
     by_id = {p["page_id"]: p for p in prm["pages"]}
-    for r in plan(reg.get("regions") or []):
+    zplan = plan(reg.get("regions") or [])
+    _natives(prm, reg, zplan, pages)
+    for r in zplan:
         box = r["box"]
         zp = fetch_box(by_id.get(r["page_id"]), r["page_id"], box, P, pages)
         if not zp:
@@ -269,7 +349,7 @@ def prefetch(P, W):
             return None
         ov = os.path.join(pages, pid, "overview.jpg")
         import time
-        t0, src = time.time(), "cached" if os.path.exists(ov) else "staged"
+        t0, src = time.time(), "cached" if os.path.exists(ov) else "local"
         if not (os.path.exists(ov) or _staged(by_id[pid], None, pages)):
             src = "loc"
             _run(["--overview-only", "--only", pid, str(P), pages])

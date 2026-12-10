@@ -53,8 +53,11 @@ WEEK_STOP_PCT = 97.0
 CLAIM_TIMEOUT = float(os.environ.get("MARKET_CLAIM_TIMEOUT", "1200"))   # seconds; see fill()
 CLAIM_CHUNK = int(os.environ.get("MARKET_CLAIM_CHUNK", "48"))     # issues per claim (24 until claims picked from a
 # wide, front-weighted window, 2026-12-08: a bigger batch no longer means more collisions): one push however many
-PRE_PARALLEL = int(os.environ.get("MARKET_PRE_PARALLEL", "12"))  # issues pre-located at once (the shared loc.gov
+PRE_PARALLEL = int(os.environ.get("MARKET_PRE_PARALLEL", "12"))  # issues pre-located at once by `solo` (the shared loc.gov
 # limiter, scripts/loc_rate.py, sets the real pace: more threads only stop one slow issue from holding up the rest)
+PRE_POOL = int(os.environ.get("MARKET_PRE_POOL", "24"))   # issues a background `run` pre-locates at once (Feed)
+FIRST_CHUNK = int(os.environ.get("MARKET_FIRST_CHUNK", "8"))   # a run's first claim: small, so the first issue is
+# ready in about a minute, not after the claim of a whole chunk (the claim's time grows with its size)
 FILLERS = int(os.environ.get("MARKET_FILLERS", "2"))   # claim+pre-locate rounds running at once: the next batch is
 # claimed and pre-located while the last one finishes, instead of readers waiting through every claim push
 # (2026-12-08: one round at a time fed 24 Claude lanes about 1 issue a minute on a busy queue)
@@ -312,7 +315,7 @@ def release_many(who, items, notes, tries=6):
     """Release claims in one queue commit, retrying on push contention. Returns the items still not released."""
     ids = [it["task_id"] for it in items]
     for n in range(tries):
-        r = q("release", "--who", who, "--id", *ids, "--notes", notes)
+        r = q("release", "--who", who, "--id", *ids, "--notes", notes, *(("--no-status",) if _STATUS_LOOP else ()))
         if r.returncode == 0 or "Nothing released:" in (r.stdout or "") + (r.stderr or ""):
             return []         # (an id no longer claimed by this person is skipped: nothing left to release)
         time.sleep(min(120, 15 * (n + 1)))
@@ -590,10 +593,15 @@ def cmd_run(a):
     import signal
     signal.signal(signal.SIGINT, on_int)
     last_pace = time.time()
-    pre_times = []
     no_work_since = None
-    fills, pause_until = [], 0.0
+    fills, pause_until, claims_made, claiming = [], 0.0, 0, {}
     fill_ex = concurrent.futures.ThreadPoolExecutor(max(1, FILLERS))
+    feed = Feed(a.who, a.notes, d)
+    _STATUS_LOOP.append(True)
+    left = (load(d) or {}).get("preparing") or []
+    if left:        # claimed by a run that ended before preparing them (still ours): prepare them now
+        log(d, f"preparing {len(left)} issues claimed by the last run")
+        feed.add(left)
     status_ex, status_job, last_status = concurrent.futures.ThreadPoolExecutor(1), None, 0.0
     disk_ex, disk_job, last_disk, low_disk = concurrent.futures.ThreadPoolExecutor(1), None, 0.0, False
     while True:
@@ -659,9 +667,18 @@ def cmd_run(a):
                 with locked(d):
                     s = load(d); s["stopping"] = True; s["pace_note"] = why + ": stopping"; save(d, s)
                 log(d, why + ": stopping (unread issues are released; readers finish their issue)")
-        if s["stopping"] and any(not f.done() for f in fills):
-            time.sleep(5)       # a round still pre-locating adds its issues to `ready`: release them with the rest
+        if s["stopping"]:
+            # issues claimed but not started yet go back at once; those being prepared finish (they go to `ready` or
+            # the empties) and are released with the rest
+            gone = feed.cancel_pending()
+            if gone:
+                with locked(d):
+                    s = load(d); s["unreleased"] = s.get("unreleased", []) + gone; save(d, s)
+        if s["stopping"] and (any(not f.done() for f in fills) or feed.inflight()):
+            time.sleep(5)       # a claim still running, or issues still pre-locating: release them with the rest
             continue
+        if s["stopping"] and feed.to_release:
+            feed.flush_releases(force=True)
         if s["stopping"]:
             # take the unread issues out of `ready` under the lock first, so `next` cannot hand one of them to a reader
             # while it is being released (that released issues readers were working on, which were then read twice)
@@ -695,6 +712,7 @@ def cmd_run(a):
             continue
         for f in [f for f in fills if f.done()]:
             fills.remove(f)
+            claiming.pop(f, None)
             try:
                 got = f.result()
             except Exception as e:
@@ -717,14 +735,24 @@ def cmd_run(a):
             if w and w != s["width"]:          # lanes.py --auto changed how many lanes may run
                 with locked(d):
                     s = load(d); s["width"] = w; s["pace_note"] = f"width {w} (scripts/lanes.py --auto)"; save(d, s)
+        feed.flush_releases()
+        feed.book()
         lookahead = max(4, 2 * s["width"], LOOKAHEAD)
-        if len(s["ready"]) >= lookahead:
+        # issues ready plus those still being prepared: claims no longer wait for a round's preparation to end
+        pending = len(s["ready"]) + feed.inflight() + sum(claiming.values())
+        if pending >= lookahead:
             if s.get("empties_pending") and not fills:
                 submit_readings(a.who, d)
-            time.sleep(10)
+            time.sleep(2)
             continue
         if len(fills) < FILLERS and time.time() >= pause_until and not low_disk:
-            fills.append(fill_ex.submit(fill, a.who, a.notes, d, pre_times))
+            # the first claim is small (FIRST_CHUNK) so the first issue is ready within about a minute; later ones
+            # claim what the lookahead lacks (at least FIRST_CHUNK, at most CLAIM_CHUNK: one commit each)
+            n = FIRST_CHUNK if not claims_made else min(CLAIM_CHUNK, max(FIRST_CHUNK, lookahead - pending))
+            f = fill_ex.submit(claim_into, feed, n)
+            fills.append(f)
+            claiming[f] = n
+            claims_made += 1
         time.sleep(2)
 
 
@@ -776,7 +804,7 @@ def _bulk_download(batch):
 # limit of about 15 issue lookups a minute (scripts/loc_rate.py) applies only to issues not prepared yet.
 BULK_HF = os.environ.get("MARKET_BULK_HF", "1") != "0"
 BULK_LIST_EVERY = float(os.environ.get("MARKET_BULK_LIST_EVERY", "900"))
-_HF_LIST = {"at": 0.0, "batches": frozenset()}
+_HF_LIST = {"at": 0.0, "batches": frozenset(), "staged": frozenset()}
 
 
 def hf_bulk_batches():
@@ -795,6 +823,10 @@ def hf_bulk_batches():
             fs = HfApi().list_repo_files(BULK_REPO, repo_type="dataset")
             box["b"] = frozenset(f.rsplit("/", 1)[1].removesuffix(".jsonl.gz") for f in fs
                                  if f.startswith("market_local/bulk_regions/") and f.endswith(".jsonl.gz"))
+            # batches with page images staged (staged_images.py): their market pages need no LoC image request
+            box["s"] = frozenset(f.rsplit("/", 1)[1].split(".")[0] for f in fs
+                                 if f.startswith(staged_images_prefix()) and f.endswith(".manifest.jsonl")
+                                 and "/_partial/" not in f)
         except Exception:
             pass
     t = __import__("threading").Thread(target=get, daemon=True)
@@ -802,11 +834,15 @@ def hf_bulk_batches():
     if "b" in box:
         with _BULK_LOCK:
             new = box["b"] - _HF_LIST["batches"]
-            _HF_LIST["batches"] = box["b"]
+            _HF_LIST["batches"], _HF_LIST["staged"] = box["b"], box.get("s", frozenset())
             for b in new:                     # newly prepared: look it up again now, not after BULK_RETRY
                 if _BULK.get(b, (0, None))[1] is None:
                     _BULK.pop(b, None)
     return _HF_LIST["batches"]
+
+
+def staged_images_prefix():
+    return prefetch_zooms.staged_images.PREFIX
 
 
 def bulk_record(tid, batch):
@@ -960,12 +996,16 @@ def screen_filter(tid, reg, P, W):
         if foreign:     # skip the keyword screen: no OCR regions; every page stays a candidate until Haiku rules it out
             base = {**reg, "regions": [], "pages_without_ocr": seqs,
                     "keyword_screen": {"skipped": "foreign-language paper", "ocr_regions": len(reg.get("regions") or [])}}
-        scr = haiku_screen.screen_issue(P, W, pages=up)
+        # pages whose zooms will likely be needed (OCR regions; pages without OCR: their overview) are fetched once
+        # at full size, and their screen views and zooms are cut from that one image (haiku_screen.native_page)
+        nat = {r["page_seq"] for r in reg.get("regions") or []} | (set() if foreign else
+                                                                    set(reg.get("pages_without_ocr") or []))
+        scr = haiku_screen.screen_issue(P, W, pages=up, native=nat)
         stage = "all pages"
         if up:
             stage = "usual pages"
             if not _has_local(scr, up):     # nothing on the usual pages: screen every other page before calling it empty
-                scr = haiku_screen.screen_issue(P, W, pages=None)
+                scr = haiku_screen.screen_issue(P, W, pages=None, native=nat)
                 stage = "usual pages, then all pages"
         out = haiku_screen.merge(base, scr, prm, audit=audit)
         if stage == "usual pages":          # local report confirmed on a usual page: the unscreened pages are dropped
@@ -987,9 +1027,11 @@ def prefer_file(d):
     names |= hf_bulk_batches()
     if not names:
         return None
+    # staged batches (page images on Hugging Face) first: "!" marks them for claim --prefer (queue.py prefer_batches)
+    staged = _HF_LIST["staged"] & names
     f = d / "prefer_batches.txt"
     tmp = d / f"prefer_batches.{os.getpid()}.{__import__('threading').get_ident()}.tmp"
-    tmp.write_text("\n".join(sorted(names)) + "\n", encoding="utf-8")
+    tmp.write_text("\n".join(sorted("!" + b for b in staged) + sorted(names - staged)) + "\n", encoding="utf-8")
     tmp.replace(f)
     return f
 
@@ -1019,10 +1061,12 @@ def screen_health(d, hs):
         log(d, msg)
 
 
-def fill(who, notes, d, pre_times, chunk=CLAIM_CHUNK):
-    """Claim `chunk` issues (one commit), pre-locate them from the OCR, finish the empty ones (one commit) and
-    add the flagged ones to the ready list. Returns the number claimed (0: no market_local work open).
-    Issues of batches already pre-located from bulk OCR are claimed first (claim --prefer)."""
+_STATUS_LOOP = []      # set by cmd_run: its status loop rebuilds the summaries, claims and releases need not
+
+
+def claim_tasks(who, d, chunk):
+    """Claim `chunk` issues (one commit). Returns the claimed tasks, 0 (no market_local work open) or -1 (retry).
+    Issues of batches already pre-located from bulk OCR or staged on Hugging Face are claimed first (claim --prefer)."""
     pf = prefer_file(d)
     # timeout: a claim waits for the machine's queue lock (another fill round's claim, up to QUEUE_CLAIM_SECONDS) before
     # its own 420 s start; killing it at 600 s cut queued claims off mid-git (2026-12-08 report)
@@ -1030,8 +1074,11 @@ def fill(who, notes, d, pre_times, chunk=CLAIM_CHUNK):
     # on the OCR alone (queue.py reopened_hits), and here they would get the same OCR-only verdict again
     nrr = ("--no-rereads",) if _SCREEN_RUN["fails"] >= SCREEN_ALARM else ()
     t_claim = time.time()
+    # --no-status: a background run refreshes the summaries itself every minute (status_job in cmd_run), so a claim
+    # does not rebuild them on its way (a rebuild reads every task, claim and done file: about 30 s on a busy queue)
+    nst = ("--no-status",) if _STATUS_LOOP else ()
     r = q("claim", "--who", who, "--type", "market_local", "--batch", str(chunk), *(("--prefer", str(pf)) if pf else ()),
-          *nrr, timeout=CLAIM_TIMEOUT)
+          *nrr, *nst, timeout=CLAIM_TIMEOUT)
     stat("claim", s=round(time.time() - t_claim, 1), asked=chunk, rc=r.returncode,
          got=len(re.findall(r'"claimed":', r.stdout or "")))
     for line in (r.stderr or "").splitlines():
@@ -1051,129 +1098,282 @@ def fill(who, notes, d, pre_times, chunk=CLAIM_CHUNK):
             return 0
         log(d, f"claim got nothing (push contention or a network error?), retrying: {(r.stdout + r.stderr).strip()[-200:]}")
         return -1
-    empties, give_back = [], []
+    return tasks
 
-    def pre(t):
-        t0 = time.time()
-        threading.current_thread().prep_tag = t["claimed"]     # profiling: LoC requests are counted per issue
-        st = Stages(t["claimed"])
-        P, W = t["params"]["params_file"], t["params"]["workdir"]
-        try:
-            prm = json.load(open(P, encoding="utf-8"))
-            with st("bulk"):
-                rec = bulk_record(t["claimed"].removesuffix("_R"), prm["pages"][0].get("batch", ""))
-        except Exception:
-            rec = None
-        if rec:      # pre-located from the bulk OCR: no loc.gov request at all; zooms use the IIIF address directly
-            # Bulk OCR files from most batches carry a producer's internal path in the ALTO <fileName>, which makes an
-            # IIIF address that 404s (e.g. "...:data::mnt:...:ocr:0605"). Use only well-formed addresses; otherwise
-            # the page keeps its own address from the index and is resolved as usual. Files made that way are repaired
-            # by scripts/markets/fix_bulk_iiif.py (rerun it when new ones arrive); bulk_prelocate.py now writes good ones.
-            bases = {pg["page_seq"]: pg.get("iiif_base") for pg in rec["pages"] if GOOD_IIIF.search(pg.get("iiif_base") or "")}
-            for pg in prm["pages"]:
-                if bases.get(pg["page_seq"]):
-                    pg["iiif_base"], pg["resolve"] = bases[pg["page_seq"]], False
-            json.dump(prm, open(P, "w", encoding="utf-8"), indent=1)
-            os.makedirs(os.path.join(W, "out"), exist_ok=True)
-            json.dump({"issue": t["claimed"], "pages": rec["pages"], "regions": rec["regions"],
-                       "pages_without_ocr": rec["pages_without_ocr"], "source": "bulk OCR"},
-                      open(os.path.join(W, "regions.json"), "w", encoding="utf-8"), indent=1)
-            out = os.path.join(W, "out", "issue.json")
-            if not os.path.exists(out):
-                json.dump({"schema": compact_tsv.SCHEMA, "issue": t["claimed"], "pages_checked": [], "reports": [],
-                           "screen": {"regions": len(rec["regions"]), "pages_without_ocr": rec["pages_without_ocr"],
-                                      "source": "bulk OCR"}, "notes": None}, open(out, "w", encoding="utf-8"), indent=1)
-            pr = subprocess.CompletedProcess([], 0, "bulk", "")
+
+def pre_one(t):
+    """Pre-locate one claimed issue: bulk or live OCR, filters, Haiku screen, zooms. Returns (t, pr, seconds, zooms)."""
+    t0 = time.time()
+    threading.current_thread().prep_tag = t["claimed"]     # profiling: LoC requests are counted per issue
+    st = Stages(t["claimed"])
+    P, W = t["params"]["params_file"], t["params"]["workdir"]
+    try:
+        prm = json.load(open(P, encoding="utf-8"))
+        with st("bulk"):
+            rec = bulk_record(t["claimed"].removesuffix("_R"), prm["pages"][0].get("batch", ""))
+    except Exception:
+        rec = None
+    if rec:      # pre-located from the bulk OCR: no loc.gov request at all; zooms use the IIIF address directly
+        # Bulk OCR files from most batches carry a producer's internal path in the ALTO <fileName>, which makes an
+        # IIIF address that 404s (e.g. "...:data::mnt:...:ocr:0605"). Use only well-formed addresses; otherwise
+        # the page keeps its own address from the index and is resolved as usual. Files made that way are repaired
+        # by scripts/markets/fix_bulk_iiif.py (rerun it when new ones arrive); bulk_prelocate.py now writes good ones.
+        bases = {pg["page_seq"]: pg.get("iiif_base") for pg in rec["pages"] if GOOD_IIIF.search(pg.get("iiif_base") or "")}
+        for pg in prm["pages"]:
+            if bases.get(pg["page_seq"]):
+                pg["iiif_base"], pg["resolve"] = bases[pg["page_seq"]], False
+        json.dump(prm, open(P, "w", encoding="utf-8"), indent=1)
+        os.makedirs(os.path.join(W, "out"), exist_ok=True)
+        json.dump({"issue": t["claimed"], "pages": rec["pages"], "regions": rec["regions"],
+                   "pages_without_ocr": rec["pages_without_ocr"], "source": "bulk OCR"},
+                  open(os.path.join(W, "regions.json"), "w", encoding="utf-8"), indent=1)
+        out = os.path.join(W, "out", "issue.json")
+        if not os.path.exists(out):
+            json.dump({"schema": compact_tsv.SCHEMA, "issue": t["claimed"], "pages_checked": [], "reports": [],
+                       "screen": {"regions": len(rec["regions"]), "pages_without_ocr": rec["pages_without_ocr"],
+                                  "source": "bulk OCR"}, "notes": None}, open(out, "w", encoding="utf-8"), indent=1)
+        pr = subprocess.CompletedProcess([], 0, "bulk", "")
+    else:
+        with st("live_ocr"):
+            pr = subprocess.run([sys.executable, "-I", str(ROOT / "scripts/markets/prelocate.py"), P, W],
+                                capture_output=True, text=True, encoding="utf-8", errors="replace",
+                                env=dict(os.environ, LOC_RATE_TAG=t["claimed"]))
+    zooms = None
+    if pr.returncode == 0:
+        with st("filters"):
+            reg = page_filter(t["claimed"], json.load(open(os.path.join(W, "regions.json"), encoding="utf-8")))
+            reg = spot_filter(t["claimed"], reg, json.load(open(P, encoding="utf-8")))
+            reg = distant_filter(t["claimed"], reg, json.load(open(P, encoding="utf-8")), W)
+        with st("screen"):
+            reg = screen_filter(t["claimed"], reg, P, W)
+        json.dump(reg, open(os.path.join(W, "regions.json"), "w", encoding="utf-8"), indent=1)
+        if reg["regions"] or reg.get("pages_without_ocr"):
+            # every zoom the reader needs, fetched now at no model cost; None: the reader fetches its own
+            with st("zooms"):
+                try:
+                    zooms = prefetch_zooms.prefetch(P, W)
+                except Exception:
+                    zooms = None
+    prefetch_zooms.drop_native(W)       # the full-size pages, once their screen views and zooms are cut
+    try:
+        st.done(source="bulk" if rec else "live", ok=pr.returncode == 0, zooms=len(zooms or []),
+                flagged=bool(pr.returncode == 0 and (reg["regions"] or reg.get("pages_without_ocr"))),
+                pages=len(prm["pages"]))
+    except Exception:
+        pass
+    return t, pr, time.time() - t0, zooms
+
+
+def after_one(d, notes, t, pr, zooms):
+    """What becomes of a pre-located issue: ("ready", None, cost) once added to the ready list; ("empty", done-many
+    entry, cost) for an issue with nothing to read; ("release", why, cost) for one to give back. cost: its Haiku
+    screen's USD."""
+    tid, P, W = t["claimed"], t["params"]["params_file"], t["params"]["workdir"]
+    if pr.returncode != 0:
+        log(d, f"prelocate failed for {tid}; releasing: {pr.stderr.strip()[-300:]}")
+        return "release", "prelocate failed", 0.0
+    reg = json.load(open(os.path.join(W, "regions.json"), encoding="utf-8"))     # page_filter already applied in pre()
+    scost = (reg.get("haiku_screen") or {}).get("cost_usd") or 0.0
+    screen_health(d, reg.get("haiku_screen"))
+    if reg["regions"] or reg.get("pages_without_ocr"):
+        if zooms is None:
+            log(d, f"zoom pre-fetch failed for {tid}: its reader fetches its own zooms")
+        with locked(d):
+            s = load(d)
+            s["ready"].append({"task_id": tid, "params_file": P, "workdir": W, "regions": len(reg["regions"]),
+                               "ready_at": round(time.time(), 1),
+                               "pages_without_ocr": reg.get("pages_without_ocr") or [],
+                               "zooms": [{k: z[k] for k in ("path", "page_seq", "page_id", "box", "kind")}
+                                         for z in zooms] if zooms else None})
+            save(d, s)
+        return "ready", None, scost
+    else:
+        out = os.path.join(W, "out")
+        shutil.copy(os.path.join(W, "regions.json"), out)
+        v = subprocess.run([sys.executable, "-I", str(ROOT / "scripts/markets/validate_local.py"), P, out],
+                           capture_output=True, text=True, encoding="utf-8", errors="replace")
+        hs = reg.get("haiku_screen")
+        if hs and hs.get("failed") and not hs.get("screened") and tid.endswith("_R"):
+            # a second reading whose screen failed on every page would repeat an OCR-only verdict: give it back
+            log(d, f"{tid}: Haiku screen failed on every page ({hs.get('fail_reason')}); a re-read is not finished "
+                   f"on the OCR alone: releasing")
+            return "release", "haiku screen failed: re-read released", scost
+        if v.returncode == 0:
+            why = (f"0 regions after the Haiku screen ({len(hs['screened'])} pages screened"
+                   f"{', all pages' if hs.get('all_pages') else ''}, ${hs['cost_usd']})"
+                   if hs else "0 regions") + ": nothing to read (feeder)"
+            if hs and hs.get("failed"):
+                # the screen failed on some or all pages: this empty verdict rests on the OCR alone there (as
+                # before the screen existed); say so, with why (2026-12-09: unseen for a day on some machines)
+                why += (f"; OCR ONLY on {len(hs['failed'])} pages: Haiku screen failed "
+                        f"({hs.get('fail_reason') or 'no reason recorded'})")
+            return "empty", {"id": tid, "results": out, "items": 0, "tokens": 0,
+                             "notes": why + (f"; {notes}" if notes else "")}, scost
         else:
-            with st("live_ocr"):
-                pr = subprocess.run([sys.executable, "-I", str(ROOT / "scripts/markets/prelocate.py"), P, W],
-                                    capture_output=True, text=True, encoding="utf-8", errors="replace",
-                                    env=dict(os.environ, LOC_RATE_TAG=t["claimed"]))
-        zooms = None
-        if pr.returncode == 0:
-            with st("filters"):
-                reg = page_filter(t["claimed"], json.load(open(os.path.join(W, "regions.json"), encoding="utf-8")))
-                reg = spot_filter(t["claimed"], reg, json.load(open(P, encoding="utf-8")))
-                reg = distant_filter(t["claimed"], reg, json.load(open(P, encoding="utf-8")), W)
-            with st("screen"):
-                reg = screen_filter(t["claimed"], reg, P, W)
-            json.dump(reg, open(os.path.join(W, "regions.json"), "w", encoding="utf-8"), indent=1)
-            if reg["regions"] or reg.get("pages_without_ocr"):
-                # every zoom the reader needs, fetched now at no model cost; None: the reader fetches its own
-                with st("zooms"):
-                    try:
-                        zooms = prefetch_zooms.prefetch(P, W)
-                    except Exception:
-                        zooms = None
-        try:
-            st.done(source="bulk" if rec else "live", ok=pr.returncode == 0, zooms=len(zooms or []),
-                    flagged=bool(pr.returncode == 0 and (reg["regions"] or reg.get("pages_without_ocr"))),
-                    pages=len(prm["pages"]))
-        except Exception:
-            pass
-        return t, pr, time.time() - t0, zooms
+            log(d, f"validate failed for empty {tid}; releasing")
+            return "release", "validate failed", scost
 
+
+def queue_empty(d, entry):
+    """Add an issue with nothing to read to the next done-many commit (the run loop submits them: submit_readings)."""
+    with locked(d):
+        s = load(d) or {}
+        s["empties_pending"] = s.get("empties_pending", []) + [{**entry, "at": entry.get("at", time.time())}]
+        save(d, s)
+
+
+class Feed:
+    """The background `run`'s preparation, issue by issue (2026-12-10). Claims add their issues to one pool of
+    PRE_POOL pre-locate workers and return at once; each issue goes to the ready list (or the empties' next done-many
+    commit) the moment it is prepared. Before this, a claim round held its slot until its last issue was prepared
+    (a slow Haiku screen kept a round open for minutes), the next claim waited for a free round, and the pool of each
+    round ran down to its last few issues: the feeder had nothing ready 60% of the time with 32 lanes."""
+
+    def __init__(self, who, notes, d, workers=None):
+        self.who, self.notes, self.d = who, notes, d
+        self.workers = workers or PRE_POOL
+        self.ex = concurrent.futures.ThreadPoolExecutor(self.workers)
+        self.rel_ex = concurrent.futures.ThreadPoolExecutor(1)      # release commits off the run loop
+        self.rel_job = None
+        self.lock = threading.Lock()
+        self.jobs = {}              # task id -> (future, task) while queued or being prepared
+        self.to_release = []        # (item, why, since)
+        self.recent = collections.deque(maxlen=60)     # (seconds, flagged) of the last issues prepared
+        self.scost = 0.0
+
+    def inflight(self):
+        with self.lock:
+            return len(self.jobs)
+
+    def add(self, tasks):
+        # kept in the state too ("preparing"): if this process dies (lanes.py ends a feeder that does not stop in
+        # time), release-left gives them back and the next run prepares them again (they are still claimed)
+        with locked(self.d):
+            s = load(self.d)
+            have = {x["claimed"] for x in s.get("preparing", [])}
+            s["preparing"] = s.get("preparing", []) + [{"claimed": t["claimed"], "params": t["params"]}
+                                                       for t in tasks if t["claimed"] not in have]
+            save(self.d, s)
+        with self.lock:
+            for t in tasks:
+                self.jobs[t["claimed"]] = (self.ex.submit(self._one, t), t)
+
+    def _forget(self, tids):
+        with locked(self.d):
+            s = load(self.d)
+            s["preparing"] = [x for x in s.get("preparing", []) if x["claimed"] not in tids]
+            save(self.d, s)
+
+    def _one(self, t):
+        kind = None
+        try:
+            t, pr, secs, zooms = pre_one(t)
+            kind, x, c = after_one(self.d, self.notes, t, pr, zooms)
+        except Exception as e:
+            log(self.d, f"pre-locate crashed ({type(e).__name__}: {e}); its issue stays claimed until the claim expires")
+        finally:
+            with self.lock:
+                self.jobs.pop(t["claimed"], None)
+            self._forget({t["claimed"]})
+        if kind is None:
+            return
+        if kind == "empty":
+            queue_empty(self.d, x)
+        elif kind == "release":
+            with self.lock:
+                self.to_release.append(({"task_id": t["claimed"]}, x, time.time()))
+        with self.lock:
+            self.scost += c
+            self.recent.append((secs, kind == "ready"))
+
+    def cancel_pending(self):
+        """Take back the issues not started yet (stopping): returns them, for release."""
+        out = []
+        with self.lock:
+            for tid, (fut, t) in list(self.jobs.items()):
+                if fut.cancel():
+                    out.append({"task_id": tid})
+                    del self.jobs[tid]
+        if out:
+            self._forget({x["task_id"] for x in out})
+        return out
+
+    def flush_releases(self, force=False):
+        """Release the issues given back (one commit per reason), in the background unless force; waits 60 s to
+        gather several into one commit."""
+        if self.rel_job is not None and not self.rel_job.done():
+            if not force:
+                return
+            self.rel_job.result()
+        with self.lock:
+            if not self.to_release or (not force and time.time() - min(x[2] for x in self.to_release) < 60):
+                return
+            rel, self.to_release = self.to_release, []
+
+        def go():
+            for why in dict.fromkeys(w for _, w, _ in rel):
+                left = release_many(self.who, [it for it, w, _ in rel if w == why], why)
+                if left:
+                    with self.lock:
+                        self.to_release += [(it, why, time.time()) for it in left]
+        self.rel_job = self.rel_ex.submit(go)
+        if force:
+            self.rel_job.result()
+
+    def book(self):
+        """Screen cost and the flagged-issue rate (pace()'s feed cap) into the state."""
+        with self.lock:
+            c, self.scost = self.scost, 0.0
+            rec = list(self.recent)
+        if not rec and not c:
+            return
+        with locked(self.d):
+            s = load(self.d)
+            s["screen_cost_usd"] = round(s.get("screen_cost_usd", 0.0) + c, 4)
+            if rec:
+                per_issue = sum(x[0] for x in rec) / len(rec) / self.workers    # wall seconds per issue, pool full
+                fr = sum(1 for x in rec if x[1]) / len(rec) * 60.0 / max(per_issue, 1.0)
+                s["flag_rate"] = round(0.7 * s.get("flag_rate", fr) + 0.3 * fr, 2)
+            save(self.d, s)
+
+
+def claim_into(feed, chunk):
+    """One claim for the streaming feed: its issues go to the pre-locate pool at once. Returns the number claimed
+    (0: no work open, -1: retry)."""
+    tasks = claim_tasks(feed.who, feed.d, chunk)
+    if not isinstance(tasks, list):
+        return tasks
+    feed.add(tasks)
+    log(feed.d, f"claimed {len(tasks)}: pre-locating {feed.inflight()} issues")
+    return len(tasks)
+
+
+def fill(who, notes, d, pre_times, chunk=CLAIM_CHUNK):
+    """Claim `chunk` issues (one commit), pre-locate them from the OCR, finish the empty ones (one commit) and
+    add the flagged ones to the ready list. Returns the number claimed (0: no market_local work open).
+    Used by `solo`; a background `run` streams issues through Feed instead (claims and pre-locating overlap)."""
+    tasks = claim_tasks(who, d, chunk)
+    if not isinstance(tasks, list):
+        return tasks
+    empties, to_release, scost = [], [], 0.0
     # several issues at once: the shared limiter (scripts/loc_rate.py) keeps the whole machine under loc.gov's limits
     t_batch = time.time()
-    # each issue goes to "ready" the moment its own pre-locate ends: one slow issue (Haiku p90 ~390 s) no longer holds
-    # back the whole claim chunk while readers sit idle
-    scost = 0.0
-    to_release = []     # (item, why): released together after the round
+    # each issue goes to "ready" the moment its own pre-locate ends
     ex = concurrent.futures.ThreadPoolExecutor(PRE_PARALLEL)
-    for fut in concurrent.futures.as_completed([ex.submit(pre, t) for t in tasks]):
+    for fut in concurrent.futures.as_completed([ex.submit(pre_one, t) for t in tasks]):
         try:
             t, pr, _, zooms = fut.result()
+            kind, x, c = after_one(d, notes, t, pr, zooms)
         except Exception as e:
             log(d, f"pre-locate crashed ({type(e).__name__}: {e}); its issue stays claimed until the claim expires")
             continue
-        tid, P, W = t["claimed"], t["params"]["params_file"], t["params"]["workdir"]
-        if pr.returncode != 0:
-            log(d, f"prelocate failed for {tid}; releasing: {pr.stderr.strip()[-300:]}")
-            to_release.append(({"task_id": tid}, "prelocate failed"))
-            continue
-        reg = json.load(open(os.path.join(W, "regions.json"), encoding="utf-8"))     # page_filter already applied in pre()
-        scost += (reg.get("haiku_screen") or {}).get("cost_usd") or 0.0
-        screen_health(d, reg.get("haiku_screen"))
-        if reg["regions"] or reg.get("pages_without_ocr"):
-            if zooms is None:
-                log(d, f"zoom pre-fetch failed for {tid}: its reader fetches its own zooms")
-            with locked(d):
-                s = load(d)
-                s["ready"].append({"task_id": tid, "params_file": P, "workdir": W, "regions": len(reg["regions"]),
-                                   "ready_at": round(time.time(), 1),
-                                   "pages_without_ocr": reg.get("pages_without_ocr") or [],
-                                   "zooms": [{k: z[k] for k in ("path", "page_seq", "page_id", "box", "kind")}
-                                             for z in zooms] if zooms else None})
-                save(d, s)
-        else:
-            out = os.path.join(W, "out")
-            shutil.copy(os.path.join(W, "regions.json"), out)
-            v = subprocess.run([sys.executable, "-I", str(ROOT / "scripts/markets/validate_local.py"), P, out],
-                               capture_output=True, text=True, encoding="utf-8", errors="replace")
-            hs = reg.get("haiku_screen")
-            if hs and hs.get("failed") and not hs.get("screened") and tid.endswith("_R"):
-                # a second reading whose screen failed on every page would repeat an OCR-only verdict: give it back
-                log(d, f"{tid}: Haiku screen failed on every page ({hs.get('fail_reason')}); a re-read is not finished "
-                       f"on the OCR alone: releasing")
-                give_back.append(t)
-                continue
-            if v.returncode == 0:
-                why = (f"0 regions after the Haiku screen ({len(hs['screened'])} pages screened"
-                       f"{', all pages' if hs.get('all_pages') else ''}, ${hs['cost_usd']})"
-                       if hs else "0 regions") + ": nothing to read (feeder)"
-                if hs and hs.get("failed"):
-                    # the screen failed on some or all pages: this empty verdict rests on the OCR alone there (as
-                    # before the screen existed); say so, with why (2026-12-09: unseen for a day on some machines)
-                    why += (f"; OCR ONLY on {len(hs['failed'])} pages: Haiku screen failed "
-                            f"({hs.get('fail_reason') or 'no reason recorded'})")
-                empties.append({"id": tid, "results": out, "items": 0, "tokens": 0,
-                                "notes": why + (f"; {notes}" if notes else "")})
-            else:
-                log(d, f"validate failed for empty {tid}; releasing")
-                to_release.append(({"task_id": tid}, "validate failed"))
+        scost += c
+        if kind == "empty":
+            empties.append(x)
+        elif kind == "release":
+            to_release.append(({"task_id": t["claimed"]}, x))
     ex.shutdown()
     # one release commit per reason for the whole round (each used to be a queue command, lock wait and push of its own)
-    to_release += [({"task_id": t["claimed"]}, "haiku screen failed: re-read released") for t in give_back]
     for why in dict.fromkeys(w for _, w in to_release):
         release_many(who, [it for it, w in to_release if w == why], why)
     pre_times.append((time.time() - t_batch) / max(len(tasks), 1)); del pre_times[:-30]
@@ -1181,7 +1381,7 @@ def fill(who, notes, d, pre_times, chunk=CLAIM_CHUNK):
     with locked(d):
         s = load(d)
         s["screen_cost_usd"] = round(s.get("screen_cost_usd", 0.0) + scost, 4)
-        flagged = len(tasks) - len(empties) - len(give_back)
+        flagged = len(tasks) - len(empties) - len(to_release)
         per_issue = sum(pre_times) / max(len(pre_times), 1)
         # flagged issues produced per minute by the feed (smoothed)
         fr = (flagged / max(len(tasks), 1)) * (60.0 / max(per_issue, 1.0))
@@ -1538,11 +1738,12 @@ def release_left(who, why, tries=6):
         if not s:
             return 0, []
         seen, items = set(), []
-        for it in s.get("unreleased", []) + s.get("ready", []) + list(s.get("handed", {}).values()):
+        for it in s.get("unreleased", []) + s.get("ready", []) + list(s.get("handed", {}).values()) + \
+                [{"task_id": x["claimed"]} for x in s.get("preparing", [])]:
             if it["task_id"] not in seen:
                 seen.add(it["task_id"])
                 items.append({k: v for k, v in it.items() if k not in ("at", "tok0")})
-        s["ready"], s["handed"], s["unreleased"] = [], {}, []
+        s["ready"], s["handed"], s["unreleased"], s["preparing"] = [], {}, [], []
         if not s.get("solo"):
             s["stopping"] = True
         save(d, s)

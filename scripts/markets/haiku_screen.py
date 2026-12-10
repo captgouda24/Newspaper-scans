@@ -105,9 +105,48 @@ def cut_views(page_im, paths):
     return paths
 
 
-def page_views(page, pages_dir):
+NATIVE = os.environ.get("MARKET_NATIVE_PAGES", "1") != "0"
+
+
+def native_page(page, pages_dir):
+    """The page at full size, fetched once (one LoC request) into pages_dir/<page_id>/native.jpg, for a page whose
+    zooms will likely be needed (it has OCR regions): its screen views and its zooms are then cut from this one image
+    (prefetch_zooms) instead of a screen request, an info.json request and one request per zoom (2026-12-10, measured
+    ~16 image requests an issue; LoC's image service allows 120 a minute here). Writes service.json too, so a zoom a
+    reader fetches itself needs no info.json. Returns the path, or None (then the page is fetched as before)."""
+    p = os.path.join(pages_dir, page["page_id"], "native.jpg")
+    if os.path.exists(p):
+        return p
+    F = _fetcher()
+    with _FLOCK:
+        base, _ = F.page_service(page, pages_dir)
+    if not base:
+        return None
+    svc, b = base, F.get(f"{base}/full/full/0/default.jpg", tries=3)
+    if b is None:           # reissued batch version: resolve the service, then try once more
+        svc, _, _ = F.resolve_service(base)
+        b = F.get(f"{svc}/full/full/0/default.jpg", tries=3) if svc else None
+    if b is None:
+        return None
+    try:
+        from PIL import Image
+        Image.MAX_IMAGE_PIXELS = None
+        size = Image.open(__import__("io").BytesIO(b)).size
+    except Exception:
+        return None
+    os.makedirs(os.path.dirname(p), exist_ok=True)
+    open(p + ".part", "wb").write(b)
+    os.replace(p + ".part", p)
+    sp = os.path.join(os.path.dirname(p), "service.json")
+    if not os.path.exists(sp):
+        json.dump({"page_id": page["page_id"], "service": svc, "native_size": list(size), "note": ""}, open(sp, "w"))
+    return p
+
+
+def page_views(page, pages_dir, native=False):
     """Fetch the page at WIDTH px (one request) and write overview.jpg-like and quarter views into
-    pages_dir/<page_id>/screen/. Returns the five image paths, or None if the page could not be fetched."""
+    pages_dir/<page_id>/screen/. Returns the five image paths, or None if the page could not be fetched.
+    native: cut them from the page at full size instead (native_page: fetched once for the screen and the zooms)."""
     from PIL import Image
     Image.MAX_IMAGE_PIXELS = None
     d = os.path.join(pages_dir, page["page_id"], "screen")
@@ -118,6 +157,13 @@ def page_views(page, pages_dir):
     os.makedirs(d, exist_ok=True)
     raw = os.path.join(d, "page.jpg")
     st = staged_images.page_image(page)     # staged on Hugging Face (75% of full size): no LoC request
+    if st is None and native and NATIVE:
+        nat = native_page(page, pages_dir)
+        if nat:
+            with staged_images.DECODE, Image.open(nat) as im:
+                im = im.convert("L")
+                cut_views(im.resize((WIDTH, round(im.height * WIDTH / im.width)), Image.LANCZOS), paths)
+            return paths
     if st is not None:
         st.convert("L").resize((WIDTH, round(st.height * WIDTH / st.width)), Image.LANCZOS).save(raw, quality=90)
     else:
@@ -222,8 +268,9 @@ def _neutral():
     return d
 
 
-def screen_issue(P, W, pages=None, jobs=4):
-    """Screen the issue's pages (all, or the page_seqs in `pages`). Writes W/haiku_screen.json and returns
+def screen_issue(P, W, pages=None, jobs=8, native=()):
+    """Screen the issue's pages (all, or the page_seqs in `pages`; `jobs` pages at once; the pages in `native` from
+    the page at full size, native_page). Writes W/haiku_screen.json and returns
     {"pages": {"<seq>": verdict or None}, "cost_usd", "tokens", "seconds"}; a page whose fetch or call failed is None
     (merge() then keeps its OCR regions, as before the screen)."""
     t0 = time.time()
@@ -254,7 +301,7 @@ def screen_issue(P, W, pages=None, jobs=4):
         threading.current_thread().prep_tag = ptag      # the issue being prepared (profiling, loc_rate.stat)
         try:
             t0 = time.time()
-            paths = page_views(pg, pages_dir)
+            paths = page_views(pg, pages_dir, native=pg["page_seq"] in native)
             _stat("screen_image", s=round(time.time() - t0, 2), ok=bool(paths), page=pg["page_seq"])
             if not paths:
                 errors[pg["page_seq"]] = "page image not fetched (Hugging Face and loc.gov)"
