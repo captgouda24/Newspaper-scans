@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn84027329_18720222e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10585,
+   "ocr_real_words": 0.917,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.917,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528864:1872022201:0536"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 11996,
+   "ocr_real_words": 0.928,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.932,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528864:1872022201:0537"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8366,
+   "ocr_real_words": 0.918,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.922,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528864:1872022201:0538"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6084,
+   "ocr_real_words": 0.889,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.887,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528864:1872022201:0539"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027329_18720222_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.645,
+    0.646,
+    0.759,
+    0.806
+   ],
+   "ocr_hint": "OSKALOOSA PRODUCE MARKET.\nWheat, 100 125\nCorn, 22\nPotatoes 35 40\nOats, 25 27\nHogs, 8,25 860\nButter, 15 18\nEggs, 12 15\nFlour, 8,00 350 OSKALOOSA PRODUCE MARKET.\n",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027329_18720222_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.828,
+    0.793,
+    0.937,
+    0.891
+   ],
+   "ocr_hint": "PRODUCE BROKER!\nCASH",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027329_18720222_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.059,
+    0.692,
+    0.184,
+    0.801
+   ],
+   "ocr_hint": "Produce.\nTREMENDOUS",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
