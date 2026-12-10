@@ -1,0 +1,99 @@
+{
+ "issue": "ML_sn85026241_18801111e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7025,
+   "ocr_real_words": 0.925,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.932,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775265:1880111101:0118"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6690,
+   "ocr_real_words": 0.915,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.06,
+   "ocr_q": 0.912,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775265:1880111101:0119"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8847,
+   "ocr_real_words": 0.917,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.923,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775265:1880111101:0120"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6450,
+   "ocr_real_words": 0.793,
+   "ocr_clean": 0.939,
+   "ocr_digits": 0.056,
+   "ocr_q": 0.761,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775265:1880111101:0121"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026241_18801111_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.379,
+    0.768,
+    0.512,
+    0.917
+   ],
+   "ocr_hint": "LIVE STOCK MARKETS\nEast Liberty.\nEast Liberty, Nov. 8. Cattle Re\nceipts for the week 2,379 head of through\nand 2,482 of local. There were nearly\n1,300 head of t",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00652,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
