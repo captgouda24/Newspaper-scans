@@ -1,0 +1,107 @@
+{
+ "issue": "ML_sn85038115_18700111e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8007,
+   "ocr_real_words": 0.884,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.875,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027443:1870011101:0302"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8898,
+   "ocr_real_words": 0.886,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.873,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027443:1870011101:0303"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8984,
+   "ocr_real_words": 0.779,
+   "ocr_clean": 0.941,
+   "ocr_digits": 0.22,
+   "ocr_q": 0.749,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027443:1870011101:0304"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6881,
+   "ocr_real_words": 0.812,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.788,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027443:1870011101:0305"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18700111_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.714,
+    0.126,
+    0.955,
+    0.24
+   ],
+   "ocr_hint": "WOODSFIELD PRODUCE MARKET\n.': COBRBCTIIn WKfetftT ' ' v..\nWheat perbudhel ....J1.25 AGEJfTS- -Wanted for the ,\nFlour per barrel..;......;..... 6,00(m7,00 mm UF'",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00332,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
