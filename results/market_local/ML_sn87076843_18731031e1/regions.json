@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn87076843_18731031e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3296,
+   "ocr_real_words": 0.911,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.913,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1873103101:0774"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5289,
+   "ocr_real_words": 0.968,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.983,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1873103101:0775"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10005,
+   "ocr_real_words": 0.767,
+   "ocr_clean": 0.916,
+   "ocr_digits": 0.061,
+   "ocr_q": 0.717,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1873103101:0776"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 5870,
+   "ocr_real_words": 0.94,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.944,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1873103101:0777"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18731031_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.473,
+    0.365,
+    0.605,
+    0.498
+   ],
+   "ocr_hint": "CORRECTED WEEKLY BY GILBERT BEACH AND\nJAMES P. AVERILL.\nPERRYSBURG, October 31, 1873.\nWheat lUSil 30 Floor Vbbl n it\nCorn 100R4 460t 30,'tt:t2c\ndo shelled-. .ti",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076843_18731031_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.493,
+    0.251,
+    0.625,
+    0.451
+   ],
+   "ocr_hint": "BARLEY Western 1.3H (o 1.40\nPORK New Mesa . 14.75 4J 1D.O0\nLARD US it . ,(JtH\nWOOL Common to Extra Klecco . (ZA ,10 Corn No. ST & .3\nOats No. si Si 4J ,SJV\nRyeN",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn87076843_18731031_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.493,
+    0.516,
+    0.625,
+    0.616
+   ],
+   "ocr_hint": "WHEAT A mhor Mich fl.SH (I fl.s4\nNo. i Red l.SS m l.at\nCORN Mixed .41\nOATS No. -i .35\nBUFFALO.\nBEEP CATTLE.. ff 1.50 CI IS.S0",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

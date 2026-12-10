@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85026034_18730131e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 11634,
+   "ocr_real_words": 0.816,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.797,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774984:1873013101:0078"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11158,
+   "ocr_real_words": 0.856,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.847,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774984:1873013101:0079"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 9756,
+   "ocr_real_words": 0.861,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.848,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774984:1873013101:0080"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11441,
+   "ocr_real_words": 0.812,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.788,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774984:1873013101:0081"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026034_18730131_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.399,
+    0.458,
+    0.513,
+    0.611
+   ],
+   "ocr_hint": "Produce of all descriptions.\ntry\nEALEB8 IM DKUUH. Btatlonerr.\nIf Books. etc Preacrlptionaaccuratelyeom-\npounded at ail hours day or nlifbt. Perfectly\nSure Iruip",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026034_18730131_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.665,
+    0.256,
+    0.778,
+    0.545
+   ],
+   "ocr_hint": "Lard Continues dull at 4&S cents per\npound.\nPodltrt Turkeys, II cents per pound;\ndocks, 10 cents, and chickens, cents.\nHides Unchanged; green bringing 7 cents. ",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

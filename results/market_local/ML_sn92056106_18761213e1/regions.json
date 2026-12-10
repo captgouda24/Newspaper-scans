@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn92056106_18761213e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12135,
+   "ocr_real_words": 0.94,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.937,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_jigglypuff_ver01:data:sn92056106:00279528761:1876121301:0118"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 13279,
+   "ocr_real_words": 0.901,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.884,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_jigglypuff_ver01:data:sn92056106:00279528761:1876121301:0119"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 10630,
+   "ocr_real_words": 0.863,
+   "ocr_clean": 0.946,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.834,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_jigglypuff_ver01:data:sn92056106:00279528761:1876121301:0120"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8560,
+   "ocr_real_words": 0.842,
+   "ocr_clean": 0.937,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.806,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_jigglypuff_ver01:data:sn92056106:00279528761:1876121301:0121"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn92056106_18761213_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.412,
+    0.204,
+    0.52,
+    0.296
+   ],
+   "ocr_hint": "hogs arc quoted at from $5@5 25,\ncorn from 35 to 45e, potatoes 50c, and\napples from 50 to 55c, it is plain to",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn92056106_18761213_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.503,
+    0.762,
+    0.686,
+    0.862
+   ],
+   "ocr_hint": "Oats\u201433?\nHye\u201472c. Barley\u201404c. JVr Sate Im all Orawlila\nPork\u2014tirm and higher (lt40asked\ncash, and flti li.i Fob.\nLard\u2014tirmcr at |10 cash, and 1015 ASKlUNl\u00a3i:M WO",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

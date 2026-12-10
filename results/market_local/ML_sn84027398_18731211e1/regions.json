@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn84027398_18731211e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7161,
+   "ocr_real_words": 0.806,
+   "ocr_clean": 0.921,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.758,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn84027398:00279528438:1873121101:0402"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5262,
+   "ocr_real_words": 0.651,
+   "ocr_clean": 0.873,
+   "ocr_digits": 0.052,
+   "ocr_q": 0.581,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn84027398:00279528438:1873121101:0403"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7157,
+   "ocr_real_words": 0.748,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.728,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn84027398:00279528438:1873121101:0404"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7940,
+   "ocr_real_words": 0.532,
+   "ocr_clean": 0.782,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.425,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn84027398:00279528438:1873121101:0405"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027398_18731211_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.269,
+    0.807,
+    0.398,
+    0.925
+   ],
+   "ocr_hint": "\u2022avaaiMrl Market,\nWheal, fl 0.r\nCorn,.. 356^40\nOafs, as\nBarley sr$^,l 00\nRye 50 62\nPotatoes 1 25(5)1 t5",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

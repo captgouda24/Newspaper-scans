@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn92056106_18770627e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 12196,
+   "ocr_real_words": 0.938,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.944,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_jigglypuff_ver01:data:sn92056106:00279528761:1877062701:0230"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12678,
+   "ocr_real_words": 0.917,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.91,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_jigglypuff_ver01:data:sn92056106:00279528761:1877062701:0231"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9772,
+   "ocr_real_words": 0.873,
+   "ocr_clean": 0.939,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.838,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_jigglypuff_ver01:data:sn92056106:00279528761:1877062701:0232"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9887,
+   "ocr_real_words": 0.776,
+   "ocr_clean": 0.921,
+   "ocr_digits": 0.129,
+   "ocr_q": 0.73,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_jigglypuff_ver01:data:sn92056106:00279528761:1877062701:0233"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn92056106_18770627_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.12,
+    0.547,
+    0.231,
+    0.636
+   ],
+   "ocr_hint": "Ain't corn at .Kl ets, potatoes at $1..\"0\nto $2.00, flour at t~, and bacon at",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn92056106_18770627_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.399,
+    0.394,
+    0.509,
+    0.529
+   ],
+   "ocr_hint": "Estimating the produce of an acre\nin oats at 50 bushels, they will con contain -\ntain contain 150 pounds of flesh-forming food\nand 172 pounds of fat-forming foo",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

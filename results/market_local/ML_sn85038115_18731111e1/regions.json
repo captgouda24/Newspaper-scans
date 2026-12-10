@@ -1,0 +1,136 @@
+{
+ "issue": "ML_sn85038115_18731111e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8615,
+   "ocr_real_words": 0.813,
+   "ocr_clean": 0.939,
+   "ocr_digits": 0.07,
+   "ocr_q": 0.779,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027431:1873111101:0548"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8264,
+   "ocr_real_words": 0.811,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.114,
+   "ocr_q": 0.787,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027431:1873111101:0549"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 7910,
+   "ocr_real_words": 0.849,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.077,
+   "ocr_q": 0.828,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027431:1873111101:0550"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4952,
+   "ocr_real_words": 0.818,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.8,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027431:1873111101:0551"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18731111_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.175,
+    0.804,
+    0.301,
+    0.926
+   ],
+   "ocr_hint": "W F Scheufele, bacon 5 00\nKetterer & Morris.groceries. ...30 64\nJohn EJdv.lime...'. 15 00\nP Schumacher, flour & groceries, 124 45\nHowell, Bloomfield & Oo, tobac",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18731111_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.49,
+    0.288,
+    0.618,
+    0.657
+   ],
+   "ocr_hint": "Corn per bushol........ 60\nOats \" 40\nBarley ....\"...... . . 1.00 WOODSFIELD i'ROPiTOK MARKET\nCORUECTin WKEKLT BT TTF.TTKBMt & MORIUS.\nMonday. November 10, 1873.",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85038115_18731111_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.49,
+    0.578,
+    0.618,
+    0.721
+   ],
+   "ocr_hint": "Wheat 1 201 62. Corn 63c. Oats\n47 50c. Rye 8088.\nWheat 95i(SSl 00. Corn 32 3 6c. Oats\n2627c. Rye 5&Glc. Barley 85c\n1 23.\nWheat . 1 45. Corn, 5S60ic. Oats\n454Sc.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18731111_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.158,
+    0.703,
+    0.286,
+    0.836
+   ],
+   "ocr_hint": "Produce ..j., JUtut UATiu&Lb,\nJune 24, 1871 m. -:\nArbuthnot,\nDRY GOODS",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
