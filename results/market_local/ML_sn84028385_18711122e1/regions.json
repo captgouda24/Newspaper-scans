@@ -1,0 +1,119 @@
+{
+ "issue": "ML_sn84028385_18711122e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11888,
+   "ocr_real_words": 0.9,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.902,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn84028385:00237286856:1871112201:0078"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10160,
+   "ocr_real_words": 0.91,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.912,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn84028385:00237286856:1871112201:0079"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 10210,
+   "ocr_real_words": 0.852,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.054,
+   "ocr_q": 0.828,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn84028385:00237286856:1871112201:0080"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7104,
+   "ocr_real_words": 0.774,
+   "ocr_clean": 0.943,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.746,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn84028385:00237286856:1871112201:0081"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028385_18711122_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.641,
+    0.384,
+    0.755,
+    0.479
+   ],
+   "ocr_hint": "at 2,zod2,50 for silver skins.\nPocltrt In good supply snd moder moderate -\nate moderate demand; live Chickens 9al0c per lb.;\ndressed 12al3c; Turkeys 16al7c; Duc",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028385_18711122_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.743,
+    0.019,
+    0.855,
+    0.15
+   ],
+   "ocr_hint": "Retail Trice Current Corrected Weekly\nWabkxx. OHIO.NOV. 2L 1871.\nWheat, White. .11,401.)\ndo Amber. - i.r\ndo No. 1 Red.. le\ndo No. I do\nRye, No. 1\nuo X...\nCorn, ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00385,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

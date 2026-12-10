@@ -1,0 +1,127 @@
+{
+ "issue": "ML_sn85038158_18720425e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8212,
+   "ocr_real_words": 0.879,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.877,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283624:1872042501:0037"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6393,
+   "ocr_real_words": 0.873,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.86,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283624:1872042501:0038"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 9073,
+   "ocr_real_words": 0.879,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.858,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283624:1872042501:0039"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7659,
+   "ocr_real_words": 0.803,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.779,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283624:1872042501:0040"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18720425_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.742,
+    0.441,
+    0.856,
+    0.703
+   ],
+   "ocr_hint": "Bacon Uama, lb 9a Ill\n\" Sides 7\n\" Shoulder ........... a\nlard .. a 7\nHay, ton 12 ni13 Un\nSerghuut Moiasae, gal... :i()a 3S\nWood, cord - 3 UOa 3 50\nTallow, lb . ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038158_18720425_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.743,
+    0.752,
+    0.858,
+    0.897
+   ],
+   "ocr_hint": "Carefully Corrected from theClrv Dailies of Toes-\nRemarks. Wheat ta l2c. higher,\nand firm ; Flour has advanced 25c. per\nbbl.; Provisions a shade easier ; Coffee",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00647,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
