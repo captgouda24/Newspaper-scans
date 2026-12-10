@@ -1,0 +1,164 @@
+{
+ "issue": "ML_2010270509_19180404e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 3402,
+   "ocr_real_words": 0.97,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.979,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_keithsbear_ver03:data:2010270509:00393345834:1918040401:0443"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4288,
+   "ocr_real_words": 0.946,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.957,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_keithsbear_ver03:data:2010270509:00393345834:1918040401:0444"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4034,
+   "ocr_real_words": 0.96,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.97,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_keithsbear_ver03:data:2010270509:00393345834:1918040401:0445"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3388,
+   "ocr_real_words": 0.954,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.052,
+   "ocr_q": 0.965,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_keithsbear_ver03:data:2010270509:00393345834:1918040401:0446"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2464,
+   "ocr_real_words": 0.887,
+   "ocr_clean": 0.929,
+   "ocr_digits": 0.132,
+   "ocr_q": 0.842,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_keithsbear_ver03:data:2010270509:00393345834:1918040401:0447"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5638,
+   "ocr_real_words": 0.958,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.97,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_keithsbear_ver03:data:2010270509:00393345834:1918040401:0448"
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4481,
+   "ocr_real_words": 0.959,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.97,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_keithsbear_ver03:data:2010270509:00393345834:1918040401:0449"
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4273,
+   "ocr_real_words": 0.963,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.966,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_keithsbear_ver03:data:2010270509:00393345834:1918040401:0450"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "2010270509_19180404_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.505,
+    0.712,
+    0.669,
+    0.997
+   ],
+   "ocr_hint": "sell under these prices, but are not\npermitted to sell above them. Viola Violations -\ntions Violations should be promptly reported to\nthe County Food Administra",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,160 @@
+{
+ "issue": "ML_sn83035595_18701216e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10832,
+   "ocr_real_words": 0.874,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.867,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_julian_ver02:data:sn83035595:00296026657:1870121601:0510"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7733,
+   "ocr_real_words": 0.896,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.886,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_julian_ver02:data:sn83035595:00296026657:1870121601:0511"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 9454,
+   "ocr_real_words": 0.88,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.062,
+   "ocr_q": 0.867,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_julian_ver02:data:sn83035595:00296026657:1870121601:0512"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8620,
+   "ocr_real_words": 0.836,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.815,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_julian_ver02:data:sn83035595:00296026657:1870121601:0513"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83035595_18701216_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.251,
+    0.339,
+    0.368,
+    0.485
+   ],
+   "ocr_hint": "Produce, &c.. . ,\nHO. 1 IAHDH8KT STREET,\nEaitt Side between Winter and William street\nrpHE catiora or the people or Dela-\n1 ware is respectfully solicited. All ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83035595_18701216_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.24,
+    0.353,
+    0.357,
+    0.504
+   ],
+   "ocr_hint": "quotations firm, with a decided upward\ntendency. I saw a turkey sold this\nmorning for 516, gold. I saw a rabbit\nfor which $8 was asked ; it would have\nfetched $",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83035595_18701216_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.699,
+    0.809,
+    0.793,
+    0.893
+   ],
+   "ocr_hint": "COUNTRY PRODUCE.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83035595_18701216_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.149,
+    0.011,
+    0.33,
+    0.137
+   ],
+   "ocr_hint": ":Mr. Lenfesty, \"one of the editors of Oats, 35c. u\nthe Cambridge (Guernsey county) Times, Buckwheat, 70c. :\ngave us a hasty call last week. . Corn Meal, 80c. s\n",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83035595_18701216_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.555,
+    0.705,
+    0.672,
+    0.856
+   ],
+   "ocr_hint": "PRODUCE GRAY HAIR AND BALDNESS!\nHALL'S VECLT.4 II LK .\nSicilian Hair Kcnewer\nwill restore it to its natural color and pro promote -\nmote promote its growth.\nOu ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83035595_18701216_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.557,
+    0.227,
+    0.676,
+    0.4
+   ],
+   "ocr_hint": "Corrected weekly by Doxavin & Potwin\nWholesale ami Retail Grocers and dealer in\nVountry Produce.\nFlour, best brands, bbl te\n\" Extra Family 600\nKucfcwheat Flour ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

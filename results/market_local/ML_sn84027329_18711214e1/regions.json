@@ -1,0 +1,152 @@
+{
+ "issue": "ML_sn84027329_18711214e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8969,
+   "ocr_real_words": 0.895,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.89,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528864:1871121401:0495"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 13243,
+   "ocr_real_words": 0.874,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.866,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528864:1871121401:0496"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7518,
+   "ocr_real_words": 0.874,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.854,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528864:1871121401:0497"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7524,
+   "ocr_real_words": 0.867,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.851,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528864:1871121401:0498"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6099,
+   "ocr_real_words": 0.863,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.851,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528864:1871121401:0499"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027329_18711214_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.25,
+    0.269,
+    0.353,
+    0.365
+   ],
+   "ocr_hint": "Butter. Eggs, Lard and other produce\nGIVE US A CAL L.\nGIVENS BROS.,\nn 9 N<>rih of Niebi i\u2019s Mill.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027329_18711214_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.648,
+    0,
+    0.84,
+    0.127
+   ],
+   "ocr_hint": "Wheat,. 95 100\nCorn,.* 20\nPotatoes 35 40\nOats 20 23\nHogs, 3,00 360\nButter, 15 18\nEngs,.... IS 20\nFlour 3,20 350\nWool, fleece washed 40 50\nW >**l, tub washed 50 ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027329_18711214_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.725,
+    0.219,
+    0.939,
+    0.343
+   ],
+   "ocr_hint": "Produce.\nLKVI . ON. W 11, KIMBALL. \u00a3. LONGSHOR \u00a3\nHAMBLETON, KIMBALL & CO\nHave bought out tlie Grocery Store at the stand formerly occu occu]>ied -",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027329_18711214_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.265,
+    0,
+    0.316,
+    0.078
+   ],
+   "ocr_hint": "PRODUCE.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,136 @@
+{
+ "issue": "ML_sn82016419_18710324e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10383,
+   "ocr_real_words": 0.889,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.888,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472967:1871032401:0177"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 10092,
+   "ocr_real_words": 0.895,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.893,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472967:1871032401:0178"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 7737,
+   "ocr_real_words": 0.875,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.871,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472967:1871032401:0179"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4804,
+   "ocr_real_words": 0.868,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.86,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472967:1871032401:0180"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn82016419_18710324_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.549,
+    0.685,
+    0.665,
+    0.804
+   ],
+   "ocr_hint": "Hogs 6a7.\nCattle In fair demand; SaC\nFlour Firm : extra spring a7.\nWheat Dull and declined; No a closed at 1 SB.\nwu.\nCorn Weak and lower ; No S mixed 5S, cash.\n",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn82016419_18710324_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.749,
+    0.721,
+    0.869,
+    0.892
+   ],
+   "ocr_hint": "Produce. Country\nt3T Oivk cs a Call. w4-16\nFOR THE HPRIXa OF 1871.\nFruit and Ornamental Trees\nGRAPEVINES, Etc.\nApples, 1, S, 3 and 4 yeara old; Pears, Dwarf\nand",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn82016419_18710324_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.438,
+    0.356,
+    0.555,
+    0.476
+   ],
+   "ocr_hint": "Wheat, full, W bush 90 1 00\ndo snrilic m 75\ncm i . 65 70\nCorn Meal, IT 100 lbs 1 60 a 00\nOats 45 55 Country Produce.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn82016419_18710324_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.843,
+    0.693,
+    0.961,
+    0.807
+   ],
+   "ocr_hint": "Market Price Paid for Produce.\n23-tf\nHartford Nursery!\nfii Fruit-Trees ,",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

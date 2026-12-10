@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn85038115_18710829e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7377,
+   "ocr_real_words": 0.912,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.913,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027431:1871082901:0079"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8323,
+   "ocr_real_words": 0.927,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.932,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027431:1871082901:0080"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 8609,
+   "ocr_real_words": 0.846,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.057,
+   "ocr_q": 0.827,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027431:1871082901:0081"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6670,
+   "ocr_real_words": 0.869,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.857,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027431:1871082901:0082"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18710829_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.495,
+    0.708,
+    0.624,
+    0.955
+   ],
+   "ocr_hint": "WQQPSFIKLD PIWDUCK MARKET\n. COBRKCTKO WKHKT-T\n; v, SATURDAY. August 26, 1871,\nWheat, per buiihel ... ,1 201 25\nFlour ,pcr barrel 6.50S.OO\nFloor per hundred 3,50",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18710829_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.603,
+    0.117,
+    0.73,
+    0.262
+   ],
+   "ocr_hint": "quotations notuiual ; new wheat in large\nRupply; white ot 6 50G 75; red at 5\n7\"G 00; extra at 5 1o superfine at 4\n50a4 75. .\nGRAIN Wheat firm; red at 1 10;\nchoi",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18710829_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.604,
+    0.459,
+    0.731,
+    0.574
+   ],
+   "ocr_hint": "per pound, as to quality. ' Prices to day\nfor beef cattle ranged as follows: Best\nbeeves 1 at 4 87a5 50; generally rated\nfirst quality at 4 2;);4 874; medium or",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

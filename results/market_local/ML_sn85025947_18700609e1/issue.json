@@ -1,0 +1,134 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85025947_18700609e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.8,
+    0.76,
+    0.94,
+    0.81
+   ],
+   "distant": false,
+   "heading": "Columbus Marktbericht.",
+   "market_place": null,
+   "date_text": "Columbus, 7. Juni 1870.",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Mehl",
+     "grade_text": null,
+     "price_text": "$[6].25—7.[00]",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Weizen",
+     "grade_text": null,
+     "price_text": "[?]",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Roggen",
+     "grade_text": null,
+     "price_text": "[?]",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Butter",
+     "grade_text": null,
+     "price_text": "[?]",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Eier",
+     "grade_text": null,
+     "price_text": "[?]",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Schinken",
+     "grade_text": null,
+     "price_text": "[?]",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Schultern",
+     "grade_text": null,
+     "price_text": "[?]",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Columbus",
+    "state": "OH",
+    "lat": 39.962762,
+    "lon": -82.996291,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.65,
+    0.04,
+    0.94,
+    0.96
+   ],
+   "distant": true,
+   "heading": "Cincinnatier Marktbericht.",
+   "market_place": "Cincinnati",
+   "date_text": "Cincinnati, den 4. Juni 1870.",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Cincinnati",
+    "state": "OH",
+    "lat": 39.1034569,
+    "lon": -84.5152726,
+    "miles": 100.4,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 3: the Columbus market table is too small to read reliably at overview size, so its rows are incomplete and need an enlarged view. The Cincinnati report starts at the foot of column 4 and continues at the top of column 5. The New York government bond prices (New Yorker Geldmarkt) were skipped as not a produce market report."
+}

@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn87076794_18711214e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12109,
+   "ocr_real_words": 0.852,
+   "ocr_clean": 0.945,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.822,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775125:1871121401:0305"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 9340,
+   "ocr_real_words": 0.851,
+   "ocr_clean": 0.951,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.826,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775125:1871121401:0306"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9297,
+   "ocr_real_words": 0.859,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.843,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775125:1871121401:0307"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6846,
+   "ocr_real_words": 0.787,
+   "ocr_clean": 0.907,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.729,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775125:1871121401:0308"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076794_18711214_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.317,
+    0.502,
+    0.435,
+    0.778
+   ],
+   "ocr_hint": "Geese, each -10\nGRAIX\nBarley ........ SO\nClover SEED,peibu.sh -i 7-rii 00\nCorn .! t\"\nFlax Beed .1 Sx 1 Si\nOats . ;:H\nRye 7.\nTimothy Beed...\nWheat, i av.i 31 FOR",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn87076794_18711214_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.6,
+    0.245,
+    0.708,
+    0.401
+   ],
+   "ocr_hint": "Produce, Apples, Potatoes,. Butter,\nEggs, Lard Ac\nThe finest brands of Smoking and\nChewing Tobacco are kept by Shin Shin-nese. -\nnese. Shin-nese. Important news",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

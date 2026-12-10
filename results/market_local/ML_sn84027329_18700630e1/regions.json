@@ -1,0 +1,140 @@
+{
+ "issue": "ML_sn84027329_18700630e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8958,
+   "ocr_real_words": 0.904,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.899,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528864:1870063001:0168"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 9939,
+   "ocr_real_words": 0.918,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.052,
+   "ocr_q": 0.917,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528864:1870063001:0169"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 9816,
+   "ocr_real_words": 0.919,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.92,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528864:1870063001:0170"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7921,
+   "ocr_real_words": 0.898,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.889,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528864:1870063001:0171"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6044,
+   "ocr_real_words": 0.887,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.883,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528864:1870063001:0172"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027329_18700630_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.393,
+    0.37,
+    0.448,
+    0.453
+   ],
+   "ocr_hint": "OR PRODUCE,",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027329_18700630_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.652,
+    0.742,
+    0.766,
+    0.996
+   ],
+   "ocr_hint": "Buckwheat Flour, - 4 20\u00ae5 00\nRye \u201c bushel, . . . -*,@6o\nOats per bu \u201c . . . . 35\u00ae-*)\nCorn per bushel\nCom Meal \u201c 79\u00aeW\nBeans per . 2 00\u00ae240 Wood \u201ccord, . . \u2022 4SOA",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027329_18700630_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.667,
+    0.738,
+    0.78,
+    0.874
+   ],
+   "ocr_hint": "Buckwheat Flour, .... 4 6u<fos 00\nRye \u201c bushel, - . . 5^60\nOats per bu \u201c . . . . 1 THE MARKETS\nOBKALWOSA PRICE CURRENT.\nCorrected weekly by Mattison A Buo., Gro",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
