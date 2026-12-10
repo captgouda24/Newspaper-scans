@@ -314,12 +314,26 @@ SIDE_COLS = ["good_class", "price_side", "price_side_source", "price_side_conf",
 
 # ---------------------------------------------------------------- measure: cue coverage on all readings
 
+def queue_view_path(p):
+    """A folder inside a queue folder, readable also when that folder is a sparse checkout (scripts/queue_view.py:
+    results that are not checked out are read from git); any other folder unchanged."""
+    import importlib.util
+    name = "newspaper_queue_view"
+    if name not in sys.modules:
+        spec = importlib.util.spec_from_file_location(
+            name, Path(__file__).resolve().parents[2] / "scripts" / "queue_view.py")
+        m = importlib.util.module_from_spec(spec)
+        sys.modules[name] = m
+        spec.loader.exec_module(m)
+    return sys.modules[name].view_path(p)
+
+
 def _iter_results(results):
-    for p in sorted(Path(results).glob("*/issue.json")):
+    for p in sorted(queue_view_path(results).glob("*/issue.json")):
         if p.parent.name.endswith("_R"):
             continue
         try:
-            yield p.parent.name, json.load(open(p, encoding="utf-8"))
+            yield p.parent.name, json.loads(p.read_text(encoding="utf-8"))
         except (ValueError, OSError):
             continue
 

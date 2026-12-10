@@ -8,7 +8,8 @@ It checks everything a new volunteer needs and fixes what is safe to fix (it upd
 `git pull --ff-only`). Each problem is one line starting with FAILED, followed by what to do. Run it again until its
 last line is READY (exit code 0); it then prints the exact command to start working.
 
-Checks: Python version; git; this checkout is the project's main branch and up to date; the queue folder can be made
+Checks: Python version; git; free disk, a usable temporary folder, and free inodes for the queue folder (sparse by
+default: ~4,000 files; an existing full one is made sparse when inodes run short); this checkout is the project's main branch and up to date; the queue folder can be made
 and written; the queue branch can be fetched and pushed (a dry-run push, plus the queue's own setup check, which
 records your name on the dashboard); network to www.loc.gov, tile.loc.gov and huggingface.co; which agent you are
 running (Claude Code, Codex, Gemini) and whether the `claude` or `codex` command that scripts/lanes.py needs is
@@ -134,6 +135,12 @@ def check_login_live(a, engine, exe):
     if r["status"] == "ok":
         ok(f"`{engine}` answered a test call (its login works)" + (" [checked in the last 10 min]" if r["cached"] else ""))
         return True
+    if r["status"] == "env":
+        CLI["ok"] = False
+        fail(f"could not test `{engine}`: {r['detail']}.",
+             "free disk space or inodes (`df -h; df -i`), or `mkdir -p ~/tmp && export TMPDIR=~/tmp`, then run this "
+             "doctor again.")
+        return False
     if r["status"] == "auth":
         CLI["ok"] = False
         fail(f"`{engine}` is installed but its login has expired or was refused: {r['detail']}. Every reader would "
@@ -235,6 +242,86 @@ def check_disk():
                                  " (a 32-lane run wants about 10 GB; scripts/disk_guard.py prunes as it goes)"))
 
 
+def check_tempdir():
+    """Readers, the doctor's test calls and git all need a temporary folder. Python raises "No usable temporary
+    directory found" when none of TMPDIR, /tmp, /var/tmp, ... can take a new file (a full disk, or a filesystem out of
+    inodes: a half-made queue clone used them all, 2026-12-10)."""
+    import tempfile
+    try:
+        d = tempfile.mkdtemp(prefix="doctor_")
+        os.rmdir(d)
+        return True
+    except OSError as e:
+        fail(f"no usable temporary folder here ({e}).",
+             "this usually means the disk is full or out of inodes (`df -h; df -i`); a half-made queue folder "
+             f"({Path.home() / '.newspaper-queue'}) can hold most of them: delete it. Or point TMPDIR at a folder you "
+             "can write (`mkdir -p ~/tmp && export TMPDIR=~/tmp`). Then run this again.")
+        return False
+
+
+INODE_HEADROOM = 50_000      # free inodes to keep beyond the queue folder (page images, OCR, logs, git's own files)
+INODE_TIGHT = 150_000        # an existing FULL queue folder is made sparse below this many free inodes
+
+
+def check_inodes(q):
+    """The number of files (inodes) a filesystem can hold is fixed when it is made; some cloud sandboxes have few
+    (Codex Cloud: 524,288). A full queue folder takes ~700,000; a sparse one (the default) ~4,000. Checks the room
+    before the queue folder is made, and makes an existing full one sparse in place when inodes run short."""
+    wt = Path(q.WT)
+    free = q.free_inodes(wt if wt.exists() else wt.parent)
+    if free is None:
+        return True              # this filesystem has no fixed inode count (Windows, btrfs, ...)
+    have = (wt / ".git").exists()
+    if have and q._broken_clone():
+        note(f"the queue folder {wt} is a clone that never finished (out of inodes or disk). It is removed and "
+             "cloned again, sparse, in the next step.")
+        return True
+    sparse_ok = q.want_sparse()
+    if have:
+        if q.is_sparse():
+            ok(f"queue folder is sparse (only its small folders are checked out); {free:,} free inodes")
+            return True
+        if free >= INODE_TIGHT:
+            ok(f"{free:,} free inodes (full queue folder)")
+            return True
+        if not q.sparse_supported():
+            fail(f"only {free:,} free inodes left (the filesystem's limit on the NUMBER of files) and your full queue "
+                 f"folder keeps growing by ~4 files per issue read; git {'.'.join(map(str, q.QV.git_version()))} is too "
+                 "old to make it sparse.", f"update git to {'.'.join(map(str, q.SPARSE_MIN_GIT))} or newer, then run "
+                 "this again (it makes the queue folder sparse: ~4,000 files instead of ~700,000).")
+            return False
+        rc, out = run([sys.executable, str(ROOT / "scripts" / "queue.py"), "sparse"], timeout=1800)
+        if rc != 0:
+            fail(f"only {free:,} free inodes and making the queue folder sparse failed: "
+                 + ((out.strip().splitlines() or ["?"])[-1][:300]),
+                 f"delete the queue folder ({wt}) and run this again: it is cloned sparse.")
+            return False
+        ok(f"queue folder made sparse to free inodes ({free:,} were free): "
+           + ((out.strip().splitlines() or [""])[-1][:200]))
+        return True
+    need = q.QUEUE_SPARSE_ENTRIES_EST if sparse_ok else (q.QUEUE_FULL_ENTRIES_EST)
+    if not sparse_ok and free >= q.QUEUE_SPARSE_ENTRIES_EST + INODE_HEADROOM and free < need + INODE_HEADROOM:
+        fix = ("unset QUEUE_FULL_CHECKOUT" if q.sparse_supported() else
+               f"update git to {'.'.join(map(str, q.SPARSE_MIN_GIT))} or newer")
+        fail(f"only {free:,} free inodes here (the filesystem's limit on the NUMBER of files, separate from disk "
+             f"space), and a FULL queue folder needs about {need:,}.",
+             f"{fix}, so the queue folder is sparse (~{q.QUEUE_SPARSE_ENTRIES_EST:,} files); then run this again.")
+        return False
+    if free < need + INODE_HEADROOM:
+        fail(f"only {free:,} free inodes here (the filesystem's limit on the NUMBER of files, separate from disk "
+             f"space); the queue folder needs about {need:,} plus room to work.",
+             "free inodes (delete old clones, caches, node_modules; `df -i` shows the count), then run this again.")
+        return False
+    if not sparse_ok:
+        why = ("QUEUE_FULL_CHECKOUT is set" if q.sparse_supported() else
+               f"git {'.'.join(map(str, q.QV.git_version()))} is older than "
+               f"{'.'.join(map(str, q.SPARSE_MIN_GIT))}, which a sparse queue folder needs")
+        ok(f"{free:,} free inodes; the queue folder will be a full checkout ({why}: ~{need:,} files)")
+        return True
+    ok(f"{free:,} free inodes (the queue folder will be sparse: ~{need:,} files, not ~{q.QUEUE_FULL_ENTRIES_EST:,})")
+    return True
+
+
 def check_git():
     if not shutil.which("git"):
         fail("git is not installed.", "install it from https://git-scm.com/downloads (macOS: `xcode-select --install`), "
@@ -323,6 +410,15 @@ def check_queue(q, a):
     if rc != 0:
         last = [l for l in out.strip().splitlines() if l.strip()]
         why = last[-1][:240] if last else "unknown error"
+        space = re.search(r"FAILED\s+(OUT OF (?:INODES|DISK SPACE).*)", out)
+        if space:          # queue.py named it (inodes or bytes) and said what to do
+            fail(space.group(1).split(" Fix: ")[0], space.group(1).split(" Fix: ", 1)[1]
+                 if " Fix: " in space.group(1) else "free space, delete the partial queue folder, run this again.")
+            return False
+        kind = q._space_reason(out, wt)
+        if kind:
+            fail(q.space_advice(kind, wt), "as above; then run this again.")
+            return False
         if re.search(r"could not read Username|Authentication|403|denied", out, re.I):
             fix = q.push_refusal_advice(out, a.who)
         else:
@@ -691,11 +787,13 @@ def main():
         print("\nNOT READY: fix the FAILED line above and run this again.")
         sys.exit(1)
     check_disk()
+    check_tempdir()
     if os.environ.get("QUEUE_WORKTREE"):
         os.environ["_DOCTOR_QWT"] = "1"
     repo_ok = check_repo(a)
     q = load_queue()
-    have_queue = check_queue(q, a) if repo_ok else False
+    room = check_inodes(q)
+    have_queue = check_queue(q, a) if repo_ok and room else False
     check_network(a)
     engine = guess_engine(q, a)
     check_agent(q, a, engine)

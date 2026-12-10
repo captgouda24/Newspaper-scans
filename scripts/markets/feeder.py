@@ -773,13 +773,13 @@ def bulk_record(tid, batch):
 def usual_pages(lccn):
     """Pages on which this paper's local market reports have appeared (from finished issues), or None if not known yet."""
     if time.time() - _USUAL["at"] > 600:
-        wt = Path(os.environ.get("QUEUE_WORKTREE", str(Path.home() / ".newspaper-queue"))) / "results" / "market_local"
+        qm = queue_mod()
+        wt = qm.WT / "results" / "market_local"     # a QPath: in a sparse queue folder, read from git in one batch
         seen = collections.defaultdict(list)
-        for f in wt.glob("ML_*/issue.json"):
-            if f.parent.name.endswith("_R"):
-                continue    # a re-read of an issue already counted
+        fs = [f for f in wt.glob("ML_*/issue.json") if not f.parent.name.endswith("_R")]   # _R: counted already
+        for f, txt in zip(fs, qm.QV.read_texts(fs, encoding="utf-8")):
             try:
-                j = json.loads(f.read_text(encoding="utf-8"))
+                j = json.loads(txt)
             except Exception:
                 continue
             ps = {r["page_seq"] for r in j.get("reports") or [] if not r.get("distant") and r.get("rows")}

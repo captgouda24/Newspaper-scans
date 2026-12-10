@@ -190,13 +190,22 @@ def _replied(engine, out):
 
 def probe(engine, exe, model=None, timeout=None, use_cache=True):
     """One tiny live model call with the reader CLI. Returns {"status", "detail", "cached"}: "ok" (answered), "auth"
-    (a login failure: a real blocker), "transient" (timeout, network, usage limit: a warning) or "unknown"."""
+    (a login failure: a real blocker), "env" (no usable temporary folder: a blocker), "transient" (timeout, network,
+    usage limit: a warning) or "unknown"."""
     key = _cache_key(engine, exe, model)
     if use_cache and _cached_ok(key):
         return {"status": "ok", "detail": "answered (checked in the last %d min)" % (CACHE_TTL // 60), "cached": True}
     timeout = timeout or PROBE_TIMEOUT
-    d = tempfile.mkdtemp(prefix="reader_auth_")
+    d = None
     try:
+        # inside the handler: with no usable temporary folder (a full disk, or no inodes left: "No usable temporary
+        # directory found") mkdtemp raises, and the doctor must say so (NOT READY), not crash (2026-12-10)
+        try:
+            d = tempfile.mkdtemp(prefix="reader_auth_")
+        except (OSError, FileNotFoundError) as e:
+            return {"status": "env", "cached": False,
+                    "detail": f"no usable temporary folder for the test call ({e}). The disk may be full or out of "
+                              "inodes; or set TMPDIR to a folder you can write"}
         p = subprocess.run(probe_argv(engine, exe, model), cwd=d, input=PROMPT,
                            capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=timeout)
         rc, out = p.returncode, (p.stdout or "") + "\n" + (p.stderr or "")
@@ -207,7 +216,8 @@ def probe(engine, exe, model=None, timeout=None, use_cache=True):
     finally:
         try:
             import shutil
-            shutil.rmtree(d, ignore_errors=True)
+            if d:
+                shutil.rmtree(d, ignore_errors=True)
         except Exception:
             pass
     status, detail = classify(rc, out, _replied(engine, out))

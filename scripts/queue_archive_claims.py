@@ -64,11 +64,11 @@ def main():
                       "min_age_hours": a.min_age_hours, "apply": a.apply}, indent=1))
     if not a.apply or not gone:
         return
-    for p in gone:
-        p.unlink()
+    Q.QV.unlink_many(gone)          # a sparse queue folder: one index update, not one git call per file
     msg = f"queue: archive {len(gone)} claim files of finished tasks (kept in history)"
     if a.no_push:
-        Q.sh("git", "add", "-A", "claims")
+        if not Q.is_sparse():       # sparse: the deletes are in the index already
+            Q.sh("git", "add", "-A", "claims")
         Q.sh("git", "commit", "--quiet", "-m", msg + Q.TRAILER)
         print("committed locally (not pushed)")
     elif Q.push_change(["claims"], msg):

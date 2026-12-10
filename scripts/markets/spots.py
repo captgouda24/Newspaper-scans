@@ -65,14 +65,29 @@ def local_reports(issue_json):
             if not r.get("distant") and r.get("rows") and isinstance(r.get("bbox"), list) and len(r["bbox"]) == 4]
 
 
+def queue_view_path(p):
+    """A folder inside a queue folder, readable also when that folder is a sparse checkout (scripts/queue_view.py:
+    results that are not checked out are read from git); any other folder unchanged."""
+    import importlib.util
+    name = "newspaper_queue_view"
+    if name not in sys.modules:
+        spec = importlib.util.spec_from_file_location(
+            name, Path(__file__).resolve().parents[2] / "scripts" / "queue_view.py")
+        m = importlib.util.module_from_spec(spec)
+        sys.modules[name] = m
+        spec.loader.exec_module(m)
+    return sys.modules[name].view_path(p)
+
+
 def queue_dir(arg=None):
-    return Path(arg or os.environ.get("QUEUE_WORKTREE", str(Path.home() / ".newspaper-queue")))
+    return queue_view_path(arg or os.environ.get("QUEUE_WORKTREE", str(Path.home() / ".newspaper-queue")))
 
 
 def load(qdir, with_regions=True):
     """Finished market_local issues: [{id, lccn, date, n_pages, done_at, local, reports, regions...}], one per issue
     (a re-read *_R is used only when the first read has no result)."""
-    rdir = Path(qdir) / "results" / "market_local"
+    qdir = queue_view_path(qdir)
+    rdir = qdir / "results" / "market_local"
     out = []
     for d in sorted(rdir.glob("ML_*")):
         base = d.name.removesuffix("_R")
@@ -80,7 +95,7 @@ def load(qdir, with_regions=True):
             continue
         try:
             j = json.loads((d / "issue.json").read_text(encoding="utf-8"))
-            p = json.loads((Path(qdir) / "tasks" / "params" / f"{d.name}.json").read_text(encoding="utf-8"))
+            p = json.loads((qdir / "tasks" / "params" / f"{d.name}.json").read_text(encoding="utf-8"))
         except Exception:
             continue
         pg = p["pages"][0]
@@ -88,7 +103,7 @@ def load(qdir, with_regions=True):
                "n_pages": pg.get("issue_n_pages") or len(p["pages"]), "paper": pg.get("paper", ""),
                "local": local_reports(j), "reports": j.get("reports") or [], "done_at": ""}
         try:
-            rec["done_at"] = json.loads((Path(qdir) / "done" / f"{d.name}.json").read_text(encoding="utf-8"))["done_at"]
+            rec["done_at"] = json.loads((qdir / "done" / f"{d.name}.json").read_text(encoding="utf-8"))["done_at"]
         except Exception:
             pass
         if with_regions:

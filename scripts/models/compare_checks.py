@@ -16,10 +16,25 @@ from market_local_test import rows_of  # noqa: E402
 WT = Path(os.environ.get("QUEUE_WORKTREE", str(Path.home() / ".newspaper-queue")))
 
 
+def queue_view_path(p):
+    """A folder inside a queue folder, readable also when that folder is a sparse checkout (scripts/queue_view.py:
+    results that are not checked out are read from git); any other folder unchanged."""
+    import importlib.util
+    name = "newspaper_queue_view"
+    if name not in sys.modules:
+        spec = importlib.util.spec_from_file_location(
+            name, Path(__file__).resolve().parents[2] / "scripts" / "queue_view.py")
+        m = importlib.util.module_from_spec(spec)
+        sys.modules[name] = m
+        spec.loader.exec_module(m)
+    return sys.modules[name].view_path(p)
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--detail", action="store_true", help="one line per issue")
     a = ap.parse_args()
+    WT = queue_view_path(globals()["WT"])
     cd = WT / "checks"
     marks = {p.name: p.read_text().strip() for p in cd.iterdir()} if cd.exists() else {}
     tot = collections.defaultdict(collections.Counter)
@@ -29,7 +44,7 @@ def main():
         f2 = WT / "results" / "market_local" / (tid + "_R") / "issue.json"
         if not (f1.exists() and f2.exists()):
             continue
-        got, ref = json.load(open(f1)), json.load(open(f2))
+        got, ref = json.loads(f1.read_text()), json.loads(f2.read_text())
         R, G = collections.Counter(rows_of(ref)), collections.Counter(rows_of(got))
         m = sum((R & G).values())
         rc = collections.Counter(k for k, _ in (R - G).elements())

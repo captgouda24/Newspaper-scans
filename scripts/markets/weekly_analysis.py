@@ -10,7 +10,7 @@ how many of those are still unread, and the days of current reading capacity the
   (--wt: a queue-state checkout; or --src-dir with markets_local.json, the two indexes and ca_titles.json, and
    --done-list: a file of done/<task id>.json names, e.g. `git ls-tree -r --name-only origin/queue-state -- done`)
 """
-import argparse, collections, datetime as dt, gzip, json, os
+import argparse, collections, datetime as dt, gzip, json, os, sys
 from pathlib import Path
 
 
@@ -24,6 +24,20 @@ def rows(p):
 def week(dateed):
     y, w, _ = dt.date(int(dateed[:4]), int(dateed[4:6]), int(dateed[6:8])).isocalendar()
     return y * 100 + w
+
+
+def queue_view_path(p):
+    """A folder inside a queue folder, readable also when that folder is a sparse checkout (scripts/queue_view.py:
+    results that are not checked out are read from git); any other folder unchanged."""
+    import importlib.util
+    name = "newspaper_queue_view"
+    if name not in sys.modules:
+        spec = importlib.util.spec_from_file_location(
+            name, Path(__file__).resolve().parents[2] / "scripts" / "queue_view.py")
+        m = importlib.util.module_from_spec(spec)
+        sys.modules[name] = m
+        spec.loader.exec_module(m)
+    return sys.modules[name].view_path(p)
 
 
 def main():
@@ -41,7 +55,7 @@ def main():
         f = {"idx": wt / "tasks/sources/index_markets_local.tsv.gz",
              "all": wt / "tasks/sources/index_all_ca_1850_1922.tsv.gz",
              "titles": wt / "tasks/sources/titles/ca_titles.json"}
-        done = [n for n in os.listdir(wt / "done") if n.endswith(".json")]
+        done = [p.name for p in queue_view_path(wt / "done").iterdir() if p.name.endswith(".json")]
     else:
         d = Path(a.src_dir)
         f = {"idx": d / "index_markets_local.tsv.gz", "all": d / "index_all_ca_1850_1922.tsv.gz",

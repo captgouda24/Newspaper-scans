@@ -368,10 +368,24 @@ def side_std(side, section, heading):
 
 # ---------------------------------------------------------------- reading results
 
+def queue_view_path(p):
+    """A folder inside a queue folder, readable also when that folder is a sparse checkout (scripts/queue_view.py:
+    results that are not checked out are read from git); any other folder unchanged."""
+    import importlib.util
+    name = "newspaper_queue_view"
+    if name not in sys.modules:
+        spec = importlib.util.spec_from_file_location(
+            name, Path(__file__).resolve().parents[2] / "scripts" / "queue_view.py")
+        m = importlib.util.module_from_spec(spec)
+        sys.modules[name] = m
+        spec.loader.exec_module(m)
+    return sys.modules[name].view_path(p)
+
+
 def iter_results(results):
-    for p in sorted(Path(results).glob("*/issue.json")):
+    for p in sorted(queue_view_path(results).glob("*/issue.json")):
         try:
-            yield p.parent.name, json.load(open(p, encoding="utf-8"))
+            yield p.parent.name, json.loads(p.read_text(encoding="utf-8"))
         except (ValueError, OSError):
             continue
 
@@ -412,8 +426,8 @@ def superseding_rereads(results, rescreen=None):
     never replace: they stay "check" and the first reading stands.
     A rescue re-read with no local rows never replaces a first reading that has some: an empty or failed re-read
     (a screen failure, every model call failed) must not erase rows."""
-    rd = Path(results)
-    wt = rd.parents[1] if len(rd.parents) > 1 else rd
+    rd = queue_view_path(results)
+    wt = rd.parent.parent if str(rd) != str(rd.parent) else rd
     lists, out = None, {}
     for p in sorted(rd.glob("*_R/issue.json")):
         tid = p.parent.name

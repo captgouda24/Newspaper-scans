@@ -139,6 +139,12 @@ def main():
     ap.add_argument("qs"); ap.add_argument("ids", nargs="*"); ap.add_argument("--pairs", action="store_true")
     ap.add_argument("--max-gap", type=int, default=14); ap.add_argument("--limit", type=int); ap.add_argument("--out")
     a = ap.parse_args()
+    import subprocess
+    if subprocess.run(["git", "-C", a.qs, "config", "--bool", "core.sparseCheckout"], capture_output=True,
+                      text=True).stdout.strip() == "true":
+        sys.exit(f"{a.qs} is a sparse queue folder (results/ and tasks/params are not checked out). This analysis "
+                 "reads them as plain files: use a full checkout of queue-state (QUEUE_FULL_CHECKOUT=1 for a new clone, "
+                 f"or `git -C {a.qs} sparse-checkout disable`, which needs ~700,000 free inodes).")
     cache = os.path.join(ROOT, "work", "repeat_check")
     todo = list(pairs(a.qs, a.max_gap)) if a.pairs else [tuple(a.ids[:2])]
     todo = todo[:a.limit] if a.limit else todo

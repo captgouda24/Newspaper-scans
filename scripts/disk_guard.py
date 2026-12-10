@@ -59,7 +59,7 @@ def queue_results_dir():
         spec = importlib.util.spec_from_file_location("queue_mod_dg", ROOT / "scripts/queue.py")
         m = importlib.util.module_from_spec(spec)
         spec.loader.exec_module(m)
-        return Path(m.WT) / "results"
+        return m.WT / "results"        # a QPath: in a sparse queue folder, results are read from git
     except Exception:
         return Path.home() / ".newspaper-queue" / "results"
 

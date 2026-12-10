@@ -22,7 +22,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 # this checkout's own versions of these files go into the test "GitHub" copy (so uncommitted fixes are tested)
-OVERLAY = ["scripts/queue.py", "scripts/doctor.py", "scripts/loc_rate.py", "scripts/tests/onboarding_smoke.py",
+OVERLAY = ["scripts/queue.py", "scripts/queue_view.py", "scripts/markets/reader_auth.py", "scripts/doctor.py", "scripts/loc_rate.py", "scripts/tests/onboarding_smoke.py",
            "scripts/markets/feeder.py", "scripts/lanes.py", "scripts/disk_guard.py",
            "README.md", "COLLABORATE.md", "AGENTS.md", "GEMINI.md", "scripts/region/rail_vs_papers.py",
            "scripts/region/shocks.py", "scripts/ads/recall/07_portal_ocr_vs_loc.py",

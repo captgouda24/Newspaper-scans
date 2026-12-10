@@ -13,6 +13,10 @@ State lives on the orphan branch `queue-state` (small, separate from main):
   collaborators/<who>.json setup-check heartbeats
   STATUS.md                generated summary
 
+The local queue folder (~/.newspaper-queue) is a SPARSE checkout by default (2026-12-10): only tasks/sources,
+collaborators, calibration, released, wip, checks, model_tests and the root files are checked out (~4,000 of
+~665,000 entries); everything else is read from git (WT is a QPath, scripts/queue_view.py; notes/queue_footprint.md).
+
 Claims are made safe by git itself: each claim adds a new file at a fixed path and is pushed.
 If two people claim the same task at once, the second push conflicts on that path and the script
 moves on to a different task. A claim with no done record after STALE_HOURS can be taken again.
@@ -24,6 +28,7 @@ Usage (from the repo root on main):
   python3 scripts/queue.py release --who "Jane Doe" --id T000123 [--notes "why"]
   python3 scripts/queue.py status
   python3 scripts/queue.py sync      (only fetch the queue branch into the local queue folder; scripts/doctor.py uses it)
+  python3 scripts/queue.py sparse    (make an existing full queue folder sparse: ~4,000 files checked out, not ~575,000)
   python3 scripts/queue.py calibrate       --who "Jane Doe" --type ads_transcribe
   python3 scripts/queue.py calibrate-score --who "Jane Doe" --type ads_transcribe --results path/to/outdir
 
@@ -75,7 +80,28 @@ def _default_worktree():
     return Path.home() / ".newspaper-queue"
 
 
-WT = Path(os.environ.get("QUEUE_WORKTREE") or _default_worktree())
+def _load_view_module():
+    """scripts/queue_view.py (QPath: reads a sparse queue folder), loaded by path once per process."""
+    name = "newspaper_queue_view"
+    if name not in sys.modules:
+        import importlib.util
+        spec = importlib.util.spec_from_file_location(name, Path(__file__).resolve().parent / "queue_view.py")
+        m = importlib.util.module_from_spec(spec)
+        sys.modules[name] = m
+        spec.loader.exec_module(m)
+    return sys.modules[name]
+
+
+QV = _load_view_module()
+QPath = QV.QPath
+
+
+def view_path(p):
+    """A QPath for a folder in a queue folder (sparse or not), else the plain path: for scripts that read results."""
+    return QV.view_path(p)
+
+
+WT = QPath(Path(os.environ.get("QUEUE_WORKTREE") or _default_worktree()))
 os.environ.setdefault("QUEUE_WORKTREE", str(WT))
 TRAILER = ("\n\nCo-Authored-By: Claude <noreply@anthropic.com>")
 PY = "py" if os.name == "nt" else "python3"     # the Python command to show people (Windows: the py launcher)
@@ -175,12 +201,19 @@ def agent_kind():
 GIT_NET_TIMEOUT = float(os.environ.get("QUEUE_GIT_TIMEOUT", "180"))
 
 
-def sh(*args, cwd=WT, check=True, quiet=False, timeout=None):
+LAST_SH_ERR = [""]     # stderr + stdout of the last failed sh() command
+
+
+def sh(*args, cwd=None, check=True, quiet=False, timeout=None, input=None):
+    cwd = WT if cwd is None else cwd
     try:
-        r = subprocess.run(args, cwd=cwd, text=True, capture_output=True, stdin=subprocess.DEVNULL, timeout=timeout)
+        r = subprocess.run(args, cwd=cwd, text=True, capture_output=True, timeout=timeout, input=input,
+                           stdin=subprocess.DEVNULL if input is None else None)
     except subprocess.TimeoutExpired as e:
         out = e.stdout.decode("utf-8", "replace") if isinstance(e.stdout, bytes) else (e.stdout or "")
         r = subprocess.CompletedProcess(args, 124, out, f"timed out after {timeout:.0f} s: {' '.join(args[:3])}")
+    if r.returncode != 0:
+        LAST_SH_ERR[0] = (r.stderr or "") + (r.stdout or "")
     if check and r.returncode != 0:
         if not quiet:
             sys.stderr.write(f"$ {' '.join(args)}\n{r.stdout}{r.stderr}")
@@ -224,17 +257,252 @@ def code_changes():
     return sorted(f for f in out if f.startswith(PIPELINE_PATHS))
 
 
+# ---- sparse queue folder (2026-12-10) ----
+# A full checkout of queue-state is ~575,000 files in ~90,000 folders (about 661,000 inodes: more than Codex Cloud's
+# 524,288; a collaborator's clone ran out of inodes half-way with 4.3 GB free). Volunteers' queue folders are now
+# SPARSE: only these folders are checked out (~4,000 files); tasks/params, tasks/virtual, claims, done and results stay
+# in git's object store and WT (a QPath, scripts/queue_view.py) reads them from there. Every queue command works the
+# same on a sparse and a full folder (scripts/tests/test_queue_sparse.py). QUEUE_FULL_CHECKOUT=1 makes a new clone
+# full (analysis that reads results/ with plain file tools: commodities.py etc. need a full clone, or view_path).
+SPARSE_CONE = ("tasks/sources", "collaborators", "calibration", "released", "wip", "checks", "model_tests")
+SPARSE_MIN_GIT = (2, 34)        # `git add --sparse` (and a cone mode that `sparse-checkout set` keeps)
+# entries (files + folders) of a checkout, for the doctor's inode check when no clone is there to count
+# (2026-12-10: 574,963 files + 90,657 folders; grows by ~4 files per issue read)
+QUEUE_FULL_ENTRIES_EST = 700_000
+QUEUE_SPARSE_ENTRIES_EST = 6_000
+
+
+class QueueCloneError(RuntimeError):
+    """The queue folder could not be created or updated, with a plain reason (out of inodes, out of disk, ...)."""
+
+
+def sparse_supported():
+    return QV.git_version() >= SPARSE_MIN_GIT
+
+
+def want_sparse():
+    """New queue folders are sparse unless QUEUE_FULL_CHECKOUT=1 or git is too old for it."""
+    if (os.environ.get("QUEUE_FULL_CHECKOUT") or "").strip().lower() in ("1", "true", "yes", "on"):
+        return False
+    return sparse_supported()
+
+
+def is_sparse(wt=None):
+    return QV.view(wt or WT).sparse()
+
+
+def free_inodes(path):
+    """Free inodes on the filesystem holding `path` (its nearest existing parent), or None where the filesystem has no
+    fixed inode count (Windows, btrfs and others report none)."""
+    p = Path(os.path.abspath(os.fspath(path)))
+    while not p.exists() and p.parent != p:
+        p = p.parent
+    try:
+        st = os.statvfs(p)
+    except (AttributeError, OSError):
+        return None
+    if not st.f_files:
+        return None
+    return st.f_favail if st.f_favail else st.f_ffree
+
+
+def tree_entries(rev=None, cwd=None, cone=None):
+    """Files + folders a checkout of the queue branch takes (all of it, or with `cone`, a sparse checkout of those
+    folders), counted with git ls-tree in a clone; None if there is no clone to count in."""
+    cwd = cwd or WT
+    if not (Path(os.fspath(cwd)) / ".git").exists():
+        return None
+    r = sh("git", "-c", "core.quotepath=off", "ls-tree", "-r", "--name-only", rev or f"origin/{BRANCH}", cwd=cwd,
+           check=False)
+    if r.returncode != 0:
+        return None
+    files = r.stdout.splitlines()
+    if cone is not None:
+        def keep(f):
+            par = f.rpartition("/")[0]
+            return (par == "" or any(f.startswith(d + "/") for d in cone)
+                    or any(d.startswith(par + "/") for d in cone))
+        files = [f for f in files if keep(f)]
+    dirs = set()
+    for f in files:
+        par = f.rpartition("/")[0]
+        while par and par not in dirs:
+            dirs.add(par)
+            par = par.rpartition("/")[0]
+    return len(files) + len(dirs)
+
+
+def _space_reason(err, where):
+    """'inodes' or 'disk' when a git error is an out-of-space one (ENOSPC), from the filesystem's own numbers."""
+    if not re.search(r"No space left on device|ENOSPC|Disk quota exceeded|not enough space", err or "", re.I):
+        return None
+    fi = free_inodes(where)
+    try:
+        fb = shutil.disk_usage(Path(os.path.abspath(os.fspath(where))).parent).free
+    except OSError:
+        fb = None
+    if fi is not None and fi < 5000 and (fb is None or fb > 200e6):
+        return "inodes"
+    return "disk"
+
+
+def space_advice(kind, where):
+    fi, need = free_inodes(Path(os.fspath(where)).parent), QUEUE_SPARSE_ENTRIES_EST
+    if kind == "inodes":
+        return (f"OUT OF INODES (the filesystem's limit on the NUMBER of files, not disk space): the queue folder {where} "
+                f"could not be written ({f'{fi:,}' if fi is not None else 'no'} free inodes left). A full checkout of the "
+                f"queue branch needs about {QUEUE_FULL_ENTRIES_EST:,}; a sparse one about {need:,}. Fix: pull main "
+                f"(this version makes sparse queue folders), delete the partial folder ({where}), and run "
+                f"`{PY} scripts/doctor.py --who \"Your Name\"` again."
+                + ("" if sparse_supported() else f" Your git is older than {'.'.join(map(str, SPARSE_MIN_GIT))}, "
+                   "which a sparse folder needs: update git first."))
+    return (f"OUT OF DISK SPACE: the queue folder {where} could not be written (a sparse queue folder needs about "
+            "0.5 GB, a full one about 3 GB). Free some space (`python3 scripts/disk_guard.py`), delete the partial "
+            f"folder ({where}), and run the doctor again.")
+
+
+def _clone_queue():
+    """Clone queue-state into WT: sparse (SPARSE_CONE only) when want_sparse(), else full. On failure the partial
+    folder is removed (it would hold most of the inodes) and QueueCloneError says why."""
+    parent = Path(os.fspath(WT)).parent
+    parent.mkdir(parents=True, exist_ok=True)
+    sparse = want_sparse()
+    args = ["git", "clone", "--quiet", "--depth", "50", "--branch", BRANCH, "--single-branch"]
+    if sparse:
+        args.append("--sparse")       # only the root files at first; the cone is set next
+    r = sh(*args, REPO_URL, str(WT), cwd=parent, check=False)
+    if r.returncode == 0 and sparse:
+        r = _set_cone()
+    if r.returncode != 0:
+        err = (r.stderr or "") + (r.stdout or "")
+        kind = _space_reason(err, WT)
+        if Path(os.fspath(WT)).exists():
+            shutil.rmtree(WT, ignore_errors=True)
+        if kind:
+            raise QueueCloneError(space_advice(kind, WT))
+        raise QueueCloneError(f"git clone of the queue branch failed: {err.strip()[-500:]}")
+
+
+def _set_cone(cwd=None):
+    cwd = cwd or WT
+    if QV.git_version() >= (2, 35):
+        return sh("git", "sparse-checkout", "set", "--cone", *SPARSE_CONE, cwd=cwd, check=False)
+    r = sh("git", "sparse-checkout", "init", "--cone", cwd=cwd, check=False)
+    return r if r.returncode else sh("git", "sparse-checkout", "set", *SPARSE_CONE, cwd=cwd, check=False)
+
+
+def make_sparse():
+    """Turn an existing full queue folder into a sparse one in place (removes ~570,000 checked-out files; the files
+    stay in git). Safe to repeat. Returns (files before, files after) checked out."""
+    def files_out():
+        n = 0
+        for dp, dirs, fs in os.walk(WT):
+            if dp == os.fspath(WT):
+                dirs[:] = [d for d in dirs if d != ".git"]
+            n += len(fs)
+        return n
+    before = files_out()
+    _clear_interrupted_git()
+    r = _set_cone()
+    if r.returncode != 0:
+        kind = _space_reason(r.stderr, WT)
+        raise QueueCloneError(space_advice(kind, WT) if kind else
+                              "git sparse-checkout failed: " + (r.stderr or r.stdout).strip()[-400:])
+    after = files_out()
+    return before, after
+
+
+def _broken_clone():
+    """True for a queue folder whose first checkout never finished (git ran out of inodes or disk mid-clone): it has a
+    .git but no index or no HEAD commit. Such a folder is removed and cloned again (sparse)."""
+    g = Path(os.fspath(WT)) / ".git"
+    if not g.is_dir():
+        return False
+    if not (g / "index").exists():
+        return True
+    return sh("git", "rev-parse", "--verify", "--quiet", "HEAD", check=False).returncode != 0
+
+
+def settle_sparse():
+    """In a sparse folder: files a command wrote outside the checked-out folders and that are now committed exactly
+    are removed from the folder again and marked skip-worktree (QPath reads them from git). Called after each
+    successful push (_mark_clean) and each reset (sync). Cheap: only the few real files outside the cone are walked."""
+    v = QV.view(WT)
+    if not v.sparse():
+        return 0
+    root = Path(os.fspath(WT))
+    found, folders = [], []
+    for dirpath, dirs, files in os.walk(root):
+        rel = Path(dirpath).relative_to(root).as_posix()
+        rel = "" if rel == "." else rel
+        if rel == "":
+            dirs[:] = [d for d in dirs if d != ".git"]
+        # skip folders checked out in full
+        dirs[:] = [d for d in dirs if not any((f"{rel}/{d}" if rel else d) == c or
+                                              (f"{rel}/{d}" if rel else d).startswith(c + "/") for c in v.cone())]
+        if rel and not any(c.startswith(rel + "/") for c in v.cone()):
+            found += [f"{rel}/{f}" for f in files]
+            folders.append(dirpath)
+    if not found:
+        for d in sorted(folders, key=len, reverse=True):     # empty folders left by earlier settles
+            try:
+                os.rmdir(d)
+            except OSError:
+                pass
+        return 0
+    dirty = set()
+    for i in range(0, len(found), 200):          # chunks: a command line has a length limit (Windows ~32,000)
+        st = sh("git", "-c", "core.quotepath=off", "status", "--porcelain", "-z", "--untracked-files=all", "--",
+                *found[i:i + 200], check=False)
+        if st.returncode != 0:
+            return 0
+        dirty |= {e[3:] for e in st.stdout.split("\0") if len(e) > 3}
+    clean = [f for f in found if f not in dirty]
+    for f in clean:
+        try:
+            (root / f).unlink()
+        except OSError:
+            pass
+    if clean:
+        sh("git", "update-index", "--skip-worktree", "-z", "--stdin", input="".join(f + "\0" for f in clean),
+           check=False)
+    for d in sorted(folders, key=len, reverse=True):     # folders outside the cone, deepest first, if now empty
+        try:
+            os.rmdir(d)
+        except OSError:
+            pass
+    return len(clean)
+
+
 def ensure_worktree():
+    global WT
+    if not isinstance(WT, QPath):     # set to a plain path from outside (tests, tools): reads must see a sparse folder
+        WT = QPath(WT)
+    if (WT / ".git").exists() and _broken_clone():
+        print(f"note: the queue folder {WT} is a clone that never finished (out of inodes or disk?); removing it and "
+              "cloning again", file=sys.stderr)
+        shutil.rmtree(WT, ignore_errors=True)
     if not (WT / ".git").exists():
-        if WT.exists():
+        if Path(os.fspath(WT)).exists():
             shutil.rmtree(WT)
-        sh("git", "clone", "--quiet", "--depth", "50", "--branch", BRANCH, "--single-branch", REPO_URL, str(WT), cwd=Path.home())
+        _clone_queue()
     if sh("git", "remote", "get-url", "origin", check=False).stdout.strip() != REPO_URL:
         sh("git", "remote", "set-url", "origin", REPO_URL)
     sh("git", "config", "user.name", os.environ.get("GIT_AUTHOR_NAME", "newspaper-queue"))
     sh("git", "config", "user.email", os.environ.get("GIT_AUTHOR_EMAIL", "queue@users.noreply.github.com"))
     _union_merge_logs()
-    sync()
+    try:
+        sync()
+    except RuntimeError as e:
+        if isinstance(e, QueueCloneError):
+            raise
+        err = str(e) + " " + LAST_SH_ERR[0]
+        kind = _space_reason(err, WT)
+        if kind:
+            raise QueueCloneError(space_advice(kind, WT) + (
+                "" if is_sparse() else f" An existing full queue folder can be made sparse in place: "
+                f"`{PY} scripts/queue.py sparse`.")) from None
+        raise
 
 
 UNION_FILES = ("released/log.csv",)     # append-only logs every machine writes to
@@ -301,6 +569,10 @@ def _mark_clean():
     """Record that the worktree is exactly HEAD (called after a successful push of every file the command wrote), so
     the next sync() can skip `reset --hard` + `clean`, which stat and walk all ~90,000 files of the queue folder."""
     try:
+        settle_sparse()           # a sparse folder: what was just pushed leaves the folder again
+    except Exception as e:        # never fails a push that went through; the next sync's reset settles it too
+        print(f"note: could not tidy the sparse queue folder ({e})", file=sys.stderr)
+    try:
         h = sh("git", "rev-parse", "HEAD", check=False).stdout.strip()
         if h:
             _clean_mark().write_text(h)
@@ -334,6 +606,7 @@ def sync():
                 return
     sh("git", "reset", "--quiet", "--hard", f"origin/{BRANCH}")
     sh("git", "clean", "-fdq")
+    settle_sparse()
 
 
 SUMMARY_FILES = ("STATUS.md", "status.json", "progress.json")   # rewritten by every action, so every push conflicts
@@ -376,7 +649,14 @@ def push_change(paths, message, retries=12, patience=None):
     tracked = set(subprocess.run(["git", "ls-files", "--", *paths], cwd=WT, capture_output=True,
                                  text=True).stdout.split())
     paths = [x for x in paths if (WT / x).exists() or any(t == x or t.startswith(x.rstrip("/") + "/") for t in tracked)]
-    sh("git", "add", "-A", *paths)
+    if is_sparse():
+        # outside the checked-out folders only real files are news (deletes there are in the index already), and a
+        # pathspec with no real file under it makes `git add --sparse` fail
+        v = QV.view(WT)
+        paths = [x for x in paths if os.path.lexists(os.path.join(os.fspath(WT), x)) or v.in_cone(x.rstrip("/"))]
+    # a sparse folder: --sparse lets git stage the files written outside the checked-out folders (files that are not
+    # checked out are never seen as deleted; deletions there were made in the index already: QPath.unlink / rmtree)
+    sh("git", "add", "-A", *(["--sparse"] if is_sparse() else []), "--", *paths)
     # commit with plumbing: `git commit` re-stats all ~90,000 files of the queue folder (0.6 s); the index already
     # holds exactly what was added, so write its tree and commit that (0.15 s)
     tree = sh("git", "write-tree").stdout.strip()
@@ -426,11 +706,21 @@ def load_tasks():
     if f.exists():
         with open(f, newline="") as fh:
             rows = list(csv.DictReader(fh))
-    for p in sorted((WT / "tasks" / "virtual").glob("*.json")):
-        r = read_json(p)
+    for r in read_jsons(sorted((WT / "tasks" / "virtual").glob("*.json"))):
         if r:
             rows.append(r)
     return rows
+
+
+def read_jsons(paths):
+    """[parsed JSON or None] for many files (a sparse queue folder reads them from git in one batch)."""
+    out = []
+    for t in QV.read_texts(list(paths)):
+        try:
+            out.append(json.loads(t) if t is not None else None)
+        except ValueError:
+            out.append(None)
+    return out
 
 
 # ---- task sources: every issue of every paper, made into tasks only when claimed ----
@@ -818,7 +1108,8 @@ def _done_with_prefix(pfx):
     d = WT / "done"
     stems = _DONE_STEMS.get(str(d))
     if stems is None:
-        stems = _DONE_STEMS[str(d)] = sorted(n[:-5] for n in os.listdir(d) if n.endswith(".json")) if d.exists() else []
+        stems = _DONE_STEMS[str(d)] = sorted(p.name[:-5] for p in d.iterdir() if p.name.endswith(".json")) \
+            if d.exists() else []
     i, out = bisect.bisect_left(stems, pfx), []
     while i < len(stems) and stems[i].startswith(pfx):
         out.append(stems[i]); i += 1
@@ -1214,7 +1505,24 @@ def other_probe(who):
 # base image (github.com/openai/codex-universal) installs /opt/codex/setup_universal.sh and its environments set
 # CODEX_ENV_<LANGUAGE>_VERSION. The cloud agent runs outside the container: there is no `codex` CLI session log there,
 # so the plan's usage meter cannot be read (notes/codex_cloud.md). NEWSPAPER_HOST=codex-cloud (or =local) overrides.
+# The current Codex Cloud image (a collaborator's report, 2026-12-10) has neither marker: there the repository is checked
+# out at /workspace/<repo> and the home folder is /home/agent. Both together count (either alone does not: Gitpod also
+# uses /workspace/<repo>, with /home/gitpod; Codespaces use /workspaces/<repo>).
 CODEX_CLOUD_FILES = ("/opt/codex/setup_universal.sh",)
+CODEX_CLOUD_HOME = "/home/agent"
+CODEX_CLOUD_WORKSPACE = "/workspace"
+
+
+def _codex_cloud_layout(root=None, home=None):
+    """True for the current Codex Cloud layout: this checkout directly in /workspace and the home folder /home/agent."""
+    if os.name == "nt":
+        return False
+    try:
+        root = Path(os.path.realpath(root or ROOT))
+        home = os.path.realpath(home or os.path.expanduser("~"))
+    except Exception:
+        return False
+    return home == CODEX_CLOUD_HOME and str(root.parent) == CODEX_CLOUD_WORKSPACE
 
 
 def codex_cloud():
@@ -1227,7 +1535,7 @@ def codex_cloud():
         return False
     if any(k.startswith("CODEX_ENV_") for k in os.environ):
         return True
-    return any(os.path.exists(f) for f in CODEX_CLOUD_FILES)
+    return any(os.path.exists(f) for f in CODEX_CLOUD_FILES) or _codex_cloud_layout()
 
 
 # Codex runs are unmetered by default (owner, 2026-12-09: "turn off the usage filter on codex models, it's constantly
@@ -1386,7 +1694,7 @@ def person_units(done, tasks):
                 pass
             rows = rdir / "rows.csv"
             if rows.exists():
-                u["dun_lines"] += max(sum(1 for _ in open(rows, errors="ignore")) - 1, 0)
+                u["dun_lines"] += max(len(rows.read_text(errors="ignore").splitlines()) - 1, 0)
     # An issue is complete when every one of its pages is finished; credit goes to whoever did most of its pages.
     for iss, n in issue_pages.items():
         got = pages_done.get(iss, set())
@@ -1670,8 +1978,8 @@ def write_status(force=False, max_age=None):
         d = by_type.setdefault(src["type"], {"ready": 0, "held": 0, "pilot": 0, "claimed": 0, "stale": 0, "done": 0})
         d[src.get("status", "ready")] = d.get(src.get("status", "ready"), 0) + max(0, int(src.get("n_tasks", 0)) - made)
     ttype = {t["task_id"]: t["type"] for t in tasks}
-    done = [read_json(p) or {} for p in (WT / "done").glob("*.json")]
-    claims = [read_json(p) or {} for p in (WT / "claims").glob("*.json")]
+    done = [d or {} for d in read_jsons((WT / "done").glob("*.json"))]
+    claims = [c or {} for c in read_jsons((WT / "claims").glob("*.json"))]
     people = {}
     def P(w):
         return people.setdefault(w or "?", {"checked": "", "calib": [], "done": 0, "items": 0, "last": "", "open": 0, "by_type": {},
@@ -1851,7 +2159,7 @@ def _task_params_out(t, tid):
     if "file" in params:  # large params live on the queue branch; copy them to a local working folder
         local = Path(os.environ.get("QUEUE_TASKS_DIR", str(ROOT / "work" / "queue-tasks"))) / tid
         local.mkdir(parents=True, exist_ok=True)
-        shutil.copy(WT / params["file"], local / "params.json")
+        (local / "params.json").write_bytes((WT / params["file"]).read_bytes())   # WT: maybe not checked out
         if tid.endswith("_R"):      # stamp what the re-read is for (reread_kind), also on _R tasks made before it
             try:
                 P = json.loads((local / "params.json").read_text())
@@ -1920,7 +2228,7 @@ def cmd_checkpoint(a):
         sys.exit("Refusing files over 20 MB (keep images out of results).")
     dst = WT / "wip" / a.id
     if dst.exists():
-        shutil.rmtree(dst)
+        QV.rmtree(dst)
     shutil.copytree(src, dst)
     c["heartbeat"] = now().isoformat()
     (WT / "claims" / f"{a.id}.json").write_text(json.dumps(c, indent=1))
@@ -2373,7 +2681,7 @@ def cmd_done(a):
         sys.exit(f"Refusing files over 20 MB in results (keep images out): {big[:3]}")
     dst = WT / "results" / c["type"] / a.id
     if dst.exists():
-        shutil.rmtree(dst)
+        QV.rmtree(dst)
     shutil.copytree(src, dst)
     rec = {"task_id": a.id, "type": c["type"], "who": a.who, "claimed_at": c["claimed_at"], "done_at": now().isoformat(),
            "session": session_id(), "main_commit": main_commit(), "code_changes": code_changes(), "items": a.items,
@@ -2383,7 +2691,7 @@ def cmd_done(a):
     (WT / "done" / f"{a.id}.json").write_text(json.dumps(rec, indent=1))
     paths = done_paths(a.id, c["type"]) + trial_check(a.id, c["type"], a.who)
     if (WT / "wip" / a.id).exists():
-        shutil.rmtree(WT / "wip" / a.id)
+        QV.rmtree(WT / "wip" / a.id)
     if not push_change(paths, f"queue: {a.who} finished {a.id}"):
         # a real conflict (or a push refused for a moment): start from the branch again and retry once
         ensure_worktree()
@@ -2423,7 +2731,7 @@ def cmd_done_many(a):
             continue
         dst = WT / "results" / c["type"] / tid
         if dst.exists():
-            shutil.rmtree(dst)
+            QV.rmtree(dst)
         shutil.copytree(src, dst)
         rec = {"task_id": tid, "type": c["type"], "who": a.who, "claimed_at": c["claimed_at"], "done_at": now().isoformat(),
                "session": session_id(), "main_commit": main_commit(), "code_changes": cc, "items": int(e.get("items", 0)),
@@ -2432,7 +2740,7 @@ def cmd_done_many(a):
         (WT / "done" / f"{tid}.json").write_text(json.dumps(rec, indent=1))
         paths += done_paths(tid, c["type"]) + trial_check(tid, c["type"], a.who)
         if (WT / "wip" / tid).exists():
-            shutil.rmtree(WT / "wip" / tid)
+            QV.rmtree(WT / "wip" / tid)
         done.append(tid)
     if done and not push_change(paths,
                                 f"queue: {a.who} finished {len(done)} tasks"):
@@ -2458,7 +2766,7 @@ def cmd_release(a):
             continue
         (WT / "claims" / f"{tid}.json").unlink()
         if (WT / "wip" / tid).exists():
-            shutil.rmtree(WT / "wip" / tid)
+            QV.rmtree(WT / "wip" / tid)
         (WT / "released").mkdir(exist_ok=True)
         with open(WT / "released" / "log.csv", "a", newline="") as fh:
             csv.writer(fh).writerow([now().isoformat(), tid, a.who, a.notes or ""])
@@ -2534,7 +2842,28 @@ def cmd_calibrate_score(a):
 def cmd_sync(a):
     """Create or update the local queue folder only (no push, no record): used by scripts/doctor.py."""
     ensure_worktree()
-    print(f"ok      queue folder {WT} is up to date with {BRANCH}")
+    how = "sparse: only its small folders are checked out" if is_sparse() else "full checkout"
+    print(f"ok      queue folder {WT} is up to date with {BRANCH} ({how})")
+
+
+def cmd_sparse(a):
+    """Make an existing full queue folder sparse in place (or a new one sparse); `git -C <folder> sparse-checkout
+    disable` makes it full again (analysis that reads results/ with plain file tools)."""
+    if not sparse_supported():
+        sys.exit(f"git {'.'.join(map(str, SPARSE_MIN_GIT))} or newer is needed for a sparse queue folder; this git is "
+                 f"{'.'.join(map(str, QV.git_version()))}. Update git (https://git-scm.com/downloads).")
+    if not (WT / ".git").exists() or _broken_clone():
+        os.environ.pop("QUEUE_FULL_CHECKOUT", None)
+        ensure_worktree()
+        print(f"ok      queue folder {WT} cloned sparse")
+        return
+    if is_sparse():
+        print(f"ok      queue folder {WT} is already sparse ({', '.join(QV.view(WT).cone())} checked out)")
+        return
+    before, after = make_sparse()
+    _take_clean_mark()
+    sync()
+    print(f"ok      queue folder {WT} is now sparse: {before:,} files checked out before, {after:,} now")
 
 
 def cmd_status(a):
@@ -2605,9 +2934,9 @@ if __name__ == "__main__":
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sp = p.add_subparsers(dest="cmd", required=True)
     for name in ("check", "claim", "done", "release", "status", "calibrate", "calibrate-score", "checkpoint", "done-many",
-                 "sync"):
+                 "sync", "sparse"):
         q = sp.add_parser(name)
-        if name not in ("status", "sync"):
+        if name not in ("status", "sync", "sparse"):
             q.add_argument("--who", required=True)
         if name == "status":
             q.add_argument("--refresh", action="store_true", help="rebuild and publish the summaries even if fresh")
@@ -2650,6 +2979,10 @@ if __name__ == "__main__":
         sys.exit(0)
     _lock = take_lock()     # keep a reference: the lock lasts as long as the file stays open
     HAVE_LOCK[0] = _lock is not None
-    {"check": cmd_check, "claim": cmd_claim, "done": cmd_done, "done-many": cmd_done_many, "release": cmd_release, "status": cmd_status,
-     "calibrate": cmd_calibrate, "calibrate-score": cmd_calibrate_score, "checkpoint": cmd_checkpoint,
-     "sync": cmd_sync}[a.cmd](a)
+    try:
+        {"check": cmd_check, "claim": cmd_claim, "done": cmd_done, "done-many": cmd_done_many, "release": cmd_release,
+         "status": cmd_status, "calibrate": cmd_calibrate, "calibrate-score": cmd_calibrate_score,
+         "checkpoint": cmd_checkpoint, "sync": cmd_sync, "sparse": cmd_sparse}[a.cmd](a)
+    except QueueCloneError as e:
+        print(f"FAILED  {e}", file=sys.stderr)
+        sys.exit(11)
