@@ -1,0 +1,177 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_2019270503_18930622e1_R",
+ "pages_checked": [
+  1,
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.01,
+    0.41,
+    0.15,
+    0.485
+   ],
+   "distant": true,
+   "heading": "MARKEDS-TIDENDE.",
+   "market_place": "Chicago",
+   "date_text": "d. 19. Juni.",
+   "source_text": "Fra de paalideligste og bedste Kilder.",
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 560.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.01,
+    0.485,
+    0.15,
+    0.54
+   ],
+   "distant": false,
+   "heading": "MARKEDS-TIDENDE.",
+   "market_place": "Dannebrog",
+   "date_text": "d. 21. Juni.",
+   "source_text": "Fra de paalideligste og bedste Kilder.",
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Hvede",
+     "grade_text": null,
+     "price_text": "40",
+     "per_text": "Cts.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Majs",
+     "grade_text": null,
+     "price_text": "22",
+     "per_text": "Cts.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Havre",
+     "grade_text": null,
+     "price_text": "22",
+     "per_text": "Cts.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Rug",
+     "grade_text": null,
+     "price_text": "35",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Byg",
+     "grade_text": null,
+     "price_text": "30@40",
+     "per_text": "Cts.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Svin",
+     "grade_text": null,
+     "price_text": "$5.00@5.10",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Æg",
+     "grade_text": null,
+     "price_text": "11",
+     "per_text": "Cts.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Smør",
+     "grade_text": null,
+     "price_text": "11",
+     "per_text": "Cts.",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Dannebrog",
+    "state": "NE",
+    "lat": 41.214337,
+    "lon": -98.45145,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.56,
+    0.795,
+    0.72,
+    0.845
+   ],
+   "distant": false,
+   "heading": "Fremstilling",
+   "market_place": "Dannebrog",
+   "date_text": "den 15. Juni.",
+   "source_text": null,
+   "note": "Net price at Dannebrog for 1 carload of hogs shipped to South Omaha",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Svin",
+     "grade_text": "Nettopris (Udgifter og Svind fradraget)",
+     "price_text": "$5.66",
+     "per_text": "pr. 100",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Dannebrog",
+    "state": "NE",
+    "lat": 41.214337,
+    "lon": -98.45145,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 1 market column's left edge is in the binding shadow; first letters of commodity names inferred (Hvede, Majs, Havre, Rug, Byg, Svin, Æg)."
+}
