@@ -1,0 +1,155 @@
+{
+ "issue": "ML_sn87058308_18870428e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12695,
+   "ocr_real_words": 0.885,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.062,
+   "ocr_q": 0.88,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_ditto_ver02:data:sn87058308:00279529029:1887042801:0422"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8121,
+   "ocr_real_words": 0.94,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.945,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_ditto_ver02:data:sn87058308:00279529029:1887042801:0423"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 9496,
+   "ocr_real_words": 0.948,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.954,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_ditto_ver02:data:sn87058308:00279529029:1887042801:0424"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11857,
+   "ocr_real_words": 0.952,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.963,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_ditto_ver02:data:sn87058308:00279529029:1887042801:0425"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87058308_18870428_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.409,
+    0.337,
+    0.513,
+    0.383
+   ],
+   "ocr_hint": "Local Markets.\nPOTATOES \u00a9 75\nCORN, 40\u00a9 no\nOATS 25\u00a9 3U\nBUTTER 20d 22\nEGGS 00\u00a9 10\nHOGS, per 100 lbs 4.50\u00a94.75\nHAY, per ton io.uo",
+   "distant_hint": false,
+   "source": "local_override"
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn87058308_18870428_e1_s02",
+    "box": [
+     0.407,
+     0.313,
+     0.515,
+     0.479
+    ],
+    "ocr_hint": "POTATOES \u00a9 75\nCORN, 40\u00a9 no\nOATS 25\u00a9 3U\nBUTTER 20d 22\nEGGS 00\u00a9 10\nHOGS, per 100 lbs 4.50\u00a94.75 Chicago Markets.\nChicago, April 27, 1887\nWHEAT-83* cash; 84* May.\nC",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ],
+  "local_override": [
+   {
+    "page_seq": 2,
+    "box": [
+     0.409,
+     0.337,
+     0.513,
+     0.383
+    ],
+    "ocr_hint": "Local Markets.\nPOTATOES \u00a9 75\nCORN, 40\u00a9 no\nOATS 25\u00a9 3U\nBUTTER 20d 22\nEGGS 00\u00a9 10\nHOGS, per 100 lbs 4.50\u00a94.75\nHAY, per ton io.uo"
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 2,
+  "regions_added": 0,
+  "cost_usd": 0.00646,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   11
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
