@@ -14,19 +14,20 @@ jobs:
       - run: |
           UA="newspaper-scans-research (Sanborn maps manifest, paced to LoC limits; github.com/captgouda24/Newspaper-scans)"
           i=0
-          for u in "https://www.loc.gov/collections/sanborn-maps/?fo=json&c=3&fa=location_state:kansas|online-format:image" \
-                   "https://www.loc.gov/item/sanborn02881_004/?fo=json" \
-                   "https://www.loc.gov/collections/sanborn-maps/about-this-collection/rights-and-access/?fo=json&at=content" \
-                   "https://www.loc.gov/collections/sanborn-maps/?fo=json&c=1&fa=online-format:image&at=pagination,facets"; do
+          for u in "https://www.loc.gov/item/sanborn02881_004/?fo=json" \
+                   "https://www.loc.gov/item/sanborn02881_004/?fo=json&at=item,resources" \
+                   "https://www.loc.gov/item/sanborn03138_001/?fo=json&at=item,resources"; do
             i=$((i+1))
             python3 - "$u" "$UA" "r$i.json" <<'PY'
           import sys, urllib.request
           u, ua, out = sys.argv[1:4]
-          try:
+          import time
+          for k in range(4):
+            try:
               r = urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": ua}), timeout=90)
-              b = r.read(); print(r.status, len(b), u); open(out, "wb").write(b)
-          except Exception as e:
-              print("ERR", e, u)
+              b = r.read(); print(r.status, len(b), u); open(out, "wb").write(b); break
+            except Exception as e:
+              print("ERR", e, u); time.sleep(20)
           PY
             sleep 6
           done
