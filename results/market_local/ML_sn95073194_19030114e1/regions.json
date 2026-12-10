@@ -1,0 +1,118 @@
+{
+ "issue": "ML_sn95073194_19030114e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 3674,
+   "ocr_real_words": 0.923,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.935,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539306:1903011401:0263"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 3157,
+   "ocr_real_words": 0.918,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.008,
+   "ocr_q": 0.921,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539306:1903011401:0264"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3300,
+   "ocr_real_words": 0.907,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.91,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539306:1903011401:0265"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8000,
+   "ocr_real_words": 0.908,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.896,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539306:1903011401:0266"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn95073194_19030114_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.732,
+    0.344,
+    0.851,
+    0.427
+   ],
+   "ocr_hint": "Quotations: Choice western lambs.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn95073194_19030114_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.505,
+    0.082,
+    0.632,
+    0.256
+   ],
+   "ocr_hint": "COLUMBUS MARKETS.\nWheat, 51\nCorn, old i shelled-V bushel ' 28\nOats, new V bushel....... 25\nBarley-V bushel 25 COLUMBUS MARKETS.\nWheat, 51\nCorn, old i shelled-V ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "page_id": "sn95073194_19030114_e1_s01",
+    "box": [
+     0.726,
+     0.458,
+     0.85,
+     0.607
+    ],
+    "ocr_hint": "KANSAS CITY LIVE STOCK MARKET\n500 head Texans; calves. $4. all natives;\ncorn fed. steady; best cows and heifers\nsteady to strong, others W15c lower;\nquarantine ",
+    "distant_cities": [
+     "kansas city"
+    ]
+   }
+  ]
+ }
+}

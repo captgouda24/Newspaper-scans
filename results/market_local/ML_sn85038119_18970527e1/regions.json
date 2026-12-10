@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn85038119_18970527e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5126,
+   "ocr_real_words": 0.887,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.87,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_echo_ver01:data:sn85038119:00237286406:1897052701:0412"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9039,
+   "ocr_real_words": 0.939,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.947,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_echo_ver01:data:sn85038119:00237286406:1897052701:0413"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6994,
+   "ocr_real_words": 0.915,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.912,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_echo_ver01:data:sn85038119:00237286406:1897052701:0414"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4746,
+   "ocr_real_words": 0.831,
+   "ocr_clean": 0.93,
+   "ocr_digits": 0.079,
+   "ocr_q": 0.79,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_echo_ver01:data:sn85038119:00237286406:1897052701:0415"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038119_18970527_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.739,
+    0.315,
+    0.867,
+    0.408
+   ],
+   "ocr_hint": "highest prices paid for stock\nof all kinds. Mareu 2B. k.-u.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn85038119_18970527_e1_s02",
+    "box": [
+     0.143,
+     0.701,
+     0.271,
+     1
+    ],
+    "ocr_hint": "MAKKET QUOTATIONS\nChicago Cattle, common to prime,\n$3.50 to $5.50; hogs, shipping grades,\n$3.00 to $4.00; sheep, fair to choice, $2.00\nto $5.(!0: wheat. No. 2 r",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ }
+}

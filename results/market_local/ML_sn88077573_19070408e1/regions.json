@@ -1,0 +1,158 @@
+{
+ "issue": "ML_sn88077573_19070408e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2805,
+   "ocr_real_words": 0.858,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.848,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4699,
+   "ocr_real_words": 0.857,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.852,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3737,
+   "ocr_real_words": 0.828,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.827,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3303,
+   "ocr_real_words": 0.833,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.816,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2892,
+   "ocr_real_words": 0.811,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.801,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4697,
+   "ocr_real_words": 0.836,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.822,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 4184,
+   "ocr_real_words": 0.825,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.093,
+   "ocr_q": 0.8,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1632,
+   "ocr_real_words": 0.857,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.84,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88077573_19070408_e1_s07",
+   "page_seq": 7,
+   "box": [
+    0.552,
+    0.509,
+    0.694,
+    0.701
+   ],
+   "ocr_hint": "Receipts lf'l5 loads; market slow.\nChoii'o 5. SO ($ 0; primo 5. GO (a\n5.75; t-ood 5.30 ( 5.00; tidy\nbutchers 5 5.25; fair 4.40\n4.75; choice -heifers 4.75 (to) 5",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 7,
+    "page_id": "sn88077573_19070408_e1_s07",
+    "box": [
+     0.424,
+     0.569,
+     0.695,
+     0.949
+    ],
+    "ocr_hint": ". Daily Market Report\nKast Buffalo, N. Y., ,Aprll 8.-\nCattle RBclnts, 5,DOO; slow, 10\n20c- lower. Prime steers\" 5.75 ,\n0; 1200 to 1400 pounds, 5' 5.G5;\n1050 to ",
+    "distant_cities": [
+     "buffalo"
+    ]
+   }
+  ]
+ }
+}
