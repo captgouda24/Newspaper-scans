@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85032573_18800108e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 1806,
+   "ocr_real_words": 0.947,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.955,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn85032573:00237281883:1880010801:0307"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10768,
+   "ocr_real_words": 0.846,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.839,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn85032573:00237281883:1880010801:0308"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5813,
+   "ocr_real_words": 0.956,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.964,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn85032573:00237281883:1880010801:0309"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7357,
+   "ocr_real_words": 0.94,
+   "ocr_clean": 0.996,
+   "ocr_digits": 0.003,
+   "ocr_q": 0.956,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn85032573:00237281883:1880010801:0310"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85032573_18800108_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.138,
+    0.59,
+    0.257,
+    0.714
+   ],
+   "ocr_hint": "COUNTRY PRODUCE.\nSO. 74, SOKTH MAIS STKEET.\nCS- Wichita, Kansas.\nAGRICULTURAL\n3DPOTI",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85032573_18800108_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.445,
+    0.063,
+    0.563,
+    0.236
+   ],
+   "ocr_hint": "Hogs f3.sU.\nButter, per pound 20\nEgg, per dozen 20\nLard, per pound 10\nHaras, sugar cured 12J\nBacon, per pound 10\nBeef, per pound.. 10\nPork, per poun'd .. 4;\nChi",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

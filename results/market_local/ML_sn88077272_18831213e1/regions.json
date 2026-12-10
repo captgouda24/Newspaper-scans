@@ -1,0 +1,136 @@
+{
+ "issue": "ML_sn88077272_18831213e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7287,
+   "ocr_real_words": 0.784,
+   "ocr_clean": 0.941,
+   "ocr_digits": 0.131,
+   "ocr_q": 0.754,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:0029602725A:1883121301:0314"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6880,
+   "ocr_real_words": 0.812,
+   "ocr_clean": 0.927,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.768,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:0029602725A:1883121301:0315"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6076,
+   "ocr_real_words": 0.93,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.936,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:0029602725A:1883121301:0316"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 11015,
+   "ocr_real_words": 0.921,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.924,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:0029602725A:1883121301:0317"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88077272_18831213_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.627,
+    0.423,
+    0.75,
+    0.507
+   ],
+   "ocr_hint": "COUNTRY PRODUCE",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88077272_18831213_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.853,
+    0.815,
+    0.98,
+    0.989
+   ],
+   "ocr_hint": "PRODUCE!\ntaken in exchange for Groceries. Give\nme a call.\nEaton, Sept. 28, 18T6.\nNo, 124\nWest Wait Street.\nWEST END GROCERY\nis located, where you will always fi",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88077272_18831213_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.376,
+    0.258,
+    0.509,
+    0.441
+   ],
+   "ocr_hint": "Prices of Eaton Dealers.\nCorn, 50c.\nBuckwheat, 7c.\nAVI) eat, $1.00.\nRye, per bushel, 65c.\nEgg, per dozen, 25c.\nLard, per pound, 12jp.\nSalt, per barrel, $1.40.\nO",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88077272_18831213_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.597,
+    0.715,
+    0.731,
+    0.993
+   ],
+   "ocr_hint": "LIVE STOCK 'attic commontS 00 3 00\nHOIJS-Common 3 90 4 SO\nSHEEP 3 H 4 25\nPLOUK Family 4 60 & 5 00\nUl'.-AJiN vt ileal 1-onirucrry reo 1 1U\nHAY Timothy No. 1 ...1",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

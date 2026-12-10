@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn85038158_18810922e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8657,
+   "ocr_real_words": 0.754,
+   "ocr_clean": 0.888,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.684,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00280775861:1881092201:0019"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6735,
+   "ocr_real_words": 0.67,
+   "ocr_clean": 0.882,
+   "ocr_digits": 0.052,
+   "ocr_q": 0.603,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00280775861:1881092201:0020"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 11805,
+   "ocr_real_words": 0.742,
+   "ocr_clean": 0.905,
+   "ocr_digits": 0.054,
+   "ocr_q": 0.686,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00280775861:1881092201:0021"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9849,
+   "ocr_real_words": 0.786,
+   "ocr_clean": 0.896,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.719,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00280775861:1881092201:0022"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18810922_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.84,
+    0.416,
+    1,
+    0.523
+   ],
+   "ocr_hint": "Hillsboro Prices Current.\n-Oi.... tee W; . . TT e :.,A:, . v.-.,., .\n.' F-r ' -i ; e-r: T:- v. s\n. V;..-. i .to. itj !-:.)ii i !U NVu1: I t.. 1' .",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
