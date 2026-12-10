@@ -1,0 +1,107 @@
+{
+ "issue": "ML_sn85038115_18720130e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7281,
+   "ocr_real_words": 0.872,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.862,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027431:1872013001:0168"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8492,
+   "ocr_real_words": 0.889,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.875,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027431:1872013001:0169"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7355,
+   "ocr_real_words": 0.813,
+   "ocr_clean": 0.934,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.775,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027431:1872013001:0170"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5885,
+   "ocr_real_words": 0.741,
+   "ocr_clean": 0.911,
+   "ocr_digits": 0.052,
+   "ocr_q": 0.69,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027431:1872013001:0171"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18720130_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.494,
+    0.376,
+    0.621,
+    0.53
+   ],
+   "ocr_hint": "Prices to-day for beef cattle ranged\nas follows: Best beeves, $G 00a7 25;\nthat generally rated first quality 5 00a\n6 00; medium or good fair quality, 84\n00a5 50",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00341,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

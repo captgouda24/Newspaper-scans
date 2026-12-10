@@ -1,0 +1,134 @@
+{
+ "issue": "ML_sn85034457_18710608e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6312,
+   "ocr_real_words": 0.813,
+   "ocr_clean": 0.936,
+   "ocr_digits": 0.058,
+   "ocr_q": 0.777,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn85034457:00280774832:1871060801:0031"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5276,
+   "ocr_real_words": 0.853,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.844,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn85034457:00280774832:1871060801:0032"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6291,
+   "ocr_real_words": 0.768,
+   "ocr_clean": 0.923,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.724,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn85034457:00280774832:1871060801:0033"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 9432,
+   "ocr_real_words": 0.921,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.929,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn85034457:00280774832:1871060801:0034"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85034457_18710608_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.53,
+    0.247,
+    0.664,
+    0.389
+   ],
+   "ocr_hint": "COUNTRY PRODUCE.\nA liberal patronage Is felted. , 0...().I)\nApril 13. 1871 Cnios.\nNOTICE. BATON MARKET.\nREVISED WEEKLY BY GEORGE LOCKWOOD.\nWHOLESALE AND RETAIL ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn85034457_18710608_e1_s04",
+    "box": [
+     0.574,
+     0.413,
+     0.713,
+     0.684
+    ],
+    "ocr_hint": "The Markets.\nCHICAGO.\nBkkvks Choice t5.50 a 5.80\nPrime 5.25 a 5.40\nFair Grades 5.00 a 5.15\nStock Cattle Common ............ 3.25 a .475\nBttttkr Choice .... ....",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00478,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

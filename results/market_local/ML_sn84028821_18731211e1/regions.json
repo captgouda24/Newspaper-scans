@@ -1,0 +1,109 @@
+{
+ "issue": "ML_sn84028821_18731211e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9263,
+   "ocr_real_words": 0.877,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.863,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn84028821:00280775496:1873121101:0214"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7459,
+   "ocr_real_words": 0.872,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.868,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn84028821:00280775496:1873121101:0215"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 9513,
+   "ocr_real_words": 0.808,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.792,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn84028821:00280775496:1873121101:0216"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5423,
+   "ocr_real_words": 0.8,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.778,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn84028821:00280775496:1873121101:0217"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028821_18731211_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.437,
+    0.007,
+    0.562,
+    0.15
+   ],
+   "ocr_hint": "TIMOTHY SBED, \" . - t,50\nrbAJltEEU, - 1 50\nWHJTE BEAKS, \"\nI potatoes, - 6S 1 90\nPOTATOES.\nHAY. ton. 13 0U MARKETS.\nMillersburg Market.\nMillersburg Market. Decem",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00488,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

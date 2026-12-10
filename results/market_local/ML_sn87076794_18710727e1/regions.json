@@ -1,0 +1,133 @@
+{
+ "issue": "ML_sn87076794_18710727e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12879,
+   "ocr_real_words": 0.82,
+   "ocr_clean": 0.951,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.797,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775125:1871072701:0221"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 11505,
+   "ocr_real_words": 0.854,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.832,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775125:1871072701:0222"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10344,
+   "ocr_real_words": 0.871,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.86,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775125:1871072701:0223"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6423,
+   "ocr_real_words": 0.714,
+   "ocr_clean": 0.914,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.666,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775125:1871072701:0224"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076794_18710727_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.483,
+    0.55,
+    0.595,
+    0.676
+   ],
+   "ocr_hint": "FOSTORIA MARKETS.\nWheat, new .8I IV\nOats, new\n\" Old....\nCorn\nKm.\nBarley Hi\nTimothy Seed . 2 :t\nButter 12\n,o;s... 12\nLard OS\nTallow... t.\nBeeswax\nBeep Hides l",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn87076794_18710727_e1_s02",
+    "box": [
+     0.483,
+     0.259,
+     0.595,
+     0.51
+    ],
+    "ocr_hint": "FOREIGN MARKETS.\nCincinnati. Butter I-'lSi!. Cheese Sfilil.\nEki;s li Keallierx li-i. Apples 1 IHM'-'IHI per\noui. r lour a tii 1.1. w neat iiiwjr mil\n1 lt-al 17,",
+    "distant_cities": [
+     "cincinnati"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.004,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   6
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

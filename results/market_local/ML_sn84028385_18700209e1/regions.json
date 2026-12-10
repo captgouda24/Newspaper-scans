@@ -1,0 +1,119 @@
+{
+ "issue": "ML_sn84028385_18700209e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12357,
+   "ocr_real_words": 0.921,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.927,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn84028385:00237286868:1870020901:0498"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11376,
+   "ocr_real_words": 0.886,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.879,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn84028385:00237286868:1870020901:0499"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 8908,
+   "ocr_real_words": 0.883,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.867,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn84028385:00237286868:1870020901:0500"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 7273,
+   "ocr_real_words": 0.86,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.85,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn84028385:00237286868:1870020901:0501"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028385_18700209_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.633,
+    0.016,
+    0.749,
+    0.2
+   ],
+   "ocr_hint": "WHOLESALE MARKET.\nCrncs WrmtRjf kisbrvi cnaoincxa. 1\nBEANS White 12,10 to 13,00 per bushel.\nFLOUR to 7.09\nHAY 112(8115.\nOATS 4.\"4Sc.\nCORN 0c CHEESE Dairy 12.314",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028385_18700209_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.633,
+    0.161,
+    0.747,
+    0.287
+   ],
+   "ocr_hint": "Salt 2,aj Boiled Oil gaL 96\nmbpochd. ishortswewt J.10\nButter per - ,-orn Meal, bolted\nBeef. Dried 2r cwt. XZ\nHams Sug.Curel 21. Corn Meal, unbolt-\nSides do do. ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 3,
+  "regions_added": 0,
+  "cost_usd": 0.00349,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

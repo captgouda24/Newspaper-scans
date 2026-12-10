@@ -1,0 +1,121 @@
+{
+ "issue": "ML_sn85038088_18731226e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10068,
+   "ocr_real_words": 0.903,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.907,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028903:1873122601:0052"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8145,
+   "ocr_real_words": 0.88,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.876,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028903:1873122601:0053"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 7597,
+   "ocr_real_words": 0.898,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.9,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028903:1873122601:0054"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6739,
+   "ocr_real_words": 0.846,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.839,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028903:1873122601:0055"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038088_18731226_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.243,
+    0.746,
+    0.36,
+    0.959
+   ],
+   "ocr_hint": "Hams.- 1:1\nSnoCI.lEUS\nSides 9. - 7\nCORRECTED BY ARNOLD A HELPER.\nWheat bush I 30\nCoHN V bush 40\nRye bush 55\nOats fi bush So\nTimothy Seed , $3.00 corrected WEEKL",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038088_18731226_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.637,
+    0.336,
+    0.751,
+    0.425
+   ],
+   "ocr_hint": "PRODUCE STORE,",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00517,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

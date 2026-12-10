@@ -1,0 +1,131 @@
+{
+ "issue": "ML_sn85038115_18740714e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8066,
+   "ocr_real_words": 0.889,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.882,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602742A:1874071401:0125"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 7988,
+   "ocr_real_words": 0.933,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.932,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602742A:1874071401:0126"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6649,
+   "ocr_real_words": 0.85,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.106,
+   "ocr_q": 0.836,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602742A:1874071401:0127"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4758,
+   "ocr_real_words": 0.852,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.833,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602742A:1874071401:0128"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18740714_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.718,
+    0.031,
+    0.846,
+    0.271
+   ],
+   "ocr_hint": "WQODSFIELD PRO DUCK MARKKT\nC0BBKCT8R WKEKIT BT KETTEBFB & WOBBlS.\nWheat per bushel ...7.1 50\nFlour per barrel 9,00\nFlour per hundred 4 50\nCorn per bushel 1 00\nu",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18740714_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.719,
+    0.451,
+    0.847,
+    0.579
+   ],
+   "ocr_hint": "East Liberty Cattle Market.\n' East Liberty, Pa., July 9.\nCATTLE Arrivals, 45 cars; best,\n66 50; medium, 5 756; common,\n5a 62i; etockers, 44 50; bulls, 3\n25fa)4 ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18740714_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.693,
+    0.599,
+    0.819,
+    0.765
+   ],
+   "ocr_hint": "Produce taken In Exchange\n' - for Goods at market rates. . '\nCall and Examine ' ruy tock. J\nAll Goods Warranted fafbe Etilttly at\n... JACOB SOEMBB.\nClarington, ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00351,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

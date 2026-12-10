@@ -1,0 +1,123 @@
+{
+ "issue": "ML_sn92056106_18731009e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10502,
+   "ocr_real_words": 0.916,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.92,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_jigglypuff_ver01:data:sn92056106:0027952875A:1873100901:0391"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 6,
+   "ocr_words": 8786,
+   "ocr_real_words": 0.848,
+   "ocr_clean": 0.944,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.818,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_jigglypuff_ver01:data:sn92056106:0027952875A:1873100901:0392"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9503,
+   "ocr_real_words": 0.728,
+   "ocr_clean": 0.887,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.66,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_jigglypuff_ver01:data:sn92056106:0027952875A:1873100901:0393"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8705,
+   "ocr_real_words": 0.783,
+   "ocr_clean": 0.93,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.744,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_jigglypuff_ver01:data:sn92056106:0027952875A:1873100901:0394"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn92056106_18731009_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.659,
+    0.731,
+    0.982,
+    1
+   ],
+   "ocr_hint": "range of prices paid was $4.40(^1.80\nfor commoh heavy to choice li^ht\nweights, with the bulk ofthe trausiac trausiactions -\ntions trausiactions at $1.50(ft4.80.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn92056106_18731009_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.66,
+    0.161,
+    0.884,
+    0.549
+   ],
+   "ocr_hint": "Corrected bv J. U. Youno & Bko., flrocers.\nFLOUR\u2014per sack 1,25@2,00\nCLOVER\u2014common red,per sack 4,25(^5,25 suit tbslr iiilers*s{. l$y l$y giving u u .in uue will",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00644,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

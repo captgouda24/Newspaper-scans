@@ -1,0 +1,105 @@
+{
+ "issue": "ML_sn83035216_18731122e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8197,
+   "ocr_real_words": 0.708,
+   "ocr_clean": 0.905,
+   "ocr_digits": 0.079,
+   "ocr_q": 0.654,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_guildenstern_ver01:data:sn83035216:00280775186:1873112201:1036"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6407,
+   "ocr_real_words": 0.739,
+   "ocr_clean": 0.939,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.709,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_guildenstern_ver01:data:sn83035216:00280775186:1873112201:1037"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7693,
+   "ocr_real_words": 0.827,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.811,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_guildenstern_ver01:data:sn83035216:00280775186:1873112201:1038"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7083,
+   "ocr_real_words": 0.692,
+   "ocr_clean": 0.923,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.653,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_guildenstern_ver01:data:sn83035216:00280775186:1873112201:1039"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83035216_18731122_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.556,
+    0.776,
+    0.708,
+    0.92
+   ],
+   "ocr_hint": "THE MARKETS.\nAshtabula Market.\nASHTABULA. Nov. 22.1873.\nWhiat-No.l; White .;\n, do t-No.1, Rett\nCorn Shelled . . v. . A8\ndo In the ear..; ,\nOatb, old t 1.. 1 40 ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0016,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

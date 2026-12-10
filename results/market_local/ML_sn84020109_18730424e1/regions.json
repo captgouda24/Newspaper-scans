@@ -1,0 +1,127 @@
+{
+ "issue": "ML_sn84020109_18730424e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7925,
+   "ocr_real_words": 0.878,
+   "ocr_clean": 0.938,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.841,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237280544:1873042401:0635"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9163,
+   "ocr_real_words": 0.913,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.912,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237280544:1873042401:0636"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 6843,
+   "ocr_real_words": 0.894,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.059,
+   "ocr_q": 0.871,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237280544:1873042401:0637"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5855,
+   "ocr_real_words": 0.845,
+   "ocr_clean": 0.943,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.814,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237280544:1873042401:0638"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020109_18730424_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.011,
+    0.499,
+    0.141,
+    0.832
+   ],
+   "ocr_hint": "Produce and Provision Market.\nSpring Wheat, S5S1,00 3 bushel.\nYellow Corn, 15 cts.\n\"White Corn, 16 cts.\nOats, 17 cts.\nRye,8033cts. g\nBarley, 2035 cts.\nFlour, be",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020109_18730424_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.13,
+    0.206,
+    0.257,
+    0.379
+   ],
+   "ocr_hint": "Produce 1 Produce I Producc4\nWanted by Stevenson & Cross.\nHats and Caps, a full stock, at L.\nTAX LAYERS.\nCounty orders for sale at F. E.\nljook at ThlBi\nHand cor",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00641,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

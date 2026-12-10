@@ -1,0 +1,133 @@
+{
+ "issue": "ML_sn85026034_18761027e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9206,
+   "ocr_real_words": 0.869,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.856,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774996:1876102701:0196"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7770,
+   "ocr_real_words": 0.874,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.861,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774996:1876102701:0197"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 8160,
+   "ocr_real_words": 0.856,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.829,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774996:1876102701:0198"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9130,
+   "ocr_real_words": 0.817,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.061,
+   "ocr_q": 0.791,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774996:1876102701:0199"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026034_18761027_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.039,
+    0.355,
+    0.155,
+    0.548
+   ],
+   "ocr_hint": "Local Produce Market.\nFINDLAY, O., Oct. 26, 1876.\nEgjrg, 18 cents.\nButter, IS cents.\nHides, green, 53J cents.\nHides, dry, 8 cents.\nCalf, green,- 8$ centF.\nCalf,",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026034_18761027_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.039,
+    0.686,
+    0.157,
+    0.859
+   ],
+   "ocr_hint": "Five Stock Markets. Local Business Notices\nWanted\nBy a young man, Board and Room in\n'private family or where UiTe are but few\nboarders. Must be cen'rally locate",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026034_18761027_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.824,
+    0.818,
+    0.938,
+    0.964
+   ],
+   "ocr_hint": "The bot markets\n?RKPA3BI0LifflBDRE3\nfrm civrS-tive ra.nrh' tr, new clillonof\nl ilF. pi'JNs;JSt,\"rieit tree everywhere.\nA i'ir-w. O. F.UAVIH.\nLand lomai'r,C. P.L",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 2,
+  "regions_added": 0,
+  "cost_usd": 0.00477,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
