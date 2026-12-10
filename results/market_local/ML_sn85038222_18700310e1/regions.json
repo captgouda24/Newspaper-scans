@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85038222_18700310e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4258,
+   "ocr_real_words": 0.786,
+   "ocr_clean": 0.931,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.748,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_kent_ver02:data:sn85038222:00280774923:1870031001:0865"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5646,
+   "ocr_real_words": 0.695,
+   "ocr_clean": 0.923,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.655,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_kent_ver02:data:sn85038222:00280774923:1870031001:0866"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5349,
+   "ocr_real_words": 0.641,
+   "ocr_clean": 0.901,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.59,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_kent_ver02:data:sn85038222:00280774923:1870031001:0867"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4306,
+   "ocr_real_words": 0.766,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.113,
+   "ocr_q": 0.746,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_kent_ver02:data:sn85038222:00280774923:1870031001:0868"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038222_18700310_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.301,
+    0.637,
+    0.441,
+    0.819
+   ],
+   "ocr_hint": "ine nn:nencasn prices paid for rags.\n.mchiavl. . \"\nWILLIAM E. WATSON,' i\n(Successor to P. M. Mmear) ' !\n: '. dealer in ' ,.' j\nHATS AND CAPS,\nFOR MEN AND BOYS. ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038222_18700310_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.418,
+    0.763,
+    0.561,
+    0.873
+   ],
+   "ocr_hint": "McArthur Market.\nFlour, per mok.;'.. 1.75\nCCi\nOnu -2\nWheat........ $1.20\n'Hams: '.v.T :':.:.' '..25",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

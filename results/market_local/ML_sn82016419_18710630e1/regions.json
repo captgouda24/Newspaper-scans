@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn82016419_18710630e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10279,
+   "ocr_real_words": 0.882,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.88,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472967:1871063001:0237"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 11333,
+   "ocr_real_words": 0.902,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.908,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472967:1871063001:0238"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8474,
+   "ocr_real_words": 0.881,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.062,
+   "ocr_q": 0.872,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472967:1871063001:0239"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4432,
+   "ocr_real_words": 0.761,
+   "ocr_clean": 0.941,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.731,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472967:1871063001:0240"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn82016419_18710630_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.751,
+    0.604,
+    0.868,
+    0.745
+   ],
+   "ocr_hint": "MARKETS BY TELTCSRAPII.\nGold dull bnt tron- at lSXalSV\nIn the morning from 1 to S peo cent, waa paid for\ncarrying, and later 1 to S per cent, for nse.\nClear! ng",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn82016419_18710630_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.45,
+    0.266,
+    0.565,
+    0.391
+   ],
+   "ocr_hint": "Kmporla Money Market Market-Corrected -\nCorrected Market-Corrected by the Emporia Bank.\nEXCIIAXSE New York and St. Louis, par Dy Dying; -\ning; Dying; 1-G,' prem",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn82016419_18710630_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.551,
+    0.053,
+    0.667,
+    0.155
+   ],
+   "ocr_hint": "Oats .... B0 00\nRye .... 05\nBarlev 80\nPotatoes ..'..I 00 1 S3\nHay, V ton ....1 ou u uo\nCastor Beans T bush ..... ... ... 1 IS\nFlax Seed, V bush ...1 H,\nHungaria",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

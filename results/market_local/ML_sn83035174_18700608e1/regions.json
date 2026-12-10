@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn83035174_18700608e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8536,
+   "ocr_real_words": 0.885,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.871,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn83035174:00296027315:1870060801:0385"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5913,
+   "ocr_real_words": 0.747,
+   "ocr_clean": 0.889,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.678,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn83035174:00296027315:1870060801:0386"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6762,
+   "ocr_real_words": 0.87,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.857,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn83035174:00296027315:1870060801:0387"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6780,
+   "ocr_real_words": 0.865,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.846,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn83035174:00296027315:1870060801:0388"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83035174_18700608_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.172,
+    0.147,
+    0.298,
+    0.315
+   ],
+   "ocr_hint": "MEAT MARKETS.\nG. J. SAAL,-\nButclicrs, and dealers in fresh J5eef, Pork,\nVeal and Mutton. - Meat market South side\nMain St., three doors West of the McNulty\nHous",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83035174_18700608_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.698,
+    0.04,
+    0.822,
+    0.144
+   ],
+   "ocr_hint": "Flour B barrel - G,00\nWheat bushel, 1,10\nCorn bushel... . 75\nOats 'p! bushel, . 0\nRye bushel, ... 75",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83035174_18700608_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.699,
+    0.205,
+    0.824,
+    0.476
+   ],
+   "ocr_hint": "Wheat . 1 11\nred no. 1 1 02\nCorn 75\nOats 4i\nRye 95\nBarley 1 CO\nPork, mess bid 28 00\nLard 15\nButter prime 23\nCheese 17\nKggs 23\nPotatoes 45\nOnions brl 3 00\nApples",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn84028490_18710427e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11421,
+   "ocr_real_words": 0.844,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.828,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_jaques_ver01:data:sn84028490:00280775010:1871042701:0067"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12039,
+   "ocr_real_words": 0.88,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.88,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_jaques_ver01:data:sn84028490:00280775010:1871042701:0068"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 11294,
+   "ocr_real_words": 0.833,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.814,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_jaques_ver01:data:sn84028490:00280775010:1871042701:0069"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9719,
+   "ocr_real_words": 0.77,
+   "ocr_clean": 0.939,
+   "ocr_digits": 0.057,
+   "ocr_q": 0.739,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_jaques_ver01:data:sn84028490:00280775010:1871042701:0070"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028490_18710427_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.023,
+    0.027,
+    0.143,
+    0.151
+   ],
+   "ocr_hint": "For sale at reasonable prices and most lib'\neral Terms, tall on\nCanton Feb S ,71 tf.\nTwod Wheat $1 S3, mite Wheat\n$1 40TM1 45. Kye 75(a)S0c. Barley 70c.\nOaU 45.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028490_18710427_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.123,
+    0.429,
+    0.248,
+    0.615
+   ],
+   "ocr_hint": "MARKETS.\nCANTON, OHIO, April 27, 1871.\nFlour, extra... T 40\nWheat, White White-- - l 48\nCorn- ............ &560\nRye.. 75\nOuts 47\nBariev ........ 70\nFlax Seed...",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84028490_18710427_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.745,
+    0.529,
+    0.864,
+    0.621
+   ],
+   "ocr_hint": "Corn fdoabledl pr. nusliel . t 4u\nBarley pr. bushel.,......,... 40\nHay uer tnn... ... 4.00\nWool per B 40",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

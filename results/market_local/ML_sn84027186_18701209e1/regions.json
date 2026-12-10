@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn84027186_18701209e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8983,
+   "ocr_real_words": 0.892,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.877,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84027186:0027952889A:1870120901:0223"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10477,
+   "ocr_real_words": 0.94,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.937,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84027186:0027952889A:1870120901:0224"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8632,
+   "ocr_real_words": 0.855,
+   "ocr_clean": 0.938,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.819,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84027186:0027952889A:1870120901:0225"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5845,
+   "ocr_real_words": 0.824,
+   "ocr_clean": 0.922,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.776,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84027186:0027952889A:1870120901:0226"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027186_18701209_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.131,
+    0.44,
+    0.245,
+    0.526
+   ],
+   "ocr_hint": "Farm Produce Wanted.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027186_18701209_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.652,
+    0.64,
+    0.774,
+    0.791
+   ],
+   "ocr_hint": "Produce.\nWILLIAMS & SON.\nJune 13,1HC9. M-tf\nW amor's\nI E\nWill* nedv has never failed ^not\nin* N |ile Kei\neven in one case) to cure the verv worst case? of\nBlind",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

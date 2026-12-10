@@ -1,0 +1,104 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85050913_19211003e1",
+ "pages_checked": [
+  7
+ ],
+ "reports": [
+  {
+   "page_seq": 7,
+   "bbox": [
+    0.3,
+    0.79,
+    0.43,
+    0.92
+   ],
+   "distant": true,
+   "heading": "DAILY MARKETS",
+   "market_place": null,
+   "date_text": null,
+   "source_text": null,
+   "note": "Range in prices (wheat, corn, oats futures) and live stock receipts",
+   "rows": [],
+   "place": {
+    "place": "Webster City",
+    "state": "IA",
+    "lat": 42.4694197,
+    "lon": -93.8158563,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 7,
+   "bbox": [
+    0.3,
+    0.92,
+    0.43,
+    0.96
+   ],
+   "distant": false,
+   "heading": "LOCAL MARKET.",
+   "market_place": null,
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Corn",
+     "grade_text": null,
+     "price_text": "$.31",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Oats",
+     "grade_text": null,
+     "price_text": ".21",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": null,
+     "price_text": "1.00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Barley",
+     "grade_text": null,
+     "price_text": ".30",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Webster City",
+    "state": "IA",
+    "lat": 42.4694197,
+    "lon": -93.8158563,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "The \"Range in prices\" futures table and \"Live stock receipts\" name no market. They are evidently a big-exchange wire report (probably Chicago), so they are noted only."
+}
