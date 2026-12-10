@@ -1,0 +1,118 @@
+{
+ "issue": "ML_sn84020109_18730522e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8029,
+   "ocr_real_words": 0.869,
+   "ocr_clean": 0.945,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.839,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237280544:1873052201:0651"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9019,
+   "ocr_real_words": 0.858,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.844,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237280544:1873052201:0652"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 7077,
+   "ocr_real_words": 0.875,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.847,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237280544:1873052201:0653"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5619,
+   "ocr_real_words": 0.804,
+   "ocr_clean": 0.921,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.756,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237280544:1873052201:0654"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020109_18730522_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.13,
+    0.295,
+    0.258,
+    0.495
+   ],
+   "ocr_hint": "Produce I Produce t Produce I\nWanted by Stevenson & Cross.\nnats and Caps, a full stock, at L.\nTAX PAYERS.\nCounty orders for sale at F. E.\nCall flulclc or Tliey ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020109_18730522_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.824,
+    0.844,
+    0.943,
+    0.988
+   ],
+   "ocr_hint": "Produce and Provision 3fark&\nSpring Wheat, 5Sl,(W? busliql. \"\nYellow Corn. 15 cts.\nWhite Corn , 10 eta.\nOats, 17 cts.\nRye,Sf033c:y.\nBarley. 36 55 ctr'.-\nFlour b",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn84020109_18730522_e1_s03",
+    "box": [
+     0.822,
+     0.439,
+     1,
+     0.568
+    ],
+    "ocr_hint": "CHICAGO MARKETS.\nFrom the Journal of Commerce.\n- The past week has not been characterized\nby any very remarkable degree of actjif Ity In.\nllnancial circles, but",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ }
+}
