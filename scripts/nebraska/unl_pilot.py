@@ -33,6 +33,29 @@ BASE = "https://nebnewspapers.unl.edu"
 UA = "research-client/1.0 (historical newspaper price study; polite, one request at a time)"
 WORK = ROOT / "work" / "nebraska" / "unl"
 _last = [0.0]
+CZECH = {"sn95069354", "sn96080292", "sn99067057"}   # Přítel lidu, Wilberské listy, Ozvěna západu
+# Czech market words (accents folded): the project's finder (locate.py) knows only English commodity names
+CZ_COMM = re.compile(r"\b(psenic\w*|zit\w*|kukuric\w*|oves|ovsa|jecmen\w*|mouk\w*|seno|sena|maslo|masla|vejce|"
+                     r"vajec|brambor\w*|vepr\w*|prasat\w*|dobyt\w*|krav\w*|volu|tele\w*|drubez\w*|slepic\w*|kur(?:e|ata|at|ete|ata)\w*|kurat\w*|"
+                     r"sadlo|sadla|vlna|vlny|len|lnu|jatecn\w*)\b", re.I)
+CZ_HEAD = re.compile(r"\b(trh\w*|trzn\w*|ceny|cena|zpravy\s+trzni)\b", re.I)
+
+
+def fold(t):
+    import unicodedata
+    return "".join(c for c in unicodedata.normalize("NFKD", t) if not unicodedata.combining(c))
+
+
+def czech_market_page(text):
+    """(is_market, n_priced, has_heading): a Czech market report lists several commodities each followed by a price,
+    usually per "libra"/"lb"/"bu.". Priced = commodity word with a number within the next 25 characters (distinct
+    stems); units = price units ("libra", "100 lb", "bu", "bušl", "centu") on the page."""
+    t = fold(text)
+    priced = {m.group(1).lower()[:4] for m in CZ_COMM.finditer(t) if re.search(r"\d", t[m.end():m.end() + 25])}
+    units = len(re.findall(r"\b(libr[auy]|lb|bu|busl\w*|centu)\b", t, re.I))
+    head = bool(CZ_HEAD.search(t))
+    ok = len(priced) >= 4 or (len(priced) >= 2 and (head or units >= 3))
+    return ok, len(priced), head
 
 
 class Blocked(Exception):
@@ -127,8 +150,15 @@ def run_title(lccn, a):
             tmp.write_bytes(raw)
             p = {"page_id": f"{lccn}_{ymd}_e{ed}_s{s:02d}", "page_seq": s, "lccn": lccn}
             try:
-                pg, rs = prelocate.page_regions(str(tmp), p, langs=a.langs)
+                pg, rs = prelocate.page_regions(str(tmp), p, langs=a.langs or ("cs" if lccn in CZECH else None))
                 texts.append({"issue": tid, "page_seq": s, "text": alto_text(raw)})
+                if lccn in CZECH:
+                    ok, nc, hd = czech_market_page(texts[-1]["text"])
+                    pg["cz_commodities"], pg["cz_heading"] = nc, hd
+                    if ok and not rs:      # whole page as the region: the Czech screen has no boxes
+                        rs = [dict(page_id=p["page_id"], page_seq=s, box=[0, 0, 1, 1],
+                                   ocr_hint=f"czech screen: {nc} commodity words, heading={hd}", distant_hint=False,
+                                   czech_screen=True)]
             except Exception as e:
                 pg, rs = {"page_seq": s, "ocr": False, "note": f"OCR unreadable: {e}"}, []
                 no_ocr.append(s)

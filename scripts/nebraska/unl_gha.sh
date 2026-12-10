@@ -3,7 +3,7 @@
 # Writes work/portal/unl/ALL_DONE when every title is there.
 cd "$(dirname "$0")/../.."
 mkdir -p work/portal/unl
-TITLES="sn94055309 sn84022825 2016270200 2016270201 2016270202 2016270207 2016270204 2016270205 2016270206"
+TITLES="sn94055309 sn84022825 2016270200 2016270201 2016270202 2016270207 2016270204 2016270205 2016270206 sn95069354 sn96080292 sn99067057"
 next=$(python3 -I - $TITLES <<'P'
 import sys
 from huggingface_hub import HfApi
