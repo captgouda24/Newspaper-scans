@@ -1,0 +1,57 @@
+{
+ "issue": "ML_sn84030031_18870624e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_tahoe_ver01:data:sn84030031:0022072041A:1887062401:0001"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_tahoe_ver01:data:sn84030031:0022072041A:1887062401:0002"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_tahoe_ver01:data:sn84030031:0022072041A:1887062401:0003"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_tahoe_ver01:data:sn84030031:0022072041A:1887062401:0004"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "page_id": "sn84030031_18870624_e1_s01",
+    "box": [
+     0.658,
+     0.715,
+     0.781,
+     0.812
+    ],
+    "ocr_hint": "THE MARKETS.\nChicago.\nCHICAGO, June 1%",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ }
+}
