@@ -1,0 +1,116 @@
+{
+ "issue": "ML_sn96076998_18831108e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3455,
+   "ocr_real_words": 0.932,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.94,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn96076998:00415669239:1883110801:0650"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4140,
+   "ocr_real_words": 0.31,
+   "ocr_clean": 0.821,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.26,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn96076998:00415669239:1883110801:0651"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4804,
+   "ocr_real_words": 0.368,
+   "ocr_clean": 0.951,
+   "ocr_digits": 0.007,
+   "ocr_q": 0.358,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn96076998:00415669239:1883110801:0652"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 0,
+   "ocr_real_words": 0.0,
+   "ocr_clean": 0.0,
+   "ocr_digits": 0.0,
+   "ocr_q": 0.0,
+   "ocr_band": "no_ocr",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn96076998:00415669239:1883110801:0653"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4054,
+   "ocr_real_words": 0.594,
+   "ocr_clean": 0.913,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.554,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn96076998:00415669239:1883110801:0654"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn96076998_18831108_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.287,
+    0.791,
+    0.431,
+    0.913
+   ],
+   "ocr_hint": "Lard 07 ,07':\nWheat No. a Red w, 1 o.tw\nCorn Mixed 4:iHc .4.i'!,\nOath-No. 2..'. 26r .27\nRTB. 5 1 . ( .5 0 a\nPork Mess laro ;ffio.7.i\nLard 07 s .o7'a\nWheat No. a",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
