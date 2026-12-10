@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn84027186_18700429e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10000,
+   "ocr_real_words": 0.902,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.899,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84027186:0027952889A:1870042901:0104"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8125,
+   "ocr_real_words": 0.903,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.9,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84027186:0027952889A:1870042901:0105"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7780,
+   "ocr_real_words": 0.871,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.861,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84027186:0027952889A:1870042901:0106"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5016,
+   "ocr_real_words": 0.893,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.882,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84027186:0027952889A:1870042901:0107"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027186_18700429_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.336,
+    0.24,
+    0.564,
+    0.37
+   ],
+   "ocr_hint": "To take me, if I'm not the chosen one. Wheat 10(5)60 Apples. \\12@19\nAnd with these faint words I remain your\u2014 Corn 40@60 Blackberries,\nJohn.\nIn a private note t",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027186_18700429_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.757,
+    0.67,
+    0.956,
+    0.828
+   ],
+   "ocr_hint": "Fnrm Produce Wnnted.\nMay 14. 1869. 46 ly\nIndependence Nursery.\nATwest\nassortment of the no?t hardv varieties of Wraft Wraftcd -\ncd Wraftcd Apple Trees, also See",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00653,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

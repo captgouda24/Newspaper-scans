@@ -1,0 +1,121 @@
+{
+ "issue": "ML_sn92056106_18730109e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10610,
+   "ocr_real_words": 0.912,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.913,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_jigglypuff_ver01:data:sn92056106:0027952875A:1873010901:0242"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 9720,
+   "ocr_real_words": 0.929,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.929,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_jigglypuff_ver01:data:sn92056106:0027952875A:1873010901:0243"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9318,
+   "ocr_real_words": 0.737,
+   "ocr_clean": 0.865,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.651,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_jigglypuff_ver01:data:sn92056106:0027952875A:1873010901:0244"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8787,
+   "ocr_real_words": 0.716,
+   "ocr_clean": 0.899,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.657,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_jigglypuff_ver01:data:sn92056106:0027952875A:1873010901:0245"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn92056106_18730109_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.864,
+    0.202,
+    0.984,
+    0.322
+   ],
+   "ocr_hint": "WHEAT\u2014Steady at $1.21 cash or\nJan. 1.23^ Feb.\nCORN\u2014Quiet at 30% cas|i.\nOATS\u2014Dull at 24H\u00aeX 24H\u00aeXBARLEY\u2014Easy -\nBARLEY\u2014Easy 24H\u00aeXBARLEY\u2014Easy stOG^c.\nRYE\u2014Quiet and ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn92056106_18730109_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.865,
+    0.374,
+    0.985,
+    0.489
+   ],
+   "ocr_hint": "WHEAT\u2014Quiet at $6005 red LS0\n@5 amber 1.90@5.\nCORN\u2014Quiet at 66)* 66)*OATS\u2014Steady -\nOATS\u2014Steady 66)*OATS\u2014Steady at 47@53.\nBARLEY\u2014Dull and nominal at 80\n95.\nWHISK",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00514,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

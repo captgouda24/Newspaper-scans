@@ -1,0 +1,119 @@
+{
+ "issue": "ML_sn86079037_18711025e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5008,
+   "ocr_real_words": 0.741,
+   "ocr_clean": 0.925,
+   "ocr_digits": 0.104,
+   "ocr_q": 0.7,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_kent_ver02:data:sn86079037:00280774893:1871102501:0589"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5997,
+   "ocr_real_words": 0.726,
+   "ocr_clean": 0.928,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.689,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_kent_ver02:data:sn86079037:00280774893:1871102501:0590"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 5707,
+   "ocr_real_words": 0.741,
+   "ocr_clean": 0.923,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.699,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_kent_ver02:data:sn86079037:00280774893:1871102501:0591"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4519,
+   "ocr_real_words": 0.616,
+   "ocr_clean": 0.862,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.542,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_kent_ver02:data:sn86079037:00280774893:1871102501:0592"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn86079037_18711025_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.193,
+    0.137,
+    0.33,
+    0.341
+   ],
+   "ocr_hint": "Eastern Markets for a week\npast by Aaron \"Will, of the\nfirm. They are determined in\nmaking this selection of Staple\nand Fancy Goods to introduce\ninto our market",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn86079037_18711025_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.314,
+    0.649,
+    0.45,
+    0.872
+   ],
+   "ocr_hint": "Flour, por bbl $7,00\nButter 20\nLard 121\nKgga 12\nCheese 1518 Salt, por bbl $2,25\nPeppor, grain 40\nAllspice 40\nPotatoes..! 75\nBeef, dried 25\nHams, country cured 1",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00412,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
