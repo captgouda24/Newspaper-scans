@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn83025167_18900130e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8925,
+   "ocr_real_words": 0.946,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.953,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn83025167:00279528426:1890013001:0237"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5749,
+   "ocr_real_words": 0.893,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.886,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn83025167:00279528426:1890013001:0238"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 6484,
+   "ocr_real_words": 0.837,
+   "ocr_clean": 0.946,
+   "ocr_digits": 0.065,
+   "ocr_q": 0.809,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn83025167:00279528426:1890013001:0239"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8748,
+   "ocr_real_words": 0.9,
+   "ocr_clean": 0.972,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.893,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn83025167:00279528426:1890013001:0240"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83025167_18900130_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.049,
+    0.342,
+    0.178,
+    0.559
+   ],
+   "ocr_hint": "Wheat No. 2, 80c, Wheat Ho. 8,70.\nBarley, 30 to 40\nOats, 14c to 16c,\nCora, 20 to\nHay, tame $5.00 Wild $3\nTime tby seed. 91.00\nFlax $1.20\nClover, $2 50 to $3.10\n",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83025167_18900130_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.604,
+    0.806,
+    0.761,
+    0.904
+   ],
+   "ocr_hint": "Highest Prices Paid for Fine Table\nCome and examine our stock, learn vMITH,",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00636,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
