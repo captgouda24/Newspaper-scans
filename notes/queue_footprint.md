@@ -95,7 +95,110 @@ Existing full clones keep working. They change only in these cases:
 
 Tests: scripts/tests/test_queue_sparse.py and scripts/tests/test_setup_inodes.py.
 
-## Stage B (proposal, not done): compact queue-state
+## Stage B: compact queue-state (built 2026-12-10)
+
+The owner approved Stage B with a safer design than the proposal further down: **done/ markers stay where they are,
+one per issue.** Code that decides "already done" from done/ (every client, old or new) can never hand out a
+finished issue again, whatever else moves.
+
+### What was built
+
+- **scripts/queue_compact.py** packs the other files of tasks finished more than 6 hours ago into immutable hourly
+  files on queue-state, and removes the loose files in the same commit:
+  - `archive/<kind>/<YYYYMMDDHH>[-n].jsonl.gz`, where kind is claims, virtual, params/<type> or results/<type>.
+    Each line is `<path>\t<content>`. The content is a JSON string for UTF-8 files, else `=` and base64.
+  - `archive/index/<part>.tsv.gz`: one line per archived item (kind, task id, result file names).
+  - `archive/FORMAT` (1).
+
+  The hour is the hour of done_at (UTC). A part is never rewritten: a later part of an hour that already has one is
+  named `<hour>-1`, `-2`, and so on. At most 30,000 files go in one commit, so the first compaction is many commits.
+  Before the commit that removes a file, its record must decode to exactly git's blob: the same bytes and the same
+  blob id. After the push, every archived file is read back through QPath. Any mismatch stops the run, and nothing
+  is pushed. Part files are deterministic (sorted, gzip mtime 0). Two copies that race either write identical files
+  or lose the push race (push_change refuses a conflict) and start over from the new branch. The concurrency test
+  runs two copies at once. A claim made after its task was finished is never archived; the watchdog handles it.
+  It runs only once origin/main's queue_view.py reads the archive format. It replaces queue_archive_claims.py.
+- **The watchdog** (same script, `--watch-only` for just this) compares the live claims with the full done set:
+  live done/ plus every task id in the archive index. It releases at once any claim of a finished task made after
+  that task was finished, or any live claim of an archived task. It deletes the claim and any wip, appends a
+  "watchdog: duplicate claim of a finished task ..." row to released/log.csv, and prints it.
+- **Where it runs:** the GitHub Action `.github/workflows/queue_compact.yml`. It runs hourly (cron :41) and by
+  Run workflow, with one run at a time. It works on a sparse clone and pushes with the workflow's GITHUB_TOKEN
+  (contents: write), as loc_prep does. One run does the following, in order:
+  1. the watchdog;
+  2. the compaction;
+  3. the watchdog again;
+  4. the watchdog every 5 minutes until the run is 50 minutes old.
+
+  A keepalive job then dispatches the next run. GitHub fires hourly schedules irregularly (loc_prep's fired twice
+  in two days). Set the repository variable QUEUE_COMPACT_CHAIN=0, or disable the workflow, to stop it. On an owner
+  machine instead: `QUEUE_WORKTREE=~/queue-compact python3 scripts/queue_compact.py --apply` every hour. Use a
+  folder of its own, so it doesn't hold the reading run's queue lock.
+- **Readers.** scripts/queue_view.py (QPath) reads through to the archive, in full and in sparse folders. A path
+  that is neither a file nor (sparse) in git's index, but is archived, exists, reads, globs and lists as before.
+  - A live file always wins.
+  - A results folder with any live file hides its archived files: a re-finished task replaces its results whole.
+  - Archive files are read once per process into a cache bounded by QUEUE_ARCHIVE_CACHE_MB (default 96).
+  - `read_texts` / `iter_texts` / `read_bytes_many` read each archive file once, whatever the order of the paths.
+
+  The bulk scans go through them:
+  - era_status, via `issue_facts` and `haiku_many`, which also remember the facts of archived issues per process;
+  - local_market_progress;
+  - issues_done, which now reads params only for whole-page types;
+  - own_open_claims;
+  - commodities, price_side, spots, compare_checks, rescreen_closed and repeat_check.
+
+  repeat_check now reads sparse folders too, and fullcheck reads through QPath. These read through WT unchanged:
+  claim, done, done-many, release, status, materialize, reread_kind, trial_check, the feeder (usual_pages already
+  batched), disk_guard, single_reader, weekly_analysis (done names only) and loc_prep (queue.py on its own full
+  worktree).
+- **Gate.** `queue.py claim` refuses (exit 12, "pull main") when archive/FORMAT is newer than the code reads.
+  Compaction started only after this code was on main. Clients older than that still work: done/ is intact, so
+  they see every archived task as done. The test runs cf4715f874's claim against a compacted branch.
+- Tests: scripts/tests/test_queue_archive.py.
+
+### Measured (2026-12-10, real queue-state, before and after compaction)
+
+A depth-1 sparse clone of the real branch, compacted locally with the push stubbed, then timed with this code. A
+batch claim of 24 and a done-many of those 24 ran with fetch and push stubbed; everything local ran for real. The
+machine was busy with other work, so the runs were interleaved, two of each.
+
+| | Before | After |
+|---|---:|---:|
+| tree entries (files + folders) | 695,519 | 190,658 |
+| git index entries / size | 600,811 / 73.8 MB | 179,091 / 20.0 MB |
+| claim --batch 24 | 58.2-58.7 s | 45.3-47.1 s |
+| done-many (24) | 4.9-5.0 s | 1.7-1.8 s |
+| status --refresh (write_status) | 33.4 s | 30.3 s |
+| peak memory of a claim | 1.16 GB | 1.35 GB |
+| first compaction | | 15 commits, 82,454 tasks, 422,251 files, 107 parts, 50 MB of archive, 218 s |
+
+LIVE
+
+### What it would take to drop the one-file-per-issue done/ markers
+
+Do this once no client older than the archive code is running. Check that no claim or done on queue-state carries a
+main_commit from before the archive merge for, say, a week. Then:
+1. **Bump archive/FORMAT to 2.** Clients at FORMAT 1 then refuse to claim (the gate above), so a stale client stops
+   rather than re-claiming.
+2. **Archive the done records too.** Either add a `done` kind to the hourly parts, or make done an append-only log,
+   `done/<YYYY-MM-DD>.csv`: one line per finish (task id, type, who, claimed_at, done_at, items, the rest as JSON),
+   with `merge=union` in .git/info/attributes, as released/log.csv has (`UNION_FILES`). A finish appends a line
+   instead of writing done/<id>.json. Union merge keeps two machines' appends without a conflict.
+3. **Change the readers.** These read done/ by name: task_state, taken/done_ids in the claim pool,
+   `_done_with_prefix`, era_status, done-many's ALREADY check, `_own_first_reading`, write_status, rescreen_closed,
+   weekly_analysis and spots. They would go through one `done_set()` / `done_record(tid)` built from the log files
+   plus the archive (QPath can present done/<id>.json virtually from them, as it does for the archive now).
+4. **Handle a duplicate finish.** With the log, two finishes of one task could both land: the union merge keeps both
+   lines. The rule would be that the first line wins. The watchdog would flag the second and release or ignore its
+   results, which done/<id>.json's add/add conflict prevents today.
+5. **Rotate the old daily logs** into the hourly archive by the compactor, so the log files stay small.
+
+That takes the live tree to roughly open claims, wip and 6 hours of finished tasks: about 50,000 entries instead of
+today's ~190,000 (93,000 of which are done markers).
+
+### The original proposal (kept for the record)
+
 
 Even sparse, every clone carries the full index. It is 68 MB at 557k entries, and git rewrites it on every add,
 commit, reset and rebase. `git add` plus `write-tree` costs 1.3 s against 0.03 s for a 3,000-entry index. Each queue
@@ -103,7 +206,7 @@ commit also rewrites 5 to 6 MB trees: done, claims, tasks/params, tasks/virtual 
 250,000 entries a day, the index will pass 2 million entries within a week. That will slow every claim and finish on
 every machine and feed push contention, which is about 3 commits a minute now.
 
-### Proposal
+#### Proposal
 
 1. **Archive by the hour.** A compactor runs hourly from one owner machine, under the queue lock, with
    push_change's retries. It packs tasks that finished more than **6 hours** ago. Finished tasks are immutable;
@@ -134,7 +237,7 @@ every machine and feed push contention, which is about 3 commits a minute now.
    - The reader code ships first. Compaction starts only once no claim or done from an older main commit has been
      pushed for 24 hours. Claims and done records already carry `main_commit`.
 
-### Estimates
+#### Estimates
 
 At 40,000 issues a day with a 6-hour window, the live tree holds:
 - open claims, about 2,000;
@@ -152,7 +255,7 @@ JSONL stream compresses better than separate zlib objects. The depth-50 pack is 
 
 A full checkout would fit in any sandbox. Sparse would be optional.
 
-### Risks to coordination, and how to avoid losing history
+#### Risks to coordination, and how to avoid losing history
 
 - **Old clients re-claiming finished tasks.** Use the version gate above, and verify after the first compaction: no
   claim of an archived id.
@@ -167,4 +270,4 @@ A full checkout would fit in any sandbox. Sparse would be optional.
 - **Lost speed in the screen.** era_status reads issue.json of every finished market_local issue. Reading them from
   cached hour files costs about the same as the 89k separate files read now.
 
-The owner decides whether to go ahead.
+The owner approved Stage B on 2026-12-10, with done/ kept in place (above).

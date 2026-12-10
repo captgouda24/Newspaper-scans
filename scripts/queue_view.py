@@ -16,11 +16,28 @@ checkout (core.sparseCheckout off) a QPath is plain files.
 Loaded by path (scripts/ on sys.path would shadow Python's own `queue` with scripts/queue.py):
     spec = importlib.util.spec_from_file_location("newspaper_queue_view", ROOT / "scripts" / "queue_view.py")
 or through scripts/queue.py (queue.WT is a QPath; queue.view_path(p) wraps any folder).
+
+THE ARCHIVE (2026-12-10, notes/queue_footprint.md Stage B). scripts/queue_compact.py moves the files of tasks finished
+more than 6 hours ago (tasks/params, tasks/virtual, claims, results/<type>/<id>/) into immutable files on the branch:
+    archive/FORMAT                               the format number (ARCHIVE_FORMAT); newer than this code: refuse
+    archive/index/<part>.tsv.gz                  one line per archived item: kind, task id, file names (results)
+    archive/<kind>/<part>.jsonl.gz               the files: one line per file, "<path>\t<content>"
+<part> is the hour the tasks were finished (YYYYMMDDHH, UTC), with "-<n>" for a later part of the same hour. <kind> is
+claims, virtual, params/<type> or results/<type>. <content> is the file as a JSON string (a file that is valid UTF-8;
+it reads back byte-identical) or "=" and base64. done/<id>.json markers are NOT archived.
+QPath reads through to the archive, in full and sparse folders: a path that is neither a file nor (sparse) in git's
+index but is archived exists, reads, globs and lists as before. A real file (or git index entry) wins; a results
+folder with any live file hides its archived files entirely (a re-finished task replaces its results). Archive
+files are read once per process and kept in a memory-bounded cache (QUEUE_ARCHIVE_CACHE_MB, default 96): bulk scans
+should read through read_texts / iter_texts, which read each archive file once whatever the order of the paths.
 """
-import atexit, bisect, fnmatch, io, os, re, subprocess, threading
+import atexit, base64, bisect, collections, fnmatch, gzip, io, json, os, re, subprocess, sys, threading
 from pathlib import Path
 
 _VIEWS = {}
+ARCHIVE_FORMAT = 1                  # the archive layout this code reads (archive/FORMAT on the branch)
+ARCHIVE_DIR = "archive"
+SIMPLE_KINDS = {"claims": "claims/", "virtual": "tasks/virtual/"}    # kind -> folder of <id>.json (params: per type)
 
 
 def git_version():
@@ -51,6 +68,14 @@ class View:
         self._idx = {}            # top folder -> (sorted paths, {path: blob id}) of skip-worktree entries
         self._cat = None
         self._cat_lock = threading.Lock()
+        self._archive = None
+
+    @property
+    def archive(self):
+        """The folder's Archive (archived tasks' files; see the module notes)."""
+        if self._archive is None:
+            self._archive = Archive(self)
+        return self._archive
 
     # ---- git dir, sparse state
     def git(self, *args, input=None):
@@ -133,6 +158,8 @@ class View:
             self._idx.clear()
             self._ikey = k
             self._check_sparse()
+            if self._archive is not None:
+                self._archive.invalidate()
 
     def _top(self, rel):
         top = rel.split("/", 1)[0]
@@ -286,6 +313,294 @@ class View:
                     pass
 
 
+# ---------------------------------------------------------------- the archive (see the module notes)
+def part_key(part):
+    """Sort key of a part name: (hour, n) for "<YYYYMMDDHH>" and "<YYYYMMDDHH>-<n>"."""
+    h, _, n = part.partition("-")
+    return (h, int(n) if n.isdigit() else 0)
+
+
+def encode_record(rel, data):
+    """One archive line (bytes, no newline) for the file rel with content data (bytes)."""
+    if "\t" in rel or "\n" in rel:
+        raise ValueError(f"path not archivable: {rel!r}")
+    try:
+        payload = json.dumps(data.decode("utf-8"), ensure_ascii=False).encode("utf-8")
+    except UnicodeDecodeError:
+        payload = b"=" + base64.b64encode(data)
+    return rel.encode("utf-8", "surrogateescape") + b"\t" + payload
+
+
+def decode_payload(payload):
+    """The file's bytes from the content part of an archive line."""
+    if payload[:1] == b"=":
+        return base64.b64decode(payload[1:])
+    return json.loads(payload).encode("utf-8")
+
+
+def decode_record(line):
+    """(rel, bytes) of one archive line."""
+    tab = line.index(b"\t")
+    return line[:tab].decode("utf-8", "surrogateescape"), decode_payload(line[tab + 1:])
+
+
+def split_part(blob):
+    """{rel: undecoded content} of an archive data file: a file's content is decoded only when it is read."""
+    out = {}
+    for ln in gzip.decompress(blob).split(b"\n"):
+        if ln:
+            tab = ln.index(b"\t")
+            out[ln[:tab].decode("utf-8", "surrogateescape")] = ln[tab + 1:]
+    return out
+
+
+def decode_part(blob):
+    """[(rel, bytes)] of an archive data file (the gzip'd bytes)."""
+    return [decode_record(ln) for ln in gzip.decompress(blob).split(b"\n") if ln]
+
+
+def item_paths(kind, tid, names=()):
+    """The queue paths an archived item stands for."""
+    if kind == "claims":
+        return [f"claims/{tid}.json"]
+    if kind == "virtual":
+        return [f"tasks/virtual/{tid}.json"]
+    if kind.startswith("params/"):
+        return [f"tasks/params/{tid}.json"]
+    if kind.startswith("results/"):
+        return [f"{kind}/{tid}/{n}" for n in names]
+    raise ValueError(f"unknown archive kind {kind!r}")
+
+
+class Archive:
+    """The archive of one queue folder: its index (every archived item: kind, part, file names) and a memory-bounded
+    cache of its data files. Reloaded when git's index changes (a sync, a reset) or on invalidate()."""
+
+    def __init__(self, v):
+        self.v = v
+        self._stale = True
+        self._parts = []              # sorted part names loaded
+        self._key = None              # the index parts' names (and blob ids) loaded
+        self.files = {}               # folder ("claims", "tasks/virtual", "tasks/params") -> {"<id>.json": (kind, part)}
+        self.res = {}                 # result type -> {task id: (part, frozenset of file names)}
+        self._resdirs = {}            # (type, task id) -> {sub folder: True} below the task folder
+        self._data = collections.OrderedDict()   # (kind, part) -> {rel: bytes}
+        self._data_bytes = 0
+        self._loads = collections.Counter()
+        self._warned = False
+        self._loading = False
+        self.cap = float(os.environ.get("QUEUE_ARCHIVE_CACHE_MB", "96")) * 1e6
+
+    def invalidate(self):
+        self._stale = True
+
+    def ensure(self):
+        if not self._stale or self._loading:
+            return
+        self._loading = True
+        try:
+            self._refresh()
+            self._stale = False
+        finally:
+            self._loading = False
+
+    def _refresh(self):
+        idx = QPath(self.v, f"{ARCHIVE_DIR}/index")
+        try:
+            names = sorted((n for n in idx._names() if n.endswith(".tsv.gz")), key=lambda n: part_key(n[:-7]))
+        except (FileNotFoundError, NotADirectoryError):
+            names = []
+        key = tuple((n, self.v.blob_id(f"{ARCHIVE_DIR}/index/{n}")) for n in names)
+        if key == self._key:
+            return
+        old = set(self._key or ())
+        new = [k for k in key if k not in old]
+        if self._key is None or len(old - set(key)) or (new and self._parts and
+                                                         part_key(new[0][0][:-7]) < part_key(self._parts[-1])):
+            self.files, self.res, self._resdirs, self._parts = {}, {}, {}, []     # a part went away or came early
+            self._data.clear(); self._data_bytes = 0
+            new = list(key)
+        blobs = read_bytes_many([idx / n for n, _ in new])
+        for (n, _), b in zip(new, blobs):
+            if b is None:
+                continue
+            part = sys.intern(n[:-7])
+            for ln in gzip.decompress(b).decode("utf-8", "surrogateescape").split("\n"):
+                if not ln or ln.startswith("#"):
+                    continue
+                kind, tid, names = (ln.split("\t") + ["", ""])[:3]
+                if kind.startswith("results/"):
+                    typ = kind[8:]
+                    fs = frozenset(names.split("|")) if names else frozenset()
+                    self.res.setdefault(typ, {})[tid] = (part, fs)     # a later part replaces the whole folder
+                    self._resdirs.pop((typ, tid), None)
+                else:
+                    folder = item_paths(kind, tid)[0].rpartition("/")[0]
+                    self.files.setdefault(folder, {})[tid + ".json"] = (sys.intern(kind), part)
+            self._parts.append(part)
+        self._parts.sort(key=part_key)
+        self._key = key
+
+    def empty(self):
+        self.ensure()
+        return not self.files and not self.res
+
+    # ---- lookups (rel: a path in the queue folder, forward slashes)
+    @staticmethod
+    def archivable(rel):
+        return rel.startswith(("claims/", "tasks/", "results/"))
+
+    def locate(self, rel):
+        """(kind, part) holding this file, or None. Does not look at live files (QPath does)."""
+        if not self.archivable(rel):
+            return None
+        self.ensure()
+        if rel.startswith("results/"):
+            p = rel.split("/", 3)
+            if len(p) < 4:
+                return None
+            e = self.res.get(p[1], {}).get(p[2])
+            return (f"results/{p[1]}", e[0]) if e and p[3] in e[1] else None
+        folder, _, name = rel.rpartition("/")
+        return self.files.get(folder, {}).get(name)
+
+    def result_folder(self, rel):
+        """"results/<type>/<id>" if rel is in an archived results folder (or is one), else None."""
+        if not rel.startswith("results/"):
+            return None
+        p = rel.split("/", 3)
+        if len(p) < 3:
+            return None
+        self.ensure()
+        return f"results/{p[1]}/{p[2]}" if p[2] in self.res.get(p[1], {}) else None
+
+    def _subdirs(self, typ, tid):
+        k = (typ, tid)
+        if k not in self._resdirs:
+            ds = set()
+            for n in self.res[typ][tid][1]:
+                parts = n.split("/")
+                for i in range(1, len(parts)):
+                    ds.add("/".join(parts[:i]))
+            self._resdirs[k] = ds
+        return self._resdirs[k]
+
+    def is_dir(self, rel):
+        if rel in ("", ):
+            return False
+        self.ensure()
+        if rel in self.files and self.files[rel]:
+            return True
+        if rel == "tasks":
+            return any(self.files.get(f) for f in ("tasks/params", "tasks/virtual"))
+        if rel == "results":
+            return any(self.res.values())
+        if not rel.startswith("results/"):
+            return False
+        p = rel.split("/", 3)
+        d = self.res.get(p[1])
+        if not d:
+            return False
+        if len(p) == 2:
+            return True
+        if p[2] not in d:
+            return False
+        return len(p) == 3 or p[3] in self._subdirs(p[1], p[2])
+
+    def children(self, rel):
+        """{name: is_folder} of archived entries directly in this folder."""
+        self.ensure()
+        if rel == "":
+            out = {}
+            if self.files.get("claims"):
+                out["claims"] = True
+            if self.is_dir("tasks"):
+                out["tasks"] = True
+            if self.is_dir("results"):
+                out["results"] = True
+            return out
+        if rel == "tasks":
+            return {f.split("/")[1]: True for f in ("tasks/params", "tasks/virtual") if self.files.get(f)}
+        if rel in self.files:
+            return dict.fromkeys(self.files[rel], False)
+        if rel == "results":
+            return {t: True for t, d in self.res.items() if d}
+        if not rel.startswith("results/"):
+            return {}
+        p = rel.split("/", 3)
+        d = self.res.get(p[1]) or {}
+        if len(p) == 2:
+            return dict.fromkeys(d, True)
+        if p[2] not in d:
+            return {}
+        pre = "" if len(p) == 3 else p[3] + "/"
+        subs, out = self._subdirs(p[1], p[2]), {}
+        for n in d[p[2]][1]:
+            if n.startswith(pre):
+                head = n[len(pre):].split("/", 1)[0]
+                out[head] = (pre + head) in subs
+        return out
+
+    def items(self):
+        """Every archived item: (kind, task id, part, file names)."""
+        self.ensure()
+        for folder, d in self.files.items():
+            for name, (kind, part) in d.items():
+                yield kind, name[:-5], part, ()
+        for typ, d in self.res.items():
+            for tid, (part, names) in d.items():
+                yield f"results/{typ}", tid, part, tuple(sorted(names))
+
+    def task_ids(self):
+        """Every task id with anything archived."""
+        self.ensure()
+        out = set()
+        for d in self.files.values():
+            out.update(n[:-5] for n in d)
+        for d in self.res.values():
+            out.update(d)
+        return out
+
+    # ---- data
+    def data_file(self, kind, part):
+        return f"{ARCHIVE_DIR}/{kind}/{part}.jsonl.gz"
+
+    def record(self, kind, part, rel):
+        """The bytes of one archived file (None if this part does not hold it)."""
+        p = self.records(kind, part).get(rel)
+        return None if p is None else decode_payload(p)
+
+    def records(self, kind, part):
+        """{rel: undecoded content} of one archive data file (cached; least recently used dropped past the cap).
+        decode_payload() gives a file's bytes."""
+        k = (kind, part)
+        d = self._data.get(k)
+        if d is not None:
+            self._data.move_to_end(k)
+            return d
+        blob = QPath(self.v, self.data_file(kind, part)).read_bytes()
+        d = split_part(blob)
+        self._loads[k] += 1
+        if self._loads[k] >= 4 and not self._warned:
+            self._warned = True
+            sys.stderr.write(f"note: archive file {self.data_file(kind, part)} read {self._loads[k]} times in this "
+                             "process (cache too small for this scan): bulk reads should go through read_texts / "
+                             "iter_texts, or raise QUEUE_ARCHIVE_CACHE_MB\n")
+        n = sum(len(x) for x in d.values())
+        self._data[k] = d
+        self._data_bytes += n
+        while self._data_bytes > self.cap and len(self._data) > 1:
+            _, old = self._data.popitem(last=False)
+            self._data_bytes -= sum(len(x) for x in old.values())
+        return d
+
+    def read(self, rel):
+        loc = self.locate(rel)
+        if loc is None:
+            return None
+        return self.record(*loc, rel)
+
+
 def view(root):
     """The View of a queue folder (one per folder per process)."""
     k = os.path.abspath(os.fspath(root))
@@ -402,43 +717,89 @@ class QPath(os.PathLike):
     def _virtual(self):
         return bool(self._rel) and self._v.sparse() and not self._v.in_cone(self._rel)
 
+    def _live_dir(self, rel):
+        """True if this folder exists as a real folder or (sparse) has files in git's index."""
+        if os.path.isdir(os.path.join(self._v.root_s, *rel.split("/"))):
+            return True
+        v = self._v
+        return v.sparse() and not v.in_cone(rel) and v.is_vdir(rel)
+
+    def _arch_hidden(self):
+        """True if this path is in a results folder that has live files (they replace the archived ones)."""
+        f = self._v.archive.result_folder(self._rel)
+        return f is not None and self._rel.count("/") >= 2 and self._live_dir(f)
+
+    def _archived(self):
+        """(kind, part) if this file is read from the archive (not a live file), else None."""
+        if not Archive.archivable(self._rel):
+            return None
+        loc = self._v.archive.locate(self._rel)
+        if loc is None or self._arch_hidden():
+            return None
+        return loc
+
+    def _archived_dir(self):
+        if not (self._rel and (Archive.archivable(self._rel + "/") or self._rel == "tasks")):
+            return False
+        return self._v.archive.is_dir(self._rel) and not self._arch_hidden()
+
     def exists(self):
         if os.path.exists(self._s):
             return True
-        return self._virtual() and (self._v.blob_id(self._rel) is not None or self._v.is_vdir(self._rel))
+        if self._virtual() and (self._v.blob_id(self._rel) is not None or self._v.is_vdir(self._rel)):
+            return True
+        return self._archived() is not None or self._archived_dir()
 
     def is_file(self):
         if os.path.isfile(self._s):
             return True
-        return not os.path.exists(self._s) and self._virtual() and self._v.blob_id(self._rel) is not None
+        if os.path.exists(self._s):
+            return False
+        if self._virtual() and self._v.blob_id(self._rel) is not None:
+            return True
+        return self._archived() is not None
 
     def is_dir(self):
         if os.path.isdir(self._s):
             return True
-        return not os.path.exists(self._s) and self._virtual() and self._v.is_vdir(self._rel)
+        if os.path.exists(self._s):
+            return False
+        if self._virtual() and self._v.is_vdir(self._rel):
+            return True
+        return self._archived_dir()
+
+    def _read_missing(self):
+        """The bytes of a file that is not in the folder: from git's index (sparse) or the archive; else None."""
+        sha = self._v.blob_id(self._rel) if self._virtual() else None
+        if sha is not None:
+            return self._v.read_blob(sha)
+        loc = self._archived()
+        if loc is not None:
+            return self._v.archive.record(*loc, self._rel)
+        return None
 
     def read_bytes(self):
         try:
             with open(self._s, "rb") as f:
                 return f.read()
         except (FileNotFoundError, NotADirectoryError):
-            sha = self._v.blob_id(self._rel) if self._virtual() else None
-            if sha is None:
+            data = self._read_missing()
+            if data is None:
                 raise
-            return self._v.read_blob(sha)
+            return data
 
     def read_text(self, encoding=None, errors=None):
         try:
             with open(self._s, encoding=encoding, errors=errors) as f:
                 return f.read()
         except (FileNotFoundError, NotADirectoryError):
-            sha = self._v.blob_id(self._rel) if self._virtual() else None
-            if sha is None:
+            data = self._read_missing()
+            if data is None:
                 raise
-            return _decode(self._v.read_blob(sha), encoding, errors)
+            return _decode(data, encoding, errors)
 
     def open(self, mode="r", buffering=-1, encoding=None, errors=None, newline=None):
-        if not any(c in mode for c in "wax+") and not self._p.exists() and self._virtual():
+        if not any(c in mode for c in "wax+") and not self._p.exists() and (self._virtual() or self._archived()):
             data = self.read_bytes()
             if "b" in mode:
                 return io.BytesIO(data)
@@ -459,6 +820,9 @@ class QPath(os.PathLike):
         if self._v.sparse() and not (self._rel and self._v.in_cone(self._rel) and not self._v.is_vdir(self._rel)):
             for n, d in self._v.vchildren(self._rel).items():
                 out.setdefault(n, d)
+        if (not self._rel or self._rel == "tasks" or Archive.archivable(self._rel + "/")) and not self._arch_hidden():
+            for n, d in self._v.archive.children(self._rel).items():
+                out.setdefault(n, d)
         return out
 
     def iterdir(self):
@@ -466,7 +830,7 @@ class QPath(os.PathLike):
             yield self / n
 
     def glob(self, pattern):
-        if not self._v.sparse():                # plain files: pathlib's own glob
+        if not self._v.sparse() and self._v.archive.empty():     # plain files: pathlib's own glob
             for p in Path(self._s).glob(pattern):
                 yield QPath(self._v, p.relative_to(self._v.root).as_posix())
             return
@@ -523,6 +887,8 @@ class QPath(os.PathLike):
         if self._virtual() and self._v.blob_id(self._rel) is not None:
             self._v.remove([self._rel])
             had = True
+        if not had and self._archived() is not None:
+            had = True              # archived: immutable, kept (a live file written here later wins)
         if not had and not missing_ok:
             raise FileNotFoundError(f"no such file: {self._p}")
 
@@ -570,23 +936,57 @@ def view_path(p):
     return p
 
 
-def read_texts(paths, encoding=None, errors="replace"):
-    """[text or None] for many QPaths (or plain paths) at once: files that are not checked out are read from git in
-    one pipelined batch."""
-    out, todo = [None] * len(paths), {}
+def iter_bytes(paths, chunk=5000):
+    """(i, bytes or None) for every path (QPaths or plain paths), in the order that reads fastest: real files, then
+    files from git's index in pipelined batches, then archived files one archive file at a time (each read once,
+    whatever the order of the paths). Memory: one batch or one archive file at a time (and the archive cache)."""
+    blobs, arch = {}, {}
     for i, p in enumerate(paths):
-        if isinstance(p, QPath) and not os.path.exists(p._s) and p._virtual():
-            sha = p._v.blob_id(p._rel)
+        if isinstance(p, QPath) and not os.path.exists(p._s):
+            sha = p._v.blob_id(p._rel) if p._virtual() else None
             if sha is not None:
-                todo.setdefault(p._v, []).append((i, sha))
+                blobs.setdefault(p._v, []).append((i, sha))
+                continue
+            loc = p._archived()
+            if loc is not None:
+                arch.setdefault((p._v, loc), []).append((i, p._rel))
                 continue
         try:
-            with open(os.fspath(p), encoding=encoding, errors=errors) as f:
-                out[i] = f.read()
+            with open(os.fspath(p), "rb") as f:
+                yield i, f.read()
         except OSError:
-            pass
-    for v, items in todo.items():
-        for (i, _), data in zip(items, v.read_many([sha for _, sha in items])):
-            if data is not None:
-                out[i] = _decode(data, encoding, errors)
+            yield i, None
+    for v, items in blobs.items():
+        for k in range(0, len(items), chunk):
+            part = items[k:k + chunk]
+            yield from zip((i for i, _ in part), v.read_many([sha for _, sha in part]))
+    for (v, loc), items in sorted(arch.items(), key=lambda kv: (kv[0][1][0], part_key(kv[0][1][1]))):
+        recs = v.archive.records(*loc)
+        for i, rel in items:
+            p = recs.get(rel)
+            yield i, None if p is None else decode_payload(p)
+
+
+def read_bytes_many(paths):
+    """[bytes or None] for many paths at once (see iter_bytes)."""
+    out = [None] * len(paths)
+    for i, b in iter_bytes(paths):
+        out[i] = b
+    return out
+
+
+def iter_texts(paths, encoding=None, errors="replace"):
+    """(i, text or None) for every path, in the order that reads fastest (see iter_bytes). For scans of many files
+    whose order does not matter: memory stays bounded."""
+    for i, b in iter_bytes(paths):
+        yield i, (None if b is None else _decode(b, encoding, errors))
+
+
+def read_texts(paths, encoding=None, errors="replace"):
+    """[text or None] for many QPaths (or plain paths) at once: files that are not checked out are read from git in
+    one pipelined batch, archived ones one archive file at a time."""
+    paths = list(paths)
+    out = [None] * len(paths)
+    for i, t in iter_texts(paths, encoding, errors):
+        out[i] = t
     return out

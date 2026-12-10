@@ -161,7 +161,12 @@ def cmd_score(a):
         except ValueError:
             continue
         res[d.get("issue") or p.parent.parent.name] = d
-    mlres = WT / "results" / "market_local"
+    import importlib.util       # a QPath: reads a sparse queue folder and archived tasks (scripts/queue_view.py)
+    spec = importlib.util.spec_from_file_location("newspaper_queue_view", ROOT / "scripts" / "queue_view.py")
+    qv = sys.modules.get("newspaper_queue_view")
+    if qv is None:
+        qv = importlib.util.module_from_spec(spec); sys.modules["newspaper_queue_view"] = qv; spec.loader.exec_module(qv)
+    mlres = qv.view_path(WT / "results" / "market_local")
     by_paper = collections.defaultdict(list)
     for iss, d in res.items():
         if iss in plan:
@@ -184,7 +189,7 @@ def cmd_score(a):
         for (r, d), l in zip(items, loc):
             f = mlres / r["issue"] / "issue.json"
             if f.exists():
-                m = json.load(open(f))
+                m = json.loads(f.read_text(encoding="utf-8"))
                 ml = any(not x.get("distant") and x.get("rows") for x in m.get("reports", []))
                 cmp.append((r["issue"], l, ml))
         if cmp:

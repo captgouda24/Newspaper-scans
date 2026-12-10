@@ -112,15 +112,20 @@ def plan(Q):
         if e in target:
             rows[Q._source_tid(r, 1, src)] = r
     by_era, pages = collections.defaultdict(list), {}
+    tids = []
     for f in sorted((Q.WT / "done").glob("ML_*.json")):
         tid = f.stem
         if tid.endswith("_R"):
             continue
         p = tid.split("_")
+        if f"{p[1]}:{int(p[2][:4]) // 10 * 10}" in target:
+            tids.append(tid)
+    # the regions files in one batch (archived tasks: one archive file at a time, not one per issue)
+    regs = dict(zip(tids, Q.read_jsons([Q.WT / "results" / "market_local" / t / "regions.json" for t in tids])))
+    for tid in tids:
+        p = tid.split("_")
         e = f"{p[1]}:{int(p[2][:4]) // 10 * 10}"
-        if e not in target:
-            continue
-        reg = Q.read_json(Q.WT / "results" / "market_local" / tid / "regions.json") or {}
+        reg = regs.get(tid) or {}
         r = rows.get(tid)
         n = int(r["n_pages"]) if r else len(reg.get("pages") or [])
         if not n or full_haiku(reg, n):

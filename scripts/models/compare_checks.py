@@ -38,13 +38,17 @@ def main():
     cd = WT / "checks"
     marks = {p.name: p.read_text().strip() for p in cd.iterdir()} if cd.exists() else {}
     tot = collections.defaultdict(collections.Counter)
-    for tid, mod in sorted(marks.items()):
+    items = sorted(marks.items())
+    # both readings of every marked issue in one batch (archived tasks: one archive file at a time)
+    fs = [WT / "results" / "market_local" / t / "issue.json" for tid, _ in items for t in (tid, tid + "_R")]
+    texts = sys.modules["newspaper_queue_view"].read_texts(fs) if hasattr(WT, "rel") else [
+        f.read_text() if f.exists() else None for f in fs]
+    for k, (tid, mod) in enumerate(items):
         tot[mod]["marked"] += 1
-        f1 = WT / "results" / "market_local" / tid / "issue.json"
-        f2 = WT / "results" / "market_local" / (tid + "_R") / "issue.json"
-        if not (f1.exists() and f2.exists()):
+        t1, t2 = texts[2 * k], texts[2 * k + 1]
+        if t1 is None or t2 is None:
             continue
-        got, ref = json.loads(f1.read_text()), json.loads(f2.read_text())
+        got, ref = json.loads(t1), json.loads(t2)
         R, G = collections.Counter(rows_of(ref)), collections.Counter(rows_of(got))
         m = sum((R & G).values())
         rc = collections.Counter(k for k, _ in (R - G).elements())

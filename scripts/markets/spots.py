@@ -89,13 +89,20 @@ def load(qdir, with_regions=True):
     qdir = queue_view_path(qdir)
     rdir = qdir / "results" / "market_local"
     out = []
-    for d in sorted(rdir.glob("ML_*")):
-        base = d.name.removesuffix("_R")
-        if d.name.endswith("_R") and (rdir / base).exists():
-            continue
+    ds = sorted(rdir.glob("ML_*"))
+    names = {d.name for d in ds}
+    ds = [d for d in ds if not (d.name.endswith("_R") and d.name.removesuffix("_R") in names)]
+    # every file in one batch per kind (a queue folder: archived tasks are read one archive file at a time)
+    rd = sys.modules["newspaper_queue_view"].read_texts if "newspaper_queue_view" in sys.modules else (
+        lambda ps, **k: [p.read_text(encoding="utf-8") if p.exists() else None for p in ps])
+    T = {"issue": rd([d / "issue.json" for d in ds], encoding="utf-8"),
+         "params": rd([qdir / "tasks" / "params" / f"{d.name}.json" for d in ds], encoding="utf-8"),
+         "done": rd([qdir / "done" / f"{d.name}.json" for d in ds], encoding="utf-8"),
+         "regions": rd([d / "regions.json" for d in ds], encoding="utf-8") if with_regions else [None] * len(ds)}
+    for i, d in enumerate(ds):
         try:
-            j = json.loads((d / "issue.json").read_text(encoding="utf-8"))
-            p = json.loads((qdir / "tasks" / "params" / f"{d.name}.json").read_text(encoding="utf-8"))
+            j = json.loads(T["issue"][i])
+            p = json.loads(T["params"][i])
         except Exception:
             continue
         pg = p["pages"][0]
@@ -103,12 +110,12 @@ def load(qdir, with_regions=True):
                "n_pages": pg.get("issue_n_pages") or len(p["pages"]), "paper": pg.get("paper", ""),
                "local": local_reports(j), "reports": j.get("reports") or [], "done_at": ""}
         try:
-            rec["done_at"] = json.loads((qdir / "done" / f"{d.name}.json").read_text(encoding="utf-8"))["done_at"]
+            rec["done_at"] = json.loads(T["done"][i])["done_at"]
         except Exception:
             pass
         if with_regions:
             try:
-                g = json.loads((d / "regions.json").read_text(encoding="utf-8"))
+                g = json.loads(T["regions"][i])
             except Exception:
                 g = {}
             rec["regions"] = g.get("regions") or []
