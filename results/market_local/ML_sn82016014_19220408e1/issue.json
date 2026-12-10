@@ -1,0 +1,194 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn82016014_19220408e1",
+ "pages_checked": [
+  3,
+  18
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.85,
+    0.61,
+    0.97,
+    0.71
+   ],
+   "distant": true,
+   "heading": "KANSAS CITY GRAIN MARKET.",
+   "market_place": "Kansas City",
+   "date_text": "April 8",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Kansas City",
+    "state": "KS",
+    "lat": 39.1141708,
+    "lon": -94.627457,
+    "miles": 56.1,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.85,
+    0.7,
+    0.97,
+    0.77
+   ],
+   "distant": false,
+   "heading": "TOPEKA CASH GRAIN MARKET.",
+   "market_place": "Topeka, Kan.",
+   "date_text": "April 8",
+   "source_text": "Furnished by Derby Grain Co., 530 New England Bldg",
+   "note": "These prices are basis delivered Kansas City.",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "WHEAT",
+     "grade_text": "No. 1 hard",
+     "price_text": "$1.40@1.48",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "WHEAT",
+     "grade_text": "No. 2 dark hard",
+     "price_text": "$1.38@1.48",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "WHEAT",
+     "grade_text": "No. 1 hard",
+     "price_text": "$1.25@1.40",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "WHEAT",
+     "grade_text": "No. 2 hard",
+     "price_text": "$1.22@1.40",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "CORN",
+     "grade_text": "No. 2 white",
+     "price_text": "50@53½c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "CORN",
+     "grade_text": "No. 2 yellow",
+     "price_text": "54½c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "CORN",
+     "grade_text": "No. 2 mixed",
+     "price_text": "53c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "KAFIR",
+     "grade_text": "No. 2 white",
+     "price_text": "$1.18",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "KAFIR",
+     "grade_text": "No. 2 mixed",
+     "price_text": "$1.15@1.18",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "MILO",
+     "grade_text": "No. 2",
+     "price_text": "$1.25@",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "MILO",
+     "grade_text": "No. 4",
+     "price_text": "$1.28",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Topeka",
+    "state": "KS",
+    "lat": 39.050976,
+    "lon": -95.670433,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.85,
+    0.8,
+    0.97,
+    0.82
+   ],
+   "distant": true,
+   "heading": "NEW YORK SUGAR MARKET.",
+   "market_place": "New York",
+   "date_text": "April 8",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 1151.4,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 3,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "New York money market and New York stock market (page 3) skipped as financial, not produce. Junk and cast-off clothing buying ads (page 18) print no prices. The first Topeka wheat grade is printed \"No. 1 hard\", repeated later in the same paragraph; the first may be meant as dark hard."
+}

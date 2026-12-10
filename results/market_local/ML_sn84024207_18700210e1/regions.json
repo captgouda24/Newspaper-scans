@@ -1,0 +1,144 @@
+{
+ "issue": "ML_sn84024207_18700210e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6576,
+   "ocr_real_words": 0.729,
+   "ocr_clean": 0.916,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.682,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 6891,
+   "ocr_real_words": 0.731,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.713,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8047,
+   "ocr_real_words": 0.599,
+   "ocr_clean": 0.901,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.551,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5473,
+   "ocr_real_words": 0.697,
+   "ocr_clean": 0.934,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.665,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84024207_18700210_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.612,
+    0.017,
+    0.739,
+    0.181
+   ],
+   "ocr_hint": "Flour. bbl $6 006 50\nWheat........ bu. 951 00\nCorn.. G065\nXy Q. s) ia a .......t6570\nBarley 4........ ....120125\nU at s ......... u\n- Potatoes nesr 4050\nOnions.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84024207_18700210_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.279,
+    0.371,
+    0.405,
+    0.461
+   ],
+   "ocr_hint": "Country Produce",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84024207_18700210_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.499,
+    0.221,
+    0.626,
+    0.36
+   ],
+   "ocr_hint": "the best markets of the country\nThe public are assured that\nno House in Ohio will be per\nmitted to excel ua in the induce,\nments ottered to buyers at retail.\nAl",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn84024207_18700210_e1_s02",
+    "box": [
+     0.616,
+     0.435,
+     0.743,
+     0.671
+    ],
+    "ocr_hint": "Cincinnati Market.\n' FLOUR Steady; family $5 20\na5 40. '\n' GRAIN -Whoat unchanged.\nCorn dull at- 72a73o.\" Oats dull:\nmixed 50a52o; whito 54a55o. Rye\nsteady at 8",
+    "distant_cities": [
+     "cincinnati"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

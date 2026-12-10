@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85038229_18700128e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5613,
+   "ocr_real_words": 0.875,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.872,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775812:1870012801:0329"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2767,
+   "ocr_real_words": 0.84,
+   "ocr_clean": 0.943,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.809,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775812:1870012801:0330"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 1928,
+   "ocr_real_words": 0.941,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.953,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775812:1870012801:0331"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4111,
+   "ocr_real_words": 0.847,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.824,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775812:1870012801:0332"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038229_18700128_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.642,
+    0.211,
+    0.764,
+    0.41
+   ],
+   "ocr_hint": "Turkeys per lb 6c Geese Derlb.\nDressed 1 bioens...H. Dressed Ducks ner lb lie\nSMOKED MEATS.\nHams per lb,... :uc I Bacon 5c\nonouiaera lie Dried Beef 25, Corn act",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038229_18700128_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.643,
+    0.031,
+    0.764,
+    0.183
+   ],
+   "ocr_hint": "FREMONT RETAIL MARKET. JOURNAL OFFICE FREMONT, O. Jan 27, 1870\nPOEK Perbll '. (i8.00\nDressed Hogs 0to$l\nBEEF Per lb 5ca6c\nPRODUCE\nCheese, MniSe . Potatoesperbns",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
