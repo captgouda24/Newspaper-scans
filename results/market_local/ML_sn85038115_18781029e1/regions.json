@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85038115_18781029e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9414,
+   "ocr_real_words": 0.654,
+   "ocr_clean": 0.912,
+   "ocr_digits": 0.124,
+   "ocr_q": 0.609,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027418:1878102901:0466"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9121,
+   "ocr_real_words": 0.713,
+   "ocr_clean": 0.93,
+   "ocr_digits": 0.092,
+   "ocr_q": 0.677,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027418:1878102901:0467"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 6881,
+   "ocr_real_words": 0.688,
+   "ocr_clean": 0.862,
+   "ocr_digits": 0.08,
+   "ocr_q": 0.606,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027418:1878102901:0468"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6000,
+   "ocr_real_words": 0.661,
+   "ocr_clean": 0.871,
+   "ocr_digits": 0.064,
+   "ocr_q": 0.588,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027418:1878102901:0469"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18781029_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.593,
+    0.162,
+    0.724,
+    0.636
+   ],
+   "ocr_hint": "Hay, per ton S3\nHides (green) per pound..... 5\nLard, pef lb... ' -10\nOatt. vet bushel. ...... 25\nOaions poi.busbel,.,.......,..\".... bO\nPotatoes ,'...P. -.-.. a",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18781029_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.596,
+    0.744,
+    0.724,
+    0.902
+   ],
+   "ocr_hint": "Quotations, 4a4c i most sales bengal\nand near 41c j net. About 14KXb head\nwere received prior to hatnrday :snd ,\n900 since then.'- Prices would seem to be\nat or",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

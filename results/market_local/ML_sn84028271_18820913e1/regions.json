@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn84028271_18820913e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7949,
+   "ocr_real_words": 0.876,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.866,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cousteau_ver02:data:sn84028271:00296027339:1882091301:0280"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6042,
+   "ocr_real_words": 0.913,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.921,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cousteau_ver02:data:sn84028271:00296027339:1882091301:0281"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8981,
+   "ocr_real_words": 0.884,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.889,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cousteau_ver02:data:sn84028271:00296027339:1882091301:0283"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7939,
+   "ocr_real_words": 0.828,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.814,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cousteau_ver02:data:sn84028271:00296027339:1882091301:0284"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028271_18820913_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.814,
+    0.136,
+    0.939,
+    0.369
+   ],
+   "ocr_hint": "Cheese. . .3,245 boxes. 137,820 pounds.\nButter.... 751pkgs. 44,864 pounds.\n' Grain. Flour and Feed.\nCobbbctbd Wzbbxt bt H. B. HaatLnr. -\nFlour, per sack (49 Ss)",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn96076998_18850423e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4575,
+   "ocr_real_words": 0.83,
+   "ocr_clean": 0.951,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.806,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_douglas_ver01:data:sn96076998:00415669240:1885042301:0093"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8946,
+   "ocr_real_words": 0.903,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.909,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_douglas_ver01:data:sn96076998:00415669240:1885042301:0094"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 5273,
+   "ocr_real_words": 0.787,
+   "ocr_clean": 0.924,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.743,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_douglas_ver01:data:sn96076998:00415669240:1885042301:0095"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3636,
+   "ocr_real_words": 0.871,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.065,
+   "ocr_q": 0.864,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_douglas_ver01:data:sn96076998:00415669240:1885042301:0096"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn96076998_18850423_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.299,
+    0.681,
+    0.483,
+    1
+   ],
+   "ocr_hint": "Beeves. H.w d 7.00\nHor8 . & 5.50\nWheat No. 1 White c ,tw\nNo. 3 Red M Hi .07\nCons No. 'A S3 ( .63\nOats White .47\nPork New Mess 1175 (013.2 J\nBeeves -Choice to Pr",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn96076998_18850423_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.815,
+    0.236,
+    0.943,
+    0.32
+   ],
+   "ocr_hint": "To produce real Pennine sleeu nnd",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

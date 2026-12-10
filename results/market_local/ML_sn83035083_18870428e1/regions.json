@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn83035083_18870428e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6902,
+   "ocr_real_words": 0.938,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.946,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296026839:1887042801:0073"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4932,
+   "ocr_real_words": 0.916,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.925,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296026839:1887042801:0075"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5464,
+   "ocr_real_words": 0.885,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.878,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296026839:1887042801:0076"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7288,
+   "ocr_real_words": 0.882,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.86,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296026839:1887042801:0077"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83035083_18870428_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.047,
+    0.362,
+    0.174,
+    0.496
+   ],
+   "ocr_hint": "Oat Shorts ..$17.00 per Ton\nOatDustT... 8.00 '\nOat Bran 4.00 \" '\nNo. 1 Chop 17.00 \"\nCorn Feed Meal) . ,w\nBarley Meal, 1C.OO \"\n77c for Wheat; White, 88c.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83035083_18870428_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.16,
+    0.093,
+    0.283,
+    0.239
+   ],
+   "ocr_hint": "WHEAT 80c\nCORN. Ears- 25c\nOATS 35c\nHAY, per ton t... $10S12\nPOTATOES. per bu .... 40c\nAPPLES 6075c\nBUTTER, per lb 1820c\nLARD\nEGGS, perdos 10c\nCHICKEFS, prr lb .",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83035083_18870428_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.623,
+    0.911,
+    0.743,
+    1
+   ],
+   "ocr_hint": "Produce and Commission Merchants, -t\nRelerence, Ohio National Sank. 9$4-sm",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

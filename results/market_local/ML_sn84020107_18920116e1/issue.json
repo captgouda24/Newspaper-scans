@@ -1,0 +1,104 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84020107_18920116e1",
+ "pages_checked": [
+  3,
+  3
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.55,
+    0.64,
+    0.67,
+    0.8
+   ],
+   "distant": true,
+   "heading": null,
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 486.1,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.55,
+    0.8,
+    0.67,
+    0.84
+   ],
+   "distant": true,
+   "heading": "St. Louis.",
+   "market_place": "St. Louis",
+   "date_text": "Jan. 15.",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Saint Louis",
+    "state": "MO",
+    "lat": 38.6272733,
+    "lon": -90.1978889,
+    "miles": 367.2,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.55,
+    0.84,
+    0.67,
+    0.87
+   ],
+   "distant": false,
+   "heading": "Sioux City Live Stock.",
+   "market_place": "Sioux City, Ia.",
+   "date_text": "Jan. 15.",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "HOGS",
+     "grade_text": null,
+     "price_text": "$3.80@3.95¼",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Sioux City",
+    "state": "IA",
+    "lat": 42.4999942,
+    "lon": -96.4003069,
+    "miles": 155.3,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "The first report's heading is above the top of image 1; it is taken to be the Chicago wire report from its Board of Trade closing prices. The Sioux City cattle line has no price."
+}

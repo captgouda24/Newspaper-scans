@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn96076998_18861118e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4665,
+   "ocr_real_words": 0.781,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.76,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_douglas_ver01:data:sn96076998:00415669240:1886111801:0425"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4570,
+   "ocr_real_words": 0.856,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.855,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_douglas_ver01:data:sn96076998:00415669240:1886111801:0426"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3499,
+   "ocr_real_words": 0.798,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.786,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_douglas_ver01:data:sn96076998:00415669240:1886111801:0427"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7598,
+   "ocr_real_words": 0.868,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.846,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_douglas_ver01:data:sn96076998:00415669240:1886111801:0428"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn96076998_18861118_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.036,
+    0.069,
+    0.171,
+    0.242
+   ],
+   "ocr_hint": "Hay, No ltlmothy, per ton, Jl8 00.\nFtraw, per ton. It 00\n11w feed, No. 2, per ton, 21 00.\nr.ran, per ton, to no.\nMay fl ur, rdler patent, per barrel, 5 N.\nHay f",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn96076998_18861118_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.327,
+    0.671,
+    0.468,
+    0.973
+   ],
+   "ocr_hint": "Rnrvrs. S4.00 ? 5.75\nHmis 4.23 i 5.00\nW mat-No. 1 White .85\nCorn No. 3 .43 a .40\nOats White .33 (4 .40\nPork New Mess 10.50 011.00\nBxztes Choice to Friiua Steers",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
