@@ -1,0 +1,113 @@
+{
+ "issue": "ML_sn95073194_18930913e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12147,
+   "ocr_real_words": 0.87,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.858,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539276:1893091301:0356"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8752,
+   "ocr_real_words": 0.768,
+   "ocr_clean": 0.92,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.721,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539276:1893091301:0357"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3399,
+   "ocr_real_words": 0.911,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.918,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539276:1893091301:0358"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3766,
+   "ocr_real_words": 0.902,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.904,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539276:1893091301:0359"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn95073194_18930913_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.502,
+    0.827,
+    0.631,
+    0.996
+   ],
+   "ocr_hint": "Floor $1902 40\nButter 1215\nKS\nPotatoes . 1 OOgl 10\nFat hogs. . 5 005 25\nFat cows.. . 11 2561 SO\nFat sheep. $S 2564 00\nCat steers . as soft 00 COLUMBUS MARKETS.\n",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00637,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   6,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
