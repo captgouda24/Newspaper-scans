@@ -1,0 +1,194 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_2018270201_18911231e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6
+ ],
+ "reports": [
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.02,
+    0.2,
+    0.16,
+    0.3
+   ],
+   "distant": false,
+   "heading": "HARRISON MARKET.",
+   "market_place": "Harrison",
+   "date_text": null,
+   "source_text": null,
+   "note": "Prices are too small to read reliably.",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": "per bushel",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Corn",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": "per bushel",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Oats",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": "per bushel",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Potatoes",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": "per bushel",
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Harrison",
+    "state": "NE",
+    "lat": 42.39459,
+    "lon": -103.8318,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.52,
+    0.55,
+    0.69,
+    0.61
+   ],
+   "distant": true,
+   "heading": "Chicago Markets",
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 828.9,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.52,
+    0.61,
+    0.69,
+    0.68
+   ],
+   "distant": true,
+   "heading": "Omaha Markets",
+   "market_place": "Omaha",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Omaha",
+    "state": "NE",
+    "lat": 41.2586096,
+    "lon": -95.937792,
+    "miles": 413.8,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.15,
+    0.74,
+    0.3,
+    0.79
+   ],
+   "distant": true,
+   "heading": "Chicago Markets",
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 828.9,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.15,
+    0.79,
+    0.3,
+    0.84
+   ],
+   "distant": true,
+   "heading": "Omaha Markets",
+   "market_place": "Omaha",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Omaha",
+    "state": "NE",
+    "lat": 41.2586096,
+    "lon": -95.937792,
+    "miles": 413.8,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "source": "bulk OCR"
+ },
+ "notes": "The Harrison market listing contains additional lines that cannot be transcribed reliably from the overview."
+}
