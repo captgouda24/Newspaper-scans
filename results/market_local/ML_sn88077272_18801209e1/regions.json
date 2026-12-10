@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn88077272_18801209e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2670,
+   "ocr_real_words": 0.775,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.775,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027248:1880120901:0216"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4869,
+   "ocr_real_words": 0.529,
+   "ocr_clean": 0.879,
+   "ocr_digits": 0.067,
+   "ocr_q": 0.475,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027248:1880120901:0217"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6473,
+   "ocr_real_words": 0.541,
+   "ocr_clean": 0.859,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.475,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027248:1880120901:0218"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 8514,
+   "ocr_real_words": 0.827,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.816,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027248:1880120901:0219"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88077272_18801209_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.824,
+    0.741,
+    0.955,
+    0.92
+   ],
+   "ocr_hint": "PRODUCE\ntaken in exchange for Groceries, Give\nme a call.\nEaton, Sept. 28, ISVC. .\nBEN J. , HUBBARD,, : :\nAttorney at Law. l Ui:y Mi;\nPrompt attenticn given to b",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88077272_18801209_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.496,
+    0.619,
+    0.631,
+    1
+   ],
+   "ocr_hint": "graded ungraded white, 51 .16(31 22. Corn Ungraded, 60&\n61 Vm. No. 8, 57c; No. 2, SOc.; yellow, 61Sc\nNew mess pork, 514 50.\nPHlI.AnEI.PHIA Wheat BHected winter.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

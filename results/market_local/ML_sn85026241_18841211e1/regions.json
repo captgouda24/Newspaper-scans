@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85026241_18841211e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7835,
+   "ocr_real_words": 0.878,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.88,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775277:1884121101:0522"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8008,
+   "ocr_real_words": 0.823,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.811,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775277:1884121101:0523"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6495,
+   "ocr_real_words": 0.844,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.834,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775277:1884121101:0524"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7874,
+   "ocr_real_words": 0.821,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.156,
+   "ocr_q": 0.811,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775277:1884121101:0525"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026241_18841211_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.211,
+    0.668,
+    0.365,
+    0.772
+   ],
+   "ocr_hint": "Beef 853 94\nMerchandise 730 38\nWages of employes 600 00\nFlour and feed 183 81\nWheat....... 175 12\nCorn 61 14",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026241_18841211_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.374,
+    0.623,
+    0.502,
+    0.767
+   ],
+   "ocr_hint": "Produce Markets,\nThe condition of Money, columns of Miscellan\neous Reading, Poetry, a complete story every\nweek, Jokes and Anecdotes, aporting .News,\nPopular Sc",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

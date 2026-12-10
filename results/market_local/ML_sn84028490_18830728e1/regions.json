@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn84028490_18830728e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7698,
+   "ocr_real_words": 0.883,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.879,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_jaques_ver01:data:sn84028490:00280774856:1883072801:0807"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4935,
+   "ocr_real_words": 0.777,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.754,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_jaques_ver01:data:sn84028490:00280774856:1883072801:0808"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6880,
+   "ocr_real_words": 0.813,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.138,
+   "ocr_q": 0.796,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_jaques_ver01:data:sn84028490:00280774856:1883072801:0809"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6764,
+   "ocr_real_words": 0.787,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.764,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_jaques_ver01:data:sn84028490:00280774856:1883072801:0810"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028490_18830728_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.547,
+    0.004,
+    0.693,
+    0.303
+   ],
+   "ocr_hint": "CANTON RETAIL MARKET.\nDEMOCRAT OFFICE.\nCANTON, OHIO, July 23th.\nThe fnllowtna will be round onrrect (juotatlocis tills day\nOf toe retail urtce to ootaiujuers at",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

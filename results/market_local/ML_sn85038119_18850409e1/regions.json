@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85038119_18850409e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7365,
+   "ocr_real_words": 0.872,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.862,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_echo_ver01:data:sn85038119:00237282656:1885040901:0271"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7989,
+   "ocr_real_words": 0.885,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.868,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_echo_ver01:data:sn85038119:00237282656:1885040901:0272"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6264,
+   "ocr_real_words": 0.901,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.89,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_echo_ver01:data:sn85038119:00237282656:1885040901:0273"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7649,
+   "ocr_real_words": 0.795,
+   "ocr_clean": 0.922,
+   "ocr_digits": 0.07,
+   "ocr_q": 0.749,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_echo_ver01:data:sn85038119:00237282656:1885040901:0274"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038119_18850409_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.645,
+    0.425,
+    0.758,
+    0.572
+   ],
+   "ocr_hint": "Country Produce.\ndoor west of Roller's corner. W3 Highest Prices paid for\na-Remember the place one\n\" D. A. MILLER.\nApril 9, 18S6 3m\nConstitution of Ohio.\n1L10TI",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038119_18850409_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.531,
+    0.307,
+    0.648,
+    0.641
+   ],
+   "ocr_hint": "WHEAT No. J red, S6 $1 Tc; Xo 3. 75 JS3c\nCOHN No.i mixed, Mi,e; Ho. i white,\nRYE-So. 9, 6\"?5c.\nBARLEY-Spring, 60Hc; fall, r.2$a\nPOKK Family, 1S.13 i 911.45; reg",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

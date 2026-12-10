@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85030221_18851008e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12185,
+   "ocr_real_words": 0.856,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.851,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030221:00212473017:1885100801:0442"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 13055,
+   "ocr_real_words": 0.878,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.885,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030221:00212473017:1885100801:0443"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 11426,
+   "ocr_real_words": 0.809,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.798,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030221:00212473017:1885100801:0444"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9840,
+   "ocr_real_words": 0.859,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.862,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030221:00212473017:1885100801:0445"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85030221_18851008_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.877,
+    0.623,
+    0.987,
+    0.829
+   ],
+   "ocr_hint": "Th highest prices paid for Sebool.TowaAata\nliiSEOTOM. P.B. Plumb, W.T .8 lea,4\nHerttage. Lewia Lutx, C.Hood, D ut 1B\nA.O. to mis ton. M. W. Phillip. Bor.\nSaving",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85030221_18851008_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.127,
+    0.038,
+    0.234,
+    0.14
+   ],
+   "ocr_hint": "Lergeat half dozen eara corn $2 00\nBeMflvepoanda wheat 100\nHear ore poonaa oata l.OO\nBeat dozen fall applea 1 00\nBestC zen winter apples 1.00\nLargest dozen pota",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

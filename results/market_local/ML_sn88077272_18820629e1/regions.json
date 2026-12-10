@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn88077272_18820629e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5205,
+   "ocr_real_words": 0.542,
+   "ocr_clean": 0.854,
+   "ocr_digits": 0.057,
+   "ocr_q": 0.473,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027248:1882062901:0545"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6351,
+   "ocr_real_words": 0.894,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.896,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027248:1882062901:0546"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8167,
+   "ocr_real_words": 0.863,
+   "ocr_clean": 0.943,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.832,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027248:1882062901:0547"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 0,
+   "ocr_real_words": 0.0,
+   "ocr_clean": 0.0,
+   "ocr_digits": 0.0,
+   "ocr_q": 0.0,
+   "ocr_band": "no_ocr",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027248:1882062901:0548"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88077272_18820629_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.736,
+    0.884,
+    0.859,
+    0.988
+   ],
+   "ocr_hint": "PRODUCE\ntaken in exchange for Groceries. Give\nme a call.\nEaton, Sept. 2S,187Q.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88077272_18820629_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.607,
+    0.71,
+    0.74,
+    0.991
+   ],
+   "ocr_hint": "LITE STOCK. Cattle Common... J2 50 (3 75\ninoice Dutcners o xa A 6 25\nFair to Kood shinnera... 6 00\nHOGS Common 6 60 7 40\nUood li(-kers , 7 75 8 25\nSHEEP (Clippe",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85038119_18860225e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7475,
+   "ocr_real_words": 0.824,
+   "ocr_clean": 0.951,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.801,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_echo_ver01:data:sn85038119:00237282656:1886022501:0454"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6990,
+   "ocr_real_words": 0.87,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.856,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_echo_ver01:data:sn85038119:00237282656:1886022501:0455"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7049,
+   "ocr_real_words": 0.893,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.885,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_echo_ver01:data:sn85038119:00237282656:1886022501:0456"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4937,
+   "ocr_real_words": 0.759,
+   "ocr_clean": 0.899,
+   "ocr_digits": 0.148,
+   "ocr_q": 0.697,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_echo_ver01:data:sn85038119:00237282656:1886022501:0457"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038119_18860225_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.46,
+    0.614,
+    0.573,
+    0.722
+   ],
+   "ocr_hint": "press 30 tons of hay per day. G.\nW. VCris is the manager, he also\nbuys oats, corn and hay. He has\nbought about 50,000 bushels of corn\nthis soason, price paid 20",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038119_18860225_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.653,
+    0.655,
+    0.766,
+    0.771
+   ],
+   "ocr_hint": "der Shoulder 8. Side 9. Pickled Pork 8.\nDressed chickens 10 cts. per ponnd.\nBuckwheat flour 4 cts per lb. Corn\nMeal 60 ets per bushel Cabbage 2 cts\nper lb. Sour",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
