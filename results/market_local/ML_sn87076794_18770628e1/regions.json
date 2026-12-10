@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn87076794_18770628e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 13013,
+   "ocr_real_words": 0.876,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.858,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775149:1877062801:0254"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 9470,
+   "ocr_real_words": 0.832,
+   "ocr_clean": 0.946,
+   "ocr_digits": 0.096,
+   "ocr_q": 0.804,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775149:1877062801:0255"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12793,
+   "ocr_real_words": 0.901,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.908,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775149:1877062801:0256"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8278,
+   "ocr_real_words": 0.83,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.809,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775149:1877062801:0257"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076794_18770628_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.401,
+    0.69,
+    0.515,
+    0.979
+   ],
+   "ocr_hint": "TIFFIN MARKETS.\nCORRECTED WEEKLY BY BUSINESS MEN.\nGRAIN\nUATS., 37\nC'oks Hhelled. . 50\nRte 60\nI'LOVKK HIM S7&09iOU\nBARLEY-\nAfpi.es. dried, per lb , 3 to 40\nApple",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn87076794_18770628_e1_s02",
+    "box": [
+     0.495,
+     0.026,
+     0.608,
+     0.162
+    ],
+    "ocr_hint": "LIVE STOCK MARKETS.\nNew York, Jane2 Beeves The receipt\nto-day have been 4,90 bead ; making ,ljO\nhead for the week against 1,270 head for the\nprrvlom week; price",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn87076843_18740327e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 8,
+   "ocr_words": 4158,
+   "ocr_real_words": 0.945,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.954,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1874032701:0859"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4869,
+   "ocr_real_words": 0.963,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.975,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1874032701:0860"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3494,
+   "ocr_real_words": 0.889,
+   "ocr_clean": 0.948,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.861,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1874032701:0861"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3968,
+   "ocr_real_words": 0.913,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.096,
+   "ocr_q": 0.924,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1874032701:0862"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18740327_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.578,
+    0.76,
+    0.712,
+    0.919
+   ],
+   "ocr_hint": "CORRECTED WEEKLY BY GILBERT BEACH AND\nJAMES P. AVERILL.\nPERRYSBURG, March 27, 1873.\nWbeat SUOil WlKlour Vbbl g SI)\nCorn V lOOtba-Oi .J OeitJata 4Jra)lile\nuo ane",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "page_id": "sn87076843_18740327_e1_s01",
+    "box": [
+     0.362,
+     0.461,
+     0.499,
+     0.841
+    ],
+    "ocr_hint": "THE MARKETS.\nNEW YORK.\nMARCH 24, 1874.\nDressed, 7.00&7.W. Sheep-Live, ?.!!58.75.\na Chicago, (1.471.49; Iowa spring, (1.4S1.60;\nNo. i Milwaukee spring, fl.514Jil",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}
