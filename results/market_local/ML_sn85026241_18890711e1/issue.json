@@ -1,0 +1,143 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85026241_18890711e1",
+ "pages_checked": [
+  1,
+  2,
+  3
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.25,
+    0.9,
+    0.43,
+    0.97
+   ],
+   "distant": false,
+   "heading": "WOOL MARKET.",
+   "market_place": "Wheeling",
+   "date_text": "July 9",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wool, fine fleece, washed",
+     "grade_text": "fine fleece, washed",
+     "price_text": "32@33⅓c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wool, medium washed",
+     "grade_text": "medium washed",
+     "price_text": "33 to 35c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wool, medium unwashed",
+     "grade_text": "medium unwashed",
+     "price_text": "26 to 28c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wool, tub washed",
+     "grade_text": "tub washed",
+     "price_text": "35 to 36c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Wheeling",
+    "state": "WV",
+    "lat": 40.0639616,
+    "lon": -80.7209149,
+    "miles": 9.6,
+    "tier": "nearby",
+    "terminal": false,
+    "cls": "local"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.25,
+    0.94,
+    0.43,
+    0.99
+   ],
+   "distant": false,
+   "heading": "WOOL MARKET.",
+   "market_place": "Philadelphia",
+   "date_text": "July 9",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wool",
+     "grade_text": "Ohio, Pennsylvania and West Virginia XX and above",
+     "price_text": "33@35c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wool",
+     "grade_text": "X",
+     "price_text": "32@33",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wool",
+     "grade_text": "medium",
+     "price_text": "37@39c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wool",
+     "grade_text": "coarse",
+     "price_text": "37@38c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Philadelphia",
+    "state": "PA",
+    "lat": 39.952335,
+    "lon": -75.163789,
+    "miles": 303.7,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 4,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 1-2 images show only a land-agent ad, premium lists, and other non-market text; the Philadelphia wool report is a Philadelphia market item, and bbox values are approximate."
+}
