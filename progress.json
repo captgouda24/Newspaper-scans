@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T16:46:42.598780+00:00",
+ "generated": "2026-12-10T16:52:20.081407+00:00",
  "issues": {
   "issues": 135,
   "pages": 586,
@@ -16,13 +16,13 @@
   "printed_pages_per_image": 2
  },
  "local_markets": {
-  "expected_left": 194197,
+  "expected_left": 194065,
   "expected_note": "sample left plus every decade's rest: nothing is skipped, decades with an empty sample are read last; 660 of 726 fully sampled paper-decades print local markets",
   "est_share_printing_local": 0.909,
   "screen_total": 24513,
-  "screen_done": 7587,
+  "screen_done": 7593,
   "eras_total": 5720,
-  "eras_open": 726,
+  "eras_open": 728,
   "eras_closed": 66,
   "eras_deprioritised": 236,
   "issues_skipped": 0,
@@ -40,8 +40,8 @@
      "papers": 71,
      "monthly": {
       "total": 7269,
-      "done": 5763,
-      "left_open": 209,
+      "done": 5764,
+      "left_open": 208,
       "left_pending": 828,
       "left_empty": 469
      },
@@ -54,8 +54,8 @@
      },
      "weekly": {
       "total": 15943,
-      "done": 10089,
-      "left_open": 2873,
+      "done": 10117,
+      "left_open": 2845,
       "left_pending": 1780,
       "left_empty": 1201
      }
@@ -64,8 +64,8 @@
      "papers": 56,
      "monthly": {
       "total": 6365,
-      "done": 5014,
-      "left_open": 248,
+      "done": 5016,
+      "left_open": 246,
       "left_pending": 827,
       "left_empty": 276
      },
@@ -78,8 +78,8 @@
      },
      "weekly": {
       "total": 13669,
-      "done": 6991,
-      "left_open": 4191,
+      "done": 7029,
+      "left_open": 4153,
       "left_pending": 1792,
       "left_empty": 695
      }
@@ -88,8 +88,8 @@
      "papers": 39,
      "monthly": {
       "total": 6070,
-      "done": 5169,
-      "left_open": 229,
+      "done": 5170,
+      "left_open": 228,
       "left_pending": 523,
       "left_empty": 149
      },
@@ -102,8 +102,8 @@
      },
      "weekly": {
       "total": 13931,
-      "done": 7968,
-      "left_open": 4268,
+      "done": 7996,
+      "left_open": 4240,
       "left_pending": 1299,
       "left_empty": 396
      }
@@ -126,8 +126,8 @@
      },
      "weekly": {
       "total": 15792,
-      "done": 10759,
-      "left_open": 4135,
+      "done": 10771,
+      "left_open": 4123,
       "left_pending": 828,
       "left_empty": 70
      }
@@ -136,8 +136,8 @@
      "papers": 26,
      "monthly": {
       "total": 4424,
-      "done": 3471,
-      "left_open": 122,
+      "done": 3472,
+      "left_open": 121,
       "left_pending": 431,
       "left_empty": 400
      },
@@ -150,8 +150,8 @@
      },
      "weekly": {
       "total": 9711,
-      "done": 5033,
-      "left_open": 2605,
+      "done": 5046,
+      "left_open": 2592,
       "left_pending": 1050,
       "left_empty": 1023
      }
@@ -161,8 +161,8 @@
     "papers": 269,
     "monthly": {
      "total": 31313,
-     "done": 26087,
-     "left_open": 928,
+     "done": 26092,
+     "left_open": 923,
      "left_pending": 2981,
      "left_empty": 1317
     },
@@ -175,17 +175,17 @@
     },
     "weekly": {
      "total": 69046,
-     "done": 40840,
-     "left_open": 18072,
+     "done": 40959,
+     "left_open": 17953,
      "left_pending": 6749,
      "left_empty": 3385
     }
    },
    "others": {
     "total": 269188,
-    "done": 8590,
-    "left_open": 12214,
-    "left_pending": 248100,
+    "done": 8598,
+    "left_open": 12340,
+    "left_pending": 247966,
     "left_empty": 284
    },
    "parts": {
@@ -195,15 +195,15 @@
    },
    "note": "the queue reads the focus states' monthly sample, then twice-monthly, then weekly fill, all before the other states' monthly sample. left_open: in paper-decades that print local markets (read now); left_pending: decades not yet decided, their sample or the extra runs after an empty sample still being read (fill read only if they open); left_empty: decades whose sample found no local market (monthly read last, after every other state; fill never read). done counts first readings (not _R re-reads) of these exact issues"
   },
-  "issues_done_in_scope": 34677,
+  "issues_done_in_scope": 34690,
   "skip_screen": {
    "min_score": 0.55,
    "issues_prepared_good": 157620,
    "reads": 150,
    "reads_without_local": 88,
    "false_alarm_rate": 0.587,
-   "reads_any_decade": 20230,
-   "reads_any_decade_without_local": 2737,
+   "reads_any_decade": 20256,
+   "reads_any_decade_without_local": 2740,
    "false_alarm_rate_any_decade": 0.135,
    "warn_above": 0.35,
    "warning": "skip-screen false alarms 59% of 150 reads > 35%: raise MARKET_SKIP_SCREEN_MIN",
@@ -211,12 +211,12 @@
   },
   "issues_total": 300501,
   "issues_quarterly": 0,
-  "issues_done": 106304,
-  "issues_with_local": 41154,
-  "price_rows": 1301189,
+  "issues_done": 106436,
+  "issues_with_local": 41224,
+  "price_rows": 1303027,
   "papers_total": 2872,
-  "papers_seen": 1311,
-  "papers_with_local": 455
+  "papers_seen": 1314,
+  "papers_with_local": 456
  },
  "by_type": {
   "ads_transcribe": {
@@ -240,9 +240,9 @@
    "done": 30
   },
   "market_local": {
-   "open": 187409,
-   "in_progress": 10002,
-   "done": 124189
+   "open": 187255,
+   "in_progress": 9947,
+   "done": 124425
   },
   "market_tables": {
    "open": 0,
@@ -250,6 +250,6 @@
    "done": 119
   }
  },
- "tasks_done_24h": 44603,
+ "tasks_done_24h": 44817,
  "people_active_24h": 11
 }
