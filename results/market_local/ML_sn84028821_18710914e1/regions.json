@@ -1,0 +1,130 @@
+{
+ "issue": "ML_sn84028821_18710914e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9260,
+   "ocr_real_words": 0.882,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.053,
+   "ocr_q": 0.859,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn84028821:00280775484:1871091401:0312"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6201,
+   "ocr_real_words": 0.802,
+   "ocr_clean": 0.939,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.769,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn84028821:00280775484:1871091401:0313"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 7146,
+   "ocr_real_words": 0.803,
+   "ocr_clean": 0.927,
+   "ocr_digits": 0.052,
+   "ocr_q": 0.76,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn84028821:00280775484:1871091401:0314"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5270,
+   "ocr_real_words": 0.782,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.757,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn84028821:00280775484:1871091401:0316"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028821_18710914_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.137,
+    0.43,
+    0.253,
+    0.542
+   ],
+   "ocr_hint": "Produce, Furs & Sheep Pells.\nFeb.9,1871.-25tf J.P.LARIMER.\nMrs. BATTIiT;",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028821_18710914_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.527,
+    0.012,
+    0.648,
+    0.304
+   ],
+   "ocr_hint": "CLOVEK SEED. bll\"h 5 (U\nV. , .71. (.L., X'\nTIMOTUY SEED,\nFLAX SEED, 1 CO\nWHITE BEAXS. 1 40\nPOTATOES, 3a so\n11 A 1 , f ton, B 00\nEGGS-doz.,\nBUTTER, (in roll) H l",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84028821_18710914_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.13,
+    0.596,
+    0.247,
+    0.779
+   ],
+   "ocr_hint": "COUNTRY PRODUCE.\nFeb. 14. TOtf. C.&J.SCHULEK.\nHarpster, Rudy & Co.\nAre Exclnstre Agents for the\ni's WMte Leafl Works,\nOf Pittsburgh, Pa.\nr-5\nWHITE LEAD is\nwarra",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn84028821_18710914_e1_s03",
+    "box": [
+     0.526,
+     0.357,
+     0.648,
+     0.499
+    ],
+    "ocr_hint": "New York Market.\nNEW YORK, Sept. 20, 1871.\nI'LOUnt-IVesteni.' t.10a6,85\nWHEAT Spring:'. p,43al,48\niiaui.e:x-....,., 60C\nOATS 4aMc\nl,aiii .., iu'4-au c\nBUTTEn ll",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}

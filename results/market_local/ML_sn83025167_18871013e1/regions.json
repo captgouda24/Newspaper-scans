@@ -1,0 +1,118 @@
+{
+ "issue": "ML_sn83025167_18871013e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 9341,
+   "ocr_real_words": 0.943,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.955,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn83025167:00279528414:1887101301:0622"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6772,
+   "ocr_real_words": 0.877,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.849,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn83025167:00279528414:1887101301:0623"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5169,
+   "ocr_real_words": 0.797,
+   "ocr_clean": 0.908,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.739,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn83025167:00279528414:1887101301:0624"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6498,
+   "ocr_real_words": 0.855,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.848,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn83025167:00279528414:1887101301:0625"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83025167_18871013_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.482,
+    0.862,
+    0.692,
+    0.965
+   ],
+   "ocr_hint": "Dak., for 165,000 unds of flour for tbe Oats, cash 26\nYankton agency at $1.80 per hundred, and Flax Seed, cash 1 05\n10u,000 pounds of flour tor tbe Cheyenne\nage",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83025167_18871013_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.068,
+    0.232,
+    0.247,
+    0.434
+   ],
+   "ocr_hint": "CRESCO MARKET.\nWheat, No. 2, 60c. Wheat Mi?. 8,50.\nBarley, 30c to 10c\nOats, 20e to 23c.\nCorn, 80 to 85\nHay, tames $ 7 00 WfM $5.00\nTimothy seed, $2.15,\nFlax, 85",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "page_id": "sn83025167_18871013_e1_s01",
+    "box": [
+     0.479,
+     0.653,
+     0.716,
+     0.945
+    ],
+    "ocr_hint": "The Chicago Farmer's Review crop review\nfor the current week contains the following\nMinnesota\u2014Nine counties estimate yield of\ncorn at 25 bushels per acre other ",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ }
+}
