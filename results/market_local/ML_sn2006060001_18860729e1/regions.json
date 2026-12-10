@@ -1,0 +1,125 @@
+{
+ "issue": "ML_sn2006060001_18860729e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4915,
+   "ocr_real_words": 0.911,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.08,
+   "ocr_q": 0.911,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_alpena_ver01:data:sn2006060001:00202198077:1886072901:0911"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5877,
+   "ocr_real_words": 0.75,
+   "ocr_clean": 0.938,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.719,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_alpena_ver01:data:sn2006060001:00202198077:1886072901:0912"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6225,
+   "ocr_real_words": 0.898,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.909,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_alpena_ver01:data:sn2006060001:00202198077:1886072901:0913"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7022,
+   "ocr_real_words": 0.861,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.858,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_alpena_ver01:data:sn2006060001:00202198077:1886072901:0914"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn2006060001_18860729_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.569,
+    0.538,
+    0.709,
+    0.872
+   ],
+   "ocr_hint": "roller, $4 50M4 t3; Michigan superfine fi 75\nCP 50; Minnesota patents, $5 25ft5 50; Min Minnesota -\n$3 55Ci3o5; Hliuois rye, $3 7.Vo,:j b5.\nDetroit familv pork,",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn2006060001_18860729_e1_s02",
+    "box": [
+     0.599,
+     0.357,
+     0.676,
+     0.441
+    ],
+    "ocr_hint": "DETROIT MARKETS.",
+    "distant_cities": [
+     "detroit"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

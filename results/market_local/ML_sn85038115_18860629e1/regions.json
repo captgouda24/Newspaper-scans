@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85038115_18860629e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7701,
+   "ocr_real_words": 0.85,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.848,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027388:1886062901:0441"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7528,
+   "ocr_real_words": 0.827,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.815,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027388:1886062901:0442"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 5841,
+   "ocr_real_words": 0.806,
+   "ocr_clean": 0.948,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.78,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027388:1886062901:0443"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5546,
+   "ocr_real_words": 0.696,
+   "ocr_clean": 0.915,
+   "ocr_digits": 0.108,
+   "ocr_q": 0.651,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027388:1886062901:0444"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18860629_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.483,
+    0.553,
+    0.609,
+    0.7
+   ],
+   "ocr_hint": "COMMERCIAL.\n0OBBKCTBD WISKIT BT V. 8CHUXACHBB, IB & BBO\nKlonr. per bbl, choice , $4 6 04 75\nPttnd. 4 sac. 65\nWheat, per bnshel, new , ...... 80\nOats per bushel,",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18860629_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.483,
+    0.733,
+    0.716,
+    0.984
+   ],
+   "ocr_hint": "Bacon Hog round,per lb..,. 7\nButter per lb 7\nEggs per dozen.. 9\nGreen Apples per bushel SO\nBeans, navy, per lb 2\nDried peaob.es \" 8\nDried apples \" 3\nPotatoes pe",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

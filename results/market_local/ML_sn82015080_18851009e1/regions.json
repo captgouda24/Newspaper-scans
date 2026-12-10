@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn82015080_18851009e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8741,
+   "ocr_real_words": 0.784,
+   "ocr_clean": 0.939,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.752,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_harvey_ver03:data:sn82015080:00212473789:1885100901:0038"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8385,
+   "ocr_real_words": 0.785,
+   "ocr_clean": 0.941,
+   "ocr_digits": 0.055,
+   "ocr_q": 0.755,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_harvey_ver03:data:sn82015080:00212473789:1885100901:0039"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8013,
+   "ocr_real_words": 0.897,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.897,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_harvey_ver03:data:sn82015080:00212473789:1885100901:0040"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3247,
+   "ocr_real_words": 0.743,
+   "ocr_clean": 0.918,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.697,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_harvey_ver03:data:sn82015080:00212473789:1885100901:0041"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn82015080_18851009_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.497,
+    0.675,
+    0.627,
+    0.828
+   ],
+   "ocr_hint": "Public Sale of Live Stock,\nOn Thursday, October 15, 1885, at my\nplace tw o miles wfest of Medicine Lodge,\nI will sell 00 hefrd of broke milch cows,\n40 yearlings",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85038115_18850728e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7710,
+   "ocr_real_words": 0.853,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.851,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027388:1885072801:0241"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7510,
+   "ocr_real_words": 0.855,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.852,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027388:1885072801:0242"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 7691,
+   "ocr_real_words": 0.85,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.057,
+   "ocr_q": 0.838,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027388:1885072801:0243"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7618,
+   "ocr_real_words": 0.713,
+   "ocr_clean": 0.936,
+   "ocr_digits": 0.208,
+   "ocr_q": 0.681,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027388:1885072801:0244"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18850728_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.614,
+    0.66,
+    0.741,
+    0.98
+   ],
+   "ocr_hint": "Hams \" 3 10\nSide 1 \" ..... - . 1\nShoulder ' v\nButter psr lb ......8 . 10\nBggs per dosen.. 9 10\nGreen Apples per tashel......40 80\nBeans, navy, per .b.. ....... ",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85038115_18850728_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.614,
+    0.498,
+    0.741,
+    0.623
+   ],
+   "ocr_hint": "GKOCERir MARKET.\nOOBBICTID WaSXlT 8T P. CrwTB. II & IM\nKlonr. per bbl, choice $5 SO\nsack.. 70\nWheat, per bushel, new .1.., ... .91 P0\nOats, per bushel. 45\nCernm",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

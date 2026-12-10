@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn85030221_18840424e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 13216,
+   "ocr_real_words": 0.863,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.865,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030221:00212473017:1884042401:0127"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9176,
+   "ocr_real_words": 0.903,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.904,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030221:00212473017:1884042401:0128"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 13042,
+   "ocr_real_words": 0.755,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.739,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030221:00212473017:1884042401:0129"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 11395,
+   "ocr_real_words": 0.848,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.837,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030221:00212473017:1884042401:0130"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85030221_18840424_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.304,
+    0.771,
+    0.414,
+    0.908
+   ],
+   "ocr_hint": "waa a wide variance in prices in differ\nent portions of tbe crowd. June wheat\nat tbe opening sold any where from &0'8\n(a uu, tnen sett'tei oacx to uu. rose to\nt",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85030221_18840424_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.858,
+    0.483,
+    0.967,
+    0.58
+   ],
+   "ocr_hint": "COUNTRY PRODUCE\nBEST GOODS AT BOTTOM PRICEt",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85030221_18840424_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.574,
+    0.89,
+    0.682,
+    0.998
+   ],
+   "ocr_hint": "Butter. Eggs and Country Produce\nAlways wanted. Ubitaar. Marker. Beauty\nHebron, i,ati nose ana stoer vanecies m\nPOTATOES FOlt SEED.\nSollcitlnc a fair shar of jo",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
