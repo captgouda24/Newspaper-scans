@@ -1,0 +1,109 @@
+{
+ "issue": "ML_sn83035083_18800527e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8448,
+   "ocr_real_words": 0.86,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.838,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027200:1880052701:0127"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 8073,
+   "ocr_real_words": 0.867,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.859,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027200:1880052701:0128"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8681,
+   "ocr_real_words": 0.783,
+   "ocr_clean": 0.938,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.75,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027200:1880052701:0129"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7379,
+   "ocr_real_words": 0.826,
+   "ocr_clean": 0.929,
+   "ocr_digits": 0.062,
+   "ocr_q": 0.784,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027200:1880052701:0130"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83035083_18800527_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.593,
+    0.02,
+    0.723,
+    0.264
+   ],
+   "ocr_hint": "- FLOUR New Process, ft SO; Pastry $1.70\nler sack; O. K.$l 60.\nFEED Bran, S3 i,er 100 lb.; Middlings, 1,10;\nChop. $1.25; Corn Meal, $1 SS; Oil Meal. $3 00.\nWHEA",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0048,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
