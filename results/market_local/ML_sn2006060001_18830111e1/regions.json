@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn2006060001_18830111e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 1840,
+   "ocr_real_words": 0.901,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.066,
+   "ocr_q": 0.888,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_alpena_ver01:data:sn2006060001:00202198077:1883011101:0149"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4188,
+   "ocr_real_words": 0.702,
+   "ocr_clean": 0.933,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.669,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_alpena_ver01:data:sn2006060001:00202198077:1883011101:0150"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 5042,
+   "ocr_real_words": 0.924,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.926,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_alpena_ver01:data:sn2006060001:00202198077:1883011101:0151"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3120,
+   "ocr_real_words": 0.563,
+   "ocr_clean": 0.817,
+   "ocr_digits": 0.071,
+   "ocr_q": 0.47,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_alpena_ver01:data:sn2006060001:00202198077:1883011101:0152"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn2006060001_18830111_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.418,
+    0.829,
+    0.572,
+    0.954
+   ],
+   "ocr_hint": "Wheat No I Yhll a 0;;\nWli.ut No 2 75\nWheat Xo 3 white\nVVIipkI X 2 Pol on\nWhat Xo2 Spring\nOats 85\nBarley, lOOlbs 80 O J It\nIVaa to\nDressed Hogs I 7",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn2006060001_18830111_e1_s03",
+    "box": [
+     0.18,
+     0.784,
+     0.317,
+     0.975
+    ],
+    "ocr_hint": "DETROIT MARKETS.\nWheat No. 1 white $ M\nr lour r rs) ae o m\nCorn M 09\nOats 87i(rt 40\nClover Seed, bu ft X5 ($\nApples. V bbl 2 73 (4 3 S3 Dressed Chickens 10 (f$ ",
+    "distant_cities": [
+     "detroit"
+    ]
+   }
+  ]
+ }
+}

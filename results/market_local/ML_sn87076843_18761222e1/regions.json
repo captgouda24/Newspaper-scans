@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn87076843_18761222e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2662,
+   "ocr_real_words": 0.948,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.962,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1876122201:0404"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3201,
+   "ocr_real_words": 0.912,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.919,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1876122201:0405"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4414,
+   "ocr_real_words": 0.938,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.948,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1876122201:0406"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2772,
+   "ocr_real_words": 0.958,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.051,
+   "ocr_q": 0.97,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1876122201:0407"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18761222_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0,
+    0.407,
+    0.15,
+    0.503
+   ],
+   "ocr_hint": "PERRYSBURG MARKETS.\nPERRYSBURG MARKETS. CORRECTED WEEKLY BY GILBERT BEACH.\nPERRYSBURG MARKETS. CORRECTED WEEKLY BY GILBERT BEACH. PERRYSBURG, Dec. 22, 1876.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn87076843_18761222_e1_s04",
+    "box": [
+     0.737,
+     0.748,
+     0.866,
+     0.879
+    ],
+    "ocr_hint": "THE MARKETS.\nTHE MARKETS. NEW YORK, Dec. 16, 1876.\nFLOOR Ultra Ohio f 5 4 O) I\nWHJtAT Red Western 1 .45\nNo. 9 Milwaukee;.. 1 icl\nCORN Western Mixed (8 A\nOATS Mi",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}
