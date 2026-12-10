@@ -1,0 +1,125 @@
+{
+ "issue": "ML_sn83025167_18891114e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8457,
+   "ocr_real_words": 0.913,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.911,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn83025167:00279528426:1889111401:0192"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9468,
+   "ocr_real_words": 0.837,
+   "ocr_clean": 0.946,
+   "ocr_digits": 0.178,
+   "ocr_q": 0.809,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn83025167:00279528426:1889111401:0193"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 5972,
+   "ocr_real_words": 0.842,
+   "ocr_clean": 0.937,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.806,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn83025167:00279528426:1889111401:0194"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9299,
+   "ocr_real_words": 0.885,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.876,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn83025167:00279528426:1889111401:0195"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83025167_18891114_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.062,
+    0.521,
+    0.289,
+    0.714
+   ],
+   "ocr_hint": "CRESCO MARKET. Govern yourselves accordingly.\nT0-DAY3 QUOTATIOXO. l)atod Or etc c, Iowa, 5th Nov. 1889.\n.Wheat No. 2, 80c. Wheat No. 3,70.\nBarley, 30 to 40\nOats",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83025167_18891114_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.821,
+    0.737,
+    0.947,
+    0.886
+   ],
+   "ocr_hint": "Highest Prices Paid for Fine Tabic\nButter aud Freshly laid Eggs.\nCotne and examine our stock, learn\nour prices arid try our goad*.\nWELL\nDRILLS\nHnve usade two fe",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00625,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   7
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
