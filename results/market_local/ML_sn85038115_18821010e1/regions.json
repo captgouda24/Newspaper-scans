@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn85038115_18821010e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7238,
+   "ocr_real_words": 0.911,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.918,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602739A:1882101001:0212"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 6827,
+   "ocr_real_words": 0.809,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.077,
+   "ocr_q": 0.787,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602739A:1882101001:0213"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4992,
+   "ocr_real_words": 0.814,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.106,
+   "ocr_q": 0.798,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602739A:1882101001:0214"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5986,
+   "ocr_real_words": 0.81,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.081,
+   "ocr_q": 0.788,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602739A:1882101001:0215"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18821010_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.491,
+    0.233,
+    0.795,
+    0.581
+   ],
+   "ocr_hint": "jelly, each 25c Corn,\nMrs. John Moore, marmalade jelly, 25c Corn meal\nT.irli- Johnston, annle butter. 25c Beans,\nE len Guthrie, peach butter, 25c Oata,\nH. Read,",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

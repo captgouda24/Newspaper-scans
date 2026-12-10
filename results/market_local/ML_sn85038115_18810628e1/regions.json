@@ -1,0 +1,136 @@
+{
+ "issue": "ML_sn85038115_18810628e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7787,
+   "ocr_real_words": 0.896,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.887,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027406:1881062801:0495"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7470,
+   "ocr_real_words": 0.819,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.807,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027406:1881062801:0496"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 6,
+   "ocr_words": 6810,
+   "ocr_real_words": 0.832,
+   "ocr_clean": 0.943,
+   "ocr_digits": 0.062,
+   "ocr_q": 0.802,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027406:1881062801:0497"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6816,
+   "ocr_real_words": 0.76,
+   "ocr_clean": 0.916,
+   "ocr_digits": 0.102,
+   "ocr_q": 0.711,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027406:1881062801:0498"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18810628_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.39,
+    0.459,
+    0.516,
+    0.611
+   ],
+   "ocr_hint": "which prevails, Tbe local markets bre\nbeen 'somewhat irregular and Taluesil'ic-\ntuated -considerably, a result, howeverl\nmore of speculation than anything else.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18810628_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.264,
+    0.682,
+    0.392,
+    0.865
+   ],
+   "ocr_hint": "Jobbing quotations are as follows:\nWhite wheat family 0 7Sa6 00; rye flour\nvery scarce 6 00a6 25.\n. Grain We quote prime : red winter,\nshipping and milling new ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18810628_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.596,
+    0.02,
+    0.789,
+    0.199
+   ],
+   "ocr_hint": "COMMERCIAL\nWoodsftelil Prod nee Tlarket.\nCOBBICTID WItKLV St r.SOHlfR4CSB. JB.\nFlour, per bsrrsl...i..;..i..5 50(36 00\neiour per nunflred .;...- Z 753 00\nWheat,",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18810628_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.596,
+    0.228,
+    0.726,
+    0.521
+   ],
+   "ocr_hint": "Salt, per barrel...... .........1 40\nSoap, country................ ,5\nWood, per cord............ 3 00\nfTftiaeJd t)ck Marketl\nJ un 27 Cattle 8a4Jo per ' pound 1\n",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

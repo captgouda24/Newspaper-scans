@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn95073194_18830411e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2419,
+   "ocr_real_words": 0.921,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.926,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539240:1883041101:0269"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1349,
+   "ocr_real_words": 0.817,
+   "ocr_clean": 0.936,
+   "ocr_digits": 0.083,
+   "ocr_q": 0.782,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539240:1883041101:0270"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2976,
+   "ocr_real_words": 0.883,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.878,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539240:1883041101:0271"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2577,
+   "ocr_real_words": 0.922,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.926,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539240:1883041101:0272"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn95073194_18830411_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.817,
+    0.434,
+    0.945,
+    0.618
+   ],
+   "ocr_hint": "Our quotations of the markets are ob obtained -\ntained obtained Tuesday afternoon, and are correct\nand reliable at the time.\nNew wheat 76\nj ui U 255\nOats new, 2",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

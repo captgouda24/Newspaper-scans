@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn83035083_18830809e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8535,
+   "ocr_real_words": 0.89,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.888,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027212:1883080901:0316"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7205,
+   "ocr_real_words": 0.924,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.93,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027212:1883080901:0317"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5743,
+   "ocr_real_words": 0.919,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.927,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027212:1883080901:0318"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9052,
+   "ocr_real_words": 0.886,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.867,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027212:1883080901:0319"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83035083_18830809_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.493,
+    0.597,
+    0.621,
+    0.814
+   ],
+   "ocr_hint": "FLOUR New Process, $1 Oj; 1'astry $1.B\nFEUD Bran, o ;e. per run ios.; KliliUlsge\n$1,30; Chop, J1.30 ; Corn Heal. $141); Oil Mt:al\nNew. Process. $1.25. Old, $i.B",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn88077272_18790227e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9290,
+   "ocr_real_words": 0.891,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.888,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027236:1879022701:0261"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8741,
+   "ocr_real_words": 0.872,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.113,
+   "ocr_q": 0.863,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027236:1879022701:0262"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6495,
+   "ocr_real_words": 0.854,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.838,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027236:1879022701:0263"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 9011,
+   "ocr_real_words": 0.794,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.772,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027236:1879022701:0264"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88077272_18790227_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.484,
+    0.732,
+    0.621,
+    0.932
+   ],
+   "ocr_hint": "fc 508. Grain Wheat, 92c.Ql 11; rye, No.\nW03ter.i,67goojc.: twney, 70(gvc.; corn, -\n48c.: oats, 30)44c. Mess pork, new, $9 62\n9 87 olu.SS(g.8 15. lard, prime st",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88077272_18790227_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.595,
+    0.053,
+    0.724,
+    0.271
+   ],
+   "ocr_hint": "600 to BOO lbs., $2 600)1 75; bulls, cows and stairs,\n12 269. Eogs-8alea made of Yorkers at IS 49\n4 10 per 100 lbs; Philadelphia hogs st 4 804 60;\nrough grades,",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn88077272_18790227_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.7,
+    0.772,
+    0.842,
+    0.937
+   ],
+   "ocr_hint": "LEADING MARKETS OF THE WORLD\nof\nEverywhere recognized as the WVSCBMT I3f\na OVEb\"80,000\nMateto auad la I'm. New Designs constantly\nfor formerly, - Beet work and ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

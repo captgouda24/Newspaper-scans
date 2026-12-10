@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85038115_18810712e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7653,
+   "ocr_real_words": 0.912,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.913,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027406:1881071201:0503"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6825,
+   "ocr_real_words": 0.843,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.838,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027406:1881071201:0504"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 6366,
+   "ocr_real_words": 0.872,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.861,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027406:1881071201:0505"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6136,
+   "ocr_real_words": 0.786,
+   "ocr_clean": 0.913,
+   "ocr_digits": 0.099,
+   "ocr_q": 0.733,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027406:1881071201:0506"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18810712_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.592,
+    0.478,
+    0.719,
+    0.677
+   ],
+   "ocr_hint": "Wheellas Live Stock Market.\nHogs-Bather dull at 5 50($5 75 pet\nhundred in prima packing lots; butch butchers' -\ners' butchers' 5 50.\nSheep Ia fair demand at 3 2",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18810712_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.593,
+    0.267,
+    0.829,
+    0.434
+   ],
+   "ocr_hint": "Woodsfield Produce tfarket.\nCOBBKCTSD WBSKLT BT V. SCHTMiCSa. )K\n-S88 ;Mojioat, July It, 1881.\nFlour, per barrol :....f5 506 00 Oil Olotli!\nFlour per hundred 2 ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
