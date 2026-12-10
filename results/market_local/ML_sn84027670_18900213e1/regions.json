@@ -1,0 +1,110 @@
+{
+ "issue": "ML_sn84027670_18900213e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7412,
+   "ocr_real_words": 0.778,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.762,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_funston_ver01:data:sn84027670:00237283429:1890021301:0299"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7070,
+   "ocr_real_words": 0.789,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.78,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_funston_ver01:data:sn84027670:00237283429:1890021301:0300"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7492,
+   "ocr_real_words": 0.78,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.763,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_funston_ver01:data:sn84027670:00237283429:1890021301:0301"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8837,
+   "ocr_real_words": 0.668,
+   "ocr_clean": 0.919,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.627,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_funston_ver01:data:sn84027670:00237283429:1890021301:0302"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027670_18900213_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.613,
+    0.371,
+    0.737,
+    0.525
+   ],
+   "ocr_hint": "salina Markets.\nS ai.in v, K vs.. February I.I, 18).\nCorrected every Thursday moru moru-iiiKhy -\niiiKhy moru-iiiKhy the Halina Mill A Klevalor\nOBAIB BABBIT\nt.ol",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00582,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   5
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
