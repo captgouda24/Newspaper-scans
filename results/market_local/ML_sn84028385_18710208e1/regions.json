@@ -1,0 +1,157 @@
+{
+ "issue": "ML_sn84028385_18710208e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12833,
+   "ocr_real_words": 0.82,
+   "ocr_clean": 0.942,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.789,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn84028385:00237286947:1871020801:0130"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11833,
+   "ocr_real_words": 0.865,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.853,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn84028385:00237286947:1871020801:0131"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 9828,
+   "ocr_real_words": 0.865,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.845,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn84028385:00237286947:1871020801:0132"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8176,
+   "ocr_real_words": 0.786,
+   "ocr_clean": 0.941,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.756,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn84028385:00237286947:1871020801:0133"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028385_18710208_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.639,
+    0.312,
+    0.754,
+    0.411
+   ],
+   "ocr_hint": "Eoos The market is quiet at 25(5 26c\nfor fresh ; 1820c for pickled.\nPoultry In good supply, and sell sell-ins -\nins sell-ins st llal-c, for Chickens ; 1 j a 16c",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028385_18710208_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.738,
+    0.008,
+    0.853,
+    0.145
+   ],
+   "ocr_hint": "Reta'l Price Current Corrected Weekly,\nWabBS. Ouro. February T. 1S7L\nWheat, Whlta. ..111.50\ndo Amber - 1.2a\ndo NulHeL : JjS.\ndo o. 2 do\nBy. So. 1 : Si\nao x.\nCor",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028385_18710208_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.638,
+    0.573,
+    0.754,
+    0.653
+   ],
+   "ocr_hint": "however, no material decline In prices\ngood tocbotcequalitles selling within I0sl6c\nof previous rates Both local and Eastern\nbuyers wers engaged, and sales were",
+   "distant_hint": false,
+   "source": "local_override"
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn84028385_18710208_e1_s03",
+    "box": [
+     0.636,
+     0.434,
+     0.756,
+     0.567
+    ],
+    "ocr_hint": "CHICAGO LIVE STOCK MARKET.\nBEEF CATTLE Ther was a fclr degree\nof activity in the cattle trade to-day, but\nthe market wa lacking In buoyancy. Con Concessions -\nl",
+    "distant_cities": [
+     "chicago"
+    ]
+   },
+   {
+    "page_seq": 3,
+    "page_id": "sn84028385_18710208_e1_s03",
+    "box": [
+     0.636,
+     0.733,
+     0.756,
+     0.862
+    ],
+    "ocr_hint": "cows bullsand thlnsteers 13l4c for medi medium -\num medium cattle, loc for good, and 16c for cholcs\naveraging 13-c; 70 fat Ohio steers of ewt New York Live Stoc",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ],
+  "local_override": [
+   {
+    "page_seq": 3,
+    "box": [
+     0.638,
+     0.573,
+     0.754,
+     0.653
+    ],
+    "ocr_hint": "however, no material decline In prices\ngood tocbotcequalitles selling within I0sl6c\nof previous rates Both local and Eastern\nbuyers wers engaged, and sales were"
+   }
+  ]
+ }
+}
