@@ -1,0 +1,144 @@
+{
+ "issue": "ML_sn96076998_18860923e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2873,
+   "ocr_real_words": 0.892,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.89,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_douglas_ver01:data:sn96076998:00415669240:1886092301:0391"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7938,
+   "ocr_real_words": 0.886,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.881,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_douglas_ver01:data:sn96076998:00415669240:1886092301:0392"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4975,
+   "ocr_real_words": 0.895,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.899,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_douglas_ver01:data:sn96076998:00415669240:1886092301:0393"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7808,
+   "ocr_real_words": 0.869,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.861,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_douglas_ver01:data:sn96076998:00415669240:1886092301:0394"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4740,
+   "ocr_real_words": 0.842,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.838,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_douglas_ver01:data:sn96076998:00415669240:1886092301:0395"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6822,
+   "ocr_real_words": 0.921,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.061,
+   "ocr_q": 0.924,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_douglas_ver01:data:sn96076998:00415669240:1886092301:0396"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn96076998_18860923_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.043,
+    0.076,
+    0.176,
+    0.244
+   ],
+   "ocr_hint": "lUw feed, N. J. lir ton, 21 00.\nllran. per Ton. 1 00. ' .\nMay floury rll.r patent, per barrel, 5 Ml.\nMay flour, roller mdli, per barrel 5 S3.\nVrocem, per barrel",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn96076998_18860923_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.308,
+    0.672,
+    0.449,
+    0.984
+   ],
+   "ocr_hint": "Hoos 4.75 rt 5.2 1\nWhkat No. 1 White 86 tf .fc7\nCork No. 8 49 .61\nOats White as M 40\nPork New Mess 11.23 (LI12.00\nBeeves Choice to Prime Steers 6.00 & 5.50\nHoos",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,153 @@
+{
+ "issue": "ML_sn84028296_18851224e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": false,
+   "note": "no OCR in the bulk file",
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ingstad_ver01:data:sn84028296:00296029130:1885122401:0917"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4680,
+   "ocr_real_words": 0.923,
+   "ocr_clean": 0.996,
+   "ocr_digits": 0.004,
+   "ocr_q": 0.939,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ingstad_ver01:data:sn84028296:00296029130:1885122401:0911"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4174,
+   "ocr_real_words": 0.785,
+   "ocr_clean": 0.945,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.758,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ingstad_ver01:data:sn84028296:00296029130:1885122401:0912"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5069,
+   "ocr_real_words": 0.835,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.834,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ingstad_ver01:data:sn84028296:00296029130:1885122401:0913"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 5496,
+   "ocr_real_words": 0.827,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.82,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ingstad_ver01:data:sn84028296:00296029130:1885122401:0914"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5253,
+   "ocr_real_words": 0.888,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.89,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ingstad_ver01:data:sn84028296:00296029130:1885122401:0915"
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3989,
+   "ocr_real_words": 0.905,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.907,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ingstad_ver01:data:sn84028296:00296029130:1885122401:0916"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028296_18851224_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.307,
+    0.414,
+    0.471,
+    0.638
+   ],
+   "ocr_hint": "F lour. Feed and Grain,\nWheat ,No-a , Bed.. .\naye , 56\nOorn per owt- X5\nOate U\nBarley. ..... 6005\nBaokwheat.. 50\nKoller'a No. 1 Flour per saok.. . 1 35\nno. 2 Fl",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028296_18851224_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.308,
+    0.267,
+    0.471,
+    0.48
+   ],
+   "ocr_hint": ", Corrected Weekly by John Dlemer.\nPieckled Pork .. S5\nSmoked BeeOn g) 10\nSmoked Shoulders.... , 7\nSmoked Uama... 13\nBeef,rrontqurter.. 45\nBeef, hind'iuerter ..",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [
+  1
+ ],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

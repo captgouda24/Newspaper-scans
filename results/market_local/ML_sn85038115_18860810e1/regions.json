@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn85038115_18860810e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7711,
+   "ocr_real_words": 0.81,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.052,
+   "ocr_q": 0.798,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027388:1886081001:0466"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9142,
+   "ocr_real_words": 0.801,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.786,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027388:1886081001:0467"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7049,
+   "ocr_real_words": 0.75,
+   "ocr_clean": 0.922,
+   "ocr_digits": 0.072,
+   "ocr_q": 0.706,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027388:1886081001:0468"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4448,
+   "ocr_real_words": 0.671,
+   "ocr_clean": 0.915,
+   "ocr_digits": 0.091,
+   "ocr_q": 0.627,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027388:1886081001:0469"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18860810_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.508,
+    0.35,
+    0.635,
+    0.492
+   ],
+   "ocr_hint": "GROUKllY MARKET.;\nOOBBRGTED WIItlT BT P. SCBUXiCBBB. tt & BBO\nKlour. per bbl.oholee. i..i.S4 60a4 7S\nPsttnd. 4 sack 60\nWheat, per bushel, new 75\nOats per bushel",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
