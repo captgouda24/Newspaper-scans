@@ -1,0 +1,51 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn87075213_18961118e1",
+ "pages_checked": [
+  2
+ ],
+ "reports": [
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.08,
+    0.35,
+    0.21,
+    0.42
+   ],
+   "distant": false,
+   "heading": "Watertown.",
+   "market_place": "Watertown",
+   "date_text": null,
+   "source_text": null,
+   "note": "Short sale item in the Watertown correspondence",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "wheat",
+     "grade_text": null,
+     "price_text": "7[6½] cents",
+     "per_text": "per bushel",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Boston",
+    "state": "MA",
+    "lat": 42.3584308,
+    "lon": -71.0597732,
+    "miles": 579.3,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "The wheat sale item was read from the page overview only, so its digits are less certain. The \"In The Oil Fields. OIL MARKET.\" table (crude oil prices) was skipped as not a farm market report."
+}
