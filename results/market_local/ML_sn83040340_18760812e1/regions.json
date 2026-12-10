@@ -1,0 +1,107 @@
+{
+ "issue": "ML_sn83040340_18760812e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7828,
+   "ocr_real_words": 0.814,
+   "ocr_clean": 0.932,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.774,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_dole_ver01:data:sn83040340:00237283144:1876081201:0077"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 0,
+   "ocr_real_words": 0.0,
+   "ocr_clean": 0.0,
+   "ocr_digits": 0.0,
+   "ocr_q": 0.0,
+   "ocr_band": "no_ocr",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_dole_ver01:data:sn83040340:00237283144:1876081201:0078"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8281,
+   "ocr_real_words": 0.84,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.823,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_dole_ver01:data:sn83040340:00237283144:1876081201:0079"
+  },
+  {
+   "page_seq": 4,
+   "ocr": false,
+   "note": "OCR unreadable: 'NoneType' object has no attribute 'group'",
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_dole_ver01:data:sn83040340:00237283144:1876081201:0080"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83040340_18760812_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.438,
+    0.09,
+    0.575,
+    0.21
+   ],
+   "ocr_hint": "Much cows so 00030 00\nFat cattle a 0O&i\nLire hogs 4 00\nDressed hogs 6 00\nWheat, best 00\nWheat. 2nd best .... 85\nCorn 23\nOats 20\nGreen apples 1 0031 so\nBeans (dr",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00649,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   12
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
