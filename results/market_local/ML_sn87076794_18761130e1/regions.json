@@ -1,0 +1,133 @@
+{
+ "issue": "ML_sn87076794_18761130e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 13603,
+   "ocr_real_words": 0.845,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.828,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775149:1876113001:0131"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 11237,
+   "ocr_real_words": 0.855,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.848,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775149:1876113001:0132"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12248,
+   "ocr_real_words": 0.865,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.87,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775149:1876113001:0133"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9301,
+   "ocr_real_words": 0.84,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.836,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775149:1876113001:0134"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076794_18761130_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.378,
+    0.428,
+    0.492,
+    0.556
+   ],
+   "ocr_hint": "TIFFIN MARKETS.\nCORRECTED WEEKLY BY BUSINESS MEN.\nURA.IN\nWheat Old choice. .115\nNew - .115\nNo 2 110\nNo 3 . 9U\nNo grade 70\nOats.\nCorn Shelled., . 43\nliars- . So.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn87076794_18761130_e1_s02",
+    "box": [
+     0.379,
+     0.584,
+     0.492,
+     0.72
+    ],
+    "ocr_hint": "LIVE STOCK MARKETS.\nNew Yobk, Nov. 27. Beeves Receipts,\nto-day, 4,580 head ; making 8,340 head for the\nweek ; quality fair and market firm, hat not\nbrisk, with ",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00471,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   6
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

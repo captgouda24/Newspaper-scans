@@ -1,0 +1,136 @@
+{
+ "issue": "ML_sn85026034_18741211e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10685,
+   "ocr_real_words": 0.872,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.855,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774984:1874121101:0467"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8953,
+   "ocr_real_words": 0.843,
+   "ocr_clean": 0.922,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.794,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774984:1874121101:0468"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6995,
+   "ocr_real_words": 0.865,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.842,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774984:1874121101:0469"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5787,
+   "ocr_real_words": 0.854,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.826,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774984:1874121101:0470"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026034_18741211_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.232,
+    0.02,
+    0.307,
+    0.177
+   ],
+   "ocr_hint": "Clover, 5.25.\nCorn 50 cents.\nEggs 25 writs.\nOats 45 cents.\nTallow C cents.\nFlax seed 1.60.\nButter 2S cents.\nCoal oil 20 cents.\nShoulders 7 cent\".\nEar corn 55 ce",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn85026034_18741211_e1_s03",
+    "box": [
+     0.417,
+     0.791,
+     0.533,
+     0.927
+    ],
+    "ocr_hint": "Live Stock Markets.\nBUFFALO, Dec. 9.\nBkkves - - - ing\ntii'e total for the week ti'JTO. The mark mark-it -\nit mark-it \"was moderately active at yesterday's Tri T",
+    "distant_cities": [
+     "buffalo"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00696,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

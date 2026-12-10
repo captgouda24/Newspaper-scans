@@ -1,0 +1,106 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85032573_18790612e1",
+ "pages_checked": [
+  3
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.136,
+    0.224,
+    0.238,
+    0.245
+   ],
+   "distant": false,
+   "heading": "THE MARKETS.",
+   "market_place": "Wichita",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": "No. 2",
+     "price_text": "90",
+     "per_text": "c",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": "No. 3",
+     "price_text": "87",
+     "per_text": "c",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Corn",
+     "grade_text": "good corn",
+     "price_text": "28",
+     "per_text": "c",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Hogs",
+     "grade_text": null,
+     "price_text": "$25.5@$2.80",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Wichita",
+    "state": "KS",
+    "lat": 37.6860234,
+    "lon": -97.335571,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.136,
+    0.246,
+    0.238,
+    0.286
+   ],
+   "distant": true,
+   "heading": "Quotations, June 10th, by telegraph, from Kansas City (also St. Louis and Chicago grain)",
+   "market_place": "Kansas City",
+   "date_text": "June 10th",
+   "source_text": "by telegraph",
+   "note": "Includes Kansas City wheat and live stock, St. Louis and Chicago grain",
+   "rows": [],
+   "place": {
+    "place": "Kansas City",
+    "state": "KS",
+    "lat": 39.1141708,
+    "lon": -94.627457,
+    "miles": 176.7,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [
+   1
+  ],
+  "source": "bulk OCR"
+ },
+ "notes": "Wire quotations for Kansas City, St. Louis and Chicago are in one paragraph and noted as distant."
+}

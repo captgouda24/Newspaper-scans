@@ -1,0 +1,113 @@
+{
+ "issue": "ML_sn95073194_18790326e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4233,
+   "ocr_real_words": 0.946,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.002,
+   "ocr_q": 0.959,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:206539239:1879032601:0126"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3685,
+   "ocr_real_words": 0.384,
+   "ocr_clean": 0.868,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.34,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:206539239:1879032601:0127"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3747,
+   "ocr_real_words": 0.342,
+   "ocr_clean": 0.857,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.299,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:206539239:1879032601:0128"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3326,
+   "ocr_real_words": 0.731,
+   "ocr_clean": 0.943,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.704,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:206539239:1879032601:0129"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn95073194_18790326_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.26,
+    0.148,
+    0.385,
+    0.279
+   ],
+   "ocr_hint": "those only whose value exceeds $10 $10-000,000: -\n000,000: $10-000,000: rndi.in corn $48,030,373\nWheat 90,872.010\nAVht-at flour 25,oa'i,72I\nUnmanufactured cotto",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn95073194_18790326_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.848,
+    0.115,
+    0.979,
+    0.285
+   ],
+   "ocr_hint": "Onions 40650\nTurnipi 40\nBeets 40(80\nFat nogs, 2 0OQ235\nFat Cattle 2 0O'25O\nYearlings, 6 00(88 00\nCalves.T.. 3 0040O\nShoep 3 00\nGood veal, per hundred fi 00\nHide",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00642,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
