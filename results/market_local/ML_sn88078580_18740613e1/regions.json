@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn88078580_18740613e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8773,
+   "ocr_real_words": 0.898,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.076,
+   "ocr_q": 0.89,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_guildenstern_ver01:data:sn88078580:00280775198:1874061301:0103"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6997,
+   "ocr_real_words": 0.909,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.912,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_guildenstern_ver01:data:sn88078580:00280775198:1874061301:0104"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 8378,
+   "ocr_real_words": 0.884,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.884,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_guildenstern_ver01:data:sn88078580:00280775198:1874061301:0105"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7348,
+   "ocr_real_words": 0.801,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.775,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_guildenstern_ver01:data:sn88078580:00280775198:1874061301:0106"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88078580_18740613_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.479,
+    0.825,
+    0.611,
+    1
+   ],
+   "ocr_hint": "was qui lod steady at 85c. Barley was doll\nand (nominally sailer at $1 .00Q1 .06 for No. a. Oa\nSaturday evening last there was la store In the\nelty VOS.SH bo wh",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

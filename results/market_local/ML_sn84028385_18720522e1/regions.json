@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn84028385_18720522e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10827,
+   "ocr_real_words": 0.895,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.894,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn84028385:00237286856:1872052201:0185"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11493,
+   "ocr_real_words": 0.868,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.864,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn84028385:00237286856:1872052201:0186"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 9282,
+   "ocr_real_words": 0.876,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.863,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn84028385:00237286856:1872052201:0187"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7820,
+   "ocr_real_words": 0.85,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.836,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn84028385:00237286856:1872052201:0188"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028385_18720522_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.633,
+    0.656,
+    0.755,
+    0.795
+   ],
+   "ocr_hint": "Pittsburgh Live Stock Market.\nCattle Tbe prospect looks fair for\nthe coming week. Following are the\nrates: Extra 1,300 to 1,500 lb steers\n7,00; prime 1,200 tbs ",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84028385_18720522_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.641,
+    0.068,
+    0.725,
+    0.176
+   ],
+   "ocr_hint": "EGGS 14\nLARD Oooatry rendered. So\nPORK ti jta 50 perewt\nPotato em wcitoiw\nFLAX SEED 1.75\nPOULTRY\nTurkeys live 10c.\nChickens live 7c.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028385_18720522_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.736,
+    0.024,
+    0.85,
+    0.154
+   ],
+   "ocr_hint": "Retail Price Current. Corrected Weekly\nWakbx Ohio. May 21 1872.\nWheat, White 11,92.00\nAmber.\ndo 1 8tal.9\"\ndo No. 1 Red- , l. l,70\ndo No. 2 do . 1,1U1,00\nRye, No",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

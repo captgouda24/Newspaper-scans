@@ -1,0 +1,136 @@
+{
+ "issue": "ML_sn85026421_18760511e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9546,
+   "ocr_real_words": 0.923,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.007,
+   "ocr_q": 0.935,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669203:1876051101:0645"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9137,
+   "ocr_real_words": 0.643,
+   "ocr_clean": 0.891,
+   "ocr_digits": 0.077,
+   "ocr_q": 0.585,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669203:1876051101:0646"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4546,
+   "ocr_real_words": 0.796,
+   "ocr_clean": 0.943,
+   "ocr_digits": 0.055,
+   "ocr_q": 0.767,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669203:1876051101:0647"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 6,
+   "ocr_words": 11770,
+   "ocr_real_words": 0.783,
+   "ocr_clean": 0.927,
+   "ocr_digits": 0.054,
+   "ocr_q": 0.742,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669203:1876051101:0648"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026421_18760511_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.37,
+    0.738,
+    0.594,
+    0.871
+   ],
+   "ocr_hint": "(Corrected, weekly.)\nRaldwiu, May 11, 1870.\nFlour per bil u 00, (.r, 7 M\nWheat per imsiifi 1 (H)tol as\nI'otattK's\" ,( 30c t, 40e\nPork 1HT Ii 14\nApples frccu K-r",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026421_18760511_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.611,
+    0.343,
+    0.848,
+    0.446
+   ],
+   "ocr_hint": "No. 1 timothy l.xe ries.ed, $1S19: tUht pressed,\n813M7; common to medium, 88(12. ItovlHlons\n8(.U4Kc L I'or l'rofpaalonal nnal Aaanteur\nIN 111 ANA 10 LIS. rlOUr.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026421_18760511_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.614,
+    0.48,
+    0.851,
+    0.771
+   ],
+   "ocr_hint": "ir.7 to. Grain Whest is steady and firm; No.\n55 73(i7\nA Western, fl 6131 M, Corn, Western is un- I'ioUm, Corn MiviK-ra anu\nnettled and weak audlower; Western mi",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026421_18760511_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.615,
+    0.726,
+    0.742,
+    0.876
+   ],
+   "ocr_hint": "8 SO ; best, fit 7ft to 4 10 1 Blockers, f i M b. 4 t3 1\nf3 00 to 6 23. Htrs Light, 7 (0 to 7 80 paoki.-A,\nf 7 fiO : shipping, t7 80 to 7 00 ; Philadelphia, $8 ",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

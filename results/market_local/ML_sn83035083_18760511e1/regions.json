@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn83035083_18760511e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7686,
+   "ocr_real_words": 0.852,
+   "ocr_clean": 0.951,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.827,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027182:1876051101:0298"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 7728,
+   "ocr_real_words": 0.908,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.905,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027182:1876051101:0299"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6972,
+   "ocr_real_words": 0.823,
+   "ocr_clean": 0.921,
+   "ocr_digits": 0.062,
+   "ocr_q": 0.775,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027182:1876051101:0301"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6479,
+   "ocr_real_words": 0.83,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.808,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027182:1876051101:0302"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83035083_18760511_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.612,
+    0.151,
+    0.734,
+    0.384
+   ],
+   "ocr_hint": "TIIR MARKETS-!\n-' ' Ravkkna, May 10. 1876. '\nFLOUR Ranges from 40, lor X Red\nWHEAT $1 20c. $1 S3.\nCORN Shelled brings 60c; ears,S.(. :Oe.\nOATS New, 30 Sic. Sale",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

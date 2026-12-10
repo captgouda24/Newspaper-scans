@@ -1,0 +1,160 @@
+{
+ "issue": "ML_sn82016419_18730829e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11363,
+   "ocr_real_words": 0.903,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.91,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472979:1873082901:0018"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10535,
+   "ocr_real_words": 0.858,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.851,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472979:1873082901:0019"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 6,
+   "ocr_words": 9755,
+   "ocr_real_words": 0.895,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.055,
+   "ocr_q": 0.889,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472979:1873082901:0020"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5332,
+   "ocr_real_words": 0.828,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.061,
+   "ocr_q": 0.808,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472979:1873082901:0021"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn82016419_18730829_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.505,
+    0.579,
+    0.706,
+    0.692
+   ],
+   "ocr_hint": "13 . Ellen P-iumb. Hams I2\nWhite linen duck suits at Perley & \" eauvass 10\nBearce's. 19 POULTRY.\nMen's, boys', and chudrens new Turkeys \" \" ... ,07 .08 OriU\nsum",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn82016419_18730829_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.596,
+    0.365,
+    0.792,
+    0.518
+   ],
+   "ocr_hint": "EMPORIA MARKETS.\nFall, per bushel. .. l.OOal.10 EMPORIA, KANSAS.\nCorn, No. 2, in er, per bushel, 18c S3\n\" \" white shelled, 2.0c.\nOats, little doing, 18c, 2 35\nB",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn82016419_18730829_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.875,
+    0.659,
+    0.986,
+    0.833
+   ],
+   "ocr_hint": "Country Produce.\nWe keen a Terr larire stock nf the lwt.t\nFamily Groceries, Prortsions. Fresh\nrrnitaand vegetables in their season,\nand ererythlng pertaining to",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn82016419_18730829_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.875,
+    0.235,
+    0.984,
+    0.33
+   ],
+   "ocr_hint": "Coantry Produce Boufnt ad Sola.\nGEO. W. FREDERICK.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn82016419_18730829_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.881,
+    0.884,
+    0.996,
+    0.986
+   ],
+   "ocr_hint": "COUNTRY PRODUCE.\nNo. 163 Com'l Street, (",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn82016419_18730829_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.203,
+    0.057,
+    0.312,
+    0.229
+   ],
+   "ocr_hint": "Country Produce Dotight\nBuvs his goods fr cash, and sells at\nthe very lowest cash prices.\nGRANDEST SCHEME EVER KNOWN.\nFourth Grand Giit Concert\nPublln Library e",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

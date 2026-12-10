@@ -1,0 +1,125 @@
+{
+ "issue": "ML_sn87076843_18740109e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 3315,
+   "ocr_real_words": 0.918,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.93,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1874010901:0815"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5539,
+   "ocr_real_words": 0.934,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.939,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1874010901:0816"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3932,
+   "ocr_real_words": 0.814,
+   "ocr_clean": 0.948,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.788,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1874010901:0817"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2586,
+   "ocr_real_words": 0.902,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.906,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1874010901:0818"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18740109_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.384,
+    0.864,
+    0.524,
+    0.987
+   ],
+   "ocr_hint": "Country produce taken in\nwood.\nwas\nre rejected -\nGoods delivered to all within\njected rejected for\nthe Corporation.\nWlWAMS IB03. & FlfCKBEINEK.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "page_id": "sn87076843_18740109_e1_s01",
+    "box": [
+     0.15,
+     0.562,
+     0.281,
+     0.935
+    ],
+    "ocr_hint": "THE MARKETS.\nNEW YORK.\nJANUARY 6, 1874.\nCotton. Middling upland, ltXSKiJfc.\nLive Stock. Beef Cattle (9. 0u12. 75. Bogs-\nLive, (5.255.50; Dressed, (3.2636.50. Sh",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

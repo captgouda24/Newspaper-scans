@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85038145_18700908e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6685,
+   "ocr_real_words": 0.877,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.875,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_odoric_ver01:data:sn85038145:00415665799:1870090801:0752"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5857,
+   "ocr_real_words": 0.822,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.808,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_odoric_ver01:data:sn85038145:00415665799:1870090801:0753"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8258,
+   "ocr_real_words": 0.735,
+   "ocr_clean": 0.931,
+   "ocr_digits": 0.087,
+   "ocr_q": 0.699,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_odoric_ver01:data:sn85038145:00415665799:1870090801:0754"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4217,
+   "ocr_real_words": 0.76,
+   "ocr_clean": 0.937,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.727,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_odoric_ver01:data:sn85038145:00415665799:1870090801:0755"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038145_18700908_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.178,
+    0.198,
+    0.307,
+    0.312
+   ],
+   "ocr_hint": "COUNTRY PRODUCE!\nOf nil kinds, such as Macon. Butter, and Msgs,\ntaken in exuriiitijre lort.oons aim t.roeerles.\nWest Lancaster, Juno , ls!. SMjr '\nHEWQ00DS!",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038145_18700908_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.852,
+    0.516,
+    0.981,
+    0.642
+   ],
+   "ocr_hint": "Country Produce\nOF ALL KINDS WANTED!\nMarchl7,1870. lvtt\nMoney Cannot Buy It\nFOR SIGHT IS PRICELESS.\n1 ' -",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

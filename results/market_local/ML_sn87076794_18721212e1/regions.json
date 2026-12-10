@@ -1,0 +1,125 @@
+{
+ "issue": "ML_sn87076794_18721212e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11171,
+   "ocr_real_words": 0.866,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.843,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775125:1872121201:0538"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 9941,
+   "ocr_real_words": 0.863,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.844,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775125:1872121201:0539"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7661,
+   "ocr_real_words": 0.892,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.889,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775125:1872121201:0540"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6321,
+   "ocr_real_words": 0.833,
+   "ocr_clean": 0.943,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.802,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775125:1872121201:0542"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076794_18721212_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.31,
+    0.421,
+    0.422,
+    0.55
+   ],
+   "ocr_hint": "TIFFIN MARKETS.\nCORRECTED WEEKLY BY BUSINESS MEN.\nApples, dried, per It\nApples, green\nDEBIWU .\nButter lu;V-'0\nCorn Meal, per lb.\nbooa. per uoz .\nKejitheks, live",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn87076794_18721212_e1_s02",
+    "box": [
+     0.31,
+     0.685,
+     0.511,
+     0.908
+    ],
+    "ocr_hint": "TELEGRAPH MARKETS.\nCHICAGO, Dec. 11, 12:1 P. M.\nWheat steady, moderately actlvcing!!!1 j\nCash, Dec, lUi-atf'i. Jannary nominal 1134\nF ebruary No. S lylc 102 reg",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

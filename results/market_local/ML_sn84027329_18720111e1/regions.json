@@ -1,0 +1,160 @@
+{
+ "issue": "ML_sn84027329_18720111e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9045,
+   "ocr_real_words": 0.931,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.936,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528864:1872011101:0512"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 12083,
+   "ocr_real_words": 0.923,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.928,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528864:1872011101:0513"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6666,
+   "ocr_real_words": 0.943,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.95,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528864:1872011101:0514"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5685,
+   "ocr_real_words": 0.898,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.898,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528864:1872011101:0515"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027329_18720111_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.253,
+    0.559,
+    0.357,
+    0.652
+   ],
+   "ocr_hint": "Butter, Eggs, Lard and other produce.\nGIVE US A CALL.\nGIVENS BROS.,\nn 9 North of Siebel\u2019s Mill.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027329_18720111_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.543,
+    0.5,
+    0.658,
+    0.816
+   ],
+   "ocr_hint": "OSKALOOSA PRODUCE MARKET.\nWednesday, 3 p. m. January 10,\nWheat, . 100 105\nCorn, 20\nPotatoes, 35 40\nOats, 20 23\nHogs, 3,00 390\nCutter, 15 18\nEggs. 20 25\nFlour, 3",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84027329_18720111_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.543,
+    0.5,
+    0.658,
+    0.619
+   ],
+   "ocr_hint": "OSKALOOSA PRODUCE MARKET.\nWednesday, 3 p. m. January 10,\nWheat, . 100 105\nCorn, 20\nPotatoes, 35 40\nOats, 20 23\nHogs, 3,00 390\nCutter, 15 18\nEggs. 20 25\nFlour, 3",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84027329_18720111_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.851,
+    0,
+    0.902,
+    0.065
+   ],
+   "ocr_hint": "PRODUCE.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027329_18720111_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.041,
+    0.224,
+    0.245,
+    0.323
+   ],
+   "ocr_hint": "Produce.\nThe Howe Machine Co\u2019s",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027329_18720111_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.266,
+    0,
+    0.316,
+    0.076
+   ],
+   "ocr_hint": "PRODUCE.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

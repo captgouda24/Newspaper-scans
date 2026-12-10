@@ -1,0 +1,136 @@
+{
+ "issue": "ML_sn85038121_18740122e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6089,
+   "ocr_real_words": 0.915,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.925,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn85038121:00280775356:1874012201:0218"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 7656,
+   "ocr_real_words": 0.917,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.922,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn85038121:00280775356:1874012201:0219"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7202,
+   "ocr_real_words": 0.879,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.876,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn85038121:00280775356:1874012201:0220"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5551,
+   "ocr_real_words": 0.896,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.899,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn85038121:00280775356:1874012201:0221"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038121_18740122_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.267,
+    0.473,
+    0.399,
+    0.66
+   ],
+   "ocr_hint": "COUNTRY PRODUCE of all kinds wanl-\nd, for which the highest market price will\nhe paid. C. SEMON.\nJan. 2G. IK72. ly.\nA. H. Chirk. A. li. Chirk. .. C. Kerr.\nA. B.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038121_18740122_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.268,
+    0.18,
+    0.397,
+    0.308
+   ],
+   "ocr_hint": "Produce, Provisions,\nand Liciuors.\nGALLIPOLIS, OHIO;\nManufacturer's Agents",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038121_18740122_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.381,
+    0.659,
+    0.517,
+    1.0
+   ],
+   "ocr_hint": "BUYING PRICES FOR COUNTRY PRODUCE\nDealers are paying the following prt\nces for the various articles named :\nWheat, red, per bushel, 1 40(0 00\n\" white 1 50(0 00\n",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038121_18740122_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.614,
+    0.169,
+    0.749,
+    0.287
+   ],
+   "ocr_hint": "Country Produce taken in\nexchange for Goods.\nApril 17,1873\nWATCHES & JEWELRY.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
