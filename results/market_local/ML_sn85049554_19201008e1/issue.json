@@ -1,0 +1,224 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85049554_19201008e1",
+ "pages_checked": [
+  10,
+  12
+ ],
+ "reports": [
+  {
+   "page_seq": 12,
+   "bbox": [
+    0.5,
+    0.06,
+    0.61,
+    0.13
+   ],
+   "distant": true,
+   "heading": null,
+   "market_place": "New York",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 982.5,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 12,
+   "bbox": [
+    0.39,
+    0.12,
+    0.5,
+    0.31
+   ],
+   "distant": true,
+   "heading": "...AND ... HIGHER",
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 270.7,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 12,
+   "bbox": [
+    0.39,
+    0.32,
+    0.5,
+    0.47
+   ],
+   "distant": true,
+   "heading": "...Live Stock.",
+   "market_place": "Chicago",
+   "date_text": "Oct. 8",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 270.7,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 12,
+   "bbox": [
+    0.16,
+    0.33,
+    0.27,
+    0.42
+   ],
+   "distant": true,
+   "heading": "Oats. Provisions.",
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 270.7,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 12,
+   "bbox": [
+    0.16,
+    0.42,
+    0.27,
+    0.5
+   ],
+   "distant": true,
+   "heading": "CHICAGO CASH GRAIN.",
+   "market_place": "Chicago",
+   "date_text": "Oct. 8",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 270.7,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 12,
+   "bbox": [
+    0.16,
+    0.51,
+    0.27,
+    0.61
+   ],
+   "distant": true,
+   "heading": "Range of Prices.",
+   "market_place": "Chicago",
+   "date_text": "Oct. 8",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 270.7,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 12,
+   "bbox": [
+    0.16,
+    0.62,
+    0.27,
+    0.65
+   ],
+   "distant": true,
+   "heading": "Chicago Produce.",
+   "market_place": "Chicago",
+   "date_text": "Oct. 8",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 270.7,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 12,
+   "bbox": [
+    0.16,
+    0.66,
+    0.27,
+    0.7
+   ],
+   "distant": true,
+   "heading": "Chicago Potatoes.",
+   "market_place": "Chicago",
+   "date_text": "Oct. 8",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 270.7,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 5,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 10 has a news article on falling retail prices (sugar around $15, potatoes around $1), not treated as a market report. The page 12 New York produce report and the Chicago live stock story are only partly shown, so their headings and bboxes are approximate. The \"Ship to St. Louis\" ad gives no prices."
+}
