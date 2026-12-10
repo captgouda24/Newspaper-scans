@@ -2,7 +2,7 @@
 
 Generated 2026-12-10 08:25 UTC (rebuilt at most every 5 minutes by queue actions). It updates whenever anyone checks setup, claims, finishes or releases a task.
 
-**Warning:** skip-screen false alarms 58% of 139 reads > 35%: raise MARKET_SKIP_SCREEN_MIN.
+**Warning:** skip-screen false alarms 58% of 141 reads > 35%: raise MARKET_SKIP_SCREEN_MIN.
 
 ## Tasks
 
