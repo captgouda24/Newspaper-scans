@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn84027398_18720229e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8506,
+   "ocr_real_words": 0.78,
+   "ocr_clean": 0.912,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.727,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn84027398:00279528438:1872022901:0037"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8153,
+   "ocr_real_words": 0.742,
+   "ocr_clean": 0.907,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.688,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn84027398:00279528438:1872022901:0038"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7159,
+   "ocr_real_words": 0.864,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.844,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn84027398:00279528438:1872022901:0039"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9146,
+   "ocr_real_words": 0.734,
+   "ocr_clean": 0.878,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.658,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn84027398:00279528438:1872022901:0040"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027398_18720229_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.063,
+    0.819,
+    0.124,
+    0.904
+   ],
+   "ocr_hint": "Meat Markets",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027398_18720229_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.138,
+    0.884,
+    0.355,
+    1
+   ],
+   "ocr_hint": "LIVE STOCK,\nDRESSED HOGS,\nTimothy and Clover\nOfltaBattlM WaMSievatnr.^\nsr Htanwaga, Itnm. S.FAIB \"im,i, Tipton. Iowa.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027398_18720229_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.554,
+    0.016,
+    0.776,
+    0.272
+   ],
+   "ocr_hint": "'Spring wheat, No. 1-............... $1,08\nCorn In the ear. 35 do\n8be!!ed corn 25 do\nOats, No. 23 do\nRejected Oats. 20 do\nRye 45 do\nBarley, No. 45 do\ndo do 3 40",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,148 @@
+{
+ "issue": "ML_sn84028821_18711123e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7744,
+   "ocr_real_words": 0.822,
+   "ocr_clean": 0.925,
+   "ocr_digits": 0.056,
+   "ocr_q": 0.777,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn84028821:00280775484:1871112301:0356"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7913,
+   "ocr_real_words": 0.852,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.836,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn84028821:00280775484:1871112301:0357"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 8142,
+   "ocr_real_words": 0.898,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.889,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn84028821:00280775484:1871112301:0358"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6815,
+   "ocr_real_words": 0.786,
+   "ocr_clean": 0.937,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.752,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn84028821:00280775484:1871112301:0359"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028821_18711123_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.147,
+    0.457,
+    0.35,
+    0.61
+   ],
+   "ocr_hint": "Produce, Furi tK&hecji Pelts.' m\nFcb.aiR7i.-9r.tr j. p. La.VIWT.- r.\nRobert C Maxwell John T.Maxwell.\nR.C.&J.T. MAXWELL, COUNTRY PRODUCE.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028821_18711123_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.435,
+    0.481,
+    0.555,
+    0.622
+   ],
+   "ocr_hint": "CASH FOR PRODUCE.\nCITJ!VJl & BIIA.YTOX. J-rodua) Commit\nO ion Merchant, 79 Barclay Street Kevs York,\nEggs, Poultrr, Game, Hogs, Beans, and\nI'rouuce. rronipc ret",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028821_18711123_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.544,
+    0.01,
+    0.667,
+    0.143
+   ],
+   "ocr_hint": "General Produce and Commission Merchants.\nNov 16. 1871.\nFLOUR. V bbU Retail. . K00\nWHEAT, White bnsh, 1 S3al 35\nWHEAT, Red, ft biuh, . 1 OUal 25\nCORN, per bush ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028821_18711123_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.544,
+    0.175,
+    0.666,
+    0.358
+   ],
+   "ocr_hint": "Cleveland Market.\nCLEVELAND, Nov. 21, 1871.\nFLOUR White XX, country brands, J8,0aSt25\nRed XX, \" \" 7.00(57.25\nAmber XX. \" 7.50M7.75\nRedX, \" \" 6.73a7,00\nBuckwheat",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84028821_18711123_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.544,
+    0.349,
+    0.666,
+    0.481
+   ],
+   "ocr_hint": "Pittsburg Market.\nPITTSBURG, Nov. 21, 1871.\nWIIEAT-WTllte l,4Sal.50\nRed Winter\nCORK In ear\nOATS 45a47c\nRYE 83a.'J0\nBARLEY SUa95c\nFLOUR White Wheat., 7\"5a7,E0\nRe",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

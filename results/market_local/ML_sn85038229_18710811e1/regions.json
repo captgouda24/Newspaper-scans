@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85038229_18710811e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6055,
+   "ocr_real_words": 0.82,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.801,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775800:1871081101:0133"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4392,
+   "ocr_real_words": 0.754,
+   "ocr_clean": 0.943,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.726,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775800:1871081101:0134"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8747,
+   "ocr_real_words": 0.857,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.839,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775800:1871081101:0135"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3981,
+   "ocr_real_words": 0.753,
+   "ocr_clean": 0.937,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.721,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775800:1871081101:0136"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038229_18710811_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.73,
+    0.676,
+    0.856,
+    0.805
+   ],
+   "ocr_hint": "PRODUCE.\nCheese ll rotatoe s new. ... .\nflutter.. i - i vuivuofc\" \" -\nEinrs 12 c j ereenApples .......\nLard, by the keg 8c Dried Apples per lb.\n\" at retail 12c ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038229_18710811_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.731,
+    0.865,
+    0.853,
+    0.992
+   ],
+   "ocr_hint": "The following were the closing prices:\nWHEAT-1.21 a 1,25.\nCORN 47 a 52c\nOATS-37 a 4n. .\nbe-\nSALT-2,O0a2,05:\nLive Stock Markets.\nHrrvALO. Aueust 9. Cattle BeceiD",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn84027329_18700623e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9069,
+   "ocr_real_words": 0.88,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.866,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528864:1870062301:0164"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 9794,
+   "ocr_real_words": 0.908,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.907,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528864:1870062301:0165"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8953,
+   "ocr_real_words": 0.875,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.86,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528864:1870062301:0166"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6102,
+   "ocr_real_words": 0.894,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.882,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528864:1870062301:0167"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027329_18700623_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.645,
+    0.252,
+    0.759,
+    0.511
+   ],
+   "ocr_hint": "Buckwheat Flour, .... 4 50<j|5 00\nKye \u201c bushel, - - - 50&60\nOats per bu \u201c - 35A50\nCom per bushel 80000\nCorn Meal \u201c 75Q80\nBeans per *\u2022 - \u2022 200@240\nButter per tb ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

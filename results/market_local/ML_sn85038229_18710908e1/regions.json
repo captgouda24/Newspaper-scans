@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85038229_18710908e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6227,
+   "ocr_real_words": 0.901,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.895,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775800:1871090801:0149"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5284,
+   "ocr_real_words": 0.712,
+   "ocr_clean": 0.886,
+   "ocr_digits": 0.054,
+   "ocr_q": 0.644,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775800:1871090801:0150"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 3977,
+   "ocr_real_words": 0.945,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.956,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775800:1871090801:0151"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6467,
+   "ocr_real_words": 0.965,
+   "ocr_clean": 0.995,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.981,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775800:1871090801:0152"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038229_18710908_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.736,
+    0.652,
+    0.856,
+    0.896
+   ],
+   "ocr_hint": "Rio per lb.... , 1622 1 GrOQndCoaees,...J0a30c\nJava 2sc I\nTEAS.\nY. Hyson.. 5c,1.0Oal.25 I Japan, 7'ical.25\nImperial.. ...$1.00al.50 Gunpowder ,...1.2ial.50\nOolo",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038229_18710908_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.736,
+    0.55,
+    0.856,
+    0.682
+   ],
+   "ocr_hint": "PRODUCE.\nCheese. 13c Potatoes new S0c\ngutter 12 Kc Ouionnper hudh.......75\n2-'gs 12sc CrreenApptes .......$1.23\nLard, by tne keg & Dried Apples periD... .oc\nat ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

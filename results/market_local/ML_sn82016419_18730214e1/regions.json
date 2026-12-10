@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn82016419_18730214e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10539,
+   "ocr_real_words": 0.907,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.911,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472967:1873021401:0592"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 11144,
+   "ocr_real_words": 0.872,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.864,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472967:1873021401:0593"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 10352,
+   "ocr_real_words": 0.873,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.863,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472967:1873021401:0594"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5508,
+   "ocr_real_words": 0.804,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.046,
+   "ocr_q": 0.777,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472967:1873021401:0595"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn82016419_18730214_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.675,
+    0.66,
+    0.783,
+    0.776
+   ],
+   "ocr_hint": "Wheat No Z spring ?1 52 cash.f 123.\nal 24 March; fel 23 April; No 8 tl U0.\nCorn, qulel ; o t mixad aJc cash,\nOats iuiet; Xo. 2, 25a2Ce.\nKye; So 8. 67a68.\nBarley",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn82016419_18730214_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.592,
+    0.295,
+    0.702,
+    0.606
+   ],
+   "ocr_hint": "Corn, No. 3, In etr, per busbJ,30r23 SO\n\" wmte sheiiea. sec.\nOats, little doing, ltf ltfc, 2&\nBeat fall, f 3o.00 Ko. 2, 3.00. No.\n3,94X0. Spring wheat flour, f.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
