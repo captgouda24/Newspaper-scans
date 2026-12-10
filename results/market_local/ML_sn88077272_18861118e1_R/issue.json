@@ -1,0 +1,100 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn88077272_18861118e1_R",
+ "pages_checked": [
+  3,
+  3,
+  3,
+  3,
+  3
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.06,
+    0.165,
+    0.18,
+    0.177
+   ],
+   "distant": false,
+   "heading": null,
+   "market_place": "Eaton",
+   "date_text": null,
+   "source_text": null,
+   "note": "Local item \"Fat hogs are selling in Eaton at from $3.60 to $3.75.\"",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Hogs",
+     "grade_text": "fat",
+     "price_text": "$3.60 to $3.75",
+     "per_text": null,
+     "side": "selling",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Eaton",
+    "state": "OH",
+    "lat": 39.747897,
+    "lon": -84.636411,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.06,
+    0.308,
+    0.18,
+    0.32
+   ],
+   "distant": false,
+   "heading": null,
+   "market_place": "Eaton",
+   "date_text": null,
+   "source_text": null,
+   "note": "Local item \"Eaton market for wheat is 70 cents per bushel. Corn 20 cents.\"",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": null,
+     "price_text": "70 cents",
+     "per_text": "per bushel",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Corn",
+     "grade_text": null,
+     "price_text": "20 cents",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Eaton",
+    "state": "OH",
+    "lat": 39.747897,
+    "lon": -84.636411,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "No formal market table seen on page 3; only two short local price items in Local Department column. Lower page (y>0.66) not zoomed; overview showed no market heading."
+}
