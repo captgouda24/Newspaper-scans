@@ -1,0 +1,118 @@
+{
+ "issue": "ML_sn85038158_18761214e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9039,
+   "ocr_real_words": 0.918,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.924,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283612:1876121401:0425"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12404,
+   "ocr_real_words": 0.945,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.958,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283612:1876121401:0427"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 13787,
+   "ocr_real_words": 0.891,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.882,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283612:1876121401:0428"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 8878,
+   "ocr_real_words": 0.893,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.054,
+   "ocr_q": 0.884,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283612:1876121401:0429"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18761214_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.327,
+    0.665,
+    0.445,
+    1
+   ],
+   "ocr_hint": "Lard Oil a 1 80\nCoal Oil ... a 40\nn.mtn ik a 4\nSalt, Kanawha and Ohio, bbl a 1 75\nHams, City sugar cured...- a 16\nClover Seed, !!..-..\nHnplinir do .w\nTimothy Se",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038158_18761214_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.327,
+    0.636,
+    0.447,
+    0.767
+   ],
+   "ocr_hint": "Dealers are paying the following prices for the\nWheatJIted, bushel, , 1 0a 1 S5\nCorn, . 8-ta 3\nOats,..,.. . K2a 83\nTimothy Seed, bushel . 1 oa S on\nFlaxseed 9Va",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn85038158_18761214_e1_s03",
+    "box": [
+     0.658,
+     0.32,
+     0.778,
+     0.72
+    ],
+    "ocr_hint": "CINCINNATI Flour Quotations ranee aa fol\nlows: Patent, (7 508 25; fancy, 15 60Q7 26 ; family,\nWK9S 20 ; spring, ao \"tao ; extra, so ouga vo ;\nsuperfine, $4 755 ",
+    "distant_cities": [
+     "cincinnati"
+    ]
+   }
+  ]
+ }
+}
