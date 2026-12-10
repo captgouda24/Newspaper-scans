@@ -148,6 +148,9 @@ Note many such columns are *distant* (Omaha/Chicago) quotations; the `distant_hi
   máslo, vejce, prasata, dobytek ...) followed by a number, price units (libra, lb, bu), and a market heading (trh,
   ceny); a flagged page is kept whole (region box = full page, `czech_screen: true`). Tested on 3 Přítel lidu issues
   of 1895: 2 market pages found, e.g. "Slepice libra 4 / Prasata 100 lb 3.75-4.00".
+  Done 2026-12-10: Přítel lidu 92 issues, 43 with a flagged page; Wilberské listy 108, 58; Ozvěna západu 19, 12
+  (139 page images, 0.35 GB). The English finder found nothing in them, as expected. The Czech flags are a loose
+  screen: expect some false positives when these pages are read.
 
 ## Size estimates (monthly sample, all gap town-years)
 
