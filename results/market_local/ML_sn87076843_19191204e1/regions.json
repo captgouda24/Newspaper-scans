@@ -1,0 +1,130 @@
+{
+ "issue": "ML_sn87076843_19191204e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237289055:1919120401:0869"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237289055:1919120401:0870"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237289055:1919120401:0871"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237289055:1919120401:0872"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237289055:1919120401:0873"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237289055:1919120401:0874"
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 4,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237289055:1919120401:0875"
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237289055:1919120401:0876"
+  },
+  {
+   "page_seq": 9,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237289055:1919120401:0877"
+  },
+  {
+   "page_seq": 10,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237289055:1919120401:0878"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_19191204_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.483,
+    0.142,
+    0.648,
+    0.319
+   ],
+   "ocr_hint": "but the important markets have been\nreceiving much pork. Prices fell\nswiftly. Cattle showed a better tone\nwith sheep enjoying some activity.\nConsiderable streng",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076843_19191204_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.052,
+    0.206,
+    0.468,
+    0.338
+   ],
+   "ocr_hint": "Champion Binder, G-foot cut, good as new; Osborne Mower, 5-foot cutfAmerican Clover Seed\nBuncher, 5-foot cut; One-Horse Hay Rake, Sulky Cultivator, Five-Shovel'",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076843_19191204_e1_s07",
+   "page_seq": 7,
+   "box": [
+    0.771,
+    0.246,
+    0.935,
+    0.493
+   ],
+   "ocr_hint": "the PerryBburt? Grain & Seed Co.\nKud Wheat No. 1 $2.15\nWhite Wheat No. 1 2.13\nSprinff Wheat No. 1 2.20\nOats .73\nBarley 1,30\nRye 1,05\nMil' CORN, 1,70 ,\nEbbs .70\n",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

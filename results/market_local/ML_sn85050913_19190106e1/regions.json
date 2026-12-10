@@ -1,0 +1,156 @@
+{
+ "issue": "ML_sn85050913_19190106e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2307,
+   "ocr_real_words": 0.918,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.909,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_imogene_ver01:data:sn85050913:00295875641:1919010601:0833"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3101,
+   "ocr_real_words": 0.925,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.924,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_imogene_ver01:data:sn85050913:00295875641:1919010601:0834"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3859,
+   "ocr_real_words": 0.929,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.932,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_imogene_ver01:data:sn85050913:00295875641:1919010601:0835"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4875,
+   "ocr_real_words": 0.905,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.904,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_imogene_ver01:data:sn85050913:00295875641:1919010601:0836"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 2172,
+   "ocr_real_words": 0.942,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.083,
+   "ocr_q": 0.938,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_imogene_ver01:data:sn85050913:00295875641:1919010601:0837"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2663,
+   "ocr_real_words": 0.931,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.073,
+   "ocr_q": 0.923,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_imogene_ver01:data:sn85050913:00295875641:1919010601:0838"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85050913_19190106_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.413,
+    0.336,
+    0.936,
+    0.462
+   ],
+   "ocr_hint": "FARM MACHINERY:\u2014Lumber wagon Deering binder, 8 foot cut, nearly new hay loader side deliv delivE= -\nE= delivE= ery hay rake Oliver gang plow Cassidy sulky plow ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85050913_19190106_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.056,
+    0.522,
+    0.205,
+    0.826
+   ],
+   "ocr_hint": "DAILY MARKETS\nFurnished by E. W. Wagner & Co.\nOffice in Btossert Bldg. Phone 340,\nH. M. Sharpe, Manager.\nAFTERNOON GRAIN LETTER.\nChicago, Jan. 6.\u2014Hoover estimat",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85050913_19190106_e1_s06",
+   "page_seq": 6,
+   "box": [
+    0.437,
+    0.719,
+    0.777,
+    0.825
+   ],
+   "ocr_hint": "7 good miTch cows, one giving milk nqw, balance fresh along in spring. 9\nhead of steers 2 years old, average weight 750. 1 heifer two years old. 10\nyearling hei",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
