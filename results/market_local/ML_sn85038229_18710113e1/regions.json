@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85038229_18710113e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6437,
+   "ocr_real_words": 0.825,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.801,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775800:1871011301:0011"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6720,
+   "ocr_real_words": 0.91,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.911,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775800:1871011301:0012"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 4809,
+   "ocr_real_words": 0.894,
+   "ocr_clean": 0.972,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.887,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775800:1871011301:0013"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3322,
+   "ocr_real_words": 0.866,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.845,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775800:1871011301:0014"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038229_18710113_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.545,
+    0.372,
+    0.673,
+    0.623
+   ],
+   "ocr_hint": "Chicken iper lb . . . ..Be DucjcBperlb, 6e\nTurkeys per id . . Geese perlb e\nDressed Chickens.... . .ureased Vuciit per lb ISc\nTurkeys.. ..iue. \" treese per ib..",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85038229_18710113_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.546,
+    0.218,
+    0.744,
+    0.349
+   ],
+   "ocr_hint": "PRODUCE. Consumption. Asthma, Bbonchitis, Ac.\nCheese 16alSc Potatoes old 84c\ndutter...... 20c Onionsper bush.. 74\nEm .22c tireen Apples 50r\nLard, by tbe keg 12c",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn84028193_18720127e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12864,
+   "ocr_real_words": 0.907,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.914,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028193:00296028988:1872012701:0120"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11714,
+   "ocr_real_words": 0.916,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.922,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028193:00296028988:1872012701:0121"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 13024,
+   "ocr_real_words": 0.827,
+   "ocr_clean": 0.943,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.797,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028193:00296028988:1872012701:0122"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12497,
+   "ocr_real_words": 0.905,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.909,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028193:00296028988:1872012701:0123"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028193_18720127_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.732,
+    0.314,
+    0.846,
+    0.42
+   ],
+   "ocr_hint": "Red Wheat......... .it.... J 4,' t\nRve.. ........ HI\nCorn, shelled.. 56\nCorn, ear, New.\" BO 80 65\nBuckwheat. . .- i..-:i oo\nOats, .. . . . 45 i\nButter-. 80 sf ;",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028193_18720127_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.734,
+    0.463,
+    0.853,
+    0.663
+   ],
+   "ocr_hint": "Beef--At 11 00 for Extra Mess. -\nBl TTKH hoiro at 21(a22-: rood to nritnc at\n1518e; Inferior to oomuion STBllOc. .\ncheese cnoiee ntctorv A3HS14C .\n.Eoos At gs&a",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

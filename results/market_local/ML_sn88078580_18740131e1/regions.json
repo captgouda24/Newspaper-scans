@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn88078580_18740131e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9097,
+   "ocr_real_words": 0.793,
+   "ocr_clean": 0.941,
+   "ocr_digits": 0.061,
+   "ocr_q": 0.762,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_guildenstern_ver01:data:sn88078580:00280775198:1874013101:0025"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7405,
+   "ocr_real_words": 0.896,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.894,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_guildenstern_ver01:data:sn88078580:00280775198:1874013101:0026"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8597,
+   "ocr_real_words": 0.889,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.893,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_guildenstern_ver01:data:sn88078580:00280775198:1874013101:0027"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7889,
+   "ocr_real_words": 0.75,
+   "ocr_clean": 0.914,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.7,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_guildenstern_ver01:data:sn88078580:00280775198:1874013101:0028"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88078580_18740131_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.614,
+    0.792,
+    0.745,
+    0.93
+   ],
+   "ocr_hint": "THE MARKETS.\nAshtabula Market.\nASHTABULA, Jan. 31. 1874.\nDealers pay the following Pnees.\nWaaAT-No. 1, White $1 TO\ndo -No, 1, Bed jau\nCoa 8helled T9\ndo In the e",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88078580_18740131_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.731,
+    0,
+    0.858,
+    0.103
+   ],
+   "ocr_hint": "at 80c for regular. Barley was quiet and anchanged\nOn the evening of Saturday evening last there\nwae ia store la tbe city 1,K.0M bo. wheat. 1,8,-\n681 be eon, 63",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

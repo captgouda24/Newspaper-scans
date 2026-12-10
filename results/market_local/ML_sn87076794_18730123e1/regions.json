@@ -1,0 +1,149 @@
+{
+ "issue": "ML_sn87076794_18730123e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 12558,
+   "ocr_real_words": 0.802,
+   "ocr_clean": 0.942,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.771,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775125:1873012301:0563"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 11590,
+   "ocr_real_words": 0.853,
+   "ocr_clean": 0.944,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.822,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775125:1873012301:0564"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7974,
+   "ocr_real_words": 0.86,
+   "ocr_clean": 0.946,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.831,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775125:1873012301:0565"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6568,
+   "ocr_real_words": 0.82,
+   "ocr_clean": 0.938,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.786,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775125:1873012301:0566"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076794_18730123_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.135,
+    0.918,
+    0.306,
+    1
+   ],
+   "ocr_hint": "COUNTRY PRODUCE.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076794_18730123_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.395,
+    0.736,
+    0.509,
+    0.862
+   ],
+   "ocr_hint": "TIFFIN MARKETS.\nCORRECTED WEEKLY BY BUSINESS MEN.\nApplks, dried, per lb\nAppi-ks, (treen .i\" jj\nBP.KiWAX .1\nBCTTP.R .... liin'i)\nOurs Meal, per lb. !'.\ntsies, pe",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076794_18730123_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.489,
+    0,
+    0.604,
+    0.082
+   ],
+   "ocr_hint": "TELEGRAPH MARKETS.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn87076794_18730123_e1_s02",
+    "box": [
+     0.395,
+     0.895,
+     0.509,
+     1
+    ],
+    "ocr_hint": "CINCINNATI MARKET.\nUutter, njedinm.M to 1:.: prime, i to 21e.; '\nehoiee, 22 to 2. Cheese, it to lc Eg?s, S7c '\nMitrr, tsnev, J9 Si to H 75; family. J 25 to\n80; ",
+    "distant_cities": [
+     "cincinnati"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

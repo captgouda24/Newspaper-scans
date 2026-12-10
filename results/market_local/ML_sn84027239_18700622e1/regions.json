@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn84027239_18700622e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8196,
+   "ocr_real_words": 0.931,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.933,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_charizard_ver01:data:sn84027239:00279529443:1870062201:0960"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8953,
+   "ocr_real_words": 0.894,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.173,
+   "ocr_q": 0.89,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_charizard_ver01:data:sn84027239:00279529443:1870062201:0961"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5461,
+   "ocr_real_words": 0.902,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.891,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_charizard_ver01:data:sn84027239:00279529443:1870062201:0962"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4696,
+   "ocr_real_words": 0.905,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.894,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_charizard_ver01:data:sn84027239:00279529443:1870062201:0963"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027239_18700622_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.505,
+    0.837,
+    0.749,
+    0.94
+   ],
+   "ocr_hint": "assessor Giard 48 00 ss 00 PRODUCE.\nW 0 Stoddard, Buena Viista...20 06 20 05 Wheat, No. 1, 1 00 Potatoes, 65\nCoolidge, truitee 7 50 No. 2, 90 Butter, flrkin, I6",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027239_18700622_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.025,
+    0.772,
+    0.272,
+    0.931
+   ],
+   "ocr_hint": "W KATHE: MARKETS, &e.-\u2014lfot days, coo!\nnights, very dry here, but our exchanges\ndo not generally complain west of us.\nRich prairie loam will bear more drouth\nth",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027239_18700622_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.623,
+    0.78,
+    0.857,
+    0.977
+   ],
+   "ocr_hint": "Country Produce\nWill be welcome at tlia oosater aad good prioespaid. Of \u2022very kind needed by the citizen!\nThe object in view,is\nTO LXVB Am PBT LXVS\nBr honorable",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

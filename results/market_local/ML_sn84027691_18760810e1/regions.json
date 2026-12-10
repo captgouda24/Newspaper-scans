@@ -1,0 +1,144 @@
+{
+ "issue": "ML_sn84027691_18760810e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12125,
+   "ocr_real_words": 0.891,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.892,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_funston_ver01:data:sn84027691:0023728334A:1876081001:0343"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10915,
+   "ocr_real_words": 0.838,
+   "ocr_clean": 0.944,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.808,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_funston_ver01:data:sn84027691:0023728334A:1876081001:0344"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 10584,
+   "ocr_real_words": 0.724,
+   "ocr_clean": 0.913,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.676,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_funston_ver01:data:sn84027691:0023728334A:1876081001:0345"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7949,
+   "ocr_real_words": 0.603,
+   "ocr_clean": 0.867,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.534,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_funston_ver01:data:sn84027691:0023728334A:1876081001:0346"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 14439,
+   "ocr_real_words": 0.524,
+   "ocr_clean": 0.919,
+   "ocr_digits": 0.36,
+   "ocr_q": 0.492,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_funston_ver01:data:sn84027691:0023728334A:1876081001:0347"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 14147,
+   "ocr_real_words": 0.854,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.103,
+   "ocr_q": 0.848,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_funston_ver01:data:sn84027691:0023728334A:1876081001:0348"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027691_18760810_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.535,
+    0.394,
+    0.652,
+    0.537
+   ],
+   "ocr_hint": "HOME MARKETS.\nlooaaaoamn uui son TUB TlMBt.1\nLaavnarwoara. Augusts. 117. J\nProdaoe AXstracev;.\nTUfolLMif insissaU frit LM it tmrvtui daily\nBKANS Uaad-picked wes",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027691_18760810_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.541,
+    0.011,
+    0.732,
+    0.163
+   ],
+   "ocr_hint": "Markets fcy Tekgnafc. MISCELLANEOUS.\nNow \"VorK: Moaoy Market.\nOaLD-K.tber weak: St 11VI Ilji\ntUaatiku aUrm-Ji P\" \"t. Ouiowln:\nrates. Cat.\nUovaaaawaTs Steady.\nbU",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

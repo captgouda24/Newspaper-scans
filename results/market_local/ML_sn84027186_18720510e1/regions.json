@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn84027186_18720510e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 8223,
+   "ocr_real_words": 0.929,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.08,
+   "ocr_q": 0.925,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84027186:0027952889A:1872051001:0495"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8057,
+   "ocr_real_words": 0.954,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.962,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84027186:0027952889A:1872051001:0496"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6558,
+   "ocr_real_words": 0.881,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.863,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84027186:0027952889A:1872051001:0497"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7705,
+   "ocr_real_words": 0.91,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.903,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84027186:0027952889A:1872051001:0498"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027186_18720510_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.34,
+    0.481,
+    0.672,
+    0.728
+   ],
+   "ocr_hint": "side $8 00\n2d heat Brood Mare.Colt at her side 5 00\nBest Filley, ,3 years old 5 00 Best bushel Spring Wheat\n2d best 3 00 Best bushel Oats\nBest Filley, 3 years o",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027186_18720510_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.785,
+    0.889,
+    0.832,
+    0.976
+   ],
+   "ocr_hint": "Produce.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027186_18720510_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.142,
+    0.673,
+    0.352,
+    0.902
+   ],
+   "ocr_hint": "FOR PRODUCE.\nGoods Sold Cheap for Cash*\nAngaatlSth, 1.71. 7-tf Doii't Ncglact the Swine.\nLUMBER YARD*\nZ. ST01T & 0., Proprietors,\nINDEPENDENCE, IOWA,\nKeep const",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

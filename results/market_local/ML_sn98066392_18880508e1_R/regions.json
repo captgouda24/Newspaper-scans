@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn98066392_18880508e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9375,
+   "ocr_real_words": 0.631,
+   "ocr_clean": 0.884,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.57,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_ionia_ver01:data:sn98066392:00296024399:1888050801:0310"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6091,
+   "ocr_real_words": 0.516,
+   "ocr_clean": 0.83,
+   "ocr_digits": 0.075,
+   "ocr_q": 0.437,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_ionia_ver01:data:sn98066392:00296024399:1888050801:0311"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5678,
+   "ocr_real_words": 0.7,
+   "ocr_clean": 0.913,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.653,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_ionia_ver01:data:sn98066392:00296024399:1888050801:0312"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2634,
+   "ocr_real_words": 0.623,
+   "ocr_clean": 0.88,
+   "ocr_digits": 0.052,
+   "ocr_q": 0.56,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_ionia_ver01:data:sn98066392:00296024399:1888050801:0313"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn98066392_18880508_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.293,
+    0.444,
+    0.434,
+    0.588
+   ],
+   "ocr_hint": "THE MARKETS BY WIKR\nw York 9tof k Exchange.\nThe fallow iuj report of csterisy'a Mew Tore\nStock Kithange and Chicago raia aui provls provls-Lju -\nLju provls-Lju ",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

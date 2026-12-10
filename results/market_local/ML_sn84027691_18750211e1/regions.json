@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn84027691_18750211e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11370,
+   "ocr_real_words": 0.898,
+   "ocr_clean": 0.972,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.891,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_funston_ver01:data:sn84027691:0023728334A:1875021101:0021"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11128,
+   "ocr_real_words": 0.829,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.811,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_funston_ver01:data:sn84027691:0023728334A:1875021101:0022"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 10994,
+   "ocr_real_words": 0.733,
+   "ocr_clean": 0.91,
+   "ocr_digits": 0.081,
+   "ocr_q": 0.682,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_funston_ver01:data:sn84027691:0023728334A:1875021101:0023"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7218,
+   "ocr_real_words": 0.703,
+   "ocr_clean": 0.896,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.643,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_funston_ver01:data:sn84027691:0023728334A:1875021101:0024"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027691_18750211_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.451,
+    0.587,
+    0.547,
+    0.684
+   ],
+   "ocr_hint": "DRUGS Quotations as follows:\numupiuin 10 50tjll 00",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027691_18750211_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.553,
+    0.075,
+    0.671,
+    0.198
+   ],
+   "ocr_hint": "quotations will show.\n1 he best grade of fall wheat In this market,\nwhich is quoted as So. i, was selling yesteidsy at\n90c \"\nWheat Fall, No. 2, SOe; No. 3, 80c;",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

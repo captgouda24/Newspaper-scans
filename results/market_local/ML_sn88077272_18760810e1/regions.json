@@ -1,0 +1,125 @@
+{
+ "issue": "ML_sn88077272_18760810e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8262,
+   "ocr_real_words": 0.839,
+   "ocr_clean": 0.946,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.811,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00280774844:1876081001:0288"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6247,
+   "ocr_real_words": 0.896,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.9,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00280774844:1876081001:0289"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6158,
+   "ocr_real_words": 0.847,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.051,
+   "ocr_q": 0.829,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00280774844:1876081001:0290"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 6,
+   "ocr_words": 10639,
+   "ocr_real_words": 0.866,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.856,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00280774844:1876081001:0291"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88077272_18760810_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.704,
+    0.329,
+    0.833,
+    0.527
+   ],
+   "ocr_hint": "hill, 11 11'. Corn, No. 8, 45c. Bye, No. 2, 67c:\nold. fiOOSdc. Oats, prime to choice white. St\n37c Malt, Canada spring, tl 101 IS; Western,\n6o85c. Hay, prima to",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn88077272_18760810_e1_s04",
+    "box": [
+     0.704,
+     0.585,
+     0.833,
+     0.75
+    ],
+    "ocr_hint": "Milwaukee club at tl 17. Corn ia auiet and hishen\n7,000 bushela al Na 2 mixed Western were sold at\n61c. Oats are neglected and nominal. Rye It neg-\nsKwsswiwsuus",
+    "distant_cities": [
+     "milwaukee"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

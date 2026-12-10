@@ -1,0 +1,125 @@
+{
+ "issue": "ML_sn92056106_18750728e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9682,
+   "ocr_real_words": 0.876,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.874,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_jigglypuff_ver01:data:sn92056106:0027952875A:1875072801:0772"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 10955,
+   "ocr_real_words": 0.864,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.848,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_jigglypuff_ver01:data:sn92056106:0027952875A:1875072801:0773"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6386,
+   "ocr_real_words": 0.785,
+   "ocr_clean": 0.932,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.747,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_jigglypuff_ver01:data:sn92056106:0027952875A:1875072801:0774"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7006,
+   "ocr_real_words": 0.739,
+   "ocr_clean": 0.897,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.677,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_jigglypuff_ver01:data:sn92056106:0027952875A:1875072801:0775"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn92056106_18750728_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.74,
+    0.043,
+    0.96,
+    0.293
+   ],
+   "ocr_hint": "Barley\u2014Strong ai $1 04. Sept. JOSPP W. Iv.mnip, of Polk Town\u00ad\nRye\u2014!)8f(t'$l 00.\nPork\u2014Firmer at $20 50\u00ae05. 7 \"i\" \u2022'Miray nun', ueumneu\nLard\u2014Easy at $1:1115. Ottn",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn92056106_18750728_e1_s02",
+    "box": [
+     0.635,
+     0.821,
+     0.754,
+     0.95
+    ],
+    "ocr_hint": "Chicngo Live Mtock Market,\nBy telegrapH.]\nHOGS Receipts 10,000. Market\nsteady, firm, and moderately active\ncommon to good heavy. $0 i0rt{710\ncommon to choice li",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn85038088_18760414e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9893,
+   "ocr_real_words": 0.95,
+   "ocr_clean": 0.998,
+   "ocr_digits": 0.008,
+   "ocr_q": 0.968,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028903:1876041401:0540"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8377,
+   "ocr_real_words": 0.887,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.889,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028903:1876041401:0541"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7163,
+   "ocr_real_words": 0.853,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.046,
+   "ocr_q": 0.834,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028903:1876041401:0542"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7356,
+   "ocr_real_words": 0.819,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.803,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028903:1876041401:0543"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038088_18760414_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.733,
+    0.386,
+    0.828,
+    0.497
+   ],
+   "ocr_hint": "CORRECTED BY A81IBROOK A\nNew\n0an sa tnh\nKyi bush ,\nTimothy kkd\nFlax Sebo ,\nClovkb mkkd",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038088_18760414_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.146,
+    0.376,
+    0.259,
+    0.533
+   ],
+   "ocr_hint": "Produce taken in\nC'onneil Meeting;.\nReported for the Press.\nMeeting of the Council of the Incor Incorporated -\nporated Incorporated Village of Somerset, Ohio,\nA",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038088_18760414_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.636,
+    0.501,
+    0.749,
+    0.603
+   ],
+   "ocr_hint": "Country Produce\nTaken In exchange for goorls at the highest\nmarket value, fall at the GallagliT Hooiuatie.\nfore buying it will ay. r .\nSept. 10, 187S. 'ft",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
