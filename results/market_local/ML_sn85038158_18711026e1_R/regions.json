@@ -1,0 +1,127 @@
+{
+ "issue": "ML_sn85038158_18711026e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7467,
+   "ocr_real_words": 0.853,
+   "ocr_clean": 0.972,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.847,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283636:1871102601:0456"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8194,
+   "ocr_real_words": 0.828,
+   "ocr_clean": 0.94,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.795,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283636:1871102601:0457"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 7,
+   "ocr_words": 9945,
+   "ocr_real_words": 0.833,
+   "ocr_clean": 0.941,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.801,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283636:1871102601:0458"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7890,
+   "ocr_real_words": 0.705,
+   "ocr_clean": 0.914,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.658,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283636:1871102601:0459"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18711026_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.746,
+    0.744,
+    0.871,
+    0.895
+   ],
+   "ocr_hint": "Carefully Corrected from the City Dailies of Tcas-la,\nThere has been a decline iu Wheat of\nabout 5c on nil grades. Flour i3 about\n25c lower. ComiiMiu Rio Coffee",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85038158_18711026_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.748,
+    0.456,
+    0.868,
+    0.654
+   ],
+   "ocr_hint": "Dealers are paying tbo following prices for tb\nvarious articles Layied :\nWheat, Ited, bushel 1 20a 1 25\n\" Wbite X ioi 1 ::\nCoro, M :0i\nOats 2ij 27\nBarley, Sprh.",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0072,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
