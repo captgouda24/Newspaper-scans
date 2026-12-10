@@ -1,0 +1,172 @@
+{
+ "issue": "ML_sn88077573_19070624e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2944,
+   "ocr_real_words": 0.783,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.764,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4452,
+   "ocr_real_words": 0.867,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.867,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3227,
+   "ocr_real_words": 0.772,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.754,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4255,
+   "ocr_real_words": 0.782,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.769,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2857,
+   "ocr_real_words": 0.826,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.82,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4860,
+   "ocr_real_words": 0.76,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.117,
+   "ocr_q": 0.743,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 3772,
+   "ocr_real_words": 0.783,
+   "ocr_clean": 0.934,
+   "ocr_digits": 0.113,
+   "ocr_q": 0.747,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3242,
+   "ocr_real_words": 0.811,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.804,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88077573_19070624_e1_s07",
+   "page_seq": 7,
+   "box": [
+    0.545,
+    0.716,
+    0.69,
+    0.859
+   ],
+   "ocr_hint": ".butchers 5.35 & 5. CO; fair, 4.75 (,i\n25: eholco hclfeis. 4.75 IP 5 25,\ncommon to fair. 4 0 I CO; hulls', 2 GO\nrfp C; fnt cows. 2.fi0 ff l.fiO, good\n.fresh cow",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 7,
+    "page_id": "sn88077573_19070624_e1_s07",
+    "box": [
+     0.548,
+     0.337,
+     0.692,
+     0.533
+    ],
+    "ocr_hint": "Daily Market Report,\nKast Butfalo, N. Y., Juno 24.\nCattle Receipts 4,47o; fclow, 15 &\n2oe lower. Prune steers (J. 50\n0.05; 1200 mound to 1400 pound\nsteers 5.50 ",
+    "distant_cities": [
+     "buffalo"
+    ]
+   },
+   {
+    "page_seq": 7,
+    "page_id": "sn88077573_19070624_e1_s07",
+    "box": [
+     0.7,
+     0.703,
+     0.796,
+     0.788
+    ],
+    "ocr_hint": "CHICAGO PRODUCE",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ }
+}

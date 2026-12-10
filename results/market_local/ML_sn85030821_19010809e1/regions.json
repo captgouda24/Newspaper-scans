@@ -1,0 +1,93 @@
+{
+ "issue": "ML_sn85030821_19010809e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5860,
+   "ocr_real_words": 0.883,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.872,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030821:00212472906:1901080901:0096"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3775,
+   "ocr_real_words": 0.904,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.886,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030821:00212472906:1901080901:0097"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 4445,
+   "ocr_real_words": 0.909,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.067,
+   "ocr_q": 0.881,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030821:00212472906:1901080901:0098"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8633,
+   "ocr_real_words": 0.583,
+   "ocr_clean": 0.936,
+   "ocr_digits": 0.261,
+   "ocr_q": 0.558,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030821:00212472906:1901080901:0099"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn85030821_19010809_e1_s03",
+    "box": [
+     0.54,
+     0.357,
+     0.68,
+     0.723
+    ],
+    "ocr_hint": "MARKETS BY TELEG AIU E.\nKansas City. Acs. 6. Cattle Market\nfor beeves higher ami for stockers un uneven; -\neven; uneven; beef steers. Ji.350.75; native cows.\nli",
+    "distant_cities": [
+     "kansas city"
+    ]
+   }
+  ]
+ }
+}

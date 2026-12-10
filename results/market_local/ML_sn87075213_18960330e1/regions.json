@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn87075213_18960330e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4234,
+   "ocr_real_words": 0.905,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.912,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_charlie_ver01:data:sn87075213:00237283806:1896033001:0321"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3729,
+   "ocr_real_words": 0.911,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.915,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_charlie_ver01:data:sn87075213:00237283806:1896033001:0322"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3123,
+   "ocr_real_words": 0.904,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.905,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_charlie_ver01:data:sn87075213:00237283806:1896033001:0323"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 3622,
+   "ocr_real_words": 0.885,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.071,
+   "ocr_q": 0.866,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_charlie_ver01:data:sn87075213:00237283806:1896033001:0324"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87075213_18960330_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.23,
+    0.712,
+    0.39,
+    0.962
+   ],
+   "ocr_hint": "Cattle Prime, t83.0; good, H1S20(\ngood butobers', S3.BB.4.!0; rough fat, 13.75;\ncalves, &.5&&V.75.\nHOGS Prime, U25&4S0; pigs, JtOOffiiWi\nheavy hogs, U I0&120\nSn",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn87075213_18960330_e1_s04",
+    "box": [
+     0.261,
+     0.475,
+     0.382,
+     0.572
+    ],
+    "ocr_hint": "THE MARKETS.\nCincinnati. March sa",
+    "distant_cities": [
+     "cincinnati"
+    ]
+   }
+  ]
+ }
+}

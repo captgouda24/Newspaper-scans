@@ -1,0 +1,131 @@
+{
+ "issue": "ML_sn85038153_19021230e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3873,
+   "ocr_real_words": 0.884,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.884,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_odoric_ver01:data:sn85038153:00415665866:1902123001:0216"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 6013,
+   "ocr_real_words": 0.898,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.895,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_odoric_ver01:data:sn85038153:00415665866:1902123001:0217"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5067,
+   "ocr_real_words": 0.906,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.912,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_odoric_ver01:data:sn85038153:00415665866:1902123001:0218"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4650,
+   "ocr_real_words": 0.85,
+   "ocr_clean": 0.972,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.844,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_odoric_ver01:data:sn85038153:00415665866:1902123001:0219"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038153_19021230_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.806,
+    0.521,
+    0.941,
+    0.608
+   ],
+   "ocr_hint": "Markets Twice-a-Weekl",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038153_19021230_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.74,
+    0.355,
+    0.972,
+    0.491
+   ],
+   "ocr_hint": "BKLLEKONTAINK MARKETS Gebby, on bldoey pike.\nCorrected by Carter Brother.\nANTED To hire a good syrnp makt-j-,\nRETAIL BDTiae raioaa. nr\nYv for Inside work,\nBacon",
+   "distant_hint": false,
+   "source": "local_override"
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn85038153_19021230_e1_s02",
+    "box": [
+     0.738,
+     0.316,
+     0.921,
+     0.576
+    ],
+    "ocr_hint": "BUFFALO LIVE STOCK.\nEast Buffalo. N. Y- Dec 27. Cattle Bs-\nce-pis Ih5 head. Nothing doing I\nrati Steady. Tops KJOoXLOA. common to\ngood JS-.Vxffti.SJ.\nHogs Recei",
+    "distant_cities": [
+     "buffalo"
+    ]
+   }
+  ],
+  "local_override": [
+   {
+    "page_seq": 2,
+    "box": [
+     0.74,
+     0.355,
+     0.972,
+     0.491
+    ],
+    "ocr_hint": "BKLLEKONTAINK MARKETS Gebby, on bldoey pike.\nCorrected by Carter Brother.\nANTED To hire a good syrnp makt-j-,\nRETAIL BDTiae raioaa. nr\nYv for Inside work,\nBacon"
+   }
+  ]
+ }
+}
