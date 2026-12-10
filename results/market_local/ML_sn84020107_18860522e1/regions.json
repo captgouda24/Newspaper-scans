@@ -1,0 +1,92 @@
+{
+ "issue": "ML_sn84020107_18860522e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_crane_ver01:data:sn84020107:00517013997:1886052201:0284"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_crane_ver01:data:sn84020107:00517013997:1886052201:0285"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_crane_ver01:data:sn84020107:00517013997:1886052201:0286"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_crane_ver01:data:sn84020107:00517013997:1886052201:0287"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_18860522_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.33,
+    0.267,
+    0.465,
+    0.484
+   ],
+   "ocr_hint": "CITY MARKETS\nOU<K EHIEK.\nSYttt\u2019Ps\u2014-Corn, one; pure sugar. 7\">\nScoaks \u2014 Cut loaf. 12c: powdered.\nCoffees\u2014Kio. \\:v<t'3k\u2018\\ .lava preen.\nTeas\u2014Voting Hyson. .'lOo/o7",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84020107_18860522_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.331,
+    0.545,
+    0.457,
+    0.653
+   ],
+   "ocr_hint": "Coks*\u2014Shelled. 17c; ear. 17c.\nHay-4 Mi.\nStoc k Hheep\u20141 nu(>$2 M j>er head.\nCalves\u20144 00fs4 V.\nCattle foh SinrriNo\u20143 ooo/1 on.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 2,
+  "regions_added": 0,
+  "cost_usd": 0.00681,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   19
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

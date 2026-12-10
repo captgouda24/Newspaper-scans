@@ -1,0 +1,92 @@
+{
+ "issue": "ML_sn84020107_18861108e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_crane_ver01:data:sn84020107:00517013997:1886110801:0627"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_crane_ver01:data:sn84020107:00517013997:1886110801:0628"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_crane_ver01:data:sn84020107:00517013997:1886110801:0629"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_crane_ver01:data:sn84020107:00517013997:1886110801:0630"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_18861108_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.307,
+    0.529,
+    0.433,
+    0.708
+   ],
+   "ocr_hint": "Ham\u201415c.\nShoulders\u2014hip.\nBreak fast Bacon'\u2014!2*v\nSilk Bacon\u201410c.\nSaisaok\u2014Bologna. 15c.\nLAHf>\u2014 10c: bucket. I2*e.\nDried Beef~30c.\nHIDE*. WOOL ANSI TALLOW.\nHi drs\u2014G",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_18861108_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.333,
+    0.368,
+    0.407,
+    0.459
+   ],
+   "ocr_hint": "CXTT MARKETS.\nOKOCETtlES:",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00655,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   19
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
