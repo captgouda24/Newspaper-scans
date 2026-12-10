@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn85026309_18720110e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6769,
+   "ocr_real_words": 0.784,
+   "ocr_clean": 0.917,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.735,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85026309:00280775927:1872011001:0289"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5367,
+   "ocr_real_words": 0.848,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.831,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85026309:00280775927:1872011001:0290"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 5800,
+   "ocr_real_words": 0.88,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.857,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85026309:00280775927:1872011001:0291"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3910,
+   "ocr_real_words": 0.612,
+   "ocr_clean": 0.845,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.528,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85026309:00280775927:1872011001:0292"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026309_18720110_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.317,
+    0.562,
+    0.455,
+    0.704
+   ],
+   "ocr_hint": "OTKEVEH to BHAYTON. Produce Comniisslun\nOMcrcliauts, TTf Barclav htrcst. New York The\nhighest price obtained for Butler, Cheese, Eggs:\nPoultry, liamc, iious, Be",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85026309_18720110_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.405,
+    0.538,
+    0.539,
+    0.638
+   ],
+   "ocr_hint": "without hcin offered here. Prices lo-day for beef\ncattle nimred as follows: IJcst beeves at $5to5 7.i;\nscncrally rated first-qualily at $4 5otoo: medium or\n'ood",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026309_18720110_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.405,
+    0.161,
+    0.545,
+    0.438
+   ],
+   "ocr_hint": "THE MARKETS.\nCAREFULLY CORRECTED EVERY WEEK BY\nS. L. P. STONE.\nGROCER AND PROVISION DEALER\nURBANA. O.\nURBANA RETAIL MARKETS.\nlurSt .uwr,ni Shies\nO.il-. .2sfT.:a",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
