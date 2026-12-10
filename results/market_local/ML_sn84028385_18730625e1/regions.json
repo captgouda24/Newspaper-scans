@@ -1,0 +1,131 @@
+{
+ "issue": "ML_sn84028385_18730625e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11693,
+   "ocr_real_words": 0.866,
+   "ocr_clean": 0.972,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.86,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn84028385:00237286856:1873062501:0426"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10352,
+   "ocr_real_words": 0.837,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.824,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn84028385:00237286856:1873062501:0427"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 9778,
+   "ocr_real_words": 0.84,
+   "ocr_clean": 0.951,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.816,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn84028385:00237286856:1873062501:0428"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6750,
+   "ocr_real_words": 0.83,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.812,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn84028385:00237286856:1873062501:0429"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028385_18730625_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.653,
+    0.488,
+    0.779,
+    0.623
+   ],
+   "ocr_hint": "Live Stock Market.\nPITTSBURGH, June 23.\nCattle The receipts of cattle since\nour last reports bave been heavy of\nthrough stock and light of cattle intend intende",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84028385_18730625_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.656,
+    0,
+    0.779,
+    0.174
+   ],
+   "ocr_hint": "THE MARKET REPORT.\n; Orricv WEmcR mcsmtvs CHa Mnx\nWaaaaK Ohio. June 24 1SJ3.'\n. WOOL 40\nUKan's riOO to 225 per bushel.\nFLOUR 1S.75 to .OJa\nHAY 1618\noats ioc e\nC",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028385_18730625_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.755,
+    0.246,
+    0.88,
+    0.378
+   ],
+   "ocr_hint": "Retail Price Current, Corrected Weekly\nWARREN OHIO, June 24 1873\nBUYING.\nWheat, White , Ttm 70\ndo Amber . 1 So\ndo No. 1 Red 160\ndo No. 2 do , 1 45\nRye, No. 1\nuo",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00343,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
