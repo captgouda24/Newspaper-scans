@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn85038158_18801209e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6909,
+   "ocr_real_words": 0.858,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.046,
+   "ocr_q": 0.836,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:0028077585A:1880120901:0333"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 10,
+   "ocr_words": 11254,
+   "ocr_real_words": 0.872,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.062,
+   "ocr_q": 0.855,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:0028077585A:1880120901:0334"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10708,
+   "ocr_real_words": 0.902,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.897,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:0028077585A:1880120901:0335"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7094,
+   "ocr_real_words": 0.853,
+   "ocr_clean": 0.948,
+   "ocr_digits": 0.062,
+   "ocr_q": 0.826,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:0028077585A:1880120901:0336"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18801209_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.755,
+    0.036,
+    0.872,
+    0.414
+   ],
+   "ocr_hint": "Oats S3 Sd\nTimothy Seed, bushel 2 it 2 oj\nFlax Seed Son I oo\nFluur, cwt 2 S; S 50\nCom Meal, bushel 4 a 80\nfotatues, J\nSweet Potatoes, bush 65a 7ft\nWhite Beaus, ",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85038158_18801209_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.755,
+    0.286,
+    0.874,
+    0.578
+   ],
+   "ocr_hint": "nw rangna oown to 91. corn r o. i old mizeu\nftieiied. 4.tl49c.. and brime new ahebftd. 47c oft\ntack; No. 2 oid vailow 49 ojrSoc-, and white at 49c. ;\nw ear corn",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85038158_18801209_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.755,
+    0.499,
+    0.874,
+    0.654
+   ],
+   "ocr_hint": "Cattle Prices all around are\nas followa: Common, $150(42 25; fair to medium,\n$4; common to fair Ihijipera, $3 90(34 40, and (rood\nto choice do., $4 50(55 2u; so",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

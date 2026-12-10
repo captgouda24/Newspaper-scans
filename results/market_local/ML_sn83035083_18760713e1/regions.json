@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn83035083_18760713e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8857,
+   "ocr_real_words": 0.766,
+   "ocr_clean": 0.935,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.731,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027182:1876071301:0335"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7742,
+   "ocr_real_words": 0.782,
+   "ocr_clean": 0.93,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.743,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027182:1876071301:0337"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7354,
+   "ocr_real_words": 0.799,
+   "ocr_clean": 0.926,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.756,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027182:1876071301:0338"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6081,
+   "ocr_real_words": 0.756,
+   "ocr_clean": 0.905,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.699,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027182:1876071301:0339"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83035083_18760713_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.503,
+    0.02,
+    0.632,
+    0.153
+   ],
+   "ocr_hint": "WHEAT-SI S0c; $123.,\nCOKN J-Slielleil brings SOc; ears, 25c 25c J\nwaj..j owe, uuiw. t\nRYE Ho. i brines 604 V I 5 f\nBARLEY None In market.\nSEED BUCKWHEAT 75c per",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,148 @@
+{
+ "issue": "ML_sn85038158_18711123e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7672,
+   "ocr_real_words": 0.887,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.878,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283636:1871112301:0472"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8889,
+   "ocr_real_words": 0.828,
+   "ocr_clean": 0.936,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.792,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283636:1871112301:0473"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 8,
+   "ocr_words": 9564,
+   "ocr_real_words": 0.85,
+   "ocr_clean": 0.948,
+   "ocr_digits": 0.065,
+   "ocr_q": 0.823,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283636:1871112301:0474"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7569,
+   "ocr_real_words": 0.658,
+   "ocr_clean": 0.884,
+   "ocr_digits": 0.057,
+   "ocr_q": 0.594,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283636:1871112301:0475"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18711123_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.63,
+    0.748,
+    0.76,
+    0.927
+   ],
+   "ocr_hint": "last year. Wheat 2a3c. higher, with\nof\nbat moderate demand.\nWheat White, winter, bush 1 66.3 1 CO\n\" Bed, winter 1 42ioj 1 45\nthe\nCorn, . 44r 41\nOat ....... 3o) ",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85038158_18711123_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.632,
+    0.576,
+    0.756,
+    0.754
+   ],
+   "ocr_hint": "Rye a 70\nClover Seed, lb ...\nSapliuE do . a\nTimothy Seed bnsh . 2 60s 2 75\nKlax Seed ........ . a 1 40 Corn Meal, hush H H a 60\nPotatoes, new ... a 6U\nWhite Bea",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038158_18711123_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.632,
+    0.439,
+    0.759,
+    0.638
+   ],
+   "ocr_hint": "Rye a 70\nClover Seed, lb ...\nSapliuE do . a\nTimothy Seed bnsh . 2 60s 2 75\nKlax Seed ........ . a 1 40 Corn Meal, hush H H a 60\nPotatoes, new ... a 6U\nWhite Bea",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038158_18711123_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.131,
+    0.128,
+    0.25,
+    0.268
+   ],
+   "ocr_hint": "farmers' homes is SI, 371,409. The\nvsluo of animals slaughtered, or sold\nfor slaughter, swells out to $40,498, $40,498,-375 -\n375 $40,498,-375 ; and Hip value o",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038158_18711123_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.539,
+    0.531,
+    0.658,
+    0.703
+   ],
+   "ocr_hint": "PRODUCE\nOF ALL KINDS WANTED.\nDon't tot get the (lare( or yoa may loe a good\nSold at Reduced Prices.\nEVANS, KTBLER & CO.\nWill ,i It-Rue pive a cu!! lefor xrllint",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
