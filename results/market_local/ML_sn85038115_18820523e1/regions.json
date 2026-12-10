@@ -1,0 +1,136 @@
+{
+ "issue": "ML_sn85038115_18820523e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7094,
+   "ocr_real_words": 0.892,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.888,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602739A:1882052301:0129"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 7,
+   "ocr_words": 5725,
+   "ocr_real_words": 0.876,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.056,
+   "ocr_q": 0.873,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602739A:1882052301:0130"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5686,
+   "ocr_real_words": 0.867,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.056,
+   "ocr_q": 0.862,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602739A:1882052301:0132"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6131,
+   "ocr_real_words": 0.791,
+   "ocr_clean": 0.945,
+   "ocr_digits": 0.075,
+   "ocr_q": 0.764,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602739A:1882052301:0133"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18820523_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.386,
+    0.653,
+    0.625,
+    0.982
+   ],
+   "ocr_hint": "soever. whatsoever. Woolsfiil Produce Tlarket\nC0BR8CTSD WStKlY BT P. SCHdf 41PB. JB\nKlonr, per barrel ,...77 50\nFlour per hundred 3 503 75\nWheat,' per bushel 1 ",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85038115_18820523_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.386,
+    0.519,
+    0.625,
+    0.763
+   ],
+   "ocr_hint": "soever. whatsoever. Woolsfiil Produce Tlarket\nC0BR8CTSD WStKlY BT P. SCHdf 41PB. JB\nKlonr, per barrel ,...77 50\nFlour per hundred 3 503 75\nWheat,' per bushel 1 ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18820523_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.496,
+    0.248,
+    0.625,
+    0.353
+   ],
+   "ocr_hint": "Coontry Produce wanted.\nCarpets,Window",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18820523_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.478,
+    0.047,
+    0.605,
+    0.174
+   ],
+   "ocr_hint": "Flour The market is a little higher.\nChoice amber, 7 25a7 75; medium am amber, -\nMinnesota extra. 8 00a8 25; fancv S'.\nLouis, 8 25a8 75; tancv patents, 8 50a\n9 ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "claude error (success): You've hit your 5-hour limit \u00b7 resets 6:30am (UTC)",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn84028271_18830829e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6820,
+   "ocr_real_words": 0.861,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.862,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cousteau_ver02:data:sn84028271:00296027339:1883082901:0486"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8900,
+   "ocr_real_words": 0.92,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.93,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cousteau_ver02:data:sn84028271:00296027339:1883082901:0487"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 5955,
+   "ocr_real_words": 0.894,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.895,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cousteau_ver02:data:sn84028271:00296027339:1883082901:0488"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9630,
+   "ocr_real_words": 0.914,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.916,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cousteau_ver02:data:sn84028271:00296027339:1883082901:0489"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028271_18830829_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.055,
+    0.622,
+    0.189,
+    0.774
+   ],
+   "ocr_hint": "be frequently interrupted and corrected by\n: his boy on the other hand, and command\ned the woman's entire confidence by chanc-\nlng to know a cousin other's, who",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028271_18830829_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.385,
+    0.736,
+    0.731,
+    0.995
+   ],
+   "ocr_hint": "The Fall Term of the Public Schools will Cotton Seed Meal 1.40\nbegin Monday, Sept 10th. All pupils hav Timothy Seed, per bush. 1 .30\ning examinations to take be",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true,
+  "fail_reason": "claude error (success): You've hit your 5-hour limit \u00b7 resets 6:30am (UTC)",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

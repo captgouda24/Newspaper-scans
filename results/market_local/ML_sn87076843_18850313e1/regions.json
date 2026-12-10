@@ -1,0 +1,64 @@
+{
+ "issue": "ML_sn87076843_18850313e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282747:1885031301:0934"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282747:1885031301:0935"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282747:1885031301:0936"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282747:1885031301:0937"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18850313_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.622,
+    0.499,
+    0.969,
+    0.631
+   ],
+   "ocr_hint": ". . THE MARKETS.\nrunm-fist Ohio ssoo cosoiso\nWHEAT Itcd Winter OO'fft 01'f\nmi. i v.nite i. fi,v ki\nCQTtK N\"o iQ Bl'l\nOATS Mixed Western.\nl'OUK Moss , 13 S5 13 S",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "claude error (success): You've hit your 5-hour limit \u00b7 resets 6:30am (UTC)",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

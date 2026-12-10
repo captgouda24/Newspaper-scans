@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85038115_18830508e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7512,
+   "ocr_real_words": 0.92,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.926,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602739A:1883050801:0324"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7185,
+   "ocr_real_words": 0.887,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.895,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602739A:1883050801:0325"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5756,
+   "ocr_real_words": 0.822,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.059,
+   "ocr_q": 0.798,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602739A:1883050801:0326"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7160,
+   "ocr_real_words": 0.83,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.063,
+   "ocr_q": 0.82,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602739A:1883050801:0327"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18830508_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.713,
+    0.481,
+    0.839,
+    0.648
+   ],
+   "ocr_hint": "WooriKfie 1 t Produce ff arket.\nC0HBSCT5D VIW.T bt e. BcarWartPSg n.\nflour, per bsrrel... S5 00a5 50\nFlour per hundred 2 502 75\nWheat,\" per bushel 90l 00\nCorn, ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18830508_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.713,
+    0.687,
+    0.839,
+    0.873
+   ],
+   "ocr_hint": "Msv 7 Cattle 4a6c per pound\nSbeep 3a4c per pound. Hogs 67 per\npound gross. .\nMav 4,--Flow 3 506 00; Wheat 1\n15. Corn 55a50c: Oats 43c; Rye 63\nMBy 4 Flour 4 8)5 ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "claude error (success): You've hit your 5-hour limit \u00b7 resets 6:30am (UTC)",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

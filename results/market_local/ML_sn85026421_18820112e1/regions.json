@@ -1,0 +1,126 @@
+{
+ "issue": "ML_sn85026421_18820112e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3422,
+   "ocr_real_words": 0.883,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.881,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1882011201:0999"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 3473,
+   "ocr_real_words": 0.876,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.877,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1882011201:1000"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2443,
+   "ocr_real_words": 0.772,
+   "ocr_clean": 0.917,
+   "ocr_digits": 0.126,
+   "ocr_q": 0.724,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1882011201:1001"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6074,
+   "ocr_real_words": 0.632,
+   "ocr_clean": 0.901,
+   "ocr_digits": 0.074,
+   "ocr_q": 0.582,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1882011201:1002"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026421_18820112_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.282,
+    0.099,
+    0.408,
+    0.399
+   ],
+   "ocr_hint": "Sheep Pelts o08oa\nGriin Calf Bkins 10 lie.\nDry ' \" 12(g) 14.\nDkacin Skins 20 25c,\nWood Beech and maple, 4 ft. 8.6005.60;\nButter Prime quality, ,26o;\nBoas Freeh,",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026421_18820112_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.254,
+    0.547,
+    0.382,
+    0.771
+   ],
+   "ocr_hint": "Market.\n; ' (CorrecUd, wsekly.)\niBaldwln, Mich., Jan. 12, 18S2.\nFlour per . bbl . 7 00 7 60.\nWheat per bushel , J 031 10\nrntutuea.' V 80 to 1 00\nPork per lb....",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2,
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00697,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

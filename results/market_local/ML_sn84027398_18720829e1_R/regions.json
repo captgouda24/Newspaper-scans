@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn84027398_18720829e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10137,
+   "ocr_real_words": 0.634,
+   "ocr_clean": 0.933,
+   "ocr_digits": 0.329,
+   "ocr_q": 0.605,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn84027398:00279528438:1872082901:0144"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8362,
+   "ocr_real_words": 0.796,
+   "ocr_clean": 0.919,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.747,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn84027398:00279528438:1872082901:0145"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6917,
+   "ocr_real_words": 0.911,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.909,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn84027398:00279528438:1872082901:0146"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9570,
+   "ocr_real_words": 0.773,
+   "ocr_clean": 0.911,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.72,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn84027398:00279528438:1872082901:0147"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027398_18720829_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.054,
+    0.837,
+    0.116,
+    0.923
+   ],
+   "ocr_hint": "Meat Markets",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027398_18720829_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.541,
+    0.595,
+    0.759,
+    0.844
+   ],
+   "ocr_hint": "Wheat, No.2 spring 1 ISitQl 18}\nWheat, No. 3 1 Q3(a}l 04\nCom 18 384\nOats 26 $26*\nRye @54\nBarley W63\nButter 15 22\nCattle 4 27(a]5 26 S^Opposlte the Coort House,\n",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "claude error (success): You've hit your 5-hour limit \u00b7 resets 6:30am (UTC)",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
