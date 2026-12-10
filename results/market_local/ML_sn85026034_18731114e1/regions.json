@@ -1,0 +1,137 @@
+{
+ "issue": "ML_sn85026034_18731114e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10724,
+   "ocr_real_words": 0.689,
+   "ocr_clean": 0.873,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.615,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774984:1873111401:0243"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11145,
+   "ocr_real_words": 0.806,
+   "ocr_clean": 0.918,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.756,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774984:1873111401:0244"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 10628,
+   "ocr_real_words": 0.646,
+   "ocr_clean": 0.854,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.564,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774984:1873111401:0245"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9170,
+   "ocr_real_words": 0.618,
+   "ocr_clean": 0.837,
+   "ocr_digits": 0.067,
+   "ocr_q": 0.528,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774984:1873111401:0246"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026034_18731114_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.375,
+    0.555,
+    0.489,
+    0.677
+   ],
+   "ocr_hint": "GENERAL PRODUCE. MERiJHANTH. Deal Dealers -\ners Dealers in Butter, Ekks, Lard, ! earners, Seeus,\nDried Eruiu, Beeswax, Peiu, Hides and eiuii\nProduce of all deac",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026034_18731114_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.555,
+    0.099,
+    0.667,
+    0.232
+   ],
+   "ocr_hint": "FINDLAY MARKETS.\nJEFFERSONIAN OFFICE\nJEFFERSONIAN OFFICE Findlay. Oct .13, 1873.\nMAHKRfRlr nmt s!eri!y.\nWheat-Q list nnil bring Jl. 15 per bn-fcfi.\nOats Si-arc ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn85026034_18731114_e1_s03",
+    "box": [
+     0.55,
+     0.323,
+     0.667,
+     0.444
+    ],
+    "ocr_hint": "Live Stock Markets.\nBUFFALO, Nov. 12.\nBeeves Keo.-ip!j to day.includlui; reported\nhriivaln' 3 heatl. luakiltir the total lor Hit,\nI\neek thus far, :d il head. Th",
+    "distant_cities": [
+     "buffalo"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
