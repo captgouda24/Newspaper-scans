@@ -1,0 +1,121 @@
+{
+ "issue": "ML_sn85038088_18740410e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10580,
+   "ocr_real_words": 0.907,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.008,
+   "ocr_q": 0.912,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028903:1874041001:0114"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 8847,
+   "ocr_real_words": 0.883,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.879,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028903:1874041001:0115"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8365,
+   "ocr_real_words": 0.901,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.9,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028903:1874041001:0116"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4810,
+   "ocr_real_words": 0.872,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.046,
+   "ocr_q": 0.859,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028903:1874041001:0117"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038088_18740410_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.348,
+    0.477,
+    0.465,
+    0.717
+   ],
+   "ocr_hint": "CORRECTED BY ARNOLD HELSER.\nWhkat $ bush . ..... 1 40\nCo an VI bush . :\nByk tJ bush\nOats 19 bush .. 35\nTiMOTHr Srud 3.00\nFui Serd.... 1.26\nClover Sud .....5 00\n",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85038088_18740410_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.348,
+    0.411,
+    0.465,
+    0.542
+   ],
+   "ocr_hint": "CORRECTED BY ARNOLD HELSER.\nWhkat $ bush . ..... 1 40\nCo an VI bush . :\nByk tJ bush\nOats 19 bush .. 35\nTiMOTHr Srud 3.00\nFui Serd.... 1.26\nClover Sud .....5 00\n",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00482,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

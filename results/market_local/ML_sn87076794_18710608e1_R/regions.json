@@ -1,0 +1,114 @@
+{
+ "issue": "ML_sn87076794_18710608e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12253,
+   "ocr_real_words": 0.877,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.87,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775125:1871060801:0194"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 11693,
+   "ocr_real_words": 0.855,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.84,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775125:1871060801:0195"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9429,
+   "ocr_real_words": 0.841,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.819,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775125:1871060801:0196"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6586,
+   "ocr_real_words": 0.716,
+   "ocr_clean": 0.927,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.678,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775125:1871060801:0197"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076794_18710608_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.402,
+    0.702,
+    0.61,
+    0.982
+   ],
+   "ocr_hint": "Markets: Wheat, St 30; Corn,\n50c ; Oats, 45c. ; Butter, 12c. ; Eggs,\nLard, 8(3 10c.; Wool, Sf. Markets: Wheat, St 30; Corn,\n50c ; Oats, 45c. ; Butter, 12c. ; Eg",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076794_18710608_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.319,
+    0.907,
+    0.428,
+    0.996
+   ],
+   "ocr_hint": "Markets: Wheat, f I 30; Corn,\n50c Oats, 33; Potatoes, 80c; Eggs, 12c;",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2,
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00698,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
