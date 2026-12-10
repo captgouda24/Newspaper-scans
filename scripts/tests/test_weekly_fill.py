@@ -137,7 +137,48 @@ def test_claim_order():
         assert qo.screen_blocked(sorted(fill)[:40]) == set(sorted(fill)[:40])
 
 
+def test_focus_status():
+    """status.json local_markets.focus (queue.focus_progress): per focus state, monthly / twice-monthly / weekly done
+    and left, split by paper-decade state; the other states' monthly sample; nothing without the focus layers."""
+    with tempfile.TemporaryDirectory() as t:
+        wt, src, _, _ = setup(t, weekly=True)
+        rows = index_rows(wt)
+        q = load(wt, ROOT / "scripts/queue.py", "q_new_s")
+        sid = lambda r: q._source_tid(r, 1, src)
+        scope = lambda r: r["screen"] == "1" or r["month_rank"] == "0"
+        n4 = sum(r["layer"] == "4" for r in rows); n5 = sum(r["layer"] == "5" for r in rows)
+        n_oh = sum(scope(r) for r in rows if r["lccn"] == "sn1"); n_ia = sum(scope(r) for r in rows if r["lccn"] == "sn2")
+        done = lambda: [{"task_id": p.stem, "type": "market_local"} for p in (wt / "done").glob("*.json")]
+        lm = q.local_market_progress(done())
+        assert "focus_error" not in lm, lm.get("focus_error")
+        f = lm["focus"]
+        assert f["states"] == ["Ohio"] and f["by_state"]["Ohio"]["papers"] == 1 and f["total"]["papers"] == 1
+        oh = f["by_state"]["Ohio"]
+        assert oh["monthly"]["total"] == n_oh and f["others"]["total"] == n_ia
+        assert oh["monthly"]["total"] + f["others"]["total"] == lm["issues_total"] == src["n_tasks"]
+        assert (oh["twice_monthly"]["total"], oh["weekly"]["total"]) == (n4, n5) and n4 and n5
+        # sample pending: every fill issue waits (left_pending), nothing done
+        assert oh["weekly"]["left_pending"] == n5 and oh["weekly"]["left_open"] == 0 and oh["weekly"]["done"] == 0
+        # open the Ohio decade and read one fill issue of each layer
+        read(wt, next(sid(r) for r in rows if r["era"] == "sn1:1880" and r["screen"] == "1"), local=True)
+        f4 = next(sid(r) for r in rows if r["layer"] == "4"); f5 = next(sid(r) for r in rows if r["layer"] == "5")
+        read(wt, f4); read(wt, f5); read(wt, f5 + "_R")     # a re-read does not count
+        q._FACTS.clear()
+        lm = q.local_market_progress(done())
+        f = lm["focus"]; oh = f["by_state"]["Ohio"]
+        assert oh["twice_monthly"]["done"] == 1 and oh["weekly"]["done"] == 1
+        assert oh["weekly"]["left_open"] == n5 - 1 and oh["weekly"]["left_pending"] == 0
+        assert oh["monthly"]["done"] == 1 and f["total"] == {"papers": 1, **{k: oh[k] for k in q.FOCUS_PARTS}}
+        assert f["others"]["done"] == 0 and f["others"]["left_pending"] == n_ia
+        assert lm["issues_done_in_scope"] == 1 and lm["issues_done"] == 3      # the two fill reads are outside n_tasks
+        # an index without the focus layers (scope_order.py never run): no focus block, nothing else breaks
+        wt2 = make_wt(Path(t) / "b")
+        q2 = load(wt2, ROOT / "scripts/queue.py", "q_new_s2")
+        lm2 = q2.local_market_progress([])
+        assert "focus" not in lm2 and "focus_error" not in lm2 and lm2["issues_total"] == src["n_tasks"]
+
+
 if __name__ == "__main__":
-    for f in (test_unchanged_without_weekly, test_fill_layers, test_claim_order):
+    for f in (test_unchanged_without_weekly, test_fill_layers, test_claim_order, test_focus_status):
         f()
         print("ok", f.__name__)

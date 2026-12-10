@@ -127,5 +127,10 @@ states, plus Missouri at 23%, have more than 10% of their monthly sample read.
   (`notes/loc_prep_actions.md`: about 290 GB on HF and ~43 hours of the images job for the ~61k issues). Until a shard
   is up, and for fill issues of decades that open later, readers fetch zooms from loc.gov. Bulk regions
   (`bulk_prelocate.py`) cover every issue of a batch, fill included.
-- `status.json` scope counts (`issues_total`, `expected_left`) do not yet count fill issues.
+- `status.json` scope counts (`issues_total`, `expected_left`) do not count fill issues: `issues_total` (300,501) is the
+  monthly sample of every state (screen samples + month_rank 0, `month_sample.py` n_tasks); `issues_done` counts every
+  first reading (not `_R`), fill and fall-backs included. Since 2026-12-10 `local_markets.focus` (`queue.py
+  focus_progress`) gives per focus state the monthly / twice-monthly (layer 4) / weekly (layer 5) issues done and left,
+  split by paper-decade (open, undecided = pending or extend, empty), plus `others` (the other states' monthly sample)
+  and `issues_done_in_scope`; the dashboard (`docs/index.html`) shows it as the "focus states" panel.
 - Era status in the five-state table is an approximation of `queue.py era_status` (see the script's docstring).

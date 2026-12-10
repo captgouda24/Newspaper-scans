@@ -65,6 +65,7 @@ h2.fold.shut::before{transform:rotate(-90deg)}.fold-body.shut{display:none}
 table.sortable th{cursor:pointer;user-select:none;white-space:nowrap}table.sortable th:hover{color:var(--ink)}
 table.sortable th.asc::after{content:" \25B2";font-size:10px}table.sortable th.desc::after{content:" \25BC";font-size:10px}
 table.sortable th.asc,table.sortable th.desc{color:var(--ink);font-weight:600}
+#focus td{min-width:150px}#focus td.st{min-width:0;font-weight:500}#focus .bar{height:8px;margin:4px 0 2px}#focus .x{color:var(--mute);font-size:12.5px}#focus tr.tot td{font-weight:600;border-top:2px solid var(--rule)}#focus tr.tot td .x{font-weight:400}
 td.hot{background:light-dark(#dfeced,#21363a)}
 #wstats tfoot td{font-weight:600;border-top:2px solid var(--rule)}
 #wstats th.drag-over{box-shadow:inset 3px 0 0 var(--go)}
@@ -80,6 +81,7 @@ td.hot{background:light-dark(#dfeced,#21363a)}
   <p class="sub" id="sub">Loading the shared work queue&hellip;</p>
   <button type="button" class="foldall" data-fold="1">Collapse all</button> <button type="button" class="foldall" data-fold="0">Expand all</button>
   <h2>Progress</h2>
+  <div class="goal" id="focus" hidden></div>
   <div class="goal" id="goal"><div class="k">Loading progress&hellip;</div></div>
   <h2>Collaborators</h2>
   <p class="sub">Everyone in the queue, plus anyone in your contact list who hasn't started. <span id="ordlbl">Most inactive first, so you know whom to nudge.</span> <button type="button" id="crewrev">Reverse order</button> Contact details stay in this browser only (see below); they are never uploaded.</p>
@@ -139,6 +141,19 @@ function dunBar(u) {
 function localBar(m) {
   if (!m || !m.issues_total) return "";
   const pct = 100 * m.issues_done / Math.max(1, m.issues_total - (m.issues_skipped || 0)), q = m.issues_quarterly || 0, qd = Math.min(m.issues_done, q), qp = q ? 100 * qd / q : 0;
+  const F = m.focus, sc = m.issues_done_in_scope;
+  if (F && sc != null) {
+    const N = F.states.length, st = F.states.join(", ").replace(/, ([^,]*)$/, " and $1"), pin = 100 * sc / m.issues_total;
+    return `<div class="k">Then every other state, one issue per paper per month. The monthly sample of all states, local market prices, Chronicling America, 1870&ndash;1922:</div>
+    <div class="v">${sc.toLocaleString()} of ${m.issues_total.toLocaleString()} monthly-sample issues read, all states</div>
+    <div class="bar"><i style="width:${Math.min(pin, 100).toFixed(3)}%"></i></div>
+    <div class="k">The ${m.issues_total.toLocaleString()} are the <b>monthly sample of every state</b>: one issue per paper per month, plus each paper-decade&rsquo;s first-pass sample. They do not include the focus states&rsquo; twice-monthly and weekly fill. Outside ${esc(st)}: ${F.others.done.toLocaleString()} of ${F.others.total.toLocaleString()} read (${(100 * F.others.done / Math.max(1, F.others.total)).toFixed(1)}%).
+      In all, ${m.issues_done.toLocaleString()} issues have been read: ${sc.toLocaleString()} from the monthly sample and ${Math.max(0, m.issues_done - sc).toLocaleString()} from outside it (the focus states&rsquo; fill, and a month&rsquo;s fall-back issue when the first had no market report).</div>
+    ${m.screen_total ? `<div class="k" style="margin-top:8px">First pass, a sample of each paper in each decade: ${m.screen_done.toLocaleString()} of ${m.screen_total.toLocaleString()} issues &middot; ${(100 * m.screen_done / m.screen_total).toFixed(2)}%. ${m.eras_open} paper-decades print local markets (read in full), ${m.eras_closed} don't (read last).</div>
+    <div class="bar" style="height:6px"><i style="width:${Math.min(100 * m.screen_done / m.screen_total, 100).toFixed(3)}%"></i></div>` : ""}
+    <div class="k">${(m.issues_with_local||0).toLocaleString()} issues with a local market report &middot; ${(m.price_rows||0).toLocaleString()} local prices transcribed &middot; ${(m.papers_with_local||0)} of ${m.papers_total} papers print one</div>
+    <div style="margin-bottom:18px"></div>`;
+  }
   return `<div class="k">Top priority: local market prices (the prices paid in town), one issue per paper per month in Chronicling America, 1870&ndash;1922; Kansas, Nebraska, Iowa, Ohio and Michigan first</div>
     <div class="v">${m.issues_done.toLocaleString()} of ${(m.issues_total - (m.issues_skipped || 0)).toLocaleString()} issues checked for a local market report${m.issues_skipped ? ` (${m.issues_skipped.toLocaleString()} more skipped by the sample)` : ''}</div>
     <div class="bar"><i style="width:${Math.min(pct, 100).toFixed(3)}%"></i></div>
@@ -149,6 +164,30 @@ function localBar(m) {
     <div class="bar" style="height:6px"><i style="width:${Math.min(qp, 100).toFixed(3)}%"></i></div>`}
     <div class="k">${(m.issues_with_local||0).toLocaleString()} issues with a local market report &middot; ${(m.price_rows||0).toLocaleString()} local prices transcribed &middot; ${(m.papers_with_local||0)} of ${m.papers_total} papers print one</div>
     <div style="margin-bottom:18px"></div>`;
+}
+function focusPanel(d) {
+  const el = document.getElementById("focus"), m = d.local_markets || {}, F = m.focus;
+  if (!F || !F.by_state || !F.total) { el.hidden = true; el.innerHTML = ""; return; }
+  const P = [["monthly", "Monthly"], ["twice_monthly", "Twice a month"], ["weekly", "Weekly"]];
+  const st = F.states.join(", ").replace(/, ([^,]*)$/, " and $1"), n = x => (x || 0).toLocaleString();
+  // the focus phase reads what is done plus what is left in decades that print local markets (open)
+  const plan = b => b.done + b.left_open;
+  const cell = b => { if (!b) return "<td></td>"; const T = plan(b), pct = T ? 100 * b.done / T : 0;
+    return `<td>${n(b.done)} of ${n(T)} <span class="x">&middot; ${pct.toFixed(0)}%</span><div class="bar"><i style="width:${Math.min(pct, 100).toFixed(2)}%"></i></div>
+      <span class="x">${n(b.left_open)} left${b.left_pending ? `, ${n(b.left_pending)} undecided` : ""}</span></td>`; };
+  const row = (name, v, cls) => `<tr${cls ? ` class="${cls}"` : ""}><td class="st" data-l="State">${esc(name)}<div class="x">${n(v.papers)} papers</div></td>` +
+    P.map(([k, l]) => cell(v[k]).replace("<td>", `<td data-l="${l}">`)).join("") + "</tr>";
+  const T = F.total, left = P.reduce((a, [k]) => a + T[k].left_open, 0), und = P.reduce((a, [k]) => a + T[k].left_pending, 0);
+  const rate = (((d.activity || {}).types || {}).market_local || {}).done_24h || 0;
+  const days = rate ? left / rate : null, empt = T.weekly.left_empty + T.twice_monthly.left_empty;
+  el.hidden = false;
+  el.innerHTML = `<div class="k">Top priority: local market prices (the prices paid in town), 1870&ndash;1922. The plan: ${esc(st)} first, read thick: one issue per paper per month, then twice a month, then every week, all before any other state. Then one issue per paper per month in every other state.</div>
+    <div class="v">The ${F.states.length} focus states: ${n(left)} issues left to make them weekly${days != null ? `, about ${days < 1 ? (days * 24).toFixed(0) + " hours" : days.toFixed(1) + " days"} at the last 24 hours&rsquo; pace (${n(rate)} issues a day)` : ""}</div>
+    <div class="k">Plus up to ${n(und)} in paper-decades not yet decided (${rate ? ((left + und) / rate).toFixed(1) + " days if every one of them prints local markets" : "read if they turn out to print local markets"}).</div>
+    <div class="scroll" style="margin-top:10px"><table class="stack"><thead><tr><th>State</th>${P.map(([, l]) => `<th>${l}</th>`).join("")}</tr></thead>
+    <tbody>${F.states.map(s => F.by_state[s] ? row(s, F.by_state[s]) : "").join("")}${row("All " + F.states.length, T, "tot")}</tbody></table></div>
+    <div class="k" style="margin-top:8px">Each cell: issues read of the issues the queue will read for that layer. <b>Monthly</b>: one issue per paper per month, plus each paper-decade&rsquo;s first-pass sample. <b>Twice a month</b>: a second issue each month, about two weeks from the first. <b>Weekly</b>: an issue in every other week. Twice-monthly and weekly issues are read only in paper-decades whose sample found a local market report; <b>Undecided</b>: issues of decades whose sample, or the extra runs read after an empty sample, are still being read; they are read (twice-monthly and weekly) only if the decade turns out to print local markets.
+    Not counted: ${n(T.monthly.left_empty)} monthly issues in decades whose sample found no local market (read last, after every other state) and ${n(empt)} twice-monthly and weekly issues in those decades (never read).</div>`;
 }
 function goal(d) {
   const el = document.getElementById("goal");
@@ -377,7 +416,7 @@ async function load() {
 }
 
 var render = function (d) {
-  goal(d); crew(d);
+  focusPanel(d); goal(d); crew(d);
   const ip = d.in_progress || [];
   const humans = new Set(ip.map(c => c.who));
   document.getElementById("title").textContent = ip.length ? `${humans.size} ${humans.size === 1 ? "person" : "people"} working on ${ip.length} ${ip.length === 1 ? "task" : "tasks"}` : "Nobody is working right now";

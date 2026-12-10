@@ -1808,6 +1808,82 @@ def dun_progress(tasks, states):
     return {"images_total": len(allimg), "images_done": len(doneimg), "editions": len(eds), "volumes": len({v for v, _ in allimg}), "printed_pages_per_image": 2}
 
 
+FOCUS_PARTS = ("monthly", "twice_monthly", "weekly")     # status.json local_markets.focus (the dashboard's focus panel)
+
+
+def focus_progress(src, done_ids, eras):
+    """The focus states' panel for status.json (local_markets.focus): per state, issues done and left in the monthly
+    sample (screen samples + month_rank 0: the issues that make up n_tasks), the twice-a-month fill (index layer 4) and
+    the weekly fill (layer 5), with what is left split by the state of the issue's paper-decade: open (read in the
+    focus phase), pending (undecided: era_status pending or extend) and empty (sample and extra runs without a local market: monthly
+    issues are read last, after every other state; fill issues are never read). Also the monthly sample of every other
+    state. One lean pass over the index (~2 s for 2 million rows): only the columns needed, no dicts per row."""
+    import gzip
+    foc = (src.get("focus") or {}).get("states") or []
+    if not foc or not src.get("index"):
+        return None
+    if not _TITLES and src.get("titles"):
+        _TITLES.update(read_json(WT / src["titles"]) or {})
+    state_of = {k: (v or {}).get("state", "") for k, v in _TITLES.items()}
+    pfx = src.get("id_prefix", "AP") + "_"
+    blank = lambda: {"total": 0, "done": 0, "left_open": 0, "left_pending": 0, "left_empty": 0}
+    by_state = {s: {"papers": set(), **{p: blank() for p in FOCUS_PARTS}} for s in foc}
+    others = blank()
+    era_kind = {}
+
+    def kind(e):
+        k = era_kind.get(e)
+        if k is None:
+            s = eras.get(e)
+            k = era_kind[e] = "open" if s == "open" else "empty" if (s == "closed" or e in _STUCK) else "pending"
+        return k
+
+    with gzip.open(WT / src["index"], "rt") as fh:
+        hdr = fh.readline().rstrip("\n").split("\t")
+        ix = {h: i for i, h in enumerate(hdr)}
+        if "layer" not in ix or "month_rank" not in ix:
+            return None
+        LC, DE, ED, ER, SC, MR, LY = (ix[c] for c in ("lccn", "dateed", "edition", "era", "screen", "month_rank", "layer"))
+        for line in fh:
+            f = line.rstrip("\n").split("\t")
+            lay, scope = f[LY], f[SC] == "1" or f[MR] == "0"
+            if lay == "4":
+                part = "twice_monthly"
+            elif lay == "5":
+                part = "weekly"
+            elif scope:
+                part = "monthly"
+            else:
+                continue                # fall-backs (read only if the month's issue had no local report), layer 9
+            st = state_of.get(f[LC], "") if lay else ""
+            b = by_state[st][part] if st in by_state else others if part == "monthly" else None
+            if b is None:
+                continue
+            if st in by_state:
+                by_state[st]["papers"].add(f[LC])
+            b["total"] += 1
+            if f"{pfx}{f[LC]}_{f[DE][:8]}e{int(f[ED])}" in done_ids:
+                b["done"] += 1
+            else:
+                b["left_" + kind(f[ER].removeprefix("m:"))] += 1
+    tot = {"papers": 0, **{p: blank() for p in FOCUS_PARTS}}
+    for s in foc:
+        by_state[s]["papers"] = len(by_state[s]["papers"])
+        tot["papers"] += by_state[s]["papers"]
+        for p in FOCUS_PARTS:
+            for k, v in by_state[s][p].items():
+                tot[p][k] += v
+    return {"states": foc, "by_state": by_state, "total": tot, "others": others,
+            "parts": {"monthly": "one issue per paper per month (screen samples and month_rank 0; index layers 0-3)",
+                      "twice_monthly": "weekly fill, the issue nearest the 1st of each paper-month (index layer 4)",
+                      "weekly": "weekly fill, every other week (index layer 5)"},
+            "note": "the queue reads the focus states' monthly sample, then twice-monthly, then weekly fill, all before "
+                    "the other states' monthly sample. left_open: in paper-decades that print local markets (read "
+                    "now); left_pending: decades not yet decided, their sample or the extra runs after an "
+                    "empty sample still being read (fill read only if they open); left_empty: decades whose sample found no local market (monthly read last, after every other "
+                    "state; fill never read). done counts first readings (not _R re-reads) of these exact issues"}
+
+
 def local_market_progress(done):
     """market_local: issues read, issues and papers with a local market report, local price rows (for the progress page)."""
     src = next((s for _, s in load_sources() if s.get("type") == "market_local"), {}) or {}
@@ -1874,6 +1950,13 @@ def local_market_progress(done):
             scr.update({"screen_total": n_scr, "screen_done": n_scr_done, "eras_total": len(eras), "eras_open": st["open"],
                         "eras_closed": st["closed"], "eras_deprioritised": st["closed"] + len(_STUCK),
                         "issues_skipped": 0, "issues_deprioritised": depri})
+            try:            # the focus states' monthly / twice-monthly / weekly panel (the dashboard's top panel)
+                fp = focus_progress(src, set(tids), eras)
+                if fp:
+                    scr["focus"] = fp
+                    scr["issues_done_in_scope"] = (fp["others"]["done"] + fp["total"]["monthly"]["done"])
+            except Exception as e:
+                scr["focus_error"] = str(e)[:200]
         except Exception as e:  # progress must never break claim/done
             scr = {"screen_error": str(e)[:200]}
         fa = round(skip_empty / skip_reads, 3) if skip_reads else None
