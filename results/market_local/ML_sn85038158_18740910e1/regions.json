@@ -1,0 +1,127 @@
+{
+ "issue": "ML_sn85038158_18740910e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7451,
+   "ocr_real_words": 0.899,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.899,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283624:1874091001:0559"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12614,
+   "ocr_real_words": 0.949,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.007,
+   "ocr_q": 0.963,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283624:1874091001:0560"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 12834,
+   "ocr_real_words": 0.918,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.923,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283624:1874091001:0561"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 8644,
+   "ocr_real_words": 0.902,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.096,
+   "ocr_q": 0.892,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283624:1874091001:0562"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18740910_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.44,
+    0.425,
+    0.557,
+    0.637
+   ],
+   "ocr_hint": "Dealers sre paying the following prices for the\nvarious articles naaxd :\nWheat, Red, bushel, new 85s 90\n\" \" old a\nCorn, a 65\nOats, ... 40s 45\nTimothy Seed, bush",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038158_18740910_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.44,
+    0.592,
+    0.557,
+    0.724
+   ],
+   "ocr_hint": "RETAIL PRICES OF GROCERIES 4 PRODUCE.\nGroceries snd other articles retail from stores st\nthe following prices:\nSugar, N. O. Ib.... Is 10\n\" Refined, Crushed A Po",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00846,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
