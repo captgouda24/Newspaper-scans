@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn84027398_18731030e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6933,
+   "ocr_real_words": 0.849,
+   "ocr_clean": 0.933,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.809,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn84027398:00279528438:1873103001:0378"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6710,
+   "ocr_real_words": 0.741,
+   "ocr_clean": 0.883,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.668,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn84027398:00279528438:1873103001:0379"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6556,
+   "ocr_real_words": 0.866,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.851,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn84027398:00279528438:1873103001:0380"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7277,
+   "ocr_real_words": 0.603,
+   "ocr_clean": 0.803,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.495,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn84027398:00279528438:1873103001:0381"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027398_18731030_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.374,
+    0.635,
+    0.613,
+    0.868
+   ],
+   "ocr_hint": "Oats 20 (a)\nCorn 25\nHarligr 60\nBye 4. 4.Timothy -\nTimothy 4.Timothy Seed 2 00 -1.$ A K E S\nClover f, s,v$ Tipton, Iowa,\nCattle 3 00 (a 4,0J WMM\nHogs 3 00 3 40\n1",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

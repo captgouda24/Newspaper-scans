@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn82015486_18700811e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7538,
+   "ocr_real_words": 0.785,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.782,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_allen_ver02:data:sn82015486:0029455564A:1870081101:0073"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7782,
+   "ocr_real_words": 0.762,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.747,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_allen_ver02:data:sn82015486:0029455564A:1870081101:0074"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6066,
+   "ocr_real_words": 0.76,
+   "ocr_clean": 0.924,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.717,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_allen_ver02:data:sn82015486:0029455564A:1870081101:0075"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5137,
+   "ocr_real_words": 0.762,
+   "ocr_clean": 0.923,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.718,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_allen_ver02:data:sn82015486:0029455564A:1870081101:0076"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn82015486_18700811_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.046,
+    0.773,
+    0.183,
+    0.949
+   ],
+   "ocr_hint": "Wheal, 60QI.O0 701 05 1.001 24\nCorn, 40 5055 75Q93\nOats, 25 30 4I43\nBarley, 50 50QTO 7075\nCptatoetr 50 S540 405b\nFloor, \"pl00 a753i25 2.753 50 S00250\nBacon, 3b ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
