@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn85030821_18940126e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6511,
+   "ocr_real_words": 0.945,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.952,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030821:00212472876:1894012601:0665"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7148,
+   "ocr_real_words": 0.941,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.951,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030821:00212472876:1894012601:0666"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3906,
+   "ocr_real_words": 0.94,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.954,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030821:00212472876:1894012601:0667"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6477,
+   "ocr_real_words": 0.913,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.911,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030821:00212472876:1894012601:0668"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85030821_18940126_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.298,
+    0.405,
+    0.439,
+    0.556
+   ],
+   "ocr_hint": "mail. Best markets for poultry are\nChristmas and New Years. Care\nshould be taken that poultry ship shipped -\nped shipped for these special occasions should\narri",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "page_id": "sn85030821_18940126_e1_s01",
+    "box": [
+     0.694,
+     0.804,
+     0.833,
+     0.951
+    ],
+    "ocr_hint": "corn to-day 103 ears, a year ago 117 cars Na 3\nmixed sold at ZOMyOHe. Kansas City. No- X\nmixed. 303303c: No- 4,293c: No 2 white. 22\n3.c:No. 3 white. SI 14310; N",
+    "distant_cities": [
+     "kansas city"
+    ]
+   }
+  ]
+ }
+}
