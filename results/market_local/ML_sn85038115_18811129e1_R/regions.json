@@ -1,0 +1,107 @@
+{
+ "issue": "ML_sn85038115_18811129e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7608,
+   "ocr_real_words": 0.912,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.918,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602739A:1881112901:0026"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7482,
+   "ocr_real_words": 0.84,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.831,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602739A:1881112901:0027"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 6,
+   "ocr_words": 6097,
+   "ocr_real_words": 0.829,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.094,
+   "ocr_q": 0.806,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602739A:1881112901:0028"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6392,
+   "ocr_real_words": 0.839,
+   "ocr_clean": 0.928,
+   "ocr_digits": 0.111,
+   "ocr_q": 0.795,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602739A:1881112901:0029"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18811129_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.363,
+    0.023,
+    0.715,
+    0.511
+   ],
+   "ocr_hint": "line at proportionately low prices for eath.\nWheeling are as follows:\n1 30; and very little oQering Oil's\nquoted at 4547c for white. Corn con continues -\ni good",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0038,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
