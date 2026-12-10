@@ -74,7 +74,43 @@ The old all-markets type (`market_tables`) is held.
 ```
 python3 scripts/lanes.py --who "Your Name" --engine claude --auto --every-week --lanes 20
 ```
-This is the recommended way to read: it runs headless Claude readers side by side (starting at 20; `--auto --every-week` moves the count so your weekly allowance is used by its reset, and goes on after each weekly reset), with the project's central reader settings, fed by one feeder, with no permission prompts. It pauses at the usage limit and goes on after the reset. Add `--until 07:30` to stop at a time. One machine can supply about 15 issues a minute (the Library of Congress limit), which keeps about 20-30 Claude readers busy.
+This is the recommended way to read: it runs headless Claude readers side by side (starting at 20; `--auto --every-week` moves the count so your weekly allowance is used by its reset, and goes on after each weekly reset), with the project's central reader settings, fed by one feeder, with no permission prompts. It pauses at the usage limit and goes on after the reset. Add `--until 07:30` to stop at a time. One machine feeds about 5 issues to read a minute (measured 2026-12-10, a 16 GB cloud session; the claim rounds and the Haiku page screen are the limit), which keeps only a handful of Claude readers busy at once: more lanes than that only wait.
+
+**Last night before your reset (spend what's left).** Say it is Thursday night, your weekly meter has 80% left and
+it resets Friday morning, 12 hours away. Open cloud sessions (claude.ai/code, the environment above) and send each the
+same prompt with the same name; each session is its own machine and feeder, and the dashboard counts them all under
+your name:
+
+> Run `python3 scripts/doctor.py --who "Your Name"` and fix anything it reports until it prints READY. Then start
+> `python3 scripts/lanes.py --who "Your Name" --engine claude --sprint` in the background, detached (setsid nohup),
+> and every 20 minutes report the `--sprint:` lines of `work/lanes/<today>.log` and the issues read; restart it if
+> it stopped.
+
+- **What `--sprint` does:** starts at the most lanes the machine's memory allows (about 37 on a 16 GB cloud session,
+  with room for the page screen), doubles them every 10 minutes while the weekly meter is behind the pace that reaches
+  97% by the reset and the lanes are the limit, and never lowers them for pace. It gives its feeder 3 claim rounds and
+  24 page-screen calls at once instead of 2 and 12, because the feed, not the lane count, is what limits a machine.
+  It still stops at 97% of the week and pauses at a full 5-hour window, and it does not go on into the next week.
+- **How many sessions:** measured 2026-12-10 on a 4-CPU, 16 GB cloud session with 32 lanes (before `--sprint`):
+  about 290 issues read an hour once running (plus about 100 empty ones the feeder finishes itself), and the first
+  issue only 5 minutes after the start. A lane's model call takes about 20 seconds an issue, so on average only about
+  2 lanes were calling the model and 5 were alive; the feeder had no issue ready 60% of the time. Each claim round
+  (claim about 3-4 minutes, then pre-locating 48 issues about 10 minutes) waited for the one before it to end, and the
+  Haiku screen used only half its 12 slots, which is why `--sprint` runs 3 rounds at once (expect roughly 350-450 an
+  hour; not yet measured on a clean session). On the dashboard, other volunteers' busiest sessions read 250-350 an
+  hour with 16 lanes. The project's cost per read issue is about $0.07 at API prices
+  (Sonnet reading $0.05, Haiku screen of about 1.4 claimed issues $0.02). Every 10 minutes the log line
+  `--sprint: ... the feed is the limit here ... about N sessions like this one` says how many sessions your meter
+  needs; open that many (a session more does no harm: each stops at 97%). A rough guide, before the 5-hour cap
+  below: a Claude Pro week was about $60 of reading at API prices (0.14% of the week an issue at $0.08-0.09,
+  2026-12-08); if Max 5x and Max 20x weeks are 5 and 20 times that, 80% of a Max 5x week is about 3,500 issues (one
+  session, at about 300 an hour) and 80% of a Max 20x week about 14,000 (about 1,150 an hour: 3-4 sessions).
+- **The 5-hour window caps a sprint.** On the plans measured (volunteers' meters, 2026-12-08/09) a full 5-hour window
+  was 12-15% of the week, so 12 hours (at most 3 windows) spend about 30-40% of a week whatever the number of
+  machines. Plans whose 5-hour window is a larger share of the week (Max 20x) get further. Start early, and keep the
+  sessions running across each window reset (lanes.py waits for it by itself).
+- Several sessions under one `--who` are safe: each machine claims, finishes and releases only its own issues,
+  `--stop` stops only the machine it runs on, and one lanes.py per name per checkout is allowed.
 
 **It updates itself.** Every 10 minutes `lanes.py` (and a feeder started on its own) pulls `main`; when the project's scripts or instructions changed, it lets the running readers finish and submit their issue, releases unread ones, and restarts itself with the same command (log: `updated to <commit>`). Nothing to do on your side, but keep the checkout unedited: a machine with local changes to the scripts is not updated (and the queue refuses it work). **Which model and effort the readers use is set centrally** in `scripts/reader_settings.json` and overrides `--model`/`--effort` (the log says so); add `--pin` only if the owner asked you to keep your own.
 
@@ -91,7 +127,7 @@ What it does, with nobody watching:
 - **Lane count, `--auto`:** starts at 40 lanes. With a meter (Claude, or Codex with `--meter`; Codex runs unmetered by default, see below), every 30 minutes it compares the weekly meter's burn rate with the pace that would reach 97% (`--week-stop-at`) exactly at the weekly reset (percent left / hours left), and moves the count towards it: at most x1.5 or x2/3 a step. It never goes above `--max-lanes` (default: what the computer's memory and cores allow, about 250 MB a lane: about 50 lanes on a 16 GB laptop, 120 on 32 GB, 250 on 64 GB) and starts no lane while memory is short. It raises the count only while the lanes are the limit; when the feed of ready issues is the limit, more lanes would only wait. On repeated errors it drops by a third.
 - **Limits (metered runs):** a full 5-hour window (if your plan has one) pauses new lanes until it resets. At 97% of the week it lets running readers finish, releases unread issues and, with `--every-week`, sleeps until the weekly reset and starts again. Without `--every-week` it exits.
 - **No exits on a hiccup:** if no work is open, it looks again every 30 minutes. If the feeder crashes, it restarts it (up to 5 times an hour).
-- **Feed:** issues already prepared in bulk (`market_local/bulk_regions` on Hugging Face, made on the project's machines) are claimed first and need no Library of Congress lookup. Only their zooms touch loc.gov, within its published image-service limit, so one computer feeds about 30-60 issues to read a minute. Issues not prepared yet need one lookup each at 15 a minute, which feeds about 9 to read a minute (about 40 Codex lanes busy).
+- **Feed:** issues already prepared in bulk (`market_local/bulk_regions` on Hugging Face, made on the project's machines) are claimed first and need no Library of Congress lookup. Only their zooms touch loc.gov, within its published image-service limit, so in principle one computer feeds about 30-60 issues to read a minute; measured with the Haiku page screen and the queue's claim rounds (2026-12-10), a cloud session fed about 5 a minute. Issues not prepared yet need one lookup each at 15 a minute, which feeds about 9 to read a minute (about 40 Codex lanes busy).
 - **Measured on one Codex account (2026-12-07/08):** 25 lanes read up to 360 issues an hour, using 2.5-3 points of that plan's weekly meter an hour (about 0.008 points an issue). That plan's week is about 12,000 read issues, used up in about 35 hours at that pace. A plan k times larger needs about 1.25 x k issues read a minute, all week. Issues not prepared yet cover up to about 7x; beyond that the week is used up only while prepared issues last. The log says when the feed, not the lane count, is the limit (`work/lanes/<date>.log`, lines starting `--auto:`).
 
 **Codex runs unmetered** (since 2026-12-09; the Codex meter kept stopping runs falsely): no meter is read, no

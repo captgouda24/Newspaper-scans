@@ -65,7 +65,9 @@ def queue_results_dir():
 
 
 def _submitted(tid, results):
-    tid = tid.removesuffix("_R")
+    # the exact task id: a second reading (<id>_R) has its own work dir and its own results folder, and its first
+    # reading is always submitted already, so matching the base id deleted a re-read's zooms while a lane was reading
+    # it (2026-12-10: FileNotFoundError on zoom8.jpg in a lane's retry, the lane died and its issue sat handed out)
     for sub in ("market_local", "market_tables"):
         if (results / sub / tid).exists():
             return True

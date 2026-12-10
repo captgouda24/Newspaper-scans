@@ -2206,7 +2206,11 @@ def resume_one(a, c, t):
 def resume_own(a, n):
     """Unattended runs: continue this person's unfinished claims (up to n) before claiming new ones.
     Exits BUSY if another session of theirs checkpointed within BUSY_MINUTES (it is probably still working)."""
-    mine = own_open_claims(a.who)
+    # market_local claims belong to a feeder (scripts/markets/feeder.py: its own state on the machine that claimed
+    # them, read by that machine's lanes): one person may run feeders on several machines or cloud sessions under the
+    # same --who, so an unattended Dun/ads run must neither resume them (a second reading of an issue another of their
+    # machines is reading) nor wait BUSY for them
+    mine = [(c, t) for c, t in own_open_claims(a.who) if t.get("type") != "market_local"]
     for c, t in mine:
         m = _hb_minutes(c)
         if m < BUSY_MINUTES:

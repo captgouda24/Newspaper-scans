@@ -164,7 +164,7 @@ def test_codex_cloud():
     assert not q._codex_cloud_layout("/workspace/Newspaper-scans", "/home/gitpod")      # Gitpod
     assert not q._codex_cloud_layout("/workspaces/Newspaper-scans", "/home/codespace")  # Codespaces
     assert not q._codex_cloud_layout("/workspaces/Newspaper-scans", "/home/agent")
-    assert not q._codex_cloud_layout("/home/agent/Newspaper-scans", "/home/agent")
+    assert not q._codex_cloud_layout("/home/agent/Newspaper-scans", "/home/agent")  # example: a checkout under home
     assert not q._codex_cloud_layout("/workspace/a/Newspaper-scans", "/home/agent")
     saved = {k: os.environ.pop(k) for k in list(os.environ) if k.startswith("CODEX_ENV_")}
     try:
