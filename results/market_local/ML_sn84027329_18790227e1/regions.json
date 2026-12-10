@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn84027329_18790227e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 11389,
+   "ocr_real_words": 0.93,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.934,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528992:1879022701:0272"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 12537,
+   "ocr_real_words": 0.942,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.945,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528992:1879022701:0273"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10359,
+   "ocr_real_words": 0.797,
+   "ocr_clean": 0.951,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.774,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528992:1879022701:0274"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8680,
+   "ocr_real_words": 0.912,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.912,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528992:1879022701:0275"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027329_18790227_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.855,
+    0.094,
+    0.961,
+    0.282
+   ],
+   "ocr_hint": "PRODUCE COMMiSSION IIOUSE\nCowan & McOuiston,\nProduce Commission Merchants.\ndealers in\nFlour, Fruit, Vegetables,\nOysters, Fresh Fish, fitc.,\nFANCY POULTRY.\nThe B",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027329_18790227_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.74,
+    0.058,
+    0.947,
+    0.358
+   ],
+   "ocr_hint": "ces prices ever heard of. at\nMITCH WILSON\u2019S.\nOffice of oskaloosa WleklyHehald.\nWheat\u2014milling per bu i<o\u00ae .0\n\u201c Shippers, \u201c \u201c 6Q@7O\nOats\u2014White \u201c \u201c 16\n\u201c -Mixed \u201c \u201c",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027329_18790227_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.661,
+    0.191,
+    0.766,
+    0.305
+   ],
+   "ocr_hint": "Country Produce\nwanted at the market price. Kemember tbe\nplace. Ut dour west ol L. 1.. Hall\u2019*\nHign of KEI> FRONT\nOxkulooM, lowa, 2 Id, I&7U. oV.it",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
