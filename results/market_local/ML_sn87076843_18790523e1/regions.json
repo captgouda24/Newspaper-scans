@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn87076843_18790523e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3120,
+   "ocr_real_words": 0.907,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.907,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1879052301:0896"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3125,
+   "ocr_real_words": 0.906,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.914,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1879052301:0897"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 3304,
+   "ocr_real_words": 0.857,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.842,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1879052301:0898"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3297,
+   "ocr_real_words": 0.917,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.928,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1879052301:0899"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18790523_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.025,
+    0.365,
+    0.163,
+    0.529
+   ],
+   "ocr_hint": "CORRECTED BY KINGSBURY & WILSON.\nPERRYSBURG, O. May 23, 1879.\nWhet.- IflO T.gf 8o\nCorn ) 100 Hie 41: Flour V b:Si 50(36 0l\nJ , .hailed -234j:l')c Onte.. 2U(22c\n",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn87076843_18790523_e1_s04",
+    "box": [
+     0.724,
+     0.699,
+     0.859,
+     0.834
+    ],
+    "ocr_hint": "THE MARKETS.\nNEW YORK, May 17 1879.\nti no tli DO\nWUiAX-lied Winter, No. 1.. 1 17 i I 17V\nOORN-No. 8 4F!ig it;\nOATH Mixed Western 8f th it I\nKYK Western fil\nFOKK",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}
