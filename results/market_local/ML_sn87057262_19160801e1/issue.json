@@ -1,0 +1,15 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn87057262_19160801e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 3,
+  "pages_without_ocr": [
+   6,
+   7
+  ],
+  "source": "bulk OCR"
+ },
+ "notes": "regions.json has no flagged regions. Pages 6 and 7 have no OCR, and their overviews (rule 4) were not fetched because Bash permission was denied, so pages 6-7 are still unchecked and need re-reading. The OCR screen dropped a Chicago wire grain report on page 2 (box about 0.584,0.167,0.985,0.615). Not verified and not recorded as a report."
+}

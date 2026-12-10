@@ -1,0 +1,109 @@
+{
+ "issue": "ML_sn87058333_18700310e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7078,
+   "ocr_real_words": 0.892,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.881,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn87058333:00279528943:1870031001:0039"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6078,
+   "ocr_real_words": 0.842,
+   "ocr_clean": 0.928,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.798,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn87058333:00279528943:1870031001:0040"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7118,
+   "ocr_real_words": 0.859,
+   "ocr_clean": 0.934,
+   "ocr_digits": 0.064,
+   "ocr_q": 0.819,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn87058333:00279528943:1870031001:0041"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5338,
+   "ocr_real_words": 0.846,
+   "ocr_clean": 0.934,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.807,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn87058333:00279528943:1870031001:0042"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87058333_18700310_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.602,
+    0.579,
+    0.8,
+    0.693
+   ],
+   "ocr_hint": "Middlings, i.oa 8.50 T-SSj 9.40 IC.Kapid?\nPran, 75^ I\nlluckwheat per 100 -4.00 r. M. 10.23j 12 10 Tama\nCorn Meal. 1.53\nCats, per pushel, SOto'5 2.00! 4.05 Qoone",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00469,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
