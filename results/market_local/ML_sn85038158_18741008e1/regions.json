@@ -1,0 +1,184 @@
+{
+ "issue": "ML_sn85038158_18741008e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7352,
+   "ocr_real_words": 0.895,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.07,
+   "ocr_q": 0.89,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283624:1874100801:0575"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12781,
+   "ocr_real_words": 0.938,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.952,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283624:1874100801:0576"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 12920,
+   "ocr_real_words": 0.906,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.906,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283624:1874100801:0577"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 6,
+   "ocr_words": 7578,
+   "ocr_real_words": 0.889,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.068,
+   "ocr_q": 0.881,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283624:1874100801:0578"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11547,
+   "ocr_real_words": 0.95,
+   "ocr_clean": 0.997,
+   "ocr_digits": 0.004,
+   "ocr_q": 0.967,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283624:1874100801:0580"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9082,
+   "ocr_real_words": 0.955,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.968,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283624:1874100801:0579"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18741008_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.437,
+    0.459,
+    0.555,
+    0.848
+   ],
+   "ocr_hint": "Dealers are paying the following prices for the\nvarious articles nsmed :\nWheat, Red, bushel, new....'. 0a 5\nCorn, B.r.a e\nOats, 40a 45\nTimothy Seed, bushel. S 7",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85038158_18741008_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.438,
+    0.42,
+    0.561,
+    0.575
+   ],
+   "ocr_hint": "Dealers are paying the following prices for the\nvarious articles nsmed :\nWheat, Red, bushel, new....'. 0a 5\nCorn, B.r.a e\nOats, 40a 45\nTimothy Seed, bushel. S 7",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn85038158_18741008_e1_s03",
+    "box": [
+     0.749,
+     0.376,
+     0.871,
+     0.745
+    ],
+    "ocr_hint": "The Markets.\nNEW YORK.\nBeeves 9 13\nIlOGS dressed. 9lA 9\nPrvrrnv 16'A($\nFLOUR Snperfine Western, 4 40 5 00\nWHEAT No. 2, Chicago 1 08 1 10 Oats New Mixed Western-",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.01178,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
