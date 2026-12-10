@@ -1,0 +1,116 @@
+{
+ "issue": "ML_sn87075048_18950608e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6659,
+   "ocr_real_words": 0.795,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.777,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_delta_ver01:data:sn87075048:00237289535:1895060801:0851"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4545,
+   "ocr_real_words": 0.861,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.069,
+   "ocr_q": 0.841,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_delta_ver01:data:sn87075048:00237289535:1895060801:0852"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4182,
+   "ocr_real_words": 0.851,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.835,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_delta_ver01:data:sn87075048:00237289535:1895060801:0853"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3975,
+   "ocr_real_words": 0.846,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.823,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_delta_ver01:data:sn87075048:00237289535:1895060801:0854"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87075048_18950608_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.821,
+    0.567,
+    0.962,
+    0.7
+   ],
+   "ocr_hint": "Sheep ?3 .10.\nHojss w r.vei fiO.\nCattle Corn fed, C3 00(34 00; heifer'.\n$4 MO.-) (10; steers. 4 iitl5 M; bullb, ?-i .i\ndill 50: UllVU\". 4 fUMn no.\nHay Timothy, ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   1
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00651,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
