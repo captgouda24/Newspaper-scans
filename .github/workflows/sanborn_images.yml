@@ -50,7 +50,9 @@ env:
 jobs:
   stage:
     name: stage sheets (one job)
-    if: vars.SANBORN_CHAIN != '0' || github.event_name == 'workflow_dispatch'
+    # Paused by the owner 2026-12-10 (Illinois/Indiana staging first). To resume: restore the condition below.
+    # if: vars.SANBORN_CHAIN != '0' || github.event_name == 'workflow_dispatch'
+    if: false
     runs-on: ubuntu-latest
     timeout-minutes: 340
     env:
