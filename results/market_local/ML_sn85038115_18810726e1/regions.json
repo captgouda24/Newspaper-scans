@@ -1,0 +1,132 @@
+{
+ "issue": "ML_sn85038115_18810726e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7996,
+   "ocr_real_words": 0.899,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.889,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027406:1881072601:0511"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 8353,
+   "ocr_real_words": 0.888,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.884,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027406:1881072601:0512"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6629,
+   "ocr_real_words": 0.826,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.807,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027406:1881072601:0513"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7223,
+   "ocr_real_words": 0.778,
+   "ocr_clean": 0.908,
+   "ocr_digits": 0.109,
+   "ocr_q": 0.722,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027406:1881072601:0514"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18810726_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.715,
+    0.293,
+    0.841,
+    0.46
+   ],
+   "ocr_hint": "Wd&fleld Produce Market\nCOBXBCTIB WIIU.V BT P. SCBTVACWtB. JE.\nFlour, per barrel.... 6 U06 25\nFlour ner hundred ....... (3)3 25\nWheat, ner bushel 1 OOral 10\nCor",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18810726_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.716,
+    0.484,
+    0.843,
+    0.804
+   ],
+   "ocr_hint": "Salt, per barrels ...1 40\nSoap, country ......... ' 5\nWood,' per cord. 3 00\nVTonnaCeld 9tcU Market.\nJuly 25. CatUe 3a4e per pound,\nSheep 3a4ir per peund. Hogs 4",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18810726_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.587,
+    0.237,
+    0.715,
+    0.428
+   ],
+   "ocr_hint": "prices for several days. Fancy patents\n8 008 50. Winter wheat family 5 75a\n6 00. Rye flour 6 00.\nFruits and Vegetables Oranges 8 00\nper box; lemons 9 OOjII 00. ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2,
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00367,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
