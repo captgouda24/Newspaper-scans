@@ -1,0 +1,125 @@
+{
+ "issue": "ML_sn84027398_18730710e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8000,
+   "ocr_real_words": 0.889,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.878,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn84027398:00279528438:1873071001:0314"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7992,
+   "ocr_real_words": 0.816,
+   "ocr_clean": 0.926,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.772,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn84027398:00279528438:1873071001:0315"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6569,
+   "ocr_real_words": 0.893,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.882,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn84027398:00279528438:1873071001:0316"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8966,
+   "ocr_real_words": 0.732,
+   "ocr_clean": 0.911,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.681,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn84027398:00279528438:1873071001:0317"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027398_18730710_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.487,
+    0.409,
+    0.695,
+    0.582
+   ],
+   "ocr_hint": "WEEKLY MARKET REVIEW. o\nOata 14 S 20\nCorn 15 20\nBarley 20\u2014 40\nltye 40\nCattle 8 SO 4 50\nHogs.... 3 60 4 00\nFlour, at retail, per sack... $1 85 210\nCorn meal, ...",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027398_18730710_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.495,
+    0.898,
+    0.611,
+    0.992
+   ],
+   "ocr_hint": "Hlglieit Prices Paid for Predict*\nwith yon fairly.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00737,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

@@ -1,0 +1,109 @@
+{
+ "issue": "ML_sn85038088_18750423e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9765,
+   "ocr_real_words": 0.936,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.006,
+   "ocr_q": 0.95,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028903:1875042301:0329"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8814,
+   "ocr_real_words": 0.85,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.078,
+   "ocr_q": 0.835,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028903:1875042301:0330"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6978,
+   "ocr_real_words": 0.789,
+   "ocr_clean": 0.92,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.742,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028903:1875042301:0331"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6180,
+   "ocr_real_words": 0.77,
+   "ocr_clean": 0.943,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.742,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028903:1875042301:0332"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038088_18750423_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.338,
+    0.823,
+    0.454,
+    0.962
+   ],
+   "ocr_hint": "CORRECTED BY ASHBKOOK CO.\nWheat bush..., 1 05\nCorn bush\nRtKf bush\nOats In hush..'.\nTimothy hkud.. ...... 2 75\nFcajc Sbkd 1.25\nClovkr Srkd....:.:...; .. U0\nAgent",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00538,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
