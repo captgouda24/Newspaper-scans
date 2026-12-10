@@ -1,0 +1,119 @@
+{
+ "issue": "ML_sn84028385_18710308e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12524,
+   "ocr_real_words": 0.806,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.782,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn84028385:00237286947:1871030801:0146"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10126,
+   "ocr_real_words": 0.846,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.832,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn84028385:00237286947:1871030801:0147"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 8599,
+   "ocr_real_words": 0.864,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.847,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn84028385:00237286947:1871030801:0148"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10307,
+   "ocr_real_words": 0.784,
+   "ocr_clean": 0.938,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.751,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn84028385:00237286947:1871030801:0149"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028385_18710308_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.638,
+    0.432,
+    0.759,
+    0.684
+   ],
+   "ocr_hint": "Pittsburgh Live Stock Market.\nCattle There bsa been no arrivals of\ncattle to-day. No buyers are here, and\nthe yards are almost deserted. The\nmarket all week was",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84028385_18710308_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.642,
+    0.017,
+    0.855,
+    0.23
+   ],
+   "ocr_hint": "Butter perk 11 ewt !\nKMr 1 nrf ri Com laeal. anoeit-\nlisms Haj. CuredZIIl i ed ewt 1 SO\ndo Countrv An Ik Timothy Seed .,7&\nRides do da 1 Red Top 10\ngat-ar, Brow",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00391,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

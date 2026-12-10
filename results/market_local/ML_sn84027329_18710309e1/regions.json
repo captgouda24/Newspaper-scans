@@ -1,0 +1,158 @@
+{
+ "issue": "ML_sn84027329_18710309e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9033,
+   "ocr_real_words": 0.929,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.932,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528864:1871030901:0323"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 12233,
+   "ocr_real_words": 0.946,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.955,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528864:1871030901:0324"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 12299,
+   "ocr_real_words": 0.946,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.955,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528864:1871030901:0325"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7095,
+   "ocr_real_words": 0.935,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.942,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528864:1871030901:0326"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5861,
+   "ocr_real_words": 0.92,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.919,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528864:1871030901:0327"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027329_18710309_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.747,
+    0.109,
+    0.922,
+    0.254
+   ],
+   "ocr_hint": "OSKALOOSA PRODUCE MARKET. AND*\u2014\nWednesday, 3 p. m. March 1.\nWheat LOO\nCorn 35\nOats, 33 35\nHogs, C.\nButter, 18 IN\nEggs, 10\nFlour, 3,35\nWheat -Dull, heavy, lower;",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027329_18710309_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.747,
+    0.113,
+    0.922,
+    0.26
+   ],
+   "ocr_hint": "OSKALOOSA PRODUCE MARKET. AND* \u2014\nWednesday, 3 p. m. March 1.\nWheat 1.00\nCorn, 35\nOats,. 33 Jo\nHogs, s}\u00a3. 0.\nButter, 18 IN\nEggs, 10\nFlour, 3,35\nWheat\u2014Dull, heavy",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027329_18710309_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.0,
+    0.0,
+    0.56,
+    0.56
+   ],
+   "ocr_hint": "haiku screen: r1c1",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  5
+ ],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4,
+   5
+  ],
+  "failed": [],
+  "local_pages": [
+   2,
+   3,
+   5
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 1,
+  "cost_usd": 0.00698,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   11
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

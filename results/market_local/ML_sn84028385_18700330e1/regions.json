@@ -1,0 +1,131 @@
+{
+ "issue": "ML_sn84028385_18700330e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 13627,
+   "ocr_real_words": 0.877,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.87,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn84028385:00237286868:1870033001:0527"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 11651,
+   "ocr_real_words": 0.847,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.826,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn84028385:00237286868:1870033001:0528"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 7960,
+   "ocr_real_words": 0.861,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.054,
+   "ocr_q": 0.842,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn84028385:00237286868:1870033001:0529"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 7442,
+   "ocr_real_words": 0.853,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.841,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn84028385:00237286868:1870033001:0531"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028385_18700330_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.521,
+    0.578,
+    0.637,
+    0.711
+   ],
+   "ocr_hint": "market was firm and higher. The sup supply -\nan averaso advance of 50c, sales making\nat$4.00a6.50 for common to choice, and\nat $6.75a7.25 for extra. Chicago Tri",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84028385_18700330_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.531,
+    0.037,
+    0.642,
+    0.178
+   ],
+   "ocr_hint": "r'LOL'H $6.00 to 7.00\nHAY 12$11\nOATS 46i9t8c\nCOKN-90C\nDRIED APPLES 9c.\nBUTTER Fresh Roll 3Qe. LARD Country rendered. 17418c\nP ITATOKH Peach blows, c\nCHICKENS Dr",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028385_18700330_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.342,
+    0.504,
+    0.456,
+    0.739
+   ],
+   "ocr_hint": "Country Produce Taken\nIn exchange for Goods. A. WEXTZ.\nESKIMO & CHINCHILLA\nand CLOTHS AXD CASSIMERES In great\nvariety, and cheap, at the\nBLACK & COLORED SILKS.\n",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 2,
+  "regions_added": 0,
+  "cost_usd": 0.00417,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3,
+   4
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
