@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85038119_18850611e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6705,
+   "ocr_real_words": 0.809,
+   "ocr_clean": 0.944,
+   "ocr_digits": 0.051,
+   "ocr_q": 0.78,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_echo_ver01:data:sn85038119:00237282656:1885061101:0308"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6828,
+   "ocr_real_words": 0.908,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.056,
+   "ocr_q": 0.908,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_echo_ver01:data:sn85038119:00237282656:1885061101:0309"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6365,
+   "ocr_real_words": 0.866,
+   "ocr_clean": 0.951,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.842,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_echo_ver01:data:sn85038119:00237282656:1885061101:0310"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6026,
+   "ocr_real_words": 0.788,
+   "ocr_clean": 0.912,
+   "ocr_digits": 0.09,
+   "ocr_q": 0.734,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_echo_ver01:data:sn85038119:00237282656:1885061101:0311"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038119_18850611_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.422,
+    0.696,
+    0.538,
+    0.904
+   ],
+   "ocr_hint": "POULrRY Fair chicken, 2DJJJ.75; prima\n5S 73; spring chickens, l 7S&S.M; ducks,\n$1.53 42 jO; Rien. Stuj per djzen. lira turkeys,\n6c; dressed. liaVd'ia\nHAY No. 1\"",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038119_18850611_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.243,
+    0.223,
+    0.356,
+    0.336
+   ],
+   "ocr_hint": "Vr Highest Prices paid for\nCountry Produce.\nK3 Remember the place one\ndoor west of Roller's corner.\nApril 9, 1SSG Sm,",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

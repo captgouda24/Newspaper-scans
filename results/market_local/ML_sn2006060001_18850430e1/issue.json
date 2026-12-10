@@ -1,0 +1,44 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn2006060001_18850430e1",
+ "pages_checked": [
+  2,
+  4
+ ],
+ "reports": [
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.56,
+    0.64,
+    0.69,
+    0.86
+   ],
+   "distant": true,
+   "heading": "DETROIT MARKETS.",
+   "market_place": "Detroit",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Detroit",
+    "state": "MI",
+    "lat": 42.331427,
+    "lon": -83.0457538,
+    "miles": 56.6,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [
+   4
+  ],
+  "source": "bulk OCR"
+ },
+ "notes": "The \"LIVE STOCK\" paragraphs (cattle, hogs, sheep) under the Detroit Markets heading name no town of their own (they cite the Drovers' Journal), so they are included in that wire report's box. Page 4 has only store ads with no price reports."
+}
