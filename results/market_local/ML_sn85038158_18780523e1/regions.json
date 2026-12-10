@@ -1,0 +1,136 @@
+{
+ "issue": "ML_sn85038158_18780523e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8875,
+   "ocr_real_words": 0.888,
+   "ocr_clean": 0.972,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.882,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283600:1878052301:0257"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10256,
+   "ocr_real_words": 0.824,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.054,
+   "ocr_q": 0.802,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283600:1878052301:0258"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 9200,
+   "ocr_real_words": 0.905,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.905,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283600:1878052301:0259"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8328,
+   "ocr_real_words": 0.849,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.046,
+   "ocr_q": 0.83,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283600:1878052301:0260"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18780523_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.853,
+    0.673,
+    0.982,
+    0.814
+   ],
+   "ocr_hint": "Dealers are payire the Hollowing prices tor the\nvarious articlee Darned :\nWheat, Red, bushel 1 G\"a l 10\nCorn, 3-a 4\"\nl'ats,. IlUa\nTiiuuluy Seed, bushel a 1\nt la",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038158_18780523_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.856,
+    0.83,
+    0.974,
+    0.956
+   ],
+   "ocr_hint": "RETAIL PRICES C F GROCERIES PRODUCE\nGroceries and other ajucle retail frvm stores a\nthe following prices:\nSugar, N. u. a. a\n' RfSned, Crue'ied X 1 owdereii. l\"a",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038158_18780523_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.226,
+    0.585,
+    0.343,
+    0.698
+   ],
+   "ocr_hint": "wheat; Oats contain 19.91 per cent\nnourishment; corn, 12.30 per cent, and\nwheat, 11.06 per cent. Each pound of\nnourishment from oats at 58i cents per\nbushel cos",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038158_18780523_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.628,
+    0.899,
+    0.744,
+    1
+   ],
+   "ocr_hint": "Produce and Ceneral\ncfljnnxsiofflKRniim,\n144 Water St., Pittsburgh. Pa.\nOm.-ieninent solicited and prompt returns\nmarie. SnJ for prJre ctirrem.\nHeftr-enem; ryve",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

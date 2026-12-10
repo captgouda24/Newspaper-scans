@@ -1,0 +1,125 @@
+{
+ "issue": "ML_sn87076843_18780308e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5948,
+   "ocr_real_words": 0.957,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.004,
+   "ocr_q": 0.969,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1878030801:0658"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2955,
+   "ocr_real_words": 0.913,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.121,
+   "ocr_q": 0.921,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1878030801:0659"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6188,
+   "ocr_real_words": 0.954,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.967,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1878030801:0660"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 3111,
+   "ocr_real_words": 0.923,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.143,
+   "ocr_q": 0.921,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1878030801:0661"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18780308_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.733,
+    0.604,
+    0.862,
+    0.732
+   ],
+   "ocr_hint": "CORN High Mixed 45', 46S\nno. & 44'i 45\nOATS-No. 2 27 28\nFLOUR Family $5 20 850\nWHEAT Bed 1 10 1 15\nCORN 40 41\nOATS 28 81\nRYE ' 61 68\nBUTTER Western Reserve. . 2",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn87076843_18780308_e1_s04",
+    "box": [
+     0.729,
+     0.458,
+     0.978,
+     0.827
+    ],
+    "ocr_hint": "FLOUR Extra Ohio 5 K) (is 7 25\nWHEAT No. 2 Red Winter... 1 81 1 85\nNo. 2 Milwaukee... 1 25 126\nCORN Western Mixed 64 4 55\nOATS-Mixed Western 35 & 87\nK YE Wester",
+    "distant_cities": [
+     "milwaukee"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

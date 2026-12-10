@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn88077272_18790313e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9628,
+   "ocr_real_words": 0.509,
+   "ocr_clean": 0.924,
+   "ocr_digits": 0.084,
+   "ocr_q": 0.48,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027236:1879031301:0269"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7446,
+   "ocr_real_words": 0.695,
+   "ocr_clean": 0.855,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.607,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027236:1879031301:0270"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9182,
+   "ocr_real_words": 0.654,
+   "ocr_clean": 0.893,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.597,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027236:1879031301:0271"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 7,
+   "ocr_words": 5294,
+   "ocr_real_words": 0.696,
+   "ocr_clean": 0.931,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.662,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027236:1879031301:0272"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88077272_18790313_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.735,
+    0.757,
+    0.834,
+    0.856
+   ],
+   "ocr_hint": "PRODUCE\nW.W.JEFFERSON",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88077272_18790313_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.07,
+    0.059,
+    0.152,
+    0.157
+   ],
+   "ocr_hint": "Oats 20 cents. , 1:\n' Corn 26 centa. 7 1\nf. . - . r If ,-r ,\nt Wheat 90 cents. - .",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88077272_18790313_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.483,
+    0.511,
+    0.728,
+    0.992
+   ],
+   "ocr_hint": "THE MARKETS.\n137; fancy, f I 8(85 35. Winter family it offered\nas. low as SI 40, and choice is held as high aa li 70.\nSpring is quoted at 13 76(34 24; extra is ",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

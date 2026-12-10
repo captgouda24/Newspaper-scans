@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn85026034_18761124e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10933,
+   "ocr_real_words": 0.877,
+   "ocr_clean": 0.972,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.871,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774996:1876112401:0212"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9049,
+   "ocr_real_words": 0.834,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.814,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774996:1876112401:0213"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 8001,
+   "ocr_real_words": 0.896,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.899,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774996:1876112401:0214"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6703,
+   "ocr_real_words": 0.791,
+   "ocr_clean": 0.932,
+   "ocr_digits": 0.142,
+   "ocr_q": 0.753,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774996:1876112401:0215"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026034_18761124_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.062,
+    0.172,
+    0.169,
+    0.264
+   ],
+   "ocr_hint": "Markets.\nHUME & HALL.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026034_18761124_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.029,
+    0.359,
+    0.153,
+    0.553
+   ],
+   "ocr_hint": "Local Produce Market. FINDLAY. O., Nov. 23, 1876\nEggs, 1820 cents.\nButter, 18a20 cents.\nHides, green, 5iS cents, Sheep Pelts, 20c00c\nTallow 7 cent.\nLard 1011 ce",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026034_18761124_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.228,
+    0.519,
+    0.341,
+    0.619
+   ],
+   "ocr_hint": "together with 4 horses, 10 tons hay, 70\nbushels corn, potatoes, apples, wheat,\noats and a lot of farm implements. Loss\n$2,500 insured $1,500.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
