@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn85038121_18760914e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5991,
+   "ocr_real_words": 0.87,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.87,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn85038121:00280775368:1876091401:0294"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 7803,
+   "ocr_real_words": 0.893,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.896,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn85038121:00280775368:1876091401:0295"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7030,
+   "ocr_real_words": 0.874,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.074,
+   "ocr_q": 0.867,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn85038121:00280775368:1876091401:0296"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4605,
+   "ocr_real_words": 0.876,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.865,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn85038121:00280775368:1876091401:0297"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038121_18760914_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.844,
+    0.291,
+    0.973,
+    0.385
+   ],
+   "ocr_hint": "COUNTRY PRODUCE ot all kinds\nwanted, for which the highest market\nprice will be paid.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038121_18760914_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.372,
+    0.689,
+    0.501,
+    0.965
+   ],
+   "ocr_hint": "Corn 3Jealf. bush- C000\nPotatoes, $ bush 3040\nWhite Beans OOffll 00\nDried Apples $ bush 0 000 00\nao reacnes ao u noon 00\nFeathers ft fi 3040\nButter i2Ktol5\nEggs",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038121_18760914_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.276,
+    0.126,
+    0.331,
+    0.211
+   ],
+   "ocr_hint": "Markets.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
