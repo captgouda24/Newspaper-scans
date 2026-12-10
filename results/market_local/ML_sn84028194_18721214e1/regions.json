@@ -1,0 +1,119 @@
+{
+ "issue": "ML_sn84028194_18721214e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 12750,
+   "ocr_real_words": 0.912,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.923,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:00296028988:1872121401:0309"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9149,
+   "ocr_real_words": 0.885,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.89,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:00296028988:1872121401:0310"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 13361,
+   "ocr_real_words": 0.891,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.088,
+   "ocr_q": 0.884,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:00296028988:1872121401:0311"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 13746,
+   "ocr_real_words": 0.877,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.875,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:00296028988:1872121401:0312"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028194_18721214_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.538,
+    0.856,
+    0.647,
+    0.984
+   ],
+   "ocr_hint": "Potatoes . 50 75\nWhite Wheat... .1 55 1 70\nRed Wheat f IT\" J-(W\"\nBuckwheat .00 1 110\nRye . H5\nCorn, sbcllci . 53 65 Lard .' 8\nCheese , i\nTallow 8\nChickens, lb..",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028194_18721214_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.64,
+    0.357,
+    0.758,
+    0.536
+   ],
+   "ocr_hint": "Flock Market is rather active. Superfine\nwestern and state at 6 90 to C 30; common to\ngood at 6 90 to 7 05; good to choice at 7 10 to 8 00;\nwhite wheat, western",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00327,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

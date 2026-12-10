@@ -1,0 +1,117 @@
+{
+ "issue": "ML_sn83035174_18710510e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7834,
+   "ocr_real_words": 0.916,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.922,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn83035174:00296027327:1871051001:0069"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7527,
+   "ocr_real_words": 0.913,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.912,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn83035174:00296027327:1871051001:0070"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 9486,
+   "ocr_real_words": 0.927,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.006,
+   "ocr_q": 0.941,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn83035174:00296027327:1871051001:0071"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7637,
+   "ocr_real_words": 0.858,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.852,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn83035174:00296027327:1871051001:0072"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83035174_18710510_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.716,
+    0.042,
+    0.842,
+    0.158
+   ],
+   "ocr_hint": "Flour barrel.-- .- 7 50.\nWeat bushel,.--.'--- -- -. 1,25\nCorn bushel .. B0\nOats 'jushcl, . ------ 50\nRye bushel',. ------ .- TQ\nBarley bublicl,.- -75 to 85\nButt",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83035174_18710510_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.716,
+    0.221,
+    0.843,
+    0.397
+   ],
+   "ocr_hint": "7,25. Buckwheat flour, 5,50 to 6. 00.\nRye flour, 5,25 to 5,55. \"Wheat dull.\n$1,40. Oats, 57c. Eye, 95c.\nPork. Mess He. Lard, in kegs\nldc. Hams, smoked lurj ehou",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00161,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

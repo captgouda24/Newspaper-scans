@@ -1,0 +1,105 @@
+{
+ "issue": "ML_sn85038222_18720113e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4235,
+   "ocr_real_words": 0.743,
+   "ocr_clean": 0.94,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.713,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_kent_ver02:data:sn85038222:00280774911:1872011301:0223"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5476,
+   "ocr_real_words": 0.703,
+   "ocr_clean": 0.939,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.674,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_kent_ver02:data:sn85038222:00280774911:1872011301:0224"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4553,
+   "ocr_real_words": 0.788,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.762,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_kent_ver02:data:sn85038222:00280774911:1872011301:0225"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6691,
+   "ocr_real_words": 0.609,
+   "ocr_clean": 0.883,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.549,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_kent_ver02:data:sn85038222:00280774911:1872011301:0226"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038222_18720113_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.411,
+    0.75,
+    0.558,
+    0.922
+   ],
+   "ocr_hint": "McArthur Market.\nFlour, per sack $1.75\nCorn .40\nOats 33\nWheat 1 251.80\nUaiiis. country li\nsugar cured.., 15(4. lo\nSmoked Mdes . . J6\nShoulders fraj.8 Butter ...",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00201,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3
+  ],
+  "dropped": 2,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

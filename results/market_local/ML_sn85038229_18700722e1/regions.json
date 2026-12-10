@@ -1,0 +1,114 @@
+{
+ "issue": "ML_sn85038229_18700722e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5912,
+   "ocr_real_words": 0.809,
+   "ocr_clean": 0.948,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.783,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775812:1870072201:0429"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4212,
+   "ocr_real_words": 0.927,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.929,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775812:1870072201:0430"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 3046,
+   "ocr_real_words": 0.874,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.855,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775812:1870072201:0431"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11797,
+   "ocr_real_words": 0.761,
+   "ocr_clean": 0.933,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.725,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775812:1870072201:0432"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038229_18700722_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.646,
+    0.223,
+    0.768,
+    0.515
+   ],
+   "ocr_hint": "FREMONT RETAIL MARKET.\nJOURNAL OFFICE, FREMONT JUNE 2, O. 1870.\nPORK Per bll M8.00\nBEEF Per lb Jcatc\nPRODUCE.\nCheese, 15al9c Potatoe old 35c, new 60c\nButter lia",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00678,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

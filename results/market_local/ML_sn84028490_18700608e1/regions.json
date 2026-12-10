@@ -1,0 +1,128 @@
+{
+ "issue": "ML_sn84028490_18700608e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9922,
+   "ocr_real_words": 0.826,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.813,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_jaques_ver01:data:sn84028490:00280775009:1870060801:0408"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9656,
+   "ocr_real_words": 0.878,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.874,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_jaques_ver01:data:sn84028490:00280775009:1870060801:0409"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 10761,
+   "ocr_real_words": 0.824,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.809,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_jaques_ver01:data:sn84028490:00280775009:1870060801:0410"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7408,
+   "ocr_real_words": 0.504,
+   "ocr_clean": 0.818,
+   "ocr_digits": 0.108,
+   "ocr_q": 0.421,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_jaques_ver01:data:sn84028490:00280775009:1870060801:0412"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028490_18700608_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.433,
+    0.226,
+    0.55,
+    0.319
+   ],
+   "ocr_hint": "Red Wheat brings on our streets $1,05;\nwhite wheat 7 or 8 cents more. Corn 75 cts.\nOats 45. Rye 80. Wool 3S40.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028490_18700608_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.433,
+    0.719,
+    0.556,
+    0.976
+   ],
+   "ocr_hint": "MARKETS.\nCANTON, OHIO, June 8, 1870.\nFlour, extra i M\nVVheut, White.. 51 10\n\" Red - oo\nCorn 6&7U\nRye.. SO\nOata .. 45\nBarley 75\nFlax Seed Seed-Hay - t 25\nHay See",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00698,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   13
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

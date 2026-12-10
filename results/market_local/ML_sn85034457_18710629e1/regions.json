@@ -1,0 +1,148 @@
+{
+ "issue": "ML_sn85034457_18710629e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7129,
+   "ocr_real_words": 0.95,
+   "ocr_clean": 0.996,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.966,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn85034457:00280774832:1871062901:0043"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5780,
+   "ocr_real_words": 0.843,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.825,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn85034457:00280774832:1871062901:0044"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8794,
+   "ocr_real_words": 0.644,
+   "ocr_clean": 0.904,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.595,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn85034457:00280774832:1871062901:0045"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 6,
+   "ocr_words": 7104,
+   "ocr_real_words": 0.922,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.066,
+   "ocr_q": 0.926,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn85034457:00280774832:1871062901:0046"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85034457_18710629_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.541,
+    0.439,
+    0.687,
+    0.632
+   ],
+   "ocr_hint": "Corn per bushel. . . . 41\nClover Seeii per bushel . Aft.SO . fj,7o\n(-Irecu Hides per Eb. . C\nCalf \" . . 10\nTallow per ikmuuI. . . 1\nHay per Tun f20.no COUNTRY P",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn85034457_18710629_e1_s04",
+    "box": [
+     0.439,
+     0.008,
+     0.585,
+     0.172
+    ],
+    "ocr_hint": "Cincinnati Markets.\nALCOHOL Has not varied much\nand closes steady at $1 83 per gallon for\nOS per cent, over proof.\nBAGGIXG AXD TIES There is no\nimprovement in t",
+    "distant_cities": [
+     "cincinnati"
+    ]
+   },
+   {
+    "page_seq": 4,
+    "page_id": "sn85034457_18710629_e1_s04",
+    "box": [
+     0.445,
+     0.481,
+     0.71,
+     0.724
+    ],
+    "ocr_hint": "$4 7oo 2a. Rye flour is quiet at $5 00.\nCorn meal is dull at $2 502 75 per brl. Cincinnati Live Stock Markets.\nBRIGHTON PENS \u2014GEO. BENN, SUP'T.\nfor the past wee",
+    "distant_cities": [
+     "cincinnati"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00497,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

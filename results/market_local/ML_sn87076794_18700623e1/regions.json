@@ -1,0 +1,144 @@
+{
+ "issue": "ML_sn87076794_18700623e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12345,
+   "ocr_real_words": 0.828,
+   "ocr_clean": 0.951,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.805,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775113:1870062301:0816"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 13005,
+   "ocr_real_words": 0.803,
+   "ocr_clean": 0.919,
+   "ocr_digits": 0.064,
+   "ocr_q": 0.754,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775113:1870062301:0817"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8704,
+   "ocr_real_words": 0.796,
+   "ocr_clean": 0.93,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.756,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775113:1870062301:0818"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6113,
+   "ocr_real_words": 0.813,
+   "ocr_clean": 0.934,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.775,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775113:1870062301:0819"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076794_18700623_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.488,
+    0.664,
+    0.6,
+    0.82
+   ],
+   "ocr_hint": "FOREIGN MARKET.\nEggs l.it 2:s Feat hers 7.v,i ;s. liriisl apph-s 4\n\"\";. Fiour i:l7x(i 23. Wl-:il iUsl l 2U..5\n1 2t;f White $1 4kn i -ji); Hill si ;;Vn I Us. Cor",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076794_18700623_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.489,
+    0.497,
+    0.6,
+    0.624
+   ],
+   "ocr_hint": "TIFFIN MARKETS.\nCORRECTED WEEKLY BY BUSINESS MEN.\nAitles, pn-en\nApi'Lks, ilrietl, per lt..\nI'.KHSWAX 2,fl-JS\nKlITTEIt . .. ., loJ IU\nColts ilE.il, per lb. . 2'-",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn87076794_18700623_e1_s02",
+    "box": [
+     0.486,
+     0.882,
+     0.6,
+     0.999
+    ],
+    "ocr_hint": "TELEGRAPH MARKETS.\nNEW YORK, June 23.\nWheat,\nW\nfair, any iiS. Gobi 12\nNEW YORK, June 23. TOLEDO, June 23, 1870.\nWheat 4... V- lu lu-rand quiet. Amber II 1 ; j\nN",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 2,
+  "regions_added": 0,
+  "cost_usd": 0.00389,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

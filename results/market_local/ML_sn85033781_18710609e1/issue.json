@@ -1,0 +1,122 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85033781_18710609e1",
+ "pages_checked": [
+  5
+ ],
+ "reports": [
+  {
+   "page_seq": 5,
+   "bbox": [
+    0.06,
+    0.55,
+    0.2,
+    0.61
+   ],
+   "distant": false,
+   "heading": "WOOL.",
+   "market_place": null,
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wool",
+     "grade_text": "good, fine or coarse",
+     "price_text": "45c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Paw Paw",
+    "state": "MI",
+    "lat": 42.2176494,
+    "lon": -85.8908979,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 5,
+   "bbox": [
+    0.06,
+    0.59,
+    0.2,
+    0.61
+   ],
+   "distant": true,
+   "heading": "At Chicago",
+   "market_place": "Chicago",
+   "date_text": "30th",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 93.8,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 5,
+   "bbox": [
+    0.2,
+    0.9,
+    0.34,
+    0.95
+   ],
+   "distant": false,
+   "heading": null,
+   "market_place": "Flint",
+   "date_text": "May 21",
+   "source_text": "Detroit Post, June 1",
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "wool",
+     "grade_text": null,
+     "price_text": "35 to 40 cents",
+     "per_text": null,
+     "side": "buying",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "wool",
+     "grade_text": null,
+     "price_text": "40c",
+     "per_text": null,
+     "side": "buying",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Flint",
+    "state": "IN",
+    "lat": 41.6500502,
+    "lon": -85.1271917,
+    "miles": 55.5,
+    "tier": "regional",
+    "terminal": false,
+    "cls": "distant"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "The \"WOOL.\" letter to the editor (Paw Paw, June 1871) lists yearly clip sale prices for 1859-1870; it is historical commentary and was not transcribed. The local wool item gives 45c as the limit above which dealers say they will not operate."
+}
