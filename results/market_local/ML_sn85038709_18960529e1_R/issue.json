@@ -1,0 +1,177 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85038709_18960529e1_R",
+ "pages_checked": [
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.74,
+    0.04,
+    0.92,
+    0.17
+   ],
+   "distant": false,
+   "heading": "MARKET REPORT.",
+   "market_place": "Alma, Mich.",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wheat, white",
+     "grade_text": null,
+     "price_text": "65",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wheat, red",
+     "grade_text": null,
+     "price_text": "65",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Oats",
+     "grade_text": null,
+     "price_text": "20",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Rye",
+     "grade_text": null,
+     "price_text": "30",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Corn, old ear",
+     "grade_text": null,
+     "price_text": "15",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Corn, shelled",
+     "grade_text": null,
+     "price_text": "30",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Potatoes",
+     "grade_text": null,
+     "price_text": "15",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Beans",
+     "grade_text": null,
+     "price_text": "80-90",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Apples",
+     "grade_text": "per bu",
+     "price_text": "$1-$1 50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Clover Seed",
+     "grade_text": null,
+     "price_text": "$4.25-4 50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Butter",
+     "grade_text": null,
+     "price_text": "9-10",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Eggs",
+     "grade_text": null,
+     "price_text": "8-9",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Honey",
+     "grade_text": null,
+     "price_text": "12",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Onions",
+     "grade_text": "per bu",
+     "price_text": "25",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Green Hides",
+     "grade_text": null,
+     "price_text": "05",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Alma",
+    "state": "MI",
+    "lat": 43.377637,
+    "lon": -84.658593,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "The printed price column is misaligned with labels: the first rows were read in order, but the figures appear shifted (e.g. Apples line has $1-$1 50 while Beans has 80-90 and Potatoes 15 per the column order), so some row-to-price pairings may be off by one. Column order as printed: 65, 65, 20, 30, 15, 30, 15, 80-90, $1-$1 50, $4.25-4 50, 9-10, 8-9, 12, 25, 05."
+}
