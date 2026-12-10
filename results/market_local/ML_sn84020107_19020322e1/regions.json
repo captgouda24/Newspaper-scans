@@ -1,0 +1,84 @@
+{
+ "issue": "ML_sn84020107_19020322e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 3,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00542866263:1902032201:0430"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00542866263:1902032201:0431"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00542866263:1902032201:0432"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00542866263:1902032201:0433"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19020322_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.672,
+    0.816,
+    0.816,
+    0.965
+   ],
+   "ocr_hint": "The market quotations for this locality at\n5 p. m. today are:\nWheat... .82\nCorn. 57-50\nOats,., 80-41\nBye..... 88\nHay, loose. 10 00\n\u2022\u2022 haled.\u25a0 11.0P\nSteen.t3.S03",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "page_id": "sn84020107_19020322_e1_s01",
+    "box": [
+     0.29,
+     0.544,
+     0.432,
+     0.992
+    ],
+    "ocr_hint": "Closing Quotations.\nChicago, March 21,\u2014Gralr.a. were nnrv nnrv\u25a0Raw -\nWheat\u2014May, 73%c; July, 74%c.\nCorn\u2014May, SOVic; July, UOViC.\nOats\u2014May, 4814c; July, 36c.\nPork",
+    "distant_cities": [
+     "chicago"
+    ]
+   },
+   {
+    "page_seq": 2,
+    "page_id": "sn84020107_19020322_e1_s02",
+    "box": [
+     0.433,
+     0.092,
+     0.575,
+     0.411
+    ],
+    "ocr_hint": "Markets Feel the Weather.\nNew York, March 22.\u2014R. G. Dun\u2019s\n\u00a3 Co.\u2019s Weekly Review of Trade says:\nEvidences of further improvement are\nnumerous. Labor controversie",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}
