@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn84028821_18701124e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8672,
+   "ocr_real_words": 0.819,
+   "ocr_clean": 0.945,
+   "ocr_digits": 0.051,
+   "ocr_q": 0.791,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn84028821:00280775484:1870112401:0129"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7454,
+   "ocr_real_words": 0.805,
+   "ocr_clean": 0.923,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.759,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn84028821:00280775484:1870112401:0130"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7632,
+   "ocr_real_words": 0.87,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.852,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn84028821:00280775484:1870112401:0131"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5142,
+   "ocr_real_words": 0.813,
+   "ocr_clean": 0.951,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.789,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn84028821:00280775484:1870112401:0132"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028821_18701124_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.251,
+    0.354,
+    0.359,
+    0.444
+   ],
+   "ocr_hint": "COUNTRY PRODUCE.\nFeb.Hr'TOtf. C. ft J. 6CHULER.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028821_18701124_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.027,
+    0.679,
+    0.15,
+    0.834
+   ],
+   "ocr_hint": "dnnfc water enough to produce\nuiu irreiiiBsu now ui miin. uusw-\nblo. 'Ilierelore any means which\nwill induce them to take a great-\ner quantity thai! usual, will",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028821_18701124_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.225,
+    0.662,
+    0.438,
+    0.865
+   ],
+   "ocr_hint": "COiW PRODUCE !\nDeals largely in FltESH FJSII, and always\nKeeps a wagon In readiness to deliver what whatever - SPECTACLES!\never whatever is ordered.\n\"Quick sale",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
