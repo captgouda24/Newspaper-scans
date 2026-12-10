@@ -17,8 +17,9 @@ Items waiting on the owner, most important first. Details and data are on branch
    browser or file a HathiTrust dataset request. Extractor ready (`scripts/gaez/ks_board_crops.py` on `claude/gaez`).
 5. **Land values.** Transcribe census farm $/acre by county 1850-1920 (USDA Bulletin 751) and state assessed values?
 6. **Nebraska (session "Nebraska digitized newspapers: what can we fetch", branch `claude/nebraska-sources`):**
-   send the drafted permission emails (`notes/nebraska_sources.md`): Advantage (key), Ord, UNL courtesy note, Wayne;
-   Ord: wait for reply (recommended) or fetch 2.8 GB now; add UNL's 3 Czech titles (~1 GB)?
+   older Advantage sites are now being scraped on GitHub Actions (your decision, per that session), plus the Portal to
+   Texas History and Gateway to Oklahoma History. Still open: the Community History Archive permission email (bot
+   check), Ord, Wayne and the UNL courtesy note — drafts in `notes/nebraska_sources.md`; nothing sent.
 7. **3/8 printer-error check.** Image-check the 89 price spikes explained by a 3<->8 swap before making it a repair?
 8. **Per-paper unit inference** (flour per sack vs barrel etc.): prototype in the background?
 9. **Scratch cleanup** (permission system blocked deletes): 744 MB copy of queue-state results
