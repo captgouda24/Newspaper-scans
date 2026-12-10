@@ -1,0 +1,107 @@
+{
+ "issue": "ML_sn85038121_18750722e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6030,
+   "ocr_real_words": 0.876,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.874,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn85038121:00280775368:1875072201:0037"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 6102,
+   "ocr_real_words": 0.858,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.84,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn85038121:00280775368:1875072201:0038"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6552,
+   "ocr_real_words": 0.865,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.856,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn85038121:00280775368:1875072201:0039"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 3415,
+   "ocr_real_words": 0.839,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.824,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn85038121:00280775368:1875072201:0040"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038121_18750722_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.495,
+    0.079,
+    0.629,
+    0.388
+   ],
+   "ocr_hint": "BUYING PRICES FOR COUNTRY PRODUCE\nDealers are paying the following pri\nces for the various articles named :\nWheat, red. per bush.. 1 lOrSO 00\n\" white, 1 20(00 0",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00393,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 3,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

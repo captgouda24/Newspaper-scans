@@ -1,0 +1,139 @@
+{
+ "issue": "ML_sn85038158_18730612e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8572,
+   "ocr_real_words": 0.887,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.879,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283624:1873061201:0285"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9228,
+   "ocr_real_words": 0.875,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.867,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283624:1873061201:0286"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 6,
+   "ocr_words": 7773,
+   "ocr_real_words": 0.865,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.07,
+   "ocr_q": 0.85,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283624:1873061201:0287"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9852,
+   "ocr_real_words": 0.792,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.772,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283624:1873061201:0288"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18730612_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.525,
+    0.421,
+    0.646,
+    0.66
+   ],
+   "ocr_hint": "Flour, cwt . 3 SOa 3 75\nBuckwheat Flour, cwt a\nCorn Meal, bushel S5a SO\nPotatoes, i 40a SO\nWhite Beans, bushel . 1 Sua 1 00 Butter, lis 15\nEgs, dozen a 10\nBacon",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038158_18730612_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.526,
+    0.723,
+    0.644,
+    0.839
+   ],
+   "ocr_hint": "of produce. Flour has fallen S.c. per barrel, and\ncloses dull. Wheat rules 5 cents lower, but there is\nnot much offered or wanted. Corn is 2a3c. lower,\nand dull",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85038158_18730612_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.527,
+    0.614,
+    0.644,
+    0.706
+   ],
+   "ocr_hint": "RETAIL PRICES OF GROCERIES & PRODUCE.\nthe following prices:",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00686,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

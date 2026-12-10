@@ -1,0 +1,119 @@
+{
+ "issue": "ML_sn84028385_18701012e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12026,
+   "ocr_real_words": 0.909,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.909,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn84028385:00237286947:1870101201:0057"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10511,
+   "ocr_real_words": 0.886,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.065,
+   "ocr_q": 0.876,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn84028385:00237286947:1870101201:0058"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 9150,
+   "ocr_real_words": 0.873,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.859,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn84028385:00237286947:1870101201:0059"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8149,
+   "ocr_real_words": 0.85,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.826,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn84028385:00237286947:1870101201:0060"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028385_18701012_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.637,
+    0.383,
+    0.754,
+    0.621
+   ],
+   "ocr_hint": "Seeds Market doll for Timothv, and\nsteady for Clover, at 15,00a5,25 for Clover;\n$4.50a4,75 for Timothv.\nFeathers Demand fair and market\nsteady at 90c to 95c acc",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84028385_18701012_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.74,
+    0.125,
+    0.854,
+    0.259
+   ],
+   "ocr_hint": "Rye, No. 1 L.U0\nuo z.\nCorn, shelled, No. 1..\ndo do do2H\nOats, new,\nSeed Wheat i 3) to 2.25 Retail Price Current Corrected Weekly.\nWabris, Ohio, October 11, 1870",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00362,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
