@@ -142,7 +142,12 @@ Note many such columns are *distant* (Omaha/Chicago) quotations; the `distant_hi
   Plattsmouth) is the richest: 79% of issues.
 - Storage: 475 market-page JPEGs, 1.87 GB on HF `nebraska/unl/page_images/<lccn>.tar` (+ text and regions there);
   the regions and image manifests are in git, `data/nebraska/unl/`.
-- Not yet run: the three Czech UNL titles (Wahoo, Wilber, Clarkson; ~220 issues).
+- Czech UNL titles (owner approved 2026-12-10): Přítel lidu (Wahoo 1895-1904, 92 issues), Wilberské listy (Wilber
+  1905-14, 108), Ozvěna západu (Clarkson 1914-17, 19). The project's finder knows only English commodity words, so
+  these also get a Czech screen (`czech_market_page` in `unl_pilot.py`): commodity words (pšenice, kukuřice, oves,
+  máslo, vejce, prasata, dobytek ...) followed by a number, price units (libra, lb, bu), and a market heading (trh,
+  ceny); a flagged page is kept whole (region box = full page, `czech_screen: true`). Tested on 3 Přítel lidu issues
+  of 1895: 2 market pages found, e.g. "Slepice libra 4 / Prasata 100 lb 3.75-4.00".
 
 ## Size estimates (monthly sample, all gap town-years)
 
