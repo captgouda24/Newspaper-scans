@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn85026421_18780425e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2782,
+   "ocr_real_words": 0.915,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.916,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1878042501:0216"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2559,
+   "ocr_real_words": 0.888,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.888,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1878042501:0217"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5081,
+   "ocr_real_words": 0.397,
+   "ocr_clean": 0.923,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.375,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1878042501:0218"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3323,
+   "ocr_real_words": 0.394,
+   "ocr_clean": 0.893,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.359,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1878042501:0219"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026421_18780425_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.619,
+    0.298,
+    0.746,
+    0.476
+   ],
+   "ocr_hint": "Butter -Prime quality, 1820j. M-\nuiura 12fo) I6o poor quality 8(s\n10 cts.\nCheese 121 13o per lb.\nDkessko Hogs $3 60($3 75 per cwt.\nBoos Fresh 8 9 cts.\nHat 111 5",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

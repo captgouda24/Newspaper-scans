@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn82016419_18800514e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12981,
+   "ocr_real_words": 0.905,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.909,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472992:1880051401:0298"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 12205,
+   "ocr_real_words": 0.854,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.846,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472992:1880051401:0299"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10502,
+   "ocr_real_words": 0.892,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.891,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472992:1880051401:0300"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8961,
+   "ocr_real_words": 0.869,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.862,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472992:1880051401:0301"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn82016419_18800514_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.591,
+    0.258,
+    0.771,
+    0.443
+   ],
+   "ocr_hint": "the 25,000 barrel iron tank of the United Fat hogs, per loo lbs 'a eo-s is\nPipe Lines at Rexford are still burning Pat steers, per lb 3&03 00\nfuriously. At 11 o",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn82016419_18800514_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.677,
+    0.013,
+    0.813,
+    0.102
+   ],
+   "ocr_hint": "Market Quotations. jggQ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn82016419_18800514_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.69,
+    0.477,
+    0.795,
+    0.617
+   ],
+   "ocr_hint": "Flour- Choice, 5 KKaS 3.1; family, tl 81.\nWheat No. S red. SI llfffl 11 ; No. 8 do.,\nOats 31 x,c\nRye title.\nI'ork-tlOSO.\nDry Salt Meats-Higher; 3 U5jl, 6 25a00,",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

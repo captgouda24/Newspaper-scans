@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn92056106_18780508e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12480,
+   "ocr_real_words": 0.946,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.954,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_jigglypuff_ver01:data:sn92056106:00279528761:1878050801:0417"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 13289,
+   "ocr_real_words": 0.898,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.882,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_jigglypuff_ver01:data:sn92056106:00279528761:1878050801:0418"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9060,
+   "ocr_real_words": 0.89,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.875,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_jigglypuff_ver01:data:sn92056106:00279528761:1878050801:0419"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10832,
+   "ocr_real_words": 0.898,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.89,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_jigglypuff_ver01:data:sn92056106:00279528761:1878050801:0420"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn92056106_18780508_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.304,
+    0.45,
+    0.412,
+    0.542
+   ],
+   "ocr_hint": "and thousand pound of wheat, 18.54 were ole oleaginous -\naginous oleaginous of rye, *21.09 of barley 26. 26.31 -\n31 26.31 of oats, 39.90 of corn, 48..'19.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn92056106_18780508_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.758,
+    0.358,
+    0.94,
+    0.624
+   ],
+   "ocr_hint": "Corn\u2014firm,steady, 40 cash, 40K\nJune, 40'ji July.\nOats\u2014steady, 26%cash and June.\nRye -'t0.\nBarley\u201419.\nPork\u2014firm, $9 65 cash, 9 70 June.\nLard\u2014steady, $6 95 cash, ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn92056106_18780508_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.859,
+    0.55,
+    0.967,
+    0.654
+   ],
+   "ocr_hint": "The Highest Prices Paid for\nthe above Articles.\nBlanch Bonsea 98 High St. Boston: 117 and 131\nHampshire Street, Quincy, 111.",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

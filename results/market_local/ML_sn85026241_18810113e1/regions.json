@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85026241_18810113e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7281,
+   "ocr_real_words": 0.917,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.923,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775265:1881011301:0157"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8798,
+   "ocr_real_words": 0.893,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.052,
+   "ocr_q": 0.876,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775265:1881011301:0158"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8415,
+   "ocr_real_words": 0.898,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.063,
+   "ocr_q": 0.897,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775265:1881011301:0159"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7590,
+   "ocr_real_words": 0.856,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.843,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775265:1881011301:0160"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026241_18810113_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.373,
+    0.758,
+    0.609,
+    0.887
+   ],
+   "ocr_hint": "PRODUCE.\nBaltimore.\nJan. JO Flour Firm and unchang\nWheat Western liiuher and dull:\nJanuary i?l l(ii4'; seller Feb. 1 18J8.\nwestern mixed, spot and seller Janu J",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85026241_18810113_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.485,
+    0.23,
+    0.617,
+    0.401
+   ],
+   "ocr_hint": "LIVE STOCK MARKETS.\nEast Liberty.\nhead of through and 058 of yard stock\nsupply fair and all sold except some odds\nand ends. Prices rule about the same\nas last w",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

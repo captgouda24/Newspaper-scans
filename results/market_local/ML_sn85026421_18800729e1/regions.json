@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85026421_18800729e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5227,
+   "ocr_real_words": 0.369,
+   "ocr_clean": 0.928,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.35,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1880072901:0688"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3472,
+   "ocr_real_words": 0.911,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.913,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1880072901:0689"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3988,
+   "ocr_real_words": 0.92,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.932,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1880072901:0690"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3974,
+   "ocr_real_words": 0.765,
+   "ocr_clean": 0.9,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.703,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1880072901:0691"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026421_18800729_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.612,
+    0.457,
+    0.721,
+    0.597
+   ],
+   "ocr_hint": "KKADY MARKETS,\nGOOD SCHOOLS.\na\nLaud Commissioner,\nGrand Rapids, Mich. Mich.-Clias. -\nClias. Mich.-Clias. II. ilolden, Iteed City, Mich.,",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026421_18800729_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.375,
+    0.28,
+    0.504,
+    0.496
+   ],
+   "ocr_hint": "(Corrected, weakly.)\nIlaldwin, Mich., July 29, 1880. .\nFlour per bol G GO (T 0 ft)\nWheat per biwhel. IM) M 1 00\n1'otatoes, 40\" to 60\nPork 'per lb 7c\nApple;\", Di",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
