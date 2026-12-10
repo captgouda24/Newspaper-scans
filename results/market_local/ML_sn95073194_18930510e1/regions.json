@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn95073194_18930510e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3571,
+   "ocr_real_words": 0.913,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.913,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539276:1893051001:0284"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 3040,
+   "ocr_real_words": 0.916,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.913,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539276:1893051001:0285"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3864,
+   "ocr_real_words": 0.938,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.948,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539276:1893051001:0286"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2735,
+   "ocr_real_words": 0.906,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.053,
+   "ocr_q": 0.896,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539276:1893051001:0287"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn95073194_18930510_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.595,
+    0.302,
+    0.724,
+    0.459
+   ],
+   "ocr_hint": "Flour J190e2 40\noniier .. . . 13? 20\nJEKVa 1m7\nPotatoes I 00\nFathoga f8 5067 00\nFat cows 2 00K3 50\nFat sheep 325e4 00\nFat steers $3 501 50 EVOurquotationsof the",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn95073194_18930510_e1_s02",
+    "box": [
+     0.705,
+     0.819,
+     0.833,
+     0.987
+    ],
+    "ocr_hint": "Geieral Produce Commission Her\nckaats aid Shippers.\n3449 Cottage Grove Avenue, Chicago, III.\nTo all Shippers of Produce. Wanted: Butter,\nCheese, Kggst Potatoes.",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ }
+}
