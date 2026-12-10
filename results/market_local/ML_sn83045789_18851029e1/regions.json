@@ -1,0 +1,163 @@
+{
+ "issue": "ML_sn83045789_18851029e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 4216,
+   "ocr_real_words": 0.937,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.935,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn83045789:00237281937:1885102901:0356"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8524,
+   "ocr_real_words": 0.904,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.909,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn83045789:00237281937:1885102901:0357"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4581,
+   "ocr_real_words": 0.737,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.713,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn83045789:00237281937:1885102901:0358"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5246,
+   "ocr_real_words": 0.961,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.973,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn83045789:00237281937:1885102901:0359"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83045789_18851029_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.456,
+    0.486,
+    0.575,
+    0.891
+   ],
+   "ocr_hint": "Wneat market unsettled but shade higher,\nclo'cl 'ie above yesterday; No 2 red,\nca-h. 91; OctSIJ,'; Nov. 1) IS' a 91,','. closing\nat til!.-! Dec l,'S37.s;. clo.l",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn83045789_18851029_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.362,
+    0.421,
+    0.479,
+    0.524
+   ],
+   "ocr_hint": "levators je-terdny, a reporter got the grain\nmaekets follows: Milling wheat, 75c;\nshipping wheat, 4 to COc; whitr corn, 21 to\n22c; mixed corn, 20 to 21c; mixed ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83045789_18851029_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.865,
+    0.25,
+    0.981,
+    0.349
+   ],
+   "ocr_hint": "NEWMARKETS\nComUatsfcll tbvabovefftUrlc. trimmed 1.. &U\nthe fublonjtbU fur",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "page_id": "sn83045789_18851029_e1_s01",
+    "box": [
+     0.457,
+     0.185,
+     0.574,
+     0.323
+    ],
+    "ocr_hint": "MARKETS BY TELEGRAPH.\nKansas City Qxal aai Produce\nthe Iilv Indicator reports wheat receipts\n17.170 bn: shipments l.MGhn: In store, ttt.t7;\nstraly .S'o.2re.l,cX",
+    "distant_cities": [
+     "kansas city"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   1,
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00814,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
