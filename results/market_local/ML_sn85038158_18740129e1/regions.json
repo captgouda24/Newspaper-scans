@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn85038158_18740129e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8060,
+   "ocr_real_words": 0.875,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.872,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283624:1874012901:0424"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12008,
+   "ocr_real_words": 0.836,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.818,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283624:1874012901:0425"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 9174,
+   "ocr_real_words": 0.845,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.064,
+   "ocr_q": 0.824,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283624:1874012901:0426"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8668,
+   "ocr_real_words": 0.814,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.794,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283624:1874012901:0427"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18740129_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.049,
+    0.67,
+    0.164,
+    0.756
+   ],
+   "ocr_hint": "PRODUCE!",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038158_18740129_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.733,
+    0.372,
+    0.853,
+    0.463
+   ],
+   "ocr_hint": "THE MARKETS.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038158_18740129_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.735,
+    0.548,
+    0.85,
+    0.673
+   ],
+   "ocr_hint": "RETAIL PRICES OF GROCERIES PRODUCE.\nGroceries and other articles retail front stores at\nthe following prices:\nSuar, N. O. lb 10a 1\nitenneu. Crushed A rowderea-i",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,116 @@
+{
+ "issue": "ML_sn84027329_18780411e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11210,
+   "ocr_real_words": 0.9,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.894,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528992:1878041101:0058"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 11607,
+   "ocr_real_words": 0.95,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.957,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528992:1878041101:0059"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6552,
+   "ocr_real_words": 0.878,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.089,
+   "ocr_q": 0.869,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528992:1878041101:0060"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8415,
+   "ocr_real_words": 0.905,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.893,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528992:1878041101:0061"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8456,
+   "ocr_real_words": 0.909,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.909,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528992:1878041101:0062"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027329_18780411_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.756,
+    0.008,
+    0.864,
+    0.29
+   ],
+   "ocr_hint": "Clover Seed\u2014 ... \u201c \u201c Gte>aG < 0\n_ \u201e . Stock.\nCattle\u2014 Butcher\u2019s stock. Lest percwt 2(*ia2'.\"\n** \u2014Shipping \u201d \u2022* 330aJ s'$\nHoos- ** \u201c \u201c 3 i:>\nSheep- *\u2022 *1 50a2 1(1",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

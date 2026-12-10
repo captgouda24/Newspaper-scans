@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn87076794_18761109e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 14068,
+   "ocr_real_words": 0.871,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.861,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775149:1876110901:0119"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 10122,
+   "ocr_real_words": 0.804,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.067,
+   "ocr_q": 0.782,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775149:1876110901:0120"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10761,
+   "ocr_real_words": 0.878,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.878,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775149:1876110901:0121"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9156,
+   "ocr_real_words": 0.835,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.816,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775149:1876110901:0122"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076794_18761109_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.359,
+    0.761,
+    0.478,
+    1
+   ],
+   "ocr_hint": "TIFFIN MARKETS.\nCORRECTED WEEKLY BY BUSINESS MAN.\nWheat Old choice.\nOats\nCoBK eheUed..\nRTk..\niLAX HXXil..\nBASI.ST-\nAitlss, dried, par B .\nArrLKH, green. -.20630",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076794_18761109_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.756,
+    0.674,
+    0.933,
+    0.769
+   ],
+   "ocr_hint": "Country Produce..\nGoods Delivered Free to any part of the city.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn85038088_18731114e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10191,
+   "ocr_real_words": 0.945,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.005,
+   "ocr_q": 0.956,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028903:1873111401:0027"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9834,
+   "ocr_real_words": 0.832,
+   "ocr_clean": 0.933,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.793,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028903:1873111401:0028"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6861,
+   "ocr_real_words": 0.871,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.86,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028903:1873111401:0029"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6580,
+   "ocr_real_words": 0.861,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.849,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028903:1873111401:0030"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038088_18731114_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.25,
+    0.886,
+    0.365,
+    1
+   ],
+   "ocr_hint": "CORRECTED BY ARNOLD & HELPER.\nOt.d .Wheat M bush 1 25\nNEW;Wl!EATi bush... 1 26\nCOKH l.bll8U .- vnu 35; old\nKyk $1 bush\nOats Wbunh .,\nTimothy 8kkp 03.00\nFlax hxi",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038088_18731114_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.643,
+    0.416,
+    0.757,
+    0.505
+   ],
+   "ocr_hint": "PRODUCE STORE,",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038088_18731114_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.731,
+    0.691,
+    0.838,
+    0.811
+   ],
+   "ocr_hint": "Country Produce.\n\"\"Store near Public Square,\nWEST MAIN ST., BOMLBR8ET, O.\nApril 17, 187. Tlnl",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

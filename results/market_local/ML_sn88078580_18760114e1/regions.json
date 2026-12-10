@@ -1,0 +1,125 @@
+{
+ "issue": "ML_sn88078580_18760114e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9084,
+   "ocr_real_words": 0.858,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.078,
+   "ocr_q": 0.841,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_guildenstern_ver01:data:sn88078580:00280775198:1876011401:0468"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5466,
+   "ocr_real_words": 0.899,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.9,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_guildenstern_ver01:data:sn88078580:00280775198:1876011401:0469"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10172,
+   "ocr_real_words": 0.838,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.829,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_guildenstern_ver01:data:sn88078580:00280775198:1876011401:0470"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7632,
+   "ocr_real_words": 0.792,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.768,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_guildenstern_ver01:data:sn88078580:00280775198:1876011401:0471"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88078580_18760114_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.609,
+    0.089,
+    0.734,
+    0.245
+   ],
+   "ocr_hint": "Ueneral Markets.\nIN CLUBS OF THIRTY. $1.00 PER ANNUM.\nOne Copy, one year, fi 00\nFive Copies, per annnm, \" 50\nTen Copies, per.annum 14 W\nTwenty Couies.'per annnm",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn88078580_18760114_e1_s03",
+    "box": [
+     0.271,
+     0.259,
+     0.394,
+     0.364
+    ],
+    "ocr_hint": "The Chicago wrodnce market were generally\nstronger Tuesday. Mass pork was ia good d\nmandandlOc per brl higher, closing it $10 40\ncash. Lard waa mora active and ",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn88078580_18750813e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8409,
+   "ocr_real_words": 0.888,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.078,
+   "ocr_q": 0.883,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_guildenstern_ver01:data:sn88078580:00280775198:1875081301:0369"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4857,
+   "ocr_real_words": 0.877,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.874,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_guildenstern_ver01:data:sn88078580:00280775198:1875081301:0370"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9825,
+   "ocr_real_words": 0.904,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.909,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_guildenstern_ver01:data:sn88078580:00280775198:1875081301:0371"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 7019,
+   "ocr_real_words": 0.876,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.154,
+   "ocr_q": 0.866,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_guildenstern_ver01:data:sn88078580:00280775198:1875081301:0372"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88078580_18750813_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.828,
+    0,
+    1,
+    0.077
+   ],
+   "ocr_hint": "THE MARKETS.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88078580_18750813_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.507,
+    0.256,
+    0.631,
+    0.366
+   ],
+   "ocr_hint": "Best pair turkeys .\"$100 50\nSame reese 100 50\nsame ducks 50 25\nBeat coop Spanish chickens 50 25\n. same Brahma chickens 50 2r\nsame Bantam chickens 50 \"5\nsame Dor",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88078580_18750813_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.508,
+    0.387,
+    0.632,
+    0.558
+   ],
+   "ocr_hint": "Best bushel timothy seed .- 75 40\nsame clover - 75 40\nsame winter wheat 75 -40\nsame spring wheat 75 40\nsame corn 75 40\nsame oats 75 40\nsame turnips 75 10\nBest 5",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
