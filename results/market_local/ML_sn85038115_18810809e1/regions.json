@@ -1,0 +1,132 @@
+{
+ "issue": "ML_sn85038115_18810809e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7841,
+   "ocr_real_words": 0.92,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.923,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027406:1881080901:0519"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 7,
+   "ocr_words": 7411,
+   "ocr_real_words": 0.885,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.882,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027406:1881080901:0520"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6373,
+   "ocr_real_words": 0.849,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.058,
+   "ocr_q": 0.836,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027406:1881080901:0521"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6088,
+   "ocr_real_words": 0.831,
+   "ocr_clean": 0.928,
+   "ocr_digits": 0.108,
+   "ocr_q": 0.788,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027406:1881080901:0522"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18810809_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.609,
+    0.399,
+    0.737,
+    0.814
+   ],
+   "ocr_hint": "Woodsfleld Produce Market.\nFlour, per barrel 16 t)0G 25\nFlour per hundred ....... 3 25\nWheat, per bushel 1 00(3! 10\nCorn, 4550\nCorn meal 65\nBarley, 85\nBeans, 75",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85038115_18810809_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.61,
+    0.618,
+    0.738,
+    0.978
+   ],
+   "ocr_hint": "Sheep 3a4u per pund. Hogs 4a5 per\npound gross. ' ,\n21;;Corn 56c; Out 38c; Rye 93c; Bar Barley -\n16.121; Corn 52c: Oats 41c; Rye\n96o, Barley 88c'\n21al 28; Coin 5",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85038115_18810809_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.253,
+    0.384,
+    0.381,
+    0.645
+   ],
+   "ocr_hint": "the wu;at market for several days\nThere is a good demand for all that\noffers milling; prime Mediterranean\n1 15. Corn in limited supply and un\nchanged; prime yel",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2,
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00388,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
