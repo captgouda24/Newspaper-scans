@@ -1,0 +1,139 @@
+{
+ "issue": "ML_sn85038229_18731114e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5009,
+   "ocr_real_words": 0.958,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.008,
+   "ocr_q": 0.97,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775794:1873111401:0084"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4144,
+   "ocr_real_words": 0.961,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.967,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775794:1873111401:0085"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 4909,
+   "ocr_real_words": 0.829,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.812,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775794:1873111401:0086"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6493,
+   "ocr_real_words": 0.884,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.88,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775794:1873111401:0087"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038229_18731114_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.543,
+    0.647,
+    0.674,
+    0.793
+   ],
+   "ocr_hint": "PRODUCE.\nCheese t\"c Potatoes\nButter aOc Onious J1.36 tel.ftt)\nLard by the keg.. &-jl)rieil Apples per lb S\nretail . liiciliriea l'eai'hes xc\nTallow, wholesale '",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn85038229_18731114_e1_s03",
+    "box": [
+     0.542,
+     0.863,
+     0.864,
+     1
+    ],
+    "ocr_hint": "CLEVELAND MARKETS.\nCLEVELAND MARKETS. CLEVELAND, NOV. 13, 1873.\nWHEAT No. 1 lied, $1.44.\nCORN Mlc.\nOA IS 12c\nNEW YORK MARKETS.\nNEW YORK, NOV. 13, 1873\nWHEAT lie",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00642,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

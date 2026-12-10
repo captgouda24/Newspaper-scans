@@ -1,0 +1,134 @@
+{
+ "issue": "ML_sn84028821_18740122e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9639,
+   "ocr_real_words": 0.915,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.065,
+   "ocr_q": 0.908,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn84028821:00280775496:1874012201:0240"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8224,
+   "ocr_real_words": 0.903,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.905,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn84028821:00280775496:1874012201:0241"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 9489,
+   "ocr_real_words": 0.88,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.875,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn84028821:00280775496:1874012201:0242"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6148,
+   "ocr_real_words": 0.824,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.814,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn84028821:00280775496:1874012201:0243"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028821_18740122_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.538,
+    0.379,
+    0.655,
+    0.503
+   ],
+   "ocr_hint": "TIMOTHY 8EEU, \" - - - 8,00\nLA. BfiSU, - - .av\nHITE BEANS. 1 60\nPOTATOES, \" - 1 00\nHAi.titon. - - - HW\nEGGS, A doz - - - - 25\nBUTTER, (in roll) 9. lb. - - - 25\nC",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn84028821_18740122_e1_s03",
+    "box": [
+     0.537,
+     0.651,
+     0.657,
+     0.769
+    ],
+    "ocr_hint": "Potatoes per bbl 4 50a6 ou\nNew York Market.\nNEW YORK, Jan. 19, 1874.\nWheat White 81 68\nRed 1 48\nFLOfTR Choice 5 90a7 50\n\" Superfine western a was uu\nCorm - -75c",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00524,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
