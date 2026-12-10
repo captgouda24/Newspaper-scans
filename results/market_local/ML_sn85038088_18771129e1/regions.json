@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn85038088_18771129e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9740,
+   "ocr_real_words": 0.938,
+   "ocr_clean": 0.995,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.953,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028897:1877112901:0304"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6991,
+   "ocr_real_words": 0.903,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.903,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028897:1877112901:0305"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 9047,
+   "ocr_real_words": 0.83,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.051,
+   "ocr_q": 0.819,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028897:1877112901:0306"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 10451,
+   "ocr_real_words": 0.838,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.818,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028897:1877112901:0307"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038088_18771129_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.368,
+    0.362,
+    0.494,
+    0.487
+   ],
+   "ocr_hint": "Flour. Dflr barrel, (retail) old 7 2n\nOats Is bush 52\nRtb buab. M\nMMdilinu uer bush 50 cts. per Ton 22 00\n8. 8. \" \" 30 Cts \" \" 13 00\nBran per bnsh 20. cts per T",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn85038088_18771129_e1_s04",
+    "box": [
+     0.501,
+     0.025,
+     0.74,
+     0.348
+    ],
+    "ocr_hint": "CIKCTNN ATI. Flour Patent, 7 508 50 ; fancy,\nt7 25; family, SS 70(33 So; spring, i 25(36;\nextra, S5 45S CO; superfine, K 25(84 75 : low grades,\nS3 2S4. Kye Flou",
+    "distant_cities": [
+     "cincinnati"
+    ]
+   }
+  ]
+ }
+}
