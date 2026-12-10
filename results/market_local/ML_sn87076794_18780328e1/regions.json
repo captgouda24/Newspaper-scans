@@ -1,0 +1,120 @@
+{
+ "issue": "ML_sn87076794_18780328e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 14381,
+   "ocr_real_words": 0.848,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.053,
+   "ocr_q": 0.824,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775149:1878032801:0419"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 9423,
+   "ocr_real_words": 0.852,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.83,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775149:1878032801:0420"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11048,
+   "ocr_real_words": 0.896,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.899,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775149:1878032801:0421"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7041,
+   "ocr_real_words": 0.864,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.849,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775149:1878032801:0422"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076794_18780328_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.405,
+    0.636,
+    0.521,
+    0.928
+   ],
+   "ocr_hint": "COMMERCIAL. TIFFIN MARKETS.\nCORRECTED WEEKLY BY BUSINESS MEN.\nWheat Old choice-\nCoks HhelleU.-\nRTl.\nCloves Sied 4\nr\nBaeliy\nApplis, dried, ner t .\nAfPLKH, yret.i",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn87076794_18780328_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.777,
+    0.506,
+    0.974,
+    0.668
+   ],
+   "ocr_hint": "COUNTRY PRODUCE WANTED, SrS\nshare of the public patronage In solicited. Call and examine onr stock of good,\nHTJDSOiSr & GILLILAN X)\nUAV'S AGUE TO\nCURES EVER!\" T",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00366,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   6
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
