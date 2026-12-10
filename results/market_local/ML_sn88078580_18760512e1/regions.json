@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn88078580_18760512e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10154,
+   "ocr_real_words": 0.847,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.059,
+   "ocr_q": 0.829,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_guildenstern_ver01:data:sn88078580:00280775198:1876051201:0539"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8619,
+   "ocr_real_words": 0.845,
+   "ocr_clean": 0.944,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.815,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_guildenstern_ver01:data:sn88078580:00280775198:1876051201:0540"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10455,
+   "ocr_real_words": 0.865,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.853,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_guildenstern_ver01:data:sn88078580:00280775198:1876051201:0541"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7378,
+   "ocr_real_words": 0.644,
+   "ocr_clean": 0.894,
+   "ocr_digits": 0.053,
+   "ocr_q": 0.588,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_guildenstern_ver01:data:sn88078580:00280775198:1876051201:0542"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88078580_18760512_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.572,
+    0.704,
+    0.694,
+    0.81
+   ],
+   "ocr_hint": "on Tastday, provisions being weak, sad grain\nstronger. Most et tbent were lairly sctlre. Mess\npork was l&gSOc par brl lower,, closlsg at $30. $30.-4i0.46 -\n4i0.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn85038115_18760926e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7211,
+   "ocr_real_words": 0.882,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.86,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027418:1876092601:0024"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8132,
+   "ocr_real_words": 0.85,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.829,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027418:1876092601:0025"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7828,
+   "ocr_real_words": 0.874,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.086,
+   "ocr_q": 0.864,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027418:1876092601:0026"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5413,
+   "ocr_real_words": 0.824,
+   "ocr_clean": 0.935,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.787,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027418:1876092601:0027"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18760926_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.602,
+    0.65,
+    0.726,
+    0.908
+   ],
+   "ocr_hint": "Cattle, arrivals : , go -. 2i4e\nHogs, \" Ill 5i6c\nSheep; -Lambs, 45--,-,35: -34c\nCowsj.. , -4 ..V. 3040 00\nCalves',. '20' : 39 00\n1 vllcw fork Gallle market.\n5 B",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

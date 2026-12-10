@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn92056106_18730424e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10023,
+   "ocr_real_words": 0.895,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.889,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_jigglypuff_ver01:data:sn92056106:0027952875A:1873042401:0302"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 6,
+   "ocr_words": 9827,
+   "ocr_real_words": 0.924,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.919,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_jigglypuff_ver01:data:sn92056106:0027952875A:1873042401:0303"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8716,
+   "ocr_real_words": 0.788,
+   "ocr_clean": 0.931,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.749,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_jigglypuff_ver01:data:sn92056106:0027952875A:1873042401:0304"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8695,
+   "ocr_real_words": 0.753,
+   "ocr_clean": 0.91,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.7,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_jigglypuff_ver01:data:sn92056106:0027952875A:1873042401:0305"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn92056106_18730424_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.654,
+    0.286,
+    0.981,
+    0.51
+   ],
+   "ocr_hint": "Wheat 307.745.6iR\nRye. bailey and buckwheat M,A0.'-,s^i\noats 4KS,im,irs COLUMBUS, April 23.\nIndian corn 7s0,$44, $9 OATS\u2014Firmer at 3i@35)\u00a3 for cash\n30% for May.",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn92056106_18730424_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.861,
+    0.509,
+    0.983,
+    0.686
+   ],
+   "ocr_hint": "HOGS\u2014$4.25.\nFAT CATTLE\u2014Steers $4.50. ,.\u2022\n$3.00@$4.00. Zj The following quotations are furnlibed \u2022\u2022(B\nBtabli*:\nI'itic horsa* $ 7S\nPlain hones 7,r\n(iocul heavy ho",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

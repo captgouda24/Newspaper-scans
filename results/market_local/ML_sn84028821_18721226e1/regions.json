@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn84028821_18721226e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8101,
+   "ocr_real_words": 0.799,
+   "ocr_clean": 0.924,
+   "ocr_digits": 0.046,
+   "ocr_q": 0.754,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn84028821:00280775484:1872122601:0593"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6605,
+   "ocr_real_words": 0.89,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.885,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn84028821:00280775484:1872122601:0594"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 7572,
+   "ocr_real_words": 0.832,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.811,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn84028821:00280775484:1872122601:0595"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7190,
+   "ocr_real_words": 0.783,
+   "ocr_clean": 0.932,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.746,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn84028821:00280775484:1872122601:0596"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028821_18721226_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.338,
+    0.513,
+    0.556,
+    0.639
+   ],
+   "ocr_hint": "Produce, JTatrs-a: Mheep reus.\ni\nFeb. 9. 1871.-25tr . jj. F. LARIMER. coals, and apples toasting on. a string,\nRea\"drlais! old-fashioned\n1\nTHE OLD RELIABLE room",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028821_18721226_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.441,
+    0.286,
+    0.568,
+    0.66
+   ],
+   "ocr_hint": "OATS, new, hush. 30\nCLOVER SEED, W bnsh, S 00\nTIMOTHY SEED, \" 3003,93\n1-1 . -v- i.-1.-1 1 u - 1 au\nWHITE BEANS. \" 1 73\nPOTATOES, \" 50\nHAY, f ton, - IS 00\nEGI3S.",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84028821_18721226_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.435,
+    0.845,
+    0.563,
+    0.981
+   ],
+   "ocr_hint": "Produce ami Commission Mercliauts,\nFlour, Crain and Mill Stuffs,\nSALT, FISH,\nn IIITK A WATER\nLIMK&C., we\nAnd rurcbaer of\nCOU.V. OATS,",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

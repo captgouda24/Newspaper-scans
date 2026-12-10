@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn84027186_18750730e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8252,
+   "ocr_real_words": 0.91,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.911,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84027186:00279528906:1875073001:0475"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6750,
+   "ocr_real_words": 0.919,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.919,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84027186:00279528906:1875073001:0476"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6020,
+   "ocr_real_words": 0.903,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.051,
+   "ocr_q": 0.885,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84027186:00279528906:1875073001:0477"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4426,
+   "ocr_real_words": 0.889,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.872,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84027186:00279528906:1875073001:0478"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027186_18750730_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.232,
+    0.162,
+    0.353,
+    0.278
+   ],
+   "ocr_hint": "Country Produce.\nA wagon always in attendance lo Deliver\nGoods, Free of Charge.\nNew 15-tf\nludenendence June",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027186_18750730_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.142,
+    0.739,
+    0.365,
+    0.851
+   ],
+   "ocr_hint": "LOVER SEED... 6.00(^7.50 ALL Spring and Summer\nWOOL, LIVE STOCK, AND BIDES.\nWOOL\u2014Fleece Washed 30\u00a9 .40\nLIVE CATTLE 4 5 0 5 0 0\nLIVE HOGS s-.\u2022\u2022\u2022\u2022\u2022\u2022\u2022\u2022\u2022 .r.75@6.00",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85038180_18740625e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4566,
+   "ocr_real_words": 0.924,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.931,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_konscak_ver01:data:sn85038180:00296029014:1874062501:0231"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3149,
+   "ocr_real_words": 0.908,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.918,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_konscak_ver01:data:sn85038180:00296029014:1874062501:0232"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 3202,
+   "ocr_real_words": 0.936,
+   "ocr_clean": 0.995,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.951,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_konscak_ver01:data:sn85038180:00296029014:1874062501:0233"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5014,
+   "ocr_real_words": 0.894,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.897,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_konscak_ver01:data:sn85038180:00296029014:1874062501:0234"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038180_18740625_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.01,
+    0.712,
+    0.173,
+    0.924
+   ],
+   "ocr_hint": "COUNTET PRODUCE,\nf.\nCANNED GOODS,\nSUGAR-CUBED\nT? R E S H MEA T S\nTHJLLN STREET,\nmareh20,'73 tf.\n\"yTyilXIAM KYAHi'S\nGil 0CERT STORE\nBROADWAY STREET,",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038180_18740625_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.831,
+    0.242,
+    0.96,
+    0.423
+   ],
+   "ocr_hint": "Dealers are paying the following prices for the\narticles named: , ,\nWheat. bu, il'50a 1 58\nCorn,..,.,......... . 65a 70\nOats 4ua\nFlax Heed, . 1 76a 1 80\nPotatoe",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
