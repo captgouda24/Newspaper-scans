@@ -1,0 +1,70 @@
+{
+ "issue": "ML_sn84020107_18941122e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_crane_ver01:data:sn84020107:00517014102:1894112201:0328"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_crane_ver01:data:sn84020107:00517014102:1894112201:0329"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_crane_ver01:data:sn84020107:00517014102:1894112201:0330"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_crane_ver01:data:sn84020107:00517014102:1894112201:0331"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_18941122_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.049,
+    0.644,
+    0.192,
+    0.75
+   ],
+   "ocr_hint": "burg Petersburg cable, are as follows: Wheat, 272, 272,0u0,00o -\n0u0,00o 272,0u0,00o bushels, 330,000,000 last year;\nrye, 792,<*'0,(KW bushels, against 752.000,",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn84020107_18941122_e1_s03",
+    "box": [
+     0.304,
+     0.59,
+     0.446,
+     0.736
+    ],
+    "ocr_hint": "LATEST TELEGRAPH MARKETS.\nGhfcago Grain nu>I Provision*.\nChicago, Nov. 21.\u2014Liberal receipts, di<ap*\npointing tablet* and free wiling weakened\nwheat today May ol",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ }
+}
