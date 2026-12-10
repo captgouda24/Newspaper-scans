@@ -1,0 +1,67 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85026421_18831122e1_R",
+ "pages_checked": [
+  2
+ ],
+ "reports": [
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.19,
+    0.95,
+    0.3,
+    0.99
+   ],
+   "distant": true,
+   "heading": "DETROIT MARKETS.",
+   "market_place": "Detroit",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Detroit",
+    "state": "MI",
+    "lat": 42.331427,
+    "lon": -83.0457538,
+    "miles": 178.2,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.28,
+    0.05,
+    0.4,
+    0.26
+   ],
+   "distant": true,
+   "heading": "DETROIT MARKETS.",
+   "market_place": "Detroit",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Detroit",
+    "state": "MI",
+    "lat": 42.331427,
+    "lon": -83.0457538,
+    "miles": 178.2,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Only a Detroit wire report, noted only. It starts at the foot of column 2 (WHEAT) and continues at the top of column 3 (FLOUR through Straw), so it has two records. The bbox and heading for the column-2 part were read from the low-resolution overview only."
+}
