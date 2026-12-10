@@ -1,0 +1,162 @@
+{
+ "issue": "ML_sn87058308_18851224e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12993,
+   "ocr_real_words": 0.907,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.909,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_ditto_ver02:data:sn87058308:00279529029:1885122401:0101"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8507,
+   "ocr_real_words": 0.928,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.939,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_ditto_ver02:data:sn87058308:00279529029:1885122401:0102"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 8869,
+   "ocr_real_words": 0.95,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.953,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_ditto_ver02:data:sn87058308:00279529029:1885122401:0103"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8892,
+   "ocr_real_words": 0.948,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.951,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_ditto_ver02:data:sn87058308:00279529029:1885122401:0104"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10138,
+   "ocr_real_words": 0.944,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.955,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_ditto_ver02:data:sn87058308:00279529029:1885122401:0105"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87058308_18851224_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.491,
+    0.565,
+    0.636,
+    0.739
+   ],
+   "ocr_hint": "Local Markets.\nAPPLEB 50\u00ae 75\nPOTATOES 40\u00ae 50\nCORN, 25\u00ae 30\nOATS, new \u00ae 25\nRUTTER 15\u00ae 18\nEGOS 18\u00ae 20\nCHICKENS, live, per doz \u00ae2.00\nCHICKENB, dressed. V lb 04\u00ae 05\n",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn87058308_18851224_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.49,
+    0.56,
+    0.596,
+    0.717
+   ],
+   "ocr_hint": "Local Markets.\nAPPLES 50\u00ae 75\nPOTATOES 40\u00ae 50\nCORN 25\u00ae 30\nOATS, new \u00ae 25\nBUTTER, ISO 18\nEGOS ISO 20\nCHICKENS, live, per doz 02.00\nCHICKENS, dressed, V 1b 04\u00ae Of.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87058308_18851224_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.44,
+    0.0,
+    1.0,
+    0.56
+   ],
+   "ocr_hint": "haiku screen: r1c2",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  2
+ ],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "failed": [],
+  "local_pages": [
+   2,
+   3,
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 1,
+  "cost_usd": 0.00844,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   11
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
