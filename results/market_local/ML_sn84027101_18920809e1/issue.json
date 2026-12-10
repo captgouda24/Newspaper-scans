@@ -1,0 +1,97 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84027101_18920809e1",
+ "pages_checked": [
+  4,
+  5
+ ],
+ "reports": [
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.67,
+    0.7,
+    0.82,
+    0.72
+   ],
+   "distant": false,
+   "heading": null,
+   "market_place": "Luxemburg",
+   "date_text": null,
+   "source_text": null,
+   "note": "Short news item under the capital-city news; hay price rise in francs",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Heu",
+     "grade_text": "neuen",
+     "price_text": "von 45 auf 65 Fr.",
+     "per_text": "per Fuder",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Luxemburg",
+    "state": "IA",
+    "lat": 42.6027722,
+    "lon": -91.0740206,
+    "miles": 21.8,
+    "tier": "nearby",
+    "terminal": false,
+    "cls": "nearby"
+   }
+  },
+  {
+   "page_seq": 5,
+   "bbox": [
+    0.05,
+    0.15,
+    0.19,
+    0.21
+   ],
+   "distant": false,
+   "heading": "Der Weinhandel",
+   "market_place": "Grevenmacher",
+   "date_text": "in den letzten Tagen des Juli",
+   "source_text": null,
+   "note": "Wine sales reported in running text",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wein",
+     "grade_text": null,
+     "price_text": "24.50 bis 25.00 Fr.",
+     "per_text": "per Hotte",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wein",
+     "grade_text": "91er",
+     "price_text": "26 Fr.",
+     "per_text": "per Hotte",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Grevenmacher",
+    "state": null,
+    "lat": null,
+    "lon": null,
+    "miles": null,
+    "tier": "unknown",
+    "terminal": false,
+    "cls": "unknown"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Luxembourg news in German; prices are in francs. Not transcribed: the Useldingen notary's auction of crops (Mischelfrucht 6.30 Fr. and Hafer 4.30 Fr. per Are, apparently standing crops, p.5) and Thomas slag fertilizer at 43 Sous per Centner at Grevenmacher station (p.5). The right-hand part of p.5 was supplied only in the low-resolution overview."
+}
