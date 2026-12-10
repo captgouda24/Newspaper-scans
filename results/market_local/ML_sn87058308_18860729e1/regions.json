@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn87058308_18860729e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11435,
+   "ocr_real_words": 0.923,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.928,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_ditto_ver02:data:sn87058308:00279529029:1886072901:0249"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 9491,
+   "ocr_real_words": 0.948,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.954,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_ditto_ver02:data:sn87058308:00279529029:1886072901:0250"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 12039,
+   "ocr_real_words": 0.93,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.939,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_ditto_ver02:data:sn87058308:00279529029:1886072901:0251"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10796,
+   "ocr_real_words": 0.933,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.941,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_ditto_ver02:data:sn87058308:00279529029:1886072901:0252"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87058308_18860729_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.653,
+    0.597,
+    0.845,
+    0.711
+   ],
+   "ocr_hint": "WHEAT\u201476 cash; 7644 August.\nCORN\u2014424i<a43 cash; 43*4 August\nOATS\u20142B<i*2B*% cash; 28!% August.\nThe Drover#\u2019 Journal reports:\nCATTLE\u2014Receipts, 9,u00 head; shippin",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87058308_18860729_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.738,
+    0.767,
+    0.932,
+    0.866
+   ],
+   "ocr_hint": "Highest Market Prices Paid for Produce\nin Exchange tor Any of the Above.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

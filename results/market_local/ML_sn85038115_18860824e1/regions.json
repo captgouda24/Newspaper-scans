@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85038115_18860824e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9252,
+   "ocr_real_words": 0.816,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.081,
+   "ocr_q": 0.791,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027388:1886082401:0474"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7075,
+   "ocr_real_words": 0.864,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.836,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027388:1886082401:0475"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6698,
+   "ocr_real_words": 0.78,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.052,
+   "ocr_q": 0.755,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027388:1886082401:0476"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8062,
+   "ocr_real_words": 0.725,
+   "ocr_clean": 0.921,
+   "ocr_digits": 0.088,
+   "ocr_q": 0.682,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027388:1886082401:0477"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18860824_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.452,
+    0.248,
+    0.666,
+    0.344
+   ],
+   "ocr_hint": "First horse SO wheat drill $1\nSecond horse. It' reaping machine SOo\nThird homo i mnwinfs machino . $1\nBests in J, 5 to enter ami 3 to start. . horse hay elevato",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18860824_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.472,
+    0.854,
+    0.693,
+    0.989
+   ],
+   "ocr_hint": "of last week, Thp hog market ad? PIP Cold in UeaiTCA UeaiTCA-InrrH. -\nvanccd a quarter and was active,\nwhile lamls were somewhat quiet;?\nCattle 1,000 to 1,100 U",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

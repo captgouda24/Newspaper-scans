@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn88077272_18870210e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9659,
+   "ocr_real_words": 0.963,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.978,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027261:1887021001:0466"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5973,
+   "ocr_real_words": 0.694,
+   "ocr_clean": 0.918,
+   "ocr_digits": 0.051,
+   "ocr_q": 0.651,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027261:1887021001:0467"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 0,
+   "ocr_real_words": 0.0,
+   "ocr_clean": 0.0,
+   "ocr_digits": 0.0,
+   "ocr_q": 0.0,
+   "ocr_band": "no_ocr",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027261:1887021001:0468"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5954,
+   "ocr_real_words": 0.701,
+   "ocr_clean": 0.912,
+   "ocr_digits": 0.057,
+   "ocr_q": 0.653,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027261:1887021001:0469"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88077272_18870210_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.616,
+    0.827,
+    0.746,
+    0.989
+   ],
+   "ocr_hint": "PRODUCE\ntaken in exchange for groceries. Give\nme a call, and try my prices and goods\nEaton, Dec. 20, '83-ly.\nIVo. 124\nZVeit Jtlain Street\nWEST END GROCERY\nis lo",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88077272_18870210_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.605,
+    0.716,
+    0.739,
+    0.994
+   ],
+   "ocr_hint": "LIVE STOCK Cattle CommonlS 00 S 65\n. Choice Butchers . 8 85 & 4 50\nHOGS Common 4 SO ft 4 00\nGood Packers. 4 80 s 5 10\nSHEEP Good to choice 8 73 & 4 50\nFLOUR Fam",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
