@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn87076794_18781031e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 16088,
+   "ocr_real_words": 0.789,
+   "ocr_clean": 0.917,
+   "ocr_digits": 0.066,
+   "ocr_q": 0.739,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775149:1878103101:0554"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 11655,
+   "ocr_real_words": 0.808,
+   "ocr_clean": 0.906,
+   "ocr_digits": 0.081,
+   "ocr_q": 0.747,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775149:1878103101:0555"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10380,
+   "ocr_real_words": 0.824,
+   "ocr_clean": 0.944,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.795,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775149:1878103101:0556"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9158,
+   "ocr_real_words": 0.823,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.799,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775149:1878103101:0557"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076794_18781031_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.682,
+    0.464,
+    0.794,
+    0.74
+   ],
+   "ocr_hint": "TIFFIN MARKETS.\nCORRECTED WEEKLY BY BUSINESS MEN.\nW Ileal til. I rhoiee\nOaU\nCorn- Shelled\n\" - Kais.\nRye\nClover Seed 4 Wl\nKlax Seetl I uu\nBarley 10\".\nApple, drie",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

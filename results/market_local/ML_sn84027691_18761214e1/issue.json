@@ -1,0 +1,666 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84027691_18761214e1",
+ "pages_checked": [
+  3
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.58,
+    0.37,
+    0.67,
+    0.46
+   ],
+   "distant": true,
+   "heading": "St. Louis Produce Market.",
+   "market_place": "St. Louis",
+   "date_text": "December 12.",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Saint Louis",
+    "state": "MO",
+    "lat": 38.6272733,
+    "lon": -90.1978889,
+    "miles": 258.1,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.58,
+    0.46,
+    0.67,
+    0.51
+   ],
+   "distant": true,
+   "heading": "St. Louis Live Stock Market",
+   "market_place": "St. Louis",
+   "date_text": "December 12.",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Saint Louis",
+    "state": "MO",
+    "lat": 38.6272733,
+    "lon": -90.1978889,
+    "miles": 258.1,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.58,
+    0.51,
+    0.67,
+    0.59
+   ],
+   "distant": true,
+   "heading": "Chicago Produce Market.",
+   "market_place": "Chicago",
+   "date_text": "December 12.",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 419.1,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.58,
+    0.6,
+    0.67,
+    0.64
+   ],
+   "distant": true,
+   "heading": "Chicago Live Stock Market.",
+   "market_place": "Chicago",
+   "date_text": "December 12.",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 419.1,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.57,
+    0.64,
+    0.67,
+    0.74
+   ],
+   "distant": true,
+   "heading": "New York Produce Market.",
+   "market_place": "New York",
+   "date_text": "December 12.",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 1108.1,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.57,
+    0.74,
+    0.67,
+    0.76
+   ],
+   "distant": true,
+   "heading": "BALTIMORE",
+   "market_place": "Baltimore, Md.",
+   "date_text": "December 12.",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Baltimore",
+    "state": "MD",
+    "lat": 39.2903848,
+    "lon": -76.6121893,
+    "miles": 977.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.57,
+    0.76,
+    0.68,
+    0.97
+   ],
+   "distant": false,
+   "heading": "HOME MARKETS.",
+   "market_place": "Leavenworth",
+   "date_text": "December 12, 1876.",
+   "source_text": "CORRECTED DAILY FOR THE TIMES.",
+   "note": null,
+   "rows": [
+    {
+     "section": "Produce Market; Wholesale Price List",
+     "commodity_text": "BEANS",
+     "grade_text": "Hand-picked western",
+     "price_text": "1 25",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Produce Market; Wholesale Price List",
+     "commodity_text": "BEESWAX",
+     "grade_text": "Choice",
+     "price_text": "20c",
+     "per_text": "℔",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Produce Market; Wholesale Price List",
+     "commodity_text": "BUTTER",
+     "grade_text": "Choice",
+     "price_text": "18½20c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Produce Market; Wholesale Price List",
+     "commodity_text": "BUTTER",
+     "grade_text": "Other grades",
+     "price_text": "15c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Produce Market; Wholesale Price List",
+     "commodity_text": "BROOM CORN",
+     "grade_text": null,
+     "price_text": "75a40",
+     "per_text": "ton",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Produce Market; Wholesale Price List",
+     "commodity_text": "CHEESE",
+     "grade_text": "Prime western",
+     "price_text": "12a14c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Produce Market; Wholesale Price List",
+     "commodity_text": "CIDER",
+     "grade_text": "Choice Mich.",
+     "price_text": "$7 50",
+     "per_text": "bbl",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Produce Market; Wholesale Price List",
+     "commodity_text": "DRIED FRUITS",
+     "grade_text": "Apples",
+     "price_text": "7a8c",
+     "per_text": "℔",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Produce Market; Wholesale Price List",
+     "commodity_text": "DRIED FRUITS",
+     "grade_text": "Peaches",
+     "price_text": "10a12a17½c",
+     "per_text": "℔",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Produce Market; Wholesale Price List",
+     "commodity_text": "EGGS",
+     "grade_text": "Fresh",
+     "price_text": "25",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Produce Market; Wholesale Price List",
+     "commodity_text": "FEATHERS",
+     "grade_text": "Prime live geese",
+     "price_text": "43a48c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Produce Market; Wholesale Price List",
+     "commodity_text": "FEATHERS",
+     "grade_text": "Mixed",
+     "price_text": "20a15c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Produce Market; Wholesale Price List",
+     "commodity_text": "GREEN FRUITS",
+     "grade_text": "Apples",
+     "price_text": "$2 25a2 75",
+     "per_text": "bbl",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Produce Market; Wholesale Price List",
+     "commodity_text": "GREEN FRUITS",
+     "grade_text": "Lemons",
+     "price_text": "$8 00@9 00",
+     "per_text": "bx",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Produce Market; Wholesale Price List",
+     "commodity_text": "GREEN FRUITS",
+     "grade_text": "Oranges",
+     "price_text": "$9 00",
+     "per_text": "bx",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Produce Market; Wholesale Price List",
+     "commodity_text": "HAY",
+     "grade_text": "Choice prairie",
+     "price_text": "$6 00",
+     "per_text": "ton",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Produce Market; Wholesale Price List",
+     "commodity_text": "DRESSED HOGS",
+     "grade_text": null,
+     "price_text": "7 00",
+     "per_text": "cwt",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Produce Market; Wholesale Price List",
+     "commodity_text": "POULTRY",
+     "grade_text": "Live chickens, old",
+     "price_text": "$2 00",
+     "per_text": "doz",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Produce Market; Wholesale Price List",
+     "commodity_text": "POTATOES",
+     "grade_text": "Peach blows",
+     "price_text": "7[5]",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Provisions; Wholesale Price List",
+     "commodity_text": "BACON",
+     "grade_text": "Clear sides",
+     "price_text": "10@11c",
+     "per_text": "℔",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Provisions; Wholesale Price List",
+     "commodity_text": "BACON",
+     "grade_text": "Shoulders",
+     "price_text": "8@9c",
+     "per_text": "℔",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Provisions; Wholesale Price List",
+     "commodity_text": "BACON",
+     "grade_text": "Hams, sugar cured canv.",
+     "price_text": "16c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Provisions; Wholesale Price List",
+     "commodity_text": "PORK",
+     "grade_text": "Clear",
+     "price_text": "$24",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Provisions; Wholesale Price List",
+     "commodity_text": "PORK",
+     "grade_text": "Mess",
+     "price_text": "$22",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Provisions; Wholesale Price List",
+     "commodity_text": "PORK",
+     "grade_text": "Sugar cured break'st bacon",
+     "price_text": "15[¼]",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Provisions; Wholesale Price List",
+     "commodity_text": "PORK",
+     "grade_text": "Country bacon",
+     "price_text": "11c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Provisions; Wholesale Price List",
+     "commodity_text": "PORK",
+     "grade_text": "Hams",
+     "price_text": "12c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Provisions; Wholesale Price List",
+     "commodity_text": "PORK",
+     "grade_text": "Shoulders",
+     "price_text": "9c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Provisions; Wholesale Price List",
+     "commodity_text": "LARD",
+     "grade_text": "Tierces",
+     "price_text": "11c",
+     "per_text": "℔",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Provisions; Wholesale Price List",
+     "commodity_text": "LARD",
+     "grade_text": "Kegs",
+     "price_text": "11¼c",
+     "per_text": "℔",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Provisions; Wholesale Price List",
+     "commodity_text": "LARD",
+     "grade_text": "Tins, 40 and 20 lbs",
+     "price_text": "11½c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Provisions; Wholesale Price List",
+     "commodity_text": "LARD",
+     "grade_text": "Pails, 10, 5 and 3 lbs",
+     "price_text": "14[c]",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Provisions; Wholesale Price List",
+     "commodity_text": "DRIED BEEF",
+     "grade_text": null,
+     "price_text": "14",
+     "per_text": "℔",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Provisions; Wholesale Price List",
+     "commodity_text": "SHEEP PELTS",
+     "grade_text": "Green, each",
+     "price_text": "50ca$1 2[5]",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Provisions; Wholesale Price List",
+     "commodity_text": "SHEEP PELTS",
+     "grade_text": "Dry, each",
+     "price_text": "25ca$1 0[0]",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Provisions; Wholesale Price List",
+     "commodity_text": "TALLOW",
+     "grade_text": null,
+     "price_text": "5½",
+     "per_text": "℔",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Building Material.",
+     "commodity_text": "Lime (in bulk)",
+     "grade_text": null,
+     "price_text": "25",
+     "per_text": "bushel",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Building Material.",
+     "commodity_text": "Hannibal lime",
+     "grade_text": null,
+     "price_text": "1 50@1 65",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Building Material.",
+     "commodity_text": "Louisville cement",
+     "grade_text": null,
+     "price_text": "2 75@3 00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Building Material.",
+     "commodity_text": "Fort Scott cement",
+     "grade_text": null,
+     "price_text": "2 50@2 75",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Building Material.",
+     "commodity_text": "Stucco, Iowa",
+     "grade_text": null,
+     "price_text": "3 25@3 50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Building Material.",
+     "commodity_text": "Plastering hair",
+     "grade_text": null,
+     "price_text": "35",
+     "per_text": "bushel",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Building Material.",
+     "commodity_text": "Kansas plaster",
+     "grade_text": null,
+     "price_text": "3 5[0]@3 70",
+     "per_text": "bbl",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Building Material.",
+     "commodity_text": "White sand",
+     "grade_text": null,
+     "price_text": "3 50",
+     "per_text": "bbl",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Building Material.",
+     "commodity_text": "Fire sand",
+     "grade_text": null,
+     "price_text": "6 50",
+     "per_text": "bbl",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Building Material.",
+     "commodity_text": "Stucco, New York",
+     "grade_text": null,
+     "price_text": "5 00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Building Material.",
+     "commodity_text": "Fire brick",
+     "grade_text": null,
+     "price_text": "50 00@ 90",
+     "per_text": "1,000",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Coal.",
+     "commodity_text": "Leavenworth",
+     "grade_text": null,
+     "price_text": "4 00",
+     "per_text": "ton",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Coal.",
+     "commodity_text": "Fort Scott, by car load",
+     "grade_text": null,
+     "price_text": "19",
+     "per_text": "bu",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Coal.",
+     "commodity_text": "Blossburg",
+     "grade_text": null,
+     "price_text": "13 00",
+     "per_text": "ton",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Coal.",
+     "commodity_text": "Retail car lots",
+     "grade_text": null,
+     "price_text": "12 00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Coal.",
+     "commodity_text": "Anthracite, by the ton, one or more",
+     "grade_text": null,
+     "price_text": "13 00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Leavenworth",
+    "state": "KS",
+    "lat": 39.32746,
+    "lon": -94.918953,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "New York Money Market (gold, rates, stocks) on page 3 not listed, as it is a financial report."
+}

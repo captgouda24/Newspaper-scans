@@ -1,0 +1,89 @@
+{
+ "issue": "ML_sn84027329_18750311e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": false,
+   "note": "no OCR in the bulk file",
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528876:1875031101:0603"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8506,
+   "ocr_real_words": 0.934,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.937,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528876:1875031101:0601"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 11074,
+   "ocr_real_words": 0.951,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.955,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528876:1875031101:0602"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027329_18750311_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.741,
+    0.307,
+    0.941,
+    0.476
+   ],
+   "ocr_hint": "friend, and would not hurt his feeling by HOME MARKETS.\ntrying a new store, we say, all right; but\nif money is any object, just call on Haw Hawkins - Oskaloosa,",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027329_18750311_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.84,
+    0.524,
+    0.955,
+    0.711
+   ],
+   "ocr_hint": "LARD\u2014Active, steady and firm; 12 00\n@l2 50; cash 13 35; April 13 52}.\nEGGS\u201422@24.\nCall of Board this afternoon, grains\nwere unchanged. Pork, higher; sales at\n18",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [
+  1
+ ],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn84038485_18740813e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 10245,
+   "ocr_real_words": 0.935,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.932,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84038485:00279528955:1874081301:0349"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8905,
+   "ocr_real_words": 0.928,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.927,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84038485:00279528955:1874081301:0350"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7441,
+   "ocr_real_words": 0.849,
+   "ocr_clean": 0.93,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.806,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84038485:00279528955:1874081301:0351"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11702,
+   "ocr_real_words": 0.91,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.901,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84038485:00279528955:1874081301:0352"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84038485_18740813_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.222,
+    0.237,
+    0.437,
+    0.537
+   ],
+   "ocr_hint": "LIVB STOCK.\u2014Bctvee\u2014Choice, \u00a75.75@6.00 It brings inv childhood hack again,\ngood, $5.(KX!'.r0 medium. $4.S0\u00ae4.75 butch And tills mv eyes with 1ears. -~ubl and New",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84038485_18740813_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.437,
+    0.781,
+    0.65,
+    0.924
+   ],
+   "ocr_hint": "Flour, per cwt .|3.2o@3.50\nHogs, Live, pefewt 5.50%6.00\nWheat, No. 2 80@ JOHNSON* A TEWKSBURY,\n\"Rejected..^* 70@\nBarley, No.2.... 80@ 85 Original Notice.\n\"Rejec",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

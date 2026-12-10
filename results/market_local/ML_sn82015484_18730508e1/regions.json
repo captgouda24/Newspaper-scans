@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn82015484_18730508e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10499,
+   "ocr_real_words": 0.879,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.003,
+   "ocr_q": 0.886,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_allen_ver02:data:sn82015484:0029455564A:1873050801:0650"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10009,
+   "ocr_real_words": 0.825,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.813,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_allen_ver02:data:sn82015484:0029455564A:1873050801:0651"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9031,
+   "ocr_real_words": 0.783,
+   "ocr_clean": 0.94,
+   "ocr_digits": 0.059,
+   "ocr_q": 0.752,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_allen_ver02:data:sn82015484:0029455564A:1873050801:0652"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9283,
+   "ocr_real_words": 0.835,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.827,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_allen_ver02:data:sn82015484:0029455564A:1873050801:0653"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn82015484_18730508_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.551,
+    0.356,
+    0.697,
+    0.473
+   ],
+   "ocr_hint": "Dry Salt Meats Iboind bte saleable at . 9 a 91 91-Bacon -\nlersapart: shoulders 81c; clear sides 10i310i.\nLanl Quiet and unchanged.\nCattle Qnlet Goi.1 to choice ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

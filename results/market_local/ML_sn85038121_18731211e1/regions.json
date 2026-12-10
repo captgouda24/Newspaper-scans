@@ -1,0 +1,160 @@
+{
+ "issue": "ML_sn85038121_18731211e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5714,
+   "ocr_real_words": 0.878,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.875,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn85038121:00280775356:1873121101:0191"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 7275,
+   "ocr_real_words": 0.88,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.871,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn85038121:00280775356:1873121101:0192"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6423,
+   "ocr_real_words": 0.815,
+   "ocr_clean": 0.944,
+   "ocr_digits": 0.053,
+   "ocr_q": 0.785,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn85038121:00280775356:1873121101:0193"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5520,
+   "ocr_real_words": 0.873,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.868,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn85038121:00280775356:1873121101:0194"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038121_18731211_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.266,
+    0.474,
+    0.394,
+    0.595
+   ],
+   "ocr_hint": "COUNTRY PRODUCE ol an sinus w..-\nt i.L..h il, hiohut mrl nncr win\ned.\nlur w .... ..\nbe paid- 0. SEMON.\nJan. aii. iy.\nD. S. F O R D.\nWholesale and Kelail",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038121_18731211_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.267,
+    0.176,
+    0.396,
+    0.304
+   ],
+   "ocr_hint": "Produce, Provisions,\nand Liquors.\nGALLlPOLIS, OHIO.\nManufacturer's Agents",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038121_18731211_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.607,
+    0.659,
+    0.743,
+    0.882
+   ],
+   "ocr_hint": "Flour, cwt 3 75\nBuckwheat flour, cwt\nCorn Meal, bush 60\nPotatoes, V bum C0S0\nWhite. Beans 9 00\nDried Apples f bush 80\n\"'\"\"\"\" . . 25 to 00\nr.gga V IOZ 15$00\nBaco",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038121_18731211_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.821,
+    0.757,
+    0.951,
+    0.913
+   ],
+   "ocr_hint": "Country Produce always taken in ex-\nhdlnweil. IMIAS SUCk\".\n2 1873.\n- Miaaa-\nSITUATE in Huntington township,\nGallia county, Ohio, adjoining the\nof Vinton, 011 th",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038121_18731211_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.491,
+    0.169,
+    0.625,
+    0.284
+   ],
+   "ocr_hint": "Countrv Produce taken in\nexchange for Goods.\nApril 17,1 $73\nWATCHES & JEWELRY.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038121_18731211_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.719,
+    0.543,
+    0.848,
+    0.719
+   ],
+   "ocr_hint": "COUNTRY PRODUCE WANTE1\nfor which the highest market in ice wi\nlie\npaid.\nA wo. Agents for the Wheeler & tt I\nson Sewing Machine.\nFehrnary 0, 1873.\nDRUGS & MEDICI",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

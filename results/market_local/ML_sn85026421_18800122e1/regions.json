@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn85026421_18800122e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 2845,
+   "ocr_real_words": 0.955,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.005,
+   "ocr_q": 0.963,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1880012201:0579"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 1691,
+   "ocr_real_words": 0.936,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.943,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1880012201:0580"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4762,
+   "ocr_real_words": 0.385,
+   "ocr_clean": 0.903,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.355,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1880012201:0581"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3057,
+   "ocr_real_words": 0.29,
+   "ocr_clean": 0.806,
+   "ocr_digits": 0.054,
+   "ocr_q": 0.239,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1880012201:0582"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026421_18800122_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.38,
+    0.364,
+    0.508,
+    0.564
+   ],
+   "ocr_hint": "Flour per bbl 6 00 0700\nWheat per bushel. 8o ( I ou\nPotatoes, new 40 to 60\nPork per lb 6 to 8o\nApples, Dried per lb 0 to 8c\nJ Jen n s per bush ...i 'toi 40\nOnio",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026421_18800122_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.611,
+    0.249,
+    0.733,
+    0.409
+   ],
+   "ocr_hint": "READY MARKETS!\nGOOD SCHOOLS!.\nMichigan Offers Greater Advan Advantage -\ntage Advantage to Intelligent Farmers of Small\nTITLE PERFECT.\nSend for-Pamphlets English",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026421_18800122_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.275,
+    0.428,
+    0.402,
+    0.565
+   ],
+   "ocr_hint": "Dairo Apples 78 cts. per lb. ifc\nDbiko PaaCHi 1618o per lb.\nDbxsbkp Hogs $5 155 25 per cwt.\nEooa Fresh 17319o, pickled, 1516, limed,\nHid is. Green, 62J7o per lb",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
