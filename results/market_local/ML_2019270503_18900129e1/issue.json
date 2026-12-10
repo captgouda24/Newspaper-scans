@@ -1,0 +1,189 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_2019270503_18900129e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.01,
+    0.4,
+    0.17,
+    0.64
+   ],
+   "distant": true,
+   "heading": "MARKEDS-TIDENDE.",
+   "market_place": "Chicago",
+   "date_text": "27 Jan.",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 560.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.01,
+    0.64,
+    0.17,
+    0.71
+   ],
+   "distant": true,
+   "heading": "MARKEDS-TIDENDE.",
+   "market_place": "Omaha",
+   "date_text": "27 Jan.",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Omaha",
+    "state": "NE",
+    "lat": 41.2586096,
+    "lon": -95.937792,
+    "miles": 130.6,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.01,
+    0.71,
+    0.17,
+    0.74
+   ],
+   "distant": true,
+   "heading": "MARKEDS-TIDENDE.",
+   "market_place": "New York",
+   "date_text": "27 Jan.",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 1271.7,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.01,
+    0.73,
+    0.17,
+    0.77
+   ],
+   "distant": true,
+   "heading": "MARKEDS-TIDENDE.",
+   "market_place": "Liverpool",
+   "date_text": "27 Jan.",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Liverpool",
+    "state": null,
+    "lat": null,
+    "lon": null,
+    "miles": null,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.01,
+    0.77,
+    0.17,
+    0.85
+   ],
+   "distant": false,
+   "heading": "MARKEDS-TIDENDE.",
+   "market_place": "Dannebrog",
+   "date_text": "28 Jan.",
+   "source_text": null,
+   "note": "Overview resolution only; readings are tentative",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Hvede",
+     "grade_text": null,
+     "price_text": "4[5] Cents",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Majs",
+     "grade_text": null,
+     "price_text": "12[½] @ [?] Cts.",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Havre",
+     "grade_text": null,
+     "price_text": "12[½] Cts.",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Svin",
+     "grade_text": null,
+     "price_text": "$3.0[0]@3.[1]0",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Dannebrog",
+    "state": "NE",
+    "lat": 41.214337,
+    "lon": -98.45145,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Image 1 is needed enlarged: the left column (MARKEDS-TIDENDE, about y 0.40-0.92) is too small to read reliably. Page 8 has grocery price lists (O. D. Rasmussen; Hald & Mojonier), which are store retail ads and were skipped."
+}

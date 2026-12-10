@@ -1,0 +1,64 @@
+{
+ "issue": "ML_sn84020107_18900729e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_crane_ver01:data:sn84020107:00517014047:1890072901:0442"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_crane_ver01:data:sn84020107:00517014047:1890072901:0443"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_crane_ver01:data:sn84020107:00517014047:1890072901:0444"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_crane_ver01:data:sn84020107:00517014047:1890072901:0445"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_18900729_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.476,
+    0.747,
+    0.61,
+    0.97
+   ],
+   "ocr_hint": "The sheep market was rather weaker.\nThere was a good demand, but the offerings\nwere too liberal. Lambs were in scanty sup supply -\nply supply and sold strong.\nC",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "claude error (success): You've hit your 5-hour limit \u00b7 resets 5:10am (America/New_York) \u00b7 out of usage credits",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

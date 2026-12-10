@@ -1,0 +1,88 @@
+{
+ "issue": "ML_sn84020107_18881008e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_crane_ver01:data:sn84020107:00517014011:1888100801:0298"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_crane_ver01:data:sn84020107:00517014011:1888100801:0299"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_crane_ver01:data:sn84020107:00517014011:1888100801:0300"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_crane_ver01:data:sn84020107:00517014011:1888100801:0301"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_18881008_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.138,
+    0.212,
+    0.263,
+    0.305
+   ],
+   "ocr_hint": "markets, t orn advanced 2c aud oats a\n11action. Pork rose *1 per barrel, lard\n\u2022>. and hogs 25c per 100 pounds. Coffee",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_18881008_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.36,
+    0.778,
+    0.486,
+    0.899
+   ],
+   "ocr_hint": "CATTLE Market very lull. Choice to fancy\niteerw, $6,006/ ft.ftU; gsx- <$ choice. $H.M(Qr4A0;\ncows, $2mk&BJMt; medium, $2.76/4.4.76; feeder*\n$2.26 f 3.TX); range",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_18881008_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.392,
+    0.47,
+    0.454,
+    0.553
+   ],
+   "ocr_hint": "THE MARKETS.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "claude error (success): You've hit your 5-hour limit \u00b7 resets 5:10am (America/New_York) \u00b7 out of usage credits",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
