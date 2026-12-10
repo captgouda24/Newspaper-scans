@@ -1,0 +1,116 @@
+{
+ "issue": "ML_sn85032575_18830927e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5167,
+   "ocr_real_words": 0.77,
+   "ocr_clean": 0.888,
+   "ocr_digits": 0.051,
+   "ocr_q": 0.699,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn85032575:00237281895:1883092701:0448"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7205,
+   "ocr_real_words": 0.663,
+   "ocr_clean": 0.877,
+   "ocr_digits": 0.18,
+   "ocr_q": 0.594,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn85032575:00237281895:1883092701:0449"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3845,
+   "ocr_real_words": 0.775,
+   "ocr_clean": 0.884,
+   "ocr_digits": 0.085,
+   "ocr_q": 0.7,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn85032575:00237281895:1883092701:0450"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6330,
+   "ocr_real_words": 0.648,
+   "ocr_clean": 0.91,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.602,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn85032575:00237281895:1883092701:0451"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85032575_18830927_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.332,
+    0.656,
+    0.471,
+    0.768
+   ],
+   "ocr_hint": "PRODUCE, CASH ORTRADE.\nIN A FIRST-GLASS GRO GROCERY. -\nCERY. GROCERY. STORE.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85032575_18830927_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.0,
+    0.0,
+    0.56,
+    0.56
+   ],
+   "ocr_hint": "haiku screen: r1c1",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  3
+ ],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 1,
+  "cost_usd": 0.00645,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
