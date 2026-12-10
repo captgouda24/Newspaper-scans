@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85026241_18820309e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7771,
+   "ocr_real_words": 0.907,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.91,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775265:1882030901:0403"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8749,
+   "ocr_real_words": 0.872,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.872,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775265:1882030901:0404"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9294,
+   "ocr_real_words": 0.876,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.052,
+   "ocr_q": 0.868,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775265:1882030901:0405"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8089,
+   "ocr_real_words": 0.783,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.117,
+   "ocr_q": 0.762,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775265:1882030901:0406"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026241_18820309_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.376,
+    0.543,
+    0.512,
+    0.748
+   ],
+   "ocr_hint": "'4Sa48c, combing and delaine 46a50c, onwasb onwasb-ed -\ned onwasb-ed Kentucky combing 31c, pulled 30a52Jc.\nSTOCK MARKETS.\nEast Liberty Live Stock.\nMarch 7. Catt",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026241_18820309_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.821,
+    0.899,
+    0.944,
+    1
+   ],
+   "ocr_hint": "thev handle and prices paid.\n, TUB AUBURN COPYING CO\n- ' ' and J? Uenesee st Aaborn, N. Y.\nrr.a.B. latai isrs\nraJla. Hold by all dealers;\nKitm .Ini5 bv mall ttO",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

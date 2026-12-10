@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn85038158_18810526e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5941,
+   "ocr_real_words": 0.852,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.83,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:0028077585A:1881052601:0435"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8174,
+   "ocr_real_words": 0.771,
+   "ocr_clean": 0.898,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.708,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:0028077585A:1881052601:0436"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 10326,
+   "ocr_real_words": 0.902,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.901,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:0028077585A:1881052601:0437"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10426,
+   "ocr_real_words": 0.809,
+   "ocr_clean": 0.926,
+   "ocr_digits": 0.056,
+   "ocr_q": 0.765,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:0028077585A:1881052601:0438"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18810526_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.647,
+    0.243,
+    0.764,
+    0.451
+   ],
+   "ocr_hint": "Country Produce, and as everybody knowsj\nhe always pays the highest market price\nSee his card in advertising columns.\nFeed Store, in the Trimble Row, on North\nH",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038158_18810526_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.85,
+    0.773,
+    0.96,
+    0.887
+   ],
+   "ocr_hint": "Oats ... -i\" a 4.;\nBarley, fall 4 ... 4\"a -yl\nCiover Seed, Po 71\nTimo:hy Seed .\"..'.\".'.'.'.\".\".. ti\nFlour, snpeniue, bbi r.,ia 3\nButter, prime roii, tb .... !-",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038158_18810526_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.851,
+    0.441,
+    0.964,
+    0.574
+   ],
+   "ocr_hint": "ana iietau Urocars anil Produce Dealers.\nFor the Weekendics Tcesdat, Mav 24, lsi.\nDealers are paylns the fuiiowinz prices tor the\nW heat, ited, busam,, 1 C\"a l ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
