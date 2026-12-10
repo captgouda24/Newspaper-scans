@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn84028271_18810210e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9083,
+   "ocr_real_words": 0.859,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.008,
+   "ocr_q": 0.857,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cousteau_ver02:data:sn84028271:00296027340:1881021001:0457"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7066,
+   "ocr_real_words": 0.861,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.851,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cousteau_ver02:data:sn84028271:00296027340:1881021001:0458"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7707,
+   "ocr_real_words": 0.888,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.881,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cousteau_ver02:data:sn84028271:00296027340:1881021001:0459"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9471,
+   "ocr_real_words": 0.872,
+   "ocr_clean": 0.972,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.866,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cousteau_ver02:data:sn84028271:00296027340:1881021001:0460"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028271_18810210_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.603,
+    0.042,
+    0.727,
+    0.301
+   ],
+   "ocr_hint": "The quotations arc: New,buying(naked)\nivigiic; uuung tuoieu; uj2(ft i;ic.\nShipments for Week uxDnra Feb. 8.\nCheese. . .1,739 hoses. 66,215 pounds.\nButter. ... 1",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
