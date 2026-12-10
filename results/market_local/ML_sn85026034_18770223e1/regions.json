@@ -1,0 +1,121 @@
+{
+ "issue": "ML_sn85026034_18770223e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9407,
+   "ocr_real_words": 0.852,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.84,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774996:1877022301:0264"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10036,
+   "ocr_real_words": 0.79,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.77,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774996:1877022301:0265"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8472,
+   "ocr_real_words": 0.856,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.854,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774996:1877022301:0266"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7496,
+   "ocr_real_words": 0.768,
+   "ocr_clean": 0.911,
+   "ocr_digits": 0.094,
+   "ocr_q": 0.714,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774996:1877022301:0267"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026034_18770223_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.016,
+    0.44,
+    0.146,
+    0.604
+   ],
+   "ocr_hint": "Local Produce Market.\nFINDLAY. O. Feb. 22, 1877.\nChickens. 7 cents\nTurkeys, 910 cents\nDucks, 8 cents\nEgirs, 12 cents.\nButter, 14ai6 cents.\nHides, green, 516 cen",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026034_18770223_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.03,
+    0.688,
+    0.145,
+    0.821
+   ],
+   "ocr_hint": "so no quotations. Hogs Receipts for\nto-day (M0 head, making a total for the\nweek of 16:135 head, against 14410 head\nlast week; Yorkers 15 50&5 9(1; Philadel Phi",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00509,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

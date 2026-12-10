@@ -1,0 +1,123 @@
+{
+ "issue": "ML_sn83045789_18840930e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 2431,
+   "ocr_real_words": 0.941,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.046,
+   "ocr_q": 0.945,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn83045789:00237281913:1884093001:0454"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5008,
+   "ocr_real_words": 0.842,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.823,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn83045789:00237281913:1884093001:0455"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2459,
+   "ocr_real_words": 0.896,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.877,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn83045789:00237281913:1884093001:0456"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7328,
+   "ocr_real_words": 0.887,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.882,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn83045789:00237281913:1884093001:0457"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83045789_18840930_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.554,
+    0.601,
+    0.672,
+    0.714
+   ],
+   "ocr_hint": "Oats Market a fraction firmer ; 25i8I3)'c\ncash ; 2J?c October ; 26fess,','c November )\nri'.c JIa7\n1Ucii-t Flour, O.OiO barrels ; wheat, 72.0(70\nbnshels; corn, 3",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83045789_18840930_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.556,
+    0.21,
+    0.674,
+    0.462
+   ],
+   "ocr_hint": "Cheese , .- 17\nChickens, per It) 6\nChickens, per dozen. J.0O.M each, S3\n8. C. Haras , .... 15\nS. C. Bk. Bacon . . ... 11\nBacon sides .. ... 11\nD. S. Sides ... 1",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   1
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.0064,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

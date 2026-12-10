@@ -1,0 +1,143 @@
+{
+ "issue": "ML_sn84027186_18740911e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 14770,
+   "ocr_real_words": 0.639,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.638,
+   "ocr_q": 0.629,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84027186:00279528906:1874091101:0290"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10690,
+   "ocr_real_words": 0.835,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.38,
+   "ocr_q": 0.818,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84027186:00279528906:1874091101:0291"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 7112,
+   "ocr_real_words": 0.898,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.885,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84027186:00279528906:1874091101:0292"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10016,
+   "ocr_real_words": 0.761,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.54,
+   "ocr_q": 0.737,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84027186:00279528906:1874091101:0293"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 300,
+   "ocr_real_words": 0.865,
+   "ocr_clean": 0.93,
+   "ocr_digits": 0.063,
+   "ocr_q": 0.247,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84027186:00279528906:1874091101:0294"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2764,
+   "ocr_real_words": 0.841,
+   "ocr_clean": 0.931,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.8,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84027186:00279528906:1874091101:0295"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027186_18740911_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.131,
+    0.671,
+    0.251,
+    0.852
+   ],
+   "ocr_hint": "WHEAT $ .70\u00ae .7#\nCORN 30sM5\nOATS @.3S\nBARLEY 81.75\nRYU (ft.55\nTIMOTHY SEED \u00aes.00\nCLOVER SEED 5.5I$@6.00\nWOOL, LIVE STOCK, AND UIDES.\nWOOL-Fleece Washed 30\u00ae.40\nU",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00777,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

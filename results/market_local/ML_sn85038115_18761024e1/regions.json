@@ -1,0 +1,131 @@
+{
+ "issue": "ML_sn85038115_18761024e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7590,
+   "ocr_real_words": 0.826,
+   "ocr_clean": 0.93,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.785,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027418:1876102401:0037"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 7,
+   "ocr_words": 8650,
+   "ocr_real_words": 0.862,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.84,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027418:1876102401:0038"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7840,
+   "ocr_real_words": 0.813,
+   "ocr_clean": 0.946,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.785,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027418:1876102401:0040"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5827,
+   "ocr_real_words": 0.659,
+   "ocr_clean": 0.86,
+   "ocr_digits": 0.063,
+   "ocr_q": 0.579,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027418:1876102401:0041"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18761024_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.716,
+    0.155,
+    0.84,
+    0.27
+   ],
+   "ocr_hint": "WOODSFIELD PRODUCK MARKET\nOOBBICTIO VBIKLT T H0r?FLIR. ,'\n..\".. . Monoat. October. 21.1876.\nWheat' per boihel. 1 25\nFlour per barrel... ......'; 7,00\nFlour per ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18761024_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.717,
+    0.291,
+    0.842,
+    0.675
+   ],
+   "ocr_hint": "Hay, per ton... Sl2\nHogs, fat, oa foot... .MMtt4jt a.V O\nHides (green) pet pound.\nLard ..V' . .... 12\nOats li HN,i.uii)u.iiMr 33\nOnions pei bttshel..'.;........",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18761024_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.718,
+    0.7,
+    0.842,
+    0.88
+   ],
+   "ocr_hint": "il - tinieeoag Xivo Stobk. Market;-.'\nCattle; arrivals 130 24c\nHogs,; , . - 140 - . 5A6c\nCows, A M .' . 6:3545 00 , Baltimora IJve Btook Market, .\nOffice Maetla",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0037,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
