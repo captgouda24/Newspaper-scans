@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn87075213_18960108e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4858,
+   "ocr_real_words": 0.873,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.067,
+   "ocr_q": 0.851,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_charlie_ver01:data:sn87075213:00237283806:1896010801:0034"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3648,
+   "ocr_real_words": 0.888,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.891,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_charlie_ver01:data:sn87075213:00237283806:1896010801:0035"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2955,
+   "ocr_real_words": 0.904,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.906,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_charlie_ver01:data:sn87075213:00237283806:1896010801:0036"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4661,
+   "ocr_real_words": 0.768,
+   "ocr_clean": 0.935,
+   "ocr_digits": 0.154,
+   "ocr_q": 0.733,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_charlie_ver01:data:sn87075213:00237283806:1896010801:0037"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87075213_18960108_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.464,
+    0.766,
+    0.62,
+    0.871
+   ],
+   "ocr_hint": "Cattle Good, ti CO 4 70, good butchers,\n83 604 00.\nHoas Philadelphia, f4 21&4 30; Yorkers and\npigs, H15it4.'o. heavy hogs, JI00B4.I5.\nMIEEP-Kxtra sheep, t-150 3",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "page_id": "sn87075213_18960108_e1_s01",
+    "box": [
+     0.495,
+     0.514,
+     0.615,
+     0.609
+    ],
+    "ocr_hint": "THE MARKETS.\nCincinnati, Jan. 7.",
+    "distant_cities": [
+     "cincinnati"
+    ]
+   }
+  ]
+ }
+}
