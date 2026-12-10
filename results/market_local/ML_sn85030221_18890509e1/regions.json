@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn85030221_18890509e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 10542,
+   "ocr_real_words": 0.907,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.91,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030221:00212473029:1889050901:0496"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8555,
+   "ocr_real_words": 0.924,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.932,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030221:00212473029:1889050901:0497"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9344,
+   "ocr_real_words": 0.901,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.901,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030221:00212473029:1889050901:0498"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6753,
+   "ocr_real_words": 0.908,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.915,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030221:00212473029:1889050901:0499"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85030221_18890509_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.646,
+    0.678,
+    0.765,
+    0.836
+   ],
+   "ocr_hint": "ftm Brvrr Bran. 65c: short. 80c. oil\nmeal, 11 35; corn chop, 65c; hay, baled UUc, per\nvan, ei.w.\nOats 2Sc;\nCorn 26c ; in wagon 30c, white Sic.\n25c : eggs, 12Hc ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

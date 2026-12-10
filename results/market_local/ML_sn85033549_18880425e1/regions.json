@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85033549_18880425e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4790,
+   "ocr_real_words": 0.861,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.084,
+   "ocr_q": 0.851,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_flint_ver01:data:sn85033549:0029602398A:1888042501:0562"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 5273,
+   "ocr_real_words": 0.84,
+   "ocr_clean": 0.972,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.834,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_flint_ver01:data:sn85033549:0029602398A:1888042501:0563"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4941,
+   "ocr_real_words": 0.924,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.935,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_flint_ver01:data:sn85033549:0029602398A:1888042501:0564"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6295,
+   "ocr_real_words": 0.853,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.844,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_flint_ver01:data:sn85033549:0029602398A:1888042501:0565"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85033549_18880425_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.603,
+    0.333,
+    0.733,
+    0.535
+   ],
+   "ocr_hint": "Apples, f.'J.OO to 3.75 per barrel.\nUutter, 13 to 20 per pound.\nDressed chickens, 11c to 12c per pouud.\nDressed turkeys, 13c to 14c per pound.\nEggs, 13 to 13J c",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85033549_18880425_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.798,
+    0.154,
+    0.949,
+    0.243
+   ],
+   "ocr_hint": "NEWMARKETS.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

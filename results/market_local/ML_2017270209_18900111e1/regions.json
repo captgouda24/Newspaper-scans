@@ -1,0 +1,124 @@
+{
+ "issue": "ML_2017270209_18900111e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7194,
+   "ocr_real_words": 0.918,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.081,
+   "ocr_q": 0.918,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_jackinthepulpit_ver01:data:2017270209:00279527756:1890011101:0118"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7876,
+   "ocr_real_words": 0.966,
+   "ocr_clean": 0.996,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.983,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_jackinthepulpit_ver01:data:2017270209:00279527756:1890011101:0119"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5775,
+   "ocr_real_words": 0.931,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.933,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_jackinthepulpit_ver01:data:2017270209:00279527756:1890011101:0120"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6659,
+   "ocr_real_words": 0.937,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.006,
+   "ocr_q": 0.95,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_jackinthepulpit_ver01:data:2017270209:00279527756:1890011101:0121"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "2017270209_18900111_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.816,
+    0.784,
+    0.961,
+    1
+   ],
+   "ocr_hint": "CATTLE Butchers' steers.... $2 00 a 3 00\nCows 1 50 a 1 75\nHOGS Fat 8 00 a 3 25\nHackers 3 00a3 25\nSHEEP 3 00 a 3 05\nWHEAT No. 2 spring 63 a C5\nOATS N. 2 12 a IS\n",
+   "distant_hint": false
+  },
+  {
+   "page_id": "2017270209_18900111_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.817,
+    0.3,
+    0.961,
+    0.437
+   ],
+   "ocr_hint": "Produce markets have been dull. Wheat\nhas risen 4 cent, with pules of 8,(M),tHX\nbushels, ana oats .8 mucb, but corn ha\ndecllaeu three-eicrhts, with sales cf nea",
+   "distant_hint": false
+  },
+  {
+   "page_id": "2017270209_18900111_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.542,
+    0.2,
+    0.685,
+    0.435
+   ],
+   "ocr_hint": "LIVE STOCK\nuoinmissionHercliants\nCattle, Hogs, Sheep\nCASH ADVANCES OX CONSIGN\n.ROOM 34, ExcnANOE Building,\nUnion Stock Yards; Soura Omaha.\nReferences; Ask your ",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
