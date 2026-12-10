@@ -1,0 +1,175 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_2019270503_18930126e1",
+ "pages_checked": [
+  1
+ ],
+ "reports": [
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.02,
+    0.41,
+    0.15,
+    0.65
+   ],
+   "distant": false,
+   "heading": "MARKEDS-TIDENDE.",
+   "market_place": "Dannebrog",
+   "date_text": "Chicago, d. 23. Januar; Omaha, d. 23. Januar; Dannebrog, d. 25. Januar",
+   "source_text": "Fra de paalideligste og bedste Kilder.",
+   "note": "Contains three sub-reports; Chicago and Omaha are distant exchanges but included within one block; Dannebrog section is local.",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Hvede",
+     "grade_text": null,
+     "price_text": "50 Cts.",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Majs",
+     "grade_text": null,
+     "price_text": "25 Cts.",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Havre",
+     "grade_text": null,
+     "price_text": "24 Cts.",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Rug",
+     "grade_text": null,
+     "price_text": "35",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Byg",
+     "grade_text": null,
+     "price_text": "30@40 Cts.",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Svin",
+     "grade_text": null,
+     "price_text": "$6.50@6.75",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Æg",
+     "grade_text": null,
+     "price_text": "18 Cts.",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Smør",
+     "grade_text": null,
+     "price_text": "16 Cts.",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Smør",
+     "grade_text": "Prima Rulleer",
+     "price_text": "18 Cts.",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Dannebrog",
+    "state": "NE",
+    "lat": 41.214337,
+    "lon": -98.45145,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.02,
+    0.41,
+    0.15,
+    0.54
+   ],
+   "distant": true,
+   "heading": "Chicago, d. 23. Januar",
+   "market_place": "Chicago",
+   "date_text": "d. 23. Januar",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 560.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.02,
+    0.54,
+    0.15,
+    0.58
+   ],
+   "distant": true,
+   "heading": "Omaha, d. 23. Januar",
+   "market_place": "Omaha",
+   "date_text": "d. 23. Januar",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Omaha",
+    "state": "NE",
+    "lat": 41.2586096,
+    "lon": -95.937792,
+    "miles": 130.6,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "The Dannebrog local list is at the foot of the block. The Dannebrog list is printed at the left edge, with line starts slightly cut off; \"Smør Prima Rulleer\" read as \"Prima Smør ... Bund-Ruller 18 Cts.\" The first R line's bbox covers the whole block with the Dannebrog rows; Chicago and Omaha noted separately as wire reports."
+}
