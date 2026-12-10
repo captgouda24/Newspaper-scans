@@ -1,0 +1,119 @@
+{
+ "issue": "ML_sn84028194_18790125e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12746,
+   "ocr_real_words": 0.876,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.857,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:00296029002:1879012501:0260"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10477,
+   "ocr_real_words": 0.841,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.822,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:00296029002:1879012501:0261"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 12228,
+   "ocr_real_words": 0.862,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.859,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:00296029002:1879012501:0262"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 13262,
+   "ocr_real_words": 0.878,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.871,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:00296029002:1879012501:0263"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028194_18790125_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.738,
+    0.329,
+    0.855,
+    0.539
+   ],
+   "ocr_hint": "XAX White Wheat 5 60\nttye see\nGraham Flour per obi....... 5 to\nBuckwheat Flour 5 00 6 50\nCorn Meal, per cwt 1 00\nShorts per cwt.- so\nChop Feed per ewt i 1 0\nsal",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028194_18790125_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.741,
+    0.766,
+    0.855,
+    0.871
+   ],
+   "ocr_hint": "Ducks, live weight 1H\ndressed 8 9\nTurkeys, live weight 8\naressea tii 9\nGeese, each (? 60\n\" dressed\nFE 1TEEBS\nGeese, nrst quality perls..... 66 A 55",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00416,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

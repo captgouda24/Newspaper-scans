@@ -1,0 +1,142 @@
+{
+ "issue": "ML_sn87076843_18800611e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2224,
+   "ocr_real_words": 0.904,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.905,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1880061101:1086"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2806,
+   "ocr_real_words": 0.896,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.904,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1880061101:1087"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8662,
+   "ocr_real_words": 0.71,
+   "ocr_clean": 0.946,
+   "ocr_digits": 0.055,
+   "ocr_q": 0.686,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1880061101:1088"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 4401,
+   "ocr_real_words": 0.755,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.266,
+   "ocr_q": 0.739,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1880061101:1089"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18800611_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.468,
+    0.727,
+    0.602,
+    0.871
+   ],
+   "ocr_hint": "PERRYSBURG MARKETS.\nCORRECTED BY KINGSBURY & WILSON.\nPERRYBURG, O., June 11 1880.\nWhsst .11 10 Rirss\nCnrn V lnD Iba ...53u Flour fbl-tft tn\ndn alisllsd. 87!$o O",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn87076843_18800611_e1_s04",
+    "box": [
+     0.621,
+     0.475,
+     0.755,
+     0.734
+    ],
+    "ocr_hint": "THE MARKETS.\nNEW YORK, June 8, 1880.\nFLOt'R Extra Ohio $ 4 75 $ 8 2S\nWHEAT Hed v inter No. a 1 !'j'D 1 30\nNo. 1 Whito 1 2M f 1\ncorn'-vo. s M';a 54 j\nOATS Mixed ",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00708,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

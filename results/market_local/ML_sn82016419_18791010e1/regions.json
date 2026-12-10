@@ -1,0 +1,147 @@
+{
+ "issue": "ML_sn82016419_18791010e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11917,
+   "ocr_real_words": 0.881,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.876,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472992:1879101001:0166"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9464,
+   "ocr_real_words": 0.917,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.923,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472992:1879101001:0167"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 7,
+   "ocr_words": 9711,
+   "ocr_real_words": 0.87,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.854,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472992:1879101001:0168"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5832,
+   "ocr_real_words": 0.871,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.855,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472992:1879101001:0169"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn82016419_18791010_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.639,
+    0.236,
+    0.752,
+    0.332
+   ],
+   "ocr_hint": "Market Quotations.\nKM PORIA MARKKTS.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn82016419_18791010_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.641,
+    0.613,
+    0.854,
+    0.99
+   ],
+   "ocr_hint": "Cattle Kxnort steers, $4 .0 a 4 Oil; lair to\ngood steers, $3 00 a 4 75: do. cow and heifcr.\n$2 00 a 3 00; feeding steers, 3 00 a 3 20; grass\nTexan s, 2 x 3 16; ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn82016419_18791010_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.641,
+    0.505,
+    0.73,
+    0.602
+   ],
+   "ocr_hint": "Fat steers, per lb 3to3t4\nFat cows, \" 2u2'4\nFat hotfs. Z',to.i\nFat sheep, \" St3\nCalves, per head 4-u-jIO\nFrelt luileh cows, \" . 'iJ.\"uo:!5",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn82016419_18791010_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.834,
+    0.289,
+    0.949,
+    0.382
+   ],
+   "ocr_hint": "Country Produce taken in Kxcliiuige for\nCommercial St., nearly Opposite P. 0.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 2,
+  "regions_added": 0,
+  "cost_usd": 0.00675,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

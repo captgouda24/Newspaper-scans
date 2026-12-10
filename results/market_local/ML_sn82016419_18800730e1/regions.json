@@ -1,0 +1,123 @@
+{
+ "issue": "ML_sn82016419_18800730e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12913,
+   "ocr_real_words": 0.899,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.902,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472992:1880073001:0347"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 12773,
+   "ocr_real_words": 0.84,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.058,
+   "ocr_q": 0.822,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472992:1880073001:0348"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 12796,
+   "ocr_real_words": 0.863,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.85,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472992:1880073001:0349"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11787,
+   "ocr_real_words": 0.901,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.903,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472992:1880073001:0350"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn82016419_18800730_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.773,
+    0.7,
+    0.88,
+    0.831
+   ],
+   "ocr_hint": "FOREIGN MARKETS.\nWall Stmt.\ntJovcrnnient Bomlc Quiet ami linn.\nUailro:ul Homls Irregular.\nM.aU Securities Dull.\nMom;y per cllt . closing nt\nPrune Mercantile Paj",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn82016419_18800730_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.773,
+    0.363,
+    0.88,
+    0.497
+   ],
+   "ocr_hint": "Market Quotations.\nEMPORIA MARKETS.\nAUT1CI-KS. SALIC. HKTill..\nraln. per buhtl.\nWheat. No. S 1 Oi\nWheat, No . 3 70\nWliiKU, N'.. 4, (ill\nWln-al. roji-clol.. . '\n",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00633,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

@@ -1,0 +1,127 @@
+{
+ "issue": "ML_sn85038158_18780530e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 9034,
+   "ocr_real_words": 0.903,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.904,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283600:1878053001:0261"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8871,
+   "ocr_real_words": 0.859,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.843,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283600:1878053001:0262"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 8248,
+   "ocr_real_words": 0.905,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.899,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283600:1878053001:0263"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9325,
+   "ocr_real_words": 0.873,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.862,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283600:1878053001:0264"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18780530_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.347,
+    0.827,
+    0.465,
+    1
+   ],
+   "ocr_hint": "Horses, value, $23,719 $27,058\nCattle, \" 15,051 18,380\nMules \" 3,235 4,250\nSheep, \" 1,681 1,787\nHogs, 7,269 9,190 Decrease in 1878, $ 3,013\nThe following are th",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038158_18780530_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.851,
+    0.661,
+    0.981,
+    0.807
+   ],
+   "ocr_hint": "n.lr are navini? the fihowinij prices for toe\nvarious articles uanjeu .\nWheat, Red, bushel , 1 Cla 1 i-S\nCorn, . 3-a 4'\nOats,.\nTimothy Seed, bushel a 1\nF!m Seed",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 2,
+  "regions_added": 0,
+  "cost_usd": 0.00624,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
