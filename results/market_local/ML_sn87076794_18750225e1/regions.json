@@ -1,0 +1,157 @@
+{
+ "issue": "ML_sn87076794_18750225e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 12041,
+   "ocr_real_words": 0.829,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.812,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775137:1875022501:0387"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 6,
+   "ocr_words": 9976,
+   "ocr_real_words": 0.855,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.061,
+   "ocr_q": 0.842,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775137:1875022501:0388"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 10817,
+   "ocr_real_words": 0.917,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.924,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775137:1875022501:0389"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076794_18750225_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.785,
+    0.408,
+    0.894,
+    0.498
+   ],
+   "ocr_hint": "GENERAL PRODUCE.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076794_18750225_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.38,
+    0.609,
+    0.496,
+    0.892
+   ],
+   "ocr_hint": "CORRECTED WEEKLY BY BUSINESS MEN.\nApples, dried, per I ,\napplet, green . 50J75\nBkeswax 25\nB0TTKR 2Cft25\nCorn Mial, per lb. 2\ncoos, per aos . .2S\nFkathsrs, live ",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn87076794_18750225_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.662,
+    0.833,
+    0.771,
+    0.928
+   ],
+   "ocr_hint": "Country Produce,\nSalt, Fish, Bacon,",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076794_18750225_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.302,
+    0.902,
+    0.417,
+    1
+   ],
+   "ocr_hint": "MARKETS.\nButter, 20c ; Eggs, 25c ; Tallow,\n6c. ; Lard, 10c. ; Dried JApples,\"6c. ;\nTurkeys, 9c ; Chickens, 7c ; Ducks,\n9o. ; Geese, 5c. ; Wheat, 95c ; Corn\n50c ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076794_18750225_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.397,
+    0.224,
+    0.512,
+    0.376
+   ],
+   "ocr_hint": "MARKETS.\nButter, 22 ; eggs, 22 ; driel apples,\n7 ; lard, 10 ; sugar, 9 to 12 ; rice, 10 ;\ncoffee, 23 ; tea, 50 to 1.40 ; muslins,\n8 to 14 ; prints, 8 to 10 ; ha",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn87076794_18750225_e1_s02",
+    "box": [
+     0.38,
+     0.882,
+     0.496,
+     1
+    ],
+    "ocr_hint": "LIVE STOCK MARKETS.\nNaw York, Feb. 22-Cattle-RceipU VUO\nhead, making 7.60C for the wsek against 7.150\nsame timid hut week. Quality only fair and\ndemand moderate",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

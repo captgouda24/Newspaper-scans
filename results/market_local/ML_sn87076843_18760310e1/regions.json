@@ -1,0 +1,125 @@
+{
+ "issue": "ML_sn87076843_18760310e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5259,
+   "ocr_real_words": 0.952,
+   "ocr_clean": 0.996,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.968,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1876031001:0230"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3112,
+   "ocr_real_words": 0.93,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.943,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1876031001:0231"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3569,
+   "ocr_real_words": 0.92,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.921,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1876031001:0232"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3046,
+   "ocr_real_words": 0.936,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.947,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1876031001:0233"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18760310_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.017,
+    0.292,
+    0.148,
+    0.446
+   ],
+   "ocr_hint": "PERRYSBURG MARKETS.\nPERRYSBURG MARKETS. CORRECTED WEEKLY BY GILBERT BEACH.\nPERRYSBURG MARKETS. CORRECTED WEEKLY BY GILBERT BEACH. PERRYSBURG March 10, 1876.\nWhe",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "page_id": "sn87076843_18760310_e1_s01",
+    "box": [
+     0.026,
+     0.622,
+     0.17,
+     0.864
+    ],
+    "ocr_hint": "THE MARKETS.\nNEW YORK.\nMARCH 7, 1876.\nLira Stock. Beef Cattle 9.0018.S. Hog\nLive, $8.5008.75. Sheep Live, $5.26a\nam\nBmaDBTurr.. Flour Good to choice, tS.8flQ\n5.",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

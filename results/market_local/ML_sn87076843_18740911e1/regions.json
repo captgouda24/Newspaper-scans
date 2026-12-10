@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn87076843_18740911e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 2713,
+   "ocr_real_words": 0.912,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.923,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1874091101:0959"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5401,
+   "ocr_real_words": 0.962,
+   "ocr_clean": 0.997,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.98,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1874091101:0960"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 3783,
+   "ocr_real_words": 0.854,
+   "ocr_clean": 0.948,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.827,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1874091101:0961"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3542,
+   "ocr_real_words": 0.934,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.934,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1874091101:0962"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18740911_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.151,
+    0.799,
+    0.292,
+    0.978
+   ],
+   "ocr_hint": "THE MARKETS.\nSEPTEMBER 7, 1874\nNEW YORK.\nCotton. Middling upland, 17&1714C.\nLiva Stock. Beef Cattle $10.7541114.75. Hogs\nDressed, $8.75(9.(14. Sheep Live, $3.75",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn87076843_18740911_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.266,
+    0.092,
+    0.398,
+    0.391
+   ],
+   "ocr_hint": "19'4Hc; Western Factory, llHM9c. Pork-\nNew Mots, $'2.7943.n0. Lard irlBKc.J\nItBSADKTurrs. Flour White Winter Extra\n5.5U7.80; spring extra, $l.?55.. Wheat\nSpring",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn87076843_18740911_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.588,
+    0.83,
+    0.722,
+    0.986
+   ],
+   "ocr_hint": "PERRYSBURG MARKETS.\nCORRECTED WEEKLY BY GILBERT BEACH AND\nJAMES P. AVERILL.\nPERRYSBURG, September 11, 1874.\nWhest ... ..-90(41 0.V rionr Vaul.... 4\nCornli)Oft..",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

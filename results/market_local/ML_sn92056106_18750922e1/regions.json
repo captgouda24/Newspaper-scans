@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn92056106_18750922e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 13387,
+   "ocr_real_words": 0.763,
+   "ocr_clean": 0.934,
+   "ocr_digits": 0.325,
+   "ocr_q": 0.728,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_jigglypuff_ver01:data:sn92056106:0027952875A:1875092201:0804"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10298,
+   "ocr_real_words": 0.845,
+   "ocr_clean": 0.932,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.804,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_jigglypuff_ver01:data:sn92056106:0027952875A:1875092201:0805"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8121,
+   "ocr_real_words": 0.775,
+   "ocr_clean": 0.894,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.708,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_jigglypuff_ver01:data:sn92056106:0027952875A:1875092201:0806"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7836,
+   "ocr_real_words": 0.788,
+   "ocr_clean": 0.92,
+   "ocr_digits": 0.087,
+   "ocr_q": 0.741,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_jigglypuff_ver01:data:sn92056106:0027952875A:1875092201:0807"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn92056106_18750922_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.752,
+    0.106,
+    0.978,
+    0.248
+   ],
+   "ocr_hint": "Class 3:1, Grain and Seeds\u2014Best\nbushel of barley, 1) Schlageter. Chilli Chillicothe. -\ncothe. Chillicothe. Iowa, 1st prem Best half bu.\nclovor, E Randell, Ottnm",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn92056106_18750922_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.547,
+    0.212,
+    0.741,
+    0.354
+   ],
+   "ocr_hint": "quotations J0@S'J.\nTimothy seed $2.00($ 2 15.\nPotatoes 25Rl!0: onions 75c@$1.00\nHay is pleutitfil at ifO.ttOfi\"? 12.00 per\nton.\nButter, choice roll. eggs 15c pe",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn92056106_18750922_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.445,
+    0.688,
+    0.563,
+    0.783
+   ],
+   "ocr_hint": "Produce.\nV. 1. STODDAKD. 1. liKMlCK",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,125 @@
+{
+ "issue": "ML_sn87076843_18701111e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6288,
+   "ocr_real_words": 0.853,
+   "ocr_clean": 0.941,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.82,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1870111101:0144"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4251,
+   "ocr_real_words": 0.911,
+   "ocr_clean": 0.972,
+   "ocr_digits": 0.064,
+   "ocr_q": 0.905,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1870111101:0145"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4011,
+   "ocr_real_words": 0.939,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.945,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1870111101:0146"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9100,
+   "ocr_real_words": 0.82,
+   "ocr_clean": 0.941,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.789,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1870111101:0147"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18701111_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.473,
+    0.119,
+    0.599,
+    0.287
+   ],
+   "ocr_hint": "CusL paid for Grnin and Produce\nAugust 1, 1670.\nTONTOQ A NY MILL.\nThis Mill is now completed, and ready to do\nCUSTOM WORK.-,\nWith Promptness, and in a Satisfact",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "page_id": "sn87076843_18701111_e1_s01",
+    "box": [
+     0.817,
+     0.66,
+     0.974,
+     0.793
+    ],
+    "ocr_hint": "THE MARKETS.\nNEW YORK, Nov. 5, 1870.\nBEEF CATTLB -Fair toljriuie f 14.0Q 115.50\nHOCiS-IJve . t.li fe' 7.75 -\nl.reim..a......MMM.M v v w\nSHEEP .'..'i.'' 4.45 6ft",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

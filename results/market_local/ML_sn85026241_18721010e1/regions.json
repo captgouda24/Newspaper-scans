@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85026241_18721010e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8265,
+   "ocr_real_words": 0.829,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.807,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775423:1872101001:0300"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8897,
+   "ocr_real_words": 0.745,
+   "ocr_clean": 0.922,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.702,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775423:1872101001:0301"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8898,
+   "ocr_real_words": 0.802,
+   "ocr_clean": 0.94,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.77,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775423:1872101001:0302"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8323,
+   "ocr_real_words": 0.65,
+   "ocr_clean": 0.902,
+   "ocr_digits": 0.09,
+   "ocr_q": 0.599,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775423:1872101001:0304"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026241_18721010_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.486,
+    0,
+    0.619,
+    0.224
+   ],
+   "ocr_hint": "Pittsburgh Produce Market.\nFrom the Pittsburgh papers of Monday.\n' DRIED FRUIT. Peaches 798c; Apple ftcf S.\nt bbl, 19 60.\nNew M heat,tlv; Oata 44c; Corn, 6dO, R",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85026241_18721010_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.036,
+    0.729,
+    0.167,
+    0.822
+   ],
+   "ocr_hint": "Cbas R Green, pair brahma chickens, 1st pr 50c\nlaaaeHayucs black apauisb chickens 2nd pr26c\nKlisa Hoge, pair geese, nooomp.2nd prem 23c\nJohn Green, pair ducks, ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

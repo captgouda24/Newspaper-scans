@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn83035083_18711116e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8787,
+   "ocr_real_words": 0.903,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.898,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027169:1871111601:0184"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 7846,
+   "ocr_real_words": 0.89,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.054,
+   "ocr_q": 0.884,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027169:1871111601:0185"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8292,
+   "ocr_real_words": 0.911,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.915,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027169:1871111601:0186"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6303,
+   "ocr_real_words": 0.869,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.86,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027169:1871111601:0187"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83035083_18711116_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.07,
+    0.828,
+    0.194,
+    0.946
+   ],
+   "ocr_hint": "increase of 2,000,000 since I860. Wood\nland, 5,800,000 a decrease of 1,000, 1,000,-000. -\n000. 1,000,-000. Cash value of farms, $1,000,045, $1,000,045,-000 -\n00",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83035083_18711116_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.504,
+    0.486,
+    0.63,
+    0.652
+   ],
+   "ocr_hint": "Buyers pay the following prices :\nWheat 351 40\nBye . , 70\ncorn, 35c for ear, shelled 6S\nOats, . 35\nBarley 70\nBackwheat, per bushel.. 75 80\nFlonr 1 608 00\nBuckwh",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83035083_18711116_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.723,
+    0.053,
+    0.846,
+    0.187
+   ],
+   "ocr_hint": "Produce Price List:\nChoice Tub and Boll Butter.. ... ....eefft.\nFresh Eggs ...SSo doz.\nLimed ' ... .. .0c v \"\nChoice Table Lard ...wc n.\nRancid Lard (for cheese",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
