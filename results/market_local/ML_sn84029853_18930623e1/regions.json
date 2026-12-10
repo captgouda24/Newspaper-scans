@@ -1,0 +1,175 @@
+{
+ "issue": "ML_sn84029853_18930623e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4220,
+   "ocr_real_words": 0.915,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.915,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_cessna_ver01:data:sn84029853:0023728303A:1893062301:0297"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 6260,
+   "ocr_real_words": 0.946,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.093,
+   "ocr_q": 0.929,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_cessna_ver01:data:sn84029853:0023728303A:1893062301:0298"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7499,
+   "ocr_real_words": 0.964,
+   "ocr_clean": 0.995,
+   "ocr_digits": 0.005,
+   "ocr_q": 0.98,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_cessna_ver01:data:sn84029853:0023728303A:1893062301:0299"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4619,
+   "ocr_real_words": 0.908,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.909,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_cessna_ver01:data:sn84029853:0023728303A:1893062301:0300"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5738,
+   "ocr_real_words": 0.885,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.083,
+   "ocr_q": 0.868,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_cessna_ver01:data:sn84029853:0023728303A:1893062301:0301"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5643,
+   "ocr_real_words": 0.94,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.008,
+   "ocr_q": 0.951,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_cessna_ver01:data:sn84029853:0023728303A:1893062301:0302"
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4180,
+   "ocr_real_words": 0.901,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.896,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_cessna_ver01:data:sn84029853:0023728303A:1893062301:0303"
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4723,
+   "ocr_real_words": 0.887,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.884,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_cessna_ver01:data:sn84029853:0023728303A:1893062301:0304"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn84029853_18930623_e1_s02",
+    "box": [
+     0.776,
+     0.751,
+     0.935,
+     0.928
+    ],
+    "ocr_hint": "St. Locis. June 20. Receipts, wheat, 10.884\nbu; corn, 219,700 bu: oats. 8, ,500 hu; flour, 4,330\nbb-s. Shipments, wheat, 83,86) bu: corn, 106, 106,-934 -\n934 10",
+    "distant_cities": [
+     "st louis"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.01327,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
