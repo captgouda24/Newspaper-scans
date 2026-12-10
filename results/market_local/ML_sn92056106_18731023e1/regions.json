@@ -1,0 +1,118 @@
+{
+ "issue": "ML_sn92056106_18731023e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9947,
+   "ocr_real_words": 0.901,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.9,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_jigglypuff_ver01:data:sn92056106:0027952875A:1873102301:0399"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 8347,
+   "ocr_real_words": 0.802,
+   "ocr_clean": 0.93,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.762,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_jigglypuff_ver01:data:sn92056106:0027952875A:1873102301:0400"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10444,
+   "ocr_real_words": 0.739,
+   "ocr_clean": 0.875,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.661,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_jigglypuff_ver01:data:sn92056106:0027952875A:1873102301:0401"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7383,
+   "ocr_real_words": 0.703,
+   "ocr_clean": 0.892,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.64,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_jigglypuff_ver01:data:sn92056106:0027952875A:1873102301:0402"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn92056106_18731023_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.326,
+    0.433,
+    0.447,
+    0.532
+   ],
+   "ocr_hint": "VEAL HIDE3 u\nBE ANT3\u2014Navy 1.76\nCHICKENS, iter down........ 1.76@2.00\nPOTATOES 5O@66",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn92056106_18731023_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.567,
+    0.41,
+    0.768,
+    0.499
+   ],
+   "ocr_hint": "PRODUCE OF ALL KINDS WANTED.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn92056106_18731023_e1_s02",
+    "box": [
+     0.549,
+     0.651,
+     0.972,
+     0.931
+    ],
+    "ocr_hint": "WHEAT\u2014Quiet and firm No. 2 Chi Chicago -\ncago Chicago $1.85.\nCORN\u2014Firm steamer 58@69 sail\n59K 59KOATS\u2014Unchanged -\nOATS\u2014Unchanged 59KOATS\u2014Unchanged at 59)^\u00ae80.\nP",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,118 @@
+{
+ "issue": "ML_sn85034457_18720222e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7607,
+   "ocr_real_words": 0.957,
+   "ocr_clean": 0.997,
+   "ocr_digits": 0.007,
+   "ocr_q": 0.975,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn85034457:00280774832:1872022201:0162"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5510,
+   "ocr_real_words": 0.867,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.842,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn85034457:00280774832:1872022201:0163"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 7187,
+   "ocr_real_words": 0.842,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.832,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn85034457:00280774832:1872022201:0164"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 10072,
+   "ocr_real_words": 0.894,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.895,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn85034457:00280774832:1872022201:0165"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85034457_18720222_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.296,
+    0.653,
+    0.443,
+    0.85
+   ],
+   "ocr_hint": "wheat, do do 145\nCorn. do do 35\nClover Seed, do ... 6 21)\nButter, per lb. 20 in\nLard, per to ... 8 10 Chickens 5 ,1b (i-$3,00 prdoz. Turkeys. 75 & 1.00\nDucks $3",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85034457_18720222_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.571,
+    0.205,
+    0.665,
+    0.289
+   ],
+   "ocr_hint": "COUNTRY PRODUCE.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn85034457_18720222_e1_s04",
+    "box": [
+     0.55,
+     0.455,
+     0.695,
+     0.782
+    ],
+    "ocr_hint": "The Markets.\nNEW YORK.\nBeeves Prime ...8 12 a 13\nHogs- Live\nCotton Middling ... zz'i a\nFlour Extra Western-.....-..... - 7 30 a 760\nWheat No. 2 Spring..........",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn88077272_18800108e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9744,
+   "ocr_real_words": 0.934,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.946,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027248:1880010801:0014"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5122,
+   "ocr_real_words": 0.923,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.932,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027248:1880010801:0015"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5365,
+   "ocr_real_words": 0.353,
+   "ocr_clean": 0.825,
+   "ocr_digits": 0.06,
+   "ocr_q": 0.298,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027248:1880010801:0016"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 8722,
+   "ocr_real_words": 0.931,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.944,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027248:1880010801:0017"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88077272_18800108_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.288,
+    0.827,
+    0.418,
+    0.913
+   ],
+   "ocr_hint": "STOCK MARKETS.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn88077272_18800108_e1_s04",
+    "box": [
+     0.288,
+     0.622,
+     0.419,
+     0.858
+    ],
+    "ocr_hint": "CINCINNATI. Flour Winter family T. S6 20\n25; fancy, S05i7 00; patent S78; spring S6253\n$6 75; extra, 5 606 90; superfine, SO o to. tiye\nour. 85 ISfaS S6. Buckwh",
+    "distant_cities": [
+     "cincinnati"
+    ]
+   }
+  ]
+ }
+}
