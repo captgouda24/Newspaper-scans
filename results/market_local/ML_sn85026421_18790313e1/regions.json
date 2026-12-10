@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn85026421_18790313e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3608,
+   "ocr_real_words": 0.304,
+   "ocr_clean": 0.859,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.267,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1879031301:0397"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4381,
+   "ocr_real_words": 0.608,
+   "ocr_clean": 0.915,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.568,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1879031301:0398"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8086,
+   "ocr_real_words": 0.494,
+   "ocr_clean": 0.925,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.467,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1879031301:0399"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4887,
+   "ocr_real_words": 0.653,
+   "ocr_clean": 0.944,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.63,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1879031301:0400"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026421_18790313_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.603,
+    0.44,
+    0.728,
+    0.545
+   ],
+   "ocr_hint": "Fuse Vbuits Apples, fl 602(1 70 per bbL\nHops New crop eelling at 7&9 eta. per lb\nHat 1 9 004411 00 per ton.\nHides Green, &4Gc', eared, 77a '\nHOHZT 110130.\nPotat",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026421_18790313_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.375,
+    0.189,
+    0.503,
+    0.35
+   ],
+   "ocr_hint": "(Corrected, weakly.) '\nBaldwin, Mich., Mar. 13, 1870.\nFlour per bbl. ........... . 4fi0, 0660\nWheat per bushel .......... 70 80c\nfotatoea' \" wtoww\nlrkper lb....",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026421_18790313_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.706,
+    0.15,
+    0.913,
+    0.324
+   ],
+   "ocr_hint": "READY MARKETS! Baldwin S 12 10\n. GOOD SCHOOLS! ' SammttvtlU S 90 I 33 11 00 II 07\nMichigan Offers Greater Advan Ifarsey T as T 1.1\ntages to Intelligent Farmers ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

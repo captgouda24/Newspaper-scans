@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn85038115_18770522e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8007,
+   "ocr_real_words": 0.87,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.847,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027418:1877052201:0163"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8316,
+   "ocr_real_words": 0.886,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.875,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027418:1877052201:0164"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8555,
+   "ocr_real_words": 0.825,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.812,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027418:1877052201:0165"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7420,
+   "ocr_real_words": 0.824,
+   "ocr_clean": 0.938,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.79,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027418:1877052201:0166"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18770522_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.602,
+    0.04,
+    0.729,
+    0.44
+   ],
+   "ocr_hint": "WOODSFIELD PRODUCE MARKK.T\nCOBHECTID WiKIT BT OEOBSB XCTTERBR.\nWheat per budhel. .'..1 75\nFlour per barrel ....10 00\nFlour pet hundrod ...5,00\nBarley \" 65\nQacon",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

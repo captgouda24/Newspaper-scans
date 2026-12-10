@@ -1,0 +1,136 @@
+{
+ "issue": "ML_sn82016419_18770608e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9189,
+   "ocr_real_words": 0.882,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.879,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472980:1877060801:0126"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 8,
+   "ocr_words": 9936,
+   "ocr_real_words": 0.908,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.909,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472980:1877060801:0127"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 9066,
+   "ocr_real_words": 0.91,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.915,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472980:1877060801:0128"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4666,
+   "ocr_real_words": 0.816,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.796,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472980:1877060801:0129"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn82016419_18770608_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.752,
+    0.57,
+    0.869,
+    0.658
+   ],
+   "ocr_hint": "Country Produce!",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn82016419_18770608_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.732,
+    0.018,
+    0.855,
+    0.755
+   ],
+   "ocr_hint": "Wheat-No. S 150; No. 4 $140: rejected\nn 10 to 1 25.\nCorn SO to S3 cents.\nOats 20 to S7 cts. and very little coming in.\nIIay--$3 00 per ton.\nWood$3B0 to S4 for s",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn82016419_18770608_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.439,
+    0.52,
+    0.557,
+    0.653
+   ],
+   "ocr_hint": "$32.71; total, $10,830; cattle, 1,477; aver-\nage, $10.16; total, $15,003; mules, 31; av average, -\n$2.66; total,$1.201; wagons and carriages,\n94; average, $13.1",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn82016419_18770608_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.44,
+    0.293,
+    0.558,
+    0.441
+   ],
+   "ocr_hint": "05; total, $19,116; cattle, 3,332; average,\n$10.06; total, $36,129; mules, 42; average,\n$43; total, $1,805; sheep, 799; average,\n$1.84; total, $1,233; hogs, 785",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

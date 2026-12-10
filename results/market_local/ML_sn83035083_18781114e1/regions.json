@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn83035083_18781114e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7451,
+   "ocr_real_words": 0.905,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.903,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027194:1878111401:0314"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8340,
+   "ocr_real_words": 0.908,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.057,
+   "ocr_q": 0.903,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027194:1878111401:0315"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6975,
+   "ocr_real_words": 0.866,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.847,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027194:1878111401:0316"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7341,
+   "ocr_real_words": 0.824,
+   "ocr_clean": 0.925,
+   "ocr_digits": 0.066,
+   "ocr_q": 0.779,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027194:1878111401:0317"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83035083_18781114_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.625,
+    0.616,
+    0.752,
+    0.814
+   ],
+   "ocr_hint": "Til 2 MARKETS-\nAti.anti c Mills Fhu k and Ffld.\nFLOUR New Process, $1 OUpcr sack; A.\n$1 40: O. Iv., ft F0.\nFEED lirau. per 1(0 lbs. ; Middlings $1 ;\nChop, d ; C",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83035083_18781114_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.148,
+    0.416,
+    0.274,
+    0.505
+   ],
+   "ocr_hint": "Witu wheat at 85 cents a bushel,\ncorn and oats from 22 to 25 cents, and",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

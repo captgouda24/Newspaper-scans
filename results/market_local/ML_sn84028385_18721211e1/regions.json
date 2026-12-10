@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn84028385_18721211e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11406,
+   "ocr_real_words": 0.818,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.803,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn84028385:00237286856:1872121101:0305"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11327,
+   "ocr_real_words": 0.85,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.839,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn84028385:00237286856:1872121101:0306"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8404,
+   "ocr_real_words": 0.84,
+   "ocr_clean": 0.945,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.811,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn84028385:00237286856:1872121101:0307"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8697,
+   "ocr_real_words": 0.752,
+   "ocr_clean": 0.929,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.713,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn84028385:00237286856:1872121101:0308"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028385_18721211_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.655,
+    0.002,
+    0.772,
+    0.136
+   ],
+   "ocr_hint": "Ketall Price Current, Corrected Weekly.\nWaaass OHIO. Des. 10,; 173.\nWheat, White bu ll.TH 10\ndo Amber...\ndo No. 1 Red- 1.64\ndo No, S do\nBye, No. 1 ,\nuo z...\nCor",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

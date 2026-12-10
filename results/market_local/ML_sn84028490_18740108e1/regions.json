@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn84028490_18740108e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10300,
+   "ocr_real_words": 0.748,
+   "ocr_clean": 0.918,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.701,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_jaques_ver01:data:sn84028490:00280775010:1874010801:0322"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 10955,
+   "ocr_real_words": 0.801,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.783,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_jaques_ver01:data:sn84028490:00280775010:1874010801:0323"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10638,
+   "ocr_real_words": 0.663,
+   "ocr_clean": 0.923,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.625,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_jaques_ver01:data:sn84028490:00280775010:1874010801:0324"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10294,
+   "ocr_real_words": 0.575,
+   "ocr_clean": 0.855,
+   "ocr_digits": 0.071,
+   "ocr_q": 0.502,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_jaques_ver01:data:sn84028490:00280775010:1874010801:0325"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028490_18740108_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.646,
+    0.11,
+    0.765,
+    0.339
+   ],
+   "ocr_hint": "gradea. Trade alow; prices a ahade lower than\nlaat week : Extra 100 Ba fine wool 6 78 ; extra\n8e fine weel 83 60 ; prime 90 ts fine wool 86 86 ;\nprune 88 lbs fi",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

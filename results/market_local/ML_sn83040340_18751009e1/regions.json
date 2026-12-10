@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn83040340_18751009e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6698,
+   "ocr_real_words": 0.944,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.95,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_dole_ver01:data:sn83040340:00237283132:1875100901:0163"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1774,
+   "ocr_real_words": 0.945,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.951,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_dole_ver01:data:sn83040340:00237283132:1875100901:0164"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6066,
+   "ocr_real_words": 0.886,
+   "ocr_clean": 0.942,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.853,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_dole_ver01:data:sn83040340:00237283132:1875100901:0165"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9462,
+   "ocr_real_words": 0.768,
+   "ocr_clean": 0.927,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.727,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_dole_ver01:data:sn83040340:00237283132:1875100901:0166"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83040340_18751009_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.425,
+    0.515,
+    0.668,
+    0.664
+   ],
+   "ocr_hint": "Meat Markets CHICKERIK&, MTHU83EK M\nOn Madion A enne, we v ill keen a pood stiiilr,\nat Maier's old stand, or all kuils of Ifcson & Hamlin, L:ring &\nFRESH MEAT A",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83040340_18751009_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.201,
+    0.809,
+    0.394,
+    0.974
+   ],
+   "ocr_hint": "look for wheat quotations alcne when'\nthere is talk about the profitnof farming.\nSheen on a farm yield both wool and\nmutton. They multiply with great ra\npidity.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

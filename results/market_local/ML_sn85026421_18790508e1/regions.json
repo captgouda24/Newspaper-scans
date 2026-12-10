@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn85026421_18790508e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 1840,
+   "ocr_real_words": 0.872,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.86,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1879050801:0430"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4324,
+   "ocr_real_words": 0.434,
+   "ocr_clean": 0.94,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.416,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1879050801:0431"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 3609,
+   "ocr_real_words": 0.301,
+   "ocr_clean": 0.797,
+   "ocr_digits": 0.055,
+   "ocr_q": 0.245,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1879050801:0432"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6929,
+   "ocr_real_words": 0.736,
+   "ocr_clean": 0.914,
+   "ocr_digits": 0.051,
+   "ocr_q": 0.687,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1879050801:0433"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026421_18790508_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.261,
+    0.838,
+    0.388,
+    0.944
+   ],
+   "ocr_hint": "cherry and crab apples. Keeps2oxcrt.\na cow And nnultry. In 1878, had 2\nacres wheat, 1 lijre corn, 4 acres oats,\nI acre buckwheat, 1 aero potatoes (125\nbushels) ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026421_18790508_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.262,
+    0.352,
+    0.39,
+    0.458
+   ],
+   "ocr_hint": "shade. In 1878, had 3 acres wheat, 8\nucres corn, ! acre oats, 2 acres potatoes\n(loo busliels), i acre ueaus, 6 acres tim timothy -\nothy timothy aud 1 acre rutab",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026421_18790508_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.613,
+    0.743,
+    0.739,
+    0.935
+   ],
+   "ocr_hint": "PsxmsTOHa-Fork Mess $10 0910 50 Lard Lard-0Hl -\n0Hl Lard-0Hl Smoked Bams, 8C8fc; Shoul Shoulders, -\nders, Shoulders, 4Xft6et Bacon, 7Wo extra Mess\nBeef, 99 60(3",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
