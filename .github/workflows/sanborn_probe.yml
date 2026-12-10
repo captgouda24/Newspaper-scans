@@ -1,5 +1,5 @@
-# Temporary probe (branch claude/sanborn-probe only): can a GitHub runner read the loc.gov JSON API for the Sanborn
-# collection? Three requests, 6 s apart, honest User-Agent. Deleted with the branch.
+# Temporary probe (branch claude/sanborn-probe only): saves sample loc.gov JSON API responses for the Sanborn
+# collection (for parser tests). Requests 6 s apart, honest User-Agent. Deleted with the branch.
 name: sanborn_probe
 on:
   push:
@@ -13,17 +13,21 @@ jobs:
     steps:
       - run: |
           UA="newspaper-scans-research (Sanborn maps manifest, paced to LoC limits; github.com/captgouda24/Newspaper-scans)"
-          for u in "https://www.loc.gov/collections/sanborn-maps/?fo=json&c=2&fa=location_state:kansas&at=pagination,results" \
-                   "https://www.loc.gov/item/sanborn02829_001/?fo=json&at=item.rights,item.rights_advisory,resources" \
-                   "https://www.loc.gov/collections/sanborn-maps/about-this-collection/rights-and-access/?fo=json"; do
-            python3 - "$u" "$UA" <<'PY'
-          import sys, urllib.request, json
-          u, ua = sys.argv[1], sys.argv[2]
+          i=0
+          for u in "https://www.loc.gov/collections/sanborn-maps/?fo=json&c=3&fa=location_state:kansas|online-format:image" \
+                   "https://www.loc.gov/item/sanborn02881_004/?fo=json" \
+                   "https://www.loc.gov/collections/sanborn-maps/about-this-collection/rights-and-access/?fo=json&at=content" \
+                   "https://www.loc.gov/collections/sanborn-maps/?fo=json&c=1&fa=online-format:image&at=pagination,facets"; do
+            i=$((i+1))
+            python3 - "$u" "$UA" "r$i.json" <<'PY'
+          import sys, urllib.request
+          u, ua, out = sys.argv[1:4]
           try:
-              r = urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": ua}), timeout=60)
-              b = r.read(); print(r.status, r.headers.get("content-type"), len(b)); print(b[:6000].decode("utf-8", "replace"))
+              r = urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": ua}), timeout=90)
+              b = r.read(); print(r.status, len(b), u); open(out, "wb").write(b)
           except Exception as e:
-              print("ERR", e, getattr(e, "read", lambda: b"")()[:300])
+              print("ERR", e, u)
           PY
             sleep 6
           done
+          tar czf - r*.json | base64 -w0 > b64.txt; echo; echo "B64START"; cat b64.txt; echo; echo "B64END"
