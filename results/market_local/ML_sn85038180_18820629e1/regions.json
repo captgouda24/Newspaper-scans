@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85038180_18820629e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7133,
+   "ocr_real_words": 0.879,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.869,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_konscak_ver01:data:sn85038180:0029602904A:1882062901:0419"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 0,
+   "ocr_real_words": 0.0,
+   "ocr_clean": 0.0,
+   "ocr_digits": 0.0,
+   "ocr_q": 0.0,
+   "ocr_band": "no_ocr",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_konscak_ver01:data:sn85038180:0029602904A:1882062901:0420"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 5182,
+   "ocr_real_words": 0.802,
+   "ocr_clean": 0.942,
+   "ocr_digits": 0.057,
+   "ocr_q": 0.771,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_konscak_ver01:data:sn85038180:0029602904A:1882062901:0421"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8726,
+   "ocr_real_words": 0.784,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.759,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_konscak_ver01:data:sn85038180:0029602904A:1882062901:0422"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038180_18820629_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.832,
+    0.236,
+    0.9,
+    0.337
+   ],
+   "ocr_hint": "CODNTBY PRODUCE.\nCOUNTRY PRODUCE.\nCOUNTRY PBODUCE.\nCOUNTRY PBODUCE.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038180_18820629_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.822,
+    0.631,
+    0.948,
+    0.798
+   ],
+   "ocr_hint": "CORRECTED WEEKLY.\nApples, green, hush $1 oo mi M\nButter, tl 15 X\nBacon, hams, lb 18 Flour, 60 It sack 1 90 95\nMolasses, gal\nOnions, bush : 00 90\nPotatoes, bush\n",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "claude error (success): You've hit your 5-hour limit \u00b7 resets 6:30am (UTC)",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

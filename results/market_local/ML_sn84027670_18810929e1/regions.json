@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn84027670_18810929e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7208,
+   "ocr_real_words": 0.817,
+   "ocr_clean": 0.944,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.788,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_funston_ver01:data:sn84027670:00237283399:1881092901:0158"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6912,
+   "ocr_real_words": 0.814,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.005,
+   "ocr_q": 0.802,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_funston_ver01:data:sn84027670:00237283399:1881092901:0159"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 9006,
+   "ocr_real_words": 0.824,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.813,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_funston_ver01:data:sn84027670:00237283399:1881092901:0160"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5143,
+   "ocr_real_words": 0.833,
+   "ocr_clean": 0.943,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.802,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_funston_ver01:data:sn84027670:00237283399:1881092901:0161"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027670_18810929_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.379,
+    0.683,
+    0.507,
+    0.793
+   ],
+   "ocr_hint": "the following prices for grain : Wheat\nNo. 2, 11.10 S1.1S ;No. 3, 1 03 f 1.07;\nNo. 4, uicrjj!'.tte. corn,5.ro; Rye, (Oc\n90c. W. W. Bartlett reports hogs, Salina",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "claude error (success): You've hit your 5-hour limit \u00b7 resets 6:30am (UTC)",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

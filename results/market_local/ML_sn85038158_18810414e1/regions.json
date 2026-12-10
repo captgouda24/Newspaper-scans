@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn85038158_18810414e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7584,
+   "ocr_real_words": 0.858,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.831,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:0028077585A:1881041401:0411"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 10169,
+   "ocr_real_words": 0.813,
+   "ocr_clean": 0.933,
+   "ocr_digits": 0.06,
+   "ocr_q": 0.774,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:0028077585A:1881041401:0412"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10264,
+   "ocr_real_words": 0.932,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.942,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:0028077585A:1881041401:0413"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7702,
+   "ocr_real_words": 0.846,
+   "ocr_clean": 0.941,
+   "ocr_digits": 0.061,
+   "ocr_q": 0.813,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:0028077585A:1881041401:0414"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18810414_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.038,
+    0.475,
+    0.159,
+    0.919
+   ],
+   "ocr_hint": "Dresaed Chickens doz... 2 tOa 3 00\nXarkeTa,lb.HWH.4.ww....MWH.A.M.M fca 9\nLive T urkeys per lb ...... 6a 7\nHoney, ..... 15a 17\nBeeves, cwt, eroaa S 00a 4 00\nShe",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "claude error (success): You've hit your 5-hour limit \u00b7 resets 6:30am (UTC)",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

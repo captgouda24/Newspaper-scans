@@ -1,0 +1,126 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84027101_18810823e1_R",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.68,
+    0.46,
+    0.85,
+    0.54
+   ],
+   "distant": true,
+   "heading": "Chicago Marktbericht",
+   "market_place": "Chicago",
+   "date_text": "16. August",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 161.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.68,
+    0.54,
+    0.85,
+    0.61
+   ],
+   "distant": true,
+   "heading": "Milwaukee Marktbericht",
+   "market_place": "Milwaukee",
+   "date_text": "16. August",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Milwaukee",
+    "state": "WI",
+    "lat": 43.0389025,
+    "lon": -87.9064736,
+    "miles": 144.8,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.68,
+    0.61,
+    0.85,
+    0.68
+   ],
+   "distant": true,
+   "heading": "St. Louis Marktbericht",
+   "market_place": "St. Louis",
+   "date_text": "16. August",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Saint Louis",
+    "state": "MO",
+    "lat": 38.6272733,
+    "lon": -90.1978889,
+    "miles": 269.1,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.68,
+    0.68,
+    0.85,
+    0.76
+   ],
+   "distant": true,
+   "heading": "New-York Marktbericht",
+   "market_place": "New York",
+   "date_text": "16. August",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 868.1,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 8 has a Dubuque Wholesale Marktbericht (16 August 1881, bbox about 0.68 0.19 0.85 0.45). Its prices are too small to read at this scan resolution, so it is left out rather than guessing. Pages 1-7 have no market reports."
+}

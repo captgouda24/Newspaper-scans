@@ -1,0 +1,138 @@
+{
+ "issue": "ML_sn84028490_18830331e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7791,
+   "ocr_real_words": 0.908,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.921,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_jaques_ver01:data:sn84028490:00280774856:1883033101:0673"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5946,
+   "ocr_real_words": 0.845,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.829,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_jaques_ver01:data:sn84028490:00280774856:1883033101:0674"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7505,
+   "ocr_real_words": 0.863,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.123,
+   "ocr_q": 0.847,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_jaques_ver01:data:sn84028490:00280774856:1883033101:0675"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6980,
+   "ocr_real_words": 0.859,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.855,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_jaques_ver01:data:sn84028490:00280774856:1883033101:0676"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028490_18830331_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.673,
+    0.692,
+    0.819,
+    0.876
+   ],
+   "ocr_hint": "CANTON RETAIL MARKET.\nDEMOCRAT\nCANTON, OHIO, Mch. 28.\nThe following will be found correct quotations tills dai\nof tne retail price Ui consumers of tne articles ",
+   "distant_hint": false,
+   "source": "local_override"
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn84028490_18830331_e1_s04",
+    "box": [
+     0.671,
+     0.552,
+     0.821,
+     0.695
+    ],
+    "ocr_hint": "MARKETS.\nCOMMERCIAL MARKETS.\nNEW YORK, Mch. 27, 1883.\nBuperWwUtrn.lB 45)73 DO UnKrailtxl o'Jtfotie\n4uiinion. tt 75r?4 60 Mo i Di'Vi'llVC\nChoice 4 6llrt7 UO Nik ",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ],
+  "local_override": [
+   {
+    "page_seq": 4,
+    "box": [
+     0.673,
+     0.692,
+     0.819,
+     0.876
+    ],
+    "ocr_hint": "CANTON RETAIL MARKET.\nDEMOCRAT\nCANTON, OHIO, Mch. 28.\nThe following will be found correct quotations tills dai\nof tne retail price Ui consumers of tne articles "
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "claude error (success): You've hit your 5-hour limit \u00b7 resets 6:30am (UTC)",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

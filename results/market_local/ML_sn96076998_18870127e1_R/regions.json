@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn96076998_18870127e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4048,
+   "ocr_real_words": 0.881,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.865,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_douglas_ver01:data:sn96076998:00415669240:1887012701:0465"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6054,
+   "ocr_real_words": 0.848,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.122,
+   "ocr_q": 0.831,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_douglas_ver01:data:sn96076998:00415669240:1887012701:0466"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4622,
+   "ocr_real_words": 0.84,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.831,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_douglas_ver01:data:sn96076998:00415669240:1887012701:0467"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4602,
+   "ocr_real_words": 0.871,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.871,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_douglas_ver01:data:sn96076998:00415669240:1887012701:0468"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn96076998_18870127_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.298,
+    0.665,
+    0.439,
+    0.995
+   ],
+   "ocr_hint": "\"\"THE MARKETS.\nBxkveS 14.23 & S.73\nHoa 6.00 t B.25\nWheat No. 1 White W9 s .93 u\nNo. 3 lied .3 v$ .94\nCorn No. 2 47 a .48\nOats White 88 & .42\nPork Mess 12.50 el ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true,
+  "fail_reason": "claude error (success): You've hit your 5-hour limit \u00b7 resets 6:30am (UTC)",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

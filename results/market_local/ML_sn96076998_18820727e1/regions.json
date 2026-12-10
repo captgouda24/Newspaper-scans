@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn96076998_18820727e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1692,
+   "ocr_real_words": 0.914,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.911,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn96076998:00415669239:1882072701:0383"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2864,
+   "ocr_real_words": 0.789,
+   "ocr_clean": 0.938,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.756,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn96076998:00415669239:1882072701:0384"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 3768,
+   "ocr_real_words": 0.306,
+   "ocr_clean": 0.785,
+   "ocr_digits": 0.054,
+   "ocr_q": 0.246,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn96076998:00415669239:1882072701:0385"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3435,
+   "ocr_real_words": 0.66,
+   "ocr_clean": 0.894,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.603,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn96076998:00415669239:1882072701:0386"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn96076998_18820727_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.698,
+    0.112,
+    0.908,
+    0.44
+   ],
+   "ocr_hint": "Cows and Iluifurs. 3 00 (4 S 00\nMedium to Fair 0\nHoos 6 (O (4 8 60\nFlour Fiury White Winter Es. . . . t 75 (4 7 25.\nOool to Choice HprlUK Ex. t 60 (4 7 00\nWheat",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "claude error (success): You've hit your 5-hour limit \u00b7 resets 6:30am (UTC)",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

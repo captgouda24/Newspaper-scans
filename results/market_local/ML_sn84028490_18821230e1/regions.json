@@ -1,0 +1,150 @@
+{
+ "issue": "ML_sn84028490_18821230e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6975,
+   "ocr_real_words": 0.94,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.953,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_jaques_ver01:data:sn84028490:00280774856:1882123001:0566"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5333,
+   "ocr_real_words": 0.843,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.831,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_jaques_ver01:data:sn84028490:00280774856:1882123001:0567"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5521,
+   "ocr_real_words": 0.878,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.881,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_jaques_ver01:data:sn84028490:00280774856:1882123001:0568"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6302,
+   "ocr_real_words": 0.793,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.769,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_jaques_ver01:data:sn84028490:00280774856:1882123001:0569"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028490_18821230_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.42,
+    0.378,
+    0.557,
+    0.486
+   ],
+   "ocr_hint": "Produce received daily.\nTobacco & Cigars",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028490_18821230_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.411,
+    0.815,
+    0.577,
+    0.983
+   ],
+   "ocr_hint": "CANTON RETAIL MARKET.\nDEMOCRAT OFFICE,\nCANTON, OHIO, Dec. 29.\nof the retail price to consumer of the articles named:\nUTTZa, LAAD, AC\nAppleBnttnr, gal 1 OO CMem,",
+   "distant_hint": false,
+   "source": "local_override"
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn84028490_18821230_e1_s04",
+    "box": [
+     0.41,
+     0.674,
+     0.556,
+     0.814
+    ],
+    "ocr_hint": "MARKETS.\nCOMMERCIAL MARKETS.\nCOMMERCIAL MARKETS. NEW YORK, Dec. 29, 1882.\nrLODR DULL CORN LOWKB.\nSuper Western, 18 807 7S Ungraded r,Mftli,\nCommon. a HbOi 80 Na",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ],
+  "local_override": [
+   {
+    "page_seq": 4,
+    "box": [
+     0.411,
+     0.815,
+     0.577,
+     0.983
+    ],
+    "ocr_hint": "CANTON RETAIL MARKET.\nDEMOCRAT OFFICE,\nCANTON, OHIO, Dec. 29.\nof the retail price to consumer of the articles named:\nUTTZa, LAAD, AC\nAppleBnttnr, gal 1 OO CMem,"
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "claude error (success): You've hit your 5-hour limit \u00b7 resets 6:30am (UTC)",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

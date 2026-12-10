@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85030221_18820511e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10506,
+   "ocr_real_words": 0.903,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.909,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030221:00212473005:1882051101:0401"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 12933,
+   "ocr_real_words": 0.903,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.909,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030221:00212473005:1882051101:0402"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12820,
+   "ocr_real_words": 0.865,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.863,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030221:00212473005:1882051101:0403"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 12070,
+   "ocr_real_words": 0.866,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.059,
+   "ocr_q": 0.864,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030221:00212473005:1882051101:0404"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85030221_18820511_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.862,
+    0.563,
+    0.971,
+    0.707
+   ],
+   "ocr_hint": "Very Wheat-Very unaflled; No. 1 red. tl SI -(&1 31.' cakli;\nNo. S do, 1 lifi; No. do., II 1SX Corn -H\nigberbnt slow, TSJ&70S cash. Oata Higher.\ne!4&S7xe cash. P",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85030221_18820511_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.764,
+    0.833,
+    0.872,
+    0.934
+   ],
+   "ocr_hint": "COUNTRY PRODUCE\nBEST GOODS AT BOTTOM PRICES",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "claude error (success): You've hit your 5-hour limit \u00b7 resets 6:30am (UTC)",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

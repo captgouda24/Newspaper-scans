@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn96076998_18820608e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4915,
+   "ocr_real_words": 0.648,
+   "ocr_clean": 0.878,
+   "ocr_digits": 0.07,
+   "ocr_q": 0.581,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn96076998:00415669239:1882060801:0355"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8981,
+   "ocr_real_words": 0.83,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.812,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn96076998:00415669239:1882060801:0356"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3589,
+   "ocr_real_words": 0.29,
+   "ocr_clean": 0.814,
+   "ocr_digits": 0.055,
+   "ocr_q": 0.241,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn96076998:00415669239:1882060801:0357"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3845,
+   "ocr_real_words": 0.388,
+   "ocr_clean": 0.92,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.364,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn96076998:00415669239:1882060801:0358"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn96076998_18820608_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.57,
+    0.349,
+    0.84,
+    0.489
+   ],
+   "ocr_hint": "THE MARKETS.\nrtrttvis 17 fiO : 9 ro Stuinach ISUtcrs. I.adli-sof th mt dulicaie oonatltu oonatltu-tion -\nIloets , , , 7 tD 8 ! tion oonatltu-tion la-t fy to ita",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "claude error (success): You've hit your 5-hour limit \u00b7 resets 6:30am (UTC)",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
