@@ -1,0 +1,123 @@
+{
+ "issue": "ML_sn85038121_18760727e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5826,
+   "ocr_real_words": 0.911,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.913,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn85038121:00280775368:1876072701:0267"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 8009,
+   "ocr_real_words": 0.84,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.819,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn85038121:00280775368:1876072701:0268"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7368,
+   "ocr_real_words": 0.872,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.865,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn85038121:00280775368:1876072701:0269"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4585,
+   "ocr_real_words": 0.867,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.864,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn85038121:00280775368:1876072701:0270"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038121_18760727_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.599,
+    0.685,
+    0.74,
+    0.852
+   ],
+   "ocr_hint": "BUYING PRICES FOR COUNTRY PRODUCE.\nWheat, red, per bush., 0t)0 00\nCorn, ir40\nOats (a00\nFlaxseed 1 25\nFlour, cwt :i 00a 25 1 Gallipolis Prices Current.\nCorrected",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038121_18760727_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.0,
+    0.0,
+    0.56,
+    0.56
+   ],
+   "ocr_hint": "haiku screen: r1c1",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  3
+ ],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2,
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 1,
+  "cost_usd": 0.00372,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

@@ -1,0 +1,81 @@
+{
+ "issue": "ML_sn84027398_18741210e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6269,
+   "ocr_real_words": 0.689,
+   "ocr_clean": 0.869,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.612,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn84027398:00279528438:1874121001:0620"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4037,
+   "ocr_real_words": 0.626,
+   "ocr_clean": 0.885,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.566,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn84027398:00279528438:1874121001:0621"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027398_18741210_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.384,
+    0.453,
+    0.633,
+    0.692
+   ],
+   "ocr_hint": "WKVKLY MARKET RITIBW\nWheat. 05@$ 70\nCorn, 4H HO\nOats 42ffi 45\nBarley (new) 7.W1 00\nRye 68\nFibur, at retail,)ereaek ... $1 lOtf 165\nCs*ru nteaJ, ... 60 |\"rlny\nBa",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2
+  ],
+  "failed": [],
+  "local_pages": [
+   1
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00368,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

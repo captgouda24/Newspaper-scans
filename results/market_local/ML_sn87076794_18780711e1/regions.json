@@ -1,0 +1,136 @@
+{
+ "issue": "ML_sn87076794_18780711e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 14409,
+   "ocr_real_words": 0.818,
+   "ocr_clean": 0.934,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.781,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775149:1878071101:0483"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 11867,
+   "ocr_real_words": 0.837,
+   "ocr_clean": 0.93,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.795,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775149:1878071101:0484"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11510,
+   "ocr_real_words": 0.886,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.886,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775149:1878071101:0485"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8105,
+   "ocr_real_words": 0.808,
+   "ocr_clean": 0.94,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.775,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775149:1878071101:0486"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076794_18780711_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.578,
+    0.332,
+    0.689,
+    0.471
+   ],
+   "ocr_hint": "LIVESTOCK MARKETS.\nNew York, July S. reeves Receipts for\nto-day have been 3,0 head ; making s,!t\nhead for 7 days, agalUKt 8,210 head for the\nsame time Iait week",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn87076794_18780711_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.578,
+    0.18,
+    0.689,
+    0.308
+   ],
+   "ocr_hint": "COMMERCIAL. TIFFIN MARKETS.\nCORRECTED WEEKLY BY BUSINESS MEN.\nC1KA1N\nWheat Old cholce , ,K.V\n- New sk;\n\" No t\n\" No .1\nNo erade\n' A TH\nCony Hhelled.,\n\" turn\nRtb.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076794_18780711_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.44,
+    0.44,
+    1.0,
+    1.0
+   ],
+   "ocr_hint": "haiku screen: r2c2",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  3
+ ],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2,
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 1,
+  "cost_usd": 0.00397,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   6
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

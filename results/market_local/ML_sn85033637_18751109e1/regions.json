@@ -1,0 +1,120 @@
+{
+ "issue": "ML_sn85033637_18751109e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11035,
+   "ocr_real_words": 0.842,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.839,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85033637:00415668168:1875110901:0681"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8044,
+   "ocr_real_words": 0.847,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.837,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85033637:00415668168:1875110901:0682"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 10514,
+   "ocr_real_words": 0.725,
+   "ocr_clean": 0.921,
+   "ocr_digits": 0.093,
+   "ocr_q": 0.682,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85033637:00415668168:1875110901:0683"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7074,
+   "ocr_real_words": 0.741,
+   "ocr_clean": 0.936,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.709,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85033637:00415668168:1875110901:0684"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85033637_18751109_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.636,
+    0.002,
+    0.753,
+    0.235
+   ],
+   "ocr_hint": "(Wheat -No 1 white at laiw-c\nCora4tea'y( nixed at 03c 6 ba.\nOau at 37c\n. Barley l 03 ier central for Slate\nand western; Cauada, - J 03.\nKyo Ti73c. \" t ' ?\nBeans",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85033637_18751109_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.636,
+    0.333,
+    0.753,
+    0.443
+   ],
+   "ocr_hint": "Cheese western reaerve 12c; factory 12c.\nPoultry turkeys, dreed, IS c; chick chickens, -\nens, chickens, -(g UV-; ducks, do 0,9 11c; Reee, do, V tb,\n8(9c. . -\nSe",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00342,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3,
+   4,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

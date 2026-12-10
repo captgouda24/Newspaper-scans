@@ -1,0 +1,128 @@
+{
+ "issue": "ML_sn84028490_18740625e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9958,
+   "ocr_real_words": 0.852,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.834,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_jaques_ver01:data:sn84028490:00280775010:1874062501:0426"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8153,
+   "ocr_real_words": 0.827,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.808,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_jaques_ver01:data:sn84028490:00280775010:1874062501:0427"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 12958,
+   "ocr_real_words": 0.802,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.783,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_jaques_ver01:data:sn84028490:00280775010:1874062501:0428"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7556,
+   "ocr_real_words": 0.768,
+   "ocr_clean": 0.922,
+   "ocr_digits": 0.055,
+   "ocr_q": 0.723,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_jaques_ver01:data:sn84028490:00280775010:1874062501:0430"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028490_18740625_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.649,
+    0.681,
+    0.766,
+    0.855
+   ],
+   "ocr_hint": "Ducks per .. 14c\nTurkeys ISaltSc\nChickens ' 12c\nSEEDS, &c - -\nPrime Timothy per bushel .. $1 00\nPrime dover per bush.. . ..5 50a6 75 Grain Buyers on the streets",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028490_18740625_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.653,
+    0.911,
+    0.77,
+    1
+   ],
+   "ocr_hint": "Wool Markets.\nPrices are wlthou any alterations la quota quotations -\ntions quotations which are as follows : Fine fleece, 3a44e\nTubwashed 43a4&c ; Combing, oOo",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00665,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   13
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
