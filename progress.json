@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T04:13:10.376138+00:00",
+ "generated": "2026-12-10T04:18:36.858733+00:00",
  "issues": {
   "issues": 135,
   "pages": 586,
@@ -16,7 +16,7 @@
   "printed_pages_per_image": 2
  },
  "local_markets": {
-  "expected_left": 213538,
+  "expected_left": 213145,
   "expected_note": "sample left plus every decade's rest: nothing is skipped, decades with an empty sample are read last; 655 of 711 fully sampled paper-decades print local markets",
   "est_share_printing_local": 0.921,
   "screen_total": 24513,
@@ -30,21 +30,21 @@
   "skip_screen": {
    "min_score": 0.55,
    "issues_prepared_good": 129123,
-   "reads": 138,
-   "reads_without_local": 79,
-   "false_alarm_rate": 0.572,
-   "reads_any_decade": 15509,
-   "reads_any_decade_without_local": 2474,
-   "false_alarm_rate_any_decade": 0.16,
+   "reads": 139,
+   "reads_without_local": 80,
+   "false_alarm_rate": 0.576,
+   "reads_any_decade": 15649,
+   "reads_any_decade_without_local": 2478,
+   "false_alarm_rate_any_decade": 0.158,
    "warn_above": 0.35,
-   "warning": "skip-screen false alarms 57% of 138 reads > 35%: raise MARKET_SKIP_SCREEN_MIN",
+   "warning": "skip-screen false alarms 58% of 139 reads > 35%: raise MARKET_SKIP_SCREEN_MIN",
    "note": "reads: issues claimable only through their bulk score (task row skip_screen); without local = no local price rows. any_decade: every read issue scoring >= min_score, whatever its decade"
   },
   "issues_total": 300501,
   "issues_quarterly": 0,
-  "issues_done": 86963,
-  "issues_with_local": 30904,
-  "price_rows": 972065,
+  "issues_done": 87356,
+  "issues_with_local": 31227,
+  "price_rows": 986726,
   "papers_total": 2872,
   "papers_seen": 1256,
   "papers_with_local": 443
@@ -71,9 +71,9 @@
    "done": 30
   },
   "market_local": {
-   "open": 207072,
-   "in_progress": 8494,
-   "done": 97994
+   "open": 206878,
+   "in_progress": 8244,
+   "done": 98465
   },
   "market_tables": {
    "open": 0,
@@ -81,6 +81,6 @@
    "done": 119
   }
  },
- "tasks_done_24h": 41131,
+ "tasks_done_24h": 41398,
  "people_active_24h": 14
 }
