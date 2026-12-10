@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn85030821_18951227e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6012,
+   "ocr_real_words": 0.938,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.947,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030821:00212472888:1895122701:0248"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5526,
+   "ocr_real_words": 0.935,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.939,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030821:00212472888:1895122701:0249"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4271,
+   "ocr_real_words": 0.931,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.941,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030821:00212472888:1895122701:0250"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5984,
+   "ocr_real_words": 0.853,
+   "ocr_clean": 0.92,
+   "ocr_digits": 0.082,
+   "ocr_q": 0.801,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030821:00212472888:1895122701:0251"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85030821_18951227_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.076,
+    0.847,
+    0.145,
+    0.93
+   ],
+   "ocr_hint": "Produce Wanted.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn85030821_18951227_e1_s04",
+    "box": [
+     0.434,
+     0.026,
+     0.572,
+     0.188
+    ],
+    "ocr_hint": "grain exchanges in the country to-day, an ad adjournment -\nChicago's receipts to-day were K'5 cars of\nwheat, itd cars of corn and 2i2 cars cf oats.\nKansas City'",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ }
+}
