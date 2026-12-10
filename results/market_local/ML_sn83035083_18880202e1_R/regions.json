@@ -1,0 +1,109 @@
+{
+ "issue": "ML_sn83035083_18880202e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7419,
+   "ocr_real_words": 0.927,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.936,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296026839:1888020201:0249"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7441,
+   "ocr_real_words": 0.875,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.068,
+   "ocr_q": 0.871,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296026839:1888020201:0250"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6357,
+   "ocr_real_words": 0.901,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.902,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296026839:1888020201:0251"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7767,
+   "ocr_real_words": 0.873,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.859,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296026839:1888020201:0252"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83035083_18880202_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.16,
+    0.096,
+    0.284,
+    0.242
+   ],
+   "ocr_hint": "WHEAT \" 85c\nCORN, Ears , 25c\nOATS . Soo\nHAT, per ton $1012\nPOTATOES, per bo. 7lXS7?c\nAPPLES 75cl\nBUTTER, per lb 13c\nLARlr 8c\nEGGS, per do 18c\nCHICKENS, per lb..",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00513,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
