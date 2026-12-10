@@ -1,0 +1,125 @@
+{
+ "issue": "ML_sn95073194_18981109e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 13348,
+   "ocr_real_words": 0.834,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.83,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:0020653929A:1898110901:0066"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10450,
+   "ocr_real_words": 0.847,
+   "ocr_clean": 0.939,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.812,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:0020653929A:1898110901:0067"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 2525,
+   "ocr_real_words": 0.919,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.926,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:0020653929A:1898110901:0068"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4503,
+   "ocr_real_words": 0.839,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.813,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:0020653929A:1898110901:0069"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn95073194_18981109_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.034,
+    0.523,
+    0.167,
+    0.788
+   ],
+   "ocr_hint": "Wheat, V bushel.. 48f\nGora.old, shelled buBhel 220\nOnta-boaheL.... 2111\nRye- bushel 40\nHog- cwt 3 101 3 20\nPat cattle- cwt. . 3 75 4 50\nPbUtoes- bushel. 45\n'Bat",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn95073194_18981109_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.381,
+    0.559,
+    0.505,
+    0.716
+   ],
+   "ocr_hint": "bones in many local markets. There\nwas a time when the faithful old horse,\nat death, was hauled off to the swamp!\nNow his meat may be cut and ground\nand dried i",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00636,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   6,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
