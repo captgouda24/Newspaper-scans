@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn85026241_18810908e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7678,
+   "ocr_real_words": 0.903,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.901,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775265:1881090801:0295"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8798,
+   "ocr_real_words": 0.858,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.096,
+   "ocr_q": 0.844,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775265:1881090801:0296"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8551,
+   "ocr_real_words": 0.896,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.893,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775265:1881090801:0297"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7896,
+   "ocr_real_words": 0.76,
+   "ocr_clean": 0.937,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.727,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775265:1881090801:0298"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026241_18810908_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.494,
+    0.423,
+    0.627,
+    0.635
+   ],
+   "ocr_hint": "J. P. East Liberty Live Stock.\nSeit. 5 Cattle -Supply very light,\nwith no advance in prices; all sold.\nHogs Receipts 5.655 head. Philadel-\nphias 86 70a 7 100; Y",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

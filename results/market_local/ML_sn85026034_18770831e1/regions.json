@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn85026034_18770831e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9801,
+   "ocr_real_words": 0.887,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.876,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774996:1877083101:0375"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9719,
+   "ocr_real_words": 0.821,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.8,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774996:1877083101:0376"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 10042,
+   "ocr_real_words": 0.867,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.865,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774996:1877083101:0377"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8350,
+   "ocr_real_words": 0.827,
+   "ocr_clean": 0.929,
+   "ocr_digits": 0.054,
+   "ocr_q": 0.785,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774996:1877083101:0378"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026034_18770831_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.141,
+    0.868,
+    0.256,
+    0.995
+   ],
+   "ocr_hint": "COUNTRY PRODUCE.\nHaving unrivaled facilities for handling\nand shipping produce, it will be to the in\nterest of country merchants.hucksters.and\nall others, to Gi",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026034_18770831_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.565,
+    0.303,
+    0.681,
+    0.467
+   ],
+   "ocr_hint": "Produce. Give lue a call. lfiruS\nJHYSICIAS ASM 8URUKUS.\n.,0,11. .own or oount prora,li,\nI\nI\n'\nPHYSICIAN and SURGEON\nOFFICE-Ob Main Street, over Raker a\nRESIDENC",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026034_18770831_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.019,
+    0.201,
+    0.15,
+    0.342
+   ],
+   "ocr_hint": "Local Produce Market.\nFINDLAY, O., August 23, 1877.\nChicken. $3 30 per dor..\nEggs, 1011 cents.\nButer.8412cents.\nIl'ules, green, (Uj&Ki rente.\nHides, dry, 8 cent",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn84028271_18791113e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9186,
+   "ocr_real_words": 0.915,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.006,
+   "ocr_q": 0.925,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cousteau_ver02:data:sn84028271:00296027340:1879111301:0193"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6288,
+   "ocr_real_words": 0.865,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.855,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cousteau_ver02:data:sn84028271:00296027340:1879111301:0194"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 7706,
+   "ocr_real_words": 0.868,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.861,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cousteau_ver02:data:sn84028271:00296027340:1879111301:0196"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10252,
+   "ocr_real_words": 0.815,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.795,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cousteau_ver02:data:sn84028271:00296027340:1879111301:0197"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028271_18791113_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.596,
+    0.034,
+    0.723,
+    0.314
+   ],
+   "ocr_hint": "Grain, Flour and Feed.\nCOBRECTBD VIXILT BT H. B. HAaCLIK,\n\" sautae. Bran. ewt HO. V ton IS 00\nFLOUR Cora In ear, be..... ..50\nBt White, a aaea. 1 sl Oata, bn 40",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

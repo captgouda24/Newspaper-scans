@@ -1,0 +1,93 @@
+{
+ "issue": "ML_sn85033637_18790610e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3184,
+   "ocr_real_words": 0.365,
+   "ocr_clean": 0.891,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.332,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85033637:00415669197:1879061001:0405"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3332,
+   "ocr_real_words": 0.846,
+   "ocr_clean": 0.946,
+   "ocr_digits": 0.058,
+   "ocr_q": 0.817,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85033637:00415669197:1879061001:0406"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 3931,
+   "ocr_real_words": 0.788,
+   "ocr_clean": 0.921,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.741,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85033637:00415669197:1879061001:0407"
+  },
+  {
+   "page_seq": 4,
+   "ocr": false,
+   "note": "OCR unreadable: 'NoneType' object has no attribute 'group'",
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85033637:00415669197:1879061001:0408"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85033637_18790610_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.635,
+    0.36,
+    0.751,
+    0.581
+   ],
+   "ocr_hint": "Cattle Market more active; for export ana\nshipping. t.'2.Va5; feeders and sUnkera in\nbetter demand at rio goou rat outcn-\nrs scarce and steady, cows plenty, sel",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [
+  4
+ ],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

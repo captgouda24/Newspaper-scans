@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85026421_18830322e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3799,
+   "ocr_real_words": 0.859,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.853,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669227:1883032201:0211"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 3290,
+   "ocr_real_words": 0.361,
+   "ocr_clean": 0.844,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.311,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669227:1883032201:0212"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3271,
+   "ocr_real_words": 0.363,
+   "ocr_clean": 0.875,
+   "ocr_digits": 0.067,
+   "ocr_q": 0.325,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669227:1883032201:0213"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4022,
+   "ocr_real_words": 0.911,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.916,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669227:1883032201:0214"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026421_18830322_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.452,
+    0.733,
+    0.813,
+    0.907
+   ],
+   "ocr_hint": "Flour itr bul 0 00 -1\nWheat ver bushel KlifS. 1)0\nl'otatoes, 60 to liks WILL OAVE PRICE OF MACHINE IN ONE SEASON'S USE.\nHrtl\nPork per lb II ffa 12 A DESCRIPTIVE",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026421_18830322_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.277,
+    0.702,
+    0.407,
+    0.969
+   ],
+   "ocr_hint": "city brands, f 5.2H$t!. 60; winte wheat brands,\ncountry, to. 00: winter patents, $0.75 01 17.00;\nMinnesota brands, $G.25$3.50; Minnesota\npatents, 17.500 3. 50; ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
