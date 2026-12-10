@@ -1,0 +1,123 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84027183_18700127e1",
+ "pages_checked": [
+  1,
+  2,
+  4
+ ],
+ "reports": [
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.8,
+    0.69,
+    0.92,
+    0.73
+   ],
+   "distant": true,
+   "heading": "LATEST NEWS.",
+   "market_place": "Chicago",
+   "date_text": "day before yesterday",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 284.5,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.8,
+    0.73,
+    0.92,
+    0.76
+   ],
+   "distant": true,
+   "heading": "LATEST NEWS.",
+   "market_place": "St. Louis",
+   "date_text": "same day",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Saint Louis",
+    "state": "MO",
+    "lat": 38.6272733,
+    "lon": -90.1978889,
+    "miles": 241.6,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.57,
+    0.06,
+    0.7,
+    0.09
+   ],
+   "distant": false,
+   "heading": "BUTTER down to 20 cts.",
+   "market_place": "Knoxville",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Butter",
+     "grade_text": null,
+     "price_text": "20 cts.",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "eggs",
+     "grade_text": null,
+     "price_text": "15",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "lard",
+     "grade_text": null,
+     "price_text": "18",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Knoxville",
+    "state": "IA",
+    "lat": 41.320727,
+    "lon": -93.109494,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": null
+}

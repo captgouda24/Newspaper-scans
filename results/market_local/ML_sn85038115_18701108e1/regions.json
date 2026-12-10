@@ -1,0 +1,119 @@
+{
+ "issue": "ML_sn85038115_18701108e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9874,
+   "ocr_real_words": 0.84,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.137,
+   "ocr_q": 0.827,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027443:1870110801:0480"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 8096,
+   "ocr_real_words": 0.898,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.896,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027443:1870110801:0481"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7527,
+   "ocr_real_words": 0.763,
+   "ocr_clean": 0.941,
+   "ocr_digits": 0.051,
+   "ocr_q": 0.733,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027443:1870110801:0482"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6343,
+   "ocr_real_words": 0.755,
+   "ocr_clean": 0.912,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.703,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027443:1870110801:0483"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18701108_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.382,
+    0,
+    0.512,
+    0.226
+   ],
+   "ocr_hint": "COMMERCIAL.\nWOODSFIELD PRODUCK MABKET\nSaturday, November 5, 1870.\nWheat per budhel .120al 25\nmi - . i\njwour per oarrei..., 6,507,00\nFlour per hundred, 3,5004,00",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18701108_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.609,
+    0.669,
+    0.736,
+    0.759
+   ],
+   "ocr_hint": "Foreign Produce,",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 3,
+  "regions_added": 0,
+  "cost_usd": 0.00356,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
