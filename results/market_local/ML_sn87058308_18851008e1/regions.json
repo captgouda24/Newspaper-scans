@@ -1,0 +1,152 @@
+{
+ "issue": "ML_sn87058308_18851008e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10847,
+   "ocr_real_words": 0.928,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.934,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_ditto_ver02:data:sn87058308:00279529029:1885100801:0042"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 11653,
+   "ocr_real_words": 0.942,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.951,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_ditto_ver02:data:sn87058308:00279529029:1885100801:0043"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 11627,
+   "ocr_real_words": 0.932,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.942,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_ditto_ver02:data:sn87058308:00279529029:1885100801:0044"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7603,
+   "ocr_real_words": 0.933,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.935,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_ditto_ver02:data:sn87058308:00279529029:1885100801:0045"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9552,
+   "ocr_real_words": 0.903,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.907,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_ditto_ver02:data:sn87058308:00279529029:1885100801:0046"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87058308_18851008_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.429,
+    0.061,
+    0.669,
+    0.185
+   ],
+   "ocr_hint": "not Cannot report prices paid.\nMiss Lillie Cox has returned from NebragWr,\nao-ompauied by her sister. Mrs. Morgan.\nMisses Mary J. Dungau and Lonie Hamaker\nare v",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87058308_18851008_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.43,
+    0.061,
+    0.669,
+    0.185
+   ],
+   "ocr_hint": "not Cannot report prices paid.\nMiss Lillie Cox has returned from Nebraska,\nac< ompnuied by her sister. Mrs. Morgan-\nMisses Mary J. Dungsu and Louie Hamaker\nare ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87058308_18851008_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.508,
+    0.1,
+    0.692,
+    0.247
+   ],
+   "ocr_hint": "Lower quotations on Linseed OUR\nOil. 7wi_ JFreen & Bentley.\nTHE BEST LINE OF WINTER\nFOOT WEAR can be found at\nHAWKINS, WILSON A HAWK HAWKINS, -\nINS, HAWKINS, wh",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87058308_18851008_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.057,
+    0.336,
+    0.161,
+    0.466
+   ],
+   "ocr_hint": "\u2014The total number*of live stock in\n(treat Hr I tain in 1885 is: cattle, (1,687,-\n854; sheep, including lambs, 28,584,(135;\npigs, 2,4(13,380. This is a decided i",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

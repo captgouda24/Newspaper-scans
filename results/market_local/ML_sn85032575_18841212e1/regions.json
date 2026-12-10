@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85032575_18841212e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8079,
+   "ocr_real_words": 0.747,
+   "ocr_clean": 0.924,
+   "ocr_digits": 0.059,
+   "ocr_q": 0.705,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn85032575:00237281901:1884121201:0218"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6333,
+   "ocr_real_words": 0.704,
+   "ocr_clean": 0.911,
+   "ocr_digits": 0.051,
+   "ocr_q": 0.655,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn85032575:00237281901:1884121201:0219"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5328,
+   "ocr_real_words": 0.875,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.872,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn85032575:00237281901:1884121201:0220"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5546,
+   "ocr_real_words": 0.884,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.879,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn85032575:00237281901:1884121201:0221"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85032575_18841212_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.596,
+    0.716,
+    0.703,
+    0.823
+   ],
+   "ocr_hint": "sin, \"Wisconsin, if the farmers will follow the above di directions, -\nfeeding cattle. Now if twenty millions out\nof this great crop of wheat is properly fed\nto",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85032575_18841212_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.411,
+    0.424,
+    0.605,
+    0.627
+   ],
+   "ocr_hint": "i'noviiote Market weak: with only Job\ntrade, except in p rk. la which there, was some\nspe'cnlitiie movement; pork, 311 .'Ocash; 811. 811.-33 -\n33 811.-33 Vetiru",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

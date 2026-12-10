@@ -1,0 +1,117 @@
+{
+ "issue": "ML_sn83045789_18850623e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 2006,
+   "ocr_real_words": 0.824,
+   "ocr_clean": 0.946,
+   "ocr_digits": 0.108,
+   "ocr_q": 0.797,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn83045789:00237281925:1885062301:0645"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3948,
+   "ocr_real_words": 0.737,
+   "ocr_clean": 0.884,
+   "ocr_digits": 0.051,
+   "ocr_q": 0.666,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn83045789:00237281925:1885062301:0646"
+  },
+  {
+   "page_seq": 3,
+   "ocr": false,
+   "note": "OCR unreadable: 'NoneType' object has no attribute 'group'",
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn83045789:00237281925:1885062301:0647"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3627,
+   "ocr_real_words": 0.936,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.943,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn83045789:00237281925:1885062301:0648"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83045789_18850623_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.37,
+    0.239,
+    0.444,
+    0.322
+   ],
+   "ocr_hint": "Markets by Telegraph.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83045789_18850623_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.653,
+    0.158,
+    0.771,
+    0.382
+   ],
+   "ocr_hint": "MARKETS BY TELEGRAPH.\nNew Tors Stock Xaiket.\nMoney On call easy all r csit; )rime\nmerca tile 3(rr at US\nKoreUi. Cxeliai ite VlarWtdcl! at 4 -i1. fur\nsi da) I ss",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83045789_18850623_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.654,
+    0.083,
+    0.771,
+    0.203
+   ],
+   "ocr_hint": "WICHITA MARKETS.\nWichita lit- Stock Market.\nRevised dally by tho Wichita slock lard Co\nMilling wheat . 91\n\"ilnoinr sraeat . . . R37i\nMixed Corn Si\nWhite lore . ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [
+  3
+ ],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

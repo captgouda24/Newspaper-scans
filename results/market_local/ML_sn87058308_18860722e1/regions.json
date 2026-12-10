@@ -1,0 +1,140 @@
+{
+ "issue": "ML_sn87058308_18860722e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 11784,
+   "ocr_real_words": 0.93,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.929,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_ditto_ver02:data:sn87058308:00279529029:1886072201:0244"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9764,
+   "ocr_real_words": 0.913,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.914,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_ditto_ver02:data:sn87058308:00279529029:1886072201:0245"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9749,
+   "ocr_real_words": 0.943,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.953,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_ditto_ver02:data:sn87058308:00279529029:1886072201:0246"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 11017,
+   "ocr_real_words": 0.934,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.939,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_ditto_ver02:data:sn87058308:00279529029:1886072201:0247"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10282,
+   "ocr_real_words": 0.94,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.008,
+   "ocr_q": 0.948,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_ditto_ver02:data:sn87058308:00279529029:1886072201:0248"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87058308_18860722_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.852,
+    0.602,
+    0.956,
+    0.773
+   ],
+   "ocr_hint": "75; Minnesota, from 91 to 78; lowa, 100\nto 90; Nebraska, 97 to 83; and Dakota,\nfrom 91 to 85. The condition of oats\naveraged 89, a decline of seven points.\nRye ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87058308_18860722_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.573,
+    0.839,
+    0.677,
+    0.99
+   ],
+   "ocr_hint": "Local Markets.\nHOTATOKn (new i ?*$!s*$\n<'s*UN It *d\nnyTTWt, ...... \u2022 i#\nHooh. \u201e.. . . ie*\nOMIOwttNH, live, |H*r dot I MvaikSo\njliMlH. pei tun fcs 4{mi Ml\nII aV ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87058308_18860722_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.76,
+    0.607,
+    0.949,
+    0.696
+   ],
+   "ocr_hint": "Highest Market Prices Paid for Produce",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

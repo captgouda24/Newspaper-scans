@@ -1,0 +1,76 @@
+{
+ "issue": "ML_sn87076843_18851009e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282747:1885100901:1058"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282747:1885100901:1059"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282747:1885100901:1060"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282747:1885100901:1061"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18851009_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.021,
+    0.871,
+    0.152,
+    0.967
+   ],
+   "ocr_hint": "Corn V 100 lbs 5SfflflO Flour V bbl$3.7J(.?M0\ndu siielled fflo Hats 2225o\nDrexed lleef. .6O80 Uje 5lo\nFork V bb $11 S 15 Clover eeed bu J4.50",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076843_18851009_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.653,
+    0.564,
+    0.757,
+    0.665
+   ],
+   "ocr_hint": "THE MARKETS.\nNew Tonic, October 5.\nNo.l Whlto 97 in 97!i",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
