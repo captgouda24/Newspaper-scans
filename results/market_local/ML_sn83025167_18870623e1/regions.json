@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn83025167_18870623e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 8688,
+   "ocr_real_words": 0.923,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.928,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn83025167:00279528414:1887062301:0558"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4635,
+   "ocr_real_words": 0.758,
+   "ocr_clean": 0.913,
+   "ocr_digits": 0.122,
+   "ocr_q": 0.707,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn83025167:00279528414:1887062301:0559"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5345,
+   "ocr_real_words": 0.759,
+   "ocr_clean": 0.903,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.7,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn83025167:00279528414:1887062301:0560"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6225,
+   "ocr_real_words": 0.866,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.859,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn83025167:00279528414:1887062301:0561"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83025167_18870623_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.599,
+    0.719,
+    0.831,
+    0.85
+   ],
+   "ocr_hint": "Preston (Minn.) Republican: ThoseI Oats, No. 2 mixed......... 2ti\nwho ate dinner at the Tibbets House Barley No. 2 0 co\nSunday will never forget the delicious| ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83025167_18870623_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.711,
+    0.882,
+    0.832,
+    0.996
+   ],
+   "ocr_hint": "GRAIN\u2014\nWheat, cash.. 70\nCorn, cash art\nOats, caah\nFhuc Seed. 1 17\nMESS PORK 21 50\nLIVE STOCK-*\nHogs 4 70 5 20",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83025167_18870623_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.047,
+    0.266,
+    0.175,
+    0.478
+   ],
+   "ocr_hint": "Wheat No. 2, 5Bc. Wheat No. 3,53.\nBat ley, 45c to 40c\nOats, to 25c.\nCorn, 35c.\nHay. tame, $5 00 to $5.50 Wild #4.00\nTimothy seed, $1.70,\nFlax, 95c.\nClover, $3.7",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
