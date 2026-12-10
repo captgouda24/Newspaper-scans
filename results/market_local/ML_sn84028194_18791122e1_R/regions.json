@@ -1,0 +1,113 @@
+{
+ "issue": "ML_sn84028194_18791122e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 13239,
+   "ocr_real_words": 0.911,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.921,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:00296029002:1879112201:0431"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 11333,
+   "ocr_real_words": 0.887,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.086,
+   "ocr_q": 0.878,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:00296029002:1879112201:0432"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11276,
+   "ocr_real_words": 0.855,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.841,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:00296029002:1879112201:0433"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 13912,
+   "ocr_real_words": 0.916,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.922,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:00296029002:1879112201:0434"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028194_18791122_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.332,
+    0.339,
+    0.448,
+    0.508
+   ],
+   "ocr_hint": "XX White Wheat 7 30\nRve I 75\nGraham Flour per ubl . 7 00\nCorn Meal, per ewt 1 10\nShorts per cwt 70\nChop Feed per cwt 1 10\nSalt, per bbl I 25 White Wheat 1 15 ..",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028194_18791122_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.337,
+    0.764,
+    0.543,
+    0.865
+   ],
+   "ocr_hint": "Chickens.live weight 6( 6 our stock will go away without them.\n\" dressed.....\nDucks, live weight 7\ndressed\nTurkeys, live weight... 7\n' dressed\nGeese, live 60 65",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00753,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
