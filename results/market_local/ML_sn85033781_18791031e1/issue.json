@@ -1,0 +1,45 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85033781_18791031e1",
+ "pages_checked": [
+  1,
+  2,
+  7
+ ],
+ "reports": [
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.65,
+    0.675,
+    0.78,
+    0.95
+   ],
+   "distant": true,
+   "heading": "THE MARKETS.",
+   "market_place": "New York",
+   "date_text": null,
+   "source_text": null,
+   "note": "Wire markets for New York, Chicago, Milwaukee, St. Louis, Cincinnati, Toledo, Detroit and East Liberty, Pa.",
+   "rows": [],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 623.5,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [
+   2
+  ],
+  "source": "bulk OCR"
+ },
+ "notes": "The page 2 overview is too small to read. The markets column lists New York, Chicago, Milwaukee, St. Louis, Cincinnati, Toledo and Detroit, all big exchanges, so they are noted only. East Liberty, Pa. is not on the big-exchange list and should be transcribed, but its rows are unreadable here. Images 1-4 hold only ads (North Market meat shop, etc.) and no price reports."
+}
