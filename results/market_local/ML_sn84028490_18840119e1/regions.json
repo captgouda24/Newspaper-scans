@@ -1,0 +1,114 @@
+{
+ "issue": "ML_sn84028490_18840119e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8074,
+   "ocr_real_words": 0.715,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.699,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_jaques_ver01:data:sn84028490:00280774868:1884011901:0027"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6182,
+   "ocr_real_words": 0.713,
+   "ocr_clean": 0.917,
+   "ocr_digits": 0.059,
+   "ocr_q": 0.668,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_jaques_ver01:data:sn84028490:00280774868:1884011901:0028"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5261,
+   "ocr_real_words": 0.64,
+   "ocr_clean": 0.921,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.602,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_jaques_ver01:data:sn84028490:00280774868:1884011901:0029"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9101,
+   "ocr_real_words": 0.48,
+   "ocr_clean": 0.914,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.448,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_jaques_ver01:data:sn84028490:00280774868:1884011901:0030"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028490_18840119_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.711,
+    0.595,
+    0.855,
+    0.74
+   ],
+   "ocr_hint": "MARKETS.\nCANTON RETAIL MARKET.\nCANTON RETAIL MARKET. DEMOCRAT OFFICE.\nCANTON, OHIO Jan, 10th\nTit fntlnwtltfl ennnet iiiiilllinta llil nil\nw uia mii uiii ui onii",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00693,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   7,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
