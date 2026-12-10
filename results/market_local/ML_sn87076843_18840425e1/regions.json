@@ -1,0 +1,64 @@
+{
+ "issue": "ML_sn87076843_18840425e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282747:1884042501:0750"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282747:1884042501:0751"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282747:1884042501:0752"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282747:1884042501:0753"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18840425_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.028,
+    0.849,
+    0.158,
+    0.987
+   ],
+   "ocr_hint": "PERRYSBURG MARKET.\nCOBRIOTMJIir I.L. XIMUBBIinr\nWheat. 75(3100 Krrs.\nCorn 100 lbs.. 80c Flour Wbblte 00ft7 00\ndo shelled ..16 e) 60o Oats ...350\nDressed Beef.-.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "claude error (success): You've hit your 5-hour limit \u00b7 resets 6:30am (UTC)",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

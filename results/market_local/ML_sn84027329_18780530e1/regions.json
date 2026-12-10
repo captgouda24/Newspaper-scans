@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn84027329_18780530e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 11005,
+   "ocr_real_words": 0.897,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.894,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528992:1878053001:0092"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 6,
+   "ocr_words": 11533,
+   "ocr_real_words": 0.952,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.956,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528992:1878053001:0093"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7819,
+   "ocr_real_words": 0.94,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.947,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528992:1878053001:0094"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8245,
+   "ocr_real_words": 0.919,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.921,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528992:1878053001:0095"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027329_18780530_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.864,
+    0.28,
+    0.969,
+    0.429
+   ],
+   "ocr_hint": "PRODUCE\n, SHIPPERS\nSend to the oldest Commission House in Albany,\nN. Y., for their price-current. Market is supei -\nior to N. Y. J. TA LLMADGE & CARTEK. 37\nBroa",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027329_18780530_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.572,
+    0.508,
+    0.86,
+    0.826
+   ],
+   "ocr_hint": "OATS-White *\u2022 \u201c 18 Satisfaction Guaranteed.\n\u2022\u2022 \u2014Mixed \u201c \u201c 17\nCorn\u2014 \u201c \u201c 25 to no\nKye\u2014 ** 35\nHarley\u2014 ** \u201c 20@25\nTimothy Seed\u2014 . \u201c \u201c 80a ICO\nClover Seed\u2014 \u201c 500a6 (",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "claude error (success): You've hit your 5-hour limit \u00b7 resets 6:30am (UTC)",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

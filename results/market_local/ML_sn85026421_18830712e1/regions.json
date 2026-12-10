@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn85026421_18830712e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4803,
+   "ocr_real_words": 0.729,
+   "ocr_clean": 0.925,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.689,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669227:1883071201:0276"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3626,
+   "ocr_real_words": 0.341,
+   "ocr_clean": 0.88,
+   "ocr_digits": 0.052,
+   "ocr_q": 0.306,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669227:1883071201:0277"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4089,
+   "ocr_real_words": 0.699,
+   "ocr_clean": 0.939,
+   "ocr_digits": 0.058,
+   "ocr_q": 0.67,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669227:1883071201:0278"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3130,
+   "ocr_real_words": 0.923,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.933,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669227:1883071201:0279"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026421_18830712_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.274,
+    0.11,
+    0.403,
+    0.268
+   ],
+   "ocr_hint": "been reported for several dars. Prices ranee\nxrom as oo to 14 w.\nClover Seed, bu.. 7 00 (jb 8 25\nADDles. V bbl..... U 25 8 60\nDried Apples, V S 3 H\nreacnes., 13",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "claude error (success): You've hit your 5-hour limit \u00b7 resets 6:30am (UTC)",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

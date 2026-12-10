@@ -1,0 +1,125 @@
+{
+ "issue": "ML_sn85026421_18811013e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3811,
+   "ocr_real_words": 0.954,
+   "ocr_clean": 0.996,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.97,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1881101301:0944"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3211,
+   "ocr_real_words": 0.938,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.942,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1881101301:0945"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4264,
+   "ocr_real_words": 0.317,
+   "ocr_clean": 0.772,
+   "ocr_digits": 0.093,
+   "ocr_q": 0.25,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1881101301:0946"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4802,
+   "ocr_real_words": 0.719,
+   "ocr_clean": 0.898,
+   "ocr_digits": 0.068,
+   "ocr_q": 0.659,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1881101301:0947"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026421_18811013_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.372,
+    0.598,
+    0.5,
+    0.816
+   ],
+   "ocr_hint": "(Corrected, wMkly.)\nBaldwin, Mich., Oct. 13, 1681.\nFlour per bbl 0 60 07 50\nWheat per bushel 1 05(1 10\nPotatoes, GO to 80\nPork per lb....... 12J\nDressed Hogs 7 ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn85026421_18811013_e1_s02",
+    "box": [
+     0.299,
+     0.187,
+     0.423,
+     0.431
+    ],
+    "ocr_hint": "DETROIT MARKETS.\nAPPLKSt-choloe, bbL....t2 60 S3 00\nBbans good un'sorted, bu 2 25 2 B0\nBeeswax)) lb 20 & 23\nButteb best gra ies 25 & 27\nCheese Ohio A MichjBlb..",
+    "distant_cities": [
+     "detroit"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "claude error (success): You've hit your 5-hour limit \u00b7 resets 6:30am (UTC)",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

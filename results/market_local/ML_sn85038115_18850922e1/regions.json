@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85038115_18850922e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7973,
+   "ocr_real_words": 0.858,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.853,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027388:1885092201:0274"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7163,
+   "ocr_real_words": 0.796,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.06,
+   "ocr_q": 0.78,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027388:1885092201:0275"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6874,
+   "ocr_real_words": 0.824,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.051,
+   "ocr_q": 0.807,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027388:1885092201:0276"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7827,
+   "ocr_real_words": 0.779,
+   "ocr_clean": 0.942,
+   "ocr_digits": 0.214,
+   "ocr_q": 0.75,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027388:1885092201:0277"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18850922_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.493,
+    0.066,
+    0.619,
+    0.167
+   ],
+   "ocr_hint": "Wheat, per bushel, new...... ... .Si 00\nOats, per bushel, 45\nCornmeal, per bushel 70\nBuckwheat flour, per lb....; 6\nCoffee, green, choioe per lb ........ 12",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18850922_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.493,
+    0.376,
+    0.619,
+    0.53
+   ],
+   "ocr_hint": "CATTLE MARKETS.\nWheeling 1,1 re Stock Market,\nWheeling, Sept. 19, 1885\nThe market tbi week was only aver,\nage. There was too full a snpply ot com common, -\nmon,",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "claude error (success): You've hit your 5-hour limit \u00b7 resets 6:30am (UTC)",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

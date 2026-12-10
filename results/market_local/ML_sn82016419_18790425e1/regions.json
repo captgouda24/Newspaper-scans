@@ -1,0 +1,136 @@
+{
+ "issue": "ML_sn82016419_18790425e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 11432,
+   "ocr_real_words": 0.908,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.917,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472992:1879042501:0066"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12623,
+   "ocr_real_words": 0.917,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.926,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472992:1879042501:0067"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6881,
+   "ocr_real_words": 0.884,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.884,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472992:1879042501:0068"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5774,
+   "ocr_real_words": 0.889,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.888,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472992:1879042501:0069"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn82016419_18790425_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.832,
+    0.713,
+    0.949,
+    0.882
+   ],
+   "ocr_hint": "COUNTRY PRODUCE\nof all kinds taken In exchange for goole.\ntwo doors above the Post Office,\nTTKO HERMAN,\nDealers in Meats of all Kinds!\nThe Boat and Cheapest Men",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn82016419_18790425_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.432,
+    0.107,
+    0.651,
+    0.285
+   ],
+   "ocr_hint": "Grain Wheat, No. S red winter, e; No.\nuriDK. 87 Vc: No. S sprina. 78c Corn.\nSic. Oata, i3c JtTe,46xe. Barley, TOe.\nProvisions Pork, Itt-S bhonldera, 13-51;\nshor",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn82016419_18790425_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.255,
+    0.807,
+    0.369,
+    0.959
+   ],
+   "ocr_hint": "JgCoaBtry produce taken in. exchange\nioc groceries, a nftrsei prices.\nRemember the place!\nISy-Third door south of First National\nBank. wlltf\nEmuoria Grain Eleva",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn82016419_18790425_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.545,
+    0.051,
+    0.711,
+    0.277
+   ],
+   "ocr_hint": "Country Produce taken In Exehun for\nCommercial St., nearly Opposite P. 0.\nEMPORIA, KAS. -\n8UCCS88OK TO B1GG8 GLOTKR.\nReal Estate an. Insurance Agent.\nABSTRACTS ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "claude error (success): You've hit your 5-hour limit \u00b7 resets 6:30am (UTC)",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

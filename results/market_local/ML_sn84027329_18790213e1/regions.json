@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn84027329_18790213e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 11080,
+   "ocr_real_words": 0.928,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.933,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528992:1879021301:0263"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 6,
+   "ocr_words": 14515,
+   "ocr_real_words": 0.92,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.076,
+   "ocr_q": 0.92,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528992:1879021301:0264"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11518,
+   "ocr_real_words": 0.949,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.96,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528992:1879021301:0265"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9336,
+   "ocr_real_words": 0.881,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.878,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528992:1879021301:0266"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027329_18790213_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.85,
+    0.101,
+    0.956,
+    0.275
+   ],
+   "ocr_hint": "Produce Commission Merchants.\ndealers in\nOysters, Fresh Fish, Itc,,\nFANCY~ POULTRY.\nThe Best is the Cheapest.\nconsisting, of\nBuff Cochins and Dark Brahmas\nselec",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027329_18790213_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.848,
+    0.104,
+    0.956,
+    0.425
+   ],
+   "ocr_hint": "\u2022 ... Grain Grain\\\\ -\n1 ** Shippers \u201c \u201c (\u2019. 0\u00ae70\nButter\u2014 \u201c \u00ae 15\nCheese\u2014 \u201c \u00ae 9\u00ael2*\nPotatoes - per bu ::0a4:7\nOnions\u2014 \u201c \u201c 25a4ti\nApples \u2022 ** ** 50@l (h>\nGraham Fl",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "claude error (success): You've hit your 5-hour limit \u00b7 resets 6:30am (UTC)",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

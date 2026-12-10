@@ -1,0 +1,136 @@
+{
+ "issue": "ML_sn85032575_18841128e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5216,
+   "ocr_real_words": 0.867,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.061,
+   "ocr_q": 0.86,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn85032575:00237281901:1884112801:0210"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 6,
+   "ocr_words": 3753,
+   "ocr_real_words": 0.905,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.907,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn85032575:00237281901:1884112801:0211"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3291,
+   "ocr_real_words": 0.774,
+   "ocr_clean": 0.946,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.748,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn85032575:00237281901:1884112801:0212"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5764,
+   "ocr_real_words": 0.87,
+   "ocr_clean": 0.951,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.845,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn85032575:00237281901:1884112801:0213"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85032575_18841128_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.483,
+    0.846,
+    0.59,
+    0.968
+   ],
+   "ocr_hint": "Oats firmer; ruse Mj,7,'c.\nThe Zirovtr'i Journal reports t\nHogs Receipts, 18,ouO; shipments, 4,000;\nMarket 10vr.c higher; closing easlei; rough\npacking, at 0- 4",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85032575_18841128_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.485,
+    0.414,
+    0.85,
+    0.805
+   ],
+   "ocr_hint": "Oats dull; 2sjs, May.\nCattle Receipts, 1400; shipments, 700;\nlocal demand: anmi Innulrv for Interior thtn.\nfilng points; good to choice shipping ..V3G co;\nir to",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85032575_18841128_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.49,
+    0.336,
+    0.581,
+    0.43
+   ],
+   "ocr_hint": "WICHITA MARKETS.\nMilling whsat",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85032575_18841128_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.815,
+    0.469,
+    0.972,
+    0.594
+   ],
+   "ocr_hint": "PRODUCE, CASH OR TRADE.\nFOUND IN A FTRRT-nT.AHS\nSTORE.\nTO -A.I.Xi 3P-AJEia:s of\nCIT3T.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "claude error (success): You've hit your 5-hour limit \u00b7 resets 6:30am (UTC)",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

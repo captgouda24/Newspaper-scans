@@ -1,0 +1,125 @@
+{
+ "issue": "ML_sn88077272_18801125e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10099,
+   "ocr_real_words": 0.942,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.956,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027248:1880112501:0208"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5705,
+   "ocr_real_words": 0.891,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.888,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027248:1880112501:0209"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6493,
+   "ocr_real_words": 0.868,
+   "ocr_clean": 0.951,
+   "ocr_digits": 0.102,
+   "ocr_q": 0.844,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027248:1880112501:0210"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 7,
+   "ocr_words": 10765,
+   "ocr_real_words": 0.766,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.748,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027248:1880112501:0211"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88077272_18801125_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.493,
+    0.805,
+    0.625,
+    0.932
+   ],
+   "ocr_hint": "Oats-No. 1 white, 42c No. 2 white, 4141Hc; No.\n3, 89ia39c ProTudons Are nominal. Beef Beef-India -\nIndia Beef-India mesa, $12. Mora pork, SIS 25I6 60. Smoked\nha",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn88077272_18801125_e1_s04",
+    "box": [
+     0.493,
+     0.582,
+     0.625,
+     0.98
+    ],
+    "ocr_hint": "The Markets.\nCINCINNATI Flour Fancy Is held firmly at\nS5 60&6 2.1; familv. f55 25, fur choice: superfine,\n53 1)5(38 76. Rye fl.iur, S4 903 75 Buckwheat\nflour, n",
+    "distant_cities": [
+     "cincinnati"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "claude error (success): You've hit your 5-hour limit \u00b7 resets 6:30am (UTC)",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

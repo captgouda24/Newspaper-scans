@@ -1,0 +1,76 @@
+{
+ "issue": "ML_sn87076843_18830831e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282747:1883083101:0606"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282747:1883083101:0607"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282747:1883083101:0608"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282747:1883083101:0609"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18830831_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.361,
+    0.839,
+    0.489,
+    0.963
+   ],
+   "ocr_hint": "FERRYSBUHG MARKET\n' ooaaECTSDiir e, l. xmuBBuKr.\nWheat 310.Kggs Uo\nOorn 3)100 lbs- 6c Flour XlbbltS 0007 00\ndoahelledS & 50c Oate .....26c\nDressed Ueel lire ...",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076843_18830831_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.512,
+    0.564,
+    0.641,
+    0.75
+   ],
+   "ocr_hint": "FLOUR-Dxtra Ohio $ 4 20 a 8 0 75\nWHEAT Red Winter 1 Wi 1 16JJ\nCORN No2 61 a (!l!5\nOATS Mliod Western ST, f& S7 CATTLE 4 C5 B 0 75\nHOOS 5 25 & 0 00\nBIIEEP 3 60 G",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "claude error (success): You've hit your 5-hour limit \u00b7 resets 6:30am (UTC)",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

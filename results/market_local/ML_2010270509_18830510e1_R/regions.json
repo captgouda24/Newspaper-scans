@@ -1,0 +1,100 @@
+{
+ "issue": "ML_2010270509_18830510e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8039,
+   "ocr_real_words": 0.942,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.948,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_americanrobin_ver01:data:2010270509:00517013869:1883051001:0293"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4464,
+   "ocr_real_words": 0.933,
+   "ocr_clean": 0.972,
+   "ocr_digits": 0.052,
+   "ocr_q": 0.926,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_americanrobin_ver01:data:2010270509:00517013869:1883051001:0294"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8889,
+   "ocr_real_words": 0.91,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.062,
+   "ocr_q": 0.899,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_americanrobin_ver01:data:2010270509:00517013869:1883051001:0295"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9773,
+   "ocr_real_words": 0.903,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.892,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_americanrobin_ver01:data:2010270509:00517013869:1883051001:0296"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "2010270509_18830510_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.483,
+    0.36,
+    0.612,
+    0.611
+   ],
+   "ocr_hint": "Wheat\u2014No. 2. 94\nBarley\u2014No. 2. 05\nBarley\u2014No. 3. 42\nBye\u2014No. 3. 48\nCOHN\u2014No. 2. 38\nOats-No. 2. 88\nFlour\u2014Queen Bee. 8 50\nFlour\u2014Wheat Graham. \u2022 2 75\nChop Feed\u2014Per cwt",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true,
+  "fail_reason": "claude error (success): You've hit your 5-hour limit \u00b7 resets 6:30am (UTC)",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

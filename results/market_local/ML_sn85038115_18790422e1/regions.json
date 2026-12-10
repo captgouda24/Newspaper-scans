@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85038115_18790422e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8163,
+   "ocr_real_words": 0.884,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.883,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027406:1879042201:0048"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8883,
+   "ocr_real_words": 0.835,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.826,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027406:1879042201:0049"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 8185,
+   "ocr_real_words": 0.805,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.046,
+   "ocr_q": 0.785,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027406:1879042201:0051"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7036,
+   "ocr_real_words": 0.808,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.797,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027406:1879042201:0052"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18790422_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.579,
+    0.165,
+    0.704,
+    0.345
+   ],
+   "ocr_hint": "COMMERCIAL.\nWoodafild Pro1ne Tlnrket.\ncoKBBcriD whklt bt p\" scavxicitsa JB\n- \"Monday, A, ril 2, 1879. \"\nFlour, per barrel.;...! . ..14 Ji5 00\nFlour, per hundred",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18790422_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.58,
+    0.366,
+    0.706,
+    0.58
+   ],
+   "ocr_hint": "Salt, per barrel .2 25\nSoap, oountrv...- ......... 5\nWood, per cord.. 3 00\nWooiiiOeld Mock market.\nApril 21 Cattle 2a3o per: pound ;\ntJep 3a4o per pound. Hogs 2",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "claude error (success): You've hit your 5-hour limit \u00b7 resets 6:30am (UTC)",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,103 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn87076916_18850908e1",
+ "pages_checked": [
+  2
+ ],
+ "reports": [
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.696,
+    0.675,
+    0.82,
+    0.718
+   ],
+   "distant": true,
+   "heading": "Chicago stock yards (heading cut off)",
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 240.6,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.696,
+    0.718,
+    0.82,
+    0.812
+   ],
+   "distant": true,
+   "heading": "New York Market.",
+   "market_place": "New York",
+   "date_text": "Sept. 7",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 519.1,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.696,
+    0.813,
+    0.82,
+    0.829
+   ],
+   "distant": false,
+   "heading": "Wilmington Markets.",
+   "market_place": "Wilmington, Del.",
+   "date_text": "Sept. 7",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Turpentine",
+     "grade_text": null,
+     "price_text": "31c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Wilmington",
+    "state": "DE",
+    "lat": 39.7459467,
+    "lon": -75.5465889,
+    "miles": 438.5,
+    "tier": "regional",
+    "terminal": false,
+    "cls": "distant"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Chicago report at top is cut off by the image edge, so its heading is not visible. The Cincinnati grain and stock exchange ad is not a market report."
+}

@@ -1,0 +1,136 @@
+{
+ "issue": "ML_sn85038115_18820829e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7441,
+   "ocr_real_words": 0.922,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.929,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602739A:1882082901:0187"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6928,
+   "ocr_real_words": 0.864,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.08,
+   "ocr_q": 0.864,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602739A:1882082901:0188"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 7,
+   "ocr_words": 6104,
+   "ocr_real_words": 0.902,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.06,
+   "ocr_q": 0.899,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602739A:1882082901:0189"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5996,
+   "ocr_real_words": 0.886,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.062,
+   "ocr_q": 0.883,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602739A:1882082901:0190"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18820829_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.599,
+    0.503,
+    0.727,
+    0.61
+   ],
+   "ocr_hint": "Best2 acres wheat, . flu\nbest 2 acre, oorn (bottom), 10\nbest Z acres (hill). 10\nbest 2 a\"hres oats, 10\nbest 2 acres hay, 10\nI est 1 aore of tobacco , 10\nbest qu",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18820829_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.699,
+    0.486,
+    0.936,
+    0.974
+   ],
+   "ocr_hint": "corrected weskut bt r. sobtk jr.\nMonday, August 28, 1882\nflour, per barrel 86 00\nFlour per hundred 3 00\nWheat, per bushel 90\nCom. I OOal 10\nCorn meal .... 1 25\n",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85038115_18820829_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.7,
+    0.481,
+    0.826,
+    0.627
+   ],
+   "ocr_hint": "corrected weskut bt r. sobtk jr.\nMonday, August 28, 1882\nflour, per barrel 86 00\nFlour per hundred 3 00\nWheat, per bushel 90\nCom. I OOal 10\nCorn meal .... 1 25\n",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18820829_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.613,
+    0.809,
+    0.85,
+    0.985
+   ],
+   "ocr_hint": "COUNTRY PRODUCE.\nWe will strive to accommodate our customers by giving\nthem GOOD GOODS for their money, and paying them the\nHIGHEST PRICE for Farm Products.\nHav",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "claude error (success): You've hit your 5-hour limit \u00b7 resets 6:30am (UTC)",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

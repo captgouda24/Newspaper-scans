@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn85026241_18820629e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7473,
+   "ocr_real_words": 0.916,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.921,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775265:1882062901:0472"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7177,
+   "ocr_real_words": 0.874,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.857,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775265:1882062901:0473"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6933,
+   "ocr_real_words": 0.889,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.883,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775265:1882062901:0474"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6848,
+   "ocr_real_words": 0.848,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.065,
+   "ocr_q": 0.844,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775265:1882062901:0475"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026241_18820629_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.384,
+    0.478,
+    0.514,
+    0.596
+   ],
+   "ocr_hint": "cles articles produced by farmers upon which\nduty is placed, as: corn, 10 cts. per bu..\nwheat, 20 cts., oats, 10 cts., barley 15 eta.,\nrye 15 cts., butter 4 cts",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026241_18820629_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.411,
+    0.802,
+    0.483,
+    0.885
+   ],
+   "ocr_hint": "NEAR MARKETS.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026241_18820629_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.83,
+    0.9,
+    0.956,
+    1
+   ],
+   "ocr_hint": "handle and prices paid.\nIS and 37 Genesee st Auburn, N. T.\nn tr week ean be made in any locality. -\nOU something entirely new. agents or \"\nrm, G- W. GRAHAM CO, ",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "claude error (success): You've hit your 5-hour limit \u00b7 resets 6:30am (UTC)",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

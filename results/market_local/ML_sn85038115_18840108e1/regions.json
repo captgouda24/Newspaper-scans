@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn85038115_18840108e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7600,
+   "ocr_real_words": 0.895,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.897,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602739A:1884010801:0437"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7375,
+   "ocr_real_words": 0.755,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.189,
+   "ocr_q": 0.739,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602739A:1884010801:0438"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7934,
+   "ocr_real_words": 0.742,
+   "ocr_clean": 0.931,
+   "ocr_digits": 0.066,
+   "ocr_q": 0.706,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602739A:1884010801:0439"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6155,
+   "ocr_real_words": 0.817,
+   "ocr_clean": 0.946,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.79,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602739A:1884010801:0440"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18840108_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.727,
+    0.494,
+    0.858,
+    0.617
+   ],
+   "ocr_hint": "Flour per hundred 2 50a2 75\nC6fh, it .11.1. i 50e.6lV\nCorn mSal it i.. , 75\nBarley, ... . . : vi . , 1 15\nClover seed .;.,..'..Wt..... 6a 50\nBeans. a 5(1\nOats, ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18840108_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.736,
+    0.794,
+    0.85,
+    0.898
+   ],
+   "ocr_hint": "JAfTHE MARKETS.\nRaltimofft Live Stock Market.\n!)cem?lhr 31, 1883.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18840108_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.154,
+    0.231,
+    0.282,
+    0.328
+   ],
+   "ocr_hint": "Market Price for Produce we\nGive us a tnaL\nBOT2083.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "claude error (success): You've hit your 5-hour limit \u00b7 resets 6:30am (UTC)",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
