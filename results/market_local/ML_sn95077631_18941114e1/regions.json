@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn95077631_18941114e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5037,
+   "ocr_real_words": 0.91,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.91,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_flint_ver01:data:sn95077631:00296023991:1894111401:0924"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5926,
+   "ocr_real_words": 0.816,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.161,
+   "ocr_q": 0.817,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_flint_ver01:data:sn95077631:00296023991:1894111401:0925"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7140,
+   "ocr_real_words": 0.871,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.054,
+   "ocr_q": 0.876,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_flint_ver01:data:sn95077631:00296023991:1894111401:0926"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8084,
+   "ocr_real_words": 0.894,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.897,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_flint_ver01:data:sn95077631:00296023991:1894111401:0927"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn95077631_18941114_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.797,
+    0.86,
+    0.921,
+    0.955
+   ],
+   "ocr_hint": "\" Turkeys at 15c por lb.\n\" Ducks at 16c por lb.\nFresh Eggs at 20c per doz.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn95077631_18941114_e1_s03",
+    "box": [
+     0.581,
+     0.72,
+     0.705,
+     0.865
+    ],
+    "ocr_hint": "Detroit Markets\nTho following niinlntliina urn , nnlud\nfrom tho Detroit Free Press i\nApples, 2.00 to $3.50 per bsrrel.\nButter, I5c to 2:c per pound.\nFowls, 6c t",
+    "distant_cities": [
+     "detroit"
+    ]
+   }
+  ]
+ }
+}
