@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn84028490_18711109e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11368,
+   "ocr_real_words": 0.891,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.894,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_jaques_ver01:data:sn84028490:00280775010:1871110901:0177"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 13192,
+   "ocr_real_words": 0.907,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.913,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_jaques_ver01:data:sn84028490:00280775010:1871110901:0178"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8882,
+   "ocr_real_words": 0.718,
+   "ocr_clean": 0.921,
+   "ocr_digits": 0.071,
+   "ocr_q": 0.675,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_jaques_ver01:data:sn84028490:00280775010:1871110901:0179"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8486,
+   "ocr_real_words": 0.812,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.057,
+   "ocr_q": 0.793,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_jaques_ver01:data:sn84028490:00280775010:1871110901:0180"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028490_18711109_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.645,
+    0.099,
+    0.867,
+    0.205
+   ],
+   "ocr_hint": "Street Market.\n$1 31 to 1 55. Oats 35. Corn 45c circulation would be stopped. The blood\nKyo iOc. Barley G06o. Hay per maaes tne enure circuit oi tne unman\nton $",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

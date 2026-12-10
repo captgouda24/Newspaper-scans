@@ -1,0 +1,149 @@
+{
+ "issue": "ML_sn87075001_18700211e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11433,
+   "ocr_real_words": 0.932,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.942,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn87075001:00237286935:1870021101:0754"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7220,
+   "ocr_real_words": 0.936,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.945,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn87075001:00237286935:1870021101:0755"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 5514,
+   "ocr_real_words": 0.847,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.836,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn87075001:00237286935:1870021101:0756"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 12432,
+   "ocr_real_words": 0.827,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.81,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn87075001:00237286935:1870021101:0757"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87075001_18700211_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.373,
+    0.041,
+    0.503,
+    0.199
+   ],
+   "ocr_hint": "M'CONNELSVILLE MARKET.\nMcCONNELSVILLE, Feb. 10, 1870.\nFLOUR Best fsmiSy $5.50;\nWHEAT 81,00 perbuhhel.\nCORN MEAL 0,80 per bushel.\nCORN 65 per bushel, wholesale.\n",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87075001_18700211_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.488,
+    0.794,
+    0.612,
+    0.882
+   ],
+   "ocr_hint": "COUNTRY PRODUCE",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87075001_18700211_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.385,
+    0.472,
+    0.512,
+    0.651
+   ],
+   "ocr_hint": "Wheat Spring, No. 1 HIV 8;\nCorn No. 2 (hj 70 .\nOats No. 2 .. . (i 40\nRye-No. 2.... fill CO\nBarxet Good 95 c. 1 10\nPork Mass 21 &0 1.1 26 50 Wheat Red ... Ins 1 ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn87075001_18700211_e1_s04",
+    "box": [
+     0.386,
+     0.312,
+     0.514,
+     0.443
+    ],
+    "ocr_hint": "THE MARKETS.\nNEW YORK.\nBeefCattle Fair to Prime .$12 00 (517 00\nHons Live '. loon ft in 70\n8heef Fair to Prime 4 50 (A 6 .VI\nCotton Middling a 2 ;\nFixjob Extra ",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
