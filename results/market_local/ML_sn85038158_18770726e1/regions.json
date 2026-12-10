@@ -1,0 +1,137 @@
+{
+ "issue": "ML_sn85038158_18770726e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8655,
+   "ocr_real_words": 0.88,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.871,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283600:1877072601:0071"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12006,
+   "ocr_real_words": 0.921,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.008,
+   "ocr_q": 0.928,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283600:1877072601:0072"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 14200,
+   "ocr_real_words": 0.851,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.825,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283600:1877072601:0073"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 8951,
+   "ocr_real_words": 0.879,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.862,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283600:1877072601:0074"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18770726_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.65,
+    0.853,
+    0.779,
+    0.979
+   ],
+   "ocr_hint": "STOCK MARKETS.\n(TNi INNATI- Cattle to\nS'J 25 a l 25; C'mkI tt choice hut- herV rales. Si\n525; fair to hip'i,T?5 \"2\"\" 6. Sh.-cp ant Iimhs\nj I'oininon to ch'-h e ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038158_18770726_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.541,
+    0.671,
+    0.661,
+    0.958
+   ],
+   "ocr_hint": "Dealers are paying the following prices for the\nvarious articles named :\nWheat, Red, buthcl 1 10a 1 15\nCorn, a 4n\nOats, 8i 'a 3A\nTimothy Seed, bushel\nFiax Seed ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn85038158_18770726_e1_s03",
+    "box": [
+     0.65,
+     0.698,
+     0.777,
+     0.827
+    ],
+    "ocr_hint": "THE MARKETS.\nCINCINNATI. Flour Patent, S! SfXiilO; fancy.\nJTrtis.ill-, laiuiljr.SC .-hniiK;iril. a7 7'e-isi\"; extra\ni;..lK-''i: sumVline. j-'-iii: low irra-hf, ",
+    "distant_cities": [
+     "cincinnati"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

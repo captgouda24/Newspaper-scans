@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85026421_18790213e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4569,
+   "ocr_real_words": 0.378,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.367,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1879021301:0381"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5048,
+   "ocr_real_words": 0.526,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.51,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1879021301:0382"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7064,
+   "ocr_real_words": 0.503,
+   "ocr_clean": 0.933,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.48,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1879021301:0383"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7699,
+   "ocr_real_words": 0.63,
+   "ocr_clean": 0.891,
+   "ocr_digits": 0.06,
+   "ocr_q": 0.574,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1879021301:0384"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026421_18790213_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.607,
+    0.496,
+    0.733,
+    0.637
+   ],
+   "ocr_hint": "Hides Oreen, 6g6o cured, 77K.\nHonet lKfllSo.\nPotatoes 4J0($65o per bush.\nPBOYisioirs Pork Mess, $9 CO 10 20; Lard, 5\nPoultry. Dressed Chickens 7 10 ct per lb .\n",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026421_18790213_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.154,
+    0.739,
+    0.386,
+    0.925
+   ],
+   "ocr_hint": "Flour per bbl. 4 60,0550\nWheat per bushel.......... 70 () soc\nPotatoes\" \" 50 to 60e\nPork per lb 7 to Bo\nApples, Dried per lb 6o\nBeans per bush ...1 60 to 2 00\nO",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn84020109_18770125e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6510,
+   "ocr_real_words": 0.856,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.828,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237285190:1877012501:0126"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7622,
+   "ocr_real_words": 0.933,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.936,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237285190:1877012501:0127"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 5742,
+   "ocr_real_words": 0.916,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.911,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237285190:1877012501:0128"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7403,
+   "ocr_real_words": 0.872,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.854,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237285190:1877012501:0129"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020109_18770125_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.474,
+    0.221,
+    0.605,
+    0.497
+   ],
+   "ocr_hint": "Choice fall wheat, 95$1 10.\nSpring wheat. 951 00.\nBarley, 1540c.\nRye, 4050c.\nCom, 20c.\nCorn Meal, $1.001.25 per lOCf.\nBuckwheat, 45c.\nSteers fat, 34Jo.\nCowb, fa",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84020109_18770125_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.75,
+    0.751,
+    0.836,
+    0.838
+   ],
+   "ocr_hint": "PRODUCE",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85026421_18820928e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3380,
+   "ocr_real_words": 0.3,
+   "ocr_clean": 0.765,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.234,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669227:1882092801:0104"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 3240,
+   "ocr_real_words": 0.294,
+   "ocr_clean": 0.808,
+   "ocr_digits": 0.061,
+   "ocr_q": 0.242,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669227:1882092801:0105"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4338,
+   "ocr_real_words": 0.964,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.979,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669227:1882092801:0106"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4078,
+   "ocr_real_words": 0.904,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.906,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669227:1882092801:0107"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026421_18820928_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.273,
+    0.679,
+    0.395,
+    0.844
+   ],
+   "ocr_hint": "Wheat No. L white 11 04\nFlour i 00 A 0 Iff\nCorn S5K w\nGate...... 1X 42\nApples-V bbl 2 00 Q 2 M Butter V 18 15\nEggs....T to & it\nPotatoes Vbo 80 & 40\nSweet Potat",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026421_18820928_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.486,
+    0.252,
+    0.612,
+    0.394
+   ],
+   "ocr_hint": "Farm produce soa\nDairy article iw\nBees so\nFarm implement 800\nCarriage and wagons , 100\nMacmnery , 40\nManufactured goods ,117\nMusical Instrument 40\nFine art hso\n",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

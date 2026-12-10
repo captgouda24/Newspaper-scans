@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn83040340_18780629e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7151,
+   "ocr_real_words": 0.845,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.825,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_dole_ver01:data:sn83040340:00237283144:1878062901:0489"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7438,
+   "ocr_real_words": 0.875,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.859,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_dole_ver01:data:sn83040340:00237283144:1878062901:0490"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 5126,
+   "ocr_real_words": 0.9,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.903,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_dole_ver01:data:sn83040340:00237283144:1878062901:0491"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7014,
+   "ocr_real_words": 0.914,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.916,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_dole_ver01:data:sn83040340:00237283144:1878062901:0492"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83040340_18780629_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.69,
+    0.861,
+    0.833,
+    0.999
+   ],
+   "ocr_hint": "Wheat-No. red winter, 88 a 88c; No. 4,\nCorn No. (mixed, JTStlTXe; refected, M\nButter Choice, 9(10c; medium, ..4c\nCheese Kansas prime, ei'e.\nXgira 66c 9 doxen.\nH",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83040340_18780629_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.566,
+    0.724,
+    0.877,
+    0.881
+   ],
+   "ocr_hint": "Live hogs 2)\nMilch cowa 0030 00\nFat cattle 3 00 3 50\nWheat, best.\nCorn\nGreen apples , 100 Health generally good. Produce market\nrather dull. Hay, $4. to $5. per",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83040340_18780629_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.687,
+    0.055,
+    0.832,
+    0.338
+   ],
+   "ocr_hint": "BEEVES Native Steers.... 7.oo a $10 JO\nSHEEP Shorn U0 4.75\nUOvsi?-julY v\nCOTTON-MIddling a lltf\nFLOUR Good to Choice.... 5JS0 5.S0\nWHEAT No. 2 Spring.... . LOS ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
