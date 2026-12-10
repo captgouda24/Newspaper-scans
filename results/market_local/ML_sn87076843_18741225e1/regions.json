@@ -1,0 +1,157 @@
+{
+ "issue": "ML_sn87076843_18741225e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 3156,
+   "ocr_real_words": 0.897,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.893,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1874122501:1023"
+  },
+  {
+   "page_seq": 2,
+   "ocr": false,
+   "note": "OCR unreadable: 'NoneType' object has no attribute 'group'",
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1874122501:1024"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 2536,
+   "ocr_real_words": 0.93,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.934,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1874122501:1025"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5046,
+   "ocr_real_words": 0.937,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.946,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1874122501:1026"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18741225_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.016,
+    0.728,
+    0.163,
+    0.872
+   ],
+   "ocr_hint": "CORRECTED WEEKLY BY GILBERT BEACH AND\nJAMES P. AVERILL.\nPERRYSBURG, December 25, 1874.\nWheat K31 00 Flour Vbbl 4 0\nCornfJIAOlbs - 70 (lata 6l(3le\ni shelled. ...",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076843_18741225_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.145,
+    0.598,
+    0.272,
+    0.699
+   ],
+   "ocr_hint": "-With wheat at $1 00 j corn, 50 cents ;\noats, 40 cents; clover seed, $ 50; pork(\n$8 00; potatoes, 75 cents; apples $1 00;\nbutter, 30 cents, and other produce In",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076843_18741225_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.701,
+    0.349,
+    0.828,
+    0.464
+   ],
+   "ocr_hint": "Produce on low Commission. 30m\nE. D. Pica, Pres't. H. E. I'sci,\nH. A. Uanilton, Vice-Pres. F. K.MlLLtB,Catl.\nchange ank",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "page_id": "sn87076843_18741225_e1_s01",
+    "box": [
+     0.15,
+     0.38,
+     0.282,
+     0.778
+    ],
+    "ocr_hint": "THE MARKETS.\nDECEMBER 19, 1874.\nNEW YORK.\n' Comm. Middling upland, 14'il lMc. \" \"\nI. it a Stock. Beel Cattle $10.IKiuiJ:).iJ0. Hogs-\nDressed, 8S.50a.BJ ; Live, ",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00646,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
