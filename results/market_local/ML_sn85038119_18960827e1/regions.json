@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn85038119_18960827e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4262,
+   "ocr_real_words": 0.915,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.098,
+   "ocr_q": 0.912,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_echo_ver01:data:sn85038119:00237286406:1896082701:0252"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8913,
+   "ocr_real_words": 0.942,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.951,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_echo_ver01:data:sn85038119:00237286406:1896082701:0253"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6515,
+   "ocr_real_words": 0.912,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.91,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_echo_ver01:data:sn85038119:00237286406:1896082701:0254"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6063,
+   "ocr_real_words": 0.875,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.065,
+   "ocr_q": 0.848,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_echo_ver01:data:sn85038119:00237286406:1896082701:0255"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038119_18960827_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.614,
+    0.218,
+    0.741,
+    0.385
+   ],
+   "ocr_hint": "highest prices paid for stock\nof all kinds, ararcu 20. 'os.-u.\nr\nHow To Cure Yourself Whilp Usiu? It.\nThe tobacco habit grows on n'man until\nhis nervous system ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn85038119_18960827_e1_s02",
+    "box": [
+     0.29,
+     0.677,
+     0.485,
+     0.985
+    ],
+    "ocr_hint": "THE MARKETS. fiFSRyw:\nChicago Cattle, common to prime.\n$3.50 to $5.00; hogs, shipping grades,\n3.00 to $3.75; sheep, fair to choice, $2.50\nto $3.50;- wheat, No. ",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ }
+}
