@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn83035174_18710125e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8215,
+   "ocr_real_words": 0.819,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.798,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn83035174:00296027315:1871012501:0520"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5434,
+   "ocr_real_words": 0.85,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.831,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn83035174:00296027315:1871012501:0521"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 6793,
+   "ocr_real_words": 0.734,
+   "ocr_clean": 0.926,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.695,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn83035174:00296027315:1871012501:0522"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6112,
+   "ocr_real_words": 0.779,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.759,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn83035174:00296027315:1871012501:0523"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83035174_18710125_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.173,
+    0.177,
+    0.3,
+    0.338
+   ],
+   "ocr_hint": "MEAT MARKETS.\nG. J. SAAL, . .\nBntchers, and dealers in fresh Beef, Pork,\nVeal. Mutton. Bologna. Meat market op opposite -\nposite opposite First Xattonal Bank, M",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83035174_18710125_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.613,
+    0.205,
+    0.847,
+    0.363
+   ],
+   "ocr_hint": "., peculiar to all others in use 7.25. Buckwheat fl inr, 6 50 to 7,25'\nTbcy aro Slotti'ited In \"the Finert Manner. It\"1 flour, 4 75 to 5,25. -..Wheat dull.\nIn f",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83035174_18710125_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.726,
+    0.045,
+    0.961,
+    0.161
+   ],
+   "ocr_hint": "Flour ' barrel'. - . . .'. . --t . . . . 0,50\nWheat J. &ushe4y-m'. i 1,15 . ilck at Vekjjt ra-Al)laa4\nCorn jj.lush;I 5W Orangt an -J bnek tl.e same dy . Laaviar",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

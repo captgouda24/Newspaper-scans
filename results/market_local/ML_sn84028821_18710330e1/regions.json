@@ -1,0 +1,148 @@
+{
+ "issue": "ML_sn84028821_18710330e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8200,
+   "ocr_real_words": 0.754,
+   "ocr_clean": 0.917,
+   "ocr_digits": 0.065,
+   "ocr_q": 0.706,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn84028821:00280775484:1871033001:0205"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6905,
+   "ocr_real_words": 0.911,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.915,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn84028821:00280775484:1871033001:0206"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 6,
+   "ocr_words": 7175,
+   "ocr_real_words": 0.889,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.873,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn84028821:00280775484:1871033001:0207"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6051,
+   "ocr_real_words": 0.786,
+   "ocr_clean": 0.939,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.754,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn84028821:00280775484:1871033001:0208"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028821_18710330_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.744,
+    0.923,
+    0.852,
+    1
+   ],
+   "ocr_hint": "COUNTRY PRODUCE, ,\nfeb. 14, 'TOSf. C. 4 J. SCnCLEIi.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028821_18710330_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.439,
+    0.521,
+    0.561,
+    1
+   ],
+   "ocr_hint": "General Produce and Commission Merchants. MARCH 29, 1871.\nFLOUR, V bbl., Retail, -WHEAT, - ?0 00\nWHEAT, Xo. 2. Red, i bush, l mam\nCORX, per bush (new) - - CO\nUV",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84028821_18710330_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.44,
+    0.508,
+    0.561,
+    0.643
+   ],
+   "ocr_hint": "General Produce and Commission Merchants. MARCH 29, 1871.\nFLOUR, V bbl., Retail, -WHEAT, - ?0 00\nWHEAT, Xo. 2. Red, i bush, l mam\nCORX, per bush (new) - - CO\nUV",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028821_18710330_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.155,
+    0.743,
+    0.261,
+    0.835
+   ],
+   "ocr_hint": "Produce, Furs & Sheep Pells.\nreh.a.isn.-.r.tf P- LARIMER",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028821_18710330_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.254,
+    0.409,
+    0.363,
+    0.496
+   ],
+   "ocr_hint": "PRODUCE",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

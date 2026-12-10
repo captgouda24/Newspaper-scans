@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn82016419_18720823e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10792,
+   "ocr_real_words": 0.859,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.845,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472967:1872082301:0481"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 12944,
+   "ocr_real_words": 0.857,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.089,
+   "ocr_q": 0.848,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472967:1872082301:0482"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 9132,
+   "ocr_real_words": 0.843,
+   "ocr_clean": 0.948,
+   "ocr_digits": 0.071,
+   "ocr_q": 0.816,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472967:1872082301:0484"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5170,
+   "ocr_real_words": 0.765,
+   "ocr_clean": 0.933,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.729,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472967:1872082301:0485"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn82016419_18720823_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.674,
+    0.306,
+    0.783,
+    0.436
+   ],
+   "ocr_hint": "pest bushel winter wheat 2fl\n44 spring wheat 2 1\n44 44 oaU 1\n44 44 barley 1\n44 rye 1\n44 \" white corn 1\n44 44 yellow corn 3\n44 44 white corn meal 0\n44 44 yellow ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn82016419_18720823_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.407,
+    0.52,
+    0.516,
+    0.629
+   ],
+   "ocr_hint": "Turkeys, \" ' 10 .12\nGeese, \" 10 .12\nCorn Meal, per lb 01J-J -.02\nOat Meal, \" 0 .10\nPrairie prass, per ton, new 4.r.0\nFlax seed per lb SM) 1.10",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn82016419_18720823_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.491,
+    0.818,
+    0.612,
+    0.985
+   ],
+   "ocr_hint": "COUNTRY PRODUCE\n5a.\"!0\nXo. ICO Commercial St.,\n1\nEMPORIA. KANbAS.\nLime! Lime! Lime!\nContractors and Builders\n. . . BUV YOUBLIME\n4e\nBY HEIGHT!\nNS Paaadfi (e the ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

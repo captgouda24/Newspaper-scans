@@ -1,0 +1,132 @@
+{
+ "issue": "ML_sn85034457_18730109e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7531,
+   "ocr_real_words": 0.949,
+   "ocr_clean": 0.995,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.964,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn85034457:00280774832:1873010901:0350"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4071,
+   "ocr_real_words": 0.818,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.793,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn85034457:00280774832:1873010901:0351"
+  },
+  {
+   "page_seq": 3,
+   "ocr": false,
+   "note": "OCR unreadable: 'NoneType' object has no attribute 'group'",
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn85034457:00280774832:1873010901:0352"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9175,
+   "ocr_real_words": 0.875,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.874,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn85034457:00280774832:1873010901:0353"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85034457_18730109_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.81,
+    0.637,
+    0.952,
+    0.784
+   ],
+   "ocr_hint": "Country Produce.\nFittn, Nov. ' Sl.tT i-iK if. 1\nBEX. HUDBAliD. I.li. i\"EliilEJJ.\nHubbard z Freemen\nAttorneys & Coiuisslors at Law.\ni IT ILL. attend promptly to ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [
+  3
+ ],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn85034457_18730109_e1_s02",
+    "box": [
+     0.43,
+     0.67,
+     0.583,
+     0.769
+    ],
+    "ocr_hint": "CINCINNATI MARKETS.\nFROM DAILY ENQ'R OF WEDNESDAY, DEC. 12TH",
+    "distant_cities": [
+     "cincinnati"
+    ]
+   },
+   {
+    "page_seq": 4,
+    "page_id": "sn85034457_18730109_e1_s04",
+    "box": [
+     0.572,
+     0.66,
+     0.72,
+     0.799
+    ],
+    "ocr_hint": "The Markets.\nNEW YORK.\nBeeves Illinois 11 (5 131\nThin 10 (Si 101\nHogs Dressed .' 6 (Ss fil\nCotton Middling Upland 20\nFlodb Superfine Western 5 65 6 25\nWheat No.",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85038238_18710831e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10892,
+   "ocr_real_words": 0.933,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.007,
+   "ocr_q": 0.947,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038238:00296028812:1871083101:0236"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7821,
+   "ocr_real_words": 0.842,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.83,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038238:00296028812:1871083101:0237"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7552,
+   "ocr_real_words": 0.8,
+   "ocr_clean": 0.934,
+   "ocr_digits": 0.06,
+   "ocr_q": 0.763,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038238:00296028812:1871083101:0238"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11228,
+   "ocr_real_words": 0.876,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.872,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038238:00296028812:1871083101:0239"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038238_18710831_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.391,
+    0.307,
+    0.52,
+    0.412
+   ],
+   "ocr_hint": "splendid ltor.-e 2 head of milch cows 2\nhead of younr cattle, CO head of lios. -100\nhead of sheep, 00 acres of corn in the\nfield. 2 two-horse wagons. 1 bujrjry.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038238_18710831_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.494,
+    0.14,
+    0.623,
+    0.248
+   ],
+   "ocr_hint": "Wheat SI 00 to 1 lit\nCorn . 4il to 45\nOats (new) 25 M tti)\nFLOt:i;( Extra), , $700\nWool , 5'Jc.\nHay (\"p ton).... . . $0 00 to 800\nPotatoes, (new) 25 to 30",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85038158_18720822e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8061,
+   "ocr_real_words": 0.896,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.898,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283624:1872082201:0106"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9121,
+   "ocr_real_words": 0.858,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.84,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283624:1872082201:0107"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 7551,
+   "ocr_real_words": 0.922,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.046,
+   "ocr_q": 0.923,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283624:1872082201:0108"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6969,
+   "ocr_real_words": 0.835,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.823,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283624:1872082201:0109"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18720822_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.613,
+    0.554,
+    0.762,
+    0.924
+   ],
+   "ocr_hint": "Timothy Seed bneh . 3 00\nFlax Seod.... a 1 40\nFloor, cwt.. a 3 75\nBuckwheat Flour, cwt... a\nCorn Meal, bnihM.... 60\nPotatoea, (New)....... .. 30a 40\nWhite Beane",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85038158_18720822_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.638,
+    0.48,
+    0.762,
+    0.624
+   ],
+   "ocr_hint": "Timothy Seed bneh . 3 00\nFlax Seod.... a 1 40\nFloor, cwt.. a 3 75\nBuckwheat Flour, cwt... a\nCorn Meal, bnihM.... 60\nPotatoea, (New)....... .. 30a 40\nWhite Beane",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

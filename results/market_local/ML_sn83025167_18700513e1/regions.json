@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn83025167_18700513e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6463,
+   "ocr_real_words": 0.899,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.885,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_dragonite_ver01:data:sn83025167:00279529352:1870051301:0533"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5583,
+   "ocr_real_words": 0.845,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.822,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_dragonite_ver01:data:sn83025167:00279529352:1870051301:0534"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4560,
+   "ocr_real_words": 0.788,
+   "ocr_clean": 0.92,
+   "ocr_digits": 0.064,
+   "ocr_q": 0.741,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_dragonite_ver01:data:sn83025167:00279529352:1870051301:0535"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4566,
+   "ocr_real_words": 0.816,
+   "ocr_clean": 0.944,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.787,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_dragonite_ver01:data:sn83025167:00279529352:1870051301:0536"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83025167_18700513_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.252,
+    0.032,
+    0.504,
+    0.243
+   ],
+   "ocr_hint": "Corn 40f\"':0 T.of\nBarley 40(^0 00\nOats 88M) 0s\nBeans.\" 76(^1 60 I\nFlour per Owt. 2 0sK't)0 ws$!\nPork per Cirt 8 00(-si0 00\nBeef j)er Cwt 3 00(:3 50\nButter, Firk",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83025167_18700513_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.138,
+    0.84,
+    0.356,
+    1
+   ],
+   "ocr_hint": "Produce Dedisrs.\nHVNTTING, BEN. Red Warrhouee.-$\nSealer in all kinds of Produce. Pork, BEWABO.\n\u2022idea, Pelts and Fura.\nBEADLE a SLEE, Elevator oSlee With\n\u00a3. Mara",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
