@@ -16,7 +16,7 @@ matching) was tried first and is not reliable enough: one-digit changes in small
       every pair of consecutive finished issues of a paper, at most --max-gap days apart, both with a local report
 
 Needs OPENROUTER_API_KEY (or MARKET_REPEAT_MODEL / MARKET_REPEAT_URL for another OpenAI-compatible endpoint).
-Reads the queue worktree only; writes FILE (JSON lines: one per report pair) and nothing else.
+Reads the queue worktree only (sparse or full; archived tasks too, scripts/queue_view.py); writes FILE (JSON lines: one per report pair) and nothing else.
 """
 import argparse, base64, datetime as dt, glob, importlib.util, io, json, os, re, sys, urllib.request
 
@@ -36,13 +36,24 @@ def _fpt():
 
 
 F = None
+_QV = None
+_LOCAL = {}       # task id -> local reports (read in one batch by pairs())
+
+
+def qroot(qs):
+    """The queue folder as a QPath (scripts/queue_view.py): sparse folders and archived tasks read through git."""
+    global _QV
+    if _QV is None:
+        spec = importlib.util.spec_from_file_location("newspaper_queue_view", os.path.join(ROOT, "scripts", "queue_view.py"))
+        _QV = importlib.util.module_from_spec(spec); sys.modules["newspaper_queue_view"] = _QV; spec.loader.exec_module(_QV)
+    return _QV.view_path(qs)
 
 
 def crop(qs, tid, page, box, cache):
     """The report's block from LoC at native size (one IIIF request), as a JPEG data URL (long side <= 1600 px)."""
     global F
     F = F or _fpt()
-    prm = json.load(open(os.path.join(qs, "tasks", "params", f"{tid}.json")))
+    prm = json.loads((qroot(qs) / "tasks" / "params" / f"{tid}.json").read_text(encoding="utf-8"))
     pg = next(p for p in prm["pages"] if p["page_seq"] == page)
     os.makedirs(cache, exist_ok=True)
     base, _ = F.page_service(pg, cache)
@@ -82,9 +93,14 @@ def ask(img_a, img_b, timeout=600):
     return v, (x.get("usage") or {}).get("cost") or 0.0
 
 
-def local_reports(qs, tid):
-    d = json.load(open(os.path.join(qs, "results", "market_local", tid, "issue.json")))
+def _local_of(d):
     return [r for r in d.get("reports") or [] if not r.get("distant") and r.get("rows") and r.get("bbox")]
+
+
+def local_reports(qs, tid):
+    if tid in _LOCAL:
+        return _LOCAL[tid]
+    return _local_of(json.loads((qroot(qs) / "results" / "market_local" / tid / "issue.json").read_text(encoding="utf-8")))
 
 
 def _key(r):
@@ -121,9 +137,15 @@ def check(qs, ida, idb, cache):
 
 def pairs(qs, max_gap):
     by = {}
-    for f in glob.glob(os.path.join(qs, "results", "market_local", "ML_*", "issue.json")):
-        tid = f.split(os.sep)[-2]
-        if tid.endswith("_R"):
+    fs = [f for f in (qroot(qs) / "results" / "market_local").glob("ML_*/issue.json") if not f.parent.name.endswith("_R")]
+    for f, t in zip(fs, _QV.read_texts(fs, encoding="utf-8")):      # one batch: archive files are read once each
+        try:
+            _LOCAL[f.parent.name] = _local_of(json.loads(t))
+        except (TypeError, ValueError):
+            continue
+    for f in fs:
+        tid = f.parent.name
+        if tid not in _LOCAL:
             continue
         p = tid.split("_")
         by.setdefault(p[1], []).append((dt.date(int(p[2][:4]), int(p[2][4:6]), int(p[2][6:8])), tid))
@@ -139,12 +161,6 @@ def main():
     ap.add_argument("qs"); ap.add_argument("ids", nargs="*"); ap.add_argument("--pairs", action="store_true")
     ap.add_argument("--max-gap", type=int, default=14); ap.add_argument("--limit", type=int); ap.add_argument("--out")
     a = ap.parse_args()
-    import subprocess
-    if subprocess.run(["git", "-C", a.qs, "config", "--bool", "core.sparseCheckout"], capture_output=True,
-                      text=True).stdout.strip() == "true":
-        sys.exit(f"{a.qs} is a sparse queue folder (results/ and tasks/params are not checked out). This analysis "
-                 "reads them as plain files: use a full checkout of queue-state (QUEUE_FULL_CHECKOUT=1 for a new clone, "
-                 f"or `git -C {a.qs} sparse-checkout disable`, which needs ~700,000 free inodes).")
     cache = os.path.join(ROOT, "work", "repeat_check")
     todo = list(pairs(a.qs, a.max_gap)) if a.pairs else [tuple(a.ids[:2])]
     todo = todo[:a.limit] if a.limit else todo

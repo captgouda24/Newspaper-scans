@@ -329,12 +329,12 @@ def queue_view_path(p):
 
 
 def _iter_results(results):
-    for p in sorted(queue_view_path(results).glob("*/issue.json")):
-        if p.parent.name.endswith("_R"):
-            continue
+    ps = [p for p in sorted(queue_view_path(results).glob("*/issue.json")) if not p.parent.name.endswith("_R")]
+    # in one batch: archived tasks are read one archive file at a time (scripts/queue_view.py)
+    for p, t in zip(ps, sys.modules["newspaper_queue_view"].read_texts(ps, encoding="utf-8")):
         try:
-            yield p.parent.name, json.loads(p.read_text(encoding="utf-8"))
-        except (ValueError, OSError):
+            yield p.parent.name, json.loads(t)
+        except (ValueError, TypeError):
             continue
 
 

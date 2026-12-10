@@ -747,9 +747,79 @@ def _source_tid(r, first, src=None):
     return base if int((src or {}).get("pages_per_task", 2)) == 0 else f"{base}_p{first:02d}"
 
 
+_FACTS = {}    # (type, task id) -> _facts_of(issue.json), for ARCHIVED issues (immutable)
+_HAIKU = {}    # (type, task id) -> haiku_all_pages without rescreen_data, for archived issues
+
+
+def _facts_of(d):
+    """(has a local report with rows, has a distant report, has any local report, local price rows) of issue.json."""
+    reps = (d if isinstance(d, dict) else {}).get("reports") or []
+    loc = [r for r in reps if not r.get("distant")]
+    return (any(r.get("rows") for r in loc), any(r.get("distant") for r in reps), bool(loc),
+            sum(len(r.get("rows") or []) for r in loc))
+
+
 def _has_local(type_, tid):
-    d = read_json(WT / "results" / type_ / tid / "issue.json") or {}
-    return any(not r.get("distant") and r.get("rows") for r in d.get("reports", []))
+    f = _FACTS.get((type_, tid))
+    if f is not None:
+        return f[0]
+    return _facts_of(read_json(WT / "results" / type_ / tid / "issue.json"))[0]
+
+
+def issue_facts(type_, tids):
+    """{task id: _facts_of(its issue.json)} for many finished issues at once: read in one pass (git's
+    index in batches, the archive one file at a time), not one file per call. Archived issues are remembered."""
+    out, todo = {}, []
+    for t in tids:
+        f = _FACTS.get((type_, t))
+        if f is None:
+            todo.append(t)
+        else:
+            out[t] = f
+    paths = [WT / "results" / type_ / t / "issue.json" for t in todo]
+    for i, txt in QV.iter_texts(paths):
+        try:
+            d = json.loads(txt) if txt else None
+        except ValueError:
+            d = None
+        out[todo[i]] = f = _facts_of(d)
+        if isinstance(paths[i], QPath) and paths[i]._archived() is not None:
+            _FACTS[(type_, todo[i])] = f
+    return out
+
+
+def _haiku_of(reg):
+    reg = reg if isinstance(reg, dict) else {}
+    h = reg.get("haiku_screen") or {}
+    if not h:
+        return False
+    if "all_pages" in h:
+        return bool(h["all_pages"])
+    n = len(reg.get("pages") or [])
+    return bool(n) and not h.get("failed") and len(h.get("screened") or []) >= n
+
+
+def haiku_many(type_, tids):
+    """{task id: haiku_all_pages} for many issues at once (one pass, as issue_facts)."""
+    full = rescreen_data()["full"]
+    out, todo = {}, []
+    for t in tids:
+        if t in full:
+            out[t] = True
+        elif (type_, t) in _HAIKU:
+            out[t] = _HAIKU[(type_, t)]
+        else:
+            todo.append(t)
+    paths = [WT / "results" / type_ / t / "regions.json" for t in todo]
+    for i, txt in QV.iter_texts(paths):
+        try:
+            reg = json.loads(txt) if txt else None
+        except ValueError:
+            reg = None
+        out[todo[i]] = h = _haiku_of(reg)
+        if isinstance(paths[i], QPath) and paths[i]._archived() is not None:
+            _HAIKU[(type_, todo[i])] = h
+    return out
 
 
 def _screen_rows(src):
@@ -805,14 +875,9 @@ def haiku_all_pages(type_, tid):
     """True if the issue was Haiku-screened on every page (by the feeder, or by the closed-decade re-screen)."""
     if tid in rescreen_data()["full"]:
         return True
-    reg = read_json(WT / "results" / type_ / tid / "regions.json") or {}
-    h = reg.get("haiku_screen") or {}
-    if not h:
-        return False
-    if "all_pages" in h:
-        return bool(h["all_pages"])
-    n = len(reg.get("pages") or [])
-    return bool(n) and not h.get("failed") and len(h.get("screened") or []) >= n
+    if (type_, tid) in _HAIKU:
+        return _HAIKU[(type_, tid)]
+    return _haiku_of(read_json(WT / "results" / type_ / tid / "regions.json"))
 
 
 REQUEUE_FAILED_SCREEN = RESCREEN / "requeue_failed_screen.txt"   # scripts/markets/failed_screen_requeue.py
@@ -934,8 +999,10 @@ def prepared_ok(src, tid):
 
 
 def _has_distant(type_, tid):
-    d = read_json(WT / "results" / type_ / tid / "issue.json") or {}
-    return any(r.get("distant") for r in d.get("reports", []))
+    f = _FACTS.get((type_, tid))
+    if f is not None:
+        return f[1]
+    return _facts_of(read_json(WT / "results" / type_ / tid / "issue.json"))[1]
 
 
 def era_status(src):
@@ -947,6 +1014,10 @@ def era_status(src):
     deprioritised, read after all open work (screen_state); so is an "extend" era with every allowed run read (_STUCK)."""
     st, left = {}, collections.Counter()
     _ERA_SAMPLE.clear()
+    pfx = src.get("id_prefix", "AP") + "_"
+    stems = [f.stem for f in (WT / "done").glob(pfx + "*.json") if not f.stem.endswith("_R")]
+    # the issue files of every finished issue, read in one pass (archived ones one archive file at a time)
+    facts = issue_facts(src["type"], stems)
     for r in _screen_rows(src):
         e = r["era"]
         tid = _source_tid(r, 1, src)
@@ -954,28 +1025,32 @@ def era_status(src):
         if st.get(e) == "open":
             continue
         if (WT / "done" / f"{tid}.json").exists():
-            st[e] = "open" if _has_local(src["type"], tid) else st.get(e, "closed")
+            loc = facts[tid][0] if tid in facts else _has_local(src["type"], tid)
+            st[e] = "open" if loc else st.get(e, "closed")
         else:
             left[e] += 1
             st[e] = "pending"
     # every finished issue of the source (sample or not): a local market report opens its era; the rest are counted
     distant, done, haiku = set(), set(), collections.Counter()
-    pfx = src.get("id_prefix", "AP") + "_"
-    for f in (WT / "done").glob(pfx + "*.json"):
-        if f.stem.endswith("_R"):
-            continue
-        done.add(f.stem)
-        parts = f.stem.split("_")
+    rest = []
+    for stem in stems:
+        done.add(stem)
+        parts = stem.split("_")
         if len(parts) >= 3 and parts[2][:4].isdigit():
             e = f"{parts[1]}:{int(parts[2][:4]) // 10 * 10}"
             if st.get(e) == "open":
                 continue
-            if _has_local(src["type"], f.stem):
+            if facts[stem][0]:
                 st[e] = "open"
             else:
-                haiku[e] += haiku_all_pages(src["type"], f.stem)
-                if e not in distant and _has_distant(src["type"], f.stem):
-                    distant.add(e)
+                rest.append((e, stem))
+    # the issues of eras still not open: Haiku-screened on every page? printed distant markets? (one pass too)
+    rest = [(e, t) for e, t in rest if st.get(e) != "open"]
+    hk = haiku_many(src["type"], [t for _, t in rest])
+    for e, t in rest:
+        haiku[e] += hk[t]
+        if facts[t][1]:
+            distant.add(e)
     out = {}
     _EXT_NEED.clear()
     _STUCK.clear()
@@ -1733,21 +1808,22 @@ def local_market_progress(done):
     except Exception:
         good = set()
     pre_reads = pre_empty = skip_reads = skip_empty = 0
-    for d in done:
-        tid = d.get("task_id") or ""
-        if d.get("type") != "market_local" or tid.endswith("_R"):
-            continue
+    tids = [d.get("task_id") or "" for d in done
+            if d.get("type") == "market_local" and not (d.get("task_id") or "").endswith("_R")]
+    # one pass over the issue files (archived ones one archive file at a time), and over the task rows of the good ones
+    skip = {t for t, v in zip((t for t in tids if t in good), read_jsons(
+        [WT / "tasks" / "virtual" / f"{t}.json" for t in tids if t in good])) if "skip_screen" in (v or {})}
+    facts = issue_facts("market_local", tids)        # shared with era_status (archived issues: remembered)
+    for tid in tids:
         n_done += 1
         papers.add(tid.split("_")[1] if tid.count("_") >= 2 else tid)
-        R = read_json(WT / "results" / "market_local" / tid / "issue.json") or {}
-        loc = [r for r in R.get("reports") or [] if not r.get("distant")]
-        k = sum(len(r.get("rows") or []) for r in loc)
+        _, _, loc, k = facts[tid]
         if loc:
             with_local += 1; papers_local.add(tid.split("_")[1] if tid.count("_") >= 2 else tid)
         rows += k
         if tid in good:     # read issues the bulk score would let past the screen (any decade); and those it did
             pre_reads += 1; pre_empty += not k
-            if "skip_screen" in (read_json(WT / "tasks" / "virtual" / f"{tid}.json") or {}):
+            if tid in skip:
                 skip_reads += 1; skip_empty += not k
     scr = {}
     if src.get("screen"):
@@ -1813,9 +1889,11 @@ WHOLE_PAGE_TYPES = {"ads_page", "market_tables"}
 def issues_done(done):
     """Distinct newspaper issues (lccn, date, edition) and pages covered by finished whole-page tasks."""
     issues, pages = set(), set()
-    for d in done:
-        tid = d.get("task_id") or ""
-        prm = read_json(WT / "tasks" / "params" / f"{tid}.json") or {}
+    # the done record's type decides when it has one: params (one file per task, ~100,000) only where it can count
+    want = [d for d in done if not d.get("type") or d.get("type") in WHOLE_PAGE_TYPES]
+    prms = read_jsons([WT / "tasks" / "params" / f"{d.get('task_id') or ''}.json" for d in want])
+    for d, prm in zip(want, prms):
+        prm = prm if isinstance(prm, dict) else {}
         if (d.get("type") or prm.get("type")) not in WHOLE_PAGE_TYPES:
             continue
         for x in prm.get("pages") or [prm]:
@@ -2175,8 +2253,9 @@ def _task_params_out(t, tid):
 def own_open_claims(who):
     tasks = {t["task_id"]: t for t in load_tasks()}
     out = []
-    for p in (WT / "claims").glob("*.json"):
-        c = read_json(p) or {}
+    ps = [p for p in (WT / "claims").glob("*.json") if not (WT / "done" / p.name).exists()]
+    for c in read_jsons(ps):
+        c = c or {}
         t = tasks.get(c.get("task_id"))
         if t and slug(c.get("who", "")) == slug(who) and task_state(t) == "claimed":
             out.append((c, t))
@@ -2360,9 +2439,30 @@ def model_gate(who, ttype=None):
             f"stop. Full steps: AGENTS.md.")
 
 
+def archive_format():
+    """The archive format on the queue branch (archive/FORMAT; 0 = no archive yet). Unreadable counts as newer."""
+    try:
+        return int((WT / "archive" / "FORMAT").read_text().strip() or 0)
+    except FileNotFoundError:
+        return 0
+    except (OSError, ValueError):
+        return 10 ** 6
+
+
+def archive_gate():
+    """Refuse to hand out work when the queue branch's archive is newer than this code reads: such code would not see
+    every finished task's files (notes/queue_footprint.md)."""
+    f = archive_format()
+    if f > QV.ARCHIVE_FORMAT:
+        print(f"QUEUE ARCHIVE FORMAT {f} is newer than this code reads ({QV.ARCHIVE_FORMAT}). No work is handed out "
+              "until this checkout runs main's latest code: `git pull --ff-only origin main`, then start again.")
+        sys.exit(12)
+
+
 def cmd_claim(a):
     ensure_worktree()
     update_main()
+    archive_gate()
     owner_notice()
     ch = code_changes()
     if ch and not os.environ.get("QUEUE_ALLOW_LOCAL_CHANGES"):

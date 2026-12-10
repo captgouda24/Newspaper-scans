@@ -989,7 +989,8 @@ def fill(who, notes, d, pre_times, chunk=CLAIM_CHUNK):
     except ValueError:
         tasks = []
     if not tasks:
-        if any(m in r.stdout for m in ("MODEL TEST NEEDED", "MODEL NAME NEEDED", "WRONG MODEL", "LOCAL CODE CHANGES")):
+        if any(m in r.stdout for m in ("MODEL TEST NEEDED", "MODEL NAME NEEDED", "WRONG MODEL", "LOCAL CODE CHANGES",
+                                     "QUEUE ARCHIVE FORMAT")):
             print(r.stdout.strip())
             sys.exit(9)
         if "NO WORK OPEN" in r.stdout:

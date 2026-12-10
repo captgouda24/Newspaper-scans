@@ -382,11 +382,19 @@ def queue_view_path(p):
     return sys.modules[name].view_path(p)
 
 
+def read_many(paths):
+    """Texts of many files at once (a queue folder: git's index in batches, archived tasks one archive file at a
+    time; per-file reads of archived tasks would read each archive file again and again)."""
+    queue_view_path(".")
+    return sys.modules["newspaper_queue_view"].read_texts(list(paths), encoding="utf-8")
+
+
 def iter_results(results):
-    for p in sorted(queue_view_path(results).glob("*/issue.json")):
+    ps = sorted(queue_view_path(results).glob("*/issue.json"))
+    for p, t in zip(ps, read_many(ps)):
         try:
-            yield p.parent.name, json.loads(p.read_text(encoding="utf-8"))
-        except (ValueError, OSError):
+            yield p.parent.name, json.loads(t)
+        except (ValueError, TypeError):
             continue
 
 
@@ -429,12 +437,14 @@ def superseding_rereads(results, rescreen=None):
     rd = queue_view_path(results)
     wt = rd.parent.parent if str(rd) != str(rd.parent) else rd
     lists, out = None, {}
-    for p in sorted(rd.glob("*_R/issue.json")):
+    ps = sorted(rd.glob("*_R/issue.json"))
+    prm = read_many([wt / "tasks" / "params" / f"{p.parent.name}.json" for p in ps])
+    for p, ptxt in zip(ps, prm):
         tid = p.parent.name
         base = tid[:-2]
         try:
-            kind = json.loads((wt / "tasks" / "params" / f"{tid}.json").read_text(encoding="utf-8")).get("reread")
-        except (OSError, ValueError, AttributeError):
+            kind = json.loads(ptxt).get("reread")
+        except (TypeError, ValueError, AttributeError):
             kind = None
         if kind not in ("check", "rescue"):
             if (wt / "checks" / base).exists():

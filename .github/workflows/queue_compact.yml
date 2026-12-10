@@ -1,0 +1,112 @@
+# Hourly compaction of the queue branch (queue-state) and the duplicate-claim watchdog, on GitHub's runners:
+# scripts/queue_compact.py. See notes/queue_footprint.md (Stage B).
+#
+#  - compact: archives the files of tasks finished more than 6 hours ago into immutable hourly files (archive/ on
+#    queue-state; done/ markers stay), byte-checked before the commit that removes them, in commits of at most
+#    30,000 files; releases any claim of a finished task made after it was finished (released/log.csv, "watchdog:").
+#    Then it keeps running the watchdog every 5 minutes until the run is ~50 minutes old.
+#  - keepalive: GitHub fires hourly schedules irregularly (loc_prep's fired twice in two days), so when the job is done
+#    it dispatches the next run itself, unless another run is queued or running or the repository variable
+#    QUEUE_COMPACT_CHAIN is 0. Cancelling a run stops the chain; the schedule (or Run workflow) restarts it.
+# Pushes to queue-state with the workflow's GITHUB_TOKEN (contents: write), like loc_prep pushes its claims branch.
+# One run at a time (concurrency group); two copies would still be safe (see scripts/queue_compact.py).
+#
+# Run by hand: Actions tab -> queue_compact -> Run workflow (apply off = dry run). Stop: disable the workflow, or set
+# QUEUE_COMPACT_CHAIN=0 and cancel the running run.
+name: queue_compact
+
+on:
+  schedule:
+    - cron: "41 * * * *"
+  workflow_dispatch:
+    inputs:
+      apply:
+        description: "Change the branch (off: dry run, prints what would be archived and released)"
+        type: boolean
+        default: true
+      max_files:
+        description: "Archived files per commit"
+        default: "30000"
+      max_commits:
+        description: "Stop after this many compaction commits (0: everything due)"
+        default: "0"
+      watch_minutes:
+        description: "Keep running the watchdog until the run is this many minutes old"
+        default: "50"
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: queue-compact
+  cancel-in-progress: false
+
+jobs:
+  compact:
+    name: compact queue-state and watch claims
+    runs-on: ubuntu-latest
+    timeout-minutes: 100
+    env:
+      QUEUE_WORKTREE: ${{ github.workspace }}/../queue
+      GIT_AUTHOR_NAME: queue-compact
+      GIT_AUTHOR_EMAIL: queue-compact@users.noreply.github.com
+      GIT_COMMITTER_NAME: queue-compact
+      GIT_COMMITTER_EMAIL: queue-compact@users.noreply.github.com
+      APPLY: ${{ (github.event_name != 'workflow_dispatch' || inputs.apply) && '--apply' || '' }}
+      MAX_FILES: ${{ inputs.max_files || '30000' }}
+      MAX_COMMITS: ${{ inputs.max_commits || '0' }}
+      WATCH_MIN: ${{ inputs.watch_minutes || '50' }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          persist-credentials: false     # one Authorization header, set below for every github.com clone
+      - name: Let git push to queue-state with this run's token
+        env:
+          TOKEN: ${{ github.token }}
+        run: |
+          # the queue folder is its own clone (scripts/queue.py), so the checkout's credentials do not reach it
+          git config --global http.https://github.com/.extraheader \
+            "AUTHORIZATION: basic $(printf 'x-access-token:%s' "$TOKEN" | base64 -w0)"
+      - name: Compact, then watch for duplicate claims
+        run: |
+          for v in "$MAX_FILES" "$MAX_COMMITS" "$WATCH_MIN"; do
+            case "$v" in ''|*[!0-9]*) echo "::error::inputs must be whole numbers, got '$v'"; exit 1;; esac
+          done
+          python3 -I scripts/queue_compact.py $APPLY --max-files "$MAX_FILES" --max-commits "$MAX_COMMITS" \
+            --watch-minutes "$WATCH_MIN" --json "$RUNNER_TEMP/compact.json"
+      - name: Summary
+        if: always()
+        run: |
+          if [ -f "$RUNNER_TEMP/compact.json" ]; then
+            { echo '```json'; cat "$RUNNER_TEMP/compact.json"; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+          fi
+
+  keepalive:
+    name: dispatch the next run
+    needs: compact
+    if: ${{ !cancelled() && vars.QUEUE_COMPACT_CHAIN != '0' && (github.event_name != 'workflow_dispatch' || inputs.apply) }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      actions: write
+      contents: read
+    env:
+      GH_TOKEN: ${{ github.token }}
+      RUN_ID: ${{ github.run_id }}
+    steps:
+      - name: Wait until the run is at least 55 minutes old, then dispatch the next one
+        run: |
+          started=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$RUN_ID" --jq .run_started_at)
+          wait=$(( $(date -d "$started" +%s) + 55 * 60 - $(date +%s) ))
+          if [ "$wait" -gt 0 ]; then echo "run started $started; waiting $wait s"; sleep "$wait"; fi
+          busy=$(gh run list -R "$GITHUB_REPOSITORY" --workflow queue_compact.yml --limit 20 --json databaseId,status \
+                 --jq "[.[] | select(.status != \"completed\" and .databaseId != $RUN_ID)] | length")
+          if [ "$busy" -gt 0 ]; then
+            echo "::notice::another queue_compact run is queued or running; it carries the chain on."
+            exit 0
+          fi
+          gh workflow run queue_compact.yml -R "$GITHUB_REPOSITORY" --ref main
+          echo "::notice::dispatched the next queue_compact run"
