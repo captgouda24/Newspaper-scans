@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn88077272_18850108e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8726,
+   "ocr_real_words": 0.946,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.956,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027261:1885010801:0015"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5801,
+   "ocr_real_words": 0.876,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.866,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027261:1885010801:0016"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6520,
+   "ocr_real_words": 0.882,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.164,
+   "ocr_q": 0.878,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027261:1885010801:0017"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 9532,
+   "ocr_real_words": 0.922,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.926,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027261:1885010801:0018"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88077272_18850108_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.821,
+    0.793,
+    0.947,
+    0.965
+   ],
+   "ocr_hint": "COUNTRY PRODUCE.\nA- M. CRISLER,\nATTORNEY AT LAW and Notary\nPublic. Office in Eidson's build building, -\ning, building, second floor, opposite Court House\nEaton,",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn88077272_18850108_e1_s04",
+    "box": [
+     0.383,
+     0.424,
+     0.513,
+     0.71
+    ],
+    "ocr_hint": "THE MARKETS.\nCINCINNATI, January 5, 1885.\nLIVE STOCK Cattle-Commontl 60 2 60\nChoice Butchers i & 500\nHOGS Common 3 65 & 4 10\nGood packers 4 45 4 70\nSHEEP Good t",
+    "distant_cities": [
+     "cincinnati"
+    ]
+   }
+  ]
+ }
+}
