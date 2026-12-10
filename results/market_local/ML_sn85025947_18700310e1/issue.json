@@ -1,0 +1,80 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85025947_18700310e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.64,
+    0.02,
+    0.79,
+    0.83
+   ],
+   "distant": true,
+   "heading": "Cincinnati'er Marktbericht.",
+   "market_place": "Cincinnati",
+   "date_text": "Cincinnati, den 7. März 1870.",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Cincinnati",
+    "state": "OH",
+    "lat": 39.1034569,
+    "lon": -84.5152726,
+    "miles": 100.4,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.64,
+    0.88,
+    0.79,
+    0.93
+   ],
+   "distant": false,
+   "heading": "Columbus Marktbericht.",
+   "market_place": null,
+   "date_text": "Columbus, 8. März 1870",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Mehl",
+     "grade_text": null,
+     "price_text": "$[6].00—[6].50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Columbus",
+    "state": "OH",
+    "lat": 39.962762,
+    "lon": -82.996291,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "The Columbus Marktbericht on page 3 (about x 0.64-0.79, y 0.88-0.93) is too small to read at overview size, so only the flour row is given and an enlargement of image 3 is needed for the other rows. The New Yorker Geldmarkt (bonds and gold) was skipped as it is not a produce market report."
+}

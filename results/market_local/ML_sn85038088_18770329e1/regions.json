@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85038088_18770329e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8661,
+   "ocr_real_words": 0.945,
+   "ocr_clean": 0.996,
+   "ocr_digits": 0.005,
+   "ocr_q": 0.961,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028897:1877032901:0158"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7843,
+   "ocr_real_words": 0.912,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.917,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028897:1877032901:0159"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 8156,
+   "ocr_real_words": 0.876,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.073,
+   "ocr_q": 0.878,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028897:1877032901:0160"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 10463,
+   "ocr_real_words": 0.855,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.834,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028897:1877032901:0161"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038088_18770329_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.487,
+    0.793,
+    0.697,
+    0.971
+   ],
+   "ocr_hint": "Lard 9\nHams 12U\nSides Si\nWheat S 1 45\nCorn 40\nOats 80\nBeans 1 75 Sales oi hogs bv Neble Bone at 6 00\nSales of cattle by Henry Edmund at 4 25\nClover seed per bus",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038088_18770329_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.405,
+    0.567,
+    0.635,
+    0.874
+   ],
+   "ocr_hint": "auperhne, $5405 75. Bye flour, (4 404 65. Grain regulatobTI Ste ens.dated March\nWheat, prime to choice white Is quotable at VI 65\n(91 m ; prime to choice red ia",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

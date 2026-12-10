@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn85026034_18730228e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 11859,
+   "ocr_real_words": 0.78,
+   "ocr_clean": 0.951,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.758,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774984:1873022801:0095"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10745,
+   "ocr_real_words": 0.849,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.831,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774984:1873022801:0096"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 9894,
+   "ocr_real_words": 0.831,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.81,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774984:1873022801:0097"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11240,
+   "ocr_real_words": 0.754,
+   "ocr_clean": 0.928,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.715,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774984:1873022801:0098"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026034_18730228_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.039,
+    0.825,
+    0.238,
+    0.945
+   ],
+   "ocr_hint": "The amount ot wheat produced ifltrical\nsiatea at 4,500,705 bubhels; oats,\nd.zuu.tsa'j ; barley, 333.50C: maize.\n30.633 ; beans, millet and sonjhum\nezclutiive of",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026034_18730228_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.483,
+    0.63,
+    0.596,
+    0.767
+   ],
+   "ocr_hint": "FINDLAY MARKETS.\nJEFFERSONIAN\nFindlay, Feb. 27, 1873.\nWhiat-Iii good demand at SI SO per bu.\nOats Advanced to 30 c per bushel.\nCobs In itood demand at 3SA 10 ce",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026034_18730228_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.576,
+    0.005,
+    0.688,
+    0.109
+   ],
+   "ocr_hint": "LIVE STOCK MARKETS.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

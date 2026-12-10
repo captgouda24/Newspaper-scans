@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn84028385_18730514e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10566,
+   "ocr_real_words": 0.827,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.81,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn84028385:00237286856:1873051401:0399"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10428,
+   "ocr_real_words": 0.786,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.764,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn84028385:00237286856:1873051401:0400"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 10035,
+   "ocr_real_words": 0.838,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.821,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn84028385:00237286856:1873051401:0401"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7622,
+   "ocr_real_words": 0.71,
+   "ocr_clean": 0.915,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.663,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn84028385:00237286856:1873051401:0402"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028385_18730514_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.627,
+    0.776,
+    0.796,
+    0.913
+   ],
+   "ocr_hint": "Chicago Live Stock Market.\nCHICAGO, May 12.\nCattle Receipts to-day 577 bead.\nShipments 2,504 head. 10,000 bead were\noa sale. Tbe market waa dull snd tbe TIMOTHY",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84028385_18730514_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.63,
+    0.005,
+    0.752,
+    0.156
+   ],
+   "ocr_hint": "THE MARKET REPORT.\nOrrtra WswraTiw Rmnvr ktci\nWOOL SO 065 \"\nBEASS-txuOto per bushel.\nFLOUR S4.75 to .U.36\nHAY flslS\nOATS 10 mu\nOOR.\" told i EarS5c; Shelled 0c.\n",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

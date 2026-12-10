@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn87076794_18730710e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11569,
+   "ocr_real_words": 0.801,
+   "ocr_clean": 0.946,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.774,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775137:1873071001:0030"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 12155,
+   "ocr_real_words": 0.868,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.852,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775137:1873071001:0031"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8324,
+   "ocr_real_words": 0.864,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.855,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775137:1873071001:0032"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6794,
+   "ocr_real_words": 0.69,
+   "ocr_clean": 0.919,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.648,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775137:1873071001:0033"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076794_18730710_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.564,
+    0.12,
+    0.682,
+    0.249
+   ],
+   "ocr_hint": "TIFFIN MARKETS.\nCORRECTED WEEKLY BY BUSINESS MEN.\nAPPLBS, dried, per ft\nApples, green\nBkcswax\nButte a\nCobs Meai per IU.\naaea, per uos\nPkathebs. live\nVi, oca, pe",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076794_18730710_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.564,
+    0.292,
+    0.682,
+    0.469
+   ],
+   "ocr_hint": "Wheat Arm: Chleaoo 1-17 to 1.41: Michigan\nlorn nrmer at 10 ; ury m 10 a. .\nOats firmer at 44 to it,\nUoldlli. , '.\nWheat arm; No. 1 red 1..:; No. 2 m. 1.40.\nCorn",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
