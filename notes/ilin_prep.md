@@ -56,9 +56,13 @@ tile.loc.gov (5.6 MB a page), ~15,100 jp2 requests plus up to one METS request a
   Sanborn was idle anyway (last run ended 2026-12-10 07:44 UTC; its schedule is unreliable). When IL/IN is done, start
   Sanborn again by hand (Actions -> sanborn_images -> Run workflow) if its schedule does not.
 - Obeys loc_prep's `block.json` and writes it on a LoC block (exit 75 from bulk_images), like loc_prep.
-- ETA: ~15,100 pages at 15 a minute is ~17 hours of downloading; the 29 batches still to pre-locate add ~20 minutes of
-  CPU each (~10 hours, same job); so **~27 hours of job time, about 1.5-2 days** with 5.3-hour runs chained by the
-  keepalive step. Order: rank-0 shards first (largest batches first), then twice-monthly, then weekly.
+- Measured (first run, 2026-12-10, rank-0 shard in_bashir_ver02): 349 pages in 40 minutes, **~520 pages an hour** at
+  15 requests a minute (2.75 MB a staged page there; the per-issue METS requests and transfer time take the rest of the
+  budget). ETA: ~15,100 pages is **~29 hours of downloading**; the 29 batches still to pre-locate add ~20 minutes of CPU
+  each (~10 hours, same job); so **~40 hours of job time, about 2-2.5 days** with 5.3-hour runs chained by the keepalive
+  step. Order: rank-0 shards first (largest batches first), then twice-monthly, then weekly. With Sanborn paused the
+  budget could go to 25 a minute (120 + 25 = 145 of 150), about 1.6x faster: an owner call (input per_min and the
+  workflow's cap of 15).
 
 ### Run, watch, stop
 
