@@ -1,0 +1,118 @@
+{
+ "issue": "ML_sn87076794_18740723e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12091,
+   "ocr_real_words": 0.883,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.882,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775137:1874072301:0255"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 9446,
+   "ocr_real_words": 0.847,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.836,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775137:1874072301:0256"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 12441,
+   "ocr_real_words": 0.863,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.853,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775137:1874072301:0257"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7566,
+   "ocr_real_words": 0.874,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.862,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775137:1874072301:0258"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076794_18740723_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.4,
+    0.311,
+    0.511,
+    0.438
+   ],
+   "ocr_hint": "TIFFIN MARKETS.\nTIFFIN MARKETS. CORRECTED WEEKLY BY BUSINESS MEN.\nApples, dried, per ft\nApples, f-\" ,\nBKESwax i\ndClTER 10. H\nCoa Meal, per lb.\nwas, per aos .\nFk",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076794_18740723_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.22,
+    0.8,
+    0.332,
+    0.952
+   ],
+   "ocr_hint": "Markets are more steady, and prices\nrule somewhat lower, with tbe excep exception -\ntion exception of some articles which there is a\nscarcity of. There is a goo",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn87076794_18740723_e1_s02",
+    "box": [
+     0.397,
+     0.484,
+     0.509,
+     0.706
+    ],
+    "ocr_hint": "TELEGRAPH MARKETS.\nTOLEDO, July 22, '74.\nWheat-Fair demand ; No 1, White Mlcbl-\n1 45 ; Amber Michigan 1 16 ; Stv, No 1\ngan\n1 22 ; No 2 Bed 1 131 U.\nRed\nCorn Qui",
+    "distant_cities": [
+     "toledo"
+    ]
+   }
+  ]
+ }
+}
