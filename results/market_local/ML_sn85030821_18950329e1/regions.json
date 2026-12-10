@@ -1,0 +1,93 @@
+{
+ "issue": "ML_sn85030821_18950329e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5342,
+   "ocr_real_words": 0.823,
+   "ocr_clean": 0.94,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.791,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030821:00212472888:1895032901:0092"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7210,
+   "ocr_real_words": 0.793,
+   "ocr_clean": 0.896,
+   "ocr_digits": 0.163,
+   "ocr_q": 0.726,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030821:00212472888:1895032901:0093"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5451,
+   "ocr_real_words": 0.8,
+   "ocr_clean": 0.941,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.769,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030821:00212472888:1895032901:0094"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4817,
+   "ocr_real_words": 0.891,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.878,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030821:00212472888:1895032901:0095"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "page_id": "sn85030821_18950329_e1_s01",
+    "box": [
+     0.186,
+     0.591,
+     0.344,
+     0.734
+    ],
+    "ocr_hint": "LATEST MARKETS BY TELEGRAPH.\nChicago Grain and Provisions.\nChicago. March 2H. The dry weather which\nhas been advancing wheat for several\ndays, was btV.l in evid",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ }
+}
