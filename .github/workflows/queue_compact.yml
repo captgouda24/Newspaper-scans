@@ -87,7 +87,8 @@ jobs:
   keepalive:
     name: dispatch the next run
     needs: compact
-    if: ${{ !cancelled() && vars.QUEUE_COMPACT_CHAIN != '0' && (github.event_name != 'workflow_dispatch' || inputs.apply) }}
+    # github.event.inputs.* are strings ('false' only for a dry run dispatched by hand; empty for a scheduled run)
+    if: ${{ !cancelled() && needs.compact.result != 'skipped' && vars.QUEUE_COMPACT_CHAIN != '0' && github.event.inputs.apply != 'false' }}
     runs-on: ubuntu-latest
     timeout-minutes: 30
     permissions:
@@ -96,11 +97,13 @@ jobs:
     env:
       GH_TOKEN: ${{ github.token }}
       RUN_ID: ${{ github.run_id }}
+      PERIOD_MIN: ${{ inputs.watch_minutes || '50' }}
     steps:
-      - name: Wait until the run is at least 55 minutes old, then dispatch the next one
+      - name: Wait until the run is watch_minutes + 5 minutes old (55 by default), then dispatch the next one
         run: |
+          case "$PERIOD_MIN" in ''|*[!0-9]*) PERIOD_MIN=50;; esac
           started=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$RUN_ID" --jq .run_started_at)
-          wait=$(( $(date -d "$started" +%s) + 55 * 60 - $(date +%s) ))
+          wait=$(( $(date -d "$started" +%s) + (PERIOD_MIN + 5) * 60 - $(date +%s) ))
           if [ "$wait" -gt 0 ]; then echo "run started $started; waiting $wait s"; sleep "$wait"; fi
           busy=$(gh run list -R "$GITHUB_REPOSITORY" --workflow queue_compact.yml --limit 20 --json databaseId,status \
                  --jq "[.[] | select(.status != \"completed\" and .databaseId != $RUN_ID)] | length")
