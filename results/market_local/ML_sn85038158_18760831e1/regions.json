@@ -1,0 +1,127 @@
+{
+ "issue": "ML_sn85038158_18760831e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6652,
+   "ocr_real_words": 0.907,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.908,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283612:1876083101:0364"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11794,
+   "ocr_real_words": 0.94,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.953,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283612:1876083101:0365"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 10,
+   "ocr_words": 14132,
+   "ocr_real_words": 0.899,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.893,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283612:1876083101:0366"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 10465,
+   "ocr_real_words": 0.888,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.056,
+   "ocr_q": 0.884,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283612:1876083101:0367"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18760831_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.423,
+    0.646,
+    0.544,
+    0.961
+   ],
+   "ocr_hint": "Dealers are paying the following prices for the\nvarious articles named :\nWheat, Red, bnshel , SOa (0\nCorn, 49a M\nOats, - a V\nTimothy Seed, bushel a 2 no\nFlax Se",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038158_18760831_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.424,
+    0.62,
+    0.544,
+    0.757
+   ],
+   "ocr_hint": "Dealers are paying the following prices for the\nvarious articles named :\nWheat, Red, bnshel , SOa (0\nCorn, 49a M\nOats, - a V\nTimothy Seed, bushel a 2 no\nFlax Se",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 3,
+  "regions_added": 0,
+  "cost_usd": 0.00622,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
