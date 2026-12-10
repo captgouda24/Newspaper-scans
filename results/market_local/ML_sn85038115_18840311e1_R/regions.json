@@ -1,0 +1,119 @@
+{
+ "issue": "ML_sn85038115_18840311e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7345,
+   "ocr_real_words": 0.881,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.877,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602739A:1884031101:0471"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7317,
+   "ocr_real_words": 0.839,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.841,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602739A:1884031101:0472"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 7174,
+   "ocr_real_words": 0.814,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.056,
+   "ocr_q": 0.794,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602739A:1884031101:0473"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7922,
+   "ocr_real_words": 0.778,
+   "ocr_clean": 0.925,
+   "ocr_digits": 0.119,
+   "ocr_q": 0.735,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602739A:1884031101:0474"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18840311_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.707,
+    0.457,
+    0.836,
+    0.629
+   ],
+   "ocr_hint": "Wooctatield Produce vlmrket.\noobbbotsd wssRiv av e. eorA\"a. jb\nKlour.pet barrel 15 OOafi 50\nFlour per hundred 2 50a2 75\nWheat, per bushel,new 905&\nCorn. 65\nCorn",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18840311_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.71,
+    0.65,
+    0.84,
+    0.934
+   ],
+   "ocr_hint": "Apples, green 1 0\nSorghum molasses, by the barrel 40\nApples, dried, per lb... 1\nPeaohns, dried\nWtnxtasleld tock Market.\nMarch 10 Cattle 3ia4Je per ponnd;\nSheep ",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00335,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
