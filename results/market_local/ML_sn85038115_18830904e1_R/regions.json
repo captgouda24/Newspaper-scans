@@ -1,0 +1,109 @@
+{
+ "issue": "ML_sn85038115_18830904e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6959,
+   "ocr_real_words": 0.852,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.086,
+   "ocr_q": 0.845,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602739A:1883090401:0378"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7127,
+   "ocr_real_words": 0.859,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.853,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602739A:1883090401:0379"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7716,
+   "ocr_real_words": 0.756,
+   "ocr_clean": 0.933,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.72,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602739A:1883090401:0380"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7053,
+   "ocr_real_words": 0.843,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.067,
+   "ocr_q": 0.832,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602739A:1883090401:0381"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18830904_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.716,
+    0.466,
+    0.843,
+    0.63
+   ],
+   "ocr_hint": "Ettredte raoc tif prices, U tf\nMost of (he ssies were trom\nHogs We q-iote roosh hogs an\nsow -'tail ends\" at 7a7c , and th\nbetter grades 8 8c., Thia lime last ye",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [
+   2
+  ],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0017,
+  "audit": false,
+  "fail_reason": "FileNotFoundError: [Errno 2] No such file or directory: '/home/uv/workdir/newspaper-scans/work/queue-tasks/ML_sn85038115_18830904e1_R/pages/sn85038115_18830904_e1_s02/screen/page.jpg'",
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
