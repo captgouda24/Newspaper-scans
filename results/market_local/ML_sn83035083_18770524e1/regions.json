@@ -1,0 +1,109 @@
+{
+ "issue": "ML_sn83035083_18770524e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7374,
+   "ocr_real_words": 0.879,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.875,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027182:1877052401:0521"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7601,
+   "ocr_real_words": 0.887,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.879,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027182:1877052401:0522"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7711,
+   "ocr_real_words": 0.847,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.823,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027182:1877052401:0523"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6190,
+   "ocr_real_words": 0.867,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.855,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027182:1877052401:0524"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83035083_18770524_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.613,
+    0.162,
+    0.736,
+    0.326
+   ],
+   "ocr_hint": "THE MARKETS-\nFI-OUK. No. 1 Rei $10 CO ; No. 1 white, $12 00\nWHEAT No, I Red. fi 93; N'o.l White $2 00\nC'OliS Sliclletl brings BOu&oticj carsJOo.\nOATS 3340c. Sal",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00487,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

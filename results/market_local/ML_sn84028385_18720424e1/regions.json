@@ -1,0 +1,119 @@
+{
+ "issue": "ML_sn84028385_18720424e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11854,
+   "ocr_real_words": 0.871,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.869,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn84028385:00237286856:1872042401:0168"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8842,
+   "ocr_real_words": 0.854,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.837,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn84028385:00237286856:1872042401:0169"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 9327,
+   "ocr_real_words": 0.884,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.864,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn84028385:00237286856:1872042401:0170"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7807,
+   "ocr_real_words": 0.798,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.774,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn84028385:00237286856:1872042401:0171"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028385_18720424_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.647,
+    0.043,
+    0.737,
+    0.154
+   ],
+   "ocr_hint": "FLOUR 7u to I9.io\nHAY SI Soils.\nOATS 40c\nCORN (old Ear R5e ; Shelled ttc.\nDRIED APPLES S to I'le.\nBUTTER Fresh Roll 20\nTALLOW lo7o\nCHEESE Factory 12c\nHAMS. Coun",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028385_18720424_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.742,
+    0.026,
+    0.858,
+    0.16
+   ],
+   "ocr_hint": "Retail Price Current. Corrected Weekly '\nWarr Ohio, April 3. 172.\nWheat. White... fl.0V91.T3\ndo Amber 1 40W.1.I.J\ndo No. 1 Red Red-do - I,'V0\ndo Red-do So, 2 do",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00355,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
