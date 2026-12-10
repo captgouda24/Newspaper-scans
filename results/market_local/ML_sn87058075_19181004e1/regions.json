@@ -1,0 +1,175 @@
+{
+ "issue": "ML_sn87058075_19181004e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 457,
+   "ocr_real_words": 0.927,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.418,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_clinton_ver01:data:sn87058075:00295875082:1918100401:0793"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2828,
+   "ocr_real_words": 0.836,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.82,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_clinton_ver01:data:sn87058075:00295875082:1918100401:0794"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 81,
+   "ocr_real_words": 0.667,
+   "ocr_clean": 0.827,
+   "ocr_digits": 0.136,
+   "ocr_q": 0.046,
+   "ocr_band": "no_ocr",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_clinton_ver01:data:sn87058075:00295875082:1918100401:0795"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2773,
+   "ocr_real_words": 0.908,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.065,
+   "ocr_q": 0.907,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_clinton_ver01:data:sn87058075:00295875082:1918100401:0796"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2714,
+   "ocr_real_words": 0.91,
+   "ocr_clean": 0.972,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.904,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_clinton_ver01:data:sn87058075:00295875082:1918100401:0797"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 3071,
+   "ocr_real_words": 0.908,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.081,
+   "ocr_q": 0.893,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_clinton_ver01:data:sn87058075:00295875082:1918100401:0798"
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2463,
+   "ocr_real_words": 0.775,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.756,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_clinton_ver01:data:sn87058075:00295875082:1918100401:0799"
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2270,
+   "ocr_real_words": 0.876,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.877,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_clinton_ver01:data:sn87058075:00295875082:1918100401:0800"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 6,
+    "page_id": "sn87058075_19181004_e1_s06",
+    "box": [
+     0.219,
+     0.627,
+     0.382,
+     0.934
+    ],
+    "ocr_hint": "0AILY MARKET REPORT\nMinneapolis. Oct. 1.\u2014Oats, October.\n69%@66Vic November, 70%@67%c.\nRye, October, $1.57@1.55 November,\n$1.59^4\u00ae 1.57\nKansas City Stock.\nKan..a",
+    "distant_cities": [
+     "minneapolis"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.01372,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
