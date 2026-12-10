@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn84027329_18731113e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8786,
+   "ocr_real_words": 0.928,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.93,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528876:1873111301:0307"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 10503,
+   "ocr_real_words": 0.924,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.931,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528876:1873111301:0308"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7158,
+   "ocr_real_words": 0.939,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.945,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528876:1873111301:0309"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6271,
+   "ocr_real_words": 0.924,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.929,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528876:1873111301:0310"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027329_18731113_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.656,
+    0.213,
+    0.771,
+    0.355
+   ],
+   "ocr_hint": "OSKALOOSA PRODUCE MARKET\nWednesday, Nov. 12, 5 o\u2019clock p. m\nWheat, 75 80\nCorn 28 30\nPotatoes, new 90 100\nOats 20 22\nHogs, 2,50 825\nButter 18 20\nEggs, 18 20\nFlou",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn84027329_18731113_e1_s02",
+    "box": [
+     0.656,
+     0.397,
+     0.771,
+     0.547
+    ],
+    "ocr_hint": "CHICAGO LIVE STOCK.\nCattle \u2014Receipts 1,745; dull and weak;\nTexans corn fed 3.50@4.00 ; good to choice\nnatives do 4.25@5.30 ; butcher\u2019s stock 1.60\n@3.50 ; feeder",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ }
+}
