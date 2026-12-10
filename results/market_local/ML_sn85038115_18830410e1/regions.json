@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85038115_18830410e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7596,
+   "ocr_real_words": 0.902,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.905,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602739A:1883041001:0308"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7490,
+   "ocr_real_words": 0.846,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.851,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602739A:1883041001:0309"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 6070,
+   "ocr_real_words": 0.786,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.13,
+   "ocr_q": 0.766,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602739A:1883041001:0310"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6794,
+   "ocr_real_words": 0.838,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.072,
+   "ocr_q": 0.828,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602739A:1883041001:0311"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18830410_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.7,
+    0.495,
+    0.935,
+    0.729
+   ],
+   "ocr_hint": "Floor, par bsrrel ....,.....$5 0na5 50\nFlour per haa.4f'sa ..2 50a2 75\nWheat.\" per barbel 9095\nCorn, new, \" ... 60\nCorn meal \" . ....... a\nBarley, \"\nClover seed",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18830410_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.7,
+    0.722,
+    0.827,
+    0.925
+   ],
+   "ocr_hint": "Wiieellng Elve Slock Mnrket.\nCatlsrSefr's\"'fsd' bMfers weighing\nfrom 700 to Q Wn, 5s5;o; 900 to\n1 000 lbs.. &fgirBrtte. Milch cows,\n130 00s60 00 Bui's. 4s Us Ca",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
