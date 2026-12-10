@@ -1891,7 +1891,24 @@ def cmd_status(a):
                       "read": len(s.get("finished", []))}, indent=1))
 
 
+ARENAS = int(os.environ.get("MARKET_MALLOC_ARENAS", "2"))
+
+
+def few_arenas():
+    """Cap glibc's malloc arenas (Linux) before the pre-locate threads start. With one arena per thread (up to 8 per
+    core), the freed buffers of page images decoded on ~30 threads stayed in 64 MB arenas: a feeder sat at 5 GB RSS
+    (9.5 GB before the bulk record cache was bounded), 2026-12-10 profiling runs; a synthetic test of the same pattern
+    went from 2.0 GB to 0.6 GB with 2 arenas. No effect elsewhere (macOS, Windows, musl)."""
+    if ARENAS > 0 and sys.platform.startswith("linux"):
+        try:
+            import ctypes
+            ctypes.CDLL("libc.so.6").mallopt(-8, ARENAS)     # M_ARENA_MAX
+        except Exception:
+            pass
+
+
 def main():
+    few_arenas()
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sp = ap.add_subparsers(dest="cmd", required=True)
     for n in ("run", "next", "finish", "stop", "status", "solo", "release-left"):
