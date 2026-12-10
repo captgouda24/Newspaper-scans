@@ -1,0 +1,105 @@
+{
+ "issue": "ML_sn85038180_18730724e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 841,
+   "ocr_real_words": 0.822,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.684,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_konscak_ver01:data:sn85038180:00296029014:1873072401:0019"
+  },
+  {
+   "page_seq": 2,
+   "ocr": false,
+   "note": "OCR unreadable: 'NoneType' object has no attribute 'group'",
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_konscak_ver01:data:sn85038180:00296029014:1873072401:0020"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5976,
+   "ocr_real_words": 0.801,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.78,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_konscak_ver01:data:sn85038180:00296029014:1873072401:0021"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3199,
+   "ocr_real_words": 0.782,
+   "ocr_clean": 0.907,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.725,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_konscak_ver01:data:sn85038180:00296029014:1873072401:0022"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038180_18730724_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.481,
+    0.007,
+    0.61,
+    0.171
+   ],
+   "ocr_hint": "Dealers arc paying the following prices for the\narticles named:\nWheat, bu 1 30a 1 40\nCorn, 50a .\nOats, 40a\nMax Seed.\nPotatoes .-. 1 00a .\nWhite Beans, : 3noa .\n",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038180_18730724_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.261,
+    0.82,
+    0.395,
+    1
+   ],
+   "ocr_hint": "COUNTRY PRODUCE,\n, 4- w it. .\nFAMILY GROCERIES,\nCANNED GOODS,\nf BREAKFASJ BAC0N, a\nSUOAR-CHKEDHAM,\n'3 \" And all kinds of\nPRESH MEATS\nadCAIN STREET,\nOpposite J'u",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [
+  2
+ ],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

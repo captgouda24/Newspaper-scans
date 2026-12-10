@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85038158_18730828e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8245,
+   "ocr_real_words": 0.934,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.944,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283624:1873082801:0330"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10240,
+   "ocr_real_words": 0.892,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.891,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283624:1873082801:0331"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 7498,
+   "ocr_real_words": 0.921,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.057,
+   "ocr_q": 0.919,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283624:1873082801:0332"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7375,
+   "ocr_real_words": 0.863,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.856,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283624:1873082801:0333"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18730828_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.639,
+    0.103,
+    0.757,
+    0.475
+   ],
+   "ocr_hint": "Dealers are paying the following prices for the\nvarious articles named :\nWheat, Red, bushel, old a\n\" White .................. a\n\" Red, \" new.'.'.\".'.\".'.'.'.\"\".",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85038158_18730828_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.639,
+    0.057,
+    0.756,
+    0.186
+   ],
+   "ocr_hint": "Hillsboro Prices Current.\nCorrected Weekly by Scott & Roids, Wholesale\nttliu Aeiail uruvens turn rruuuue isciuceb.\nFor the Week ending Tuesday, Aug. J6, 1873.\nR",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
