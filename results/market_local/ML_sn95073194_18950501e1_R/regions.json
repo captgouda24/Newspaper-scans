@@ -1,0 +1,125 @@
+{
+ "issue": "ML_sn95073194_18950501e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7318,
+   "ocr_real_words": 0.935,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.94,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539276:1895050101:0680"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5924,
+   "ocr_real_words": 0.873,
+   "ocr_clean": 0.938,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.837,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539276:1895050101:0681"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8064,
+   "ocr_real_words": 0.791,
+   "ocr_clean": 0.926,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.748,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539276:1895050101:0682"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5275,
+   "ocr_real_words": 0.909,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.888,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539276:1895050101:0683"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn95073194_18950501_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.593,
+    0.74,
+    0.722,
+    0.89
+   ],
+   "ocr_hint": "Quotations from Goldsmith.\nChurch History, sec. 56 to 58, pages\n166 to 176.\nEnglish Thought, pages 183 to 198.\nPhysics, pages 84 to 88.\nBible study, St. Luke, c",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn95073194_18950501_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.857,
+    0.533,
+    0.944,
+    0.645
+   ],
+   "ocr_hint": "PRODUCE.\nas llfl I)\nLIVESTOCK\n. S S04 'Si\n.SOOtelOO\n12 5063 25",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00681,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   6,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

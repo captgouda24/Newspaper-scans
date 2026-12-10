@@ -1,0 +1,119 @@
+{
+ "issue": "ML_sn85038115_18850407e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7889,
+   "ocr_real_words": 0.863,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.86,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027388:1885040701:0176"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8350,
+   "ocr_real_words": 0.85,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.064,
+   "ocr_q": 0.843,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027388:1885040701:0177"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 7057,
+   "ocr_real_words": 0.793,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.051,
+   "ocr_q": 0.782,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027388:1885040701:0178"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7613,
+   "ocr_real_words": 0.739,
+   "ocr_clean": 0.945,
+   "ocr_digits": 0.15,
+   "ocr_q": 0.713,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027388:1885040701:0179"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18850407_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.714,
+    0.685,
+    0.841,
+    0.912
+   ],
+   "ocr_hint": "Potatoes per bushel 50 60\nOnions per bushel 40 60\nWwidaOeld tock Jlarket.\nApril, 6 Catilt Sato per pound;\nSheep 3a4r per.ponnd. . Hogs 3Ja4 pei\npound grossyp -\n",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18850407_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.715,
+    0.487,
+    0.841,
+    0.611
+   ],
+   "ocr_hint": "GROCERY MARKET.\n00BBBCTBP WSHtT BT V. SOBrwanwea. IB 4 BBO\nKlotir. per bbl, ehoioe $ 0a4 75\n\" f - sack .....6Sa6i\nWheat, per bash.1, new . . -, 80a83\nOats, per ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00356,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
