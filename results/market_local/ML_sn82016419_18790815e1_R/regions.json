@@ -1,0 +1,125 @@
+{
+ "issue": "ML_sn82016419_18790815e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10830,
+   "ocr_real_words": 0.892,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.896,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472992:1879081501:0131"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6948,
+   "ocr_real_words": 0.954,
+   "ocr_clean": 0.995,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.969,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472992:1879081501:0132"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 9228,
+   "ocr_real_words": 0.879,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.051,
+   "ocr_q": 0.87,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472992:1879081501:0133"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 13400,
+   "ocr_real_words": 0.799,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.22,
+   "ocr_q": 0.785,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472992:1879081501:0134"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn82016419_18790815_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.855,
+    0.814,
+    0.947,
+    0.925
+   ],
+   "ocr_hint": "COUNTRY PRODUCE\nCOMMERCIAL STREET,\nEMPORIA, KANSAS.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn82016419_18790815_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.505,
+    0.299,
+    0.74,
+    0.657
+   ],
+   "ocr_hint": "Cattle Receipts, l.iar- shinnieuts. 512.\nNative shipping steers. $4 Co a 4 U0: native\nstockcrs and leci'ers. $2 50 a $3 50; native\ncows. 2 50 a $2 75: winter; d",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn82016419_18790815_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.528,
+    0.009,
+    0.641,
+    0.163
+   ],
+   "ocr_hint": "Market Quotations\nWheat, No. 3 75\nWheat, No. 4, 70\nWheat, rejected ioUtolS\nCorn, white 25 3ft\nCorn, yellow... KOtoi-i Si)\nOats 23to3\nRye i3ilo35\nCastor beans\nFl",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00619,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
