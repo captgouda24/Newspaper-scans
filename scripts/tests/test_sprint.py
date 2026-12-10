@@ -62,8 +62,11 @@ def test_math():
     assert L.sprint_advice(2.0, 6.0, 300) is None and L.sprint_advice(6.0, None, 300) is None
     old = {k: os.environ.pop(k, None) for k in ("MARKET_SCREEN_CALLS", "MARKET_FILLERS")}
     try:
+        L.memory_mb = lambda: (16000, 14000)
         e = L.sprint_feeder_env()
         assert e["MARKET_SCREEN_CALLS"] == "24" and e["MARKET_FILLERS"] == "3"
+        L.memory_mb = lambda: (16000, 4000)                             # memory short: the usual 12 screen calls
+        assert L.sprint_feeder_env()["MARKET_SCREEN_CALLS"] == "12"
         os.environ["MARKET_SCREEN_CALLS"] = "16"
         assert L.sprint_feeder_env()["MARKET_SCREEN_CALLS"] == "16"     # the volunteer's own setting wins
     finally:
@@ -104,7 +107,8 @@ def test_sprint_live(tmp):
     try:
         CS.wait_for(lambda: CS.width(tmp, who) == 5, 90, "--sprint starts at the most lanes allowed")
         CS.wait_for(lambda: CS.events(tmp).count("lane-start") >= 5, 120, "5 lanes started")
-        assert "screen-calls=24" in CS.events(tmp) and "fillers=3" in CS.events(tmp), CS.events(tmp)
+        ev = CS.events(tmp)          # 24 screen calls, or 12 where this machine's free memory is short
+        assert ("screen-calls=24" in ev or "screen-calls=12" in ev) and "fillers=3" in ev, ev
         CS.meters(tmp, 98)
         CS.wait_for(lambda: p.poll() is not None, 150, "exit at the weekly stop line")
     finally:

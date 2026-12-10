@@ -91,12 +91,20 @@ your name:
   97% by the reset and the lanes are the limit, and never lowers them for pace. It gives its feeder 3 claim rounds and
   24 page-screen calls at once instead of 2 and 12, because the feed, not the lane count, is what limits a machine.
   It still stops at 97% of the week and pauses at a full 5-hour window, and it does not go on into the next week.
-- **How many sessions:** measured 2026-12-10 on a 4-CPU, 16 GB cloud session: SPRINT_RATE_LINE A lane's model call
-  takes about 20 seconds an issue, so only about 2 of the lanes are calling the model at any moment; the rest wait for
-  the feeder (claims, Haiku page screen, zooms). The project's cost per read issue is about $0.07 at API prices
+- **How many sessions:** measured 2026-12-10 on a 4-CPU, 16 GB cloud session with 32 lanes (before `--sprint`):
+  about 290 issues read an hour once running (plus about 100 empty ones the feeder finishes itself), and the first
+  issue only 5 minutes after the start. A lane's model call takes about 20 seconds an issue, so on average only about
+  2 lanes were calling the model and 5 were alive; the feeder had no issue ready 60% of the time. Each claim round
+  (claim about 3-4 minutes, then pre-locating 48 issues about 10 minutes) waited for the one before it to end, and the
+  Haiku screen used only half its 12 slots, which is why `--sprint` runs 3 rounds at once (expect roughly 350-450 an
+  hour; not yet measured on a clean session). On the dashboard, other volunteers' busiest sessions read 250-350 an
+  hour with 16 lanes. The project's cost per read issue is about $0.07 at API prices
   (Sonnet reading $0.05, Haiku screen of about 1.4 claimed issues $0.02). Every 10 minutes the log line
   `--sprint: ... the feed is the limit here ... about N sessions like this one` says how many sessions your meter
-  needs; open that many (a session more does no harm: each stops at 97%).
+  needs; open that many (a session more does no harm: each stops at 97%). A rough guide, before the 5-hour cap
+  below: a Claude Pro week was about $60 of reading at API prices (0.14% of the week an issue at $0.08-0.09,
+  2026-12-08); if Max 5x and Max 20x weeks are 5 and 20 times that, 80% of a Max 5x week is about 3,500 issues (one
+  session, at about 300 an hour) and 80% of a Max 20x week about 14,000 (about 1,150 an hour: 3-4 sessions).
 - **The 5-hour window caps a sprint.** On the plans measured (volunteers' meters, 2026-12-08/09) a full 5-hour window
   was 12-15% of the week, so 12 hours (at most 3 windows) spend about 30-40% of a week whatever the number of
   machines. Plans whose 5-hour window is a larger share of the week (Max 20x) get further. Start early, and keep the

@@ -635,7 +635,11 @@ def sprint_feeder_env():
     """The feeder's environment in a sprint: more Haiku screen processes and claim rounds (a setting the volunteer
     gave in the environment wins)."""
     e = dict(os.environ)
-    e.setdefault("MARKET_SCREEN_CALLS", str(SPRINT_SCREEN_CALLS))
+    avail = memory_mb()[1]
+    # the extra screen processes only where memory is free for them (2026-12-10: on a session shared with other heavy
+    # jobs, memory ran out and the kernel killed the feeder)
+    calls = SPRINT_SCREEN_CALLS if avail is None or avail >= MIN_FREE_MB + 2 * SPRINT_SCREEN_CALLS * SCREEN_MB else 12
+    e.setdefault("MARKET_SCREEN_CALLS", str(calls))
     e.setdefault("MARKET_FILLERS", str(SPRINT_FILLERS))
     return e
 
