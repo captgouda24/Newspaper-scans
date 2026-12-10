@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85038180_18790529e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5661,
+   "ocr_real_words": 0.927,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.936,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_konscak_ver01:data:sn85038180:00296029038:1879052901:0227"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4150,
+   "ocr_real_words": 0.929,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.933,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_konscak_ver01:data:sn85038180:00296029038:1879052901:0228"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4835,
+   "ocr_real_words": 0.93,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.939,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_konscak_ver01:data:sn85038180:00296029038:1879052901:0229"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4557,
+   "ocr_real_words": 0.831,
+   "ocr_clean": 0.951,
+   "ocr_digits": 0.099,
+   "ocr_q": 0.807,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_konscak_ver01:data:sn85038180:00296029038:1879052901:0230"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038180_18790529_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.596,
+    0,
+    0.723,
+    0.105
+   ],
+   "ocr_hint": "Wheat 80 0\nCorn\nOats\nPotatoes 75 to so\nApples, dried fi2\n\" green 75 lo 1 K)\nCoal , 6 JACKSON MARKETS.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038180_18790529_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.891,
+    0.347,
+    0.975,
+    0.434
+   ],
+   "ocr_hint": "PRODUCE,",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

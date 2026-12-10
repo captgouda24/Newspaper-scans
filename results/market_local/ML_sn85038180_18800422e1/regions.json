@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85038180_18800422e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4576,
+   "ocr_real_words": 0.772,
+   "ocr_clean": 0.944,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.745,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_konscak_ver01:data:sn85038180:00296029038:1880042201:0421"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3568,
+   "ocr_real_words": 0.856,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.836,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_konscak_ver01:data:sn85038180:00296029038:1880042201:0422"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 11146,
+   "ocr_real_words": 0.909,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.057,
+   "ocr_q": 0.904,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_konscak_ver01:data:sn85038180:00296029038:1880042201:0423"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8451,
+   "ocr_real_words": 0.872,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.875,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_konscak_ver01:data:sn85038180:00296029038:1880042201:0424"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038180_18800422_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.147,
+    0.823,
+    0.273,
+    0.91
+   ],
+   "ocr_hint": "COUNTRY PRODUCE",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038180_18800422_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.815,
+    0.264,
+    0.939,
+    0.392
+   ],
+   "ocr_hint": "Corrected every Tuesday by Geo. \"W. Bice.\nApples, green, bush tl 0\nApples dried, bush M\nButter, lb Si\nBacon, hams, fi M0 IS',\nHucon, shoulders. It, U7\nBacoti. s",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

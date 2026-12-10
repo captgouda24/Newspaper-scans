@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85038088_18800212e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10135,
+   "ocr_real_words": 0.894,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.897,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028885:1880021201:0175"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6344,
+   "ocr_real_words": 0.881,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.87,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028885:1880021201:0176"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7319,
+   "ocr_real_words": 0.815,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.802,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028885:1880021201:0177"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 10359,
+   "ocr_real_words": 0.851,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.836,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028885:1880021201:0178"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038088_18800212_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.483,
+    0.044,
+    0.608,
+    0.138
+   ],
+   "ocr_hint": "variety Cake. One cup butter, 1\ncup sweet milk, 3 eups white sugar, 4\ncups flour, 6 eggs, 1 teaspoon soda, 2 of",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038088_18800212_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.597,
+    0.369,
+    0.742,
+    0.66
+   ],
+   "ocr_hint": "flour, SI 8Sa,s DO. uucKwneat nour is quoted ai\n4 Su5 in) ner barrel. Grain Wheat Choice red\nold at $1 28, for prime and No. 2 grided at II 27\nand for No. 2 amb",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

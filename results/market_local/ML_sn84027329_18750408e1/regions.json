@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn84027329_18750408e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7827,
+   "ocr_real_words": 0.933,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.943,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528876:1875040801:0616"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 10683,
+   "ocr_real_words": 0.952,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.959,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528876:1875040801:0617"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3769,
+   "ocr_real_words": 0.932,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.936,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528876:1875040801:0618"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8611,
+   "ocr_real_words": 0.927,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.928,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528876:1875040801:0619"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027329_18750408_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.032,
+    0.74,
+    0.147,
+    0.898
+   ],
+   "ocr_hint": "PRODUCE DEALERS.\nE. E. Tucker,\nGrain, Live Stock and\nOskaloosa and New Sharon.\nJ. C. Harrington\u2019s\nFoundry and Stove Shop.\nMain Street, west of Central depot\nI a",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027329_18750408_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.732,
+    0.231,
+    0.918,
+    0.395
+   ],
+   "ocr_hint": "takes the lead of all others. Sec them at WHEAT\u2014OO@7O\nJ. 11. GREEN & CO\u2019S CORN\u2014Steady at 50\nAgricultural Warehouse POTATOES, 75a1.00.\nSEED AT AGRICULTURAL WARE ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

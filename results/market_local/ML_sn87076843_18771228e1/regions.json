@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn87076843_18771228e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5476,
+   "ocr_real_words": 0.961,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.003,
+   "ocr_q": 0.974,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1877122801:0618"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3068,
+   "ocr_real_words": 0.864,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.86,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1877122801:0619"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3133,
+   "ocr_real_words": 0.919,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.053,
+   "ocr_q": 0.927,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1877122801:0620"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 4833,
+   "ocr_real_words": 0.95,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.957,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1877122801:0621"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18771228_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.022,
+    0.383,
+    0.162,
+    0.53
+   ],
+   "ocr_hint": "PERRYSBURG MARKETS.\nPERRYSBURG MARKETS. CORRECTED WEEKLY BY F. R. MILLER & CO.\nPERRYSBURG. December 21. 1877.\n.n-ht. .: 1091 a Kit .isaur\ni) rn V 55r Khinr V bl",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076843_18771228_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.727,
+    0.436,
+    0.86,
+    0.693
+   ],
+   "ocr_hint": "WHEAT No. 1 Red 1 32 Cft 1 83\nCORN 62 (it 53\nOATS-No.l 81 & 82\nRYE 60 44 6i\nBARLEY State 60 ( SO\nCHEESE New Factory 12\", 13 WHEAT No. 2 Red Winter... i 27 tl 21",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

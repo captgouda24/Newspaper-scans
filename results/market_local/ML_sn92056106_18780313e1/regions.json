@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn92056106_18780313e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12400,
+   "ocr_real_words": 0.945,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.952,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_jigglypuff_ver01:data:sn92056106:00279528761:1878031301:0385"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 13490,
+   "ocr_real_words": 0.924,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.924,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_jigglypuff_ver01:data:sn92056106:00279528761:1878031301:0386"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 10909,
+   "ocr_real_words": 0.88,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.858,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_jigglypuff_ver01:data:sn92056106:00279528761:1878031301:0387"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9340,
+   "ocr_real_words": 0.851,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.829,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_jigglypuff_ver01:data:sn92056106:00279528761:1878031301:0388"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn92056106_18780313_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.494,
+    0.497,
+    0.686,
+    0.596
+   ],
+   "ocr_hint": "judge all. A passenger complained Rye\u2014butter at 54c.\nthat he could not understand }he Whisky\u2014quiet at $1 03.\nbrakeman as he called out the stations Provisions b",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn92056106_18780313_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.583,
+    0.219,
+    0.783,
+    0.47
+   ],
+   "ocr_hint": "Wheat\u2014stronger, higher $1 0GS^@ OF FARM PASTURE,\ncash and March, 1.0f$?8 April, $1 $106)^ -\n06)^ $106)^ May.\nCorn\u2014firm, shade higher: 42'gcash,\n42*4 April and M",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn92056106_18780313_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.585,
+    0.698,
+    0.785,
+    0.816
+   ],
+   "ocr_hint": "There is no market for hogs, so to Ings CsHtIngs in Ironautl Hrasx, unit dealer* in\n\u2022peak, and as near as we could find Ottumwa, luwa.\nout yesterday evening, $3",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn95073194_18781009e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2817,
+   "ocr_real_words": 0.903,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.905,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:206539239:1878100901:0025"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4194,
+   "ocr_real_words": 0.912,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.917,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:206539239:1878100901:0026"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 2272,
+   "ocr_real_words": 0.866,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.862,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:206539239:1878100901:0027"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2541,
+   "ocr_real_words": 0.927,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.94,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:206539239:1878100901:0028"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn95073194_18781009_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.743,
+    0.53,
+    0.872,
+    0.754
+   ],
+   "ocr_hint": "COLTJMBUS MARKETS\nWheat Xo. 1 f5\n\" t! so\n\" \" a 40\n\" Rejected 30\nOats 18\nis uric v ...,....... o'j\nFlour, ?2 2.\"S00\nGraham, ml '1Z(&1 .\"0\nMeal, S0l 00\nMutter, 10",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn95073194_18781009_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.744,
+    0.854,
+    0.872,
+    0.993
+   ],
+   "ocr_hint": "Corrected by Columbus State Bank\nGold $1.00\nPlatte County Warrants.. 85 to 100\nOther \" \" 70 to 00\nCity \" 75to00\nSchool District Bonds 75 to 80\nState Warrants 90",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
