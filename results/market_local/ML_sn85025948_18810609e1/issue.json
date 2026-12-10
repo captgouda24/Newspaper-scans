@@ -1,0 +1,106 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85025948_18810609e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.73,
+    0.67,
+    0.85,
+    0.8
+   ],
+   "distant": true,
+   "heading": "Cincinnatier Marktbericht.",
+   "market_place": "Cincinnati",
+   "date_text": "Cincinnati, 6. Juni 1881.",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Cincinnati",
+    "state": "OH",
+    "lat": 39.1034569,
+    "lon": -84.5152726,
+    "miles": 100.4,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.73,
+    0.85,
+    0.85,
+    0.92
+   ],
+   "distant": true,
+   "heading": "Chicago Markt.",
+   "market_place": "Chicago",
+   "date_text": "Montag, 6. Juni 1881.",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 275.7,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.73,
+    0.92,
+    0.85,
+    0.98
+   ],
+   "distant": false,
+   "heading": "Columbus Marktbericht.",
+   "market_place": "Columbus",
+   "date_text": "Columbus 31. Mai 1881.",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Mehl",
+     "grade_text": null,
+     "price_text": "$[5].[5]0—[8].[5]0",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Columbus",
+    "state": "OH",
+    "lat": 39.962762,
+    "lon": -82.996291,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 3 also has a \"Pittsburger Viehmarkt.\" (Pittsburg, 30. Mai 1881) at about 0.73 0.80 0.85 0.85; its prices cannot be read at this size, nor can most of the Columbus table, so enlargement of the bottom of image 3 is needed. The New York money market (bond prices) is not a produce market report."
+}
