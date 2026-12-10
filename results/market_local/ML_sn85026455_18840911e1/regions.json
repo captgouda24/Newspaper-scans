@@ -1,0 +1,144 @@
+{
+ "issue": "ML_sn85026455_18840911e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2581,
+   "ocr_real_words": 0.937,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.947,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_alpena_ver01:data:sn85026455:00202198053:1884091101:0541"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5778,
+   "ocr_real_words": 0.847,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.856,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_alpena_ver01:data:sn85026455:00202198053:1884091101:0542"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2648,
+   "ocr_real_words": 0.9,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.052,
+   "ocr_q": 0.896,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_alpena_ver01:data:sn85026455:00202198053:1884091101:0543"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2994,
+   "ocr_real_words": 0.921,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.928,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_alpena_ver01:data:sn85026455:00202198053:1884091101:0544"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1623,
+   "ocr_real_words": 0.908,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.91,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_alpena_ver01:data:sn85026455:00202198053:1884091101:0545"
+  },
+  {
+   "page_seq": 6,
+   "ocr": false,
+   "note": "OCR unreadable: 'NoneType' object has no attribute 'group'",
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_alpena_ver01:data:sn85026455:00202198053:1884091101:0546"
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2803,
+   "ocr_real_words": 0.834,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.843,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_alpena_ver01:data:sn85026455:00202198053:1884091101:0547"
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1847,
+   "ocr_real_words": 0.886,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.882,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_alpena_ver01:data:sn85026455:00202198053:1884091101:0548"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [
+  6
+ ],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

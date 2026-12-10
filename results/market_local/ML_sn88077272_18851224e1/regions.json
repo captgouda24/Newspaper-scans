@@ -1,0 +1,136 @@
+{
+ "issue": "ML_sn88077272_18851224e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10448,
+   "ocr_real_words": 0.926,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.936,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027261:1885122401:0218"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5731,
+   "ocr_real_words": 0.907,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.903,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027261:1885122401:0219"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 0,
+   "ocr_real_words": 0.0,
+   "ocr_clean": 0.0,
+   "ocr_digits": 0.0,
+   "ocr_q": 0.0,
+   "ocr_band": "no_ocr",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027261:1885122401:0220"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 6,
+   "ocr_words": 8948,
+   "ocr_real_words": 0.949,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.958,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027261:1885122401:0221"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88077272_18851224_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.478,
+    0.006,
+    0.609,
+    0.248
+   ],
+   "ocr_hint": "will have to pay tbe following prices:\nBice per lb 654c.\nBeans- per qt., 6Jc.\nLard per lb 8Jc.\nSalt per bbl. $1.25.\nEggs per doz. 18c.\nButter per lb 1218c. .\nHo",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88077272_18851224_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.814,
+    0.46,
+    0.945,
+    0.639
+   ],
+   "ocr_hint": "COUNTRY PRODUCE\nIV o. 124\nffet JUain Stroei\nWEST END GROCERY\nIs located, where you will always find\nCOOD COODS\n80ld low prices, for cash or countr ,\nproduce. Ca",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88077272_18851224_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.484,
+    0.34,
+    0.616,
+    0.477
+   ],
+   "ocr_hint": "Live stock, valuation.. 40,o:;.h1\nFarm prod nets, val 3tf.H0K.lHl\nHorses and mules. No. 44,S78 814,647\nCattle, No U4.139\nSheep. No 52.184\nHogs, No\nWool, pounds ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88077272_18851224_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.596,
+    0.58,
+    0.732,
+    0.984
+   ],
+   "ocr_hint": "GRAIN Whcat-Longbcrry red 'M O 115\nHAY-Timothy No. 1.. 12 50 &tt 110\nTOBACCO Common Lups 9 5(1 Kt v so\nPROVISIONS Pork Mess.. ..10 2a (10 50\nBUTTER Fancy Dairy ",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

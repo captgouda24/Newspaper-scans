@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn95073194_18851111e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4127,
+   "ocr_real_words": 0.879,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.884,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539252:1885111101:0107"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7744,
+   "ocr_real_words": 0.912,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.924,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539252:1885111101:0108"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6201,
+   "ocr_real_words": 0.911,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.908,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539252:1885111101:0109"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3909,
+   "ocr_real_words": 0.907,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.911,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539252:1885111101:0110"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn95073194_18851111_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.258,
+    0.076,
+    0.387,
+    0.248
+   ],
+   "ocr_hint": "NEW MARKETS.\nWe propose to sell them cheap from\nnow until they are closed out; and\nwhen we advertise CHEAP, you all\nknow that we mean it. '\nKramer leads and is ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn95073194_18851111_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.825,
+    0.362,
+    0.955,
+    0.53
+   ],
+   "ocr_hint": "Our quotations of the markets aro oh-\ntaincdTuesdayafternoon,and are correct\nand reliable at the time.\nWheat Mi\nCorn in ear 18\nCornshelled 20\nOats new, 16\nRve M",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

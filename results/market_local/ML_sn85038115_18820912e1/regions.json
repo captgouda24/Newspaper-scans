@@ -1,0 +1,136 @@
+{
+ "issue": "ML_sn85038115_18820912e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7351,
+   "ocr_real_words": 0.87,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.084,
+   "ocr_q": 0.869,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602739A:1882091201:0195"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6223,
+   "ocr_real_words": 0.841,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.086,
+   "ocr_q": 0.832,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602739A:1882091201:0196"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 5823,
+   "ocr_real_words": 0.806,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.078,
+   "ocr_q": 0.779,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602739A:1882091201:0197"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6161,
+   "ocr_real_words": 0.854,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.071,
+   "ocr_q": 0.842,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602739A:1882091201:0198"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18820912_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.49,
+    0.721,
+    0.616,
+    0.817
+   ],
+   "ocr_hint": "wheat drill 2\nreaping machine 1\nhorse hay elevater 2\ncorn sheiler 2",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18820912_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.708,
+    0.127,
+    0.834,
+    0.23
+   ],
+   "ocr_hint": "B st2 accs wheat, $10\nbest 2 ace-corn (bottom), 10\nbest i anre.s (hill). id\nbest 2 acres oats, 10\nbest 2 acres hay. 10\nI est 1 acre of tobacco, lw",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18820912_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.703,
+    0.669,
+    0.832,
+    0.92
+   ],
+   "ocr_hint": "fTonitVacId st oc.r Market\nSept 1 1 CtUle 4a6e per pound\nSheep 3a4teper po tfld. Hogs 4a5 pel\npound gro.t.\nSept 8i-wFluur 4 66a7 0; Wheal\n12; Cip.8590c; Oats 43",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18820912_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.705,
+    0.493,
+    0.831,
+    0.644
+   ],
+   "ocr_hint": "Flour per hundred. 3 00\nWheat.\" per bushel 90\nCorn. OOal 10\nCorn meal 4 ,. 1 25\nBarley, . 1 15\nBeans, 00h3 50\nOats, ,. .... 50\nfotatbcS, tc ,.3035\npp1e3, green.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
