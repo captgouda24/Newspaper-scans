@@ -1,0 +1,110 @@
+{
+ "issue": "ML_sn84027186_18751008e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8377,
+   "ocr_real_words": 0.907,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.888,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84027186:00279528906:1875100801:0519"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8822,
+   "ocr_real_words": 0.865,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.839,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84027186:00279528906:1875100801:0520"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 6810,
+   "ocr_real_words": 0.889,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.869,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84027186:00279528906:1875100801:0521"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6429,
+   "ocr_real_words": 0.881,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.855,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84027186:00279528906:1875100801:0522"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027186_18751008_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.03,
+    0.699,
+    0.256,
+    0.872
+   ],
+   "ocr_hint": "WOOL, LIVE STOCK, AND HIDES.\nWOOL Fleece Washed ..tfWf .40\nUnwaohcd 25\nLIVE CATTLE .. 2.50(??4.00\nLIVE 110 S ti.25ffr6.ft0\nHIIJES- (Jrecn\nPelte $7?i 1.50 Church",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0047,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4,
+   5
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

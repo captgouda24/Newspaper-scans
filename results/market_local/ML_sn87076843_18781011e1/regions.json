@@ -1,0 +1,142 @@
+{
+ "issue": "ML_sn87076843_18781011e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3027,
+   "ocr_real_words": 0.92,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.933,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1878101101:0785"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6170,
+   "ocr_real_words": 0.785,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.761,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1878101101:0786"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 2155,
+   "ocr_real_words": 0.936,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.945,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1878101101:0787"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 1570,
+   "ocr_real_words": 0.925,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.936,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1878101101:0788"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18781011_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.017,
+    0.243,
+    0.275,
+    0.441
+   ],
+   "ocr_hint": "PERRYSBURG MARKETS.\nCORRECTED WEEKLY BY F. R. MILLER & CO.\nPERRYSBURG, October 11, 1878.\nWheat. Oihj'.U Egga. 10c\nC.rn V 10010a ....5o Kloor V bl5 50r6 03\ndo ah",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn87076843_18781011_e1_s04",
+    "box": [
+     0.626,
+     0.693,
+     0.762,
+     0.853
+    ],
+    "ocr_hint": "THE MARKETS.\nNEW YORK, Oct. 8. 1878.\nSlued Western a'lVA 4\nRYK\nWestern B7 a 60\nHUTTK It-Western 06 ZD\nK K8K Ohio 08 ft 0U\nHOflrJ 8 H7'., A 4 12 2i:\nCLEVELAND.\nX",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00661,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

@@ -1,0 +1,135 @@
+{
+ "issue": "ML_sn82016419_18770525e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9318,
+   "ocr_real_words": 0.91,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.91,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472980:1877052501:0118"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 10476,
+   "ocr_real_words": 0.922,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.923,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472980:1877052501:0119"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9929,
+   "ocr_real_words": 0.907,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.909,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472980:1877052501:0120"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4873,
+   "ocr_real_words": 0.798,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.779,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472980:1877052501:0121"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn82016419_18770525_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.74,
+    0.498,
+    0.859,
+    0.966
+   ],
+   "ocr_hint": "keep prices up.. We quote:\nWheat No. S $1 70; Mo. 4 150; rejected\nS125.\nCorn SO cents.\nOats 35 to 28 cts. and very little coming In.\nHay S3 00 per ton.\nWood$3 5",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn82016419_18770525_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.84,
+    0.034,
+    0.959,
+    0.147
+   ],
+   "ocr_hint": "Native cows, extra 4 Wt4 so\nNative cows, fair to good 350.-. two\nNative cows, scalawag t 0C-siS so\nCorn fed Tev&s eters, good 4 Odd 4 50\nCorn fed Texas steers ,",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn82016419_18770525_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.338,
+    0.501,
+    0.456,
+    0.777
+   ],
+   "ocr_hint": "Country Produce! COUNTRY PRODUCE\nO all Kinds taken in exchange\nfor goods.\nCommercial St, 2 Doors above\nthe JPostofflce,\nEMPORIA, KAN,\nCONTRACTOR AND BUILDER,\nTT",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00608,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
