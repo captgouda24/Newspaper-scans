@@ -1,0 +1,111 @@
+{
+ "issue": "ML_sn95077631_18930628e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5017,
+   "ocr_real_words": 0.869,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.055,
+   "ocr_q": 0.861,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_flint_ver01:data:sn95077631:00296023991:1893062801:0631"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 3917,
+   "ocr_real_words": 0.905,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.054,
+   "ocr_q": 0.906,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_flint_ver01:data:sn95077631:00296023991:1893062801:0632"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7311,
+   "ocr_real_words": 0.889,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.896,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_flint_ver01:data:sn95077631:00296023991:1893062801:0633"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6343,
+   "ocr_real_words": 0.834,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.814,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_flint_ver01:data:sn95077631:00296023991:1893062801:0634"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn95077631_18930628_e1_s02",
+    "box": [
+     0.598,
+     0.391,
+     0.726,
+     0.538
+    ],
+    "ocr_hint": "Tho following quotations aro copied\nfrom tho Detroit Froo Press :\nApples, fl.60 to $1.80 per bushel. '\nButter, He to lc per pound.\nLive fowls, !c to 10c per pou",
+    "distant_cities": [
+     "detroit"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0066,
+  "audit": false,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

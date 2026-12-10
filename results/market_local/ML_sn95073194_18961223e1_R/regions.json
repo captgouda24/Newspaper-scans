@@ -1,0 +1,125 @@
+{
+ "issue": "ML_sn95073194_18961223e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3397,
+   "ocr_real_words": 0.826,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.817,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539288:1896122301:0335"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4268,
+   "ocr_real_words": 0.944,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.951,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539288:1896122301:0336"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7376,
+   "ocr_real_words": 0.932,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.942,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539288:1896122301:0337"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5533,
+   "ocr_real_words": 0.86,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.231,
+   "ocr_q": 0.855,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539288:1896122301:0338"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn95073194_18961223_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.169,
+    0.839,
+    0.294,
+    0.945
+   ],
+   "ocr_hint": "gives the followiag market prices: \"New\noats 6 to He; old oats 11 to 18c; shelled\ncorn 10c; ear corn lie; rye 20 to 25c;\nwheat 50 to 58c; hogs $2.75 to $2.85;\nB",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn95073194_18961223_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.829,
+    0.62,
+    0.959,
+    0.774
+   ],
+   "ocr_hint": "COLUMBUS MARKETS.\ntSfOarqaotatloBsofthemat'.etsareobtaiaed\nTuesday; afternoon, and are correct aad reliable \"\nat the time.\nWheat 63\nEar Cora U\nShelled Cora.....",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00659,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   6,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
