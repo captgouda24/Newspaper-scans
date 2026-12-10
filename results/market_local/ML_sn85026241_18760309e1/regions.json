@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn85026241_18760309e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7269,
+   "ocr_real_words": 0.925,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.927,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775447:1876030901:0170"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7917,
+   "ocr_real_words": 0.882,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.884,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775447:1876030901:0171"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9741,
+   "ocr_real_words": 0.86,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.85,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775447:1876030901:0172"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6973,
+   "ocr_real_words": 0.862,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.843,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775447:1876030901:0173"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026241_18760309_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.246,
+    0.548,
+    0.381,
+    0.711
+   ],
+   "ocr_hint": "LIVE STOCK MARKETS.\nCentral Drove Yards, E. Liberty.\nExtra, 1,400 to 1.000 lbs . . $G,00G,50\nPrune, 1200 to 1300 lbs. ...\nGood, 1000 to 1200 lbs \" 5,005,50\nFair",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

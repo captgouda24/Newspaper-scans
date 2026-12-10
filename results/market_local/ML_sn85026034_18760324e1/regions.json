@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85026034_18760324e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9362,
+   "ocr_real_words": 0.915,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.917,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774996:1876032401:0073"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9808,
+   "ocr_real_words": 0.878,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.858,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774996:1876032401:0074"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 9493,
+   "ocr_real_words": 0.873,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.86,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774996:1876032401:0075"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9160,
+   "ocr_real_words": 0.819,
+   "ocr_clean": 0.918,
+   "ocr_digits": 0.07,
+   "ocr_q": 0.768,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774996:1876032401:0076"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026034_18760324_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.443,
+    0.031,
+    0.568,
+    0.289
+   ],
+   "ocr_hint": "Ducks 10 cents.\nChickens 8 cents.\nGeese 4 cents.\nEggs, 12 cents.\nButter, 18 to 20 rents.\nHides, green, 5 cents.\nHides, drv, 10 to 12 cents.\nSheep Pelts, 25cJl.2",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026034_18760324_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.759,
+    0.646,
+    0.875,
+    0.813
+   ],
+   "ocr_hint": "Country Produce,\nIlavinsr unrivaled facilities for handlin?\nand shipping produce, it will be to the in interest -\nall others, to Give Him a Call.\nCorner Main & ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,137 @@
+{
+ "issue": "ML_sn87076843_18730822e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6984,
+   "ocr_real_words": 0.955,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.968,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1873082201:0734"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6605,
+   "ocr_real_words": 0.655,
+   "ocr_clean": 0.915,
+   "ocr_digits": 0.063,
+   "ocr_q": 0.612,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1873082201:0735"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6183,
+   "ocr_real_words": 0.889,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.881,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1873082201:0736"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 3125,
+   "ocr_real_words": 0.806,
+   "ocr_clean": 0.946,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.779,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1873082201:0737"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18730822_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.473,
+    0.345,
+    0.604,
+    0.481
+   ],
+   "ocr_hint": "CORRECTED WEEKLY BY GILBERT BEACH AND\nJAMES P. AVERILL.\nPERRYSBURG, May 30, 1873.\nWheal (old) 81 3091 4 Flour Vbhl --. a 50\nilo (new) tl 2 Pier I M ttata 2tY)2f",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076843_18730822_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.499,
+    0.791,
+    0.622,
+    0.906
+   ],
+   "ocr_hint": "OATS .33 (4 .41\nRYE ,. .tW 4\nPOHK-Men 18.50 17.00\nto\ntlLKB uve , .' US 1.00\nFI.OUK Fall XX c.75 a 8.50\nWHEAT No. 8 Ked Fall. . . 1,40 t?5 i.m\nCOKN No. MUed\nOATS",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn87076843_18730822_e1_s04",
+    "box": [
+     0.485,
+     0.65,
+     0.619,
+     0.762
+    ],
+    "ocr_hint": "THE MARKETS.\nNEW YORK, August 14. 1873.\nthe\nit.\nhe",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
