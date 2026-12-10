@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85038158_18700714e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8003,
+   "ocr_real_words": 0.891,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.889,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283636:1870071401:0176"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7710,
+   "ocr_real_words": 0.816,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.796,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283636:1870071401:0177"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 7129,
+   "ocr_real_words": 0.805,
+   "ocr_clean": 0.938,
+   "ocr_digits": 0.059,
+   "ocr_q": 0.771,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283636:1870071401:0178"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5351,
+   "ocr_real_words": 0.824,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.807,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283636:1870071401:0179"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18700714_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.588,
+    0.732,
+    0.715,
+    0.96
+   ],
+   "ocr_hint": "Lard Oil .-. . a 1 50\nCoul Oil a 50\nFeathers, Ih 70 75\nWhite Beans, tl 4a 50\nHominy, lb. a 05\nSuit, Kanawha and Ohio, bbl . \" a 2 50\nBacon Haina, Country, Ih ..",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038158_18700714_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.592,
+    0.566,
+    0.712,
+    0.667
+   ],
+   "ocr_hint": "Flax Seed . 1 06a 1 75\nFlour, c . . a 2 5u\nII .K:k i'lonr, cwt...... a\nCorn Meal buaU.....-.......-- - - a 1 io\nPotatoes a 75\nWitite Mean - - . 1 50a a oo\nbried",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

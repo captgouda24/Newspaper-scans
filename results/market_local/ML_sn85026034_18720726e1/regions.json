@@ -1,0 +1,125 @@
+{
+ "issue": "ML_sn85026034_18720726e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12014,
+   "ocr_real_words": 0.779,
+   "ocr_clean": 0.945,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.752,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774972:1872072601:0587"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10959,
+   "ocr_real_words": 0.88,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.87,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774972:1872072601:0588"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 12047,
+   "ocr_real_words": 0.822,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.801,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774972:1872072601:0589"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6631,
+   "ocr_real_words": 0.879,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.871,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774972:1872072601:0590"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026034_18720726_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.464,
+    0.334,
+    0.58,
+    0.462
+   ],
+   "ocr_hint": "FINDLAY MARKETS.\nJEFFERSONIAN OFFICE,\nThursday, July 25, 1872.\nEoos. 10 eta.\nTbadk dull\nORAiMWheat better at 11J0O1 25; Oats 23\nBdttck Dull at 10 eta for choice",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn85026034_18720726_e1_s03",
+    "box": [
+     0.463,
+     0.563,
+     0.663,
+     0.713
+    ],
+    "ocr_hint": "Live Stock Markets.\nBUFFALO, July 23. faetnredatthe \"Old Jackson Foundry, by\nBikv-8. BecelpU to-day 1.462 head, making Wolf\nsupply for the week thus far, 4,881 ",
+    "distant_cities": [
+     "buffalo"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

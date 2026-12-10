@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn83035083_18700908e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9417,
+   "ocr_real_words": 0.766,
+   "ocr_clean": 0.911,
+   "ocr_digits": 0.063,
+   "ocr_q": 0.712,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027157:1870090801:0496"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9216,
+   "ocr_real_words": 0.82,
+   "ocr_clean": 0.925,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.775,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027157:1870090801:0497"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8637,
+   "ocr_real_words": 0.828,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.804,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027157:1870090801:0498"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7616,
+   "ocr_real_words": 0.666,
+   "ocr_clean": 0.846,
+   "ocr_digits": 0.059,
+   "ocr_q": 0.575,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027157:1870090801:0499"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83035083_18700908_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.622,
+    0.042,
+    0.749,
+    0.159
+   ],
+   "ocr_hint": "Wheat SI lfl 1 Butter........... S5\nRye HKsiSWi Cheese, dull . 1\nCura....... .....eo Ejrg-s 1\nOats . . . ; ..... ,.4iXc;45 Beet\" .\". ...8\nBarley Tallow . .\nFlou",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

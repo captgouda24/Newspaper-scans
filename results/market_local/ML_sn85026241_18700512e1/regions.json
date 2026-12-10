@@ -1,0 +1,136 @@
+{
+ "issue": "ML_sn85026241_18700512e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9372,
+   "ocr_real_words": 0.913,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.911,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775411:1870051201:0317"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9295,
+   "ocr_real_words": 0.809,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.79,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775411:1870051201:0318"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 9744,
+   "ocr_real_words": 0.859,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.843,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775411:1870051201:0319"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8333,
+   "ocr_real_words": 0.87,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.86,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775411:1870051201:0320"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026241_18700512_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.706,
+    0.835,
+    0.838,
+    0.928
+   ],
+   "ocr_hint": "Wheat Flour, Mils lMfiSt &S.1M MUM\nVll, :it, bushels 710,528 2,l3.!l6i 2,101,731\ni Dora Meal, bbls 4I.K71 MJM 19,671\nCorn, bushels 2,227,654 726,911 S6.45.!",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026241_18700512_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.37,
+    0.118,
+    0.505,
+    0.397
+   ],
+   "ocr_hint": "Corrected every Tuesday for the Chkosici.k,\nby James T. Brady fc Co., bankers. Corner Fourt h\nahd Wood Streets, Pittsburgh, agents for Union\nand Central Pacific",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85026241_18700512_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.37,
+    0.538,
+    0.505,
+    0.697
+   ],
+   "ocr_hint": "Produce Markets.\nCorrected every Wednesday morning byo\nloflin Vholesale Ghrooery and Produce firm J\nmtbmimIv ina lliafuunuif.! c 1\nWHEELING, May 11, 1879.\nI Act",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026241_18700512_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.619,
+    0.431,
+    0.708,
+    0.54
+   ],
+   "ocr_hint": "PRODUCE,\nQUEENSWARE,\nNOTIONS,\nTRY US.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

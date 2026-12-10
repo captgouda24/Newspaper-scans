@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn83025167_18700610e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6478,
+   "ocr_real_words": 0.864,
+   "ocr_clean": 0.938,
+   "ocr_digits": 0.059,
+   "ocr_q": 0.828,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_dragonite_ver01:data:sn83025167:00279529352:1870061001:0549"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4714,
+   "ocr_real_words": 0.813,
+   "ocr_clean": 0.951,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.789,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_dragonite_ver01:data:sn83025167:00279529352:1870061001:0550"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4538,
+   "ocr_real_words": 0.793,
+   "ocr_clean": 0.909,
+   "ocr_digits": 0.073,
+   "ocr_q": 0.736,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_dragonite_ver01:data:sn83025167:00279529352:1870061001:0551"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4662,
+   "ocr_real_words": 0.734,
+   "ocr_clean": 0.904,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.678,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_dragonite_ver01:data:sn83025167:00279529352:1870061001:0552"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83025167_18700610_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.253,
+    0,
+    0.387,
+    0.117
+   ],
+   "ocr_hint": "Produce Jt Provtatons.\n(Corrected weekly by)\nlien.clle & Hie\u00a9.\nWheat, No. 1. 90^0 CP\ndo No. 2. aftso oo\ndo iSio. 3. .80^) 00\nRejected\nBarley ..$$si.,4\\, t-'\u00a3 80",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83025167_18700610_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.254,
+    0.113,
+    0.403,
+    0.284
+   ],
+   "ocr_hint": "Produce Dealers.\nm'TTTINtl, BEN. Red VVnrehoiise.^*\nOeoler in nil binds of Produce, Pork.\nHides, Pt'lta ntid Furs.\nBEADI.E a SLTIC, Klcvnlor offltc with\nE. lars",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

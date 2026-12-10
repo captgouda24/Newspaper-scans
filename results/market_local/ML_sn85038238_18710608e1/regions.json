@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn85038238_18710608e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10067,
+   "ocr_real_words": 0.944,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.956,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038238:00296028812:1871060801:0188"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7769,
+   "ocr_real_words": 0.867,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.854,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038238:00296028812:1871060801:0189"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8209,
+   "ocr_real_words": 0.84,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.822,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038238:00296028812:1871060801:0190"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 11966,
+   "ocr_real_words": 0.843,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.832,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038238:00296028812:1871060801:0191"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038238_18710608_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.622,
+    0.066,
+    0.748,
+    0.415
+   ],
+   "ocr_hint": "WHKAT New Spring,...... 1.47 O 149\nRYE Western LIS il.05\nCORN Western Mixed 70 O .73\nOATS Western .S3 O .65\nrOKK Mess 15. SIS t 18.10\nLARD O .10i\nWOOL Extra 5.1",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

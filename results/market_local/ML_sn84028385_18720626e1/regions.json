@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn84028385_18720626e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11492,
+   "ocr_real_words": 0.736,
+   "ocr_clean": 0.93,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.699,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn84028385:00237286856:1872062601:0205"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10787,
+   "ocr_real_words": 0.854,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.844,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn84028385:00237286856:1872062601:0206"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 9762,
+   "ocr_real_words": 0.823,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.803,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn84028385:00237286856:1872062601:0207"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8545,
+   "ocr_real_words": 0.61,
+   "ocr_clean": 0.881,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.549,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn84028385:00237286856:1872062601:0208"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028385_18720626_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.65,
+    0.606,
+    0.773,
+    0.772
+   ],
+   "ocr_hint": "Philadelphia Live Stock Market.\nPHILADELPHIA, June 24.\nBeeves Dull and favors buyers.\nSales 3,000 extra Pennsylvania and west\nern steers at x7.ouaa.0u i fair to",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84028385_18720626_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.654,
+    0.286,
+    0.768,
+    0.388
+   ],
+   "ocr_hint": "Bablet Prices are rsna-lna- steadily\nat from 70c to $1,00 for fair to choice.\noat ok En At bats Prices are ataady and\nthe market ia active. City sugar cured\nlla",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028385_18720626_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.655,
+    0.013,
+    0.872,
+    0.213
+   ],
+   "ocr_hint": "DRIED APPLES 8 to he.\nBUTTER Freeh Roll UK '\nTALLOW 6U to7o\nCHEESE Factory 12c.\nHAMS Country cured 9c\nEGGS IS\nLARD-Countrr rendered. Be\nPORK tt..Vs-5iO rercwU\nP",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

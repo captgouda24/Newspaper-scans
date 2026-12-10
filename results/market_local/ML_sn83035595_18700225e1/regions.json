@@ -1,0 +1,160 @@
+{
+ "issue": "ML_sn83035595_18700225e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11735,
+   "ocr_real_words": 0.874,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.863,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_julian_ver02:data:sn83035595:00296026657:1870022501:0350"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10026,
+   "ocr_real_words": 0.837,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.812,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_julian_ver02:data:sn83035595:00296026657:1870022501:0351"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 9549,
+   "ocr_real_words": 0.83,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.808,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_julian_ver02:data:sn83035595:00296026657:1870022501:0352"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 10159,
+   "ocr_real_words": 0.796,
+   "ocr_clean": 0.945,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.768,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_julian_ver02:data:sn83035595:00296026657:1870022501:0353"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83035595_18700225_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.545,
+    0.373,
+    0.662,
+    0.462
+   ],
+   "ocr_hint": "Cattle , B.841\nSheep 21,770\nHogs .... 13,555",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83035595_18700225_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.548,
+    0.143,
+    0.668,
+    0.303
+   ],
+   "ocr_hint": "Eggs f! doz , 18\nLard lb\nRaisins Si\nPotatoes 1 bu i. titl I\nSalt W bbl 230 Corrected weekly 6jC.E. Htl-l.s Co.. Propri\netors oj uay jiiuis, jii ueiatzare.\nWheat",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83035595_18700225_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.583,
+    0.011,
+    0.638,
+    0.094
+   ],
+   "ocr_hint": "MARKETS.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83035595_18700225_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.435,
+    0.801,
+    0.553,
+    0.947
+   ],
+   "ocr_hint": "Country Produce of nil Klnda,\nWK will be pleased to see all our\nold customers, aud as many new ones\nas may tavor us with their patronage.\nM.Wt intend nackimi Po",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83035595_18700225_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.439,
+    0.463,
+    0.557,
+    0.581
+   ],
+   "ocr_hint": "Produce.\nRemember where we are to be found On\nthe corner of Main and Htll Street, opposite\ntne I mversn), (.\"springer s oiu oiock.j\nDela wne. N v. K-:n\n3os. G. ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83035595_18700225_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.44,
+    0.615,
+    0.552,
+    0.706
+   ],
+   "ocr_hint": "COUNTRY PRODUCE,\nV Delaware O., Oct. 8' '69. lm",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
