@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn92056106_18780130e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12311,
+   "ocr_real_words": 0.945,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.953,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_jigglypuff_ver01:data:sn92056106:00279528761:1878013001:0361"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 12592,
+   "ocr_real_words": 0.854,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.826,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_jigglypuff_ver01:data:sn92056106:00279528761:1878013001:0362"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 11044,
+   "ocr_real_words": 0.793,
+   "ocr_clean": 0.922,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.747,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_jigglypuff_ver01:data:sn92056106:00279528761:1878013001:0363"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10532,
+   "ocr_real_words": 0.813,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.149,
+   "ocr_q": 0.791,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_jigglypuff_ver01:data:sn92056106:00279528761:1878013001:0364"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn92056106_18780130_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.758,
+    0.404,
+    0.956,
+    0.652
+   ],
+   "ocr_hint": "Wheat-better No. 3\ncash, 114 Feb., 110,^@17.^ Mar., No.\n4$104tgo)i.\nCorn\u2014higher 421*' cash, 40Mar.\nOats\u2014better 24,^ cash,2514 Feb.\nWhisky\u2014-$1.03.\nPork\u2014quiet |U0",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn92056106_18780130_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.491,
+    0.633,
+    0.7,
+    0.808
+   ],
+   "ocr_hint": "even at those prices.\nUora is lower also, selling at28(^30,\nwkile in some instances it sold Executor sndfiiiMMi Ptaltes, wll\nas tOw as 25 cents. PouTtry beSlel ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn92056106_18780130_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.672,
+    0.146,
+    0.781,
+    0.261
+   ],
+   "ocr_hint": "The Highest Prices Paid for\nBranch Honsea 98 High St. Boston 1(7 and 121\nHampshire Street, Quincy, 111.\nOttumwa Carbonated",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

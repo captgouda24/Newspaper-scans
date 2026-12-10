@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85038158_18810421e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5911,
+   "ocr_real_words": 0.821,
+   "ocr_clean": 0.948,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.795,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:0028077585A:1881042101:0415"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 11464,
+   "ocr_real_words": 0.868,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.055,
+   "ocr_q": 0.853,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:0028077585A:1881042101:0416"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10543,
+   "ocr_real_words": 0.92,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.923,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:0028077585A:1881042101:0417"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9382,
+   "ocr_real_words": 0.778,
+   "ocr_clean": 0.931,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.74,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:0028077585A:1881042101:0418"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18810421_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.652,
+    0.74,
+    0.764,
+    0.891
+   ],
+   "ocr_hint": "Hay, baled, ton ........ l Sua SI 00\nClover Seed, tt\nTimothy Seed , I 71a 3 ft\nKlax Seed a I 1\nFlonr, siierjiue, bbl.. 2 75a J Si\nFlour, family 5 iwa 5 wt\nButte",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038158_18810421_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.653,
+    0.471,
+    0.765,
+    0.607
+   ],
+   "ocr_hint": "ana rtetall Urocsraand Produce Dealers.\nFor the Week ending Tuesday, April 19, 1851\nDealers are paying the following pricea for the\nWheat, Red, buaheL,... . a 1",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

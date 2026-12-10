@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn88077272_18820209e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6797,
+   "ocr_real_words": 0.883,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.87,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027248:1882020901:0464"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7604,
+   "ocr_real_words": 0.895,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.892,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027248:1882020901:0465"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6784,
+   "ocr_real_words": 0.879,
+   "ocr_clean": 0.951,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.854,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027248:1882020901:0466"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 7486,
+   "ocr_real_words": 0.862,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.051,
+   "ocr_q": 0.853,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027248:1882020901:0467"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88077272_18820209_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.81,
+    0.77,
+    0.921,
+    0.893
+   ],
+   "ocr_hint": "PRODUCE\nVf. VT. JEFFERSON\nEaton, Sept. 28, 1876.\n. WHOLESALE",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88077272_18820209_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.491,
+    0.624,
+    0.625,
+    0.897
+   ],
+   "ocr_hint": "No 2 mixed, 64J4964J4.C; ear corn,\nUlfV. . J.\nats No\nNo. fall, $1 '05. Hay Prime to choice timothy,\n(16 00(317 00. Hogs- s Common, so sugeao;\nYi.f Vine SA IKffk",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

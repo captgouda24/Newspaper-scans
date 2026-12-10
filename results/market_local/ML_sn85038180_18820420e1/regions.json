@@ -1,0 +1,85 @@
+{
+ "issue": "ML_sn85038180_18820420e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 721,
+   "ocr_real_words": 0.58,
+   "ocr_clean": 0.872,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.372,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_konscak_ver01:data:sn85038180:0029602904A:1882042001:0379"
+  },
+  {
+   "page_seq": 2,
+   "ocr": false,
+   "note": "OCR unreadable: 'NoneType' object has no attribute 'group'",
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_konscak_ver01:data:sn85038180:0029602904A:1882042001:0380"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 377,
+   "ocr_real_words": 0.712,
+   "ocr_clean": 0.873,
+   "ocr_digits": 0.056,
+   "ocr_q": 0.239,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_konscak_ver01:data:sn85038180:0029602904A:1882042001:0381"
+  },
+  {
+   "page_seq": 4,
+   "ocr": false,
+   "note": "OCR unreadable: 'NoneType' object has no attribute 'group'",
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_konscak_ver01:data:sn85038180:0029602904A:1882042001:0382"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038180_18820420_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.279,
+    0.226,
+    0.406,
+    0.371
+   ],
+   "ocr_hint": "corrected by taking Simmons Liver Regulator.\nSimmons Liver Regulator soon eradicates this dis disease -\nease disease from the system, leaving the skin clear and",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [
+  2,
+  4
+ ],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
