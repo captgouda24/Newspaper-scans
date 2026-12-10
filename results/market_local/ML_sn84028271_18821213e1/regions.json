@@ -1,0 +1,113 @@
+{
+ "issue": "ML_sn84028271_18821213e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8326,
+   "ocr_real_words": 0.877,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.867,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cousteau_ver02:data:sn84028271:00296027339:1882121301:0335"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8165,
+   "ocr_real_words": 0.919,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.922,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cousteau_ver02:data:sn84028271:00296027339:1882121301:0336"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6690,
+   "ocr_real_words": 0.892,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.896,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cousteau_ver02:data:sn84028271:00296027339:1882121301:0337"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7802,
+   "ocr_real_words": 0.876,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.878,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cousteau_ver02:data:sn84028271:00296027339:1882121301:0338"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028271_18821213_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.602,
+    0.401,
+    0.724,
+    0.612
+   ],
+   "ocr_hint": "Flour, per sack (49 lbs).. $1. 60 2.25\nBuckwh't flour, perewt. 5.00 ....\nGraham flour, per cwt. . 3.00 ....\nCorn meal, per cwt..... 1.75 2.00\nChop, per cwt. 1.7",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00461,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
