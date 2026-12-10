@@ -1,0 +1,118 @@
+{
+ "issue": "ML_sn85038158_18750311e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9761,
+   "ocr_real_words": 0.915,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.918,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283612:1875031101:0043"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 13532,
+   "ocr_real_words": 0.943,
+   "ocr_clean": 0.995,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.958,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283612:1875031101:0044"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 7,
+   "ocr_words": 13268,
+   "ocr_real_words": 0.905,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.9,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283612:1875031101:0045"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 8365,
+   "ocr_real_words": 0.9,
+   "ocr_clean": 0.972,
+   "ocr_digits": 0.073,
+   "ocr_q": 0.893,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283612:1875031101:0046"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18750311_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.661,
+    0.132,
+    0.785,
+    0.665
+   ],
+   "ocr_hint": "Oats Mixed Western 67 69\nWhite. . 6 6 70\nMess Pork New .. .. 19 2S (,4\nLard . I3jri\nButter Westwn 15 21\nST. LOUIS.\nWheat. No. 2 Bed Winter 1 0fi,V\nNo. 2 Chicago",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85038158_18750311_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.445,
+    0.006,
+    0.568,
+    0.155
+   ],
+   "ocr_hint": "Hillsboro Prices Current.\nCorrected Weekly bj Scott & Roads, Wholesale\nBUYING PRICES FOR COUNTRY PRODUCE\nvarious articles named : and Retail Grocers and Produce",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn85038158_18750311_e1_s04",
+    "box": [
+     0.451,
+     0.274,
+     0.565,
+     0.457
+    ],
+    "ocr_hint": "Cincinnati Prices Current.\nFor the Week ending, Tcesdat, Mar. 9, 1S75.\nWheat White, winter, bosh 1 12 1 22\n\" Bed, winter, 1 10 Q 1 14\nCorn, 66 67\nOats 8$ 63\nBar",
+    "distant_cities": [
+     "cincinnati"
+    ]
+   }
+  ]
+ }
+}
